@@ -31,14 +31,14 @@
     "de_es": {
      "correct": "mata",
      "near": "tallo",
-     "wrong": "hojas",
-     "wrong2": "polen"
+     "wrong": "maceta",
+     "wrong2": "maleza"
     },
     "es_de": {
      "correct": "Pflanze",
      "near": "Stängel",
-     "wrong": "Blätter",
-     "wrong2": "Pollen"
+     "wrong": "Blumentopf",
+     "wrong2": "Unkraut"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "regar",
-     "near": "sembrar",
-     "wrong": "se marchitaron",
-     "wrong2": "se secó"
+     "near": "podar",
+     "wrong": "cavar",
+     "wrong2": "cosechar"
     },
     "es_de": {
      "correct": "gießen",
-     "near": "säen",
-     "wrong": "sind verwelkt",
-     "wrong2": "ist vertrocknet"
+     "near": "schneiden",
+     "wrong": "graben",
+     "wrong2": "ernten"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "tallo",
-     "near": "talo",
-     "wrong": "tayo",
-     "wrong2": "mata"
+     "near": "la hoja",
+     "wrong": "la raíz",
+     "wrong2": "la flor"
     },
     "es_de": {
      "correct": "Stängel",
-     "near": "Pflanze",
-     "wrong": "Blätter",
-     "wrong2": "Pollen"
+     "near": "Blatt",
+     "wrong": "Wurzel",
+     "wrong2": "Blüte"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "hojas",
-     "near": "mata",
-     "wrong": "tallo",
-     "wrong2": "polen"
+     "near": "tallos",
+     "wrong": "flores",
+     "wrong2": "raíces"
     },
     "es_de": {
      "correct": "Blätter",
-     "near": "Pflanze",
-     "wrong": "Stängel",
-     "wrong2": "Pollen"
+     "near": "Stängel",
+     "wrong": "Blüten",
+     "wrong2": "Wurzeln"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "polen",
-     "near": "mata",
-     "wrong": "tallo",
-     "wrong2": "hojas"
+     "near": "néctar",
+     "wrong": "semilla",
+     "wrong2": "resina"
     },
     "es_de": {
      "correct": "Pollen",
-     "near": "Pflanze",
-     "wrong": "Stängel",
-     "wrong2": "Blätter"
+     "near": "Nektar",
+     "wrong": "Samen",
+     "wrong2": "Harz"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "sembrar",
-     "near": "regar",
-     "wrong": "se marchitaron",
-     "wrong2": "se secó"
+     "near": "cosechar",
+     "wrong": "regar",
+     "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "säen",
-     "near": "gießen",
-     "wrong": "sind verwelkt",
-     "wrong2": "ist vertrocknet"
+     "near": "ernten",
+     "wrong": "gießen",
+     "wrong2": "herausreißen"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "se marchitaron",
-     "near": "regar",
-     "wrong": "sembrar",
-     "wrong2": "se secó"
+     "near": "se secaron",
+     "wrong": "florecieron",
+     "wrong2": "crecieron"
     },
     "es_de": {
      "correct": "sind verwelkt",
-     "near": "gießen",
-     "wrong": "säen",
-     "wrong2": "ist vertrocknet"
+     "near": "sind vertrocknet",
+     "wrong": "sind aufgeblüht",
+     "wrong2": "sind gewachsen"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "se secó",
-     "near": "regar",
-     "wrong": "sembrar",
-     "wrong2": "se marchitaron"
+     "near": "se marchitó",
+     "wrong": "brotó",
+     "wrong2": "se hidrató"
     },
     "es_de": {
      "correct": "ist vertrocknet",
-     "near": "gießen",
-     "wrong": "säen",
-     "wrong2": "sind verwelkt"
+     "near": "ist verwelkt",
+     "wrong": "ist ausgetrieben",
+     "wrong2": "ist feucht geblieben"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "maceta",
-     "near": "mata",
-     "wrong": "tallo",
-     "wrong2": "hojas"
+     "near": "jardinera",
+     "wrong": "cantero",
+     "wrong2": "suelo"
     },
     "es_de": {
      "correct": "Blumentopf",
-     "near": "Pflanze",
-     "wrong": "Stängel",
-     "wrong2": "Blätter"
+     "near": "Blumenkasten",
+     "wrong": "Beet",
+     "wrong2": "Erdboden"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "flores",
-     "near": "mata",
-     "wrong": "tallo",
-     "wrong2": "hojas"
+     "near": "hojas",
+     "wrong": "frutos",
+     "wrong2": "tallos"
     },
     "es_de": {
      "correct": "Blüten",
-     "near": "Pflanze",
-     "wrong": "Stängel",
-     "wrong2": "Blätter"
+     "near": "Blätter",
+     "wrong": "Früchte",
+     "wrong2": "Stängel"
     }
    },
    "themes": [
@@ -440,15 +440,15 @@
    "mc": {
     "de_es": {
      "correct": "arrancar el monte",
-     "near": "arancar el monte",
-     "wrong": "mata",
-     "wrong2": "tallo"
+     "near": "sembrar el maíz",
+     "wrong": "regar las matas",
+     "wrong2": "cosechar el fruto"
     },
     "es_de": {
      "correct": "Unkraut jäten",
-     "near": "Pflanze",
-     "wrong": "Stängel",
-     "wrong2": "Blätter"
+     "near": "Mais säen",
+     "wrong": "die Pflanzen gießen",
+     "wrong2": "die Frucht ernten"
     }
    },
    "themes": [
@@ -481,15 +481,15 @@
    "mc": {
     "de_es": {
      "correct": "cosecha",
-     "near": "mata",
-     "wrong": "tallo",
-     "wrong2": "hojas"
+     "near": "siembra",
+     "wrong": "plaga",
+     "wrong2": "sequía"
     },
     "es_de": {
      "correct": "Ernte",
-     "near": "Pflanze",
-     "wrong": "Stängel",
-     "wrong2": "Blätter"
+     "near": "Aussaat",
+     "wrong": "Schädlingswelle",
+     "wrong2": "Dürre"
     }
    },
    "themes": [
@@ -522,15 +522,15 @@
    "mc": {
     "de_es": {
      "correct": "hormigas",
-     "near": "mata",
-     "wrong": "tallo",
-     "wrong2": "hojas"
+     "near": "abejas",
+     "wrong": "orugas",
+     "wrong2": "pájaros"
     },
     "es_de": {
      "correct": "Ameisen",
-     "near": "Pflanze",
-     "wrong": "Stängel",
-     "wrong2": "Blätter"
+     "near": "Bienen",
+     "wrong": "Raupen",
+     "wrong2": "Vögel"
     }
    },
    "themes": [

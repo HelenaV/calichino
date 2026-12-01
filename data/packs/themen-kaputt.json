@@ -33,15 +33,15 @@
    "mc": {
     "de_es": {
      "correct": "se arruinó",
-     "near": "se aruinó",
-     "wrong": "se dañó",
-     "wrong2": "se fregó"
+     "near": "se dañó un poco",
+     "wrong": "sigue intacto",
+     "wrong2": "se reparó solo"
     },
     "es_de": {
      "correct": "ist kaputtgegangen",
-     "near": "funktioniert nicht",
-     "wrong": "hat sich verklemmt",
-     "wrong2": "ist durchgebrannt"
+     "near": "ist leicht beschädigt",
+     "wrong": "ist unversehrt geblieben",
+     "wrong2": "hat sich von selbst repariert"
     }
    },
    "themes": [
@@ -74,15 +74,15 @@
    "mc": {
     "de_es": {
      "correct": "se dañó",
-     "near": "se arruinó",
-     "wrong": "se fregó",
-     "wrong2": "se jodió"
+     "near": "se arruinó del todo",
+     "wrong": "sigue funcionando",
+     "wrong2": "se renovó"
     },
     "es_de": {
      "correct": "ist beschädigt",
-     "near": "ist kaputt (m)",
-     "wrong": "ist zerbrochen",
-     "wrong2": "ist noch ganz"
+     "near": "ist völlig hinüber",
+     "wrong": "läuft noch",
+     "wrong2": "ist erneuert worden"
     }
    },
    "themes": [
@@ -119,15 +119,15 @@
    "mc": {
     "de_es": {
      "correct": "se fregó",
-     "near": "se arruinó",
-     "wrong": "se dañó",
-     "wrong2": "se jodió"
+     "near": "se mojó nada más",
+     "wrong": "sigue andando",
+     "wrong2": "se secó a tiempo"
     },
     "es_de": {
      "correct": "ist hinüber",
-     "near": "ist noch ganz",
-     "wrong": "ist abgenutzt",
-     "wrong2": "geht nicht an"
+     "near": "ist nur nass geworden",
+     "wrong": "läuft noch",
+     "wrong2": "ist rechtzeitig getrocknet"
     }
    },
    "themes": [
@@ -161,15 +161,15 @@
    "mc": {
     "de_es": {
      "correct": "se jodió",
-     "near": "se arruinó",
-     "wrong": "se dañó",
-     "wrong2": "se fregó"
+     "near": "sigue andando",
+     "wrong": "se apagó un momento",
+     "wrong2": "se recalentó nada más"
     },
     "es_de": {
      "correct": "ist im Arsch (vulgär)",
-     "near": "in Stücke (zerbrochen)",
-     "wrong": "man muss es ersetzen",
-     "wrong2": "ist entzweigegangen"
+     "near": "läuft noch (vulgär: nicht)",
+     "wrong": "ist kurz ausgegangen",
+     "wrong2": "ist nur heiß geworden"
     }
    },
    "themes": [
@@ -202,15 +202,15 @@
    "mc": {
     "de_es": {
      "correct": "está roto",
-     "near": "se arruinó",
-     "wrong": "se dañó",
-     "wrong2": "se fregó"
+     "near": "está entero",
+     "wrong": "está rayado",
+     "wrong2": "está sucio"
     },
     "es_de": {
      "correct": "ist kaputt (m)",
-     "near": "ist beschädigt",
-     "wrong": "ist zerbrochen",
-     "wrong2": "ist noch ganz"
+     "near": "ist noch ganz",
+     "wrong": "ist nur zerkratzt",
+     "wrong2": "ist nur schmutzig"
     }
    },
    "themes": [
@@ -243,15 +243,15 @@
    "mc": {
     "de_es": {
      "correct": "hecho pedazos",
-     "near": "se arruinó",
-     "wrong": "se dañó",
-     "wrong2": "se fregó"
+     "near": "hecho un lado",
+     "wrong": "apenas fisurado",
+     "wrong2": "todavía servible"
     },
     "es_de": {
      "correct": "in Stücke (zerbrochen)",
-     "near": "ist im Arsch (vulgär)",
-     "wrong": "streikt / geht schlecht",
-     "wrong2": "es ist nichts mehr übrig"
+     "near": "nur zur Seite gekippt",
+     "wrong": "kaum angerissen",
+     "wrong2": "noch brauchbar"
     }
    },
    "themes": [
@@ -284,15 +284,15 @@
    "mc": {
     "de_es": {
      "correct": "se quemó",
-     "near": "se arruinó",
-     "wrong": "se dañó",
-     "wrong2": "se fregó"
+     "near": "se apagó",
+     "wrong": "sigue encendido",
+     "wrong2": "se reinició"
     },
     "es_de": {
      "correct": "ist durchgebrannt",
-     "near": "ist kaputtgegangen",
-     "wrong": "funktioniert nicht",
-     "wrong2": "hat sich verklemmt"
+     "near": "ist ausgegangen",
+     "wrong": "läuft noch",
+     "wrong2": "ist neu gestartet"
     }
    },
    "themes": [
@@ -325,15 +325,15 @@
    "mc": {
     "de_es": {
      "correct": "cayó un rayo",
-     "near": "se arruinó",
-     "wrong": "se dañó",
-     "wrong2": "se fregó"
+     "near": "hubo un apagón",
+     "wrong": "llovió fuerte",
+     "wrong2": "tembló un poco"
     },
     "es_de": {
      "correct": "ein Blitz hat eingeschlagen",
-     "near": "ist nicht mehr zu reparieren",
-     "wrong": "ist ein einziges Desaster",
-     "wrong2": "es ist nichts mehr übrig"
+     "near": "gab es einen Stromausfall",
+     "wrong": "hat es stark geregnet",
+     "wrong2": "hat es leicht gebebt"
     }
    },
    "themes": [
@@ -366,15 +366,15 @@
    "mc": {
     "de_es": {
      "correct": "está entero",
-     "near": "se arruinó",
-     "wrong": "se dañó",
-     "wrong2": "se fregó"
+     "near": "está roto",
+     "wrong": "está agrietado",
+     "wrong2": "está astillado"
     },
     "es_de": {
      "correct": "ist noch ganz",
-     "near": "ist abgenutzt",
-     "wrong": "geht nicht an",
-     "wrong2": "ist beschädigt"
+     "near": "ist zerbrochen",
+     "wrong": "hat einen Sprung",
+     "wrong2": "ist angeschlagen"
     }
    },
    "themes": [
@@ -407,15 +407,15 @@
    "mc": {
     "de_es": {
      "correct": "ya se acabó",
-     "near": "se arruinó",
-     "wrong": "se dañó",
-     "wrong2": "se fregó"
+     "near": "todavía queda",
+     "wrong": "acaba de llegar",
+     "wrong2": "se reservó"
     },
     "es_de": {
      "correct": "ist alle",
-     "near": "ist hinüber",
-     "wrong": "ist noch ganz",
-     "wrong2": "ist abgenutzt"
+     "near": "ist noch da",
+     "wrong": "ist gerade angekommen",
+     "wrong2": "wurde zurückgelegt"
     }
    },
    "themes": [
@@ -448,15 +448,15 @@
    "mc": {
     "de_es": {
      "correct": "ya no queda",
-     "near": "se arruinó",
-     "wrong": "se dañó",
-     "wrong2": "se fregó"
+     "near": "todavía queda bastante",
+     "wrong": "acaba de reponerse",
+     "wrong2": "se guardó aparte"
     },
     "es_de": {
      "correct": "es ist nichts mehr übrig",
-     "near": "streikt / geht schlecht",
-     "wrong": "ist ein einziges Desaster",
-     "wrong2": "in Stücke (zerbrochen)"
+     "near": "es ist noch reichlich da",
+     "wrong": "es wurde gerade aufgefüllt",
+     "wrong2": "es wurde beiseite gelegt"
     }
    },
    "themes": [
@@ -489,15 +489,15 @@
    "mc": {
     "de_es": {
      "correct": "está gastado",
-     "near": "se arruinó",
-     "wrong": "se dañó",
-     "wrong2": "se fregó"
+     "near": "está como nuevo",
+     "wrong": "está recién afilado",
+     "wrong2": "está sin uso"
     },
     "es_de": {
      "correct": "ist abgenutzt",
-     "near": "ist noch ganz",
-     "wrong": "geht nicht an",
-     "wrong2": "ist beschädigt"
+     "near": "ist wie neu",
+     "wrong": "ist frisch geschärft",
+     "wrong2": "ist unbenutzt"
     }
    },
    "themes": [
@@ -530,15 +530,15 @@
    "mc": {
     "de_es": {
      "correct": "no sirve",
-     "near": "se arruinó",
-     "wrong": "se dañó",
-     "wrong2": "se fregó"
+     "near": "sí sirve",
+     "wrong": "sirve a medias",
+     "wrong2": "está nuevo"
     },
     "es_de": {
      "correct": "funktioniert nicht",
-     "near": "ist kaputtgegangen",
-     "wrong": "hat sich verklemmt",
-     "wrong2": "ist durchgebrannt"
+     "near": "geht einwandfrei",
+     "wrong": "geht nur manchmal",
+     "wrong2": "ist brandneu"
     }
    },
    "themes": [
@@ -571,15 +571,15 @@
    "mc": {
     "de_es": {
      "correct": "se trabó",
-     "near": "se arruinó",
-     "wrong": "se dañó",
-     "wrong2": "se fregó"
+     "near": "se abrió suave",
+     "wrong": "se lubricó",
+     "wrong2": "quedó suelta"
     },
     "es_de": {
      "correct": "hat sich verklemmt",
-     "near": "ist kaputtgegangen",
-     "wrong": "funktioniert nicht",
-     "wrong2": "ist durchgebrannt"
+     "near": "ist leicht aufgegangen",
+     "wrong": "wurde geölt",
+     "wrong2": "ist locker geblieben"
     }
    },
    "themes": [
@@ -612,15 +612,15 @@
    "mc": {
     "de_es": {
      "correct": "se rompió",
-     "near": "se arruinó",
-     "wrong": "se dañó",
-     "wrong2": "se fregó"
+     "near": "rebotó entero",
+     "wrong": "solo se rayó",
+     "wrong2": "quedó intacto"
     },
     "es_de": {
      "correct": "ist zerbrochen",
-     "near": "ist beschädigt",
-     "wrong": "ist kaputt (m)",
-     "wrong2": "ist noch ganz"
+     "near": "ist ganz abgeprallt",
+     "wrong": "ist nur zerkratzt",
+     "wrong2": "ist unversehrt geblieben"
     }
    },
    "themes": [
@@ -653,15 +653,15 @@
    "mc": {
     "de_es": {
      "correct": "se partió",
-     "near": "se arruinó",
-     "wrong": "se dañó",
-     "wrong2": "se fregó"
+     "near": "se dobló",
+     "wrong": "quedó firme",
+     "wrong2": "solo crujió"
     },
     "es_de": {
      "correct": "ist entzweigegangen",
-     "near": "ist kaputtgegangen",
-     "wrong": "funktioniert nicht",
-     "wrong2": "hat sich verklemmt"
+     "near": "hat sich nur verbogen",
+     "wrong": "ist fest geblieben",
+     "wrong2": "hat nur geknarcht"
     }
    },
    "themes": [
@@ -694,15 +694,15 @@
    "mc": {
     "de_es": {
      "correct": "se quebró",
-     "near": "se arruinó",
-     "wrong": "se dañó",
-     "wrong2": "se fregó"
+     "near": "solo se astilló",
+     "wrong": "quedó entero",
+     "wrong2": "se rayó"
     },
     "es_de": {
      "correct": "ist zerbrochen",
-     "near": "ist beschädigt",
-     "wrong": "ist kaputt (m)",
-     "wrong2": "ist noch ganz"
+     "near": "ist nur angeschlagen",
+     "wrong": "ist ganz geblieben",
+     "wrong2": "ist zerkratzt"
     }
    },
    "themes": [
@@ -735,15 +735,15 @@
    "mc": {
     "de_es": {
      "correct": "no enciende",
-     "near": "se arruinó",
-     "wrong": "se dañó",
-     "wrong2": "se fregó"
+     "near": "enciende de inmediato",
+     "wrong": "parpadea",
+     "wrong2": "se apaga solo"
     },
     "es_de": {
      "correct": "geht nicht an",
-     "near": "ist noch ganz",
-     "wrong": "ist abgenutzt",
-     "wrong2": "ist beschädigt"
+     "near": "geht sofort an",
+     "wrong": "flackert nur",
+     "wrong2": "geht von selbst aus"
     }
    },
    "themes": [
@@ -776,15 +776,15 @@
    "mc": {
     "de_es": {
      "correct": "no funciona",
-     "near": "se arruinó",
-     "wrong": "se dañó",
-     "wrong2": "se fregó"
+     "near": "funciona bien",
+     "wrong": "funciona a ratos",
+     "wrong2": "está nuevo"
     },
     "es_de": {
      "correct": "funktioniert nicht",
-     "near": "ist kaputtgegangen",
-     "wrong": "hat sich verklemmt",
-     "wrong2": "ist durchgebrannt"
+     "near": "läuft einwandfrei",
+     "wrong": "läuft nur zeitweise",
+     "wrong2": "ist brandneu"
     }
    },
    "themes": [
@@ -817,15 +817,15 @@
    "mc": {
     "de_es": {
      "correct": "está fallando",
-     "near": "está falando",
-     "wrong": "está fayando",
-     "wrong2": "se arruinó"
+     "near": "anda de maravilla",
+     "wrong": "ya se descompuso",
+     "wrong2": "está apagada"
     },
     "es_de": {
      "correct": "streikt / geht schlecht",
-     "near": "in Stücke (zerbrochen)",
-     "wrong": "es ist nichts mehr übrig",
-     "wrong2": "ist im Arsch (vulgär)"
+     "near": "läuft hervorragend",
+     "wrong": "ist völlig hinüber",
+     "wrong2": "ist ausgeschaltet"
     }
    },
    "themes": [
@@ -858,15 +858,15 @@
    "mc": {
     "de_es": {
      "correct": "no tiene arreglo",
-     "near": "no tiene areglo",
-     "wrong": "se arruinó",
-     "wrong2": "se dañó"
+     "near": "sí se puede arreglar",
+     "wrong": "solo necesita limpieza",
+     "wrong2": "está bajo garantía"
     },
     "es_de": {
      "correct": "ist nicht mehr zu reparieren",
-     "near": "ein Blitz hat eingeschlagen",
-     "wrong": "ist ein einziges Desaster",
-     "wrong2": "es ist nichts mehr übrig"
+     "near": "lässt sich noch reparieren",
+     "wrong": "braucht nur Reinigung",
+     "wrong2": "ist noch in der Garantie"
     }
    },
    "themes": [
@@ -899,15 +899,15 @@
    "mc": {
     "de_es": {
      "correct": "Arregle",
-     "near": "Aregle",
-     "wrong": "Repare",
-     "wrong2": "Componga"
+     "near": "Desarme",
+     "wrong": "Tire",
+     "wrong2": "Ignore"
     },
     "es_de": {
      "correct": "richten Sie",
-     "near": "reparieren Sie",
-     "wrong": "das Ersatzteil",
-     "wrong2": "ist hinüber"
+     "near": "nehmen Sie auseinander",
+     "wrong": "werfen Sie weg",
+     "wrong2": "lassen Sie es"
     }
    },
    "themes": [
@@ -940,15 +940,15 @@
    "mc": {
     "de_es": {
      "correct": "Repare",
-     "near": "Arregle",
-     "wrong": "Componga",
-     "wrong2": "se arruinó"
+     "near": "Ignore",
+     "wrong": "Cubra nada más",
+     "wrong2": "Demuela"
     },
     "es_de": {
      "correct": "reparieren Sie",
-     "near": "das Ersatzteil",
-     "wrong": "richten Sie",
-     "wrong2": "ist beschädigt"
+     "near": "lassen Sie es",
+     "wrong": "decken Sie es nur ab",
+     "wrong2": "reißen Sie es ab"
     }
    },
    "themes": [
@@ -984,15 +984,15 @@
    "mc": {
     "de_es": {
      "correct": "Componga",
-     "near": "Arregle",
-     "wrong": "Repare",
-     "wrong2": "se arruinó"
+     "near": "Deseche",
+     "wrong": "Venda roto",
+     "wrong2": "Deje así"
     },
     "es_de": {
      "correct": "reparieren Sie",
-     "near": "das Ersatzteil",
-     "wrong": "richten Sie",
-     "wrong2": "ist beschädigt"
+     "near": "werfen Sie es weg",
+     "wrong": "verkaufen Sie es kaputt",
+     "wrong2": "lassen Sie es so"
     }
    },
    "themes": [
@@ -1025,15 +1025,15 @@
    "mc": {
     "de_es": {
      "correct": "el repuesto",
-     "near": "se arruinó",
-     "wrong": "se dañó",
-     "wrong2": "se fregó"
+     "near": "el original dañado",
+     "wrong": "el usado",
+     "wrong2": "el adorno"
     },
     "es_de": {
      "correct": "das Ersatzteil",
-     "near": "reparieren Sie",
-     "wrong": "richten Sie",
-     "wrong2": "ist beschädigt"
+     "near": "das Originalteil",
+     "wrong": "das gebrauchte Stück",
+     "wrong2": "das Schmuckteil"
     }
    },
    "themes": [
@@ -1066,15 +1066,15 @@
    "mc": {
     "de_es": {
      "correct": "hay que cambiarlo",
-     "near": "se arruinó",
-     "wrong": "se dañó",
-     "wrong2": "se fregó"
+     "near": "hay que repararlo",
+     "wrong": "hay que limpiarlo",
+     "wrong2": "hay que dejarlo"
     },
     "es_de": {
      "correct": "man muss es ersetzen",
-     "near": "ist im Arsch (vulgär)",
-     "wrong": "ist entzweigegangen",
-     "wrong2": "ist kaputtgegangen"
+     "near": "man muss sie reparieren",
+     "wrong": "man muss sie nur putzen",
+     "wrong2": "man muss sie lassen"
     }
    },
    "themes": [
@@ -1107,15 +1107,15 @@
    "mc": {
     "de_es": {
      "correct": "está hecho un desastre",
-     "near": "a duras penas funciona",
-     "wrong": "hay que cambiarlo",
-     "wrong2": "no tiene arreglo"
+     "near": "está impecable",
+     "wrong": "está algo desordenado",
+     "wrong2": "está recién limpiado"
     },
     "es_de": {
      "correct": "ist ein einziges Desaster",
-     "near": "es ist nichts mehr übrig",
-     "wrong": "ein Blitz hat eingeschlagen",
-     "wrong2": "streikt / geht schlecht"
+     "near": "ist makellos",
+     "wrong": "ist etwas unordentlich",
+     "wrong2": "ist gerade geputzt"
     }
    },
    "themes": [
@@ -1148,15 +1148,15 @@
    "mc": {
     "de_es": {
      "correct": "a duras penas funciona",
-     "near": "está hecho un desastre",
-     "wrong": "hay que cambiarlo",
-     "wrong2": "no tiene arreglo"
+     "near": "funciona de maravilla",
+     "wrong": "ya no arranca",
+     "wrong2": "está nuevo"
     },
     "es_de": {
      "correct": "funktioniert nur mit Mühe und Not",
-     "near": "ist nicht mehr zu reparieren",
-     "wrong": "ein Blitz hat eingeschlagen",
-     "wrong2": "ist ein einziges Desaster"
+     "near": "läuft ganz hervorragend",
+     "wrong": "springt überhaupt nicht mehr an",
+     "wrong2": "ist völlig brandneu"
     }
    },
    "themes": [

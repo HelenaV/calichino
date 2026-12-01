@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "llevo",
-     "near": "levo",
-     "wrong": "yevo",
-     "wrong2": "lleva puesta"
+     "near": "traigo",
+     "wrong": "mando",
+     "wrong2": "dejo"
     },
     "es_de": {
      "correct": "bringe hin",
-     "near": "hat an",
-     "wrong": "Was ist drin?",
-     "wrong2": "zum Mitnehmen"
+     "near": "bringe mit",
+     "wrong": "schicke",
+     "wrong2": "lasse da"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "trajo",
-     "near": "tomo",
-     "wrong": "agarra",
-     "wrong2": "conseguí"
+     "near": "llevó",
+     "wrong": "mandó",
+     "wrong2": "dejó"
     },
     "es_de": {
      "correct": "hat mitgebracht",
-     "near": "nehme",
-     "wrong": "schnapp dir",
-     "wrong2": "habe bekommen"
+     "near": "hat hingebracht",
+     "wrong": "hat geschickt",
+     "wrong2": "hat dagelassen"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "lleva puesta",
-     "near": "leva puesta",
-     "wrong": "yeva puesta",
-     "wrong2": "llevo"
+     "near": "lleva en la bolsa",
+     "wrong": "se quitó",
+     "wrong2": "se olvidó de ponerse"
     },
     "es_de": {
      "correct": "hat an",
-     "near": "bringe hin",
-     "wrong": "Was ist drin?",
-     "wrong2": "zum Mitnehmen"
+     "near": "hat in der Tasche",
+     "wrong": "hat ausgezogen",
+     "wrong2": "hat zu Hause gelassen"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Qué lleva?",
-     "near": "¿qué leva?",
-     "wrong": "¿qué yeva?",
-     "wrong2": "llevo"
+     "near": "¿Qué falta?",
+     "wrong": "¿Qué sobra?",
+     "wrong2": "¿A qué sabe?"
     },
     "es_de": {
      "correct": "Was ist drin?",
-     "near": "bringe hin",
-     "wrong": "hat an",
-     "wrong2": "zum Mitnehmen"
+     "near": "Was fehlt?",
+     "wrong": "Was ist zu viel?",
+     "wrong2": "Wie schmeckt es?"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "para llevar",
-     "near": "para levar",
-     "wrong": "para yevar",
-     "wrong2": "llevo"
+     "near": "para comer aquí",
+     "wrong": "para servir después",
+     "wrong2": "para regalar"
     },
     "es_de": {
      "correct": "zum Mitnehmen",
-     "near": "bringe hin",
-     "wrong": "hat an",
-     "wrong2": "Was ist drin?"
+     "near": "zum hier Essen",
+     "wrong": "zum späteren Servieren",
+     "wrong2": "zum Verschenken"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "tomo",
-     "near": "trajo",
-     "wrong": "agarra",
-     "wrong2": "conseguí"
+     "near": "dejo",
+     "wrong": "espero",
+     "wrong2": "pierdo"
     },
     "es_de": {
      "correct": "nehme",
-     "near": "hat mitgebracht",
-     "wrong": "schnapp dir",
-     "wrong2": "habe bekommen"
+     "near": "lasse aus",
+     "wrong": "warte ab",
+     "wrong2": "verpasse"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "agarra",
-     "near": "agara",
-     "wrong": "trajo",
-     "wrong2": "tomo"
+     "near": "suelta",
+     "wrong": "deja",
+     "wrong2": "esconde"
     },
     "es_de": {
      "correct": "schnapp dir",
-     "near": "hat mitgebracht",
-     "wrong": "nehme",
-     "wrong2": "habe bekommen"
+     "near": "lass liegen",
+     "wrong": "lass da",
+     "wrong2": "versteck"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "conseguí",
-     "near": "trajo",
-     "wrong": "tomo",
-     "wrong2": "agarra"
+     "near": "perdí",
+     "wrong": "rechacé",
+     "wrong2": "busqué en vano"
     },
     "es_de": {
      "correct": "habe bekommen",
-     "near": "hat mitgebracht",
-     "wrong": "nehme",
-     "wrong2": "schnapp dir"
+     "near": "habe verloren",
+     "wrong": "habe abgelehnt",
+     "wrong2": "habe vergeblich gesucht"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "recogí",
-     "near": "trajo",
-     "wrong": "tomo",
-     "wrong2": "agarra"
+     "near": "dejé",
+     "wrong": "encargué",
+     "wrong2": "mandé a buscar"
     },
     "es_de": {
      "correct": "habe abgeholt",
-     "near": "hat mitgebracht",
-     "wrong": "nehme",
-     "wrong2": "schnapp dir"
+     "near": "habe dagelassen",
+     "wrong": "habe bestellt",
+     "wrong2": "habe holen lassen"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "voy a ir a traer",
-     "near": "llevo",
-     "wrong": "lleva puesta",
-     "wrong2": "¿Qué lleva?"
+     "near": "voy a dejar",
+     "wrong": "voy a mandar",
+     "wrong2": "me quedo aquí"
     },
     "es_de": {
      "correct": "ich gehe holen",
-     "near": "bringe hin",
-     "wrong": "hat an",
-     "wrong2": "Was ist drin?"
+     "near": "ich gehe bringen",
+     "wrong": "ich schicke wen",
+     "wrong2": "ich bleibe hier"
     }
    },
    "themes": [
@@ -440,15 +440,15 @@
    "mc": {
     "de_es": {
      "correct": "obtuvo",
-     "near": "trajo",
-     "wrong": "tomo",
-     "wrong2": "agarra"
+     "near": "solicitó",
+     "wrong": "le negaron",
+     "wrong2": "aún espera"
     },
     "es_de": {
      "correct": "hat erhalten",
-     "near": "hat mitgebracht",
-     "wrong": "nehme",
-     "wrong2": "schnapp dir"
+     "near": "hat beantragt",
+     "wrong": "wurde abgelehnt",
+     "wrong2": "wartet noch"
     }
    },
    "themes": [
@@ -481,15 +481,15 @@
    "mc": {
     "de_es": {
      "correct": "devolver",
-     "near": "trajo",
-     "wrong": "tomo",
-     "wrong2": "agarra"
+     "near": "prestar",
+     "wrong": "quedarse con",
+     "wrong2": "regalar"
     },
     "es_de": {
      "correct": "zurückgeben",
-     "near": "hat mitgebracht",
-     "wrong": "nehme",
-     "wrong2": "schnapp dir"
+     "near": "ausleihen",
+     "wrong": "behalten",
+     "wrong2": "verschenken"
     }
    },
    "themes": [
@@ -522,15 +522,15 @@
    "mc": {
     "de_es": {
      "correct": "entregar",
-     "near": "trajo",
-     "wrong": "tomo",
-     "wrong2": "agarra"
+     "near": "recoger",
+     "wrong": "guardar",
+     "wrong2": "devolver"
     },
     "es_de": {
      "correct": "abgeben",
-     "near": "hat mitgebracht",
-     "wrong": "nehme",
-     "wrong2": "schnapp dir"
+     "near": "abholen",
+     "wrong": "aufbewahren",
+     "wrong2": "zurückgeben"
     }
    },
    "themes": [
@@ -563,15 +563,15 @@
    "mc": {
     "de_es": {
      "correct": "cargar",
-     "near": "trajo",
-     "wrong": "tomo",
-     "wrong2": "agarra"
+     "near": "empujar",
+     "wrong": "arrastrar",
+     "wrong2": "dejar"
     },
     "es_de": {
      "correct": "tragen",
-     "near": "hat mitgebracht",
-     "wrong": "nehme",
-     "wrong2": "schnapp dir"
+     "near": "schieben",
+     "wrong": "ziehen",
+     "wrong2": "stehen lassen"
     }
    },
    "themes": [
@@ -604,15 +604,15 @@
    "mc": {
     "de_es": {
      "correct": "jala",
-     "near": "trajo",
-     "wrong": "tomo",
-     "wrong2": "agarra"
+     "near": "empuja",
+     "wrong": "suelta",
+     "wrong2": "sigue"
     },
     "es_de": {
      "correct": "zieht",
-     "near": "hat mitgebracht",
-     "wrong": "nehme",
-     "wrong2": "schnapp dir"
+     "near": "schiebt",
+     "wrong": "lässt los",
+     "wrong2": "läuft einfach mit"
     }
    },
    "themes": [
@@ -645,15 +645,15 @@
    "mc": {
     "de_es": {
      "correct": "empujar",
-     "near": "trajo",
-     "wrong": "tomo",
-     "wrong2": "agarra"
+     "near": "jalar",
+     "wrong": "levantar",
+     "wrong2": "dejar"
     },
     "es_de": {
      "correct": "schieben",
-     "near": "hat mitgebracht",
-     "wrong": "nehme",
-     "wrong2": "schnapp dir"
+     "near": "ziehen",
+     "wrong": "anheben",
+     "wrong2": "stehen lassen"
     }
    },
    "themes": [
@@ -686,15 +686,15 @@
    "mc": {
     "de_es": {
      "correct": "atrapar",
-     "near": "trajo",
-     "wrong": "tomo",
-     "wrong2": "agarra"
+     "near": "soltar",
+     "wrong": "espantar",
+     "wrong2": "ignorar"
     },
     "es_de": {
      "correct": "fangen",
-     "near": "hat mitgebracht",
-     "wrong": "nehme",
-     "wrong2": "schnapp dir"
+     "near": "loslassen",
+     "wrong": "verscheuchen",
+     "wrong2": "ignorieren"
     }
    },
    "themes": [
@@ -728,9 +728,9 @@
     "de_es": null,
     "es_de": {
      "correct": "werfen",
-     "near": "hat mitgebracht",
-     "wrong": "nehme",
-     "wrong2": "schnapp dir"
+     "near": "aufheben",
+     "wrong": "liegen lassen",
+     "wrong2": "einsammeln"
     }
    },
    "themes": [
@@ -763,15 +763,15 @@
    "mc": {
     "de_es": {
      "correct": "las traje de contrabando",
-     "near": "voy a ir a traer",
-     "wrong": "¡Que cumplas muchos más!",
-     "wrong2": "se metió por un huequito"
+     "near": "las declaré en aduana",
+     "wrong": "las dejé en casa",
+     "wrong2": "las compré aquí mismo"
     },
     "es_de": {
      "correct": "ich habe sie eingeschmuggelt",
-     "near": "reichen Sie mir das",
-     "wrong": "ist holen gegangen",
-     "wrong2": "hat mitgebracht"
+     "near": "habe ich angemeldet",
+     "wrong": "habe ich dagelassen",
+     "wrong2": "habe ich hier gekauft"
     }
    },
    "themes": [
@@ -804,15 +804,15 @@
    "mc": {
     "de_es": {
      "correct": "Páseme",
-     "near": "trajo",
-     "wrong": "tomo",
-     "wrong2": "agarra"
+     "near": "Alcánceme",
+     "wrong": "Guárdeme",
+     "wrong2": "Sírvame"
     },
     "es_de": {
      "correct": "reichen Sie mir",
-     "near": "hat mitgebracht",
-     "wrong": "nehme",
-     "wrong2": "schnapp dir"
+     "near": "holen Sie mir",
+     "wrong": "bewahren Sie mir auf",
+     "wrong2": "schenken Sie mir ein"
     }
    },
    "themes": [
@@ -845,15 +845,15 @@
    "mc": {
     "de_es": {
      "correct": "Ofreció",
-     "near": "trajo",
-     "wrong": "tomo",
-     "wrong2": "agarra"
+     "near": "Negó",
+     "wrong": "Pidió",
+     "wrong2": "Guardó"
     },
     "es_de": {
      "correct": "hat angeboten",
-     "near": "hat mitgebracht",
-     "wrong": "nehme",
-     "wrong2": "schnapp dir"
+     "near": "hat verweigert",
+     "wrong": "hat verlangt",
+     "wrong2": "hat zurückbehalten"
     }
    },
    "themes": [
@@ -886,15 +886,15 @@
    "mc": {
     "de_es": {
      "correct": "Aceptó",
-     "near": "trajo",
-     "wrong": "tomo",
-     "wrong2": "agarra"
+     "near": "Rechazó",
+     "wrong": "Ignoró",
+     "wrong2": "Pospuso"
     },
     "es_de": {
      "correct": "hat angenommen",
-     "near": "hat mitgebracht",
-     "wrong": "nehme",
-     "wrong2": "schnapp dir"
+     "near": "hat abgelehnt",
+     "wrong": "hat ignoriert",
+     "wrong2": "hat aufgeschoben"
     }
    },
    "themes": [
@@ -927,15 +927,15 @@
    "mc": {
     "de_es": {
      "correct": "Recibió",
-     "near": "trajo",
-     "wrong": "tomo",
-     "wrong2": "agarra"
+     "near": "Envió",
+     "wrong": "Rechazó",
+     "wrong2": "Extravió"
     },
     "es_de": {
      "correct": "hat erhalten",
-     "near": "hat mitgebracht",
-     "wrong": "nehme",
-     "wrong2": "schnapp dir"
+     "near": "hat abgeschickt",
+     "wrong": "hat abgelehnt",
+     "wrong2": "hat verlegt"
     }
    },
    "themes": [
@@ -968,15 +968,15 @@
    "mc": {
     "de_es": {
      "correct": "Mandó",
-     "near": "trajo",
-     "wrong": "tomo",
-     "wrong2": "agarra"
+     "near": "Acompañó",
+     "wrong": "Fue ella misma",
+     "wrong2": "Detuvo"
     },
     "es_de": {
      "correct": "hat geschickt",
-     "near": "hat mitgebracht",
-     "wrong": "nehme",
-     "wrong2": "schnapp dir"
+     "near": "hat begleitet",
+     "wrong": "ist selbst gegangen",
+     "wrong2": "hat zurückgehalten"
     }
    },
    "themes": [
@@ -1009,15 +1009,15 @@
    "mc": {
     "de_es": {
      "correct": "Envió",
-     "near": "trajo",
-     "wrong": "tomo",
-     "wrong2": "agarra"
+     "near": "Recibió",
+     "wrong": "Guardó",
+     "wrong2": "Devolvió"
     },
     "es_de": {
      "correct": "hat versandt",
-     "near": "hat mitgebracht",
-     "wrong": "nehme",
-     "wrong2": "schnapp dir"
+     "near": "hat empfangen",
+     "wrong": "hat behalten",
+     "wrong2": "hat zurückgeschickt"
     }
    },
    "themes": [
@@ -1050,15 +1050,15 @@
    "mc": {
     "de_es": {
      "correct": "regaló",
-     "near": "trajo",
-     "wrong": "tomo",
-     "wrong2": "agarra"
+     "near": "Vendió",
+     "wrong": "Prestó",
+     "wrong2": "Guardó"
     },
     "es_de": {
      "correct": "hat geschenkt",
-     "near": "hat mitgebracht",
-     "wrong": "nehme",
-     "wrong2": "schnapp dir"
+     "near": "hat verkauft",
+     "wrong": "hat geliehen",
+     "wrong2": "hat behalten"
     }
    },
    "themes": [
@@ -1091,15 +1091,15 @@
    "mc": {
     "de_es": {
      "correct": "Se llevó",
-     "near": "Se levó",
-     "wrong": "Se yevó",
-     "wrong2": "trajo"
+     "near": "Dejó",
+     "wrong": "Devolvió",
+     "wrong2": "Prestó"
     },
     "es_de": {
      "correct": "hat mitgenommen",
-     "near": "hat mitgebracht",
-     "wrong": "nehme",
-     "wrong2": "schnapp dir"
+     "near": "hat dagelassen",
+     "wrong": "hat zurückgebracht",
+     "wrong2": "hat nur geliehen"
     }
    },
    "themes": [
@@ -1132,15 +1132,15 @@
    "mc": {
     "de_es": {
      "correct": "Fue por",
-     "near": "llevo",
-     "wrong": "lleva puesta",
-     "wrong2": "¿Qué lleva?"
+     "near": "Llevó",
+     "wrong": "Mandó por",
+     "wrong2": "Se quedó"
     },
     "es_de": {
      "correct": "ist holen gegangen",
-     "near": "bringe hin",
-     "wrong": "hat an",
-     "wrong2": "Was ist drin?"
+     "near": "hat hingebracht",
+     "wrong": "hat holen lassen",
+     "wrong2": "ist geblieben"
     }
    },
    "themes": [
@@ -1173,15 +1173,15 @@
    "mc": {
     "de_es": {
      "correct": "el encargo",
-     "near": "llevo",
-     "wrong": "lleva puesta",
-     "wrong2": "¿Qué lleva?"
+     "near": "el recado",
+     "wrong": "el favor",
+     "wrong2": "el ruego"
     },
     "es_de": {
      "correct": "der Auftrag",
-     "near": "bringe hin",
-     "wrong": "hat an",
-     "wrong2": "Was ist drin?"
+     "near": "der Bescheid",
+     "wrong": "der Gefallen",
+     "wrong2": "der Wunsch"
     }
    },
    "themes": [
@@ -1214,15 +1214,15 @@
    "mc": {
     "de_es": {
      "correct": "Páseme eso",
-     "near": "llevo",
-     "wrong": "lleva puesta",
-     "wrong2": "¿Qué lleva?"
+     "near": "Guárdeme eso",
+     "wrong": "Alcance eso allá",
+     "wrong2": "Deje eso ahí"
     },
     "es_de": {
      "correct": "reichen Sie mir das",
-     "near": "bringe hin",
-     "wrong": "hat an",
-     "wrong2": "Was ist drin?"
+     "near": "bewahren Sie mir das auf",
+     "wrong": "holen Sie das dort",
+     "wrong2": "lassen Sie das da"
     }
    },
    "themes": [
