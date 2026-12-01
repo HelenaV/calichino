@@ -2,13 +2,18 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.1.0';
+const APP_VERSION = '1.2.0';
 const STORE_KEY = 'calichino.state.v1';
 const DECKS = {
   verben:    { label: 'Verben' },
   wortschatz:{ label: 'Wortschatz' },
-  caliche:   { label: 'Caliche & Idiome' }
+  caliche:   { label: 'Caliche & Idiome' },
+  wendungen: { label: 'Wendungen' }
 };
+// each card has two sides, tracked separately: p = passiv (ES→DE, Verstehen), a = aktiv (DE→ES, Abrufen)
+const SIDES = ['p', 'a'];
+const SIDE_DIR = { p: 'es_de', a: 'de_es' };
+const SIDE_LABEL = { p: 'Verstehen', a: 'Abrufen' };
 // days until next review when a card ENTERS a stage
 const INTERVAL = { 1: 1, 2: 3, 3: 7, 4: 14, 5: 30, 6: 90 };
 const MASTERED_REPEAT = 180;      // stage 6 -> 6
@@ -25,21 +30,51 @@ let session = null;
 
 function defaultState() {
   return {
-    v: 1,
-    cards: {},  // id -> {s:stage, d:dueDay, r:reps, l:lapses, nm:nearMiss, cl:clueless, x:retired(1), seen:day}
+    v: 2,
+    // id -> { p: side, a: side }; side = {s:stage, d:dueDay, r:reps, l:lapses, nm:nearMiss, cl:clueless, x:retired(1), xd, seen:day, q:flagged}
+    cards: {},
     meta: { newDay: -1, newCount: 0, knownPacks: [] },
-    settings: { newPerDay: 15, decks: ['verben', 'wortschatz', 'caliche'], slow: false }
+    settings: { newPerDay: 15, decks: Object.keys(DECKS), slow: false }
   };
+}
+// v1 stored one progress object per card. v2 splits it into passive + active.
+function migrate(s) {
+  if (!s || typeof s !== 'object') return null;
+  if (s.v === 1) {
+    const cardsV2 = {};
+    Object.entries(s.cards || {}).forEach(([id, o]) => {
+      if (!o) return;
+      const base = {};
+      ['s', 'd', 'r', 'l', 'nm', 'cl', 'seen'].forEach(k => { if (o[k] != null) base[k] = o[k]; });
+      const e = {};
+      if (o.x) {                       // "Kenn ich sowieso" was asked passively -> only passive retired
+        e.p = { x: 1, xd: o.xd || 0 };
+      } else if (base.s) {             // learned / placed: copy the stage to both sides
+        e.p = { ...base }; e.a = { ...base };
+      } else if (o.q) {                // flagged "lernen" in placement
+        e.p = { q: 1 };
+      }
+      if (Object.keys(e).length) cardsV2[id] = e;
+    });
+    s = { ...s, v: 2, cards: cardsV2 };
+  }
+  return s.v === 2 ? s : null;
 }
 function loadState() {
   try {
-    const s = JSON.parse(localStorage.getItem(STORE_KEY));
-    if (s && s.v === 1) {
-      const d = defaultState();
-      return { ...d, ...s, meta: { ...d.meta, ...s.meta }, settings: { ...d.settings, ...s.settings } };
-    }
+    const s = migrate(JSON.parse(localStorage.getItem(STORE_KEY)));
+    if (s) return normalizeState(s);
   } catch (e) {}
   return defaultState();
+}
+function normalizeState(s) {
+  const d = defaultState();
+  const st = { ...d, ...s, meta: { ...d.meta, ...s.meta }, settings: { ...d.settings, ...s.settings } };
+  // decks added in a later release are switched on automatically
+  const seen = st.meta.knownDecks || ['verben', 'wortschatz', 'caliche'];
+  Object.keys(DECKS).forEach(k => { if (!seen.includes(k) && !st.settings.decks.includes(k)) st.settings.decks.push(k); });
+  st.meta.knownDecks = Object.keys(DECKS);
+  return st;
 }
 function saveState() {
   try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); }
@@ -91,10 +126,16 @@ function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { co
 function show(id) { document.querySelectorAll('.screen').forEach(s => s.classList.toggle('active', s.id === id)); window.scrollTo(0, 0); }
 let toastT;
 function toast(msg) { const t = $('toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2600); }
-function prog(id) { return state.cards[id]; }
-function isNew(id) { const p = prog(id); return !p || !p.s; }
-function isRetired(id) { const p = prog(id); return !!(p && p.x); }
-function activeCards() { const ds = state.settings.decks; return cards.filter(c => ds.includes(c.deck) && !isRetired(c.id)); }
+function prog(id, side) { const e = state.cards[id]; return e ? e[side] : undefined; }
+function ensure(id, side) {
+  const e = state.cards[id] || (state.cards[id] = {});
+  return e[side] || (e[side] = { r: 0, l: 0, nm: 0, cl: 0 });
+}
+function isNew(id, side) { const p = prog(id, side); return !p || (!p.s && !p.x); }
+function isRetired(id, side) { const p = prog(id, side); return !!(p && p.x); }
+function fullyRetired(id) { return isRetired(id, 'p') && isRetired(id, 'a'); }
+function activeCards() { const ds = state.settings.decks; return cards.filter(c => ds.includes(c.deck)); }
+function unitKey(u) { return u.id + ':' + u.side; }
 
 // ---------- speech ----------
 let esVoice = null;
@@ -126,24 +167,43 @@ async function askCalichino(sentence, term) {
 }
 
 // ---------- home ----------
-function dueCards() { const t = today(); return activeCards().filter(c => { const p = prog(c.id); return p && p.s && p.d <= t; }); }
-function newCards() {
-  const list = activeCards().filter(c => isNew(c.id));
-  // round-robin across decks so a session mixes Verben / Wortschatz / Caliche
+function dueUnits() {
+  const t = today(), out = [];
+  activeCards().forEach(c => SIDES.forEach(side => {
+    const p = prog(c.id, side);
+    if (p && p.s && !p.x && p.d <= t) out.push({ id: c.id, side });
+  }));
+  return out;
+}
+// the active side of a card becomes "new" only after its passive side was met (learned, placed or retired)
+// and not on the same day it was introduced, so you first understand a word, then learn to produce it
+function activeReady(id) {
+  const pp = prog(id, 'p');
+  if (!pp) return false;
+  if (pp.x) return true;
+  return !!pp.s && pp.seen !== today();
+}
+function newUnits() {
+  const list = [];
+  activeCards().forEach(c => {
+    if (isNew(c.id, 'p')) list.push({ id: c.id, side: 'p', c });
+    if (isNew(c.id, 'a') && activeReady(c.id)) list.push({ id: c.id, side: 'a', c });
+  });
+  // round-robin across decks so a session mixes Verben / Wortschatz / Caliche / Wendungen
   const groups = {};
-  list.forEach(c => (groups[c.deck] = groups[c.deck] || []).push(c));
+  list.forEach(u => (groups[u.c.deck] = groups[u.c.deck] || []).push(u));
   const keys = Object.keys(groups), mixed = [];
   for (let i = 0; mixed.length < list.length; i++) keys.forEach(k => { if (groups[k][i]) mixed.push(groups[k][i]); });
   // easier / more frequent cards first (rank 1 = leicht … 5 = schwer); stable sort keeps the deck mix
-  mixed.sort((a, b) => (a.rank || 3) - (b.rank || 3));
-  // cards flagged "lernen" in placement come first
-  const flagged = c => prog(c.id) && prog(c.id).q;
-  return mixed.filter(flagged).concat(mixed.filter(c => !flagged(c)));
+  mixed.sort((a, b) => (a.c.rank || 3) - (b.c.rank || 3));
+  // units flagged "lernen" in placement come first
+  const flagged = u => { const p = prog(u.id, u.side); return p && p.q; };
+  return mixed.filter(flagged).concat(mixed.filter(u => !flagged(u))).map(u => ({ id: u.id, side: u.side }));
 }
 function renderHome() {
-  const due = dueCards().length;
+  const due = dueUnits().length;
   const newLeft = Math.max(0, state.settings.newPerDay - newCountToday());
-  const newAvail = newCards().length;
+  const newAvail = newUnits().length;
   const newNow = Math.min(newLeft, newAvail);
   $('dueNum').textContent = due + newNow;
   $('dueSub').textContent = due + ' Wiederholungen · ' + newNow + ' neue';
@@ -155,7 +215,7 @@ function renderHome() {
   // deck chips
   const chips = $('deckChips'); chips.innerHTML = '';
   Object.keys(DECKS).forEach(k => {
-    const n = cards.filter(c => c.deck === k && !isRetired(c.id)).length;
+    const n = cards.filter(c => c.deck === k && !fullyRetired(c.id)).length;
     const b = document.createElement('button');
     b.className = 'chip' + (state.settings.decks.includes(k) ? ' on' : '');
     b.innerHTML = esc(DECKS[k].label) + ' <small>' + n + '</small>';
@@ -167,34 +227,43 @@ function renderHome() {
     };
     chips.appendChild(b);
   });
-  // stats
-  const ac = activeCards(); const counts = { N: 0, 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0 };
-  ac.forEach(c => { const p = prog(c.id); counts[p && p.s ? p.s : 'N']++; });
-  const max = Math.max(1, ...Object.values(counts));
-  $('stats').innerHTML = ['N', 1, 2, 3, 4, 5, 6].map(k =>
-    `<div class="stat"><div class="n">${counts[k]}</div><div class="bar s${k}" style="height:${Math.round(55 * counts[k] / max)}px"></div><div class="l">${k}</div></div>`).join('');
-  const retired = cards.filter(c => isRetired(c.id));
-  $('retiredCount').textContent = '(' + retired.length + ')';
+  // stats: one row per side (Verstehen / Abrufen)
+  const ac = activeCards();
+  const rows = SIDES.map(side => {
+    const counts = { N: 0, 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0 };
+    ac.forEach(c => { const p = prog(c.id, side); if (p && p.x) return; counts[p && p.s ? p.s : 'N']++; });
+    return { side, counts };
+  });
+  const max = Math.max(1, ...rows.flatMap(r => Object.values(r.counts)));
+  $('stats').innerHTML = rows.map(r => `<div class="stats-row"><div class="stats-label">${SIDE_LABEL[r.side]} <small>${r.side === 'p' ? 'ES → DE' : 'DE → ES'}</small></div><div class="stats">` +
+    ['N', 1, 2, 3, 4, 5, 6].map(k =>
+      `<div class="stat"><div class="n">${r.counts[k]}</div><div class="bar s${k}" style="height:${Math.round(40 * r.counts[k] / max)}px"></div><div class="l">${k}</div></div>`).join('') + '</div></div>').join('');
+  $('retiredCount').textContent = '(' + retiredUnits().length + ')';
   if (!$('retiredList').hidden) renderRetired();
   $('footer').textContent = 'Calichino ' + APP_VERSION + ' · ' + cards.length + ' Karten in ' + packsInfo.length + ' Paketen · offline bereit';
 }
+function retiredUnits() {
+  const out = [];
+  cards.forEach(c => SIDES.forEach(side => { if (isRetired(c.id, side)) out.push({ c, side }); }));
+  return out;
+}
 function renderRetired() {
   const list = $('retiredList');
-  const retired = cards.filter(c => isRetired(c.id));
+  const retired = retiredUnits();
   if (!retired.length) { list.innerHTML = '<div class="muted small">Noch nichts aussortiert.</div>'; return; }
   list.innerHTML = '';
-  retired.forEach(c => {
+  retired.forEach(({ c, side }) => {
     const row = document.createElement('div'); row.className = 'retired-item';
-    row.innerHTML = `<span><b>${esc(c.term)}</b> – ${esc(c.meaning)}</span>`;
+    row.innerHTML = `<span><b>${esc(c.term)}</b> – ${esc(c.meaning)} <small class="muted">· ${SIDE_LABEL[side]}</small></span>`;
     const b = document.createElement('button'); b.textContent = 'Zurückholen';
-    b.onclick = () => { delete state.cards[c.id]; saveState(); renderHome(); toast('„' + c.term + '“ ist wieder neu'); };
+    b.onclick = () => { delete state.cards[c.id][side]; saveState(); renderHome(); toast('„' + c.term + '“ (' + SIDE_LABEL[side] + ') ist wieder neu'); };
     row.appendChild(b); list.appendChild(row);
   });
 }
 
 // ---------- scheduling ----------
-function setStage(id, stage, opts = {}) {
-  const p = state.cards[id] || (state.cards[id] = { r: 0, l: 0, nm: 0, cl: 0 });
+function setStage(id, side, stage, opts = {}) {
+  const p = ensure(id, side);
   const prev = p.s || 0;
   stage = Math.max(1, Math.min(6, stage));
   p.s = stage;
@@ -202,57 +271,58 @@ function setStage(id, stage, opts = {}) {
   if (stage === 6 && prev === 6) days = MASTERED_REPEAT;
   if (opts.failed) days = 1;
   p.d = today() + days;
+  if (p.seen == null) p.seen = today();
   delete p.q;
   return p;
 }
-function rate(id, correct, errType) {
-  const p = state.cards[id] || (state.cards[id] = { r: 0, l: 0, nm: 0, cl: 0 });
+function rate(id, side, correct, errType) {
+  const p = ensure(id, side);
   p.r = (p.r || 0) + 1;
   if (!correct) { p.l = (p.l || 0) + 1; if (errType === 'near') p.nm = (p.nm || 0) + 1; else p.cl = (p.cl || 0) + 1; }
   const s = p.s || 1;
-  if (correct) setStage(id, s + 1); else setStage(id, s - 1, { failed: true });
+  if (correct) setStage(id, side, s + 1); else setStage(id, side, s - 1, { failed: true });
   saveState();
 }
-function introduce(id) {      // first sight of a new card
+function introduce(id, side) {      // first sight of a new unit
   newCountToday(); state.meta.newCount++;
-  const p = state.cards[id] || (state.cards[id] = { r: 0, l: 0, nm: 0, cl: 0 });
+  const p = ensure(id, side);
   p.s = 1; p.d = today() + 1; p.seen = today(); delete p.q;
   saveState();
 }
-function retire(id) { const p = state.cards[id] || (state.cards[id] = {}); p.x = 1; p.xd = today(); delete p.q; saveState(); }
+function retire(id, side) { const p = ensure(id, side); p.x = 1; p.xd = today(); delete p.q; saveState(); }
 
 // ---------- session ----------
 function startSession() {
-  const due = shuffle(dueCards()).sort((a, b) => prog(a.id).d - prog(b.id).d);
+  const due = shuffle(dueUnits()).sort((a, b) => prog(a.id, a.side).d - prog(b.id, b.side).d);
   const left = Math.max(0, state.settings.newPerDay - newCountToday());
-  const fresh = newCards().slice(0, left);
+  const fresh = newUnits().slice(0, left);
   const queue = [];
   let i = 0, j = 0;
   while (i < due.length || j < fresh.length) {   // interleave: 3 reviews, 1 new
-    for (let k = 0; k < 3 && i < due.length; k++) queue.push({ id: due[i++].id, kind: 'review' });
-    if (j < fresh.length) queue.push({ id: fresh[j++].id, kind: 'new' });
+    for (let k = 0; k < 3 && i < due.length; k++) { const u = due[i++]; queue.push({ id: u.id, side: u.side, kind: 'review' }); }
+    if (j < fresh.length) { const u = fresh[j++]; queue.push({ id: u.id, side: u.side, kind: 'new' }); }
   }
   if (!queue.length) { toast('Heute nichts fällig'); return; }
   session = { queue, pos: 0, total: queue.length, shows: {}, repeats: {}, stats: { right: 0, wrong: 0, near: 0, retired: 0, sure: 0 } };
   show('session'); next();
 }
 function requeue(item, offset, kind) {
-  const n = session.repeats[item.id] = (session.repeats[item.id] || 0) + 1;
+  const key = unitKey(item);
+  const n = session.repeats[key] = (session.repeats[key] || 0) + 1;
   if (n > MAX_REPEATS_IN_SESSION) return;
   const at = Math.min(session.queue.length, session.pos + offset);
-  session.queue.splice(at, 0, { id: item.id, kind: kind || 'practice' });
+  session.queue.splice(at, 0, { id: item.id, side: item.side, kind: kind || 'practice' });
   session.total++;
 }
 function next() {
   if (session.pos >= session.queue.length) return finish();
   const item = session.queue[session.pos];
   const card = byId[item.id];
-  if (!card || isRetired(item.id)) { session.pos++; return next(); }
+  if (!card || isRetired(item.id, item.side)) { session.pos++; return next(); }
   updateProgress();
-  const p = prog(card.id);
+  const p = prog(card.id, item.side);
   const stage = item.kind === 'new' ? 1 : (p && p.s) || 1;
-  const shown = session.shows[card.id] = (session.shows[card.id] || 0) + 1;
-  const dir = (((p && p.r) || 0) + shown - 1) % 2 === 0 ? 'es_de' : 'de_es';
+  const dir = SIDE_DIR[item.side];
   if (stage <= 2) renderMC(card, item, dir, stage);
   else renderFlip(card, item, dir, stage);
 }
@@ -273,9 +343,10 @@ function sentenceFor(card, stage, p) {
   return card.alts[((p && p.r) || 0) % card.alts.length];
 }
 function metaHTML(card, dir, stage, item) {
-  const dl = dir === 'es_de' ? 'Verstehen ES → DE' : 'Sagen DE → ES';
+  const dl = dir === 'es_de' ? 'Verstehen · ES → DE' : 'Abrufen · DE → ES';
   const st = item.kind === 'new' ? '<span class="badge newtag">NEU</span>' : `<span class="badge">Stufe ${stage}</span>`;
-  return `<div class="meta"><span class="badge dir">${dl}</span><span class="badge">${esc(DECKS[card.deck] ? DECKS[card.deck].label : card.deck)}</span>${st}</div>`;
+  const ty = card.type ? `<span class="badge type ${card.type === 'Wendung' ? 'wendung' : ''}">${esc(card.type)}</span>` : '';
+  return `<div class="meta"><span class="badge dir ${dir === 'de_es' ? 'active' : ''}">${dl}</span>${ty}<span class="badge">${esc(DECKS[card.deck] ? DECKS[card.deck].label : card.deck)}</span>${st}</div>`;
 }
 function verbHint(card) {
   if (!card.verb) return '';
@@ -300,17 +371,20 @@ function bindTools(root, card, sent) {
     else if (t === 'ask') askCalichino(sent.es, card.term);
   });
 }
-function knownRowHTML() {
-  return `<div class="known-row"><button class="k-retire" data-k="retire">Kenn ich sowieso</button><button class="k-sure" data-k="sure">Ziemlich sicher</button></div>`;
+function knownRowHTML(side) {
+  const hint = side === 'p' ? 'gilt nur fürs Verstehen' : 'gilt nur fürs Abrufen';
+  return `<div class="known-row"><button class="k-retire" data-k="retire">Kenn ich sowieso</button><button class="k-sure" data-k="sure">Ziemlich sicher</button></div><div class="known-hint muted small">${hint}</div>`;
 }
-function bindKnown(root, card) {
+function bindKnown(root, card, item) {
   root.querySelectorAll('[data-k]').forEach(b => b.onclick = ev => {
     ev.stopPropagation();
     newCountToday();
-    if (b.dataset.k === 'retire') { retire(card.id); session.stats.retired++; toast('Aussortiert – kommt nie wieder'); }
-    else { setStage(card.id, 6); saveState(); session.stats.sure++; toast('Stufe 6 – Wiedervorlage in ~3 Monaten'); }
-    // drop pending repeats of this card
-    session.queue = session.queue.filter((q, i) => i <= session.pos || q.id !== card.id);
+    const side = item.side;
+    if (b.dataset.k === 'retire') { retire(card.id, side); session.stats.retired++; toast(SIDE_LABEL[side] + ': aussortiert – kommt nie wieder'); }
+    else { setStage(card.id, side, 6); saveState(); session.stats.sure++; toast(SIDE_LABEL[side] + ': Stufe 6 – Wiedervorlage in ~3 Monaten'); }
+    // drop pending repeats of this unit
+    const key = unitKey(item);
+    session.queue = session.queue.filter((q, i) => i <= session.pos || unitKey(q) !== key);
     session.total = session.queue.length;
     advance();
   });
@@ -334,14 +408,14 @@ function renderMC(card, item, dir, stage) {
       <div class="sentence sec">${gapped(sent.es)}</div>${verbHint(card)}`;
   }
   area.innerHTML = `<div class="card mc">${metaHTML(card, dir, stage, item)}${body}
-    ${item.kind === 'new' ? knownRowHTML() : ''}
+    ${item.kind === 'new' ? knownRowHTML(item.side) : ''}
     ${dir === 'es_de' ? toolsHTML() : ''}
     <div class="answer" hidden></div>
     <div class="opts">${opts.map((o, i) => `<button class="opt" data-i="${i}">${esc(o.t)}</button>`).join('')}</div></div>
     <div class="actions" hidden><button class="act-next">Weiter</button></div>`;
   const root = area.querySelector('.card');
   if (dir === 'es_de') bindTools(root, card, sent);
-  if (item.kind === 'new') bindKnown(root, card);
+  if (item.kind === 'new') bindKnown(root, card, item);
   let answered = false;
   root.querySelectorAll('.opt').forEach(btn => btn.onclick = () => {
     if (answered) return; answered = true;
@@ -369,17 +443,17 @@ function onMCResult(card, item, correct, kind) {
   if (correct) st.right++; else { st.wrong++; if (kind === 'near') st.near++; }
   const err = kind === 'near' ? 'near' : 'clueless';
   if (item.kind === 'new') {
-    introduce(card.id);
-    const p = prog(card.id);
+    introduce(card.id, item.side);
+    const p = prog(card.id, item.side);
     if (!correct) { p.l = (p.l || 0) + 1; if (err === 'near') p.nm = (p.nm || 0) + 1; else p.cl = (p.cl || 0) + 1; saveState(); }
     // stage 1: always repeat later in this session
     requeue(item, correct ? 6 : (err === 'near' ? 2 : 4), 'practice');
   } else if (item.kind === 'review') {
-    rate(card.id, correct, err);
+    rate(card.id, item.side, correct, err);
     if (!correct) requeue(item, err === 'near' ? 2 : 4, 'practice');
   } else { // practice repeat: no stage change, repeat again if wrong
     if (!correct) {
-      const p = prog(card.id); if (p) { if (err === 'near') p.nm = (p.nm || 0) + 1; else p.cl = (p.cl || 0) + 1; saveState(); }
+      const p = prog(card.id, item.side); if (p) { if (err === 'near') p.nm = (p.nm || 0) + 1; else p.cl = (p.cl || 0) + 1; saveState(); }
       requeue(item, err === 'near' ? 2 : 4, 'practice');
     }
   }
@@ -387,7 +461,7 @@ function onMCResult(card, item, correct, kind) {
 
 // --- flip card ---
 function renderFlip(card, item, dir, stage) {
-  const p = prog(card.id);
+  const p = prog(card.id, item.side);
   const sent = sentenceFor(card, stage, p);
   const area = $('cardArea');
   const front = dir === 'es_de'
@@ -416,7 +490,7 @@ function renderFlip(card, item, dir, stage) {
     const st = session.stats;
     if (knew) st.right++; else st.wrong++;
     if (item.kind === 'practice') { if (!knew) requeue(item, 5, 'practice'); }
-    else { rate(card.id, knew, 'clueless'); if (!knew) requeue(item, 5, 'practice'); }
+    else { rate(card.id, item.side, knew, 'clueless'); if (!knew) requeue(item, 5, 'practice'); }
     root.style.transition = 'transform .25s ease-out, opacity .25s';
     root.style.transform = `translateX(${knew ? 120 : -120}%) rotate(${knew ? 12 : -12}deg)`;
     root.style.opacity = '0';
@@ -459,37 +533,38 @@ function attachSwipe(el, h) {
 
 // ---------- placement mode (Schnell einstufen) ----------
 function startPlacement() {
-  const list = newCards().filter(c => !(prog(c.id) && prog(c.id).q)).slice(0, 40);
+  // placement asks the passive side (Verstehen) only; the active side stays in learning
+  const list = newUnits().filter(u => u.side === 'p' && !prog(u.id, 'p')?.q).slice(0, 40);
   if (!list.length) { toast('Keine unbekannten Karten mehr zum Einstufen'); return; }
-  session = { placement: true, queue: list.map(c => ({ id: c.id, kind: 'place' })), pos: 0, total: list.length, shows: {}, repeats: {},
+  session = { placement: true, queue: list.map(u => ({ id: u.id, side: 'p', kind: 'place' })), pos: 0, total: list.length, shows: {}, repeats: {},
     stats: { right: 0, wrong: 0, near: 0, retired: 0, sure: 0, learn: 0 } };
   show('session'); nextPlace();
 }
 function nextPlace() {
   if (session.pos >= session.queue.length) {
     const s = session.stats;
-    $('doneText').textContent = `Aussortiert: ${s.retired}\nZiemlich sicher (Stufe 6): ${s.sure}\nZum Lernen vorgemerkt: ${s.learn}`;
+    $('doneText').textContent = `Verstehen – aussortiert: ${s.retired}\nZiemlich sicher (Stufe 6): ${s.sure}\nZum Lernen vorgemerkt: ${s.learn}\nDie Abrufen-Seite (DE → ES) kommt bei allen später als neue Karte.`;
     session = null; show('done'); return;
   }
   updateProgress();
   const card = byId[session.queue[session.pos].id];
   const area = $('cardArea');
-  area.innerHTML = `<div class="card place"><div class="meta"><span class="badge dir">Einstufen</span><span class="badge">${esc(DECKS[card.deck].label)}</span></div>
+  area.innerHTML = `<div class="card place"><div class="meta"><span class="badge dir">Einstufen · Verstehen</span><span class="badge type ${card.type === 'Wendung' ? 'wendung' : ''}">${esc(card.type || '')}</span><span class="badge">${esc(DECKS[card.deck].label)}</span></div>
     <div class="swipe-label yes">KENN ICH</div><div class="swipe-label no">LERNEN</div>
-    <div class="prompt">Kennst du das Markierte?</div>
+    <div class="prompt">Verstehst du das Markierte?</div>
     <div class="sentence">${hl(card.anchor.es)}</div>
     <div class="place-de">${hl(card.anchor.de)}</div>
     <div class="term-line"><b>${esc(card.term)}</b> = ${esc(card.meaning)}</div>
     ${toolsHTML()}
-    <div class="tap-hint">Wischen: ← lernen / kenn ich sowieso →</div></div>
+    <div class="tap-hint">Gilt nur fürs Verstehen – Abrufen (DE → ES) lernst du trotzdem.<br>Wischen: ← lernen / kenn ich sowieso →</div></div>
     <div class="actions"><button class="act-no" data-p="learn">Lernen</button><button class="act-known" data-p="sure">Ziemlich sicher</button><button class="act-yes" data-p="retire">Kenn ich sowieso</button></div>`;
   const root = area.querySelector('.card');
   bindTools(root, card, card.anchor);
   const decide = what => {
     const s = session.stats;
-    if (what === 'retire') { retire(card.id); s.retired++; }
-    else if (what === 'sure') { setStage(card.id, 6); saveState(); s.sure++; }
-    else { const p = state.cards[card.id] || (state.cards[card.id] = {}); p.q = 1; saveState(); s.learn++; }
+    if (what === 'retire') { retire(card.id, 'p'); s.retired++; }
+    else if (what === 'sure') { setStage(card.id, 'p', 6); saveState(); s.sure++; }
+    else { ensure(card.id, 'p').q = 1; saveState(); s.learn++; }
     session.pos++; nextPlace();
   };
   area.querySelectorAll('[data-p]').forEach(b => b.onclick = () => decide(b.dataset.p));
@@ -516,7 +591,9 @@ function importProgress(file) {
       const obj = JSON.parse(r.result);
       if (obj.app !== 'calichino' || !obj.state || !obj.state.cards) throw new Error('format');
       if (!confirm('Aktuellen Fortschritt durch die Sicherung ersetzen?')) return;
-      state = { ...defaultState(), ...obj.state };
+      const s = migrate(obj.state);
+      if (!s) throw new Error('version');
+      state = normalizeState(s);
       saveState(); renderHome(); toast('Sicherung geladen ✓');
     } catch (e) { toast('Das ist keine gültige Calichino-Sicherung'); }
   };
@@ -561,5 +638,5 @@ loadData().then(() => { renderHome(); show('home'); })
   .catch(e => { console.error(e); $('footer').textContent = 'Daten konnten nicht geladen werden.'; });
 
 // test hook
-window.__calichino = { get state() { return state; }, get cards() { return cards; }, get session() { return session; }, today };
+window.__calichino = { get state() { return state; }, get cards() { return cards; }, get session() { return session; }, today, migrate, newUnits };
 })();

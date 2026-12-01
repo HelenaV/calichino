@@ -83,7 +83,10 @@ Skalierung: Pakete à 100–300 Karten; ~4000 Karten ≈ 15–25 Pakete, ca. 4�
 | 6 | gemeistert | +3 Monate, danach alle 6 Monate |
 
 - Richtig / „Gewusst“ (rechts wischen, auch ohne Umdrehen) → +1 Stufe. Falsch / „Nochmal“ (links) → −1 Stufe (min. 1), fällig morgen, und in der Runde wiederholt (knapp daneben nach 2 Karten, keine Ahnung nach 4). Wiederholungen in derselben Runde ändern die Stufe nicht nochmal.
-- Richtung wechselt pro Abfrage (ES→DE verstehen / DE→ES sagen). Verbkarten zeigen bei DE→ES Infinitiv · Zeit · Person.
+- Jede Karte hat zwei getrennt geführte Seiten mit eigener Stufe/Fälligkeit/Aussortiert-Status: **Verstehen** (ES→DE, passiv) und **Abrufen** (DE→ES, aktiv). Die Abrufen-Seite wird erst neu, wenn die Verstehen-Seite gelernt, eingestuft oder aussortiert ist (frühestens am Folgetag nach der Einführung). Verbkarten zeigen bei DE→ES Infinitiv · Zeit · Person.
+- „Schnell einstufen“ und „Kenn ich sowieso / Ziemlich sicher“ wirken nur auf die Seite, die gerade gefragt wird (beim Einstufen immer Verstehen).
+- Kartentypen (`type`): **Wort** (ein Begriff) oder **Wendung** (ganzer Ausdruck = Lernziel). Quelle: Zeile `Y: Wort|Wendung`, sonst automatisch (mehrere Wörter ohne Artikel → Wendung).
+- Fortschritt: localStorage `calichino.state.v1`, Format v2 (`cards[id] = {p:{…}, a:{…}}`); v1-Stände werden beim Start migriert (Stufe auf beide Seiten kopiert, alte „Kenn ich sowieso“ nur auf Verstehen).
 - Neue Karte: **„Kenn ich sowieso“** = für immer aussortiert (in „Aussortiert“ auf dem Home-Bildschirm wiederherstellbar), **„Ziemlich sicher“** = sofort Stufe 6 (Wiedervorlage in ~3 Monaten). Beides zählt nicht zum Tageslimit.
 - **Schnell einstufen**: 40 unbekannte Karten am Stück durchwischen (Lernen / Ziemlich sicher / Kenn ich sowieso) – für den großen Wortschatz gedacht.
 - Neue Karten und „Schnell einstufen“ kommen nach `rank` sortiert (leicht/häufig zuerst), gemischt über die Stapel. Ranks: Verben automatisch aus Verbhäufigkeit + Zeit, sonst Listen `RANK` in `tools/build_packs.py` (Standard 3).

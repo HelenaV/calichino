@@ -63,7 +63,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .card-area{flex:1;display:flex;flex-direction:column;min-height:0;position:relative}
 .card{flex:1;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);
   border-radius:22px;padding:16px;overflow-y:auto;min-height:0;position:relative;will-change:transform}
-.meta{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:var(--muted);margin-bottom:10px}
+.meta{display:flex;flex-wrap:wrap;justify-content:flex-start;align-items:center;gap:6px;font-size:13px;color:var(--muted);margin-bottom:10px}
 .badge{padding:3px 9px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
 .badge.dir{color:var(--amber);border-color:var(--amber)}
 .prompt{color:var(--muted);font-size:14px;margin-bottom:6px}
@@ -115,3 +115,12 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .known-row .k-retire{color:var(--amber);border-color:var(--amber)}
 .known-row .k-sure{color:var(--good);border-color:var(--good)}
 .newtag{color:var(--bg);background:var(--amber);font-weight:800}
+/* v1.2: two sides per card, card types */
+.stats-wrap{display:flex;flex-direction:column;gap:10px}
+.stats-wrap .stats{height:72px}
+.stats-label{font-size:13px;color:var(--text);font-weight:600;margin-bottom:2px}
+.stats-label small{color:var(--muted);font-weight:400}
+.badge.dir.active{color:#1a1009;background:var(--orange);border-color:var(--orange);font-weight:700}
+.badge.type{color:var(--text)}
+.badge.type.wendung{color:var(--near);border-color:var(--near)}
+.known-hint{text-align:center;margin-top:6px;margin-bottom:6px}

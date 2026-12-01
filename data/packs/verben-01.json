@@ -14,6 +14,7 @@
     "person": "él/ella"
    },
    "id": "v-ser-indefinido-el-ella",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "La fiesta de cumpleaños [[fue]] increíble.",
@@ -55,6 +56,7 @@
     "person": "yo"
    },
    "id": "v-ser-imperfecto-yo",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Cuando [[era]] niña, vivía en un pueblo cerca de Núremberg.",
@@ -89,13 +91,14 @@
   {
    "deck": "verben",
    "term": "sea",
-   "meaning": "sei / ist (nach ojalá)",
+   "meaning": "Subjuntivo von ser (él/ella) – „sei / ist“ (nach ojalá, no creo que …)",
    "verb": {
     "inf": "ser",
     "tense": "Subjuntivo",
     "person": "él/ella"
    },
    "id": "v-ser-subjuntivo-el-ella",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Ojalá que el pastel no [[sea]] muy caro.",
@@ -137,6 +140,7 @@
     "person": "tú"
    },
    "id": "v-ser-imperativo-tu",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "[[Sé]] paciente con los clientes nuevos.",
@@ -178,6 +182,7 @@
     "person": "él/ella"
    },
    "id": "v-ser-futuro-el-ella",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "Mañana [[será]] un día largo en el mercado.",
@@ -219,6 +224,7 @@
     "person": "yo"
    },
    "id": "v-estar-indefinido-yo",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "El año pasado [[estuve]] tres semanas en Guatemala.",
@@ -260,6 +266,7 @@
     "person": "nosotros"
    },
    "id": "v-estar-imperfecto-nosotros",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "[[Estábamos]] cenando cuando se fue la luz.",
@@ -294,13 +301,14 @@
   {
    "deck": "verben",
    "term": "estés",
-   "meaning": "du bist (nach espero que)",
+   "meaning": "Subjuntivo von estar (tú) – „(du) bist“ (nach espero que, cuando …)",
    "verb": {
     "inf": "estar",
     "tense": "Subjuntivo",
     "person": "tú"
    },
    "id": "v-estar-subjuntivo-tu",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Espero que [[estés]] bien.",
@@ -342,6 +350,7 @@
     "person": "yo"
    },
    "id": "v-estar-condicional-yo",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "Sin ti, yo no [[estaría]] aquí.",
@@ -383,6 +392,7 @@
     "person": "nosotros"
    },
    "id": "v-ir-indefinido-nosotros",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Ayer [[fuimos]] al Puerto de La Libertad.",
@@ -424,6 +434,7 @@
     "person": "yo"
    },
    "id": "v-ir-imperfecto-yo",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "De niña [[iba]] todos los días en bicicleta a la escuela.",
@@ -458,13 +469,14 @@
   {
    "deck": "verben",
    "term": "vayas",
-   "meaning": "geh nicht! (verneint)",
+   "meaning": "Subjuntivo von ir (tú) – „(du) gehst“; no + vayas = geh nicht!",
    "verb": {
     "inf": "ir",
     "tense": "Subjuntivo",
     "person": "tú"
    },
    "id": "v-ir-subjuntivo-tu",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "No [[vayas]] sola de noche por esa calle.",
@@ -480,7 +492,7 @@
      "de": "Hoffentlich [[gehst]] du zur Feier."
     }
    ],
-   "note": "Verneinter Imperativ = Subjuntivo: no vayas, no hagas, no digas. „No te vayas“ = geh nicht weg.",
+   "note": "vayas = Subjuntivo von ir. No + vayas = geh nicht! – der verneinte Imperativ ist immer no + Subjuntivo (bejaht: ¡ve!). Das „nicht“ steckt im „no“, nicht in vayas. „No te vayas“ = geh nicht weg.",
    "mc": {
     "de_es": {
      "correct": "vayas",
@@ -506,6 +518,7 @@
     "person": "tú"
    },
    "id": "v-ir-imperativo-tu",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "[[Ve]] a la tienda y trae dos libras de azúcar.",
@@ -547,6 +560,7 @@
     "person": "usted"
    },
    "id": "v-ir-imperativo-usted",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "[[Vaya]] derecho y en la esquina doble a la izquierda.",
@@ -588,6 +602,7 @@
     "person": "nosotros"
    },
    "id": "v-tener-indefinido-nosotros",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Ayer [[tuvimos]] mucha clientela en el mercado.",
@@ -629,6 +644,7 @@
     "person": "tú"
    },
    "id": "v-tener-futuro-tu",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "Mañana [[tendrás]] tu pedido listo a las diez.",
@@ -670,6 +686,7 @@
     "person": "yo"
    },
    "id": "v-tener-condicional-yo",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "Si vendiera más, [[tendría]] un local propio.",
@@ -704,13 +721,14 @@
   {
    "deck": "verben",
    "term": "tenga",
-   "meaning": "Sie haben (nach ojalá/que)",
+   "meaning": "Subjuntivo von tener (usted) – „(Sie) haben“ (nach que, espero que …)",
    "verb": {
     "inf": "tener",
     "tense": "Subjuntivo",
     "person": "usted"
    },
    "id": "v-tener-subjuntivo-usted",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Que [[tenga]] buen día.",
@@ -752,6 +770,7 @@
     "person": "tú"
    },
    "id": "v-tener-imperativo-tu",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "[[Ten]] cuidado, el horno está caliente.",
@@ -793,6 +812,7 @@
     "person": "él/ella"
    },
    "id": "v-hacer-indefinido-el-ella",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Mi vecina [[hizo]] tamales para todo el barrio.",
@@ -834,6 +854,7 @@
     "person": "yo"
    },
    "id": "v-hacer-futuro-yo",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "Mañana [[haré]] dos pasteles de chocolate.",
@@ -875,6 +896,7 @@
     "person": "tú"
    },
    "id": "v-hacer-imperativo-tu",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "[[Haz]] lo que quieras, a mí me da igual.",
@@ -909,13 +931,14 @@
   {
    "deck": "verben",
    "term": "hagas",
-   "meaning": "mach nicht! (verneint)",
+   "meaning": "Subjuntivo von hacer (tú) – „(du) machst“; no + hagas = mach nicht!",
    "verb": {
     "inf": "hacer",
     "tense": "Subjuntivo",
     "person": "tú"
    },
    "id": "v-hacer-subjuntivo-tu",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "No [[hagas]] tanto ruido, el niño está durmiendo.",
@@ -931,7 +954,7 @@
      "de": "Ich will, dass du die Hausaufgaben [[machst]], bevor du spielst."
     }
    ],
-   "note": "„No te hagas“ / „no te hagas el loco“ = tu nicht so, als wüsstest du von nichts. Sehr gebräuchlich.",
+   "note": "hagas = Subjuntivo von hacer. No + hagas = mach nicht! (verneinter Imperativ = no + Subjuntivo; bejaht: ¡haz!). „No te hagas el loco“ = tu nicht so, als wüsstest du von nichts.",
    "mc": {
     "de_es": {
      "correct": "hagas",
@@ -957,6 +980,7 @@
     "person": "usted"
    },
    "id": "v-hacer-condicional-usted",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "¿Me [[haría]] un pastel para el sábado?",
@@ -991,13 +1015,14 @@
   {
    "deck": "verben",
    "term": "pude",
-   "meaning": "ich konnte (es gelang / gelang nicht)",
+   "meaning": "ich konnte (= es hat geklappt)",
    "verb": {
     "inf": "poder",
     "tense": "Indefinido",
     "person": "yo"
    },
    "id": "v-poder-indefinido-yo",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Ayer no [[pude]] dormir por el calor.",
@@ -1039,6 +1064,7 @@
     "person": "usted"
    },
    "id": "v-poder-condicional-usted",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "¿[[Podría]] repetirlo más despacio, por favor?",
@@ -1080,6 +1106,7 @@
     "person": "nosotros"
    },
    "id": "v-poder-futuro-nosotros",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "Con el horno nuevo [[podremos]] hornear el doble.",
@@ -1114,13 +1141,14 @@
   {
    "deck": "verben",
    "term": "puedan",
-   "meaning": "ihr könnt (nach ojalá/para que)",
+   "meaning": "Subjuntivo von poder (ustedes) – „(ihr) könnt“ (nach ojalá, para que …)",
    "verb": {
     "inf": "poder",
     "tense": "Subjuntivo",
     "person": "ustedes"
    },
    "id": "v-poder-subjuntivo-ustedes",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Les doy mi número para que [[puedan]] hacer pedidos.",
@@ -1155,13 +1183,14 @@
   {
    "deck": "verben",
    "term": "quiso",
-   "meaning": "er/sie wollte nicht (weigerte sich)",
+   "meaning": "er/sie wollte (no quiso = weigerte sich)",
    "verb": {
     "inf": "querer",
     "tense": "Indefinido",
     "person": "él/ella"
    },
    "id": "v-querer-indefinido-el-ella",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "El señor no [[quiso]] pagar lo que pedía.",
@@ -1203,6 +1232,7 @@
     "person": "yo"
    },
    "id": "v-querer-imperfecto-yo",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Buenos días, [[quería]] preguntar por el precio del aguacate.",
@@ -1244,6 +1274,7 @@
     "person": "él/ella"
    },
    "id": "v-querer-futuro-el-ella",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "Seguro que tu mamá [[querrá]] probar el pastel.",
@@ -1278,13 +1309,14 @@
   {
    "deck": "verben",
    "term": "quieras",
-   "meaning": "du willst (nach como/cuando)",
+   "meaning": "Subjuntivo von querer (tú) – „(du) willst“ (nach como, cuando …)",
    "verb": {
     "inf": "querer",
     "tense": "Subjuntivo",
     "person": "tú"
    },
    "id": "v-querer-subjuntivo-tu",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Ven cuando [[quieras]].",
@@ -1326,6 +1358,7 @@
     "person": "ellos/ellas"
    },
    "id": "v-decir-indefinido-ellos-ellas",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Me [[dijeron]] que el mercado abre a las seis.",
@@ -1367,6 +1400,7 @@
     "person": "yo"
    },
    "id": "v-decir-futuro-yo",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "Te lo [[diré]] mañana, ahora no puedo.",
@@ -1408,6 +1442,7 @@
     "person": "usted"
    },
    "id": "v-decir-imperativo-usted",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "[[Dígame]], ¿en qué le puedo ayudar?",
@@ -1442,13 +1477,14 @@
   {
    "deck": "verben",
    "term": "digas",
-   "meaning": "sag nicht! (verneint)",
+   "meaning": "Subjuntivo von decir (tú) – „(du) sagst“; no + digas = sag nicht!",
    "verb": {
     "inf": "decir",
     "tense": "Subjuntivo",
     "person": "tú"
    },
    "id": "v-decir-subjuntivo-tu",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "No le [[digas]] a nadie lo del regalo.",
@@ -1464,7 +1500,7 @@
      "de": "Wenn du es mir [[sagst]], fange ich an."
     }
    ],
-   "note": "„¡No me digas!“ = echt jetzt?! – Ausdruck von Überraschung, sehr gebräuchlich.",
+   "note": "digas = Subjuntivo von decir. No + digas = sag nicht! (verneinter Imperativ = no + Subjuntivo; bejaht: ¡di!). „¡No me digas!“ = echt jetzt?! – Ausdruck von Überraschung.",
    "mc": {
     "de_es": {
      "correct": "digas",
@@ -1490,6 +1526,7 @@
     "person": "tú"
    },
    "id": "v-decir-imperativo-tu",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "[[Di]] la verdad, ¿te comiste el último pedazo?",
@@ -1531,6 +1568,7 @@
     "person": "él/ella"
    },
    "id": "v-venir-indefinido-el-ella",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "Mi suegra [[vino]] a visitarnos el domingo.",
@@ -1572,6 +1610,7 @@
     "person": "ellos/ellas"
    },
    "id": "v-venir-futuro-ellos-ellas",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Mis primos [[vendrán]] de Alemania en diciembre.",
@@ -1613,6 +1652,7 @@
     "person": "tú"
    },
    "id": "v-venir-imperativo-tu",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "[[Ven]], te quiero enseñar algo.",
@@ -1647,13 +1687,14 @@
   {
    "deck": "verben",
    "term": "venga",
-   "meaning": "dass er/sie kommt",
+   "meaning": "Subjuntivo von venir (él/ella) – „(er/sie) kommt“ (nach que, ojalá …)",
    "verb": {
     "inf": "venir",
     "tense": "Subjuntivo",
     "person": "él/ella"
    },
    "id": "v-venir-subjuntivo-el-ella",
+   "type": "Wort",
    "rank": 5,
    "anchor": {
     "es": "Dile que [[venga]] mañana temprano.",
@@ -1695,6 +1736,7 @@
     "person": "yo"
    },
    "id": "v-poner-indefinido-yo",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "¿Dónde [[puse]] las llaves?",
@@ -1736,6 +1778,7 @@
     "person": "tú"
    },
    "id": "v-poner-imperativo-tu",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "[[Pon]] el agua a hervir, por favor.",
@@ -1777,6 +1820,7 @@
     "person": "yo"
    },
    "id": "v-poner-futuro-yo",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "[[Pondré]] el puesto al lado de la iglesia.",
@@ -1811,13 +1855,14 @@
   {
    "deck": "verben",
    "term": "ponga",
-   "meaning": "dass Sie legen / stellen",
+   "meaning": "Subjuntivo von poner (usted) – „(Sie) legen / stellen“; no + ponga = stellen Sie nicht!",
    "verb": {
     "inf": "poner",
     "tense": "Subjuntivo",
     "person": "usted"
    },
    "id": "v-poner-subjuntivo-usted",
+   "type": "Wort",
    "rank": 5,
    "anchor": {
     "es": "Por favor, no [[ponga]] la bolsa en la mesa.",
@@ -1833,7 +1878,7 @@
      "de": "Ich bitte Sie, aufzupassen (dass Sie Aufmerksamkeit [[geben]])."
     }
    ],
-   "note": "Subjuntivo vom yo-Stamm: pong- → ponga. Auch Imperativ usted.",
+   "note": "Subjuntivo vom yo-Stamm: pong- → ponga. Auch Imperativ usted (ponga = stellen Sie); verneint: no ponga = stellen Sie nicht.",
    "mc": {
     "de_es": {
      "correct": "ponga",
@@ -1859,6 +1904,7 @@
     "person": "yo"
    },
    "id": "v-saber-indefinido-yo",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Ayer [[supe]] que mi vecina está embarazada.",
@@ -1900,6 +1946,7 @@
     "person": "tú"
    },
    "id": "v-saber-futuro-tu",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "Mañana [[sabrás]] el resultado.",
@@ -1934,13 +1981,14 @@
   {
    "deck": "verben",
    "term": "sepa",
-   "meaning": "dass ich weiß",
+   "meaning": "Subjuntivo von saber (yo) – „(ich) weiß“ (que yo sepa, para que …)",
    "verb": {
     "inf": "saber",
     "tense": "Subjuntivo",
     "person": "yo"
    },
    "id": "v-saber-subjuntivo-yo",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Que yo [[sepa]], el mercado abre el domingo.",
@@ -1982,6 +2030,7 @@
     "person": "usted"
    },
    "id": "v-saber-condicional-usted",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "¿[[Sabría]] decirme dónde queda la farmacia?",
@@ -2023,6 +2072,7 @@
     "person": "él/ella"
    },
    "id": "v-salir-indefinido-el-ella",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "El pastel [[salió]] perfecto.",
@@ -2064,6 +2114,7 @@
     "person": "nosotros"
    },
    "id": "v-salir-futuro-nosotros",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "[[Saldremos]] a las seis para evitar el tráfico.",
@@ -2105,6 +2156,7 @@
     "person": "tú"
    },
    "id": "v-salir-imperativo-tu",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "[[Sal]] de la cocina, que te quemas.",
@@ -2146,6 +2198,7 @@
     "person": "yo"
    },
    "id": "v-salir-condicional-yo",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Con este calor yo no [[saldría]] al mediodía.",
@@ -2187,6 +2240,7 @@
     "person": "él/ella"
    },
    "id": "v-dar-indefinido-el-ella",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "La señora me [[dio]] la receta de las quesadillas.",
@@ -2221,13 +2275,14 @@
   {
    "deck": "verben",
    "term": "dé",
-   "meaning": "dass Sie geben",
+   "meaning": "Subjuntivo von dar (usted) – „(Sie) geben“ (nach pedir que, ojalá …)",
    "verb": {
     "inf": "dar",
     "tense": "Subjuntivo",
     "person": "usted"
    },
    "id": "v-dar-subjuntivo-usted",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Le pido que me [[dé]] un recibo, por favor.",
@@ -2269,6 +2324,7 @@
     "person": "usted"
    },
    "id": "v-dar-imperativo-usted",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "[[Deme]] una libra de frijoles, por favor.",
@@ -2310,6 +2366,7 @@
     "person": "yo"
    },
    "id": "v-ver-indefinido-yo",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Ayer [[vi]] un torogoz en el jardín.",
@@ -2351,6 +2408,7 @@
     "person": "nosotros"
    },
    "id": "v-ver-imperfecto-nosotros",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "De niños [[veíamos]] caricaturas todas las mañanas.",
@@ -2385,13 +2443,14 @@
   {
    "deck": "verben",
    "term": "veamos",
-   "meaning": "wenn wir uns sehen",
+   "meaning": "Subjuntivo von ver (nosotros) – „(wir) sehen“ (nach cuando, ojalá …)",
    "verb": {
     "inf": "ver",
     "tense": "Subjuntivo",
     "person": "nosotros"
    },
    "id": "v-ver-subjuntivo-nosotros",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Te lo cuento cuando nos [[veamos]].",
@@ -2433,6 +2492,7 @@
     "person": "yo"
    },
    "id": "v-traer-presente-yo",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Hoy le [[traigo]] pan dulce recién hecho.",
@@ -2474,6 +2534,7 @@
     "person": "él/ella"
    },
    "id": "v-traer-indefinido-el-ella",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "Mi amiga me [[trajo]] mangos de su finca.",
@@ -2515,6 +2576,7 @@
     "person": "tú"
    },
    "id": "v-traer-imperativo-tu",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "[[Trae]] la escoba, por favor.",
@@ -2549,17 +2611,18 @@
   {
    "deck": "verben",
    "term": "traigas",
-   "meaning": "dass du bringst",
+   "meaning": "Subjuntivo von traer (tú) – „(du) bringst“; no + traigas = bring nicht!",
    "verb": {
     "inf": "traer",
     "tense": "Subjuntivo",
     "person": "tú"
    },
    "id": "v-traer-subjuntivo-tu",
+   "type": "Wort",
    "rank": 5,
    "anchor": {
     "es": "No [[traigas]] nada, ya tenemos de todo.",
-    "de": "[[Bring]] nichts mit, wir haben schon alles."
+    "de": "[[Bring]] nichts [[mit]], wir haben schon alles."
    },
    "alts": [
     {
@@ -2571,7 +2634,7 @@
      "de": "Wenn du die Eier [[bringst]], fangen wir an."
     }
    ],
-   "note": "Subjuntivo vom yo-Stamm traig-.",
+   "note": "Subjuntivo vom yo-Stamm traig-. No + traigas = bring nicht (mit)! (verneinter Imperativ = no + Subjuntivo; bejaht: ¡trae!).",
    "mc": {
     "de_es": {
      "correct": "traigas",
@@ -2597,6 +2660,7 @@
     "person": "yo"
    },
    "id": "v-conocer-presente-yo",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "[[Conozco]] a la señora que vende el queso.",
@@ -2638,6 +2702,7 @@
     "person": "yo"
    },
    "id": "v-conocer-indefinido-yo",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "[[Conocí]] a mi esposo en una feria.",
@@ -2672,13 +2737,14 @@
   {
    "deck": "verben",
    "term": "conozca",
-   "meaning": "(jemand,) der kennt",
+   "meaning": "Subjuntivo von conocer (él/ella) – „(er/sie) kennt“ (nach alguien que …)",
    "verb": {
     "inf": "conocer",
     "tense": "Subjuntivo",
     "person": "él/ella"
    },
    "id": "v-conocer-subjuntivo-el-ella",
+   "type": "Wort",
    "rank": 5,
    "anchor": {
     "es": "¿Hay alguien que [[conozca]] un buen mecánico?",
@@ -2720,6 +2786,7 @@
     "person": "nosotros"
    },
    "id": "v-conocer-imperfecto-nosotros",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "Ya nos [[conocíamos]] del colegio.",
@@ -2761,6 +2828,7 @@
     "person": "yo"
    },
    "id": "v-pedir-presente-yo",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Siempre [[pido]] un licuado de mango.",
@@ -2802,6 +2870,7 @@
     "person": "él/ella"
    },
    "id": "v-pedir-indefinido-el-ella",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "El cliente [[pidió]] un pastel para cincuenta personas.",
@@ -2843,6 +2912,7 @@
     "person": "ellos/ellas"
    },
    "id": "v-pedir-indefinido-ellos-ellas",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "Mis vecinos [[pidieron]] dos docenas de panes.",
@@ -2877,13 +2947,14 @@
   {
    "deck": "verben",
    "term": "pidas",
-   "meaning": "dass du bittest / bestellst",
+   "meaning": "Subjuntivo von pedir (tú) – „(du) bittest / bestellst“; no + pidas = bitte nicht um …!",
    "verb": {
     "inf": "pedir",
     "tense": "Subjuntivo",
     "person": "tú"
    },
    "id": "v-pedir-subjuntivo-tu",
+   "type": "Wort",
    "rank": 5,
    "anchor": {
     "es": "Quiero que [[pidas]] perdón.",
@@ -2899,7 +2970,7 @@
      "de": "Wenn du das Essen [[bestellst]], bestell für mich ohne Zwiebeln."
     }
    ],
-   "note": "Subjuntivo mit i im ganzen Paradigma: pida, pidas, pidamos, pidan.",
+   "note": "Subjuntivo mit i im ganzen Paradigma: pida, pidas, pidamos, pidan. „No le pidas …“ = verneinter Imperativ (no + Subjuntivo; bejaht: ¡pide!).",
    "mc": {
     "de_es": {
      "correct": "pidas",
@@ -2925,6 +2996,7 @@
     "person": "él/ella"
    },
    "id": "v-dormir-indefinido-el-ella",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "El bebé [[durmió]] toda la noche.",
@@ -2966,6 +3038,7 @@
     "person": "ellos/ellas"
    },
    "id": "v-dormir-indefinido-ellos-ellas",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "Los niños [[durmieron]] en la hamaca.",
@@ -3000,13 +3073,14 @@
   {
    "deck": "verben",
    "term": "duermas",
-   "meaning": "dass du schläfst",
+   "meaning": "Subjuntivo von dormir (tú) – „(du) schläfst“; no te duermas = schlaf nicht ein!",
    "verb": {
     "inf": "dormir",
     "tense": "Subjuntivo",
     "person": "tú"
    },
    "id": "v-dormir-subjuntivo-tu",
+   "type": "Wort",
    "rank": 5,
    "anchor": {
     "es": "Que [[duermas]] bien.",
@@ -3048,6 +3122,7 @@
     "person": "yo"
    },
    "id": "v-seguir-presente-yo",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "[[Sigo]] vendiendo los sábados, aunque llueva.",
@@ -3089,6 +3164,7 @@
     "person": "él/ella"
    },
    "id": "v-seguir-indefinido-el-ella",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "Aunque estaba cansada, [[siguió]] trabajando.",
@@ -3130,6 +3206,7 @@
     "person": "tú"
    },
    "id": "v-seguir-imperativo-tu",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "[[Sigue]] derecho hasta la iglesia.",
@@ -3164,13 +3241,14 @@
   {
    "deck": "verben",
    "term": "sigas",
-   "meaning": "dass du weitermachst",
+   "meaning": "Subjuntivo von seguir (tú) – „(du) machst weiter“; no + sigas = mach nicht weiter!",
    "verb": {
     "inf": "seguir",
     "tense": "Subjuntivo",
     "person": "tú"
    },
    "id": "v-seguir-subjuntivo-tu",
+   "type": "Wort",
    "rank": 5,
    "anchor": {
     "es": "Espero que [[sigas]] con tus clases de español.",
@@ -3186,7 +3264,7 @@
      "de": "Alles Gute weiterhin (dass es dir weiter gut [[geht]])."
     }
    ],
-   "note": "Subjuntivo: siga, sigas, sigamos, sigan. „Siga“ (usted) hört man oft als „kommen Sie rein / machen Sie weiter“.",
+   "note": "Subjuntivo: siga, sigas, sigamos, sigan. „No sigas“ = verneinter Imperativ (no + Subjuntivo; bejaht: ¡sigue!). „Siga“ (usted) hört man oft als „kommen Sie rein / machen Sie weiter“.",
    "mc": {
     "de_es": {
      "correct": "sigas",
@@ -3212,6 +3290,7 @@
     "person": "yo"
    },
    "id": "v-oir-presente-yo",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "No te [[oigo]], hay mucho ruido en el mercado.",
@@ -3253,6 +3332,7 @@
     "person": "tú"
    },
    "id": "v-oir-presente-tu",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "¿[[Oyes]] eso? Creo que viene el camión de la basura.",
@@ -3294,6 +3374,7 @@
     "person": "él/ella"
    },
    "id": "v-oir-indefinido-el-ella",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Nadie [[oyó]] nada anoche.",
@@ -3335,6 +3416,7 @@
     "person": "tú"
    },
    "id": "v-oir-imperativo-tu",
+   "type": "Wort",
    "rank": 5,
    "anchor": {
     "es": "[[Oye]], ¿tienes un minuto?",
@@ -3376,6 +3458,7 @@
     "person": "yo"
    },
    "id": "v-caber-presente-yo",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "Si me hago a un lado, [[quepo]] en el carro.",
@@ -3417,6 +3500,7 @@
     "person": "él/ella"
    },
    "id": "v-caber-presente-el-ella",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "El pastel no [[cabe]] en la refri.",
@@ -3458,6 +3542,7 @@
     "person": "ellos/ellas"
    },
    "id": "v-caber-futuro-ellos-ellas",
+   "type": "Wort",
    "rank": 5,
    "anchor": {
     "es": "¿[[Cabrán]] todas las sillas en el carro?",
@@ -3499,6 +3584,7 @@
     "person": "yo"
    },
    "id": "v-andar-indefinido-yo",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Ayer [[anduve]] todo el día buscando harina de trigo.",
@@ -3540,6 +3626,7 @@
     "person": "ustedes / ellos"
    },
    "id": "v-andar-indefinido-ustedes-ellos",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "¿Dónde [[anduvieron]] todo el día?",
@@ -3581,6 +3668,7 @@
     "person": "tú"
    },
    "id": "v-andar-presente-tu",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "¿[[Andas]] pisto? Se me olvidó la cartera.",
@@ -3622,6 +3710,7 @@
     "person": "(unpersönlich)"
    },
    "id": "v-haber-indefinido-unpersonlich",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Anoche [[hubo]] un temblor fuerte.",
@@ -3663,6 +3752,7 @@
     "person": "(unpersönlich)"
    },
    "id": "v-haber-futuro-unpersonlich",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "Mañana [[habrá]] pupusas en la casa comunal.",
@@ -3697,13 +3787,14 @@
   {
    "deck": "verben",
    "term": "haya",
-   "meaning": "dass es gibt",
+   "meaning": "Subjuntivo von haber (unpersönlich) – „(es) gibt“ (nach ojalá, no creo que …)",
    "verb": {
     "inf": "haber",
     "tense": "Subjuntivo",
     "person": "(unpersönlich)"
    },
    "id": "v-haber-subjuntivo-unpersonlich",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Ojalá que [[haya]] buses todavía.",
@@ -3745,6 +3836,7 @@
     "person": "él/ella"
    },
    "id": "v-volver-indefinido-el-ella",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "Mi hijo [[volvió]] tarde de la fiesta.",
@@ -3779,13 +3871,14 @@
   {
    "deck": "verben",
    "term": "vuelvas",
-   "meaning": "dass du zurückkommst",
+   "meaning": "Subjuntivo von volver (tú) – „(du) kommst zurück“; no vuelvas a … = tu … nicht noch einmal!",
    "verb": {
     "inf": "volver",
     "tense": "Subjuntivo",
     "person": "tú"
    },
    "id": "v-volver-subjuntivo-tu",
+   "type": "Wort",
    "rank": 5,
    "anchor": {
     "es": "Espero que [[vuelvas]] pronto.",
@@ -3794,14 +3887,14 @@
    "alts": [
     {
      "es": "No [[vuelvas]] a hacer eso.",
-     "de": "[[Mach]] das nicht noch einmal (komm nicht zurück, das zu tun)."
+     "de": "Mach das nicht [[noch einmal]]."
     },
     {
      "es": "Cuando [[vuelvas]], te tengo una sorpresa.",
      "de": "Wenn du [[zurückkommst]], habe ich eine Überraschung für dich."
     }
    ],
-   "note": "„No vuelvas a…“ = mach nicht noch einmal…",
+   "note": "vuelvas = Subjuntivo von volver. „No vuelvas a + Infinitiv“ = tu das nicht noch einmal (verneinter Imperativ = no + Subjuntivo; volver a = wieder tun).",
    "mc": {
     "de_es": {
      "correct": "vuelvas",
@@ -3827,6 +3920,7 @@
     "person": "ellos/ellas"
    },
    "id": "v-encontrar-indefinido-ellos-ellas",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "Por fin [[encontraron]] al perro perdido.",
@@ -3868,6 +3962,7 @@
     "person": "nosotros"
    },
    "id": "v-empezar-presente-nosotros",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "[[Empezamos]] a hornear a las tres de la mañana.",
@@ -3909,6 +4004,7 @@
     "person": "yo"
    },
    "id": "v-empezar-indefinido-yo",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "[[Empecé]] a vender en el mercado hace dos años.",
@@ -3950,6 +4046,7 @@
     "person": "él/ella"
    },
    "id": "v-sentir-indefinido-el-ella",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "Después de comer, se [[sintió]] mal.",
@@ -3991,6 +4088,7 @@
     "person": "ellos/ellas"
    },
    "id": "v-construir-indefinido-ellos-ellas",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Mis vecinos [[construyeron]] un horno de leña en el patio.",
@@ -4032,6 +4130,7 @@
     "person": "él/ella"
    },
    "id": "v-caer-indefinido-el-ella",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Se me [[cayó]] el pastel al piso.",
@@ -4073,6 +4172,7 @@
     "person": "él/ella"
    },
    "id": "v-servir-presente-el-ella",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Esta licuadora ya no [[sirve]].",

@@ -9,6 +9,7 @@
    "term": "embarazada",
    "meaning": "schwanger",
    "id": "w-embarazada",
+   "type": "Wort",
    "rank": 1,
    "anchor": {
     "es": "Mi vecina está [[embarazada]] de su segundo hijo.",
@@ -45,6 +46,7 @@
    "term": "me da pena",
    "meaning": "es ist mir peinlich",
    "id": "w-me-da-pena",
+   "type": "Wendung",
    "rank": 2,
    "anchor": {
     "es": "[[Me da pena]] pedirle otra vez el favor.",
@@ -52,8 +54,8 @@
    },
    "alts": [
     {
-     "es": "No te [[dé pena]], pregunta nomás.",
-     "de": "[[Sei]] nicht [[schüchtern]], frag einfach."
+     "es": "[[No te dé pena]], pregunta nomás.",
+     "de": "[[Sei nicht schüchtern]], frag einfach."
     },
     {
      "es": "[[Me da pena]] hablar español delante de tanta gente.",
@@ -81,6 +83,7 @@
    "term": "la carpeta",
    "meaning": "die Mappe / der Ordner",
    "id": "w-la-carpeta",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Guardo todas las facturas en una [[carpeta]] azul.",
@@ -117,6 +120,7 @@
    "term": "la carpa",
    "meaning": "das Zelt / das Marktdach",
    "id": "w-la-carpa",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "Necesito una [[carpa]] nueva para el puesto, la vieja tiene hoyos.",
@@ -153,6 +157,7 @@
    "term": "me di cuenta",
    "meaning": "ich merkte (darse cuenta = merken)",
    "id": "w-me-di-cuenta",
+   "type": "Wendung",
    "rank": 3,
    "anchor": {
     "es": "No [[me di cuenta]] de que ya era tan tarde.",
@@ -189,6 +194,7 @@
    "term": "realizar",
    "meaning": "durchführen / veranstalten",
    "id": "w-realizar",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "La alcaldía va a [[realizar]] una feria el domingo.",
@@ -225,6 +231,7 @@
    "term": "actualmente",
    "meaning": "derzeit",
    "id": "w-actualmente",
+   "type": "Wort",
    "rank": 1,
    "anchor": {
     "es": "[[Actualmente]] vendo solo los sábados.",
@@ -261,6 +268,7 @@
    "term": "el éxito",
    "meaning": "der Erfolg",
    "id": "w-el-exito",
+   "type": "Wort",
    "rank": 1,
    "anchor": {
     "es": "¡El pastel de zanahoria fue todo un [[éxito]]!",
@@ -297,6 +305,7 @@
    "term": "molestar",
    "meaning": "stören",
    "id": "w-molestar",
+   "type": "Wort",
    "rank": 1,
    "anchor": {
     "es": "Perdón, no quiero [[molestar]], pero ¿tiene cambio?",
@@ -333,6 +342,7 @@
    "term": "el puesto",
    "meaning": "der Stand / der Platz",
    "id": "w-el-puesto",
+   "type": "Wort",
    "rank": 1,
    "anchor": {
     "es": "Mi [[puesto]] está al lado de la señora de las flores.",
@@ -369,6 +379,7 @@
    "term": "el vuelto",
    "meaning": "das Wechselgeld",
    "id": "w-el-vuelto",
+   "type": "Wort",
    "rank": 1,
    "anchor": {
     "es": "Aquí tiene su [[vuelto]], que le vaya bien.",
@@ -405,6 +416,7 @@
    "term": "cambio",
    "meaning": "Kleingeld / Wechselgeld",
    "id": "w-cambio",
+   "type": "Wort",
    "rank": 1,
    "anchor": {
     "es": "¿Tiene [[cambio]] de veinte?",
@@ -441,6 +453,7 @@
    "term": "la rebajita",
    "meaning": "ein kleiner Preisnachlass",
    "id": "w-la-rebajita",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "¿No me hace una [[rebajita]] si llevo tres?",
@@ -477,6 +490,7 @@
    "term": "fiado",
    "meaning": "auf Pump / anschreiben lassen",
    "id": "w-fiado",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "¿Me lo da [[fiado]]? Le pago el viernes.",
@@ -513,6 +527,7 @@
    "term": "encargar",
    "meaning": "bestellen (in Auftrag geben)",
    "id": "w-encargar",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Quiero [[encargar]] un pastel para el cumpleaños de mi hija.",
@@ -549,6 +564,7 @@
    "term": "el pedido",
    "meaning": "die Bestellung",
    "id": "w-el-pedido",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Su [[pedido]] estará listo a las diez.",
@@ -585,6 +601,7 @@
    "term": "la libra",
    "meaning": "das Pfund",
    "id": "w-la-libra",
+   "type": "Wort",
    "rank": 1,
    "anchor": {
     "es": "¿A cómo está la [[libra]] de tomate?",
@@ -621,6 +638,7 @@
    "term": "¿a cómo está?",
    "meaning": "was kostet (gerade)?",
    "id": "w-a-como-esta",
+   "type": "Wendung",
    "rank": 2,
    "anchor": {
     "es": "¿[[A cómo está]] el aguacate hoy?",
@@ -657,6 +675,7 @@
    "term": "la factura",
    "meaning": "die Rechnung",
    "id": "w-la-factura",
+   "type": "Wort",
    "rank": 1,
    "anchor": {
     "es": "¿Me puede dar [[factura]], por favor?",
@@ -693,6 +712,7 @@
    "term": "agotado",
    "meaning": "ausverkauft / erschöpft",
    "id": "w-agotado",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Lo siento, el pan de canela ya está [[agotado]].",
@@ -729,6 +749,7 @@
    "term": "sobrar",
    "meaning": "übrig bleiben",
    "id": "w-sobrar",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Hoy [[sobró]] mucho pan, mañana lo vendo más barato.",
@@ -765,6 +786,7 @@
    "term": "me falta",
    "meaning": "mir fehlt",
    "id": "w-me-falta",
+   "type": "Wendung",
    "rank": 2,
    "anchor": {
     "es": "[[Me falta]] un huevo para terminar el pastel.",
@@ -801,6 +823,7 @@
    "term": "alcanzar",
    "meaning": "reichen",
    "id": "w-alcanzar",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Con lo que gano no me [[alcanza]] para todo.",
@@ -837,6 +860,7 @@
    "term": "ahorrar",
    "meaning": "sparen",
    "id": "w-ahorrar",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "Hay que [[ahorrar]] agua en verano.",
@@ -873,6 +897,7 @@
    "term": "prestar",
    "meaning": "leihen (an jemanden)",
    "id": "w-prestar",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "¿Me puedes [[prestar]] tu mesa plegable el sábado?",
@@ -909,6 +934,7 @@
    "term": "cobrar",
    "meaning": "kassieren / verlangen",
    "id": "w-cobrar",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "¿Cuánto me va a [[cobrar]] por el pastel grande?",
@@ -945,6 +971,7 @@
    "term": "la levadura",
    "meaning": "die Hefe",
    "id": "w-la-levadura",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Sin [[levadura]] la masa no crece.",
@@ -981,6 +1008,7 @@
    "term": "amasar",
    "meaning": "kneten",
    "id": "w-amasar",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Hay que [[amasar]] la masa diez minutos.",
@@ -1017,6 +1045,7 @@
    "term": "hornear",
    "meaning": "backen",
    "id": "w-hornear",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "¿Cuánto tiempo hay que [[hornear]] el pastel?",
@@ -1053,6 +1082,7 @@
    "term": "la mantequilla",
    "meaning": "die Butter",
    "id": "w-la-mantequilla",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Para la masa de Streusel necesito [[mantequilla]] fría.",
@@ -1089,6 +1119,7 @@
    "term": "batir",
    "meaning": "schlagen / verrühren",
    "id": "w-batir",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Hay que [[batir]] los huevos con el azúcar.",
@@ -1125,6 +1156,7 @@
    "term": "derretir",
    "meaning": "schmelzen",
    "id": "w-derretir",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Primero hay que [[derretir]] el chocolate.",
@@ -1161,6 +1193,7 @@
    "term": "el molde",
    "meaning": "die Backform",
    "id": "w-el-molde",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Engrase el [[molde]] con mantequilla.",
@@ -1197,6 +1230,7 @@
    "term": "dejar reposar",
    "meaning": "ruhen lassen",
    "id": "w-dejar-reposar",
+   "type": "Wendung",
    "rank": 4,
    "anchor": {
     "es": "Hay que [[dejar reposar]] la masa una hora.",
@@ -1233,6 +1267,7 @@
    "term": "quemado",
    "meaning": "verbrannt",
    "id": "w-quemado",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "El pan salió un poco [[quemado]] por abajo.",
@@ -1269,6 +1304,7 @@
    "term": "crudo",
    "meaning": "roh / nicht durch",
    "id": "w-crudo",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "El pastel todavía está [[crudo]] por dentro.",
@@ -1305,6 +1341,7 @@
    "term": "la bandeja",
    "meaning": "das Tablett / das Backblech",
    "id": "w-la-bandeja",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Saca la [[bandeja]] del horno con cuidado.",
@@ -1341,15 +1378,16 @@
    "term": "la olla",
    "meaning": "der Topf",
    "id": "w-la-olla",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Pon los frijoles en la [[olla]] de presión.",
-    "de": "Gib die Bohnen in den Schnell[[koch­topf]]."
+    "de": "Gib die Bohnen in den Schnellkoch[[topf]]."
    },
    "alts": [
     {
      "es": "El café de [[olla]] se hace con canela y panela.",
-     "de": "Café de [[olla]] macht man mit Zimt und Panela (Rohrzucker)."
+     "de": "Kaffee aus dem [[Topf]] (café de olla) macht man mit Zimt und Panela (Rohrzucker)."
     },
     {
      "es": "Lava la [[olla]] grande, por favor.",
@@ -1377,6 +1415,7 @@
    "term": "hervir",
    "meaning": "kochen (sieden)",
    "id": "w-hervir",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Deja [[hervir]] el agua antes de tomarla.",
@@ -1413,6 +1452,7 @@
    "term": "picar",
    "meaning": "klein schneiden / scharf sein / stechen",
    "id": "w-picar",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "[[Pica]] la cebolla y el tomate bien finito.",
@@ -1449,6 +1489,7 @@
    "term": "aprovechar",
    "meaning": "nutzen / ausnutzen",
    "id": "w-aprovechar",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Hay que [[aprovechar]] que hoy hay mucha gente.",
@@ -1485,6 +1526,7 @@
    "term": "soler",
    "meaning": "pflegen zu / normalerweise tun",
    "id": "w-soler",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Los domingos [[suelo]] ir a misa temprano.",
@@ -1521,6 +1563,7 @@
    "term": "¿dónde queda?",
    "meaning": "wo liegt / wo ist?",
    "id": "w-donde-queda",
+   "type": "Wendung",
    "rank": 4,
    "anchor": {
     "es": "¿[[Dónde queda]] la clínica?",
@@ -1557,6 +1600,7 @@
    "term": "tardar",
    "meaning": "dauern / brauchen",
    "id": "w-tardar",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "¿Cuánto [[tarda]] el bus a San Salvador?",
@@ -1593,6 +1637,7 @@
    "term": "averiguar",
    "meaning": "herausfinden",
    "id": "w-averiguar",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Voy a [[averiguar]] cuánto cuesta el permiso.",
@@ -1629,6 +1674,7 @@
    "term": "lograr",
    "meaning": "schaffen / erreichen",
    "id": "w-lograr",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Por fin [[logré]] que la masa quedara suave.",
@@ -1665,6 +1711,7 @@
    "term": "rendir",
    "meaning": "ergiebig sein / reichen",
    "id": "w-rendir",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Esta receta [[rinde]] para veinte porciones.",
@@ -1701,6 +1748,7 @@
    "term": "aguantar",
    "meaning": "aushalten",
    "id": "w-aguantar",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "No [[aguanto]] este calor.",
@@ -1737,6 +1785,7 @@
    "term": "el invierno",
    "meaning": "die Regenzeit",
    "id": "w-el-invierno",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "En [[invierno]] llueve casi todas las tardes.",
@@ -1773,6 +1822,7 @@
    "term": "el verano",
    "meaning": "die Trockenzeit",
    "id": "w-el-verano",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "En [[verano]] los cerros se ponen secos y cafés.",
@@ -1809,6 +1859,7 @@
    "term": "la cuadra",
    "meaning": "der Häuserblock",
    "id": "w-la-cuadra",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "La tienda está a dos [[cuadras]] de aquí.",
@@ -1845,6 +1896,7 @@
    "term": "el pasaje",
    "meaning": "der Fahrpreis",
    "id": "w-el-pasaje",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "El [[pasaje]] a San Salvador subió a un dólar.",
@@ -1881,6 +1933,7 @@
    "term": "el mandado",
    "meaning": "die Besorgung",
    "id": "w-el-mandado",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Voy a hacer unos [[mandados]] al centro.",
@@ -1917,6 +1970,7 @@
    "term": "hacer fila",
    "meaning": "Schlange stehen",
    "id": "w-hacer-fila",
+   "type": "Wendung",
    "rank": 4,
    "anchor": {
     "es": "Tuve que [[hacer fila]] una hora en el banco.",
@@ -1953,6 +2007,7 @@
    "term": "se fue la luz",
    "meaning": "der Strom ist ausgefallen",
    "id": "w-se-fue-la-luz",
+   "type": "Wendung",
    "rank": 2,
    "anchor": {
     "es": "Anoche [[se fue la luz]] por la tormenta.",
@@ -1989,6 +2044,7 @@
    "term": "atender",
    "meaning": "bedienen / sich kümmern",
    "id": "w-atender",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Un momento, ya la [[atiendo]].",
@@ -2025,6 +2081,7 @@
    "term": "un fresco",
    "meaning": "ein Erfrischungsgetränk",
    "id": "w-un-fresco",
+   "type": "Wort",
    "rank": 3,
    "anchor": {
     "es": "¿Me da un [[fresco]] de marañón, por favor?",
@@ -2061,6 +2118,7 @@
    "term": "¿se lo envuelvo?",
    "meaning": "soll ich es Ihnen einpacken?",
    "id": "w-se-lo-envuelvo",
+   "type": "Wendung",
    "rank": 3,
    "anchor": {
     "es": "¿[[Se lo envuelvo]] para regalo?",
@@ -2097,6 +2155,7 @@
    "term": "apurarse",
    "meaning": "sich beeilen",
    "id": "w-apurarse",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "[[Apúrate]], que se va el bus.",
@@ -2133,6 +2192,7 @@
    "term": "extrañar",
    "meaning": "vermissen",
    "id": "w-extranar",
+   "type": "Wort",
    "rank": 1,
    "anchor": {
     "es": "A veces [[extraño]] el pan negro de Alemania.",
@@ -2169,6 +2229,7 @@
    "term": "se me olvidó",
    "meaning": "ich habe vergessen",
    "id": "w-se-me-olvido",
+   "type": "Wendung",
    "rank": 1,
    "anchor": {
     "es": "[[Se me olvidó]] la cartera en la casa.",
@@ -2205,6 +2266,7 @@
    "term": "descompuesto",
    "meaning": "kaputt (Gerät)",
    "id": "w-descompuesto",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "El horno está [[descompuesto]] otra vez.",
@@ -2241,6 +2303,7 @@
    "term": "el aguacero",
    "meaning": "der Regenguss",
    "id": "w-el-aguacero",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Nos agarró un [[aguacero]] en el camino.",
@@ -2277,6 +2340,7 @@
    "term": "la clientela",
    "meaning": "die Kundschaft",
    "id": "w-la-clientela",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Los sábados tengo más [[clientela]].",
@@ -2313,6 +2377,7 @@
    "term": "la casera",
    "meaning": "die Stammkundin / Stammverkäuferin",
    "id": "w-la-casera",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "¿Qué va a llevar hoy, [[casera]]?",
@@ -2349,6 +2414,7 @@
    "term": "casero",
    "meaning": "hausgemacht",
    "id": "w-casero",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Vendo pan [[casero]] los sábados.",
@@ -2385,6 +2451,7 @@
    "term": "el ratito",
    "meaning": "ein Weilchen",
    "id": "w-el-ratito",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Espéreme un [[ratito]], ya vengo.",
@@ -2421,6 +2488,7 @@
    "term": "mudarse",
    "meaning": "umziehen",
    "id": "w-mudarse",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "[[Nos mudamos]] a Comasagua hace tres años.",
@@ -2457,6 +2525,7 @@
    "term": "acordarse",
    "meaning": "sich erinnern",
    "id": "w-acordarse",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "No [[me acuerdo]] de su nombre.",
@@ -2493,6 +2562,7 @@
    "term": "quedamos en",
    "meaning": "wir haben vereinbart",
    "id": "w-quedamos-en",
+   "type": "Wendung",
    "rank": 4,
    "anchor": {
     "es": "[[Quedamos en]] vernos a las tres en el parque.",
@@ -2529,6 +2599,7 @@
    "term": "la propina",
    "meaning": "das Trinkgeld",
    "id": "w-la-propina",
+   "type": "Wort",
    "rank": 1,
    "anchor": {
     "es": "En el restaurante la [[propina]] ya viene en la cuenta.",
@@ -2565,6 +2636,7 @@
    "term": "la ganancia",
    "meaning": "der Gewinn",
    "id": "w-la-ganancia",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "Con el precio del azúcar, la [[ganancia]] es poca.",
@@ -2601,6 +2673,7 @@
    "term": "huele a",
    "meaning": "es riecht nach",
    "id": "w-huele-a",
+   "type": "Wendung",
    "rank": 2,
    "anchor": {
     "es": "Toda la casa [[huele a]] canela.",
@@ -2637,6 +2710,7 @@
    "term": "la colonia",
    "meaning": "das Wohnviertel",
    "id": "w-la-colonia",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Vivo en una [[colonia]] tranquila cerca del parque.",
@@ -2673,6 +2747,7 @@
    "term": "el recibo",
    "meaning": "die Quittung",
    "id": "w-el-recibo",
+   "type": "Wort",
    "rank": 1,
    "anchor": {
     "es": "Guarde el [[recibo]] por si acaso.",
@@ -2709,6 +2784,7 @@
    "term": "reclamar",
    "meaning": "sich beschweren / reklamieren",
    "id": "w-reclamar",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Voy a [[reclamar]], me cobraron dos veces.",
@@ -2745,6 +2821,7 @@
    "term": "el permiso",
    "meaning": "die Erlaubnis / Genehmigung",
    "id": "w-el-permiso",
+   "type": "Wort",
    "rank": 1,
    "anchor": {
     "es": "Para vender en la plaza se necesita [[permiso]] de la alcaldía.",
@@ -2757,7 +2834,7 @@
     },
     {
      "es": "Pedí [[permiso]] en el trabajo para el lunes.",
-     "de": "Ich habe für Montag frei[[genommen]] (um Erlaubnis gebeten)."
+     "de": "Ich habe für Montag um [[Erlaubnis]] gebeten, freizunehmen."
     }
    ],
    "note": "„Con permiso“ sagt man beim Vorbeigehen, Hereinkommen oder Aufstehen vom Tisch – in El Salvador sehr wichtig für die Höflichkeit.",
@@ -2781,6 +2858,7 @@
    "term": "sacar la cuenta",
    "meaning": "ausrechnen",
    "id": "w-sacar-la-cuenta",
+   "type": "Wendung",
    "rank": 4,
    "anchor": {
     "es": "Déjeme [[sacar la cuenta]]: son tres con cincuenta.",
@@ -2817,6 +2895,7 @@
    "term": "la sombrilla",
    "meaning": "der Regenschirm",
    "id": "w-la-sombrilla",
+   "type": "Wort",
    "rank": 2,
    "anchor": {
     "es": "En invierno nunca salgo sin [[sombrilla]].",
@@ -2853,6 +2932,7 @@
    "term": "el tambo de gas",
    "meaning": "die Gasflasche",
    "id": "w-el-tambo-de-gas",
+   "type": "Wort",
    "rank": 4,
    "anchor": {
     "es": "Se acabó el [[tambo]] de gas en plena horneada.",

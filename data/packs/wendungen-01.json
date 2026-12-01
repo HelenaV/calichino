@@ -1,0 +1,1525 @@
+{
+ "pack": "wendungen-01",
+ "deck": "wendungen",
+ "title": "Alltagswendungen 1",
+ "source": "calichino-v1.2",
+ "cards": [
+  {
+   "deck": "wendungen",
+   "term": "caer bien",
+   "meaning": "sympathisch sein (jemandem gefallen)",
+   "id": "e-caer-bien",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "La nueva vecina [[me cayó bien]] desde el primer día.",
+    "de": "Die neue Nachbarin [[war mir]] vom ersten Tag an [[sympathisch]]."
+   },
+   "alts": [
+    {
+     "es": "Ese señor no me [[cae bien]], siempre regatea demasiado.",
+     "de": "Der Herr [[ist mir]] nicht [[sympathisch]], er feilscht immer zu viel."
+    },
+    {
+     "es": "Creo que le [[caíste bien]] a mi suegra.",
+     "de": "Ich glaube, du [[bist]] meiner Schwiegermutter [[sympathisch]]."
+    }
+   ],
+   "note": "caer bien / mal (a alguien) = jemandem sympathisch / unsympathisch sein. Funktioniert wie gustar: me cae bien = er ist mir sympathisch. „Quedar bien“ = gut stehen (Kleidung) oder gut gelingen.",
+   "mc": {
+    "de_es": {
+     "correct": "me cayó bien",
+     "near": "me cayó mal",
+     "wrong": "me quedó bien",
+     "wrong2": "me quedó mal"
+    },
+    "es_de": {
+     "correct": "war mir sympathisch",
+     "near": "war mir unsympathisch",
+     "wrong": "stand mir gut",
+     "wrong2": "stand mir schlecht"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "dar risa",
+   "meaning": "zum Lachen bringen",
+   "id": "e-dar-risa",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "Cuando se cayó el sombrero, [[me dio risa]].",
+    "de": "Als der Hut runterfiel, [[musste ich lachen]]."
+   },
+   "alts": [
+    {
+     "es": "Me [[da]] mucha [[risa]] cómo habla tu perico.",
+     "de": "Ich [[muss]] so [[lachen]], wie dein Papagei spricht."
+    },
+    {
+     "es": "No me [[des risa]], que estoy atendiendo.",
+     "de": "[[Bring]] mich nicht [[zum Lachen]], ich bediene gerade."
+    }
+   ],
+   "note": "dar + Gefühl: me da risa (lachen müssen), me da miedo (Angst bekommen), me da hambre (Hunger bekommen), me da rabia/cólera (wütend werden). Sehr häufige Konstruktion.",
+   "mc": {
+    "de_es": {
+     "correct": "me dio risa",
+     "near": "me dio prisa",
+     "wrong": "me dio rabia",
+     "wrong2": "me dio rabias"
+    },
+    "es_de": {
+     "correct": "ich musste lachen",
+     "near": "ich hatte es eilig",
+     "wrong": "ich wurde wütend",
+     "wrong2": "ich wurde rasend"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "al rato",
+   "meaning": "nachher, später",
+   "id": "e-al-rato",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "[[Al rato]] te llamo, ahorita estoy ocupada.",
+    "de": "Ich ruf dich [[nachher]] an, gerade bin ich beschäftigt."
+   },
+   "alts": [
+    {
+     "es": "¿Vienes ahora o [[al rato]]?",
+     "de": "Kommst du jetzt oder [[später]]?"
+    },
+    {
+     "es": "[[Al rato]] paso por el pan.",
+     "de": "[[Nachher]] komme ich das Brot holen."
+    }
+   ],
+   "note": "al rato = später, nachher (Mexiko, Mittelamerika). „A ratos“ = zeitweise, „al revés“ = umgekehrt, „a la vez“ = gleichzeitig.",
+   "mc": {
+    "de_es": {
+     "correct": "al rato",
+     "near": "a ratos",
+     "wrong": "al revés",
+     "wrong2": "a la vez"
+    },
+    "es_de": {
+     "correct": "nachher",
+     "near": "ab und zu",
+     "wrong": "umgekehrt",
+     "wrong2": "gleichzeitig"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "iba a + Infinitiv",
+   "meaning": "ich wollte gerade",
+   "id": "e-iba-a-infinitiv",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "Justo [[iba a]] llamarte.",
+    "de": "Ich [[wollte]] dich [[gerade]] anrufen."
+   },
+   "alts": [
+    {
+     "es": "[[Iba a]] comprar huevos, pero se me olvidó.",
+     "de": "Ich [[wollte]] Eier kaufen, aber ich habe es vergessen."
+    },
+    {
+     "es": "¿Qué [[ibas a]] decir?",
+     "de": "Was [[wolltest]] du sagen?"
+    }
+   ],
+   "note": "ir (Imperfecto) + a + Infinitiv = wollte gerade / hatte vor. „Voy a“ = ich werde (gleich). Sehr häufig im Gespräch.",
+   "mc": {
+    "de_es": {
+     "correct": "iba a",
+     "near": "voy a",
+     "wrong": "iba de",
+     "wrong2": "voy de"
+    },
+    "es_de": {
+     "correct": "ich wollte gerade",
+     "near": "ich werde gleich",
+     "wrong": "ich ging als",
+     "wrong2": "ich gehe als"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "¡no me digas!",
+   "meaning": "echt jetzt? / was du nicht sagst!",
+   "id": "e-no-me-digas",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "–Me gané la rifa. –[[¡No me digas!]]",
+    "de": "–Ich habe die Tombola gewonnen. –[[Was du nicht sagst!]]"
+   },
+   "alts": [
+    {
+     "es": "[[¡No me diga!]] ¿Ya cerró la panadería?",
+     "de": "[[Echt jetzt?]] Hat die Bäckerei schon zu?"
+    },
+    {
+     "es": "–Se va a casar. –[[¡No me digas!]] ¿Con quién?",
+     "de": "–Sie heiratet. –[[Nein!]] Mit wem?"
+    }
+   ],
+   "note": "Ausdruck von Überraschung. Mit usted: ¡No me diga! Grammatisch ein verneinter Imperativ (Subjuntivo): digas, nicht dices.",
+   "mc": {
+    "de_es": {
+     "correct": "¡No me digas!",
+     "near": "¡No me dices!",
+     "wrong": "¡No me dejes!",
+     "wrong2": "¡No me dejas!"
+    },
+    "es_de": {
+     "correct": "Was du nicht sagst!",
+     "near": "Du sagst es mir nicht!",
+     "wrong": "Verlass mich nicht!",
+     "wrong2": "Du verlässt mich nicht!"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "hacerse el loco",
+   "meaning": "so tun, als ob man nichts merkt",
+   "id": "e-hacerse-el-loco",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "Le pedí que pagara y [[se hizo el loco]].",
+    "de": "Ich bat ihn zu zahlen, und er [[tat so, als merke er nichts]]."
+   },
+   "alts": [
+    {
+     "es": "No te [[hagas el loco]], yo sé que fuiste tú.",
+     "de": "[[Tu]] nicht [[so]], ich weiß, dass du es warst."
+    },
+    {
+     "es": "Cuando hay que lavar trastes, mi hijo [[se hace el loco]].",
+     "de": "Wenn Geschirr gespült werden muss, [[stellt]] sich mein Sohn [[taub]]."
+    }
+   ],
+   "note": "hacerse el loco / la loca = so tun, als ob man nichts mitbekommt. „Volverse loco“ = verrückt werden. Ähnlich salvadorianisch: hacerse el maje.",
+   "mc": {
+    "de_es": {
+     "correct": "se hizo el loco",
+     "near": "se hizo loco",
+     "wrong": "se hizo el fuerte",
+     "wrong2": "se hizo fuerte"
+    },
+    "es_de": {
+     "correct": "tat so, als merke er nichts",
+     "near": "wurde verrückt",
+     "wrong": "spielte den Starken",
+     "wrong2": "wurde stark"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "volver a + Infinitiv",
+   "meaning": "etwas wieder tun",
+   "id": "e-volver-a-infinitiv",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "Esta mañana [[volvió a]] llover.",
+    "de": "Heute Morgen hat es [[wieder]] geregnet."
+   },
+   "alts": [
+    {
+     "es": "No [[vuelvas a]] hacer eso.",
+     "de": "Mach das nicht [[noch einmal]]."
+    },
+    {
+     "es": "Mañana [[vuelvo a]] intentarlo.",
+     "de": "Morgen versuche ich es [[noch einmal]]."
+    }
+   ],
+   "note": "volver a + Infinitiv = etwas wieder / noch einmal tun. „Dejar de“ + Infinitiv = aufhören, etwas zu tun.",
+   "mc": {
+    "de_es": {
+     "correct": "volvió a",
+     "near": "volvió de",
+     "wrong": "dejó de",
+     "wrong2": "dejó a"
+    },
+    "es_de": {
+     "correct": "wieder",
+     "near": "kam zurück von",
+     "wrong": "hörte auf",
+     "wrong2": "verließ"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "echar la culpa",
+   "meaning": "die Schuld geben",
+   "id": "e-echar-la-culpa",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "Se rompió el vaso y [[me echó la culpa]] a mí.",
+    "de": "Das Glas ging kaputt, und er [[gab mir die Schuld]]."
+   },
+   "alts": [
+    {
+     "es": "Siempre le [[echan la culpa]] al gobierno.",
+     "de": "Sie [[geben]] immer der Regierung [[die Schuld]]."
+    },
+    {
+     "es": "No me [[eches la culpa]], yo no fui.",
+     "de": "[[Gib mir]] nicht [[die Schuld]], ich war's nicht."
+    }
+   ],
+   "note": "echar la culpa a alguien = jemandem die Schuld geben. „Tener la culpa“ = schuld sein.",
+   "mc": {
+    "de_es": {
+     "correct": "me echó la culpa",
+     "near": "me echó la cuenta",
+     "wrong": "me dio la mano",
+     "wrong2": "me dio las manos"
+    },
+    "es_de": {
+     "correct": "gab mir die Schuld",
+     "near": "schob mir die Rechnung zu",
+     "wrong": "gab mir die Hand",
+     "wrong2": "gab mir die Hände"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "andar con prisa",
+   "meaning": "in Eile sein",
+   "id": "e-andar-con-prisa",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "Perdón, no puedo hablar, [[ando con prisa]].",
+    "de": "Entschuldige, ich kann nicht reden, [[ich bin in Eile]]."
+   },
+   "alts": [
+    {
+     "es": "Hoy [[ando con prisa]], mañana platicamos.",
+     "de": "Heute [[bin ich in Eile]], morgen plaudern wir."
+    },
+    {
+     "es": "¿Por qué [[andas con tanta prisa]]?",
+     "de": "Warum [[bist]] du [[so in Eile]]?"
+    }
+   ],
+   "note": "andar con prisa = in Eile sein. In Mittelamerika sehr üblich auch: „ando apurada“. Platicar = plaudern (LatAm).",
+   "mc": {
+    "de_es": {
+     "correct": "ando con prisa",
+     "near": "ando con pisto",
+     "wrong": "ando de viaje",
+     "wrong2": "ando de viajes"
+    },
+    "es_de": {
+     "correct": "ich bin in Eile",
+     "near": "ich habe Geld dabei",
+     "wrong": "ich bin auf Reisen",
+     "wrong2": "ich mache Reisen"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "estar en las mismas",
+   "meaning": "genauso weit sein wie vorher",
+   "id": "e-estar-en-las-mismas",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "Hablamos con el dueño, pero [[seguimos en las mismas]].",
+    "de": "Wir haben mit dem Besitzer gesprochen, aber [[wir sind keinen Schritt weiter]]."
+   },
+   "alts": [
+    {
+     "es": "Pasó un mes y [[estamos en las mismas]].",
+     "de": "Ein Monat ist vergangen und [[wir sind genauso weit wie vorher]]."
+    },
+    {
+     "es": "Si no cambias nada, vas a [[estar en las mismas]].",
+     "de": "Wenn du nichts änderst, [[bist]] du [[genauso weit wie vorher]]."
+    }
+   ],
+   "note": "estar / seguir en las mismas = keinen Fortschritt gemacht haben, alles beim Alten. Umgangssprachlich, sehr verbreitet.",
+   "mc": {
+    "de_es": {
+     "correct": "seguimos en las mismas",
+     "near": "seguimos en los mismos",
+     "wrong": "seguimos a la orden",
+     "wrong2": "seguimos a las órdenes"
+    },
+    "es_de": {
+     "correct": "wir sind keinen Schritt weiter",
+     "near": "wir sind bei denselben Leuten",
+     "wrong": "wir stehen zu Diensten",
+     "wrong2": "wir stehen zu Befehl"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "¡qué pena!",
+   "meaning": "wie schade! / wie peinlich!",
+   "id": "e-que-pena",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "[[¡Qué pena!]] Ya no me queda pan de banano.",
+    "de": "[[Wie schade!]] Ich habe kein Bananenbrot mehr."
+   },
+   "alts": [
+    {
+     "es": "[[¡Qué pena]] con usted, se me olvidó su pedido!",
+     "de": "[[Wie peinlich]], ich habe Ihre Bestellung vergessen!"
+    },
+    {
+     "es": "[[¡Qué pena]] que no puedas venir!",
+     "de": "[[Wie schade]], dass du nicht kommen kannst!"
+    }
+   ],
+   "note": "„¡Qué pena!“ = wie schade. In Mittelamerika (wie bei „me da pena“) oft auch: wie peinlich, „qué pena con usted“ = entschuldigen Sie bitte vielmals. Nach „qué pena que“ folgt Subjuntivo.",
+   "mc": {
+    "de_es": {
+     "correct": "¡Qué pena!",
+     "near": "¡Qué penas!",
+     "wrong": "¡Qué pera!",
+     "wrong2": "¡Qué peras!"
+    },
+    "es_de": {
+     "correct": "Wie schade!",
+     "near": "Was für Sorgen!",
+     "wrong": "Was für eine Birne!",
+     "wrong2": "Was für Birnen!"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "de repente",
+   "meaning": "plötzlich",
+   "id": "e-de-repente",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "Estábamos vendiendo y [[de repente]] empezó a llover.",
+    "de": "Wir verkauften gerade und [[plötzlich]] fing es an zu regnen."
+   },
+   "alts": [
+    {
+     "es": "[[De repente]] se fue la luz.",
+     "de": "[[Plötzlich]] fiel der Strom aus."
+    },
+    {
+     "es": "Iba manejando y [[de repente]] se atravesó un perro.",
+     "de": "Ich fuhr gerade und [[plötzlich]] lief ein Hund über die Straße."
+    }
+   ],
+   "note": "de repente = plötzlich. In einigen Ländern Südamerikas heißt es auch „vielleicht“ – in El Salvador meist einfach „plötzlich“. Ähnlich: de pronto.",
+   "mc": {
+    "de_es": {
+     "correct": "de repente",
+     "near": "de pariente",
+     "wrong": "poco a poco",
+     "wrong2": "poco y poco"
+    },
+    "es_de": {
+     "correct": "plötzlich",
+     "near": "letztlich",
+     "wrong": "allmählich",
+     "wrong2": "nach und nach"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "hacer caso",
+   "meaning": "beachten, auf jemanden hören",
+   "id": "e-hacer-caso",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "Le digo que se ponga suéter, pero [[no me hace caso]].",
+    "de": "Ich sage ihm, er soll einen Pulli anziehen, aber [[er hört nicht auf mich]]."
+   },
+   "alts": [
+    {
+     "es": "[[Hazme caso]], ese bus no pasa por el centro.",
+     "de": "[[Hör auf mich]], der Bus fährt nicht durchs Zentrum."
+    },
+    {
+     "es": "El perro solo le [[hace caso]] a mi esposo.",
+     "de": "Der Hund [[hört]] nur auf meinen Mann."
+    }
+   ],
+   "note": "hacer caso (a alguien) = auf jemanden hören, jemanden beachten. „No hacer caso“ = ignorieren. „Hacer falta“ = fehlen, nötig sein.",
+   "mc": {
+    "de_es": {
+     "correct": "no me hace caso",
+     "near": "no me hace casa",
+     "wrong": "no me hace falta",
+     "wrong2": "no me hace faltas"
+    },
+    "es_de": {
+     "correct": "er hört nicht auf mich",
+     "near": "er baut mir kein Haus",
+     "wrong": "ich brauche ihn nicht",
+     "wrong2": "mir fehlt nichts"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "tener ganas de",
+   "meaning": "Lust haben auf",
+   "id": "e-tener-ganas-de",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "[[Tengo ganas de]] una sopa de gallina.",
+    "de": "[[Ich habe Lust auf]] eine Hühnersuppe."
+   },
+   "alts": [
+    {
+     "es": "Hoy no [[tengo ganas de]] cocinar.",
+     "de": "Heute [[habe]] ich keine [[Lust zu]] kochen."
+    },
+    {
+     "es": "¿[[Tienes ganas de]] ir a la playa el domingo?",
+     "de": "[[Hast]] du [[Lust]], am Sonntag an den Strand zu fahren?"
+    }
+   ],
+   "note": "tener ganas de + Nomen/Infinitiv = Lust haben auf / zu. „Me dan ganas de“ = ich bekomme Lust zu.",
+   "mc": {
+    "de_es": {
+     "correct": "tengo ganas de",
+     "near": "tengo gana a",
+     "wrong": "tengo miedo de",
+     "wrong2": "tengo miedos a"
+    },
+    "es_de": {
+     "correct": "ich habe Lust auf",
+     "near": "ich gewinne bei",
+     "wrong": "ich habe Angst vor",
+     "wrong2": "ich fürchte mich vor"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "dar igual",
+   "meaning": "egal sein",
+   "id": "e-dar-igual",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "¿Rojo o verde? [[Me da igual]].",
+    "de": "Rot oder grün? [[Das ist mir egal]]."
+   },
+   "alts": [
+    {
+     "es": "A ella le [[da igual]] lo que digan los demás.",
+     "de": "Ihr [[ist]] es [[egal]], was die anderen sagen."
+    },
+    {
+     "es": "Si llegas a las dos o a las tres, me [[da igual]].",
+     "de": "Ob du um zwei oder um drei kommst, ist mir [[egal]]."
+    }
+   ],
+   "note": "dar igual (a alguien) = jemandem egal sein; Synonym: me da lo mismo. Funktioniert wie gustar.",
+   "mc": {
+    "de_es": {
+     "correct": "me da igual",
+     "near": "me da iguana",
+     "wrong": "me da lo mismo de",
+     "wrong2": "me da por igual"
+    },
+    "es_de": {
+     "correct": "das ist mir egal",
+     "near": "das gibt mir einen Leguan",
+     "wrong": "ist mir dasselbe von",
+     "wrong2": "ich neige gleich dazu"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "ponerse de acuerdo",
+   "meaning": "sich einigen",
+   "id": "e-ponerse-de-acuerdo",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "Al final [[nos pusimos de acuerdo]] con el precio.",
+    "de": "Am Ende [[haben wir uns]] beim Preis [[geeinigt]]."
+   },
+   "alts": [
+    {
+     "es": "Tenemos que [[ponernos de acuerdo]] sobre la fecha.",
+     "de": "Wir müssen [[uns]] über das Datum [[einigen]]."
+    },
+    {
+     "es": "Los vecinos nunca se [[ponen de acuerdo]].",
+     "de": "Die Nachbarn [[einigen sich]] nie."
+    }
+   ],
+   "note": "ponerse de acuerdo (en/sobre algo) = sich einigen. „Estar de acuerdo“ = einverstanden sein. „Ponerse de pie“ = aufstehen.",
+   "mc": {
+    "de_es": {
+     "correct": "nos pusimos de acuerdo",
+     "near": "nos pusimos de acordar",
+     "wrong": "nos pusimos de pie",
+     "wrong2": "nos pusimos a pie"
+    },
+    "es_de": {
+     "correct": "wir haben uns geeinigt",
+     "near": "wir haben uns erinnert",
+     "wrong": "wir standen auf",
+     "wrong2": "wir gingen zu Fuß"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "estar a punto de",
+   "meaning": "kurz davor sein",
+   "id": "e-estar-a-punto-de",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "[[Estaba a punto de]] cerrar cuando llegó usted.",
+    "de": "[[Ich war kurz davor]] zu schließen, als Sie kamen."
+   },
+   "alts": [
+    {
+     "es": "El pan [[está a punto de]] salir del horno.",
+     "de": "Das Brot [[kommt gleich]] aus dem Ofen."
+    },
+    {
+     "es": "Casi lloro, [[estuve a punto de]] perder el bus.",
+     "de": "Ich hätte fast geweint, [[ich hätte beinahe]] den Bus verpasst."
+    }
+   ],
+   "note": "estar a punto de + Infinitiv = gleich etwas tun, kurz davor sein. „En punto“ = pünktlich, „a las tres en punto“.",
+   "mc": {
+    "de_es": {
+     "correct": "estaba a punto de",
+     "near": "estaba a puntos de",
+     "wrong": "estaba al punto",
+     "wrong2": "estaba en punto"
+    },
+    "es_de": {
+     "correct": "ich war kurz davor",
+     "near": "ich hatte Punkte von",
+     "wrong": "ich war auf den Punkt",
+     "wrong2": "ich war pünktlich"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "tener que ver con",
+   "meaning": "zu tun haben mit",
+   "id": "e-tener-que-ver-con",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "Eso [[no tiene nada que ver]] con el precio.",
+    "de": "Das [[hat nichts]] mit dem Preis [[zu tun]]."
+   },
+   "alts": [
+    {
+     "es": "¿Qué [[tiene que ver]] eso con nosotros?",
+     "de": "Was [[hat]] das mit uns [[zu tun]]?"
+    },
+    {
+     "es": "Mi trabajo [[tiene que ver]] con el turismo.",
+     "de": "Meine Arbeit [[hat]] mit Tourismus [[zu tun]]."
+    }
+   ],
+   "note": "tener que ver con = zu tun haben mit. Nicht verwechseln mit „tener que“ + Infinitiv = müssen.",
+   "mc": {
+    "de_es": {
+     "correct": "no tiene nada que ver",
+     "near": "no tiene nada que ser",
+     "wrong": "no tiene nada que hacer",
+     "wrong2": "no tiene nada que dar"
+    },
+    "es_de": {
+     "correct": "das hat nichts damit zu tun",
+     "near": "das muss nichts sein",
+     "wrong": "er hat nichts zu tun",
+     "wrong2": "er hat nichts zu geben"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "llevarse bien",
+   "meaning": "sich gut verstehen",
+   "id": "e-llevarse-bien",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "Mi suegra y yo [[nos llevamos bien]].",
+    "de": "Meine Schwiegermutter und ich [[verstehen uns gut]]."
+   },
+   "alts": [
+    {
+     "es": "Los perros no se [[llevan bien]] con los gatos.",
+     "de": "Die Hunde [[verstehen sich]] nicht [[gut]] mit den Katzen."
+    },
+    {
+     "es": "Siempre me [[llevé bien]] con mis compañeros.",
+     "de": "Ich [[habe mich]] immer [[gut]] mit meinen Kollegen [[verstanden]]."
+    }
+   ],
+   "note": "llevarse bien / mal (con alguien) = sich gut / schlecht verstehen. Reflexiv und mit „con“.",
+   "mc": {
+    "de_es": {
+     "correct": "nos llevamos bien",
+     "near": "nos llevamos bienes",
+     "wrong": "nos dejamos bien",
+     "wrong2": "nos dejamos bienes"
+    },
+    "es_de": {
+     "correct": "wir verstehen uns gut",
+     "near": "wir nehmen Güter mit",
+     "wrong": "wir lassen uns gut",
+     "wrong2": "wir hinterlassen Güter"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "a lo mejor",
+   "meaning": "vielleicht",
+   "id": "e-a-lo-mejor",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "[[A lo mejor]] mañana llueve.",
+    "de": "[[Vielleicht]] regnet es morgen."
+   },
+   "alts": [
+    {
+     "es": "[[A lo mejor]] ya se fue, no contesta.",
+     "de": "[[Vielleicht]] ist er schon weg, er antwortet nicht."
+    },
+    {
+     "es": "Llámale, [[a lo mejor]] tiene huevos.",
+     "de": "Ruf sie an, [[vielleicht]] hat sie Eier."
+    }
+   ],
+   "note": "a lo mejor = vielleicht (sehr umgangssprachlich), danach steht Indikativ. „Por lo menos / al menos“ = zumindest. „A la mejor“ hört man in Mexiko, gilt aber als nicht standardsprachlich.",
+   "mc": {
+    "de_es": {
+     "correct": "a lo mejor",
+     "near": "a la mejor",
+     "wrong": "a lo menor",
+     "wrong2": "a lo menos"
+    },
+    "es_de": {
+     "correct": "vielleicht",
+     "near": "zum Besten",
+     "wrong": "zum Geringsten",
+     "wrong2": "zumindest"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "por si acaso",
+   "meaning": "für alle Fälle",
+   "id": "e-por-si-acaso",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "Llevo la sombrilla [[por si acaso]].",
+    "de": "Ich nehme den Schirm [[für alle Fälle]] mit."
+   },
+   "alts": [
+    {
+     "es": "Te dejo mi número, [[por si acaso]].",
+     "de": "Ich lasse dir meine Nummer da, [[für alle Fälle]]."
+    },
+    {
+     "es": "Compra dos libras más, [[por si acaso]].",
+     "de": "Kauf zwei Pfund mehr, [[sicherheitshalber]]."
+    }
+   ],
+   "note": "por si acaso = für alle Fälle, sicherheitshalber. „Por casualidad“ = zufällig: „¿Por casualidad tiene cambio?“",
+   "mc": {
+    "de_es": {
+     "correct": "por si acaso",
+     "near": "por si a caso",
+     "wrong": "por casualidad",
+     "wrong2": "por casualidades"
+    },
+    "es_de": {
+     "correct": "für alle Fälle",
+     "near": "falls zu Hause",
+     "wrong": "zufällig",
+     "wrong2": "durch Zufälle"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "valer la pena",
+   "meaning": "sich lohnen",
+   "id": "e-valer-la-pena",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "El viaje a Suchitoto [[vale la pena]].",
+    "de": "Der Ausflug nach Suchitoto [[lohnt sich]]."
+   },
+   "alts": [
+    {
+     "es": "No [[vale la pena]] discutir por eso.",
+     "de": "Es [[lohnt sich]] nicht, darüber zu streiten."
+    },
+    {
+     "es": "¿[[Valió la pena]] madrugar?",
+     "de": "[[Hat es sich gelohnt]], so früh aufzustehen?"
+    }
+   ],
+   "note": "valer la pena = sich lohnen. „Dar pena“ = peinlich sein (Mittelamerika) oder leid tun.",
+   "mc": {
+    "de_es": {
+     "correct": "vale la pena",
+     "near": "vale la pana",
+     "wrong": "da la pena",
+     "wrong2": "da las penas"
+    },
+    "es_de": {
+     "correct": "es lohnt sich",
+     "near": "es gilt der Kord",
+     "wrong": "es ist peinlich",
+     "wrong2": "es tut leid"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "hacer falta",
+   "meaning": "nötig sein, fehlen",
+   "id": "e-hacer-falta",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "[[Hace falta]] más azúcar en esta masa.",
+    "de": "In diesem Teig [[fehlt]] noch Zucker."
+   },
+   "alts": [
+    {
+     "es": "No [[hace falta]] que me pagues hoy.",
+     "de": "Du [[musst]] mich heute nicht [[bezahlen]]."
+    },
+    {
+     "es": "Nos [[hace falta]] un horno más grande.",
+     "de": "Uns [[fehlt]] ein größerer Ofen."
+    }
+   ],
+   "note": "hacer falta = nötig sein, fehlen. „Me haces falta“ = du fehlst mir. „No hace falta que“ + Subjuntivo = es ist nicht nötig, dass.",
+   "mc": {
+    "de_es": {
+     "correct": "hace falta",
+     "near": "hace falto",
+     "wrong": "hace caso",
+     "wrong2": "hace casos"
+    },
+    "es_de": {
+     "correct": "es fehlt",
+     "near": "es ist fehlerhaft",
+     "wrong": "er hört darauf",
+     "wrong2": "er beachtet Fälle"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "quedarse con",
+   "meaning": "behalten, nehmen",
+   "id": "e-quedarse-con",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "[[Me quedo con]] el pastel de piña, gracias.",
+    "de": "[[Ich nehme]] den Ananaskuchen, danke."
+   },
+   "alts": [
+    {
+     "es": "[[Quédese con]] el vuelto.",
+     "de": "[[Behalten Sie]] das Wechselgeld."
+    },
+    {
+     "es": "Mi hermana [[se quedó con]] mis zapatos.",
+     "de": "Meine Schwester [[hat]] meine Schuhe [[behalten]]."
+    }
+   ],
+   "note": "quedarse con algo = etwas behalten / sich für etwas entscheiden. Beim Einkaufen: „me quedo con este“ = ich nehme diesen.",
+   "mc": {
+    "de_es": {
+     "correct": "me quedo con",
+     "near": "me quedo en",
+     "wrong": "me paso con",
+     "wrong2": "me paso en"
+    },
+    "es_de": {
+     "correct": "ich nehme",
+     "near": "ich bleibe in",
+     "wrong": "ich übertreibe mit",
+     "wrong2": "ich verbringe in"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "estar harto de",
+   "meaning": "die Nase voll haben",
+   "id": "e-estar-harto-de",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "[[Estoy harta de]] tanta lluvia.",
+    "de": "[[Ich habe die Nase voll von]] so viel Regen."
+   },
+   "alts": [
+    {
+     "es": "Ya [[estoy harta de]] que me pidan fiado.",
+     "de": "[[Ich habe es satt]], dass sie bei mir anschreiben lassen wollen."
+    },
+    {
+     "es": "Mi esposo [[está harto del]] tráfico.",
+     "de": "Mein Mann [[hat die Nase voll vom]] Verkehr."
+    }
+   ],
+   "note": "estar harto/harta de = etwas satt haben, die Nase voll haben. Nach „estar harto de que“ folgt Subjuntivo.",
+   "mc": {
+    "de_es": {
+     "correct": "estoy harta de",
+     "near": "estoy harto a",
+     "wrong": "estoy hecha de",
+     "wrong2": "estoy hecho a"
+    },
+    "es_de": {
+     "correct": "ich habe die Nase voll von",
+     "near": "ich bin satt an",
+     "wrong": "ich bin gemacht aus",
+     "wrong2": "ich bin gewöhnt an"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "echar de menos",
+   "meaning": "vermissen",
+   "id": "e-echar-de-menos",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "[[Echo de menos]] el pan alemán.",
+    "de": "[[Ich vermisse]] das deutsche Brot."
+   },
+   "alts": [
+    {
+     "es": "¿[[Echas de menos]] a tu familia?",
+     "de": "[[Vermisst]] du deine Familie?"
+    },
+    {
+     "es": "Te [[echamos de menos]] en la fiesta.",
+     "de": "Wir [[haben]] dich auf dem Fest [[vermisst]]."
+    }
+   ],
+   "note": "echar de menos = vermissen (eher Spanien, aber verstanden). In Lateinamerika häufiger: „extrañar“ – „extraño el pan alemán“. „Echar de más“ = zu viel hinzufügen.",
+   "mc": {
+    "de_es": {
+     "correct": "echo de menos",
+     "near": "echo a menos",
+     "wrong": "echo de más",
+     "wrong2": "echo a más"
+    },
+    "es_de": {
+     "correct": "ich vermisse",
+     "near": "ich werfe weniger",
+     "wrong": "ich habe zu viel hineingetan",
+     "wrong2": "ich werfe mehr"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "¿qué tal si…?",
+   "meaning": "wie wär's, wenn…?",
+   "id": "e-que-tal-si",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "[[¿Qué tal si]] vamos al mercado temprano?",
+    "de": "[[Wie wär's, wenn]] wir früh auf den Markt gehen?"
+   },
+   "alts": [
+    {
+     "es": "[[¿Qué tal si]] le ponemos más canela?",
+     "de": "[[Wie wär's, wenn]] wir mehr Zimt reintun?"
+    },
+    {
+     "es": "[[¿Qué tal si]] mejor lo dejamos para mañana?",
+     "de": "[[Wie wär's, wenn]] wir es lieber auf morgen verschieben?"
+    }
+   ],
+   "note": "¿Qué tal si + Indikativ? = Wie wär's, wenn…? Vorschlag. „¿Qué pasa si…?“ = Was passiert, wenn…?",
+   "mc": {
+    "de_es": {
+     "correct": "¿Qué tal si",
+     "near": "¿Qué tan si",
+     "wrong": "¿Qué tal sí",
+     "wrong2": "¿Qué pasa si"
+    },
+    "es_de": {
+     "correct": "Wie wär's, wenn",
+     "near": "Wie sehr, wenn",
+     "wrong": "Wie geht's, ja",
+     "wrong2": "Was passiert, wenn"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "dar una vuelta",
+   "meaning": "eine Runde drehen, spazieren gehen",
+   "id": "e-dar-una-vuelta",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "Vamos a [[dar una vuelta]] por el parque.",
+    "de": "Lass uns eine [[Runde]] durch den Park [[drehen]]."
+   },
+   "alts": [
+    {
+     "es": "[[Dale vuelta]] a la tortilla.",
+     "de": "[[Dreh]] die Tortilla [[um]]."
+    },
+    {
+     "es": "Fuimos a [[dar una vuelta]] a Comasagua en carro.",
+     "de": "Wir haben eine [[Spritztour]] nach Comasagua gemacht."
+    }
+   ],
+   "note": "dar una vuelta = spazieren gehen, eine Runde drehen. „Dar vuelta a algo“ (LatAm) = etwas umdrehen. „El vuelto“ = Wechselgeld.",
+   "mc": {
+    "de_es": {
+     "correct": "dar una vuelta",
+     "near": "dar un vuelto",
+     "wrong": "dar la vuelta a",
+     "wrong2": "dar vueltas"
+    },
+    "es_de": {
+     "correct": "eine Runde drehen",
+     "near": "Wechselgeld geben",
+     "wrong": "umdrehen",
+     "wrong2": "im Kreis drehen"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "ir al grano",
+   "meaning": "zur Sache kommen",
+   "id": "e-ir-al-grano",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "No tengo mucho tiempo, [[vamos al grano]].",
+    "de": "Ich habe nicht viel Zeit, [[kommen wir zur Sache]]."
+   },
+   "alts": [
+    {
+     "es": "Mi jefa siempre [[va al grano]].",
+     "de": "Meine Chefin [[kommt]] immer direkt [[zur Sache]]."
+    },
+    {
+     "es": "[[Ve al grano]], ¿qué pasó?",
+     "de": "[[Komm zur Sache]], was ist passiert?"
+    }
+   ],
+   "note": "ir al grano = zur Sache kommen (wörtlich: zum Korn gehen). Gegenteil: „andarse por las ramas“ = um den heißen Brei herumreden.",
+   "mc": {
+    "de_es": {
+     "correct": "vamos al grano",
+     "near": "vamos al grande",
+     "wrong": "vamos al rano",
+     "wrong2": "vamos a la grana"
+    },
+    "es_de": {
+     "correct": "kommen wir zur Sache",
+     "near": "gehen wir zum Großen",
+     "wrong": "gehen wir zum Frosch",
+     "wrong2": "gehen wir zum Scharlach"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "costar un ojo de la cara",
+   "meaning": "ein Vermögen kosten",
+   "id": "e-costar-un-ojo-de-la-cara",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "La mantequilla importada [[cuesta un ojo de la cara]].",
+    "de": "Importierte Butter [[kostet ein Vermögen]]."
+   },
+   "alts": [
+    {
+     "es": "Arreglar el carro me [[costó un ojo de la cara]].",
+     "de": "Die Autoreparatur [[hat mich ein Vermögen gekostet]]."
+    },
+    {
+     "es": "Todo en ese hotel [[cuesta un ojo de la cara]].",
+     "de": "In dem Hotel [[kostet]] alles [[ein Vermögen]]."
+    }
+   ],
+   "note": "costar un ojo de la cara = sündhaft teuer sein. Ähnlich: „costar un dineral“.",
+   "mc": {
+    "de_es": {
+     "correct": "cuesta un ojo de la cara",
+     "near": "cuesta un ojo de la cama",
+     "wrong": "cuesta un pelo de la cara",
+     "wrong2": "cuesta un pelo de la cama"
+    },
+    "es_de": {
+     "correct": "das kostet ein Vermögen",
+     "near": "kostet ein Auge vom Bett",
+     "wrong": "kostet ein Haar vom Gesicht",
+     "wrong2": "kostet ein Haar vom Bett"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "sacar de quicio",
+   "meaning": "auf die Palme bringen",
+   "id": "e-sacar-de-quicio",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "El ruido de la construcción [[me saca de quicio]].",
+    "de": "Der Baulärm [[bringt mich auf die Palme]]."
+   },
+   "alts": [
+    {
+     "es": "No me [[saques de quicio]], por favor.",
+     "de": "[[Bring]] mich bitte nicht [[auf die Palme]]."
+    },
+    {
+     "es": "Que me pidan rebaja a cada rato [[me saca de quicio]].",
+     "de": "Dass sie ständig Rabatt wollen, [[macht mich wahnsinnig]]."
+    }
+   ],
+   "note": "sacar de quicio (a alguien) = jemanden wahnsinnig machen, auf die Palme bringen. „Quicio“ ist der Türangelpfosten.",
+   "mc": {
+    "de_es": {
+     "correct": "me saca de quicio",
+     "near": "me saca de quiso",
+     "wrong": "me saca de casa",
+     "wrong2": "me saca de cosas"
+    },
+    "es_de": {
+     "correct": "er bringt mich auf die Palme",
+     "near": "er holt mich aus dem Wollen",
+     "wrong": "er holt mich aus dem Haus",
+     "wrong2": "er holt mich aus Sachen"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "meter la pata",
+   "meaning": "ins Fettnäpfchen treten",
+   "id": "e-meter-la-pata",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "Le pregunté si estaba embarazada y [[metí la pata]].",
+    "de": "Ich fragte sie, ob sie schwanger sei, und [[bin ins Fettnäpfchen getreten]]."
+   },
+   "alts": [
+    {
+     "es": "No [[metas la pata]] con la sorpresa.",
+     "de": "[[Verplapper dich]] nicht mit der Überraschung."
+    },
+    {
+     "es": "Creo que [[metí la pata]] con lo de cherita.",
+     "de": "Ich glaube, mit dem „cherita“ [[bin ich ins Fettnäpfchen getreten]]."
+    }
+   ],
+   "note": "meter la pata = einen Fauxpas begehen, sich verplappern. Sehr gebräuchlich in ganz Lateinamerika.",
+   "mc": {
+    "de_es": {
+     "correct": "metí la pata",
+     "near": "metí la pala",
+     "wrong": "metí la mano",
+     "wrong2": "metí las manos"
+    },
+    "es_de": {
+     "correct": "ich bin ins Fettnäpfchen getreten",
+     "near": "ich habe die Schaufel reingesteckt",
+     "wrong": "ich habe mich eingemischt",
+     "wrong2": "ich habe die Hände reingesteckt"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "tomar el pelo",
+   "meaning": "auf den Arm nehmen",
+   "id": "e-tomar-el-pelo",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "¿Cien dólares? [[Me estás tomando el pelo]].",
+    "de": "Hundert Dollar? [[Du nimmst mich auf den Arm]]."
+   },
+   "alts": [
+    {
+     "es": "No le creas, te está [[tomando el pelo]].",
+     "de": "Glaub ihm nicht, er [[veräppelt]] dich."
+    },
+    {
+     "es": "¡Deja de [[tomarme el pelo]]!",
+     "de": "Hör auf, [[mich auf den Arm zu nehmen]]!"
+    }
+   ],
+   "note": "tomar el pelo (a alguien) = jemanden veräppeln. Salvadorianisch ähnlich: „agarrar de maje“.",
+   "mc": {
+    "de_es": {
+     "correct": "me estás tomando el pelo",
+     "near": "me estás tomando el pecho",
+     "wrong": "me estás tirando el pelo",
+     "wrong2": "me estás tirando el pecho"
+    },
+    "es_de": {
+     "correct": "du nimmst mich auf den Arm",
+     "near": "du nimmst mir die Brust",
+     "wrong": "du ziehst mich an den Haaren",
+     "wrong2": "du wirfst mir die Brust"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "llover a cántaros",
+   "meaning": "in Strömen regnen",
+   "id": "e-llover-a-cantaros",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "No salgas, [[está lloviendo a cántaros]].",
+    "de": "Geh nicht raus, [[es regnet in Strömen]]."
+   },
+   "alts": [
+    {
+     "es": "Ayer [[llovió a cántaros]] toda la tarde.",
+     "de": "Gestern [[hat es]] den ganzen Nachmittag [[in Strömen geregnet]]."
+    },
+    {
+     "es": "En invierno [[llueve a cántaros]] casi todos los días.",
+     "de": "In der Regenzeit [[schüttet es]] fast jeden Tag."
+    }
+   ],
+   "note": "llover a cántaros = in Strömen regnen (cántaro = Krug). In SV sagt man auch „está cayendo un gran aguacero“.",
+   "mc": {
+    "de_es": {
+     "correct": "está lloviendo a cántaros",
+     "near": "está lloviendo a cantores",
+     "wrong": "está lloviendo a ratos",
+     "wrong2": "está lloviendo a gatos"
+    },
+    "es_de": {
+     "correct": "es regnet in Strömen",
+     "near": "es regnet Sänger",
+     "wrong": "es regnet ab und zu",
+     "wrong2": "es regnet Katzen"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "estar de acuerdo",
+   "meaning": "einverstanden sein",
+   "id": "e-estar-de-acuerdo",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "[[Estoy de acuerdo]] contigo.",
+    "de": "[[Ich bin]] mit dir [[einverstanden]]."
+   },
+   "alts": [
+    {
+     "es": "Mi socio no [[está de acuerdo]] con el precio.",
+     "de": "Mein Partner [[ist]] mit dem Preis nicht [[einverstanden]]."
+    },
+    {
+     "es": "¿[[Está de acuerdo]] usted?",
+     "de": "[[Sind]] Sie [[einverstanden]]?"
+    }
+   ],
+   "note": "estar de acuerdo (con) = einverstanden sein, zustimmen. Nicht „soy de acuerdo“. Kurz: „¡De acuerdo!“ = Einverstanden!",
+   "mc": {
+    "de_es": {
+     "correct": "estoy de acuerdo",
+     "near": "estoy de acordado",
+     "wrong": "estoy de turno",
+     "wrong2": "estoy de turnos"
+    },
+    "es_de": {
+     "correct": "ich bin einverstanden",
+     "near": "ich bin erinnert",
+     "wrong": "ich habe Dienst",
+     "wrong2": "ich habe Schichten"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "¡ni hablar!",
+   "meaning": "kommt nicht in Frage!",
+   "id": "e-ni-hablar",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "¿Bajarle a cinco dólares? [[¡Ni hablar!]]",
+    "de": "Auf fünf Dollar runtergehen? [[Kommt nicht in Frage!]]"
+   },
+   "alts": [
+    {
+     "es": "–¿Me prestas tu carro? –[[¡Ni hablar!]]",
+     "de": "–Leihst du mir dein Auto? –[[Auf keinen Fall!]]"
+    },
+    {
+     "es": "Que trabajes enferma, [[¡ni hablar!]]",
+     "de": "Dass du krank arbeitest, [[kommt nicht in Frage!]]"
+    }
+   ],
+   "note": "¡Ni hablar! = kommt nicht in Frage. Nicht verwechseln mit „¡Ni modo!“ = da kann man nichts machen.",
+   "mc": {
+    "de_es": {
+     "correct": "¡Ni hablar!",
+     "near": "¡Ni hablado!",
+     "wrong": "¡Ni modo!",
+     "wrong2": "¡Ni modos!"
+    },
+    "es_de": {
+     "correct": "Kommt nicht in Frage!",
+     "near": "Nicht gesprochen!",
+     "wrong": "Da kann man nichts machen!",
+     "wrong2": "Keine Arten!"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "en cuanto",
+   "meaning": "sobald",
+   "id": "e-en-cuanto",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "Te aviso [[en cuanto]] salga el pan.",
+    "de": "Ich sag dir Bescheid, [[sobald]] das Brot rauskommt."
+   },
+   "alts": [
+    {
+     "es": "[[En cuanto]] llegué, empezó a llover.",
+     "de": "[[Sobald]] ich ankam, fing es an zu regnen."
+    },
+    {
+     "es": "Llámame [[en cuanto]] puedas.",
+     "de": "Ruf mich an, [[sobald]] du kannst."
+    }
+   ],
+   "note": "en cuanto = sobald. Bezieht es sich auf die Zukunft, folgt Subjuntivo („en cuanto salga“). „En cuanto a“ = was … betrifft.",
+   "mc": {
+    "de_es": {
+     "correct": "en cuanto",
+     "near": "en cuento",
+     "wrong": "en tanto",
+     "wrong2": "en tantos"
+    },
+    "es_de": {
+     "correct": "sobald",
+     "near": "im Märchen",
+     "wrong": "während",
+     "wrong2": "in so vielen"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "tener razón",
+   "meaning": "recht haben",
+   "id": "e-tener-razon",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "[[Tienes razón]], está muy caro.",
+    "de": "[[Du hast recht]], es ist sehr teuer."
+   },
+   "alts": [
+    {
+     "es": "Al final mi suegra [[tenía razón]].",
+     "de": "Am Ende [[hatte]] meine Schwiegermutter [[recht]]."
+    },
+    {
+     "es": "Usted [[tiene razón]], me equivoqué con el vuelto.",
+     "de": "Sie [[haben recht]], ich habe mich beim Wechselgeld vertan."
+    }
+   ],
+   "note": "tener razón = recht haben. Nicht „ser correcto“. Gegenteil: „no tener razón“ / „equivocarse“.",
+   "mc": {
+    "de_es": {
+     "correct": "tienes razón",
+     "near": "tienes ración",
+     "wrong": "tienes ganas",
+     "wrong2": "tienes gana"
+    },
+    "es_de": {
+     "correct": "du hast recht",
+     "near": "du hast eine Portion",
+     "wrong": "du hast Lust",
+     "wrong2": "du gewinnst"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "hace + Zeit",
+   "meaning": "vor (zeitlich)",
+   "id": "e-hace-zeit",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "Llegué a El Salvador [[hace dos años]].",
+    "de": "Ich bin [[vor zwei Jahren]] nach El Salvador gekommen."
+   },
+   "alts": [
+    {
+     "es": "Te llamé [[hace un rato]].",
+     "de": "Ich habe dich [[vor einer Weile]] angerufen."
+    },
+    {
+     "es": "[[Hace tiempo]] que no la veo.",
+     "de": "Ich habe sie [[seit Langem]] nicht gesehen."
+    }
+   ],
+   "note": "hace + Zeitraum = vor (vor zwei Jahren). „Desde hace“ = seit. Immer „hace“, nie „hacen“, auch bei Plural.",
+   "mc": {
+    "de_es": {
+     "correct": "hace dos años",
+     "near": "hacen dos años",
+     "wrong": "desde dos años",
+     "wrong2": "desde hace dos años"
+    },
+    "es_de": {
+     "correct": "vor zwei Jahren",
+     "near": "machen zwei Jahre",
+     "wrong": "ab zwei Jahren",
+     "wrong2": "seit zwei Jahren"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "llevar + Zeit",
+   "meaning": "seit … (tun)",
+   "id": "e-llevar-zeit",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "[[Llevo tres años]] viviendo aquí.",
+    "de": "[[Ich lebe seit drei Jahren]] hier."
+   },
+   "alts": [
+    {
+     "es": "¿Cuánto tiempo [[llevas]] esperando?",
+     "de": "Wie lange [[wartest]] du schon?"
+    },
+    {
+     "es": "[[Llevamos]] una hora en la fila.",
+     "de": "Wir [[stehen seit]] einer Stunde in der Schlange."
+    }
+   ],
+   "note": "llevar + Zeitraum + Gerundio = etwas seit … tun. Nicht verwechseln mit „tengo tres años“ = ich bin drei Jahre alt.",
+   "mc": {
+    "de_es": {
+     "correct": "llevo tres años",
+     "near": "traigo tres años",
+     "wrong": "tengo tres años",
+     "wrong2": "tengo tres anillos"
+    },
+    "es_de": {
+     "correct": "ich bin seit drei Jahren",
+     "near": "ich bringe drei Jahre",
+     "wrong": "ich bin drei Jahre alt",
+     "wrong2": "ich habe drei Ringe"
+    }
+   }
+  },
+  {
+   "deck": "wendungen",
+   "term": "por fin",
+   "meaning": "endlich",
+   "id": "e-por-fin",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "[[¡Por fin]] llegó la lluvia!",
+    "de": "[[Endlich]] kam der Regen!"
+   },
+   "alts": [
+    {
+     "es": "[[Por fin]] terminé de pintar la casa.",
+     "de": "[[Endlich]] bin ich mit dem Streichen des Hauses fertig."
+    },
+    {
+     "es": "¿[[Por fin]] te pagaron?",
+     "de": "Haben sie dich [[endlich]] bezahlt?"
+    }
+   ],
+   "note": "por fin = endlich (nach langem Warten). „Al fin y al cabo“ = letzten Endes. „Para siempre“ = für immer.",
+   "mc": {
+    "de_es": {
+     "correct": "por fin",
+     "near": "por fino",
+     "wrong": "para siempre",
+     "wrong2": "por siempre"
+    },
+    "es_de": {
+     "correct": "endlich",
+     "near": "unendlich",
+     "wrong": "für immer",
+     "wrong2": "auf ewig"
+    }
+   }
+  }
+ ]
+}
