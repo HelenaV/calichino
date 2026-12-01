@@ -59,7 +59,7 @@
    "type": "Wort",
    "rank": 2,
    "anchor": {
-    "es": "Cuando [[era]] niña, vivía en un pueblo cerca de Núremberg.",
+    "es": "Cuando yo [[era]] niña, vivía en un pueblo cerca de Núremberg.",
     "de": "Als ich ein Kind [[war]], lebte ich in einem Dorf bei Nürnberg."
    },
    "alts": [
@@ -72,7 +72,7 @@
      "de": "Ich [[war]] die einzige Ausländerin in der Klasse."
     }
    ],
-   "note": "Imperfecto = Hintergrund, Beschreibung, Gewohnheit in der Vergangenheit. era ist für yo und él/ella gleich.",
+   "note": "Imperfecto = Hintergrund, Beschreibung, Gewohnheit in der Vergangenheit. era ist für yo und él/ella gleich. Achtung: Die Form ist für yo und él/ella/usted gleich – darum steht in den Sätzen „yo“ dabei.",
    "mc": {
     "de_es": {
      "correct": "era",
@@ -362,11 +362,11 @@
      "de": "Ich [[wäre]] ruhiger mit einem Vertrag."
     },
     {
-     "es": "Si tuviera más tiempo, [[estaría]] en clases de baile.",
+     "es": "Si yo tuviera más tiempo, [[estaría]] en clases de baile.",
      "de": "Wenn ich mehr Zeit hätte, [[wäre]] ich im Tanzkurs."
     }
    ],
-   "note": "Condicional regelmäßig: Infinitiv + -ía.",
+   "note": "Condicional regelmäßig: Infinitiv + -ía. Achtung: Die Form ist für yo und él/ella/usted gleich – darum steht in den Sätzen „yo“ dabei.",
    "mc": {
     "de_es": {
      "correct": "estaría",
@@ -437,20 +437,20 @@
    "type": "Wort",
    "rank": 2,
    "anchor": {
-    "es": "De niña [[iba]] todos los días en bicicleta a la escuela.",
+    "es": "De niña, yo [[iba]] todos los días en bicicleta a la escuela.",
     "de": "Als Kind [[fuhr]] ich jeden Tag mit dem Rad zur Schule."
    },
    "alts": [
     {
-     "es": "Justo [[iba]] a llamarte.",
+     "es": "Yo justo [[iba]] a llamarte.",
      "de": "Ich wollte dich gerade anrufen (ich [[ging]] gerade dich anrufen)."
     },
     {
-     "es": "Antes [[iba]] a Antiguo Cuscatlán a comprar harina.",
+     "es": "Antes yo [[iba]] a Antiguo Cuscatlán a comprar harina.",
      "de": "Früher [[ging]] ich nach Antiguo Cuscatlán, um Mehl zu kaufen."
     }
    ],
-   "note": "Nur drei Verben sind im Imperfecto unregelmäßig: ir (iba), ser (era), ver (veía). „Iba a…“ = ich wollte gerade.",
+   "note": "Nur drei Verben sind im Imperfecto unregelmäßig: ir (iba), ser (era), ver (veía). „Iba a…“ = ich wollte gerade. Achtung: Die Form ist für yo und él/ella/usted gleich – darum steht in den Sätzen „yo“ dabei.",
    "mc": {
     "de_es": {
      "correct": "iba",
@@ -689,7 +689,7 @@
    "type": "Wort",
    "rank": 3,
    "anchor": {
-    "es": "Si vendiera más, [[tendría]] un local propio.",
+    "es": "Si yo vendiera más, [[tendría]] un local propio.",
     "de": "Wenn ich mehr verkaufen würde, [[hätte]] ich einen eigenen Laden."
    },
    "alts": [
@@ -698,11 +698,11 @@
      "de": "An deiner Stelle [[hätte]] ich mehr Vorsicht (wäre vorsichtiger)."
     },
     {
-     "es": "¿[[Tendría]] un vaso de agua, por favor?",
-     "de": "[[Hätten]] Sie ein Glas Wasser, bitte?"
+     "es": "Con más tiempo, yo [[tendría]] un jardín.",
+     "de": "Mit mehr Zeit [[hätte]] ich einen Garten."
     }
    ],
-   "note": "Condicional = höfliche Bitte oder irreale Folge. tendría ist für yo und usted gleich.",
+   "note": "Condicional = höfliche Bitte oder irreale Folge. tendría ist für yo und usted gleich. Achtung: Die Form ist für yo und él/ella/usted gleich – darum steht in den Sätzen „yo“ dabei.",
    "mc": {
     "de_es": {
      "correct": "tendría",
@@ -736,7 +736,7 @@
    },
    "alts": [
     {
-     "es": "Espero que [[tenga]] suerte con el negocio.",
+     "es": "Espero que usted [[tenga]] suerte con el negocio.",
      "de": "Ich hoffe, dass Sie Glück mit dem Geschäft [[haben]]."
     },
     {
@@ -983,7 +983,7 @@
    "type": "Wort",
    "rank": 3,
    "anchor": {
-    "es": "¿Me [[haría]] un pastel para el sábado?",
+    "es": "Doña Marta, ¿me [[haría]] un pastel para el sábado?",
     "de": "[[Würden Sie]] mir einen Kuchen für Samstag [[machen]]?"
    },
    "alts": [
@@ -992,7 +992,7 @@
      "de": "Was [[würden Sie]] an meiner Stelle [[machen]]?"
     },
     {
-     "es": "¿Me [[haría]] un descuento si llevo tres?",
+     "es": "Señor, ¿me [[haría]] un descuento si llevo tres?",
      "de": "[[Würden Sie]] mir Rabatt [[machen]], wenn ich drei nehme?"
     }
    ],
@@ -1067,16 +1067,16 @@
    "type": "Wort",
    "rank": 3,
    "anchor": {
-    "es": "¿[[Podría]] repetirlo más despacio, por favor?",
+    "es": "Señora, ¿[[podría]] repetirlo más despacio, por favor?",
     "de": "[[Könnten Sie]] das bitte langsamer wiederholen?"
    },
    "alts": [
     {
-     "es": "¿Me [[podría]] decir dónde para el bus?",
+     "es": "Disculpe, ¿me [[podría]] decir dónde para el bus?",
      "de": "[[Könnten Sie]] mir sagen, wo der Bus hält?"
     },
     {
-     "es": "¿[[Podría]] guardarme dos panes para mañana?",
+     "es": "Doña Ana, ¿[[podría]] guardarme dos panes para mañana?",
      "de": "[[Könnten Sie]] mir zwei Brote für morgen zurücklegen?"
     }
    ],
@@ -1202,7 +1202,7 @@
      "de": "Meine Tochter [[wollte]] nichts essen."
     },
     {
-     "es": "[[Quiso]] ayudar, pero lo hizo peor.",
+     "es": "Él [[quiso]] ayudar, pero lo hizo peor.",
      "de": "Er [[wollte]] helfen, aber machte es schlimmer."
     }
    ],
@@ -1235,7 +1235,7 @@
    "type": "Wort",
    "rank": 2,
    "anchor": {
-    "es": "Buenos días, [[quería]] preguntar por el precio del aguacate.",
+    "es": "Buenos días, yo [[quería]] preguntar por el precio del aguacate.",
     "de": "Guten Tag, ich [[wollte]] nach dem Preis der Avocado fragen."
    },
    "alts": [
@@ -1244,11 +1244,11 @@
      "de": "Ich [[wollte]] hingehen, aber ich hatte keine Lust."
     },
     {
-     "es": "De niña [[quería]] ser veterinaria.",
+     "es": "De niña, yo [[quería]] ser veterinaria.",
      "de": "Als Kind [[wollte]] ich Tierärztin werden."
     }
    ],
-   "note": "„Quería…“ ist eine höfliche Art, etwas zu fragen oder zu bestellen. Im Imperfecto kein ie.",
+   "note": "„Quería…“ ist eine höfliche Art, etwas zu fragen oder zu bestellen. Im Imperfecto kein ie. Achtung: Die Form ist für yo und él/ella/usted gleich – darum steht in den Sätzen „yo“ dabei.",
    "mc": {
     "de_es": {
      "correct": "quería",
@@ -1282,8 +1282,8 @@
    },
    "alts": [
     {
-     "es": "¿[[Querrá]] venir con nosotros?",
-     "de": "Ob er wohl mitkommen [[will]]?"
+     "es": "¿Tu hermano [[querrá]] venir con nosotros?",
+     "de": "Ob dein Bruder wohl mitkommen [[will]]?"
     },
     {
      "es": "Nadie [[querrá]] comprar pan duro.",
@@ -1618,7 +1618,7 @@
    },
    "alts": [
     {
-     "es": "¿A qué hora [[vendrán]]?",
+     "es": "¿A qué hora [[vendrán]] ellos?",
      "de": "Um wie viel Uhr [[werden]] sie [[kommen]]?"
     },
     {
@@ -1996,15 +1996,15 @@
    },
    "alts": [
     {
-     "es": "No hay nadie que [[sepa]] hacer esto como ella.",
-     "de": "Es gibt niemanden, der das so gut [[kann]] wie sie."
+     "es": "No creo que yo [[sepa]] hacerlo sola.",
+     "de": "Ich glaube nicht, dass ich es allein [[kann]]."
     },
     {
-     "es": "Avísame para que lo [[sepa]].",
+     "es": "Avísame para que yo lo [[sepa]].",
      "de": "Sag mir Bescheid, damit ich es [[weiß]]."
     }
    ],
-   "note": "„Que yo sepa“ = soviel ich weiß – feste Wendung. sepa, sepas, sepamos.",
+   "note": "„Que yo sepa“ = soviel ich weiß – feste Wendung. sepa, sepas, sepamos. Achtung: Die Form ist für yo und él/ella/usted gleich – darum steht in den Sätzen „yo“ dabei.",
    "mc": {
     "de_es": {
      "correct": "sepa",
@@ -2033,16 +2033,16 @@
    "type": "Wort",
    "rank": 3,
    "anchor": {
-    "es": "¿[[Sabría]] decirme dónde queda la farmacia?",
+    "es": "Disculpe, ¿[[sabría]] decirme dónde queda la farmacia?",
     "de": "[[Wüssten Sie]], wo die Apotheke ist?"
    },
    "alts": [
     {
-     "es": "No [[sabría]] qué hacer sin mi familia.",
-     "de": "Ich [[wüsste]] nicht, was ich ohne meine Familie tun sollte."
+     "es": "¿Usted [[sabría]] arreglar esta licuadora?",
+     "de": "[[Wüssten Sie]], wie man diesen Mixer repariert?"
     },
     {
-     "es": "¿[[Sabría]] si hay buses a Santa Tecla?",
+     "es": "Señor, ¿[[sabría]] si hay buses a Santa Tecla?",
      "de": "[[Wüssten Sie]], ob es Busse nach Santa Tecla gibt?"
     }
    ],
@@ -2206,7 +2206,7 @@
    },
    "alts": [
     {
-     "es": "Si fuera tú, [[saldría]] más temprano.",
+     "es": "Si yo fuera tú, [[saldría]] más temprano.",
      "de": "An deiner Stelle [[würde]] ich früher [[losfahren]]."
     },
     {
@@ -2214,7 +2214,7 @@
      "de": "Ich [[würde]] mit ihm [[ausgehen]], er scheint nett zu sein."
     }
    ],
-   "note": "Stamm saldr-. „Buena gente“ = netter Mensch (auch für eine Person).",
+   "note": "Stamm saldr-. „Buena gente“ = netter Mensch (auch für eine Person). Achtung: Die Form ist für yo und él/ella/usted gleich – darum steht in den Sätzen „yo“ dabei.",
    "mc": {
     "de_es": {
      "correct": "saldría",
@@ -2252,8 +2252,8 @@
      "de": "Ich musste sehr lachen (es [[gab]] mir viel Lachen)."
     },
     {
-     "es": "¿Te [[dio]] el vuelto correcto?",
-     "de": "[[Hat]] er dir das richtige Wechselgeld [[gegeben]]?"
+     "es": "¿El señor te [[dio]] el vuelto correcto?",
+     "de": "[[Hat]] der Herr dir das richtige Wechselgeld [[gegeben]]?"
     }
    ],
    "note": "dio und vio werden heute OHNE Akzent geschrieben (einsilbig). „Me dio risa / miedo / hambre“ = ich musste lachen / bekam Angst / Hunger.",
@@ -2290,11 +2290,11 @@
    },
    "alts": [
     {
-     "es": "Ojalá que me [[dé]] tiempo de terminar.",
-     "de": "Hoffentlich reicht mir die Zeit (dass es mir Zeit [[gibt]]) zum Fertigwerden."
+     "es": "Ojalá que usted me [[dé]] una oportunidad.",
+     "de": "Hoffentlich [[geben]] Sie mir eine Chance."
     },
     {
-     "es": "No hace falta que me [[dé]] las gracias.",
+     "es": "No hace falta que usted me [[dé]] las gracias.",
      "de": "Sie müssen sich nicht bedanken (dass Sie mir Dank [[geben]])."
     }
    ],
@@ -2878,8 +2878,8 @@
    },
    "alts": [
     {
-     "es": "Me [[pidió]] prestado el carro.",
-     "de": "Er [[lieh]] sich das Auto von mir (er [[bat]] um das Auto geliehen)."
+     "es": "Mi cuñado me [[pidió]] prestado el carro.",
+     "de": "Mein Schwager [[bat]] mich, ihm das Auto zu leihen."
     },
     {
      "es": "¿Qué [[pidió]] tu hermana?",
@@ -2920,12 +2920,12 @@
    },
    "alts": [
     {
-     "es": "Nos [[pidieron]] que no hiciéramos ruido.",
-     "de": "Sie [[baten]] uns, keinen Lärm zu machen."
+     "es": "Los policías nos [[pidieron]] que no hiciéramos ruido.",
+     "de": "Die Polizisten [[baten]] uns, keinen Lärm zu machen."
     },
     {
-     "es": "[[Pidieron]] la cuenta y se fueron.",
-     "de": "Sie [[verlangten]] die Rechnung und gingen."
+     "es": "Los turistas [[pidieron]] la cuenta y se fueron.",
+     "de": "Die Touristen [[verlangten]] die Rechnung und gingen."
     }
    ],
    "note": "pidieron mit i. pedir que + Subjuntivo.",
@@ -3008,8 +3008,8 @@
      "de": "Mein Mann [[schlief]] beim Fernsehen [[ein]]."
     },
     {
-     "es": "¿[[Durmió]] bien, doña Rosa?",
-     "de": "[[Haben Sie]] gut [[geschlafen]], Doña Rosa?"
+     "es": "Mi abuela no [[durmió]] por el calor.",
+     "de": "Meine Oma [[schlief]] wegen der Hitze nicht."
     }
    ],
    "note": "o → u in der 3. Person Indefinido: durmió, durmieron. dormirse = einschlafen.",
@@ -3050,8 +3050,8 @@
      "de": "Meine Gäste [[schliefen]] im Wohnzimmer."
     },
     {
-     "es": "¿A qué hora se [[durmieron]]?",
-     "de": "Um wie viel Uhr [[sind]] sie [[eingeschlafen]]?"
+     "es": "¿A qué hora se [[durmieron]] los niños?",
+     "de": "Um wie viel Uhr [[sind]] die Kinder [[eingeschlafen]]?"
     }
    ],
    "note": "durmieron mit u. „Sala“ = Wohnzimmer.",
@@ -3167,7 +3167,7 @@
    "type": "Wort",
    "rank": 3,
    "anchor": {
-    "es": "Aunque estaba cansada, [[siguió]] trabajando.",
+    "es": "Aunque estaba cansada, ella [[siguió]] trabajando.",
     "de": "Obwohl sie müde war, [[arbeitete]] sie [[weiter]]."
    },
    "alts": [
@@ -3382,8 +3382,8 @@
    },
    "alts": [
     {
-     "es": "¿[[Oyó]] lo que dijo el presidente?",
-     "de": "[[Haben Sie]] [[gehört]], was der Präsident gesagt hat?"
+     "es": "¿Tu mamá [[oyó]] lo que dijo el presidente?",
+     "de": "[[Hat]] deine Mama [[gehört]], was der Präsident gesagt hat?"
     },
     {
      "es": "Mi abuela no [[oyó]] el teléfono.",
@@ -3554,8 +3554,8 @@
      "de": "Mehr als zwanzig Personen [[werden]] nicht ins Wohnzimmer [[passen]]."
     },
     {
-     "es": "Creo que [[cabrán]] si las apilamos.",
-     "de": "Ich glaube, sie [[werden passen]], wenn wir sie stapeln."
+     "es": "Creo que las sillas [[cabrán]] si las apilamos.",
+     "de": "Ich glaube, die Stühle [[werden passen]], wenn wir sie stapeln."
     }
    ],
    "note": "Futuro-Stamm cabr-.",
@@ -3638,8 +3638,8 @@
      "de": "Die Kinder [[fuhren]] mit dem Rad im Dorf [[herum]]."
     },
     {
-     "es": "[[Anduvieron]] perdidos un buen rato.",
-     "de": "Sie [[irrten]] eine ganze Weile [[herum]]."
+     "es": "Los turistas [[anduvieron]] perdidos un buen rato.",
+     "de": "Die Touristen [[irrten]] eine ganze Weile [[herum]]."
     }
    ],
    "note": "„¿Dónde anduviste?“ = Wo warst du (unterwegs)? Sehr gebräuchlich in El Salvador.",
@@ -3923,17 +3923,17 @@
    "type": "Wort",
    "rank": 3,
    "anchor": {
-    "es": "Por fin [[encontraron]] al perro perdido.",
-    "de": "Endlich [[fanden]] sie den verlorenen Hund."
+    "es": "Por fin mis vecinos [[encontraron]] al perro perdido.",
+    "de": "Endlich [[fanden]] meine Nachbarn den verlorenen Hund."
    },
    "alts": [
     {
-     "es": "Nos [[encontraron]] un lugar para el puesto.",
-     "de": "Sie [[fanden]] uns einen Platz für den Stand."
+     "es": "Mis cheros nos [[encontraron]] un lugar para el puesto.",
+     "de": "Meine Kumpels [[fanden]] uns einen Platz für den Stand."
     },
     {
-     "es": "¿Lo [[encontraron]]?",
-     "de": "[[Habt]] ihr es [[gefunden]]?"
+     "es": "¿Ellos lo [[encontraron]]?",
+     "de": "[[Haben]] sie es [[gefunden]]?"
     }
    ],
    "note": "Im Indefinido kein ue: encontré, encontraron.",
@@ -4049,8 +4049,8 @@
    "type": "Wort",
    "rank": 3,
    "anchor": {
-    "es": "Después de comer, se [[sintió]] mal.",
-    "de": "Nach dem Essen [[fühlte]] sie [[sich]] schlecht."
+    "es": "Después de comer, mi hija se [[sintió]] mal.",
+    "de": "Nach dem Essen [[fühlte]] sich meine Tochter schlecht."
    },
    "alts": [
     {
@@ -4058,7 +4058,7 @@
      "de": "[[Hat]] man das Erdbeben da oben [[gespürt]]?"
     },
     {
-     "es": "Se [[sintió]] muy sola cuando llegó.",
+     "es": "Ella se [[sintió]] muy sola cuando llegó.",
      "de": "Sie [[fühlte]] [[sich]] sehr allein, als sie ankam."
     }
    ],

@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.2.0';
+const APP_VERSION = '1.2.1';
 const STORE_KEY = 'calichino.state.v1';
 const DECKS = {
   verben:    { label: 'Verben' },
@@ -353,6 +353,11 @@ function verbHint(card) {
   const v = card.verb;
   return `<div class="hint">${esc(v.inf)} · ${esc(v.tense)} · ${esc(v.person)}</div>`;
 }
+// on ES→DE verb cards: show only the person (not infinitive/tense), because yo / él / usted often share one form
+function personHint(card) {
+  if (!card.verb || !card.verb.person || card.verb.person.includes('unpersönlich')) return '';
+  return `<div class="hint">Person: ${esc(card.verb.person)}</div>`;
+}
 function explainHTML(card, sent) {
   let h = `<div class="term-line"><b>${esc(card.term)}</b> = ${esc(card.meaning)}</div>`;
   if (card.verb) h += `<div class="verbtag">${esc(card.verb.inf)} · ${esc(card.verb.tense)} · ${esc(card.verb.person)}</div>`;
@@ -401,7 +406,7 @@ function renderMC(card, item, dir, stage) {
   let body;
   if (dir === 'es_de') {
     body = `<div class="prompt">Was bedeutet das Markierte?</div>
-      <div class="sentence">${hl(sent.es)}</div>`;
+      <div class="sentence">${hl(sent.es)}</div>${personHint(card)}`;
   } else {
     body = `<div class="prompt">Wie heißt das auf Spanisch?</div>
       <div class="sentence">${hl(sent.de)}</div>
@@ -465,7 +470,7 @@ function renderFlip(card, item, dir, stage) {
   const sent = sentenceFor(card, stage, p);
   const area = $('cardArea');
   const front = dir === 'es_de'
-    ? `<div class="prompt">Was bedeutet das? Sag es dir im Kopf.</div><div class="sentence">${hl(sent.es)}</div>`
+    ? `<div class="prompt">Was bedeutet das? Sag es dir im Kopf.</div><div class="sentence">${hl(sent.es)}</div>${personHint(card)}`
     : `<div class="prompt">Wie sagst du das auf Spanisch?</div><div class="sentence">${hl(sent.de)}</div>${verbHint(card)}`;
   area.innerHTML = `<div class="card flip">${metaHTML(card, dir, stage, item)}
     <div class="swipe-label yes">GEWUSST</div><div class="swipe-label no">NOCHMAL</div>
