@@ -7,7 +7,7 @@ DE: das Bargeld ; es reicht mir nicht ; bitte in bar ; das Kleingeld
 S: ¿Paga con tarjeta o en [[el efectivo]]? || Zahlen Sie mit Karte oder in [[bar]]?
 S: En este puesto solo aceptan [[efectivo]]. || An diesem Stand nehmen sie nur [[Bargeld]].
 S: No traigo mucho [[efectivo]], le puedo hacer una transferencia. || Ich habe nicht viel [[Bargeld]] dabei, ich kann Ihnen eine Überweisung machen.
-N: (en) efectivo = (in) bar, Bargeld. hacer una transferencia ist schon bekannt (Amt/Bank).
+N: (en) efectivo = (in) bar, Bargeld. hacer una transferencia = eine Überweisung machen (Amt/Bank).
 
 @ el billete | der Geldschein
 R: 2
@@ -43,7 +43,7 @@ DE: die Schuld ; die Münze ; die Rate / der Beitrag ; es reicht mir nicht
 S: Todavía tiene [[la deuda]] con la tienda de la esquina. || Er hat beim Laden an der Ecke noch [[Schulden]].
 S: Quiero pagar [[la deuda]] de una vez, no a cuotas. || Ich möchte [[die Schulden]] auf einmal zahlen, nicht in Raten.
 S: Entre vecinos mejor no dejar [[deudas]]. || Unter Nachbarn lässt man besser keine [[Schulden]] offen.
-N: la deuda = finanzielle Schuld. estar en números rojos (schon bekannt) = im Minus sein. a cuotas = in Raten. de una vez ist schon bekannt.
+N: la deuda = finanzielle Schuld. estar en números rojos = im Minus sein. a cuotas = in Raten. de una vez = gleich, ein für alle Mal.
 
 @ deber | schulden, (jemandem etwas) schuldig sein
 R: 2
@@ -70,7 +70,7 @@ DE: der Kredit ; der Geldschein ; der Lohn / das Gehalt ; es reicht mir nicht
 S: Pidió [[el préstamo]] para reparar el techo. || Er hat [[einen Kredit]] aufgenommen, um das Dach zu reparieren.
 S: [[El préstamo]] se paga en doce cuotas. || [[Der Kredit]] wird in zwölf Raten zurückgezahlt.
 S: No le den [[otro préstamo]] si todavía debe el anterior. || Geben Sie ihr nicht [[noch einen Kredit]], wenn sie den vorherigen noch schuldet.
-N: el préstamo = Kredit, Darlehen (Bank, oder unter Privatleuten förmlicher). prestar (schon bekannt) = leihen, ausleihen (Alltagsgegenstand oder Geld).
+N: el préstamo = Kredit, Darlehen (Bank, oder unter Privatleuten förmlicher). prestar = leihen, ausleihen (Alltagsgegenstand oder Geld).
 
 @ el adelanto | die Anzahlung, der Vorschuss
 R: 3
@@ -89,7 +89,7 @@ DE: ich habe gerade nichts zur Hand ; ich habe mir von Ihnen geliehen ; ist mit 
 S: Hoy [[no tengo a mano]], le pago el viernes. || Heute [[habe ich nichts zur Hand]], ich zahle Ihnen am Freitag.
 S: ¿Trae algo [[a mano]]? Yo invito la próxima. || Haben Sie etwas [[zur Hand]]? Das nächste Mal lade ich ein.
 S: Si tiene [[efectivo a mano]], mejor pagamos ahora. || Wenn Sie [[Bargeld zur Hand]] haben, zahlen wir besser jetzt.
-N: tener (dinero) a mano = Geld gerade dabei / flüssig haben. näher am Alltag als no andar pisto (schon bekannt, Caliche: kein Geld dabeihaben).
+N: tener (dinero) a mano = Geld gerade dabei / flüssig haben. näher am Alltag als no andar pisto (Caliche: kein Geld dabeihaben).
 
 @ pedir prestado | sich etwas leihen
 Y: Wendung
@@ -119,7 +119,7 @@ DE: es reicht mir nicht ; das Bargeld ; der Geldschein ; die Münze
 S: Con este sueldo [[no me alcanza]] para el alquiler. || Mit diesem Gehalt [[reicht es mir nicht]] für die Miete.
 S: ¿Le [[alcanza]] o le doy diez más? || [[Reicht]] es Ihnen, oder soll ich Ihnen zehn drauflegen?
 S: A fin de mes ya [[no le alcanza]] ni para el pasaje. || Am Monatsende [[reicht]] es ihm nicht einmal mehr für das Fahrgeld.
-N: alcanzar(le) a alguien = für jemanden reichen (gustar-ähnlich). el alquiler = die Miete. el pasaje ist schon bekannt.
+N: alcanzar(le) a alguien = für jemanden reichen (gustar-ähnlich). el alquiler = die Miete. el pasaje = der Fahrpreis.
 
 @ el alquiler | die Miete
 R: 2
@@ -183,7 +183,7 @@ DE: hat ausgegeben ; ich schulde Ihnen zehn ; zahlen Sie ein ; das Bargeld
 S: [[Gastó]] todo el sueldo en la primera semana. || Sie [[hat]] das ganze Gehalt in der ersten Woche [[ausgegeben]].
 S: No [[gaste]] tanto en cosas que no necesita. || [[Geben Sie]] nicht so viel für Dinge [[aus]], die Sie nicht brauchen.
 S: ¿En qué [[gastó]] usted tanto dinero? || Wofür [[haben]] Sie so viel Geld [[ausgegeben]]?
-N: gastar = Geld ausgeben. el gasto = die Ausgabe. Nicht verwechseln mit está gastado = ist abgenutzt (schon bekannt).
+N: gastar = Geld ausgeben. el gasto = die Ausgabe. Nicht verwechseln mit está gastado = ist abgenutzt.
 
 @ el gasto | die Ausgabe, die Unkosten
 R: 2
@@ -219,7 +219,7 @@ DE: der Kontostand ; der Geldschein ; der Lohn / das Gehalt ; der Kredit
 S: Revise [[el saldo]] antes de pagar con la tarjeta. || Prüfen Sie [[den Kontostand]], bevor Sie mit der Karte zahlen.
 S: No le alcanza [[el saldo]] para esa compra. || [[Das Guthaben]] reicht für diesen Einkauf nicht.
 S: ¿Cuánto le queda de [[saldo]] este mes? || Wie viel [[Guthaben]] bleibt Ihnen diesen Monat?
-N: el saldo = Kontostand, Guthaben. recargar saldo (schon bekannt) meint oft das Guthaben auf dem Handy.
+N: el saldo = Kontostand, Guthaben. recargar saldo meint oft das Guthaben auf dem Handy.
 
 @ el presupuesto | das Budget, der Kostenplan
 R: 3

@@ -47,6 +47,10 @@ PLACEHOLDER_RE = re.compile(
     r'|\(seltenes Femininum\)|\(falsch,',
     re.I,
 )
+KNOWN_CLAIM = re.compile(
+    r'schon bekannt|bereits bekannt|schon bekannte|kennst du|hast du schon|wie gehabt|'
+    r'schon gelernt|bereits gelernt|wie du weißt|wie du schon|schon als .{0,40}bekannt|'
+    r'aus (?:dem )?Thema .{0,40}bekannt|als Sprichwort bekannt', re.I)
 PLACEHOLDER_STRICT = re.compile(r'\bTODO\b|\bTBD\b|\bXXX\b')  # all-caps only, not German "todo"
 
 
@@ -242,6 +246,12 @@ def main():
                 continue
             for msg in issues_for_side(c, side, o, kind):
                 problems.append(f"{c.get('id')} {side}: {msg}")
+    # notes must not claim what the learner already knows (the app cannot know that)
+    for c in cards:
+        txt = ' '.join(str(c.get(k) or '') for k in ('note', 'meaning'))
+        m = KNOWN_CLAIM.search(txt)
+        if m:
+            problems.append(f"{c.get('id')} note: claims prior knowledge {m.group(0)!r}")
     if problems:
         print(f'FAIL lint_distractors: {len(problems)} issue(s) on {len({p.split()[0] for p in problems})} cards')
         for line in problems[:80]:
