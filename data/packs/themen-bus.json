@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "parada",
-     "near": "¡En la esquina",
-     "wrong": "¿Este bus pasa por",
-     "wrong2": "a la vuelta"
+     "near": "esquina",
+     "wrong": "terminal",
+     "wrong2": "ruta"
     },
     "es_de": {
      "correct": "Haltestelle",
-     "near": "An der Ecke",
-     "wrong": "Fährt dieser Bus über",
-     "wrong2": "um die Ecke"
+     "near": "Ecke",
+     "wrong": "Busbahnhof",
+     "wrong2": "Linie"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "¡En la esquina",
-     "near": "parada",
-     "wrong": "¿Este bus pasa por",
-     "wrong2": "a la vuelta"
+     "near": "¡En la parada",
+     "wrong": "¡En la terminal",
+     "wrong2": "¡En el centro"
     },
     "es_de": {
      "correct": "An der Ecke",
-     "near": "Haltestelle",
-     "wrong": "Fährt dieser Bus über",
-     "wrong2": "um die Ecke"
+     "near": "An der Haltestelle",
+     "wrong": "Am Busbahnhof",
+     "wrong2": "Im Zentrum"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "me bajo",
-     "near": "Súbase",
-     "wrong": "parada",
-     "wrong2": "¡En la esquina"
+     "near": "me subo",
+     "wrong": "me quedo",
+     "wrong2": "me adelanto"
     },
     "es_de": {
      "correct": "steige aus",
-     "near": "steigen Sie ein",
-     "wrong": "Haltestelle",
-     "wrong2": "An der Ecke"
+     "near": "steige ein",
+     "wrong": "bleibe sitzen",
+     "wrong2": "fahre weiter"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Este bus pasa por",
-     "near": "parada",
-     "wrong": "¡En la esquina",
-     "wrong2": "a la vuelta"
+     "near": "¿Este bus termina en",
+     "wrong": "¿Este bus sale de",
+     "wrong2": "¿Este bus espera en"
     },
     "es_de": {
      "correct": "Fährt dieser Bus über",
-     "near": "Haltestelle",
-     "wrong": "An der Ecke",
-     "wrong2": "um die Ecke"
+     "near": "Endet dieser Bus in",
+     "wrong": "Fährt dieser Bus ab in",
+     "wrong2": "Wartet dieser Bus in"
     }
    },
    "themes": [
@@ -195,15 +195,15 @@
    "mc": {
     "de_es": {
      "correct": "a la vuelta",
-     "near": "parada",
-     "wrong": "¡En la esquina",
-     "wrong2": "¿Este bus pasa por"
+     "near": "al fondo",
+     "wrong": "al frente",
+     "wrong2": "muy lejos"
     },
     "es_de": {
      "correct": "um die Ecke",
-     "near": "Haltestelle",
-     "wrong": "An der Ecke",
-     "wrong2": "Fährt dieser Bus über"
+     "near": "gleich dahinter",
+     "wrong": "geradeaus voraus",
+     "wrong2": "ziemlich weit weg"
     }
    },
    "themes": [
@@ -236,15 +236,15 @@
    "mc": {
     "de_es": {
      "correct": "todo recto",
-     "near": "parada",
-     "wrong": "¡En la esquina",
-     "wrong2": "¿Este bus pasa por"
+     "near": "a la derecha",
+     "wrong": "a la izquierda",
+     "wrong2": "hacia atrás"
     },
     "es_de": {
      "correct": "geradeaus",
-     "near": "Haltestelle",
-     "wrong": "An der Ecke",
-     "wrong2": "Fährt dieser Bus über"
+     "near": "rechts",
+     "wrong": "links",
+     "wrong2": "zurück"
     }
    },
    "themes": [
@@ -277,15 +277,15 @@
    "mc": {
     "de_es": {
      "correct": "queda lejos",
-     "near": "parada",
-     "wrong": "¡En la esquina",
-     "wrong2": "¿Este bus pasa por"
+     "near": "queda cerca",
+     "wrong": "queda a dos cuadras",
+     "wrong2": "queda aquí mismo"
     },
     "es_de": {
      "correct": "ist weit weg",
-     "near": "Haltestelle",
-     "wrong": "An der Ecke",
-     "wrong2": "Fährt dieser Bus über"
+     "near": "ist ganz nah",
+     "wrong": "ist zwei Straßen weiter",
+     "wrong2": "ist gleich hier"
     }
    },
    "themes": [
@@ -318,15 +318,15 @@
    "mc": {
     "de_es": {
      "correct": "microbús",
-     "near": "parada",
-     "wrong": "¡En la esquina",
-     "wrong2": "¿Este bus pasa por"
+     "near": "el autobús",
+     "wrong": "el taxi",
+     "wrong2": "la camioneta"
     },
     "es_de": {
      "correct": "Kleinbus",
-     "near": "Haltestelle",
-     "wrong": "An der Ecke",
-     "wrong2": "Fährt dieser Bus über"
+     "near": "Linienbus",
+     "wrong": "Taxi",
+     "wrong2": "Pickup"
     }
    },
    "themes": [
@@ -360,15 +360,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Cuánto se hace",
-     "near": "parada",
-     "wrong": "¡En la esquina",
-     "wrong2": "¿Este bus pasa por"
+     "near": "¿Cuánto cuesta",
+     "wrong": "¿A qué hora sale",
+     "wrong2": "¿Cuántas paradas hay"
     },
     "es_de": {
      "correct": "Wie lange braucht man",
-     "near": "Haltestelle",
-     "wrong": "An der Ecke",
-     "wrong2": "Fährt dieser Bus über"
+     "near": "Was kostet es",
+     "wrong": "Wann fährt er ab",
+     "wrong2": "Wie viele Stopps hat er"
     }
    },
    "themes": [
@@ -401,15 +401,15 @@
    "mc": {
     "de_es": {
      "correct": "El autobús",
-     "near": "parada",
-     "wrong": "¡En la esquina",
-     "wrong2": "¿Este bus pasa por"
+     "near": "El microbús",
+     "wrong": "El taxi",
+     "wrong2": "El colectivo"
     },
     "es_de": {
      "correct": "der Bus",
-     "near": "Haltestelle",
-     "wrong": "An der Ecke",
-     "wrong2": "Fährt dieser Bus über"
+     "near": "der Kleinbus",
+     "wrong": "der Pickup",
+     "wrong2": "der Linienwagen"
     }
    },
    "themes": [
@@ -442,15 +442,15 @@
    "mc": {
     "de_es": {
      "correct": "el asiento",
-     "near": "parada",
-     "wrong": "¡En la esquina",
-     "wrong2": "¿Este bus pasa por"
+     "near": "el pasillo",
+     "wrong": "el estribo",
+     "wrong2": "el respaldo"
     },
     "es_de": {
      "correct": "der Sitzplatz",
-     "near": "Haltestelle",
-     "wrong": "An der Ecke",
-     "wrong2": "Fährt dieser Bus über"
+     "near": "der Gang",
+     "wrong": "der Fensterplatz",
+     "wrong2": "der Stehplatz"
     }
    },
    "themes": [
@@ -483,15 +483,15 @@
    "mc": {
     "de_es": {
      "correct": "Súbase",
-     "near": "me bajo",
-     "wrong": "parada",
-     "wrong2": "¡En la esquina"
+     "near": "Bájese",
+     "wrong": "Quédese",
+     "wrong2": "Espere"
     },
     "es_de": {
      "correct": "steigen Sie ein",
-     "near": "steige aus",
-     "wrong": "Haltestelle",
-     "wrong2": "An der Ecke"
+     "near": "steigen Sie aus",
+     "wrong": "bleiben Sie sitzen",
+     "wrong2": "warten Sie"
     }
    },
    "themes": [
@@ -524,15 +524,15 @@
    "mc": {
     "de_es": {
      "correct": "la ruta",
-     "near": "parada",
-     "wrong": "¡En la esquina",
-     "wrong2": "¿Este bus pasa por"
+     "near": "la parada",
+     "wrong": "la terminal",
+     "wrong2": "la acera"
     },
     "es_de": {
      "correct": "die Linie / Strecke",
-     "near": "Haltestelle",
-     "wrong": "An der Ecke",
-     "wrong2": "Fährt dieser Bus über"
+     "near": "die Haltestelle",
+     "wrong": "die Verbindung",
+     "wrong2": "die Streckenführung"
     }
    },
    "themes": [
@@ -565,15 +565,15 @@
    "mc": {
     "de_es": {
      "correct": "el taxi",
-     "near": "parada",
-     "wrong": "¡En la esquina",
-     "wrong2": "¿Este bus pasa por"
+     "near": "el microbús",
+     "wrong": "el autobús",
+     "wrong2": "el colectivo"
     },
     "es_de": {
      "correct": "das Taxi",
-     "near": "Haltestelle",
-     "wrong": "An der Ecke",
-     "wrong2": "Fährt dieser Bus über"
+     "near": "das Mietauto",
+     "wrong": "das Privatfahrzeug",
+     "wrong2": "das Sammeltaxi"
     }
    },
    "themes": [
@@ -609,15 +609,15 @@
    "mc": {
     "de_es": {
      "correct": "la camioneta",
-     "near": "parada",
-     "wrong": "¡En la esquina",
-     "wrong2": "¿Este bus pasa por"
+     "near": "la rancherita",
+     "wrong": "la van",
+     "wrong2": "la furgoneta"
     },
     "es_de": {
      "correct": "der Pickup / Kleintransporter",
-     "near": "steigen Sie ein",
-     "wrong": "Fährt dieser Bus über",
-     "wrong2": "Wie lange braucht man"
+     "near": "der kleine Linienbus",
+     "wrong": "der große Linienbus",
+     "wrong2": "der Lastwagen"
     }
    },
    "themes": [
@@ -650,15 +650,15 @@
    "mc": {
     "de_es": {
      "correct": "la acera",
-     "near": "parada",
-     "wrong": "¡En la esquina",
-     "wrong2": "¿Este bus pasa por"
+     "near": "la calzada",
+     "wrong": "la parada",
+     "wrong2": "la terminal"
     },
     "es_de": {
      "correct": "der Gehweg",
-     "near": "Haltestelle",
-     "wrong": "An der Ecke",
-     "wrong2": "Fährt dieser Bus über"
+     "near": "der Fahrbahnrand",
+     "wrong": "der Straßenrand",
+     "wrong2": "der Randstreifen"
     }
    },
    "themes": [
@@ -691,15 +691,15 @@
    "mc": {
     "de_es": {
      "correct": "la terminal",
-     "near": "parada",
-     "wrong": "¡En la esquina",
-     "wrong2": "¿Este bus pasa por"
+     "near": "la parada",
+     "wrong": "la acera",
+     "wrong2": "la ruta"
     },
     "es_de": {
      "correct": "der Busbahnhof",
-     "near": "Haltestelle",
-     "wrong": "An der Ecke",
-     "wrong2": "Fährt dieser Bus über"
+     "near": "der Umsteigepunkt",
+     "wrong": "der Endhalt",
+     "wrong2": "der Linienbahnhof"
     }
    },
    "themes": [
@@ -732,15 +732,15 @@
    "mc": {
     "de_es": {
      "correct": "el conductor",
-     "near": "parada",
-     "wrong": "¡En la esquina",
-     "wrong2": "¿Este bus pasa por"
+     "near": "el pasajero",
+     "wrong": "el cobrador",
+     "wrong2": "el vigilante"
     },
     "es_de": {
      "correct": "der Fahrer",
-     "near": "Haltestelle",
-     "wrong": "An der Ecke",
-     "wrong2": "Fährt dieser Bus über"
+     "near": "dem Fahrgast",
+     "wrong": "dem Schaffner",
+     "wrong2": "dem Aufseher"
     }
    },
    "themes": [
@@ -773,15 +773,15 @@
    "mc": {
     "de_es": {
      "correct": "El pasajero",
-     "near": "parada",
-     "wrong": "¡En la esquina",
-     "wrong2": "¿Este bus pasa por"
+     "near": "El conductor",
+     "wrong": "El cobrador",
+     "wrong2": "El vigilante"
     },
     "es_de": {
      "correct": "der Fahrgast",
-     "near": "Haltestelle",
-     "wrong": "An der Ecke",
-     "wrong2": "Fährt dieser Bus über"
+     "near": "der Fahrer",
+     "wrong": "der Schaffner",
+     "wrong2": "der Aufseher"
     }
    },
    "themes": [
@@ -814,15 +814,15 @@
    "mc": {
     "de_es": {
      "correct": "Perdió el bus",
-     "near": "parada",
-     "wrong": "¡En la esquina",
-     "wrong2": "¿Este bus pasa por"
+     "near": "Alcanzó el bus",
+     "wrong": "Perdió la parada",
+     "wrong2": "Se bajó del bus"
     },
     "es_de": {
      "correct": "hat den Bus verpasst",
-     "near": "Haltestelle",
-     "wrong": "An der Ecke",
-     "wrong2": "Fährt dieser Bus über"
+     "near": "hat den Bus erreicht",
+     "wrong": "hat die Haltestelle verpasst",
+     "wrong2": "ist ausgestiegen"
     }
    },
    "themes": [
@@ -855,15 +855,15 @@
    "mc": {
     "de_es": {
      "correct": "va lleno",
-     "near": "va leno",
-     "wrong": "va yeno",
-     "wrong2": "parada"
+     "near": "va vacío",
+     "wrong": "va retrasado",
+     "wrong2": "va directo"
     },
     "es_de": {
      "correct": "ist voll",
-     "near": "Haltestelle",
-     "wrong": "An der Ecke",
-     "wrong2": "Fährt dieser Bus über"
+     "near": "ist leer",
+     "wrong": "hat Verspätung",
+     "wrong2": "fährt durch"
     }
    },
    "themes": [

@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "El amigo",
-     "near": "Invitó",
-     "wrong": "Acompañe",
-     "wrong2": "Se despidió"
+     "near": "El vecino",
+     "wrong": "El primo",
+     "wrong2": "El jefe"
     },
     "es_de": {
      "correct": "der Freund",
-     "near": "hat eingeladen",
-     "wrong": "begleiten Sie",
-     "wrong2": "hat sich verabschiedet"
+     "near": "der Nachbar",
+     "wrong": "der Cousin",
+     "wrong2": "der Chef"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "Invitó",
-     "near": "Acompañe",
-     "wrong": "Se despidió",
-     "wrong2": "El amigo"
+     "near": "Convocó",
+     "wrong": "Dispensó",
+     "wrong2": "Ignoró"
     },
     "es_de": {
      "correct": "hat eingeladen",
-     "near": "begleiten Sie",
-     "wrong": "hat sich verabschiedet",
-     "wrong2": "der Freund"
+     "near": "hat zusammengerufen",
+     "wrong": "hat abgesagt",
+     "wrong2": "hat übergangen"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "Acompañe",
-     "near": "Invitó",
-     "wrong": "Se despidió",
-     "wrong2": "El amigo"
+     "near": "Espere",
+     "wrong": "Envíe",
+     "wrong2": "Deje"
     },
     "es_de": {
      "correct": "begleiten Sie",
-     "near": "hat eingeladen",
-     "wrong": "hat sich verabschiedet",
-     "wrong2": "der Freund"
+     "near": "warten Sie",
+     "wrong": "schicken Sie",
+     "wrong2": "lassen Sie"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "Se despidió",
-     "near": "Invitó",
-     "wrong": "Acompañe",
-     "wrong2": "El amigo"
+     "near": "Se quedó",
+     "wrong": "Llegó",
+     "wrong2": "Saludó"
     },
     "es_de": {
      "correct": "hat sich verabschiedet",
-     "near": "hat eingeladen",
-     "wrong": "begleiten Sie",
-     "wrong2": "der Freund"
+     "near": "ist geblieben",
+     "wrong": "ist angekommen",
+     "wrong2": "hat nur gegrüßt"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "Paso por",
-     "near": "nos vemos",
-     "wrong": "El amigo",
-     "wrong2": "Invitó"
+     "near": "La recojo",
+     "wrong": "La espero allá",
+     "wrong2": "La dejo ir"
     },
     "es_de": {
      "correct": "ich hole ab",
-     "near": "wir sehen uns",
-     "wrong": "der Freund",
-     "wrong2": "hat eingeladen"
+     "near": "ich bringe Sie hin",
+     "wrong": "ich warte dort auf Sie",
+     "wrong2": "ich lasse Sie gehen"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "nos vemos",
-     "near": "Paso por",
-     "wrong": "El amigo",
-     "wrong2": "Invitó"
+     "near": "quedamos",
+     "wrong": "nos escribimos",
+     "wrong2": "nos despedimos"
     },
     "es_de": {
      "correct": "wir sehen uns",
-     "near": "ich hole ab",
-     "wrong": "der Freund",
-     "wrong2": "hat eingeladen"
+     "near": "wir treffen uns",
+     "wrong": "wir schreiben uns",
+     "wrong2": "wir verabschieden uns"
     }
    },
    "themes": [

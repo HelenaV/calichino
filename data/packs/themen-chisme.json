@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "el chisme",
-     "near": "el chismoso",
-     "wrong": "El rumor",
-     "wrong2": "Entre nos"
+     "near": "el rumor",
+     "wrong": "el secreto",
+     "wrong2": "el recado"
     },
     "es_de": {
      "correct": "der Klatsch",
-     "near": "der Schwätzer",
-     "wrong": "ganz unter uns",
-     "wrong2": "es spricht sich herum"
+     "near": "der Tratsch",
+     "wrong": "der Bericht",
+     "wrong2": "der Tuschel"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "chismea",
-     "near": "el chisme",
-     "wrong": "el chismoso",
-     "wrong2": "El rumor"
+     "near": "cotillear",
+     "wrong": "callar",
+     "wrong2": "informar"
     },
     "es_de": {
      "correct": "tratscht",
-     "near": "der Klatsch",
-     "wrong": "der Schwätzer",
-     "wrong2": "das Gerücht"
+     "near": "klatscht",
+     "wrong": "schweigt",
+     "wrong2": "berichtet"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "el chismoso",
-     "near": "el chisme",
-     "wrong": "El rumor",
-     "wrong2": "Entre nos"
+     "near": "el cotilla",
+     "wrong": "el discreto",
+     "wrong2": "el testigo"
     },
     "es_de": {
      "correct": "der Schwätzer",
-     "near": "der Klatsch",
-     "wrong": "ganz unter uns",
-     "wrong2": "es spricht sich herum"
+     "near": "der Tratschmaul",
+     "wrong": "der Verschwiegene",
+     "wrong2": "der Zeuge"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "El rumor",
-     "near": "el chisme",
-     "wrong": "el chismoso",
-     "wrong2": "Entre nos"
+     "near": "El chisme",
+     "wrong": "El recado",
+     "wrong2": "El aviso"
     },
     "es_de": {
      "correct": "das Gerücht",
-     "near": "ganz unter uns",
-     "wrong": "es spricht sich herum",
-     "wrong2": "hinter dem Rücken reden"
+     "near": "das Hörensagen",
+     "wrong": "das Geschwätz",
+     "wrong2": "das Gerede"
     }
    },
    "themes": [
@@ -197,15 +197,15 @@
    "mc": {
     "de_es": {
      "correct": "Entre nos",
-     "near": "el chisme",
-     "wrong": "el chismoso",
-     "wrong2": "El rumor"
+     "near": "En confianza",
+     "wrong": "En voz alta",
+     "wrong2": "En público"
     },
     "es_de": {
      "correct": "ganz unter uns",
-     "near": "der Klatsch",
-     "wrong": "der Schwätzer",
-     "wrong2": "das Gerücht"
+     "near": "vertraulich gesagt",
+     "wrong": "laut gesagt",
+     "wrong2": "öffentlich gesagt"
     }
    },
    "themes": [
@@ -238,15 +238,15 @@
    "mc": {
     "de_es": {
      "correct": "se corre la voz",
-     "near": "se core la voz",
-     "wrong": "el chisme",
-     "wrong2": "el chismoso"
+     "near": "se guarda en secreto",
+     "wrong": "se niega en redondo",
+     "wrong2": "se publica oficialmente"
     },
     "es_de": {
      "correct": "es spricht sich herum",
-     "near": "der Klatsch",
-     "wrong": "der Schwätzer",
-     "wrong2": "das Gerücht"
+     "near": "bleibt unter Verschluss",
+     "wrong": "wird rundweg bestritten",
+     "wrong2": "wird amtlich gemeldet"
     }
    },
    "themes": [
@@ -279,15 +279,15 @@
    "mc": {
     "de_es": {
      "correct": "hablar a espaldas",
-     "near": "el chisme",
-     "wrong": "el chismoso",
-     "wrong2": "El rumor"
+     "near": "hablar en la cara",
+     "wrong": "quedarse callado",
+     "wrong2": "escribir una nota"
     },
     "es_de": {
      "correct": "hinter dem Rücken reden",
-     "near": "es spricht sich herum",
-     "wrong": "ganz unter uns",
-     "wrong2": "der Schwätzer"
+     "near": "ins Gesicht sagen",
+     "wrong": "schweigen dazu",
+     "wrong2": "eine Notiz schreiben"
     }
    },
    "themes": [
