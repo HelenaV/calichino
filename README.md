@@ -73,21 +73,24 @@ Die Karten-id wird aus Begriff bzw. Verb/Zeit/Person abgeleitet (`v-…`, `w-…
 Skalierung: Pakete à 100–300 Karten; ~4000 Karten ≈ 15–25 Pakete, ca. 4–6 MB JSON – unproblematisch für Cache und localStorage-Fortschritt (~60 Byte/Karte).
 
 ## Lernlogik
-| Stufe | Form | nächste Wiederholung |
-|---|---|---|
-| 1 | Multiple Choice (Ankersatz) | in derselben Runde nochmal, dann morgen |
-| 2 | Multiple Choice (Ankersatz) | +3 Tage |
-| 3 | Umdrehkarte (wechselnde Kontextsätze) | +1 Woche |
-| 4 | Umdrehkarte | +2 Wochen |
-| 5 | Umdrehkarte | +1 Monat |
-| 6 | gemeistert | +3 Monate, danach alle 6 Monate |
+Drei sichtbare Stufen, intern mit Schritten, damit der Abstand auch innerhalb einer Stufe wächst:
 
-- Richtig / „Gewusst“ (rechts wischen, auch ohne Umdrehen) → +1 Stufe. Falsch / „Nochmal“ (links) → −1 Stufe (min. 1), fällig morgen, und in der Runde wiederholt (knapp daneben nach 2 Karten, keine Ahnung nach 4). Wiederholungen in derselben Runde ändern die Stufe nicht nochmal.
+| Stufe | Schritt | nächste Wiederholung | Form |
+|---|---|---|---|
+| Neu | 1 | +1 Tag | Multiple Choice (Ankersatz); Wendungen Abrufen: Satzbausteine |
+| Neu | 2 | +3 Tage | wie Schritt 1 |
+| Festigen | 3 | +1 Woche | Umdrehkarte (wechselnde Sätze); Wendungen Abrufen: Satzbausteine |
+| Festigen | 4 | +2 Wochen | wie Schritt 3 |
+| Sitzt | 5 | +1 Monat | Umdrehkarte |
+| Sitzt | 6 | +3 Monate | Umdrehkarte |
+| Sitzt | 7 | +6 Monate, dann alle 6 Monate | Umdrehkarte |
+
+- Richtig / „Gewusst“ (rechts wischen, auch ohne Umdrehen) → +1 Schritt. Falsch / „Nochmal“ (links) → −1 Schritt (min. 1), fällig morgen, und in der Runde wiederholt (knapp daneben nach 2 Karten, keine Ahnung nach 4). Wiederholungen in derselben Runde ändern die Stufe nicht nochmal.
 - Jede Karte hat zwei getrennt geführte Seiten mit eigener Stufe/Fälligkeit/Aussortiert-Status: **Verstehen** (ES→DE, passiv) und **Abrufen** (DE→ES, aktiv). Die Abrufen-Seite wird erst neu, wenn die Verstehen-Seite gelernt, eingestuft oder aussortiert ist (frühestens am Folgetag nach der Einführung). Verbkarten zeigen bei DE→ES Infinitiv · Zeit · Person.
 - „Schnell einstufen“ und „Kenn ich sowieso / Ziemlich sicher“ wirken nur auf die Seite, die gerade gefragt wird (beim Einstufen immer Verstehen).
 - Kartentypen (`type`): **Wort** (ein Begriff) oder **Wendung** (ganzer Ausdruck = Lernziel). Quelle: Zeile `Y: Wort|Wendung`, sonst automatisch (mehrere Wörter ohne Artikel → Wendung).
-- Fortschritt: localStorage `calichino.state.v1`, Format v2 (`cards[id] = {p:{…}, a:{…}}`); v1-Stände werden beim Start migriert (Stufe auf beide Seiten kopiert, alte „Kenn ich sowieso“ nur auf Verstehen).
-- Neue Karte: **„Kenn ich sowieso“** = für immer aussortiert (in „Aussortiert“ auf dem Home-Bildschirm wiederherstellbar), **„Ziemlich sicher“** = sofort Stufe 6 (Wiedervorlage in ~3 Monaten). Beides zählt nicht zum Tageslimit.
+- Fortschritt: localStorage `calichino.state.v1`, Format v3 (`cards[id] = {p:{s:Schritt 1–7,…}, a:{…}}`). Ältere Stände (und alte Sicherungen beim Laden) werden migriert: v1 → v2 (Stufe auf beide Seiten kopiert, alte „Kenn ich sowieso“ nur auf Verstehen), v2 → v3 (alte Stufe 1–6 = Schritt 1–6, Fälligkeit bleibt; die alten Intervalle waren genau diese). Eine unveränderte Kopie des alten Stands bleibt als `calichino.state.v1.backup-v2` im Gerät.
+- Neue Karte: **„Kenn ich sowieso“** = für immer aussortiert (in „Aussortiert“ auf dem Home-Bildschirm wiederherstellbar), **„Ziemlich sicher“** = Anfang von „Sitzt“ (Schritt 5, Wiedervorlage in ~1 Monat). Beides zählt nicht zum Tageslimit.
 - **Schnell einstufen**: 40 unbekannte Karten am Stück durchwischen (Lernen / Ziemlich sicher / Kenn ich sowieso) – für den großen Wortschatz gedacht.
 - Neue Karten und „Schnell einstufen“ kommen nach `rank` sortiert (leicht/häufig zuerst), gemischt über die Stapel. Ranks: Verben automatisch aus Verbhäufigkeit + Zeit, sonst Listen `RANK` in `tools/build_packs.py` (Standard 3).
 - Absolute A1/A2-Basics wurden entfernt (Liste in `tools/removed-a1a2.txt`, wiederherstellbar).
@@ -127,7 +130,7 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 - Lernpakete: Vokabeln, Wendungen, Konjugation, Literatur (Feld `kind`). Caliche ist kein Paket mehr, sondern ein Icon (🫓) auf echten Salvadorianismen (`caliche: true`).
 - `passiveOnly`: Literatur und Fachwörter (Amt, Bank, Zeitung) sowie vulgäre Wörter werden nur Spanisch → Deutsch abgefragt.
 - Themen bestehen nur aus Vokabeln und Wendungen (Konjugationskarten werden beim Bauen herausgefiltert). Neue Themen aus dem Lernheft und Grok-Chat und eigener B2-/Caliche-Wortschatz: Schnüre & Stöcke, Boden, Ausbüxen, Geben/Nehmen, Hinstellen/Wegwerfen, Zeit, Kaputt & alle, Strom & Technik, Haus & Reparaturen, Amt & Bank, Satzverbinder, Sprichwörter, Körper, Kleine Sätze, Menschen, Verben, Wäsche & Kleidung. „Was gestern passiert ist“ ist in „Zeit“ aufgegangen.
-- 929 Karten. Stufenlogik und Wiederholung unverändert.
+- 929 Karten.
 - Themenplanung für künftige Pakete: `tools/THEMEN-ROADMAP.md`.
 
 ## Quellen & Werkzeuge (`tools/`)
@@ -138,3 +141,12 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
+
+## v1.6.0 – drei Stufen, Themen-Wiederholung, Satzbausteine, Konjugation
+- Drei sichtbare Stufen (Neu · Festigen · Sitzt) statt 1–6, intern 7 Schritte (Tabelle oben). Bestehender Fortschritt wird ohne Verlust übernommen.
+- Wiederholung nach Themen gruppiert: fällige Karten eines Themas kommen zusammen, und fast fällige Karten desselben Themas (Festigen/Sitzt, in den nächsten 3 Tagen) werden vorgezogen. Neue Karten und Wiederholungen bleiben getrennt.
+- Satzbausteine (Abrufen-Seite von Wendungen, in Neu und Festigen): den spanischen Satz aus Wort-Kacheln antippen, dazu 2–4 knifflige Extra-Kacheln (falsche Form, falsche Präposition, Fast-Treffer). Danach großes ✓/✗ und der richtige Satz.
+- Konjugation hat einen eigenen Block auf dem Startbildschirm: Lückensatz, die richtige Verbform aus 4 antippen. Erst die fälligen Formen (nach Verb sortiert), sonst eine Runde mit 12 neuen; zählt nicht zum Tageslimit neuer Karten. Konjugation ist nicht mehr in den normalen Runden.
+- Neue Wendung: „le está costando la vida“.
+- Tests: `tools/tests/v16.test.mjs` (Migration, Schritte, Themen-Gruppierung, Satzbausteine, Konjugation); `scan-builder.mjs` prüft alle Satzbaustein-Sätze auf 375×667.
+

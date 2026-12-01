@@ -1,4 +1,4 @@
-// Scans EVERY card (both sides) in the answered MC state at 375x667 and lists any whose explanation would need scrolling. Slow (~4 min): node scan-all.mjs
+// Scans EVERY card (both sides) in the answered MC state (knapp daneben) at 375x667 and lists any whose explanation would need scrolling. Slow (~8 min): node scan-all.mjs  (builder: scan-builder.mjs)
 import puppeteer from 'puppeteer-core';
 const ONLY = process.env.ONLY ? process.env.ONLY.split(',') : null; // e.g. ONLY=id1,id2 node scan-all.mjs
 import { spawn } from 'child_process';
@@ -10,10 +10,10 @@ await page.goto('http://127.0.0.1:8771/index.html', { waitUntil: 'networkidle0' 
 await page.waitForFunction(() => window.__calichino && window.__calichino.cards.length);
 const ids = await page.evaluate(() => window.__calichino.cards.map(c => c.id));
 const res = [];
-for (const side of ['p','a']) { const ids = await page.evaluate((side, only) => window.__calichino.cards.filter(c => (side === 'p' || c.mc.de_es) && (!only || only.includes(c.id))).map(c => c.id), side, ONLY);
+for (const side of ['p','a']) { const ids = await page.evaluate((side, only) => window.__calichino.cards.filter(c => (side === 'p' ? c.kind !== 'konjugation' : !!c.mc.de_es) && (!only || only.includes(c.id))).map(c => c.id), side, ONLY);
   await page.evaluate(() => localStorage.clear()); await page.reload({ waitUntil: 'networkidle0' }); await page.waitForFunction(() => window.__calichino && window.__calichino.cards.length);
   await page.click('#startBtn'); await page.waitForSelector('.card.mc');
-  await page.evaluate((ids, side) => { const s = window.__calichino.session; s.queue = [s.queue[0]].concat(ids.map(id => ({ id, side, kind: 'review' }))); s.total = s.queue.length; s.repeats = {}; }, ids, side);
+  await page.evaluate((ids, side) => { const s = window.__calichino.session; s.queue = [s.queue[0]].concat(ids.map(id => ({ id, side, kind: 'new' }))); s.total = s.queue.length; s.repeats = {}; }, ids, side);
   await page.evaluate(() => document.querySelector('[data-k="sure"]').click());
   for (let i = 0; i < ids.length; i++) {
     await page.waitForSelector('.card');
@@ -28,7 +28,7 @@ for (const side of ['p','a']) { const ids = await page.evaluate((side, only) => 
     if (f.ov > 0 || !f.page) res.push(side + ' ' + id + ' ' + JSON.stringify(f));
     await page.click('.act-next');
     // drop requeued copies
-    await page.evaluate(id => { const s = window.__calichino.session; if (!s) return; s.queue = s.queue.filter((q, i) => i <= s.pos || q.kind === 'review'); s.total = s.queue.length; }, id);
+    await page.evaluate(id => { const s = window.__calichino.session; if (!s) return; s.queue = s.queue.filter((q, i) => i <= s.pos || q.kind === 'new'); s.total = s.queue.length; }, id);
   }
 }
 console.log('overflowing at 375x667 (MC knapp daneben):', res.length); res.forEach(r => console.log(r));

@@ -29,7 +29,7 @@ await page.evaluate(() => {
 await page.reload({ waitUntil: 'networkidle0' });
 await page.waitForFunction(() => window.__calichino && window.__calichino.cards.length > 0);
 const st = await C(() => window.__calichino.state);
-ok(st.v === 2, 'state migrated to v2');
+ok(st.v === 3, 'state migrated v1 -> v2 -> v3');
 ok(st.cards['w-el-exito'].p.s === 4 && st.cards['w-el-exito'].a.s === 4, 'learned stage copied to both sides');
 ok(st.cards['c-chivo'].p.x === 1 && !st.cards['c-chivo'].a, 'old "Kenn ich sowieso" retires passive only');
 ok(st.cards['c-pisto'].p.q === 1, 'placement flag kept on passive');
@@ -60,7 +60,7 @@ const pid2 = await C(() => { const s = window.__calichino.session; return s.queu
 await page.click('[data-p="sure"]');
 const r = await page.evaluate((a, b) => ({ a: window.__calichino.state.cards[a], b: window.__calichino.state.cards[b] }), pid, pid2);
 ok(r.a.p.x === 1 && !r.a.a, 'placement retire: passive retired, active untouched');
-ok(r.b.p.s === 6 && !r.b.a, 'placement sure: passive stage 6, active untouched');
+ok(r.b.p.s === 5 && !r.b.a, 'placement sure: passive at start of Sitzt (step 5), active untouched');
 await page.click('#quitBtn');
 
 // active side becomes new right away for placed/retired cards
@@ -78,7 +78,7 @@ ok(nus.includes(pid + ':a'), 'active side of a passively retired card is availab
 ok(!nus.includes(pid2 + ':a'), 'active side of a "ziemlich sicher" card waits until tomorrow');
 const firstSide = await C(() => { const s = window.__calichino.session; return s.queue[s.pos]; });
 ok(!(await page.$('.badge')), 'no badges on card');
-ok((await page.$$('.pips i')).length === 6, 'stage pips shown');
+ok((await page.$$('.pips i')).length === 3, 'three stage pips shown');
 ok((await page.$$('.opts .opt')).length === 4, '4 MC tiles');
 
 // go to an active new unit, mark "Kenn ich sowieso" -> only active retired
@@ -97,10 +97,10 @@ await page.click('[data-k="retire"]');
 const ra = await page.evaluate(id => window.__calichino.state.cards[id], itA.id);
 ok(ra.a.x === 1, 'active "Kenn ich sowieso" retires active side');
 // passive "Ziemlich sicher" in session did not touch active
-const s2 = await C(() => Object.entries(window.__calichino.state.cards).filter(([k, v]) => v.p && v.p.s === 6 && v.a && v.a.s).length);
+const s2 = await C(() => Object.entries(window.__calichino.state.cards).filter(([k, v]) => v.p && v.p.s === 5 && v.a && v.a.s).length);
 ok(s2 <= 1, 'sure on passive never created active progress (' + s2 + ')');
 // answer a new passive MC normally
-const pNewId = await C(() => window.__calichino.cards.find(c => !window.__calichino.state.cards[c.id]).id);
+const pNewId = await C(() => window.__calichino.cards.find(c => c.kind !== 'konjugation' && !c.passiveOnly && !window.__calichino.state.cards[c.id]).id);
 await page.click('#quitBtn');
 
 // active side not new on the same day a passive card was introduced

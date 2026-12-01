@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.5.0';
+const APP_VERSION = '1.6.0';
 const STORE_KEY = 'calichino.state.v1';
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
@@ -21,9 +21,20 @@ function passiveOnly(c) { return !!(c && (c.passiveOnly || c.deck === 'literatur
 const SIDES = ['p', 'a'];
 const SIDE_DIR = { p: 'es_de', a: 'de_es' };
 const SIDE_LABEL = { p: 'Verstehen', a: 'Abrufen' };
-// days until next review when a card ENTERS a stage
-const INTERVAL = { 1: 1, 2: 3, 3: 7, 4: 14, 5: 30, 6: 90 };
-const MASTERED_REPEAT = 180;      // stage 6 -> 6
+// v1.6: three visible stages (Neu · Festigen · Sitzt). Internally each stage has steps, so the
+// interval still grows inside a stage. Swipe / right / wrong moves a card one STEP up or down.
+// step: 1 Neu (1 Tag) · 2 Neu (3 Tage) · 3 Festigen (1 Woche) · 4 Festigen (2 Wochen) · 5 Sitzt (1 Monat) · 6 Sitzt (3 Monate) · 7 Sitzt (6 Monate)
+const STEPS = 7;
+const INTERVAL = { 1: 1, 2: 3, 3: 7, 4: 14, 5: 30, 6: 90, 7: 180 };   // days until next review when a card ENTERS a step
+const STAGE_NAMES = { 1: 'Neu', 2: 'Festigen', 3: 'Sitzt' };
+function stageOf(step) { return step <= 2 ? 1 : step <= 4 ? 2 : 3; }
+const SURE_STEP = 5;              // "Ziemlich sicher" = start of Sitzt
+const PULL_AHEAD_DAYS = 3;        // theme reviews pull in Festigen/Sitzt cards of the same theme due within 3 days
+const MAX_PULL_AHEAD = 30;
+const KONJ_PER_ROUND = 12;        // new verb forms per Konjugation round
+// old 6-stage progress (state v2) -> steps. The old intervals were 1/3/7/14/30/90 days, which are exactly
+// steps 1–6, so every card keeps its place and its due date. Step 7 (6 months) is new.
+const V2_STAGE_TO_STEP = { 1: 1, 2: 2, 3: 3, 4: 4, 5: 5, 6: 6 };
 const DAY_CUTOFF_HOURS = 3;       // a "day" starts at 03:00 local time
 const MAX_REPEATS_IN_SESSION = 3;
 const TENSE_DE = {};              // tense labels come from data as-is
@@ -38,8 +49,8 @@ let session = null;
 
 function defaultState() {
   return {
-    v: 2,
-    // id -> { p: side, a: side }; side = {s:stage, d:dueDay, r:reps, l:lapses, nm:nearMiss, cl:clueless, x:retired(1), xd, seen:day, q:flagged}
+    v: 3,
+    // id -> { p: side, a: side }; side = {s:step 1–7, d:dueDay, r:reps, l:lapses, nm:nearMiss, cl:clueless, x:retired(1), xd, seen:day, q:flagged}
     cards: {},
     // days: {dayNumber: {n: new session done, r: review done}}; streak counts days with n
     meta: { newDay: -1, newCount: 0, knownPacks: [], days: {}, best: 0, themePick: null },
@@ -68,12 +79,37 @@ function migrate(s) {
     });
     s = { ...s, v: 2, cards: cardsV2 };
   }
-  return s.v === 2 ? s : null;
+  // v2 -> v3 (v1.6): stages 1–6 become steps 1–6 of the three visible stages; due dates stay as they are
+  if (s.v === 2) {
+    const cardsV3 = {};
+    Object.entries(s.cards || {}).forEach(([id, e]) => {
+      if (!e || typeof e !== 'object') return;
+      const ne = {};
+      SIDES.forEach(side => {
+        const o = e[side];
+        if (!o || typeof o !== 'object') return;
+        const n = { ...o };
+        if (n.s) n.s = V2_STAGE_TO_STEP[Math.max(1, Math.min(6, Math.round(n.s)))];
+        ne[side] = n;
+      });
+      if (Object.keys(ne).length) cardsV3[id] = ne;
+    });
+    s = { ...s, v: 3, cards: cardsV3, meta: { ...(s.meta || {}), migratedFrom: 2 } };
+  }
+  return s.v === 3 ? s : null;
 }
 function loadState() {
   try {
-    const s = migrate(JSON.parse(localStorage.getItem(STORE_KEY)));
-    if (s) return normalizeState(s);
+    const raw = localStorage.getItem(STORE_KEY);
+    const old = JSON.parse(raw);
+    const s = migrate(old);
+    if (s) {
+      // keep an untouched copy of the old-format progress, just in case
+      if (old && old.v < 3 && !localStorage.getItem(STORE_KEY + '.backup-v' + old.v)) {
+        try { localStorage.setItem(STORE_KEY + '.backup-v' + old.v, raw); } catch (e) {}
+      }
+      return normalizeState(s);
+    }
   } catch (e) {}
   return defaultState();
 }
@@ -148,7 +184,9 @@ function ensure(id, side) {
 function isNew(id, side) { const p = prog(id, side); return !p || (!p.s && !p.x); }
 function isRetired(id, side) { const p = prog(id, side); return !!(p && p.x); }
 function fullyRetired(id) { return isRetired(id, 'p') && (passiveOnly(byId[id]) || isRetired(id, 'a')); }
-function activeCards() { const ks = state.settings.kinds; return cards.filter(c => ks.includes(kindOf(c))); }
+// Konjugation has its own entry and is never part of the new / review / theme sessions
+function activeCards() { const ks = state.settings.kinds; return cards.filter(c => kindOf(c) !== 'konjugation' && ks.includes(kindOf(c))); }
+function konjCards() { return cards.filter(c => kindOf(c) === 'konjugation' && c.mc && c.mc.de_es); }
 function unitKey(u) { return u.id + ':' + u.side; }
 
 // ---------- speech ----------
@@ -202,7 +240,7 @@ function activeReady(id) {
 }
 function newUnits(allDecks) {
   const list = [];
-  (allDecks ? cards : activeCards()).forEach(c => {
+  (allDecks ? cards.filter(c => kindOf(c) !== 'konjugation') : activeCards()).forEach(c => {
     if (isNew(c.id, 'p')) list.push({ id: c.id, side: 'p', c });
     if (!passiveOnly(c) && isNew(c.id, 'a') && activeReady(c.id)) list.push({ id: c.id, side: 'a', c });
   });
@@ -251,9 +289,14 @@ function renderHome() {
   $('reviewBox').classList.toggle('done', !due.length);
   $('newPerDay').textContent = state.settings.newPerDay;
   $('slowToggle').setAttribute('aria-pressed', state.settings.slow ? 'true' : 'false');
-  // deck chips
+  // Konjugation block
+  const kd = konjDue().length, kn = konjNew().length;
+  $('konjSub').textContent = kd ? kd + ' fällig' : kn ? kn + ' neue Formen' : 'alles gelernt ✓';
+  $('konjBtn').textContent = kd ? 'Wiederholen' : 'Üben';
+  $('konjBtn').hidden = !kd && !kn;
+  // deck chips (Konjugation is separate, see its own block)
   const chips = $('deckChips'); chips.innerHTML = '';
-  Object.keys(DECKS).forEach(k => {
+  Object.keys(DECKS).filter(k => k !== 'konjugation').forEach(k => {
     const n = cards.filter(c => kindOf(c) === k && !fullyRetired(c.id)).length;
     const b = document.createElement('button');
     b.className = 'chip' + (state.settings.kinds.includes(k) ? ' on' : '');
@@ -269,14 +312,14 @@ function renderHome() {
   // stats: one row per side (Verstehen / Abrufen)
   const ac = activeCards();
   const rows = SIDES.map(side => {
-    const counts = { N: 0, 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0 };
-    ac.forEach(c => { if (side === 'a' && passiveOnly(c)) return; const p = prog(c.id, side); if (p && p.x) return; counts[p && p.s ? p.s : 'N']++; });
+    const counts = { N: 0, 1: 0, 2: 0, 3: 0 };
+    ac.forEach(c => { if (side === 'a' && passiveOnly(c)) return; const p = prog(c.id, side); if (p && p.x) return; counts[p && p.s ? stageOf(p.s) : 'N']++; });
     return { side, counts };
   });
   const max = Math.max(1, ...rows.flatMap(r => Object.values(r.counts)));
   $('stats').innerHTML = rows.map(r => `<div class="stats-row"><div class="stats-label">${SIDE_LABEL[r.side]}</div><div class="stats">` +
-    ['N', 1, 2, 3, 4, 5, 6].map(k =>
-      `<div class="stat"><div class="n">${r.counts[k]}</div><div class="bar s${k}" style="height:${Math.round(34 * r.counts[k] / max)}px"></div></div>`).join('') + '</div></div>').join('');
+    ['N', 1, 2, 3].map(k =>
+      `<div class="stat"><div class="n">${r.counts[k]}</div><div class="bar s${k}" style="height:${Math.round(34 * r.counts[k] / max)}px"></div><div class="sl">${k === 'N' ? 'Ungesehen' : STAGE_NAMES[k]}</div></div>`).join('') + '</div></div>').join('');
   $('retiredCount').textContent = retiredUnits().length;
   renderMarks();
   $('footer').textContent = 'Calichino ' + APP_VERSION + ' · ' + cards.length + ' Karten · offline bereit';
@@ -316,10 +359,9 @@ function renderRetired() {
 function setStage(id, side, stage, opts = {}) {
   const p = ensure(id, side);
   const prev = p.s || 0;
-  stage = Math.max(1, Math.min(6, stage));
+  stage = Math.max(1, Math.min(STEPS, stage));
   p.s = stage;
   let days = INTERVAL[stage];
-  if (stage === 6 && prev === 6) days = MASTERED_REPEAT;
   if (opts.failed) days = 1;
   p.d = today() + days;
   if (p.seen == null) p.seen = today();
@@ -334,8 +376,8 @@ function rate(id, side, correct, errType) {
   if (correct) setStage(id, side, s + 1); else setStage(id, side, s - 1, { failed: true });
   saveState();
 }
-function introduce(id, side) {      // first sight of a new unit
-  newCountToday(); state.meta.newCount++;
+function introduce(id, side, noCount) {      // first sight of a new unit
+  if (!noCount) { newCountToday(); state.meta.newCount++; }
   const p = ensure(id, side);
   p.s = 1; p.d = today() + 1; p.seen = today(); delete p.q;
   saveState();
@@ -368,10 +410,57 @@ function startNewSession() {
   beginSession(queue, 'new');
 }
 // 2) "Wiederholung": only due reviews
+// Reviews are grouped by theme. Cards of the same theme that are almost due (Festigen/Sitzt, within
+// PULL_AHEAD_DAYS) are pulled in early, so a theme is repeated together and does not drift apart.
+function reviewQueue() {
+  const t = today();
+  const due = dueUnits();
+  const ths = u => byId[u.id].themes || [];
+  const cnt = {};
+  due.forEach(u => ths(u).forEach(x => { cnt[x] = (cnt[x] || 0) + 1; }));
+  const have = new Set(due.map(unitKey));
+  let early = [];
+  activeCards().forEach(c => SIDES.forEach(side => {
+    if (side === 'a' && passiveOnly(c)) return;
+    const p = prog(c.id, side);
+    if (!p || !p.s || p.x || p.d <= t || p.d > t + PULL_AHEAD_DAYS || stageOf(p.s) < 2) return;
+    if (have.has(c.id + ':' + side)) return;
+    if ((c.themes || []).some(x => cnt[x])) early.push({ id: c.id, side, early: true });
+  }));
+  early = early.sort((a, b) => prog(a.id, a.side).d - prog(b.id, b.side).d).slice(0, MAX_PULL_AHEAD);
+  // each unit joins the group of its theme with the most due cards; cards without a due theme go last, by pack
+  const groupOf = u => { const ts = ths(u).filter(x => cnt[x]); return ts.length ? ts.sort((a, b) => cnt[b] - cnt[a])[0] : '~' + kindOf(byId[u.id]); };
+  const groups = new Map();
+  shuffle(due).sort((a, b) => prog(a.id, a.side).d - prog(b.id, b.side).d).concat(early).forEach(u => {
+    const g = groupOf(u); if (!groups.has(g)) groups.set(g, []); groups.get(g).push(u);
+  });
+  const order = [...groups.keys()].sort((a, b) => (a[0] === '~') - (b[0] === '~') || groups.get(b).length - groups.get(a).length);
+  return order.flatMap(g => groups.get(g).map(u => ({ id: u.id, side: u.side, kind: 'review', group: g, early: !!u.early })));
+}
 function startReviewSession() {
-  const due = shuffle(dueUnits()).sort((a, b) => prog(a.id, a.side).d - prog(b.id, b.side).d);
-  if (!due.length) { toast('Heute nichts fällig'); return; }
-  beginSession(due.map(u => ({ id: u.id, side: u.side, kind: 'review' })), 'review');
+  const queue = reviewQueue();
+  if (!queue.length) { toast('Heute nichts fällig'); return; }
+  beginSession(queue, 'review');
+}
+// 3) "Konjugation": separate. Due verb forms first (grouped by verb); if none are due, a round of new forms.
+function konjDue() {
+  const t = today();
+  return konjCards().filter(c => { const p = prog(c.id, 'a'); return p && p.s && !p.x && p.d <= t; }).map(c => ({ id: c.id, side: 'a' }));
+}
+function konjNew() {
+  return konjCards().filter(c => isNew(c.id, 'a')).sort((a, b) => (a.rank || 3) - (b.rank || 3)).map(c => ({ id: c.id, side: 'a' }));
+}
+function startKonjSession() {
+  const due = konjDue();
+  if (due.length) {
+    const inf = u => byId[u.id].verb ? byId[u.id].verb.inf : '';
+    const q = shuffle(due).sort((a, b) => inf(a).localeCompare(inf(b)));
+    beginSession(q.map(u => ({ id: u.id, side: 'a', kind: 'review' })), 'konj');
+    return;
+  }
+  const nu = konjNew().slice(0, KONJ_PER_ROUND);
+  if (!nu.length) { toast('Alle Verbformen gelernt'); return; }
+  beginSession(nu.map(u => ({ id: u.id, side: 'a', kind: 'new' })), 'konj');
 }
 function beginSession(queue, type) {
   session = { type, queue, pos: 0, total: queue.length, shows: {}, repeats: {}, stats: { right: 0, wrong: 0, near: 0, retired: 0, sure: 0 } };
@@ -420,8 +509,19 @@ function next() {
   const p = prog(card.id, item.side);
   const stage = item.kind === 'new' ? 1 : (p && p.s) || 1;
   const dir = SIDE_DIR[item.side];
+  const k = kindOf(card);
+  // Konjugation: always a gap sentence with 4 verb forms to tap
+  if (k === 'konjugation') return renderMC(card, item, 'de_es', stage, konjSentence(card, p, item));
+  // Wendungen, Abrufen side, Neu + Festigen reviews: build the Spanish sentence from tiles
+  if (k === 'wendung' && item.side === 'a' && item.kind !== 'new' && stage <= 4) return renderBuilder(card, item, stage);
   if (stage <= 2) renderMC(card, item, dir, stage);
   else renderFlip(card, item, dir, stage);
+}
+// verb cards: vary the sentence on reviews, but only with sentences whose gap is exactly the same form
+function konjSentence(card, p, item) {
+  if (item.kind === 'new' || !card.alts || !card.alts.length) return card.anchor;
+  const ok = [card.anchor].concat(card.alts.filter(a => norm(marked(a.es)) === norm(card.mc.de_es.correct)));
+  return ok[((p && p.r) || 0) % ok.length];
 }
 function advance() { session.pos++; next(); }
 function updateProgress() {
@@ -430,6 +530,11 @@ function updateProgress() {
 }
 function finish() {
   const s = session.stats, type = session.type;
+  if (type === 'konj') {
+    $('doneEmoji').textContent = '🔁'; $('doneTitle').textContent = '¡Chivo!';
+    $('doneText').textContent = `${s.right} richtig · ${s.wrong} daneben`;
+    $('doneReview').hidden = true; session = null; show('done'); return;
+  }
   if (type === 'new') markDay('n'); else if (type === 'review' && !dueUnits().length) markDay('r');
   const due = dueUnits().length;
   $('doneEmoji').textContent = type === 'new' ? '🔥' : '🎉';
@@ -449,10 +554,12 @@ function sentenceFor(card, stage, p) {
 const ICON_STAR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg>';
 const ICON_STAR_ON = ICON_STAR.replace('fill="none"', 'fill="currentColor"');
 const ICON_ASK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 5.5h16v10H9l-4 3.5v-3.5H4z"/><path d="M10 9.2a2 2 0 113 1.7c-.6.4-1 .8-1 1.5" stroke-linecap="round"/><circle cx="12" cy="13.6" r=".4" fill="currentColor"/></svg>';
-function pipsHTML(stage, isNew) {
-  let h = '<div class="pips" aria-label="Stufe ' + (isNew ? 0 : stage) + ' von 6">';
-  for (let i = 1; i <= 6; i++) h += `<i class="${!isNew && i <= stage ? 'on' : ''}"></i>`;
-  return h + '</div>';
+// three pips = three visible stages; the label names the stage (Neu · Festigen · Sitzt)
+function pipsHTML(step, isNew) {
+  const st = isNew ? 0 : stageOf(step);
+  let h = '<div class="pips" aria-label="' + (isNew ? 'Neu' : STAGE_NAMES[st]) + '">';
+  for (let i = 1; i <= 3; i++) h += `<i class="${i <= st ? 'on' : ''}"></i>`;
+  return h + `</div><span class="stg">${isNew ? 'Neu' : STAGE_NAMES[st]}</span>`;
 }
 let curCard = null;   // set by the renderers so the card chrome can show the Caliche mark
 function topHTML(stage, isNew) {
@@ -552,7 +659,7 @@ function bindKnown(root, card, item) {
     newCountToday();
     const side = item.side;
     if (b.dataset.k === 'retire') { retire(card.id, side); session.stats.retired++; toast('Aussortiert'); }
-    else { setStage(card.id, side, 6); saveState(); session.stats.sure++; toast('Stufe 6 – in ~3 Monaten wieder'); }
+    else { setStage(card.id, side, SURE_STEP); saveState(); session.stats.sure++; toast('Sitzt – in ~1 Monat wieder'); }
     const key = unitKey(item);
     session.queue = session.queue.filter((q, i) => i <= session.pos || unitKey(q) !== key);
     session.total = session.queue.length;
@@ -572,9 +679,9 @@ function verdictHTML(kind) {
 const VERDICT_SLOT = '<div class="verdict" aria-live="polite"></div>';
 
 // --- multiple choice: sentence + 2×2 tiles; after answering only the relevant tile(s) stay ---
-function renderMC(card, item, dir, stage) {
+function renderMC(card, item, dir, stage, sentOverride) {
   curCard = card;
-  const sent = card.anchor;
+  const sent = sentOverride || card.anchor;
   const mc = card.mc[dir];
   const opts = shuffle([
     { t: mc.correct, k: 'correct' }, { t: mc.near, k: 'near' },
@@ -632,7 +739,7 @@ function onMCResult(card, item, correct, kind) {
   if (correct) st.right++; else { st.wrong++; if (kind === 'near') st.near++; }
   const err = kind === 'near' ? 'near' : 'clueless';
   if (item.kind === 'new') {
-    introduce(card.id, item.side);
+    introduce(card.id, item.side, kindOf(card) === 'konjugation');
     const p = prog(card.id, item.side);
     if (!correct) { p.l = (p.l || 0) + 1; if (err === 'near') p.nm = (p.nm || 0) + 1; else p.cl = (p.cl || 0) + 1; saveState(); }
     requeue(item, correct ? 6 : (err === 'near' ? 2 : 4), 'practice');
@@ -645,6 +752,87 @@ function onMCResult(card, item, correct, kind) {
       requeue(item, err === 'near' ? 2 : 4, 'practice');
     }
   }
+}
+
+// --- sentence builder (Wendungen, Abrufen): tap the Spanish words into order; 2–4 tricky extra tiles ---
+const PUNCT = /[¡!¿?.,;:()«»"…]/g;
+function bare(w) { return String(w).toLowerCase().replace(PUNCT, ''); }
+// small swaps for typical traps: preposition, article, ser/estar, pronoun, person
+const SWAPS = { de: ['a', 'en'], a: ['en', 'de'], en: ['a', 'de'], por: ['para'], para: ['por'], con: ['sin', 'de'], sin: ['con'],
+  el: ['la'], la: ['el'], los: ['las'], las: ['los'], un: ['una'], una: ['un'], del: ['de'], al: ['a'],
+  lo: ['le'], le: ['lo'], les: ['los'], se: ['te'], me: ['te'], te: ['me'], mi: ['me'],
+  es: ['está'], está: ['es'], son: ['están'], están: ['son'], estoy: ['soy'], soy: ['estoy'], hay: ['ahí'],
+  tiene: ['tienes'], tengo: ['tiene'], va: ['vas'], voy: ['va'], hace: ['haces'], da: ['das'], dé: ['da'],
+  que: ['qué'], qué: ['que'], muy: ['mucho'], mucho: ['muy'], nada: ['nadie'], nadie: ['nada'] };
+function builderSentence(card, p) {
+  const all = [card.anchor].concat(card.alts || []);
+  const wc = x => plain(x.es).split(/\s+/).length;
+  const pick = all[((p && p.r) || 0) % all.length];
+  return wc(pick) <= 12 ? pick : all.slice().sort((a, b) => wc(a) - wc(b))[0];
+}
+function builderTiles(card, sent) {
+  const words = plain(sent.es).split(/\s+/).filter(Boolean);
+  const inSent = new Set(words.map(bare));
+  const target = marked(sent.es).split(/\s+/).map(bare).filter(Boolean);
+  const extra = [];
+  const add = w => { const b = bare(w); if (b && b.length < 16 && !inSent.has(b) && !extra.some(x => bare(x) === b)) extra.push(b); };
+  const mc = card.mc && card.mc.de_es;
+  // 1) words of the near-miss answer (wrong form, wrong preposition, near-miss word)
+  if (mc) plain(mc.near).split(/\s+/).forEach(add);
+  // 2) swaps inside the Wendung itself, then in the rest of the sentence
+  target.concat(words.map(bare)).forEach(w => (SWAPS[w] || []).forEach(add));
+  // 3) the wrong answers as a last resort
+  if (mc && extra.length < 2) [mc.wrong, mc.wrong2].forEach(o => plain(o).split(/\s+/).forEach(add));
+  // 4) never fewer than two: small function words that are not in the sentence
+  ['de', 'que', 'lo', 'se', 'en', 'a'].forEach(w => { if (extra.length < 2) add(w); });
+  const distract = extra.slice(0, 4);
+  return { words, distract, tiles: shuffle(words.map(t => ({ t, d: false })).concat(distract.map(t => ({ t, d: true })))) };
+}
+function renderBuilder(card, item, stage) {
+  curCard = card;
+  const p = prog(card.id, item.side);
+  const sent = builderSentence(card, p);
+  const { tiles } = builderTiles(card, sent);
+  const area = $('cardArea');
+  area.innerHTML = `<div class="card build">${topHTML(stage, false)}${VERDICT_SLOT}
+    <div class="hero"><div class="sentence de">${hl(sent.de)}</div></div>
+    <div class="build-line" aria-label="Dein Satz"></div>
+    <div class="answer" hidden></div>${(state.meta.builds || 0) < 3 ? '<div class="flip-hint">Wörter antippen, in der richtigen Reihenfolge</div>' : ''}</div>
+    <div class="bank">${tiles.map((x, i) => `<button class="tile" data-i="${i}">${esc(x.t)}</button>`).join('')}</div>
+    <div class="actions"><button class="act-check" disabled>Prüfen</button></div>`;
+  const root = area.querySelector('.card');
+  bindCard(root, card, sent);
+  const line = root.querySelector('.build-line'), bank = area.querySelector('.bank');
+  const check = area.querySelector('.act-check');
+  const picked = [];   // tile indices in order
+  const paint = () => {
+    line.innerHTML = picked.map(i => `<button class="tile in" data-j="${i}">${esc(tiles[i].t)}</button>`).join('');
+    bank.querySelectorAll('.tile').forEach(b => b.classList.toggle('used', picked.includes(+b.dataset.i)));
+    check.disabled = !picked.length;
+  };
+  let done = false;
+  bank.onclick = ev => { const b = ev.target.closest('.tile'); if (done || !b || b.classList.contains('used')) return; picked.push(+b.dataset.i); paint(); };
+  line.onclick = ev => { const b = ev.target.closest('.tile'); if (done || !b) return; picked.splice(picked.indexOf(+b.dataset.j), 1); paint(); };
+  check.onclick = () => {
+    if (done) return; done = true;
+    state.meta.builds = (state.meta.builds || 0) + 1;
+    const h = root.querySelector('.flip-hint'); if (h) h.remove();
+    const built = picked.map(i => tiles[i].t).join(' ');
+    const correct = norm(built) === norm(plain(sent.es));
+    const st = session.stats;
+    if (correct) st.right++; else st.wrong++;
+    if (item.kind === 'review') { rate(card.id, item.side, correct, 'clueless'); if (!correct) requeue(item, 4, 'practice'); }
+    else if (!correct) requeue(item, 4, 'practice');
+    root.querySelector('.verdict').innerHTML = verdictHTML(correct ? 'correct' : 'wrong');
+    line.classList.add(correct ? 'good' : 'bad');
+    bank.remove();
+    const ans = root.querySelector('.answer');
+    ans.innerHTML = esHTML(sent.es, 'tr') + `<div class="term-line"><b>${esc(card.term)}</b> = ${esc(card.meaning)}</div>`;
+    ans.hidden = false;
+    bindCard(root, card, sent);
+    check.textContent = 'Weiter'; check.className = 'act-next'; check.disabled = false;
+    check.onclick = advance;
+  };
 }
 
 // --- flip card ---
@@ -752,7 +940,7 @@ function nextPlace() {
   const decide = what => {
     const s = session.stats;
     if (what === 'retire') { retire(card.id, 'p'); s.retired++; }
-    else if (what === 'sure') { setStage(card.id, 'p', 6); saveState(); s.sure++; }
+    else if (what === 'sure') { setStage(card.id, 'p', SURE_STEP); saveState(); s.sure++; }
     else { ensure(card.id, 'p').q = 1; saveState(); s.learn++; }
     session.pos++; nextPlace();
   };
@@ -793,6 +981,7 @@ function importProgress(file) {
 function wire() {
   $('startBtn').onclick = startNewSession;
   $('reviewBtn').onclick = startReviewSession;
+  $('konjBtn').onclick = startKonjSession;
   $('doneReview').onclick = startReviewSession;
   $('placeBtn').onclick = startPlacement;
   $('themeBtn').onclick = () => { renderThemeList(themeOfDay()); show('themes'); };
@@ -830,5 +1019,6 @@ loadData().then(() => { renderHome(); show('home'); })
   .catch(e => { console.error(e); $('footer').textContent = 'Daten konnten nicht geladen werden.'; });
 
 // test hook
-window.__calichino = { get state() { return state; }, get cards() { return cards; }, get session() { return session; }, today, marksText, migrate, newUnits, streak, themeOfDay, get themes() { return themes; }, startNewSession, startReviewSession };
+window.__calichino = { get state() { return state; }, get cards() { return cards; }, get session() { return session; }, today, marksText, migrate, newUnits, streak, themeOfDay, get themes() { return themes; }, startNewSession, startReviewSession,
+  startKonjSession, reviewQueue, konjDue, konjNew, stageOf, setStage, builderTiles, INTERVAL, STEPS };
 })();

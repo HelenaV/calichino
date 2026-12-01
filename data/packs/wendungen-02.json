@@ -465,6 +465,44 @@
    "themes": [
     "cheros"
    ]
+  },
+  {
+   "deck": "wendungen",
+   "term": "le está costando la vida",
+   "meaning": "er tut sich gerade sehr schwer; das Leben ist gerade mühsam für ihn",
+   "id": "e-le-esta-costando-la-vida",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "A mi vecino [[le está costando la vida]] desde que perdió el trabajo.",
+    "de": "Mein Nachbar [[tut sich gerade sehr schwer]], seit er die Arbeit verloren hat."
+   },
+   "alts": [
+    {
+     "es": "Desde que se enfermó, a la señora [[le está costando la vida]].",
+     "de": "Seit sie krank ist, [[ist das Leben]] für die Frau [[gerade sehr mühsam]]."
+    },
+    {
+     "es": "Con tantas deudas, a la familia [[le está costando la vida]] salir adelante.",
+     "de": "Bei so vielen Schulden [[fällt es]] der Familie [[sehr schwer]], über die Runden zu kommen."
+    }
+   ],
+   "note": "Wörtlich „es kostet ihn das Leben“. Gemeint: Er tut sich gerade schwer, alles ist mühsam. contar = erzählen, dar = geben.",
+   "mc": {
+    "de_es": {
+     "correct": "le está costando la vida",
+     "near": "le está contando la vida",
+     "wrong": "le está dando la vida",
+     "wrong2": "le están dando la vida"
+    },
+    "es_de": {
+     "correct": "tut sich gerade sehr schwer",
+     "near": "erzählt ihm gerade sein Leben",
+     "wrong": "gibt ihm gerade das Leben",
+     "wrong2": "geben ihm gerade das Leben"
+    }
+   }
   }
  ]
 }
