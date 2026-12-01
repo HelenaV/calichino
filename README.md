@@ -142,6 +142,13 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
 
+## v1.10.1 – Ablenker in allen übrigen Themen, jeweils passend zum Satz
+
+- Alle restlichen Themen sind Karte für Karte nachgebessert: jede falsche Option hat dieselbe Form und dasselbe Geschlecht wie die Lösung, ist ähnlich schwer, ergibt im Satz einen Sinn und kommt aus demselben Feld.
+- Keine fest recycelten Brocken mehr, mit denen man die richtige Antwort ohne Wissen erraten konnte (etwa dieselbe drei Optionen auf jeder Karte eines Themas).
+- Lint auf allen 1510 Karten weiterhin ohne Platzhalter, ohne falsches Geschlecht oder Zahl und ohne Ablenker, die die richtige Antwort enthalten.
+
+
 ## v1.6.0 – drei Stufen, Themen-Wiederholung, Satzbausteine, Konjugation
 - Drei sichtbare Stufen (Neu · Festigen · Sitzt) statt 1–6, intern 7 Schritte (Tabelle oben). Bestehender Fortschritt wird ohne Verlust übernommen.
 - Wiederholung nach Themen gruppiert: fällige Karten eines Themas kommen zusammen, und fast fällige Karten desselben Themas (Festigen/Sitzt, in den nächsten 3 Tagen) werden vorgezogen. Neue Karten und Wiederholungen bleiben getrennt.
