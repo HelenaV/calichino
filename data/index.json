@@ -1,0 +1,33 @@
+{
+ "app": "calichino",
+ "format": 1,
+ "packs": [
+  {
+   "id": "verben-01",
+   "file": "packs/verben-01.json",
+   "deck": "verben",
+   "title": "Unregelmäßige Verben 1",
+   "source": "calichino-v1",
+   "count": 120,
+   "rev": "a8cb8588"
+  },
+  {
+   "id": "wortschatz-01",
+   "file": "packs/wortschatz-01.json",
+   "deck": "wortschatz",
+   "title": "Wortschatz B1/B2 – Alltag, Markt & Backen",
+   "source": "calichino-v1",
+   "count": 90,
+   "rev": "671cbe55"
+  },
+  {
+   "id": "caliche-01",
+   "file": "packs/caliche-01.json",
+   "deck": "caliche",
+   "title": "Caliche & lateinamerikanische Ausdrücke 1",
+   "source": "calichino-v1",
+   "count": 91,
+   "rev": "a99e27d7"
+  }
+ ]
+}

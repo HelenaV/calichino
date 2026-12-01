@@ -1,0 +1,3487 @@
+{
+ "pack": "caliche-01",
+ "deck": "caliche",
+ "title": "Caliche & lateinamerikanische Ausdrücke 1",
+ "source": "calichino-v1",
+ "cards": [
+  {
+   "deck": "caliche",
+   "term": "el chambre",
+   "meaning": "Klatsch, Gerede",
+   "id": "c-el-chambre",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "No le hagas caso, eso es puro [[chambre]].",
+    "de": "Hör nicht drauf, das ist reiner [[Klatsch]]."
+   },
+   "alts": [
+    {
+     "es": "En el mercado todo se sabe por el [[chambre]].",
+     "de": "Auf dem Markt erfährt man alles durch [[Tratsch]]."
+    },
+    {
+     "es": "¡Qué [[chambrosa]] es la vecina!",
+     "de": "Was für eine [[Klatschtante]] die Nachbarin ist!"
+    }
+   ],
+   "note": "Caliche: chambre = Klatsch, Tratsch; chambroso/a = Klatschmaul. Sehr salvadorianisch.",
+   "mc": {
+    "de_es": {
+     "correct": "chambre",
+     "near": "chambra",
+     "wrong": "hambre",
+     "wrong2": "hombre"
+    },
+    "es_de": {
+     "correct": "Klatsch",
+     "near": "Arbeit",
+     "wrong": "Hunger",
+     "wrong2": "Mann"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "chivo",
+   "meaning": "super, cool, toll",
+   "id": "c-chivo",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "¡Qué [[chivo]] está tu puesto nuevo!",
+    "de": "Wie [[super]] dein neuer Stand ist!"
+   },
+   "alts": [
+    {
+     "es": "Estuvo bien [[chivo]] el concierto.",
+     "de": "Das Konzert war echt [[cool]]."
+    },
+    {
+     "es": "¡[[Chivísimo]]! Gracias por el pastel.",
+     "de": "[[Mega]]! Danke für den Kuchen."
+    }
+   ],
+   "note": "Das Caliche-Wort schlechthin: chivo = toll, cool. Steigerung: chivísimo. Umgangssprachlich, aber harmlos – sagen alle, auch Ältere. (Wörtlich: Ziegenbock.)",
+   "mc": {
+    "de_es": {
+     "correct": "chivo",
+     "near": "chivato",
+     "wrong": "chuco",
+     "wrong2": "chuca"
+    },
+    "es_de": {
+     "correct": "super",
+     "near": "Petze",
+     "wrong": "dreckig",
+     "wrong2": "dreckig (sie)"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "cipote",
+   "meaning": "Kind, Junge",
+   "id": "c-cipote",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "Ese [[cipote]] me ayuda a cargar las cajas.",
+    "de": "Der [[Junge]] hilft mir, die Kisten zu tragen."
+   },
+   "alts": [
+    {
+     "es": "Cuando yo era [[cipota]], no había celulares.",
+     "de": "Als ich ein [[Mädchen]] war, gab es keine Handys."
+    },
+    {
+     "es": "Los [[cipotes]] están jugando en la calle.",
+     "de": "Die [[Kinder]] spielen auf der Straße."
+    }
+   ],
+   "note": "cipote/cipota = Kind, Junge/Mädchen. Sehr salvadorianisch, liebevoll bis neutral. Auch für Jugendliche.",
+   "mc": {
+    "de_es": {
+     "correct": "cipote",
+     "near": "cipotes",
+     "wrong": "chucho",
+     "wrong2": "chuchos"
+    },
+    "es_de": {
+     "correct": "Junge",
+     "near": "Jungs",
+     "wrong": "Hund",
+     "wrong2": "Hunde"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "bicho",
+   "meaning": "Kind (Bengel)",
+   "id": "c-bicho",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "Mi [[bicho]] ya va a la escuela.",
+    "de": "Mein [[Kleiner]] geht schon zur Schule."
+   },
+   "alts": [
+    {
+     "es": "Los [[bichos]] se comieron todas las galletas.",
+     "de": "Die [[Kinder]] haben alle Kekse aufgegessen."
+    },
+    {
+     "es": "Esa [[bicha]] es bien lista.",
+     "de": "Das [[Mädchen]] ist ganz schön schlau."
+    }
+   ],
+   "note": "In El Salvador: bicho/bicha = Kind (umgangssprachlich, normal). ACHTUNG: In Puerto Rico und anderswo ist „bicho“ vulgär (Penis) – außerhalb von SV vorsichtig sein. Sonst heißt bicho auch „Insekt / Viech“.",
+   "mc": {
+    "de_es": {
+     "correct": "bicho",
+     "near": "bicha",
+     "wrong": "bicicleta",
+     "wrong2": "bici"
+    },
+    "es_de": {
+     "correct": "Kind",
+     "near": "Mädchen",
+     "wrong": "Fahrrad",
+     "wrong2": "Rad"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "pisto",
+   "meaning": "Geld (Kohle)",
+   "id": "c-pisto",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "No ando [[pisto]], ¿me prestas un dólar?",
+    "de": "Ich habe keine [[Kohle]] dabei, leihst du mir einen Dollar?"
+   },
+   "alts": [
+    {
+     "es": "Ese señor tiene un montón de [[pisto]].",
+     "de": "Der Herr hat einen Haufen [[Geld]]."
+    },
+    {
+     "es": "Con este negocio no se hace mucho [[pisto]].",
+     "de": "Mit diesem Geschäft macht man nicht viel [[Kohle]]."
+    }
+   ],
+   "note": "pisto = Geld (Mittelamerika, Maya-Ursprung vermutet). Umgangssprachlich, harmlos. „Andar pisto“ = Geld dabei haben.",
+   "mc": {
+    "de_es": {
+     "correct": "pisto",
+     "near": "pista",
+     "wrong": "pasto",
+     "wrong2": "pasta"
+    },
+    "es_de": {
+     "correct": "Kohle (Geld)",
+     "near": "Spur",
+     "wrong": "Gras",
+     "wrong2": "Nudeln"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "chero",
+   "meaning": "Kumpel, Freund",
+   "id": "c-chero",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "Él es mi [[chero]] desde la escuela.",
+    "de": "Er ist mein [[Kumpel]] seit der Schule."
+   },
+   "alts": [
+    {
+     "es": "Vamos con unos [[cheros]] a la playa.",
+     "de": "Wir fahren mit ein paar [[Freunden]] an den Strand."
+    },
+    {
+     "es": "¡Qué onda, [[chera]]!",
+     "de": "Was geht, [[Süße]] / Freundin!"
+    }
+   ],
+   "note": "chero/chera = Kumpel, Freund(in), auch Anrede. Sehr salvadorianisch, locker. „Cherada“ = Freundesgruppe.",
+   "mc": {
+    "de_es": {
+     "correct": "chero",
+     "near": "chera",
+     "wrong": "cero",
+     "wrong2": "ceros"
+    },
+    "es_de": {
+     "correct": "Kumpel",
+     "near": "Freundin",
+     "wrong": "null",
+     "wrong2": "Nullen"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "¿qué onda?",
+   "meaning": "was geht? / wie läuft's?",
+   "id": "c-que-onda",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "¿[[Qué onda]], cómo te fue en el mercado?",
+    "de": "[[Was geht]], wie lief's auf dem Markt?"
+   },
+   "alts": [
+    {
+     "es": "¡[[Qué onda]] con el precio del huevo!",
+     "de": "[[Was ist los]] mit dem Eierpreis!"
+    },
+    {
+     "es": "¿[[Qué onda]]? Hace tiempo no te veía.",
+     "de": "[[Na]]? Hab dich lange nicht gesehen."
+    }
+   ],
+   "note": "Lässige Begrüßung (Mexiko, Mittelamerika). Unter Bekannten, nicht zum Chef. „¿Qué onda con…?“ = Was ist los mit…?",
+   "mc": {
+    "de_es": {
+     "correct": "qué onda",
+     "near": "qué ondas",
+     "wrong": "qué hora",
+     "wrong2": "qué horas"
+    },
+    "es_de": {
+     "correct": "was geht",
+     "near": "was geht so",
+     "wrong": "wie spät",
+     "wrong2": "wie viel Uhr"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "va pues",
+   "meaning": "okay, alles klar",
+   "id": "c-va-pues",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "–Nos vemos a las ocho. –[[Va pues]].",
+    "de": "–Wir sehen uns um acht. –[[Alles klar]]."
+   },
+   "alts": [
+    {
+     "es": "[[Va pues]], mañana le traigo el pedido.",
+     "de": "[[Okay]], morgen bringe ich Ihnen die Bestellung."
+    },
+    {
+     "es": "[[Va pues]], que le vaya bien.",
+     "de": "[[Na gut]], alles Gute."
+    }
+   ],
+   "note": "va pues / vaya pues = okay, abgemacht, na dann. Typischer Gesprächsabschluss in El Salvador. „¿Va?“ allein = okay?",
+   "mc": {
+    "de_es": {
+     "correct": "va pues",
+     "near": "vaya pues",
+     "wrong": "va bien",
+     "wrong2": "vamos bien"
+    },
+    "es_de": {
+     "correct": "alles klar",
+     "near": "na dann",
+     "wrong": "läuft gut",
+     "wrong2": "wir sind gut dabei"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "¡a la gran!",
+   "meaning": "Wahnsinn! / Ach du meine Güte!",
+   "id": "c-a-la-gran",
+   "tags": [
+    "caliche",
+    "derb"
+   ],
+   "anchor": {
+    "es": "¡[[A la gran]], qué calor hace hoy!",
+    "de": "[[Wahnsinn]], ist das heiß heute!"
+   },
+   "alts": [
+    {
+     "es": "¡[[A la gran]], se me olvidó el pastel en el horno!",
+     "de": "[[Ach du Scheiße]], ich habe den Kuchen im Ofen vergessen!"
+    },
+    {
+     "es": "¡[[A la gran]] puchica, cuánta gente!",
+     "de": "[[Heiliger Strohsack]], wie viele Leute!"
+    }
+   ],
+   "note": "Abgekürzter Fluch (von „a la gran puta“). Die Kurzform ist alltäglich, aber derb-umgangssprachlich – vor Kunden oder Älteren lieber „¡puchica!“. Die volle Form ist vulgär.",
+   "mc": {
+    "de_es": {
+     "correct": "a la gran",
+     "near": "a lo grande",
+     "wrong": "a la mar",
+     "wrong2": "a lo mejor"
+    },
+    "es_de": {
+     "correct": "Wahnsinn",
+     "near": "im großen Stil",
+     "wrong": "ins Meer",
+     "wrong2": "vielleicht"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "¡puchica!",
+   "meaning": "Mist! / Mensch!",
+   "id": "c-puchica",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "¡[[Puchica]], se fue la luz otra vez!",
+    "de": "[[Mensch]], der Strom ist schon wieder weg!"
+   },
+   "alts": [
+    {
+     "es": "¡[[Puchica]], qué rico está este pan!",
+     "de": "[[Boah]], ist dieses Brot lecker!"
+    },
+    {
+     "es": "¡[[Puchica]], ya se fue el bus!",
+     "de": "[[Mist]], der Bus ist schon weg!"
+    }
+   ],
+   "note": "Harmloser Ersatz-Fluch (Euphemismus), für Ärger und Staunen. Kann man fast überall sagen. Ähnlich: ¡pucha!, ¡puya!",
+   "mc": {
+    "de_es": {
+     "correct": "puchica",
+     "near": "pucha",
+     "wrong": "pechuga",
+     "wrong2": "pechugas"
+    },
+    "es_de": {
+     "correct": "Mensch!",
+     "near": "Mist! (kurz)",
+     "wrong": "Hähnchenbrust",
+     "wrong2": "Hähnchenbrüste"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "¡puya!",
+   "meaning": "Mist! / Wow!",
+   "id": "c-puya",
+   "tags": [
+    "caliche",
+    "derb"
+   ],
+   "anchor": {
+    "es": "¡[[Puya]], qué susto me diste!",
+    "de": "[[Mann]], hast du mich erschreckt!"
+   },
+   "alts": [
+    {
+     "es": "¡[[Puya]], qué caro está todo!",
+     "de": "[[Mist]], ist alles teuer!"
+    },
+    {
+     "es": "¡[[Puya]], ganó el Alianza!",
+     "de": "[[Wow]], Alianza hat gewonnen!"
+    }
+   ],
+   "note": "Ausruf, Euphemismus wie puchica, aber etwas derber. Unter Freunden okay, nicht vor Kunden.",
+   "mc": {
+    "de_es": {
+     "correct": "puya",
+     "near": "poya",
+     "wrong": "playa",
+     "wrong2": "playita"
+    },
+    "es_de": {
+     "correct": "Mist!",
+     "near": "Hühnchen",
+     "wrong": "Strand",
+     "wrong2": "Strändchen"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "chucho",
+   "meaning": "Hund (Köter)",
+   "id": "c-chucho",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "El [[chucho]] del vecino ladra toda la noche.",
+    "de": "Der [[Köter]] des Nachbarn bellt die ganze Nacht."
+   },
+   "alts": [
+    {
+     "es": "Ese [[chucho]] siempre viene a pedir pan.",
+     "de": "Der [[Hund]] kommt immer und bettelt um Brot."
+    },
+    {
+     "es": "No seas [[chucho]], comparte.",
+     "de": "Sei nicht so [[geizig]], teil."
+    }
+   ],
+   "note": "chucho = Hund (meist Straßenhund), umgangssprachlich. „Ser chucho“ = geizig sein. „Chucha“ ist in vielen Ländern Südamerikas vulgär – lieber nicht verwenden.",
+   "mc": {
+    "de_es": {
+     "correct": "chucho",
+     "near": "chucha",
+     "wrong": "chancho",
+     "wrong2": "chancha"
+    },
+    "es_de": {
+     "correct": "Hund",
+     "near": "Hündin",
+     "wrong": "Schwein",
+     "wrong2": "Sau"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "ahorita",
+   "meaning": "gleich / jetzt gleich (oder irgendwann)",
+   "id": "c-ahorita",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "[[Ahorita]] le atiendo, señora.",
+    "de": "Ich bediene Sie [[gleich]], meine Dame."
+   },
+   "alts": [
+    {
+     "es": "[[Ahorita]] vengo, voy al baño.",
+     "de": "Ich komme [[gleich]], ich gehe aufs Klo."
+    },
+    {
+     "es": "–¿Cuándo me paga? –[[Ahorita]].",
+     "de": "–Wann zahlen Sie mich? –[[Gleich]]. (= wer weiß…)"
+    }
+   ],
+   "note": "ahorita = gleich, sofort … oder in unbestimmter Zukunft. Je nach Ton ist es „jetzt sofort“ oder „irgendwann“. Typisch Mexiko/Mittelamerika.",
+   "mc": {
+    "de_es": {
+     "correct": "ahorita",
+     "near": "ahora",
+     "wrong": "afuerita",
+     "wrong2": "afuera"
+    },
+    "es_de": {
+     "correct": "gleich",
+     "near": "jetzt",
+     "wrong": "gleich draußen",
+     "wrong2": "draußen"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "dale",
+   "meaning": "los! / okay!",
+   "id": "c-dale",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "–¿Te veo mañana? –¡[[Dale]]!",
+    "de": "–Sehen wir uns morgen? –[[Okay]]!"
+   },
+   "alts": [
+    {
+     "es": "[[Dale]], dale, que se nos hace tarde.",
+     "de": "[[Los]], los, es wird spät."
+    },
+    {
+     "es": "¿Quieres probar? [[Dale]], agarra uno.",
+     "de": "Willst du probieren? [[Na los]], nimm dir eins."
+    }
+   ],
+   "note": "dale = okay, abgemacht, los geht's. Sehr verbreitet in ganz Lateinamerika. „Vale“ ist das spanische Pendant.",
+   "mc": {
+    "de_es": {
+     "correct": "dale",
+     "near": "dame",
+     "wrong": "vale",
+     "wrong2": "valle"
+    },
+    "es_de": {
+     "correct": "okay!",
+     "near": "gib mir",
+     "wrong": "einverstanden (Spanien)",
+     "wrong2": "Tal"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "¿mande?",
+   "meaning": "wie bitte? / ja, bitte?",
+   "id": "c-mande",
+   "tags": [
+    "latam",
+    "ländlich"
+   ],
+   "anchor": {
+    "es": "–¡Doña Rosa! –¿[[Mande]]?",
+    "de": "–Doña Rosa! –[[Ja, bitte]]?"
+   },
+   "alts": [
+    {
+     "es": "¿[[Mande]]? No le escuché bien.",
+     "de": "[[Wie bitte]]? Ich habe Sie nicht gut gehört."
+    },
+    {
+     "es": "¿[[Mande]], mamá?",
+     "de": "[[Ja]], Mama?"
+    }
+   ],
+   "note": "Höfliche Rückfrage, wenn man gerufen wird oder etwas nicht verstanden hat. Typisch Mexiko; in El Salvador eher auf dem Land und bei Älteren. Sonst sagt man hier „¿cómo?“ oder „¿qué dijo?“.",
+   "mc": {
+    "de_es": {
+     "correct": "mande",
+     "near": "manda",
+     "wrong": "manden",
+     "wrong2": "mandé"
+    },
+    "es_de": {
+     "correct": "wie bitte",
+     "near": "er schickt",
+     "wrong": "schicken Sie",
+     "wrong2": "ich schickte"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "bayunco",
+   "meaning": "albern, Kasper",
+   "id": "c-bayunco",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "No seas [[bayunco]], ponte serio.",
+    "de": "Sei nicht so [[albern]], werd mal ernst."
+   },
+   "alts": [
+    {
+     "es": "Mi hijo es bien [[bayunco]], siempre está haciendo chistes.",
+     "de": "Mein Sohn ist ein richtiger [[Kasper]], er macht immer Witze."
+    },
+    {
+     "es": "¡Qué [[bayuncada]]!",
+     "de": "Was für ein [[Blödsinn]]!"
+    }
+   ],
+   "note": "bayunco/a = albern, kindisch, Kasper. Salvadorianisch, harmlos-neckend. Bayuncada = Albernheit.",
+   "mc": {
+    "de_es": {
+     "correct": "bayunco",
+     "near": "bayunca",
+     "wrong": "bajito",
+     "wrong2": "bajita"
+    },
+    "es_de": {
+     "correct": "albern",
+     "near": "albern (sie)",
+     "wrong": "klein",
+     "wrong2": "klein (sie)"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "un cachimbo de",
+   "meaning": "ein Haufen, jede Menge",
+   "id": "c-un-cachimbo-de",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "Había un [[cachimbo]] de gente en la feria.",
+    "de": "Es war ein [[Haufen]] Leute auf dem Fest."
+   },
+   "alts": [
+    {
+     "es": "Tengo un [[cachimbo]] de trabajo hoy.",
+     "de": "Ich habe heute [[jede Menge]] Arbeit."
+    },
+    {
+     "es": "Me costó un [[cachimbo]] de pisto.",
+     "de": "Das hat mich einen [[Haufen]] Geld gekostet."
+    }
+   ],
+   "note": "un cachimbo (de) = eine Menge. Sehr salvadorianisch, umgangssprachlich. Ein „cachimbazo“ ist ein heftiger Schlag; „cachimbón“ = super / sehr gut (derber).",
+   "mc": {
+    "de_es": {
+     "correct": "cachimbo",
+     "near": "cachimba",
+     "wrong": "cacharro",
+     "wrong2": "cacharros"
+    },
+    "es_de": {
+     "correct": "Haufen",
+     "near": "Pfeife",
+     "wrong": "Kram",
+     "wrong2": "Gerümpel"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "cachimbón",
+   "meaning": "spitze, super (derb)",
+   "id": "c-cachimbon",
+   "tags": [
+    "caliche",
+    "derb"
+   ],
+   "anchor": {
+    "es": "¡Ese gol estuvo [[cachimbón]]!",
+    "de": "Das Tor war [[spitze]]!"
+   },
+   "alts": [
+    {
+     "es": "Tu pan de banano está [[cachimbón]].",
+     "de": "Dein Bananenbrot ist [[der Hammer]]."
+    },
+    {
+     "es": "Él es bien [[cachimbón]] para el fútbol.",
+     "de": "Er ist [[richtig gut]] im Fußball."
+    }
+   ],
+   "note": "cachimbón = großartig, sehr gut. Umgangssprachlich und etwas derb (jugendlich, unter Kumpels). Im Laden lieber „chivo“.",
+   "mc": {
+    "de_es": {
+     "correct": "cachimbón",
+     "near": "cachimbo",
+     "wrong": "cajón",
+     "wrong2": "cajones"
+    },
+    "es_de": {
+     "correct": "spitze",
+     "near": "Haufen",
+     "wrong": "Schublade",
+     "wrong2": "Schubladen"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "chunche",
+   "meaning": "Ding, Dingsbums",
+   "id": "c-chunche",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "Pásame ese [[chunche]] que está en la mesa.",
+    "de": "Gib mir mal das [[Dingsbums]], das auf dem Tisch liegt."
+   },
+   "alts": [
+    {
+     "es": "¿Para qué sirve este [[chunche]]?",
+     "de": "Wofür ist dieses [[Ding]]?"
+    },
+    {
+     "es": "Tengo la casa llena de [[chunches]].",
+     "de": "Ich habe das Haus voller [[Kram]]."
+    }
+   ],
+   "note": "chunche = Ding, Gerät, Zeug, wenn einem das Wort fehlt. In ganz Mittelamerika. Perfekt für Lernende 😉",
+   "mc": {
+    "de_es": {
+     "correct": "chunche",
+     "near": "chunches",
+     "wrong": "chiche",
+     "wrong2": "chiches"
+    },
+    "es_de": {
+     "correct": "Dingsbums",
+     "near": "Kram",
+     "wrong": "einfach",
+     "wrong2": "einfache"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "chele / chela",
+   "meaning": "hellhäutig, blond",
+   "id": "c-chele-chela",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "¡Venga, [[chela]], le doy buen precio!",
+    "de": "Kommen Sie, [[Blonde]], ich mache Ihnen einen guten Preis!"
+   },
+   "alts": [
+    {
+     "es": "La [[chela]] del pan alemán ya llegó.",
+     "de": "Die [[Blonde]] mit dem deutschen Brot ist schon da."
+    },
+    {
+     "es": "Su hijo salió bien [[chelito]].",
+     "de": "Ihr Sohn ist ganz [[hellhäutig]] geworden."
+    }
+   ],
+   "note": "chele/chela = hellhäutig, blond. Für Ausländerinnen wie dich wirst du oft „chela“ oder „cheli“ hören – meist freundlich gemeint, nicht beleidigend. (In Mexiko ist „chela“ ein Bier!)",
+   "mc": {
+    "de_es": {
+     "correct": "chela",
+     "near": "chele",
+     "wrong": "chula",
+     "wrong2": "chulo"
+    },
+    "es_de": {
+     "correct": "Blonde (Hellhäutige)",
+     "near": "Blonder",
+     "wrong": "Hübsche",
+     "wrong2": "Hübscher"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "guanaco",
+   "meaning": "Salvadorianer",
+   "id": "c-guanaco",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "Ya hablas como [[guanaca]].",
+    "de": "Du sprichst schon wie eine [[Salvadorianerin]]."
+   },
+   "alts": [
+    {
+     "es": "Los [[guanacos]] somos bien trabajadores.",
+     "de": "Wir [[Salvadorianer]] sind sehr fleißig."
+    },
+    {
+     "es": "Es comida bien [[guanaca]].",
+     "de": "Das ist ganz typisch [[salvadorianisches]] Essen."
+    }
+   ],
+   "note": "guanaco/a = Salvadorianer(in), umgangssprachlich und unter Salvadorianern mit Stolz verwendet. Von Ausländern kann es je nach Ton auch neckend wirken. Nachbarn: chapín (GT), catracho (HN), nica (NI), tico (CR).",
+   "mc": {
+    "de_es": {
+     "correct": "guanaca",
+     "near": "guanaco",
+     "wrong": "chapina",
+     "wrong2": "chapín"
+    },
+    "es_de": {
+     "correct": "Salvadorianerin",
+     "near": "Salvadorianer",
+     "wrong": "Guatemaltekin",
+     "wrong2": "Guatemalteke"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "chapín",
+   "meaning": "Guatemalteke",
+   "id": "c-chapin",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "Mi cuñado es [[chapín]], de Quetzaltenango.",
+    "de": "Mein Schwager ist [[Guatemalteke]], aus Quetzaltenango."
+   },
+   "alts": [
+    {
+     "es": "Los [[chapines]] hacen unos tamales riquísimos.",
+     "de": "Die [[Guatemalteken]] machen superleckere Tamales."
+    },
+    {
+     "es": "Vino una familia [[chapina]] a vivir al lado.",
+     "de": "Eine [[guatemaltekische]] Familie ist nebenan eingezogen."
+    }
+   ],
+   "note": "chapín/chapina = Guatemalteke/in (umgangssprachlich, neutral, von Guatemalteken selbst benutzt).",
+   "mc": {
+    "de_es": {
+     "correct": "chapín",
+     "near": "chapina",
+     "wrong": "catracho",
+     "wrong2": "catracha"
+    },
+    "es_de": {
+     "correct": "Guatemalteke",
+     "near": "Guatemaltekin",
+     "wrong": "Honduraner",
+     "wrong2": "Honduranerin"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "catracho",
+   "meaning": "Honduraner",
+   "id": "c-catracho",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "El señor de las frutas es [[catracho]].",
+    "de": "Der Obsthändler ist [[Honduraner]]."
+   },
+   "alts": [
+    {
+     "es": "Las baleadas [[catrachas]] son famosas.",
+     "de": "Die [[honduranischen]] Baleadas sind berühmt."
+    },
+    {
+     "es": "Ella es [[catracha]], pero vive aquí hace años.",
+     "de": "Sie ist [[Honduranerin]], lebt aber seit Jahren hier."
+    }
+   ],
+   "note": "catracho/a = Honduraner(in), umgangssprachlich und neutral. Baleada = honduranische Weizentortilla mit Bohnen und Sahne.",
+   "mc": {
+    "de_es": {
+     "correct": "catracho",
+     "near": "catracha",
+     "wrong": "chapín",
+     "wrong2": "chapina"
+    },
+    "es_de": {
+     "correct": "Honduraner",
+     "near": "Honduranerin",
+     "wrong": "Guatemalteke",
+     "wrong2": "Guatemaltekin"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "maje",
+   "meaning": "Typ / Trottel",
+   "id": "c-maje",
+   "tags": [
+    "caliche",
+    "derb"
+   ],
+   "anchor": {
+    "es": "Ese [[maje]] me quiso cobrar el doble.",
+    "de": "Der [[Typ]] wollte mir das Doppelte abknöpfen."
+   },
+   "alts": [
+    {
+     "es": "No seas [[maje]], no le prestes pisto.",
+     "de": "Sei nicht [[blöd]], leih ihm kein Geld."
+    },
+    {
+     "es": "¡Qué [[maje]] soy, se me olvidaron las llaves!",
+     "de": "Bin ich [[blöd]], ich habe die Schlüssel vergessen!"
+    }
+   ],
+   "note": "maje = Typ, Kerl, auch Trottel/Depp. Unter Freunden locker, gegenüber Fremden beleidigend. „Hacerse el maje“ = sich dumm stellen. Hör es dir an, benutze es vorsichtig.",
+   "mc": {
+    "de_es": {
+     "correct": "maje",
+     "near": "majo",
+     "wrong": "mae",
+     "wrong2": "mai"
+    },
+    "es_de": {
+     "correct": "Typ",
+     "near": "nett (Spanien)",
+     "wrong": "Alter (Costa Rica)",
+     "wrong2": "Mai"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "hacerse el maje",
+   "meaning": "sich dumm stellen",
+   "id": "c-hacerse-el-maje",
+   "tags": [
+    "caliche",
+    "derb"
+   ],
+   "anchor": {
+    "es": "Le pregunté por el pisto y [[se hace el maje]].",
+    "de": "Ich habe ihn nach dem Geld gefragt und er [[stellt sich dumm]]."
+   },
+   "alts": [
+    {
+     "es": "No te [[hagas el maje]], yo te vi.",
+     "de": "[[Stell dich]] nicht [[dumm]], ich hab dich gesehen."
+    },
+    {
+     "es": "Siempre [[se hace la maje]] cuando hay que limpiar.",
+     "de": "Sie [[stellt sich]] immer [[dumm]], wenn geputzt werden muss."
+    }
+   ],
+   "note": "hacerse el maje = so tun, als wüsste man von nichts. Umgangssprachlich, unter Bekannten okay. Neutraler: „hacerse el loco“ / „hacerse el desentendido“.",
+   "mc": {
+    "de_es": {
+     "correct": "se hace el maje",
+     "near": "se hizo el maje",
+     "wrong": "se hace el fuerte",
+     "wrong2": "se hizo el fuerte"
+    },
+    "es_de": {
+     "correct": "stellt sich dumm",
+     "near": "stellte sich dumm",
+     "wrong": "spielt den Starken",
+     "wrong2": "spielte den Starken"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "chamba",
+   "meaning": "Job, Arbeit",
+   "id": "c-chamba",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "Mi hijo consiguió [[chamba]] en San Salvador.",
+    "de": "Mein Sohn hat [[Arbeit]] in San Salvador gefunden."
+   },
+   "alts": [
+    {
+     "es": "Hoy hay mucha [[chamba]] en el puesto.",
+     "de": "Heute gibt es viel [[Arbeit]] am Stand."
+    },
+    {
+     "es": "Me voy a la [[chamba]].",
+     "de": "Ich geh [[arbeiten]] (zum Job)."
+    }
+   ],
+   "note": "chamba = Arbeit, Job (Mexiko, Mittelamerika, Peru). chambear = arbeiten. Umgangssprachlich, harmlos.",
+   "mc": {
+    "de_es": {
+     "correct": "chamba",
+     "near": "chambra",
+     "wrong": "chancla",
+     "wrong2": "chanclas"
+    },
+    "es_de": {
+     "correct": "Job",
+     "near": "Bluse",
+     "wrong": "Badelatsche",
+     "wrong2": "Badelatschen"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "chambear",
+   "meaning": "arbeiten (malochen)",
+   "id": "c-chambear",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "Los sábados toca [[chambear]] desde temprano.",
+    "de": "Samstags heißt es früh [[arbeiten]]."
+   },
+   "alts": [
+    {
+     "es": "Ella [[chambea]] de día y estudia de noche.",
+     "de": "Sie [[arbeitet]] tagsüber und studiert abends."
+    },
+    {
+     "es": "¡A [[chambear]], que hay mucho que hacer!",
+     "de": "An die [[Arbeit]], es gibt viel zu tun!"
+    }
+   ],
+   "note": "chambear = arbeiten (umgangssprachlich). Chambrear (von chambre) = tratschen.",
+   "mc": {
+    "de_es": {
+     "correct": "chambear",
+     "near": "chambrear",
+     "wrong": "chamuscar",
+     "wrong2": "chamuscado"
+    },
+    "es_de": {
+     "correct": "arbeiten",
+     "near": "klatschen",
+     "wrong": "ansengen",
+     "wrong2": "angesengt"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "la pupusa revuelta",
+   "meaning": "Pupusa mit gemischter Füllung",
+   "id": "c-la-pupusa-revuelta",
+   "tags": [
+    "caliche",
+    "essen"
+   ],
+   "anchor": {
+    "es": "Deme tres pupusas [[revueltas]] y una de frijol con queso.",
+    "de": "Geben Sie mir drei [[gemischte]] Pupusas und eine mit Bohnen und Käse."
+   },
+   "alts": [
+    {
+     "es": "La [[revuelta]] lleva chicharrón, frijol y queso.",
+     "de": "Die [[Gemischte]] hat Chicharrón, Bohnen und Käse."
+    },
+    {
+     "es": "Mis favoritas son las [[revueltas]] con loroco.",
+     "de": "Meine Lieblings sind die [[gemischten]] mit Loroco."
+    }
+   ],
+   "note": "pupusa revuelta = mit Chicharrón (gehacktem Schweinefleisch), Bohnen und Käse. Andere: de queso, frijol con queso, queso con loroco, de ayote. In El Salvador isst man sie mit den Fingern!",
+   "mc": {
+    "de_es": {
+     "correct": "revueltas",
+     "near": "revueltos",
+     "wrong": "resueltas",
+     "wrong2": "resueltos"
+    },
+    "es_de": {
+     "correct": "gemischte",
+     "near": "Rühreier",
+     "wrong": "entschlossene",
+     "wrong2": "gelöste"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "el curtido",
+   "meaning": "eingelegter Krautsalat",
+   "id": "c-el-curtido",
+   "tags": [
+    "caliche",
+    "essen"
+   ],
+   "anchor": {
+    "es": "Las pupusas sin [[curtido]] no son pupusas.",
+    "de": "Pupusas ohne [[Curtido]] sind keine Pupusas."
+   },
+   "alts": [
+    {
+     "es": "¿Me pone más [[curtido]] y salsa, por favor?",
+     "de": "Geben Sie mir bitte mehr [[Curtido]] und Tomatensoße?"
+    },
+    {
+     "es": "El [[curtido]] lleva repollo, zanahoria y orégano.",
+     "de": "Der [[Curtido]] hat Weißkohl, Karotte und Oregano."
+    }
+   ],
+   "note": "curtido = leicht fermentierter Krautsalat mit Essig, Karotte, Zwiebel, Oregano und Chili. Gehört zu jeder Pupusa, zusammen mit der dünnen Tomatensoße.",
+   "mc": {
+    "de_es": {
+     "correct": "curtido",
+     "near": "cortado",
+     "wrong": "cuidado",
+     "wrong2": "cuidada"
+    },
+    "es_de": {
+     "correct": "eingelegter Krautsalat",
+     "near": "geschnitten",
+     "wrong": "Vorsicht",
+     "wrong2": "gepflegt"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "el loroco",
+   "meaning": "Loroco (essbare Blüte)",
+   "id": "c-el-loroco",
+   "tags": [
+    "caliche",
+    "essen"
+   ],
+   "anchor": {
+    "es": "Una pupusa de queso con [[loroco]], por favor.",
+    "de": "Eine Pupusa mit Käse und [[Loroco]], bitte."
+   },
+   "alts": [
+    {
+     "es": "El [[loroco]] tiene un sabor muy especial.",
+     "de": "[[Loroco]] hat einen ganz besonderen Geschmack."
+    },
+    {
+     "es": "En invierno hay más [[loroco]] en el mercado.",
+     "de": "In der Regenzeit gibt es mehr [[Loroco]] auf dem Markt."
+    }
+   ],
+   "note": "loroco = Blütenknospen einer Kletterpflanze, typisch für El Salvador und Guatemala. Würzig-grün, klassisch mit Käse.",
+   "mc": {
+    "de_es": {
+     "correct": "loroco",
+     "near": "loro",
+     "wrong": "locro",
+     "wrong2": "loco"
+    },
+    "es_de": {
+     "correct": "Loroco-Blüte",
+     "near": "Papagei",
+     "wrong": "Eintopf",
+     "wrong2": "verrückt"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "la minuta",
+   "meaning": "Raspeleis mit Sirup",
+   "id": "c-la-minuta",
+   "tags": [
+    "caliche",
+    "essen"
+   ],
+   "anchor": {
+    "es": "Con este calor se me antoja una [[minuta]] de tamarindo.",
+    "de": "Bei dieser Hitze hätte ich Lust auf ein Tamarinden-[[Raspeleis]]."
+   },
+   "alts": [
+    {
+     "es": "El señor de las [[minutas]] pasa a las tres.",
+     "de": "Der [[Raspeleis]]-Mann kommt um drei vorbei."
+    },
+    {
+     "es": "¿Una [[minuta]] con leche condensada?",
+     "de": "Ein [[Raspeleis]] mit Kondensmilch?"
+    }
+   ],
+   "note": "minuta = geraspeltes Eis mit Fruchtsirup (Tamarinde, Erdbeere…), oft mit Kondensmilch. Klassiker an heißen Tagen.",
+   "mc": {
+    "de_es": {
+     "correct": "minuta",
+     "near": "minuto",
+     "wrong": "menudo",
+     "wrong2": "menuda"
+    },
+    "es_de": {
+     "correct": "Raspeleis",
+     "near": "Minute",
+     "wrong": "Kutteln",
+     "wrong2": "winzig"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "las riguas",
+   "meaning": "Maiskuchen aus frischem Mais",
+   "id": "c-las-riguas",
+   "tags": [
+    "caliche",
+    "essen"
+   ],
+   "anchor": {
+    "es": "En agosto hay [[riguas]] en todas partes.",
+    "de": "Im August gibt es überall [[Riguas]]."
+   },
+   "alts": [
+    {
+     "es": "Las [[riguas]] se hacen con elote tierno.",
+     "de": "[[Riguas]] macht man aus jungem Mais."
+    },
+    {
+     "es": "Una [[rigua]] con crema y café, ¡qué rico!",
+     "de": "Eine [[Rigua]] mit Sahne und Kaffee, wie lecker!"
+    }
+   ],
+   "note": "rigua = süßlicher Fladen aus frischem Mais (elote), auf Bananenblatt gebacken. Saison: Maisernte (Juli–Sept.).",
+   "mc": {
+    "de_es": {
+     "correct": "riguas",
+     "near": "rigas",
+     "wrong": "tamales",
+     "wrong2": "tamalitos"
+    },
+    "es_de": {
+     "correct": "Maiskuchen",
+     "near": "Riegel",
+     "wrong": "Tamales",
+     "wrong2": "kleine Tamales"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "el atol de elote",
+   "meaning": "süßer Maistrunk",
+   "id": "c-el-atol-de-elote",
+   "tags": [
+    "caliche",
+    "essen"
+   ],
+   "anchor": {
+    "es": "En las fiestas de agosto siempre hay [[atol]] de elote.",
+    "de": "Bei den Augustfesten gibt es immer [[Atol]] aus jungem Mais."
+   },
+   "alts": [
+    {
+     "es": "¿Quiere un [[atol]] calientito?",
+     "de": "Möchten Sie einen warmen [[Atol]]?"
+    },
+    {
+     "es": "El [[atol]] shuco es negro y se toma en guacal.",
+     "de": "Der [[Atol]] shuco ist dunkel und wird aus einer Kalebassenschale getrunken."
+    }
+   ],
+   "note": "atol = dickflüssiges, warmes Maisgetränk (in Mexiko „atole“). Atol shuco = dunkler, säuerlicher Atol mit Bohnen. Guacal = Schale aus Kalebasse.",
+   "mc": {
+    "de_es": {
+     "correct": "atol",
+     "near": "atole",
+     "wrong": "arroz",
+     "wrong2": "arroces"
+    },
+    "es_de": {
+     "correct": "Maistrunk",
+     "near": "Maistrunk (Mexiko)",
+     "wrong": "Reis",
+     "wrong2": "Reissorten"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "shuco",
+   "meaning": "schmutzig / dunkel (Atol)",
+   "id": "c-shuco",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "Lávate las manos, las tienes bien [[shucas]].",
+    "de": "Wasch dir die Hände, sie sind ganz [[dreckig]]."
+   },
+   "alts": [
+    {
+     "es": "El [[atol shuco]] se toma de mañana.",
+     "de": "Den [[Atol shuco]] trinkt man morgens."
+    },
+    {
+     "es": "Esa calle está [[shuca]] después de la feria.",
+     "de": "Die Straße ist nach dem Fest [[dreckig]]."
+    }
+   ],
+   "note": "shuco/a (auch chuco) = schmutzig, dreckig; bei Atol shuco = dunkel/fermentiert. Umgangssprachlich, harmlos.",
+   "mc": {
+    "de_es": {
+     "correct": "shucas",
+     "near": "secas",
+     "wrong": "chulas",
+     "wrong2": "chulos"
+    },
+    "es_de": {
+     "correct": "dreckig",
+     "near": "trocken",
+     "wrong": "hübsch",
+     "wrong2": "niedlich"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "el casamiento",
+   "meaning": "Reis mit Bohnen",
+   "id": "c-el-casamiento",
+   "tags": [
+    "caliche",
+    "essen"
+   ],
+   "anchor": {
+    "es": "De desayuno: huevos, plátano frito y [[casamiento]].",
+    "de": "Zum Frühstück: Eier, gebratene Kochbanane und [[Reis mit Bohnen]]."
+   },
+   "alts": [
+    {
+     "es": "El [[casamiento]] se hace con arroz y frijoles del día anterior.",
+     "de": "[[Casamiento]] macht man aus Reis und Bohnen vom Vortag."
+    },
+    {
+     "es": "Me encanta el [[casamiento]] con crema.",
+     "de": "Ich liebe [[Casamiento]] mit Sahne."
+    }
+   ],
+   "note": "casamiento = gebratene Mischung aus Reis und schwarzen/roten Bohnen („Hochzeit“ von Reis und Bohne). Normal auch „Hochzeit“.",
+   "mc": {
+    "de_es": {
+     "correct": "casamiento",
+     "near": "casamentero",
+     "wrong": "cumplimiento",
+     "wrong2": "cumplido"
+    },
+    "es_de": {
+     "correct": "Reis mit Bohnen",
+     "near": "Heiratsvermittler",
+     "wrong": "Erfüllung",
+     "wrong2": "Kompliment"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "el chompipe",
+   "meaning": "der Truthahn",
+   "id": "c-el-chompipe",
+   "tags": [
+    "caliche",
+    "essen"
+   ],
+   "anchor": {
+    "es": "En Navidad hacemos pan con [[chompipe]].",
+    "de": "An Weihnachten machen wir Brot mit [[Truthahn]]."
+   },
+   "alts": [
+    {
+     "es": "La vecina cría [[chompipes]] en el patio.",
+     "de": "Die Nachbarin züchtet [[Truthähne]] im Hof."
+    },
+    {
+     "es": "El [[chompipe]] está carísimo en diciembre.",
+     "de": "Der [[Truthahn]] ist im Dezember sehr teuer."
+    }
+   ],
+   "note": "chompipe (auch chumpe) = Truthahn (Mittelamerika). „Pan con chompipe“ = salvadorianisches Truthahn-Sandwich mit Soße, typisch zu Weihnachten.",
+   "mc": {
+    "de_es": {
+     "correct": "chompipe",
+     "near": "chumpe",
+     "wrong": "chimpancé",
+     "wrong2": "chimpancés"
+    },
+    "es_de": {
+     "correct": "Truthahn",
+     "near": "Truthahn (kurz)",
+     "wrong": "Schimpanse",
+     "wrong2": "Schimpansen"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "el tunco",
+   "meaning": "das Schwein",
+   "id": "c-el-tunco",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "El vecino mató un [[tunco]] para la fiesta.",
+    "de": "Der Nachbar hat ein [[Schwein]] für das Fest geschlachtet."
+   },
+   "alts": [
+    {
+     "es": "¿Vamos a la playa El [[Tunco]] el domingo?",
+     "de": "Fahren wir am Sonntag zum Strand El [[Tunco]]?"
+    },
+    {
+     "es": "Comí como [[tunco]].",
+     "de": "Ich habe gegessen wie ein [[Schwein]] (viel)."
+    }
+   ],
+   "note": "tunco = Schwein (El Salvador, Honduras). Der Surfstrand El Tunco hat den Namen von einem Felsen, der wie ein Schwein aussieht.",
+   "mc": {
+    "de_es": {
+     "correct": "tunco",
+     "near": "tuno",
+     "wrong": "zope",
+     "wrong2": "zopilote"
+    },
+    "es_de": {
+     "correct": "Schwein",
+     "near": "Kaktusfeige",
+     "wrong": "Geier",
+     "wrong2": "Truthahngeier"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "el zope",
+   "meaning": "der Geier",
+   "id": "c-el-zope",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "Hay un montón de [[zopes]] sobre el basurero.",
+    "de": "Über der Müllkippe sind ein Haufen [[Geier]]."
+   },
+   "alts": [
+    {
+     "es": "Los [[zopes]] vuelan en círculos.",
+     "de": "Die [[Geier]] fliegen im Kreis."
+    },
+    {
+     "es": "Están como [[zopes]] esperando que sobre comida.",
+     "de": "Sie warten wie die [[Geier]], dass Essen übrig bleibt."
+    }
+   ],
+   "note": "zope / zopilote = Rabengeier. „Como zope“ = gierig, lauernd.",
+   "mc": {
+    "de_es": {
+     "correct": "zopes",
+     "near": "sopas",
+     "wrong": "tuncos",
+     "wrong2": "tuncas"
+    },
+    "es_de": {
+     "correct": "Geier",
+     "near": "Suppen",
+     "wrong": "Schweine",
+     "wrong2": "Säue"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "la piscucha",
+   "meaning": "der Drachen (Spielzeug)",
+   "id": "c-la-piscucha",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "En octubre los cipotes vuelan [[piscuchas]].",
+    "de": "Im Oktober lassen die Kinder [[Drachen]] steigen."
+   },
+   "alts": [
+    {
+     "es": "Hicimos una [[piscucha]] con papel de china.",
+     "de": "Wir haben einen [[Drachen]] aus Seidenpapier gebastelt."
+    },
+    {
+     "es": "Se enredó la [[piscucha]] en el cable de luz.",
+     "de": "Der [[Drachen]] hat sich in der Stromleitung verfangen."
+    }
+   ],
+   "note": "piscucha = Papierdrachen (SV, Honduras). Standardspanisch: cometa / papalote (Mexiko). Saison: windige Monate Oktober/November.",
+   "mc": {
+    "de_es": {
+     "correct": "piscuchas",
+     "near": "pizcas",
+     "wrong": "pelotas",
+     "wrong2": "pelotitas"
+    },
+    "es_de": {
+     "correct": "Drachen",
+     "near": "Prisen",
+     "wrong": "Bälle",
+     "wrong2": "Bällchen"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "la chumpa",
+   "meaning": "die Jacke",
+   "id": "c-la-chumpa",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "Lleva una [[chumpa]], en la noche hace frío en Comasagua.",
+    "de": "Nimm eine [[Jacke]] mit, nachts ist es kalt in Comasagua."
+   },
+   "alts": [
+    {
+     "es": "Se me olvidó la [[chumpa]] en el carro.",
+     "de": "Ich habe die [[Jacke]] im Auto vergessen."
+    },
+    {
+     "es": "Esa [[chumpa]] te queda bien chiva.",
+     "de": "Die [[Jacke]] steht dir echt super."
+    }
+   ],
+   "note": "chumpa = Jacke (El Salvador, Guatemala). Standard: chaqueta.",
+   "mc": {
+    "de_es": {
+     "correct": "chumpa",
+     "near": "chompa",
+     "wrong": "chancla",
+     "wrong2": "chanclas"
+    },
+    "es_de": {
+     "correct": "Jacke",
+     "near": "Pulli (Andenländer)",
+     "wrong": "Badelatsche",
+     "wrong2": "Badelatschen"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "los caites",
+   "meaning": "die Sandalen",
+   "id": "c-los-caites",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "Para ir al río me pongo los [[caites]].",
+    "de": "Um zum Fluss zu gehen, ziehe ich die [[Sandalen]] an."
+   },
+   "alts": [
+    {
+     "es": "Mi abuelo siempre andaba en [[caites]].",
+     "de": "Mein Opa lief immer in [[Ledersandalen]] herum."
+    },
+    {
+     "es": "Se me rompió un [[caite]].",
+     "de": "Mir ist eine [[Sandale]] kaputtgegangen."
+    }
+   ],
+   "note": "caites = einfache (Leder-)Sandalen (Mittelamerika, vom Nahuatl). Badelatschen: chancletas / chancletas de hule.",
+   "mc": {
+    "de_es": {
+     "correct": "caites",
+     "near": "caitos",
+     "wrong": "cuentos",
+     "wrong2": "cuentitos"
+    },
+    "es_de": {
+     "correct": "Sandalen",
+     "near": "Sandälchen",
+     "wrong": "Geschichten",
+     "wrong2": "Geschichtchen"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "de choto",
+   "meaning": "gratis, umsonst",
+   "id": "c-de-choto",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "Me dieron el pan [[de choto]] por ser clienta.",
+    "de": "Sie haben mir das Brot [[gratis]] gegeben, weil ich Kundin bin."
+   },
+   "alts": [
+    {
+     "es": "Entramos [[de choto]] al concierto.",
+     "de": "Wir sind [[umsonst]] ins Konzert gekommen."
+    },
+    {
+     "es": "Nada es [[de choto]] en esta vida.",
+     "de": "Nichts ist [[umsonst]] im Leben."
+    }
+   ],
+   "note": "de choto = gratis, umsonst (salvadorianisch, umgangssprachlich).",
+   "mc": {
+    "de_es": {
+     "correct": "de choto",
+     "near": "de chiste",
+     "wrong": "de gana",
+     "wrong2": "de ganas"
+    },
+    "es_de": {
+     "correct": "gratis",
+     "near": "zum Spaß",
+     "wrong": "aus Lust",
+     "wrong2": "mit Lust"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "la pacha",
+   "meaning": "die Babyflasche",
+   "id": "c-la-pacha",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "El bebé no se duerme sin su [[pacha]].",
+    "de": "Das Baby schläft nicht ohne seine [[Flasche]] ein."
+   },
+   "alts": [
+    {
+     "es": "Lava bien la [[pacha]] con agua hervida.",
+     "de": "Wasch die [[Babyflasche]] gut mit abgekochtem Wasser."
+    },
+    {
+     "es": "Se tomó una [[pachita]] de guaro.",
+     "de": "Er hat ein [[Fläschchen]] Schnaps getrunken."
+    }
+   ],
+   "note": "pacha = Babyflasche (Mittelamerika). Pachita = kleine flache Schnapsflasche.",
+   "mc": {
+    "de_es": {
+     "correct": "pacha",
+     "near": "pancha",
+     "wrong": "pacho",
+     "wrong2": "pancho"
+    },
+    "es_de": {
+     "correct": "Babyflasche",
+     "near": "Name (Francisca)",
+     "wrong": "Name (Francisco)",
+     "wrong2": "Hotdog"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "el guaro",
+   "meaning": "der Schnaps",
+   "id": "c-el-guaro",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "En las fiestas del pueblo corre el [[guaro]].",
+    "de": "Bei den Dorffesten fließt der [[Schnaps]]."
+   },
+   "alts": [
+    {
+     "es": "Ese señor huele a [[guaro]].",
+     "de": "Der Herr riecht nach [[Schnaps]]."
+    },
+    {
+     "es": "No toma [[guaro]], solo café.",
+     "de": "Er trinkt keinen [[Schnaps]], nur Kaffee."
+    }
+   ],
+   "note": "guaro = Zuckerrohrschnaps, allgemein harter Alkohol (Mittelamerika). Umgangssprachlich.",
+   "mc": {
+    "de_es": {
+     "correct": "guaro",
+     "near": "guaso",
+     "wrong": "agua",
+     "wrong2": "aguas"
+    },
+    "es_de": {
+     "correct": "Schnaps",
+     "near": "Bauer (Chile)",
+     "wrong": "Wasser",
+     "wrong2": "Gewässer"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "bolo",
+   "meaning": "betrunken",
+   "id": "c-bolo",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "El vecino llegó bien [[bolo]] anoche.",
+    "de": "Der Nachbar kam gestern Nacht ganz [[betrunken]] an."
+   },
+   "alts": [
+    {
+     "es": "No le hagas caso, está [[bolo]].",
+     "de": "Hör nicht auf ihn, er ist [[besoffen]]."
+    },
+    {
+     "es": "Había unos [[bolitos]] en el parque.",
+     "de": "Im Park waren ein paar [[Betrunkene]]."
+    }
+   ],
+   "note": "bolo/bola = betrunken (El Salvador, Guatemala). Umgangssprachlich. Neutral: borracho.",
+   "mc": {
+    "de_es": {
+     "correct": "bolo",
+     "near": "bola",
+     "wrong": "bello",
+     "wrong2": "bella"
+    },
+    "es_de": {
+     "correct": "betrunken",
+     "near": "Kugel",
+     "wrong": "schön",
+     "wrong2": "schöne"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "andar de goma",
+   "meaning": "verkatert sein",
+   "id": "c-andar-de-goma",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "Hoy no puedo trabajar, ando [[de goma]].",
+    "de": "Heute kann ich nicht arbeiten, ich bin [[verkatert]]."
+   },
+   "alts": [
+    {
+     "es": "Después de la boda todos andaban [[de goma]].",
+     "de": "Nach der Hochzeit waren alle [[verkatert]]."
+    },
+    {
+     "es": "Para la [[goma]] lo mejor es una sopa de res.",
+     "de": "Gegen den [[Kater]] ist eine Rindfleischsuppe das Beste."
+    }
+   ],
+   "note": "la goma = der Kater (Mittelamerika). Mexiko: „la cruda“. „Andar de gorra“ = schnorren (Spanien „de gorra“ = umsonst).",
+   "mc": {
+    "de_es": {
+     "correct": "de goma",
+     "near": "de gorra",
+     "wrong": "de gala",
+     "wrong2": "de galas"
+    },
+    "es_de": {
+     "correct": "verkatert",
+     "near": "umsonst",
+     "wrong": "festlich",
+     "wrong2": "in Festkleidung"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "chiche",
+   "meaning": "einfach, leicht",
+   "id": "c-chiche",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "Ese examen estuvo [[chiche]].",
+    "de": "Die Prüfung war [[leicht]]."
+   },
+   "alts": [
+    {
+     "es": "Hacer pupusas parece [[chiche]], pero no lo es.",
+     "de": "Pupusas machen sieht [[einfach]] aus, ist es aber nicht."
+    },
+    {
+     "es": "¡Está [[chiche]]! Yo te enseño.",
+     "de": "Das ist [[ganz einfach]]! Ich zeig's dir."
+    }
+   ],
+   "note": "chiche = leicht, einfach (El Salvador). Gegenteil: „yuca“ = schwierig. Achtung: in anderen Ländern (z.B. Guatemala, Mexiko) kann „chiche“ Brust bedeuten – außerhalb SV vorsichtig.",
+   "mc": {
+    "de_es": {
+     "correct": "chiche",
+     "near": "chicle",
+     "wrong": "yuca",
+     "wrong2": "yucas"
+    },
+    "es_de": {
+     "correct": "einfach",
+     "near": "Kaugummi",
+     "wrong": "schwer",
+     "wrong2": "Yucas"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "yuca",
+   "meaning": "schwierig",
+   "id": "c-yuca",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "Conjugar los verbos irregulares está [[yuca]].",
+    "de": "Die unregelmäßigen Verben zu konjugieren ist [[schwierig]]."
+   },
+   "alts": [
+    {
+     "es": "Conseguir puesto en el mercado está bien [[yuca]].",
+     "de": "Einen Stand auf dem Markt zu bekommen ist ganz schön [[schwer]]."
+    },
+    {
+     "es": "¡Qué [[yuca]] está este crucigrama!",
+     "de": "Wie [[schwierig]] dieses Kreuzworträtsel ist!"
+    }
+   ],
+   "note": "yuca = schwierig (salvadorianisch), wörtlich Maniok. „Está yuca“ = das ist hart. Gegenteil: chiche.",
+   "mc": {
+    "de_es": {
+     "correct": "yuca",
+     "near": "yuco",
+     "wrong": "chiche",
+     "wrong2": "chiches"
+    },
+    "es_de": {
+     "correct": "schwierig",
+     "near": "Maniokwurzel",
+     "wrong": "einfach",
+     "wrong2": "einfache"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "chirís",
+   "meaning": "kleines Kind",
+   "id": "c-chiris",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "Ese [[chirís]] ya quiere ayudar en el puesto.",
+    "de": "Der [[Knirps]] will schon am Stand helfen."
+   },
+   "alts": [
+    {
+     "es": "Cuando era [[chirís]], me daba miedo el mar.",
+     "de": "Als ich [[klein]] war, hatte ich Angst vor dem Meer."
+    },
+    {
+     "es": "Desde [[chirís]] le gustaba cocinar.",
+     "de": "Schon als [[Knirps]] kochte er gern."
+    }
+   ],
+   "note": "chirís = kleines Kind (SV, Honduras), liebevoll. Für Ältere: cipote/cipota.",
+   "mc": {
+    "de_es": {
+     "correct": "chirís",
+     "near": "chirrido",
+     "wrong": "cipote",
+     "wrong2": "cipota"
+    },
+    "es_de": {
+     "correct": "Knirps",
+     "near": "Quietschen",
+     "wrong": "Junge",
+     "wrong2": "Mädchen"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "colocho",
+   "meaning": "lockig",
+   "id": "c-colocho",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "Mi hija tiene el pelo bien [[colocho]].",
+    "de": "Meine Tochter hat ganz [[lockiges]] Haar."
+   },
+   "alts": [
+    {
+     "es": "¿Quién es la [[colocha]] que vende flores?",
+     "de": "Wer ist die [[Lockige]], die Blumen verkauft?"
+    },
+    {
+     "es": "Con la humedad se me pone el pelo [[colocho]].",
+     "de": "Bei der Feuchtigkeit werden meine Haare [[lockig]]."
+    }
+   ],
+   "note": "colocho/a = lockig, Lockenkopf (Mittelamerika). Auch Spitzname. „Colochos“ = Locken / Hobelspäne.",
+   "mc": {
+    "de_es": {
+     "correct": "colocho",
+     "near": "colocha",
+     "wrong": "colchón",
+     "wrong2": "colchones"
+    },
+    "es_de": {
+     "correct": "lockig",
+     "near": "Lockige",
+     "wrong": "Matratze",
+     "wrong2": "Matratzen"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "me chimé",
+   "meaning": "ich habe mich aufgeschürft",
+   "id": "c-me-chime",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "[[Me chimé]] la rodilla cuando me caí de la moto.",
+    "de": "Ich [[habe mir]] das Knie [[aufgeschürft]], als ich vom Motorrad fiel."
+   },
+   "alts": [
+    {
+     "es": "El cipote anda todo [[chimado]].",
+     "de": "Der Junge ist ganz [[aufgeschürft]]."
+    },
+    {
+     "es": "Ponle alcohol a esa [[chimadura]].",
+     "de": "Tu Alkohol auf die [[Schürfwunde]]."
+    }
+   ],
+   "note": "chimarse = sich aufschürfen; chimadura = Schürfwunde (salvadorianisch).",
+   "mc": {
+    "de_es": {
+     "correct": "me chimé",
+     "near": "me chimó",
+     "wrong": "me quemé",
+     "wrong2": "me quemó"
+    },
+    "es_de": {
+     "correct": "habe mich aufgeschürft",
+     "near": "hat mich aufgeschürft",
+     "wrong": "habe mich verbrannt",
+     "wrong2": "hat mich verbrannt"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "chulón",
+   "meaning": "nackt",
+   "id": "c-chulon",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "El niño salió [[chulón]] corriendo al patio.",
+    "de": "Der Junge rannte [[nackt]] in den Hof."
+   },
+   "alts": [
+    {
+     "es": "No andes [[chulón]], ponte una camisa.",
+     "de": "Lauf nicht [[nackt]] herum, zieh dir ein Hemd an."
+    },
+    {
+     "es": "Los cipotes se bañaban [[chulones]] en el río.",
+     "de": "Die Kinder badeten [[nackt]] im Fluss."
+    }
+   ],
+   "note": "chulón/chulona = nackt (salvadorianisch, umgangssprachlich, eher scherzhaft). Pelón = kahl, glatzköpfig.",
+   "mc": {
+    "de_es": {
+     "correct": "chulón",
+     "near": "chulo",
+     "wrong": "pelón",
+     "wrong2": "pelona"
+    },
+    "es_de": {
+     "correct": "nackt",
+     "near": "hübsch",
+     "wrong": "glatzköpfig",
+     "wrong2": "Glatzköpfige"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "¡nombre!",
+   "meaning": "ach was! / nein!",
+   "id": "c-nombre",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "–¿Te molesta? –¡[[Nombre]], para nada!",
+    "de": "–Stört es dich? –[[Ach was]], überhaupt nicht!"
+   },
+   "alts": [
+    {
+     "es": "¡[[Nombre]], eso es carísimo!",
+     "de": "[[Nee]], das ist viel zu teuer!"
+    },
+    {
+     "es": "¡[[Nombre]], qué va!",
+     "de": "[[Ach was]], von wegen!"
+    }
+   ],
+   "note": "„¡Nombre!“ = zusammengezogen aus „no, hombre“ – ach was, nee. Sehr salvadorianisch, freundlich.",
+   "mc": {
+    "de_es": {
+     "correct": "nombre",
+     "near": "nombré",
+     "wrong": "hombre",
+     "wrong2": "hombres"
+    },
+    "es_de": {
+     "correct": "ach was",
+     "near": "ich nannte",
+     "wrong": "Mensch",
+     "wrong2": "Männer"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "¡simón!",
+   "meaning": "klar! / jawohl!",
+   "id": "c-simon",
+   "tags": [
+    "latam",
+    "jugendlich"
+   ],
+   "anchor": {
+    "es": "–¿Vamos a la playa? –¡[[Simón]]!",
+    "de": "–Fahren wir an den Strand? –[[Klar]]!"
+   },
+   "alts": [
+    {
+     "es": "[[Simón]], ya te escuché.",
+     "de": "[[Jaja]], ich hab dich schon gehört."
+    },
+    {
+     "es": "–¿Te gustó? –¡[[Simón]], estuvo chivo!",
+     "de": "–Hat's dir gefallen? –[[Klar]], war super!"
+    }
+   ],
+   "note": "simón = ja (Slang, Mexiko und El Salvador), eher jugendlich/locker. Gegenteil scherzhaft: „nel“.",
+   "mc": {
+    "de_es": {
+     "correct": "simón",
+     "near": "Simona",
+     "wrong": "sí señor",
+     "wrong2": "sí señora"
+    },
+    "es_de": {
+     "correct": "klar",
+     "near": "Simona",
+     "wrong": "jawohl, mein Herr",
+     "wrong2": "jawohl, meine Dame"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "¡cabal!",
+   "meaning": "genau!",
+   "id": "c-cabal",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "–¿Son tres dólares? –¡[[Cabal]]!",
+    "de": "–Sind es drei Dollar? –[[Genau]]!"
+   },
+   "alts": [
+    {
+     "es": "[[Cabal]], eso es lo que yo decía.",
+     "de": "[[Genau]], das sag ich ja."
+    },
+    {
+     "es": "Llegó [[cabal]] a las ocho.",
+     "de": "Er kam [[pünktlich]] um acht."
+    }
+   ],
+   "note": "cabal = genau, exakt (sehr gebräuchlich in El Salvador). Auch: „está cabal“ = es stimmt (Betrag).",
+   "mc": {
+    "de_es": {
+     "correct": "cabal",
+     "near": "caballo",
+     "wrong": "canal",
+     "wrong2": "canales"
+    },
+    "es_de": {
+     "correct": "genau",
+     "near": "Pferd",
+     "wrong": "Kanal",
+     "wrong2": "Kanäle"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "fíjese que",
+   "meaning": "stellen Sie sich vor / wissen Sie",
+   "id": "c-fijese-que",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "[[Fíjese que]] hoy no hice pan de banano, se me acabaron.",
+    "de": "[[Wissen Sie]], heute habe ich kein Bananenbrot gemacht, sie sind mir ausgegangen."
+   },
+   "alts": [
+    {
+     "es": "[[Fíjate que]] me encontré a tu mamá en el mercado.",
+     "de": "[[Stell dir vor]], ich habe deine Mama auf dem Markt getroffen."
+    },
+    {
+     "es": "[[Fíjese que]] no tengo cambio, ¿le debo?",
+     "de": "[[Wissen Sie]], ich habe kein Kleingeld, darf ich es schuldig bleiben?"
+    }
+   ],
+   "note": "„Fíjese que…“ leitet in Mittelamerika eine Erklärung oder schlechte Nachricht höflich ein. Sehr nützlich!",
+   "mc": {
+    "de_es": {
+     "correct": "fíjese que",
+     "near": "fíjate que",
+     "wrong": "mírese que",
+     "wrong2": "mírate que"
+    },
+    "es_de": {
+     "correct": "stellen Sie sich vor",
+     "near": "stell dir vor",
+     "wrong": "sehen Sie sich an",
+     "wrong2": "sieh dich an"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "primero Dios",
+   "meaning": "so Gott will",
+   "id": "c-primero-dios",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "Mañana, [[primero Dios]], abro el puesto temprano.",
+    "de": "Morgen mache ich, [[so Gott will]], den Stand früh auf."
+   },
+   "alts": [
+    {
+     "es": "–¿Nos vemos el sábado? –[[Primero Dios]].",
+     "de": "–Sehen wir uns Samstag? –[[So Gott will]]."
+    },
+    {
+     "es": "[[Primero Dios]] que todo salga bien.",
+     "de": "[[Hoffentlich]] geht alles gut."
+    }
+   ],
+   "note": "primero Dios = so Gott will (Mittelamerika). Wird ständig bei Plänen angehängt, auch von wenig religiösen Leuten. Ähnlich: si Dios quiere.",
+   "mc": {
+    "de_es": {
+     "correct": "primero Dios",
+     "near": "primer Dios",
+     "wrong": "por Dios",
+     "wrong2": "para Dios"
+    },
+    "es_de": {
+     "correct": "so Gott will",
+     "near": "erster Gott",
+     "wrong": "um Gottes willen",
+     "wrong2": "für Gott"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "con mucho gusto",
+   "meaning": "gern geschehen",
+   "id": "c-con-mucho-gusto",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "–Gracias por el pastel. –[[Con mucho gusto]].",
+    "de": "–Danke für den Kuchen. –[[Gern geschehen]]."
+   },
+   "alts": [
+    {
+     "es": "[[Con mucho gusto]] le ayudo.",
+     "de": "[[Sehr gern]] helfe ich Ihnen."
+    },
+    {
+     "es": "–Mucho gusto. –[[Con mucho gusto]].",
+     "de": "–Freut mich. –[[Ganz meinerseits]]."
+    }
+   ],
+   "note": "In El Salvador ist „con mucho gusto“ (oder nur „con gusto“) die übliche Antwort auf „gracias“ – häufiger als „de nada“.",
+   "mc": {
+    "de_es": {
+     "correct": "con mucho gusto",
+     "near": "con mucho gasto",
+     "wrong": "con mucha gente",
+     "wrong2": "con mucho gente"
+    },
+    "es_de": {
+     "correct": "gern geschehen",
+     "near": "mit vielen Ausgaben",
+     "wrong": "mit vielen Leuten",
+     "wrong2": "mit viel Leute"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "que le vaya bien",
+   "meaning": "alles Gute (Abschied)",
+   "id": "c-que-le-vaya-bien",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "Aquí tiene su vuelto, [[que le vaya bien]].",
+    "de": "Hier ist Ihr Wechselgeld, [[alles Gute]]."
+   },
+   "alts": [
+    {
+     "es": "Gracias, [[que le vaya bien]].",
+     "de": "Danke, [[machen Sie's gut]]."
+    },
+    {
+     "es": "[[Que te vaya bien]] en el examen.",
+     "de": "[[Viel Glück]] bei der Prüfung."
+    }
+   ],
+   "note": "Standard-Verabschiedung im Laden. Subjuntivo nach „que“. Antwort: „Igualmente“ oder „Gracias, a usted también“.",
+   "mc": {
+    "de_es": {
+     "correct": "que le vaya bien",
+     "near": "que le va bien",
+     "wrong": "que le vaya bueno",
+     "wrong2": "que lo vea bien"
+    },
+    "es_de": {
+     "correct": "alles Gute",
+     "near": "es geht Ihnen gut",
+     "wrong": "alles Gutes",
+     "wrong2": "dass ich Sie gut sehe"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "ya mero",
+   "meaning": "gleich / fast",
+   "id": "c-ya-mero",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "[[Ya mero]] está listo el pan.",
+    "de": "Das Brot ist [[gleich]] fertig."
+   },
+   "alts": [
+    {
+     "es": "[[Ya mero]] me caigo con esa piedra.",
+     "de": "[[Fast]] wäre ich über den Stein gefallen."
+    },
+    {
+     "es": "[[Ya merito]] llegamos.",
+     "de": "Wir sind [[gleich]] da."
+    }
+   ],
+   "note": "ya mero / ya merito = gleich, fast (Mexiko, Mittelamerika). Wie bei „ahorita“: kann dauern 😉.",
+   "mc": {
+    "de_es": {
+     "correct": "ya mero",
+     "near": "ya merito",
+     "wrong": "ya mismo",
+     "wrong2": "ya misma"
+    },
+    "es_de": {
+     "correct": "gleich",
+     "near": "gleich gleich",
+     "wrong": "sofort",
+     "wrong2": "sofort (falsch)"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "ni modo",
+   "meaning": "da kann man nichts machen",
+   "id": "c-ni-modo",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "Se acabó el pan, [[ni modo]], mañana hago más.",
+    "de": "Das Brot ist aus, [[da kann man nichts machen]], morgen mache ich mehr."
+   },
+   "alts": [
+    {
+     "es": "Llovió y no vino nadie, [[ni modo]].",
+     "de": "Es hat geregnet und keiner kam, [[was soll's]]."
+    },
+    {
+     "es": "[[Ni modo]], hay que esperar el siguiente bus.",
+     "de": "[[Nichts zu machen]], wir müssen auf den nächsten Bus warten."
+    }
+   ],
+   "note": "ni modo = schade, was soll's, nichts zu machen (Mexiko, Mittelamerika). Gelassene Resignation.",
+   "mc": {
+    "de_es": {
+     "correct": "ni modo",
+     "near": "ni moda",
+     "wrong": "ni mono",
+     "wrong2": "ni mona"
+    },
+    "es_de": {
+     "correct": "da kann man nichts machen",
+     "near": "nicht mal Mode",
+     "wrong": "nicht mal ein Affe",
+     "wrong2": "nicht mal eine Äffin"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "¡qué chulo!",
+   "meaning": "wie hübsch!",
+   "id": "c-que-chulo",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "¡[[Qué chulo]] te quedó el pastel!",
+    "de": "[[Wie hübsch]] dein Kuchen geworden ist!"
+   },
+   "alts": [
+    {
+     "es": "¡[[Qué chula]] tu blusa!",
+     "de": "[[Wie hübsch]] deine Bluse ist!"
+    },
+    {
+     "es": "Tu bebé está bien [[chulo]].",
+     "de": "Dein Baby ist richtig [[süß]]."
+    }
+   ],
+   "note": "chulo/a = hübsch, süß (Mittelamerika, Mexiko). In Spanien heißt „chulo“ frech/angeberisch oder sogar Zuhälter!",
+   "mc": {
+    "de_es": {
+     "correct": "qué chulo",
+     "near": "qué chula",
+     "wrong": "qué chulón",
+     "wrong2": "qué chulona"
+    },
+    "es_de": {
+     "correct": "wie hübsch",
+     "near": "wie hübsch (sie)",
+     "wrong": "wie nackt",
+     "wrong2": "wie nackt (sie)"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "una babosada",
+   "meaning": "Blödsinn",
+   "id": "c-una-babosada",
+   "tags": [
+    "latam",
+    "derb"
+   ],
+   "anchor": {
+    "es": "No digas [[babosadas]], eso no es cierto.",
+    "de": "Red keinen [[Blödsinn]], das stimmt nicht."
+   },
+   "alts": [
+    {
+     "es": "Compré una [[babosada]] que no sirve para nada.",
+     "de": "Ich habe so einen [[Schrott]] gekauft, der zu nichts taugt."
+    },
+    {
+     "es": "¡No seas [[baboso]]!",
+     "de": "Sei kein [[Idiot]]!"
+    }
+   ],
+   "note": "babosada = Blödsinn, Quatsch, Kleinkram (Mittelamerika, Mexiko). „Baboso“ = Idiot – schon etwas beleidigend, nur unter Vertrauten.",
+   "mc": {
+    "de_es": {
+     "correct": "babosadas",
+     "near": "babosas",
+     "wrong": "bolsas",
+     "wrong2": "bolsitas"
+    },
+    "es_de": {
+     "correct": "Blödsinn",
+     "near": "Nacktschnecken",
+     "wrong": "Tüten",
+     "wrong2": "Tütchen"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "dar jalón",
+   "meaning": "mitnehmen (im Auto)",
+   "id": "c-dar-jalon",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "¿Me puede [[dar jalón]] hasta el desvío?",
+    "de": "Können Sie mich bis zur Abzweigung [[mitnehmen]]?"
+   },
+   "alts": [
+    {
+     "es": "Un vecino me [[dio jalón]] al mercado.",
+     "de": "Ein Nachbar [[nahm]] mich zum Markt [[mit]]."
+    },
+    {
+     "es": "Si quieres, te doy [[jalón]] a tu casa.",
+     "de": "Wenn du willst, [[bringe]] ich dich nach Hause."
+    }
+   ],
+   "note": "dar jalón = jemanden im Auto mitnehmen (Mittelamerika). „Pedir jalón“ = trampen / um Mitfahrt bitten – auf dem Land völlig üblich.",
+   "mc": {
+    "de_es": {
+     "correct": "dar jalón",
+     "near": "dar jalea",
+     "wrong": "dar un jalón",
+     "wrong2": "dar jabón"
+    },
+    "es_de": {
+     "correct": "mitnehmen",
+     "near": "Marmelade geben",
+     "wrong": "einen Ruck geben",
+     "wrong2": "Seife geben"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "ponerse las pilas",
+   "meaning": "sich ranhalten",
+   "id": "c-ponerse-las-pilas",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "[[Ponte las pilas]], que ya vienen los clientes.",
+    "de": "[[Halt dich ran]], die Kunden kommen gleich."
+   },
+   "alts": [
+    {
+     "es": "Si quiero hablar bien, me tengo que [[poner las pilas]] con los verbos.",
+     "de": "Wenn ich gut sprechen will, muss ich mich bei den Verben [[ranhalten]]."
+    },
+    {
+     "es": "El equipo se [[puso las pilas]] en el segundo tiempo.",
+     "de": "Die Mannschaft [[legte]] in der zweiten Halbzeit [[los]]."
+    }
+   ],
+   "note": "ponerse las pilas = sich anstrengen, Gas geben (wörtlich: sich die Batterien einsetzen). In ganz Lateinamerika.",
+   "mc": {
+    "de_es": {
+     "correct": "ponte las pilas",
+     "near": "ponte las pinzas",
+     "wrong": "ponte la camisa",
+     "wrong2": "ponte las camisas"
+    },
+    "es_de": {
+     "correct": "halt dich ran",
+     "near": "nimm die Zange",
+     "wrong": "zieh das Hemd an",
+     "wrong2": "zieh die Hemden an"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "ponerse buzo",
+   "meaning": "aufpassen, wachsam sein",
+   "id": "c-ponerse-buzo",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "[[Ponte buzo]] con el vuelto, a veces te dan mal.",
+    "de": "[[Pass auf]] beim Wechselgeld, manchmal geben sie dir falsch raus."
+   },
+   "alts": [
+    {
+     "es": "Hay que [[ponerse buzo]] en el centro con el celular.",
+     "de": "Im Zentrum muss man mit dem Handy [[aufpassen]]."
+    },
+    {
+     "es": "[[Ponte buzo]], que viene el jefe.",
+     "de": "[[Pass auf]], der Chef kommt."
+    }
+   ],
+   "note": "ponerse buzo = aufmerksam sein, aufpassen (salvadorianisch). Ähnlich: ponerse trucha. „Bravo/a“ = wütend in Mittelamerika.",
+   "mc": {
+    "de_es": {
+     "correct": "ponte buzo",
+     "near": "ponte bueno",
+     "wrong": "ponte bravo",
+     "wrong2": "ponte brava"
+    },
+    "es_de": {
+     "correct": "pass auf",
+     "near": "werd gesund",
+     "wrong": "werd wütend",
+     "wrong2": "werd wütend (sie)"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "ponerse trucha",
+   "meaning": "auf Zack sein",
+   "id": "c-ponerse-trucha",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "Ponte [[trucha]] en el bus, que hay ladrones.",
+    "de": "Sei [[auf Zack]] im Bus, es gibt Diebe."
+   },
+   "alts": [
+    {
+     "es": "Esa señora es bien [[trucha]] para los negocios.",
+     "de": "Die Frau ist ganz schön [[clever]] im Geschäft."
+    },
+    {
+     "es": "Hay que estar [[trucha]] con los precios.",
+     "de": "Bei den Preisen muss man [[auf Zack]] sein."
+    }
+   ],
+   "note": "trucha (wörtlich Forelle) = clever, wachsam (SV, Guatemala, Mexiko). In Argentinien heißt „trucho“ dagegen gefälscht.",
+   "mc": {
+    "de_es": {
+     "correct": "trucha",
+     "near": "trucho",
+     "wrong": "lucha",
+     "wrong2": "lucho"
+    },
+    "es_de": {
+     "correct": "auf Zack",
+     "near": "gefälscht",
+     "wrong": "Kampf",
+     "wrong2": "ich kämpfe"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "hablar paja",
+   "meaning": "Quatsch erzählen, lügen",
+   "id": "c-hablar-paja",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "No le creas, ese solo [[paja]] habla.",
+    "de": "Glaub ihm nicht, der erzählt nur [[Quatsch]]."
+   },
+   "alts": [
+    {
+     "es": "Eso es pura [[paja]].",
+     "de": "Das ist reiner [[Unsinn]]."
+    },
+    {
+     "es": "Deja de [[hablar paja]] y ponte a trabajar.",
+     "de": "Hör auf, [[Quatsch zu erzählen]], und mach dich an die Arbeit."
+    }
+   ],
+   "note": "paja (Stroh) = Lüge, leeres Gerede in El Salvador. „Pajero/a“ = Lügner(in) – ACHTUNG: In Spanien und Südamerika ist „paja / pajero“ vulgär (Selbstbefriedigung). In SV alltäglich, anderswo vermeiden.",
+   "mc": {
+    "de_es": {
+     "correct": "paja",
+     "near": "paje",
+     "wrong": "pasa",
+     "wrong2": "pasas"
+    },
+    "es_de": {
+     "correct": "Quatsch",
+     "near": "Stroh",
+     "wrong": "Rosine",
+     "wrong2": "Rosinen"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "a todo mecate",
+   "meaning": "volle Pulle, auf Hochtouren",
+   "id": "c-a-todo-mecate",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "El vecino tiene la música [[a todo mecate]].",
+    "de": "Der Nachbar hat die Musik [[voll aufgedreht]]."
+   },
+   "alts": [
+    {
+     "es": "El bus iba [[a todo mecate]] por la carretera.",
+     "de": "Der Bus raste [[mit Vollgas]] über die Landstraße."
+    },
+    {
+     "es": "Hoy trabajamos [[a todo mecate]] para terminar los pedidos.",
+     "de": "Heute haben wir [[auf Hochtouren]] gearbeitet, um die Bestellungen fertigzumachen."
+    }
+   ],
+   "note": "a todo mecate = mit voller Kraft, volle Lautstärke, Vollgas (Mittelamerika). Mecate = Seil (Nahuatl); metate = Mahlstein für Mais.",
+   "mc": {
+    "de_es": {
+     "correct": "a todo mecate",
+     "near": "a todo metate",
+     "wrong": "a todo pulmón",
+     "wrong2": "a todo pulmones"
+    },
+    "es_de": {
+     "correct": "volle Pulle",
+     "near": "auf dem ganzen Mahlstein",
+     "wrong": "aus voller Lunge",
+     "wrong2": "aus vollen Lungen"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "mi jaña",
+   "meaning": "meine Freundin (Partnerin)",
+   "id": "c-mi-jana",
+   "tags": [
+    "caliche",
+    "jugendlich"
+   ],
+   "anchor": {
+    "es": "Te presento a mi [[jaña]].",
+    "de": "Ich stell dir meine [[Freundin]] vor."
+   },
+   "alts": [
+    {
+     "es": "Mi hijo ya tiene [[jaña]].",
+     "de": "Mein Sohn hat schon eine [[Freundin]]."
+    },
+    {
+     "es": "Salió con la [[jaña]] al cine.",
+     "de": "Er ging mit seiner [[Freundin]] ins Kino."
+    }
+   ],
+   "note": "jaña = feste Freundin (salvadorianischer Slang, eher jugendlich/locker). Neutral: novia. Für den Freund sagt man meist einfach „novio“.",
+   "mc": {
+    "de_es": {
+     "correct": "jaña",
+     "near": "jaula",
+     "wrong": "chera",
+     "wrong2": "cheras"
+    },
+    "es_de": {
+     "correct": "Freundin (Partnerin)",
+     "near": "Käfig",
+     "wrong": "Kumpeline",
+     "wrong2": "Kumpelinen"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "la mara",
+   "meaning": "die Leute / die Clique (auch: Gang)",
+   "id": "c-la-mara",
+   "tags": [
+    "caliche",
+    "heikel"
+   ],
+   "anchor": {
+    "es": "Había bastante [[mara]] en el partido.",
+    "de": "Es waren ziemlich viele [[Leute]] beim Spiel."
+   },
+   "alts": [
+    {
+     "es": "Voy a salir con la [[mara]] del trabajo.",
+     "de": "Ich gehe mit den [[Leuten]] von der Arbeit aus."
+    },
+    {
+     "es": "¿Qué onda, [[mara]]?",
+     "de": "Was geht, [[Leute]]?"
+    }
+   ],
+   "note": "la mara = die Leute, die Clique (umgangssprachlich). ACHTUNG: „mara“ bezeichnet auch die Jugendbanden (Mara Salvatrucha usw.) – ein sehr heikles Thema in El Salvador. Im Zweifel lieber „la gente“ sagen.",
+   "mc": {
+    "de_es": {
+     "correct": "mara",
+     "near": "marea",
+     "wrong": "gente",
+     "wrong2": "gentes"
+    },
+    "es_de": {
+     "correct": "Leute",
+     "near": "Gezeiten",
+     "wrong": "Menschen",
+     "wrong2": "Völker"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "me vale",
+   "meaning": "ist mir egal (derb)",
+   "id": "c-me-vale",
+   "tags": [
+    "latam",
+    "derb"
+   ],
+   "anchor": {
+    "es": "Lo que digan los demás, [[me vale]].",
+    "de": "Was die anderen sagen, [[ist mir wurscht]]."
+   },
+   "alts": [
+    {
+     "es": "A él todo le [[vale]].",
+     "de": "Ihm [[ist]] alles [[egal]]."
+    },
+    {
+     "es": "Me [[vale]] lo que piense.",
+     "de": "Mir [[ist]] [[egal]], was er denkt."
+    }
+   ],
+   "note": "„me vale“ = ist mir egal, kurz für „me vale madre“ (vulgär). Die Kurzform ist umgangssprachlich-derb, nicht für Kunden. Höflich: „me da igual“, „no importa“.",
+   "mc": {
+    "de_es": {
+     "correct": "me vale",
+     "near": "me valle",
+     "wrong": "me cae",
+     "wrong2": "me caen"
+    },
+    "es_de": {
+     "correct": "ist mir wurscht",
+     "near": "mein Tal",
+     "wrong": "fällt mir",
+     "wrong2": "fallen mir"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "me da cólera",
+   "meaning": "es macht mich wütend",
+   "id": "c-me-da-colera",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "[[Me da cólera]] que la gente tire basura en la calle.",
+    "de": "[[Es macht mich wütend]], dass die Leute Müll auf die Straße werfen."
+   },
+   "alts": [
+    {
+     "es": "¡Qué [[cólera]]! Se me quemó el pan.",
+     "de": "So ein [[Ärger]]! Mir ist das Brot verbrannt."
+    },
+    {
+     "es": "No le des [[cólera]] a tu mamá.",
+     "de": "Mach deine Mama nicht [[wütend]]."
+    }
+   ],
+   "note": "cólera = Wut, Ärger (in Mittelamerika sehr alltäglich). „Hacer cólera“ = sich ärgern. Auch der Name der Krankheit Cholera.",
+   "mc": {
+    "de_es": {
+     "correct": "me da cólera",
+     "near": "me da cola",
+     "wrong": "me da pena",
+     "wrong2": "me da penas"
+    },
+    "es_de": {
+     "correct": "macht mich wütend",
+     "near": "gibt mir Cola",
+     "wrong": "ist mir peinlich",
+     "wrong2": "macht mir Kummer"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "¡ya estuvo!",
+   "meaning": "Schluss jetzt! / fertig!",
+   "id": "c-ya-estuvo",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "¡[[Ya estuvo]]! Dejen de pelear.",
+    "de": "[[Schluss jetzt]]! Hört auf zu streiten."
+   },
+   "alts": [
+    {
+     "es": "[[Ya estuvo]], el pastel está listo.",
+     "de": "[[Fertig]], der Kuchen ist bereit."
+    },
+    {
+     "es": "Con estos tres panes [[ya estuvo]].",
+     "de": "Mit diesen drei Broten [[reicht's]]."
+    }
+   ],
+   "note": "ya estuvo = das war's, Schluss, fertig (Mexiko, Mittelamerika). Je nach Ton: genervt oder zufrieden.",
+   "mc": {
+    "de_es": {
+     "correct": "ya estuvo",
+     "near": "ya estuve",
+     "wrong": "ya merito",
+     "wrong2": "ya mero"
+    },
+    "es_de": {
+     "correct": "Schluss jetzt",
+     "near": "ich war schon",
+     "wrong": "gleich",
+     "wrong2": "fast"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "echar los perros",
+   "meaning": "anbaggern, flirten",
+   "id": "c-echar-los-perros",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "Ese muchacho le anda [[echando los perros]] a tu hija.",
+    "de": "Der Junge [[baggert]] deine Tochter [[an]]."
+   },
+   "alts": [
+    {
+     "es": "Me [[echó los perros]] en el bus.",
+     "de": "Er [[hat]] mich im Bus [[angebaggert]]."
+    },
+    {
+     "es": "Deja de [[echarle los perros]] a la vecina.",
+     "de": "Hör auf, die Nachbarin [[anzubaggern]]."
+    }
+   ],
+   "note": "echar los perros (a alguien) = jemanden anbaggern (Mexiko, Mittelamerika, Kolumbien). Umgangssprachlich, scherzhaft.",
+   "mc": {
+    "de_es": {
+     "correct": "echando los perros",
+     "near": "echando los pelos",
+     "wrong": "echando la mano",
+     "wrong2": "echando las manos"
+    },
+    "es_de": {
+     "correct": "baggert an",
+     "near": "lässt Haare",
+     "wrong": "hilft",
+     "wrong2": "hilft mit den Händen"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "andar pelado",
+   "meaning": "pleite sein",
+   "id": "c-andar-pelado",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "Este mes ando [[pelado]], no puedo salir.",
+    "de": "Diesen Monat bin ich [[pleite]], ich kann nicht ausgehen."
+   },
+   "alts": [
+    {
+     "es": "Después de pagar la renta quedé [[pelada]].",
+     "de": "Nach der Miete war ich [[blank]]."
+    },
+    {
+     "es": "Siempre está [[pelado]] antes de fin de mes.",
+     "de": "Vor Monatsende ist er immer [[pleite]]."
+    }
+   ],
+   "note": "andar/estar pelado = kein Geld haben (umgangssprachlich, verbreitet). „Pesado“ = nervig, aufdringlich.",
+   "mc": {
+    "de_es": {
+     "correct": "pelado",
+     "near": "pelada",
+     "wrong": "pesado",
+     "wrong2": "pesada"
+    },
+    "es_de": {
+     "correct": "pleite",
+     "near": "Glatze",
+     "wrong": "nervig",
+     "wrong2": "nervige"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "haragán",
+   "meaning": "faul",
+   "id": "c-haragan",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "No seas [[haragán]], ayúdame con las cajas.",
+    "de": "Sei nicht so [[faul]], hilf mir mit den Kisten."
+   },
+   "alts": [
+    {
+     "es": "Mi perro es bien [[haragán]], duerme todo el día.",
+     "de": "Mein Hund ist richtig [[faul]], er schläft den ganzen Tag."
+    },
+    {
+     "es": "Los domingos me pongo [[haragana]].",
+     "de": "Sonntags werde ich [[faul]]."
+    }
+   ],
+   "note": "haragán/haragana = faul (gebräuchlich, nicht vulgär). Derber: huevón (vermeiden).",
+   "mc": {
+    "de_es": {
+     "correct": "haragán",
+     "near": "haragana",
+     "wrong": "huracán",
+     "wrong2": "huracanes"
+    },
+    "es_de": {
+     "correct": "faul",
+     "near": "faule",
+     "wrong": "Hurrikan",
+     "wrong2": "Hurrikane"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "¡qué pereza!",
+   "meaning": "ich hab keinen Bock!",
+   "id": "c-que-pereza",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "¡[[Qué pereza]] levantarme a las cuatro!",
+    "de": "[[Kein Bock]], um vier aufzustehen!"
+   },
+   "alts": [
+    {
+     "es": "Me da [[pereza]] ir al centro con este calor.",
+     "de": "Ich habe keine [[Lust]], bei dieser Hitze ins Zentrum zu fahren."
+    },
+    {
+     "es": "¡[[Qué pereza]] lavar todos esos trastes!",
+     "de": "[[Keine Lust]], all das Geschirr zu spülen!"
+    }
+   ],
+   "note": "pereza = Faulheit, Unlust. „Me da pereza“ = ich habe keine Lust. Trastes = schmutziges Geschirr (Mittelamerika).",
+   "mc": {
+    "de_es": {
+     "correct": "qué pereza",
+     "near": "qué pureza",
+     "wrong": "qué peso",
+     "wrong2": "qué pesos"
+    },
+    "es_de": {
+     "correct": "keine Lust",
+     "near": "wie rein",
+     "wrong": "was für ein Gewicht",
+     "wrong2": "was für Pesos"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "la cherada",
+   "meaning": "die Clique, die Freunde",
+   "id": "c-la-cherada",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "Vamos a hacer una carne asada con la [[cherada]].",
+    "de": "Wir grillen mit der [[Clique]]."
+   },
+   "alts": [
+    {
+     "es": "Toda la [[cherada]] vino a mi cumpleaños.",
+     "de": "Die ganze [[Clique]] kam zu meinem Geburtstag."
+    },
+    {
+     "es": "Me fui de viaje con la [[cherada]] del colegio.",
+     "de": "Ich bin mit den [[Freunden]] aus der Schule verreist."
+    }
+   ],
+   "note": "cherada = Freundesgruppe (von chero). Salvadorianisch, locker. Carne asada = Grillfest.",
+   "mc": {
+    "de_es": {
+     "correct": "cherada",
+     "near": "cherado",
+     "wrong": "charada",
+     "wrong2": "charadas"
+    },
+    "es_de": {
+     "correct": "Clique",
+     "near": "Kumpel",
+     "wrong": "Scharade",
+     "wrong2": "Scharaden"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "¿va?",
+   "meaning": "okay? / einverstanden?",
+   "id": "c-va",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "Te pago mañana, ¿[[va]]?",
+    "de": "Ich zahl dir morgen, [[okay]]?"
+   },
+   "alts": [
+    {
+     "es": "Nos vemos a las seis en el parque, ¿[[va]]?",
+     "de": "Wir sehen uns um sechs im Park, [[ja]]?"
+    },
+    {
+     "es": "–¿Me guardas dos panes? –[[Va]].",
+     "de": "–Legst du mir zwei Brote zurück? –[[Geht klar]]."
+    }
+   ],
+   "note": "¿va? = okay? / einverstanden? Kurze Bestätigungsfrage und Antwort zugleich. Sehr salvadorianisch.",
+   "mc": {
+    "de_es": {
+     "correct": "va",
+     "near": "van",
+     "wrong": "ve",
+     "wrong2": "ves"
+    },
+    "es_de": {
+     "correct": "okay",
+     "near": "sie gehen",
+     "wrong": "geh",
+     "wrong2": "du siehst"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "¿cómo amaneció?",
+   "meaning": "guten Morgen, wie geht's? (usted)",
+   "id": "c-como-amanecio",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "Buenos días, doña Marta, ¿[[cómo amaneció]]?",
+    "de": "Guten Morgen, Doña Marta, [[wie geht es Ihnen heute]]?"
+   },
+   "alts": [
+    {
+     "es": "¿[[Cómo amaneciste]]? ¿Dormiste bien?",
+     "de": "[[Wie geht's dir heute Morgen]]? Hast du gut geschlafen?"
+    },
+    {
+     "es": "–¿[[Cómo amanecieron]]? –Bien, gracias a Dios.",
+     "de": "–[[Wie geht's euch heute Morgen]]? –Gut, Gott sei Dank."
+    }
+   ],
+   "note": "Typischer Morgengruß in Mittelamerika (wörtlich: Wie sind Sie aufgewacht?). Antwort: „Bien, gracias a Dios, ¿y usted?“",
+   "mc": {
+    "de_es": {
+     "correct": "cómo amaneció",
+     "near": "cómo anocheció",
+     "wrong": "cómo amaneció el día",
+     "wrong2": "cómo amanecieron los días"
+    },
+    "es_de": {
+     "correct": "guten Morgen, wie geht's",
+     "near": "guten Abend, wie geht's",
+     "wrong": "wie war der Tagesbeginn",
+     "wrong2": "wie waren die Tagesanfänge"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "regáleme",
+   "meaning": "geben Sie mir (beim Kaufen)",
+   "id": "c-regaleme",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "[[Regáleme]] una libra de queso duro, por favor.",
+    "de": "[[Geben Sie mir]] bitte ein Pfund Hartkäse."
+   },
+   "alts": [
+    {
+     "es": "¿Me [[regala]] un vaso con agua?",
+     "de": "[[Geben Sie mir]] ein Glas Wasser?"
+    },
+    {
+     "es": "[[Regáleme]] su nombre para el pedido.",
+     "de": "[[Geben Sie mir]] Ihren Namen für die Bestellung."
+    }
+   ],
+   "note": "regalar = schenken – aber in El Salvador (und Kolumbien) heißt „regáleme…“ beim Einkaufen einfach „geben Sie mir…“. Man bezahlt trotzdem! Sehr höflich und üblich.",
+   "mc": {
+    "de_es": {
+     "correct": "regáleme",
+     "near": "regálame",
+     "wrong": "regáñeme",
+     "wrong2": "regáñame"
+    },
+    "es_de": {
+     "correct": "geben Sie mir",
+     "near": "gib mir",
+     "wrong": "schimpfen Sie mich",
+     "wrong2": "schimpf mich"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "pijudo",
+   "meaning": "geil, krass (vulgär)",
+   "id": "c-pijudo",
+   "tags": [
+    "caliche",
+    "vulgär"
+   ],
+   "anchor": {
+    "es": "¡Qué [[pijudo]] estuvo el concierto!",
+    "de": "Das Konzert war [[krass geil]]!"
+   },
+   "alts": [
+    {
+     "es": "Tu carro nuevo está bien [[pijudo]].",
+     "de": "Dein neues Auto ist echt [[der Hammer]]."
+    },
+    {
+     "es": "Ese maje es bien [[pijudo]] para la guitarra.",
+     "de": "Der Typ ist [[saugut]] an der Gitarre."
+    }
+   ],
+   "note": "VULGÄR (von „pija“ = Penis). Unter jungen Salvadorianern extrem häufig für „super“. Gut zum Verstehen – selbst lieber „chivo“ sagen, vor allem am Stand.",
+   "mc": {
+    "de_es": {
+     "correct": "pijudo",
+     "near": "peludo",
+     "wrong": "chivo",
+     "wrong2": "chiva"
+    },
+    "es_de": {
+     "correct": "krass geil (vulgär)",
+     "near": "haarig",
+     "wrong": "super (harmlos)",
+     "wrong2": "Ziege"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "echar la mano",
+   "meaning": "helfen, mit anpacken",
+   "id": "c-echar-la-mano",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "¿Me [[echa la mano]] con esta mesa, por favor?",
+    "de": "[[Helfen Sie]] mir bitte mit diesem Tisch?"
+   },
+   "alts": [
+    {
+     "es": "[[Écheme la mano]], que esto pesa mucho.",
+     "de": "[[Helfen Sie mir]], das ist sehr schwer."
+    },
+    {
+     "es": "Mis vecinos siempre me [[echan la mano]].",
+     "de": "Meine Nachbarn [[helfen]] mir immer."
+    }
+   ],
+   "note": "echar la mano / echar una mano = helfen (Mexiko, Mittelamerika). Sehr gebräuchlich und freundlich.",
+   "mc": {
+    "de_es": {
+     "correct": "echa la mano",
+     "near": "echa las manos",
+     "wrong": "echa la masa",
+     "wrong2": "echa las masas"
+    },
+    "es_de": {
+     "correct": "helfen Sie",
+     "near": "geben Sie die Hände",
+     "wrong": "geben Sie den Teig",
+     "wrong2": "geben Sie die Teige"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "¡qué clavo!",
+   "meaning": "so ein Problem! / Mist!",
+   "id": "c-que-clavo",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "¡[[Qué clavo]]! Se me arruinó el horno.",
+    "de": "[[So ein Mist]]! Mein Ofen ist kaputtgegangen."
+   },
+   "alts": [
+    {
+     "es": "No hay [[clavo]], mañana me paga.",
+     "de": "Kein [[Problem]], Sie zahlen mir morgen."
+    },
+    {
+     "es": "Tengo un [[clavo]] con el banco.",
+     "de": "Ich habe ein [[Problem]] mit der Bank."
+    }
+   ],
+   "note": "clavo (Nagel) = Problem, Ärger in El Salvador. „No hay clavo“ = kein Problem. Gegenteil von „¡qué chivo!“.",
+   "mc": {
+    "de_es": {
+     "correct": "qué clavo",
+     "near": "qué calvo",
+     "wrong": "qué chivo",
+     "wrong2": "qué chiva"
+    },
+    "es_de": {
+     "correct": "so ein Problem",
+     "near": "wie kahl",
+     "wrong": "wie super",
+     "wrong2": "wie toll (sie)"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "el bolado",
+   "meaning": "die Sache, das Ding",
+   "id": "c-el-bolado",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "¿Qué [[bolado]] es ese?",
+    "de": "Was ist das für ein [[Ding]]?"
+   },
+   "alts": [
+    {
+     "es": "Tengo que arreglar un [[bolado]] en la alcaldía.",
+     "de": "Ich muss eine [[Sache]] im Rathaus regeln."
+    },
+    {
+     "es": "¿Y ese [[bolado]] cómo funciona?",
+     "de": "Und wie funktioniert dieses [[Ding]]?"
+    }
+   ],
+   "note": "bolado = Sache, Angelegenheit, Ding (salvadorianisch, sehr umgangssprachlich). „¿Qué bolado?“ = Was ist los?",
+   "mc": {
+    "de_es": {
+     "correct": "bolado",
+     "near": "bolo",
+     "wrong": "volado",
+     "wrong2": "volada"
+    },
+    "es_de": {
+     "correct": "Sache",
+     "near": "betrunken",
+     "wrong": "Münzwurf",
+     "wrong2": "Flug"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "pupusear",
+   "meaning": "Pupusas essen gehen",
+   "id": "c-pupusear",
+   "tags": [
+    "caliche",
+    "essen"
+   ],
+   "anchor": {
+    "es": "¿Vamos a [[pupusear]] el sábado en la noche?",
+    "de": "Gehen wir Samstagabend [[Pupusas essen]]?"
+   },
+   "alts": [
+    {
+     "es": "Los domingos [[pupuseamos]] en Olocuilta.",
+     "de": "Sonntags [[essen]] wir in Olocuilta [[Pupusas]]."
+    },
+    {
+     "es": "Nos fuimos a [[pupusear]] después de misa.",
+     "de": "Nach der Messe gingen wir [[Pupusas essen]]."
+    }
+   ],
+   "note": "pupusear = Pupusas essen gehen (salvadorianisch). Olocuilta ist berühmt für Reismehl-Pupusas. Pupusería = Pupusa-Lokal.",
+   "mc": {
+    "de_es": {
+     "correct": "pupusear",
+     "near": "pupusero",
+     "wrong": "pasear",
+     "wrong2": "paseo"
+    },
+    "es_de": {
+     "correct": "Pupusas essen gehen",
+     "near": "Pupusa-Verkäufer",
+     "wrong": "spazieren gehen",
+     "wrong2": "Spaziergang"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "¿quiubo?",
+   "meaning": "na, wie läuft's?",
+   "id": "c-quiubo",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "¿[[Quiubo]], cómo vas?",
+    "de": "[[Na]], wie geht's?"
+   },
+   "alts": [
+    {
+     "es": "¡[[Quiubo]], tanto tiempo!",
+     "de": "[[Hey]], lange nicht gesehen!"
+    },
+    {
+     "es": "¿[[Qué hubo]] con el pedido?",
+     "de": "Was [[ist]] mit der Bestellung?"
+    }
+   ],
+   "note": "¿quiubo? = zusammengezogen aus „¿qué hubo?“ – lockere Begrüßung (Mexiko, Mittelamerika, Kolumbien).",
+   "mc": {
+    "de_es": {
+     "correct": "quiubo",
+     "near": "quiubos",
+     "wrong": "quién",
+     "wrong2": "quiénes"
+    },
+    "es_de": {
+     "correct": "na, wie läuft's",
+     "near": "na, ihr",
+     "wrong": "wer",
+     "wrong2": "wer (mehrere)"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "no sea malo",
+   "meaning": "seien Sie so lieb",
+   "id": "c-no-sea-malo",
+   "tags": [
+    "caliche"
+   ],
+   "anchor": {
+    "es": "[[No sea malo]], guárdeme un pan para mañana.",
+    "de": "[[Seien Sie so lieb]], legen Sie mir ein Brot für morgen zurück."
+   },
+   "alts": [
+    {
+     "es": "[[No sea mala]], hágame una rebajita.",
+     "de": "[[Seien Sie so lieb]], geben Sie mir einen kleinen Rabatt."
+    },
+    {
+     "es": "[[No seas malo]], préstame tu cargador.",
+     "de": "[[Sei so lieb]], leih mir dein Ladegerät."
+    }
+   ],
+   "note": "„No sea malo/mala“ (wörtlich: seien Sie nicht böse) = bitte, seien Sie so nett. Typische salvadorianische Bitte – freundlich, nicht vorwurfsvoll.",
+   "mc": {
+    "de_es": {
+     "correct": "no sea malo",
+     "near": "no sea mal",
+     "wrong": "no sea tonto",
+     "wrong2": "no sea tonta"
+    },
+    "es_de": {
+     "correct": "seien Sie so lieb",
+     "near": "seien Sie nicht schlecht",
+     "wrong": "seien Sie nicht dumm",
+     "wrong2": "seien Sie nicht dumm (sie)"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "¡a la orden!",
+   "meaning": "gern! / zu Diensten!",
+   "id": "c-a-la-orden",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "¡Pase adelante, [[a la orden]]!",
+    "de": "Kommen Sie herein, [[was darf's sein]]!"
+   },
+   "alts": [
+    {
+     "es": "–Gracias. –[[A la orden]].",
+     "de": "–Danke. –[[Gern geschehen]]."
+    },
+    {
+     "es": "Para lo que necesite, [[a la orden]].",
+     "de": "Für alles, was Sie brauchen, [[stehe ich zur Verfügung]]."
+    }
+   ],
+   "note": "„¡A la orden!“ = Ruf der Marktverkäufer („womit kann ich dienen?“) und Antwort auf „gracias“. „Pase adelante“ = Kommen Sie herein.",
+   "mc": {
+    "de_es": {
+     "correct": "a la orden",
+     "near": "a las órdenes",
+     "wrong": "al orden",
+     "wrong2": "a la hora"
+    },
+    "es_de": {
+     "correct": "zu Diensten",
+     "near": "zu Befehl",
+     "wrong": "in Ordnung (Sachen)",
+     "wrong2": "pünktlich"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "¡Dios se lo pague!",
+   "meaning": "vergelt's Gott!",
+   "id": "c-dios-se-lo-pague",
+   "tags": [
+    "latam"
+   ],
+   "anchor": {
+    "es": "¡Gracias, [[Dios se lo pague]]!",
+    "de": "Danke, [[vergelt's Gott]]!"
+   },
+   "alts": [
+    {
+     "es": "Me ayudó con todo, [[Dios se lo pague]].",
+     "de": "Sie haben mir bei allem geholfen, [[vergelt's Gott]]."
+    },
+    {
+     "es": "–Tome, para el pasaje. –[[Dios se lo pague]].",
+     "de": "–Nehmen Sie, für die Fahrt. –[[Vergelt's Gott]]."
+    }
+   ],
+   "note": "Dankesformel, besonders von älteren und ländlichen Menschen. Wie das bayerische „Vergelt's Gott“! Antwort: „Con mucho gusto“ / „Amén“.",
+   "mc": {
+    "de_es": {
+     "correct": "Dios se lo pague",
+     "near": "Dios se lo pagué",
+     "wrong": "Dios lo bendiga",
+     "wrong2": "Dios la bendiga"
+    },
+    "es_de": {
+     "correct": "vergelt's Gott",
+     "near": "Gott hat es bezahlt",
+     "wrong": "Gott segne ihn",
+     "wrong2": "Gott segne sie"
+    }
+   }
+  }
+ ]
+}

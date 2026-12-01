@@ -1,0 +1,94 @@
+# Calichino – Offline-Vokabeltrainer (PWA) · v1
+
+Salvadorianisches Spanisch (Caliche), lateinamerikanische Alltagsausdrücke und unregelmäßige Verben (nur tú/usted/ustedes, **kein vos**).
+Reines HTML/CSS/JS, kein Build-Schritt, keine CDNs. Läuft nach dem ersten Öffnen komplett offline.
+
+## Struktur
+```
+index.html            App-Shell (Home, Session, Fertig-Bildschirm), iOS-Meta-Tags
+styles.css            Dunkles, warmes Theme (Amber/Orange, keine Blau-Akzente), Safe-Area-Insets
+app.js                Logik: Laden der Pakete, Stufen/Intervalle, MC, Umdrehkarten, Wischen, Vorlesen, Backup
+sw.js                 Service Worker (App-Shell + alle Pakete vorab gecacht)
+manifest.json         PWA-Manifest
+icons/                apple-touch-icon (180), 192, 512, 512-maskable
+data/index.json       Paketliste (wird erzeugt)
+data/packs/*.json     Kartenpakete (werden erzeugt)
+tools/src/*.txt       Quelltexte der Karten (gut lesbares Blockformat)
+tools/build_packs.py  Baut + validiert data/ aus tools/src/
+```
+`tools/` wird nicht vom Service Worker gecacht und muss nicht mit hochgeladen werden.
+
+## Datenformat
+`data/index.json`
+```json
+{ "app": "calichino", "format": 1,
+  "packs": [ { "id": "verben-01", "file": "packs/verben-01.json", "deck": "verben",
+               "title": "Unregelmäßige Verben 1", "source": "calichino-v1", "count": 120, "rev": "a1b2c3d4" } ] }
+```
+Ein Paket `data/packs/<id>.json` = `{ pack, deck, title, source, cards: [...] }`. Eine Karte:
+```json
+{
+  "id": "v-tener-indefinido-nosotros",          // stabil! Fortschritt hängt an der id
+  "deck": "verben",                              // verben | wortschatz | caliche
+  "term": "tuvimos", "meaning": "wir hatten",
+  "verb": { "inf": "tener", "tense": "Indefinido", "person": "nosotros" },   // nur Verbkarten
+  "tags": ["caliche", "derb"],                   // optional (caliche, latam, derb, vulgär, essen …)
+  "anchor": { "es": "Ayer [[tuvimos]] mucha clientela.", "de": "Gestern [[hatten]] wir viel Kundschaft." },
+  "alts":   [ { "es": "…[[tuvimos]]…", "de": "…[[mussten]]…" }, { "es": "…", "de": "…" } ],
+  "note": "Erklärung: Gebrauch, Register, Caliche-Hinweis …",
+  "mc": {
+    "de_es": { "correct": "tuvimos", "near": "tenimos", "wrong": "vinimos", "wrong2": "venimos" },
+    "es_de": { "correct": "hatten",  "near": "haben",   "wrong": "kamen",   "wrong2": "kommen" }
+  }
+}
+```
+- `[[…]]` markiert das Zielwort (im Satz hervorgehoben bzw. als Lücke bei DE→ES).
+- `mc.de_es.correct` muss exakt dem markierten Text im spanischen Ankersatz entsprechen (wird geprüft).
+- `near` = Fast-richtig-Variante (falsche Person/Zeit/Endung, Schreibfehler), `wrong` + `wrong2` = klar falsches Wort + Ähnlich-Variante davon.
+
+## Neue Karten hinzufügen (z. B. aus [Name]s Notizbuch)
+1. Neue Datei `tools/src/notizbuch-01.txt` anlegen (Format unten) und in `PACKS` in `tools/build_packs.py` eine Zeile ergänzen, z. B.
+   `('notizbuch-01', 'notizbuch-01', 'wortschatz', 'Notizbuch 1', 'notizbuch')`.
+2. `python3 tools/build_packs.py` → validiert (Marker, 4 verschiedene Optionen je Richtung, keine Duplikate, kein vos) und schreibt `data/`.
+3. `data/` neu hochladen. Fertig: `index.json` wird vom Service Worker *network-first* geholt, neue/geänderte Pakete
+   (`?v=<rev>`) werden beim nächsten Öffnen mit Netz geladen und offline gecacht. Die App zeigt „Neu: …“.
+   Nur wenn sich `index.html/styles.css/app.js/sw.js/icons` ändern, `CACHE_VERSION` in `sw.js` erhöhen.
+
+Blockformat (`tools/src/*.txt`, Leerzeile zwischen Karten, `#` = Kommentar):
+```
+@ tener | Indefinido | nosotros | wir hatten        ← Verbkarte: inf | Zeit | Person | Bedeutung
+ES: tuvimos ; tenimos ; vinimos ; venimos           ← richtig ; knapp daneben ; falsch ; falsch-ähnlich (für DE→ES)
+DE: hatten ; haben ; kamen ; kommen                 ← dasselbe für ES→DE
+S: Ayer [[tuvimos]] mucha clientela. || Gestern [[hatten]] wir viel Kundschaft.   ← 1. S = Ankersatz
+S: … || …                                           ← 2–3 weitere Kontextsätze
+S: … || …
+T: caliche, derb                                    ← optional
+N: Erklärung …
+
+@ chivo | super, cool                               ← Wortschatz/Caliche: Begriff | Bedeutung
+…
+```
+Die Karten-id wird aus Begriff bzw. Verb/Zeit/Person abgeleitet (`v-…`, `w-…`, `c-…`) und bleibt stabil, solange diese gleich bleiben.
+Skalierung: Pakete à 100–300 Karten; ~4000 Karten ≈ 15–25 Pakete, ca. 4–6 MB JSON – unproblematisch für Cache und localStorage-Fortschritt (~60 Byte/Karte).
+
+## Lernlogik
+| Stufe | Form | nächste Wiederholung |
+|---|---|---|
+| 1 | Multiple Choice (Ankersatz) | in derselben Runde nochmal, dann morgen |
+| 2 | Multiple Choice (Ankersatz) | +3 Tage |
+| 3 | Umdrehkarte (wechselnde Kontextsätze) | +1 Woche |
+| 4 | Umdrehkarte | +2 Wochen |
+| 5 | Umdrehkarte | +1 Monat |
+| 6 | gemeistert | +3 Monate, danach alle 6 Monate |
+
+- Richtig / „Gewusst“ (rechts wischen, auch ohne Umdrehen) → +1 Stufe. Falsch / „Nochmal“ (links) → −1 Stufe (min. 1), fällig morgen, und in der Runde wiederholt (knapp daneben nach 2 Karten, keine Ahnung nach 4). Wiederholungen in derselben Runde ändern die Stufe nicht nochmal.
+- Richtung wechselt pro Abfrage (ES→DE verstehen / DE→ES sagen). Verbkarten zeigen bei DE→ES Infinitiv · Zeit · Person.
+- Neue Karte: **„Kenn ich sowieso“** = für immer aussortiert (in „Aussortiert“ auf dem Home-Bildschirm wiederherstellbar), **„Ziemlich sicher“** = sofort Stufe 6 (Wiedervorlage in ~3 Monaten). Beides zählt nicht zum Tageslimit.
+- **Schnell einstufen**: 40 unbekannte Karten am Stück durchwischen (Lernen / Ziemlich sicher / Kenn ich sowieso) – für den großen Wortschatz gedacht.
+- Ein „Tag“ beginnt um 03:00 Uhr. Neue Karten pro Tag: Standard 15 (Home, ±5). Neue Karten werden aus allen gewählten Stapeln gemischt.
+
+## Speicher & Backup
+Fortschritt in `localStorage` (`calichino.state.v1`). „Fortschritt sichern“ teilt/lädt eine JSON-Datei, „Sicherung laden“ ersetzt den Stand.
+
+## Lokal testen
+`python3 -m http.server 8765` im Ordner, dann `http://localhost:8765/`. (Service Worker braucht https oder localhost.)

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#14110f">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Calichino">
+<meta name="format-detection" content="telephone=no">
+<title>Calichino</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- HOME -->
+  <section id="home" class="screen active">
+    <header class="home-head">
+      <div class="logo">Calichino</div>
+      <div class="tagline">Caliche &amp; Spanisch – ¡va pues!</div>
+    </header>
+
+    <div class="due-box">
+      <div class="due-num" id="dueNum">0</div>
+      <div class="due-label">fällig heute</div>
+      <div class="due-sub" id="dueSub"></div>
+    </div>
+
+    <button class="btn-primary big" id="startBtn">Lernen starten</button>
+    <button class="btn-secondary wide" id="placeBtn">Schnell einstufen – Bekanntes aussortieren</button>
+
+    <div class="panel">
+      <div class="panel-title">Stapel</div>
+      <div class="chips" id="deckChips"></div>
+    </div>
+
+    <div class="panel row">
+      <div>
+        <div class="panel-title">Neue Karten pro Tag</div>
+        <div class="muted small" id="newTodayInfo"></div>
+      </div>
+      <div class="stepper">
+        <button class="step" id="newMinus" aria-label="weniger">−</button>
+        <span id="newPerDay">15</span>
+        <button class="step" id="newPlus" aria-label="mehr">+</button>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title">Fortschritt</div>
+      <div class="stats" id="stats"></div>
+      <div class="muted small legend">N = neu · 1–2 Multiple Choice · 3–5 Umdrehkarte · 6 gemeistert</div>
+    </div>
+
+    <div class="panel row">
+      <div>
+        <div class="panel-title">Langsam vorlesen</div>
+        <div class="muted small">Stimme spricht gemächlicher</div>
+      </div>
+      <button class="toggle" id="slowToggle" aria-pressed="false"><span></span></button>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title">Aussortiert <span class="muted small" id="retiredCount"></span></div>
+      <div class="muted small">Karten mit „Kenn ich sowieso“ kommen nie wieder. Hier kannst du sie zurückholen.</div>
+      <button class="btn-secondary wide" id="retiredBtn" style="margin-top:8px">Liste anzeigen</button>
+      <div id="retiredList" class="retired-list" hidden></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title">Sicherung</div>
+      <div class="btn-row">
+        <button class="btn-secondary" id="exportBtn">Fortschritt sichern</button>
+        <button class="btn-secondary" id="importBtn">Sicherung laden</button>
+      </div>
+      <input type="file" id="importFile" accept="application/json,.json" hidden>
+    </div>
+
+    <div class="footer muted small" id="footer"></div>
+  </section>
+
+  <!-- SESSION -->
+  <section id="session" class="screen">
+    <div class="topbar">
+      <button class="icon-btn" id="quitBtn" aria-label="Beenden">✕</button>
+      <div class="progress"><div class="progress-fill" id="progFill"></div></div>
+      <div class="counter" id="counter">0/0</div>
+    </div>
+    <div class="card-area" id="cardArea"></div>
+  </section>
+
+  <!-- DONE -->
+  <section id="done" class="screen">
+    <div class="done-wrap">
+      <div class="done-emoji">🎉</div>
+      <h1>¡Chivo!</h1>
+      <p id="doneText"></p>
+      <button class="btn-primary big" id="doneBtn">Zurück</button>
+    </div>
+  </section>
+
+  <div id="toast" class="toast"></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

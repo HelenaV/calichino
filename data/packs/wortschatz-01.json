@@ -1,0 +1,3158 @@
+{
+ "pack": "wortschatz-01",
+ "deck": "wortschatz",
+ "title": "Wortschatz B1/B2 – Alltag, Markt & Backen",
+ "source": "calichino-v1",
+ "cards": [
+  {
+   "deck": "wortschatz",
+   "term": "embarazada",
+   "meaning": "schwanger",
+   "id": "w-embarazada",
+   "anchor": {
+    "es": "Mi vecina está [[embarazada]] de su segundo hijo.",
+    "de": "Meine Nachbarin ist mit ihrem zweiten Kind [[schwanger]]."
+   },
+   "alts": [
+    {
+     "es": "Cuando estaba [[embarazada]], comía pan dulce todos los días.",
+     "de": "Als ich [[schwanger]] war, aß ich jeden Tag Süßgebäck."
+    },
+    {
+     "es": "¿Cuántos meses de [[embarazada]] tiene?",
+     "de": "Im wievielten Monat ist sie (wie viele Monate [[schwanger]])?"
+    }
+   ],
+   "note": "Klassischer falscher Freund! „Estoy embarazada“ heißt NICHT „ich bin verlegen“. Verlegen/peinlich: „me da pena“ (LatAm) oder „tengo vergüenza“.",
+   "mc": {
+    "de_es": {
+     "correct": "embarazada",
+     "near": "avergonzada",
+     "wrong": "enamorada",
+     "wrong2": "enamorado"
+    },
+    "es_de": {
+     "correct": "schwanger",
+     "near": "beschämt",
+     "wrong": "verliebt",
+     "wrong2": "verlobt"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "me da pena",
+   "meaning": "es ist mir peinlich",
+   "id": "w-me-da-pena",
+   "anchor": {
+    "es": "[[Me da pena]] pedirle otra vez el favor.",
+    "de": "[[Es ist mir peinlich]], Sie noch einmal um den Gefallen zu bitten."
+   },
+   "alts": [
+    {
+     "es": "No te [[dé pena]], pregunta nomás.",
+     "de": "[[Sei]] nicht [[schüchtern]], frag einfach."
+    },
+    {
+     "es": "[[Me da pena]] hablar español delante de tanta gente.",
+     "de": "[[Es ist mir peinlich]], vor so vielen Leuten Spanisch zu sprechen."
+    }
+   ],
+   "note": "In Mittelamerika/Mexiko heißt „pena“ vor allem Scham/Verlegenheit. In Spanien eher Mitleid/Kummer („qué pena“ = wie schade – das gibt es auch hier).",
+   "mc": {
+    "de_es": {
+     "correct": "me da pena",
+     "near": "me da penas",
+     "wrong": "me da hambre",
+     "wrong2": "me da hambres"
+    },
+    "es_de": {
+     "correct": "es ist mir peinlich",
+     "near": "es tut mir weh",
+     "wrong": "ich habe Hunger",
+     "wrong2": "ich habe Durst"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "la carpeta",
+   "meaning": "die Mappe / der Ordner",
+   "id": "w-la-carpeta",
+   "anchor": {
+    "es": "Guardo todas las facturas en una [[carpeta]] azul.",
+    "de": "Ich bewahre alle Rechnungen in einer blauen [[Mappe]] auf."
+   },
+   "alts": [
+    {
+     "es": "Pásame la [[carpeta]] con los documentos.",
+     "de": "Gib mir die [[Mappe]] mit den Dokumenten."
+    },
+    {
+     "es": "Crea una [[carpeta]] nueva en la compu.",
+     "de": "Leg einen neuen [[Ordner]] im Computer an."
+    }
+   ],
+   "note": "Falscher Freund: Teppich = alfombra. Carpa = Zelt / Marktplane – also auch nützlich für den Stand!",
+   "mc": {
+    "de_es": {
+     "correct": "carpeta",
+     "near": "carpa",
+     "wrong": "alfombra",
+     "wrong2": "alfombrilla"
+    },
+    "es_de": {
+     "correct": "Mappe",
+     "near": "Zelt",
+     "wrong": "Teppich",
+     "wrong2": "Fußmatte"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "la carpa",
+   "meaning": "das Zelt / das Marktdach",
+   "id": "w-la-carpa",
+   "anchor": {
+    "es": "Necesito una [[carpa]] nueva para el puesto, la vieja tiene hoyos.",
+    "de": "Ich brauche ein neues [[Zeltdach]] für den Stand, das alte hat Löcher."
+   },
+   "alts": [
+    {
+     "es": "Pusieron una [[carpa]] grande para la fiesta.",
+     "de": "Sie stellten ein großes [[Zelt]] für das Fest auf."
+    },
+    {
+     "es": "Con este sol, sin [[carpa]] no aguantamos.",
+     "de": "Bei dieser Sonne halten wir es ohne [[Zeltdach]] nicht aus."
+    }
+   ],
+   "note": "carpa = Zelt, Pavillon, Marktschirm. In Spanien auch „Karpfen“.",
+   "mc": {
+    "de_es": {
+     "correct": "carpa",
+     "near": "carpeta",
+     "wrong": "mesa",
+     "wrong2": "mesita"
+    },
+    "es_de": {
+     "correct": "Zelt",
+     "near": "Mappe",
+     "wrong": "Tisch",
+     "wrong2": "Tischchen"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "me di cuenta",
+   "meaning": "ich merkte (darse cuenta = merken)",
+   "id": "w-me-di-cuenta",
+   "anchor": {
+    "es": "No [[me di cuenta]] de que ya era tan tarde.",
+    "de": "Ich [[merkte]] nicht, dass es schon so spät war."
+   },
+   "alts": [
+    {
+     "es": "¿Te [[diste cuenta]] de que cambiaron los precios?",
+     "de": "[[Hast]] du [[gemerkt]], dass sie die Preise geändert haben?"
+    },
+    {
+     "es": "Ella se [[da cuenta]] de todo.",
+     "de": "Sie [[merkt]] alles."
+    }
+   ],
+   "note": "darse cuenta (de) = merken, bemerken. NICHT „realizar“ – das heißt durchführen. Ein „cuento“ ist eine Geschichte.",
+   "mc": {
+    "de_es": {
+     "correct": "me di cuenta",
+     "near": "me di cuento",
+     "wrong": "me acordé",
+     "wrong2": "me acordó"
+    },
+    "es_de": {
+     "correct": "merkte ich",
+     "near": "erzählte ich",
+     "wrong": "erinnerte ich mich",
+     "wrong2": "erinnerte er sich"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "realizar",
+   "meaning": "durchführen / veranstalten",
+   "id": "w-realizar",
+   "anchor": {
+    "es": "La alcaldía va a [[realizar]] una feria el domingo.",
+    "de": "Das Rathaus wird am Sonntag einen Markt [[veranstalten]]."
+   },
+   "alts": [
+    {
+     "es": "Se [[realizó]] la reunión en la casa comunal.",
+     "de": "Die Versammlung [[fand]] im Gemeindehaus [[statt]]."
+    },
+    {
+     "es": "Quiero [[realizar]] mi sueño de tener una panadería.",
+     "de": "Ich will meinen Traum von einer eigenen Bäckerei [[verwirklichen]]."
+    }
+   ],
+   "note": "Falscher Freund: realizar = durchführen, verwirklichen. „Realisieren“ im Sinn von merken = darse cuenta.",
+   "mc": {
+    "de_es": {
+     "correct": "realizar",
+     "near": "realisar",
+     "wrong": "reciclar",
+     "wrong2": "reclinar"
+    },
+    "es_de": {
+     "correct": "veranstalten",
+     "near": "bemerken",
+     "wrong": "recyceln",
+     "wrong2": "zurücklehnen"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "actualmente",
+   "meaning": "derzeit",
+   "id": "w-actualmente",
+   "anchor": {
+    "es": "[[Actualmente]] vendo solo los sábados.",
+    "de": "[[Derzeit]] verkaufe ich nur samstags."
+   },
+   "alts": [
+    {
+     "es": "[[Actualmente]] vivimos en Comasagua.",
+     "de": "[[Derzeit]] leben wir in Comasagua."
+    },
+    {
+     "es": "El precio [[actual]] del huevo es una locura.",
+     "de": "Der [[aktuelle]] Eierpreis ist verrückt."
+    }
+   ],
+   "note": "Falscher Freund: actualmente = zurzeit, NICHT „eigentlich“ (= en realidad). „Actual“ = aktuell, gegenwärtig.",
+   "mc": {
+    "de_es": {
+     "correct": "actualmente",
+     "near": "actualmiente",
+     "wrong": "realmente",
+     "wrong2": "realmiente"
+    },
+    "es_de": {
+     "correct": "derzeit",
+     "near": "tatsächlich",
+     "wrong": "wirklich",
+     "wrong2": "eigentlich"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "el éxito",
+   "meaning": "der Erfolg",
+   "id": "w-el-exito",
+   "anchor": {
+    "es": "¡El pastel de zanahoria fue todo un [[éxito]]!",
+    "de": "Der Karottenkuchen war ein voller [[Erfolg]]!"
+   },
+   "alts": [
+    {
+     "es": "Te deseo mucho [[éxito]] con tu negocio.",
+     "de": "Ich wünsche dir viel [[Erfolg]] mit deinem Geschäft."
+    },
+    {
+     "es": "La feria tuvo mucho [[éxito]].",
+     "de": "Der Markt hatte großen [[Erfolg]]."
+    }
+   ],
+   "note": "Falscher Freund: éxito = Erfolg, Ausgang = salida. Akzent auf é.",
+   "mc": {
+    "de_es": {
+     "correct": "éxito",
+     "near": "exito",
+     "wrong": "salida",
+     "wrong2": "salido"
+    },
+    "es_de": {
+     "correct": "Erfolg",
+     "near": "Ergebnis",
+     "wrong": "Ausgang",
+     "wrong2": "Ausfahrt"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "molestar",
+   "meaning": "stören",
+   "id": "w-molestar",
+   "anchor": {
+    "es": "Perdón, no quiero [[molestar]], pero ¿tiene cambio?",
+    "de": "Entschuldigung, ich will nicht [[stören]], aber haben Sie Wechselgeld?"
+   },
+   "alts": [
+    {
+     "es": "¿Le [[molesta]] si abro la ventana?",
+     "de": "[[Stört]] es Sie, wenn ich das Fenster öffne?"
+    },
+    {
+     "es": "Me [[molesta]] el ruido de los cohetes.",
+     "de": "Mich [[stört]] der Lärm der Böller."
+    }
+   ],
+   "note": "molestar = stören, nerven – ganz alltäglich und harmlos. „¿Le molesta si…?“ = Stört es Sie, wenn…? Cohetes = Feuerwerkskörper (ständig bei Festen!).",
+   "mc": {
+    "de_es": {
+     "correct": "molestar",
+     "near": "molestear",
+     "wrong": "mostrar",
+     "wrong2": "mostrear"
+    },
+    "es_de": {
+     "correct": "stören",
+     "near": "belästigen (sexuell)",
+     "wrong": "zeigen",
+     "wrong2": "vorzeigen"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "el puesto",
+   "meaning": "der Stand / der Platz",
+   "id": "w-el-puesto",
+   "anchor": {
+    "es": "Mi [[puesto]] está al lado de la señora de las flores.",
+    "de": "Mein [[Stand]] ist neben der Blumenfrau."
+   },
+   "alts": [
+    {
+     "es": "¿Cuánto cobran por un [[puesto]] en el mercado?",
+     "de": "Wie viel verlangen sie für einen [[Stand]] auf dem Markt?"
+    },
+    {
+     "es": "Me ofrecieron un [[puesto]] de trabajo en la alcaldía.",
+     "de": "Man hat mir eine [[Stelle]] im Rathaus angeboten."
+    }
+   ],
+   "note": "puesto = Marktstand, Posten, Stelle. „La puesta del sol“ = Sonnenuntergang.",
+   "mc": {
+    "de_es": {
+     "correct": "puesto",
+     "near": "puesta",
+     "wrong": "pueblo",
+     "wrong2": "pueblito"
+    },
+    "es_de": {
+     "correct": "Stand",
+     "near": "Sonnenuntergang",
+     "wrong": "Dorf",
+     "wrong2": "Dörfchen"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "el vuelto",
+   "meaning": "das Wechselgeld",
+   "id": "w-el-vuelto",
+   "anchor": {
+    "es": "Aquí tiene su [[vuelto]], que le vaya bien.",
+    "de": "Hier ist Ihr [[Wechselgeld]], alles Gute."
+   },
+   "alts": [
+    {
+     "es": "Me dieron mal el [[vuelto]].",
+     "de": "Sie haben mir falsches [[Wechselgeld]] gegeben."
+    },
+    {
+     "es": "Quédese con el [[vuelto]].",
+     "de": "Behalten Sie das [[Wechselgeld]] (Stimmt so)."
+    }
+   ],
+   "note": "In Lateinamerika „el vuelto“; in Spanien „la vuelta“. „Dar una vuelta“ = eine Runde drehen.",
+   "mc": {
+    "de_es": {
+     "correct": "vuelto",
+     "near": "vuelta",
+     "wrong": "recibo",
+     "wrong2": "recibido"
+    },
+    "es_de": {
+     "correct": "Wechselgeld",
+     "near": "Runde",
+     "wrong": "Quittung",
+     "wrong2": "erhalten"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "cambio",
+   "meaning": "Kleingeld / Wechselgeld",
+   "id": "w-cambio",
+   "anchor": {
+    "es": "¿Tiene [[cambio]] de veinte?",
+    "de": "Können Sie zwanzig [[wechseln]] (haben Sie Kleingeld für zwanzig)?"
+   },
+   "alts": [
+    {
+     "es": "No tengo [[cambio]], solo billetes de diez.",
+     "de": "Ich habe kein [[Kleingeld]], nur Zehner."
+    },
+    {
+     "es": "En la tienda nunca hay [[cambio]] temprano.",
+     "de": "Morgens früh gibt es im Laden nie [[Kleingeld]]."
+    }
+   ],
+   "note": "In El Salvador wird mit US-Dollar bezahlt. „Cambio“ = Kleingeld / Wechselgeld, aber auch Wechsel, Veränderung.",
+   "mc": {
+    "de_es": {
+     "correct": "cambio",
+     "near": "cambia",
+     "wrong": "cuenta",
+     "wrong2": "cuento"
+    },
+    "es_de": {
+     "correct": "Kleingeld",
+     "near": "Wechsel",
+     "wrong": "Rechnung",
+     "wrong2": "Geschichte"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "la rebajita",
+   "meaning": "ein kleiner Preisnachlass",
+   "id": "w-la-rebajita",
+   "anchor": {
+    "es": "¿No me hace una [[rebajita]] si llevo tres?",
+    "de": "Geben Sie mir einen [[kleinen Rabatt]], wenn ich drei nehme?"
+   },
+   "alts": [
+    {
+     "es": "Ya le hice la [[rebaja]], más no puedo.",
+     "de": "Ich habe Ihnen schon [[Rabatt]] gegeben, mehr geht nicht."
+    },
+    {
+     "es": "Hay [[rebajas]] en el súper esta semana.",
+     "de": "Diese Woche gibt es [[Sonderangebote]] im Supermarkt."
+    }
+   ],
+   "note": "Auf dem Markt wird oft gefragt: „¿Me hace una rebajita?“ Die Verkleinerung (-ita) macht es freundlicher. Rebanada = Scheibe (Brot).",
+   "mc": {
+    "de_es": {
+     "correct": "rebajita",
+     "near": "rebanadita",
+     "wrong": "propinita",
+     "wrong2": "propina"
+    },
+    "es_de": {
+     "correct": "kleiner Rabatt",
+     "near": "kleine Scheibe",
+     "wrong": "kleines Trinkgeld",
+     "wrong2": "Trinkgeld"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "fiado",
+   "meaning": "auf Pump / anschreiben lassen",
+   "id": "w-fiado",
+   "anchor": {
+    "es": "¿Me lo da [[fiado]]? Le pago el viernes.",
+    "de": "Geben Sie es mir [[auf Pump]]? Ich zahle am Freitag."
+   },
+   "alts": [
+    {
+     "es": "Aquí no se vende [[fiado]].",
+     "de": "Hier wird nicht [[angeschrieben]]."
+    },
+    {
+     "es": "Ya no doy [[fiado]], después nadie paga.",
+     "de": "Ich gebe nichts mehr [[auf Pump]], danach zahlt keiner."
+    }
+   ],
+   "note": "Typisch für die kleine „tienda“ im Viertel. Schild-Klassiker: „Hoy no se fía, mañana sí“.",
+   "mc": {
+    "de_es": {
+     "correct": "fiado",
+     "near": "fiando",
+     "wrong": "fijado",
+     "wrong2": "fijando"
+    },
+    "es_de": {
+     "correct": "auf Pump",
+     "near": "vertrauend",
+     "wrong": "festgelegt",
+     "wrong2": "festlegend"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "encargar",
+   "meaning": "bestellen (in Auftrag geben)",
+   "id": "w-encargar",
+   "anchor": {
+    "es": "Quiero [[encargar]] un pastel para el cumpleaños de mi hija.",
+    "de": "Ich möchte einen Kuchen zum Geburtstag meiner Tochter [[bestellen]]."
+   },
+   "alts": [
+    {
+     "es": "Si quiere, se lo [[encargo]] para el sábado.",
+     "de": "Wenn Sie wollen, [[bestelle]] ich es Ihnen für Samstag."
+    },
+    {
+     "es": "¿Quién se [[encarga]] de las bebidas?",
+     "de": "Wer [[kümmert]] sich um die Getränke?"
+    }
+   ],
+   "note": "encargar algo = etwas bestellen / in Auftrag geben; un encargo = eine Bestellung. encargarse de = sich um etwas kümmern.",
+   "mc": {
+    "de_es": {
+     "correct": "encargar",
+     "near": "encargarse",
+     "wrong": "cargar",
+     "wrong2": "cargo"
+    },
+    "es_de": {
+     "correct": "bestellen",
+     "near": "sich kümmern",
+     "wrong": "tragen",
+     "wrong2": "Amt"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "el pedido",
+   "meaning": "die Bestellung",
+   "id": "w-el-pedido",
+   "anchor": {
+    "es": "Su [[pedido]] estará listo a las diez.",
+    "de": "Ihre [[Bestellung]] ist um zehn fertig."
+   },
+   "alts": [
+    {
+     "es": "Hoy tengo tres [[pedidos]] de pan de banano.",
+     "de": "Heute habe ich drei [[Bestellungen]] für Bananenbrot."
+    },
+    {
+     "es": "Hago [[pedidos]] por WhatsApp.",
+     "de": "Ich nehme [[Bestellungen]] per WhatsApp an."
+    }
+   ],
+   "note": "pedido = Bestellung (von pedir). Vorsicht: „perdido“ = verloren.",
+   "mc": {
+    "de_es": {
+     "correct": "pedido",
+     "near": "perdido",
+     "wrong": "partido",
+     "wrong2": "parido"
+    },
+    "es_de": {
+     "correct": "Bestellung",
+     "near": "verloren",
+     "wrong": "Spiel",
+     "wrong2": "geboren"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "la docena",
+   "meaning": "das Dutzend",
+   "id": "w-la-docena",
+   "anchor": {
+    "es": "Una [[docena]] de semitas por cinco dólares.",
+    "de": "Ein [[Dutzend]] Semitas für fünf Dollar."
+   },
+   "alts": [
+    {
+     "es": "Deme media [[docena]] de huevos.",
+     "de": "Geben Sie mir ein halbes [[Dutzend]] Eier."
+    },
+    {
+     "es": "Vendí tres [[docenas]] de quesadillas.",
+     "de": "Ich habe drei [[Dutzend]] Quesadillas verkauft."
+    }
+   ],
+   "note": "Eier, Brot und Gebäck werden oft im Dutzend verkauft. Semita = salvadorianisches Gebäck mit Füllung (z.B. Ananas oder Panela).",
+   "mc": {
+    "de_es": {
+     "correct": "docena",
+     "near": "doce",
+     "wrong": "decena",
+     "wrong2": "diez"
+    },
+    "es_de": {
+     "correct": "Dutzend",
+     "near": "zwölf",
+     "wrong": "zehn Stück",
+     "wrong2": "zehn"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "la libra",
+   "meaning": "das Pfund",
+   "id": "w-la-libra",
+   "anchor": {
+    "es": "¿A cómo está la [[libra]] de tomate?",
+    "de": "Was kostet das [[Pfund]] Tomaten?"
+   },
+   "alts": [
+    {
+     "es": "Deme dos [[libras]] de harina.",
+     "de": "Geben Sie mir zwei [[Pfund]] Mehl."
+    },
+    {
+     "es": "Esta receta lleva una [[libra]] de mantequilla.",
+     "de": "Für dieses Rezept braucht man ein [[Pfund]] Butter."
+    }
+   ],
+   "note": "In El Salvador kauft man nach libras (1 libra ≈ 454 g), nicht Kilo. „¿A cómo está…?“ = Was kostet…? (Marktpreis).",
+   "mc": {
+    "de_es": {
+     "correct": "libra",
+     "near": "libro",
+     "wrong": "onza",
+     "wrong2": "once"
+    },
+    "es_de": {
+     "correct": "Pfund",
+     "near": "Buch",
+     "wrong": "Unze",
+     "wrong2": "elf"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "¿a cómo está?",
+   "meaning": "was kostet (gerade)?",
+   "id": "w-a-como-esta",
+   "anchor": {
+    "es": "¿[[A cómo está]] el aguacate hoy?",
+    "de": "[[Was kostet]] heute die Avocado?"
+   },
+   "alts": [
+    {
+     "es": "¿[[A cómo están]] los mangos?",
+     "de": "[[Was kosten]] die Mangos?"
+    },
+    {
+     "es": "¿[[A cómo]] me deja la docena?",
+     "de": "[[Zu welchem Preis]] geben Sie mir das Dutzend?"
+    }
+   ],
+   "note": "Typische Marktfrage nach dem aktuellen Preis. „¿A cómo me lo deja?“ = Wie viel wollen Sie dafür (zum Handeln).",
+   "mc": {
+    "de_es": {
+     "correct": "a cómo está",
+     "near": "a cómo estás",
+     "wrong": "a qué hora es",
+     "wrong2": "a qué horas"
+    },
+    "es_de": {
+     "correct": "was kostet",
+     "near": "wie geht es",
+     "wrong": "um wie viel Uhr ist",
+     "wrong2": "um wie viel Uhr"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "la factura",
+   "meaning": "die Rechnung",
+   "id": "w-la-factura",
+   "anchor": {
+    "es": "¿Me puede dar [[factura]], por favor?",
+    "de": "Können Sie mir bitte eine [[Rechnung]] geben?"
+   },
+   "alts": [
+    {
+     "es": "Llegó la [[factura]] de la luz.",
+     "de": "Die [[Stromrechnung]] ist gekommen."
+    },
+    {
+     "es": "Guardo las [[facturas]] para los impuestos.",
+     "de": "Ich bewahre die [[Rechnungen]] für die Steuer auf."
+    }
+   ],
+   "note": "factura = Rechnung (offiziell, mit Steuernummer). Im Restaurant fragt man nach „la cuenta“.",
+   "mc": {
+    "de_es": {
+     "correct": "factura",
+     "near": "fractura",
+     "wrong": "fatiga",
+     "wrong2": "fatigada"
+    },
+    "es_de": {
+     "correct": "Rechnung",
+     "near": "Knochenbruch",
+     "wrong": "Müdigkeit",
+     "wrong2": "erschöpft"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "agotado",
+   "meaning": "ausverkauft / erschöpft",
+   "id": "w-agotado",
+   "anchor": {
+    "es": "Lo siento, el pan de canela ya está [[agotado]].",
+    "de": "Tut mir leid, das Zimtbrot ist schon [[ausverkauft]]."
+   },
+   "alts": [
+    {
+     "es": "Después del mercado quedo [[agotada]].",
+     "de": "Nach dem Markt bin ich [[erschöpft]]."
+    },
+    {
+     "es": "Fue un día [[agotador]].",
+     "de": "Es war ein [[anstrengender]] Tag."
+    }
+   ],
+   "note": "agotado = aufgebraucht / ausverkauft / total erschöpft. agotador = anstrengend.",
+   "mc": {
+    "de_es": {
+     "correct": "agotado",
+     "near": "agotador",
+     "wrong": "ahogado",
+     "wrong2": "ahogada"
+    },
+    "es_de": {
+     "correct": "ausverkauft",
+     "near": "anstrengend",
+     "wrong": "ertrunken",
+     "wrong2": "ertrunken (sie)"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "sobrar",
+   "meaning": "übrig bleiben",
+   "id": "w-sobrar",
+   "anchor": {
+    "es": "Hoy [[sobró]] mucho pan, mañana lo vendo más barato.",
+    "de": "Heute [[blieb]] viel Brot [[übrig]], morgen verkaufe ich es billiger."
+   },
+   "alts": [
+    {
+     "es": "Si [[sobra]] comida, llévatela.",
+     "de": "Wenn Essen [[übrig bleibt]], nimm es mit."
+    },
+    {
+     "es": "Aquí [[sobran]] sillas.",
+     "de": "Hier [[gibt]] es zu viele Stühle (Stühle sind übrig)."
+    }
+   ],
+   "note": "sobrar funktioniert wie gustar: me sobra = mir bleibt übrig. Las sobras = die Reste.",
+   "mc": {
+    "de_es": {
+     "correct": "sobró",
+     "near": "sobra",
+     "wrong": "soñó",
+     "wrong2": "sueña"
+    },
+    "es_de": {
+     "correct": "blieb übrig",
+     "near": "bleibt übrig",
+     "wrong": "träumte",
+     "wrong2": "träumt"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "me falta",
+   "meaning": "mir fehlt",
+   "id": "w-me-falta",
+   "anchor": {
+    "es": "[[Me falta]] un huevo para terminar el pastel.",
+    "de": "[[Mir fehlt]] ein Ei, um den Kuchen fertig zu machen."
+   },
+   "alts": [
+    {
+     "es": "Le [[faltan]] diez centavos.",
+     "de": "Ihnen [[fehlen]] zehn Cent."
+    },
+    {
+     "es": "[[Falta]] poco para Navidad.",
+     "de": "Es [[ist]] nicht mehr lange bis Weihnachten (es fehlt wenig)."
+    }
+   ],
+   "note": "Wie gustar: me falta (Singular), me faltan (Plural). „¡No faltaba más!“ = Aber selbstverständlich!",
+   "mc": {
+    "de_es": {
+     "correct": "me falta",
+     "near": "me faltan",
+     "wrong": "me sobra",
+     "wrong2": "me sobran"
+    },
+    "es_de": {
+     "correct": "mir fehlt",
+     "near": "mir fehlen",
+     "wrong": "ich habe übrig",
+     "wrong2": "ich habe zu viel"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "alcanzar",
+   "meaning": "reichen",
+   "id": "w-alcanzar",
+   "anchor": {
+    "es": "Con lo que gano no me [[alcanza]] para todo.",
+    "de": "Mit dem, was ich verdiene, [[reicht]] es mir nicht für alles."
+   },
+   "alts": [
+    {
+     "es": "¿Te [[alcanza]] el pisto para el bus?",
+     "de": "[[Reicht]] dir das Geld für den Bus?"
+    },
+    {
+     "es": "No [[alcanzo]] la repisa de arriba.",
+     "de": "Ich [[komme]] nicht an das obere Regal [[ran]]."
+    }
+   ],
+   "note": "alcanzar = reichen (Geld, Zeit), erreichen, hinkommen. „No me alcanza“ hört man ständig.",
+   "mc": {
+    "de_es": {
+     "correct": "alcanza",
+     "near": "alcance",
+     "wrong": "avanza",
+     "wrong2": "avance"
+    },
+    "es_de": {
+     "correct": "reicht",
+     "near": "reiche",
+     "wrong": "kommt voran",
+     "wrong2": "Fortschritt"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "ahorrar",
+   "meaning": "sparen",
+   "id": "w-ahorrar",
+   "anchor": {
+    "es": "Hay que [[ahorrar]] agua en verano.",
+    "de": "In der Trockenzeit muss man Wasser [[sparen]]."
+   },
+   "alts": [
+    {
+     "es": "Estoy [[ahorrando]] para comprar un horno industrial.",
+     "de": "Ich [[spare]] auf einen Industrieofen."
+    },
+    {
+     "es": "Así [[ahorramos]] gas.",
+     "de": "So [[sparen]] wir Gas."
+    }
+   ],
+   "note": "ahorrar = sparen. Vorsicht: ahorcar = erhängen. Los ahorros = die Ersparnisse.",
+   "mc": {
+    "de_es": {
+     "correct": "ahorrar",
+     "near": "ahorcar",
+     "wrong": "borrar",
+     "wrong2": "borrón"
+    },
+    "es_de": {
+     "correct": "sparen",
+     "near": "erhängen",
+     "wrong": "löschen",
+     "wrong2": "Klecks"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "prestar",
+   "meaning": "leihen (an jemanden)",
+   "id": "w-prestar",
+   "anchor": {
+    "es": "¿Me puedes [[prestar]] tu mesa plegable el sábado?",
+    "de": "Kannst du mir am Samstag deinen Klapptisch [[leihen]]?"
+   },
+   "alts": [
+    {
+     "es": "Le [[presté]] dinero y nunca me lo devolvió.",
+     "de": "Ich [[lieh]] ihm Geld und er gab es nie zurück."
+    },
+    {
+     "es": "¿Me [[prestas]] el baño?",
+     "de": "Darf ich mal dein Bad [[benutzen]]?"
+    }
+   ],
+   "note": "prestar = (ver)leihen; pedir prestado = sich etwas leihen. „¿Me presta el baño?“ = Darf ich Ihr Bad benutzen? (sehr gebräuchlich).",
+   "mc": {
+    "de_es": {
+     "correct": "prestar",
+     "near": "prestarse",
+     "wrong": "pegar",
+     "wrong2": "pagar"
+    },
+    "es_de": {
+     "correct": "leihen",
+     "near": "sich hergeben",
+     "wrong": "kleben",
+     "wrong2": "bezahlen"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "cobrar",
+   "meaning": "kassieren / verlangen",
+   "id": "w-cobrar",
+   "anchor": {
+    "es": "¿Cuánto me va a [[cobrar]] por el pastel grande?",
+    "de": "Wie viel [[verlangen]] Sie für den großen Kuchen?"
+   },
+   "alts": [
+    {
+     "es": "Me [[cobraron]] de más.",
+     "de": "Sie haben mir zu viel [[berechnet]]."
+    },
+    {
+     "es": "El [[cobrador]] del bus no tenía cambio.",
+     "de": "Der [[Kassierer]] im Bus hatte kein Wechselgeld."
+    }
+   ],
+   "note": "cobrar = Geld verlangen/kassieren, auch Lohn bekommen. Im Bus gibt es oft einen „cobrador“, der das Fahrgeld einsammelt.",
+   "mc": {
+    "de_es": {
+     "correct": "cobrar",
+     "near": "cobrador",
+     "wrong": "colgar",
+     "wrong2": "colgado"
+    },
+    "es_de": {
+     "correct": "verlangen",
+     "near": "Kassierer",
+     "wrong": "aufhängen",
+     "wrong2": "aufgehängt"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "la harina",
+   "meaning": "das Mehl",
+   "id": "w-la-harina",
+   "anchor": {
+    "es": "Se me acabó la [[harina]] de trigo.",
+    "de": "Mir ist das Weizen[[mehl]] ausgegangen."
+   },
+   "alts": [
+    {
+     "es": "Para las pupusas se usa [[harina]] de maíz o masa.",
+     "de": "Für Pupusas nimmt man Mais[[mehl]] oder Maisteig."
+    },
+    {
+     "es": "Esta [[harina]] no es buena para pan.",
+     "de": "Dieses [[Mehl]] ist nicht gut für Brot."
+    }
+   ],
+   "note": "harina de trigo = Weizenmehl; harina de maíz = Maismehl. „Harino“ gibt es nicht. Arena = Sand.",
+   "mc": {
+    "de_es": {
+     "correct": "harina",
+     "near": "harino",
+     "wrong": "arena",
+     "wrong2": "arenas"
+    },
+    "es_de": {
+     "correct": "Mehl",
+     "near": "Mehlsack",
+     "wrong": "Sand",
+     "wrong2": "Strände"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "la levadura",
+   "meaning": "die Hefe",
+   "id": "w-la-levadura",
+   "anchor": {
+    "es": "Sin [[levadura]] la masa no crece.",
+    "de": "Ohne [[Hefe]] geht der Teig nicht auf."
+   },
+   "alts": [
+    {
+     "es": "¿Dónde venden [[levadura]] fresca?",
+     "de": "Wo verkauft man frische [[Hefe]]?"
+    },
+    {
+     "es": "Use un sobre de [[levadura]] seca.",
+     "de": "Nehmen Sie ein Päckchen Trocken[[hefe]]."
+    }
+   ],
+   "note": "levadura (seca / fresca) = (Trocken-/Frisch-)Hefe. „Polvo de hornear“ = Backpulver.",
+   "mc": {
+    "de_es": {
+     "correct": "levadura",
+     "near": "levantura",
+     "wrong": "verdura",
+     "wrong2": "verduras"
+    },
+    "es_de": {
+     "correct": "Hefe",
+     "near": "Anheben",
+     "wrong": "Gemüse",
+     "wrong2": "Gemüsesorten"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "amasar",
+   "meaning": "kneten",
+   "id": "w-amasar",
+   "anchor": {
+    "es": "Hay que [[amasar]] la masa diez minutos.",
+    "de": "Man muss den Teig zehn Minuten [[kneten]]."
+   },
+   "alts": [
+    {
+     "es": "Mi abuela [[amasaba]] todo a mano.",
+     "de": "Meine Oma [[knetete]] alles von Hand."
+    },
+    {
+     "es": "[[Amasé]] tanto que me duelen los brazos.",
+     "de": "Ich [[habe]] so viel [[geknetet]], dass mir die Arme weh tun."
+    }
+   ],
+   "note": "amasar = kneten (von masa). amansar = zähmen. asar = grillen, braten.",
+   "mc": {
+    "de_es": {
+     "correct": "amasar",
+     "near": "amansar",
+     "wrong": "asar",
+     "wrong2": "asado"
+    },
+    "es_de": {
+     "correct": "kneten",
+     "near": "zähmen",
+     "wrong": "grillen",
+     "wrong2": "gegrillt"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "hornear",
+   "meaning": "backen",
+   "id": "w-hornear",
+   "anchor": {
+    "es": "¿Cuánto tiempo hay que [[hornear]] el pastel?",
+    "de": "Wie lange muss man den Kuchen [[backen]]?"
+   },
+   "alts": [
+    {
+     "es": "Los viernes en la noche [[horneo]] el pan.",
+     "de": "Freitagabends [[backe]] ich das Brot."
+    },
+    {
+     "es": "Me gusta el olor a pan recién [[horneado]].",
+     "de": "Ich mag den Geruch von frisch [[gebackenem]] Brot."
+    }
+   ],
+   "note": "hornear = im Ofen backen. Das deutsche „backen“ für Pfanne = freír (braten/frittieren).",
+   "mc": {
+    "de_es": {
+     "correct": "hornear",
+     "near": "horno",
+     "wrong": "freír",
+     "wrong2": "frito"
+    },
+    "es_de": {
+     "correct": "backen",
+     "near": "Ofen",
+     "wrong": "frittieren",
+     "wrong2": "frittiert"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "la mantequilla",
+   "meaning": "die Butter",
+   "id": "w-la-mantequilla",
+   "anchor": {
+    "es": "Para la masa de Streusel necesito [[mantequilla]] fría.",
+    "de": "Für den Streuselteig brauche ich kalte [[Butter]]."
+   },
+   "alts": [
+    {
+     "es": "Pan francés con [[mantequilla]] y frijoles.",
+     "de": "Brötchen mit [[Butter]] und Bohnen."
+    },
+    {
+     "es": "La [[mantequilla]] se derritió con el calor.",
+     "de": "Die [[Butter]] ist in der Hitze geschmolzen."
+    }
+   ],
+   "note": "Achtung: In El Salvador meint „mantequilla“ im Alltag oft die säuerliche Sahne (ähnlich Crème fraîche) zu Bohnen und Kochbananen. Wenn du Butter zum Backen meinst, frag sicherheitshalber nach „mantequilla de barra“ oder zeig drauf.",
+   "mc": {
+    "de_es": {
+     "correct": "mantequilla",
+     "near": "mantequera",
+     "wrong": "mantel",
+     "wrong2": "manteles"
+    },
+    "es_de": {
+     "correct": "Butter",
+     "near": "Butterdose",
+     "wrong": "Tischdecke",
+     "wrong2": "Tischdecken"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "batir",
+   "meaning": "schlagen / verrühren",
+   "id": "w-batir",
+   "anchor": {
+    "es": "Hay que [[batir]] los huevos con el azúcar.",
+    "de": "Man muss die Eier mit dem Zucker [[schlagen]]."
+   },
+   "alts": [
+    {
+     "es": "[[Bata]] la crema hasta que esté firme.",
+     "de": "[[Schlagen]] Sie die Sahne, bis sie steif ist."
+    },
+    {
+     "es": "Me tomé un [[batido]] de fresa.",
+     "de": "Ich habe einen Erdbeer[[shake]] getrunken."
+    }
+   ],
+   "note": "batir = (Eier/Sahne) schlagen. La batidora = der Mixer/Handrührgerät. In El Salvador sagt man zum Shake meist „licuado“.",
+   "mc": {
+    "de_es": {
+     "correct": "batir",
+     "near": "batido",
+     "wrong": "bañar",
+     "wrong2": "bañado"
+    },
+    "es_de": {
+     "correct": "schlagen",
+     "near": "Milchshake",
+     "wrong": "baden",
+     "wrong2": "gebadet"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "derretir",
+   "meaning": "schmelzen",
+   "id": "w-derretir",
+   "anchor": {
+    "es": "Primero hay que [[derretir]] el chocolate.",
+    "de": "Zuerst muss man die Schokolade [[schmelzen]]."
+   },
+   "alts": [
+    {
+     "es": "El helado se [[derrite]] rapidísimo con este calor.",
+     "de": "Das Eis [[schmilzt]] bei dieser Hitze superschnell."
+    },
+    {
+     "es": "[[Derretí]] la mantequilla en una olla.",
+     "de": "Ich [[habe]] die Butter in einem Topf [[geschmolzen]]."
+    }
+   ],
+   "note": "e → i: se derrite. derrotar = besiegen.",
+   "mc": {
+    "de_es": {
+     "correct": "derretir",
+     "near": "derrotar",
+     "wrong": "repetir",
+     "wrong2": "repartir"
+    },
+    "es_de": {
+     "correct": "schmelzen",
+     "near": "besiegen",
+     "wrong": "wiederholen",
+     "wrong2": "verteilen"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "la canela",
+   "meaning": "der Zimt",
+   "id": "w-la-canela",
+   "anchor": {
+    "es": "Al café le pongo un poquito de [[canela]].",
+    "de": "In den Kaffee gebe ich ein bisschen [[Zimt]]."
+   },
+   "alts": [
+    {
+     "es": "Los rollos de [[canela]] se vendieron primero.",
+     "de": "Die [[Zimt]]schnecken waren zuerst ausverkauft."
+    },
+    {
+     "es": "El arroz con leche lleva [[canela]].",
+     "de": "In den Milchreis kommt [[Zimt]]."
+    }
+   ],
+   "note": "canela = Zimt. Ein typischer Begleiter von café de olla und atol.",
+   "mc": {
+    "de_es": {
+     "correct": "canela",
+     "near": "canelo",
+     "wrong": "cebolla",
+     "wrong2": "cebollín"
+    },
+    "es_de": {
+     "correct": "Zimt",
+     "near": "zimtfarben",
+     "wrong": "Zwiebel",
+     "wrong2": "Frühlingszwiebel"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "el molde",
+   "meaning": "die Backform",
+   "id": "w-el-molde",
+   "anchor": {
+    "es": "Engrase el [[molde]] con mantequilla.",
+    "de": "Fetten Sie die [[Backform]] mit Butter ein."
+   },
+   "alts": [
+    {
+     "es": "Necesito un [[molde]] redondo más grande.",
+     "de": "Ich brauche eine größere runde [[Backform]]."
+    },
+    {
+     "es": "El pastel se pegó al [[molde]].",
+     "de": "Der Kuchen ist an der [[Form]] kleben geblieben."
+    }
+   ],
+   "note": "molde = (Back-)Form. Moho = Schimmel – das will niemand im Brot!",
+   "mc": {
+    "de_es": {
+     "correct": "molde",
+     "near": "moldes",
+     "wrong": "moho",
+     "wrong2": "mojo"
+    },
+    "es_de": {
+     "correct": "Backform",
+     "near": "Backformen",
+     "wrong": "Schimmel",
+     "wrong2": "Soße"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "dejar reposar",
+   "meaning": "ruhen lassen",
+   "id": "w-dejar-reposar",
+   "anchor": {
+    "es": "Hay que [[dejar reposar]] la masa una hora.",
+    "de": "Man muss den Teig eine Stunde [[ruhen lassen]]."
+   },
+   "alts": [
+    {
+     "es": "[[Deje reposar]] el pastel antes de cortarlo.",
+     "de": "[[Lassen]] Sie den Kuchen [[ruhen]], bevor Sie ihn anschneiden."
+    },
+    {
+     "es": "La masa [[reposó]] toda la noche en la refri.",
+     "de": "Der Teig [[ruhte]] die ganze Nacht im Kühlschrank."
+    }
+   ],
+   "note": "reposar = ruhen. „La masa crece / sube“ = der Teig geht auf.",
+   "mc": {
+    "de_es": {
+     "correct": "dejar reposar",
+     "near": "dejar reposo",
+     "wrong": "dejar pasar",
+     "wrong2": "dejar paso"
+    },
+    "es_de": {
+     "correct": "ruhen lassen",
+     "near": "Ruhe lassen",
+     "wrong": "vorbeilassen",
+     "wrong2": "Platz machen"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "quemado",
+   "meaning": "verbrannt",
+   "id": "w-quemado",
+   "anchor": {
+    "es": "El pan salió un poco [[quemado]] por abajo.",
+    "de": "Das Brot ist unten etwas [[verbrannt]]."
+   },
+   "alts": [
+    {
+     "es": "Huele a [[quemado]], ¡el horno!",
+     "de": "Es riecht [[verbrannt]], der Ofen!"
+    },
+    {
+     "es": "Me [[quemé]] con la bandeja.",
+     "de": "Ich [[habe]] mich am Blech [[verbrannt]]."
+    }
+   ],
+   "note": "quemar(se) = (sich) verbrennen. Auch: „Se quemó“ = er hat einen Sonnenbrand / er hat sich blamiert.",
+   "mc": {
+    "de_es": {
+     "correct": "quemado",
+     "near": "quemada",
+     "wrong": "quedado",
+     "wrong2": "quedada"
+    },
+    "es_de": {
+     "correct": "verbrannt",
+     "near": "verbrannt (sie)",
+     "wrong": "geblieben",
+     "wrong2": "geblieben (sie)"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "crudo",
+   "meaning": "roh / nicht durch",
+   "id": "w-crudo",
+   "anchor": {
+    "es": "El pastel todavía está [[crudo]] por dentro.",
+    "de": "Der Kuchen ist innen noch [[roh]]."
+   },
+   "alts": [
+    {
+     "es": "No comas la masa [[cruda]].",
+     "de": "Iss den Teig nicht [[roh]]."
+    },
+    {
+     "es": "Me gustan las verduras casi [[crudas]].",
+     "de": "Ich mag das Gemüse fast [[roh]]."
+    }
+   ],
+   "note": "crudo = roh, nicht durchgebacken. Umgangssprachlich in Mittelamerika/Mexiko: „estar crudo/a“ = verkatert sein!",
+   "mc": {
+    "de_es": {
+     "correct": "crudo",
+     "near": "cruda",
+     "wrong": "duro",
+     "wrong2": "dura"
+    },
+    "es_de": {
+     "correct": "roh",
+     "near": "verkatert",
+     "wrong": "hart",
+     "wrong2": "streng"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "el pedazo",
+   "meaning": "das Stück",
+   "id": "w-el-pedazo",
+   "anchor": {
+    "es": "¿Me da un [[pedazo]] de pastel de chocolate?",
+    "de": "Geben Sie mir ein [[Stück]] Schokoladenkuchen?"
+   },
+   "alts": [
+    {
+     "es": "Te guardé un [[pedacito]].",
+     "de": "Ich habe dir ein [[Stückchen]] aufgehoben."
+    },
+    {
+     "es": "Se rompió en mil [[pedazos]].",
+     "de": "Es ist in tausend [[Stücke]] zerbrochen."
+    }
+   ],
+   "note": "pedazo / pedacito = Stück. Für Torte/Kuchen sagt man auch „porción“ oder „rebanada“ (Scheibe).",
+   "mc": {
+    "de_es": {
+     "correct": "pedazo",
+     "near": "pedacito",
+     "wrong": "pañuelo",
+     "wrong2": "pañuelito"
+    },
+    "es_de": {
+     "correct": "Stück",
+     "near": "Stückchen",
+     "wrong": "Taschentuch",
+     "wrong2": "Tüchlein"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "la bandeja",
+   "meaning": "das Tablett / das Backblech",
+   "id": "w-la-bandeja",
+   "anchor": {
+    "es": "Saca la [[bandeja]] del horno con cuidado.",
+    "de": "Nimm das [[Blech]] vorsichtig aus dem Ofen."
+   },
+   "alts": [
+    {
+     "es": "Puse las semitas en una [[bandeja]] grande.",
+     "de": "Ich habe die Semitas auf ein großes [[Tablett]] gelegt."
+    },
+    {
+     "es": "¿Me devuelves la [[bandeja]] mañana?",
+     "de": "Gibst du mir das [[Tablett]] morgen zurück?"
+    }
+   ],
+   "note": "bandeja = Tablett, Blech (para hornear). Bandera = Fahne.",
+   "mc": {
+    "de_es": {
+     "correct": "bandeja",
+     "near": "bandera",
+     "wrong": "botella",
+     "wrong2": "botellita"
+    },
+    "es_de": {
+     "correct": "Blech",
+     "near": "Fahne",
+     "wrong": "Flasche",
+     "wrong2": "Fläschchen"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "la olla",
+   "meaning": "der Topf",
+   "id": "w-la-olla",
+   "anchor": {
+    "es": "Pon los frijoles en la [[olla]] de presión.",
+    "de": "Gib die Bohnen in den Schnell[[koch­topf]]."
+   },
+   "alts": [
+    {
+     "es": "El café de [[olla]] se hace con canela y panela.",
+     "de": "Café de [[olla]] macht man mit Zimt und Panela (Rohrzucker)."
+    },
+    {
+     "es": "Lava la [[olla]] grande, por favor.",
+     "de": "Wasch bitte den großen [[Topf]]."
+    }
+   ],
+   "note": "olla = Topf, olla de presión = Schnellkochtopf. Hoya = Senke/Grube (gleiche Aussprache).",
+   "mc": {
+    "de_es": {
+     "correct": "olla",
+     "near": "hoya",
+     "wrong": "sartén",
+     "wrong2": "sartenes"
+    },
+    "es_de": {
+     "correct": "Topf",
+     "near": "Grube",
+     "wrong": "Pfanne",
+     "wrong2": "Pfannen"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "hervir",
+   "meaning": "kochen (sieden)",
+   "id": "w-hervir",
+   "anchor": {
+    "es": "Deja [[hervir]] el agua antes de tomarla.",
+    "de": "Lass das Wasser [[kochen]], bevor du es trinkst."
+   },
+   "alts": [
+    {
+     "es": "Cuando la leche [[hierva]], apaga la cocina.",
+     "de": "Wenn die Milch [[kocht]], mach den Herd aus."
+    },
+    {
+     "es": "El agua ya está [[hirviendo]].",
+     "de": "Das Wasser [[kocht]] schon."
+    }
+   ],
+   "note": "e → ie / i: hierve, hirviendo. „Cocinar“ = kochen im Sinn von zubereiten. „La cocina“ ist auch der Herd.",
+   "mc": {
+    "de_es": {
+     "correct": "hervir",
+     "near": "herir",
+     "wrong": "servir",
+     "wrong2": "seguir"
+    },
+    "es_de": {
+     "correct": "kochen",
+     "near": "verletzen",
+     "wrong": "servieren",
+     "wrong2": "folgen"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "picar",
+   "meaning": "klein schneiden / scharf sein / stechen",
+   "id": "w-picar",
+   "anchor": {
+    "es": "[[Pica]] la cebolla y el tomate bien finito.",
+    "de": "[[Schneide]] die Zwiebel und die Tomate ganz fein."
+   },
+   "alts": [
+    {
+     "es": "Esta salsa [[pica]] mucho.",
+     "de": "Diese Soße ist sehr [[scharf]]."
+    },
+    {
+     "es": "Me [[picó]] un zancudo.",
+     "de": "Mich [[hat]] eine Mücke [[gestochen]]."
+    }
+   ],
+   "note": "picar = hacken, scharf sein, stechen (Insekt), naschen. Zancudo = Stechmücke in Mittelamerika. Ein „picante“ ist scharfe Soße.",
+   "mc": {
+    "de_es": {
+     "correct": "pica",
+     "near": "pega",
+     "wrong": "pesca",
+     "wrong2": "peca"
+    },
+    "es_de": {
+     "correct": "schneide",
+     "near": "klebe",
+     "wrong": "fische",
+     "wrong2": "sündige"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "aprovechar",
+   "meaning": "nutzen / ausnutzen",
+   "id": "w-aprovechar",
+   "anchor": {
+    "es": "Hay que [[aprovechar]] que hoy hay mucha gente.",
+    "de": "Man muss [[ausnutzen]], dass heute viele Leute da sind."
+   },
+   "alts": [
+    {
+     "es": "[[Aproveché]] para comprar harina en el centro.",
+     "de": "Ich [[nutzte]] die Gelegenheit, im Zentrum Mehl zu kaufen."
+    },
+    {
+     "es": "¡Que [[aproveche]]!",
+     "de": "Guten [[Appetit]]!"
+    }
+   ],
+   "note": "aprovechar = (Gelegenheit) nutzen. „¡Buen provecho!“ / „¡Que aproveche!“ = Guten Appetit – in El Salvador sagt man „buen provecho“ sogar zu Fremden im Restaurant.",
+   "mc": {
+    "de_es": {
+     "correct": "aprovechar",
+     "near": "aprobar",
+     "wrong": "aportar",
+     "wrong2": "apartar"
+    },
+    "es_de": {
+     "correct": "nutzen",
+     "near": "bestehen",
+     "wrong": "beitragen",
+     "wrong2": "beiseitelegen"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "soler",
+   "meaning": "pflegen zu / normalerweise tun",
+   "id": "w-soler",
+   "anchor": {
+    "es": "Los domingos [[suelo]] ir a misa temprano.",
+    "de": "Sonntags gehe ich [[normalerweise]] früh zur Messe."
+   },
+   "alts": [
+    {
+     "es": "¿A qué hora [[suele]] pasar el bus?",
+     "de": "Um wie viel Uhr kommt der Bus [[normalerweise]]?"
+    },
+    {
+     "es": "[[Solíamos]] ir a la playa cada mes.",
+     "de": "Wir [[sind]] früher jeden Monat an den Strand [[gefahren]]."
+    }
+   ],
+   "note": "soler + Infinitiv = gewöhnlich etwas tun. suelo, sueles, suele. Auch „el suelo“ = der Boden!",
+   "mc": {
+    "de_es": {
+     "correct": "suelo",
+     "near": "solo",
+     "wrong": "sueño",
+     "wrong2": "seño"
+    },
+    "es_de": {
+     "correct": "normalerweise",
+     "near": "allein",
+     "wrong": "träume",
+     "wrong2": "Frau (Lehrerin)"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "¿dónde queda?",
+   "meaning": "wo liegt / wo ist?",
+   "id": "w-donde-queda",
+   "anchor": {
+    "es": "¿[[Dónde queda]] la clínica?",
+    "de": "[[Wo ist]] die Klinik?"
+   },
+   "alts": [
+    {
+     "es": "El mercado [[queda]] a dos cuadras.",
+     "de": "Der Markt [[liegt]] zwei Blocks entfernt."
+    },
+    {
+     "es": "Comasagua [[queda]] cerca de Santa Tecla.",
+     "de": "Comasagua [[liegt]] in der Nähe von Santa Tecla."
+    }
+   ],
+   "note": "quedar = sich befinden (Ort). Auch: quedar en = sich verabreden, quedar bien = gut stehen/passen.",
+   "mc": {
+    "de_es": {
+     "correct": "dónde queda",
+     "near": "dónde quedas",
+     "wrong": "dónde cae",
+     "wrong2": "dónde caes"
+    },
+    "es_de": {
+     "correct": "wo liegt",
+     "near": "wo bleibst du",
+     "wrong": "wo fällt",
+     "wrong2": "wo fällst du"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "tardar",
+   "meaning": "dauern / brauchen",
+   "id": "w-tardar",
+   "anchor": {
+    "es": "¿Cuánto [[tarda]] el bus a San Salvador?",
+    "de": "Wie lange [[braucht]] der Bus nach San Salvador?"
+   },
+   "alts": [
+    {
+     "es": "No [[tardo]], ya regreso.",
+     "de": "Ich [[brauche]] nicht lange, ich komme gleich zurück."
+    },
+    {
+     "es": "El pastel [[tarda]] una hora en el horno.",
+     "de": "Der Kuchen [[braucht]] eine Stunde im Ofen."
+    }
+   ],
+   "note": "tardar (en) = dauern, brauchen. „Tarde“ = spät / Nachmittag. In El Salvador oft auch: „¿Cuánto se tarda?“",
+   "mc": {
+    "de_es": {
+     "correct": "tarda",
+     "near": "tarde",
+     "wrong": "carga",
+     "wrong2": "cargue"
+    },
+    "es_de": {
+     "correct": "dauert",
+     "near": "spät",
+     "wrong": "lädt",
+     "wrong2": "lade"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "averiguar",
+   "meaning": "herausfinden",
+   "id": "w-averiguar",
+   "anchor": {
+    "es": "Voy a [[averiguar]] cuánto cuesta el permiso.",
+    "de": "Ich werde [[herausfinden]], was die Genehmigung kostet."
+   },
+   "alts": [
+    {
+     "es": "¿[[Averiguaste]] a qué hora abren?",
+     "de": "[[Hast]] du [[herausgefunden]], wann sie aufmachen?"
+    },
+    {
+     "es": "Ya [[averigüé]] dónde venden moldes baratos.",
+     "de": "Ich [[habe]] schon [[herausgefunden]], wo es billige Backformen gibt."
+    }
+   ],
+   "note": "averiguar = herausfinden, nachforschen. Schreibung: averigüé (mit Trema). avisar = Bescheid geben.",
+   "mc": {
+    "de_es": {
+     "correct": "averiguar",
+     "near": "averiar",
+     "wrong": "avisar",
+     "wrong2": "aviso"
+    },
+    "es_de": {
+     "correct": "herausfinden",
+     "near": "beschädigen",
+     "wrong": "Bescheid geben",
+     "wrong2": "Anzeige"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "lograr",
+   "meaning": "schaffen / erreichen",
+   "id": "w-lograr",
+   "anchor": {
+    "es": "Por fin [[logré]] que la masa quedara suave.",
+    "de": "Endlich [[habe]] ich [[geschafft]], dass der Teig weich wird."
+   },
+   "alts": [
+    {
+     "es": "No [[logro]] entender a mi vecino cuando habla rápido.",
+     "de": "Ich [[schaffe]] es nicht, meinen Nachbarn zu verstehen, wenn er schnell redet."
+    },
+    {
+     "es": "¡Lo [[lograste]]!",
+     "de": "Du [[hast]] es [[geschafft]]!"
+    }
+   ],
+   "note": "lograr = schaffen, erreichen. lograr que + Subjuntivo.",
+   "mc": {
+    "de_es": {
+     "correct": "logré",
+     "near": "logro",
+     "wrong": "lloré",
+     "wrong2": "lloro"
+    },
+    "es_de": {
+     "correct": "habe geschafft",
+     "near": "Erfolg",
+     "wrong": "habe geweint",
+     "wrong2": "ich weine"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "rendir",
+   "meaning": "ergiebig sein / reichen",
+   "id": "w-rendir",
+   "anchor": {
+    "es": "Esta receta [[rinde]] para veinte porciones.",
+    "de": "Dieses Rezept [[reicht]] für zwanzig Portionen."
+   },
+   "alts": [
+    {
+     "es": "Así la masa [[rinde]] más.",
+     "de": "So [[ist]] der Teig [[ergiebiger]]."
+    },
+    {
+     "es": "Hoy no me [[rindió]] el día.",
+     "de": "Heute [[habe]] ich nichts [[geschafft]] (der Tag hat nicht gereicht)."
+    }
+   ],
+   "note": "rendir = ergiebig sein, Leistung bringen. rendirse = aufgeben. Sehr nützlich beim Backen und Kalkulieren!",
+   "mc": {
+    "de_es": {
+     "correct": "rinde",
+     "near": "rende",
+     "wrong": "ríe",
+     "wrong2": "rie"
+    },
+    "es_de": {
+     "correct": "ist ergiebig",
+     "near": "gibt auf",
+     "wrong": "lacht",
+     "wrong2": "lachte"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "aguantar",
+   "meaning": "aushalten",
+   "id": "w-aguantar",
+   "anchor": {
+    "es": "No [[aguanto]] este calor.",
+    "de": "Ich [[halte]] diese Hitze nicht [[aus]]."
+   },
+   "alts": [
+    {
+     "es": "[[Aguanta]] un poquito, ya casi llegamos.",
+     "de": "[[Halt]] noch ein bisschen [[durch]], wir sind fast da."
+    },
+    {
+     "es": "¿[[Aguantas]] el picante?",
+     "de": "[[Verträgst]] du Scharfes?"
+    }
+   ],
+   "note": "aguantar = aushalten, ertragen, warten. „¡Aguántate!“ = Reiß dich zusammen / warte!",
+   "mc": {
+    "de_es": {
+     "correct": "aguanto",
+     "near": "aguanta",
+     "wrong": "agarro",
+     "wrong2": "agarra"
+    },
+    "es_de": {
+     "correct": "halte aus",
+     "near": "hält aus",
+     "wrong": "greife",
+     "wrong2": "greift"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "el invierno",
+   "meaning": "die Regenzeit",
+   "id": "w-el-invierno",
+   "anchor": {
+    "es": "En [[invierno]] llueve casi todas las tardes.",
+    "de": "In der [[Regenzeit]] regnet es fast jeden Nachmittag."
+   },
+   "alts": [
+    {
+     "es": "Este [[invierno]] ha sido muy fuerte.",
+     "de": "Diese [[Regenzeit]] war sehr heftig."
+    },
+    {
+     "es": "En [[invierno]] los caminos de tierra se ponen feos.",
+     "de": "In der [[Regenzeit]] werden die Erdwege schlimm."
+    }
+   ],
+   "note": "In El Salvador heißt die Regenzeit (Mai–Oktober) „invierno“, die Trockenzeit (Nov–April) „verano“ – egal, wie warm es ist!",
+   "mc": {
+    "de_es": {
+     "correct": "invierno",
+     "near": "infierno",
+     "wrong": "verano",
+     "wrong2": "veranito"
+    },
+    "es_de": {
+     "correct": "Regenzeit",
+     "near": "Hölle",
+     "wrong": "Trockenzeit",
+     "wrong2": "kurze Trockenphase"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "el verano",
+   "meaning": "die Trockenzeit",
+   "id": "w-el-verano",
+   "anchor": {
+    "es": "En [[verano]] los cerros se ponen secos y cafés.",
+    "de": "In der [[Trockenzeit]] werden die Hügel trocken und braun."
+   },
+   "alts": [
+    {
+     "es": "Para Semana Santa ya es pleno [[verano]].",
+     "de": "Zur Karwoche ist schon mitten in der [[Trockenzeit]]."
+    },
+    {
+     "es": "En [[verano]] hay mucho polvo en el camino.",
+     "de": "In der [[Trockenzeit]] gibt es viel Staub auf dem Weg."
+    }
+   ],
+   "note": "verano = Trockenzeit (Nov–April). „Veranillo / canícula“ = kurze Trockenphase mitten in der Regenzeit (meist Juli/August). „Café“ = braun in Mittelamerika.",
+   "mc": {
+    "de_es": {
+     "correct": "verano",
+     "near": "veranito",
+     "wrong": "invierno",
+     "wrong2": "infierno"
+    },
+    "es_de": {
+     "correct": "Trockenzeit",
+     "near": "Sommerchen",
+     "wrong": "Regenzeit",
+     "wrong2": "Hölle"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "la cuadra",
+   "meaning": "der Häuserblock",
+   "id": "w-la-cuadra",
+   "anchor": {
+    "es": "La tienda está a dos [[cuadras]] de aquí.",
+    "de": "Der Laden ist zwei [[Blocks]] von hier."
+   },
+   "alts": [
+    {
+     "es": "Camine tres [[cuadras]] y doble a la derecha.",
+     "de": "Gehen Sie drei [[Blocks]] und biegen Sie rechts ab."
+    },
+    {
+     "es": "Toda la [[cuadra]] se quedó sin luz.",
+     "de": "Der ganze [[Block]] war ohne Strom."
+    }
+   ],
+   "note": "cuadra = Häuserblock (Entfernungsangabe in LatAm). Cuadro = Bild/Gemälde.",
+   "mc": {
+    "de_es": {
+     "correct": "cuadras",
+     "near": "cuadros",
+     "wrong": "cuartas",
+     "wrong2": "cuartos"
+    },
+    "es_de": {
+     "correct": "Blocks",
+     "near": "Bilder",
+     "wrong": "Viertel",
+     "wrong2": "Zimmer"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "el pasaje",
+   "meaning": "der Fahrpreis",
+   "id": "w-el-pasaje",
+   "anchor": {
+    "es": "El [[pasaje]] a San Salvador subió a un dólar.",
+    "de": "Der [[Fahrpreis]] nach San Salvador ist auf einen Dollar gestiegen."
+   },
+   "alts": [
+    {
+     "es": "Ya compré el [[pasaje]] de avión para diciembre.",
+     "de": "Ich habe das Flug[[ticket]] für Dezember schon gekauft."
+    },
+    {
+     "es": "¿Cuánto es el [[pasaje]]?",
+     "de": "Wie viel kostet die [[Fahrt]]?"
+    }
+   ],
+   "note": "pasaje = Fahrkarte, Fahrpreis, Ticket. Paisaje = Landschaft (ähnlich, aber anders!).",
+   "mc": {
+    "de_es": {
+     "correct": "pasaje",
+     "near": "paisaje",
+     "wrong": "pasillo",
+     "wrong2": "pasito"
+    },
+    "es_de": {
+     "correct": "Fahrpreis",
+     "near": "Landschaft",
+     "wrong": "Flur",
+     "wrong2": "Schrittchen"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "el mandado",
+   "meaning": "die Besorgung",
+   "id": "w-el-mandado",
+   "anchor": {
+    "es": "Voy a hacer unos [[mandados]] al centro.",
+    "de": "Ich gehe im Zentrum ein paar [[Besorgungen]] machen."
+   },
+   "alts": [
+    {
+     "es": "Mi hijo me hace los [[mandados]] en la moto.",
+     "de": "Mein Sohn macht mir die [[Besorgungen]] mit dem Motorrad."
+    },
+    {
+     "es": "¿Me haces un [[mandado]]?",
+     "de": "Machst du mir eine [[Besorgung]]?"
+    }
+   ],
+   "note": "hacer mandados = Besorgungen erledigen (LatAm). „Recado“ = Nachricht / Botschaft; in El Salvador auch Soße/Füllung beim Kochen.",
+   "mc": {
+    "de_es": {
+     "correct": "mandados",
+     "near": "mandatos",
+     "wrong": "recados",
+     "wrong2": "recatos"
+    },
+    "es_de": {
+     "correct": "Besorgungen",
+     "near": "Aufträge (offiziell)",
+     "wrong": "Nachrichten",
+     "wrong2": "Zurückhaltung"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "hacer fila",
+   "meaning": "Schlange stehen",
+   "id": "w-hacer-fila",
+   "anchor": {
+    "es": "Tuve que [[hacer fila]] una hora en el banco.",
+    "de": "Ich musste eine Stunde in der Bank [[Schlange stehen]]."
+   },
+   "alts": [
+    {
+     "es": "[[Haga fila]], por favor.",
+     "de": "Bitte [[stellen Sie sich an]]."
+    },
+    {
+     "es": "Había una [[fila]] enorme en la pupusería.",
+     "de": "Es gab eine riesige [[Schlange]] in der Pupusería."
+    }
+   ],
+   "note": "fila = Schlange, Reihe. In Spanien eher „hacer cola“. „Hacer falta“ = nötig sein.",
+   "mc": {
+    "de_es": {
+     "correct": "hacer fila",
+     "near": "hacer filo",
+     "wrong": "hacer falta",
+     "wrong2": "hacer falto"
+    },
+    "es_de": {
+     "correct": "Schlange stehen",
+     "near": "schärfen",
+     "wrong": "nötig sein",
+     "wrong2": "fehlen (falsch)"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "se fue la luz",
+   "meaning": "der Strom ist ausgefallen",
+   "id": "w-se-fue-la-luz",
+   "anchor": {
+    "es": "Anoche [[se fue la luz]] por la tormenta.",
+    "de": "Letzte Nacht [[fiel der Strom]] wegen des Gewitters [[aus]]."
+   },
+   "alts": [
+    {
+     "es": "Ya [[vino la luz]].",
+     "de": "Der [[Strom]] ist wieder da."
+    },
+    {
+     "es": "Cuando [[se va la luz]], horneamos con leña.",
+     "de": "Wenn der [[Strom ausfällt]], backen wir mit Holz."
+    }
+   ],
+   "note": "luz = Strom (umgangssprachlich). „Se fue la luz / vino la luz“ = Strom weg / wieder da. Auch „se fue el agua“.",
+   "mc": {
+    "de_es": {
+     "correct": "se fue la luz",
+     "near": "se fue la lluvia",
+     "wrong": "se fue el agua",
+     "wrong2": "se fue al agua"
+    },
+    "es_de": {
+     "correct": "der Strom ist weg",
+     "near": "der Regen ist weg",
+     "wrong": "das Wasser ist weg",
+     "wrong2": "er ging ins Wasser"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "atender",
+   "meaning": "bedienen / sich kümmern",
+   "id": "w-atender",
+   "anchor": {
+    "es": "Un momento, ya la [[atiendo]].",
+    "de": "Einen Moment, ich [[bediene]] Sie gleich."
+   },
+   "alts": [
+    {
+     "es": "¿Ya lo [[atendieron]]?",
+     "de": "[[Werden]] Sie schon [[bedient]]?"
+    },
+    {
+     "es": "No puedo hablar, estoy [[atendiendo]] el puesto.",
+     "de": "Ich kann nicht reden, ich [[bediene]] gerade am Stand."
+    }
+   ],
+   "note": "atender = bedienen, sich kümmern um, (Telefon) abnehmen. NICHT „attend“ (= asistir).",
+   "mc": {
+    "de_es": {
+     "correct": "atiendo",
+     "near": "entiendo",
+     "wrong": "tiendo",
+     "wrong2": "tienda"
+    },
+    "es_de": {
+     "correct": "bediene",
+     "near": "verstehe",
+     "wrong": "hänge auf",
+     "wrong2": "Laden"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "probar",
+   "meaning": "probieren",
+   "id": "w-probar",
+   "anchor": {
+    "es": "¿Quiere [[probar]] el pastel de piña?",
+    "de": "Möchten Sie den Ananaskuchen [[probieren]]?"
+   },
+   "alts": [
+    {
+     "es": "[[Pruebe]], sin compromiso.",
+     "de": "[[Probieren Sie]], unverbindlich."
+    },
+    {
+     "es": "Nunca había [[probado]] la yuca frita.",
+     "de": "Ich hatte noch nie frittierte Yuca [[probiert]]."
+    }
+   ],
+   "note": "o → ue: pruebo, pruebe. probarse = anprobieren (Kleidung). aprobar = bestehen (Prüfung).",
+   "mc": {
+    "de_es": {
+     "correct": "probar",
+     "near": "probarse",
+     "wrong": "aprobar",
+     "wrong2": "aprobarse"
+    },
+    "es_de": {
+     "correct": "probieren",
+     "near": "anprobieren",
+     "wrong": "bestehen",
+     "wrong2": "genehmigt werden"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "un fresco",
+   "meaning": "ein Erfrischungsgetränk",
+   "id": "w-un-fresco",
+   "anchor": {
+    "es": "¿Me da un [[fresco]] de marañón, por favor?",
+    "de": "Geben Sie mir bitte einen Cashewfrucht-[[Saft]]?"
+   },
+   "alts": [
+    {
+     "es": "Con este calor se vende mucho [[fresco]].",
+     "de": "Bei dieser Hitze verkauft man viele [[Erfrischungsgetränke]]."
+    },
+    {
+     "es": "El [[fresco]] de ensalada lleva fruta picada.",
+     "de": "Der „Ensalada“-[[Saft]] enthält klein geschnittenes Obst."
+    }
+   ],
+   "note": "In El Salvador ist „un fresco“ ein selbstgemachtes Fruchtgetränk (fresco natural). „Ensalada“ als Getränk = Fruchtsaft mit Obststückchen. Sonst heißt fresco auch frisch/kühl.",
+   "mc": {
+    "de_es": {
+     "correct": "fresco",
+     "near": "fresa",
+     "wrong": "frasco",
+     "wrong2": "frasquito"
+    },
+    "es_de": {
+     "correct": "Erfrischungsgetränk",
+     "near": "Erdbeere",
+     "wrong": "Glas (Behälter)",
+     "wrong2": "Gläschen"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "¿se lo envuelvo?",
+   "meaning": "soll ich es Ihnen einpacken?",
+   "id": "w-se-lo-envuelvo",
+   "anchor": {
+    "es": "¿[[Se lo envuelvo]] para regalo?",
+    "de": "[[Soll ich es]] Ihnen als Geschenk [[einpacken]]?"
+   },
+   "alts": [
+    {
+     "es": "[[Envuélvamelo]] bien, que voy en bus.",
+     "de": "[[Packen Sie es]] mir gut [[ein]], ich fahre mit dem Bus."
+    },
+    {
+     "es": "Siempre [[envuelvo]] el pan en papel.",
+     "de": "Ich [[wickle]] das Brot immer in Papier."
+    }
+   ],
+   "note": "envolver = einwickeln (o → ue). devolver = zurückgeben.",
+   "mc": {
+    "de_es": {
+     "correct": "se lo envuelvo",
+     "near": "se lo devuelvo",
+     "wrong": "se lo vuelvo",
+     "wrong2": "se lo resuelvo"
+    },
+    "es_de": {
+     "correct": "soll ich es einpacken",
+     "near": "soll ich es zurückgeben",
+     "wrong": "soll ich es wiederholen",
+     "wrong2": "soll ich es lösen"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "para llevar",
+   "meaning": "zum Mitnehmen",
+   "id": "w-para-llevar",
+   "anchor": {
+    "es": "Dos pupusas de queso [[para llevar]], por favor.",
+    "de": "Zwei Käse-Pupusas [[zum Mitnehmen]], bitte."
+   },
+   "alts": [
+    {
+     "es": "¿Para comer aquí o [[para llevar]]?",
+     "de": "Zum Hieressen oder [[zum Mitnehmen]]?"
+    },
+    {
+     "es": "Todo lo vendemos [[para llevar]].",
+     "de": "Wir verkaufen alles [[zum Mitnehmen]]."
+    }
+   ],
+   "note": "Standardfrage in jedem Lokal. llevar = mitnehmen, tragen; llegar = ankommen.",
+   "mc": {
+    "de_es": {
+     "correct": "para llevar",
+     "near": "para llegar",
+     "wrong": "para lavar",
+     "wrong2": "para levar"
+    },
+    "es_de": {
+     "correct": "zum Mitnehmen",
+     "near": "zum Ankommen",
+     "wrong": "zum Waschen",
+     "wrong2": "zum Ankern"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "apurarse",
+   "meaning": "sich beeilen",
+   "id": "w-apurarse",
+   "anchor": {
+    "es": "[[Apúrate]], que se va el bus.",
+    "de": "[[Beeil dich]], der Bus fährt gleich."
+   },
+   "alts": [
+    {
+     "es": "No se [[apure]], tenemos tiempo.",
+     "de": "[[Beeilen Sie sich]] nicht, wir haben Zeit."
+    },
+    {
+     "es": "Me [[apuré]] para llegar al mercado a tiempo.",
+     "de": "Ich [[habe]] mich [[beeilt]], um rechtzeitig am Markt zu sein."
+    }
+   ],
+   "note": "apurarse = sich beeilen (LatAm). In Spanien „darse prisa“. „Estar apurado“ = in Eile sein.",
+   "mc": {
+    "de_es": {
+     "correct": "apúrate",
+     "near": "apúrete",
+     "wrong": "asústate",
+     "wrong2": "asúste"
+    },
+    "es_de": {
+     "correct": "beeil dich",
+     "near": "beeilen Sie sich",
+     "wrong": "erschreck dich",
+     "wrong2": "erschrecken Sie"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "extrañar",
+   "meaning": "vermissen",
+   "id": "w-extranar",
+   "anchor": {
+    "es": "A veces [[extraño]] el pan negro de Alemania.",
+    "de": "Manchmal [[vermisse]] ich das dunkle Brot aus Deutschland."
+   },
+   "alts": [
+    {
+     "es": "Te [[extrañamos]] mucho en la fiesta.",
+     "de": "Wir [[haben]] dich auf der Feier sehr [[vermisst]]."
+    },
+    {
+     "es": "¿[[Extrañas]] a tu familia?",
+     "de": "[[Vermisst]] du deine Familie?"
+    }
+   ],
+   "note": "extrañar = vermissen (LatAm). In Spanien „echar de menos“. Extraño als Adjektiv = seltsam.",
+   "mc": {
+    "de_es": {
+     "correct": "extraño",
+     "near": "extrañó",
+     "wrong": "engaño",
+     "wrong2": "engañó"
+    },
+    "es_de": {
+     "correct": "vermisse",
+     "near": "vermisste",
+     "wrong": "betrüge",
+     "wrong2": "betrog"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "se me olvidó",
+   "meaning": "ich habe vergessen",
+   "id": "w-se-me-olvido",
+   "anchor": {
+    "es": "[[Se me olvidó]] la cartera en la casa.",
+    "de": "Ich [[habe]] den Geldbeutel zu Hause [[vergessen]]."
+   },
+   "alts": [
+    {
+     "es": "[[Se me olvidaron]] los huevos.",
+     "de": "Ich [[habe]] die Eier [[vergessen]]."
+    },
+    {
+     "es": "Que no [[se te olvide]] la sombrilla.",
+     "de": "[[Vergiss]] den Regenschirm nicht."
+    }
+   ],
+   "note": "„Se me olvidó“ = es ist mir entfallen – sehr üblich, klingt weniger nach eigener Schuld. Plural: se me olvidaron (los huevos). Sombrilla = Regenschirm (SV).",
+   "mc": {
+    "de_es": {
+     "correct": "se me olvidó",
+     "near": "se me olvidé",
+     "wrong": "se me cayó",
+     "wrong2": "se me cayé"
+    },
+    "es_de": {
+     "correct": "ich habe vergessen",
+     "near": "ich vergesse",
+     "wrong": "mir ist runtergefallen",
+     "wrong2": "mir fällt runter"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "descompuesto",
+   "meaning": "kaputt (Gerät)",
+   "id": "w-descompuesto",
+   "anchor": {
+    "es": "El horno está [[descompuesto]] otra vez.",
+    "de": "Der Ofen ist schon wieder [[kaputt]]."
+   },
+   "alts": [
+    {
+     "es": "La refri está [[descompuesta]], hay que llamar al técnico.",
+     "de": "Der Kühlschrank ist [[kaputt]], man muss den Techniker rufen."
+    },
+    {
+     "es": "El carro se [[descompuso]] en la carretera.",
+     "de": "Das Auto [[ging]] auf der Landstraße [[kaputt]]."
+    }
+   ],
+   "note": "descompuesto = kaputt (Gerät). „Componer“ = reparieren (LatAm). Bei Lebensmitteln: „se descompuso“ = es ist verdorben. In El Salvador hört man auch „arruinado“.",
+   "mc": {
+    "de_es": {
+     "correct": "descompuesto",
+     "near": "descompuesta",
+     "wrong": "compuesto",
+     "wrong2": "compuesta"
+    },
+    "es_de": {
+     "correct": "kaputt",
+     "near": "kaputt (sie)",
+     "wrong": "repariert",
+     "wrong2": "repariert (sie)"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "el aguacero",
+   "meaning": "der Regenguss",
+   "id": "w-el-aguacero",
+   "anchor": {
+    "es": "Nos agarró un [[aguacero]] en el camino.",
+    "de": "Uns hat unterwegs ein [[Regenguss]] erwischt."
+   },
+   "alts": [
+    {
+     "es": "Después del [[aguacero]], todo huele a tierra mojada.",
+     "de": "Nach dem [[Regenguss]] riecht alles nach nasser Erde."
+    },
+    {
+     "es": "Con este [[aguacero]] nadie viene al mercado.",
+     "de": "Bei diesem [[Regenguss]] kommt niemand auf den Markt."
+    }
+   ],
+   "note": "aguacero = heftiger Regenguss. „Tormenta“ = Gewitter, „llovizna“ = Nieselregen.",
+   "mc": {
+    "de_es": {
+     "correct": "aguacero",
+     "near": "aguacate",
+     "wrong": "agujero",
+     "wrong2": "agujita"
+    },
+    "es_de": {
+     "correct": "Regenguss",
+     "near": "Avocado",
+     "wrong": "Loch",
+     "wrong2": "Nädelchen"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "el ruido",
+   "meaning": "der Lärm",
+   "id": "w-el-ruido",
+   "anchor": {
+    "es": "Con tanto [[ruido]] no se puede dormir.",
+    "de": "Bei so viel [[Lärm]] kann man nicht schlafen."
+   },
+   "alts": [
+    {
+     "es": "¿Oíste ese [[ruido]]?",
+     "de": "Hast du dieses [[Geräusch]] gehört?"
+    },
+    {
+     "es": "Los vecinos hacen mucho [[ruido]] los sábados.",
+     "de": "Die Nachbarn machen samstags viel [[Lärm]]."
+    }
+   ],
+   "note": "ruido = Lärm, Geräusch. „Hacer ruido“ = Lärm machen. Ruidoso = laut.",
+   "mc": {
+    "de_es": {
+     "correct": "ruido",
+     "near": "ruidoso",
+     "wrong": "nido",
+     "wrong2": "nidito"
+    },
+    "es_de": {
+     "correct": "Lärm",
+     "near": "laut",
+     "wrong": "Nest",
+     "wrong2": "Nestchen"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "la cita",
+   "meaning": "der Termin",
+   "id": "w-la-cita",
+   "anchor": {
+    "es": "Tengo [[cita]] con el doctor el martes.",
+    "de": "Ich habe am Dienstag einen [[Termin]] beim Arzt."
+   },
+   "alts": [
+    {
+     "es": "Hay que sacar [[cita]] para el DUI.",
+     "de": "Man muss einen [[Termin]] für den DUI (Ausweis) machen."
+    },
+    {
+     "es": "Tuvimos nuestra primera [[cita]] en un café.",
+     "de": "Wir hatten unser erstes [[Date]] in einem Café."
+    }
+   ],
+   "note": "cita = Termin, Verabredung, Date, Zitat. DUI = salvadorianischer Personalausweis.",
+   "mc": {
+    "de_es": {
+     "correct": "cita",
+     "near": "cinta",
+     "wrong": "cena",
+     "wrong2": "cenita"
+    },
+    "es_de": {
+     "correct": "Termin",
+     "near": "Band",
+     "wrong": "Abendessen",
+     "wrong2": "kleines Abendessen"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "la clientela",
+   "meaning": "die Kundschaft",
+   "id": "w-la-clientela",
+   "anchor": {
+    "es": "Los sábados tengo más [[clientela]].",
+    "de": "Samstags habe ich mehr [[Kundschaft]]."
+   },
+   "alts": [
+    {
+     "es": "Poco a poco se hace [[clientela]].",
+     "de": "Nach und nach baut man sich [[Kundschaft]] auf."
+    },
+    {
+     "es": "Mi [[clientela]] fija viene cada semana.",
+     "de": "Meine Stamm[[kundschaft]] kommt jede Woche."
+    }
+   ],
+   "note": "clientela = Kundschaft (Sammelbegriff). „Casera / casero“ nennt man auf dem Markt die Stammkundin bzw. den Stammverkäufer.",
+   "mc": {
+    "de_es": {
+     "correct": "clientela",
+     "near": "clienta",
+     "wrong": "cliente",
+     "wrong2": "clientes"
+    },
+    "es_de": {
+     "correct": "Kundschaft",
+     "near": "Kundin",
+     "wrong": "Kunde",
+     "wrong2": "Kunden"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "la casera",
+   "meaning": "die Stammkundin / Stammverkäuferin",
+   "id": "w-la-casera",
+   "anchor": {
+    "es": "¿Qué va a llevar hoy, [[casera]]?",
+    "de": "Was nehmen Sie heute, [[meine Liebe]] (Stammkundin)?"
+   },
+   "alts": [
+    {
+     "es": "Ella es mi [[casera]], siempre le compro el queso.",
+     "de": "Sie ist meine [[Stammverkäuferin]], ich kaufe immer bei ihr den Käse."
+    },
+    {
+     "es": "A la [[casera]] le guardo los panes más bonitos.",
+     "de": "Für die [[Stammkundin]] lege ich die schönsten Brote zurück."
+    }
+   ],
+   "note": "Auf dem Markt nennen sich Verkäufer und Stammkunden gegenseitig „casero/casera“. Zugleich heißt casero/a: Vermieter/in oder hausgemacht (pan casero).",
+   "mc": {
+    "de_es": {
+     "correct": "casera",
+     "near": "casero",
+     "wrong": "cocinera",
+     "wrong2": "cocinero"
+    },
+    "es_de": {
+     "correct": "Stammkundin",
+     "near": "Vermieter",
+     "wrong": "Köchin",
+     "wrong2": "Koch"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "casero",
+   "meaning": "hausgemacht",
+   "id": "w-casero",
+   "anchor": {
+    "es": "Vendo pan [[casero]] los sábados.",
+    "de": "Samstags verkaufe ich [[hausgemachtes]] Brot."
+   },
+   "alts": [
+    {
+     "es": "Este dulce es [[casero]], lo hizo mi abuela.",
+     "de": "Diese Süßigkeit ist [[hausgemacht]], meine Oma hat sie gemacht."
+    },
+    {
+     "es": "Nada como la comida [[casera]].",
+     "de": "Nichts geht über [[Hausmannskost]]."
+    }
+   ],
+   "note": "casero/a = hausgemacht. Ein Werbewort für den Stand: „100 % casero“. Caserío = kleine Siedlung, Weiler.",
+   "mc": {
+    "de_es": {
+     "correct": "casero",
+     "near": "caserío",
+     "wrong": "carero",
+     "wrong2": "carera"
+    },
+    "es_de": {
+     "correct": "hausgemacht",
+     "near": "Weiler",
+     "wrong": "teuer verkaufend",
+     "wrong2": "teuer verkaufend (sie)"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "la bolsa",
+   "meaning": "die Tüte",
+   "id": "w-la-bolsa",
+   "anchor": {
+    "es": "¿Le doy una [[bolsa]]?",
+    "de": "Soll ich Ihnen eine [[Tüte]] geben?"
+   },
+   "alts": [
+    {
+     "es": "Traje mi propia [[bolsa]] de tela.",
+     "de": "Ich habe meine eigene Stoff[[tasche]] mitgebracht."
+    },
+    {
+     "es": "Póngalo en una [[bolsita]] aparte.",
+     "de": "Tun Sie es in ein eigenes [[Tütchen]]."
+    }
+   ],
+   "note": "bolsa = Tüte/Tasche; bolso = Handtasche; bolsillo = Hosentasche. In El Salvador sagt man zur Tasche am Körper auch „bolsón“ (Rucksack/Schultasche).",
+   "mc": {
+    "de_es": {
+     "correct": "bolsa",
+     "near": "bolso",
+     "wrong": "bolsillo",
+     "wrong2": "bolsita"
+    },
+    "es_de": {
+     "correct": "Tüte",
+     "near": "Handtasche",
+     "wrong": "Hosentasche",
+     "wrong2": "Tütchen"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "el ratito",
+   "meaning": "ein Weilchen",
+   "id": "w-el-ratito",
+   "anchor": {
+    "es": "Espéreme un [[ratito]], ya vengo.",
+    "de": "Warten Sie ein [[Weilchen]], ich komme gleich."
+   },
+   "alts": [
+    {
+     "es": "Me senté un [[ratito]] a descansar.",
+     "de": "Ich habe mich ein [[Weilchen]] hingesetzt, um auszuruhen."
+    },
+    {
+     "es": "Al [[rato]] te llamo.",
+     "de": "Ich ruf dich [[nachher]] an."
+    }
+   ],
+   "note": "un rato / un ratito = eine (kleine) Weile. „Al rato“ = später, nachher. „Ratón“ = Maus.",
+   "mc": {
+    "de_es": {
+     "correct": "ratito",
+     "near": "ratón",
+     "wrong": "rato",
+     "wrong2": "ratos"
+    },
+    "es_de": {
+     "correct": "Weilchen",
+     "near": "Maus",
+     "wrong": "Weile",
+     "wrong2": "Weilen"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "mudarse",
+   "meaning": "umziehen",
+   "id": "w-mudarse",
+   "anchor": {
+    "es": "[[Nos mudamos]] a Comasagua hace tres años.",
+    "de": "Wir [[sind]] vor drei Jahren nach Comasagua [[gezogen]]."
+   },
+   "alts": [
+    {
+     "es": "¿Cuándo te [[mudas]]?",
+     "de": "Wann [[ziehst]] du [[um]]?"
+    },
+    {
+     "es": "La [[mudanza]] fue un caos.",
+     "de": "Der [[Umzug]] war ein Chaos."
+    }
+   ],
+   "note": "mudarse = umziehen; la mudanza = der Umzug. mojarse = nass werden.",
+   "mc": {
+    "de_es": {
+     "correct": "nos mudamos",
+     "near": "nos mudemos",
+     "wrong": "nos mojamos",
+     "wrong2": "nos mojemos"
+    },
+    "es_de": {
+     "correct": "wir zogen um",
+     "near": "wir ziehen um (Subj.)",
+     "wrong": "wir wurden nass",
+     "wrong2": "wir werden nass (Subj.)"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "acordarse",
+   "meaning": "sich erinnern",
+   "id": "w-acordarse",
+   "anchor": {
+    "es": "No [[me acuerdo]] de su nombre.",
+    "de": "Ich [[erinnere mich]] nicht an ihren Namen."
+   },
+   "alts": [
+    {
+     "es": "¿Te [[acuerdas]] de la señora de los tamales?",
+     "de": "[[Erinnerst]] du [[dich]] an die Tamales-Frau?"
+    },
+    {
+     "es": "[[Acuérdate]] de comprar huevos.",
+     "de": "[[Denk]] daran, Eier zu kaufen."
+    }
+   ],
+   "note": "acordarse de = sich erinnern an (o → ue). acostarse = ins Bett gehen – gleiche Endung, ganz andere Bedeutung!",
+   "mc": {
+    "de_es": {
+     "correct": "me acuerdo",
+     "near": "me acordo",
+     "wrong": "me acuesto",
+     "wrong2": "me acosto"
+    },
+    "es_de": {
+     "correct": "ich erinnere mich",
+     "near": "ich erinnerte mich",
+     "wrong": "ich gehe ins Bett",
+     "wrong2": "ich ging ins Bett"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "quedamos en",
+   "meaning": "wir haben vereinbart",
+   "id": "w-quedamos-en",
+   "anchor": {
+    "es": "[[Quedamos en]] vernos a las tres en el parque.",
+    "de": "[[Wir haben vereinbart]], uns um drei im Park zu treffen."
+   },
+   "alts": [
+    {
+     "es": "¿En qué [[quedamos]]?",
+     "de": "Was [[haben]] wir denn nun [[vereinbart]]?"
+    },
+    {
+     "es": "[[Quedé en]] llevar el pastel.",
+     "de": "Ich [[habe zugesagt]], den Kuchen mitzubringen."
+    }
+   ],
+   "note": "quedar en = vereinbaren. „¿En qué quedamos?“ = Was gilt denn jetzt? dejar de = aufhören mit.",
+   "mc": {
+    "de_es": {
+     "correct": "quedamos en",
+     "near": "quedamos con",
+     "wrong": "dejamos en",
+     "wrong2": "dejamos de"
+    },
+    "es_de": {
+     "correct": "wir haben vereinbart",
+     "near": "wir sind verabredet mit",
+     "wrong": "wir haben gelassen in",
+     "wrong2": "wir haben aufgehört"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "la propina",
+   "meaning": "das Trinkgeld",
+   "id": "w-la-propina",
+   "anchor": {
+    "es": "En el restaurante la [[propina]] ya viene en la cuenta.",
+    "de": "Im Restaurant ist das [[Trinkgeld]] schon in der Rechnung."
+   },
+   "alts": [
+    {
+     "es": "Le di una [[propina]] al muchacho que me ayudó con las cajas.",
+     "de": "Ich gab dem Jungen, der mir mit den Kisten half, ein [[Trinkgeld]]."
+    },
+    {
+     "es": "¿Cuánto se deja de [[propina]]?",
+     "de": "Wie viel gibt man als [[Trinkgeld]]?"
+    }
+   ],
+   "note": "In El Salvador stehen in Restaurants oft 10 % „propina“ schon auf der Rechnung. Pepita = Kern (z.B. Kürbiskerne für Horchata).",
+   "mc": {
+    "de_es": {
+     "correct": "propina",
+     "near": "propia",
+     "wrong": "pepita",
+     "wrong2": "pepitas"
+    },
+    "es_de": {
+     "correct": "Trinkgeld",
+     "near": "eigene",
+     "wrong": "Kern",
+     "wrong2": "Kerne"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "la ganancia",
+   "meaning": "der Gewinn",
+   "id": "w-la-ganancia",
+   "anchor": {
+    "es": "Con el precio del azúcar, la [[ganancia]] es poca.",
+    "de": "Beim Zuckerpreis ist der [[Gewinn]] gering."
+   },
+   "alts": [
+    {
+     "es": "Saco la [[ganancia]] después de pagar los ingredientes.",
+     "de": "Den [[Gewinn]] rechne ich nach den Zutaten aus."
+    },
+    {
+     "es": "Este mes hubo buenas [[ganancias]].",
+     "de": "Diesen Monat gab es gute [[Gewinne]]."
+    }
+   ],
+   "note": "ganancia = Gewinn; ganar = verdienen / gewinnen. „Tener ganas de“ = Lust haben auf.",
+   "mc": {
+    "de_es": {
+     "correct": "ganancia",
+     "near": "ganas",
+     "wrong": "garantía",
+     "wrong2": "garantías"
+    },
+    "es_de": {
+     "correct": "Gewinn",
+     "near": "Lust",
+     "wrong": "Garantie",
+     "wrong2": "Garantien"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "el sabor",
+   "meaning": "der Geschmack",
+   "id": "w-el-sabor",
+   "anchor": {
+    "es": "¿De qué [[sabor]] quiere el pastel?",
+    "de": "Welche [[Geschmacksrichtung]] möchten Sie für den Kuchen?"
+   },
+   "alts": [
+    {
+     "es": "Este pan tiene un [[sabor]] a mantequilla riquísimo.",
+     "de": "Dieses Brot hat einen herrlichen Butter[[geschmack]]."
+    },
+    {
+     "es": "El café de aquí tiene mucho [[sabor]].",
+     "de": "Der Kaffee hier hat viel [[Geschmack]]."
+    }
+   ],
+   "note": "sabor = Geschmack (beim Essen); „gusto“ = Geschmack im Sinn von Vorliebe. „Saber a“ = schmecken nach.",
+   "mc": {
+    "de_es": {
+     "correct": "sabor",
+     "near": "saber",
+     "wrong": "olor",
+     "wrong2": "color"
+    },
+    "es_de": {
+     "correct": "Geschmack",
+     "near": "wissen",
+     "wrong": "Geruch",
+     "wrong2": "Farbe"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "huele a",
+   "meaning": "es riecht nach",
+   "id": "w-huele-a",
+   "anchor": {
+    "es": "Toda la casa [[huele a]] canela.",
+    "de": "Das ganze Haus [[riecht nach]] Zimt."
+   },
+   "alts": [
+    {
+     "es": "Aquí [[huele a]] gas, abre la ventana.",
+     "de": "Hier [[riecht]] es [[nach]] Gas, mach das Fenster auf."
+    },
+    {
+     "es": "¡Qué bien [[huele]] ese pan!",
+     "de": "Wie gut dieses Brot [[riecht]]!"
+    }
+   ],
+   "note": "oler ist unregelmäßig: huelo, hueles, huele (mit h!). oler a = riechen nach.",
+   "mc": {
+    "de_es": {
+     "correct": "huele a",
+     "near": "hole a",
+     "wrong": "sabe a",
+     "wrong2": "sabe de"
+    },
+    "es_de": {
+     "correct": "riecht nach",
+     "near": "roch nach",
+     "wrong": "schmeckt nach",
+     "wrong2": "weiß von"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "la colonia",
+   "meaning": "das Wohnviertel",
+   "id": "w-la-colonia",
+   "anchor": {
+    "es": "Vivo en una [[colonia]] tranquila cerca del parque.",
+    "de": "Ich wohne in einem ruhigen [[Viertel]] nahe dem Park."
+   },
+   "alts": [
+    {
+     "es": "En mi [[colonia]] todos se conocen.",
+     "de": "In meinem [[Viertel]] kennen sich alle."
+    },
+    {
+     "es": "¿En qué [[colonia]] vive usted?",
+     "de": "In welchem [[Viertel]] wohnen Sie?"
+    }
+   ],
+   "note": "colonia = Wohnviertel/Siedlung in El Salvador und Mexiko. Kleiner und ländlicher: „cantón“ und „caserío“.",
+   "mc": {
+    "de_es": {
+     "correct": "colonia",
+     "near": "colonial",
+     "wrong": "colina",
+     "wrong2": "colinas"
+    },
+    "es_de": {
+     "correct": "Wohnviertel",
+     "near": "kolonial",
+     "wrong": "Hügel",
+     "wrong2": "Hügel (Pl.)"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "el recibo",
+   "meaning": "die Quittung",
+   "id": "w-el-recibo",
+   "anchor": {
+    "es": "Guarde el [[recibo]] por si acaso.",
+    "de": "Bewahren Sie die [[Quittung]] für alle Fälle auf."
+   },
+   "alts": [
+    {
+     "es": "Llegó el [[recibo]] del agua.",
+     "de": "Die Wasser[[rechnung]] ist gekommen."
+    },
+    {
+     "es": "¿Me firma el [[recibo]]?",
+     "de": "Unterschreiben Sie mir die [[Quittung]]?"
+    }
+   ],
+   "note": "recibo = Quittung, auch Rechnung für Strom/Wasser (recibo de luz). recibir = empfangen.",
+   "mc": {
+    "de_es": {
+     "correct": "recibo",
+     "near": "recibí",
+     "wrong": "receta",
+     "wrong2": "recetas"
+    },
+    "es_de": {
+     "correct": "Quittung",
+     "near": "ich erhielt",
+     "wrong": "Rezept",
+     "wrong2": "Rezepte"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "reclamar",
+   "meaning": "sich beschweren / reklamieren",
+   "id": "w-reclamar",
+   "anchor": {
+    "es": "Voy a [[reclamar]], me cobraron dos veces.",
+    "de": "Ich werde [[reklamieren]], sie haben mir doppelt berechnet."
+   },
+   "alts": [
+    {
+     "es": "El señor vino a [[reclamar]] que el pan estaba duro.",
+     "de": "Der Herr kam, um sich zu [[beschweren]], dass das Brot hart war."
+    },
+    {
+     "es": "Si no sirve, puede [[reclamar]] en la tienda.",
+     "de": "Wenn es nicht funktioniert, können Sie im Laden [[reklamieren]]."
+    }
+   ],
+   "note": "reclamar = sich beschweren, einfordern. Un reclamo = eine Beschwerde.",
+   "mc": {
+    "de_es": {
+     "correct": "reclamar",
+     "near": "reclinar",
+     "wrong": "llamar",
+     "wrong2": "llamarse"
+    },
+    "es_de": {
+     "correct": "reklamieren",
+     "near": "zurücklehnen",
+     "wrong": "anrufen",
+     "wrong2": "heißen"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "el permiso",
+   "meaning": "die Erlaubnis / Genehmigung",
+   "id": "w-el-permiso",
+   "anchor": {
+    "es": "Para vender en la plaza se necesita [[permiso]] de la alcaldía.",
+    "de": "Um auf dem Platz zu verkaufen, braucht man eine [[Genehmigung]] vom Rathaus."
+   },
+   "alts": [
+    {
+     "es": "Con [[permiso]], ¿puedo pasar?",
+     "de": "[[Entschuldigung]], darf ich vorbei?"
+    },
+    {
+     "es": "Pedí [[permiso]] en el trabajo para el lunes.",
+     "de": "Ich habe für Montag frei[[genommen]] (um Erlaubnis gebeten)."
+    }
+   ],
+   "note": "„Con permiso“ sagt man beim Vorbeigehen, Hereinkommen oder Aufstehen vom Tisch – in El Salvador sehr wichtig für die Höflichkeit.",
+   "mc": {
+    "de_es": {
+     "correct": "permiso",
+     "near": "permito",
+     "wrong": "pésimo",
+     "wrong2": "pésima"
+    },
+    "es_de": {
+     "correct": "Genehmigung",
+     "near": "ich erlaube",
+     "wrong": "miserabel",
+     "wrong2": "miserabel (sie)"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "sacar la cuenta",
+   "meaning": "ausrechnen",
+   "id": "w-sacar-la-cuenta",
+   "anchor": {
+    "es": "Déjeme [[sacar la cuenta]]: son tres con cincuenta.",
+    "de": "Lassen Sie mich [[ausrechnen]]: das macht drei fünfzig."
+   },
+   "alts": [
+    {
+     "es": "[[Saqué la cuenta]] y no me sale.",
+     "de": "Ich [[habe]] es [[ausgerechnet]] und es lohnt sich nicht."
+    },
+    {
+     "es": "¿Ya [[sacaste la cuenta]] de lo que gastamos?",
+     "de": "[[Hast]] du schon [[ausgerechnet]], was wir ausgegeben haben?"
+    }
+   ],
+   "note": "sacar la cuenta = zusammenrechnen. „No me sale (la cuenta)“ = es geht nicht auf / lohnt sich nicht. Preise: „tres con cincuenta“ = 3,50 $.",
+   "mc": {
+    "de_es": {
+     "correct": "sacar la cuenta",
+     "near": "sacar el cuento",
+     "wrong": "sacar la basura",
+     "wrong2": "sacar las basuras"
+    },
+    "es_de": {
+     "correct": "ausrechnen",
+     "near": "die Geschichte rausholen",
+     "wrong": "den Müll rausbringen",
+     "wrong2": "die Müllsäcke rausbringen"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "la sombrilla",
+   "meaning": "der Regenschirm",
+   "id": "w-la-sombrilla",
+   "anchor": {
+    "es": "En invierno nunca salgo sin [[sombrilla]].",
+    "de": "In der Regenzeit gehe ich nie ohne [[Regenschirm]] raus."
+   },
+   "alts": [
+    {
+     "es": "Se me olvidó la [[sombrilla]] en el bus.",
+     "de": "Ich habe den [[Regenschirm]] im Bus vergessen."
+    },
+    {
+     "es": "Abrí la [[sombrilla]] para taparme del sol.",
+     "de": "Ich habe den [[Schirm]] aufgespannt, um mich vor der Sonne zu schützen."
+    }
+   ],
+   "note": "In El Salvador heißt der Regenschirm meist „sombrilla“ (in Spanien „paraguas“, sombrilla = Sonnenschirm).",
+   "mc": {
+    "de_es": {
+     "correct": "sombrilla",
+     "near": "sombrero",
+     "wrong": "sombra",
+     "wrong2": "sombrita"
+    },
+    "es_de": {
+     "correct": "Regenschirm",
+     "near": "Hut",
+     "wrong": "Schatten",
+     "wrong2": "bisschen Schatten"
+    }
+   }
+  },
+  {
+   "deck": "wortschatz",
+   "term": "el tambo de gas",
+   "meaning": "die Gasflasche",
+   "id": "w-el-tambo-de-gas",
+   "anchor": {
+    "es": "Se acabó el [[tambo]] de gas en plena horneada.",
+    "de": "Mitten beim Backen war die [[Gasflasche]] leer."
+   },
+   "alts": [
+    {
+     "es": "¿A cuánto está el [[tambo]] de gas ahora?",
+     "de": "Was kostet die [[Gasflasche]] jetzt?"
+    },
+    {
+     "es": "El señor del gas trae el [[tambo]] a la casa.",
+     "de": "Der Gasmann bringt die [[Gasflasche]] nach Hause."
+    }
+   ],
+   "note": "In El Salvador heißt die Propangasflasche „tambo de gas“ (auch „chimbo“ in anderen Ländern). Der Preis ist staatlich subventioniert.",
+   "mc": {
+    "de_es": {
+     "correct": "tambo",
+     "near": "tambor",
+     "wrong": "tubo",
+     "wrong2": "tuba"
+    },
+    "es_de": {
+     "correct": "Gasflasche",
+     "near": "Trommel",
+     "wrong": "Rohr",
+     "wrong2": "Tuba"
+    }
+   }
+  }
+ ]
+}
