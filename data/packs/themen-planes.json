@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "el trabajo",
-     "near": "El jefe",
-     "wrong": "el turno",
-     "wrong2": "El plan"
+     "near": "el descanso",
+     "wrong": "el hogar",
+     "wrong2": "el mercado"
     },
     "es_de": {
      "correct": "die Arbeit",
-     "near": "die Schicht",
-     "wrong": "ist beschäftigt",
-     "wrong2": "hat geplant"
+     "near": "die Pause",
+     "wrong": "die Wohnung",
+     "wrong2": "die Freizeit"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "El jefe",
-     "near": "el trabajo",
-     "wrong": "el turno",
-     "wrong2": "El plan"
+     "near": "El colega",
+     "wrong": "El cliente",
+     "wrong2": "El aprendiz"
     },
     "es_de": {
      "correct": "der Chef",
-     "near": "der Plan",
-     "wrong": "der Vertrag",
-     "wrong2": "der Arbeitskollege"
+     "near": "der Kollege",
+     "wrong": "der Kunde",
+     "wrong2": "der Lehrling"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "el turno",
-     "near": "el trabajo",
-     "wrong": "El jefe",
-     "wrong2": "El plan"
+     "near": "el descanso",
+     "wrong": "el permiso",
+     "wrong2": "el sobreturno"
     },
     "es_de": {
      "correct": "die Schicht",
-     "near": "die Arbeit",
-     "wrong": "ist beschäftigt",
-     "wrong2": "hat geplant"
+     "near": "die Pause",
+     "wrong": "die Vollzeit",
+     "wrong2": "die Freischicht"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "Planeó",
-     "near": "Canceló",
-     "wrong": "Pospuso",
-     "wrong2": "Renunció"
+     "near": "Improvisó",
+     "wrong": "Canceló",
+     "wrong2": "Olvidó"
     },
     "es_de": {
      "correct": "hat geplant",
-     "near": "hat abgesagt",
-     "wrong": "hat verschoben",
-     "wrong2": "hat gekündigt"
+     "near": "hat improvisiert",
+     "wrong": "hat abgesagt",
+     "wrong2": "hat vergessen"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "El plan",
-     "near": "el trabajo",
-     "wrong": "El jefe",
-     "wrong2": "el turno"
+     "near": "El imprevisto",
+     "wrong": "El retraso",
+     "wrong2": "El desvío"
     },
     "es_de": {
      "correct": "der Plan",
-     "near": "der Chef",
-     "wrong": "der Vertrag",
-     "wrong2": "der Arbeitskollege"
+     "near": "der Einfall",
+     "wrong": "der Zwischenfall",
+     "wrong2": "der Verzug"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "Canceló",
-     "near": "Planeó",
+     "near": "Confirmó",
      "wrong": "Pospuso",
-     "wrong2": "Renunció"
+     "wrong2": "Anticipó"
     },
     "es_de": {
      "correct": "hat abgesagt",
-     "near": "hat geplant",
+     "near": "hat bestätigt",
      "wrong": "hat verschoben",
-     "wrong2": "hat gekündigt"
+     "wrong2": "hat vorgezogen"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "Pospuso",
-     "near": "Planeó",
+     "near": "Anticipó",
      "wrong": "Canceló",
-     "wrong2": "Renunció"
+     "wrong2": "Confirmó"
     },
     "es_de": {
      "correct": "hat verschoben",
-     "near": "hat geplant",
+     "near": "hat vorgezogen",
      "wrong": "hat abgesagt",
-     "wrong2": "hat gekündigt"
+     "wrong2": "hat bestätigt"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "la oficina",
-     "near": "está ocupado",
-     "wrong": "Planeó",
-     "wrong2": "Canceló"
+     "near": "la casa",
+     "wrong": "la fábrica",
+     "wrong2": "la sucursal"
     },
     "es_de": {
      "correct": "das Büro",
-     "near": "ist beschäftigt",
-     "wrong": "hat geplant",
-     "wrong2": "hat abgesagt"
+     "near": "das Feld",
+     "wrong": "das Haus",
+     "wrong2": "das Werkhaus"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "el contrato",
-     "near": "el trabajo",
-     "wrong": "El jefe",
-     "wrong2": "el turno"
+     "near": "el acuerdo verbal",
+     "wrong": "el borrador",
+     "wrong2": "el convenio"
     },
     "es_de": {
      "correct": "der Vertrag",
-     "near": "der Chef",
-     "wrong": "der Plan",
-     "wrong2": "der Arbeitskollege"
+     "near": "der mündliche Handel",
+     "wrong": "der Entwurf",
+     "wrong2": "der Vorvertrag"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "Renunció",
-     "near": "Planeó",
-     "wrong": "Canceló",
-     "wrong2": "Pospuso"
+     "near": "Pidió aumento",
+     "wrong": "Se quedó",
+     "wrong2": "Fue despedida"
     },
     "es_de": {
      "correct": "hat gekündigt",
-     "near": "hat geplant",
-     "wrong": "hat abgesagt",
-     "wrong2": "hat verschoben"
+     "near": "hat um mehr Lohn gebeten",
+     "wrong": "ist geblieben",
+     "wrong2": "wurde entlassen"
     }
    },
    "themes": [
@@ -440,15 +440,15 @@
    "mc": {
     "de_es": {
      "correct": "El compañero de trabajo",
-     "near": "está ocupado",
-     "wrong": "el régimen de excepción",
-     "wrong2": "se está descascarando"
+     "near": "El jefe inmediato",
+     "wrong": "El cliente habitual",
+     "wrong2": "El suplente de turno"
     },
     "es_de": {
      "correct": "der Arbeitskollege",
      "near": "der Chef",
-     "wrong": "der Plan",
-     "wrong2": "der Vertrag"
+     "wrong": "der Kunde",
+     "wrong2": "der Vertretungsmann"
     }
    },
    "themes": [
@@ -481,15 +481,15 @@
    "mc": {
     "de_es": {
      "correct": "está ocupado",
-     "near": "el trabajo",
-     "wrong": "El jefe",
-     "wrong2": "el turno"
+     "near": "está libre",
+     "wrong": "está de descanso",
+     "wrong2": "está de viaje"
     },
     "es_de": {
      "correct": "ist beschäftigt",
-     "near": "die Arbeit",
-     "wrong": "der Chef",
-     "wrong2": "die Schicht"
+     "near": "ist frei",
+     "wrong": "hat frei",
+     "wrong2": "ist unterwegs"
     }
    },
    "themes": [

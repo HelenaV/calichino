@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Cuánto vale",
-     "near": "¿A cómo me lo deja",
-     "wrong": "Se lo dejo en",
-     "wrong2": "¿Me hace una rebajita"
+     "near": "¿Cuánto pesa",
+     "wrong": "¿Cuánto queda",
+     "wrong2": "¿De dónde es"
     },
     "es_de": {
      "correct": "Was kostet",
-     "near": "Ich lasse es Ihnen für",
-     "wrong": "Was darf's sein",
-     "wrong2": "Sonst noch etwas"
+     "near": "Was wiegt",
+     "wrong": "Was bleibt übrig",
+     "wrong2": "Woher kommt"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "¿A cómo me lo deja",
-     "near": "¿Cuánto vale",
-     "wrong": "Se lo dejo en",
-     "wrong2": "¿Me hace una rebajita"
+     "near": "¿Me lo envuelve",
+     "wrong": "¿Me lo reserva",
+     "wrong2": "¿Me lo corta"
     },
     "es_de": {
      "correct": "Für wie viel lassen Sie es mir",
-     "near": "Was kostet",
-     "wrong": "Ich lasse es Ihnen für",
-     "wrong2": "Geben Sie mir einen kleinen Rabatt"
+     "near": "Für wie viel packen Sie ihn ein",
+     "wrong": "Für wie viel legen Sie ihn zurück",
+     "wrong2": "Für wie viel schneiden Sie ihn"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "Se lo dejo en",
-     "near": "¿Cuánto vale",
-     "wrong": "¿A cómo me lo deja",
-     "wrong2": "¿Me hace una rebajita"
+     "near": "Se lo subo a",
+     "wrong": "Se lo envuelvo en",
+     "wrong2": "Se lo reservo hasta"
     },
     "es_de": {
      "correct": "Ich lasse es Ihnen für",
-     "near": "Was kostet",
-     "wrong": "Für wie viel lassen Sie es mir",
-     "wrong2": "Geben Sie mir einen kleinen Rabatt"
+     "near": "Ich packe es Ihnen für",
+     "wrong": "Ich lege es Ihnen zurück für",
+     "wrong2": "Ich schicke es Ihnen für"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Me hace una rebajita",
-     "near": "¿Cuánto vale",
-     "wrong": "¿A cómo me lo deja",
-     "wrong2": "Se lo dejo en"
+     "near": "¿Me hace una bolsita",
+     "wrong": "¿Me hace un atado",
+     "wrong2": "¿Me lo deja igual"
     },
     "es_de": {
      "correct": "Geben Sie mir einen kleinen Rabatt",
-     "near": "Was kostet",
-     "wrong": "Für wie viel lassen Sie es mir",
-     "wrong2": "Ich lasse es Ihnen für"
+     "near": "geben Sie mir eine Tüte",
+     "wrong": "geben Sie mir ein Bund",
+     "wrong2": "lassen Sie den Preis"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Qué le doy",
-     "near": "¿Cuánto vale",
-     "wrong": "¿A cómo me lo deja",
-     "wrong2": "Se lo dejo en"
+     "near": "¿Qué le debo",
+     "wrong": "¿Qué le sobra",
+     "wrong2": "¿Qué le parece"
     },
     "es_de": {
      "correct": "Was darf's sein",
-     "near": "Was kostet",
-     "wrong": "Ich lasse es Ihnen für",
-     "wrong2": "Sonst noch etwas"
+     "near": "Was schulde ich Ihnen",
+     "wrong": "Was bleibt übrig",
+     "wrong2": "Was halten Sie davon"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Algo más",
-     "near": "¿Cuánto vale",
-     "wrong": "¿A cómo me lo deja",
-     "wrong2": "Se lo dejo en"
+     "near": "¿Eso es todo",
+     "wrong": "¿Lleva bolsa",
+     "wrong2": "¿Paga ahora"
     },
     "es_de": {
      "correct": "Sonst noch etwas",
-     "near": "Was darf's sein",
-     "wrong": "ist spottbillig",
-     "wrong2": "Können Sie wechseln"
+     "near": "Das wäre alles",
+     "wrong": "Brauchen Sie eine Tüte",
+     "wrong2": "Zahlen Sie gleich"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Tiene cambio",
-     "near": "¿Cuánto vale",
-     "wrong": "¿A cómo me lo deja",
-     "wrong2": "Se lo dejo en"
+     "near": "¿Acepta tarjeta",
+     "wrong": "¿Tiene bolsa",
+     "wrong2": "¿Tiene bascula"
     },
     "es_de": {
      "correct": "Können Sie wechseln",
-     "near": "Was kostet",
-     "wrong": "Für wie viel lassen Sie es mir",
-     "wrong2": "Ich lasse es Ihnen für"
+     "near": "können Sie Karte nehmen",
+     "wrong": "haben Sie eine Tüte",
+     "wrong2": "haben Sie eine Waage"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Cuánto le debo",
-     "near": "¿Cuánto vale",
-     "wrong": "¿A cómo me lo deja",
-     "wrong2": "Se lo dejo en"
+     "near": "¿Cuánto le quedo debiendo",
+     "wrong": "¿Cuánto le sobra",
+     "wrong2": "¿Cuánto pesa eso"
     },
     "es_de": {
      "correct": "Was schulde ich Ihnen",
-     "near": "Was kostet",
-     "wrong": "Für wie viel lassen Sie es mir",
-     "wrong2": "Ich lasse es Ihnen für"
+     "near": "Was bleibt offen",
+     "wrong": "Was gibt es zurück",
+     "wrong2": "Was wiegt das"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "le salen a",
-     "near": "¿Cuánto vale",
-     "wrong": "¿A cómo me lo deja",
-     "wrong2": "Se lo dejo en"
+     "near": "le salen caras",
+     "wrong": "se las dejo",
+     "wrong2": "le rinden poco"
     },
     "es_de": {
      "correct": "kosten Sie",
-     "near": "Was kostet",
-     "wrong": "Was darf's sein",
-     "wrong2": "ist spottbillig"
+     "near": "kosten mich",
+     "wrong": "lasse ich Ihnen",
+     "wrong2": "bringen wenig"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "tres por un dólar",
-     "near": "¿Cuánto vale",
-     "wrong": "¿A cómo me lo deja",
-     "wrong2": "Se lo dejo en"
+     "near": "uno por un dólar",
+     "wrong": "docena por un dólar",
+     "wrong2": "ninguno por un dólar"
     },
     "es_de": {
      "correct": "drei für einen Dollar",
-     "near": "Was kostet",
-     "wrong": "Für wie viel lassen Sie es mir",
-     "wrong2": "Ich lasse es Ihnen für"
+     "near": "eines für einen Dollar",
+     "wrong": "ein Dutzend für einen Dollar",
+     "wrong2": "keines für einen Dollar"
     }
    },
    "themes": [
@@ -440,15 +440,15 @@
    "mc": {
     "de_es": {
      "correct": "¡Lleve, lleve",
-     "near": "¡leve, lleve",
-     "wrong": "¡yeve, lleve",
-     "wrong2": "¿Cuánto vale"
+     "near": "¡Pruebe, pruebe",
+     "wrong": "¡Pase, pase",
+     "wrong2": "¡Espere, espere"
     },
     "es_de": {
      "correct": "Kaufen Sie, kaufen Sie",
-     "near": "Was kostet",
-     "wrong": "Für wie viel lassen Sie es mir",
-     "wrong2": "Ich lasse es Ihnen für"
+     "near": "Probieren Sie, probieren Sie",
+     "wrong": "Kommen Sie, kommen Sie",
+     "wrong2": "Warten Sie, warten Sie"
     }
    },
    "themes": [
@@ -481,15 +481,15 @@
    "mc": {
     "de_es": {
      "correct": "no le puedo bajar más",
-     "near": "¿Cuánto vale",
-     "wrong": "¿A cómo me lo deja",
-     "wrong2": "Se lo dejo en"
+     "near": "le puedo bajar un poco",
+     "wrong": "se lo subo un poco",
+     "wrong2": "se lo dejo igual"
     },
     "es_de": {
      "correct": "weiter runter kann ich nicht",
-     "near": "Was kostet",
-     "wrong": "Für wie viel lassen Sie es mir",
-     "wrong2": "Ich lasse es Ihnen für"
+     "near": "ein bisschen geht noch runter",
+     "wrong": "ich muss etwas draufschlagen",
+     "wrong2": "der Preis bleibt"
     }
    },
    "themes": [
@@ -523,15 +523,15 @@
    "mc": {
     "de_es": {
      "correct": "está regalado",
-     "near": "¿Cuánto vale",
-     "wrong": "¿A cómo me lo deja",
-     "wrong2": "Se lo dejo en"
+     "near": "está carísimo",
+     "wrong": "está normal",
+     "wrong2": "está agotado"
     },
     "es_de": {
      "correct": "ist spottbillig",
-     "near": "Was kostet",
-     "wrong": "Ich lasse es Ihnen für",
-     "wrong2": "Was darf's sein"
+     "near": "ist irrsinnig teuer",
+     "wrong": "ist ein Normalpreis",
+     "wrong2": "ist ausverkauft"
     }
    },
    "themes": [

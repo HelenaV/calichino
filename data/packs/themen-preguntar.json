@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "¿me podría decir",
-     "near": "¿Qué significa",
-     "wrong": "¿Cómo se dice",
-     "wrong2": "¿Me lo repite"
+     "near": "¿me podría mostrar",
+     "wrong": "¿me podría vender",
+     "wrong2": "¿me podría dejar"
     },
     "es_de": {
      "correct": "könnten Sie mir sagen",
-     "near": "Was bedeutet",
-     "wrong": "Wie sagt man",
-     "wrong2": "Wiederholen Sie es"
+     "near": "könnten Sie mir zeigen",
+     "wrong": "könnten Sie mir verkaufen",
+     "wrong2": "könnten Sie mir überlassen"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Qué significa",
-     "near": "¿me podría decir",
-     "wrong": "¿Cómo se dice",
-     "wrong2": "¿Me lo repite"
+     "near": "¿Cómo se pronuncia",
+     "wrong": "¿Cómo se escribe",
+     "wrong2": "¿De dónde viene"
     },
     "es_de": {
      "correct": "Was bedeutet",
-     "near": "könnten Sie mir sagen",
-     "wrong": "Wie sagt man",
-     "wrong2": "Wiederholen Sie es"
+     "near": "Wie spricht man",
+     "wrong": "Wie schreibt man",
+     "wrong2": "Woher kommt"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Cómo se dice",
-     "near": "¿me podría decir",
+     "near": "¿Cómo se escribe",
      "wrong": "¿Qué significa",
-     "wrong2": "¿Me lo repite"
+     "wrong2": "¿Cómo se pronuncia"
     },
     "es_de": {
      "correct": "Wie sagt man",
-     "near": "könnten Sie mir sagen",
+     "near": "Wie schreibt man",
      "wrong": "Was bedeutet",
-     "wrong2": "Wiederholen Sie es"
+     "wrong2": "Wie spricht man"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Me lo repite",
-     "near": "¿me podría decir",
-     "wrong": "¿Qué significa",
-     "wrong2": "¿Cómo se dice"
+     "near": "¿Me lo deletrea",
+     "wrong": "¿Me lo anota",
+     "wrong2": "¿Me lo traduce"
     },
     "es_de": {
      "correct": "Wiederholen Sie es",
-     "near": "könnten Sie mir sagen",
-     "wrong": "Was bedeutet",
-     "wrong2": "Wie sagt man"
+     "near": "Buchstabieren Sie es",
+     "wrong": "Schreiben Sie es auf",
+     "wrong2": "Übersetzen Sie es"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Usted sabe si",
-     "near": "¿me podría decir",
-     "wrong": "¿Qué significa",
-     "wrong2": "¿Cómo se dice"
+     "near": "¿Usted cree que",
+     "wrong": "¿Usted recuerda si",
+     "wrong2": "¿Usted niega que"
     },
     "es_de": {
      "correct": "Wissen Sie, ob",
-     "near": "könnten Sie mir sagen",
-     "wrong": "Was bedeutet",
-     "wrong2": "Wie sagt man"
+     "near": "Glauben Sie, dass",
+     "wrong": "Erinnern Sie sich, ob",
+     "wrong2": "Bestätigen Sie, dass"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Le puedo preguntar algo",
-     "near": "¿me podría decir",
-     "wrong": "¿Qué significa",
-     "wrong2": "¿Cómo se dice"
+     "near": "¿Le puedo contar algo",
+     "wrong": "¿Le puedo pedir un favor",
+     "wrong2": "¿Le puedo interrumpir"
     },
     "es_de": {
      "correct": "Darf ich Sie etwas fragen",
-     "near": "könnten Sie mir sagen",
-     "wrong": "Was bedeutet",
-     "wrong2": "Wie sagt man"
+     "near": "darf ich Ihnen etwas erzählen",
+     "wrong": "darf ich Sie um einen Gefallen bitten",
+     "wrong2": "darf ich Sie unterbrechen"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Me haría el favor de",
-     "near": "¿me podría decir",
-     "wrong": "¿Qué significa",
-     "wrong2": "¿Cómo se dice"
+     "near": "¿Me haría el encargo de",
+     "wrong": "¿Me dejaría",
+     "wrong2": "¿Me vendería"
     },
     "es_de": {
      "correct": "Würden Sie mir den Gefallen tun",
-     "near": "können Sie langsamer sprechen?",
-     "wrong": "ich habe es nicht verstanden",
-     "wrong2": "Darf ich Sie etwas fragen"
+     "near": "Würden Sie mir den Auftrag geben",
+     "wrong": "Würden Sie mich lassen",
+     "wrong2": "Würden Sie mir verkaufen"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "¿A qué hora",
-     "near": "¿me podría decir",
-     "wrong": "¿Qué significa",
-     "wrong2": "¿Cómo se dice"
+     "near": "¿En qué día",
+     "wrong": "¿En qué lugar",
+     "wrong2": "¿Por cuánto"
     },
     "es_de": {
      "correct": "Um wie viel Uhr",
-     "near": "könnten Sie mir sagen",
-     "wrong": "Was bedeutet",
-     "wrong2": "Wie sagt man"
+     "near": "An welchem Tag",
+     "wrong": "An welchem Ort",
+     "wrong2": "Für wie viel"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "¿cómo se escribe?",
-     "near": "¿me podría decir",
-     "wrong": "¿Qué significa",
-     "wrong2": "¿Cómo se dice"
+     "near": "¿cómo se pronuncia?",
+     "wrong": "¿qué significa?",
+     "wrong2": "¿cómo se dice?"
     },
     "es_de": {
      "correct": "wie schreibt man das?",
-     "near": "könnten Sie mir sagen",
-     "wrong": "Was bedeutet",
-     "wrong2": "Wie sagt man"
+     "near": "wie spricht man das aus?",
+     "wrong": "was bedeutet das?",
+     "wrong2": "wie sagt man das?"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Puede hablar más despacio?",
-     "near": "¿Le puedo preguntar algo",
-     "wrong": "¿Me haría el favor de",
-     "wrong2": "Perdón, una pregunta"
+     "near": "¿Puede hablar más alto?",
+     "wrong": "¿Puede escribirlo?",
+     "wrong2": "¿Puede repetirlo?"
     },
     "es_de": {
      "correct": "können Sie langsamer sprechen?",
-     "near": "Würden Sie mir den Gefallen tun",
-     "wrong": "ich habe es nicht verstanden",
-     "wrong2": "Darf ich Sie etwas fragen"
+     "near": "können Sie lauter sprechen?",
+     "wrong": "können Sie es aufschreiben?",
+     "wrong2": "können Sie es wiederholen?"
     }
    },
    "themes": [
@@ -440,15 +440,15 @@
    "mc": {
     "de_es": {
      "correct": "No entendí",
-     "near": "¿me podría decir",
-     "wrong": "¿Qué significa",
-     "wrong2": "¿Cómo se dice"
+     "near": "No oí bien",
+     "wrong": "No estaba atento",
+     "wrong2": "Ya lo entendí"
     },
     "es_de": {
      "correct": "ich habe es nicht verstanden",
-     "near": "können Sie langsamer sprechen?",
-     "wrong": "Darf ich Sie etwas fragen",
-     "wrong2": "Würden Sie mir den Gefallen tun"
+     "near": "ich habe nicht gut gehört",
+     "wrong": "ich war unaufmerksam",
+     "wrong2": "ich habe es schon verstanden"
     }
    },
    "themes": [
@@ -481,15 +481,15 @@
    "mc": {
     "de_es": {
      "correct": "¿qué quiere decir?",
-     "near": "¿me podría decir",
-     "wrong": "¿Qué significa",
-     "wrong2": "¿Cómo se dice"
+     "near": "¿cómo se escribe?",
+     "wrong": "¿cómo se pronuncia?",
+     "wrong2": "¿de dónde viene?"
     },
     "es_de": {
      "correct": "was bedeutet das?",
-     "near": "könnten Sie mir sagen",
-     "wrong": "Was bedeutet",
-     "wrong2": "Wie sagt man"
+     "near": "wie schreibt man das?",
+     "wrong": "wie spricht man das aus?",
+     "wrong2": "woher kommt das?"
     }
    },
    "themes": [
@@ -522,15 +522,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Me puede mostrar?",
-     "near": "¿me podría decir",
-     "wrong": "¿Qué significa",
-     "wrong2": "¿Cómo se dice"
+     "near": "¿Me puede explicar?",
+     "wrong": "¿Me puede vender?",
+     "wrong2": "¿Me puede dejar?"
     },
     "es_de": {
      "correct": "können Sie es mir zeigen?",
-     "near": "könnten Sie mir sagen",
-     "wrong": "Was bedeutet",
-     "wrong2": "Wie sagt man"
+     "near": "können Sie es mir erklären?",
+     "wrong": "können Sie es mir verkaufen?",
+     "wrong2": "können Sie es mir überlassen?"
     }
    },
    "themes": [
@@ -563,15 +563,15 @@
    "mc": {
     "de_es": {
      "correct": "Perdón, una pregunta",
-     "near": "¿me podría decir",
-     "wrong": "¿Qué significa",
-     "wrong2": "¿Cómo se dice"
+     "near": "Perdón, una queja",
+     "wrong": "Perdón, un recado",
+     "wrong2": "Perdón, una disculpa"
     },
     "es_de": {
      "correct": "Verzeihung, eine Frage",
-     "near": "könnten Sie mir sagen",
-     "wrong": "Was bedeutet",
-     "wrong2": "Wie sagt man"
+     "near": "Verzeihung, eine Beschwerde",
+     "wrong": "Verzeihung, ein Bescheid",
+     "wrong2": "Verzeihung, eine Entschuldigung"
     }
    },
    "themes": [
@@ -604,15 +604,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Me puede ayudar?",
-     "near": "¿me podría decir",
-     "wrong": "¿Qué significa",
-     "wrong2": "¿Cómo se dice"
+     "near": "¿Me puede ignorar?",
+     "wrong": "¿Me puede cobrar?",
+     "wrong2": "¿Me puede esperar?"
     },
     "es_de": {
      "correct": "können Sie mir helfen?",
-     "near": "könnten Sie mir sagen",
-     "wrong": "Was bedeutet",
-     "wrong2": "Wie sagt man"
+     "near": "können Sie mich ignorieren?",
+     "wrong": "können Sie kassieren?",
+     "wrong2": "können Sie warten?"
     }
    },
    "themes": [
@@ -645,15 +645,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Qué le parece?",
-     "near": "¿me podría decir",
-     "wrong": "¿Qué significa",
-     "wrong2": "¿Cómo se dice"
+     "near": "¿qué prefiere usted?",
+     "wrong": "¿qué le molesta?",
+     "wrong2": "¿qué rechaza?"
     },
     "es_de": {
      "correct": "was halten Sie davon?",
-     "near": "könnten Sie mir sagen",
-     "wrong": "Was bedeutet",
-     "wrong2": "Wie sagt man"
+     "near": "was bevorzugen Sie?",
+     "wrong": "was stört Sie?",
+     "wrong2": "was lehnen Sie ab?"
     }
    },
    "themes": [
@@ -686,15 +686,15 @@
    "mc": {
     "de_es": {
      "correct": "No oí bien",
-     "near": "¿me podría decir",
-     "wrong": "¿Qué significa",
-     "wrong2": "¿Cómo se dice"
+     "near": "No entendí el sentido",
+     "wrong": "No estaba aquí",
+     "wrong2": "Ya lo oí claro"
     },
     "es_de": {
      "correct": "ich habe nicht gut gehört",
-     "near": "könnten Sie mir sagen",
-     "wrong": "Was bedeutet",
-     "wrong2": "Wie sagt man"
+     "near": "ich habe den Sinn nicht verstanden",
+     "wrong": "ich war nicht da",
+     "wrong2": "ich habe es schon klar gehört"
     }
    },
    "themes": [
@@ -727,15 +727,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Me permite?",
-     "near": "¿me podría decir",
-     "wrong": "¿Qué significa",
-     "wrong2": "¿Cómo se dice"
+     "near": "¿Me espera?",
+     "wrong": "¿Me ignora?",
+     "wrong2": "¿Me detiene?"
     },
     "es_de": {
      "correct": "darf ich, erlauben Sie?",
-     "near": "könnten Sie mir sagen",
-     "wrong": "Was bedeutet",
-     "wrong2": "Wie sagt man"
+     "near": "warten Sie?",
+     "wrong": "beachten Sie mich nicht?",
+     "wrong2": "halten Sie mich auf?"
     }
    },
    "themes": [
@@ -768,15 +768,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Le molesta si…?",
-     "near": "¿me podría decir",
-     "wrong": "¿Qué significa",
-     "wrong2": "¿Cómo se dice"
+     "near": "¿Le parece bien si…?",
+     "wrong": "¿Le ayuda si…?",
+     "wrong2": "¿Le da igual si…?"
     },
     "es_de": {
      "correct": "stört es Sie, wenn …?",
-     "near": "könnten Sie mir sagen",
-     "wrong": "Was bedeutet",
-     "wrong2": "Wie sagt man"
+     "near": "ist es Ihnen recht, wenn …?",
+     "wrong": "hilft es Ihnen, wenn …?",
+     "wrong2": "ist es Ihnen egal, wenn …?"
     }
    },
    "themes": [
@@ -809,15 +809,15 @@
    "mc": {
     "de_es": {
      "correct": "¿cómo llego a…?",
-     "near": "¿cómo lego a…?",
-     "wrong": "¿cómo yego a…?",
-     "wrong2": "¿me podría decir"
+     "near": "¿cómo regreso de…?",
+     "wrong": "¿cuánto cuesta ir a…?",
+     "wrong2": "¿a qué hora sale hacia…?"
     },
     "es_de": {
      "correct": "wie komme ich zu …?",
-     "near": "könnten Sie mir sagen",
-     "wrong": "Was bedeutet",
-     "wrong2": "Wie sagt man"
+     "near": "wie komme ich zurück von …?",
+     "wrong": "was kostet es nach …?",
+     "wrong2": "wann fährt es nach …?"
     }
    },
    "themes": [

@@ -2,8 +2,8 @@
 
 @ el trabajo | die Arbeit, die Stelle
 R: 1
-ES: el trabajo ; El jefe ; el turno ; El plan
-DE: die Arbeit ; die Schicht ; ist beschäftigt ; hat geplant
+ES: el trabajo ; el descanso ; el hogar ; el mercado
+DE: die Arbeit ; die Pause ; die Wohnung ; die Freizeit
 S: Salió de [[el trabajo]] a las cinco y media. || Sie ist um halb sechs aus [[der Arbeit]] gekommen.
 S: [[El trabajo]] le queda lejos, pierde mucho en el bus. || [[Die Arbeit]] ist weit weg, sie verliert viel Zeit im Bus.
 S: Está buscando [[trabajo]] desde el mes pasado. || Sie sucht seit letztem Monat [[Arbeit]].
@@ -11,8 +11,8 @@ N: el trabajo = Arbeit, Arbeitsstelle. la chamba / chambear (Caliche) ist die al
 
 @ el jefe | der Chef, die Chefin: la jefa
 R: 1
-ES: El jefe ; el trabajo ; el turno ; El plan
-DE: der Chef ; der Plan ; der Vertrag ; der Arbeitskollege
+ES: El jefe ; El colega ; El cliente ; El aprendiz
+DE: der Chef ; der Kollege ; der Kunde ; der Lehrling
 S: [[El jefe]] pidió que llegáramos más temprano. || [[Der Chef]] hat gebeten, dass wir früher kommen.
 S: Hable con [[la jefa]], ella decide los turnos. || Sprechen Sie mit [[der Chefin]], sie entscheidet über die Schichten.
 S: No está [[el jefe]] hoy, vuelva mañana. || [[Der Chef]] ist heute nicht da, kommen Sie morgen wieder.
@@ -20,8 +20,8 @@ N: el jefe / la jefa = Chef / Chefin. el compañero de trabajo ist eine eigene K
 
 @ el turno | die Schicht, die Lage
 R: 2
-ES: el turno ; el trabajo ; El jefe ; El plan
-DE: die Schicht ; die Arbeit ; ist beschäftigt ; hat geplant
+ES: el turno ; el descanso ; el permiso ; el sobreturno
+DE: die Schicht ; die Pause ; die Vollzeit ; die Freischicht
 S: Le toca [[el turno]] de la noche esta semana. || Diese Woche hat sie [[die]] Nacht-[[schicht]].
 S: ¿Se puede cambiar [[el turno]] con alguien? || Kann man [[die Schicht]] mit jemandem tauschen?
 S: En [[el turno]] de la mañana hay menos tráfico. || In [[der]] Früh-[[schicht]] ist weniger Verkehr.
@@ -29,8 +29,8 @@ N: el turno = Schicht. el horario (schon im Thema Unterwegs, Fahrplan) ist der Z
 
 @ planear | planen
 R: 2
-ES: Planeó ; Canceló ; Pospuso ; Renunció
-DE: hat geplant ; hat abgesagt ; hat verschoben ; hat gekündigt
+ES: Planeó ; Improvisó ; Canceló ; Olvidó
+DE: hat geplant ; hat improvisiert ; hat abgesagt ; hat vergessen
 S: [[Planeó]] el viaje con tiempo, no a última hora. || Sie [[hat]] die Reise rechtzeitig [[geplant]], nicht in letzter Minute.
 S: Hay que [[planear]] bien los gastos del mes. || Man muss die Ausgaben des Monats gut [[planen]].
 S: ¿Qué [[planea]] para el fin de semana? || Was [[planen Sie]] fürs Wochenende?
@@ -38,8 +38,8 @@ N: planear = planen. a última hora = in letzter Minute, kurz vor Schluss. el pl
 
 @ el plan | der Plan
 R: 1
-ES: El plan ; el trabajo ; El jefe ; el turno
-DE: der Plan ; der Chef ; der Vertrag ; der Arbeitskollege
+ES: El plan ; El imprevisto ; El retraso ; El desvío
+DE: der Plan ; der Einfall ; der Zwischenfall ; der Verzug
 S: [[El plan]] era salir temprano, pero se les hizo tarde. || [[Der Plan]] war, früh loszugehen, aber sie sind zu spät dran gewesen.
 S: Cambiaron [[el plan]] porque va a llover. || Sie haben [[den Plan]] geändert, weil es regnen wird.
 S: ¿Tienen [[plan]] para el domingo o están libres? || Haben Sie einen [[Plan]] für Sonntag, oder sind Sie frei?
@@ -47,8 +47,8 @@ N: el plan = Plan (für den Tag, ein Vorhaben). quedamos en oft, wenn man den Pl
 
 @ cancelar | absagen, stornieren
 R: 2
-ES: Canceló ; Planeó ; Pospuso ; Renunció
-DE: hat abgesagt ; hat geplant ; hat verschoben ; hat gekündigt
+ES: Canceló ; Confirmó ; Pospuso ; Anticipó
+DE: hat abgesagt ; hat bestätigt ; hat verschoben ; hat vorgezogen
 S: [[Canceló]] la cita porque se sintió mal. || Sie [[hat]] den Termin [[abgesagt]], weil sie sich schlecht fühlte.
 S: Hay que [[cancelar]] el pedido si no van a recogerlo. || Man muss die Bestellung [[stornieren]], wenn sie nicht abgeholt wird.
 S: ¿Se puede [[cancelar]] todavía, o ya es tarde? || Kann man noch [[absagen]], oder ist es schon zu spät?
@@ -56,8 +56,8 @@ N: cancelar = absagen oder stornieren (Termin, Bestellung, Fahrt). la cita = der
 
 @ posponer | verschieben, auf später legen
 R: 3
-ES: Pospuso ; Planeó ; Canceló ; Renunció
-DE: hat verschoben ; hat geplant ; hat abgesagt ; hat gekündigt
+ES: Pospuso ; Anticipó ; Canceló ; Confirmó
+DE: hat verschoben ; hat vorgezogen ; hat abgesagt ; hat bestätigt
 S: [[Pospuso]] la reunión para el jueves. || Sie [[hat]] die Besprechung auf Donnerstag [[verschoben]].
 S: Mejor [[posponemos]] el viaje si sigue lloviendo. || Wir [[verschieben]] die Reise lieber, wenn es weiter regnet.
 S: No [[posponga]] eso otra vez, que ya es urgente. || [[Schieben Sie]] das nicht schon wieder [[auf]], es ist inzwischen dringend.
@@ -65,8 +65,8 @@ N: posponer = verschieben. Nicht dasselbe wie cancelar (ganz absagen). la reuni�
 
 @ la oficina | das Büro
 R: 1
-ES: la oficina ; está ocupado ; Planeó ; Canceló
-DE: das Büro ; ist beschäftigt ; hat geplant ; hat abgesagt
+ES: la oficina ; la casa ; la fábrica ; la sucursal
+DE: das Büro ; das Feld ; das Haus ; das Werkhaus
 S: Trabaja en [[la oficina]] del centro, no en el taller. || Sie arbeitet im [[Büro]] in der Stadt, nicht in der Werkstatt.
 S: [[La oficina]] cierra al mediodía los sábados. || [[Das Büro]] schließt samstags mittags.
 S: Deje los papeles en [[la oficina]], que ahí los firman. || Geben Sie die Papiere im [[Büro]] ab, dort werden sie unterschrieben.
@@ -74,8 +74,8 @@ N: la oficina = Büro. el taller ist die Werkstatt.
 
 @ el contrato | der Vertrag
 R: 3
-ES: el contrato ; el trabajo ; El jefe ; el turno
-DE: der Vertrag ; der Chef ; der Plan ; der Arbeitskollege
+ES: el contrato ; el acuerdo verbal ; el borrador ; el convenio
+DE: der Vertrag ; der mündliche Handel ; der Entwurf ; der Vorvertrag
 S: Todavía no le han dado [[el contrato]], solo un acuerdo verbal. || Sie haben ihm [[den Vertrag]] noch nicht gegeben, nur eine mündliche Absprache.
 S: Lea bien [[el contrato]] antes de firmar. || Lesen Sie [[den Vertrag]] gründlich, bevor Sie unterschreiben.
 S: Cuando termina [[el contrato]], hay que ver si lo renuevan. || Wenn [[der Vertrag]] endet, muss man schauen, ob er verlängert wird.
@@ -83,8 +83,8 @@ N: el contrato = Vertrag. firmar = unterschreiben. renovar = verlängern. el tra
 
 @ renunciar | kündigen, zurücktreten
 R: 3
-ES: Renunció ; Planeó ; Canceló ; Pospuso
-DE: hat gekündigt ; hat geplant ; hat abgesagt ; hat verschoben
+ES: Renunció ; Pidió aumento ; Se quedó ; Fue despedida
+DE: hat gekündigt ; hat um mehr Lohn gebeten ; ist geblieben ; wurde entlassen
 S: [[Renunció]] al trabajo porque el horario no le daba. || Sie [[hat]] die Stelle [[gekündigt]], weil die Arbeitszeiten nicht passten.
 S: Si va a [[renunciar]], hágalo por escrito y con tiempo. || Wenn Sie [[kündigen]] wollen, tun Sie es schriftlich und rechtzeitig.
 S: No [[renuncie]] en caliente, piénselo unos días. || [[Kündigen Sie]] nicht im Affekt, denken Sie ein paar Tage nach.
@@ -92,8 +92,8 @@ N: renunciar a un trabajo = selbst kündigen. Das Gegenstück vonseiten des Betr
 
 @ el compañero de trabajo | der Arbeitskollege
 R: 2
-ES: El compañero de trabajo ; está ocupado ; el régimen de excepción ; se está descascarando
-DE: der Arbeitskollege ; der Chef ; der Plan ; der Vertrag
+ES: El compañero de trabajo ; El jefe inmediato ; El cliente habitual ; El suplente de turno
+DE: der Arbeitskollege ; der Chef ; der Kunde ; der Vertretungsmann
 S: [[El compañero de trabajo]] le cubrió el turno ayer. || [[Der Arbeitskollege]] hat gestern seine Schicht übernommen.
 S: Se lleva bien con [[los compañeros de trabajo]]. || Sie versteht sich gut mit [[den Arbeitskollegen]].
 S: Un [[compañero de trabajo]] le dio el aventón. || Ein [[Arbeitskollege]] hat sie mitgenommen.
@@ -102,8 +102,8 @@ N: el compañero / la compañera de trabajo = Kollege / Kollegin. cubrir el turn
 @ estar ocupado | beschäftigt sein
 Y: Wendung
 R: 2
-ES: está ocupado ; el trabajo ; El jefe ; el turno
-DE: ist beschäftigt ; die Arbeit ; der Chef ; die Schicht
+ES: está ocupado ; está libre ; está de descanso ; está de viaje
+DE: ist beschäftigt ; ist frei ; hat frei ; ist unterwegs
 S: Ahora [[está ocupado]], llame más tarde. || Er [[ist]] jetzt [[beschäftigt]], rufen Sie später an.
 S: [[Estoy ocupada]] esta tarde, ¿podemos dejarlo para mañana? || Ich [[bin]] heute Nachmittag [[beschäftigt]], können wir es auf morgen legen?
 S: Si [[está ocupado]] el baño, espere un momento. || Wenn das Bad [[besetzt ist]], warten Sie einen Moment.
