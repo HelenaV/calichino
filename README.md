@@ -150,3 +150,7 @@ Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` i
 - Neue Wendung: „le está costando la vida“.
 - Tests: `tools/tests/v16.test.mjs` (Migration, Schritte, Themen-Gruppierung, Satzbausteine, Konjugation); `scan-builder.mjs` prüft alle Satzbaustein-Sätze auf 375×667.
 
+## v1.7.0 – zehn neue enge Themen
+- Neue Themen: Küche; Werkzeug; Behälter; Löcher, Risse & Flecken; Verkehr & Auto; Einkaufen & Laden; Geld & Bezahlen; Gefühle genauer; Familie, Verwandtschaft & Feste; Licht & Feuer.
+- Lernlogik unverändert (drei Stufen, thematische Wiederholung, Satzbausteine, Konjugation getrennt).
+

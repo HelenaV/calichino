@@ -18,7 +18,7 @@
    "title": "Wortschatz B1/B2 – Alltag, Markt & Backen",
    "source": "calichino-v1",
    "count": 80,
-   "rev": "bfdd5a71"
+   "rev": "44ed7853"
   },
   {
    "id": "caliche-01",
@@ -27,7 +27,7 @@
    "title": "Caliche & lateinamerikanische Ausdrücke 1",
    "source": "calichino-v1",
    "count": 94,
-   "rev": "8e36d989"
+   "rev": "417c44f9"
   },
   {
    "id": "wendungen-01",
@@ -36,7 +36,7 @@
    "title": "Alltagswendungen 1",
    "source": "calichino-v1.2",
    "count": 43,
-   "rev": "9ebd602e"
+   "rev": "613e53d9"
   },
   {
    "id": "caliche-02",
@@ -135,7 +135,7 @@
    "title": "Thema: Im Garten",
    "source": "calichino-v1.5",
    "count": 28,
-   "rev": "53ac12a4"
+   "rev": "ad02f8b9"
   },
   {
    "id": "themen-tiempo",
@@ -234,7 +234,7 @@
    "title": "Thema: Ausbüxen & Durchzwängen",
    "source": "calichino-v1.5",
    "count": 17,
-   "rev": "887700ec"
+   "rev": "7e119378"
   },
   {
    "id": "themen-llevar",
@@ -270,7 +270,7 @@
    "title": "Thema: Strom & Technik",
    "source": "calichino-v1.5",
    "count": 15,
-   "rev": "afbbcab2"
+   "rev": "8cda1d89"
   },
   {
    "id": "themen-casa",
@@ -279,7 +279,7 @@
    "title": "Thema: Haus, Putzen & Reparaturen",
    "source": "calichino-v1.5",
    "count": 18,
-   "rev": "541c2c79"
+   "rev": "88bbadd9"
   },
   {
    "id": "themen-tramites",
@@ -288,7 +288,7 @@
    "title": "Thema: Amt, Bank & Nachrichten",
    "source": "calichino-v1.5",
    "count": 27,
-   "rev": "5b3ea670"
+   "rev": "07644649"
   },
   {
    "id": "themen-conectores",
@@ -333,7 +333,7 @@
    "title": "Thema: Menschen & Charakter",
    "source": "calichino-v1.5",
    "count": 16,
-   "rev": "56cf0b17"
+   "rev": "968e7d78"
   },
   {
    "id": "themen-ropa",
@@ -342,7 +342,7 @@
    "title": "Thema: Wäsche, Kleidung & Stoffe",
    "source": "calichino-v1.5",
    "count": 14,
-   "rev": "ddab76ab"
+   "rev": "d86e4894"
   },
   {
    "id": "themen-acciones",
@@ -352,6 +352,96 @@
    "source": "calichino-v1.5",
    "count": 21,
    "rev": "ca233fe7"
+  },
+  {
+   "id": "themen-cocina",
+   "file": "packs/themen-cocina.json",
+   "deck": "themen",
+   "title": "Thema: Küche: Geschirr & Zubereiten",
+   "source": "calichino-v1.5",
+   "count": 16,
+   "rev": "be7a9f8b"
+  },
+  {
+   "id": "themen-herramientas",
+   "file": "packs/themen-herramientas.json",
+   "deck": "themen",
+   "title": "Thema: Werkzeug: Hammer, Zange, Schraube",
+   "source": "calichino-v1.5",
+   "count": 16,
+   "rev": "b50d4276"
+  },
+  {
+   "id": "themen-recipientes",
+   "file": "packs/themen-recipientes.json",
+   "deck": "themen",
+   "title": "Thema: Behälter: Eimer, Kiste, Tüte, Glas",
+   "source": "calichino-v1.5",
+   "count": 15,
+   "rev": "136e2083"
+  },
+  {
+   "id": "themen-roturas",
+   "file": "packs/themen-roturas.json",
+   "deck": "themen",
+   "title": "Thema: Löcher, Risse & Flecken",
+   "source": "calichino-v1.5",
+   "count": 15,
+   "rev": "060cc613"
+  },
+  {
+   "id": "themen-trafico",
+   "file": "packs/themen-trafico.json",
+   "deck": "themen",
+   "title": "Thema: Verkehr & Auto",
+   "source": "calichino-v1.5",
+   "count": 16,
+   "rev": "3ea6ee0f"
+  },
+  {
+   "id": "themen-tienda",
+   "file": "packs/themen-tienda.json",
+   "deck": "themen",
+   "title": "Thema: Einkaufen & Laden",
+   "source": "calichino-v1.5",
+   "count": 15,
+   "rev": "27232009"
+  },
+  {
+   "id": "themen-dinero",
+   "file": "packs/themen-dinero.json",
+   "deck": "themen",
+   "title": "Thema: Geld & Bezahlen",
+   "source": "calichino-v1.5",
+   "count": 15,
+   "rev": "3ae919aa"
+  },
+  {
+   "id": "themen-animos",
+   "file": "packs/themen-animos.json",
+   "deck": "themen",
+   "title": "Thema: Gefühle genauer",
+   "source": "calichino-v1.5",
+   "count": 15,
+   "rev": "97b2bff6"
+  },
+  {
+   "id": "themen-familia",
+   "file": "packs/themen-familia.json",
+   "deck": "themen",
+   "title": "Thema: Familie, Verwandtschaft & Feste",
+   "source": "calichino-v1.5",
+   "count": 15,
+   "rev": "320e640e"
+  },
+  {
+   "id": "themen-lumbre",
+   "file": "packs/themen-lumbre.json",
+   "deck": "themen",
+   "title": "Thema: Licht & Feuer",
+   "source": "calichino-v1.5",
+   "count": 15,
+   "rev": "1ac47d2f"
   }
  ],
  "themes": [
@@ -578,6 +668,76 @@
    "title": "Verben für jeden Tag",
    "focus": "Verb + Präposition: acabar de, dejar de, ponerse a",
    "count": 21
+  },
+  {
+   "id": "cocina",
+   "emoji": "🍳",
+   "title": "Küche: Geschirr & Zubereiten",
+   "focus": "Imperativ usted in der Küche: ralle, pique, revuelva",
+   "count": 18
+  },
+  {
+   "id": "herramientas",
+   "emoji": "🛠️",
+   "title": "Werkzeug: Hammer, Zange, Schraube",
+   "focus": "apretar vs. aflojar, tornillo vs. clavo",
+   "count": 16
+  },
+  {
+   "id": "recipientes",
+   "emoji": "🪣",
+   "title": "Behälter: Eimer, Kiste, Tüte, Glas",
+   "focus": "cubeta vs. balde, caja vs. cajón, echar en",
+   "count": 18
+  },
+  {
+   "id": "roturas",
+   "emoji": "🧱",
+   "title": "Löcher, Risse & Flecken",
+   "focus": "grieta / raja / rendija / agujero – und remendar",
+   "count": 18
+  },
+  {
+   "id": "trafico",
+   "emoji": "🚗",
+   "title": "Verkehr & Auto",
+   "focus": "parquear, pincharse la llanta, ceder el paso",
+   "count": 16
+  },
+  {
+   "id": "tienda",
+   "emoji": "🛍️",
+   "title": "Einkaufen & Laden",
+   "focus": "en oferta, por mayor / al detalle, cambiar vs. devolver",
+   "count": 17
+  },
+  {
+   "id": "dinero",
+   "emoji": "💸",
+   "title": "Geld & Bezahlen",
+   "focus": "deber, pedir prestado, no me alcanza",
+   "count": 19
+  },
+  {
+   "id": "animos",
+   "emoji": "💛",
+   "title": "Gefühle genauer",
+   "focus": "estar de mal humor, dar vergüenza, ofenderse",
+   "count": 18
+  },
+  {
+   "id": "familia",
+   "emoji": "👨‍👩‍👧‍👦",
+   "title": "Familie, Verwandtschaft & Feste",
+   "focus": "suegro, compadre, fiestas patronales",
+   "count": 18
+  },
+  {
+   "id": "lumbre",
+   "emoji": "🔥",
+   "title": "Licht & Feuer",
+   "focus": "prender / encender / apagar, ya dio luz",
+   "count": 17
   }
  ]
 }

@@ -1,0 +1,627 @@
+{
+ "pack": "themen-recipientes",
+ "deck": "themen",
+ "title": "Thema: Behälter: Eimer, Kiste, Tüte, Glas",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "la cubeta",
+   "meaning": "der (Kunststoff-)Eimer",
+   "id": "t-la-cubeta",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "Llene [[la cubeta]] en la pila para trapear.",
+    "de": "Füllen Sie [[den Eimer]] am Waschbecken, um den Boden zu wischen."
+   },
+   "alts": [
+    {
+     "es": "En [[esa cubeta]] echamos el agua sucia.",
+     "de": "In [[diesen Eimer]] schütten wir das Schmutzwasser."
+    },
+    {
+     "es": "¿Me presta [[una cubeta]]? Se me rompió la mía.",
+     "de": "Leihen Sie mir [[einen Eimer]]? Meiner ist kaputtgegangen."
+    }
+   ],
+   "note": "In El Salvador (und Teilen Mittelamerikas) heißt der Eimer oft la cubeta. el balde (schon bekannt) ist derselbe Gegenstand, etwas allgemeiner. el cubo ist in Spanien üblich.",
+   "mc": {
+    "de_es": {
+     "correct": "la cubeta",
+     "near": "el cubo",
+     "wrong": "la cubeta de hielo",
+     "wrong2": "los cubos"
+    },
+    "es_de": {
+     "correct": "der Eimer",
+     "near": "der Eimer (ES/andere Länder)",
+     "wrong": "der Eiswürfelbehälter",
+     "wrong2": "die Eimer (ES)"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el canasto",
+   "meaning": "der (große, oft geflochtene) Korb",
+   "id": "t-el-canasto",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Traiga [[el canasto]] para la ropa sucia.",
+    "de": "Bringen Sie [[den Korb]] für die schmutzige Wäsche."
+   },
+   "alts": [
+    {
+     "es": "Las tortillas van en [[el canasto]], tapadas con un paño.",
+     "de": "Die Tortillas kommen in [[den Korb]], mit einem Tuch zugedeckt."
+    },
+    {
+     "es": "[[El canasto]] de plástico aguanta más que el de vara.",
+     "de": "[[Der Plastikkorb]] hält mehr aus als der aus Ruten."
+    }
+   ],
+   "note": "el canasto = großer Korb (Wäsche, Tortillas, Ernte). la canasta = oft der (Einkaufs-)Korb, auch Basketballkorb. de vara = aus Ruten geflochten.",
+   "mc": {
+    "de_es": {
+     "correct": "el canasto",
+     "near": "la canasta",
+     "wrong": "el canasto de basura",
+     "wrong2": "las canastas"
+    },
+    "es_de": {
+     "correct": "der große Korb",
+     "near": "der (meist kleinere / Einkaufs-)Korb",
+     "wrong": "der Müllkorb",
+     "wrong2": "die Körbe"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la canasta",
+   "meaning": "der (Einkaufs-)Korb",
+   "id": "t-la-canasta",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Lleve [[la canasta]], que la bolsa se va a romper.",
+    "de": "Nehmen Sie [[den Korb]], die Tüte wird reißen."
+   },
+   "alts": [
+    {
+     "es": "Ponga el pan en [[la canasta]] de mimbre.",
+     "de": "Legen Sie das Brot in [[den Weidenkorb]]."
+    },
+    {
+     "es": "En el mercado prestan [[canasta]] si compra bastante.",
+     "de": "Auf dem Markt leiht man einen [[Korb]], wenn man viel kauft."
+    }
+   ],
+   "note": "la canasta oft kleiner oder fest dem Einkauf zugeordnet. el canasto eher groß und fest. mimbre = Weide.",
+   "mc": {
+    "de_es": {
+     "correct": "la canasta",
+     "near": "el canasto",
+     "wrong": "la canasta de basura",
+     "wrong2": "los canastos"
+    },
+    "es_de": {
+     "correct": "der Einkaufskorb",
+     "near": "der große Korb",
+     "wrong": "der Müllkorb",
+     "wrong2": "die großen Körbe"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la bolsa",
+   "meaning": "die Tüte, die Tasche",
+   "id": "t-la-bolsa",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "¿Me da [[la bolsa]], por favor?",
+    "de": "Geben Sie mir bitte [[eine Tüte]]?"
+   },
+   "alts": [
+    {
+     "es": "Lleve [[bolsa]] reutilizable, ya no dan de plástico.",
+     "de": "Nehmen Sie eine wiederverwendbare [[Tasche]] mit, Plastiktüten gibt es nicht mehr."
+    },
+    {
+     "es": "Se rompió [[la bolsa]] y se cayó todo el arroz.",
+     "de": "[[Die Tüte]] ist gerissen, und der ganze Reis ist herausgefallen."
+    }
+   ],
+   "note": "la bolsa = Tüte, Beutel, (Einkaufs-)Tasche, auch Hosentasche. el bolso = Handtasche. bolsa reutilizable = Stoff-/Mehrwegtasche.",
+   "mc": {
+    "de_es": {
+     "correct": "la bolsa",
+     "near": "el bolso",
+     "wrong": "la bolsa de dormir",
+     "wrong2": "los bolsos"
+    },
+    "es_de": {
+     "correct": "die Tüte / Tasche",
+     "near": "die Handtasche",
+     "wrong": "der Schlafsack",
+     "wrong2": "die Handtaschen"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el saco",
+   "meaning": "der Sack",
+   "id": "t-el-saco",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Un [[el saco]] de maíz pesa como cien libras.",
+    "de": "Ein [[Sack]] Mais wiegt etwa hundert Pfund."
+   },
+   "alts": [
+    {
+     "es": "Eche la basura seca en [[ese saco]].",
+     "de": "Schütten Sie den trockenen Müll in [[diesen Sack]]."
+    },
+    {
+     "es": "Ya no queda ni medio [[saco]] de frijol.",
+     "de": "Es ist nicht mal mehr ein halber [[Sack]] Bohnen übrig."
+    }
+   ],
+   "note": "el saco = Sack (Getreide, Müll, Zement). In manchen Ländern auch „Sakko“. la libra (schon bekannt) = Pfund, in SV Handelsgewicht.",
+   "mc": {
+    "de_es": {
+     "correct": "el saco",
+     "near": "la saca",
+     "wrong": "el saco de dormir",
+     "wrong2": "las sacas"
+    },
+    "es_de": {
+     "correct": "der Sack",
+     "near": "die große Tasche / der Postsack",
+     "wrong": "der Schlafsack",
+     "wrong2": "die Postsäcke"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el frasco",
+   "meaning": "das (Schraub-)Glas, das Fläschchen",
+   "id": "t-el-frasco",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Guarde las especias en [[el frasco]] con tapa.",
+    "de": "Heben Sie die Gewürze in [[einem Glas]] mit Deckel auf."
+   },
+   "alts": [
+    {
+     "es": "Se le acabó [[el frasco]] de vainilla.",
+     "de": "[[Das Fläschchen]] Vanille ist alle."
+    },
+    {
+     "es": "Lave bien [[el frasco]] antes de volverlo a usar.",
+     "de": "Waschen Sie [[das Glas]] gründlich, bevor Sie es wieder benutzen."
+    }
+   ],
+   "note": "el frasco = Glas oder Kunststoffbehälter, oft mit Schraubdeckel (Gewürze, Medizin, Kosmetik). el vidrio / el vaso = Trinkglas.",
+   "mc": {
+    "de_es": {
+     "correct": "el frasco",
+     "near": "el frasco de perfume",
+     "wrong": "la frasca",
+     "wrong2": "las frascas"
+    },
+    "es_de": {
+     "correct": "das Glas / Fläschchen",
+     "near": "das Parfümfläschchen",
+     "wrong": "(falsch, Femininum)",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la lata",
+   "meaning": "die (Metall-)Dose, die Blechbüchse",
+   "id": "t-la-lata",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Abra [[la lata]] de frijoles con el abrelatas.",
+    "de": "Öffnen Sie [[die Dose]] Bohnen mit dem Dosenöffner."
+   },
+   "alts": [
+    {
+     "es": "No deje [[la lata]] abierta, se oxida el alimento.",
+     "de": "Lassen Sie [[die Dose]] nicht offen stehen, das Essen rostet an."
+    },
+    {
+     "es": "Junte [[las latas]] vacías para reciclarlas.",
+     "de": "Sammeln Sie die leeren [[Dosen]] zum Recyceln."
+    }
+   ],
+   "note": "la lata = Blechdose (Essen, Farbe). Auch umgangssprachlich „Nervensäge / Belästigung“ (¡qué lata!). el abrelatas = Dosenöffner.",
+   "mc": {
+    "de_es": {
+     "correct": "la lata",
+     "near": "el latazo",
+     "wrong": "la lata de basura",
+     "wrong2": "los latazos"
+    },
+    "es_de": {
+     "correct": "die Dose",
+     "near": "der Schlag mit der Dose / die Plage",
+     "wrong": "der Mülleimer (aus Blech)",
+     "wrong2": "die Schläge"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la caja (de cartón)",
+   "meaning": "die Kiste, der Karton",
+   "id": "t-la-caja-de-carton",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Guarde los adornos en [[la caja]] de cartón.",
+    "de": "Heben Sie den Schmuck in [[diesem Karton]] auf."
+   },
+   "alts": [
+    {
+     "es": "[[La caja]] de herramientas está en el taller.",
+     "de": "[[Der Werkzeugkasten]] steht in der Werkstatt."
+    },
+    {
+     "es": "Esta [[caja]] no aguanta tanto peso.",
+     "de": "Diese [[Kiste]] hält so viel Gewicht nicht aus."
+    }
+   ],
+   "note": "la caja = Karton, Kiste, Kasten (auch Kasse). el cajón = Schublade, oder eine große, feste Kiste. la caja fuerte = Tresor (als Falle in einer älteren Karte).",
+   "mc": {
+    "de_es": {
+     "correct": "la caja",
+     "near": "el cajón",
+     "wrong": "la caja fuerte",
+     "wrong2": "los cajones"
+    },
+    "es_de": {
+     "correct": "die Kiste / der Karton",
+     "near": "die Schublade / die große Kiste",
+     "wrong": "der Tresor",
+     "wrong2": "die Schubladen"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el cajón",
+   "meaning": "die Schublade",
+   "id": "t-el-cajon",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Las cucharas están en [[el cajón]] de la izquierda.",
+    "de": "Die Löffel sind in [[der Schublade]] links."
+   },
+   "alts": [
+    {
+     "es": "Este [[cajón]] no cierra, está atorado.",
+     "de": "Diese [[Schublade]] geht nicht zu, sie klemmt."
+    },
+    {
+     "es": "Busque en [[el cajón]] de arriba, ahí guarda ella las llaves.",
+     "de": "Schauen Sie in [[der oberen Schublade]] nach, dort hebt sie die Schlüssel auf."
+    }
+   ],
+   "note": "el cajón = Schublade (Möbel). Auch große feste Kiste. atorado = festgeklemmt (ähnlich se trabó, schon bekannt).",
+   "mc": {
+    "de_es": {
+     "correct": "el cajón",
+     "near": "la caja",
+     "wrong": "el cajón de sastre",
+     "wrong2": "las cajas"
+    },
+    "es_de": {
+     "correct": "die Schublade",
+     "near": "die Kiste / der Karton",
+     "wrong": "die Sammelsurium-Schublade",
+     "wrong2": "die Kisten"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el envase",
+   "meaning": "die Verpackung, der Behälter (vom Produkt)",
+   "id": "t-el-envase",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Devuelva [[el envase]] vacío, le dan un descuento.",
+    "de": "Geben Sie [[die leere Verpackung]] zurück, Sie bekommen einen Nachlass."
+   },
+   "alts": [
+    {
+     "es": "No tire [[el envase]] al río, va al reciclaje.",
+     "de": "Werfen Sie [[den Behälter]] nicht in den Fluss, er gehört zum Recycling."
+    },
+    {
+     "es": "¿Se puede rellenar [[este envase]]?",
+     "de": "Kann man [[diesen Behälter]] nachfüllen?"
+    }
+   ],
+   "note": "el envase = Verkaufsverpackung, Behälter eines Produkts (Flasche, Dose, Beutel). More formal than bolsa / lata / botella.",
+   "mc": {
+    "de_es": {
+     "correct": "el envase",
+     "near": "el envaso",
+     "wrong": "la envase",
+     "wrong2": "los envasos"
+    },
+    "es_de": {
+     "correct": "die Verpackung / der Behälter",
+     "near": "(falsch, Wortbildung)",
+     "wrong": "(falsch, Artikel)",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la botella",
+   "meaning": "die Flasche",
+   "id": "t-la-botella",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Traiga [[la botella]] de aceite del puesto.",
+    "de": "Bringen Sie [[die Flasche]] Öl vom Stand mit."
+   },
+   "alts": [
+    {
+     "es": "Esta [[botella]] no tiene tapa, use otra.",
+     "de": "Diese [[Flasche]] hat keinen Deckel, nehmen Sie eine andere."
+    },
+    {
+     "es": "Recicle [[las botellas]] de plástico, no las queme.",
+     "de": "Recyceln Sie die Plastik-[[Flaschen]], verbrennen Sie sie nicht."
+    }
+   ],
+   "note": "la botella = Flasche. el botellón / el garrafón = große Wasserflasche (oft 5 Galones). el tambo de gas (schon bekannt) = Gasflasche.",
+   "mc": {
+    "de_es": {
+     "correct": "la botella",
+     "near": "el botellón",
+     "wrong": "la botella de gas",
+     "wrong2": "los botellones"
+    },
+    "es_de": {
+     "correct": "die Flasche",
+     "near": "die große Wasserflasche / der Gallone-Behälter",
+     "wrong": "die Gasflasche",
+     "wrong2": "die großen Flaschen"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el depósito",
+   "meaning": "der (Vorrats-)Behälter, der Tank",
+   "id": "t-el-deposito",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Llene [[el depósito]] de agua antes de que se vaya la luz.",
+    "de": "Füllen Sie [[den Wassertank]], bevor der Strom ausfällt."
+   },
+   "alts": [
+    {
+     "es": "El jabón líquido se echa en [[ese depósito]] de la lavadora.",
+     "de": "Die Flüssigseife kommt in [[diesen Behälter]] der Waschmaschine."
+    },
+    {
+     "es": "¿Cuánto le cabe a [[este depósito]]?",
+     "de": "Wie viel passt in [[diesen Behälter]]?"
+    }
+   ],
+   "note": "el depósito = Tank, Vorratsbehälter, auch Lager / Anzahlung (andere Bedeutung). In SV oft der Haus-Wassertank auf dem Dach. el bidón (schon bekannt) = Kanister.",
+   "mc": {
+    "de_es": {
+     "correct": "el depósito",
+     "near": "la depósito",
+     "wrong": "el depósito de basura",
+     "wrong2": "las depósitos"
+    },
+    "es_de": {
+     "correct": "der Behälter / Tank",
+     "near": "(falsch, Artikel)",
+     "wrong": "der Müllcontainer",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "echar en",
+   "meaning": "hineinschütten, -tun (in einen Behälter)",
+   "id": "t-echar-en",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Échelo en la cubeta]], no en el chorro.",
+    "de": "[[Schütten Sie es in den Eimer]], nicht in den Ausguss."
+   },
+   "alts": [
+    {
+     "es": "El arroz se [[echa en]] el saco limpio.",
+     "de": "Der Reis [[kommt in]] den sauberen Sack."
+    },
+    {
+     "es": "No [[eche]] aceite usado [[en]] la pila.",
+     "de": "[[Schütten]] Sie gebrauchtes Öl nicht in den Ausguss."
+    }
+   ],
+   "note": "echar en = in etwas hineinschütten / -tun (sehr häufig). echar a wäre „beginnen zu“ oder „werfen nach“. el chorro / la pila sind schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "échelo en la cubeta",
+     "near": "échelo en la cubeta sucia",
+     "wrong": "échenlo a la cubeta",
+     "wrong2": "échenlo a las cubetas"
+    },
+    "es_de": {
+     "correct": "schütten Sie es in den Eimer",
+     "near": "schütten Sie es in den schmutzigen Eimer",
+     "wrong": "(falsch, a)",
+     "wrong2": "(falsch, a + Plural)"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "está repleto",
+   "meaning": "er ist randvoll",
+   "id": "t-esta-repleto",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[El canasto está repleto]], ya no le cabe nada.",
+    "de": "[[Der Korb ist randvoll]], es passt nichts mehr hinein."
+   },
+   "alts": [
+    {
+     "es": "No cargue esa caja, [[está repleta]] y pesa mucho.",
+     "de": "Heben Sie diese Kiste nicht, sie [[ist randvoll]] und wiegt viel."
+    },
+    {
+     "es": "El saco [[iba repleto]] de elote.",
+     "de": "Der Sack [[war randvoll]] mit Maiskolben."
+    }
+   ],
+   "note": "repleto / repleta = randvoll, zum Überlaufen voll. lleno = voll (neutraler).",
+   "mc": {
+    "de_es": {
+     "correct": "El canasto está repleto",
+     "near": "El canasto está repleto de",
+     "wrong": "El canasto está repleta",
+     "wrong2": "Los canastos está repleto"
+    },
+    "es_de": {
+     "correct": "Der Korb ist randvoll",
+     "near": "Der Korb ist voll von (ohne Ergänzung)",
+     "wrong": "(falsch, Endung)",
+     "wrong2": "(falsch, Numerus)"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "no le cabe más",
+   "meaning": "es passt nichts mehr hinein",
+   "id": "t-no-le-cabe-mas",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Ya [[no le cabe más]] a la bolsa.",
+    "de": "In die Tüte [[passt nichts mehr hinein]]."
+   },
+   "alts": [
+    {
+     "es": "El cajón [[no le cabe más]], saque lo que no usa.",
+     "de": "In die Schublade [[passt nichts mehr]], nehmen Sie heraus, was Sie nicht brauchen."
+    },
+    {
+     "es": "Aunque empuje, [[no le cabe más]] a la maleta.",
+     "de": "Auch wenn Sie drücken, [[passt]] in den Koffer [[nichts mehr hinein]]."
+    }
+   ],
+   "note": "caberle a algo = in etwas hineinpassen (gustar-Konstruktion: no le cabe). Más nach der Verneinung: nichts mehr.",
+   "mc": {
+    "de_es": {
+     "correct": "no le cabe más",
+     "near": "no le caben más",
+     "wrong": "no le cabe nada más",
+     "wrong2": "no le caben nada"
+    },
+    "es_de": {
+     "correct": "es passt nichts mehr hinein",
+     "near": "(falsch, Plural)",
+     "wrong": "es passt überhaupt nichts mehr hinein",
+     "wrong2": "(falsch, Kongruenz)"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  }
+ ]
+}

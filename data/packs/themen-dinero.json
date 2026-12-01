@@ -1,0 +1,623 @@
+{
+ "pack": "themen-dinero",
+ "deck": "themen",
+ "title": "Thema: Geld & Bezahlen",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "el efectivo",
+   "meaning": "das Bargeld",
+   "id": "t-el-efectivo",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "¿Paga con tarjeta o en [[el efectivo]]?",
+    "de": "Zahlen Sie mit Karte oder in [[bar]]?"
+   },
+   "alts": [
+    {
+     "es": "En este puesto solo aceptan [[efectivo]].",
+     "de": "An diesem Stand nehmen sie nur [[Bargeld]]."
+    },
+    {
+     "es": "No traigo mucho [[efectivo]], le puedo hacer una transferencia.",
+     "de": "Ich habe nicht viel [[Bargeld]] dabei, ich kann Ihnen eine Überweisung machen."
+    }
+   ],
+   "note": "(en) efectivo = (in) bar, Bargeld. hacer una transferencia ist schon bekannt (Amt/Bank).",
+   "mc": {
+    "de_es": {
+     "correct": "el efectivo",
+     "near": "la efectiva",
+     "wrong": "el efectivo en caja",
+     "wrong2": "las efectivas"
+    },
+    "es_de": {
+     "correct": "das Bargeld",
+     "near": "(falsch, Femininum)",
+     "wrong": "der Kassenbestand",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el billete",
+   "meaning": "der Geldschein",
+   "id": "t-el-billete",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "¿Me cambia [[el billete]] de veinte?",
+    "de": "Können Sie mir [[diesen Zwanzig-Schein]] wechseln?"
+   },
+   "alts": [
+    {
+     "es": "No tengo más que [[billetes]] grandes.",
+     "de": "Ich habe nur große [[Scheine]]."
+    },
+    {
+     "es": "Revise que [[el billete]] no esté roto.",
+     "de": "Prüfen Sie, dass [[der Schein]] nicht zerrissen ist."
+    }
+   ],
+   "note": "el billete = Geldschein (in SV oft Dollar). la moneda = Münze (auch „Währung“). la billetera / la cartera = Portemonnaie.",
+   "mc": {
+    "de_es": {
+     "correct": "el billete",
+     "near": "la billetera",
+     "wrong": "el billete de veinte",
+     "wrong2": "las billeteras"
+    },
+    "es_de": {
+     "correct": "der Geldschein",
+     "near": "das Portemonnaie",
+     "wrong": "der Zwanzig-Schein",
+     "wrong2": "die Portemonnaies"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la moneda",
+   "meaning": "die Münze",
+   "id": "t-la-moneda",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Necesito [[la moneda]] para el parquímetro.",
+    "de": "Ich brauche [[Münzen]] für die Parkuhr."
+   },
+   "alts": [
+    {
+     "es": "Me dieron todo en [[moneda]], es un montón.",
+     "de": "Sie haben mir alles in [[Münzen]] gegeben, das ist ein Haufen."
+    },
+    {
+     "es": "¿Tiene [[una moneda]] de veinticinco?",
+     "de": "Haben Sie ein 25-Cent-[[Stück]]?"
+    }
+   ],
+   "note": "la moneda = Münze, auch Währung. In SV: 1, 5, 10, 25 Cent und 1 Dollar. el parquímetro = Parkuhr.",
+   "mc": {
+    "de_es": {
+     "correct": "la moneda",
+     "near": "el monedero",
+     "wrong": "la moneda de veinticinco",
+     "wrong2": "los monederos"
+    },
+    "es_de": {
+     "correct": "die Münze",
+     "near": "der Münzbeutel / das Portemonnaie",
+     "wrong": "das 25-Cent-Stück",
+     "wrong2": "die Münzbeutel"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el sueldo",
+   "meaning": "der Lohn, das Gehalt",
+   "id": "t-el-sueldo",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El sueldo]] le alcanza justo para el mes.",
+    "de": "Das [[Gehalt]] reicht gerade so für den Monat."
+   },
+   "alts": [
+    {
+     "es": "Le subieron [[el sueldo]] después de un año.",
+     "de": "Nach einem Jahr haben sie ihm [[das Gehalt]] erhöht."
+    },
+    {
+     "es": "¿Cuándo pagan [[el sueldo]] en esa empresa?",
+     "de": "Wann wird in dieser Firma [[das Gehalt]] gezahlt?"
+    }
+   ],
+   "note": "el sueldo = Lohn/Gehalt (typisch monatlich). el salario oft förmlicher oder gesetzlich (salario mínimo). alcanzar = reichen.",
+   "mc": {
+    "de_es": {
+     "correct": "el sueldo",
+     "near": "la suelda",
+     "wrong": "el sueldo mínimo",
+     "wrong2": "las sueldas"
+    },
+    "es_de": {
+     "correct": "der Lohn / das Gehalt",
+     "near": "(falsch, Femininum)",
+     "wrong": "der Mindestlohn",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la deuda",
+   "meaning": "die Schuld, die Schulden",
+   "id": "t-la-deuda",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Todavía tiene [[la deuda]] con la tienda de la esquina.",
+    "de": "Er hat beim Laden an der Ecke noch [[Schulden]]."
+   },
+   "alts": [
+    {
+     "es": "Quiero pagar [[la deuda]] de una vez, no a cuotas.",
+     "de": "Ich möchte [[die Schulden]] auf einmal zahlen, nicht in Raten."
+    },
+    {
+     "es": "Entre vecinos mejor no dejar [[deudas]].",
+     "de": "Unter Nachbarn lässt man besser keine [[Schulden]] offen."
+    }
+   ],
+   "note": "la deuda = finanzielle Schuld. estar en números rojos (schon bekannt) = im Minus sein. a cuotas = in Raten. de una vez ist schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "la deuda",
+     "near": "el debido",
+     "wrong": "la deuda pendiente",
+     "wrong2": "los debidos"
+    },
+    "es_de": {
+     "correct": "die Schuld",
+     "near": "das Geschuldete / festgesetzt",
+     "wrong": "die offene Schuld",
+     "wrong2": "die Geschuldeten"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "deber",
+   "meaning": "schulden, (jemandem etwas) schuldig sein",
+   "id": "t-deber",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Le debo diez]], se lo traigo mañana.",
+    "de": "Ich [[schulde Ihnen zehn]], ich bringe es morgen."
+   },
+   "alts": [
+    {
+     "es": "¿Cuánto [[le debo]]?",
+     "de": "Wie viel [[schulde ich Ihnen]]?"
+    },
+    {
+     "es": "No le [[debe]] nada, ya canceló.",
+     "de": "Er [[schuldet]] Ihnen nichts, er hat schon bezahlt."
+    }
+   ],
+   "note": "deberle (dinero) a alguien = jemandem Geld schulden. ¿Cuánto le debo? kennt man vom Markt als „Was bin ich Ihnen schuldig?“ (Bezahlen). cancelar = (eine Schuld) begleichen.",
+   "mc": {
+    "de_es": {
+     "correct": "Le debo diez",
+     "near": "le debo diez dólares",
+     "wrong": "le debe diez",
+     "wrong2": "le deben diez"
+    },
+    "es_de": {
+     "correct": "ich schulde Ihnen zehn",
+     "near": "ich schulde Ihnen zehn Dollar",
+     "wrong": "er schuldet Ihnen zehn",
+     "wrong2": "sie schulden Ihnen zehn"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la cuota",
+   "meaning": "die Rate, der Beitrag",
+   "id": "t-la-cuota",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Paga [[la cuota]] cada quince días.",
+    "de": "Er zahlt alle vierzehn Tage [[eine Rate]]."
+   },
+   "alts": [
+    {
+     "es": "Se atrasó con [[dos cuotas]] del préstamo.",
+     "de": "Sie ist mit [[zwei Raten]] des Kredits in Rückstand."
+    },
+    {
+     "es": "[[La cuota]] de la escuela se paga a principios de mes.",
+     "de": "[[Der Beitrag]] für die Schule wird am Monatsanfang gezahlt."
+    }
+   ],
+   "note": "la cuota = Rate (Kredit, Kauf) oder regelmäßiger Beitrag (Schule, Verein). atrasarse con = in Rückstand geraten. el préstamo = Kredit, Darlehen.",
+   "mc": {
+    "de_es": {
+     "correct": "la cuota",
+     "near": "el cuota",
+     "wrong": "la cuota mensual",
+     "wrong2": "los cuotas"
+    },
+    "es_de": {
+     "correct": "die Rate / der Beitrag",
+     "near": "(falsch, Artikel)",
+     "wrong": "die Monatsrate",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el préstamo",
+   "meaning": "der Kredit, das Darlehen",
+   "id": "t-el-prestamo",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Pidió [[el préstamo]] para reparar el techo.",
+    "de": "Er hat [[einen Kredit]] aufgenommen, um das Dach zu reparieren."
+   },
+   "alts": [
+    {
+     "es": "[[El préstamo]] se paga en doce cuotas.",
+     "de": "[[Der Kredit]] wird in zwölf Raten zurückgezahlt."
+    },
+    {
+     "es": "No le den [[otro préstamo]] si todavía debe el anterior.",
+     "de": "Geben Sie ihr nicht [[noch einen Kredit]], wenn sie den vorherigen noch schuldet."
+    }
+   ],
+   "note": "el préstamo = Kredit, Darlehen (Bank, oder unter Privatleuten förmlicher). prestar (schon bekannt) = leihen, ausleihen (Alltagsgegenstand oder Geld).",
+   "mc": {
+    "de_es": {
+     "correct": "el préstamo",
+     "near": "la prestamo",
+     "wrong": "el préstamo personal",
+     "wrong2": "las prestamos"
+    },
+    "es_de": {
+     "correct": "der Kredit",
+     "near": "(falsch, Artikel / Akzent)",
+     "wrong": "der Privatkredit",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el adelanto",
+   "meaning": "die Anzahlung, der Vorschuss",
+   "id": "t-el-adelanto",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Le dejé [[el adelanto]] para que me reserve el mueble.",
+    "de": "Ich habe [[eine Anzahlung]] dagelassen, damit er mir das Möbelstück zurücklegt."
+   },
+   "alts": [
+    {
+     "es": "Pidió [[un adelanto]] de sueldo porque se le enfermó el niño.",
+     "de": "Sie hat einen Gehalts-[[vorschuss]] erbeten, weil ihr Kind krank geworden ist."
+    },
+    {
+     "es": "Con [[el adelanto]] alcanza para el material, el resto al entregar.",
+     "de": "Mit [[der Anzahlung]] reicht es für das Material, der Rest bei der Lieferung."
+    }
+   ],
+   "note": "el adelanto = Anzahlung oder Vorschuss. el resto al entregar = der Rest bei Lieferung. anticipo ist ein Synonym, etwas förmlicher.",
+   "mc": {
+    "de_es": {
+     "correct": "el adelanto",
+     "near": "la adelanta",
+     "wrong": "el adelanto de sueldo",
+     "wrong2": "las adelantas"
+    },
+    "es_de": {
+     "correct": "die Anzahlung / der Vorschuss",
+     "near": "(falsch, Femininum)",
+     "wrong": "der Gehaltsvorschuss",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "estar a mano",
+   "meaning": "(Geld) zur Hand / flüssig haben",
+   "id": "t-estar-a-mano",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Hoy [[no tengo a mano]], le pago el viernes.",
+    "de": "Heute [[habe ich nichts zur Hand]], ich zahle Ihnen am Freitag."
+   },
+   "alts": [
+    {
+     "es": "¿Trae algo [[a mano]]? Yo invito la próxima.",
+     "de": "Haben Sie etwas [[zur Hand]]? Das nächste Mal lade ich ein."
+    },
+    {
+     "es": "Si tiene [[efectivo a mano]], mejor pagamos ahora.",
+     "de": "Wenn Sie [[Bargeld zur Hand]] haben, zahlen wir besser jetzt."
+    }
+   ],
+   "note": "tener (dinero) a mano = Geld gerade dabei / flüssig haben. näher am Alltag als no andar pisto (schon bekannt, Caliche: kein Geld dabeihaben).",
+   "mc": {
+    "de_es": {
+     "correct": "no tengo a mano",
+     "near": "no tengo de mano",
+     "wrong": "no tengo al mano",
+     "wrong2": "no tengo a manos"
+    },
+    "es_de": {
+     "correct": "ich habe gerade nichts zur Hand",
+     "near": "(falsch, de)",
+     "wrong": "(falsch, Artikel)",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "pedir prestado",
+   "meaning": "sich etwas leihen",
+   "id": "t-pedir-prestado",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Le pedí prestado]] un veinticinco para el bus.",
+    "de": "Ich [[habe mir]] von ihr ein 25-Cent-Stück für den Bus [[geliehen]]."
+   },
+   "alts": [
+    {
+     "es": "No me gusta [[pedir prestado]], pero este mes no me alcanzó.",
+     "de": "Ich [[leihe]] mir ungern etwas, aber diesen Monat hat es nicht gereicht."
+    },
+    {
+     "es": "¿Me [[puede prestar]] mil, se lo devuelvo el viernes?",
+     "de": "Können Sie mir tausend [[leihen]], ich gebe es Ihnen am Freitag zurück?"
+    }
+   ],
+   "note": "pedir prestado = sich etwas leihen (vom anderen aus gesehen: prestar). Wichtig: prestar / pedir prestado, nicht „borrow“ wortwörtlich übersetzen (*borrar, *prestarme als Verbschöpfung).",
+   "mc": {
+    "de_es": {
+     "correct": "Le pedí prestado",
+     "near": "le pedí prestados",
+     "wrong": "le pedí prestado el dinero",
+     "wrong2": "le pedí prestados dineros"
+    },
+    "es_de": {
+     "correct": "ich habe mir von Ihnen geliehen",
+     "near": "(falsch, Plural)",
+     "wrong": "ich habe mir das Geld von Ihnen geliehen",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "estar atrasado (con los pagos)",
+   "meaning": "mit den Zahlungen im Rückstand sein",
+   "id": "t-estar-atrasado-con-los-pagos",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Este mes [[está atrasado con los pagos]] del agua y la luz.",
+    "de": "Diesen Monat [[ist er]] mit Wasser und Strom [[im Rückstand]]."
+   },
+   "alts": [
+    {
+     "es": "Si se [[atrasa con las cuotas]], le cobran mora.",
+     "de": "Wenn Sie [[mit den Raten in Rückstand geraten]], berechnen sie Verzugszinsen."
+    },
+    {
+     "es": "No quiero [[atrasarme]] otra vez.",
+     "de": "Ich möchte nicht schon wieder [[in Rückstand geraten]]."
+    }
+   ],
+   "note": "atrasarse (con) = in Verzug / Rückstand geraten. la mora = Verzug, Verzugszinsen (Bank/Vertragssprache, hier nur in der Erklärung).",
+   "mc": {
+    "de_es": {
+     "correct": "está atrasado con los pagos",
+     "near": "está atrásado con los pagos",
+     "wrong": "está atrasado de los pagos",
+     "wrong2": "están atrasados de pagos"
+    },
+    "es_de": {
+     "correct": "ist mit den Zahlungen im Rückstand",
+     "near": "(falsch, Akzent)",
+     "wrong": "(falsch, de)",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "no me alcanza",
+   "meaning": "es reicht mir nicht (mit dem Geld)",
+   "id": "t-no-me-alcanza",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Con este sueldo [[no me alcanza]] para el alquiler.",
+    "de": "Mit diesem Gehalt [[reicht es mir nicht]] für die Miete."
+   },
+   "alts": [
+    {
+     "es": "¿Le [[alcanza]] o le doy diez más?",
+     "de": "[[Reicht]] es Ihnen, oder soll ich Ihnen zehn drauflegen?"
+    },
+    {
+     "es": "A fin de mes ya [[no le alcanza]] ni para el pasaje.",
+     "de": "Am Monatsende [[reicht]] es ihm nicht einmal mehr für das Fahrgeld."
+    }
+   ],
+   "note": "alcanzar(le) a alguien = für jemanden reichen (gustar-ähnlich). el alquiler = die Miete. el pasaje ist schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "no me alcanza",
+     "near": "no me alcanzan",
+     "wrong": "no le alcanza",
+     "wrong2": "no le alcanzan"
+    },
+    "es_de": {
+     "correct": "es reicht mir nicht",
+     "near": "(falsch, Plural)",
+     "wrong": "es reicht ihm nicht",
+     "wrong2": "(falsch, ihm + Plural)"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el alquiler",
+   "meaning": "die Miete",
+   "id": "t-el-alquiler",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El alquiler]] se paga los primeros cinco días del mes.",
+    "de": "[[Die Miete]] wird in den ersten fünf Tagen des Monats gezahlt."
+   },
+   "alts": [
+    {
+     "es": "Le subieron [[el alquiler]] y está buscando otro cuarto.",
+     "de": "Man hat ihr [[die Miete]] erhöht, und sie sucht ein anderes Zimmer."
+    },
+    {
+     "es": "En [[el alquiler]] ya va incluida el agua, la luz no.",
+     "de": "Im [[Mietzins]] ist das Wasser schon enthalten, der Strom nicht."
+    }
+   ],
+   "note": "el alquiler = Miete (auch „das Mieten“). Oft wird festgehalten, was in der Miete schon drin ist und was extra zählt.",
+   "mc": {
+    "de_es": {
+     "correct": "El alquiler",
+     "near": "la alquilera",
+     "wrong": "el alquiler atrasado",
+     "wrong2": "las alquileras"
+    },
+    "es_de": {
+     "correct": "die Miete",
+     "near": "(falsch, Femininum)",
+     "wrong": "die nachzuzahlende Miete",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "en efectivo, por favor",
+   "meaning": "bitte in bar",
+   "id": "t-en-efectivo-por-favor",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "¿Me lo puede pagar [[en efectivo, por favor]]? La terminal no está funcionando.",
+    "de": "Können Sie [[bitte in bar]] zahlen? Das Kartengerät geht nicht."
+   },
+   "alts": [
+    {
+     "es": "En el mercado casi todo es [[en efectivo]].",
+     "de": "Auf dem Markt ist fast alles [[in bar]]."
+    },
+    {
+     "es": "Prefiero [[en efectivo]], así no pago comisión.",
+     "de": "Ich zahle lieber [[bar]], dann zahle ich keine Gebühr."
+    }
+   ],
+   "note": "Typischer Satz an Stand, bei kleinen Läden und wenn das Kartengerät ausfällt. la comisión = Gebühr.",
+   "mc": {
+    "de_es": {
+     "correct": "en efectivo, por favor",
+     "near": "en efectivos, por favor",
+     "wrong": "al efectivo, por favor",
+     "wrong2": "a efectivos, por favor"
+    },
+    "es_de": {
+     "correct": "bitte in bar",
+     "near": "(falsch, Plural)",
+     "wrong": "(falsch, al)",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,626 @@
+{
+ "pack": "themen-lumbre",
+ "deck": "themen",
+ "title": "Thema: Licht & Feuer",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "la vela",
+   "meaning": "die Kerze",
+   "id": "t-la-vela",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Encienda [[la vela]], se fue la luz otra vez.",
+    "de": "Zünden Sie [[eine Kerze]] an, der Strom ist schon wieder weg."
+   },
+   "alts": [
+    {
+     "es": "No deje [[la vela]] cerca de la cortina.",
+     "de": "Lassen Sie [[die Kerze]] nicht in der Nähe des Vorhangs stehen."
+    },
+    {
+     "es": "Para el apagón siempre guardamos [[velas]] y fósforos.",
+     "de": "Für den Stromausfall heben wir immer [[Kerzen]] und Streichhölzer auf."
+    }
+   ],
+   "note": "la vela = Kerze (auch Segel). el velo = Schleier. el apagón = längerer Stromausfall (förmlicher als se fue la luz, schon bekannt).",
+   "mc": {
+    "de_es": {
+     "correct": "la vela",
+     "near": "el velo",
+     "wrong": "la vela de cumpleaños",
+     "wrong2": "los velos"
+    },
+    "es_de": {
+     "correct": "die Kerze",
+     "near": "der Schleier",
+     "wrong": "die Geburtstagskerze",
+     "wrong2": "die Schleier"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el fósforo",
+   "meaning": "das Streichholz",
+   "id": "t-el-fosforo",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "¿Tiene [[el fósforo]] para encender la estufa?",
+    "de": "Haben Sie [[ein Streichholz]], um den Herd anzuzünden?"
+   },
+   "alts": [
+    {
+     "es": "Esta cajita de [[fósforos]] ya está húmeda, no pegan.",
+     "de": "Diese Schachtel [[Streichhölzer]] ist schon feucht, sie zünden nicht."
+    },
+    {
+     "es": "No tire [[el fósforo]] al suelo si todavía está encendido.",
+     "de": "Werfen Sie [[das Streichholz]] nicht auf den Boden, wenn es noch brennt."
+    }
+   ],
+   "note": "el fósforo (LatAm) = Streichholz. In Spanien oft la cerilla. pegar hier = zünden, Feuer fangen. la estufa = Herd / Ofen (in SV oft der Gasherd).",
+   "mc": {
+    "de_es": {
+     "correct": "el fósforo",
+     "near": "la fósfora",
+     "wrong": "el fósforo usado",
+     "wrong2": "las fósforas"
+    },
+    "es_de": {
+     "correct": "das Streichholz",
+     "near": "(falsch, Femininum)",
+     "wrong": "das gebrauchte Streichholz",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el encendedor",
+   "meaning": "das Feuerzeug",
+   "id": "t-el-encendedor",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El encendedor]] no tiene gas, use fósforos.",
+    "de": "[[Das Feuerzeug]] hat kein Gas mehr, nehmen Sie Streichhölzer."
+   },
+   "alts": [
+    {
+     "es": "¿Dónde dejé [[el encendedor]] de la cocina?",
+     "de": "Wo habe ich das Küchen-[[Feuerzeug]] hingelegt?"
+    },
+    {
+     "es": "Con este viento no prende ni [[el encendedor]].",
+     "de": "Bei diesem Wind zündet nicht einmal [[das Feuerzeug]]."
+    }
+   ],
+   "note": "el encendedor = Feuerzeug. prender = angehen, Feuer fangen. el gas hier = die Füllung.",
+   "mc": {
+    "de_es": {
+     "correct": "el encendedor",
+     "near": "la encendedora",
+     "wrong": "el encendedor de cocina",
+     "wrong2": "las encendedoras"
+    },
+    "es_de": {
+     "correct": "das Feuerzeug",
+     "near": "(falsch, Femininum)",
+     "wrong": "das Küchenfeuerzeug",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "encender",
+   "meaning": "anzünden, anmachen",
+   "id": "t-encender",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Encienda el fuego]] tantito, solo para calentar el café.",
+    "de": "[[Zünden Sie das Feuer]] nur kurz [[an]], nur um den Kaffee zu wärmen."
+   },
+   "alts": [
+    {
+     "es": "¿Me [[enciende]] la vela? Tengo las manos ocupadas.",
+     "de": "[[Zünden]] Sie mir die Kerze [[an]]? Ich habe die Hände voll."
+    },
+    {
+     "es": "Se nos olvidó [[encender]] el quinqué.",
+     "de": "Wir haben vergessen, die Petroleumlampe [[anzuzünden]]."
+    }
+   ],
+   "note": "encender (e→ie) = anzünden, einschalten. Nahe bei prender; encender klingt oft etwas neutraler / allgemeiner. el quinqué = Petroleumlampe.",
+   "mc": {
+    "de_es": {
+     "correct": "Encienda el fuego",
+     "near": "encienda el fuego ya",
+     "wrong": "encienda los fuegos",
+     "wrong2": "enciendan el fuego"
+    },
+    "es_de": {
+     "correct": "zünden Sie das Feuer an",
+     "near": "zünden Sie das Feuer schon an",
+     "wrong": "zünden Sie die Feuer an",
+     "wrong2": "zünden Sie das Feuer an (Plural)"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la llama",
+   "meaning": "die Flamme",
+   "id": "t-la-llama",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Baje [[la llama]], se va a quemar el arroz.",
+    "de": "Machen Sie [[die Flamme]] kleiner, sonst brennt der Reis an."
+   },
+   "alts": [
+    {
+     "es": "[[La llama]] estaba muy alta y se nos chamuscó el techo.",
+     "de": "[[Die Flamme]] war zu hoch, und uns ist die Decke angesengt worden."
+    },
+    {
+     "es": "No le sople [[a la llama]] así, mejor tápelo un momento.",
+     "de": "Blasen Sie [[die Flamme]] nicht so, decken Sie sie lieber kurz ab."
+    }
+   ],
+   "note": "la llama = Flamme (Herd, Feuer, Kerze). Auch das Tier „Lama“, hier klar durch den Kontext. chamuscarse = ansengen. soplar = blasen.",
+   "mc": {
+    "de_es": {
+     "correct": "la llama",
+     "near": "el llamo",
+     "wrong": "la llama del fuego",
+     "wrong2": "los llamos"
+    },
+    "es_de": {
+     "correct": "die Flamme",
+     "near": "(falsch, Maskulinum)",
+     "wrong": "die Feuerflamme",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "las brasas",
+   "meaning": "die Glut, die heißen Kohle",
+   "id": "t-las-brasas",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El pan se tuesta mejor sobre [[las brasas]].",
+    "de": "Das Brot röstet sich besser über [[der Glut]]."
+   },
+   "alts": [
+    {
+     "es": "No deje [[brasas]] vivas en el patio, puede volver a prender.",
+     "de": "Lassen Sie keine lebendige [[Glut]] im Hof, sie kann wieder aufflammen."
+    },
+    {
+     "es": "Cuando queden solo [[las brasas]], ponga la carne.",
+     "de": "Wenn nur noch [[die Glut]] übrig ist, legen Sie das Fleisch auf."
+    }
+   ],
+   "note": "las brasas = Glut, heiße Kohle ohne Flamme (zum Grillen, Nachheizen). vivas = noch glühend. Volver a prender = wieder aufflammen.",
+   "mc": {
+    "de_es": {
+     "correct": "las brasas",
+     "near": "los brasos",
+     "wrong": "la brasa",
+     "wrong2": "el braso"
+    },
+    "es_de": {
+     "correct": "die Glut",
+     "near": "(falsch, Maskulinum)",
+     "wrong": "die einzelne Glutstelle",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el humo",
+   "meaning": "der Rauch",
+   "id": "t-el-humo",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Si sale tanto [[el humo]], está mal la leña o el tiro.",
+    "de": "Wenn so viel [[Rauch]] rauskommt, stimmt das Holz oder der Zug nicht."
+   },
+   "alts": [
+    {
+     "es": "Me arden los ojos con [[este humo]].",
+     "de": "Von [[diesem Rauch]] brennen mir die Augen."
+    },
+    {
+     "es": "Cierre la ventana, está entrando [[humo]] de la quema.",
+     "de": "Machen Sie das Fenster zu, es kommt [[Rauch]] vom Abbrennen rein."
+    }
+   ],
+   "note": "el humo = Rauch. la humareda = dichte Rauchschwaden. la quema = das Abbrennen (Gartenabfall, Zuckerrohr). el tiro = der Zug (Schornstein).",
+   "mc": {
+    "de_es": {
+     "correct": "el humo",
+     "near": "la humareda",
+     "wrong": "el humo de leña",
+     "wrong2": "las humaredas"
+    },
+    "es_de": {
+     "correct": "der Rauch",
+     "near": "die dichte Rauchwolke",
+     "wrong": "der Holzrauch",
+     "wrong2": "die Rauchwolken"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el tizón",
+   "meaning": "der Glutbrand, das glimmende Holzstück",
+   "id": "t-el-tizon",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Saque [[el tizón]] con la pala, no con la mano.",
+    "de": "Holen Sie [[den Glutbrand]] mit der Schaufel raus, nicht mit der Hand."
+   },
+   "alts": [
+    {
+     "es": "Con [[un tizón]] se puede prender la otra hornilla.",
+     "de": "Mit [[einem Glutbrand]] kann man die andere Herdstelle anzünden."
+    },
+    {
+     "es": "Se le cayó [[un tizón]] en el piso de tierra y lo apagó con el pie.",
+     "de": "Ihm ist [[ein Glutbrand]] auf den Lehmboden gefallen, und er hat ihn mit dem Fuß gelöscht."
+    }
+   ],
+   "note": "el tizón = noch glimmendes Holzstück, Glutbrand. la tizne = Ruß, Schwärzung. la hornilla = einzelne Herdstelle / Brennmulde.",
+   "mc": {
+    "de_es": {
+     "correct": "el tizón",
+     "near": "la tizne",
+     "wrong": "el tizón de leña",
+     "wrong2": "las tiznes"
+    },
+    "es_de": {
+     "correct": "der Glutbrand",
+     "near": "der Ruß / die Schwärze",
+     "wrong": "das glimmende Holzstück",
+     "wrong2": "die Rußflecken"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el quinqué",
+   "meaning": "die Petroleumlampe",
+   "id": "t-el-quinque",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Encienda [[el quinqué]], que en el corredor no se ve nada.",
+    "de": "Zünden Sie [[die Petroleumlampe]] an, im Gang sieht man nichts."
+   },
+   "alts": [
+    {
+     "es": "Ya no queda petróleo para [[el quinqué]].",
+     "de": "Es ist kein Petroleum mehr da für [[die Lampe]]."
+    },
+    {
+     "es": "[[El quinqué]] de la abuela todavía funciona.",
+     "de": "[[Die Petroleumlampe]] der Großmutter funktioniert noch."
+    }
+   ],
+   "note": "el quinqué = Petroleumlampe (in Mittelamerika und der Karibik noch geläufig, vor allem bei Stromausfall auf dem Land). el corredor = offener Gang / Veranda. el petróleo hier = Petroleum (Lampenöl), nicht Rohöl.",
+   "mc": {
+    "de_es": {
+     "correct": "el quinqué",
+     "near": "la quinqué",
+     "wrong": "el quinqué de petróleo",
+     "wrong2": "las quinqués"
+    },
+    "es_de": {
+     "correct": "die Petroleumlampe",
+     "near": "(falsch, Artikel)",
+     "wrong": "die Petroleumlampe (mit Bestimmung)",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "dar luz",
+   "meaning": "Licht geben, hell machen; Strom haben",
+   "id": "t-dar-luz",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Ya dio luz]], puede apagar las velas.",
+    "de": "[[Der Strom ist wieder da]], Sie können die Kerzen löschen."
+   },
+   "alts": [
+    {
+     "es": "¿Ya [[dio luz]] en su colonia? Aquí todavía no.",
+     "de": "[[Ist]] in Ihrer Siedlung der Strom schon [[wieder da]]? Hier noch nicht."
+    },
+    {
+     "es": "Si no [[da luz]] en toda la noche, se daña lo del refrigerador.",
+     "de": "Wenn die ganze Nacht [[kein Strom kommt]], verdirbt das im Kühlschrank."
+    }
+   ],
+   "note": "In SV und Mittelamerika: (ya) dio luz / no ha dado luz = der Strom ist (wieder / noch nicht) da. knapper als se fue la luz / volvió la luz. la colonia = Wohnviertel, Siedlung.",
+   "mc": {
+    "de_es": {
+     "correct": "Ya dio luz",
+     "near": "ya dio la luz",
+     "wrong": "ya dieron luz",
+     "wrong2": "ya dieron la luz"
+    },
+    "es_de": {
+     "correct": "der Strom ist wieder da",
+     "near": "(falsch, Artikel, oft unüblich)",
+     "wrong": "sie haben Strom gegeben",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "echar agua (al fuego)",
+   "meaning": "Wasser auf das Feuer gießen, löschen",
+   "id": "t-echar-agua-al-fuego",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Échele agua]] a esas brasas antes de irse.",
+    "de": "[[Gießen Sie Wasser]] auf diese Glut, bevor Sie gehen."
+   },
+   "alts": [
+    {
+     "es": "No [[eche agua]] si hay aceite prendido, use una tapa.",
+     "de": "[[Schütten Sie]] kein Wasser darauf, wenn Öl brennt, nehmen Sie einen Deckel."
+    },
+    {
+     "es": "Con un balde de agua se [[echa a perder]] el fuego de leña.",
+     "de": "Mit einem Eimer Wasser [[ist]] das Holzfeuer [[gelöscht / verdorben]]."
+    }
+   ],
+   "note": "echarle agua (al fuego / a las brasas) = mit Wasser löschen. Wichtig: nie Wasser in brennendes Öl. echar a perder = verderben, hier: das Feuer zerstören.",
+   "mc": {
+    "de_es": {
+     "correct": "échele agua",
+     "near": "échele aguas",
+     "wrong": "échale agua",
+     "wrong2": "échanle agua"
+    },
+    "es_de": {
+     "correct": "gießen Sie Wasser darauf",
+     "near": "(falsch, Plural)",
+     "wrong": "(falsch, tú)",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "atizar el fuego",
+   "meaning": "das Feuer schüren",
+   "id": "t-atizar-el-fuego",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Atice el fuego]] un poco, que no se nos apague.",
+    "de": "[[Schüren Sie das Feuer]] ein wenig, damit es uns nicht ausgeht."
+   },
+   "alts": [
+    {
+     "es": "Hay que [[atizar]] de vez en cuando para que agarre llama.",
+     "de": "Man muss ab und zu [[schüren]], damit eine Flamme entsteht."
+    },
+    {
+     "es": "Mientras [[atizaba]], se le metió humo a los ojos.",
+     "de": "Während er [[schürte]], ist ihm Rauch in die Augen gegangen."
+    }
+   ],
+   "note": "atizar = schüren (Holz / Kohle zusammenrücken, Luft geben). agarrar llama = Flamme fangen.",
+   "mc": {
+    "de_es": {
+     "correct": "Atice el fuego",
+     "near": "atice los fuegos",
+     "wrong": "atiza el fuego",
+     "wrong2": "atizan los fuegos"
+    },
+    "es_de": {
+     "correct": "schüren Sie das Feuer",
+     "near": "schüren Sie die Feuer",
+     "wrong": "er schürt das Feuer",
+     "wrong2": "sie schüren die Feuer"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "tener cuidado con el fuego",
+   "meaning": "vorsichtig mit dem Feuer sein",
+   "id": "t-tener-cuidado-con-el-fuego",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Tenga cuidado con el fuego]] si hay niños cerca.",
+    "de": "[[Seien Sie vorsichtig mit dem Feuer]], wenn Kinder in der Nähe sind."
+   },
+   "alts": [
+    {
+     "es": "En verano hay que [[tener mucho cuidado con el fuego]], todo está seco.",
+     "de": "In der Trockenzeit muss man [[sehr vorsichtig mit dem Feuer sein]], alles ist dürr."
+    },
+    {
+     "es": "[[Tenga cuidado]] también [[con]] las velas en el cuarto.",
+     "de": "[[Seien Sie]] auch im Zimmer [[vorsichtig mit]] den Kerzen."
+    }
+   ],
+   "note": "tener cuidado con = vorsichtig sein mit. el verano in SV = Trockenzeit (schon bekannt).",
+   "mc": {
+    "de_es": {
+     "correct": "Tenga cuidado con el fuego",
+     "near": "tenga cuidados con el fuego",
+     "wrong": "tiene cuidado con el fuego",
+     "wrong2": "tienen cuidados con el fuego"
+    },
+    "es_de": {
+     "correct": "seien Sie vorsichtig mit dem Feuer",
+     "near": "(falsch, Plural)",
+     "wrong": "er ist vorsichtig mit dem Feuer",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la estufa",
+   "meaning": "der Herd, der Ofen",
+   "id": "t-la-estufa",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Encienda [[la estufa]] con fósforos, el encendedor no prende.",
+    "de": "Zünden Sie [[den Herd]] mit Streichhölzern an, das Feuerzeug geht nicht."
+   },
+   "alts": [
+    {
+     "es": "[[La estufa]] de gas se apagó solita.",
+     "de": "[[Der Gasherd]] ist von allein ausgegangen."
+    },
+    {
+     "es": "No deje [[la estufa]] prendida si sale de la cocina.",
+     "de": "Lassen Sie [[den Herd]] nicht an, wenn Sie die Küche verlassen."
+    }
+   ],
+   "note": "la estufa in SV und weiten Teilen Lateinamerikas = (Gas-)Herd, auch Holz-/Kohleofen. In Spanien oft la cocina (Gerät) / la estufa = Heizofen.",
+   "mc": {
+    "de_es": {
+     "correct": "la estufa",
+     "near": "el estufa",
+     "wrong": "la estufa de leña",
+     "wrong2": "los estufas"
+    },
+    "es_de": {
+     "correct": "der Herd / Ofen",
+     "near": "(falsch, Artikel)",
+     "wrong": "der Holzherd",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la leña",
+   "meaning": "das Brennholz",
+   "id": "t-la-lena",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La leña]] está húmeda, no quiere prender.",
+    "de": "[[Das Brennholz]] ist feucht, es will nicht angehen."
+   },
+   "alts": [
+    {
+     "es": "Junte [[leña]] seca antes de que anochezca.",
+     "de": "Sammeln Sie trockenes [[Brennholz]], bevor es dunkel wird."
+    },
+    {
+     "es": "Con poca [[leña]] no dura el fuego toda la noche.",
+     "de": "Mit wenig [[Brennholz]] hält das Feuer nicht die ganze Nacht."
+    }
+   ],
+   "note": "la leña = Brennholz (zum Kochen oder Heizen). el leño = einzelnes Scheit. húmedo = feucht. anochecer = dunkel werden.",
+   "mc": {
+    "de_es": {
+     "correct": "La leña",
+     "near": "el leño",
+     "wrong": "la leña seca",
+     "wrong2": "los leños"
+    },
+    "es_de": {
+     "correct": "das Brennholz",
+     "near": "der Holzklotz / das Scheit",
+     "wrong": "das trockene Brennholz",
+     "wrong2": "die Scheite"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  }
+ ]
+}

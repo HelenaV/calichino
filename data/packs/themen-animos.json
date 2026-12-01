@@ -1,0 +1,624 @@
+{
+ "pack": "themen-animos",
+ "deck": "themen",
+ "title": "Thema: Gefühle genauer",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "estar de mal humor",
+   "meaning": "schlecht gelaunt sein",
+   "id": "t-estar-de-mal-humor",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Hoy [[está de mal humor]], mejor lo dejamos para mañana.",
+    "de": "Heute [[ist er schlecht gelaunt]], wir lassen es besser bis morgen."
+   },
+   "alts": [
+    {
+     "es": "No le diga nada ahora, [[anda de mal humor]].",
+     "de": "Sagen Sie ihm jetzt nichts, er [[ist schlecht gelaunt]]."
+    },
+    {
+     "es": "Me [[puse de mal humor]] con tanto ruido.",
+     "de": "Ich [[bin]] bei dem vielen Lärm [[schlecht gelaunt geworden]]."
+    }
+   ],
+   "note": "estar / andar de mal humor = schlecht gelaunt sein. ponerse de mal humor = schlecht gelaunt werden. andar unterstreicht den vorübergehenden Zustand.",
+   "mc": {
+    "de_es": {
+     "correct": "está de mal humor",
+     "near": "está de malo humor",
+     "wrong": "está de malos humores",
+     "wrong2": "están de malo humor"
+    },
+    "es_de": {
+     "correct": "ist schlecht gelaunt",
+     "near": "(falsch, Kongruenz)",
+     "wrong": "(falsch, Plural)",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "animos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "estar de buen humor",
+   "meaning": "gut gelaunt sein",
+   "id": "t-estar-de-buen-humor",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Hoy [[está de buen humor]], aproveche para pedirle el favor.",
+    "de": "Heute [[ist sie gut gelaunt]], nutzen Sie das, um sie um den Gefallen zu bitten."
+   },
+   "alts": [
+    {
+     "es": "Los niños [[amanecieron de buen humor]].",
+     "de": "Die Kinder [[sind gut gelaunt aufgewacht]]."
+    },
+    {
+     "es": "Con café [[me pongo de buen humor]].",
+     "de": "Mit Kaffee [[werde ich gut gelaunt]]."
+    }
+   ],
+   "note": "Gegenteil von de mal humor. amanecer de buen humor = gut gelaunt aufwachen (wie ¿cómo amaneció?, schon bekannt).",
+   "mc": {
+    "de_es": {
+     "correct": "está de buen humor",
+     "near": "está de bueno humor",
+     "wrong": "está de buenos humores",
+     "wrong2": "están de bueno humor"
+    },
+    "es_de": {
+     "correct": "ist gut gelaunt",
+     "near": "(falsch, Kongruenz)",
+     "wrong": "(falsch, Plural)",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "animos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "estar harto",
+   "meaning": "die Nase voll haben, satt haben",
+   "id": "t-estar-harto",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Ya estoy harto]], esto no puede seguir así.",
+    "de": "[[Ich habe die Nase voll]], so kann das nicht weitergehen."
+   },
+   "alts": [
+    {
+     "es": "[[Está harta]] de que le hablen en ese tono.",
+     "de": "[[Sie hat es satt]], dass man in diesem Ton mit ihr spricht."
+    },
+    {
+     "es": "Cuando [[uno está harto]], más vale callarse un rato.",
+     "de": "Wenn [[man die Nase voll hat]], schweigt man besser eine Weile."
+    }
+   ],
+   "note": "estar harto / harta (de) = etwas satt haben. estar harto de (schon bekannt) ist die Variante mit Objekt; hier auch ohne, als Zustand. callarse = den Mund halten.",
+   "mc": {
+    "de_es": {
+     "correct": "Ya estoy harto",
+     "near": "ya estoy harto de",
+     "wrong": "ya estoy harta",
+     "wrong2": "ya estoy hartos"
+    },
+    "es_de": {
+     "correct": "ich habe die Nase voll",
+     "near": "ich habe die Nase voll von (ohne Ergänzung)",
+     "wrong": "ich habe die Nase voll (fem.)",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "animos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "sentirse aliviado",
+   "meaning": "erleichtert sein",
+   "id": "t-sentirse-aliviado",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Cuando llegó el mensaje, [[me siento aliviado]].",
+    "de": "Als die Nachricht kam, [[bin ich erleichtert]]."
+   },
+   "alts": [
+    {
+     "es": "[[Se siente aliviado]] de que el examen ya pasó.",
+     "de": "[[Er ist erleichtert]], dass die Prüfung schon vorbei ist."
+    },
+    {
+     "es": "Qué [[alivio]] que no fue nada grave.",
+     "de": "Welche [[Erleichterung]], dass es nichts Ernstes war."
+    }
+   ],
+   "note": "aliviado / aliviada = erleichtert. el alivio = die Erleichterung. aliviar = erleichtern, (Schmerz) lindern.",
+   "mc": {
+    "de_es": {
+     "correct": "me siento aliviado",
+     "near": "me siento aliviada",
+     "wrong": "me siento aliviado ya",
+     "wrong2": "me siento aliviados"
+    },
+    "es_de": {
+     "correct": "ich bin erleichtert",
+     "near": "ich bin erleichtert (fem.)",
+     "wrong": "ich bin schon erleichtert",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "animos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "sentirse decepcionado",
+   "meaning": "enttäuscht sein",
+   "id": "t-sentirse-decepcionado",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Me siento decepcionado]] de que hayan cancelado la visita.",
+    "de": "[[Ich bin enttäuscht]], dass sie den Besuch abgesagt haben."
+   },
+   "alts": [
+    {
+     "es": "No quiero que [[se sienta decepcionada]] con el resultado.",
+     "de": "Ich möchte nicht, dass Sie vom Ergebnis [[enttäuscht sind]]."
+    },
+    {
+     "es": "La [[decepción]] se le notó en la cara.",
+     "de": "Man hat ihr die [[Enttäuschung]] im Gesicht angesehen."
+    }
+   ],
+   "note": "decepcionado / decepcionada = enttäuscht. la decepción = die Enttäuschung. Neutraler als ofendido, das eine persönliche Kränkung meint.",
+   "mc": {
+    "de_es": {
+     "correct": "Me siento decepcionado",
+     "near": "me siento decepción",
+     "wrong": "me siento decepcionada",
+     "wrong2": "me siento decepciones"
+    },
+    "es_de": {
+     "correct": "ich bin enttäuscht",
+     "near": "ich fühle Enttäuschung",
+     "wrong": "ich bin enttäuscht (fem.)",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "animos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ofenderse",
+   "meaning": "beleidigt / gekränkt sein, sich beleidigt fühlen",
+   "id": "t-ofenderse",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No era para tanto, pero [[se ofendió]].",
+    "de": "Das war nicht so gemeint, aber [[sie ist beleidigt]]."
+   },
+   "alts": [
+    {
+     "es": "Se [[ofendió]] porque no la invitaron.",
+     "de": "Sie [[ist beleidigt]], weil sie nicht eingeladen wurde."
+    },
+    {
+     "es": "Con ese tono es fácil que la gente se [[ofenda]].",
+     "de": "Bei diesem Ton [[fühlt]] man sich leicht [[gekränkt]]."
+    }
+   ],
+   "note": "ofenderse (con / por) = sich beleidigt fühlen. no se ofenda = nehmen Sie es bitte nicht übel (höflich). Stärker und persönlicher als decepcionado.",
+   "mc": {
+    "de_es": {
+     "correct": "se ofendió",
+     "near": "se ofendió conmigo",
+     "wrong": "se ofendió de",
+     "wrong2": "se ofendieron de"
+    },
+    "es_de": {
+     "correct": "ist beleidigt",
+     "near": "ist von mir beleidigt",
+     "wrong": "(falsch, de)",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "animos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "dar vergüenza",
+   "meaning": "peinlich sein, Scham verursachen",
+   "id": "t-dar-verguenza",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Me da vergüenza]] pedirle otro favor tan pronto.",
+    "de": "[[Es ist mir peinlich]], so bald wieder um einen Gefallen zu bitten."
+   },
+   "alts": [
+    {
+     "es": "A él [[le da vergüenza]] hablar en público.",
+     "de": "Ihm [[ist es peinlich]], vor Leuten zu sprechen."
+    },
+    {
+     "es": "No tiene por qué [[darle vergüenza]], todos nos equivocamos.",
+     "de": "Das muss Ihnen nicht [[peinlich sein]], wir irren uns alle."
+    }
+   ],
+   "note": "dar(le) vergüenza a alguien = jemandem peinlich sein (wie gustar). näher an „Scham / Verlegenheit“ als me da pena (schon bekannt, oft „es tut mir leid / ist mir unangenehm“).",
+   "mc": {
+    "de_es": {
+     "correct": "Me da vergüenza",
+     "near": "me da vergüenzas",
+     "wrong": "me da la vergüenza",
+     "wrong2": "me dan vergüenzas"
+    },
+    "es_de": {
+     "correct": "es ist mir peinlich",
+     "near": "(falsch, Plural)",
+     "wrong": "(falsch, Artikel)",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "animos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "estar nervioso",
+   "meaning": "nervös sein",
+   "id": "t-estar-nervioso",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Antes de la cita [[está nervioso]], casi no desayunó.",
+    "de": "Vor dem Termin [[ist er nervös]], er hat kaum gefrühstückt."
+   },
+   "alts": [
+    {
+     "es": "No se ponga [[nervioso]], es solo una pregunta.",
+     "de": "Werden Sie nicht [[nervös]], es ist nur eine Frage."
+    },
+    {
+     "es": "Los perros se ponen [[nerviosos]] cuando truena.",
+     "de": "Die Hunde werden [[nervös]], wenn es donnert."
+    }
+   ],
+   "note": "nervioso / nerviosa = nervös, unruhig (nicht „frech“). ponerse nervioso = nervös werden. tronar = donnern.",
+   "mc": {
+    "de_es": {
+     "correct": "está nervioso",
+     "near": "está nerviosa",
+     "wrong": "está nervioso ya",
+     "wrong2": "están nerviosos"
+    },
+    "es_de": {
+     "correct": "ist nervös",
+     "near": "ist nervös (fem.)",
+     "wrong": "ist schon nervös",
+     "wrong2": "sie sind nervös"
+    }
+   },
+   "themes": [
+    "animos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "estar celoso",
+   "meaning": "eifersüchtig sein",
+   "id": "t-estar-celoso",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El perro [[está celoso]] cuando uno carga al bebé.",
+    "de": "Der Hund [[ist eifersüchtig]], wenn man das Baby nimmt."
+   },
+   "alts": [
+    {
+     "es": "No esté [[celosa]], era solo una plática.",
+     "de": "Seien Sie nicht [[eifersüchtig]], das war nur ein Gespräch."
+    },
+    {
+     "es": "Se pone [[celoso]] si uno felicita a otra persona.",
+     "de": "Er wird [[eifersüchtig]], wenn man jemand anderen lobt."
+    }
+   ],
+   "note": "celoso / celosa = eifersüchtig (auf eine Person). Noch nicht „sorgfältig“ (cuidadoso). plática = Gespräch (LatAm, schon als Verb platicar bekannt).",
+   "mc": {
+    "de_es": {
+     "correct": "está celoso",
+     "near": "está celosa",
+     "wrong": "está celoso de",
+     "wrong2": "están celosos de"
+    },
+    "es_de": {
+     "correct": "ist eifersüchtig",
+     "near": "ist eifersüchtig (fem.)",
+     "wrong": "ist eifersüchtig auf (ohne Objekt)",
+     "wrong2": "sie sind eifersüchtig auf"
+    }
+   },
+   "themes": [
+    "animos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "estar orgulloso de",
+   "meaning": "stolz sein auf",
+   "id": "t-estar-orgulloso-de",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Está orgulloso de]] cómo le quedó el negocio.",
+    "de": "[[Er ist stolz darauf]], wie ihm das Geschäft gelungen ist."
+   },
+   "alts": [
+    {
+     "es": "Los papás [[están orgullosos de]] que haya terminado el curso.",
+     "de": "Die Eltern [[sind stolz darauf]], dass sie den Kurs abgeschlossen hat."
+    },
+    {
+     "es": "Se siente [[orgulloso de]] su jardín.",
+     "de": "Er ist [[stolz auf]] seinen Garten."
+    }
+   ],
+   "note": "orgulloso als Eigenschaft („stolz, hochmütig“) ist schon bekannt. Hier die Wendung estar orgulloso de + Sache / Person = stolz sein auf. Subjuntivo nach de que, wenn es um etwas geht, das bewertet wird (haya terminado).",
+   "mc": {
+    "de_es": {
+     "correct": "Está orgulloso de",
+     "near": "está orgullosa de",
+     "wrong": "está orgulloso en",
+     "wrong2": "está orgullosa en"
+    },
+    "es_de": {
+     "correct": "ist stolz auf",
+     "near": "ist stolz auf (fem.)",
+     "wrong": "(falsch, en)",
+     "wrong2": "(falsch, en) · ·"
+    }
+   },
+   "themes": [
+    "animos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "darle pena ajena",
+   "meaning": "fremdschämen, peinlich berührt sein (wegen eines anderen)",
+   "id": "t-darle-pena-ajena",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Con ese discurso [[me da pena ajena]].",
+    "de": "Bei dieser Rede [[habe ich mich fremdgeschämt]]."
+   },
+   "alts": [
+    {
+     "es": "[[Da pena ajena]] verlo discutir así en público.",
+     "de": "Es [[ist fremdpeinlich]], ihn so in der Öffentlichkeit streiten zu sehen."
+    },
+    {
+     "es": "No lo haga, le [[va a dar pena ajena]] a todo el mundo.",
+     "de": "Tun Sie das nicht, sonst [[wird]] das allen [[peinlich]] sein."
+    }
+   ],
+   "note": "pena ajena (weit verbreitet in LatAm) = Fremdschämen. ajeno = einem anderen gehörend, fremd. Stärker und genauer als me da pena.",
+   "mc": {
+    "de_es": {
+     "correct": "me da pena ajena",
+     "near": "me da pena ajena de",
+     "wrong": "me da penas ajenas",
+     "wrong2": "me dan pena ajena"
+    },
+    "es_de": {
+     "correct": "ich schäme mich fremd",
+     "near": "ich schäme mich fremd wegen (ohne Objekt unnötig)",
+     "wrong": "(falsch, Plural)",
+     "wrong2": "(falsch, Kongruenz)"
+    }
+   },
+   "themes": [
+    "animos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "quitarse un peso de encima",
+   "meaning": "eine Last loswerden, erleichtert aufatmen",
+   "id": "t-quitarse-un-peso-de-encima",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Cuando pagó la deuda, [[se quitó un peso de encima]].",
+    "de": "Als er die Schulden bezahlt hatte, [[fiel ihm ein Stein vom Herzen]]."
+   },
+   "alts": [
+    {
+     "es": "Avísele de una vez, así [[se quita un peso de encima]].",
+     "de": "Sagen Sie es ihm gleich, dann [[sind Sie die Last los]]."
+    },
+    {
+     "es": "Con el resultado [[me quité un peso de encima]].",
+     "de": "Mit dem Ergebnis [[fiel mir ein Stein vom Herzen]]."
+    }
+   ],
+   "note": "quitarse un peso de encima = eine Sorge / Last loswerden. Entspricht ungefähr „ein Stein fällt einem vom Herzen“.",
+   "mc": {
+    "de_es": {
+     "correct": "se quitó un peso de encima",
+     "near": "se quitó un peso de encima ya",
+     "wrong": "se quitó el peso de encima",
+     "wrong2": "se quitaron pesos de encima"
+    },
+    "es_de": {
+     "correct": "ist eine Last losgeworden",
+     "near": "ist schon eine Last losgeworden",
+     "wrong": "ist die Last losgeworden",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "animos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "tragarse el enojo",
+   "meaning": "den Ärger hinunterschlucken, sich nichts anmerken lassen",
+   "id": "t-tragarse-el-enojo",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Se tragó el enojo]] para no pelear delante de los niños.",
+    "de": "[[Er hat den Ärger hinuntergeschluckt]], um vor den Kindern nicht zu streiten."
+   },
+   "alts": [
+    {
+     "es": "A veces más vale [[tragarse el enojo]] y hablar después.",
+     "de": "Manchmal [[schluckt]] man den Ärger besser [[hinunter]] und spricht später."
+    },
+    {
+     "es": "No se lo [[trague]] todo, un día explota.",
+     "de": "[[Schlucken]] Sie nicht alles [[hinunter]], eines Tages platzt es."
+    }
+   ],
+   "note": "tragarse el enojo / la rabia = den Ärger in sich hineinfressen. el enojo = Ärger, Verdruss (allgemein). explotar = explodieren, hier bildlich.",
+   "mc": {
+    "de_es": {
+     "correct": "Se tragó el enojo",
+     "near": "se tragó los enojos",
+     "wrong": "se traga el enojo",
+     "wrong2": "se tragan el enojo"
+    },
+    "es_de": {
+     "correct": "hat den Ärger hinuntergeschluckt",
+     "near": "(falsch, Plural)",
+     "wrong": "schluckt den Ärger hinunter",
+     "wrong2": "sie schlucken den Ärger hinunter"
+    }
+   },
+   "themes": [
+    "animos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "tone": "ironisch",
+   "term": "estar hecho una furia",
+   "meaning": "außer sich vor Wut sein",
+   "id": "t-estar-hecho-una-furia",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Cuando vio el desorden, [[está hecho una furia]].",
+    "de": "Als er das Durcheinander sah, [[ist er außer sich vor Wut]]."
+   },
+   "alts": [
+    {
+     "es": "No lo ataje ahora, [[está hecho una furia]].",
+     "de": "Halten Sie ihn jetzt nicht auf, [[er ist außer sich vor Wut]]."
+    },
+    {
+     "es": "Se pone [[hecho una furia]] por cualquier cosa.",
+     "de": "Er wird [[außer sich vor Wut]] wegen jeder Kleinigkeit."
+    }
+   ],
+   "note": "hecho / hecha una furia = in rasender Wut. oft etwas übertrieben oder leicht ironisch, wenn die Ursache klein ist (deshalb markiert). atajar = jemanden abfangen, aufhalten.",
+   "mc": {
+    "de_es": {
+     "correct": "está hecho una furia",
+     "near": "está hecha una furia",
+     "wrong": "está hecho unas furias",
+     "wrong2": "está hecha un furia"
+    },
+    "es_de": {
+     "correct": "ist außer sich vor Wut",
+     "near": "ist außer sich vor Wut (fem.)",
+     "wrong": "(falsch, Plural)",
+     "wrong2": "(falsch, Artikel)"
+    }
+   },
+   "themes": [
+    "animos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "no saber cómo quedarse",
+   "meaning": "nicht wissen, wie man sich verhalten / da stehen soll",
+   "id": "t-no-saber-como-quedarse",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Con ese comentario [[no sabía cómo quedarse]].",
+    "de": "Bei dieser Bemerkung [[wusste er nicht, wo er gucken sollte]]."
+   },
+   "alts": [
+    {
+     "es": "Me dijo eso en frente de todos y [[no supe cómo quedarme]].",
+     "de": "Er hat mir das vor allen gesagt, und [[mir blieb die Spucke weg]]."
+    },
+    {
+     "es": "Cuando la felicitan así, a veces [[uno no sabe cómo quedarse]].",
+     "de": "Wenn man so gelobt wird, [[weiß man manchmal nicht, wie man reagieren soll]]."
+    }
+   ],
+   "note": "no saber cómo quedarse = verlegen sein, nicht wissen, wie man reagieren oder dastehen soll (Lob, Tadel, peinliche Lage). typisch mündlich.",
+   "mc": {
+    "de_es": {
+     "correct": "no sabía cómo quedarse",
+     "near": "no sabía cómo quedarse ahí",
+     "wrong": "no sabía cómo quedarse uno",
+     "wrong2": "no sabían cómo quedarse"
+    },
+    "es_de": {
+     "correct": "wusste nicht, wie er dastehen sollte",
+     "near": "wusste nicht, wie er dort dastehen sollte",
+     "wrong": "(falsch)",
+     "wrong2": "sie wussten nicht, wie sie dastehen sollten"
+    }
+   },
+   "themes": [
+    "animos"
+   ]
+  }
+ ]
+}

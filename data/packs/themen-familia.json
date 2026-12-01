@@ -1,0 +1,642 @@
+{
+ "pack": "themen-familia",
+ "deck": "themen",
+ "title": "Thema: Familie, Verwandtschaft & Feste",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "la suegra",
+   "meaning": "die Schwiegermutter (suegro: Schwiegervater)",
+   "id": "t-la-suegra",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Mi suegra]] vive a dos cuadras y nos echa la mano.",
+    "de": "[[Meine Schwiegermutter]] wohnt zwei Straßen weiter und hilft uns."
+   },
+   "alts": [
+    {
+     "es": "El domingo comemos en casa de [[mis suegros]].",
+     "de": "Am Sonntag essen wir bei [[meinen Schwiegereltern]]."
+    },
+    {
+     "es": "[[Mi suegro]] se va a montañear con los chuchos.",
+     "de": "[[Mein Schwiegervater]] geht mit den Hunden jagen."
+    }
+   ],
+   "note": "el suegro / la suegra = Schwiegervater / Schwiegermutter. los suegros = die Schwiegereltern. echar la mano = zur Hand gehen, helfen.",
+   "mc": {
+    "de_es": {
+     "correct": "Mi suegra",
+     "near": "mi suegro",
+     "wrong": "mis suegras",
+     "wrong2": "mis suegros mayores"
+    },
+    "es_de": {
+     "correct": "meine Schwiegermutter",
+     "near": "mein Schwiegervater",
+     "wrong": "meine Schwiegermütter",
+     "wrong2": "meine älteren Schwiegereltern"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el cuñado",
+   "meaning": "der Schwager (cuñada: Schwägerin)",
+   "id": "t-el-cunado",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Mi cuñado]] me va a dejar el carro el sábado.",
+    "de": "[[Mein Schwager]] leiht mir am Samstag das Auto."
+   },
+   "alts": [
+    {
+     "es": "Me llevo bien con [[mi cuñada]], platicamos de todo.",
+     "de": "Mit [[meiner Schwägerin]] verstehe ich mich gut, wir reden über alles."
+    },
+    {
+     "es": "Vinieron todos [[los cuñados]] a la fiesta.",
+     "de": "Alle [[Schwäger]] sind zum Fest gekommen."
+    }
+   ],
+   "note": "el cuñado / la cuñada = Schwager / Schwägerin (Partner eines Geschwisters, oder Geschwister des Partners).",
+   "mc": {
+    "de_es": {
+     "correct": "Mi cuñado",
+     "near": "mi cuñada",
+     "wrong": "mis cuñados",
+     "wrong2": "mis cuñadas mayores"
+    },
+    "es_de": {
+     "correct": "mein Schwager",
+     "near": "meine Schwägerin",
+     "wrong": "meine Schwäger",
+     "wrong2": "meine älteren Schwägerinnen"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el yerno",
+   "meaning": "der Schwiegersohn (nuera: Schwiegertochter)",
+   "id": "t-el-yerno",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El yerno]] le ayuda con las reparaciones de la casa.",
+    "de": "[[Der Schwiegersohn]] hilft ihm bei den Reparaturen am Haus."
+   },
+   "alts": [
+    {
+     "es": "[[La nuera]] cocinó toda la comida de la fiesta.",
+     "de": "[[Die Schwiegertochter]] hat das ganze Essen für das Fest gekocht."
+    },
+    {
+     "es": "Quedó contenta con [[su nuera]], dice que es muy atenta.",
+     "de": "Sie ist zufrieden mit [[ihrer Schwiegertochter]], sie sagt, sie sei sehr aufmerksam."
+    }
+   ],
+   "note": "el yerno = Schwiegersohn. la nuera = Schwiegertochter. atento / atenta = aufmerksam, zuvorkommend.",
+   "mc": {
+    "de_es": {
+     "correct": "El yerno",
+     "near": "la nuera",
+     "wrong": "los yernos",
+     "wrong2": "las nueras mayores"
+    },
+    "es_de": {
+     "correct": "der Schwiegersohn",
+     "near": "die Schwiegertochter",
+     "wrong": "die Schwiegersöhne",
+     "wrong2": "die älteren Schwiegertöchter"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el nieto",
+   "meaning": "der Enkel (nieta: Enkelin)",
+   "id": "t-el-nieto",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El nieto]] se queda aquí los fines de semana.",
+    "de": "[[Der Enkel]] bleibt am Wochenende hier."
+   },
+   "alts": [
+    {
+     "es": "[[Mi nieta]] ya va a primer grado.",
+     "de": "[[Meine Enkelin]] geht schon in die erste Klasse."
+    },
+    {
+     "es": "Extraña mucho a [[sus nietos]] que viven lejos.",
+     "de": "Sie vermisst [[ihre Enkel]] sehr, die weit weg wohnen."
+    }
+   ],
+   "note": "el nieto / la nieta = Enkel / Enkelin. los nietos oft gemischt. primer grado = erste Klasse.",
+   "mc": {
+    "de_es": {
+     "correct": "El nieto",
+     "near": "la nieta",
+     "wrong": "los nietos",
+     "wrong2": "las nietas mayores"
+    },
+    "es_de": {
+     "correct": "der Enkel",
+     "near": "die Enkelin",
+     "wrong": "die Enkel",
+     "wrong2": "die älteren Enkelinnen"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el ahijado",
+   "meaning": "der Patensohn (ahijada: Patentochter)",
+   "id": "t-el-ahijado",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Le trajo un regalito a [[el ahijado]] para el cumpleaños.",
+    "de": "Sie hat [[ihrem Patensohn]] ein kleines Geschenk zum Geburtstag mitgebracht."
+   },
+   "alts": [
+    {
+     "es": "Soy madrina de [[esa ahijada]] desde que la bautizaron.",
+     "de": "Ich bin die Patin [[dieser Patentochter]], seit sie getauft wurde."
+    },
+    {
+     "es": "Los padrinos tienen que estar presentes, no solo [[el ahijado]].",
+     "de": "Die Paten müssen dasein, nicht nur [[der Patensohn]]."
+    }
+   ],
+   "note": "el ahijado / la ahijada = Patenkind. el padrino / la madrina = Pate / Patin (siehe nächste Karte). In SV und Lateinamerika eine enge, oft lebenslange Bindung.",
+   "mc": {
+    "de_es": {
+     "correct": "el ahijado",
+     "near": "la ahijada",
+     "wrong": "los ahijados",
+     "wrong2": "las ahijadas mayores"
+    },
+    "es_de": {
+     "correct": "der Patensohn",
+     "near": "die Patentochter",
+     "wrong": "die Patenkinder",
+     "wrong2": "die älteren Patentöchter"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el padrino",
+   "meaning": "der Pate (madrina: Patin)",
+   "id": "t-el-padrino",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El padrino]] le pagó los estudios un tiempo.",
+    "de": "[[Der Pate]] hat ihr eine Zeit lang die Schule bezahlt."
+   },
+   "alts": [
+    {
+     "es": "Inviten a [[la madrina]], si no se va a sentir mal.",
+     "de": "Laden Sie [[die Patin]] ein, sonst ist sie beleidigt."
+    },
+    {
+     "es": "[[Los padrinos]] del niño vienen el sábado de visita.",
+     "de": "[[Die Paten]] des Kindes kommen am Samstag zu Besuch."
+    }
+   ],
+   "note": "el padrino / la madrina = Pate / Patin (Taufe, auch Firmung, Hochzeit). los padrinos = das Patenpaar. In der Region oft mit konkreten Pflichten (Schule, Feste) verbunden.",
+   "mc": {
+    "de_es": {
+     "correct": "El padrino",
+     "near": "la madrina",
+     "wrong": "los padrinos",
+     "wrong2": "las madrinas mayores"
+    },
+    "es_de": {
+     "correct": "der Pate",
+     "near": "die Patin",
+     "wrong": "die Paten",
+     "wrong2": "die älteren Patinnen"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el compadre",
+   "meaning": "der Compadre (comadre: die Comadre)",
+   "id": "t-el-compadre",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El compadre]] me avisó que ya está el maíz.",
+    "de": "[[Mein Compadre]] hat mir Bescheid gesagt, dass der Mais schon da ist."
+   },
+   "alts": [
+    {
+     "es": "Voy a visitar a [[mi comadre]], está convaleciente.",
+     "de": "Ich besuche [[meine Comadre]], sie ist noch in der Genesung."
+    },
+    {
+     "es": "Entre [[compadres]] se ayudan cuando hay un apuro.",
+     "de": "Unter [[Compadres]] hilft man sich, wenn es eng wird."
+    }
+   ],
+   "note": "compadre / comadre = Anrede und Beziehung zwischen den Eltern eines Kindes und dessen Paten (und oft auch unter engen Vertrauten). In ganz Lateinamerika sehr gebräuchlich, in SV fest im Alltag. convaleciente = in der Genesung. un apuro = eine Verlegenheit, eine Notlage.",
+   "mc": {
+    "de_es": {
+     "correct": "El compadre",
+     "near": "la comadre",
+     "wrong": "los compadres",
+     "wrong2": "las comadres mayores"
+    },
+    "es_de": {
+     "correct": "der Compadre",
+     "near": "die Comadre",
+     "wrong": "die Compadres",
+     "wrong2": "die älteren Comadres"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el cumpleaños",
+   "meaning": "der Geburtstag",
+   "id": "t-el-cumpleanos",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El sábado es [[el cumpleaños]] de la niña.",
+    "de": "Am Samstag ist [[der Geburtstag]] des Mädchens."
+   },
+   "alts": [
+    {
+     "es": "¿Qué le va a regalar para [[su cumpleaños]]?",
+     "de": "Was schenken Sie ihr zu [[ihrem Geburtstag]]?"
+    },
+    {
+     "es": "Feliz [[cumpleaños]], que los cumpla muy feliz.",
+     "de": "Herzlichen Glückwunsch zum [[Geburtstag]], möge er schön werden."
+    }
+   ],
+   "note": "el cumpleaños ist immer Singular (auch als Fest). que los cumpla feliz = typischer Wunsch („mögen Sie sie glücklich vollenden“, nämlich die Jahre).",
+   "mc": {
+    "de_es": {
+     "correct": "el cumpleaños",
+     "near": "la cumpleaños",
+     "wrong": "el cumpleaños número",
+     "wrong2": "las cumpleaños"
+    },
+    "es_de": {
+     "correct": "der Geburtstag",
+     "near": "(falsch, Artikel)",
+     "wrong": "der wievielte Geburtstag",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la Navidad",
+   "meaning": "Weihnachten",
+   "id": "t-la-navidad",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "En [[la Navidad]] se reúne toda la familia.",
+    "de": "Zu [[Weihnachten]] kommt die ganze Familie zusammen."
+   },
+   "alts": [
+    {
+     "es": "¿Se queda aquí [[la Navidad]] o se va al pueblo?",
+     "de": "Bleiben Sie [[Weihnachten]] hier, oder fahren Sie in den Heimatort?"
+    },
+    {
+     "es": "Las luces de [[Navidad]] ya las pusieron en la plaza.",
+     "de": "Die [[Weihnachts]]beleuchtung ist auf dem Platz schon angebracht."
+    }
+   ],
+   "note": "la Navidad = Weihnachten (oft ohne Artikel: en Navidad). las Navidades = die Weihnachtstage / Feiertage. el pueblo hier = Heimatort, Dorf.",
+   "mc": {
+    "de_es": {
+     "correct": "la Navidad",
+     "near": "el Navidad",
+     "wrong": "las Navidades",
+     "wrong2": "los Navidades"
+    },
+    "es_de": {
+     "correct": "Weihnachten",
+     "near": "(falsch, Artikel)",
+     "wrong": "die Weihnachtstage",
+     "wrong2": "(falsch, Maskulinum)"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la posada",
+   "meaning": "die Posada (vorweihnachtliches Fest / Herbergsspiel)",
+   "id": "t-la-posada",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Esta noche es [[la posada]] en casa de la vecina.",
+    "de": "Heute Abend ist [[die Posada]] bei der Nachbarin."
+   },
+   "alts": [
+    {
+     "es": "En las [[posadas]] se parte la piñata y hay ponche.",
+     "de": "Bei den [[Posadas]] wird die Piñata zerschlagen, und es gibt Punsch."
+    },
+    {
+     "es": "¿Van a ir a [[la posada]] del barrio?",
+     "de": "Gehen Sie zur [[Posada]] im Viertel?"
+    }
+   ],
+   "note": "Die Posadas sind vorweihnachtliche Zusammenkünfte (besonders Mexiko und Mittelamerika, auch SV): neun Abende, Lieder vom Anklopfen auf der Suche nach einer Herberge, oft mit Piñata und Punsch. posada heißt sonst auch „Unterkunft, Herberge“.",
+   "mc": {
+    "de_es": {
+     "correct": "la posada",
+     "near": "el posado",
+     "wrong": "la posada navideña",
+     "wrong2": "los posados"
+    },
+    "es_de": {
+     "correct": "die Posada",
+     "near": "(falsch, Maskulinum)",
+     "wrong": "die Weihnachts-Posada",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la piñata",
+   "meaning": "die Piñata",
+   "id": "t-la-pinata",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Los cipotes le pegaron a [[la piñata]] hasta que reventó.",
+    "de": "Die Kinder haben auf [[die Piñata]] geschlagen, bis sie zerplatzte."
+   },
+   "alts": [
+    {
+     "es": "Llenamos [[la piñata]] de dulces y fruta.",
+     "de": "Wir haben [[die Piñata]] mit Süßigkeiten und Obst gefüllt."
+    },
+    {
+     "es": "En el cumpleaños no puede faltar [[la piñata]].",
+     "de": "Beim Geburtstag darf [[die Piñata]] nicht fehlen."
+    }
+   ],
+   "note": "la piñata = mit Süßigkeiten gefüllte Figur aus Pappmaché oder Ton, die man blind zerschlägt (Kinderfeste, Posadas). cipote (schon bekannt, Caliche) = Kind. reventar = zerplatzen.",
+   "mc": {
+    "de_es": {
+     "correct": "la piñata",
+     "near": "el piñata",
+     "wrong": "la piñata de cumpleaños",
+     "wrong2": "los piñatas"
+    },
+    "es_de": {
+     "correct": "die Piñata",
+     "near": "(falsch, Artikel)",
+     "wrong": "die Geburtstags-Piñata",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "las fiestas patronales",
+   "meaning": "das Patronatsfest, die Dorffeste zu Ehren des Schutzheiligen",
+   "id": "t-las-fiestas-patronales",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "En agosto son [[las fiestas patronales]] del pueblo.",
+    "de": "Im August ist [[das Patronatsfest]] im Ort."
+   },
+   "alts": [
+    {
+     "es": "Para [[las fiestas patronales]] viene mucha gente de afuera.",
+     "de": "Zum [[Patronatsfest]] kommen viele Leute von auswärts."
+    },
+    {
+     "es": "Se pone un palo encebado en [[las fiestas patronales]].",
+     "de": "Beim [[Patronatsfest]] stellt man einen geschmierten Kletterbaum auf."
+    }
+   ],
+   "note": "las fiestas patronales = mehrtägiges Ortsfest zu Ehren des Schutzheiligen (Messe, Prozession, Musik, Essen, oft Spielstände). typisch für ganz Mittelamerika. el palo encebado = geschmierter Kletterbaum (preisgekrönt, wer oben ankommt).",
+   "mc": {
+    "de_es": {
+     "correct": "las fiestas patronales",
+     "near": "los fiestas patronales",
+     "wrong": "las fiestas patronal",
+     "wrong2": "los fiestas patronal"
+    },
+    "es_de": {
+     "correct": "das Patronatsfest",
+     "near": "(falsch, Artikel)",
+     "wrong": "(falsch, Numerus)",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el palo encebado",
+   "meaning": "der geschmierte Kletterbaum (Festspiel)",
+   "id": "t-el-palo-encebado",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "caliche": true,
+   "anchor": {
+    "es": "Nadie pudo subir [[el palo encebado]] este año.",
+    "de": "Dieses Jahr hat niemand [[den geschmierten Kletterbaum]] erklettert."
+   },
+   "alts": [
+    {
+     "es": "En las fiestas ponen [[el palo encebado]] en la plaza.",
+     "de": "Beim Fest stellen sie [[den geschmierten Kletterbaum]] auf den Platz."
+    },
+    {
+     "es": "El premio está arriba de [[el palo encebado]].",
+     "de": "Der Preis hängt oben an [[dem geschmierten Kletterbaum]]."
+    }
+   ],
+   "note": "In El Salvador (und der Region) ein typisches Festspiel: ein hoher, mit Fett oder Seife glatt gemachter Stamm, oben ein Preis. encebado = mit Unschlitt / Fett eingerieben.",
+   "mc": {
+    "de_es": {
+     "correct": "el palo encebado",
+     "near": "el palo encebado del pueblo",
+     "wrong": "la palo encebada",
+     "wrong2": "las palos encebadas"
+    },
+    "es_de": {
+     "correct": "der geschmierte Kletterbaum",
+     "near": "der Kletterbaum des Ortes",
+     "wrong": "(falsch, Artikel)",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "festear",
+   "meaning": "feiern, ein Fest geben / begehen",
+   "id": "t-festear",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Festejamos en casa]] el cumpleaños, nada grande.",
+    "de": "Wir [[feiern zu Hause]] den Geburtstag, nichts Großes."
+   },
+   "alts": [
+    {
+     "es": "¿Dónde van a [[festear]] el Año Nuevo?",
+     "de": "Wo werden Sie das neue Jahr [[feiern]]?"
+    },
+    {
+     "es": "La graduación se [[festejó]] con una parranda.",
+     "de": "Der Abschluss [[wurde]] mit einem Umtrunk [[gefeiert]]."
+    }
+   ],
+   "note": "festear = feiern, begehen (Fest, Geburtstag, Abschluss). una parranda (schon bekannt) = Umtrunk, ausgelassenes Beisammensein. el Año Nuevo = Silvester / Neujahr.",
+   "mc": {
+    "de_es": {
+     "correct": "Festejamos en casa",
+     "near": "Festejamos en casita",
+     "wrong": "Festejamos las casa",
+     "wrong2": "Festejan en casita"
+    },
+    "es_de": {
+     "correct": "Wir feiern zu Hause",
+     "near": "Wir feiern im Häuschen",
+     "wrong": "(falsch)",
+     "wrong2": "Sie feiern im Häuschen"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "de parte de",
+   "meaning": "von … (Gruß / Geschenk / Nachricht)",
+   "id": "t-de-parte-de",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Este regalito es [[de parte de]] su madrina.",
+    "de": "Dieses kleine Geschenk ist [[von]] Ihrer Patin."
+   },
+   "alts": [
+    {
+     "es": "Le mando saludos [[de parte de]] toda la familia.",
+     "de": "Ich lasse [[von]] der ganzen Familie grüßen."
+    },
+    {
+     "es": "¿[[De parte de]] quién pregunta?",
+     "de": "[[Von wem]] fragen Sie / in wessen Auftrag?"
+    }
+   ],
+   "note": "de parte de = von, im Namen von, als Gruß oder Beigabe. typisch beim Überbringen von Geschenken, Nachrichten und Anrufen. ¿De parte de quién? = Wer ist am Apparat / in wessen Auftrag?",
+   "mc": {
+    "de_es": {
+     "correct": "de parte de",
+     "near": "de partes de",
+     "wrong": "de parte del",
+     "wrong2": "de partes del"
+    },
+    "es_de": {
+     "correct": "von / im Auftrag von",
+     "near": "(falsch, Plural)",
+     "wrong": "von dem",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  }
+ ]
+}

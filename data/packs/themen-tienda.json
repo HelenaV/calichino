@@ -1,0 +1,623 @@
+{
+ "pack": "themen-tienda",
+ "deck": "themen",
+ "title": "Thema: Einkaufen & Laden",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "el estante",
+   "meaning": "das Regal",
+   "id": "t-el-estante",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El arroz está en [[el estante]] de abajo.",
+    "de": "Der Reis ist im unteren [[Regal]]."
+   },
+   "alts": [
+    {
+     "es": "¿Me alcanza eso de [[el estante]] de arriba?",
+     "de": "Reichen Sie mir das vom oberen [[Regal]]?"
+    },
+    {
+     "es": "Ya no cabe nada en [[estos estantes]].",
+     "de": "In [[diese Regale]] passt nichts mehr."
+    }
+   ],
+   "note": "el estante = einzelnes Regal / Regalboden. la estantería = das ganze Gestell, die Regalwand.",
+   "mc": {
+    "de_es": {
+     "correct": "el estante",
+     "near": "la estantería",
+     "wrong": "el estante de palo",
+     "wrong2": "las estanterías"
+    },
+    "es_de": {
+     "correct": "das Regal",
+     "near": "die Regalwand / das große Gestell",
+     "wrong": "das Holzregal",
+     "wrong2": "die Regalwände"
+    }
+   },
+   "themes": [
+    "tienda"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la caja (del negocio)",
+   "meaning": "die Kasse",
+   "id": "t-la-caja-del-negocio",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Pague en [[la caja]] de allá, esta está cerrada.",
+    "de": "Zahlen Sie an [[der Kasse]] dort hinten, diese ist geschlossen."
+   },
+   "alts": [
+    {
+     "es": "Hay una fila larga en [[la caja]].",
+     "de": "An [[der Kasse]] steht eine lange Schlange."
+    },
+    {
+     "es": "¿Esta [[caja]] acepta tarjeta?",
+     "de": "Nimmt [[diese Kasse]] Karte?"
+    }
+   ],
+   "note": "la caja hier = Kasse im Laden (auch „Kiste“, schon als Behälter). el cajero = Kassierer; cajero automático = Geldautomat. pagar en caja = an der Kasse zahlen.",
+   "mc": {
+    "de_es": {
+     "correct": "la caja",
+     "near": "el cajero",
+     "wrong": "la caja rápida",
+     "wrong2": "los cajeros"
+    },
+    "es_de": {
+     "correct": "die Kasse",
+     "near": "der Kassierer / der Geldautomat",
+     "wrong": "die Schnellkasse",
+     "wrong2": "die Geldautomaten"
+    }
+   },
+   "themes": [
+    "tienda"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el cajero",
+   "meaning": "der Kassierer / die Kassiererin",
+   "id": "t-el-cajero",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Pregúntele [[el cajero]] si tienen cambio de veinte.",
+    "de": "Fragen Sie [[den Kassierer]], ob sie auf zwanzig wechseln können."
+   },
+   "alts": [
+    {
+     "es": "[[La cajera]] le va a pedir el DUI si paga con cheque.",
+     "de": "[[Die Kassiererin]] wird den Ausweis verlangen, wenn Sie mit Scheck zahlen."
+    },
+    {
+     "es": "Había un solo [[cajero]] y una fila enorme.",
+     "de": "Es gab nur einen [[Kassierer]] und eine riesige Schlange."
+    }
+   ],
+   "note": "el cajero / la cajera = Kassierer(in). el cajero automático = Geldautomat. el DUI ist schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "el cajero",
+     "near": "la caja",
+     "wrong": "el cajero automático",
+     "wrong2": "las cajas"
+    },
+    "es_de": {
+     "correct": "der Kassierer",
+     "near": "die Kasse",
+     "wrong": "der Geldautomat",
+     "wrong2": "die Kassen"
+    }
+   },
+   "themes": [
+    "tienda"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el comprobante de pago",
+   "meaning": "der Kassenbeleg, der Zahlungsbeleg",
+   "id": "t-el-comprobante-de-pago",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Guarde [[el comprobante de pago]], por si lo tiene que cambiar.",
+    "de": "Heben Sie [[den Kassenbeleg]] auf, falls Sie es umtauschen müssen."
+   },
+   "alts": [
+    {
+     "es": "Sin [[comprobante de pago]] no se puede devolver.",
+     "de": "Ohne [[Beleg]] kann man nicht zurückgeben."
+    },
+    {
+     "es": "¿Me puede dar [[el comprobante de pago]], por favor?",
+     "de": "Können Sie mir bitte [[den Beleg]] geben?"
+    }
+   ],
+   "note": "el comprobante de pago = Zahlungsbeleg, Kassenbon. el recibo / la factura sind schon bekannt (Markt, Amt). Hier der typische Laden-Beleg zum Umtausch.",
+   "mc": {
+    "de_es": {
+     "correct": "el comprobante de pago",
+     "near": "el comprobante de pagos",
+     "wrong": "el comprobante del pago",
+     "wrong2": "los comprobantes de pagos"
+    },
+    "es_de": {
+     "correct": "der Zahlungsbeleg",
+     "near": "(falsch, Plural)",
+     "wrong": "der Beleg der (einen) Zahlung",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "tienda"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "estar en oferta",
+   "meaning": "im Angebot sein",
+   "id": "t-estar-en-oferta",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El detergente [[está en oferta]], dos por tres dólares.",
+    "de": "Das Waschmittel [[ist im Angebot]], zwei für drei Dollar."
+   },
+   "alts": [
+    {
+     "es": "¿Esta leche [[está en oferta]] o es el precio de siempre?",
+     "de": "Ist diese Milch [[im Angebot]], oder ist das der normale Preis?"
+    },
+    {
+     "es": "Todo lo de esta mesa [[está en oferta]] solo hoy.",
+     "de": "Alles auf diesem Tisch [[ist]] nur heute [[im Angebot]]."
+    }
+   ],
+   "note": "en oferta = im Angebot, reduziert. Auch: hay oferta de / está rebajado. de oferta hört man, gilt aber als weniger sauber.",
+   "mc": {
+    "de_es": {
+     "correct": "está en oferta",
+     "near": "está de oferta",
+     "wrong": "está en ofertas",
+     "wrong2": "están de ofertas"
+    },
+    "es_de": {
+     "correct": "ist im Angebot",
+     "near": "(falsch, de)",
+     "wrong": "ist in den Angeboten",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "tienda"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el descuento",
+   "meaning": "der (Preis-)Nachlass, der Rabatt",
+   "id": "t-el-descuento",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Con la tarjeta le hacen [[el descuento]] del diez por ciento.",
+    "de": "Mit der Karte bekommen Sie zehn Prozent [[Nachlass]]."
+   },
+   "alts": [
+    {
+     "es": "¿Hay [[descuento]] si llevo las tres?",
+     "de": "Gibt es [[Nachlass]], wenn ich alle drei mitnehme?"
+    },
+    {
+     "es": "El [[descuento]] no aplica para productos en oferta.",
+     "de": "Der [[Nachlass]] gilt nicht für bereits reduzierte Ware."
+    }
+   ],
+   "note": "el descuento = Rabatt, Abzug. aplicar = gelten, zur Anwendung kommen. la rebajita (schon bekannt) ist eher das Feilschen auf dem Markt.",
+   "mc": {
+    "de_es": {
+     "correct": "el descuento",
+     "near": "la descuenta",
+     "wrong": "el descuento de empleado",
+     "wrong2": "las descuentas"
+    },
+    "es_de": {
+     "correct": "der Nachlass",
+     "near": "(falsch, Femininum)",
+     "wrong": "der Mitarbeiterpreis",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "tienda"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "agotarse",
+   "meaning": "ausverkauft sein, alle werden",
+   "id": "t-agotarse",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El pan dulce [[ya se agotó]], solo queda el corriente.",
+    "de": "Das süße Brot [[ist schon ausverkauft]], es bleibt nur das gewöhnliche."
+   },
+   "alts": [
+    {
+     "es": "Estas tallas se [[agotan]] rápido.",
+     "de": "Diese Größen [[sind]] schnell [[weg]]."
+    },
+    {
+     "es": "Llegue temprano, ese modelo se [[agota]] el primer día.",
+     "de": "Kommen Sie früh, dieses Modell [[ist]] am ersten Tag [[weg]]."
+    }
+   ],
+   "note": "agotarse = ausgehen, ausverkauft sein (Vorrat). agotado als Adjektiv ist schon bekannt (Preise). ahogarse = ertrinken – ähnliche Form.",
+   "mc": {
+    "de_es": {
+     "correct": "ya se agotó",
+     "near": "ya se agotó el arroz",
+     "wrong": "ya se agotaron",
+     "wrong2": "ya se ahogó"
+    },
+    "es_de": {
+     "correct": "ist schon ausverkauft",
+     "near": "der Reis ist schon ausverkauft",
+     "wrong": "sie sind schon ausverkauft",
+     "wrong2": "ist schon ertrunken"
+    }
+   },
+   "themes": [
+    "tienda"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "probarse",
+   "meaning": "anprobieren",
+   "id": "t-probarse",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Pruébeselo]] antes de llevarlo, por si no le queda.",
+    "de": "[[Probieren Sie es an]], bevor Sie es mitnehmen, falls es nicht passt."
+   },
+   "alts": [
+    {
+     "es": "¿Dónde me puedo [[probar]] este pantalón?",
+     "de": "Wo kann ich diese Hose [[anprobieren]]?"
+    },
+    {
+     "es": "Se [[probó]] tres pares y se quedó con los negros.",
+     "de": "Sie [[hat]] drei Paar [[anprobiert]] und die schwarzen behalten."
+    }
+   ],
+   "note": "probarse (una prenda) = ein Kleidungsstück anprobieren. quedar (schon bekannt): me queda flojo / me queda bien.",
+   "mc": {
+    "de_es": {
+     "correct": "Pruébeselo",
+     "near": "pruébeselo ya",
+     "wrong": "pruébesela",
+     "wrong2": "pruébenselo"
+    },
+    "es_de": {
+     "correct": "probieren Sie es an",
+     "near": "probieren Sie es schon an",
+     "wrong": "probieren Sie sie an",
+     "wrong2": "probieren Sie es an (Plural)"
+    }
+   },
+   "themes": [
+    "tienda"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el probador",
+   "meaning": "die Umkleidekabine",
+   "id": "t-el-probador",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El probador]] está ocupado, espere tantito.",
+    "de": "[[Die Umkleide]] ist besetzt, warten Sie einen Moment."
+   },
+   "alts": [
+    {
+     "es": "Lleve solo tres prendas [[al probador]].",
+     "de": "Nehmen Sie nur drei Teile mit [[in die Umkleide]]."
+    },
+    {
+     "es": "Deje la ropa que no se lleva en [[el probador]].",
+     "de": "Lassen Sie die Kleidung, die Sie nicht mitnehmen, in [[der Umkleide]]."
+    }
+   ],
+   "note": "el probador = Umkleidekabine. la prenda = Kleidungsstück. tantito = ein ganz kleines Weilchen (Mittelamerika).",
+   "mc": {
+    "de_es": {
+     "correct": "el probador",
+     "near": "la probadora",
+     "wrong": "el probador de ropa",
+     "wrong2": "las probadoras"
+    },
+    "es_de": {
+     "correct": "die Umkleide",
+     "near": "(falsch, Femininum)",
+     "wrong": "die Kleiderumkleide",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "tienda"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "cambiar",
+   "meaning": "umtauschen (Ware)",
+   "id": "t-cambiar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "¿[[lo puedo cambiar]] si no le queda a ella?",
+    "de": "Kann ich es [[umtauschen]], wenn es ihr nicht passt?"
+   },
+   "alts": [
+    {
+     "es": "Solo se [[cambia]] con el comprobante y dentro de ocho días.",
+     "de": "[[Umtausch]] nur mit Beleg und innerhalb von acht Tagen."
+    },
+    {
+     "es": "[[Cambié]] la blusa blanca por una azul.",
+     "de": "Ich [[habe]] die weiße Bluse gegen eine blaue [[umgetauscht]]."
+    }
+   ],
+   "note": "cambiar hier = Ware umtauschen. devolver (schon bekannt) = zurückgeben (oft gegen Geld). cambio / el vuelto (Preise) = Wechselgeld – gleiche Wortfamilie, andere Bedeutung.",
+   "mc": {
+    "de_es": {
+     "correct": "lo puedo cambiar",
+     "near": "lo puedo cambiar aún",
+     "wrong": "lo puedo cammiar",
+     "wrong2": "lo podemos cammiar"
+    },
+    "es_de": {
+     "correct": "ich kann es umtauschen",
+     "near": "ich kann es noch umtauschen",
+     "wrong": "(falsch, Schreibweise)",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "tienda"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "devolver el dinero",
+   "meaning": "das Geld zurückerstatten",
+   "id": "t-devolver-el-dinero",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Si sale defectuoso, [[le devuelven el dinero]].",
+    "de": "Wenn es fehlerhaft ist, [[erstatten sie Ihnen das Geld]]."
+   },
+   "alts": [
+    {
+     "es": "En esta tienda no [[devuelven el dinero]], solo cambian el producto.",
+     "de": "In diesem Laden [[erstatten sie das Geld]] nicht, sie tauschen nur die Ware um."
+    },
+    {
+     "es": "Me [[devolvieron el dinero]] a la semana.",
+     "de": "Sie [[haben]] mir nach einer Woche [[das Geld erstattet]]."
+    }
+   ],
+   "note": "devolver el dinero = Geld zurückerstatten. defectuoso = fehlerhaft, Ausschuss. devolver allein (schon bekannt) = etwas zurückgeben.",
+   "mc": {
+    "de_es": {
+     "correct": "le devuelven el dinero",
+     "near": "le devuelven los dineros",
+     "wrong": "le devuelve el dinero",
+     "wrong2": "le devuelven el dinero ya"
+    },
+    "es_de": {
+     "correct": "sie erstatten Ihnen das Geld",
+     "near": "(falsch, Plural)",
+     "wrong": "er erstattet Ihnen das Geld",
+     "wrong2": "sie erstatten Ihnen das Geld schon"
+    }
+   },
+   "themes": [
+    "tienda"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el mostrador",
+   "meaning": "der Ladentisch, die Theke",
+   "id": "t-el-mostrador",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Pida el jamón en [[el mostrador]] de la carnicería.",
+    "de": "Bestellen Sie den Schinken an [[der Theke]] der Fleischerei."
+   },
+   "alts": [
+    {
+     "es": "Deje el producto [[en el mostrador]], se lo revisan.",
+     "de": "Lassen Sie die Ware [[auf dem Ladentisch]], sie wird geprüft."
+    },
+    {
+     "es": "Detrás [[del mostrador]] no se puede pasar.",
+     "de": "Hinter [[die Theke]] darf man nicht gehen."
+    }
+   ],
+   "note": "el mostrador = Theke, Ladentisch (Bedienungstheke, nicht Selbstbedienung). la carnicería = Fleischerei.",
+   "mc": {
+    "de_es": {
+     "correct": "el mostrador",
+     "near": "la mostradora",
+     "wrong": "el mostrador de quesos",
+     "wrong2": "las mostradoras"
+    },
+    "es_de": {
+     "correct": "der Ladentisch",
+     "near": "(falsch, Femininum)",
+     "wrong": "die Käsetheke",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "tienda"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "por mayor",
+   "meaning": "im Großhandel, im Einkauf (größere Menge)",
+   "id": "t-por-mayor",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Sale más barato si lo compra [[por mayor]].",
+    "de": "Es kommt günstiger, wenn Sie es [[im Großen]] kaufen."
+   },
+   "alts": [
+    {
+     "es": "Esta tienda vende [[por mayor]] y al detalle.",
+     "de": "Dieser Laden verkauft [[im Großhandel]] und einzeln."
+    },
+    {
+     "es": "¿Tiene precio [[por mayor]] a partir de una docena?",
+     "de": "Gibt es einen [[Großhandelspreis]] ab einem Dutzend?"
+    }
+   ],
+   "note": "por mayor = im Großen, Großhandel. al detalle / al por menor = einzeln, Einzelhandel. docena = Dutzend.",
+   "mc": {
+    "de_es": {
+     "correct": "por mayor",
+     "near": "de mayor",
+     "wrong": "por mayores",
+     "wrong2": "a mayor"
+    },
+    "es_de": {
+     "correct": "im Großhandel",
+     "near": "von größer",
+     "wrong": "für Größere",
+     "wrong2": "auf größer"
+    }
+   },
+   "themes": [
+    "tienda"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "al detalle",
+   "meaning": "einzeln, im Einzelhandel",
+   "id": "t-al-detalle",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Aquí se vende [[al detalle]], no por caja.",
+    "de": "Hier wird [[einzeln]] verkauft, nicht kistenweise."
+   },
+   "alts": [
+    {
+     "es": "El precio [[al detalle]] es más alto que por mayor.",
+     "de": "Der [[Einzelhandelspreis]] ist höher als im Großen."
+    },
+    {
+     "es": "¿Me puede vender aunque sea [[al detalle]]? Solo necesito dos.",
+     "de": "Können Sie mir auch [[einzeln]] verkaufen? Ich brauche nur zwei."
+    }
+   ],
+   "note": "al detalle (CA, Karibik, Anden) = im Einzelhandel. In Spanien oft al por menor.",
+   "mc": {
+    "de_es": {
+     "correct": "al detalle",
+     "near": "al detalles",
+     "wrong": "a detalle",
+     "wrong2": "a los detalles"
+    },
+    "es_de": {
+     "correct": "im Einzelhandel / einzeln",
+     "near": "(falsch, Plural)",
+     "wrong": "(falsch, Präposition)",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "tienda"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "estar surtido",
+   "meaning": "gut sortiert / vorrätig sein",
+   "id": "t-estar-surtido",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Este puesto [[está bien surtido]], encuentra uno de todo.",
+    "de": "Dieser Stand [[ist gut sortiert]], man findet von allem etwas."
+   },
+   "alts": [
+    {
+     "es": "¿[[Están surtidos]] de azúcar morena?",
+     "de": "[[Haben Sie]] braunen Zucker [[vorrätig]]?"
+    },
+    {
+     "es": "Los fines de semana [[están más surtidos]].",
+     "de": "Am Wochenende [[ist]] das Angebot [[besser]]."
+    }
+   ],
+   "note": "surtido = sortiert, vorrätig. la pulpería = kleiner Nachbarschaftsladen (Mittelamerika, Karibik). azúcar morena = brauner Zucker.",
+   "mc": {
+    "de_es": {
+     "correct": "está bien surtido",
+     "near": "está bien surtida",
+     "wrong": "está bien surtido de",
+     "wrong2": "están bien surtido"
+    },
+    "es_de": {
+     "correct": "ist gut sortiert",
+     "near": "(falsch, Femininum ohne Bezug)",
+     "wrong": "ist gut sortiert mit (ohne Ergänzung)",
+     "wrong2": "(falsch, Kongruenz)"
+    }
+   },
+   "themes": [
+    "tienda"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,674 @@
+{
+ "pack": "themen-trafico",
+ "deck": "themen",
+ "title": "Thema: Verkehr & Auto",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "la llanta",
+   "meaning": "der Reifen",
+   "id": "t-la-llanta",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La llanta]] de adelante está baja de aire.",
+    "de": "[[Der vordere Reifen]] hat zu wenig Luft."
+   },
+   "alts": [
+    {
+     "es": "Hay que rotar [[las llantas]] cada cierto tiempo.",
+     "de": "Man muss [[die Reifen]] von Zeit zu Zeit tauschen."
+    },
+    {
+     "es": "Esta [[llanta]] ya está lisa, no tiene labrado.",
+     "de": "Dieser [[Reifen]] ist schon glatt, er hat kein Profil mehr."
+    }
+   ],
+   "note": "In Lateinamerika (inkl. SV) la llanta = Reifen. In Spanien: el neumático; la llanta dort = Felge. lisa = glatt (abgefahren). el labrado = Profil.",
+   "mc": {
+    "de_es": {
+     "correct": "La llanta",
+     "near": "el llanto",
+     "wrong": "la llanta de refacción",
+     "wrong2": "los llantos"
+    },
+    "es_de": {
+     "correct": "der Reifen",
+     "near": "das Weinen",
+     "wrong": "der Ersatzreifen",
+     "wrong2": "die Weinereien"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la llanta de refacción",
+   "meaning": "der Ersatzreifen",
+   "id": "t-la-llanta-de-refaccion",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "No traigo [[la llanta de refacción]], ojalá no nos pinchemos.",
+    "de": "Ich habe keinen [[Ersatzreifen]] dabei, hoffentlich haben wir keine Panne."
+   },
+   "alts": [
+    {
+     "es": "La [[llanta de refacción]] está debajo de la plataforma.",
+     "de": "Der [[Ersatzreifen]] liegt unter der Ladefläche."
+    },
+    {
+     "es": "Hay que inflar también [[la llanta de refacción]].",
+     "de": "Man muss auch [[den Ersatzreifen]] aufpumpen."
+    }
+   ],
+   "note": "In SV und Mexiko: llanta de refacción. In anderen Ländern oft llanta de repuesto / rueda de repuesto. inflar = aufpumpen. pincharse = eine Panne haben.",
+   "mc": {
+    "de_es": {
+     "correct": "la llanta de refacción",
+     "near": "la llanta de reacción",
+     "wrong": "la llanta de refacciones",
+     "wrong2": "las llantas de reacción"
+    },
+    "es_de": {
+     "correct": "der Ersatzreifen",
+     "near": "der Reaktionsreifen",
+     "wrong": "die Ersatzreifen (falsch, Plural im feststehenden Ausdruck)",
+     "wrong2": "die Reaktionsreifen"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "se le pinchó la llanta",
+   "meaning": "er / sie hat eine Reifenpanne",
+   "id": "t-se-le-pincho-la-llanta",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Al bus [[se le pinchó la llanta]] en plena carretera.",
+    "de": "Der Bus [[hatte]] mitten auf der Straße [[eine Reifenpanne]]."
+   },
+   "alts": [
+    {
+     "es": "[[Se me pinchó la llanta]] por un clavo en el camino.",
+     "de": "Ich [[hatte eine Reifenpanne]] wegen eines Nagels auf dem Weg."
+    },
+    {
+     "es": "Si [[se le pincha la llanta]], use la de refacción.",
+     "de": "Wenn Sie [[eine Reifenpanne haben]], nehmen Sie den Ersatzreifen."
+    }
+   ],
+   "note": "pincharse la llanta (LatAm) = eine Reifenpanne haben. In Spanien: pinchar una rueda. gustar-Konstruktion: se le pinchó.",
+   "mc": {
+    "de_es": {
+     "correct": "se le pinchó la llanta",
+     "near": "se le pintó la llanta",
+     "wrong": "se le pinchó el llanto",
+     "wrong2": "se le pintaron las llantas"
+    },
+    "es_de": {
+     "correct": "hat eine Reifenpanne",
+     "near": "hat den Reifen lackiert",
+     "wrong": "hat das Weinen durchstochen",
+     "wrong2": "hat die Reifen lackiert"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el freno",
+   "meaning": "die Bremse",
+   "id": "t-el-freno",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Revise [[el freno]] antes de bajar el cerro.",
+    "de": "Prüfen Sie [[die Bremsen]], bevor Sie den Berg hinunterfahren."
+   },
+   "alts": [
+    {
+     "es": "Este carro no tiene buen [[freno]], hay que llevarlo al taller.",
+     "de": "Dieses Auto [[bremst]] nicht gut, man muss es in die Werkstatt bringen."
+    },
+    {
+     "es": "Pise [[el freno]] de una vez, viene un perro.",
+     "de": "Treten Sie sofort [[auf die Bremse]], da kommt ein Hund."
+    }
+   ],
+   "note": "el freno = Bremse. el freno de mano = Handbremse. pisar el freno = auf die Bremse treten. el cerro = Hügel, Anhöhe.",
+   "mc": {
+    "de_es": {
+     "correct": "el freno",
+     "near": "la frena",
+     "wrong": "el freno de mano",
+     "wrong2": "las frenas"
+    },
+    "es_de": {
+     "correct": "die Bremse",
+     "near": "(falsch, Femininum)",
+     "wrong": "die Handbremse",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el atasco",
+   "meaning": "der Stau",
+   "id": "t-el-atasco",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ahí está [[el atasco]], hasta el desvío de Santa Tecla.",
+    "de": "Da ist [[der Stau]], bis zur Abfahrt Santa Tecla."
+   },
+   "alts": [
+    {
+     "es": "Por [[el atasco]] llegué media hora tarde.",
+     "de": "Wegen [[des Staus]] bin ich eine halbe Stunde zu spät gekommen."
+    },
+    {
+     "es": "A esta hora siempre hay [[atasco]] en el bulevar.",
+     "de": "Um diese Zeit ist auf dem Boulevard immer [[Stau]]."
+    }
+   ],
+   "note": "el atasco = Stau (auch Verstopfung einer Leitung). Auch: hay mucho tráfico / está tramado (SV, umgangssprachlich). el desvío = Abfahrt, Umleitung.",
+   "mc": {
+    "de_es": {
+     "correct": "el atasco",
+     "near": "la atascada",
+     "wrong": "el atasco de tráfico",
+     "wrong2": "las atascadas"
+    },
+    "es_de": {
+     "correct": "der Stau",
+     "near": "das Feststecken (selten)",
+     "wrong": "der Verkehrsstau",
+     "wrong2": "die Feststeckereien"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "hay mucho tráfico",
+   "meaning": "es ist viel Verkehr",
+   "id": "t-hay-mucho-trafico",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "A las cinco [[hay mucho tráfico]] para salir de la ciudad.",
+    "de": "Um fünf [[ist viel Verkehr]], wenn man aus der Stadt raus will."
+   },
+   "alts": [
+    {
+     "es": "Evite esa ruta, a mediodía [[hay mucho tráfico]].",
+     "de": "Vermeiden Sie diese Strecke, mittags [[ist viel Verkehr]]."
+    },
+    {
+     "es": "Hoy no [[hay mucho tráfico]], llegamos rápido.",
+     "de": "Heute [[ist nicht viel Verkehr]], wir sind schnell da."
+    }
+   ],
+   "note": "el tráfico = Verkehr (Straßen). Nicht „el tráfico de drogas“ verwechseln, das ist der Handel. Alternativen: hay bastante movimiento, está congestionado.",
+   "mc": {
+    "de_es": {
+     "correct": "hay mucho tráfico",
+     "near": "hay muchos tráficos",
+     "wrong": "hay mucha tráfico",
+     "wrong2": "hay muchas tráficos"
+    },
+    "es_de": {
+     "correct": "es ist viel Verkehr",
+     "near": "(falsch, Plural)",
+     "wrong": "(falsch, Kongruenz)",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "parquear",
+   "meaning": "parken",
+   "id": "t-parquear",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Parqueé aquí]] un momentito, ya vuelvo.",
+    "de": "Ich [[habe]] hier kurz [[geparkt]], ich bin gleich zurück."
+   },
+   "alts": [
+    {
+     "es": "No se puede [[parquear]] frente a la portería.",
+     "de": "Man darf nicht vor der Einfahrt [[parken]]."
+    },
+    {
+     "es": "¿Dónde se puede [[parquear]] por aquí?",
+     "de": "Wo kann man hier [[parken]]?"
+    }
+   ],
+   "note": "parquear ist in Mittelamerika und der Karibik die übliche Form (auch México: estacionar / parquear). In Spanien: aparcar. la portería = Einfahrt, Tor, auch Fußballtor.",
+   "mc": {
+    "de_es": {
+     "correct": "Parqueé aquí",
+     "near": "parqué aquí",
+     "wrong": "parqueé acá atrás",
+     "wrong2": "parqué acá"
+    },
+    "es_de": {
+     "correct": "ich habe hier geparkt",
+     "near": "(falsch, Betonung / span. Form)",
+     "wrong": "ich habe hinten geparkt",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el parqueo",
+   "meaning": "der Parkplatz, das Parken",
+   "id": "t-el-parqueo",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El parqueo]] del mercado ya está lleno.",
+    "de": "Der [[Parkplatz]] vom Markt ist schon voll."
+   },
+   "alts": [
+    {
+     "es": "Cobran un dólar por [[el parqueo]].",
+     "de": "Sie verlangen einen Dollar fürs [[Parken]]."
+    },
+    {
+     "es": "Deje el carro en [[el parqueo]] de atrás.",
+     "de": "Stellen Sie das Auto auf den hinteren [[Parkplatz]]."
+    }
+   ],
+   "note": "el parqueo (CA, Karibik) = Parkplatz und das Parken selbst. In anderen Ländern: el estacionamiento / el aparcamiento. techado = überdacht.",
+   "mc": {
+    "de_es": {
+     "correct": "el parqueo",
+     "near": "la parqueo",
+     "wrong": "el parqueo techado",
+     "wrong2": "las parqueos"
+    },
+    "es_de": {
+     "correct": "der Parkplatz",
+     "near": "(falsch, Artikel)",
+     "wrong": "der überdachte Parkplatz",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el túmulo",
+   "meaning": "die Bodenschwelle, das Bremsschwell",
+   "id": "t-el-tumulo",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "Baje la velocidad, ahí viene [[el túmulo]].",
+    "de": "Langsamer, da kommt [[eine Bodenschwelle]]."
+   },
+   "alts": [
+    {
+     "es": "Por tanto [[túmulo]] se me descompuso la suspensión.",
+     "de": "Von den vielen [[Bodenschwellen]] ist mir die Federung kaputtgegangen."
+    },
+    {
+     "es": "Pintaron [[los túmulos]] de amarillo para que se vean.",
+     "de": "Sie haben [[die Bodenschwellen]] gelb gestrichen, damit man sie sieht."
+    }
+   ],
+   "note": "In El Salvador (und Teilen Mittelamerikas) el túmulo = künstliche Bodenschwelle zum Langsamfahren. In anderen Ländern: el reductor / tope / policía acostado / badén. der Túmulo heißt sonst auch Grabhügel.",
+   "mc": {
+    "de_es": {
+     "correct": "el túmulo",
+     "near": "el túnel",
+     "wrong": "el túmulo de la entrada",
+     "wrong2": "los túneles"
+    },
+    "es_de": {
+     "correct": "die Bodenschwelle",
+     "near": "der Tunnel",
+     "wrong": "die Schwelle an der Einfahrt",
+     "wrong2": "die Tunnel"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el tanque",
+   "meaning": "der (Benzin-)Tank",
+   "id": "t-el-tanque",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Llene [[el tanque]], que nos falta camino.",
+    "de": "Füllen Sie [[den Tank]], wir haben noch eine Strecke vor uns."
+   },
+   "alts": [
+    {
+     "es": "[[El tanque]] está en reserva, hay que cargar gasolina.",
+     "de": "[[Der Tank]] ist auf Reserve, wir müssen tanken."
+    },
+    {
+     "es": "¿Cuánto le echaron a [[el tanque]]?",
+     "de": "Wie viel haben sie in [[den Tank]] gefüllt?"
+    }
+   ],
+   "note": "el tanque = Tank (Auto, auch Wassertank). cargar gasolina = tanken. en reserva = auf der Reserve.",
+   "mc": {
+    "de_es": {
+     "correct": "el tanque",
+     "near": "la tanqueta",
+     "wrong": "el tanque lleno",
+     "wrong2": "las tanquetas"
+    },
+    "es_de": {
+     "correct": "der Tank",
+     "near": "der kleine Panzer / der Tankwagen",
+     "wrong": "der volle Tank",
+     "wrong2": "die kleinen Panzer"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "cargar gasolina",
+   "meaning": "tanken",
+   "id": "t-cargar-gasolina",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Voy a [[cargar gasolina]] en la gasolinera de la esquina.",
+    "de": "Ich gehe an der Tankstelle an der Ecke [[tanken]]."
+   },
+   "alts": [
+    {
+     "es": "¿Ya [[cargó gasolina]] o salimos así?",
+     "de": "Haben Sie schon [[getankt]], oder fahren wir so los?"
+    },
+    {
+     "es": "Hoy [[está cara la gasolina]], mejor [[cargo]] solo diez dólares.",
+     "de": "Heute [[ist das Benzin teuer]], ich [[tanke]] lieber nur für zehn Dollar."
+    }
+   ],
+   "note": "In SV und weiten Teilen Lateinamerikas: cargar gasolina / cargar combustible. In Spanien: poner gasolina / repostar. la gasolinera = Tankstelle.",
+   "mc": {
+    "de_es": {
+     "correct": "cargar gasolina",
+     "near": "cargar la gasolina",
+     "wrong": "cargar gasolinas",
+     "wrong2": "carguen la gasolina"
+    },
+    "es_de": {
+     "correct": "tanken",
+     "near": "(falsch, Artikel)",
+     "wrong": "(falsch, Plural)",
+     "wrong2": "tanken Sie (Plural, mit Artikel)"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el desvío",
+   "meaning": "die Abfahrt, die Umleitung",
+   "id": "t-el-desvio",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Tome [[el desvío]] a la derecha, el puente está cerrado.",
+    "de": "Nehmen Sie [[die Abfahrt]] rechts, die Brücke ist gesperrt."
+   },
+   "alts": [
+    {
+     "es": "Por [[el desvío]] se tarda uno más, pero no hay atasco.",
+     "de": "Über [[die Umleitung]] braucht man länger, aber es gibt keinen Stau."
+    },
+    {
+     "es": "Se pasó [[el desvío]] y tuvo que dar la vuelta.",
+     "de": "Er hat [[die Abfahrt]] verpasst und musste wenden."
+    }
+   ],
+   "note": "el desvío = Abfahrt, Abzweig, Umleitung. dar la vuelta = wenden, umkehren. Se pasó = er/sie ist drüber hinaus / hat es verpasst.",
+   "mc": {
+    "de_es": {
+     "correct": "el desvío",
+     "near": "la desvío",
+     "wrong": "el desvío hacia",
+     "wrong2": "las desvíos"
+    },
+    "es_de": {
+     "correct": "die Abfahrt / Umleitung",
+     "near": "(falsch, Artikel)",
+     "wrong": "die Abfahrt in Richtung",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "dar la vuelta",
+   "meaning": "wenden, umkehren",
+   "id": "t-dar-la-vuelta",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Aquí no se puede, [[dé la vuelta]] en la próxima.",
+    "de": "Hier geht es nicht, [[wenden Sie]] an der nächsten (Kreuzung)."
+   },
+   "alts": [
+    {
+     "es": "Nos equivocamos de calle, hay que [[dar la vuelta]].",
+     "de": "Wir sind in der falschen Straße, wir müssen [[umkehren]]."
+    },
+    {
+     "es": "El camión no puede [[dar la vuelta]] en esta cuadra.",
+     "de": "Der Lastwagen kann in dieser Straße nicht [[wenden]]."
+    }
+   ],
+   "note": "dar la vuelta = wenden, umkehren, auch „eine Runde drehen“. la cuadra (schon bekannt) = Straßenblock. Nicht verwechseln mit dar una vuelta (schon bekannt) = einen Spaziergang / eine Spritztour machen.",
+   "mc": {
+    "de_es": {
+     "correct": "dé la vuelta",
+     "near": "dé la vueltas",
+     "wrong": "da la vuelta",
+     "wrong2": "dan las vueltas"
+    },
+    "es_de": {
+     "correct": "wenden Sie",
+     "near": "(falsch, Plural)",
+     "wrong": "er wendet",
+     "wrong2": "sie drehen Runden"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ceder el paso",
+   "meaning": "Vorfahrt gewähren",
+   "id": "t-ceder-el-paso",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "En esta intersección, [[ceda el paso]].",
+    "de": "An dieser Kreuzung: [[gewähren Sie Vorfahrt]]."
+   },
+   "alts": [
+    {
+     "es": "El letrero dice „[[Ceda el paso]]“.",
+     "de": "Das Schild sagt „[[Vorfahrt gewähren]]“."
+    },
+    {
+     "es": "No le [[cedió el paso]] al bus y casi chocan.",
+     "de": "Er hat dem Bus nicht [[Vorfahrt gewährt]], und sie wären fast zusammengestoßen."
+    }
+   ],
+   "note": "ceder el paso = Vorfahrt gewähren (Verkehrsschild international). la intersección = Kreuzung. chocar = zusammenstoßen.",
+   "mc": {
+    "de_es": {
+     "correct": "ceda el paso",
+     "near": "ceda el pase",
+     "wrong": "ceda los pasos",
+     "wrong2": "cedan el pase"
+    },
+    "es_de": {
+     "correct": "gewähren Sie Vorfahrt",
+     "near": "gewähren Sie den Pass",
+     "wrong": "gewähren Sie die Schritte",
+     "wrong2": "gewähren Sie den Pass (Plural)"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el choque",
+   "meaning": "der Zusammenstoß, der Unfall (Auffahrunfall)",
+   "id": "t-el-choque",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "¿Ya se enteró de [[el choque]] en la carretera de Comalapa?",
+    "de": "Haben Sie schon von [[dem Unfall]] auf der Straße nach Comalapa gehört?"
+   },
+   "alts": [
+    {
+     "es": "De [[ese choque]] le quedó abollado el guardafango.",
+     "de": "Von [[diesem Zusammenstoß]] ist der Kotflügel verbeult."
+    },
+    {
+     "es": "Menos mal que fue un [[choque]] leve, nadie quedó herido.",
+     "de": "Zum Glück war es ein leichter [[Zusammenstoß]], niemand wurde verletzt."
+    }
+   ],
+   "note": "el choque = Zusammenstoß, (meist leichterer) Unfall. el accidente ist allgemeiner / oft schwerer. el guardafango (SV/CA) = Kotflügel, Spanien: el guardabarros. abollado = verbeult.",
+   "mc": {
+    "de_es": {
+     "correct": "el choque",
+     "near": "la choca",
+     "wrong": "el choque frontal",
+     "wrong2": "las chocas"
+    },
+    "es_de": {
+     "correct": "der Zusammenstoß",
+     "near": "(falsch, Femininum)",
+     "wrong": "der Frontalzusammenstoß",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "manejar con cuidado",
+   "meaning": "vorsichtig fahren",
+   "id": "t-manejar-con-cuidado",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "En la lluvia [[maneje con cuidado]], la calle está resbalosa.",
+    "de": "Im Regen [[fahren Sie vorsichtig]], die Straße ist rutschig."
+   },
+   "alts": [
+    {
+     "es": "Dígale a él que [[maneje con cuidado]] en la curva.",
+     "de": "Sagen Sie ihm, er soll in der Kurve [[vorsichtig fahren]]."
+    },
+    {
+     "es": "Los que [[manejan con cuidado]] llegan igual, solo un poco más tarde.",
+     "de": "Wer [[vorsichtig fährt]], kommt auch an, nur etwas später."
+    }
+   ],
+   "note": "manejar = fahren (LatAm; Spanien: conducir). resbalosa = rutschig. la curva = Kurve.",
+   "mc": {
+    "de_es": {
+     "correct": "maneje con cuidado",
+     "near": "maneje con cuidados",
+     "wrong": "maneja con cuidado",
+     "wrong2": "manejan con cuidados"
+    },
+    "es_de": {
+     "correct": "fahren Sie vorsichtig",
+     "near": "(falsch, Plural)",
+     "wrong": "er fährt vorsichtig",
+     "wrong2": "sie fahren mit Sorglichkeiten"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  }
+ ]
+}

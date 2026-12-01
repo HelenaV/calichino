@@ -1,0 +1,664 @@
+{
+ "pack": "themen-herramientas",
+ "deck": "themen",
+ "title": "Thema: Werkzeug: Hammer, Zange, Schraube",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "el martillo",
+   "meaning": "der Hammer",
+   "id": "t-el-martillo",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Páseme [[el martillo]], voy a clavar esto.",
+    "de": "Reichen Sie mir [[den Hammer]], ich will das festnageln."
+   },
+   "alts": [
+    {
+     "es": "Con un [[martillo]] chico alcanza para este clavo.",
+     "de": "Für diesen Nagel reicht ein kleiner [[Hammer]]."
+    },
+    {
+     "es": "No golpee el azulejo con [[el martillo]], se parte.",
+     "de": "Schlagen Sie die Fliese nicht mit [[dem Hammer]], sie bricht."
+    }
+   ],
+   "note": "el martillo = Hammer. clavar = festnageln. el azulejo = Fliese.",
+   "mc": {
+    "de_es": {
+     "correct": "el martillo",
+     "near": "la martilla",
+     "wrong": "el martilleo",
+     "wrong2": "las martillas"
+    },
+    "es_de": {
+     "correct": "der Hammer",
+     "near": "(falsch, Femininum)",
+     "wrong": "das Hämmern",
+     "wrong2": "(falsch, Plural feminin)"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el clavo",
+   "meaning": "der Nagel",
+   "id": "t-el-clavo",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Este [[el clavo]] es demasiado corto para la tabla.",
+    "de": "Dieser [[Nagel]] ist zu kurz für das Brett."
+   },
+   "alts": [
+    {
+     "es": "Doblé [[el clavo]] de tanto golpear.",
+     "de": "Ich [[habe den Nagel]] vom vielen Schlagen [[verbogen]]."
+    },
+    {
+     "es": "Guarde [[los clavos]] en una lata, si no se pierden.",
+     "de": "Heben Sie [[die Nägel]] in einer Dose auf, sonst gehen sie verloren."
+    }
+   ],
+   "note": "el clavo = Nagel (auch Gewürznelke: clavo de olor). ¡Qué clavo! (schon bekannt) = Was für ein Mist! – hier die wörtliche Bedeutung.",
+   "mc": {
+    "de_es": {
+     "correct": "el clavo",
+     "near": "la clava",
+     "wrong": "el clavo de olor",
+     "wrong2": "las clavas"
+    },
+    "es_de": {
+     "correct": "der Nagel",
+     "near": "(falsch, Femininum)",
+     "wrong": "die Gewürznelke",
+     "wrong2": "(falsch, Plural feminin)"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el tornillo",
+   "meaning": "die Schraube",
+   "id": "t-el-tornillo",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Falta [[el tornillo]] en esta silla.",
+    "de": "An diesem Stuhl fehlt [[die Schraube]]."
+   },
+   "alts": [
+    {
+     "es": "Apriete bien [[el tornillo]] para que no se suelte.",
+     "de": "Ziehen Sie [[die Schraube]] fest an, damit sie sich nicht löst."
+    },
+    {
+     "es": "Este [[tornillo]] no entra, el agujero es más chico.",
+     "de": "Diese [[Schraube]] geht nicht rein, das Loch ist kleiner."
+    }
+   ],
+   "note": "el tornillo = Schraube (mit Gewinde). la tuerca = Mutter. el clavo = Nagel (ohne Gewinde).",
+   "mc": {
+    "de_es": {
+     "correct": "el tornillo",
+     "near": "la tuerca",
+     "wrong": "el tornillo de banco",
+     "wrong2": "las tuercas"
+    },
+    "es_de": {
+     "correct": "die Schraube",
+     "near": "die Mutter (Schraube)",
+     "wrong": "der Schraubstock",
+     "wrong2": "die Muttern"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la tuerca",
+   "meaning": "die (Schrauben-)Mutter",
+   "id": "t-la-tuerca",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Sin [[la tuerca]] el tornillo no queda fijo.",
+    "de": "Ohne [[die Mutter]] hält die Schraube nicht fest."
+   },
+   "alts": [
+    {
+     "es": "Se me cayó [[la tuerca]] detrás del mueble.",
+     "de": "Mir ist [[die Mutter]] hinter dem Möbelstück runtergefallen."
+    },
+    {
+     "es": "¿Tiene [[una tuerca]] de esta medida?",
+     "de": "Haben Sie [[eine Mutter]] in dieser Größe?"
+    }
+   ],
+   "note": "la tuerca = Mutter, die auf die Schraube kommt. medida = Größe, Maß.",
+   "mc": {
+    "de_es": {
+     "correct": "la tuerca",
+     "near": "el tuerca",
+     "wrong": "la tuerca de recambio",
+     "wrong2": "los tuercas"
+    },
+    "es_de": {
+     "correct": "die Mutter",
+     "near": "(falsch, Artikel)",
+     "wrong": "die Ersatzmutter",
+     "wrong2": "(falsch, Maskulinum Plural)"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el destornillador",
+   "meaning": "der Schraubenzieher",
+   "id": "t-el-destornillador",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Necesito [[el destornillador]] de estrella, no el de pala.",
+    "de": "Ich brauche [[den]] Kreuzschlitz-[[Schraubenzieher]], nicht den Schlitz."
+   },
+   "alts": [
+    {
+     "es": "Con este [[destornillador]] no alcanza a entrar.",
+     "de": "Mit diesem [[Schraubenzieher]] kommt man nicht rein."
+    },
+    {
+     "es": "Preste [[el destornillador]], es solo un ratito.",
+     "de": "Leihen Sie mir [[den Schraubenzieher]], es ist nur einen Moment."
+    }
+   ],
+   "note": "de pala / de paleta = Schlitz. de estrella / de cruz = Kreuzschlitz. In Spanien oft el destornillador de estrella / plano.",
+   "mc": {
+    "de_es": {
+     "correct": "el destornillador",
+     "near": "el destornillamiento",
+     "wrong": "la destornilladora",
+     "wrong2": "los destornillamientos"
+    },
+    "es_de": {
+     "correct": "der Schraubenzieher",
+     "near": "das Abschrauben",
+     "wrong": "(falsch, Femininum)",
+     "wrong2": "die Abschraubvorgänge"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el alicate",
+   "meaning": "die (Kombizange)",
+   "id": "t-el-alicate",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Con [[el alicate]] se dobla el alambre más fácil.",
+    "de": "Mit [[der Zange]] biegt man den Draht leichter."
+   },
+   "alts": [
+    {
+     "es": "Quíteme este clavo torcido con [[el alicate]].",
+     "de": "Ziehen Sie mir diesen krummen Nagel mit [[der Zange]] raus."
+    },
+    {
+     "es": "¿Dónde dejé [[el alicate]] chico?",
+     "de": "Wo habe ich die kleine [[Zange]] hingelegt?"
+    }
+   ],
+   "note": "el alicate (oft auch los alicates) = Kombizange. In Teilen Lateinamerikas auch las pinzas, das ist aber mehr die (kleine) Zange / Pinzette.",
+   "mc": {
+    "de_es": {
+     "correct": "el alicate",
+     "near": "la alicata",
+     "wrong": "el alicate de presión",
+     "wrong2": "las alicatas"
+    },
+    "es_de": {
+     "correct": "die Zange",
+     "near": "(falsch, Femininum)",
+     "wrong": "die Gripzange",
+     "wrong2": "(falsch, Plural feminin)"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "las pinzas",
+   "meaning": "die (kleine) Zange, die Pinzette",
+   "id": "t-las-pinzas",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Con [[las pinzas]] se saca la astilla.",
+    "de": "Mit [[der Pinzette]] zieht man den Splitter raus."
+   },
+   "alts": [
+    {
+     "es": "Páseme [[las pinzas]], se me metió un pelo en el desagüe.",
+     "de": "Reichen Sie mir [[die Zange]], ein Haar ist in den Abfluss geraten."
+    },
+    {
+     "es": "Estas [[pinzas]] de cocina sirven para voltear la carne.",
+     "de": "Diese Küchen-[[Zange]] eignet sich zum Wenden des Fleisches."
+    }
+   ],
+   "note": "las pinzas = kleine Zange, Pinzette, auch Grillzange. el alicate = größere Kombizange. In SV: Wäscheklammern heißen oft los ganchos de ropa (schon bekannt).",
+   "mc": {
+    "de_es": {
+     "correct": "las pinzas",
+     "near": "los pinzos",
+     "wrong": "la pinza",
+     "wrong2": "el pinzo"
+    },
+    "es_de": {
+     "correct": "die kleine Zange / Pinzette",
+     "near": "(falsch, Maskulinum)",
+     "wrong": "die einzelne Zange",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la sierra",
+   "meaning": "die Säge",
+   "id": "t-la-sierra",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Con [[la sierra]] se corta más derecho que con el machete.",
+    "de": "Mit [[der Säge]] schneidet man gerader als mit der Machete."
+   },
+   "alts": [
+    {
+     "es": "Esta [[sierra]] ya no corta, hay que afilarla.",
+     "de": "Diese [[Säge]] schneidet nicht mehr, man muss sie schärfen."
+    },
+    {
+     "es": "Tenga cuidado con [[la sierra]], está bien filosa.",
+     "de": "Seien Sie vorsichtig mit [[der Säge]], sie ist sehr scharf."
+    }
+   ],
+   "note": "la sierra = Säge (auch „Gebirge“). el serrucho = kurze Handsäge / Fuchsschwanz. afilar = schärfen. filoso (LatAm) = scharf, Spanien: afilado.",
+   "mc": {
+    "de_es": {
+     "correct": "la sierra",
+     "near": "el serrucho",
+     "wrong": "la siembra",
+     "wrong2": "los serruchos"
+    },
+    "es_de": {
+     "correct": "die Säge",
+     "near": "die Handsäge (kurze)",
+     "wrong": "die Aussaat",
+     "wrong2": "die Handsägen"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el serrucho",
+   "meaning": "die Handsäge, der Fuchsschwanz",
+   "id": "t-el-serrucho",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Para esa tabla alcanza con [[el serrucho]].",
+    "de": "Für dieses Brett reicht [[die Handsäge]]."
+   },
+   "alts": [
+    {
+     "es": "El carpintero trabaja con [[serrucho]] y cepillo.",
+     "de": "Der Tischler arbeitet mit [[Handsäge]] und Hobel."
+    },
+    {
+     "es": "No preste [[el serrucho]], se desafila de una vez.",
+     "de": "Leihen Sie [[die Handsäge]] nicht aus, sie wird sofort stumpf."
+    }
+   ],
+   "note": "el serrucho = kurze Handsäge. la sierra = allgemein / größere Säge, auch Maschinensäge. el serrín / el aserrín = Sägemehl.",
+   "mc": {
+    "de_es": {
+     "correct": "el serrucho",
+     "near": "la sierra",
+     "wrong": "el serrín",
+     "wrong2": "las sierras"
+    },
+    "es_de": {
+     "correct": "die Handsäge",
+     "near": "die (große) Säge",
+     "wrong": "das Sägemehl",
+     "wrong2": "die Sägen"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el taladro",
+   "meaning": "der Bohrer, die Bohrmaschine",
+   "id": "t-el-taladro",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Hay que hacer un hueco con [[el taladro]] antes del tornillo.",
+    "de": "Man muss vor der Schraube ein Loch mit [[dem Bohrer]] machen."
+   },
+   "alts": [
+    {
+     "es": "[[El taladro]] no arranca, ¿está cargado?",
+     "de": "[[Die Bohrmaschine]] springt nicht an, ist sie geladen?"
+    },
+    {
+     "es": "Preste [[el taladro]] y una broca de un cuarto.",
+     "de": "Leihen Sie [[die Bohrmaschine]] und einen 6-Millimeter-Bohrer."
+    }
+   ],
+   "note": "el taladro = Bohrmaschine (auch der Bohrvorgang). la broca = der Bohrer (Einsatz). un cuarto (de pulgada) = 1/4 Zoll, in SV übliches Maß.",
+   "mc": {
+    "de_es": {
+     "correct": "el taladro",
+     "near": "la taladradora",
+     "wrong": "el taladro de banco",
+     "wrong2": "las taladradoras"
+    },
+    "es_de": {
+     "correct": "der Bohrer / die Bohrmaschine",
+     "near": "(seltenes Femininum)",
+     "wrong": "die Tischbohrmaschine",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la broca",
+   "meaning": "der Bohreinsatz, der Bohrer",
+   "id": "t-la-broca",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Se rompió [[la broca]] en el concreto.",
+    "de": "[[Der Bohrer]] ist im Beton abgebrochen."
+   },
+   "alts": [
+    {
+     "es": "Cambie [[la broca]] por una más delgada.",
+     "de": "Wechseln Sie [[den Bohrer]] gegen einen dünneren."
+    },
+    {
+     "es": "¿Tiene [[una broca]] para madera?",
+     "de": "Haben Sie [[einen Bohrer]] für Holz?"
+    }
+   ],
+   "note": "la broca = austauschbarer Bohreinsatz. el taladro = die Maschine. la brocha = Pinsel (Farbe). el broche = Brosche, Verschluss.",
+   "mc": {
+    "de_es": {
+     "correct": "la broca",
+     "near": "el broche",
+     "wrong": "la brocha",
+     "wrong2": "los broches"
+    },
+    "es_de": {
+     "correct": "der Bohreinsatz",
+     "near": "die Brosche / der Verschluss",
+     "wrong": "der Pinsel",
+     "wrong2": "die Broschen"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el taco",
+   "meaning": "der Dübel",
+   "id": "t-el-taco",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "En la pared de concreto hay que poner [[el taco]] primero.",
+    "de": "In die Betonwand muss man zuerst [[den Dübel]] setzen."
+   },
+   "alts": [
+    {
+     "es": "Sin [[taco]] el tornillo no aguanta el cuadro.",
+     "de": "Ohne [[Dübel]] hält die Schraube das Bild nicht."
+    },
+    {
+     "es": "Estos [[tacos]] son demasiado delgados para este hueco.",
+     "de": "Diese [[Dübel]] sind zu dünn für dieses Loch."
+    }
+   ],
+   "note": "el taco = Dübel (auch Essens-Taco, oder Queue). In Spanien oft el taco / el taco de pared; auch el taco Fischer umgangssprachlich.",
+   "mc": {
+    "de_es": {
+     "correct": "el taco",
+     "near": "el taco de billar",
+     "wrong": "la taca",
+     "wrong2": "las tacas"
+    },
+    "es_de": {
+     "correct": "der Dübel",
+     "near": "der Billardqueue",
+     "wrong": "(falsch, Femininum)",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "apretar",
+   "meaning": "festziehen, andrücken",
+   "id": "t-apretar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Apriete el tornillo]] con el destornillador, no con el alicate.",
+    "de": "[[Ziehen Sie die Schraube]] mit dem Schraubenzieher [[fest]], nicht mit der Zange."
+   },
+   "alts": [
+    {
+     "es": "No [[apriete]] demasiado, se rompe la rosca.",
+     "de": "[[Ziehen]] Sie nicht zu fest [[an]], sonst reißt das Gewinde."
+    },
+    {
+     "es": "La llave se usa para [[apretar]] la tuerca.",
+     "de": "Der Schraubenschlüssel dient dazu, die Mutter [[festzuziehen]]."
+    }
+   ],
+   "note": "apretar (e→ie) = festziehen, zusammendrücken. la rosca = Gewinde. flojo = locker (schon bekannt). la llave (de tuercas) = Schraubenschlüssel.",
+   "mc": {
+    "de_es": {
+     "correct": "Apriete el tornillo",
+     "near": "apriete el tornillo flojo",
+     "wrong": "aprisa el tornillo",
+     "wrong2": "aprisa los tornillos"
+    },
+    "es_de": {
+     "correct": "ziehen Sie die Schraube fest",
+     "near": "ziehen Sie die lockere Schraube fest",
+     "wrong": "(falsch, eilt)",
+     "wrong2": "(falsch, Plural + eilt)"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "aflojar",
+   "meaning": "lösen, lockern",
+   "id": "t-aflojar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Afloje un poco]] la tuerca, no la quite del todo.",
+    "de": "[[Lockern Sie]] die Mutter [[ein wenig]], drehen Sie sie nicht ganz ab."
+   },
+   "alts": [
+    {
+     "es": "El tornillo no se deja [[aflojar]], está oxidado.",
+     "de": "Die Schraube lässt sich nicht [[lösen]], sie ist verrostet."
+    },
+    {
+     "es": "Si [[afloja]] de más, se cae el estante.",
+     "de": "Wenn Sie zu weit [[lockern]], fällt das Regal herunter."
+    }
+   ],
+   "note": "aflojar = lockern, lösen (Gegenteil von apretar). oxidado = verrostet.",
+   "mc": {
+    "de_es": {
+     "correct": "Afloje un poco",
+     "near": "afloje un pocito",
+     "wrong": "aflote un poco",
+     "wrong2": "afloten un poco"
+    },
+    "es_de": {
+     "correct": "lockern Sie ein wenig",
+     "near": "(falsch, Verkleinerung)",
+     "wrong": "(falsch, treiben)",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "está flojo",
+   "meaning": "es ist locker",
+   "id": "t-esta-flojo",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Este tornillo [[está flojo]], por eso se mueve el respaldo.",
+    "de": "Diese Schraube [[ist locker]], darum wackelt die Rückenlehne."
+   },
+   "alts": [
+    {
+     "es": "El mango del martillo [[está flojo]].",
+     "de": "Der Hammerstiel [[sitzt locker]]."
+    },
+    {
+     "es": "Revisen las tuercas, varias [[están flojas]].",
+     "de": "Schauen Sie die Muttern nach, mehrere [[sind locker]]."
+    }
+   ],
+   "note": "flojo = locker, lose (auch „schlaff, faul“ bei Personen). flaco = dünn, mager. quedar flojo bei Kleidung ist schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "está flojo",
+     "near": "está flaco",
+     "wrong": "está floja la silla",
+     "wrong2": "están flacos"
+    },
+    "es_de": {
+     "correct": "ist locker",
+     "near": "ist dünn / mager",
+     "wrong": "der Stuhl ist locker",
+     "wrong2": "sie sind mager"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la rosca",
+   "meaning": "das Gewinde",
+   "id": "t-la-rosca",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Se le dañó [[la rosca]] al tornillo, ya no aprieta.",
+    "de": "[[Das Gewinde]] der Schraube ist kaputt, sie zieht nicht mehr fest."
+   },
+   "alts": [
+    {
+     "es": "No fuerce, va a pelar [[la rosca]].",
+     "de": "Nicht mit Gewalt, sonst reißt [[das Gewinde]] ab."
+    },
+    {
+     "es": "Esta tapa ya no cierra, tiene mal [[la rosca]].",
+     "de": "Dieser Deckel schließt nicht mehr, [[das Gewinde]] ist hin."
+    }
+   ],
+   "note": "la rosca = Gewinde (Schraube, Deckel). pelar la rosca = das Gewinde abreißen / „abfressen“. Auch Hefekranz (rosca de reyes).",
+   "mc": {
+    "de_es": {
+     "correct": "la rosca",
+     "near": "el roscado",
+     "wrong": "la rosca de pan",
+     "wrong2": "los roscados"
+    },
+    "es_de": {
+     "correct": "das Gewinde",
+     "near": "das Gewindeschneiden",
+     "wrong": "der Hefekranz",
+     "wrong2": "die Gewindearbeiten"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  }
+ ]
+}

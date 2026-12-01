@@ -1,0 +1,668 @@
+{
+ "pack": "themen-cocina",
+ "deck": "themen",
+ "title": "Thema: Küche: Geschirr & Zubereiten",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "la sartén",
+   "meaning": "die Pfanne",
+   "id": "t-la-sarten",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Caliente [[la sartén]] antes de echar el aceite.",
+    "de": "Erhitzen Sie [[die Pfanne]], bevor Sie das Öl hineingießen."
+   },
+   "alts": [
+    {
+     "es": "Los huevos se pegan en [[esta sartén]].",
+     "de": "Die Eier kleben in [[dieser Pfanne]] fest."
+    },
+    {
+     "es": "Lave [[la sartén]] cuando se enfríe.",
+     "de": "Waschen Sie [[die Pfanne]], wenn sie abgekühlt ist."
+    }
+   ],
+   "note": "In El Salvador (und weiten Teilen Lateinamerikas) ist „la sartén“ üblich (feminin). In Spanien oft „el sartén“.",
+   "mc": {
+    "de_es": {
+     "correct": "la sartén",
+     "near": "el sartén",
+     "wrong": "la sarténes",
+     "wrong2": "los sártenes"
+    },
+    "es_de": {
+     "correct": "die Pfanne",
+     "near": "(falsch, Artikel)",
+     "wrong": "(falsch, Plural)",
+     "wrong2": "die Pfannen (falsch betont)"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la cacerola",
+   "meaning": "der Kochtopf (mit Henkeln)",
+   "id": "t-la-cacerola",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ponga a hervir el agua en [[la cacerola]].",
+    "de": "Lassen Sie das Wasser in [[dem Kochtopf]] kochen."
+   },
+   "alts": [
+    {
+     "es": "[[La cacerola]] grande es para el arroz.",
+     "de": "[[Der große Kochtopf]] ist für den Reis."
+    },
+    {
+     "es": "Tape [[la cacerola]] para que cueza más rápido.",
+     "de": "Decken Sie [[den Kochtopf]] zu, damit es schneller gar wird."
+    }
+   ],
+   "note": "la cacerola = Kochtopf mit zwei Henkeln. la cazuela = eher Auflaufform / flacher Tonschüssel. la olla (schon bekannt) = allgemeiner Topf, oft mit Deckel.",
+   "mc": {
+    "de_es": {
+     "correct": "la cacerola",
+     "near": "el cacerolo",
+     "wrong": "la cazuela",
+     "wrong2": "las cazuelas"
+    },
+    "es_de": {
+     "correct": "der Kochtopf",
+     "near": "(falsch, Maskulinum)",
+     "wrong": "die Auflaufform",
+     "wrong2": "die Auflaufformen"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la tapa",
+   "meaning": "der Deckel",
+   "id": "t-la-tapa",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "¿Dónde está [[la tapa]] de la cacerola?",
+    "de": "Wo ist [[der Deckel]] vom Kochtopf?"
+   },
+   "alts": [
+    {
+     "es": "Ponga [[la tapa]] para que no se evapore el caldo.",
+     "de": "Setzen Sie [[den Deckel]] auf, damit die Brühe nicht verdampft."
+    },
+    {
+     "es": "Esta olla no tiene [[tapa]].",
+     "de": "Dieser Topf hat keinen [[Deckel]]."
+    }
+   ],
+   "note": "la tapa = Deckel (Topf, Pfanne, Behälter). el tapón = Stöpsel, Flaschenkorken. la taza = Tasse.",
+   "mc": {
+    "de_es": {
+     "correct": "la tapa",
+     "near": "el tapón",
+     "wrong": "la taza",
+     "wrong2": "los tapones"
+    },
+    "es_de": {
+     "correct": "der Deckel",
+     "near": "der Stöpsel",
+     "wrong": "die Tasse",
+     "wrong2": "die Stöpsel"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el colador",
+   "meaning": "das Sieb",
+   "id": "t-el-colador",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Pase el arroz por [[el colador]].",
+    "de": "Gießen Sie den Reis durch [[das Sieb]]."
+   },
+   "alts": [
+    {
+     "es": "No tenemos [[colador]], use un paño limpio.",
+     "de": "Wir haben kein [[Sieb]], nehmen Sie ein sauberes Tuch."
+    },
+    {
+     "es": "Lave bien [[el colador]] después de colar el café.",
+     "de": "Waschen Sie [[das Sieb]] gründlich, nachdem Sie den Kaffee abgeseiht haben."
+    }
+   ],
+   "note": "el colador = Küchensieb. colar = abseihen, durchsieben. la coladera = Abfluss, Gully (nicht Küche).",
+   "mc": {
+    "de_es": {
+     "correct": "el colador",
+     "near": "la coladera",
+     "wrong": "el colorante",
+     "wrong2": "las coladeras"
+    },
+    "es_de": {
+     "correct": "das Sieb",
+     "near": "der Abfluss / das Straßenablaufgitter",
+     "wrong": "der Farbstoff",
+     "wrong2": "die Abflüsse"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el cucharón",
+   "meaning": "die Schöpfkelle",
+   "id": "t-el-cucharon",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Sirva la sopa con [[el cucharón]].",
+    "de": "Schöpfen Sie die Suppe mit [[der Kelle]] an."
+   },
+   "alts": [
+    {
+     "es": "¿Me pasa [[el cucharón]], por favor?",
+     "de": "Reichen Sie mir bitte [[die Schöpfkelle]]?"
+    },
+    {
+     "es": "Revolvió el guiso con [[el cucharón]] de palo.",
+     "de": "Er rührte den Eintopf mit [[der holzernen Kelle]] um."
+    }
+   ],
+   "note": "el cucharón = große Schöpfkelle. la cuchara = Löffel. el cuchillo = Messer. el tenedor = Gabel.",
+   "mc": {
+    "de_es": {
+     "correct": "el cucharón",
+     "near": "la cuchara",
+     "wrong": "el cuchillo",
+     "wrong2": "las cucharas"
+    },
+    "es_de": {
+     "correct": "die Schöpfkelle",
+     "near": "der Löffel",
+     "wrong": "das Messer",
+     "wrong2": "die Löffel"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el tenedor",
+   "meaning": "die Gabel",
+   "id": "t-el-tenedor",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Falta [[el tenedor]] en la mesa.",
+    "de": "An dem Tisch fehlt [[die Gabel]]."
+   },
+   "alts": [
+    {
+     "es": "Los niños comen con [[tenedor]] y cuchara.",
+     "de": "Die Kinder essen mit [[Gabel]] und Löffel."
+    },
+    {
+     "es": "Este [[tenedor]] está torcido.",
+     "de": "Diese [[Gabel]] ist verbogen."
+    }
+   ],
+   "note": "el tenedor = Gabel. cuchara / tenedor / cuchillo = Löffel / Gabel / Messer.",
+   "mc": {
+    "de_es": {
+     "correct": "el tenedor",
+     "near": "la tenedora",
+     "wrong": "el tenedorillo",
+     "wrong2": "las tenedoras"
+    },
+    "es_de": {
+     "correct": "die Gabel",
+     "near": "(falsch, Femininum)",
+     "wrong": "(falsch, Verkleinerung)",
+     "wrong2": "(falsch, Plural feminin)"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "rallar",
+   "meaning": "reiben (Käse, Gemüse)",
+   "id": "t-rallar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Ralle el queso]] para las pupusas.",
+    "de": "[[Reiben Sie den Käse]] für die Pupusas."
+   },
+   "alts": [
+    {
+     "es": "Hay que [[rallar]] la zanahoria bien finita.",
+     "de": "Man muss die Karotte ganz fein [[reiben]]."
+    },
+    {
+     "es": "Ya [[rallé]] el queso, ¿qué sigue?",
+     "de": "Ich [[habe]] den Käse schon [[gerieben]], was kommt als Nächstes?"
+    }
+   ],
+   "note": "rallar = reiben (Käse, Gemüse). el rallador = die Reibe. Nicht verwechseln mit rayar = zerkratzen, unterstreichen.",
+   "mc": {
+    "de_es": {
+     "correct": "Ralle el queso",
+     "near": "ríe el queso",
+     "wrong": "raye el queso",
+     "wrong2": "rallen los quesos"
+    },
+    "es_de": {
+     "correct": "reiben Sie den Käse",
+     "near": "der Käse lacht",
+     "wrong": "streichen Sie den Käse durch (falsch)",
+     "wrong2": "reiben Sie die Käsesorten"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "picar (en cubitos)",
+   "meaning": "in Würfel schneiden, klein hacken",
+   "id": "t-picar-en-cubitos",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Pique la cebolla]] bien menudita.",
+    "de": "[[Hacken Sie die Zwiebel]] ganz klein."
+   },
+   "alts": [
+    {
+     "es": "¿Ya [[picó]] el tomate?",
+     "de": "[[Haben]] Sie die Tomate schon [[gewürfelt]]?"
+    },
+    {
+     "es": "Prefiero [[picar]] yo el ajo, así no queda grueso.",
+     "de": "Ich [[hacke]] den Knoblauch lieber selbst, dann bleibt er nicht grob."
+    }
+   ],
+   "note": "picar = klein schneiden, hacken (in der Küche). picar als „beißen / pieksen“ (Insekten, Essen) ist schon bekannt; hier die Küchenbedeutung. menudito = ganz klein.",
+   "mc": {
+    "de_es": {
+     "correct": "Pique la cebolla",
+     "near": "pique la cebada",
+     "wrong": "pique las cebollas grandes",
+     "wrong2": "pican la cebada"
+    },
+    "es_de": {
+     "correct": "hacken Sie die Zwiebel",
+     "near": "hacken Sie die Gerste",
+     "wrong": "hacken Sie die großen Zwiebeln",
+     "wrong2": "sie hacken die Gerste"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "cortar en rodajas",
+   "meaning": "in Scheiben schneiden",
+   "id": "t-cortar-en-rodajas",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El pepino, [[córtelo en rodajas]].",
+    "de": "Die Gurke: [[schneiden Sie sie in Scheiben]]."
+   },
+   "alts": [
+    {
+     "es": "El pan se [[corta en rodajas]] finas.",
+     "de": "Das Brot [[wird]] in dünne [[Scheiben geschnitten]]."
+    },
+    {
+     "es": "¿[[Lo corto en rodajas]] o en cubitos?",
+     "de": "[[Soll ich es in Scheiben]] oder in Würfel [[schneiden]]?"
+    }
+   ],
+   "note": "la rodaja = Scheibe (Brot, Gurke, Wurst). el cubito = Würfel. pedazos = Stücke (unregelmäßig).",
+   "mc": {
+    "de_es": {
+     "correct": "Córtelo en rodajas",
+     "near": "Córtelo en rodaje",
+     "wrong": "Córtelas en rodajas",
+     "wrong2": "Córtelo en el rodaje"
+    },
+    "es_de": {
+     "correct": "Schneiden Sie es in Scheiben",
+     "near": "Schneiden Sie es im Dreh",
+     "wrong": "Schneiden Sie sie in Scheiben",
+     "wrong2": "Schneiden Sie es in der Dreharbeit"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el tablero",
+   "meaning": "das Schneidebrett",
+   "id": "t-el-tablero",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Pique todo sobre [[el tablero]], no sobre la mesada.",
+    "de": "Hacken Sie alles auf [[dem Brett]], nicht auf der Arbeitsplatte."
+   },
+   "alts": [
+    {
+     "es": "Lave [[el tablero]] con agua caliente después de la carne.",
+     "de": "Waschen Sie [[das Brett]] nach dem Fleisch mit heißem Wasser."
+    },
+    {
+     "es": "Este [[tablero]] ya está muy rayado.",
+     "de": "Dieses [[Brett]] ist schon sehr zerkratzt."
+    }
+   ],
+   "note": "In El Salvador oft el tablero (de picar / de cortar). In Spanien und Mexiko eher la tabla de cortar. la mesada = Arbeitsplatte (Küche, LatAm).",
+   "mc": {
+    "de_es": {
+     "correct": "el tablero",
+     "near": "la tabla",
+     "wrong": "el tablón",
+     "wrong2": "las tablas"
+    },
+    "es_de": {
+     "correct": "das Schneidebrett",
+     "near": "die (Holz-)Planke / Tafel",
+     "wrong": "das dicke Brett",
+     "wrong2": "die Bretter"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "revolver",
+   "meaning": "umrühren",
+   "id": "t-revolver",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[revuelva la sopa]] para que no se pegue.",
+    "de": "[[Rühren Sie die Suppe um]], damit sie nicht ansetzt."
+   },
+   "alts": [
+    {
+     "es": "Hay que [[revolver]] el arroz de vez en cuando.",
+     "de": "Man muss den Reis ab und zu [[umrühren]]."
+    },
+    {
+     "es": "Mientras [[revolvía]], se le saltó una gota de aceite.",
+     "de": "Während sie [[rührte]], spritzte ihr ein Tropfen Öl entgegen."
+    }
+   ],
+   "note": "revolver (o→ue) = umrühren, umdrehen. devolver = zurückgeben (schon bekannt).",
+   "mc": {
+    "de_es": {
+     "correct": "revuelva la sopa",
+     "near": "revuelva la sopa fría",
+     "wrong": "devuelva la sopa",
+     "wrong2": "devuelvan las sopas"
+    },
+    "es_de": {
+     "correct": "rühren Sie die Suppe um",
+     "near": "rühren Sie die kalte Suppe um",
+     "wrong": "geben Sie die Suppe zurück",
+     "wrong2": "geben Sie die Suppen zurück"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "escurrir",
+   "meaning": "abtropfen lassen, ausdrücken",
+   "id": "t-escurrir",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[escurra el frijol]] antes de sofreírlo.",
+    "de": "[[Lassen Sie die Bohnen abtropfen]], bevor Sie sie anbraten."
+   },
+   "alts": [
+    {
+     "es": "[[Escurra]] bien la lechuga para que no quede aguada.",
+     "de": "[[Schütteln]] Sie den Salat gut [[ab]], damit er nicht wässrig bleibt."
+    },
+    {
+     "es": "Después de lavar el arroz, hay que [[escurrirlo]].",
+     "de": "Nach dem Waschen muss man den Reis [[abtropfen lassen]]."
+    }
+   ],
+   "note": "escurrir = abtropfen lassen, ausdrücken. aguado = wässrig, verdünnt.",
+   "mc": {
+    "de_es": {
+     "correct": "escurra el frijol",
+     "near": "escuche el frijol",
+     "wrong": "escurra el frijol crudo",
+     "wrong2": "escuchen el frijol"
+    },
+    "es_de": {
+     "correct": "lassen Sie die Bohnen abtropfen",
+     "near": "hören Sie auf die Bohne",
+     "wrong": "lassen Sie die rohe Bohne abtropfen",
+     "wrong2": "hören Sie der Bohne zu"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "sofreír",
+   "meaning": "andünsten, anbraten",
+   "id": "t-sofreir",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Primero [[sofría la cebolla]] con un poco de aceite.",
+    "de": "[[Dünsten Sie]] zuerst [[die Zwiebel]] mit etwas Öl [[an]]."
+   },
+   "alts": [
+    {
+     "es": "El recaudo se [[sofríe]] hasta que dore.",
+     "de": "Die Würzbasis [[wird angedünstet]], bis sie goldgelb wird."
+    },
+    {
+     "es": "No deje [[sofreír]] demasiado el ajo, se amarga.",
+     "de": "Lassen Sie den Knoblauch nicht zu lange [[anbraten]], er wird bitter."
+    }
+   ],
+   "note": "sofreír = in wenig Fett andünsten / anbraten (Recaudo, Zwiebel, Knoblauch). el recaudo = typische Würzbasis (Zwiebel, Paprika, Tomate). sofría trägt Akzent (sí, í).",
+   "mc": {
+    "de_es": {
+     "correct": "sofría la cebolla",
+     "near": "sufría la cebolla",
+     "wrong": "sofria la cebolla",
+     "wrong2": "sufrían las cebollas"
+    },
+    "es_de": {
+     "correct": "dünsten Sie die Zwiebel an",
+     "near": "die Zwiebel litt",
+     "wrong": "(falsch, ohne Akzent)",
+     "wrong2": "die Zwiebeln litten"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el recaudo",
+   "meaning": "die Würzbasis (angebratene Zwiebel, Paprika, Tomate)",
+   "id": "t-el-recaudo",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "Sin [[el recaudo]], el guiso queda soso.",
+    "de": "Ohne [[die Würzbasis]] bleibt der Eintopf fade."
+   },
+   "alts": [
+    {
+     "es": "Haga primero [[el recaudo]] y después agregue el pollo.",
+     "de": "Machen Sie zuerst [[die Würzbasis]] und geben Sie danach das Huhn dazu."
+    },
+    {
+     "es": "¿Ya tiene listo [[el recaudo]]?",
+     "de": "Ist [[die Würzbasis]] schon fertig?"
+    }
+   ],
+   "note": "In El Salvador: Zwiebel, Paprika, Tomate (manchmal Knoblauch, Lorbeer), kurz angebraten – Grundlage vieler Gerichte. recado = Auftrag, Besorgung, oder in Mexiko/Guatemala eine Gewürzpaste (anders).",
+   "mc": {
+    "de_es": {
+     "correct": "el recaudo",
+     "near": "el recado",
+     "wrong": "el recaudo de pollo",
+     "wrong2": "los recados"
+    },
+    "es_de": {
+     "correct": "die Würzbasis",
+     "near": "der Auftrag / die Besorgung",
+     "wrong": "die Hühner-Würzbasis",
+     "wrong2": "die Aufträge"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el sazón (al cocinar)",
+   "meaning": "das Würzen, die Würze (beim Kochen)",
+   "id": "t-el-sazon-al-cocinar",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "A esta sopa le falta [[el sazón]].",
+    "de": "Dieser Suppe fehlt [[die Würze]]."
+   },
+   "alts": [
+    {
+     "es": "Pruebe y rectifique [[el sazón]] antes de servir.",
+     "de": "Probieren Sie und korrigieren Sie [[die Würze]], bevor Sie anrichten."
+    },
+    {
+     "es": "Ella le echa mucho [[sazón]] a los frijoles.",
+     "de": "Sie gibt den Bohnen viel [[Würze]]."
+    }
+   ],
+   "note": "el sazón (maskulin, Kochen) = Würze, richtige Abstimmung von Salz und Gewürzen. la sazón (feminin, Obst – schon bekannt) = essreife Frucht. Gleich geschrieben, anderes Genus, andere Bedeutung.",
+   "mc": {
+    "de_es": {
+     "correct": "el sazón",
+     "near": "la sazón",
+     "wrong": "el sazán",
+     "wrong2": "las sazones"
+    },
+    "es_de": {
+     "correct": "das Würzen / die Würze",
+     "near": "die Reife (Obst)",
+     "wrong": "(falsch betont)",
+     "wrong2": "die Würzen"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "estar en su punto",
+   "meaning": "genau richtig gar / gewürzt sein",
+   "id": "t-estar-en-su-punto",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Pruebe el arroz: ya [[está en su punto]].",
+    "de": "Probieren Sie den Reis: er [[ist genau richtig]]."
+   },
+   "alts": [
+    {
+     "es": "La carne se queda dura si no [[está en su punto]].",
+     "de": "Das Fleisch bleibt zäh, wenn es nicht [[genau richtig gar]] ist."
+    },
+    {
+     "es": "La salsa [[estuvo en su punto]], ni sosa ni salada.",
+     "de": "Die Soße [[war genau richtig]], weder fade noch salzig."
+    }
+   ],
+   "note": "en su punto = genau richtig (Garstufe oder Würze). soso = fade, ungesalzen.",
+   "mc": {
+    "de_es": {
+     "correct": "está en su punto",
+     "near": "está en su punta",
+     "wrong": "está a su punto",
+     "wrong2": "están en sus puntas"
+    },
+    "es_de": {
+     "correct": "ist genau richtig",
+     "near": "ist an seiner Spitze",
+     "wrong": "ist zu seinem Punkt",
+     "wrong2": "sind an ihren Spitzen"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  }
+ ]
+}

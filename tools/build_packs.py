@@ -88,7 +88,18 @@ THEMES = [
  ('gente', '🧑‍🤝‍🧑', 'Menschen & Charakter', 'ser + Charakter, Steigerung mit bien', 'themen-gente', ''),
  ('ropa', '👕', 'Wäsche, Kleidung & Stoffe', 'quedar bei Kleidung: me queda flojo', 'themen-ropa', 't-la-tela t-la-pila'),
  ('acciones', '🏃', 'Verben für jeden Tag', 'Verb + Präposition: acabar de, dejar de, ponerse a', 'themen-acciones', ''),
+ ('cocina', '🍳', 'Küche: Geschirr & Zubereiten', 'Imperativ usted in der Küche: ralle, pique, revuelva', 'themen-cocina', 'w-la-olla w-hervir'),
+ ('herramientas', '🛠️', 'Werkzeug: Hammer, Zange, Schraube', 'apretar vs. aflojar, tornillo vs. clavo', 'themen-herramientas', ''),
+ ('recipientes', '🪣', 'Behälter: Eimer, Kiste, Tüte, Glas', 'cubeta vs. balde, caja vs. cajón, echar en', 'themen-recipientes', 't-el-balde t-el-bidon w-el-tambo-de-gas'),
+ ('roturas', '🧱', 'Löcher, Risse & Flecken', 'grieta / raja / rendija / agujero – und remendar', 'themen-roturas', 't-el-hueco t-el-hoyo t-la-mancha'),
+ ('trafico', '🚗', 'Verkehr & Auto', 'parquear, pincharse la llanta, ceder el paso', 'themen-trafico', ''),
+ ('tienda', '🛍️', 'Einkaufen & Laden', 'en oferta, por mayor / al detalle, cambiar vs. devolver', 'themen-tienda', 'w-agotado w-el-recibo'),
+ ('dinero', '💸', 'Geld & Bezahlen', 'deber, pedir prestado, no me alcanza', 'themen-dinero', 'w-el-vuelto w-prestar t-hacer-una-transferencia c-no-andar-pisto'),
+ ('animos', '💛', 'Gefühle genauer', 'estar de mal humor, dar vergüenza, ofenderse', 'themen-animos', 'e-estar-harto-de w-me-da-pena t-orgulloso'),
+ ('familia', '👨‍👩‍👧‍👦', 'Familie, Verwandtschaft & Feste', 'suegro, compadre, fiestas patronales', 'themen-familia', 'c-cipote t-una-parranda t-apapachar'),
+ ('lumbre', '🔥', 'Licht & Feuer', 'prender / encender / apagar, ya dio luz', 'themen-lumbre', 'w-se-fue-la-luz t-prender-apagar'),
 ]
+
 for _t in THEMES:
     for _stem in (_t[4] or '').split():
         if _stem not in [p[1] for p in PACKS]:

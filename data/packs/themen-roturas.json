@@ -1,0 +1,623 @@
+{
+ "pack": "themen-roturas",
+ "deck": "themen",
+ "title": "Thema: Löcher, Risse & Flecken",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "la grieta",
+   "meaning": "der Riss (in Wand, Boden, Mauer)",
+   "id": "t-la-grieta",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Salió [[la grieta]] en la pared después del temblor.",
+    "de": "Nach dem Beben ist [[ein Riss]] in der Wand entstanden."
+   },
+   "alts": [
+    {
+     "es": "Esa [[grieta]] del patio se está abriendo más.",
+     "de": "Dieser [[Riss]] im Hof wird immer breiter."
+    },
+    {
+     "es": "Tape [[la grieta]] con mezcla antes de que entre agua.",
+     "de": "Streichen Sie [[den Riss]] mit Mörtel zu, bevor Wasser eindringt."
+    }
+   ],
+   "note": "la grieta = Riss in festem Material (Wand, Boden, Fels). el temblor = (leichtes) Erdbeben. la mezcla = Mörtel / Putzmischung.",
+   "mc": {
+    "de_es": {
+     "correct": "la grieta",
+     "near": "la greña",
+     "wrong": "la grieta del suelo",
+     "wrong2": "las greñas"
+    },
+    "es_de": {
+     "correct": "der Riss",
+     "near": "die zerzauste Mähne",
+     "wrong": "der Bodenriss",
+     "wrong2": "die Mähnen"
+    }
+   },
+   "themes": [
+    "roturas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la raja",
+   "meaning": "der Sprung, der Spalt (in Holz, Plastik, Frucht)",
+   "id": "t-la-raja",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "La tabla tiene [[la raja]] a lo largo.",
+    "de": "Das Brett hat der Länge nach [[einen Sprung]]."
+   },
+   "alts": [
+    {
+     "es": "Se le hizo [[una raja]] al balde y se sale el agua.",
+     "de": "Im Eimer ist [[ein Spalt]] entstanden, und das Wasser läuft raus."
+    },
+    {
+     "es": "No use ese vaso, tiene [[una raja]] y se puede partir.",
+     "de": "Benutzen Sie dieses Glas nicht, es hat [[einen Sprung]] und kann zerbrechen."
+    }
+   ],
+   "note": "la raja = Sprung, Spalt, auch Holzscheit (raja de leña). la raya = Strich, Linie, Scheitel. Feiner oder in anderem Material als la grieta.",
+   "mc": {
+    "de_es": {
+     "correct": "la raja",
+     "near": "la raya",
+     "wrong": "la raja de leña",
+     "wrong2": "las rayas"
+    },
+    "es_de": {
+     "correct": "der Sprung / Spalt",
+     "near": "der Strich / die Linie",
+     "wrong": "der Holzscheit",
+     "wrong2": "die Linien"
+    }
+   },
+   "themes": [
+    "roturas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la rendija",
+   "meaning": "der (schmale) Spalt, die Fuge",
+   "id": "t-la-rendija",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Por [[la rendija]] de la puerta entra un chorro de aire.",
+    "de": "Durch [[den Spalt]] der Tür kommt ein Luftzug herein."
+   },
+   "alts": [
+    {
+     "es": "Se le cayó una moneda en [[la rendija]] del piso.",
+     "de": "Ihm ist eine Münze in [[die Fuge]] des Bodens gefallen."
+    },
+    {
+     "es": "Cierre bien, se ve luz por [[esa rendija]].",
+     "de": "Machen Sie gut zu, durch [[diesen Spalt]] sieht man Licht."
+    }
+   ],
+   "note": "la rendija = schmaler Spalt, Fuge (Tür, Fenster, Boden). Enger als la raja, nicht „gerissen“, sondern „offen gelassen“.",
+   "mc": {
+    "de_es": {
+     "correct": "la rendija",
+     "near": "la rendeja",
+     "wrong": "la rendija de la puerta",
+     "wrong2": "las rendejas"
+    },
+    "es_de": {
+     "correct": "der schmale Spalt",
+     "near": "(falsch, Wortbildung)",
+     "wrong": "der Türspalt",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "roturas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el agujero",
+   "meaning": "das (kleine, oft gemachte) Loch",
+   "id": "t-el-agujero",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Haga [[el agujero]] con el taladro para el tornillo.",
+    "de": "Machen Sie mit dem Bohrer [[ein Loch]] für die Schraube."
+   },
+   "alts": [
+    {
+     "es": "La polilla le hizo [[agujeros]] a la camisa.",
+     "de": "Die Motte hat [[Löcher]] ins Hemd gemacht."
+    },
+    {
+     "es": "Tapone [[ese agujero]] o van a entrar zancudos.",
+     "de": "Stopfen Sie [[dieses Loch]] zu, sonst kommen Stechmücken rein."
+    }
+   ],
+   "note": "el agujero = Loch, das man macht oder das entsteht (Stoff, Wand, Papier). el hueco / el hoyo (schon bekannt, Thema Ausbüxen) sind größer bzw. eher im Boden / zum Durchzwängen. zancudo = Stechmücke (Mittelamerika).",
+   "mc": {
+    "de_es": {
+     "correct": "el agujero",
+     "near": "la agujeta",
+     "wrong": "el agujero de la cerradura",
+     "wrong2": "las agujetas"
+    },
+    "es_de": {
+     "correct": "das Loch",
+     "near": "der Schnürsenkel / der Muskelkater",
+     "wrong": "das Schlüsselloch",
+     "wrong2": "die Schnürsenkel"
+    }
+   },
+   "themes": [
+    "roturas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el tajo",
+   "meaning": "der Schnitt, die Scharte, die Kerbe",
+   "id": "t-el-tajo",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "La mesa tiene [[el tajo]] de tanto cortar encima.",
+    "de": "Der Tisch hat [[eine Kerbe]] vom vielen Schneiden darauf."
+   },
+   "alts": [
+    {
+     "es": "Me hice [[un tajo]] en el dedo con el cuchillo.",
+     "de": "Ich habe mir mit dem Messer [[einen Schnitt]] in den Finger gemacht."
+    },
+    {
+     "es": "Ese [[tajo]] en el palo lo hizo la cuma.",
+     "de": "Diese [[Kerbe]] im Stock hat die Machete gemacht."
+    }
+   ],
+   "note": "el tajo = Schnitt, Kerbe, auch große Schnittwunde. In manchen Ländern auch Fleischtheke. la cuma (schon bekannt) = Machete (SV).",
+   "mc": {
+    "de_es": {
+     "correct": "el tajo",
+     "near": "el tajo de carne",
+     "wrong": "la taja",
+     "wrong2": "las tajas"
+    },
+    "es_de": {
+     "correct": "der Schnitt / die Kerbe",
+     "near": "das Fleischstück / die Fleischerei",
+     "wrong": "(falsch, Femininum)",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "roturas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el manchón",
+   "meaning": "der große (unregelmäßige) Fleck",
+   "id": "t-el-manchon",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Le quedó [[el manchón]] de humedad en el techo.",
+    "de": "An der Decke ist [[der große]] Feuchtigkeits-[[fleck]] geblieben."
+   },
+   "alts": [
+    {
+     "es": "Ese [[manchón]] de aceite ya no sale.",
+     "de": "Dieser große Öl-[[Fleck]] geht nicht mehr raus."
+    },
+    {
+     "es": "Pintamos encima, pero se ve [[el manchón]].",
+     "de": "Wir haben darüber gestrichen, aber [[der große Fleck]] schimmert durch."
+    }
+   ],
+   "note": "el manchón = großer, oft unregelmäßiger Fleck (Wand, Decke, Stoff). la mancha (schon bekannt, Wäsche) ist der allgemeine Fleck.",
+   "mc": {
+    "de_es": {
+     "correct": "el manchón",
+     "near": "la mancha",
+     "wrong": "el manchón de humedad",
+     "wrong2": "las manchas"
+    },
+    "es_de": {
+     "correct": "der große Fleck",
+     "near": "der (kleinere) Fleck",
+     "wrong": "der große Feuchtigkeitsfleck",
+     "wrong2": "die Flecken"
+    }
+   },
+   "themes": [
+    "roturas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "mancharse",
+   "meaning": "fleckig werden, sich beflecken",
+   "id": "t-mancharse",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El pantalón [[se manchó]] con el curry.",
+    "de": "Die Hose [[hat]] vom Curry [[Flecken bekommen]]."
+   },
+   "alts": [
+    {
+     "es": "Cuidado con el fresco, se [[mancha]] todo.",
+     "de": "Vorsicht mit dem Saft, da [[wird]] alles [[fleckig]]."
+    },
+    {
+     "es": "La pared [[se mancha]] si apoya la bicicleta ahí.",
+     "de": "Die Wand [[wird fleckig]], wenn Sie das Fahrrad dort anlehnen."
+    }
+   ],
+   "note": "manchar / mancharse = Flecken machen / fleckig werden. marcharse = weggehen (Fallen durch die ähnliche Form).",
+   "mc": {
+    "de_es": {
+     "correct": "se manchó",
+     "near": "se manchó de lodo",
+     "wrong": "se marchó",
+     "wrong2": "se marcharon"
+    },
+    "es_de": {
+     "correct": "ist fleckig geworden",
+     "near": "ist von Schlamm fleckig geworden",
+     "wrong": "ist gegangen",
+     "wrong2": "sie sind gegangen"
+    }
+   },
+   "themes": [
+    "roturas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el desgarrón",
+   "meaning": "der Riss (im Stoff), das eingerissene Stück",
+   "id": "t-el-desgarron",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Se le hizo [[el desgarrón]] al pantalón en la rodilla.",
+    "de": "An der Hose ist am Knie [[der Riss]] entstanden."
+   },
+   "alts": [
+    {
+     "es": "Con ese [[desgarrón]] ya no se puede usar la bolsa.",
+     "de": "Mit diesem [[Riss]] kann man die Tüte nicht mehr benutzen."
+    },
+    {
+     "es": "Cosí [[el desgarrón]], pero se nota.",
+     "de": "Ich habe [[den Riss]] genäht, aber man sieht ihn."
+    }
+   ],
+   "note": "el desgarrón = großes eingerissenes Loch im Stoff. desgarrar = zerreißen, ausreißen. el desgarro oft medizinisch (Muskelfaserriss).",
+   "mc": {
+    "de_es": {
+     "correct": "el desgarrón",
+     "near": "el desgarro",
+     "wrong": "el desgarrón de la tela",
+     "wrong2": "los desgarros"
+    },
+    "es_de": {
+     "correct": "der Stoffriss",
+     "near": "der Muskelfaserriss / das Zerreißen",
+     "wrong": "der Riss im Stoff",
+     "wrong2": "die Muskelfaserrisse"
+    }
+   },
+   "themes": [
+    "roturas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "descascararse",
+   "meaning": "abblättern, sich abschalen (Farbe, Putz)",
+   "id": "t-descascararse",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "La pintura de la reja [[se está descascarando]].",
+    "de": "Die Farbe am Gitter [[blättert ab]]."
+   },
+   "alts": [
+    {
+     "es": "El yeso del techo [[se descascaró]] con la humedad.",
+     "de": "Der Putz an der Decke [[ist]] von der Feuchtigkeit [[abgeblättert]]."
+    },
+    {
+     "es": "Hay que lijar donde [[se descascara]] antes de volver a pintar.",
+     "de": "Man muss dort schleifen, wo [[es abblättert]], bevor man neu streicht."
+    }
+   ],
+   "note": "descascararse = sich abschälen, abblättern (Farbe, Putz, Lack). la cáscara (schon bekannt) = Schale. la reja = Gitter, Eisenzaun.",
+   "mc": {
+    "de_es": {
+     "correct": "se está descascarando",
+     "near": "se está descansando",
+     "wrong": "se está descascarando la pared",
+     "wrong2": "se están descansando"
+    },
+    "es_de": {
+     "correct": "blättert ab",
+     "near": "ruht sich aus",
+     "wrong": "die Wand blättert ab",
+     "wrong2": "sie ruhen sich aus"
+    }
+   },
+   "themes": [
+    "roturas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "tapar",
+   "meaning": "zustopfen, zudecken, verdecken",
+   "id": "t-tapar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Tape el hueco]] con un trapo mientras consigue mezcla.",
+    "de": "[[Stopfen Sie das Loch]] mit einem Lappen [[zu]], bis Sie Mörtel haben."
+   },
+   "alts": [
+    {
+     "es": "Hay que [[tapar]] bien las rendijas, entra mucho polvo.",
+     "de": "Man muss die Spalten gut [[schließen]], es kommt viel Staub rein."
+    },
+    {
+     "es": "Esta pintura no [[tapa]] la mancha.",
+     "de": "Diese Farbe [[deckt]] den Fleck nicht [[ab]]."
+    }
+   ],
+   "note": "tapar = zu-, ab-, verdecken. el trapo = Lappen. Nicht verwechseln mit taparse = sich zudecken (im Bett).",
+   "mc": {
+    "de_es": {
+     "correct": "Tape el hueco",
+     "near": "tape el hueco ya",
+     "wrong": "tape los huecos",
+     "wrong2": "tapan el hueco"
+    },
+    "es_de": {
+     "correct": "stopfen Sie das Loch zu",
+     "near": "stopfen Sie das Loch schon zu",
+     "wrong": "stopfen Sie die Löcher zu",
+     "wrong2": "sie stopfen das Loch zu"
+    }
+   },
+   "themes": [
+    "roturas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "hacerse un hueco",
+   "meaning": "ein Loch bekommen",
+   "id": "t-hacerse-un-hueco",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "A la media [[se le hizo un hueco]] en el talón.",
+    "de": "Die Socke [[hat]] an der Ferse [[ein Loch bekommen]]."
+   },
+   "alts": [
+    {
+     "es": "Al techo de lámina [[se le hizo un hueco]] con el mango.",
+     "de": "Im Blechdach [[ist]] vom Mangobaum [[ein Loch entstanden]]."
+    },
+    {
+     "es": "Si sigue rozando, se le va a [[hacer un hueco]] al pantalón.",
+     "de": "Wenn es weiter scheuert, [[bekommt]] die Hose [[ein Loch]]."
+    }
+   ],
+   "note": "hacérsele un hueco a algo = ein Loch bekommen (gustar-ähnlich). el hueco / el hoyo sind schon bekannt; hier die typische Alltagswendung. la lámina = Wellblech (Dächer in SV).",
+   "mc": {
+    "de_es": {
+     "correct": "se le hizo un hueco",
+     "near": "se le hizo un hoyo",
+     "wrong": "se le hizo un hueco grande",
+     "wrong2": "se le hicieron hoyos"
+    },
+    "es_de": {
+     "correct": "hat ein Loch bekommen",
+     "near": "hat ein Erdloch bekommen",
+     "wrong": "hat ein großes Loch bekommen",
+     "wrong2": "haben Erdlöcher bekommen"
+    }
+   },
+   "themes": [
+    "roturas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "de cabo a rabo",
+   "meaning": "von einem Ende zum anderen, ganz und gar",
+   "id": "t-de-cabo-a-rabo",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El pantalón está roto [[de cabo a rabo]].",
+    "de": "Die Hose ist [[der ganzen Länge nach]] zerrissen."
+   },
+   "alts": [
+    {
+     "es": "Leí el contrato [[de cabo a rabo]] antes de firmar.",
+     "de": "Ich habe den Vertrag [[ganz und gar]] gelesen, bevor ich unterschrieben habe."
+    },
+    {
+     "es": "La grieta cruza la pared [[de cabo a rabo]].",
+     "de": "Der Riss geht [[von einem Ende zum anderen]] durch die Wand."
+    }
+   ],
+   "note": "cabo = Ende, Spitze; rabo = Schwanz. Wörtlich „von der Spitze bis zum Schwanz“ = vollständig, der Länge nach. Keine erfundene Herkunft darüber hinaus.",
+   "mc": {
+    "de_es": {
+     "correct": "de cabo a rabo",
+     "near": "de cabo a rabo el pantalón",
+     "wrong": "de cabo al rabo",
+     "wrong2": "de cabos a rabos"
+    },
+    "es_de": {
+     "correct": "von einem Ende zum anderen",
+     "near": "die Hose von einem Ende zum anderen",
+     "wrong": "(falsch, Artikel)",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "roturas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ni un rasguño",
+   "meaning": "nicht einmal ein Kratzer",
+   "id": "t-ni-un-rasguno",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Se cayó el vaso y no le quedó [[ni un rasguño]].",
+    "de": "Das Glas ist runtergefallen und hat [[nicht einmal einen Kratzer]] bekommen."
+   },
+   "alts": [
+    {
+     "es": "El carro rozó la pared, pero no tiene [[ni un rasguño]].",
+     "de": "Das Auto hat die Wand gestreift, hat aber [[nicht einmal einen Kratzer]]."
+    },
+    {
+     "es": "Salió del asunto sin [[ni un rasguño]].",
+     "de": "Sie ist aus der Sache ohne [[den geringsten Kratzer]] herausgekommen."
+    }
+   ],
+   "note": "el rasguño = Kratzer (Haut, Lack, Glas). ni un … = nicht einmal ein …",
+   "mc": {
+    "de_es": {
+     "correct": "ni un rasguño",
+     "near": "ni un rasguño siquiera",
+     "wrong": "ni una rasguña",
+     "wrong2": "ni unas rasguñas"
+    },
+    "es_de": {
+     "correct": "nicht einmal ein Kratzer",
+     "near": "nicht einmal irgendein Kratzer",
+     "wrong": "(falsch, Femininum)",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "roturas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "está hecho una lástima",
+   "meaning": "es sieht jämmerlich / völlig mitgenommen aus",
+   "id": "t-esta-hecho-una-lastima",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Ese pantalón [[está hecho una lástima]], ya no se remienda.",
+    "de": "Diese Hose [[sieht jämmerlich aus]], die lässt sich nicht mehr flicken."
+   },
+   "alts": [
+    {
+     "es": "Después del aguacero, el patio [[quedó hecho una lástima]].",
+     "de": "Nach dem Platzregen [[sah]] der Hof [[jämmerlich aus]]."
+    },
+    {
+     "es": "La silla [[está hecha una lástima]] de tanto usarla.",
+     "de": "Der Stuhl [[ist völlig mitgenommen]] vom vielen Benutzen."
+    }
+   ],
+   "note": "hecho / hecha una lástima = in erbärmlichem Zustand (Ding oder Mensch). una lástima allein (schon bekannt) = schade.",
+   "mc": {
+    "de_es": {
+     "correct": "está hecho una lástima",
+     "near": "está hecha una lástima la camisa",
+     "wrong": "está hecho una lastima",
+     "wrong2": "está hecha un lástima"
+    },
+    "es_de": {
+     "correct": "sieht jämmerlich aus",
+     "near": "das Hemd sieht jämmerlich aus",
+     "wrong": "(falsch, ohne Akzent)",
+     "wrong2": "(falsch, Artikel)"
+    }
+   },
+   "themes": [
+    "roturas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "remendar",
+   "meaning": "flicken",
+   "id": "t-remendar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "¿Me [[remiende esto]], por favor? Se me rompió el bolsillo.",
+    "de": "[[Flicken Sie das]] bitte? Die Tasche ist mir gerissen."
+   },
+   "alts": [
+    {
+     "es": "Esta media ya no se puede [[remendar]].",
+     "de": "Diese Socke lässt sich nicht mehr [[flicken]]."
+    },
+    {
+     "es": "Mi abuela [[remendaba]] toda la ropa, no se tiraba nada.",
+     "de": "Meine Großmutter [[hat]] die ganze Kleidung [[geflickt]], nichts wurde weggeworfen."
+    }
+   ],
+   "note": "remendar (e→ie) = flicken, ausbessern (Stoff, Netz, Schlauch). el remiendo = der Flicken. rendir = einbringen, (sich) ergeben – ähnliche Form, andere Bedeutung.",
+   "mc": {
+    "de_es": {
+     "correct": "remiende esto",
+     "near": "remiende esta tela",
+     "wrong": "rinda esto",
+     "wrong2": "rindan esto"
+    },
+    "es_de": {
+     "correct": "flicken Sie das",
+     "near": "flicken Sie diesen Stoff",
+     "wrong": "bringen Sie das ein",
+     "wrong2": "sie bringen das ein"
+    }
+   },
+   "themes": [
+    "roturas"
+   ]
+  }
+ ]
+}
