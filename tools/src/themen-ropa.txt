@@ -3,8 +3,8 @@
 @ tender la ropa | Wäsche aufhängen
 Y: Wendung
 R: 2
-ES: tender la ropa ; el algodón ; la funda ; la camisa
-DE: die Wäsche aufhängen ; die Baumwolle ; ein Fleck ; die Waschmaschine
+ES: tender la ropa ; recoger la ropa ; lavar la ropa ; planchar la ropa
+DE: die Wäsche aufhängen ; die Wäsche abnehmen ; die Wäsche waschen ; die Wäsche bügeln
 S: Voy a [[tender la ropa]] antes de que llueva. || Ich [[hänge]] noch [[die Wäsche auf]], bevor es regnet.
 S: [[Tienda la ropa]] a la sombra para que no se destiña. || [[Hängen Sie die Wäsche]] im Schatten [[auf]], damit sie nicht ausbleicht.
 S: Ya se secó la ropa del [[tendedero]]. || Die Wäsche auf der [[Leine]] ist schon trocken.
@@ -12,8 +12,8 @@ N: tender (e→ie) = ausbreiten, aufhängen; el tendedero = Wäscheleine/-ständ
 
 @ desteñirse | ausbleichen, abfärben
 R: 3
-ES: se destiñó ; se deshilachó ; encogió ; planchar
-DE: ist ausgeblichen ; ist ausgefranst ; ist eingelaufen ; bügeln
+ES: se destiñó ; se encogió ; se deshilachó ; quedó como nuevo
+DE: ist ausgeblichen ; ist eingelaufen ; ist ausgefranst ; ist wie neu geblieben
 S: La camisa roja [[se destiñó]] y manchó todo. || Das rote Hemd [[hat abgefärbt]] und alles verfärbt.
 S: Con tanto sol, la cortina [[se destiñó]]. || Bei der vielen Sonne [[ist]] der Vorhang [[ausgeblichen]].
 S: Lave aparte la ropa que [[destiñe]]. || Waschen Sie Kleidung, die [[abfärbt]], getrennt.
@@ -21,8 +21,8 @@ N: teñir = färben → desteñirse = Farbe verlieren, ausbleichen, abfärben. d
 
 @ deshilacharse | ausfransen
 R: 4
-ES: se deshilachó ; se destiñó ; encogió ; planchar
-DE: ist ausgefranst ; ist ausgeblichen ; ist eingelaufen ; bügeln
+ES: se deshilachó ; se destiñó ; se encogió ; se remendó
+DE: ist ausgefranst ; ist ausgeblichen ; ist eingelaufen ; ist geflickt worden
 S: El borde del pantalón [[se deshilachó]]. || Der Hosensaum [[ist ausgefranst]].
 S: La toalla vieja ya está [[deshilachada]]. || Das alte Handtuch ist schon [[ausgefranst]].
 S: Corte los hilos sueltos para que no [[se deshilache]]. || Schneiden Sie die losen Fäden ab, damit es nicht [[ausfranst]].
@@ -30,8 +30,8 @@ N: el hilo = Faden → deshilacharse = ausfransen; deshilachado = ausgefranst. d
 
 @ el algodón | die Baumwolle
 R: 2
-ES: el algodón ; tender la ropa ; el botón ; me queda flojo
-DE: die Baumwolle ; die Wäsche aufhängen ; ein Fleck ; die Waschmaschine
+ES: el algodón ; el lino ; el hilo ; el poliéster
+DE: die Baumwolle ; die Leinwand ; die Wolle ; die Kunstfaser
 S: [[El algodón]] encoge si lo lava con agua caliente. || [[Baumwolle]] läuft ein, wenn man sie heiß wäscht.
 S: Para este calor, mejor ropa de [[algodón]]. || Bei dieser Hitze besser Kleidung aus [[Baumwolle]].
 S: La sábana es de [[algodón]] puro. || Das Laken ist aus reiner [[Baumwolle]].
@@ -39,8 +39,8 @@ N: el algodón (arab.) = Baumwolle, auch Watte. Andere Stoffe: el lino (Leinen),
 
 @ encoger | einlaufen
 R: 3
-ES: encogió ; se destiñó ; se deshilachó ; planchar
-DE: ist eingelaufen ; ist ausgeblichen ; ist ausgefranst ; bügeln
+ES: encogió ; destiñó ; se estiró ; quedó igual
+DE: ist eingelaufen ; hat abgefärbt ; ist ausgeweitet ; ist gleich geblieben
 S: La camiseta [[encogió]] en la lavadora. || Das T-Shirt [[ist]] in der Waschmaschine [[eingelaufen]].
 S: Lávelo en frío para que no [[encoja]]. || Waschen Sie es kalt, damit es nicht [[einläuft]].
 S: [[Se encogió]] de hombros. || Er [[zuckte]] mit den Schultern.
@@ -48,8 +48,8 @@ N: encoger(se) = schrumpfen, einlaufen; encogerse de hombros = mit den Schultern
 
 @ la funda | der Bezug, die Hülle
 R: 3
-ES: la funda ; tender la ropa ; la camisa ; una mancha
-DE: der Bezug ; ein Fleck ; der Knopf ; es ist mir zu weit
+ES: la funda ; la sábana ; la almohada ; la colcha
+DE: der Bezug ; der Überzug ; der Polsterstoff ; der Leinenüberzug
 S: Cambie [[la funda]] de la almohada. || Wechseln Sie [[den]] Kissen[[bezug]].
 S: Compré [[una funda]] para el celular. || Ich habe [[eine Hülle]] fürs Handy gekauft.
 S: Las [[fundas]] del sillón se lavan aparte. || Die Sessel[[bezüge]] wäscht man separat.
@@ -57,8 +57,8 @@ N: la funda = Bezug, Hülle (funda de almohada = Kissenbezug). la sábana = Lake
 
 @ la camisa | das Hemd
 R: 1
-ES: la camisa ; tender la ropa ; la funda ; una mancha
-DE: das Hemd ; ein Fleck ; es ist mir zu weit ; das Kleid
+ES: la camisa ; la blusa ; la camiseta ; la chaqueta
+DE: das Hemd ; das Oberteil ; das Jackett ; das T-Shirt
 S: Plánchele [[la camisa]] para la boda. || Bügeln Sie ihm [[das Hemd]] für die Hochzeit.
 S: Se le cayó un botón a [[la camisa]]. || Am [[Hemd]] ist ein Knopf abgegangen.
 S: Prefiero [[la camiseta]] para trabajar en el jardín. || Für die Gartenarbeit nehme ich lieber [[das T-Shirt]].
@@ -66,8 +66,8 @@ N: la camisa = Hemd, la camiseta = T-Shirt (in SV auch: la camisa de manga corta
 
 @ planchar | bügeln
 R: 2
-ES: planchar ; se destiñó ; se deshilachó ; encogió
-DE: bügeln ; ist ausgeblichen ; ist ausgefranst ; ist eingelaufen
+ES: planchar ; doblar ; colgar ; lavar
+DE: bügeln ; falten ; aufhängen ; waschen
 S: No me gusta [[planchar]], tardo mucho. || Ich [[bügle]] nicht gern, ich brauche ewig.
 S: La blusa está toda arrugada, hay que [[plancharla]]. || Die Bluse ist ganz zerknittert, man muss sie [[bügeln]].
 S: Desconecte [[la plancha]] al terminar. || Ziehen Sie den Stecker [[vom Bügeleisen]], wenn Sie fertig sind.
@@ -75,8 +75,8 @@ N: la plancha = Bügeleisen (und Grillplatte: a la plancha). arrugado = zerknitt
 
 @ la mancha | der Fleck
 R: 2
-ES: una mancha ; tender la ropa ; la funda ; la camisa
-DE: ein Fleck ; die Wäsche aufhängen ; die Baumwolle ; der Bezug
+ES: una mancha ; una rotura ; una costura ; una rajadura
+DE: ein Fleck ; ein Riss ; ein Saum ; ein Loch
 S: Tengo [[una mancha]] de café en la blusa. || Ich habe [[einen]] Kaffee[[fleck]] auf der Bluse.
 S: Esa [[mancha]] no sale ni con cloro. || Der [[Fleck]] geht nicht mal mit Chlor raus.
 S: Remoje la ropa [[manchada]] con jabón. || Weichen Sie die [[fleckige]] Wäsche mit Seife ein.
@@ -84,8 +84,8 @@ N: la mancha = Fleck (auch Fellfleck: manchado); manchar = beflecken. quitar la 
 
 @ la lavadora | die Waschmaschine
 R: 2
-ES: la lavadora ; tender la ropa ; la funda ; la camisa
-DE: die Waschmaschine ; die Wäsche aufhängen ; die Baumwolle ; ein Fleck
+ES: la lavadora ; la secadora ; la pileta ; la tina
+DE: die Waschmaschine ; die Trockenmaschine ; die Wanne ; die Spüle
 S: Saque la ropa de [[la lavadora]]. || Holen Sie die Wäsche aus [[der Waschmaschine]].
 S: [[La lavadora]] no centrifuga bien. || [[Die Waschmaschine]] schleudert nicht richtig.
 S: Llevo los edredones a [[la lavandería]]. || Die Bettdecken bringe ich in [[die Wäscherei]].
@@ -93,8 +93,8 @@ N: la lavadora = Waschmaschine, la secadora = Trockner, la lavandería = Wäsche
 
 @ la costura | die Naht
 R: 3
-ES: la costura ; tender la ropa ; la funda ; la camisa
-DE: die Naht ; die Wäsche aufhängen ; die Baumwolle ; ein Fleck
+ES: la costura ; la pretina ; la presilla ; la basta
+DE: die Naht ; die Saumlinie ; die Knopfleiste ; die Bundkante
 S: Se abrió [[la costura]] del pantalón. || [[Die Naht]] der Hose ist aufgegangen.
 S: ¿Me puede coser este [[ruedo]]? || Können Sie mir diesen [[Saum]] nähen?
 S: Mi vecina hace arreglos de [[costura]]. || Meine Nachbarin macht Änderungs[[schneiderei]].
@@ -102,8 +102,8 @@ N: coser = nähen → la costura = Naht, Nähen; la costurera = Schneiderin. el 
 
 @ el botón | der Knopf
 R: 2
-ES: el botón ; tender la ropa ; el algodón ; me queda flojo
-DE: der Knopf ; der Bezug ; ein Fleck ; es ist mir zu weit
+ES: el botón ; el broche ; el ojal ; el zíper
+DE: der Knopf ; der Druckknopf ; der Haken ; der Reißverschluss
 S: Se me cayó [[el botón]] de la camisa. || Mir ist [[der Knopf]] vom Hemd abgegangen.
 S: Abróchese [[los botones]], hace frío. || Machen Sie [[die Knöpfe]] zu, es ist kalt.
 S: El pantalón tiene [[zíper]], no botones. || Die Hose hat [[einen Reißverschluss]], keine Knöpfe.
@@ -112,8 +112,8 @@ N: el botón = Knopf (auch am Gerät); abrochar = zuknöpfen. el zíper (LatAm) 
 @ quedar flojo | zu weit sein (Kleidung)
 Y: Wendung
 R: 3
-ES: me queda flojo ; tender la ropa ; el algodón ; la funda
-DE: es ist mir zu weit ; die Wäsche aufhängen ; die Baumwolle ; der Bezug
+ES: me queda flojo ; me queda justo ; me queda estrecho ; me queda largo
+DE: es ist mir zu weit ; es sitzt mir genau ; es ist mir zu eng ; es ist mir zu lang
 S: Este pantalón [[me queda flojo]]. || Diese Hose [[ist mir zu weit]].
 S: La blusa [[le queda apretada]]. || Die Bluse [[ist ihr zu eng]].
 S: ¿Cómo [[me queda]]? – Le queda pintado. || Wie [[steht es mir]]? – Es steht Ihnen perfekt.
@@ -121,8 +121,8 @@ N: quedar (bien/mal/flojo/apretado) = passen, sitzen, stehen (Kleidung). flojo =
 
 @ la talla | die Größe (Kleidung)
 R: 2
-ES: talla ; tala ; taya ; tender la ropa
-DE: die Größe ; die Wäsche aufhängen ; die Baumwolle ; ein Fleck
+ES: talla ; el modelo ; el color ; la tela
+DE: die Größe ; die Weite ; die Farbe ; die Stoffqualität
 S: ¿Tiene esta camisa en [[talla]] mediana? || Haben Sie das Hemd in [[Größe]] M?
 S: Esa no es mi [[talla]], me queda grande. || Das ist nicht meine [[Größe]], es ist mir zu groß.
 S: Busco zapatos [[número]] treinta y ocho. || Ich suche Schuhe in [[Größe]] achtunddreißig.
@@ -130,8 +130,8 @@ N: la talla = Kleidergröße (chica, mediana, grande); bei Schuhen: el número. 
 
 @ el pantalón | die Hose
 R: 1
-ES: El pantalón ; tender la ropa ; el algodón ; el botón
-DE: die Hose ; die Wäsche aufhängen ; die Baumwolle ; ein Fleck
+ES: El pantalón ; El short ; El overol ; El calzón
+DE: die Hose ; die Jeans ; die Shorts ; die Latzhose
 S: [[El pantalón]] se le encogió en la lavada. || [[Die Hose]] ist ihr beim Waschen eingegangen.
 S: Este [[pantalón]] le queda flojo de la cintura. || Diese [[Hose]] sitzt an der Taille zu weit.
 S: Tienda [[el pantalón]] al revés, se seca mejor. || Hängen Sie [[die Hose]] auf links auf, dann trocknet sie besser.
@@ -139,8 +139,8 @@ N: el pantalón (auch los pantalones) = Hose. encoger = einlaufen; quedar flojo 
 
 @ la falda | der Rock
 R: 1
-ES: La falda ; tender la ropa ; la funda ; la camisa
-DE: der Rock ; der Bezug ; ein Fleck ; der Knopf
+ES: La falda ; La pantaloneta ; La blusa ; La saya
+DE: der Rock ; der Hosenrock ; der Jupe ; der Träger
 S: [[La falda]] le queda bien, no está ni corta ni larga. || [[Der Rock]] sitzt gut, er ist weder zu kurz noch zu lang.
 S: Planche [[la falda]] antes de salir. || Bügeln Sie [[den Rock]], bevor Sie losgehen.
 S: Se le enganchó [[la falda]] en la reja. || [[Der Rock]] ist ihr am Gitter hängen geblieben.
@@ -148,8 +148,8 @@ N: la falda = Rock. planchar = bügeln; la reja = Gitter, Eisenzaun. el vestido 
 
 @ el vestido | das Kleid
 R: 1
-ES: el vestido ; tender la ropa ; el algodón ; el botón
-DE: das Kleid ; das Hemd ; ein Fleck ; es ist mir zu weit
+ES: el vestido ; el traje ; el enterizo ; el conjunto
+DE: das Kleid ; das Kostüm ; das Ensemble ; das Abendteil
 S: Se puso [[el vestido]] de la boda de su prima. || Sie hat [[das Kleid]] von der Hochzeit ihrer Cousine angezogen.
 S: [[El vestido]] se le destiñó en la lavadora. || [[Das Kleid]] hat in der Waschmaschine abgefärbt.
 S: Ese [[vestido]] le queda justo, mejor el otro. || Dieses [[Kleid]] sitzt knapp, nehmen Sie lieber das andere.
@@ -157,8 +157,8 @@ N: el vestido = Kleid (Ober- und Unterteil in einem). la falda ist nur der Rock.
 
 @ los zapatos | die Schuhe
 R: 1
-ES: los zapatos ; tender la ropa ; me queda flojo ; talla
-DE: die Schuhe ; die Wäsche aufhängen ; die Baumwolle ; ein Fleck
+ES: los zapatos ; los botines ; los tenis ; los zuecos
+DE: die Schuhe ; die Stiefel ; die Sandalen ; die Turnschuhe
 S: Limpie [[los zapatos]] antes de entrar, traen lodo. || Putzen Sie [[die Schuhe]], bevor Sie eintreten, sie sind voller Schlamm.
 S: Estos [[zapatos]] le aprietan, mejor pruebe otro número. || Diese [[Schuhe]] drücken, versuchen Sie lieber eine andere Größe.
 S: Se le mojaron [[los zapatos]] con el chaparrón. || [[Die Schuhe]] sind ihr beim Schauer nass geworden.
@@ -166,8 +166,8 @@ N: los zapatos = Schuhe (allgemein). los caites (Caliche) sind typisch salvadori
 
 @ los calcetines | die Socken
 R: 1
-ES: los calcetines ; tender la ropa ; me queda flojo ; talla
-DE: die Socken ; die Wäsche aufhängen ; die Baumwolle ; ein Fleck
+ES: los calcetines ; los soquetes ; los escarpines ; los tobilleros
+DE: die Socken ; die Strümpfe ; die Füßlinge ; die Hausschuhe
 S: Se le perdió uno de [[los calcetines]] en la lavada. || Beim Waschen ist ihr einer von [[den Socken]] verloren gegangen.
 S: Estos [[calcetines]] se encogieron, ya no le quedan. || Diese [[Socken]] sind eingegangen, sie passen nicht mehr.
 S: Póngase [[los calcetines]] antes de los zapatos. || Ziehen Sie [[die Socken]] an, bevor die Schuhe kommen.
@@ -175,8 +175,8 @@ N: los calcetines = Socken. In Teilen Lateinamerikas auch las calcetas. el algod
 
 @ la blusa | die Bluse
 R: 2
-ES: La blusa ; tender la ropa ; la funda ; la camisa
-DE: die Bluse ; die Wäsche aufhängen ; die Baumwolle ; ein Fleck
+ES: La blusa ; La camisa ; La chaqueta ; La túnica
+DE: die Bluse ; die Jacke ; die Tunika ; die Strickjacke
 S: [[La blusa]] blanca se le destiñó con la de color. || [[Die]] weiße [[Bluse]] hat von der bunten abgefärbt.
 S: Planche [[la blusa]] un poco, tiene arrugas. || Bügeln Sie [[die Bluse]] etwas, sie hat Falten.
 S: Esta [[blusa]] le queda bien con la falda. || Diese [[Bluse]] passt gut zum Rock.
@@ -184,8 +184,8 @@ N: la blusa = Bluse, typisch für Frauenkleidung. la camisa ist das Hemd, oft eh
 
 @ la manga | der Ärmel
 R: 2
-ES: la manga ; tender la ropa ; la funda ; la camisa
-DE: der Ärmel ; der Bezug ; ein Fleck ; der Knopf
+ES: la manga ; la hombrera ; la trabilla ; la sisa
+DE: der Ärmel ; der Kragen ; der Bund ; der Saum
 S: Súbase [[la manga]], que se le va a mojar. || Streifen Sie [[den Ärmel]] hoch, sonst wird er nass.
 S: [[La manga]] de esta camisa le quedó corta. || [[Der Ärmel]] an diesem Hemd ist ihr zu kurz.
 S: Se le rompió [[la manga]] en la costura. || [[Der Ärmel]] ist ihr an der Naht gerissen.
@@ -193,8 +193,8 @@ N: la manga = Ärmel. la costura = die Naht. manga corta / manga larga = kurz- /
 
 @ el bolsillo | die Tasche (am Kleidungsstück)
 R: 2
-ES: el bolsillo ; el bolsilo ; el bolsiyo ; tender la ropa
-DE: die Tasche ; die Wäsche aufhängen ; die Baumwolle ; ein Fleck
+ES: el bolsillo ; el forro ; el festón ; el ojal
+DE: die Tasche ; die Schlaufe ; die Naht ; die Futterkante
 S: Se le rompió [[el bolsillo]] y se le cayeron las llaves. || [[Die Tasche]] ist gerissen, und die Schlüssel sind herausgefallen.
 S: Meta el pañuelo en [[el bolsillo]] de adelante. || Stecken Sie das Taschentuch in [[die]] vordere [[Tasche]].
 S: Ese pantalón no trae [[bolsillo]] atrás. || Diese Hose hat hinten keine [[Tasche]].
@@ -203,8 +203,8 @@ N: el bolsillo = Tasche im Kleidungsstück, nicht die Einkaufstüte (la bolsa). 
 @ el zíper | der Reißverschluss
 R: 2
 T: latam
-ES: el zíper ; tender la ropa ; el algodón ; el botón
-DE: der Reißverschluss ; der Bezug ; ein Fleck ; der Knopf
+ES: el zíper ; el botón ; el broche ; el velcro
+DE: der Reißverschluss ; der Knopf ; der Haken ; der Klettverschluss
 S: Se le atoró [[el zíper]] y no puede cerrar el pantalón. || [[Der Reißverschluss]] hat sich verklemmt, und sie bekommt die Hose nicht zu.
 S: [[El zíper]] de la chumpa está dañado. || [[Der Reißverschluss]] an der Jacke ist kaputt.
 S: Suba bien [[el zíper]], que si no se abre solo. || Ziehen Sie [[den Reißverschluss]] richtig zu, sonst geht er von selbst auf.
@@ -212,8 +212,8 @@ N: el zíper = Reißverschluss, sehr üblich in Lateinamerika (auch el zipper). 
 
 @ el cinturón | der Gürtel
 R: 2
-ES: el cinturón ; tender la ropa ; el algodón ; el botón
-DE: der Gürtel ; der Bezug ; ein Fleck ; der Knopf
+ES: el cinturón ; el tirante ; el cordón ; el pretinón
+DE: der Gürtel ; der Träger ; der Hosenträger ; der Bindgurt
 S: Apriete [[el cinturón]], que el pantalón se le baja. || Ziehen Sie [[den Gürtel]] enger, sonst rutscht die Hose.
 S: [[El cinturón]] de cuero le dura más que el de tela. || [[Der]] Leder-[[gürtel]] hält länger als der aus Stoff.
 S: Se le rompió [[el cinturón]] en la hebilla. || [[Der Gürtel]] ist ihr an der Schnalle gerissen.
@@ -221,8 +221,8 @@ N: el cinturón = Gürtel. la hebilla = Schnalle. la tela = der Stoff. apretar =
 
 @ la percha | der Kleiderbügel
 R: 2
-ES: la percha ; tender la ropa ; la funda ; la camisa
-DE: der Kleiderbügel ; der Bezug ; ein Fleck ; der Knopf
+ES: la percha ; la colgadera ; la varilla ; la clavija
+DE: der Kleiderbügel ; der Haken ; der Ständer ; der Aufhänger
 S: Cuelgue la camisa en [[la percha]], no la deje tirada. || Hängen Sie das Hemd auf [[den Bügel]], lassen Sie es nicht liegen.
 S: Faltan [[perchas]] en el clóset, por eso se arrugan. || Im Schrank fehlen [[Bügel]], darum zerknittern die Sachen.
 S: [[La percha]] se quebró, era de plástico barato. || [[Der Bügel]] ist zerbrochen, er war aus billigem Plastik.
@@ -230,8 +230,8 @@ N: la percha = Kleiderbügel. In manchen Gegenden auch el gancho (hier (vgl. Hak
 
 @ la gorra | die Kappe, die Schirmmütze
 R: 1
-ES: la gorra ; la gora ; tender la ropa ; la funda
-DE: die Kappe ; die Wäsche aufhängen ; die Baumwolle ; ein Fleck
+ES: la gorra ; la visera ; la boina ; la montera
+DE: die Kappe ; die Mütze ; die Schirmmütze ; die Kopfbedeckung
 S: Póngase [[la gorra]], que pega fuerte el sol. || Setzen Sie [[die Kappe]] auf, die Sonne brennt stark.
 S: Se le voló [[la gorra]] con el viento. || [[Die Kappe]] ist ihr im Wind weggeflogen.
 S: Esta [[gorra]] le queda grande. || Diese [[Kappe]] ist ihr zu groß.
@@ -239,8 +239,8 @@ N: la gorra = Kappe, Schirmmütze. el sombrero hat typischerweise eine Krempe. d
 
 @ el detergente | das Waschmittel
 R: 2
-ES: el detergente ; tender la ropa ; el algodón ; el botón
-DE: das Waschmittel ; das Hemd ; ein Fleck ; es ist mir zu weit
+ES: el detergente ; el suavizante ; el jabón ; el blanqueador
+DE: das Waschmittel ; das Weichmittel ; das Bleichmittel ; das Seifenpulver
 S: No use tanto [[el detergente]], que si no no enjuaga bien. || Verwenden Sie nicht so viel [[Waschmittel]], sonst spült es nicht gut aus.
 S: Se acabó [[el detergente]], hay que comprar en la pulpería. || [[Das Waschmittel]] ist alle, man muss im kleinen Laden welches kaufen.
 S: Este [[detergente]] destiñe menos que el otro. || Dieses [[Waschmittel]] färbt weniger ab als das andere.
@@ -248,8 +248,8 @@ N: el detergente = Waschmittel. enjuagar = (aus)spülen; desteñirse = ausbleich
 
 @ lavar | waschen (Wäsche, auch Hände)
 R: 1
-ES: Lave ; se destiñó ; se deshilachó ; encogió
-DE: waschen Sie ; ist ausgeblichen ; ist ausgefranst ; ist eingelaufen
+ES: Lave ; Planche ; Tienda ; Doble
+DE: waschen Sie ; bügeln Sie ; hängen Sie auf ; falten Sie
 S: [[Lave]] la ropa de color aparte, que no se destiña. || [[Waschen Sie]] die bunte Wäsche getrennt, damit sie nicht abfärbt.
 S: Hay que [[lavar]] esa camisa a mano, no va a la lavadora. || Dieses Hemd muss man von Hand [[waschen]], es darf nicht in die Maschine.
 S: Ya [[lavé]] los trapos, están en el tendedero. || Ich [[habe]] die Lappen schon [[gewaschen]], sie hängen auf der Leine.

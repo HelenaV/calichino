@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "el estante",
-     "near": "Pruébeselo",
-     "wrong": "el carrito",
-     "wrong2": "el cajero"
+     "near": "el mostrador",
+     "wrong": "el depósito",
+     "wrong2": "el anaquel"
     },
     "es_de": {
      "correct": "das Regal",
-     "near": "ist im Angebot",
-     "wrong": "im Großhandel",
-     "wrong2": "ist gut sortiert"
+     "near": "das Ladengestell",
+     "wrong": "das Kassentableau",
+     "wrong2": "das Lagerfach"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "la caja",
-     "near": "está en oferta",
-     "wrong": "por mayor",
-     "wrong2": "al detalle"
+     "near": "la ventanilla",
+     "wrong": "la entrada",
+     "wrong2": "la reja"
     },
     "es_de": {
      "correct": "die Kasse",
-     "near": "ist im Angebot",
-     "wrong": "die Umkleide",
-     "wrong2": "im Großhandel"
+     "near": "die Theke",
+     "wrong": "die Regalreihe",
+     "wrong2": "die Eingangstür"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "el cajero",
-     "near": "el estante",
-     "wrong": "Pruébeselo",
-     "wrong2": "el carrito"
+     "near": "el gerente",
+     "wrong": "el bodeguero",
+     "wrong2": "el vigilante"
     },
     "es_de": {
      "correct": "der Kassierer",
-     "near": "der Zahlungsbeleg",
-     "wrong": "ist im Angebot",
-     "wrong2": "der Nachlass"
+     "near": "der Filialleiter",
+     "wrong": "der Lagerist",
+     "wrong2": "der Aufseher"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "el comprobante de pago",
-     "near": "le devuelven el dinero",
-     "wrong": "¿en qué le puedo ayudar?",
-     "wrong2": "está bien surtido"
+     "near": "el recibo de caja",
+     "wrong": "el presupuesto escrito",
+     "wrong2": "el vale de compra"
     },
     "es_de": {
      "correct": "der Zahlungsbeleg",
-     "near": "der Kassierer",
-     "wrong": "ist im Angebot",
-     "wrong2": "der Nachlass"
+     "near": "der Rechnungsbeleg",
+     "wrong": "der Kostenvoranschlag",
+     "wrong2": "der Garantieschein"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "está en oferta",
-     "near": "el estante",
-     "wrong": "la caja",
-     "wrong2": "el cajero"
+     "near": "está a precio normal",
+     "wrong": "está agotado",
+     "wrong2": "está vencido"
     },
     "es_de": {
      "correct": "ist im Angebot",
-     "near": "das Regal",
-     "wrong": "die Kasse",
-     "wrong2": "der Kassierer"
+     "near": "hat den Normalpreis",
+     "wrong": "ist ausverkauft",
+     "wrong2": "ist abgelaufen"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "el descuento",
-     "near": "el mostrador",
-     "wrong": "ya se agotó",
-     "wrong2": "el probador"
+     "near": "el recargo",
+     "wrong": "el impuesto",
+     "wrong2": "el envío"
     },
     "es_de": {
      "correct": "der Nachlass",
-     "near": "der Kassierer",
-     "wrong": "der Zahlungsbeleg",
-     "wrong2": "ist im Angebot"
+     "near": "der Aufschlag",
+     "wrong": "der Steueranteil",
+     "wrong2": "der Versandaufschlag"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "ya se agotó",
-     "near": "Pruébeselo",
-     "wrong": "lo puedo cambiar",
-     "wrong2": "el estante"
+     "near": "aún queda",
+     "wrong": "acaba de llegar",
+     "wrong2": "se reservó"
     },
     "es_de": {
      "correct": "ist schon ausverkauft",
-     "near": "probieren Sie es an",
-     "wrong": "ich kann es umtauschen",
-     "wrong2": "das Regal"
+     "near": "ist noch da",
+     "wrong": "ist gerade angekommen",
+     "wrong2": "wurde zurückgelegt"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "Pruébeselo",
-     "near": "ya se agotó",
-     "wrong": "lo puedo cambiar",
-     "wrong2": "el estante"
+     "near": "Cómprelo así",
+     "wrong": "Guárdeselo",
+     "wrong2": "Devuélvalo"
     },
     "es_de": {
      "correct": "probieren Sie es an",
-     "near": "ist schon ausverkauft",
-     "wrong": "ich kann es umtauschen",
-     "wrong2": "das Regal"
+     "near": "kaufen Sie es so",
+     "wrong": "legen Sie es zurück",
+     "wrong2": "geben Sie es zurück"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "el probador",
-     "near": "ya se agotó",
-     "wrong": "el estante",
-     "wrong2": "el descuento"
+     "near": "el cubículo",
+     "wrong": "el pasillo",
+     "wrong2": "el almacén"
     },
     "es_de": {
      "correct": "die Umkleide",
      "near": "die Kasse",
-     "wrong": "ist im Angebot",
-     "wrong2": "im Großhandel"
+     "wrong": "die Theke",
+     "wrong2": "die Lagerkammer"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "lo puedo cambiar",
-     "near": "ya se agotó",
-     "wrong": "Pruébeselo",
-     "wrong2": "el estante"
+     "near": "lo tengo que dejar",
+     "wrong": "lo puedo devolver sin cambio",
+     "wrong2": "lo puedo reservar"
     },
     "es_de": {
      "correct": "ich kann es umtauschen",
-     "near": "ist schon ausverkauft",
-     "wrong": "probieren Sie es an",
-     "wrong2": "das Regal"
+     "near": "ich muss es behalten",
+     "wrong": "ich bekomme nur Geld zurück",
+     "wrong2": "ich kann es zurücklegen"
     }
    },
    "themes": [
@@ -440,15 +440,15 @@
    "mc": {
     "de_es": {
      "correct": "le devuelven el dinero",
-     "near": "el comprobante de pago",
-     "wrong": "la fecha de vencimiento",
-     "wrong2": "¿en qué le puedo ayudar?"
+     "near": "se lo cambian",
+     "wrong": "se lo reparan",
+     "wrong2": "se lo reservan"
     },
     "es_de": {
      "correct": "sie erstatten Ihnen das Geld",
-     "near": "womit kann ich Ihnen helfen?",
-     "wrong": "im Einzelhandel / einzeln",
-     "wrong2": "zwei zum Preis von einem"
+     "near": "tauschen sie es um",
+     "wrong": "reparieren sie es",
+     "wrong2": "legen sie es zurück"
     }
    },
    "themes": [
@@ -481,15 +481,15 @@
    "mc": {
     "de_es": {
      "correct": "el mostrador",
-     "near": "el descuento",
-     "wrong": "ya se agotó",
-     "wrong2": "el probador"
+     "near": "el estante",
+     "wrong": "el depósito",
+     "wrong2": "el anaquel"
     },
     "es_de": {
      "correct": "der Ladentisch",
-     "near": "der Kassierer",
-     "wrong": "der Zahlungsbeleg",
-     "wrong2": "ist im Angebot"
+     "near": "der Regalsims",
+     "wrong": "der Kassentisch",
+     "wrong2": "der Lagerplatz"
     }
    },
    "themes": [
@@ -522,15 +522,15 @@
    "mc": {
     "de_es": {
      "correct": "por mayor",
-     "near": "el estante",
-     "wrong": "la caja",
-     "wrong2": "el cajero"
+     "near": "al detalle",
+     "wrong": "por unidad",
+     "wrong2": "a crédito"
     },
     "es_de": {
      "correct": "im Großhandel",
-     "near": "das Regal",
-     "wrong": "die Kasse",
-     "wrong2": "der Kassierer"
+     "near": "im Einzelnen",
+     "wrong": "stückweise",
+     "wrong2": "auf Kredit"
     }
    },
    "themes": [
@@ -563,15 +563,15 @@
    "mc": {
     "de_es": {
      "correct": "al detalle",
-     "near": "al detale",
-     "wrong": "al detaye",
-     "wrong2": "el estante"
+     "near": "por mayor",
+     "wrong": "por caja",
+     "wrong2": "a granel"
     },
     "es_de": {
      "correct": "im Einzelhandel / einzeln",
-     "near": "zwei zum Preis von einem",
-     "wrong": "sie erstatten Ihnen das Geld",
-     "wrong2": "womit kann ich Ihnen helfen?"
+     "near": "im großen Großhandel",
+     "wrong": "ganze Kisten auf einmal",
+     "wrong2": "lose nach dem Gewicht"
     }
    },
    "themes": [
@@ -604,15 +604,15 @@
    "mc": {
     "de_es": {
      "correct": "está bien surtido",
-     "near": "el estante",
-     "wrong": "la caja",
-     "wrong2": "el cajero"
+     "near": "está desabastecido",
+     "wrong": "está vacío",
+     "wrong2": "está cerrado"
     },
     "es_de": {
      "correct": "ist gut sortiert",
-     "near": "das Regal",
-     "wrong": "die Kasse",
-     "wrong2": "der Kassierer"
+     "near": "ist schlecht sortiert",
+     "wrong": "ist leer",
+     "wrong2": "ist geschlossen"
     }
    },
    "themes": [
@@ -648,15 +648,15 @@
    "mc": {
     "de_es": {
      "correct": "la pulpería",
-     "near": "la caja",
-     "wrong": "está en oferta",
-     "wrong2": "ya se agotó"
+     "near": "la tienda grande",
+     "wrong": "la ferretería",
+     "wrong2": "la farmacia"
     },
     "es_de": {
      "correct": "der kleine Laden",
-     "near": "der Kassierer",
-     "wrong": "der Zahlungsbeleg",
-     "wrong2": "ist im Angebot"
+     "near": "der Supermarkt",
+     "wrong": "der Markt",
+     "wrong2": "der Eisenwarenladen"
     }
    },
    "themes": [
@@ -689,15 +689,15 @@
    "mc": {
     "de_es": {
      "correct": "el carrito",
-     "near": "el carito",
-     "wrong": "el estante",
-     "wrong2": "el cajero"
+     "near": "el canasto",
+     "wrong": "el saco",
+     "wrong2": "el costal"
     },
     "es_de": {
      "correct": "der Einkaufswagen",
-     "near": "der Kassierer",
-     "wrong": "der Zahlungsbeleg",
-     "wrong2": "ist im Angebot"
+     "near": "der Korb",
+     "wrong": "der Beutel",
+     "wrong2": "der Sack"
     }
    },
    "themes": [
@@ -730,15 +730,15 @@
    "mc": {
     "de_es": {
      "correct": "la etiqueta",
-     "near": "la caja",
-     "wrong": "está en oferta",
-     "wrong2": "le devuelven el dinero"
+     "near": "la calcomanía",
+     "wrong": "la ficha",
+     "wrong2": "la marca"
     },
     "es_de": {
      "correct": "das Etikett",
-     "near": "das Regal",
-     "wrong": "ist im Angebot",
-     "wrong2": "im Großhandel"
+     "near": "das Schild",
+     "wrong": "das Strichcodefeld",
+     "wrong2": "das Rechnungsblatt"
     }
    },
    "themes": [
@@ -771,15 +771,15 @@
    "mc": {
     "de_es": {
      "correct": "la fecha de vencimiento",
-     "near": "la caja",
-     "wrong": "está en oferta",
-     "wrong2": "le devuelven el dinero"
+     "near": "la fecha de empaque",
+     "wrong": "la tanda",
+     "wrong2": "la procedencia"
     },
     "es_de": {
      "correct": "das Ablaufdatum",
-     "near": "ist im Angebot",
-     "wrong": "ist gut sortiert",
-     "wrong2": "ist abgelaufen"
+     "near": "das Herstelldatum",
+     "wrong": "das Chargenfeld",
+     "wrong2": "das Herkunftsmerkmal"
     }
    },
    "themes": [
@@ -812,15 +812,15 @@
    "mc": {
     "de_es": {
      "correct": "la garantía",
-     "near": "la caja",
-     "wrong": "está en oferta",
-     "wrong2": "le devuelven el dinero"
+     "near": "la promoción",
+     "wrong": "la oferta",
+     "wrong2": "la reposición"
     },
     "es_de": {
      "correct": "die Garantie",
-     "near": "die Kasse",
-     "wrong": "ist im Angebot",
-     "wrong2": "die Umkleide"
+     "near": "die Preisaktion",
+     "wrong": "die Werbeaktion",
+     "wrong2": "die Umtauschfrist"
     }
    },
    "themes": [
@@ -853,15 +853,15 @@
    "mc": {
     "de_es": {
      "correct": "la promoción",
-     "near": "la caja",
-     "wrong": "está en oferta",
-     "wrong2": "le devuelven el dinero"
+     "near": "la tarifa normal",
+     "wrong": "la recarga",
+     "wrong2": "la rebaja fija"
     },
     "es_de": {
      "correct": "die Aktion",
-     "near": "die Kasse",
-     "wrong": "ist im Angebot",
-     "wrong2": "die Umkleide"
+     "near": "die Standardofferte",
+     "wrong": "die Aufschlagswelle",
+     "wrong2": "die Dauerrabattierung"
     }
    },
    "themes": [
@@ -894,15 +894,15 @@
    "mc": {
     "de_es": {
      "correct": "el dos por uno",
-     "near": "está en oferta",
-     "wrong": "está vencido",
-     "wrong2": "pagar al contado"
+     "near": "el tres por dos",
+     "wrong": "el precio sencillo",
+     "wrong2": "el dos por tres"
     },
     "es_de": {
      "correct": "zwei zum Preis von einem",
-     "near": "im Einzelhandel / einzeln",
-     "wrong": "sie erstatten Ihnen das Geld",
-     "wrong2": "womit kann ich Ihnen helfen?"
+     "near": "drei zum Preis von zwei",
+     "wrong": "der einfache Preis",
+     "wrong2": "zwei zum Preis von drei"
     }
    },
    "themes": [
@@ -935,15 +935,15 @@
    "mc": {
     "de_es": {
      "correct": "está caro",
-     "near": "el estante",
-     "wrong": "la caja",
-     "wrong2": "el cajero"
+     "near": "está barato",
+     "wrong": "está regalado",
+     "wrong2": "está agotado"
     },
     "es_de": {
      "correct": "es ist teuer",
-     "near": "das Regal",
-     "wrong": "die Kasse",
-     "wrong2": "der Kassierer"
+     "near": "ist billig",
+     "wrong": "ist spottbillig",
+     "wrong2": "ist ausverkauft"
     }
    },
    "themes": [
@@ -976,15 +976,15 @@
    "mc": {
     "de_es": {
      "correct": "¿en qué le puedo ayudar?",
-     "near": "la fecha de vencimiento",
-     "wrong": "el comprobante de pago",
-     "wrong2": "le devuelven el dinero"
+     "near": "¿en qué le puedo cobrar?",
+     "wrong": "¿en qué le puedo molestar?",
+     "wrong2": "¿en qué le puedo vender más?"
     },
     "es_de": {
      "correct": "womit kann ich Ihnen helfen?",
-     "near": "sie erstatten Ihnen das Geld",
-     "wrong": "im Einzelhandel / einzeln",
-     "wrong2": "zwei zum Preis von einem"
+     "near": "womit kann ich kassieren?",
+     "wrong": "womit kann ich Sie stören?",
+     "wrong2": "womit kann ich Ihnen mehr verkaufen?"
     }
    },
    "themes": [
@@ -1017,15 +1017,15 @@
    "mc": {
     "de_es": {
      "correct": "El supermercado",
-     "near": "lo puedo cambiar",
-     "wrong": "el descuento",
-     "wrong2": "el mostrador"
+     "near": "El minisúper",
+     "wrong": "El mercado",
+     "wrong2": "El mayoreo"
     },
     "es_de": {
      "correct": "der Supermarkt",
-     "near": "der Kassierer",
-     "wrong": "der Zahlungsbeleg",
-     "wrong2": "ist im Angebot"
+     "near": "der kleine Laden",
+     "wrong": "der Markt",
+     "wrong2": "der Wochenmarkt"
     }
    },
    "themes": [
@@ -1058,15 +1058,15 @@
    "mc": {
     "de_es": {
      "correct": "está vencido",
-     "near": "el estante",
-     "wrong": "la caja",
-     "wrong2": "el cajero"
+     "near": "está fresco",
+     "wrong": "está en oferta",
+     "wrong2": "está por vencer"
     },
     "es_de": {
      "correct": "ist abgelaufen",
-     "near": "das Regal",
-     "wrong": "die Kasse",
-     "wrong2": "der Kassierer"
+     "near": "ist noch frisch",
+     "wrong": "ist im Angebot",
+     "wrong2": "läuft bald ab"
     }
    },
    "themes": [
@@ -1099,15 +1099,15 @@
    "mc": {
     "de_es": {
      "correct": "la marca",
-     "near": "la caja",
-     "wrong": "Pruébeselo",
-     "wrong2": "ya se agotó"
+     "near": "la genérica",
+     "wrong": "la imitación",
+     "wrong2": "la oferta blanca"
     },
     "es_de": {
      "correct": "die Marke",
-     "near": "die Kasse",
-     "wrong": "ist im Angebot",
-     "wrong2": "die Umkleide"
+     "near": "die No-Name-Ware",
+     "wrong": "die Nachahmung",
+     "wrong2": "die Hausmarke"
     }
    },
    "themes": [
@@ -1140,15 +1140,15 @@
    "mc": {
     "de_es": {
      "correct": "pagar al contado",
-     "near": "el estante",
-     "wrong": "la caja",
-     "wrong2": "el cajero"
+     "near": "pagar en cuotas",
+     "wrong": "pagar con tarjeta",
+     "wrong2": "dejar un adelanto"
     },
     "es_de": {
      "correct": "auf einmal zahlen",
-     "near": "das Regal",
-     "wrong": "die Kasse",
-     "wrong2": "der Kassierer"
+     "near": "in Raten zahlen",
+     "wrong": "mit Karte zahlen",
+     "wrong2": "eine Anzahlung lassen"
     }
    },
    "themes": [

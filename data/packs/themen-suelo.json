@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "lombriz de tierra",
-     "near": "lombriz de tiera",
-     "wrong": "hongo",
-     "wrong2": "raíz"
+     "near": "ciempiés",
+     "wrong": "larva",
+     "wrong2": "escarabajo"
     },
     "es_de": {
      "correct": "Regenwurm",
-     "near": "Wurmkiste",
-     "wrong": "Steinmehl",
-     "wrong2": "versorgen"
+     "near": "Tausendfüßer",
+     "wrong": "Larve",
+     "wrong2": "Käfer"
     }
    },
    "themes": [
@@ -72,9 +72,9 @@
     "de_es": null,
     "es_de": {
      "correct": "Wurmkiste",
-     "near": "Regenwurm",
-     "wrong": "Steinmehl",
-     "wrong2": "versorgen"
+     "near": "Kompostkiste",
+     "wrong": "Pflanztopf",
+     "wrong2": "Mülleimer"
     }
    },
    "themes": [
@@ -107,15 +107,15 @@
    "mc": {
     "de_es": {
      "correct": "hongo",
-     "near": "abono",
-     "wrong": "raíz",
-     "wrong2": "capa"
+     "near": "moho",
+     "wrong": "bacteria",
+     "wrong2": "virus"
     },
     "es_de": {
      "correct": "Pilz",
-     "near": "Gift",
-     "wrong": "Wurzel",
-     "wrong2": "Dünger"
+     "near": "Schimmel",
+     "wrong": "Bakterie",
+     "wrong2": "Virus"
     }
    },
    "themes": [
@@ -148,15 +148,15 @@
    "mc": {
     "de_es": {
      "correct": "se descompone",
-     "near": "se pudrió",
-     "wrong": "alimentar",
-     "wrong2": "lombriz de tierra"
+     "near": "se conserva",
+     "wrong": "se seca",
+     "wrong2": "se endurece"
     },
     "es_de": {
      "correct": "zersetzt sich",
-     "near": "ist verfault",
-     "wrong": "ernähren",
-     "wrong2": "versorgen"
+     "near": "bleibt frisch",
+     "wrong": "trocknet aus",
+     "wrong2": "wird hart"
     }
    },
    "themes": [
@@ -189,15 +189,15 @@
    "mc": {
     "de_es": {
      "correct": "se pudrió",
-     "near": "se descompone",
-     "wrong": "alimentar",
-     "wrong2": "lombriz de tierra"
+     "near": "se secó",
+     "wrong": "maduró",
+     "wrong2": "se conservó"
     },
     "es_de": {
      "correct": "ist verfault",
-     "near": "zersetzt sich",
-     "wrong": "ernähren",
-     "wrong2": "versorgen"
+     "near": "ist vertrocknet",
+     "wrong": "ist gereift",
+     "wrong2": "ist haltbar geblieben"
     }
    },
    "themes": [
@@ -230,15 +230,15 @@
    "mc": {
     "de_es": {
      "correct": "raíz",
-     "near": "capa",
-     "wrong": "hongo",
-     "wrong2": "abono"
+     "near": "tallo",
+     "wrong": "hoja",
+     "wrong2": "flor"
     },
     "es_de": {
      "correct": "Wurzel",
-     "near": "Dünger",
-     "wrong": "Schicht",
-     "wrong2": "Kompost"
+     "near": "Stängel",
+     "wrong": "Blatt",
+     "wrong2": "Blüte"
     }
    },
    "themes": [
@@ -273,9 +273,9 @@
     "de_es": null,
     "es_de": {
      "correct": "Wurzelhaare",
-     "near": "Gründüngung",
-     "wrong": "Deckfrüchte",
-     "wrong2": "ist verfault"
+     "near": "Seitenwurzeln",
+     "wrong": "Blattadern",
+     "wrong2": "Bodenkrümel"
     }
    },
    "themes": [
@@ -309,9 +309,9 @@
     "de_es": null,
     "es_de": {
      "correct": "organisches Material",
-     "near": "der Lehm / Morast",
-     "wrong": "die Feuchtigkeit",
-     "wrong2": "Ernterückstände"
+     "near": "mineralischem Material",
+     "wrong": "reinem Sand",
+     "wrong2": "nacktem Fels"
     }
    },
    "themes": [
@@ -344,15 +344,15 @@
    "mc": {
     "de_es": {
      "correct": "abono",
-     "near": "hongo",
-     "wrong": "raíz",
-     "wrong2": "capa"
+     "near": "veneno",
+     "wrong": "riego",
+     "wrong2": "pesticida"
     },
     "es_de": {
      "correct": "Dünger",
-     "near": "Wurzel",
-     "wrong": "Schicht",
-     "wrong2": "Kompost"
+     "near": "Gift",
+     "wrong": "Gießwasser",
+     "wrong2": "Pestizid"
     }
    },
    "themes": [
@@ -386,9 +386,9 @@
     "de_es": null,
     "es_de": {
      "correct": "Gründüngung",
-     "near": "Wurzelhaare",
-     "wrong": "Deckfrüchte",
-     "wrong2": "ist verfault"
+     "near": "Mineraldünger",
+     "wrong": "Pestizid",
+     "wrong2": "Mulchfolie"
     }
    },
    "themes": [
@@ -422,9 +422,9 @@
     "de_es": null,
     "es_de": {
      "correct": "Deckfrüchte",
-     "near": "Wurzelhaare",
-     "wrong": "Gründüngung",
-     "wrong2": "ist verfault"
+     "near": "Monokulturen",
+     "wrong": "Brachen",
+     "wrong2": "Pflanzengifte"
     }
    },
    "themes": [
@@ -458,9 +458,9 @@
     "de_es": null,
     "es_de": {
      "correct": "Monokultur",
-     "near": "Erdklumpen",
-     "wrong": "die Furche",
-     "wrong2": "Regenwurm"
+     "near": "Mischkultur",
+     "wrong": "Fruchtfolge",
+     "wrong2": "Bracherotation"
     }
    },
    "themes": [
@@ -494,9 +494,9 @@
     "de_es": null,
     "es_de": {
      "correct": "offener Boden",
-     "near": "fruchtbarer Boden",
-     "wrong": "zersetzt sich",
-     "wrong2": "ist verfault"
+     "near": "bedeckter Boden",
+     "wrong": "gemulchter Boden",
+     "wrong2": "bewachsener Boden"
     }
    },
    "themes": [
@@ -529,15 +529,15 @@
    "mc": {
     "de_es": {
      "correct": "suelo fértil",
-     "near": "lombriz de tierra",
-     "wrong": "hongo",
-     "wrong2": "raíz"
+     "near": "suelo pobre",
+     "wrong": "suelo arenoso",
+     "wrong2": "suelo pedregoso"
     },
     "es_de": {
      "correct": "fruchtbarer Boden",
-     "near": "offener Boden",
-     "wrong": "der Lehm / Morast",
-     "wrong2": "die Feuchtigkeit"
+     "near": "kargen Boden",
+     "wrong": "sandigen Boden",
+     "wrong2": "steinigen Boden"
     }
    },
    "themes": [
@@ -571,9 +571,9 @@
     "de_es": null,
     "es_de": {
      "correct": "Erdklumpen",
-     "near": "Monokultur",
-     "wrong": "die Furche",
-     "wrong2": "Regenwurm"
+     "near": "Steine",
+     "wrong": "Pfützen",
+     "wrong2": "Risse"
     }
    },
    "themes": [
@@ -606,15 +606,15 @@
    "mc": {
     "de_es": {
      "correct": "capa",
-     "near": "raíz",
-     "wrong": "hongo",
-     "wrong2": "abono"
+     "near": "surco",
+     "wrong": "montículo",
+     "wrong2": "hoyo"
     },
     "es_de": {
      "correct": "Schicht",
-     "near": "Kompost",
-     "wrong": "Wurzel",
-     "wrong2": "Dünger"
+     "near": "Furche",
+     "wrong": "Hügel",
+     "wrong2": "Loch"
     }
    },
    "themes": [
@@ -647,15 +647,15 @@
    "mc": {
     "de_es": {
      "correct": "compost",
-     "near": "veneno",
-     "wrong": "el barro",
-     "wrong2": "la arena"
+     "near": "abono químico",
+     "wrong": "arena",
+     "wrong2": "cal"
     },
     "es_de": {
      "correct": "Kompost",
-     "near": "Schicht",
-     "wrong": "Wurzel",
-     "wrong2": "Dünger"
+     "near": "Kunstdünger",
+     "wrong": "Sand",
+     "wrong2": "Kalk"
     }
    },
    "themes": [
@@ -689,9 +689,9 @@
     "de_es": null,
     "es_de": {
      "correct": "Ernterückstände",
-     "near": "die Feuchtigkeit",
-     "wrong": "zersetzt sich",
-     "wrong2": "der Lehm / Morast"
+     "near": "frisches Saatgut",
+     "wrong": "reife Ernte",
+     "wrong2": "Unkraut"
     }
    },
    "themes": [
@@ -724,15 +724,15 @@
    "mc": {
     "de_es": {
      "correct": "veneno",
-     "near": "hongo",
-     "wrong": "abono",
+     "near": "abono",
+     "wrong": "caldo",
      "wrong2": "compost"
     },
     "es_de": {
      "correct": "Gift",
-     "near": "Pilz",
-     "wrong": "Wurzel",
-     "wrong2": "Dünger"
+     "near": "Dünger",
+     "wrong": "Brühe",
+     "wrong2": "Kompost"
     }
    },
    "themes": [
@@ -766,9 +766,9 @@
     "de_es": null,
     "es_de": {
      "correct": "Steinmehl",
-     "near": "Regenwurm",
-     "wrong": "Wurmkiste",
-     "wrong2": "versorgen"
+     "near": "Kalkstaub",
+     "wrong": "Sägemehl",
+     "wrong2": "Asche"
     }
    },
    "themes": [
@@ -801,15 +801,15 @@
    "mc": {
     "de_es": {
      "correct": "alimentar",
-     "near": "se descompone",
-     "wrong": "se pudrió",
-     "wrong2": "lombriz de tierra"
+     "near": "castigar",
+     "wrong": "ignorar",
+     "wrong2": "encerrar"
     },
     "es_de": {
      "correct": "ernähren",
-     "near": "zersetzt sich",
-     "wrong": "ist verfault",
-     "wrong2": "versorgen"
+     "near": "schelten",
+     "wrong": "ignorieren",
+     "wrong2": "einsperren"
     }
    },
    "themes": [
@@ -843,9 +843,9 @@
     "de_es": null,
     "es_de": {
      "correct": "versorgen",
-     "near": "zersetzt sich",
-     "wrong": "ist verfault",
-     "wrong2": "ernähren"
+     "near": "entziehen ihr",
+     "wrong": "schaden ihr",
+     "wrong2": "übergehen sie"
     }
    },
    "themes": [
@@ -878,15 +878,15 @@
    "mc": {
     "de_es": {
      "correct": "la tierra",
-     "near": "la tiera",
-     "wrong": "lombriz de tierra",
-     "wrong2": "hongo"
+     "near": "la arena",
+     "wrong": "la arcilla",
+     "wrong2": "la grava"
     },
     "es_de": {
      "correct": "die Erde",
-     "near": "ernähren",
-     "wrong": "Regenwurm",
-     "wrong2": "Wurmkiste"
+     "near": "die Lehmschicht",
+     "wrong": "die Sandschicht",
+     "wrong2": "die Kompostlage"
     }
    },
    "themes": [
@@ -919,15 +919,15 @@
    "mc": {
     "de_es": {
      "correct": "el barro",
-     "near": "el baro",
-     "wrong": "lombriz de tierra",
-     "wrong2": "hongo"
+     "near": "el polvo",
+     "wrong": "el limo",
+     "wrong2": "el ripio"
     },
     "es_de": {
      "correct": "der Lehm / Morast",
-     "near": "Ernterückstände",
-     "wrong": "organisches Material",
-     "wrong2": "zersetzt sich"
+     "near": "der Sand / Staub",
+     "wrong": "der Staub / Dreck",
+     "wrong2": "der Kies / das Geröll"
     }
    },
    "themes": [
@@ -960,15 +960,15 @@
    "mc": {
     "de_es": {
      "correct": "la arena",
-     "near": "se pudrió",
-     "wrong": "compost",
-     "wrong2": "alimentar"
+     "near": "la grava",
+     "wrong": "la cal",
+     "wrong2": "la tierra"
     },
     "es_de": {
      "correct": "der Sand",
-     "near": "ernähren",
-     "wrong": "Regenwurm",
-     "wrong2": "Wurmkiste"
+     "near": "der Lehm",
+     "wrong": "der Zement",
+     "wrong2": "der Kies"
     }
    },
    "themes": [
@@ -1001,15 +1001,15 @@
    "mc": {
     "de_es": {
      "correct": "la piedra",
-     "near": "se pudrió",
-     "wrong": "alimentar",
-     "wrong2": "la tierra"
+     "near": "la roca",
+     "wrong": "la losa",
+     "wrong2": "la laja"
     },
     "es_de": {
      "correct": "der Stein",
-     "near": "Regenwurm",
-     "wrong": "Wurmkiste",
-     "wrong2": "Steinmehl"
+     "near": "der Ast",
+     "wrong": "der Ziegel",
+     "wrong2": "der Klotz"
     }
    },
    "themes": [
@@ -1043,14 +1043,14 @@
     "de_es": {
      "correct": "el polvo",
      "near": "el barro",
-     "wrong": "el surco",
-     "wrong2": "se pudrió"
+     "wrong": "el lodo",
+     "wrong2": "el tamo"
     },
     "es_de": {
      "correct": "der Staub",
-     "near": "Regenwurm",
-     "wrong": "Wurmkiste",
-     "wrong2": "Steinmehl"
+     "near": "der Schlamm",
+     "wrong": "der Laubhaufen",
+     "wrong2": "der Dreck"
     }
    },
    "themes": [
@@ -1083,15 +1083,15 @@
    "mc": {
     "de_es": {
      "correct": "la hojarasca",
-     "near": "lombriz de tierra",
-     "wrong": "hongo",
-     "wrong2": "raíz"
+     "near": "la broza",
+     "wrong": "la maleza",
+     "wrong2": "la paja"
     },
     "es_de": {
      "correct": "das Laub",
-     "near": "ernähren",
-     "wrong": "Regenwurm",
-     "wrong2": "Wurmkiste"
+     "near": "das Stroh",
+     "wrong": "das Unkraut",
+     "wrong2": "das Schnittgut"
     }
    },
    "themes": [
@@ -1124,15 +1124,15 @@
    "mc": {
     "de_es": {
      "correct": "el surco",
-     "near": "el barro",
-     "wrong": "el polvo",
-     "wrong2": "se pudrió"
+     "near": "el montículo",
+     "wrong": "el hoyo",
+     "wrong2": "el bordo"
     },
     "es_de": {
      "correct": "die Furche",
-     "near": "Monokultur",
-     "wrong": "Erdklumpen",
-     "wrong2": "Regenwurm"
+     "near": "die Häufelreihe",
+     "wrong": "die Grube",
+     "wrong2": "die Böschung"
     }
    },
    "themes": [
@@ -1165,15 +1165,15 @@
    "mc": {
     "de_es": {
      "correct": "la humedad",
-     "near": "se pudrió",
-     "wrong": "alimentar",
-     "wrong2": "la tierra"
+     "near": "la sequedad",
+     "wrong": "la sequía",
+     "wrong2": "la charca"
     },
     "es_de": {
      "correct": "die Feuchtigkeit",
-     "near": "Ernterückstände",
-     "wrong": "zersetzt sich",
-     "wrong2": "ist verfault"
+     "near": "die Trockenheit",
+     "wrong": "die Nässepfütze",
+     "wrong2": "die Staunässe"
     }
    },
    "themes": [

@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "tender la ropa",
-     "near": "el algodón",
-     "wrong": "la funda",
-     "wrong2": "la camisa"
+     "near": "recoger la ropa",
+     "wrong": "lavar la ropa",
+     "wrong2": "planchar la ropa"
     },
     "es_de": {
      "correct": "die Wäsche aufhängen",
-     "near": "die Baumwolle",
-     "wrong": "ein Fleck",
-     "wrong2": "die Waschmaschine"
+     "near": "die Wäsche abnehmen",
+     "wrong": "die Wäsche waschen",
+     "wrong2": "die Wäsche bügeln"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "se destiñó",
-     "near": "se deshilachó",
-     "wrong": "encogió",
-     "wrong2": "planchar"
+     "near": "se encogió",
+     "wrong": "se deshilachó",
+     "wrong2": "quedó como nuevo"
     },
     "es_de": {
      "correct": "ist ausgeblichen",
-     "near": "ist ausgefranst",
-     "wrong": "ist eingelaufen",
-     "wrong2": "bügeln"
+     "near": "ist eingelaufen",
+     "wrong": "ist ausgefranst",
+     "wrong2": "ist wie neu geblieben"
     }
    },
    "themes": [
@@ -113,14 +113,14 @@
     "de_es": {
      "correct": "se deshilachó",
      "near": "se destiñó",
-     "wrong": "encogió",
-     "wrong2": "planchar"
+     "wrong": "se encogió",
+     "wrong2": "se remendó"
     },
     "es_de": {
      "correct": "ist ausgefranst",
      "near": "ist ausgeblichen",
      "wrong": "ist eingelaufen",
-     "wrong2": "bügeln"
+     "wrong2": "ist geflickt worden"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "el algodón",
-     "near": "tender la ropa",
-     "wrong": "el botón",
-     "wrong2": "me queda flojo"
+     "near": "el lino",
+     "wrong": "el hilo",
+     "wrong2": "el poliéster"
     },
     "es_de": {
      "correct": "die Baumwolle",
-     "near": "die Wäsche aufhängen",
-     "wrong": "ein Fleck",
-     "wrong2": "die Waschmaschine"
+     "near": "die Leinwand",
+     "wrong": "die Wolle",
+     "wrong2": "die Kunstfaser"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "encogió",
-     "near": "se destiñó",
-     "wrong": "se deshilachó",
-     "wrong2": "planchar"
+     "near": "destiñó",
+     "wrong": "se estiró",
+     "wrong2": "quedó igual"
     },
     "es_de": {
      "correct": "ist eingelaufen",
-     "near": "ist ausgeblichen",
-     "wrong": "ist ausgefranst",
-     "wrong2": "bügeln"
+     "near": "hat abgefärbt",
+     "wrong": "ist ausgeweitet",
+     "wrong2": "ist gleich geblieben"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "la funda",
-     "near": "tender la ropa",
-     "wrong": "la camisa",
-     "wrong2": "una mancha"
+     "near": "la sábana",
+     "wrong": "la almohada",
+     "wrong2": "la colcha"
     },
     "es_de": {
      "correct": "der Bezug",
-     "near": "ein Fleck",
-     "wrong": "der Knopf",
-     "wrong2": "es ist mir zu weit"
+     "near": "der Überzug",
+     "wrong": "der Polsterstoff",
+     "wrong2": "der Leinenüberzug"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "la camisa",
-     "near": "tender la ropa",
-     "wrong": "la funda",
-     "wrong2": "una mancha"
+     "near": "la blusa",
+     "wrong": "la camiseta",
+     "wrong2": "la chaqueta"
     },
     "es_de": {
      "correct": "das Hemd",
-     "near": "ein Fleck",
-     "wrong": "es ist mir zu weit",
-     "wrong2": "das Kleid"
+     "near": "das Oberteil",
+     "wrong": "das Jackett",
+     "wrong2": "das T-Shirt"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "planchar",
-     "near": "se destiñó",
-     "wrong": "se deshilachó",
-     "wrong2": "encogió"
+     "near": "doblar",
+     "wrong": "colgar",
+     "wrong2": "lavar"
     },
     "es_de": {
      "correct": "bügeln",
-     "near": "ist ausgeblichen",
-     "wrong": "ist ausgefranst",
-     "wrong2": "ist eingelaufen"
+     "near": "falten",
+     "wrong": "aufhängen",
+     "wrong2": "waschen"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "una mancha",
-     "near": "tender la ropa",
-     "wrong": "la funda",
-     "wrong2": "la camisa"
+     "near": "una rotura",
+     "wrong": "una costura",
+     "wrong2": "una rajadura"
     },
     "es_de": {
      "correct": "ein Fleck",
-     "near": "die Wäsche aufhängen",
-     "wrong": "die Baumwolle",
-     "wrong2": "der Bezug"
+     "near": "ein Riss",
+     "wrong": "ein Saum",
+     "wrong2": "ein Loch"
     }
    },
    "themes": [
@@ -400,15 +400,15 @@
    "mc": {
     "de_es": {
      "correct": "la lavadora",
-     "near": "tender la ropa",
-     "wrong": "la funda",
-     "wrong2": "la camisa"
+     "near": "la secadora",
+     "wrong": "la pileta",
+     "wrong2": "la tina"
     },
     "es_de": {
      "correct": "die Waschmaschine",
-     "near": "die Wäsche aufhängen",
-     "wrong": "die Baumwolle",
-     "wrong2": "ein Fleck"
+     "near": "die Trockenmaschine",
+     "wrong": "die Wanne",
+     "wrong2": "die Spüle"
     }
    },
    "themes": [
@@ -441,15 +441,15 @@
    "mc": {
     "de_es": {
      "correct": "la costura",
-     "near": "tender la ropa",
-     "wrong": "la funda",
-     "wrong2": "la camisa"
+     "near": "la pretina",
+     "wrong": "la presilla",
+     "wrong2": "la basta"
     },
     "es_de": {
      "correct": "die Naht",
-     "near": "die Wäsche aufhängen",
-     "wrong": "die Baumwolle",
-     "wrong2": "ein Fleck"
+     "near": "die Saumlinie",
+     "wrong": "die Knopfleiste",
+     "wrong2": "die Bundkante"
     }
    },
    "themes": [
@@ -482,15 +482,15 @@
    "mc": {
     "de_es": {
      "correct": "el botón",
-     "near": "tender la ropa",
-     "wrong": "el algodón",
-     "wrong2": "me queda flojo"
+     "near": "el broche",
+     "wrong": "el ojal",
+     "wrong2": "el zíper"
     },
     "es_de": {
      "correct": "der Knopf",
-     "near": "der Bezug",
-     "wrong": "ein Fleck",
-     "wrong2": "es ist mir zu weit"
+     "near": "der Druckknopf",
+     "wrong": "der Haken",
+     "wrong2": "der Reißverschluss"
     }
    },
    "themes": [
@@ -523,15 +523,15 @@
    "mc": {
     "de_es": {
      "correct": "me queda flojo",
-     "near": "tender la ropa",
-     "wrong": "el algodón",
-     "wrong2": "la funda"
+     "near": "me queda justo",
+     "wrong": "me queda estrecho",
+     "wrong2": "me queda largo"
     },
     "es_de": {
      "correct": "es ist mir zu weit",
-     "near": "die Wäsche aufhängen",
-     "wrong": "die Baumwolle",
-     "wrong2": "der Bezug"
+     "near": "es sitzt mir genau",
+     "wrong": "es ist mir zu eng",
+     "wrong2": "es ist mir zu lang"
     }
    },
    "themes": [
@@ -564,15 +564,15 @@
    "mc": {
     "de_es": {
      "correct": "talla",
-     "near": "tala",
-     "wrong": "taya",
-     "wrong2": "tender la ropa"
+     "near": "el modelo",
+     "wrong": "el color",
+     "wrong2": "la tela"
     },
     "es_de": {
      "correct": "die Größe",
-     "near": "die Wäsche aufhängen",
-     "wrong": "die Baumwolle",
-     "wrong2": "ein Fleck"
+     "near": "die Weite",
+     "wrong": "die Farbe",
+     "wrong2": "die Stoffqualität"
     }
    },
    "themes": [
@@ -605,15 +605,15 @@
    "mc": {
     "de_es": {
      "correct": "El pantalón",
-     "near": "tender la ropa",
-     "wrong": "el algodón",
-     "wrong2": "el botón"
+     "near": "El short",
+     "wrong": "El overol",
+     "wrong2": "El calzón"
     },
     "es_de": {
      "correct": "die Hose",
-     "near": "die Wäsche aufhängen",
-     "wrong": "die Baumwolle",
-     "wrong2": "ein Fleck"
+     "near": "die Jeans",
+     "wrong": "die Shorts",
+     "wrong2": "die Latzhose"
     }
    },
    "themes": [
@@ -646,15 +646,15 @@
    "mc": {
     "de_es": {
      "correct": "La falda",
-     "near": "tender la ropa",
-     "wrong": "la funda",
-     "wrong2": "la camisa"
+     "near": "La pantaloneta",
+     "wrong": "La blusa",
+     "wrong2": "La saya"
     },
     "es_de": {
      "correct": "der Rock",
-     "near": "der Bezug",
-     "wrong": "ein Fleck",
-     "wrong2": "der Knopf"
+     "near": "der Hosenrock",
+     "wrong": "der Jupe",
+     "wrong2": "der Träger"
     }
    },
    "themes": [
@@ -687,15 +687,15 @@
    "mc": {
     "de_es": {
      "correct": "el vestido",
-     "near": "tender la ropa",
-     "wrong": "el algodón",
-     "wrong2": "el botón"
+     "near": "el traje",
+     "wrong": "el enterizo",
+     "wrong2": "el conjunto"
     },
     "es_de": {
      "correct": "das Kleid",
-     "near": "das Hemd",
-     "wrong": "ein Fleck",
-     "wrong2": "es ist mir zu weit"
+     "near": "das Kostüm",
+     "wrong": "das Ensemble",
+     "wrong2": "das Abendteil"
     }
    },
    "themes": [
@@ -728,15 +728,15 @@
    "mc": {
     "de_es": {
      "correct": "los zapatos",
-     "near": "tender la ropa",
-     "wrong": "me queda flojo",
-     "wrong2": "talla"
+     "near": "los botines",
+     "wrong": "los tenis",
+     "wrong2": "los zuecos"
     },
     "es_de": {
      "correct": "die Schuhe",
-     "near": "die Wäsche aufhängen",
-     "wrong": "die Baumwolle",
-     "wrong2": "ein Fleck"
+     "near": "die Stiefel",
+     "wrong": "die Sandalen",
+     "wrong2": "die Turnschuhe"
     }
    },
    "themes": [
@@ -769,15 +769,15 @@
    "mc": {
     "de_es": {
      "correct": "los calcetines",
-     "near": "tender la ropa",
-     "wrong": "me queda flojo",
-     "wrong2": "talla"
+     "near": "los soquetes",
+     "wrong": "los escarpines",
+     "wrong2": "los tobilleros"
     },
     "es_de": {
      "correct": "die Socken",
-     "near": "die Wäsche aufhängen",
-     "wrong": "die Baumwolle",
-     "wrong2": "ein Fleck"
+     "near": "die Strümpfe",
+     "wrong": "die Füßlinge",
+     "wrong2": "die Hausschuhe"
     }
    },
    "themes": [
@@ -810,15 +810,15 @@
    "mc": {
     "de_es": {
      "correct": "La blusa",
-     "near": "tender la ropa",
-     "wrong": "la funda",
-     "wrong2": "la camisa"
+     "near": "La camisa",
+     "wrong": "La chaqueta",
+     "wrong2": "La túnica"
     },
     "es_de": {
      "correct": "die Bluse",
-     "near": "die Wäsche aufhängen",
-     "wrong": "die Baumwolle",
-     "wrong2": "ein Fleck"
+     "near": "die Jacke",
+     "wrong": "die Tunika",
+     "wrong2": "die Strickjacke"
     }
    },
    "themes": [
@@ -851,15 +851,15 @@
    "mc": {
     "de_es": {
      "correct": "la manga",
-     "near": "tender la ropa",
-     "wrong": "la funda",
-     "wrong2": "la camisa"
+     "near": "la hombrera",
+     "wrong": "la trabilla",
+     "wrong2": "la sisa"
     },
     "es_de": {
      "correct": "der Ärmel",
-     "near": "der Bezug",
-     "wrong": "ein Fleck",
-     "wrong2": "der Knopf"
+     "near": "der Kragen",
+     "wrong": "der Bund",
+     "wrong2": "der Saum"
     }
    },
    "themes": [
@@ -892,15 +892,15 @@
    "mc": {
     "de_es": {
      "correct": "el bolsillo",
-     "near": "el bolsilo",
-     "wrong": "el bolsiyo",
-     "wrong2": "tender la ropa"
+     "near": "el forro",
+     "wrong": "el festón",
+     "wrong2": "el ojal"
     },
     "es_de": {
      "correct": "die Tasche",
-     "near": "die Wäsche aufhängen",
-     "wrong": "die Baumwolle",
-     "wrong2": "ein Fleck"
+     "near": "die Schlaufe",
+     "wrong": "die Naht",
+     "wrong2": "die Futterkante"
     }
    },
    "themes": [
@@ -936,15 +936,15 @@
    "mc": {
     "de_es": {
      "correct": "el zíper",
-     "near": "tender la ropa",
-     "wrong": "el algodón",
-     "wrong2": "el botón"
+     "near": "el botón",
+     "wrong": "el broche",
+     "wrong2": "el velcro"
     },
     "es_de": {
      "correct": "der Reißverschluss",
-     "near": "der Bezug",
-     "wrong": "ein Fleck",
-     "wrong2": "der Knopf"
+     "near": "der Knopf",
+     "wrong": "der Haken",
+     "wrong2": "der Klettverschluss"
     }
    },
    "themes": [
@@ -977,15 +977,15 @@
    "mc": {
     "de_es": {
      "correct": "el cinturón",
-     "near": "tender la ropa",
-     "wrong": "el algodón",
-     "wrong2": "el botón"
+     "near": "el tirante",
+     "wrong": "el cordón",
+     "wrong2": "el pretinón"
     },
     "es_de": {
      "correct": "der Gürtel",
-     "near": "der Bezug",
-     "wrong": "ein Fleck",
-     "wrong2": "der Knopf"
+     "near": "der Träger",
+     "wrong": "der Hosenträger",
+     "wrong2": "der Bindgurt"
     }
    },
    "themes": [
@@ -1018,15 +1018,15 @@
    "mc": {
     "de_es": {
      "correct": "la percha",
-     "near": "tender la ropa",
-     "wrong": "la funda",
-     "wrong2": "la camisa"
+     "near": "la colgadera",
+     "wrong": "la varilla",
+     "wrong2": "la clavija"
     },
     "es_de": {
      "correct": "der Kleiderbügel",
-     "near": "der Bezug",
-     "wrong": "ein Fleck",
-     "wrong2": "der Knopf"
+     "near": "der Haken",
+     "wrong": "der Ständer",
+     "wrong2": "der Aufhänger"
     }
    },
    "themes": [
@@ -1059,15 +1059,15 @@
    "mc": {
     "de_es": {
      "correct": "la gorra",
-     "near": "la gora",
-     "wrong": "tender la ropa",
-     "wrong2": "la funda"
+     "near": "la visera",
+     "wrong": "la boina",
+     "wrong2": "la montera"
     },
     "es_de": {
      "correct": "die Kappe",
-     "near": "die Wäsche aufhängen",
-     "wrong": "die Baumwolle",
-     "wrong2": "ein Fleck"
+     "near": "die Mütze",
+     "wrong": "die Schirmmütze",
+     "wrong2": "die Kopfbedeckung"
     }
    },
    "themes": [
@@ -1100,15 +1100,15 @@
    "mc": {
     "de_es": {
      "correct": "el detergente",
-     "near": "tender la ropa",
-     "wrong": "el algodón",
-     "wrong2": "el botón"
+     "near": "el suavizante",
+     "wrong": "el jabón",
+     "wrong2": "el blanqueador"
     },
     "es_de": {
      "correct": "das Waschmittel",
-     "near": "das Hemd",
-     "wrong": "ein Fleck",
-     "wrong2": "es ist mir zu weit"
+     "near": "das Weichmittel",
+     "wrong": "das Bleichmittel",
+     "wrong2": "das Seifenpulver"
     }
    },
    "themes": [
@@ -1141,15 +1141,15 @@
    "mc": {
     "de_es": {
      "correct": "Lave",
-     "near": "se destiñó",
-     "wrong": "se deshilachó",
-     "wrong2": "encogió"
+     "near": "Planche",
+     "wrong": "Tienda",
+     "wrong2": "Doble"
     },
     "es_de": {
      "correct": "waschen Sie",
-     "near": "ist ausgeblichen",
-     "wrong": "ist ausgefranst",
-     "wrong2": "ist eingelaufen"
+     "near": "bügeln Sie",
+     "wrong": "hängen Sie auf",
+     "wrong2": "falten Sie"
     }
    },
    "themes": [
