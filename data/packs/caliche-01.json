@@ -42,7 +42,10 @@
      "wrong": "Hunger",
      "wrong2": "Mann"
     }
-   }
+   },
+   "themes": [
+    "chisme"
+   ]
   },
   {
    "deck": "caliche",
@@ -82,7 +85,10 @@
      "wrong": "dreckig",
      "wrong2": "dreckig (sie)"
     }
-   }
+   },
+   "themes": [
+    "cheros"
+   ]
   },
   {
    "deck": "caliche",
@@ -122,7 +128,10 @@
      "wrong": "Hund",
      "wrong2": "Hunde"
     }
-   }
+   },
+   "themes": [
+    "infancia"
+   ]
   },
   {
    "deck": "caliche",
@@ -162,7 +171,10 @@
      "wrong": "Fahrrad",
      "wrong2": "Rad"
     }
-   }
+   },
+   "themes": [
+    "infancia"
+   ]
   },
   {
    "deck": "caliche",
@@ -242,10 +254,14 @@
      "wrong": "null",
      "wrong2": "Nullen"
     }
-   }
+   },
+   "themes": [
+    "cheros"
+   ]
   },
   {
    "deck": "caliche",
+   "origin": "onda = Welle, Schwingung. „Was für eine Welle?“ – also welche Stimmung gerade herrscht. Deutsch etwa: „Was geht?“",
    "term": "¿qué onda?",
    "meaning": "was geht? / wie läuft's?",
    "id": "c-que-onda",
@@ -282,7 +298,10 @@
      "wrong": "wie spät",
      "wrong2": "wie viel Uhr"
     }
-   }
+   },
+   "themes": [
+    "cheros"
+   ]
   },
   {
    "deck": "caliche",
@@ -322,7 +341,10 @@
      "wrong": "läuft gut",
      "wrong2": "wir sind gut dabei"
     }
-   }
+   },
+   "themes": [
+    "cheros"
+   ]
   },
   {
    "deck": "caliche",
@@ -363,7 +385,10 @@
      "wrong": "ins Meer",
      "wrong2": "vielleicht"
     }
-   }
+   },
+   "themes": [
+    "chisme"
+   ]
   },
   {
    "deck": "caliche",
@@ -403,7 +428,10 @@
      "wrong": "Hähnchenbrust",
      "wrong2": "Hähnchenbrüste"
     }
-   }
+   },
+   "themes": [
+    "chisme"
+   ]
   },
   {
    "deck": "caliche",
@@ -484,7 +512,11 @@
      "wrong": "Schwein",
      "wrong2": "Sau"
     }
-   }
+   },
+   "themes": [
+    "perros",
+    "animales"
+   ]
   },
   {
    "deck": "caliche",
@@ -564,7 +596,10 @@
      "wrong": "einverstanden (Spanien)",
      "wrong2": "Tal"
     }
-   }
+   },
+   "themes": [
+    "cheros"
+   ]
   },
   {
    "deck": "caliche",
@@ -605,7 +640,10 @@
      "wrong": "schicken Sie",
      "wrong2": "ich schickte"
     }
-   }
+   },
+   "themes": [
+    "preguntar"
+   ]
   },
   {
    "deck": "caliche",
@@ -726,7 +764,10 @@
      "wrong": "Schublade",
      "wrong2": "Schubladen"
     }
-   }
+   },
+   "themes": [
+    "cheros"
+   ]
   },
   {
    "deck": "caliche",
@@ -967,7 +1008,10 @@
      "wrong": "Alter (Costa Rica)",
      "wrong2": "Mai"
     }
-   }
+   },
+   "themes": [
+    "cheros"
+   ]
   },
   {
    "deck": "caliche",
@@ -1048,7 +1092,10 @@
      "wrong": "Badelatsche",
      "wrong2": "Badelatschen"
     }
-   }
+   },
+   "themes": [
+    "planes"
+   ]
   },
   {
    "deck": "caliche",
@@ -1088,7 +1135,10 @@
      "wrong": "ansengen",
      "wrong2": "angesengt"
     }
-   }
+   },
+   "themes": [
+    "planes"
+   ]
   },
   {
    "deck": "caliche",
@@ -1129,7 +1179,10 @@
      "wrong": "entschlossene",
      "wrong2": "gelöste"
     }
-   }
+   },
+   "themes": [
+    "fruta"
+   ]
   },
   {
    "deck": "caliche",
@@ -1170,7 +1223,10 @@
      "wrong": "Vorsicht",
      "wrong2": "gepflegt"
     }
-   }
+   },
+   "themes": [
+    "fruta"
+   ]
   },
   {
    "deck": "caliche",
@@ -1211,7 +1267,10 @@
      "wrong": "Eintopf",
      "wrong2": "verrückt"
     }
-   }
+   },
+   "themes": [
+    "fruta"
+   ]
   },
   {
    "deck": "caliche",
@@ -1252,7 +1311,10 @@
      "wrong": "Kutteln",
      "wrong2": "winzig"
     }
-   }
+   },
+   "themes": [
+    "fruta"
+   ]
   },
   {
    "deck": "caliche",
@@ -1293,7 +1355,10 @@
      "wrong": "Tamales",
      "wrong2": "kleine Tamales"
     }
-   }
+   },
+   "themes": [
+    "fruta"
+   ]
   },
   {
    "deck": "caliche",
@@ -1334,7 +1399,10 @@
      "wrong": "Reis",
      "wrong2": "Reissorten"
     }
-   }
+   },
+   "themes": [
+    "fruta"
+   ]
   },
   {
    "deck": "caliche",
@@ -1415,7 +1483,10 @@
      "wrong": "Erfüllung",
      "wrong2": "Kompliment"
     }
-   }
+   },
+   "themes": [
+    "fruta"
+   ]
   },
   {
    "deck": "caliche",
@@ -1456,7 +1527,10 @@
      "wrong": "Schimpanse",
      "wrong2": "Schimpansen"
     }
-   }
+   },
+   "themes": [
+    "animales"
+   ]
   },
   {
    "deck": "caliche",
@@ -1496,7 +1570,10 @@
      "wrong": "Geier",
      "wrong2": "Truthahngeier"
     }
-   }
+   },
+   "themes": [
+    "animales"
+   ]
   },
   {
    "deck": "caliche",
@@ -1536,7 +1613,10 @@
      "wrong": "Schweine",
      "wrong2": "Säue"
     }
-   }
+   },
+   "themes": [
+    "animales"
+   ]
   },
   {
    "deck": "caliche",
@@ -1576,7 +1656,10 @@
      "wrong": "Bälle",
      "wrong2": "Bällchen"
     }
-   }
+   },
+   "themes": [
+    "infancia"
+   ]
   },
   {
    "deck": "caliche",
@@ -1696,7 +1779,10 @@
      "wrong": "aus Lust",
      "wrong2": "mit Lust"
     }
-   }
+   },
+   "themes": [
+    "preise"
+   ]
   },
   {
    "deck": "caliche",
@@ -1976,7 +2062,10 @@
      "wrong": "Junge",
      "wrong2": "Mädchen"
     }
-   }
+   },
+   "themes": [
+    "infancia"
+   ]
   },
   {
    "deck": "caliche",
@@ -2056,7 +2145,10 @@
      "wrong": "habe mich verbrannt",
      "wrong2": "hat mich verbrannt"
     }
-   }
+   },
+   "themes": [
+    "salud"
+   ]
   },
   {
    "deck": "caliche",
@@ -2136,7 +2228,10 @@
      "wrong": "Mensch",
      "wrong2": "Männer"
     }
-   }
+   },
+   "themes": [
+    "cheros"
+   ]
   },
   {
    "deck": "caliche",
@@ -2177,10 +2272,14 @@
      "wrong": "jawohl, mein Herr",
      "wrong2": "jawohl, meine Dame"
     }
-   }
+   },
+   "themes": [
+    "cheros"
+   ]
   },
   {
    "deck": "caliche",
+   "origin": "cabal heißt ursprünglich „vollständig, genau im richtigen Maß“. Als Ausruf: „genau so!“",
    "term": "¡cabal!",
    "meaning": "genau!",
    "id": "c-cabal",
@@ -2217,7 +2316,10 @@
      "wrong": "Kanal",
      "wrong2": "Kanäle"
     }
-   }
+   },
+   "themes": [
+    "cheros"
+   ]
   },
   {
    "deck": "caliche",
@@ -2257,10 +2359,14 @@
      "wrong": "sehen Sie sich an",
      "wrong2": "sieh dich an"
     }
-   }
+   },
+   "themes": [
+    "preguntar"
+   ]
   },
   {
    "deck": "caliche",
+   "origin": "Wörtlich „zuerst Gott“: erst kommt, was Gott will, dann mein Plan. Gleiche Idee wie das deutsche „so Gott will“.",
    "term": "primero Dios",
    "meaning": "so Gott will",
    "id": "c-primero-dios",
@@ -2297,7 +2403,10 @@
      "wrong": "um Gottes willen",
      "wrong2": "für Gott"
     }
-   }
+   },
+   "themes": [
+    "deseos"
+   ]
   },
   {
    "deck": "caliche",
@@ -2337,7 +2446,10 @@
      "wrong": "mit vielen Leuten",
      "wrong2": "mit viel Leute"
     }
-   }
+   },
+   "themes": [
+    "deseos"
+   ]
   },
   {
    "deck": "caliche",
@@ -2377,7 +2489,10 @@
      "wrong": "sofort",
      "wrong2": "sofort (falsch)"
     }
-   }
+   },
+   "themes": [
+    "bus"
+   ]
   },
   {
    "deck": "caliche",
@@ -2457,7 +2572,10 @@
      "wrong": "wie nackt",
      "wrong2": "wie nackt (sie)"
     }
-   }
+   },
+   "themes": [
+    "jardin"
+   ]
   },
   {
    "deck": "caliche",
@@ -2498,10 +2616,14 @@
      "wrong": "Tüten",
      "wrong2": "Tütchen"
     }
-   }
+   },
+   "themes": [
+    "chisme"
+   ]
   },
   {
    "deck": "caliche",
+   "origin": "jalar = ziehen, jalón = Ruck, Zug. „Einen Zug geben“ – jemanden ein Stück mitziehen, also mitnehmen.",
    "term": "dar jalón",
    "meaning": "mitnehmen (im Auto)",
    "id": "c-dar-jalon",
@@ -2538,10 +2660,14 @@
      "wrong": "einen Ruck geben",
      "wrong2": "Seife geben"
     }
-   }
+   },
+   "themes": [
+    "bus"
+   ]
   },
   {
    "deck": "caliche",
+   "origin": "Wörtlich „sich die Batterien einlegen“ – wie ein Spielzeug, das mit frischen Batterien wieder losflitzt.",
    "term": "ponerse las pilas",
    "meaning": "sich ranhalten",
    "id": "c-ponerse-las-pilas",
@@ -2578,7 +2704,10 @@
      "wrong": "zieh das Hemd an",
      "wrong2": "zieh die Hemden an"
     }
-   }
+   },
+   "themes": [
+    "planes"
+   ]
   },
   {
    "deck": "caliche",
@@ -2662,6 +2791,7 @@
   },
   {
    "deck": "caliche",
+   "origin": "paja = Stroh, Spreu. „Stroh reden“ = leeres Zeug ohne Korn. Gegenstück: ir al grano („zum Korn gehen“ = zur Sache kommen).",
    "term": "hablar paja",
    "meaning": "Quatsch erzählen, lügen",
    "id": "c-hablar-paja",
@@ -2698,7 +2828,10 @@
      "wrong": "Rosine",
      "wrong2": "Rosinen"
     }
-   }
+   },
+   "themes": [
+    "chisme"
+   ]
   },
   {
    "deck": "caliche",
@@ -2738,7 +2871,10 @@
      "wrong": "aus voller Lunge",
      "wrong2": "aus vollen Lungen"
     }
-   }
+   },
+   "themes": [
+    "planes"
+   ]
   },
   {
    "deck": "caliche",
@@ -2779,7 +2915,10 @@
      "wrong": "Kumpeline",
      "wrong2": "Kumpelinen"
     }
-   }
+   },
+   "themes": [
+    "cheros"
+   ]
   },
   {
    "deck": "caliche",
@@ -2824,6 +2963,7 @@
   },
   {
    "deck": "caliche",
+   "origin": "Wörtlich „es ist mir (nichts) wert“. Kurzform von derben Varianten wie „me vale madre“ – deshalb nicht vor Kundschaft.",
    "term": "me vale",
    "meaning": "ist mir egal (derb)",
    "id": "c-me-vale",
@@ -2861,7 +3001,10 @@
      "wrong": "fällt mir",
      "wrong2": "fallen mir"
     }
-   }
+   },
+   "themes": [
+    "chisme"
+   ]
   },
   {
    "deck": "caliche",
@@ -2901,7 +3044,10 @@
      "wrong": "ist mir peinlich",
      "wrong2": "macht mir Kummer"
     }
-   }
+   },
+   "themes": [
+    "chisme"
+   ]
   },
   {
    "deck": "caliche",
@@ -2941,7 +3087,10 @@
      "wrong": "gleich",
      "wrong2": "fast"
     }
-   }
+   },
+   "themes": [
+    "perros"
+   ]
   },
   {
    "deck": "caliche",
@@ -2981,7 +3130,10 @@
      "wrong": "hilft",
      "wrong2": "hilft mit den Händen"
     }
-   }
+   },
+   "themes": [
+    "chisme"
+   ]
   },
   {
    "deck": "caliche",
@@ -3141,7 +3293,10 @@
      "wrong": "Scharade",
      "wrong2": "Scharaden"
     }
-   }
+   },
+   "themes": [
+    "cheros"
+   ]
   },
   {
    "deck": "caliche",
@@ -3181,7 +3336,10 @@
      "wrong": "geh",
      "wrong2": "du siehst"
     }
-   }
+   },
+   "themes": [
+    "cheros"
+   ]
   },
   {
    "deck": "caliche",
@@ -3221,7 +3379,10 @@
      "wrong": "wie war der Tagesbeginn",
      "wrong2": "wie waren die Tagesanfänge"
     }
-   }
+   },
+   "themes": [
+    "deseos"
+   ]
   },
   {
    "deck": "caliche",
@@ -3261,7 +3422,10 @@
      "wrong": "schimpfen Sie mich",
      "wrong2": "schimpf mich"
     }
-   }
+   },
+   "themes": [
+    "preise"
+   ]
   },
   {
    "deck": "caliche",
@@ -3306,6 +3470,7 @@
   },
   {
    "deck": "caliche",
+   "origin": "Wörtlich „die Hand hinwerfen / hinstrecken“ – mit anfassen. Deutsch: „jemandem unter die Arme greifen“.",
    "term": "echar la mano",
    "meaning": "helfen, mit anpacken",
    "id": "c-echar-la-mano",
@@ -3463,7 +3628,10 @@
      "wrong": "spazieren gehen",
      "wrong2": "Spaziergang"
     }
-   }
+   },
+   "themes": [
+    "cheros"
+   ]
   },
   {
    "deck": "caliche",
@@ -3503,7 +3671,10 @@
      "wrong": "wer",
      "wrong2": "wer (mehrere)"
     }
-   }
+   },
+   "themes": [
+    "cheros"
+   ]
   },
   {
    "deck": "caliche",
@@ -3543,7 +3714,10 @@
      "wrong": "seien Sie nicht dumm",
      "wrong2": "seien Sie nicht dumm (sie)"
     }
-   }
+   },
+   "themes": [
+    "preguntar"
+   ]
   },
   {
    "deck": "caliche",
@@ -3583,10 +3757,14 @@
      "wrong": "in Ordnung (Sachen)",
      "wrong2": "pünktlich"
     }
-   }
+   },
+   "themes": [
+    "preise"
+   ]
   },
   {
    "deck": "caliche",
+   "origin": "Wörtlich „Gott möge es Ihnen bezahlen“ – ich kann es nicht vergelten, also soll Gott es tun. Genau das deutsche „Vergelt’s Gott“.",
    "term": "¡Dios se lo pague!",
    "meaning": "vergelt's Gott!",
    "id": "c-dios-se-lo-pague",
@@ -3623,10 +3801,14 @@
      "wrong": "Gott segne ihn",
      "wrong2": "Gott segne sie"
     }
-   }
+   },
+   "themes": [
+    "deseos"
+   ]
   },
   {
    "deck": "caliche",
+   "origin": "andar = herumgehen. „Mit Geld herumgehen“ = Geld dabeihaben. So auch: ¿Andas carro? = Bist du mit dem Auto da?",
    "term": "no andar pisto",
    "meaning": "kein Geld dabeihaben",
    "id": "c-no-andar-pisto",
@@ -3663,7 +3845,10 @@
      "wrong": "Ich habe es nicht eilig",
      "wrong2": "Ich bin nicht in Eile"
     }
-   }
+   },
+   "themes": [
+    "preise"
+   ]
   },
   {
    "deck": "caliche",
@@ -3743,7 +3928,10 @@
      "wrong": "Wachs",
      "wrong2": "Wachse"
     }
-   }
+   },
+   "themes": [
+    "cheros"
+   ]
   },
   {
    "deck": "caliche",
@@ -3784,7 +3972,10 @@
      "wrong": "Wachsfigürchen",
      "wrong2": "Wachsfigürchen (Pl.)"
     }
-   }
+   },
+   "themes": [
+    "cheros"
+   ]
   }
  ]
 }

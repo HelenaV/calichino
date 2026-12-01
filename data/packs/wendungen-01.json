@@ -6,6 +6,7 @@
  "cards": [
   {
    "deck": "wendungen",
+   "origin": "Wörtlich „gut fallen“ – jemand „landet“ gut bei dir. Wie das deutsche „bei jemandem gut ankommen“. Darum auch mit Dativ wie gustar: me cae bien.",
    "term": "caer bien",
    "meaning": "sympathisch sein (jemandem gefallen)",
    "id": "e-caer-bien",
@@ -39,7 +40,10 @@
      "wrong": "stand mir gut",
      "wrong2": "stand mir schlecht"
     }
-   }
+   },
+   "themes": [
+    "chisme"
+   ]
   },
   {
    "deck": "wendungen",
@@ -76,7 +80,10 @@
      "wrong": "ich wurde wütend",
      "wrong2": "ich wurde rasend"
     }
-   }
+   },
+   "themes": [
+    "chisme"
+   ]
   },
   {
    "deck": "wendungen",
@@ -117,6 +124,7 @@
   },
   {
    "deck": "wendungen",
+   "origin": "Wörtlich „ich ging, um zu …“: die Vergangenheit von voy a + Infinitiv. Ich war schon unterwegs zu der Handlung – dann kam etwas dazwischen.",
    "term": "iba a + Infinitiv",
    "meaning": "ich wollte gerade",
    "id": "e-iba-a-infinitiv",
@@ -150,10 +158,14 @@
      "wrong": "ich ging als",
      "wrong2": "ich gehe als"
     }
-   }
+   },
+   "themes": [
+    "planes"
+   ]
   },
   {
    "deck": "wendungen",
+   "origin": "Wörtlich „sag es mir nicht!“ – so unglaublich, dass man es kaum hören will. Deutsch: „Sag bloß!“",
    "term": "¡no me digas!",
    "meaning": "echt jetzt? / was du nicht sagst!",
    "id": "e-no-me-digas",
@@ -187,10 +199,14 @@
      "wrong": "Verlass mich nicht!",
      "wrong2": "Du verlässt mich nicht!"
     }
-   }
+   },
+   "themes": [
+    "chisme"
+   ]
   },
   {
    "deck": "wendungen",
+   "origin": "Wörtlich „sich zum Verrückten machen“ – so tun, als hätte man nichts mitbekommen. Wie hacerse el maje.",
    "term": "hacerse el loco",
    "meaning": "so tun, als ob man nichts merkt",
    "id": "e-hacerse-el-loco",
@@ -224,10 +240,14 @@
      "wrong": "spielte den Starken",
      "wrong2": "wurde stark"
     }
-   }
+   },
+   "themes": [
+    "chisme"
+   ]
   },
   {
    "deck": "wendungen",
+   "origin": "volver = zurückkehren: „zur Handlung zurückkehren“ → etwas wieder tun.",
    "term": "volver a + Infinitiv",
    "meaning": "etwas wieder tun",
    "id": "e-volver-a-infinitiv",
@@ -265,6 +285,7 @@
   },
   {
    "deck": "wendungen",
+   "origin": "Wörtlich „die Schuld (auf jemanden) werfen“ – wie das deutsche „jemandem die Schuld zuschieben“.",
    "term": "echar la culpa",
    "meaning": "die Schuld geben",
    "id": "e-echar-la-culpa",
@@ -298,7 +319,10 @@
      "wrong": "gab mir die Hand",
      "wrong2": "gab mir die Hände"
     }
-   }
+   },
+   "themes": [
+    "chisme"
+   ]
   },
   {
    "deck": "wendungen",
@@ -335,10 +359,14 @@
      "wrong": "ich bin auf Reisen",
      "wrong2": "ich mache Reisen"
     }
-   }
+   },
+   "themes": [
+    "bus"
+   ]
   },
   {
    "deck": "wendungen",
+   "origin": "Wörtlich „in denselben (Umständen) sein“ – genauso weit wie vorher.",
    "term": "estar en las mismas",
    "meaning": "genauso weit sein wie vorher",
    "id": "e-estar-en-las-mismas",
@@ -376,6 +404,7 @@
   },
   {
    "deck": "wendungen",
+   "origin": "pena = Leid, Kummer – und in Mittelamerika auch Scham. Darum heißt ¡qué pena! je nach Situation „wie schade“ oder „wie peinlich“.",
    "term": "¡qué pena!",
    "meaning": "wie schade! / wie peinlich!",
    "id": "e-que-pena",
@@ -409,10 +438,14 @@
      "wrong": "Was für eine Birne!",
      "wrong2": "Was für Birnen!"
     }
-   }
+   },
+   "themes": [
+    "deseos"
+   ]
   },
   {
    "deck": "wendungen",
+   "origin": "Von lateinisch repente = „plötzlich“. Steckt auch im Wort repentino (plötzlich, unerwartet).",
    "term": "de repente",
    "meaning": "plötzlich",
    "id": "e-de-repente",
@@ -446,7 +479,10 @@
      "wrong": "allmählich",
      "wrong2": "nach und nach"
     }
-   }
+   },
+   "themes": [
+    "ayer"
+   ]
   },
   {
    "deck": "wendungen",
@@ -483,7 +519,10 @@
      "wrong": "ich brauche ihn nicht",
      "wrong2": "mir fehlt nichts"
     }
-   }
+   },
+   "themes": [
+    "perros"
+   ]
   },
   {
    "deck": "wendungen",
@@ -524,6 +563,7 @@
   },
   {
    "deck": "wendungen",
+   "origin": "Wörtlich „gleich ergeben“: egal, wie es ausgeht, es ergibt dasselbe.",
    "term": "dar igual",
    "meaning": "egal sein",
    "id": "e-dar-igual",
@@ -561,6 +601,7 @@
   },
   {
    "deck": "wendungen",
+   "origin": "acuerdo / acordar geht auf lateinisch cor („Herz“) zurück: „zu einem Herzen kommen“ – sich einig werden. Verwandt mit cordial (herzlich).",
    "term": "ponerse de acuerdo",
    "meaning": "sich einigen",
    "id": "e-ponerse-de-acuerdo",
@@ -594,10 +635,14 @@
      "wrong": "wir standen auf",
      "wrong2": "wir gingen zu Fuß"
     }
-   }
+   },
+   "themes": [
+    "cheros"
+   ]
   },
   {
    "deck": "wendungen",
+   "origin": "Wörtlich „am Punkt sein, zu …“ – genau an dem Punkt, an dem es gleich passiert. Deutsch: „auf dem Sprung sein“.",
    "term": "estar a punto de",
    "meaning": "kurz davor sein",
    "id": "e-estar-a-punto-de",
@@ -631,10 +676,14 @@
      "wrong": "ich war auf den Punkt",
      "wrong2": "ich war pünktlich"
     }
-   }
+   },
+   "themes": [
+    "planes"
+   ]
   },
   {
    "deck": "wendungen",
+   "origin": "Wörtlich „etwas zu sehen haben mit“ – eine sichtbare Verbindung haben.",
    "term": "tener que ver con",
    "meaning": "zu tun haben mit",
    "id": "e-tener-que-ver-con",
@@ -672,6 +721,7 @@
   },
   {
    "deck": "wendungen",
+   "origin": "llevar = tragen: „sich gut (miteinander) tragen“ – miteinander auskommen.",
    "term": "llevarse bien",
    "meaning": "sich gut verstehen",
    "id": "e-llevarse-bien",
@@ -705,10 +755,14 @@
      "wrong": "wir lassen uns gut",
      "wrong2": "wir hinterlassen Güter"
     }
-   }
+   },
+   "themes": [
+    "chisme"
+   ]
   },
   {
    "deck": "wendungen",
+   "origin": "Wörtlich „aufs Beste (hin)“. Ursprünglich meinte man etwa „wenn es gut läuft, im günstigsten Fall“ – mit der Zeit ist die Bedeutung zu „womöglich, vielleicht“ verblasst. Weil man sich die Möglichkeit wie eine Tatsache vorstellt, folgt der Indikativ: a lo mejor llueve. „Im besten Fall“ heißt heute en el mejor de los casos.",
    "term": "a lo mejor",
    "meaning": "vielleicht",
    "id": "e-a-lo-mejor",
@@ -742,10 +796,14 @@
      "wrong": "zum Geringsten",
      "wrong2": "zumindest"
     }
-   }
+   },
+   "themes": [
+    "planes"
+   ]
   },
   {
    "deck": "wendungen",
+   "origin": "por si = „für den Fall, dass“; acaso = „Zufall“ (a + caso, „auf den Fall“). Wörtlich also „für, falls es zufällig …“ → „für alle Fälle“.",
    "term": "por si acaso",
    "meaning": "für alle Fälle",
    "id": "e-por-si-acaso",
@@ -779,10 +837,14 @@
      "wrong": "zufällig",
      "wrong2": "durch Zufälle"
     }
-   }
+   },
+   "themes": [
+    "planes"
+   ]
   },
   {
    "deck": "wendungen",
+   "origin": "Wörtlich „die Mühe wert sein“: pena heißt hier Mühe, Leid. Genau wie im Deutschen „das ist die Mühe wert“.",
    "term": "valer la pena",
    "meaning": "sich lohnen",
    "id": "e-valer-la-pena",
@@ -820,6 +882,7 @@
   },
   {
    "deck": "wendungen",
+   "origin": "falta = das Fehlen, der Mangel. „Einen Mangel machen“ → es fehlt, also ist es nötig: hace falta azúcar = es fehlt Zucker, wir brauchen Zucker.",
    "term": "hacer falta",
    "meaning": "nötig sein, fehlen",
    "id": "e-hacer-falta",
@@ -857,6 +920,7 @@
   },
   {
    "deck": "wendungen",
+   "origin": "Wörtlich „mit etwas bleiben“ – du bleibst mit der Sache zurück, behältst sie also.",
    "term": "quedarse con",
    "meaning": "behalten, nehmen",
    "id": "e-quedarse-con",
@@ -894,6 +958,7 @@
   },
   {
    "deck": "wendungen",
+   "origin": "harto = satt (von hartarse = sich satt essen). „Satt von etwas sein“ – genau wie „etwas satthaben“.",
    "term": "estar harto de",
    "meaning": "die Nase voll haben",
    "id": "e-estar-harto-de",
@@ -927,10 +992,14 @@
      "wrong": "ich bin gemacht aus",
      "wrong2": "ich bin gewöhnt an"
     }
-   }
+   },
+   "themes": [
+    "chisme"
+   ]
   },
   {
    "deck": "wendungen",
+   "origin": "Wörtlich „als weniger / fehlend verbuchen“: man stellt fest, dass etwas fehlt – und vermisst es.",
    "term": "echar de menos",
    "meaning": "vermissen",
    "id": "e-echar-de-menos",
@@ -964,7 +1033,10 @@
      "wrong": "ich habe zu viel hineingetan",
      "wrong2": "ich werfe mehr"
     }
-   }
+   },
+   "themes": [
+    "infancia"
+   ]
   },
   {
    "deck": "wendungen",
@@ -1001,10 +1073,14 @@
      "wrong": "Wie geht's, ja",
      "wrong2": "Was passiert, wenn"
     }
-   }
+   },
+   "themes": [
+    "cheros"
+   ]
   },
   {
    "deck": "wendungen",
+   "origin": "vuelta = Runde, Drehung. „Eine Runde geben“ – also eine Runde drehen, wie im Deutschen.",
    "term": "dar una vuelta",
    "meaning": "eine Runde drehen, spazieren gehen",
    "id": "e-dar-una-vuelta",
@@ -1038,10 +1114,14 @@
      "wrong": "umdrehen",
      "wrong2": "im Kreis drehen"
     }
-   }
+   },
+   "themes": [
+    "cheros"
+   ]
   },
   {
    "deck": "wendungen",
+   "origin": "grano = Korn. „Direkt zum Korn gehen“ und die Spreu weglassen. Das Gegenstück ist das salvadorianische hablar paja („Stroh reden“).",
    "term": "ir al grano",
    "meaning": "zur Sache kommen",
    "id": "e-ir-al-grano",
@@ -1079,6 +1159,7 @@
   },
   {
    "deck": "wendungen",
+   "origin": "Wörtlich „ein Auge aus dem Gesicht kosten“ – so teuer, als müsste man mit einem Körperteil bezahlen. Vergleiche „das kostet mich den letzten Nerv“.",
    "term": "costar un ojo de la cara",
    "meaning": "ein Vermögen kosten",
    "id": "e-costar-un-ojo-de-la-cara",
@@ -1112,10 +1193,14 @@
      "wrong": "kostet ein Haar vom Gesicht",
      "wrong2": "kostet ein Haar vom Bett"
     }
-   }
+   },
+   "themes": [
+    "preise"
+   ]
   },
   {
    "deck": "wendungen",
+   "origin": "quicio ist die Stelle an der Tür, in der sich die Angel dreht. Eine Tür „aus dem quicio holen“ = sie aus den Angeln heben. Genau wie im Deutschen „jemanden aus den Angeln heben“ → aus dem Gleichgewicht bringen.",
    "term": "sacar de quicio",
    "meaning": "auf die Palme bringen",
    "id": "e-sacar-de-quicio",
@@ -1149,10 +1234,14 @@
      "wrong": "er holt mich aus dem Haus",
      "wrong2": "er holt mich aus Sachen"
     }
-   }
+   },
+   "themes": [
+    "chisme"
+   ]
   },
   {
    "deck": "wendungen",
+   "origin": "Wörtlich „die Pfote/das Bein hineinstecken“ – Bild: mit dem Fuß genau dort hineintreten, wo man nicht hin sollte. Deutsch: ins Fettnäpfchen treten.",
    "term": "meter la pata",
    "meaning": "ins Fettnäpfchen treten",
    "id": "e-meter-la-pata",
@@ -1186,10 +1275,14 @@
      "wrong": "ich habe mich eingemischt",
      "wrong2": "ich habe die Hände reingesteckt"
     }
-   }
+   },
+   "themes": [
+    "chisme"
+   ]
   },
   {
    "deck": "wendungen",
+   "origin": "Wörtlich „jemandem das Haar nehmen“. Woher das Bild genau kommt, ist nicht sicher – merk es dir wie das deutsche „jemanden auf den Arm nehmen“.",
    "term": "tomar el pelo",
    "meaning": "auf den Arm nehmen",
    "id": "e-tomar-el-pelo",
@@ -1223,10 +1316,14 @@
      "wrong": "du ziehst mich an den Haaren",
      "wrong2": "du wirfst mir die Brust"
     }
-   }
+   },
+   "themes": [
+    "chisme"
+   ]
   },
   {
    "deck": "wendungen",
+   "origin": "cántaro = großer Wasserkrug. Es regnet „krugweise“, als würde jemand Krüge vom Himmel ausschütten. Deutsch: es gießt wie aus Kübeln.",
    "term": "llover a cántaros",
    "meaning": "in Strömen regnen",
    "id": "e-llover-a-cantaros",
@@ -1260,7 +1357,10 @@
      "wrong": "es regnet ab und zu",
      "wrong2": "es regnet Katzen"
     }
-   }
+   },
+   "themes": [
+    "lluvia"
+   ]
   },
   {
    "deck": "wendungen",
@@ -1297,10 +1397,14 @@
      "wrong": "ich habe Dienst",
      "wrong2": "ich habe Schichten"
     }
-   }
+   },
+   "themes": [
+    "cheros"
+   ]
   },
   {
    "deck": "wendungen",
+   "origin": "Wörtlich „nicht einmal reden“ – darüber wird gar nicht erst gesprochen. Deutsch: „kommt nicht in Frage“.",
    "term": "¡ni hablar!",
    "meaning": "kommt nicht in Frage!",
    "id": "e-ni-hablar",
@@ -1375,6 +1479,7 @@
   },
   {
    "deck": "wendungen",
+   "origin": "Wörtlich „Vernunft haben“ – die Vernunft ist auf deiner Seite.",
    "term": "tener razón",
    "meaning": "recht haben",
    "id": "e-tener-razon",
@@ -1412,6 +1517,7 @@
   },
   {
    "deck": "wendungen",
+   "origin": "Wörtlich „es macht zwei Jahre“: hace dos años = die Zeit hat zwei Jahre „gemacht“, seit es passiert ist → vor zwei Jahren.",
    "term": "hace + Zeit",
    "meaning": "vor (zeitlich)",
    "id": "e-hace-zeit",
@@ -1486,6 +1592,7 @@
   },
   {
    "deck": "wendungen",
+   "origin": "Wörtlich „durch das Ende / am Ende“ – endlich.",
    "term": "por fin",
    "meaning": "endlich",
    "id": "e-por-fin",

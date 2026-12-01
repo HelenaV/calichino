@@ -1,0 +1,455 @@
+{
+ "pack": "themen-deseos",
+ "deck": "themen",
+ "title": "Thema: Gute Wünsche & Höflichkeit",
+ "source": "calichino-v1.3",
+ "cards": [
+  {
+   "deck": "themen",
+   "origin": "Wörtlich „dass es Ihnen gut gehe“ – ir (gehen) wie im deutschen „Wie geht’s?“ und „Mach’s gut!“.",
+   "term": "¡que le vaya bien!",
+   "meaning": "Alles Gute! (beim Abschied)",
+   "id": "t-que-le-vaya-bien",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "Gracias por la compra, [[¡que le vaya bien!]]",
+    "de": "Danke für den Einkauf, [[alles Gute!]]"
+   },
+   "alts": [
+    {
+     "es": "Bueno, me voy. – [[¡Que te vaya bien!]]",
+     "de": "Also, ich gehe. – [[Mach's gut!]]"
+    },
+    {
+     "es": "[[¡Que les vaya bien]] en el viaje!",
+     "de": "[[Gute Reise]] euch!"
+    }
+   ],
+   "note": "que + Subjuntivo = Wunsch. ¡Que le vaya bien! (usted) / ¡Que te vaya bien! (tú) / ¡Que les vaya bien! (ustedes). Vaya = Subjuntivo von ir. Typische Antwort: „Igualmente“ oder „Amén, gracias“.",
+   "mc": {
+    "de_es": {
+     "correct": "¡Que le vaya bien!",
+     "near": "¡Que le va bien!",
+     "wrong": "¡Que le fue bien!",
+     "wrong2": "¡Que le iba bien!"
+    },
+    "es_de": {
+     "correct": "Alles Gute!",
+     "near": "Dass es ihm gut geht!",
+     "wrong": "Dass es ihm gut ging!",
+     "wrong2": "Dass es ihm immer gut ging!"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¡que se mejore!",
+   "meaning": "Gute Besserung!",
+   "id": "t-que-se-mejore",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "Supe que estuvo enferma, [[¡que se mejore!]]",
+    "de": "Ich habe gehört, dass Sie krank waren, [[gute Besserung!]]"
+   },
+   "alts": [
+    {
+     "es": "Dile a tu mamá [[que se mejore]] pronto.",
+     "de": "Sag deiner Mama [[gute Besserung]]."
+    },
+    {
+     "es": "[[¡Que te mejores]], cuídate mucho!",
+     "de": "[[Gute Besserung]], pass gut auf dich auf!"
+    }
+   ],
+   "note": "mejorarse = gesund werden. ¡Que se mejore! (usted) / ¡Que te mejores! (tú). Wieder: que + Subjuntivo für Wünsche.",
+   "mc": {
+    "de_es": {
+     "correct": "¡Que se mejore!",
+     "near": "¡Que se mejora!",
+     "wrong": "¡Que se mejoró!",
+     "wrong2": "¡Que se mejoraba!"
+    },
+    "es_de": {
+     "correct": "Gute Besserung!",
+     "near": "Dass es ihm besser geht!",
+     "wrong": "Er ist gesund geworden!",
+     "wrong2": "Es ging ihm immer besser!"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¡que lo disfrute!",
+   "meaning": "Lassen Sie es sich schmecken! / Viel Spaß!",
+   "id": "t-que-lo-disfrute",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "Aquí tiene su pan dulce, [[¡que lo disfrute!]]",
+    "de": "Hier ist Ihr süßes Brot, [[lassen Sie es sich schmecken!]]"
+   },
+   "alts": [
+    {
+     "es": "[[¡Que disfruten]] la fiesta!",
+     "de": "[[Viel Spaß]] auf der Feier!"
+    },
+    {
+     "es": "Te quedó lindo el pastel, [[¡que lo disfrutes!]]",
+     "de": "Der Kuchen ist dir schön gelungen, [[lass es dir schmecken!]]"
+    }
+   ],
+   "note": "disfrutar = genießen. ¡Que lo disfrute! passt perfekt für deinen Stand beim Übergeben der Ware. Statt „buen provecho“ (beim Essen am Tisch).",
+   "mc": {
+    "de_es": {
+     "correct": "¡Que lo disfrute!",
+     "near": "¡Que lo disfruta!",
+     "wrong": "¡Que lo disfrutó!",
+     "wrong2": "¡Que lo disfrutaba!"
+    },
+    "es_de": {
+     "correct": "Lassen Sie es sich schmecken!",
+     "near": "Er genießt es!",
+     "wrong": "Er hat es genossen!",
+     "wrong2": "Er genoss es immer!"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "origin": "provecho = Nutzen, Gewinn. „Guten Nutzen!“ – möge das Essen Ihnen gut bekommen.",
+   "term": "¡buen provecho!",
+   "meaning": "Guten Appetit!",
+   "id": "t-buen-provecho",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "Entré al comedor y les dije: [[¡buen provecho!]]",
+    "de": "Ich kam in den Speiseraum und sagte zu ihnen: [[Guten Appetit!]]"
+   },
+   "alts": [
+    {
+     "es": "[[¡Provecho!]] – Gracias, igualmente.",
+     "de": "[[Guten Appetit!]] – Danke, gleichfalls."
+    },
+    {
+     "es": "Ya está la sopa, [[¡buen provecho]] a todos!",
+     "de": "Die Suppe ist fertig, [[guten Appetit]] allen!"
+    }
+   ],
+   "note": "In SV sagt man ¡Buen provecho! oder nur ¡Provecho! – auch zu Fremden, wenn man an einem Tisch vorbeigeht, an dem gegessen wird. Sehr höflich!",
+   "mc": {
+    "de_es": {
+     "correct": "¡Buen provecho!",
+     "near": "¡Buen proyecto!",
+     "wrong": "¡Buen producto!",
+     "wrong2": "¡Buen pretexto!"
+    },
+    "es_de": {
+     "correct": "Guten Appetit!",
+     "near": "Gutes Projekt!",
+     "wrong": "Gutes Produkt!",
+     "wrong2": "Guter Vorwand!"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "origin": "bendecir = bien + decir, „Gutes sagen“ (lateinisch benedicere). Segnen heißt also wörtlich, jemandem Gutes zusprechen.",
+   "term": "¡que Dios la bendiga!",
+   "meaning": "Gott segne Sie!",
+   "id": "t-que-dios-la-bendiga",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "Muchas gracias, señora, [[¡que Dios la bendiga!]]",
+    "de": "Vielen Dank, meine Dame, [[Gott segne Sie!]]"
+   },
+   "alts": [
+    {
+     "es": "[[¡Que Dios te bendiga]], mija!",
+     "de": "[[Gott segne dich]], mein Kind!"
+    },
+    {
+     "es": "Le regalé pan a la viejita y me dijo: [[¡Que Dios se lo pague]] y la bendiga!",
+     "de": "Ich habe der alten Frau Brot geschenkt und sie sagte: [[Vergelt's Gott]] und Gott segne Sie!"
+    }
+   ],
+   "note": "bendecir = segnen; Subjuntivo: bendiga. In SV extrem häufig als Dank und Abschied. Antwort: „Amén, igualmente.“ Zu einem Mann: ¡Que Dios lo bendiga!",
+   "mc": {
+    "de_es": {
+     "correct": "¡Que Dios la bendiga!",
+     "near": "¡Que Dios la bendice!",
+     "wrong": "¡Que Dios la bendijo!",
+     "wrong2": "¡Que Dios la bendecía!"
+    },
+    "es_de": {
+     "correct": "Gott segne Sie!",
+     "near": "Gott segnet Sie!",
+     "wrong": "Gott hat Sie gesegnet!",
+     "wrong2": "Gott segnete Sie immer!"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¡que cumplas muchos más!",
+   "meaning": "Auf viele weitere Jahre!",
+   "id": "t-que-cumplas-muchos-mas",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "¡Feliz cumpleaños, [[que cumplas muchos más]]!",
+    "de": "Alles Gute zum Geburtstag, [[auf viele weitere Jahre]]!"
+   },
+   "alts": [
+    {
+     "es": "[[¡Que cumpla muchos más]], don Luis!",
+     "de": "[[Auf viele weitere Jahre]], Don Luis!"
+    },
+    {
+     "es": "Te deseo [[que cumplas muchos más]] con salud.",
+     "de": "Ich wünsche dir [[noch viele Jahre]] bei guter Gesundheit."
+    }
+   ],
+   "note": "cumplir años = Geburtstag haben, X Jahre alt werden: „Cumplo 50.“ Glückwunsch: ¡Que cumplas muchos más! (tú) / ¡Que cumpla muchos más! (usted).",
+   "mc": {
+    "de_es": {
+     "correct": "¡Que cumplas muchos más!",
+     "near": "¡Que cumples muchos más!",
+     "wrong": "¡Que cumpliste muchos más!",
+     "wrong2": "¡Que cumplías muchos más!"
+    },
+    "es_de": {
+     "correct": "Auf viele weitere Jahre!",
+     "near": "Du wirst noch viele Jahre alt!",
+     "wrong": "Du bist viele Jahre alt geworden!",
+     "wrong2": "Du wurdest immer älter!"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "origin": "Aus dem Arabischen (aus der Zeit von al-Andalus): law šā’ allāh = „wenn Gott will“. Darum folgt wie bei einem Wunsch der Subjuntivo.",
+   "term": "ojalá",
+   "meaning": "hoffentlich",
+   "id": "t-ojala",
+   "type": "Wort",
+   "rank": 1,
+   "anchor": {
+    "es": "[[Ojalá]] que no llueva el sábado, tengo el puesto.",
+    "de": "[[Hoffentlich]] regnet es am Samstag nicht, ich habe den Stand."
+   },
+   "alts": [
+    {
+     "es": "[[Ojalá]] venda todo hoy.",
+     "de": "[[Hoffentlich]] verkaufe ich heute alles."
+    },
+    {
+     "es": "– ¿Vas a venir? – [[¡Ojalá!]]",
+     "de": "– Kommst du? – [[Hoffentlich!]]"
+    }
+   ],
+   "note": "ojalá (que) + Subjuntivo = hoffentlich: ojalá que llueva, ojalá venda. Kommt aus dem Arabischen. Kurz als Antwort: ¡Ojalá!",
+   "mc": {
+    "de_es": {
+     "correct": "Ojalá",
+     "near": "Ojo",
+     "wrong": "Hola",
+     "wrong2": "Alá"
+    },
+    "es_de": {
+     "correct": "Hoffentlich",
+     "near": "Achtung",
+     "wrong": "Hallo",
+     "wrong2": "Allah"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "origin": "esperar heißt hoffen UND warten – beides schaut auf etwas, das noch nicht da ist. Deshalb folgt der Subjuntivo.",
+   "term": "espero que",
+   "meaning": "ich hoffe, dass",
+   "id": "t-espero-que",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "[[Espero que]] le guste el pastel.",
+    "de": "[[Ich hoffe, dass]] Ihnen der Kuchen schmeckt."
+   },
+   "alts": [
+    {
+     "es": "[[Espero que]] estés bien.",
+     "de": "[[Ich hoffe, dass]] es dir gut geht."
+    },
+    {
+     "es": "[[Espero que]] tengan un buen día.",
+     "de": "[[Ich hoffe, ihr habt]] einen schönen Tag."
+    }
+   ],
+   "note": "esperar que + Subjuntivo: espero que le guste / estés / tengan. Esperar = hoffen und warten!",
+   "mc": {
+    "de_es": {
+     "correct": "Espero que",
+     "near": "Espera que",
+     "wrong": "Esperé que",
+     "wrong2": "Esperaba que"
+    },
+    "es_de": {
+     "correct": "Ich hoffe, dass",
+     "near": "Er hofft, dass",
+     "wrong": "Ich hoffte (einmal), dass",
+     "wrong2": "Ich hoffte, dass"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "origin": "Wörtlich „mit Erlaubnis“ – man nimmt sie sich höflich vorweg, wenn man vorbeigeht oder geht.",
+   "term": "con permiso",
+   "meaning": "Entschuldigung, darf ich? (vorbeigehen)",
+   "id": "t-con-permiso",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "[[Con permiso]], ¿me deja pasar?",
+    "de": "[[Entschuldigung]], lassen Sie mich durch?"
+   },
+   "alts": [
+    {
+     "es": "[[Con permiso]], ya me retiro.",
+     "de": "[[Wenn Sie erlauben]], ich verabschiede mich jetzt."
+    },
+    {
+     "es": "– [[Con permiso.]] – Propio.",
+     "de": "– [[Darf ich?]] – Bitte sehr."
+    }
+   ],
+   "note": "Con permiso = beim Vorbeigehen, Aufstehen, Gehen. In SV antwortet man oft „Propio“ oder „Pase adelante“. „Disculpe“ = Entschuldigung (um jemanden anzusprechen).",
+   "mc": {
+    "de_es": {
+     "correct": "Con permiso",
+     "near": "Con prisa",
+     "wrong": "Sin permiso",
+     "wrong2": "Con premio"
+    },
+    "es_de": {
+     "correct": "Darf ich mal",
+     "near": "Eilig",
+     "wrong": "Ohne Erlaubnis",
+     "wrong2": "Mit Preis"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "origin": "Wörtlich „gehen Sie nach vorn“ – also herein, weiter ins Haus.",
+   "term": "pase adelante",
+   "meaning": "kommen Sie herein",
+   "id": "t-pase-adelante",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "Buenas tardes, [[pase adelante]], siéntese.",
+    "de": "Guten Tag, [[kommen Sie herein]], setzen Sie sich."
+   },
+   "alts": [
+    {
+     "es": "[[Pasen adelante]], están en su casa.",
+     "de": "[[Kommt herein]], fühlt euch wie zu Hause."
+    },
+    {
+     "es": "La puerta está abierta, [[pasa adelante]].",
+     "de": "Die Tür ist offen, [[komm rein]]."
+    }
+   ],
+   "note": "pase adelante = typisch salvadorianisch für „kommen Sie rein“. Dazu: „Está en su casa“ (fühlen Sie sich wie zu Hause). pase (usted) / pasa (tú) / pasen (ustedes).",
+   "mc": {
+    "de_es": {
+     "correct": "Pase adelante",
+     "near": "Pasa adelante",
+     "wrong": "Pase atrás",
+     "wrong2": "Paso adelante"
+    },
+    "es_de": {
+     "correct": "Kommen Sie herein",
+     "near": "Komm herein",
+     "wrong": "Gehen Sie nach hinten",
+     "wrong2": "Ich gehe vor"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "muy amable",
+   "meaning": "sehr freundlich (von Ihnen)",
+   "id": "t-muy-amable",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "Gracias por ayudarme, [[muy amable]].",
+    "de": "Danke für Ihre Hilfe, [[sehr freundlich]]."
+   },
+   "alts": [
+    {
+     "es": "Es usted [[muy amable]], don Carlos.",
+     "de": "Sie sind [[sehr freundlich]], Don Carlos."
+    },
+    {
+     "es": "¿Sería tan [[amable]] de pasarme la bolsa?",
+     "de": "Wären Sie so [[freundlich]], mir die Tüte zu geben?"
+    }
+   ],
+   "note": "muy amable = sehr freundlich. „¿Sería tan amable de …?“ = Wären Sie so freundlich, …? (Condicional, sehr höflich).",
+   "mc": {
+    "de_es": {
+     "correct": "muy amable",
+     "near": "muy amado",
+     "wrong": "muy hábil",
+     "wrong2": "muy amargo"
+    },
+    "es_de": {
+     "correct": "sehr freundlich",
+     "near": "sehr geliebt",
+     "wrong": "sehr geschickt",
+     "wrong2": "sehr bitter"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,568 @@
+{
+ "pack": "themen-fruta",
+ "deck": "themen",
+ "title": "Thema: Obst, Gemüse & Essen",
+ "source": "calichino-v1.3",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "el guineo",
+   "meaning": "die Banane",
+   "id": "t-el-guineo",
+   "type": "Wort",
+   "rank": 1,
+   "anchor": {
+    "es": "Regáleme una docena de [[guineos]] maduros.",
+    "de": "Geben Sie mir ein Dutzend reife [[Bananen]]."
+   },
+   "alts": [
+    {
+     "es": "El pan de [[guineo]] se vende rápido.",
+     "de": "Das [[Bananen]]brot verkauft sich schnell."
+    },
+    {
+     "es": "Estos [[guineos]] todavía están verdes.",
+     "de": "Diese [[Bananen]] sind noch grün."
+    }
+   ],
+   "note": "guineo = Banane (in SV üblich). „Plátano“ ist in SV meist die Kochbanane, die man brät (plátano frito).",
+   "mc": {
+    "de_es": {
+     "correct": "guineos",
+     "near": "guineas",
+     "wrong": "güisquiles",
+     "wrong2": "güisquil"
+    },
+    "es_de": {
+     "correct": "Bananen",
+     "near": "Perlhühner",
+     "wrong": "Chayoten",
+     "wrong2": "Chayote"
+    }
+   },
+   "themes": [
+    "fruta"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "maduro / verde",
+   "meaning": "reif / unreif",
+   "id": "t-maduro-verde",
+   "type": "Wort",
+   "rank": 1,
+   "anchor": {
+    "es": "¿Tiene mangos [[maduros]]? Son para hoy.",
+    "de": "Haben Sie [[reife]] Mangos? Sie sind für heute."
+   },
+   "alts": [
+    {
+     "es": "Los aguacates están [[verdes]], aguántelos dos días.",
+     "de": "Die Avocados sind [[unreif]], lassen Sie sie zwei Tage liegen."
+    },
+    {
+     "es": "El mango [[verde]] con sal y limón es bien rico.",
+     "de": "[[Grüne]] (unreife) Mango mit Salz und Limette ist richtig lecker."
+    }
+   ],
+   "note": "maduro = reif, verde = unreif (auch wenn die Frucht gar nicht grün ist). Grüne Mango mit Salz, Limette und alguashte ist ein typischer Snack.",
+   "mc": {
+    "de_es": {
+     "correct": "maduros",
+     "near": "madurados",
+     "wrong": "verdes",
+     "wrong2": "verdeados"
+    },
+    "es_de": {
+     "correct": "reif",
+     "near": "gereift worden",
+     "wrong": "unreif",
+     "wrong2": "begrünt"
+    }
+   },
+   "themes": [
+    "fruta"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "estar pasado",
+   "meaning": "überreif sein",
+   "id": "t-estar-pasado",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "Esta papaya ya [[está pasada]], huele fuerte.",
+    "de": "Diese Papaya [[ist]] schon [[überreif]], sie riecht streng."
+   },
+   "alts": [
+    {
+     "es": "No compre esos tomates, [[están pasados]].",
+     "de": "Kaufen Sie die Tomaten nicht, die [[sind überreif]]."
+    },
+    {
+     "es": "Si el guineo [[está pasado]], sirve para pan.",
+     "de": "Wenn die Banane [[überreif ist]], taugt sie für Brot."
+    }
+   ],
+   "note": "estar pasado/pasada = überreif, drüber. „Picado“ = angefressen (von Insekten) oder klein geschnitten.",
+   "mc": {
+    "de_es": {
+     "correct": "está pasada",
+     "near": "está pesada",
+     "wrong": "está picada",
+     "wrong2": "está pegada"
+    },
+    "es_de": {
+     "correct": "ist überreif",
+     "near": "ist schwer",
+     "wrong": "ist angefressen",
+     "wrong2": "ist angeklebt"
+    }
+   },
+   "themes": [
+    "fruta"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el jocote",
+   "meaning": "die Jocote (kleine Steinfrucht)",
+   "id": "t-el-jocote",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "En marzo hay [[jocotes]] por todos lados.",
+    "de": "Im März gibt es überall [[Jocotes]]."
+   },
+   "alts": [
+    {
+     "es": "Los [[jocotes]] de corona son los más dulces.",
+     "de": "Die [[Jocotes]] „de corona“ sind die süßesten."
+    },
+    {
+     "es": "Me regalaron una bolsa de [[jocotes]] verdes con sal.",
+     "de": "Man hat mir eine Tüte grüne [[Jocotes]] mit Salz geschenkt."
+    }
+   ],
+   "note": "jocote = kleine, säuerlich-süße Steinfrucht, Saison etwa Februar bis Mai. Grün mit Salz und Limette, reif pur oder in Sirup (jocotes en miel).",
+   "mc": {
+    "de_es": {
+     "correct": "jocotes",
+     "near": "jicotes",
+     "wrong": "zapotes",
+     "wrong2": "sapotes"
+    },
+    "es_de": {
+     "correct": "Jocotes",
+     "near": "Hummeln",
+     "wrong": "Sapoten",
+     "wrong2": "Kröten"
+    }
+   },
+   "themes": [
+    "fruta"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el marañón",
+   "meaning": "die Cashewfrucht",
+   "id": "t-el-maranon",
+   "type": "Wort",
+   "rank": 3,
+   "anchor": {
+    "es": "El fresco de [[marañón]] es mi favorito.",
+    "de": "Der Saft aus [[Cashewfrucht]] ist mein Lieblingsgetränk."
+   },
+   "alts": [
+    {
+     "es": "La semilla del [[marañón]] es la nuez que todos conocen.",
+     "de": "Der Kern der [[Cashewfrucht]] ist die Nuss, die alle kennen."
+    },
+    {
+     "es": "Cuidado, el [[marañón]] mancha la ropa.",
+     "de": "Vorsicht, die [[Cashewfrucht]] macht Flecken in der Kleidung."
+    }
+   ],
+   "note": "marañón = die fleischige Cashewfrucht; der Kern ist die Cashewnuss (semilla de marañón). Beliebt als Saft („fresco de marañón“).",
+   "mc": {
+    "de_es": {
+     "correct": "marañón",
+     "near": "maratón",
+     "wrong": "melón",
+     "wrong2": "millón"
+    },
+    "es_de": {
+     "correct": "Cashewfrucht",
+     "near": "Marathon",
+     "wrong": "Melone",
+     "wrong2": "Million"
+    }
+   },
+   "themes": [
+    "fruta"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el güisquil",
+   "meaning": "die Chayote",
+   "id": "t-el-guisquil",
+   "type": "Wort",
+   "rank": 3,
+   "anchor": {
+    "es": "Échele [[güisquil]] a la sopa de res.",
+    "de": "Tun Sie [[Chayote]] in die Rindfleischsuppe."
+   },
+   "alts": [
+    {
+     "es": "El [[güisquil]] cocido con mantequilla es sencillo y rico.",
+     "de": "Gekochte [[Chayote]] mit Butter ist einfach und lecker."
+    },
+    {
+     "es": "Hoy el [[güisquil]] está a tres por un dólar.",
+     "de": "Heute gibt es die [[Chayoten]] drei für einen Dollar."
+    }
+   ],
+   "note": "güisquil = Chayote, birnenförmiges grünes Gemüse, typisch in Suppen. In Mexiko heißt es chayote.",
+   "mc": {
+    "de_es": {
+     "correct": "güisquil",
+     "near": "guisquil",
+     "wrong": "ejote",
+     "wrong2": "elote"
+    },
+    "es_de": {
+     "correct": "Chayote",
+     "near": "Schayote",
+     "wrong": "grüne Bohne",
+     "wrong2": "Maiskolben"
+    }
+   },
+   "themes": [
+    "fruta"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el ejote",
+   "meaning": "die grüne Bohne",
+   "id": "t-el-ejote",
+   "type": "Wort",
+   "rank": 3,
+   "anchor": {
+    "es": "Los [[ejotes]] con huevo son un desayuno típico.",
+    "de": "[[Grüne Bohnen]] mit Ei sind ein typisches Frühstück."
+   },
+   "alts": [
+    {
+     "es": "Deme una libra de [[ejotes]], por favor.",
+     "de": "Geben Sie mir bitte ein Pfund [[grüne Bohnen]]."
+    },
+    {
+     "es": "Corta los [[ejotes]] en trocitos.",
+     "de": "Schneide die [[grünen Bohnen]] in Stückchen."
+    }
+   ],
+   "note": "ejote = grüne Bohne (Mittelamerika/Mexiko). „Elote“ = frischer Maiskolben – nicht verwechseln!",
+   "mc": {
+    "de_es": {
+     "correct": "ejotes",
+     "near": "elotes",
+     "wrong": "ajos",
+     "wrong2": "ajíes"
+    },
+    "es_de": {
+     "correct": "grüne Bohnen",
+     "near": "Maiskolben",
+     "wrong": "Knoblauch",
+     "wrong2": "Chilis"
+    }
+   },
+   "themes": [
+    "fruta"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el chile verde",
+   "meaning": "die Paprika",
+   "id": "t-el-chile-verde",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "Para el curtido no le eche [[chile verde]].",
+    "de": "Für den Curtido tun Sie keine [[grüne Paprika]] rein."
+   },
+   "alts": [
+    {
+     "es": "El [[chile verde]] no pica, es dulce.",
+     "de": "Die [[Paprika]] ist nicht scharf, sie ist süß."
+    },
+    {
+     "es": "Pique tomate, cebolla y [[chile verde]] para el arroz.",
+     "de": "Schneiden Sie Tomate, Zwiebel und [[Paprika]] für den Reis."
+    }
+   ],
+   "note": "chile verde = in SV die milde Gemüsepaprika. Scharfe Chilis heißen z. B. chile picante oder chiltepe (klein und sehr scharf).",
+   "mc": {
+    "de_es": {
+     "correct": "chile verde",
+     "near": "chile rojo",
+     "wrong": "ajo verde",
+     "wrong2": "ajo rojo"
+    },
+    "es_de": {
+     "correct": "grüne Paprika",
+     "near": "rote Chili",
+     "wrong": "grüner Knoblauch",
+     "wrong2": "roter Knoblauch"
+    }
+   },
+   "themes": [
+    "fruta"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el alguashte",
+   "meaning": "gemahlene Kürbiskerne",
+   "id": "t-el-alguashte",
+   "type": "Wort",
+   "rank": 4,
+   "anchor": {
+    "es": "Al mango verde le echo sal, limón y [[alguashte]].",
+    "de": "Auf die grüne Mango tue ich Salz, Limette und [[gemahlene Kürbiskerne]]."
+   },
+   "alts": [
+    {
+     "es": "El [[alguashte]] se hace con semillas de ayote.",
+     "de": "[[Alguashte]] macht man aus Kürbiskernen."
+    },
+    {
+     "es": "¿Le pongo [[alguashte]] a sus jocotes?",
+     "de": "Soll ich Ihnen [[Kürbiskernpulver]] auf die Jocotes tun?"
+    }
+   ],
+   "note": "alguashte = salziges Pulver aus gerösteten, gemahlenen Kürbiskernen (semillas de ayote), sehr salvadorianisch – auf grüne Mango, Jocotes, Gurke.",
+   "mc": {
+    "de_es": {
+     "correct": "alguashte",
+     "near": "aguacate",
+     "wrong": "alpiste",
+     "wrong2": "ajonjolí"
+    },
+    "es_de": {
+     "correct": "gemahlene Kürbiskerne",
+     "near": "Avocado",
+     "wrong": "Vogelfutter",
+     "wrong2": "Sesam"
+    }
+   },
+   "themes": [
+    "fruta"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "pelar",
+   "meaning": "schälen",
+   "id": "t-pelar",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "¿Me ayudas a [[pelar]] las naranjas?",
+    "de": "Hilfst du mir, die Orangen zu [[schälen]]?"
+   },
+   "alts": [
+    {
+     "es": "[[Pelé]] diez libras de papas para la fiesta.",
+     "de": "Ich habe zehn Pfund Kartoffeln für das Fest [[geschält]]."
+    },
+    {
+     "es": "La señora del mercado le [[pela]] la piña si quiere.",
+     "de": "Die Frau auf dem Markt [[schält]] Ihnen die Ananas, wenn Sie wollen."
+    }
+   ],
+   "note": "pelar = schälen. Achtung: pelear = streiten. Umgangssprachlich: „andar pelado“ = pleite sein.",
+   "mc": {
+    "de_es": {
+     "correct": "pelar",
+     "near": "pelear",
+     "wrong": "pegar",
+     "wrong2": "pagar"
+    },
+    "es_de": {
+     "correct": "schälen",
+     "near": "streiten",
+     "wrong": "kleben",
+     "wrong2": "bezahlen"
+    }
+   },
+   "themes": [
+    "fruta"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la cáscara",
+   "meaning": "die Schale",
+   "id": "t-la-cascara",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "No bote la [[cáscara]] de la piña, sirve para hacer chicha.",
+    "de": "Werfen Sie die Ananas[[schale]] nicht weg, man macht Chicha daraus."
+   },
+   "alts": [
+    {
+     "es": "La [[cáscara]] del huevo va a las plantas.",
+     "de": "Die Eier[[schale]] kommt zu den Pflanzen."
+    },
+    {
+     "es": "Esta naranja tiene la [[cáscara]] bien delgada.",
+     "de": "Diese Orange hat eine ganz dünne [[Schale]]."
+    }
+   ],
+   "note": "cáscara = Schale (Obst, Ei, Nuss). Botar = wegwerfen (LatAm). Chicha = vergorenes Getränk, z. B. aus Ananasschalen.",
+   "mc": {
+    "de_es": {
+     "correct": "cáscara",
+     "near": "cascada",
+     "wrong": "carcasa",
+     "wrong2": "cáscaras de"
+    },
+    "es_de": {
+     "correct": "Schale",
+     "near": "Wasserfall",
+     "wrong": "Gehäuse",
+     "wrong2": "Schalen von"
+    }
+   },
+   "themes": [
+    "fruta"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la semilla",
+   "meaning": "der Kern, der Samen",
+   "id": "t-la-semilla",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "Saca la [[semilla]] del aguacate con una cuchara.",
+    "de": "Hol den [[Kern]] der Avocado mit einem Löffel raus."
+   },
+   "alts": [
+    {
+     "es": "Guardé las [[semillas]] del tomate para sembrarlas.",
+     "de": "Ich habe die Tomaten[[samen]] aufgehoben, um sie zu säen."
+    },
+    {
+     "es": "Las sandías sin [[semilla]] son más caras.",
+     "de": "Wassermelonen ohne [[Kerne]] sind teurer."
+    }
+   ],
+   "note": "semilla = Kern, Samen. „Hueso“ sagt man auch für große Steine (Mango, Pfirsich).",
+   "mc": {
+    "de_es": {
+     "correct": "semilla",
+     "near": "sémola",
+     "wrong": "señal",
+     "wrong2": "semana"
+    },
+    "es_de": {
+     "correct": "Kern",
+     "near": "Grieß",
+     "wrong": "Zeichen",
+     "wrong2": "Woche"
+    }
+   },
+   "themes": [
+    "fruta"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "estar en temporada",
+   "meaning": "Saison haben",
+   "id": "t-estar-en-temporada",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "Ahorita los mangos [[están en temporada]] y salen baratos.",
+    "de": "Gerade [[haben]] Mangos [[Saison]] und sind billig."
+   },
+   "alts": [
+    {
+     "es": "Los jocotes no [[están en temporada]] todavía.",
+     "de": "Jocotes [[haben]] noch keine [[Saison]]."
+    },
+    {
+     "es": "¿Qué fruta [[está en temporada]] en diciembre?",
+     "de": "Welches Obst [[hat]] im Dezember [[Saison]]?"
+    }
+   ],
+   "note": "estar en temporada = Saison haben. „Fuera de temporada“ = außerhalb der Saison (teurer und seltener).",
+   "mc": {
+    "de_es": {
+     "correct": "están en temporada",
+     "near": "están en tempestad",
+     "wrong": "están en oferta",
+     "wrong2": "están en ofertas"
+    },
+    "es_de": {
+     "correct": "haben Saison",
+     "near": "sind im Sturm",
+     "wrong": "sind im Angebot",
+     "wrong2": "sind in Angeboten"
+    }
+   },
+   "themes": [
+    "fruta"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "un racimo de",
+   "meaning": "eine Staude / ein Bund",
+   "id": "t-un-racimo-de",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "Compré [[un racimo de]] guineos para toda la semana.",
+    "de": "Ich habe [[eine Staude]] Bananen für die ganze Woche gekauft."
+   },
+   "alts": [
+    {
+     "es": "Hay [[un racimo de]] uvas en la refri.",
+     "de": "Im Kühlschrank liegt [[eine]] Weintraube."
+    },
+    {
+     "es": "El palo de coco tiene [[un racimo]] enorme.",
+     "de": "Die Kokospalme hat [[einen]] riesigen [[Fruchtstand]]."
+    }
+   ],
+   "note": "racimo = Traube, Staude, Fruchtstand (Bananen, Weintrauben, Kokos). „Ramo“ = Blumenstrauß. „Palo de …“ = (Obst-)Baum in SV: palo de mango.",
+   "mc": {
+    "de_es": {
+     "correct": "un racimo de",
+     "near": "un racismo de",
+     "wrong": "un ramo de",
+     "wrong2": "un remo de"
+    },
+    "es_de": {
+     "correct": "eine Staude",
+     "near": "ein Rassismus von",
+     "wrong": "ein Strauß",
+     "wrong2": "ein Ruder"
+    }
+   },
+   "themes": [
+    "fruta"
+   ]
+  }
+ ]
+}

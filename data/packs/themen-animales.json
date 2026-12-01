@@ -1,0 +1,408 @@
+{
+ "pack": "themen-animales",
+ "deck": "themen",
+ "title": "Thema: Tiere",
+ "source": "calichino-v1.3",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "más grande que",
+   "meaning": "größer als",
+   "id": "t-mas-grande-que",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "Mi perro es [[más grande que]] el tuyo.",
+    "de": "Mein Hund ist [[größer als]] deiner."
+   },
+   "alts": [
+    {
+     "es": "El zope es [[más grande que]] la paloma.",
+     "de": "Der Geier ist [[größer als]] die Taube."
+    },
+    {
+     "es": "Esa iguana es [[más larga que]] mi brazo.",
+     "de": "Dieser Leguan ist [[länger als]] mein Arm."
+    }
+   ],
+   "note": "Vergleich: más + Adjektiv + que (größer als). „Tan … que“ = so …, dass. „El más grande“ = der größte (Superlativ).",
+   "mc": {
+    "de_es": {
+     "correct": "más grande que",
+     "near": "más grande de",
+     "wrong": "tan grande que",
+     "wrong2": "el más grande"
+    },
+    "es_de": {
+     "correct": "größer als",
+     "near": "größer von",
+     "wrong": "so groß, dass",
+     "wrong2": "der größte"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "tan … como",
+   "meaning": "so … wie",
+   "id": "t-tan-como",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "Mi gato es [[tan bravo como]] un perro.",
+    "de": "Meine Katze ist [[so wild wie]] ein Hund."
+   },
+   "alts": [
+    {
+     "es": "La perra no es [[tan juguetona como]] antes.",
+     "de": "Die Hündin ist nicht mehr [[so verspielt wie]] früher."
+    },
+    {
+     "es": "Ese perico habla [[tanto como]] mi suegra.",
+     "de": "Der Papagei redet [[so viel wie]] meine Schwiegermutter."
+    }
+   ],
+   "note": "tan + Adjektiv + como = so … wie. Tanto como = so viel wie. Nie „más … como“!",
+   "mc": {
+    "de_es": {
+     "correct": "tan bravo como",
+     "near": "tan bravo que",
+     "wrong": "tanto bravo como",
+     "wrong2": "más bravo como"
+    },
+    "es_de": {
+     "correct": "so bissig wie",
+     "near": "so bissig, dass",
+     "wrong": "so viel bissig wie",
+     "wrong2": "bissiger wie"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la iguana",
+   "meaning": "der Leguan",
+   "id": "t-la-iguana",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "Hay una [[iguana]] tomando sol en el techo.",
+    "de": "Auf dem Dach sonnt sich ein [[Leguan]]."
+   },
+   "alts": [
+    {
+     "es": "En el campo antes se comía [[iguana]].",
+     "de": "Auf dem Land hat man früher [[Leguan]] gegessen."
+    },
+    {
+     "es": "La [[iguana]] verde es más pequeña que el garrobo.",
+     "de": "Der grüne [[Leguan]] ist kleiner als der Schwarzleguan."
+    }
+   ],
+   "note": "iguana = Leguan, garrobo = Schwarzleguan (dunkler, sehr häufig in SV). Huevos de garrobo / iguana werden auf Märkten verkauft (eigentlich geschützt).",
+   "mc": {
+    "de_es": {
+     "correct": "iguana",
+     "near": "igual",
+     "wrong": "guayaba",
+     "wrong2": "guanaco"
+    },
+    "es_de": {
+     "correct": "Leguan",
+     "near": "gleich",
+     "wrong": "Guave",
+     "wrong2": "Salvadorianer"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el perico",
+   "meaning": "der (Sittich-)Papagei",
+   "id": "t-el-perico",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "Mi vecina tiene un [[perico]] que dice „hola“.",
+    "de": "Meine Nachbarin hat einen [[Sittich]], der „hola“ sagt."
+   },
+   "alts": [
+    {
+     "es": "Los [[pericos]] hacen mucha bulla en la tarde.",
+     "de": "Die [[Sittiche]] machen am Abend viel Lärm."
+    },
+    {
+     "es": "Una bandada de [[pericos]] se comió los mangos.",
+     "de": "Ein Schwarm [[Sittiche]] hat die Mangos gefressen."
+    }
+   ],
+   "note": "perico = Sittich / kleiner Papagei, loro = Papagei. Bulla = Lärm (in SV sehr üblich). „Hablar como perico“ = viel reden.",
+   "mc": {
+    "de_es": {
+     "correct": "perico",
+     "near": "pericia",
+     "wrong": "periódico",
+     "wrong2": "pellejo"
+    },
+    "es_de": {
+     "correct": "Sittich",
+     "near": "Geschick",
+     "wrong": "Zeitung",
+     "wrong2": "Haut"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el zancudo",
+   "meaning": "die Stechmücke",
+   "id": "t-el-zancudo",
+   "type": "Wort",
+   "rank": 1,
+   "anchor": {
+    "es": "Con la lluvia salen un montón de [[zancudos]].",
+    "de": "Mit dem Regen kommen haufenweise [[Stechmücken]]."
+   },
+   "alts": [
+    {
+     "es": "Me picaron los [[zancudos]] toda la noche.",
+     "de": "Die [[Mücken]] haben mich die ganze Nacht gestochen."
+    },
+    {
+     "es": "Pon el repelente contra [[zancudos]].",
+     "de": "Mach das [[Mücken]]spray drauf."
+    }
+   ],
+   "note": "zancudo = Stechmücke (in SV, statt mosquito). Mosca = Fliege. Wegen Dengue wichtig: „eliminar criaderos de zancudos“.",
+   "mc": {
+    "de_es": {
+     "correct": "zancudos",
+     "near": "zapatos",
+     "wrong": "zancadas",
+     "wrong2": "zurdos"
+    },
+    "es_de": {
+     "correct": "Stechmücken",
+     "near": "Schuhe",
+     "wrong": "große Schritte",
+     "wrong2": "Linkshänder"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la tacuacina",
+   "meaning": "das Opossum",
+   "id": "t-la-tacuacina",
+   "type": "Wort",
+   "rank": 3,
+   "anchor": {
+    "es": "Anoche una [[tacuacina]] se comió los huevos de las gallinas.",
+    "de": "Letzte Nacht hat ein [[Opossum]] die Eier der Hühner gefressen."
+   },
+   "alts": [
+    {
+     "es": "Los perros le ladraban a la [[tacuacina]] en el palo.",
+     "de": "Die Hunde bellten das [[Opossum]] im Baum an."
+    },
+    {
+     "es": "La [[tacuacina]] lleva a sus crías en la espalda.",
+     "de": "Das [[Opossum]] trägt seine Jungen auf dem Rücken."
+    }
+   ],
+   "note": "tacuacín / tacuacina = Opossum (Salvador/Mittelamerika). Klaut gern Hühnereier und Obst.",
+   "mc": {
+    "de_es": {
+     "correct": "tacuacina",
+     "near": "tacita",
+     "wrong": "tarántula",
+     "wrong2": "taquilla"
+    },
+    "es_de": {
+     "correct": "Opossum",
+     "near": "Tässchen",
+     "wrong": "Tarantel",
+     "wrong2": "Kasse"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la gallina",
+   "meaning": "das Huhn",
+   "id": "t-la-gallina",
+   "type": "Wort",
+   "rank": 1,
+   "anchor": {
+    "es": "Mi [[gallina]] pone un huevo cada día.",
+    "de": "Mein [[Huhn]] legt jeden Tag ein Ei."
+   },
+   "alts": [
+    {
+     "es": "Las [[gallinas]] andan sueltas en el patio.",
+     "de": "Die [[Hühner]] laufen frei im Hof herum."
+    },
+    {
+     "es": "El gallo canta antes que las [[gallinas]] despierten.",
+     "de": "Der Hahn kräht, bevor die [[Hühner]] aufwachen."
+    }
+   ],
+   "note": "la gallina = Huhn, el gallo = Hahn, el pollito = Küken, poner huevos = Eier legen. Gallina india = freilaufendes Landhuhn.",
+   "mc": {
+    "de_es": {
+     "correct": "gallina",
+     "near": "gallo",
+     "wrong": "galleta",
+     "wrong2": "gallinero"
+    },
+    "es_de": {
+     "correct": "Huhn",
+     "near": "Hahn",
+     "wrong": "Keks",
+     "wrong2": "Hühnerstall"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el mejor / el peor",
+   "meaning": "der beste / der schlechteste",
+   "id": "t-el-mejor-el-peor",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "Este es [[el mejor]] perro del mundo.",
+    "de": "Das ist [[der beste]] Hund der Welt."
+   },
+   "alts": [
+    {
+     "es": "Mi gato es [[el peor]] cazador, nunca agarra nada.",
+     "de": "Mein Kater ist [[der schlechteste]] Jäger, er fängt nie etwas."
+    },
+    {
+     "es": "Tu pan es [[mejor que]] el de la tienda.",
+     "de": "Dein Brot ist [[besser als]] das aus dem Laden."
+    }
+   ],
+   "note": "Unregelmäßige Steigerung: bueno → mejor → el mejor; malo → peor → el peor. „El más bueno“ = der Gutmütigste (vom Charakter), nicht „der beste“. Mayor = älter/älteste.",
+   "mc": {
+    "de_es": {
+     "correct": "el mejor",
+     "near": "el más bueno",
+     "wrong": "el mayor",
+     "wrong2": "el mero"
+    },
+    "es_de": {
+     "correct": "der beste",
+     "near": "der allerliebste",
+     "wrong": "der älteste",
+     "wrong2": "genau der"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el colibrí",
+   "meaning": "der Kolibri",
+   "id": "t-el-colibri",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "Un [[colibrí]] viene todas las mañanas a las flores.",
+    "de": "Jeden Morgen kommt ein [[Kolibri]] zu den Blüten."
+   },
+   "alts": [
+    {
+     "es": "El [[colibrí]] es el pájaro más pequeño que conozco.",
+     "de": "Der [[Kolibri]] ist der kleinste Vogel, den ich kenne."
+    },
+    {
+     "es": "Puse agua con azúcar para los [[colibríes]].",
+     "de": "Ich habe Zuckerwasser für die [[Kolibris]] hingestellt."
+    }
+   ],
+   "note": "colibrí (Plural colibríes) = Kolibri, in SV auch „gorrión“ genannt. El torogoz ist der Nationalvogel.",
+   "mc": {
+    "de_es": {
+     "correct": "colibrí",
+     "near": "coliflor",
+     "wrong": "colibrís",
+     "wrong2": "cólico"
+    },
+    "es_de": {
+     "correct": "Kolibri",
+     "near": "Blumenkohl",
+     "wrong": "Kolibris",
+     "wrong2": "Kolik"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el torogoz",
+   "meaning": "der Nationalvogel (Sägeracke)",
+   "id": "t-el-torogoz",
+   "type": "Wort",
+   "rank": 3,
+   "anchor": {
+    "es": "El [[torogoz]] es el pájaro nacional de El Salvador.",
+    "de": "Der [[Torogoz]] ist der Nationalvogel von El Salvador."
+   },
+   "alts": [
+    {
+     "es": "Vimos un [[torogoz]] con su cola larga en el cerco.",
+     "de": "Wir haben einen [[Torogoz]] mit seinem langen Schwanz am Zaun gesehen."
+    },
+    {
+     "es": "El [[torogoz]] hace su nido en la tierra.",
+     "de": "Der [[Torogoz]] baut sein Nest in der Erde."
+    }
+   ],
+   "note": "torogoz = Blauscheitel-Sägeracke, Nationalvogel von SV, mit langem Pendelschwanz. Nistet in Erdhöhlen. Torrejas = Arme Ritter (Ostern).",
+   "mc": {
+    "de_es": {
+     "correct": "torogoz",
+     "near": "torrejas",
+     "wrong": "tortuga",
+     "wrong2": "torito"
+    },
+    "es_de": {
+     "correct": "Sägeracke",
+     "near": "Arme Ritter",
+     "wrong": "Schildkröte",
+     "wrong2": "kleiner Stier"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  }
+ ]
+}

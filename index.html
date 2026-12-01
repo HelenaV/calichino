@@ -26,13 +26,27 @@
       <div class="tagline">Caliche &amp; Spanisch – ¡va pues!</div>
     </header>
 
-    <div class="due-box">
-      <div class="due-num" id="dueNum">0</div>
-      <div class="due-label">fällig heute</div>
-      <div class="due-sub" id="dueSub"></div>
+    <div class="streak" id="streakBox">
+      <div class="flame">🔥</div>
+      <div class="streak-main"><div class="streak-num" id="streakNum">0</div><div class="streak-label" id="streakLabel">Tage in Folge</div></div>
+      <div class="streak-dots" id="streakDots"></div>
     </div>
 
-    <button class="btn-primary big" id="startBtn">Lernen starten</button>
+    <div class="block" id="newBox">
+      <div class="block-kicker">1 · Neues lernen · Thema des Tages</div>
+      <div class="theme-head"><span class="theme-emoji" id="themeEmoji">✨</span><div><div class="theme-title" id="themeTitle"></div><div class="muted small" id="themeFocus"></div></div></div>
+      <div class="block-status" id="newStatus"></div>
+      <button class="btn-primary big" id="startBtn">Neue Karten starten</button>
+      <button class="btn-link" id="themeBtn">Anderes Thema wählen</button>
+      <div id="themeList" class="theme-list" hidden></div>
+    </div>
+
+    <div class="block review" id="reviewBox">
+      <div class="block-kicker">2 · Wiederholung · extra, wenn du bereit bist</div>
+      <div class="due-row"><div class="due-num" id="dueNum">0</div><div><div class="due-label">fällig</div><div class="due-sub" id="dueSub"></div></div></div>
+      <button class="btn-secondary big" id="reviewBtn">Wiederholung starten</button>
+    </div>
+
     <button class="btn-secondary wide" id="placeBtn">Schnell einstufen – Bekanntes aussortieren</button>
 
     <div class="panel">
@@ -42,7 +56,7 @@
 
     <div class="panel row">
       <div>
-        <div class="panel-title">Neue Karten pro Tag</div>
+        <div class="panel-title">Neue Karten pro Runde</div>
         <div class="muted small" id="newTodayInfo"></div>
       </div>
       <div class="stepper">
@@ -64,6 +78,16 @@
         <div class="muted small">Stimme spricht gemächlicher</div>
       </div>
       <button class="toggle" id="slowToggle" aria-pressed="false"><span></span></button>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title">Gemerkte Wendungen <span class="muted small" id="marksCount"></span></div>
+      <div class="muted small">Mit „☆ Wendung merken“ auf einer Karte gesammelt – unabhängig davon, wie du das Wort bewertest. Schick sie mir, dann mache ich Wendungskarten daraus.</div>
+      <div class="row2" style="margin-top:8px">
+        <button class="btn-secondary" id="marksBtn">Liste anzeigen</button>
+        <button class="btn-secondary" id="marksSend">An Calichino schicken</button>
+      </div>
+      <div id="marksList" class="retired-list" hidden></div>
     </div>
 
     <div class="panel">
@@ -89,6 +113,7 @@
   <section id="session" class="screen">
     <div class="topbar">
       <button class="icon-btn" id="quitBtn" aria-label="Beenden">✕</button>
+      <div class="sess-title" id="sessTitle"></div>
       <div class="progress"><div class="progress-fill" id="progFill"></div></div>
       <div class="counter" id="counter">0/0</div>
     </div>
@@ -98,9 +123,10 @@
   <!-- DONE -->
   <section id="done" class="screen">
     <div class="done-wrap">
-      <div class="done-emoji">🎉</div>
-      <h1>¡Chivo!</h1>
+      <div class="done-emoji" id="doneEmoji">🎉</div>
+      <h1 id="doneTitle">¡Chivo!</h1>
       <p id="doneText"></p>
+      <button class="btn-secondary big" id="doneReview" hidden>Jetzt Wiederholung starten</button>
       <button class="btn-primary big" id="doneBtn">Zurück</button>
     </div>
   </section>

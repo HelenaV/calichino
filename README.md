@@ -104,3 +104,9 @@ Live: https://helenav.github.io/calichino/ · Repo: https://github.com/HelenaV/c
 Update: Karten in `tools/src/` ändern → `python3 tools/build_packs.py` → `git add -A && git commit -m "…" && git push`.
 Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_VERSION` in `sw.js` erhöhen.
 `tools/` ist per `.gitignore` nicht im Repo (liegt nur auf der Box unter /workspace/calichino-app/tools).
+
+## v1.3 – Themen, Streak, getrennte Wiederholung, Herleitung
+- **Thema des Tages** (`index.json → themes`): 16 Themenblöcke mit Emoji, Titel und Grammatik-Fokus. Jede Karte hat ein `themes`-Array. Das Thema rotiert täglich; auf der Startseite lässt sich für heute ein anderes wählen (`meta.themePick`).
+- **Neu und Wiederholung sind getrennt**: „Neue Karten starten“ zeigt nur neue Karten aus dem Thema (bis „Neue Karten pro Runde“, ca. 20 Min.; ist das Thema leer, wird mit anderen neuen Karten aufgefüllt). „Wiederholung starten“ zeigt nur fällige Karten.
+- **Streak** (`meta.days[tag] = {n, r}`, `meta.best`): Ein Tag zählt, sobald die Runde mit neuen Karten geschafft ist. Die Wiederholung bekommt ein eigenes ✓.
+- **Herleitung** (`origin`, Quelle `H:`): wörtliche Bedeutung und Bedeutungsentwicklung als Eselsbrücke. Wird nur ausgefüllt, wenn die Herleitung gut belegt ist.

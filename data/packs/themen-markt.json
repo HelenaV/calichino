@@ -1,0 +1,529 @@
+{
+ "pack": "themen-markt",
+ "deck": "themen",
+ "title": "Thema: Preise & Handeln",
+ "source": "calichino-v1.3",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "¿cuánto vale?",
+   "meaning": "was kostet?",
+   "id": "t-cuanto-vale",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "[[¿Cuánto vale]] la docena de huevos?",
+    "de": "[[Was kostet]] das Dutzend Eier?"
+   },
+   "alts": [
+    {
+     "es": "¿Y este pastel, [[cuánto vale]]?",
+     "de": "Und dieser Kuchen, [[was kostet]] der?"
+    },
+    {
+     "es": "[[¿Cuánto valen]] las piñas?",
+     "de": "[[Was kosten]] die Ananas?"
+    }
+   ],
+   "note": "¿Cuánto vale? / ¿Cuánto cuesta? = Was kostet …? Beides ist in SV ganz normal. „¿A cómo está …?“ fragt eher nach dem Tagespreis pro Einheit (Pfund, Stück). Plural: ¿cuánto valen?",
+   "mc": {
+    "de_es": {
+     "correct": "¿Cuánto vale",
+     "near": "¿Cuánto valen",
+     "wrong": "¿Cuándo viene",
+     "wrong2": "¿Cuándo vienen"
+    },
+    "es_de": {
+     "correct": "Was kostet",
+     "near": "Was kosten",
+     "wrong": "Wann kommt",
+     "wrong2": "Wann kommen"
+    }
+   },
+   "themes": [
+    "preise"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿a cómo me lo deja?",
+   "meaning": "für wie viel lassen Sie es mir? (handeln)",
+   "id": "t-a-como-me-lo-deja",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "Me gusta este canasto. [[¿A cómo me lo deja]]?",
+    "de": "Der Korb gefällt mir. [[Für wie viel lassen Sie ihn mir]]?"
+   },
+   "alts": [
+    {
+     "es": "Si llevo dos, ¿[[a cómo me los deja]]?",
+     "de": "Wenn ich zwei nehme, [[für wie viel lassen Sie sie mir]]?"
+    },
+    {
+     "es": "¿Y la libra de queso, [[a cómo me la deja]]?",
+     "de": "Und das Pfund Käse, [[zu welchem Preis geben Sie es mir]]?"
+    }
+   ],
+   "note": "¿A cómo me lo deja? = typische Einstiegsfrage zum Handeln. lo / la / los / las richtet sich nach der Ware (el canasto → lo, la libra → la). Antwort des Verkäufers: „Se lo dejo en …“.",
+   "mc": {
+    "de_es": {
+     "correct": "¿A cómo me lo deja",
+     "near": "¿A cómo se lo dejo",
+     "wrong": "¿A dónde me lo lleva",
+     "wrong2": "¿A dónde se lo llevo"
+    },
+    "es_de": {
+     "correct": "Für wie viel lassen Sie es mir",
+     "near": "Für wie viel lasse ich es Ihnen",
+     "wrong": "Wohin bringen Sie es mir",
+     "wrong2": "Wohin bringe ich es Ihnen"
+    }
+   },
+   "themes": [
+    "preise"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "se lo dejo en …",
+   "meaning": "ich lasse es Ihnen für …",
+   "id": "t-se-lo-dejo-en",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "[[Se lo dejo en]] cuatro dólares, porque es usted.",
+    "de": "[[Ich lasse es Ihnen für]] vier Dollar, weil Sie es sind."
+   },
+   "alts": [
+    {
+     "es": "[[Se los dejo en]] diez los tres.",
+     "de": "[[Ich lasse sie Ihnen für]] zehn, alle drei."
+    },
+    {
+     "es": "Como es mi casera, [[se lo dejo en]] dos cincuenta.",
+     "de": "Weil Sie Stammkundin sind, [[lasse ich es Ihnen für]] zweifünfzig."
+    }
+   ],
+   "note": "Se lo dejo en + Preis = Ich gebe es Ihnen für … So nennt der Verkäufer seinen (Verhandlungs-)Preis – als Verkäuferin am Stand antwortest du genauso.",
+   "mc": {
+    "de_es": {
+     "correct": "Se lo dejo en",
+     "near": "Se lo dejé en",
+     "wrong": "Se lo llevo a",
+     "wrong2": "Se lo llevé a"
+    },
+    "es_de": {
+     "correct": "Ich lasse es Ihnen für",
+     "near": "Ich ließ es Ihnen für",
+     "wrong": "Ich bringe es Ihnen nach",
+     "wrong2": "Ich brachte es Ihnen nach"
+    }
+   },
+   "themes": [
+    "preise"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿me hace una rebajita?",
+   "meaning": "geben Sie mir einen kleinen Rabatt?",
+   "id": "t-me-hace-una-rebajita",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "Llevo cinco libras, [[¿me hace una rebajita]]?",
+    "de": "Ich nehme fünf Pfund, [[geben Sie mir einen kleinen Rabatt]]?"
+   },
+   "alts": [
+    {
+     "es": "Ay, [[hágame una rebajita]], no sea malo.",
+     "de": "Ach, [[geben Sie mir einen kleinen Rabatt]], seien Sie so lieb."
+    },
+    {
+     "es": "Si le compro todo, [[¿me hace una rebajita]]?",
+     "de": "Wenn ich Ihnen alles abkaufe, [[machen Sie mir einen kleinen Rabatt]]?"
+    }
+   ],
+   "note": "rebajita = Verkleinerung von rebaja (Rabatt). Die Verkleinerung macht die Bitte freundlich. Auf dem Markt ganz normal, im Supermarkt nicht.",
+   "mc": {
+    "de_es": {
+     "correct": "¿Me hace una rebajita",
+     "near": "¿Me hace una rebanadita",
+     "wrong": "¿Me hace un favorcito",
+     "wrong2": "¿Me hace unos favorcitos"
+    },
+    "es_de": {
+     "correct": "Geben Sie mir einen kleinen Rabatt",
+     "near": "Schneiden Sie mir ein Scheibchen ab",
+     "wrong": "Tun Sie mir einen kleinen Gefallen",
+     "wrong2": "Tun Sie mir ein paar Gefallen"
+    }
+   },
+   "themes": [
+    "preise"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿qué le doy?",
+   "meaning": "was darf's sein? (Verkäufer)",
+   "id": "t-que-le-doy",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "Buenos días, [[¿qué le doy]]?",
+    "de": "Guten Morgen, [[was darf's sein]]?"
+   },
+   "alts": [
+    {
+     "es": "Pase adelante, [[¿qué le damos]]?",
+     "de": "Kommen Sie näher, [[was darf's sein]]?"
+    },
+    {
+     "es": "[[¿Qué va a llevar]] hoy?",
+     "de": "[[Was nehmen Sie]] heute?"
+    }
+   ],
+   "note": "¿Qué le doy? / ¿Qué le damos? / ¿Qué va a llevar? = Was darf's sein? So fragen Verkäufer auf dem Markt. „Pase adelante“ = kommen Sie rein / näher – sehr salvadorianisch. Antwort z. B. „Regáleme una libra de …“.",
+   "mc": {
+    "de_es": {
+     "correct": "¿Qué le doy",
+     "near": "¿Qué le di",
+     "wrong": "¿Qué le debo",
+     "wrong2": "¿Qué le debí"
+    },
+    "es_de": {
+     "correct": "Was darf's sein",
+     "near": "Was habe ich Ihnen gegeben",
+     "wrong": "Was schulde ich Ihnen",
+     "wrong2": "Was schuldete ich Ihnen"
+    }
+   },
+   "themes": [
+    "preise"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿algo más?",
+   "meaning": "sonst noch etwas?",
+   "id": "t-algo-mas",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "Aquí están sus tomates. [[¿Algo más]]?",
+    "de": "Hier sind Ihre Tomaten. [[Sonst noch etwas]]?"
+   },
+   "alts": [
+    {
+     "es": "–¿Algo más? –[[Nada más]], gracias.",
+     "de": "–Sonst noch etwas? –[[Das ist alles]], danke."
+    },
+    {
+     "es": "[[¿Qué más le doy]]?",
+     "de": "[[Was darf es noch sein]]?"
+    }
+   ],
+   "note": "¿Algo más? / ¿Qué más le doy? = Sonst noch etwas? Antwort: „Nada más, gracias“ oder „Eso es todo“ (das ist alles).",
+   "mc": {
+    "de_es": {
+     "correct": "¿Algo más",
+     "near": "¿Algún más",
+     "wrong": "¿A qué hora",
+     "wrong2": "¿A qué horas"
+    },
+    "es_de": {
+     "correct": "Sonst noch etwas",
+     "near": "Noch irgendein",
+     "wrong": "Um wie viel Uhr",
+     "wrong2": "Zu welchen Stunden"
+    }
+   },
+   "themes": [
+    "preise"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿tiene cambio?",
+   "meaning": "können Sie wechseln?",
+   "id": "t-tiene-cambio",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "Solo traigo un billete de veinte, [[¿tiene cambio]]?",
+    "de": "Ich habe nur einen Zwanziger, [[können Sie wechseln]]?"
+   },
+   "alts": [
+    {
+     "es": "Perdone, [[no tengo cambio]] para veinte.",
+     "de": "Entschuldigung, [[ich kann]] zwanzig [[nicht wechseln]]."
+    },
+    {
+     "es": "[[¿Tiene cambio]] de diez?",
+     "de": "[[Können Sie]] einen Zehner [[wechseln]]?"
+    }
+   ],
+   "note": "cambio = Kleingeld / Wechselgeld. „¿Tiene cambio de veinte?“ = Können Sie zwanzig wechseln? Große Scheine sind auf dem Markt oft ein Problem – kleine Scheine und Münzen dabeihaben. Das Rückgeld heißt „el vuelto“.",
+   "mc": {
+    "de_es": {
+     "correct": "¿Tiene cambio",
+     "near": "¿Tiene cambios",
+     "wrong": "¿Tiene cuidado",
+     "wrong2": "¿Tiene cuidados"
+    },
+    "es_de": {
+     "correct": "Können Sie wechseln",
+     "near": "Haben Sie Änderungen",
+     "wrong": "Passen Sie auf",
+     "wrong2": "Haben Sie Sorgen"
+    }
+   },
+   "themes": [
+    "preise"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿cuánto le debo?",
+   "meaning": "was macht das? / was schulde ich Ihnen?",
+   "id": "t-cuanto-le-debo",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "Son dos libras de frijoles y el queso. [[¿Cuánto le debo]]?",
+    "de": "Zwei Pfund Bohnen und der Käse. [[Was macht das]]?"
+   },
+   "alts": [
+    {
+     "es": "Ya está, [[¿cuánto le debo]]?",
+     "de": "Fertig, [[was bin ich Ihnen schuldig]]?"
+    },
+    {
+     "es": "–¿Cuánto le debo? –[[Son]] tres cincuenta.",
+     "de": "–Was macht das? –[[Das macht]] drei fünfzig."
+    }
+   ],
+   "note": "¿Cuánto le debo? = Was macht das? – höfliche Frage am Ende des Einkaufs. Antwort: „Son tres cincuenta“ (das macht 3,50).",
+   "mc": {
+    "de_es": {
+     "correct": "¿Cuánto le debo",
+     "near": "¿Cuánto le debe",
+     "wrong": "¿Cuándo lo veo",
+     "wrong2": "¿Cuándo la veo"
+    },
+    "es_de": {
+     "correct": "Was schulde ich Ihnen",
+     "near": "Was schuldet er Ihnen",
+     "wrong": "Wann sehe ich ihn",
+     "wrong2": "Wann sehe ich sie"
+    }
+   },
+   "themes": [
+    "preise"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "salir a + Preis",
+   "meaning": "(pro Stück) kosten",
+   "id": "t-salir-a-preis",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "Si lleva una docena, [[le salen a]] veinticinco centavos cada uno.",
+    "de": "Wenn Sie ein Dutzend nehmen, [[kosten]] sie Sie fünfundzwanzig Cent das Stück."
+   },
+   "alts": [
+    {
+     "es": "Al final me [[salió]] más barato en el mercado.",
+     "de": "Am Ende [[war]] es auf dem Markt billiger."
+    },
+    {
+     "es": "¿En cuánto me [[sale]] todo?",
+     "de": "Wie viel [[kostet]] mich alles zusammen?"
+    }
+   ],
+   "note": "salir a / salir en + Preis = (am Ende) kosten. „Le salen a 25 centavos“ = sie kosten Sie 25 Cent pro Stück. „Me salió caro“ = es kam mich teuer.",
+   "mc": {
+    "de_es": {
+     "correct": "le salen a",
+     "near": "le salían a",
+     "wrong": "le caen a",
+     "wrong2": "le caían a"
+    },
+    "es_de": {
+     "correct": "kosten Sie",
+     "near": "kosteten Sie",
+     "wrong": "fallen Ihnen zu",
+     "wrong2": "fielen Ihnen zu"
+    }
+   },
+   "themes": [
+    "preise"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "tres por un dólar",
+   "meaning": "drei für einen Dollar",
+   "id": "t-tres-por-un-dolar",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "¡Lleve los aguacates, [[tres por un dólar]]!",
+    "de": "Kaufen Sie Avocados, [[drei für einen Dollar]]!"
+   },
+   "alts": [
+    {
+     "es": "Los mangos están a [[cinco por un dólar]].",
+     "de": "Die Mangos gibt es [[fünf für einen Dollar]]."
+    },
+    {
+     "es": "Hoy las tortillas están a [[diez por un dólar]].",
+     "de": "Heute gibt es die Tortillas [[zehn für einen Dollar]]."
+    }
+   ],
+   "note": "X por un dólar (auch: X por dólar) = X Stück für einen Dollar – so rufen und schreiben Verkäufer ihre Preise aus. „Están a …“ = sie kosten gerade …",
+   "mc": {
+    "de_es": {
+     "correct": "tres por un dólar",
+     "near": "tres para un dólar",
+     "wrong": "tres de un dólar",
+     "wrong2": "tres con un dólar"
+    },
+    "es_de": {
+     "correct": "drei für einen Dollar",
+     "near": "drei, um einen Dollar zu",
+     "wrong": "drei von einem Dollar",
+     "wrong2": "drei mit einem Dollar"
+    }
+   },
+   "themes": [
+    "preise"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¡lleve, lleve!",
+   "meaning": "kaufen Sie! (Marktruf)",
+   "id": "t-lleve-lleve",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "[[¡Lleve, lleve]], mangos maduros a dólar!",
+    "de": "[[Kaufen Sie, kaufen Sie]], reife Mangos für einen Dollar!"
+   },
+   "alts": [
+    {
+     "es": "[[¡Lleve]] sus tortillas calientitas!",
+     "de": "[[Kaufen Sie]] Ihre warmen Tortillas!"
+    },
+    {
+     "es": "[[Lléveselo]], que está bien bonito.",
+     "de": "[[Nehmen Sie es mit]], es ist richtig schön."
+    }
+   ],
+   "note": "¡Lleve! (Imperativ usted von llevar) = Nehmen Sie! / Kaufen Sie! – typischer Marktruf. „Lléveselo“ = Nehmen Sie es mit. Gut zum Werben am eigenen Stand.",
+   "mc": {
+    "de_es": {
+     "correct": "¡Lleve, lleve",
+     "near": "¡Llueve, llueve",
+     "wrong": "¡Salga, salga",
+     "wrong2": "¡Salgan, salgan"
+    },
+    "es_de": {
+     "correct": "Kaufen Sie, kaufen Sie",
+     "near": "Es regnet, es regnet",
+     "wrong": "Gehen Sie raus",
+     "wrong2": "Geht raus"
+    }
+   },
+   "themes": [
+    "preise"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "no le puedo bajar más",
+   "meaning": "weiter runter kann ich nicht",
+   "id": "t-no-le-puedo-bajar-mas",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "Ya está bien barato, [[no le puedo bajar más]].",
+    "de": "Es ist schon sehr billig, [[weiter runter kann ich nicht]]."
+   },
+   "alts": [
+    {
+     "es": "Lo siento, [[no le puedo bajar]], así me sale a mí.",
+     "de": "Tut mir leid, [[ich kann nicht runtergehen]], so viel zahle ich selbst."
+    },
+    {
+     "es": "[[¿Me lo baja]] un poquito?",
+     "de": "[[Gehen Sie]] ein bisschen [[runter]]?"
+    }
+   ],
+   "note": "bajar (el precio) = mit dem Preis runtergehen. „No le puedo bajar más“ = höfliches Nein beim Handeln. Frage des Kunden: „¿Me lo baja un poquito?“",
+   "mc": {
+    "de_es": {
+     "correct": "no le puedo bajar más",
+     "near": "no le puedo bajar mal",
+     "wrong": "no le puedo cobrar más",
+     "wrong2": "no le puedo cobrar mal"
+    },
+    "es_de": {
+     "correct": "weiter runter kann ich nicht",
+     "near": "ich kann nicht schlecht runter",
+     "wrong": "mehr kann ich nicht verlangen",
+     "wrong2": "ich kann nicht falsch kassieren"
+    }
+   },
+   "themes": [
+    "preise"
+   ]
+  },
+  {
+   "deck": "themen",
+   "origin": "Wörtlich „es ist geschenkt“ – so billig, als würde man es verschenken.",
+   "term": "está regalado",
+   "meaning": "das ist spottbillig",
+   "id": "t-esta-regalado",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "A ese precio, [[está regalado]].",
+    "de": "Zu dem Preis [[ist es geschenkt]]."
+   },
+   "alts": [
+    {
+     "es": "El pan de ayer [[está regalado]], llévese dos.",
+     "de": "Das Brot von gestern [[ist spottbillig]], nehmen Sie zwei."
+    },
+    {
+     "es": "¿Un dólar por todo eso? ¡[[Está regalado]]!",
+     "de": "Ein Dollar für all das? [[Das ist ja geschenkt]]!"
+    }
+   ],
+   "note": "estar regalado = spottbillig sein (wörtlich: verschenkt). Gegenteil: „está carísimo“ oder „está muy caro“.",
+   "mc": {
+    "de_es": {
+     "correct": "está regalado",
+     "near": "está regulado",
+     "wrong": "está agotado",
+     "wrong2": "está agitado"
+    },
+    "es_de": {
+     "correct": "ist spottbillig",
+     "near": "ist reguliert",
+     "wrong": "ist ausverkauft",
+     "wrong2": "ist aufgeregt"
+    }
+   },
+   "themes": [
+    "preise"
+   ]
+  }
+ ]
+}

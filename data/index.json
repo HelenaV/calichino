@@ -9,7 +9,7 @@
    "title": "Unregelmäßige Verben 1",
    "source": "calichino-v1",
    "count": 100,
-   "rev": "2f7ac9f2"
+   "rev": "44d88327"
   },
   {
    "id": "wortschatz-01",
@@ -18,7 +18,7 @@
    "title": "Wortschatz B1/B2 – Alltag, Markt & Backen",
    "source": "calichino-v1",
    "count": 80,
-   "rev": "d0f1b0bd"
+   "rev": "6217da84"
   },
   {
    "id": "caliche-01",
@@ -27,7 +27,7 @@
    "title": "Caliche & lateinamerikanische Ausdrücke 1",
    "source": "calichino-v1",
    "count": 94,
-   "rev": "06daf3b1"
+   "rev": "7afd2d3b"
   },
   {
    "id": "wendungen-01",
@@ -36,7 +36,220 @@
    "title": "Alltagswendungen 1",
    "source": "calichino-v1.2",
    "count": 41,
-   "rev": "013130f0"
+   "rev": "ba6926b6"
+  },
+  {
+   "id": "themen-markt",
+   "file": "packs/themen-markt.json",
+   "deck": "themen",
+   "title": "Thema: Preise & Handeln",
+   "source": "calichino-v1.3",
+   "count": 13,
+   "rev": "fc7adabb"
+  },
+  {
+   "id": "themen-fruta",
+   "file": "packs/themen-fruta.json",
+   "deck": "themen",
+   "title": "Thema: Obst, Gemüse & Essen",
+   "source": "calichino-v1.3",
+   "count": 14,
+   "rev": "a32e7577"
+  },
+  {
+   "id": "themen-infancia",
+   "file": "packs/themen-infancia.json",
+   "deck": "themen",
+   "title": "Thema: Als ich klein war",
+   "source": "calichino-v1.3",
+   "count": 10,
+   "rev": "2641c129"
+  },
+  {
+   "id": "themen-perros",
+   "file": "packs/themen-perros.json",
+   "deck": "themen",
+   "title": "Thema: Hunde: Charakter & Ausrüstung",
+   "source": "calichino-v1.3",
+   "count": 15,
+   "rev": "43ba4176"
+  },
+  {
+   "id": "themen-jardin",
+   "file": "packs/themen-jardin.json",
+   "deck": "themen",
+   "title": "Thema: Im Garten",
+   "source": "calichino-v1.3",
+   "count": 13,
+   "rev": "9b7d6207"
+  },
+  {
+   "id": "themen-deseos",
+   "file": "packs/themen-deseos.json",
+   "deck": "themen",
+   "title": "Thema: Gute Wünsche & Höflichkeit",
+   "source": "calichino-v1.3",
+   "count": 11,
+   "rev": "7f515d72"
+  },
+  {
+   "id": "themen-preguntar",
+   "file": "packs/themen-preguntar.json",
+   "deck": "themen",
+   "title": "Thema: Nachfragen & Bitten",
+   "source": "calichino-v1.3",
+   "count": 8,
+   "rev": "6cfedba0"
+  },
+  {
+   "id": "themen-lluvia",
+   "file": "packs/themen-lluvia.json",
+   "deck": "themen",
+   "title": "Thema: Regenzeit & Wetter",
+   "source": "calichino-v1.3",
+   "count": 10,
+   "rev": "1b3d64ec"
+  },
+  {
+   "id": "themen-salud",
+   "file": "packs/themen-salud.json",
+   "deck": "themen",
+   "title": "Thema: Beim Arzt",
+   "source": "calichino-v1.3",
+   "count": 10,
+   "rev": "63ab32d3"
+  },
+  {
+   "id": "themen-bus",
+   "file": "packs/themen-bus.json",
+   "deck": "themen",
+   "title": "Thema: Unterwegs",
+   "source": "calichino-v1.3",
+   "count": 9,
+   "rev": "c25b13b5"
+  },
+  {
+   "id": "themen-animales",
+   "file": "packs/themen-animales.json",
+   "deck": "themen",
+   "title": "Thema: Tiere",
+   "source": "calichino-v1.3",
+   "count": 10,
+   "rev": "3b9c8ab2"
+  }
+ ],
+ "themes": [
+  {
+   "id": "preise",
+   "emoji": "🛒",
+   "title": "Preise & Handeln",
+   "focus": "usted-Formen & Pronomen: se lo dejo, ¿me lo deja?",
+   "count": 36
+  },
+  {
+   "id": "fruta",
+   "emoji": "🥭",
+   "title": "Obst, Gemüse & Essen",
+   "focus": "estar + Zustand (maduro, pasado) & Mengen",
+   "count": 24
+  },
+  {
+   "id": "infancia",
+   "emoji": "🧒",
+   "title": "Als ich klein war",
+   "focus": "Imperfecto: Gewohnheiten von früher",
+   "count": 22
+  },
+  {
+   "id": "perros",
+   "emoji": "🐕",
+   "title": "Hunde: Charakter & Ausrüstung",
+   "focus": "ser vs. estar & Imperativ",
+   "count": 21
+  },
+  {
+   "id": "jardin",
+   "emoji": "🌱",
+   "title": "Im Garten",
+   "focus": "Reflexiv mit se: se secó, se marchitó",
+   "count": 17
+  },
+  {
+   "id": "ayer",
+   "emoji": "📅",
+   "title": "Was gestern passiert ist",
+   "focus": "Indefinido: abgeschlossene Ereignisse",
+   "count": 30
+  },
+  {
+   "id": "deseos",
+   "emoji": "💐",
+   "title": "Gute Wünsche & Höflichkeit",
+   "focus": "que + Subjuntivo für Wünsche",
+   "count": 22
+  },
+  {
+   "id": "preguntar",
+   "emoji": "❓",
+   "title": "Nachfragen & Bitten",
+   "focus": "Condicional & höfliche Fragen",
+   "count": 18
+  },
+  {
+   "id": "lluvia",
+   "emoji": "🌧️",
+   "title": "Regenzeit & Wetter",
+   "focus": "Wetter mit hacer / estar / haber",
+   "count": 16
+  },
+  {
+   "id": "horno",
+   "emoji": "🍞",
+   "title": "In der Backstube",
+   "focus": "Imperativ tú & Küchenverben",
+   "count": 23
+  },
+  {
+   "id": "salud",
+   "emoji": "🩺",
+   "title": "Beim Arzt",
+   "focus": "doler funktioniert wie gustar",
+   "count": 14
+  },
+  {
+   "id": "bus",
+   "emoji": "🚌",
+   "title": "Unterwegs",
+   "focus": "Präpositionen & Wegbeschreibung",
+   "count": 21
+  },
+  {
+   "id": "chisme",
+   "emoji": "💬",
+   "title": "Gefühle & Tratsch",
+   "focus": "Gefühle wie gustar: me cae bien, me da …",
+   "count": 21
+  },
+  {
+   "id": "animales",
+   "emoji": "🦎",
+   "title": "Tiere",
+   "focus": "Vergleiche: más … que, tan … como",
+   "count": 15
+  },
+  {
+   "id": "cheros",
+   "emoji": "👯",
+   "title": "Mit Freunden",
+   "focus": "Caliche-Grüße & Verabredungen",
+   "count": 21
+  },
+  {
+   "id": "planes",
+   "emoji": "💼",
+   "title": "Arbeit & Pläne",
+   "focus": "Futuro & ir a + Infinitiv",
+   "count": 21
   }
  ]
 }

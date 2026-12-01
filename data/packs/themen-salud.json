@@ -1,0 +1,408 @@
+{
+ "pack": "themen-salud",
+ "deck": "themen",
+ "title": "Thema: Beim Arzt",
+ "source": "calichino-v1.3",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "me duele",
+   "meaning": "mir tut … weh",
+   "id": "t-me-duele",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "Doctor, [[me duele]] la espalda desde ayer.",
+    "de": "Herr Doktor, [[mir tut]] seit gestern der Rücken [[weh]]."
+   },
+   "alts": [
+    {
+     "es": "[[Me duelen]] los pies de estar parada todo el día.",
+     "de": "[[Mir tun]] die Füße [[weh]], weil ich den ganzen Tag stehe."
+    },
+    {
+     "es": "¿Le [[duele]] aquí?",
+     "de": "[[Tut]] es Ihnen hier [[weh]]?"
+    }
+   ],
+   "note": "doler funktioniert wie gustar: me duele la cabeza (Singular), me duelen los pies (Plural). Körperteil mit Artikel, nicht mit „mi“!",
+   "mc": {
+    "de_es": {
+     "correct": "me duele",
+     "near": "me dolió",
+     "wrong": "me dolía",
+     "wrong2": "me duela"
+    },
+    "es_de": {
+     "correct": "tut mir weh",
+     "near": "tat mir weh (einmal)",
+     "wrong": "tat mir (lange) weh",
+     "wrong2": "mir wehtue (Subj.)"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "tener calentura",
+   "meaning": "Fieber haben",
+   "id": "t-tener-calentura",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "El niño [[tiene calentura]] desde anoche.",
+    "de": "Das Kind [[hat]] seit gestern Abend [[Fieber]]."
+   },
+   "alts": [
+    {
+     "es": "Me tomé una pastilla porque [[tenía calentura]].",
+     "de": "Ich habe eine Tablette genommen, weil ich [[Fieber hatte]]."
+    },
+    {
+     "es": "¿Le dio [[calentura]]?",
+     "de": "Haben Sie [[Fieber]] bekommen?"
+    }
+   ],
+   "note": "calentura = Fieber (in SV üblicher als „fiebre“, beides verstanden). „Me dio calentura“ = ich habe Fieber bekommen.",
+   "mc": {
+    "de_es": {
+     "correct": "tiene calentura",
+     "near": "tiene calentador",
+     "wrong": "tiene caladura",
+     "wrong2": "tiene calidad"
+    },
+    "es_de": {
+     "correct": "hat Fieber",
+     "near": "hat einen Boiler",
+     "wrong": "hat einen Riss",
+     "wrong2": "hat Qualität"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la gripe",
+   "meaning": "die Erkältung, Grippe",
+   "id": "t-la-gripe",
+   "type": "Wort",
+   "rank": 1,
+   "anchor": {
+    "es": "Estoy con [[gripe]], mejor no me abraces.",
+    "de": "Ich habe eine [[Erkältung]], umarm mich lieber nicht."
+   },
+   "alts": [
+    {
+     "es": "Con el cambio de clima a todos nos dio [[gripe]].",
+     "de": "Beim Wetterwechsel haben wir alle eine [[Erkältung]] bekommen."
+    },
+    {
+     "es": "Tómese un té de jengibre para la [[gripe]].",
+     "de": "Trinken Sie einen Ingwertee gegen die [[Erkältung]]."
+    }
+   ],
+   "note": "In SV sagt man „la gripe“ (oder „gripa“) auch für eine normale Erkältung. „Estoy con gripe / tengo gripe“. Resfriado = Erkältung (formeller).",
+   "mc": {
+    "de_es": {
+     "correct": "gripe",
+     "near": "grupo",
+     "wrong": "grifo",
+     "wrong2": "grito"
+    },
+    "es_de": {
+     "correct": "Erkältung",
+     "near": "Gruppe",
+     "wrong": "Wasserhahn",
+     "wrong2": "Schrei"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la consulta",
+   "meaning": "die Sprechstunde, Arztpraxis",
+   "id": "t-la-consulta",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "Tengo [[consulta]] con la doctora a las diez.",
+    "de": "Ich habe um zehn einen [[Termin]] bei der Ärztin."
+   },
+   "alts": [
+    {
+     "es": "¿Cuánto cobra la [[consulta]]?",
+     "de": "Wie viel kostet die [[Sprechstunde]]?"
+    },
+    {
+     "es": "La [[consulta]] está en el segundo piso.",
+     "de": "Die [[Praxis]] ist im zweiten Stock."
+    }
+   ],
+   "note": "la consulta = Arzttermin / Praxis / Behandlung. „Pasar consulta“ = Sprechstunde halten. Die Arztpraxis heißt auch „la clínica“.",
+   "mc": {
+    "de_es": {
+     "correct": "consulta",
+     "near": "consuelo",
+     "wrong": "consulado",
+     "wrong2": "conducta"
+    },
+    "es_de": {
+     "correct": "Sprechstunde",
+     "near": "Trost",
+     "wrong": "Konsulat",
+     "wrong2": "Verhalten"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la receta",
+   "meaning": "das Rezept",
+   "id": "t-la-receta",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "El doctor me dio una [[receta]] para la farmacia.",
+    "de": "Der Arzt hat mir ein [[Rezept]] für die Apotheke gegeben."
+   },
+   "alts": [
+    {
+     "es": "Sin [[receta]] no le puedo vender ese antibiótico.",
+     "de": "Ohne [[Rezept]] kann ich Ihnen dieses Antibiotikum nicht verkaufen."
+    },
+    {
+     "es": "¿Me pasas la [[receta]] de tu quesadilla?",
+     "de": "Gibst du mir das [[Rezept]] für deine Quesadilla?"
+    }
+   ],
+   "note": "receta = Rezept (Arzt UND Kochen). Quesadilla in SV = süßer Käsekuchen, nicht die mexikanische Tortilla!",
+   "mc": {
+    "de_es": {
+     "correct": "receta",
+     "near": "recreo",
+     "wrong": "respeta",
+     "wrong2": "reseña"
+    },
+    "es_de": {
+     "correct": "Rezept",
+     "near": "Pause",
+     "wrong": "respektiert",
+     "wrong2": "Rezension"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la pastilla",
+   "meaning": "die Tablette",
+   "id": "t-la-pastilla",
+   "type": "Wort",
+   "rank": 1,
+   "anchor": {
+    "es": "Tómese dos [[pastillas]] al día, después de comer.",
+    "de": "Nehmen Sie zwei [[Tabletten]] am Tag, nach dem Essen."
+   },
+   "alts": [
+    {
+     "es": "¿Tiene [[pastillas]] para el dolor de cabeza?",
+     "de": "Haben Sie [[Tabletten]] gegen Kopfschmerzen?"
+    },
+    {
+     "es": "Se me olvidó tomar la [[pastilla]].",
+     "de": "Ich habe vergessen, die [[Tablette]] zu nehmen."
+    }
+   ],
+   "note": "pastilla = Tablette. „Tomar“ = einnehmen. Pastelitos = salvadorianische frittierte Teigtaschen.",
+   "mc": {
+    "de_es": {
+     "correct": "pastillas",
+     "near": "pastelitos",
+     "wrong": "pasillos",
+     "wrong2": "pestañas"
+    },
+    "es_de": {
+     "correct": "Tabletten",
+     "near": "Teigtaschen",
+     "wrong": "Flure",
+     "wrong2": "Wimpern"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "sentirse mal",
+   "meaning": "sich schlecht fühlen",
+   "id": "t-sentirse-mal",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "Hoy no voy al puesto, [[me siento]] mal.",
+    "de": "Heute gehe ich nicht zum Stand, [[ich fühle mich]] schlecht."
+   },
+   "alts": [
+    {
+     "es": "Ayer [[me sentí]] mareada todo el día.",
+     "de": "Gestern [[war]] mir den ganzen Tag schwindlig."
+    },
+    {
+     "es": "¿Cómo [[se siente]] hoy, doña Ana?",
+     "de": "Wie [[fühlen Sie sich]] heute, Doña Ana?"
+    }
+   ],
+   "note": "sentirse (e → ie) = sich fühlen: me siento. Achtung: sentarse = sich setzen hat auch „me siento“ (ich setze mich)! Der Kontext entscheidet. Mareado/a = schwindlig.",
+   "mc": {
+    "de_es": {
+     "correct": "me siento",
+     "near": "me sienta",
+     "wrong": "me sentí",
+     "wrong2": "me sentó"
+    },
+    "es_de": {
+     "correct": "ich fühle mich",
+     "near": "es steht mir",
+     "wrong": "ich fühlte mich",
+     "wrong2": "er setzte mich"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "estar resfriado",
+   "meaning": "erkältet sein",
+   "id": "t-estar-resfriado",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "[[Estoy resfriada]], tengo la nariz tapada.",
+    "de": "[[Ich bin erkältet]], meine Nase ist zu."
+   },
+   "alts": [
+    {
+     "es": "Mi esposo [[está resfriado]] desde el lunes.",
+     "de": "Mein Mann [[ist]] seit Montag [[erkältet]]."
+    },
+    {
+     "es": "No vengas si [[estás resfriado]].",
+     "de": "Komm nicht, wenn du [[erkältet bist]]."
+    }
+   ],
+   "note": "estar resfriado/a = erkältet sein (estar, weil vorübergehender Zustand). „Nariz tapada“ = verstopfte Nase.",
+   "mc": {
+    "de_es": {
+     "correct": "estoy resfriada",
+     "near": "estoy refrescada",
+     "wrong": "soy resfriada",
+     "wrong2": "estoy rechazada"
+    },
+    "es_de": {
+     "correct": "ich bin erkältet",
+     "near": "ich bin erfrischt",
+     "wrong": "ich bin (immer) erkältet",
+     "wrong2": "ich bin abgelehnt"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la presión",
+   "meaning": "der Blutdruck",
+   "id": "t-la-presion",
+   "type": "Wort",
+   "rank": 3,
+   "anchor": {
+    "es": "A mi mamá se le subió la [[presión]].",
+    "de": "Bei meiner Mama ist der [[Blutdruck]] gestiegen."
+   },
+   "alts": [
+    {
+     "es": "La enfermera me tomó la [[presión]].",
+     "de": "Die Krankenschwester hat meinen [[Blutdruck]] gemessen."
+    },
+    {
+     "es": "Tengo la [[presión]] baja, por eso me mareo.",
+     "de": "Ich habe niedrigen [[Blutdruck]], deshalb wird mir schwindlig."
+    }
+   ],
+   "note": "la presión = (Blut-)Druck. „Tomar la presión“ = Blutdruck messen. „Se le subió/bajó la presión“ (sehr häufig gesagt).",
+   "mc": {
+    "de_es": {
+     "correct": "presión",
+     "near": "prisión",
+     "wrong": "precio",
+     "wrong2": "pasión"
+    },
+    "es_de": {
+     "correct": "Blutdruck",
+     "near": "Gefängnis",
+     "wrong": "Preis",
+     "wrong2": "Leidenschaft"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¡salud!",
+   "meaning": "Gesundheit! / Prost!",
+   "id": "t-salud",
+   "type": "Wort",
+   "rank": 1,
+   "anchor": {
+    "es": "[[¡Salud!]] – Gracias. (después de estornudar)",
+    "de": "[[Gesundheit!]] – Danke. (nach dem Niesen)"
+   },
+   "alts": [
+    {
+     "es": "Levantaron los vasos: [[¡salud!]]",
+     "de": "Sie hoben die Gläser: [[Prost!]]"
+    },
+    {
+     "es": "Lo más importante es la [[salud]].",
+     "de": "Das Wichtigste ist die [[Gesundheit]]."
+    }
+   ],
+   "note": "¡Salud! = Gesundheit (beim Niesen) und Prost (beim Anstoßen). Estornudar = niesen.",
+   "mc": {
+    "de_es": {
+     "correct": "¡Salud!",
+     "near": "¡Saludos!",
+     "wrong": "¡Saluda!",
+     "wrong2": "¡Salado!"
+    },
+    "es_de": {
+     "correct": "Gesundheit!",
+     "near": "Grüße!",
+     "wrong": "Grüß!",
+     "wrong2": "Salzig!"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,608 @@
+{
+ "pack": "themen-perros",
+ "deck": "themen",
+ "title": "Thema: Hunde: Charakter & Ausrüstung",
+ "source": "calichino-v1.3",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "la correa",
+   "meaning": "die Leine",
+   "id": "t-la-correa",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "Ponle la [[correa]] al perro, vamos a salir.",
+    "de": "Leg dem Hund die [[Leine]] an, wir gehen raus."
+   },
+   "alts": [
+    {
+     "es": "Aquí en la calle siempre lo llevo con [[correa]].",
+     "de": "Hier auf der Straße führe ich ihn immer an der [[Leine]]."
+    },
+    {
+     "es": "La [[correa]] se rompió de tanto jalar.",
+     "de": "Die [[Leine]] ist gerissen, weil er so gezogen hat."
+    }
+   ],
+   "note": "correa = Leine (auch Gürtel, Riemen). „Jalar“ = ziehen (LatAm, in Spanien tirar).",
+   "mc": {
+    "de_es": {
+     "correct": "correa",
+     "near": "corea",
+     "wrong": "carrera",
+     "wrong2": "correo"
+    },
+    "es_de": {
+     "correct": "Leine",
+     "near": "Korea",
+     "wrong": "Rennen",
+     "wrong2": "Post"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el collar",
+   "meaning": "das Halsband",
+   "id": "t-el-collar",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "Le compré un [[collar]] nuevo con su nombre.",
+    "de": "Ich habe ihm ein neues [[Halsband]] mit seinem Namen gekauft."
+   },
+   "alts": [
+    {
+     "es": "El [[collar]] le queda flojo, se lo puede quitar.",
+     "de": "Das [[Halsband]] sitzt locker, er kann es abstreifen."
+    },
+    {
+     "es": "Ponle el [[collar]] antiparasitario.",
+     "de": "Leg ihm das Zecken[[halsband]] an."
+    }
+   ],
+   "note": "collar = Halsband (beim Hund), sonst Halskette. „La placa“ = die Hundemarke.",
+   "mc": {
+    "de_es": {
+     "correct": "collar",
+     "near": "callar",
+     "wrong": "cuello",
+     "wrong2": "cuellos"
+    },
+    "es_de": {
+     "correct": "Halsband",
+     "near": "schweigen",
+     "wrong": "Hals",
+     "wrong2": "Hälse"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el concentrado",
+   "meaning": "das Trockenfutter",
+   "id": "t-el-concentrado",
+   "type": "Wort",
+   "rank": 3,
+   "anchor": {
+    "es": "Se me terminó el [[concentrado]] de los perros.",
+    "de": "Mir ist das [[Hundefutter]] ausgegangen."
+   },
+   "alts": [
+    {
+     "es": "Un saco de [[concentrado]] me dura un mes.",
+     "de": "Ein Sack [[Trockenfutter]] reicht mir einen Monat."
+    },
+    {
+     "es": "Le echo un poco de arroz al [[concentrado]].",
+     "de": "Ich mische ein bisschen Reis unter das [[Trockenfutter]]."
+    }
+   ],
+   "note": "concentrado = (Trocken-)Futter für Tiere, in SV das übliche Wort im Laden. Allgemein: comida para perros.",
+   "mc": {
+    "de_es": {
+     "correct": "concentrado",
+     "near": "concertado",
+     "wrong": "contrato",
+     "wrong2": "contrata"
+    },
+    "es_de": {
+     "correct": "Trockenfutter",
+     "near": "vereinbart",
+     "wrong": "Vertrag",
+     "wrong2": "Auftrag"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el plato del agua",
+   "meaning": "der Wassernapf",
+   "id": "t-el-plato-del-agua",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "Llena [[el plato del agua]], que hace calor.",
+    "de": "Füll [[den Wassernapf]], es ist heiß."
+   },
+   "alts": [
+    {
+     "es": "El perro volteó [[el plato del agua]] otra vez.",
+     "de": "Der Hund hat [[den Wassernapf]] schon wieder umgekippt."
+    },
+    {
+     "es": "Pon [[el plato del agua]] en la sombra.",
+     "de": "Stell [[den Wassernapf]] in den Schatten."
+    }
+   ],
+   "note": "Für den Napf sagt man einfach el plato (o el traste) del agua / de la comida. „Voltear“ = umkippen, umdrehen (LatAm).",
+   "mc": {
+    "de_es": {
+     "correct": "el plato del agua",
+     "near": "el plato de la gua",
+     "wrong": "el pato del agua",
+     "wrong2": "el palo del agua"
+    },
+    "es_de": {
+     "correct": "der Wassernapf",
+     "near": "der Teller vom Gua",
+     "wrong": "die Wasserente",
+     "wrong2": "der Wasserstock"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ser bravo",
+   "meaning": "bissig / scharf sein (Hund)",
+   "id": "t-ser-bravo",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "Cuidado con ese perro, [[es bravo]].",
+    "de": "Vorsicht mit dem Hund, er [[ist bissig]]."
+   },
+   "alts": [
+    {
+     "es": "Hoy mi perra [[está brava]] porque tiene cachorros.",
+     "de": "Heute [[ist]] meine Hündin [[gereizt]], weil sie Welpen hat."
+    },
+    {
+     "es": "El perro del vecino [[es bravo]] pero cuida bien la casa.",
+     "de": "Der Hund des Nachbarn [[ist scharf]], aber bewacht das Haus gut."
+    }
+   ],
+   "note": "ser bravo = (von Natur aus) bissig, scharf. estar bravo = gerade wütend (in SV/Mexiko auch bei Menschen: „mi mamá está brava“). Schild: „Cuidado con el perro“.",
+   "mc": {
+    "de_es": {
+     "correct": "es bravo",
+     "near": "está bravo",
+     "wrong": "es bueno",
+     "wrong2": "está bueno"
+    },
+    "es_de": {
+     "correct": "ist bissig",
+     "near": "ist gerade wütend",
+     "wrong": "ist lieb",
+     "wrong2": "ist gerade gut"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ser juguetón",
+   "meaning": "verspielt sein",
+   "id": "t-ser-jugueton",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "Mi perro es muy [[juguetón]], no se cansa nunca.",
+    "de": "Mein Hund ist sehr [[verspielt]], er wird nie müde."
+   },
+   "alts": [
+    {
+     "es": "La cachorrita es bien [[juguetona]].",
+     "de": "Die kleine Welpin ist total [[verspielt]]."
+    },
+    {
+     "es": "De viejo ya no es tan [[juguetón]].",
+     "de": "Im Alter ist er nicht mehr so [[verspielt]]."
+    }
+   ],
+   "note": "juguetón / juguetona = verspielt (ser, weil Charakterzug). Ähnlich: cariñoso (verschmust), tranquilo (ruhig), nervioso.",
+   "mc": {
+    "de_es": {
+     "correct": "juguetón",
+     "near": "juguete",
+     "wrong": "jugador",
+     "wrong2": "jugoso"
+    },
+    "es_de": {
+     "correct": "verspielt",
+     "near": "Spielzeug",
+     "wrong": "Spieler",
+     "wrong2": "saftig"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ser cariñoso",
+   "meaning": "verschmust sein",
+   "id": "t-ser-carinoso",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "Mi perra es súper [[cariñosa]], siempre quiere que la acaricien.",
+    "de": "Meine Hündin ist super [[verschmust]], sie will immer gestreichelt werden."
+   },
+   "alts": [
+    {
+     "es": "Es un perro grande pero muy [[cariñoso]] con los niños.",
+     "de": "Er ist ein großer Hund, aber sehr [[lieb]] zu Kindern."
+    },
+    {
+     "es": "Hoy está muy [[cariñoso]], creo que quiere comida.",
+     "de": "Heute ist er sehr [[anhänglich]], ich glaube, er will Futter."
+    }
+   ],
+   "note": "cariñoso = liebevoll, verschmust. Mit ser = Charakter, mit estar = gerade so (wie im dritten Satz).",
+   "mc": {
+    "de_es": {
+     "correct": "cariñosa",
+     "near": "cariñada",
+     "wrong": "carnosa",
+     "wrong2": "cremosa"
+    },
+    "es_de": {
+     "correct": "verschmust",
+     "near": "geliebkost",
+     "wrong": "fleischig",
+     "wrong2": "cremig"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "miedoso",
+   "meaning": "ängstlich",
+   "id": "t-miedoso",
+   "type": "Wort",
+   "rank": 3,
+   "anchor": {
+    "es": "Mi perro es bien [[miedoso]], le tiene miedo a los cohetes.",
+    "de": "Mein Hund ist total [[ängstlich]], er hat Angst vor Böllern."
+   },
+   "alts": [
+    {
+     "es": "Los perros de la calle a veces son [[miedosos]].",
+     "de": "Straßenhunde sind manchmal [[ängstlich]]."
+    },
+    {
+     "es": "Con la tormenta se puso [[miedoso]] y se escondió debajo de la cama.",
+     "de": "Beim Gewitter wurde er [[ängstlich]] und versteckte sich unter dem Bett."
+    }
+   ],
+   "note": "miedoso = ängstlich. Cohetes = Böller/Raketen – an Weihnachten und Neujahr in SV sehr laut, viele Hunde haben Angst. „Ponerse miedoso“ = ängstlich werden.",
+   "mc": {
+    "de_es": {
+     "correct": "miedoso",
+     "near": "mimoso",
+     "wrong": "mentiroso",
+     "wrong2": "meloso"
+    },
+    "es_de": {
+     "correct": "ängstlich",
+     "near": "verwöhnt",
+     "wrong": "lügnerisch",
+     "wrong2": "zuckersüß"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ladrar",
+   "meaning": "bellen",
+   "id": "t-ladrar",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "El perro [[ladra]] cada vez que pasa la moto.",
+    "de": "Der Hund [[bellt]] jedes Mal, wenn das Motorrad vorbeifährt."
+   },
+   "alts": [
+    {
+     "es": "Anoche los perros [[ladraron]] toda la noche.",
+     "de": "Letzte Nacht [[haben]] die Hunde die ganze Nacht [[gebellt]]."
+    },
+    {
+     "es": "Perro que [[ladra]] no muerde.",
+     "de": "Hunde, die [[bellen]], beißen nicht."
+    }
+   ],
+   "note": "ladrar = bellen. Sprichwort: „Perro que ladra no muerde“. Ladrón = Dieb.",
+   "mc": {
+    "de_es": {
+     "correct": "ladra",
+     "near": "labra",
+     "wrong": "ladrón",
+     "wrong2": "lada"
+    },
+    "es_de": {
+     "correct": "bellt",
+     "near": "pflügt",
+     "wrong": "Dieb",
+     "wrong2": "Seite"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "morder",
+   "meaning": "beißen",
+   "id": "t-morder",
+   "type": "Wort",
+   "rank": 3,
+   "anchor": {
+    "es": "El perro del vecino me [[mordió]] el pie.",
+    "de": "Der Hund des Nachbarn [[hat]] mich in den Fuß [[gebissen]]."
+   },
+   "alts": [
+    {
+     "es": "¿Su perro [[muerde]]?",
+     "de": "[[Beißt]] Ihr Hund?"
+    },
+    {
+     "es": "No te preocupes, no [[muerde]], solo ladra.",
+     "de": "Keine Sorge, er [[beißt]] nicht, er bellt nur."
+    }
+   ],
+   "note": "morder (o → ue) = beißen: muerde, mordió. Murió (von morir) = ist gestorben – ähnlich klingend!",
+   "mc": {
+    "de_es": {
+     "correct": "mordió",
+     "near": "murió",
+     "wrong": "mordía",
+     "wrong2": "moría"
+    },
+    "es_de": {
+     "correct": "hat gebissen",
+     "near": "ist gestorben",
+     "wrong": "biss (oft)",
+     "wrong2": "starb gerade"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "sacar a pasear",
+   "meaning": "Gassi gehen",
+   "id": "t-sacar-a-pasear",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "Tengo que [[sacar a pasear]] al perro antes de que llueva.",
+    "de": "Ich muss mit dem Hund [[Gassi gehen]], bevor es regnet."
+   },
+   "alts": [
+    {
+     "es": "¿Quién [[saca a pasear]] a la perra hoy?",
+     "de": "Wer [[geht]] heute mit der Hündin [[Gassi]]?"
+    },
+    {
+     "es": "Lo [[saco a pasear]] temprano porque después hace mucho calor.",
+     "de": "Ich [[gehe]] früh mit ihm [[raus]], weil es danach sehr heiß ist."
+    }
+   ],
+   "note": "sacar a pasear (al perro) = mit dem Hund rausgehen. Das „a“ vor „al perro“ ist das persönliche a, das man bei geliebten Tieren benutzt.",
+   "mc": {
+    "de_es": {
+     "correct": "sacar a pasear",
+     "near": "sacar a pesar",
+     "wrong": "salir a pasar",
+     "wrong2": "salir a pesar"
+    },
+    "es_de": {
+     "correct": "Gassi gehen",
+     "near": "zum Wiegen bringen",
+     "wrong": "vorbeigehen",
+     "wrong2": "trotzdem rausgehen"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el cachorro",
+   "meaning": "der Welpe",
+   "id": "t-el-cachorro",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "Mi perra tuvo seis [[cachorros]].",
+    "de": "Meine Hündin hat sechs [[Welpen]] bekommen."
+   },
+   "alts": [
+    {
+     "es": "Estoy regalando los [[cachorros]], ¿quieres uno?",
+     "de": "Ich verschenke die [[Welpen]], willst du einen?"
+    },
+    {
+     "es": "El [[cachorro]] se comió mis chancletas.",
+     "de": "Der [[Welpe]] hat meine Flip-Flops gefressen."
+    }
+   ],
+   "note": "cachorro / cachorrita = Welpe. „Perrito“ geht auch. Chancletas = Flip-Flops / Schlappen.",
+   "mc": {
+    "de_es": {
+     "correct": "cachorros",
+     "near": "cacharros",
+     "wrong": "cachetes",
+     "wrong2": "cochinos"
+    },
+    "es_de": {
+     "correct": "Welpen",
+     "near": "Töpfe",
+     "wrong": "Backen",
+     "wrong2": "Schweine"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el veterinario",
+   "meaning": "der Tierarzt",
+   "id": "t-el-veterinario",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "Mañana llevo al perro al [[veterinario]] para la vacuna.",
+    "de": "Morgen bringe ich den Hund zum [[Tierarzt]] zur Impfung."
+   },
+   "alts": [
+    {
+     "es": "El [[veterinario]] dice que está gordito.",
+     "de": "Der [[Tierarzt]] sagt, er ist ein bisschen dick."
+    },
+    {
+     "es": "La [[veterinaria]] viene a la casa los sábados.",
+     "de": "Die [[Tierärztin]] kommt samstags ins Haus."
+    }
+   ],
+   "note": "veterinario/a = Tierarzt/-ärztin, umgangssprachlich auch „el veterinario“ für die Praxis. Vacuna = Impfung, desparasitar = entwurmen.",
+   "mc": {
+    "de_es": {
+     "correct": "veterinario",
+     "near": "vegetariano",
+     "wrong": "voluntario",
+     "wrong2": "vecindario"
+    },
+    "es_de": {
+     "correct": "Tierarzt",
+     "near": "Vegetarier",
+     "wrong": "Freiwilliger",
+     "wrong2": "Nachbarschaft"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "las pulgas y garrapatas",
+   "meaning": "Flöhe und Zecken",
+   "id": "t-las-pulgas-y-garrapatas",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "En invierno los perros se llenan de [[pulgas y garrapatas]].",
+    "de": "In der Regenzeit bekommen die Hunde jede Menge [[Flöhe und Zecken]]."
+   },
+   "alts": [
+    {
+     "es": "Este champú es contra [[pulgas y garrapatas]].",
+     "de": "Dieses Shampoo ist gegen [[Flöhe und Zecken]]."
+    },
+    {
+     "es": "Revisa si tiene [[garrapatas]] en las orejas.",
+     "de": "Schau nach, ob er [[Zecken]] an den Ohren hat."
+    }
+   ],
+   "note": "pulga = Floh, garrapata = Zecke. „Llenarse de …“ = voll von … werden.",
+   "mc": {
+    "de_es": {
+     "correct": "pulgas y garrapatas",
+     "near": "pulgas y garapiñadas",
+     "wrong": "pulgadas y garras",
+     "wrong2": "pulpos y garras"
+    },
+    "es_de": {
+     "correct": "Flöhe und Zecken",
+     "near": "Flöhe und gebrannte Mandeln",
+     "wrong": "Zoll und Krallen",
+     "wrong2": "Kraken und Krallen"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¡ven acá! / ¡quieto!",
+   "meaning": "komm her! / bleib!",
+   "id": "t-ven-aca-quieto",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "[[¡Quieto!]] No te muevas hasta que te dé la comida.",
+    "de": "[[Bleib!]] Beweg dich nicht, bis ich dir das Futter gebe."
+   },
+   "alts": [
+    {
+     "es": "[[¡Suelta]] eso, es mi zapato!",
+     "de": "[[Lass]] das [[los]], das ist mein Schuh!"
+    },
+    {
+     "es": "[[¡Sentado!]] Muy bien, buen perro.",
+     "de": "[[Sitz!]] Sehr gut, braver Hund."
+    }
+   ],
+   "note": "Kommandos: ¡Quieto! (bleib), ¡Sentado! (sitz), ¡Suelta! (aus/lass los), ¡Ven acá! (komm her), ¡Fuera! (raus). Bei Hündinnen: ¡Quieta!, ¡Sentada!",
+   "mc": {
+    "de_es": {
+     "correct": "¡Quieto",
+     "near": "¡Quiero",
+     "wrong": "¡Suelta",
+     "wrong2": "¡Suelto"
+    },
+    "es_de": {
+     "correct": "Bleib",
+     "near": "Ich will",
+     "wrong": "Lass los",
+     "wrong2": "Lose"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  }
+ ]
+}

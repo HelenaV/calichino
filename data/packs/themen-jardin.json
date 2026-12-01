@@ -1,0 +1,528 @@
+{
+ "pack": "themen-jardin",
+ "deck": "themen",
+ "title": "Thema: Im Garten",
+ "source": "calichino-v1.3",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "la mata",
+   "meaning": "die Pflanze, der Busch",
+   "id": "t-la-mata",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "La [[mata]] de tomate ya tiene flores.",
+    "de": "Die Tomaten[[pflanze]] blüht schon."
+   },
+   "alts": [
+    {
+     "es": "Riega las [[matas]] del patio, por favor.",
+     "de": "Gieß bitte die [[Pflanzen]] im Hof."
+    },
+    {
+     "es": "Esa [[mata]] de chile da mucho.",
+     "de": "Diese Chili[[pflanze]] trägt viel."
+    }
+   ],
+   "note": "mata = Pflanze, Busch, Staude (Mittelamerika sehr üblich: una mata de guineo, de tomate). „Planta“ geht auch.",
+   "mc": {
+    "de_es": {
+     "correct": "mata",
+     "near": "mate",
+     "wrong": "meta",
+     "wrong2": "maleta"
+    },
+    "es_de": {
+     "correct": "Pflanze",
+     "near": "Mate-Tee",
+     "wrong": "Ziel",
+     "wrong2": "Koffer"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "regar",
+   "meaning": "gießen",
+   "id": "t-regar",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "En verano hay que [[regar]] todos los días.",
+    "de": "In der Trockenzeit muss man jeden Tag [[gießen]]."
+   },
+   "alts": [
+    {
+     "es": "Ya [[regué]] las matas, no te preocupes.",
+     "de": "Ich habe die Pflanzen schon [[gegossen]], keine Sorge."
+    },
+    {
+     "es": "En invierno no hace falta [[regar]], la lluvia lo hace.",
+     "de": "In der Regenzeit muss man nicht [[gießen]], das macht der Regen."
+    }
+   ],
+   "note": "regar (e → ie) = gießen, bewässern: riego, riegas, regué. Nicht verwechseln mit regalar (schenken).",
+   "mc": {
+    "de_es": {
+     "correct": "regar",
+     "near": "regalar",
+     "wrong": "rogar",
+     "wrong2": "rezar"
+    },
+    "es_de": {
+     "correct": "gießen",
+     "near": "schenken",
+     "wrong": "bitten",
+     "wrong2": "beten"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el tallo",
+   "meaning": "der Stängel, der Stiel",
+   "id": "t-el-tallo",
+   "type": "Wort",
+   "rank": 3,
+   "anchor": {
+    "es": "El [[tallo]] del girasol está bien grueso.",
+    "de": "Der [[Stängel]] der Sonnenblume ist richtig dick."
+   },
+   "alts": [
+    {
+     "es": "Corta las rosas con el [[tallo]] largo.",
+     "de": "Schneide die Rosen mit langem [[Stiel]]."
+    },
+    {
+     "es": "El viento quebró el [[tallo]] de la mata de tomate.",
+     "de": "Der Wind hat den [[Stängel]] der Tomatenpflanze geknickt."
+    }
+   ],
+   "note": "tallo = Stängel, Stiel (bei Blumen und Pflanzen). Der Stiel einer Frucht heißt eher „el pezón“ oder „el palito“; der Stiel eines Werkzeugs „el mango“.",
+   "mc": {
+    "de_es": {
+     "correct": "tallo",
+     "near": "talla",
+     "wrong": "taller",
+     "wrong2": "tallado"
+    },
+    "es_de": {
+     "correct": "Stängel",
+     "near": "Größe",
+     "wrong": "Werkstatt",
+     "wrong2": "geschnitzt"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la hoja",
+   "meaning": "das Blatt",
+   "id": "t-la-hoja",
+   "type": "Wort",
+   "rank": 1,
+   "anchor": {
+    "es": "Las [[hojas]] del tomate se están poniendo amarillas.",
+    "de": "Die [[Blätter]] der Tomate werden gelb."
+   },
+   "alts": [
+    {
+     "es": "Barre las [[hojas]] del patio, por favor.",
+     "de": "Feg bitte die [[Blätter]] im Hof zusammen."
+    },
+    {
+     "es": "Los tamales se envuelven en [[hoja]] de plátano.",
+     "de": "Tamales wickelt man in Bananen[[blatt]] ein."
+    }
+   ],
+   "note": "hoja = Blatt (Pflanze, auch Papier). Ojo: „ojos“ (Augen) klingt ähnlich, hat aber kein h.",
+   "mc": {
+    "de_es": {
+     "correct": "hojas",
+     "near": "ojos",
+     "wrong": "hojaldres",
+     "wrong2": "ollas"
+    },
+    "es_de": {
+     "correct": "Blätter",
+     "near": "Augen",
+     "wrong": "Blätterteig",
+     "wrong2": "Töpfe"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el polen",
+   "meaning": "der Pollen",
+   "id": "t-el-polen",
+   "type": "Wort",
+   "rank": 3,
+   "anchor": {
+    "es": "Las abejas llevan el [[polen]] de flor en flor.",
+    "de": "Die Bienen tragen den [[Pollen]] von Blüte zu Blüte."
+   },
+   "alts": [
+    {
+     "es": "Tengo alergia al [[polen]].",
+     "de": "Ich bin allergisch gegen [[Pollen]]."
+    },
+    {
+     "es": "El carro quedó amarillo de tanto [[polen]].",
+     "de": "Das Auto war ganz gelb von all dem [[Blütenstaub]]."
+    }
+   ],
+   "note": "el polen = Pollen, Blütenstaub (männlich!). „Polinizar“ = bestäuben.",
+   "mc": {
+    "de_es": {
+     "correct": "polen",
+     "near": "pollo",
+     "wrong": "polvo",
+     "wrong2": "polea"
+    },
+    "es_de": {
+     "correct": "Pollen",
+     "near": "Hähnchen",
+     "wrong": "Staub",
+     "wrong2": "Rolle"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "sembrar",
+   "meaning": "säen, pflanzen",
+   "id": "t-sembrar",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "Vamos a [[sembrar]] maíz cuando empiece el invierno.",
+    "de": "Wir werden Mais [[säen]], wenn die Regenzeit beginnt."
+   },
+   "alts": [
+    {
+     "es": "[[Sembré]] dos palos de limón en el patio.",
+     "de": "Ich habe zwei Zitronenbäume im Hof [[gepflanzt]]."
+    },
+    {
+     "es": "Mi abuela [[siembra]] de todo en su huerta.",
+     "de": "Meine Oma [[pflanzt]] alles Mögliche in ihrem Gemüsegarten an."
+    }
+   ],
+   "note": "sembrar (e → ie) = säen, pflanzen: siembro, sembré. In SV wird traditionell mit Beginn der Regenzeit (Mai) gesät.",
+   "mc": {
+    "de_es": {
+     "correct": "sembrar",
+     "near": "sombrear",
+     "wrong": "semblar",
+     "wrong2": "asombrar"
+    },
+    "es_de": {
+     "correct": "säen",
+     "near": "beschatten",
+     "wrong": "wirken",
+     "wrong2": "erstaunen"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "marchitarse",
+   "meaning": "welken",
+   "id": "t-marchitarse",
+   "type": "Wort",
+   "rank": 3,
+   "anchor": {
+    "es": "Las flores [[se marchitaron]] con tanto sol.",
+    "de": "Die Blumen [[sind]] bei so viel Sonne [[verwelkt]]."
+   },
+   "alts": [
+    {
+     "es": "Ponlas en agua para que no [[se marchiten]].",
+     "de": "Stell sie ins Wasser, damit sie nicht [[welken]]."
+    },
+    {
+     "es": "La rosa ya [[se marchitó]].",
+     "de": "Die Rose [[ist]] schon [[verwelkt]]."
+    }
+   ],
+   "note": "marchitarse = welken (reflexiv). Viele Pflanzen-Vorgänge sind reflexiv: se secó (vertrocknete), se pudrió (verfaulte), se murió (ging ein).",
+   "mc": {
+    "de_es": {
+     "correct": "se marchitaron",
+     "near": "se marcharon",
+     "wrong": "se maquillaron",
+     "wrong2": "se mancharon"
+    },
+    "es_de": {
+     "correct": "sind verwelkt",
+     "near": "sind gegangen",
+     "wrong": "haben sich geschminkt",
+     "wrong2": "haben sich bekleckert"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "secarse",
+   "meaning": "vertrocknen",
+   "id": "t-secarse",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "La mata de albahaca [[se secó]] mientras estábamos de viaje.",
+    "de": "Das Basilikum [[ist vertrocknet]], während wir verreist waren."
+   },
+   "alts": [
+    {
+     "es": "Si no la riegas, [[se seca]].",
+     "de": "Wenn du sie nicht gießt, [[vertrocknet]] sie."
+    },
+    {
+     "es": "El pasto [[se secó]] en verano.",
+     "de": "Der Rasen [[ist]] in der Trockenzeit [[vertrocknet]]."
+    }
+   ],
+   "note": "secarse = vertrocknen, trocknen (reflexiv). „Secar“ (ohne se) = etwas trocknen: secar la ropa. Pasto = Gras, Rasen.",
+   "mc": {
+    "de_es": {
+     "correct": "se secó",
+     "near": "se sacó",
+     "wrong": "se sentó",
+     "wrong2": "se soltó"
+    },
+    "es_de": {
+     "correct": "ist vertrocknet",
+     "near": "hat sich herausgenommen",
+     "wrong": "hat sich gesetzt",
+     "wrong2": "hat sich gelöst"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la maceta",
+   "meaning": "der Blumentopf",
+   "id": "t-la-maceta",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "Pon el chile en una [[maceta]] más grande.",
+    "de": "Setz die Chili in einen größeren [[Blumentopf]]."
+   },
+   "alts": [
+    {
+     "es": "Tengo hierbas en [[macetas]] en el balcón.",
+     "de": "Ich habe Kräuter in [[Töpfen]] auf dem Balkon."
+    },
+    {
+     "es": "Se quebró la [[maceta]] con el viento.",
+     "de": "Der [[Blumentopf]] ist im Wind zerbrochen."
+    }
+   ],
+   "note": "maceta = Blumentopf. In SV hört man auch „el macetero“. Die Erde heißt „la tierra“, der Dünger „el abono“.",
+   "mc": {
+    "de_es": {
+     "correct": "maceta",
+     "near": "maleta",
+     "wrong": "mesita",
+     "wrong2": "marqueta"
+    },
+    "es_de": {
+     "correct": "Blumentopf",
+     "near": "Koffer",
+     "wrong": "Tischchen",
+     "wrong2": "Barren"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la flor",
+   "meaning": "die Blüte, die Blume",
+   "id": "t-la-flor",
+   "type": "Wort",
+   "rank": 1,
+   "anchor": {
+    "es": "El palo de mango está lleno de [[flores]].",
+    "de": "Der Mangobaum ist voller [[Blüten]]."
+   },
+   "alts": [
+    {
+     "es": "Le llevé [[flores]] a mi suegra.",
+     "de": "Ich habe meiner Schwiegermutter [[Blumen]] mitgebracht."
+    },
+    {
+     "es": "La flor de izote es la [[flor]] nacional.",
+     "de": "Die Izote-Blüte ist die National[[blume]]."
+    }
+   ],
+   "note": "flor = Blume und Blüte. Flor de izote = Nationalblume von El Salvador, wird auch gegessen (mit Ei). Loroco ist ebenfalls eine essbare Blüte.",
+   "mc": {
+    "de_es": {
+     "correct": "flores",
+     "near": "floras",
+     "wrong": "flojos",
+     "wrong2": "flechas"
+    },
+    "es_de": {
+     "correct": "Blüten",
+     "near": "Floren",
+     "wrong": "faul",
+     "wrong2": "Pfeile"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "las hierbas / el monte",
+   "meaning": "das Unkraut",
+   "id": "t-las-hierbas-el-monte",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "Este fin de semana voy a [[arrancar el monte]] del jardín.",
+    "de": "Am Wochenende werde ich im Garten [[Unkraut jäten]]."
+   },
+   "alts": [
+    {
+     "es": "Con tanta lluvia crece el [[monte]] rapidísimo.",
+     "de": "Bei so viel Regen wächst das [[Unkraut]] superschnell."
+    },
+    {
+     "es": "Le pagué a un muchacho para que [[chapodara]] el terreno.",
+     "de": "Ich habe einen jungen Mann bezahlt, damit er das Grundstück [[freischneidet]]."
+    }
+   ],
+   "note": "el monte = in SV auch das Unkraut / wild wachsende Gestrüpp. Arrancar = ausreißen. Chapodar = mit der Machete freischneiden (typisch mittelamerikanisch).",
+   "mc": {
+    "de_es": {
+     "correct": "arrancar el monte",
+     "near": "arrancar el monto",
+     "wrong": "arrastrar el monte",
+     "wrong2": "arrastrar el monto"
+    },
+    "es_de": {
+     "correct": "Unkraut jäten",
+     "near": "den Betrag ausreißen",
+     "wrong": "den Berg ziehen",
+     "wrong2": "den Betrag schleppen"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la cosecha",
+   "meaning": "die Ernte",
+   "id": "t-la-cosecha",
+   "type": "Wort",
+   "rank": 3,
+   "anchor": {
+    "es": "Este año la [[cosecha]] de tomates fue buenísima.",
+    "de": "Dieses Jahr war die Tomaten[[ernte]] super."
+   },
+   "alts": [
+    {
+     "es": "En noviembre empieza la [[cosecha]] del café.",
+     "de": "Im November beginnt die Kaffee[[ernte]]."
+    },
+    {
+     "es": "Ya [[cosechamos]] los primeros chiles.",
+     "de": "Wir [[haben]] die ersten Chilis schon [[geerntet]]."
+    }
+   ],
+   "note": "la cosecha = die Ernte, cosechar = ernten. Die Kaffeeernte (corta de café) läuft in SV ungefähr von November bis Februar.",
+   "mc": {
+    "de_es": {
+     "correct": "cosecha",
+     "near": "cosecho",
+     "wrong": "cocina",
+     "wrong2": "costura"
+    },
+    "es_de": {
+     "correct": "Ernte",
+     "near": "ich ernte",
+     "wrong": "Küche",
+     "wrong2": "Naht"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la abeja / la hormiga",
+   "meaning": "die Biene / die Ameise",
+   "id": "t-la-abeja-la-hormiga",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "Las [[hormigas]] se están comiendo las hojas del limón.",
+    "de": "Die [[Ameisen]] fressen die Blätter vom Zitronenbaum."
+   },
+   "alts": [
+    {
+     "es": "Hay un nido de [[abejas]] en el palo de mango.",
+     "de": "Im Mangobaum ist ein [[Bienen]]nest."
+    },
+    {
+     "es": "Cuidado, esas [[hormigas]] pican.",
+     "de": "Vorsicht, diese [[Ameisen]] beißen."
+    }
+   ],
+   "note": "hormiga = Ameise, abeja = Biene, avispa = Wespe. „Picar“ = stechen / beißen (Insekten).",
+   "mc": {
+    "de_es": {
+     "correct": "hormigas",
+     "near": "horquillas",
+     "wrong": "hormonas",
+     "wrong2": "hornillas"
+    },
+    "es_de": {
+     "correct": "Ameisen",
+     "near": "Haarnadeln",
+     "wrong": "Hormone",
+     "wrong2": "Kochplatten"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  }
+ ]
+}

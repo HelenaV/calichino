@@ -1,0 +1,423 @@
+{
+ "pack": "themen-infancia",
+ "deck": "themen",
+ "title": "Thema: Als ich klein war",
+ "source": "calichino-v1.3",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "jugábamos",
+   "meaning": "wir spielten (früher, oft)",
+   "verb": {
+    "inf": "jugar",
+    "tense": "Imperfecto",
+    "person": "nosotros"
+   },
+   "id": "t-jugar-imperfecto-nosotros",
+   "type": "Wort",
+   "rank": 3,
+   "anchor": {
+    "es": "De niños, mi hermano y yo [[jugábamos]] en el bosque todas las tardes.",
+    "de": "Als Kinder [[spielten]] mein Bruder und ich jeden Nachmittag im Wald."
+   },
+   "alts": [
+    {
+     "es": "Nosotros [[jugábamos]] a las escondidas hasta que oscurecía.",
+     "de": "Wir [[spielten]] Verstecken, bis es dunkel wurde."
+    },
+    {
+     "es": "En invierno nosotros [[jugábamos]] en la nieve.",
+     "de": "Im Winter [[spielten]] wir im Schnee."
+    }
+   ],
+   "note": "Imperfecto = Gewohnheit in der Vergangenheit („früher immer“). Jugar a + Spiel: jugar a las escondidas (Verstecken), jugar al fútbol.",
+   "mc": {
+    "de_es": {
+     "correct": "jugábamos",
+     "near": "jugamos",
+     "wrong": "jugaríamos",
+     "wrong2": "juguemos"
+    },
+    "es_de": {
+     "correct": "spielten",
+     "near": "spielen",
+     "wrong": "würden spielen",
+     "wrong2": "sollen spielen"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "vivía",
+   "meaning": "ich wohnte (damals)",
+   "verb": {
+    "inf": "vivir",
+    "tense": "Imperfecto",
+    "person": "yo"
+   },
+   "id": "t-vivir-imperfecto-yo",
+   "type": "Wort",
+   "rank": 4,
+   "anchor": {
+    "es": "Cuando yo era niña, [[vivía]] en una casa con un jardín grande.",
+    "de": "Als ich ein Kind war, [[wohnte]] ich in einem Haus mit großem Garten."
+   },
+   "alts": [
+    {
+     "es": "Yo [[vivía]] cerca de mis abuelos.",
+     "de": "Ich [[wohnte]] in der Nähe meiner Großeltern."
+    },
+    {
+     "es": "En esa época yo [[vivía]] con mis papás.",
+     "de": "Damals [[wohnte]] ich bei meinen Eltern."
+    }
+   ],
+   "note": "vivía = Imperfecto (Zustand, Hintergrund). Achtung: gleiche Form für yo und él/ella/usted – deshalb „yo“ im Satz.",
+   "mc": {
+    "de_es": {
+     "correct": "vivía",
+     "near": "viví",
+     "wrong": "viviría",
+     "wrong2": "viva"
+    },
+    "es_de": {
+     "correct": "wohnte",
+     "near": "habe gewohnt (einmal)",
+     "wrong": "würde wohnen",
+     "wrong2": "wohne (Subj.)"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "tenía",
+   "meaning": "ich hatte (damals)",
+   "verb": {
+    "inf": "tener",
+    "tense": "Imperfecto",
+    "person": "yo"
+   },
+   "id": "t-tener-imperfecto-yo",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "Cuando yo [[tenía]] ocho años, me regalaron un perro.",
+    "de": "Als ich acht Jahre alt [[war]], hat man mir einen Hund geschenkt."
+   },
+   "alts": [
+    {
+     "es": "Yo [[tenía]] una bicicleta roja que me encantaba.",
+     "de": "Ich [[hatte]] ein rotes Fahrrad, das ich liebte."
+    },
+    {
+     "es": "De niña yo no [[tenía]] miedo de nada.",
+     "de": "Als Kind [[hatte]] ich vor nichts Angst."
+    }
+   ],
+   "note": "Alter in der Vergangenheit immer mit Imperfecto: „cuando tenía ocho años“ (als ich acht war). Tuve = ich bekam (ein Ereignis).",
+   "mc": {
+    "de_es": {
+     "correct": "tenía",
+     "near": "tuve",
+     "wrong": "tendría",
+     "wrong2": "tenga"
+    },
+    "es_de": {
+     "correct": "hatte",
+     "near": "bekam",
+     "wrong": "hätte",
+     "wrong2": "habe (Subj.)"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "de niña",
+   "meaning": "als Kind (Mädchen)",
+   "id": "t-de-nina",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "[[De niña]] me encantaba ayudar a mi abuela en la cocina.",
+    "de": "[[Als Kind]] habe ich meiner Oma total gern in der Küche geholfen."
+   },
+   "alts": [
+    {
+     "es": "[[De pequeña]] me daba miedo la oscuridad.",
+     "de": "[[Als ich klein war]], hatte ich Angst im Dunkeln."
+    },
+    {
+     "es": "Mi mamá [[de joven]] trabajaba en una panadería.",
+     "de": "Meine Mama hat [[als junge Frau]] in einer Bäckerei gearbeitet."
+    }
+   ],
+   "note": "de niña / de niño / de pequeña / de joven = als Kind / als ich klein war / in jungen Jahren. Danach meist Imperfecto.",
+   "mc": {
+    "de_es": {
+     "correct": "de niña",
+     "near": "a niña",
+     "wrong": "de niñera",
+     "wrong2": "a la niña"
+    },
+    "es_de": {
+     "correct": "als Kind",
+     "near": "zum Kind",
+     "wrong": "als Kindermädchen",
+     "wrong2": "dem Mädchen"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "me encantaba",
+   "meaning": "ich liebte es (früher)",
+   "id": "t-me-encantaba",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "De niña [[me encantaba]] trepar a los árboles.",
+    "de": "Als Kind [[habe ich es geliebt]], auf Bäume zu klettern."
+   },
+   "alts": [
+    {
+     "es": "[[Me encantaban]] los cuentos que contaba mi abuelo.",
+     "de": "[[Ich liebte]] die Geschichten, die mein Opa erzählte."
+    },
+    {
+     "es": "A mi hermano le [[encantaba]] el chocolate.",
+     "de": "Mein Bruder [[liebte]] Schokolade."
+    }
+   ],
+   "note": "encantar funktioniert wie gustar: me encantaba (eine Sache), me encantaban (mehrere). Imperfecto = es war immer so.",
+   "mc": {
+    "de_es": {
+     "correct": "me encantaba",
+     "near": "me encantó",
+     "wrong": "me encantaría",
+     "wrong2": "me encante"
+    },
+    "es_de": {
+     "correct": "ich liebte es",
+     "near": "es hat mir sehr gefallen (einmal)",
+     "wrong": "ich würde es lieben",
+     "wrong2": "dass es mir gefällt"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "siempre / todos los días",
+   "meaning": "immer / jeden Tag",
+   "id": "t-siempre-todos-los-dias",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "[[Todos los domingos]] íbamos a comer donde la abuela.",
+    "de": "[[Jeden Sonntag]] gingen wir zur Oma essen."
+   },
+   "alts": [
+    {
+     "es": "Mi papá nos leía un cuento [[todas las noches]].",
+     "de": "Mein Papa las uns [[jeden Abend]] eine Geschichte vor."
+    },
+    {
+     "es": "[[Cada verano]] pasábamos dos semanas en el mar.",
+     "de": "[[Jeden Sommer]] verbrachten wir zwei Wochen am Meer."
+    }
+   ],
+   "note": "Zeitangaben für Wiederholung (todos los domingos, cada verano, siempre, a menudo) verlangen in der Vergangenheit das Imperfecto. „Donde la abuela“ = bei der Oma (LatAm umgangssprachlich).",
+   "mc": {
+    "de_es": {
+     "correct": "todos los domingos",
+     "near": "todo el domingo",
+     "wrong": "todos los dominós",
+     "wrong2": "todas las dominas"
+    },
+    "es_de": {
+     "correct": "jeden Sonntag",
+     "near": "den ganzen Sonntag",
+     "wrong": "alle Dominosteine",
+     "wrong2": "alle Herrinnen"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "portarse bien / mal",
+   "meaning": "brav / unartig sein",
+   "id": "t-portarse-bien-mal",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "En la escuela [[me portaba mal]] y me castigaban.",
+    "de": "In der Schule [[war ich unartig]] und wurde bestraft."
+   },
+   "alts": [
+    {
+     "es": "Si nos [[portábamos bien]], mi mamá nos compraba helado.",
+     "de": "Wenn wir [[brav waren]], kaufte uns Mama Eis."
+    },
+    {
+     "es": "[[Pórtate bien]] donde tu tía, ¿va?",
+     "de": "[[Sei brav]] bei deiner Tante, okay?"
+    }
+   ],
+   "note": "portarse bien / mal = sich gut / schlecht benehmen, brav / unartig sein. Reflexiv: me porto, te portas …",
+   "mc": {
+    "de_es": {
+     "correct": "me portaba mal",
+     "near": "me portaba malo",
+     "wrong": "me paraba mal",
+     "wrong2": "me pasaba mal"
+    },
+    "es_de": {
+     "correct": "ich war unartig",
+     "near": "ich trug schlecht",
+     "wrong": "ich stand schlecht",
+     "wrong2": "es ging mir schlecht"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "crecer",
+   "meaning": "aufwachsen",
+   "id": "t-crecer",
+   "type": "Wort",
+   "rank": 3,
+   "anchor": {
+    "es": "Yo [[crecí]] en un pueblo pequeño cerca de Núremberg.",
+    "de": "Ich [[bin]] in einem kleinen Dorf bei Nürnberg [[aufgewachsen]]."
+   },
+   "alts": [
+    {
+     "es": "Mis hijos [[crecieron]] entre perros y gatos.",
+     "de": "Meine Kinder [[sind]] zwischen Hunden und Katzen [[aufgewachsen]]."
+    },
+    {
+     "es": "¿Dónde [[creciste]] tú?",
+     "de": "Wo [[bist]] du [[aufgewachsen]]?"
+    }
+   ],
+   "note": "crecer = wachsen, aufwachsen. Für die ganze abgeschlossene Kindheit sagt man meist Indefinido: „crecí en …“.",
+   "mc": {
+    "de_es": {
+     "correct": "crecí",
+     "near": "creí",
+     "wrong": "crezco",
+     "wrong2": "creo"
+    },
+    "es_de": {
+     "correct": "bin aufgewachsen",
+     "near": "habe geglaubt",
+     "wrong": "wachse auf",
+     "wrong2": "glaube"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "los recuerdos",
+   "meaning": "die Erinnerungen",
+   "id": "t-los-recuerdos",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "Tengo muy bonitos [[recuerdos]] de mi infancia.",
+    "de": "Ich habe sehr schöne [[Erinnerungen]] an meine Kindheit."
+   },
+   "alts": [
+    {
+     "es": "Ese olor me trae [[recuerdos]] de la casa de mi abuela.",
+     "de": "Dieser Geruch weckt [[Erinnerungen]] an das Haus meiner Oma."
+    },
+    {
+     "es": "¡[[Recuerdos]] a tu familia!",
+     "de": "[[Grüße]] an deine Familie!"
+    }
+   ],
+   "note": "el recuerdo = die Erinnerung; „recuerdos a …“ = Grüße an … „Recordar“ (o → ue) = sich erinnern: ¿recuerdas?",
+   "mc": {
+    "de_es": {
+     "correct": "recuerdos",
+     "near": "recuerdas",
+     "wrong": "recibos",
+     "wrong2": "recursos"
+    },
+    "es_de": {
+     "correct": "Erinnerungen",
+     "near": "erinnerst dich",
+     "wrong": "Quittungen",
+     "wrong2": "Mittel"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la travesura",
+   "meaning": "der Streich",
+   "id": "t-la-travesura",
+   "type": "Wort",
+   "rank": 3,
+   "anchor": {
+    "es": "Una vez hice una [[travesura]] y me quedé sin postre.",
+    "de": "Einmal habe ich einen [[Streich]] gespielt und bekam keinen Nachtisch."
+   },
+   "alts": [
+    {
+     "es": "Ese cipote solo anda haciendo [[travesuras]].",
+     "de": "Der Junge macht nur [[Unsinn]]."
+    },
+    {
+     "es": "Mi abuelo se reía de nuestras [[travesuras]].",
+     "de": "Mein Opa lachte über unsere [[Streiche]]."
+    }
+   ],
+   "note": "travesura = Streich, Unfug (von Kindern). „Travieso/a“ = frech, unartig: „un niño travieso“.",
+   "mc": {
+    "de_es": {
+     "correct": "travesura",
+     "near": "travesía",
+     "wrong": "tristeza",
+     "wrong2": "tortura"
+    },
+    "es_de": {
+     "correct": "Streich",
+     "near": "Überfahrt",
+     "wrong": "Traurigkeit",
+     "wrong2": "Folter"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  }
+ ]
+}

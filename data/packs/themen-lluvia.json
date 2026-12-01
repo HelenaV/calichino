@@ -1,0 +1,408 @@
+{
+ "pack": "themen-lluvia",
+ "deck": "themen",
+ "title": "Thema: Regenzeit & Wetter",
+ "source": "calichino-v1.3",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "está nublado",
+   "meaning": "es ist bewölkt",
+   "id": "t-esta-nublado",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "[[Está nublado]], seguro va a llover en la tarde.",
+    "de": "[[Es ist bewölkt]], am Nachmittag regnet es bestimmt."
+   },
+   "alts": [
+    {
+     "es": "Desde la mañana [[está nublado]].",
+     "de": "Seit dem Morgen [[ist es bewölkt]]."
+    },
+    {
+     "es": "Cuando [[está nublado]] no vendo tantos refrescos.",
+     "de": "Wenn [[es bewölkt ist]], verkaufe ich nicht so viele Erfrischungsgetränke."
+    }
+   ],
+   "note": "Wetterzustand mit estar: está nublado, está despejado (klar). Mit hacer: hace calor, hace frío, hace viento. Mit haber: hay neblina (Nebel).",
+   "mc": {
+    "de_es": {
+     "correct": "está nublado",
+     "near": "está nevado",
+     "wrong": "es nublado",
+     "wrong2": "está mojado"
+    },
+    "es_de": {
+     "correct": "es ist bewölkt",
+     "near": "es ist verschneit",
+     "wrong": "es ist immer bewölkt",
+     "wrong2": "es ist nass"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "hace un calor",
+   "meaning": "es ist so heiß",
+   "id": "t-hace-un-calor",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "Uy, [[hace un calor]] tremendo hoy.",
+    "de": "Puh, heute [[ist es]] wahnsinnig [[heiß]]."
+   },
+   "alts": [
+    {
+     "es": "En abril [[hace un calor]] que no se aguanta.",
+     "de": "Im April [[ist es so heiß]], dass man es nicht aushält."
+    },
+    {
+     "es": "¡Qué [[calor]]! Deme un fresco de tamarindo.",
+     "de": "Was für eine [[Hitze]]! Geben Sie mir einen Tamarindensaft."
+    }
+   ],
+   "note": "hacer calor/frío = heiß/kalt sein. „Hace un calor …“ verstärkt. In SV ist März/April die heißeste Zeit, vor dem „invierno“ (Regenzeit).",
+   "mc": {
+    "de_es": {
+     "correct": "hace un calor",
+     "near": "hace un color",
+     "wrong": "hay un calor",
+     "wrong2": "es un calor"
+    },
+    "es_de": {
+     "correct": "es ist so heiß",
+     "near": "es ist eine Farbe",
+     "wrong": "da ist eine Hitze",
+     "wrong2": "das ist eine Hitze"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el relámpago / el trueno",
+   "meaning": "Blitz / Donner",
+   "id": "t-el-relampago-el-trueno",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "Anoche hubo [[truenos]] y relámpagos toda la noche.",
+    "de": "Letzte Nacht gab es die ganze Nacht [[Donner]] und Blitze."
+   },
+   "alts": [
+    {
+     "es": "Mi perro se esconde cuando oye los [[truenos]].",
+     "de": "Mein Hund versteckt sich, wenn er den [[Donner]] hört."
+    },
+    {
+     "es": "Se vio un [[relámpago]] grandísimo sobre el volcán.",
+     "de": "Man sah einen riesigen [[Blitz]] über dem Vulkan."
+    }
+   ],
+   "note": "el trueno = Donner, el relámpago = Blitz (Leuchten), el rayo = Blitzschlag. „Tronar“ = donnern: „está tronando“.",
+   "mc": {
+    "de_es": {
+     "correct": "truenos",
+     "near": "trenes",
+     "wrong": "tronos",
+     "wrong2": "trucos"
+    },
+    "es_de": {
+     "correct": "Donner",
+     "near": "Züge",
+     "wrong": "Throne",
+     "wrong2": "Tricks"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "mojarse",
+   "meaning": "nass werden",
+   "id": "t-mojarse",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "Salí sin sombrilla y [[me mojé]] toda.",
+    "de": "Ich bin ohne Schirm raus und [[wurde]] ganz [[nass]]."
+   },
+   "alts": [
+    {
+     "es": "Los niños [[se mojaron]] jugando en la lluvia.",
+     "de": "Die Kinder [[wurden]] beim Spielen im Regen [[nass]]."
+    },
+    {
+     "es": "Tapa el pan para que no [[se moje]].",
+     "de": "Deck das Brot ab, damit es nicht [[nass wird]]."
+    }
+   ],
+   "note": "mojarse = nass werden (reflexiv). Mojado = nass. „Empaparse“ = klatschnass werden.",
+   "mc": {
+    "de_es": {
+     "correct": "me mojé",
+     "near": "me mojo",
+     "wrong": "me mudé",
+     "wrong2": "me molesté"
+    },
+    "es_de": {
+     "correct": "ich wurde nass",
+     "near": "ich werde nass",
+     "wrong": "ich bin umgezogen",
+     "wrong2": "ich habe mich geärgert"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la tormenta",
+   "meaning": "das Gewitter, der Sturm",
+   "id": "t-la-tormenta",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "Viene una [[tormenta]] fuerte, mejor recogemos el puesto.",
+    "de": "Ein heftiges [[Gewitter]] kommt, wir bauen besser den Stand ab."
+   },
+   "alts": [
+    {
+     "es": "Con la [[tormenta]] se cayó un palo en la calle.",
+     "de": "Durch das [[Gewitter]] ist ein Baum auf die Straße gefallen."
+    },
+    {
+     "es": "La [[tormenta]] tropical dejó mucha lluvia.",
+     "de": "Der tropische [[Sturm]] brachte viel Regen."
+    }
+   ],
+   "note": "tormenta = Gewitter, Sturm. Tormenta tropical = Tropensturm. „Palo“ = in SV auch Baum (palo de mango).",
+   "mc": {
+    "de_es": {
+     "correct": "tormenta",
+     "near": "tormento",
+     "wrong": "torta",
+     "wrong2": "tortilla"
+    },
+    "es_de": {
+     "correct": "Gewitter",
+     "near": "Qual",
+     "wrong": "Kuchen",
+     "wrong2": "Tortilla"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el temporal",
+   "meaning": "der Dauerregen (mehrtägig)",
+   "id": "t-el-temporal",
+   "type": "Wort",
+   "rank": 3,
+   "anchor": {
+    "es": "Con el [[temporal]] no hemos podido salir en tres días.",
+    "de": "Wegen des [[Dauerregens]] konnten wir drei Tage lang nicht rausgehen."
+   },
+   "alts": [
+    {
+     "es": "Dicen que viene un [[temporal]] para el fin de semana.",
+     "de": "Man sagt, fürs Wochenende kommt ein [[Dauerregen]]."
+    },
+    {
+     "es": "En octubre a veces hay [[temporales]].",
+     "de": "Im Oktober gibt es manchmal [[Dauerregen]]."
+    }
+   ],
+   "note": "el temporal = in SV mehrere Tage ununterbrochener Regen. Temporada = Saison.",
+   "mc": {
+    "de_es": {
+     "correct": "temporal",
+     "near": "temporada",
+     "wrong": "temprano",
+     "wrong2": "templado"
+    },
+    "es_de": {
+     "correct": "Dauerregen",
+     "near": "Saison",
+     "wrong": "früh",
+     "wrong2": "mild"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "escampar",
+   "meaning": "aufhören zu regnen",
+   "id": "t-escampar",
+   "type": "Wort",
+   "rank": 3,
+   "anchor": {
+    "es": "Esperemos a que [[escampe]] para salir.",
+    "de": "Warten wir, bis es [[aufhört zu regnen]], um rauszugehen."
+   },
+   "alts": [
+    {
+     "es": "Ya [[escampó]], vámonos.",
+     "de": "Es [[hat aufgehört zu regnen]], gehen wir."
+    },
+    {
+     "es": "Parece que no va a [[escampar]] hoy.",
+     "de": "Sieht so aus, als würde es heute nicht [[aufhören zu regnen]]."
+    }
+   ],
+   "note": "escampar = aufhören zu regnen. Nach „esperar a que“ steht Subjuntivo: escampe. Escapar = entkommen.",
+   "mc": {
+    "de_es": {
+     "correct": "escampe",
+     "near": "escape",
+     "wrong": "escapó",
+     "wrong2": "acampe"
+    },
+    "es_de": {
+     "correct": "aufhört zu regnen",
+     "near": "entkommt",
+     "wrong": "ist entkommen",
+     "wrong2": "zeltet"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la gotera",
+   "meaning": "die undichte Stelle im Dach",
+   "id": "t-la-gotera",
+   "type": "Wort",
+   "rank": 3,
+   "anchor": {
+    "es": "Hay una [[gotera]] en la cocina, pon un balde.",
+    "de": "In der Küche tropft es [[durchs Dach]], stell einen Eimer hin."
+   },
+   "alts": [
+    {
+     "es": "Tengo que arreglar las [[goteras]] antes del invierno.",
+     "de": "Ich muss die [[undichten Stellen]] vor der Regenzeit reparieren."
+    },
+    {
+     "es": "Con cada aguacero sale una [[gotera]] nueva.",
+     "de": "Bei jedem Platzregen kommt eine neue [[undichte Stelle]] dazu."
+    }
+   ],
+   "note": "gotera = undichte Stelle im Dach (von gota = Tropfen). Balde = Eimer.",
+   "mc": {
+    "de_es": {
+     "correct": "gotera",
+     "near": "gótica",
+     "wrong": "gotero",
+     "wrong2": "gorra"
+    },
+    "es_de": {
+     "correct": "undichte Stelle",
+     "near": "gotisch",
+     "wrong": "Tropf",
+     "wrong2": "Mütze"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "se inundó",
+   "meaning": "wurde überschwemmt",
+   "id": "t-se-inundo",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "Con la tormenta [[se inundó]] la calle.",
+    "de": "Durch das Gewitter [[wurde]] die Straße [[überschwemmt]]."
+   },
+   "alts": [
+    {
+     "es": "El patio [[se inunda]] cada vez que llueve fuerte.",
+     "de": "Der Hof [[steht]] jedes Mal [[unter Wasser]], wenn es stark regnet."
+    },
+    {
+     "es": "Las casas cerca del río [[se inundaron]].",
+     "de": "Die Häuser am Fluss [[wurden überschwemmt]]."
+    }
+   ],
+   "note": "inundarse = überschwemmt werden (reflexiv). La inundación = Überschwemmung. Hundirse = sinken, einstürzen.",
+   "mc": {
+    "de_es": {
+     "correct": "se inundó",
+     "near": "se hundió",
+     "wrong": "se unió",
+     "wrong2": "se indignó"
+    },
+    "es_de": {
+     "correct": "wurde überschwemmt",
+     "near": "ist gesunken",
+     "wrong": "hat sich angeschlossen",
+     "wrong2": "hat sich empört"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿cómo va a estar el tiempo?",
+   "meaning": "wie wird das Wetter?",
+   "id": "t-como-va-a-estar-el-tiempo",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "[[¿Cómo va a estar el tiempo]] el sábado?",
+    "de": "[[Wie wird das Wetter]] am Samstag?"
+   },
+   "alts": [
+    {
+     "es": "[[¿Cómo va a estar el clima]] mañana?",
+     "de": "[[Wie wird das Wetter]] morgen?"
+    },
+    {
+     "es": "[[¿Qué tal está el tiempo]] allá en Alemania?",
+     "de": "[[Wie ist das Wetter]] dort in Deutschland?"
+    }
+   ],
+   "note": "el tiempo = Zeit und Wetter. In SV sagt man oft auch „el clima“ für das Wetter. Ir a + Infinitiv = Zukunft.",
+   "mc": {
+    "de_es": {
+     "correct": "¿Cómo va a estar el tiempo",
+     "near": "¿Cómo va a ser el tiempo",
+     "wrong": "¿Cuánto va a estar el tiempo",
+     "wrong2": "¿Cómo va a estar el templo"
+    },
+    "es_de": {
+     "correct": "Wie wird das Wetter",
+     "near": "Wie wird die Zeit sein",
+     "wrong": "Wie lange bleibt das Wetter",
+     "wrong2": "Wie wird der Tempel"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  }
+ ]
+}

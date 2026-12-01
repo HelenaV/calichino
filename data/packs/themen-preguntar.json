@@ -1,0 +1,328 @@
+{
+ "pack": "themen-preguntar",
+ "deck": "themen",
+ "title": "Thema: Nachfragen & Bitten",
+ "source": "calichino-v1.3",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "¿me podría decir…?",
+   "meaning": "könnten Sie mir sagen …?",
+   "id": "t-me-podria-decir",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "Disculpe, [[¿me podría decir]] dónde está la parada del bus?",
+    "de": "Entschuldigung, [[könnten Sie mir sagen]], wo die Bushaltestelle ist?"
+   },
+   "alts": [
+    {
+     "es": "[[¿Me podría decir]] la hora?",
+     "de": "[[Könnten Sie mir sagen]], wie spät es ist?"
+    },
+    {
+     "es": "[[¿Me podrías decir]] cuánto te debo?",
+     "de": "[[Könntest du mir sagen]], wie viel ich dir schulde?"
+    }
+   ],
+   "note": "Condicional macht höflich: ¿me podría…? (usted) / ¿me podrías…? (tú). „¿Me puede decir?“ = können Sie (etwas direkter, aber auch okay).",
+   "mc": {
+    "de_es": {
+     "correct": "¿me podría decir",
+     "near": "¿me podía decir",
+     "wrong": "¿me pudo decir",
+     "wrong2": "¿me puede decir"
+    },
+    "es_de": {
+     "correct": "könnten Sie mir sagen",
+     "near": "konnten Sie mir sagen",
+     "wrong": "haben Sie mir sagen können",
+     "wrong2": "können Sie mir sagen"
+    }
+   },
+   "themes": [
+    "preguntar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿qué significa…?",
+   "meaning": "was bedeutet …?",
+   "id": "t-que-significa",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "Perdón, [[¿qué significa]] „chivo“?",
+    "de": "Entschuldigung, [[was bedeutet]] „chivo“?"
+   },
+   "alts": [
+    {
+     "es": "[[¿Qué significa]] esa palabra?",
+     "de": "[[Was bedeutet]] dieses Wort?"
+    },
+    {
+     "es": "No entendí, [[¿qué quiere decir]] eso?",
+     "de": "Ich hab's nicht verstanden, [[was heißt]] das?"
+    }
+   ],
+   "note": "¿Qué significa …? = Was bedeutet …? Synonym: ¿Qué quiere decir …? Ganz nützlich als Deutsche in SV!",
+   "mc": {
+    "de_es": {
+     "correct": "¿Qué significa",
+     "near": "¿Qué signo es",
+     "wrong": "¿Qué sigue",
+     "wrong2": "¿Qué simula"
+    },
+    "es_de": {
+     "correct": "Was bedeutet",
+     "near": "Welches Zeichen ist",
+     "wrong": "Was kommt danach",
+     "wrong2": "Was täuscht vor"
+    }
+   },
+   "themes": [
+    "preguntar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿cómo se dice…?",
+   "meaning": "wie sagt man …?",
+   "id": "t-como-se-dice",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "[[¿Cómo se dice]] „Zimt“ en español? – Canela.",
+    "de": "[[Wie sagt man]] „Zimt“ auf Spanisch? – Canela."
+   },
+   "alts": [
+    {
+     "es": "[[¿Cómo se dice]] aquí al plátano pequeño?",
+     "de": "[[Wie sagt man]] hier zur kleinen Banane?"
+    },
+    {
+     "es": "[[¿Cómo se llama]] esta fruta?",
+     "de": "[[Wie heißt]] diese Frucht?"
+    }
+   ],
+   "note": "se + Verb = man: ¿cómo se dice? (wie sagt man), ¿cómo se hace? (wie macht man). „¿Cómo se llama?“ = wie heißt …?",
+   "mc": {
+    "de_es": {
+     "correct": "¿Cómo se dice",
+     "near": "¿Cómo se hace",
+     "wrong": "¿Cómo se dio",
+     "wrong2": "¿Cómo le dice"
+    },
+    "es_de": {
+     "correct": "Wie sagt man",
+     "near": "Wie macht man",
+     "wrong": "Wie kam es",
+     "wrong2": "Wie sagt er zu ihm"
+    }
+   },
+   "themes": [
+    "preguntar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿me lo repite?",
+   "meaning": "können Sie es wiederholen?",
+   "id": "t-me-lo-repite",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "Perdón, no le entendí. [[¿Me lo repite]], por favor?",
+    "de": "Entschuldigung, ich habe Sie nicht verstanden. [[Wiederholen Sie es]] bitte?"
+   },
+   "alts": [
+    {
+     "es": "[[¿Me lo repite]] más despacio?",
+     "de": "[[Wiederholen Sie es]] langsamer?"
+    },
+    {
+     "es": "¿Podría hablar más despacio? Es que [[no le entendí]].",
+     "de": "Könnten Sie langsamer sprechen? [[Ich habe Sie]] nämlich [[nicht verstanden]]."
+    }
+   ],
+   "note": "In SV fragt man gern im Präsens statt mit Imperativ: ¿Me lo repite? (= Wiederholen Sie es mir?). Sehr höflich und natürlich. „No le entendí“ = ich habe Sie nicht verstanden.",
+   "mc": {
+    "de_es": {
+     "correct": "¿Me lo repite",
+     "near": "¿Me lo reparte",
+     "wrong": "¿Me lo repitió",
+     "wrong2": "¿Me lo regala"
+    },
+    "es_de": {
+     "correct": "Wiederholen Sie es",
+     "near": "Verteilen Sie es mir",
+     "wrong": "Hat er es wiederholt",
+     "wrong2": "Schenken Sie es mir"
+    }
+   },
+   "themes": [
+    "preguntar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿usted sabe si…?",
+   "meaning": "wissen Sie, ob …?",
+   "id": "t-usted-sabe-si",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "[[¿Usted sabe si]] hoy abre el mercado?",
+    "de": "[[Wissen Sie, ob]] heute der Markt aufmacht?"
+   },
+   "alts": [
+    {
+     "es": "[[¿Sabe si]] ya pasó el bus de las tres?",
+     "de": "[[Wissen Sie, ob]] der Bus um drei schon vorbei ist?"
+    },
+    {
+     "es": "[[¿Tú sabes si]] don Mario vende huevos?",
+     "de": "[[Weißt du, ob]] Don Mario Eier verkauft?"
+    }
+   ],
+   "note": "saber si = wissen, ob. „Supo“ (Indefinido) = hat erfahren. „Sabrá“ (Futuro) = drückt Vermutung aus.",
+   "mc": {
+    "de_es": {
+     "correct": "¿Usted sabe si",
+     "near": "¿Usted sabía si",
+     "wrong": "¿Usted supo si",
+     "wrong2": "¿Usted sabrá si"
+    },
+    "es_de": {
+     "correct": "Wissen Sie, ob",
+     "near": "Wussten Sie, ob",
+     "wrong": "Haben Sie erfahren, ob",
+     "wrong2": "Ob Sie wohl wissen, ob"
+    }
+   },
+   "themes": [
+    "preguntar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿le puedo preguntar algo?",
+   "meaning": "darf ich Sie etwas fragen?",
+   "id": "t-le-puedo-preguntar-algo",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "Disculpe, [[¿le puedo preguntar algo]]?",
+    "de": "Entschuldigung, [[darf ich Sie etwas fragen]]?"
+   },
+   "alts": [
+    {
+     "es": "Oye, [[¿te puedo preguntar algo]] personal?",
+     "de": "Du, [[darf ich dich etwas]] Persönliches [[fragen]]?"
+    },
+    {
+     "es": "[[¿Le puedo pedir]] un favor?",
+     "de": "[[Darf ich Sie um]] einen Gefallen [[bitten]]?"
+    }
+   ],
+   "note": "preguntar = fragen (nach Information), pedir = bitten (um etwas). Klassische Verwechslung!",
+   "mc": {
+    "de_es": {
+     "correct": "¿Le puedo preguntar algo",
+     "near": "¿Le puedo pedir algo",
+     "wrong": "¿Le puedo prestar algo",
+     "wrong2": "¿Le puedo pagar algo"
+    },
+    "es_de": {
+     "correct": "Darf ich Sie etwas fragen",
+     "near": "Darf ich Sie um etwas bitten",
+     "wrong": "Darf ich Ihnen etwas leihen",
+     "wrong2": "Darf ich Ihnen etwas zahlen"
+    }
+   },
+   "themes": [
+    "preguntar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿me haría el favor de…?",
+   "meaning": "würden Sie mir den Gefallen tun …?",
+   "id": "t-me-haria-el-favor-de",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "[[¿Me haría el favor de]] cuidarme el puesto un ratito?",
+    "de": "[[Würden Sie mir den Gefallen tun]], kurz auf meinen Stand aufzupassen?"
+   },
+   "alts": [
+    {
+     "es": "[[¿Me hace el favor de]] pasarme esa bolsa?",
+     "de": "[[Tun Sie mir den Gefallen]] und geben mir die Tüte?"
+    },
+    {
+     "es": "[[¿Me harías el favor de]] traer hielo?",
+     "de": "[[Würdest du mir den Gefallen tun]], Eis mitzubringen?"
+    }
+   ],
+   "note": "hacer el favor de + Infinitiv = so nett sein. Haría = Condicional von hacer (sehr höflich), hace = Präsens (auch höflich, häufig in SV).",
+   "mc": {
+    "de_es": {
+     "correct": "¿Me haría el favor de",
+     "near": "¿Me hacía el favor de",
+     "wrong": "¿Me hizo el favor de",
+     "wrong2": "¿Me hará el favor de"
+    },
+    "es_de": {
+     "correct": "Würden Sie mir den Gefallen tun",
+     "near": "Taten Sie mir immer den Gefallen",
+     "wrong": "Haben Sie mir den Gefallen getan",
+     "wrong2": "Werden Sie mir den Gefallen tun"
+    }
+   },
+   "themes": [
+    "preguntar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿a qué hora…?",
+   "meaning": "um wie viel Uhr …?",
+   "id": "t-a-que-hora",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "[[¿A qué hora]] cierran el mercado?",
+    "de": "[[Um wie viel Uhr]] schließt der Markt?"
+   },
+   "alts": [
+    {
+     "es": "[[¿A qué hora]] pasa el bus para Santa Ana?",
+     "de": "[[Um wie viel Uhr]] fährt der Bus nach Santa Ana?"
+    },
+    {
+     "es": "[[¿Qué hora]] es? – Son las dos y media.",
+     "de": "[[Wie spät]] ist es? – Halb drei."
+    }
+   ],
+   "note": "¿A qué hora …? = Um wie viel Uhr …? (Zeitpunkt). ¿Qué hora es? = Wie spät ist es? (jetzt).",
+   "mc": {
+    "de_es": {
+     "correct": "¿A qué hora",
+     "near": "¿Qué hora",
+     "wrong": "¿A qué ahora",
+     "wrong2": "¿A cada hora"
+    },
+    "es_de": {
+     "correct": "Um wie viel Uhr",
+     "near": "Wie spät",
+     "wrong": "Wozu jetzt",
+     "wrong2": "Jede Stunde"
+    }
+   },
+   "themes": [
+    "preguntar"
+   ]
+  }
+ ]
+}

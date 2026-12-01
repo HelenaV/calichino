@@ -1,0 +1,369 @@
+{
+ "pack": "themen-bus",
+ "deck": "themen",
+ "title": "Thema: Unterwegs",
+ "source": "calichino-v1.3",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "la parada",
+   "meaning": "die Haltestelle",
+   "id": "t-la-parada",
+   "type": "Wort",
+   "rank": 1,
+   "anchor": {
+    "es": "Me bajo en la próxima [[parada]].",
+    "de": "Ich steige an der nächsten [[Haltestelle]] aus."
+   },
+   "alts": [
+    {
+     "es": "La [[parada]] del bus está frente a la iglesia.",
+     "de": "Die Bus[[haltestelle]] ist gegenüber der Kirche."
+    },
+    {
+     "es": "Lo espero en la [[parada]] a las cinco.",
+     "de": "Ich warte um fünf an der [[Haltestelle]] auf Sie."
+    }
+   ],
+   "note": "la parada = Haltestelle. „Bajarse“ = aussteigen, „subirse“ = einsteigen.",
+   "mc": {
+    "de_es": {
+     "correct": "parada",
+     "near": "parida",
+     "wrong": "pared",
+     "wrong2": "parrilla"
+    },
+    "es_de": {
+     "correct": "Haltestelle",
+     "near": "Mutter (Tier)",
+     "wrong": "Wand",
+     "wrong2": "Grill"
+    }
+   },
+   "themes": [
+    "bus"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¡en la esquina, por favor!",
+   "meaning": "an der Ecke bitte! (Aussteigen)",
+   "id": "t-en-la-esquina-por-favor",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "[[¡En la esquina]], por favor, motorista!",
+    "de": "[[An der Ecke]] bitte, Fahrer!"
+   },
+   "alts": [
+    {
+     "es": "Me deja [[en la esquina]], por favor.",
+     "de": "Lassen Sie mich bitte [[an der Ecke]] raus."
+    },
+    {
+     "es": "[[¡Bajan!]]",
+     "de": "[[Aussteigen!]]"
+    }
+   ],
+   "note": "Im Bus in SV ruft man laut, wo man aussteigen will: „¡En la esquina!“, „¡Bajan!“ (= da steigt jemand aus). Motorista = Busfahrer (in SV).",
+   "mc": {
+    "de_es": {
+     "correct": "¡En la esquina",
+     "near": "¡En la escuela",
+     "wrong": "¡En la escalera",
+     "wrong2": "¡En la espina"
+    },
+    "es_de": {
+     "correct": "An der Ecke",
+     "near": "In der Schule",
+     "wrong": "Auf der Treppe",
+     "wrong2": "Im Dorn"
+    }
+   },
+   "themes": [
+    "bus"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "bajarse",
+   "meaning": "aussteigen",
+   "id": "t-bajarse",
+   "type": "Wort",
+   "rank": 1,
+   "anchor": {
+    "es": "Yo [[me bajo]] en el mercado, ¿y usted?",
+    "de": "Ich [[steige]] am Markt [[aus]], und Sie?"
+   },
+   "alts": [
+    {
+     "es": "Nos [[bajamos]] en la terminal.",
+     "de": "Wir [[steigen]] am Busbahnhof [[aus]]."
+    },
+    {
+     "es": "[[Me bajé]] una parada antes.",
+     "de": "Ich [[bin]] eine Haltestelle früher [[ausgestiegen]]."
+    }
+   ],
+   "note": "bajarse = aussteigen, subirse = einsteigen (reflexiv). Bajar sin se = runtergehen / etwas runterholen.",
+   "mc": {
+    "de_es": {
+     "correct": "me bajo",
+     "near": "me bajé",
+     "wrong": "me bañó",
+     "wrong2": "me bajaba"
+    },
+    "es_de": {
+     "correct": "steige aus",
+     "near": "bin ausgestiegen",
+     "wrong": "hat mich gebadet",
+     "wrong2": "stieg (immer) aus"
+    }
+   },
+   "themes": [
+    "bus"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿este bus pasa por…?",
+   "meaning": "fährt dieser Bus über …?",
+   "id": "t-este-bus-pasa-por",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "Disculpe, [[¿este bus pasa por]] el centro?",
+    "de": "Entschuldigung, [[fährt dieser Bus durch]] das Zentrum?"
+   },
+   "alts": [
+    {
+     "es": "[[¿Este bus pasa por]] el hospital?",
+     "de": "[[Fährt dieser Bus am]] Krankenhaus [[vorbei]]?"
+    },
+    {
+     "es": "[[¿Qué bus me sirve]] para ir a La Libertad?",
+     "de": "[[Welcher Bus bringt mich]] nach La Libertad?"
+    }
+   ],
+   "note": "pasar por = vorbeifahren an / durchfahren. In SV haben Busse Nummern („la ruta 101“). ¿Qué bus me sirve? = Welcher Bus ist der richtige für mich?",
+   "mc": {
+    "de_es": {
+     "correct": "¿Este bus pasa por",
+     "near": "¿Este bus para por",
+     "wrong": "¿Este bus pasó por",
+     "wrong2": "¿Este bus pesa por"
+    },
+    "es_de": {
+     "correct": "Fährt dieser Bus über",
+     "near": "Hält dieser Bus wegen",
+     "wrong": "Ist dieser Bus über … gefahren",
+     "wrong2": "Wiegt dieser Bus wegen"
+    }
+   },
+   "themes": [
+    "bus"
+   ]
+  },
+  {
+   "deck": "themen",
+   "origin": "vuelta = Drehung. „Bei der Drehung“ – gleich nachdem man um die Ecke biegt.",
+   "term": "a la vuelta",
+   "meaning": "um die Ecke",
+   "id": "t-a-la-vuelta",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "La farmacia está [[a la vuelta]].",
+    "de": "Die Apotheke ist [[um die Ecke]]."
+   },
+   "alts": [
+    {
+     "es": "Vivo [[a la vuelta]] del parque.",
+     "de": "Ich wohne [[um die Ecke]] vom Park."
+    },
+    {
+     "es": "Hay una tienda [[a la vuelta de la esquina]].",
+     "de": "Es gibt einen Laden [[gleich um die Ecke]]."
+    }
+   ],
+   "note": "a la vuelta (de) = um die Ecke. „A la venta“ = zu verkaufen. „A la vista“ = in Sicht.",
+   "mc": {
+    "de_es": {
+     "correct": "a la vuelta",
+     "near": "al revés",
+     "wrong": "a la venta",
+     "wrong2": "a la vista"
+    },
+    "es_de": {
+     "correct": "um die Ecke",
+     "near": "umgekehrt",
+     "wrong": "zu verkaufen",
+     "wrong2": "in Sichtweite"
+    }
+   },
+   "themes": [
+    "bus"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "todo recto",
+   "meaning": "geradeaus",
+   "id": "t-todo-recto",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "Siga [[todo recto]] dos cuadras y luego a la derecha.",
+    "de": "Gehen Sie zwei Blocks [[geradeaus]] und dann rechts."
+   },
+   "alts": [
+    {
+     "es": "Vaya [[derecho]] hasta el semáforo.",
+     "de": "Gehen Sie [[geradeaus]] bis zur Ampel."
+    },
+    {
+     "es": "Es fácil: [[todo recto]] y ya llegó.",
+     "de": "Ganz einfach: [[geradeaus]], und schon sind Sie da."
+    }
+   ],
+   "note": "todo recto / derecho = geradeaus (in SV ist „derecho“ sehr üblich). A la derecha = rechts, a la izquierda = links. Siga (usted) = Imperativ von seguir.",
+   "mc": {
+    "de_es": {
+     "correct": "todo recto",
+     "near": "todo resto",
+     "wrong": "todo reto",
+     "wrong2": "todo rato"
+    },
+    "es_de": {
+     "correct": "geradeaus",
+     "near": "der ganze Rest",
+     "wrong": "jede Herausforderung",
+     "wrong2": "die ganze Weile"
+    }
+   },
+   "themes": [
+    "bus"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "quedar lejos / cerca",
+   "meaning": "weit weg / nah sein",
+   "id": "t-quedar-lejos-cerca",
+   "type": "Wendung",
+   "rank": 1,
+   "anchor": {
+    "es": "El mercado [[queda lejos]], mejor tome un taxi.",
+    "de": "Der Markt [[ist weit weg]], nehmen Sie lieber ein Taxi."
+   },
+   "alts": [
+    {
+     "es": "Mi casa [[queda cerca]] de la iglesia.",
+     "de": "Mein Haus [[ist nah]] an der Kirche."
+    },
+    {
+     "es": "¿[[Queda lejos]] de aquí?",
+     "de": "[[Ist]] es [[weit]] von hier?"
+    }
+   ],
+   "note": "quedar = liegen, sich befinden (Orte). Queda lejos/cerca. Siehe auch „¿Dónde queda …?“",
+   "mc": {
+    "de_es": {
+     "correct": "queda lejos",
+     "near": "queda lejía",
+     "wrong": "quedó lejos",
+     "wrong2": "queda lento"
+    },
+    "es_de": {
+     "correct": "ist weit weg",
+     "near": "bleibt Bleiche",
+     "wrong": "lag weit weg",
+     "wrong2": "bleibt langsam"
+    }
+   },
+   "themes": [
+    "bus"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el microbús",
+   "meaning": "der Kleinbus",
+   "id": "t-el-microbus",
+   "type": "Wort",
+   "rank": 2,
+   "anchor": {
+    "es": "El [[microbús]] es más rápido pero va lleno.",
+    "de": "Der [[Kleinbus]] ist schneller, aber voll."
+   },
+   "alts": [
+    {
+     "es": "Me fui en [[microbús]] hasta Lourdes.",
+     "de": "Ich bin mit dem [[Kleinbus]] bis Lourdes gefahren."
+    },
+    {
+     "es": "Los [[microbuses]] pasan cada diez minutos.",
+     "de": "Die [[Kleinbusse]] kommen alle zehn Minuten."
+    }
+   ],
+   "note": "el microbús (o „el micro“) = Kleinbus, neben den großen Bussen. „Ir en bus/microbús“ = mit dem Bus fahren (Präposition en!).",
+   "mc": {
+    "de_es": {
+     "correct": "microbús",
+     "near": "micrófono",
+     "wrong": "microondas",
+     "wrong2": "micrero"
+    },
+    "es_de": {
+     "correct": "Kleinbus",
+     "near": "Mikrofon",
+     "wrong": "Mikrowelle",
+     "wrong2": "Kleinbusfahrer"
+    }
+   },
+   "themes": [
+    "bus"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿cuánto se hace?",
+   "meaning": "wie lange braucht man?",
+   "id": "t-cuanto-se-hace",
+   "type": "Wendung",
+   "rank": 2,
+   "anchor": {
+    "es": "[[¿Cuánto se hace]] de aquí a Santa Ana?",
+    "de": "[[Wie lange braucht man]] von hier nach Santa Ana?"
+   },
+   "alts": [
+    {
+     "es": "[[Se hace]] como una hora en bus.",
+     "de": "[[Man braucht]] ungefähr eine Stunde mit dem Bus."
+    },
+    {
+     "es": "Con tráfico [[se hace]] más.",
+     "de": "Mit Verkehr [[braucht man]] länger."
+    }
+   ],
+   "note": "¿Cuánto se hace? = typisch mittelamerikanisch für Fahrzeit („wie lange dauert es“). Allgemein: ¿Cuánto se tarda? / ¿Cuánto tiempo es?",
+   "mc": {
+    "de_es": {
+     "correct": "¿Cuánto se hace",
+     "near": "¿Cuánto se paga",
+     "wrong": "¿Cuánto se hizo",
+     "wrong2": "¿Cuándo se hace"
+    },
+    "es_de": {
+     "correct": "Wie lange braucht man",
+     "near": "Wie viel zahlt man",
+     "wrong": "Wie lange hat man gebraucht",
+     "wrong2": "Wann macht man es"
+    }
+   },
+   "themes": [
+    "bus"
+   ]
+  }
+ ]
+}
