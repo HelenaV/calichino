@@ -27,15 +27,15 @@
    "mc": {
     "de_es": {
      "correct": "tosió",
-     "near": "lo asieron",
-     "wrong": "se abalanzó",
-     "wrong2": "asomado"
+     "near": "estornudó",
+     "wrong": "carraspeó",
+     "wrong2": "resolló"
     },
     "es_de": {
      "correct": "hustete",
-     "near": "der Mut",
-     "wrong": "knochig",
-     "wrong2": "finster"
+     "near": "nieste",
+     "wrong": "räusperte sich",
+     "wrong2": "röchelte"
     }
    }
   },
@@ -62,15 +62,15 @@
    "mc": {
     "de_es": {
      "correct": "tiraba del baúl",
-     "near": "el rellano",
-     "wrong": "se fue de la lengua",
-     "wrong2": "la escarcha"
+     "near": "tiraba de la cuerda",
+     "wrong": "jalaba del baúl",
+     "wrong2": "soltó el baúl"
     },
     "es_de": {
      "correct": "zog an der Truhe",
-     "near": "der Treppenabsatz",
-     "wrong": "er hat sich verplappert",
-     "wrong2": "der Raureif"
+     "near": "zog am Seil",
+     "wrong": "zog an der Kiste",
+     "wrong2": "ließ die Truhe los"
     }
    }
   },
@@ -97,15 +97,15 @@
    "mc": {
     "de_es": {
      "correct": "lo asieron",
-     "near": "tosió",
-     "wrong": "se abalanzó",
-     "wrong2": "asomado"
+     "near": "lo agarraron",
+     "wrong": "lo sujetaron",
+     "wrong2": "lo soltaron"
     },
     "es_de": {
      "correct": "sie packten ihn",
-     "near": "die Brennnessel",
-     "wrong": "ihn festhaltend",
-     "wrong2": "völlig verblüfft"
+     "near": "sie ergriffen ihn",
+     "wrong": "sie hielten ihn fest",
+     "wrong2": "sie ließen ihn los"
     }
    }
   },
@@ -132,15 +132,15 @@
    "mc": {
     "de_es": {
      "correct": "el rellano",
-     "near": "el relano",
-     "wrong": "el reyano",
-     "wrong2": "tiraba del baúl"
+     "near": "el descansillo",
+     "wrong": "el tramo de escalera",
+     "wrong2": "el pasillo"
     },
     "es_de": {
      "correct": "der Treppenabsatz",
-     "near": "schluckte (Subj.)",
-     "wrong": "hat mich bestraft",
-     "wrong2": "freut mich (sehr)"
+     "near": "der Absatz der Treppe",
+     "wrong": "der Treppenlauf",
+     "wrong2": "der Flur"
     }
    }
   },
@@ -167,15 +167,15 @@
    "mc": {
     "de_es": {
      "correct": "se abalanzó",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "asomado"
+     "near": "se lanzó",
+     "wrong": "se precipitó",
+     "wrong2": "se detuvo"
     },
     "es_de": {
      "correct": "stürzte sich",
-     "near": "das Versteck",
-     "wrong": "hinausgelehnt",
-     "wrong2": "der Raureif"
+     "near": "schoss vor",
+     "wrong": "warf sich",
+     "wrong2": "blieb stehen"
     }
    }
   },
@@ -202,15 +202,15 @@
    "mc": {
     "de_es": {
      "correct": "asomado",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "inclinado",
+     "wrong": "escondido",
+     "wrong2": "asomándose"
     },
     "es_de": {
      "correct": "hinausgelehnt",
-     "near": "erbarmte sich",
-     "wrong": "die Haarnadel",
-     "wrong2": "stürzte sich"
+     "near": "hervorgeschaut",
+     "wrong": "gebeugt",
+     "wrong2": "versteckt"
     }
    }
   },
@@ -237,15 +237,15 @@
    "mc": {
     "de_es": {
      "correct": "alucinado",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "atónito",
+     "wrong": "pasmado",
+     "wrong2": "indiferente"
     },
     "es_de": {
      "correct": "völlig verblüfft",
-     "near": "die Schleiereule",
-     "wrong": "betrunken machen",
-     "wrong2": "ihm gleichkommen"
+     "near": "fassungslos",
+     "wrong": "sprachlos",
+     "wrong2": "gleichgültig"
     }
    }
   },
@@ -272,15 +272,15 @@
    "mc": {
     "de_es": {
      "correct": "se fue de la lengua",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "la escarcha"
+     "near": "se le escapó",
+     "wrong": "habló de más",
+     "wrong2": "se quedó callado"
     },
     "es_de": {
      "correct": "er hat sich verplappert",
-     "near": "zog an der Truhe",
-     "wrong": "der Treppenabsatz",
-     "wrong2": "der Raureif"
+     "near": "hat zu viel gesagt",
+     "wrong": "hat sich verplappert wirklich",
+     "wrong2": "hat den Mund gehalten"
     }
    }
   },
@@ -307,15 +307,15 @@
    "mc": {
     "de_es": {
      "correct": "la escarcha",
-     "near": "tiraba del baúl",
-     "wrong": "se fue de la lengua",
-     "wrong2": "sin aliento"
+     "near": "la helada",
+     "wrong": "la niebla",
+     "wrong2": "la bruma"
     },
     "es_de": {
      "correct": "der Raureif",
-     "near": "sehnsüchtig",
-     "wrong": "stürzte sich",
-     "wrong2": "erzitterte"
+     "near": "der Tau",
+     "wrong": "der Frost",
+     "wrong2": "der Nebel"
     }
    }
   },
@@ -342,15 +342,15 @@
    "mc": {
     "de_es": {
      "correct": "sin aliento",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "sin aire",
+     "wrong": "jadeante",
+     "wrong2": "tranquilo"
     },
     "es_de": {
      "correct": "atemlos",
-     "near": "zog an der Truhe",
-     "wrong": "der Treppenabsatz",
-     "wrong2": "der Raureif"
+     "near": "außer Atem",
+     "wrong": "keuchend",
+     "wrong2": "ganz ruhig"
     }
    }
   },
@@ -377,15 +377,15 @@
    "mc": {
     "de_es": {
      "correct": "un escondite",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "el escondrijo",
+     "wrong": "el refugio",
+     "wrong2": "el recoveco"
     },
     "es_de": {
      "correct": "das Versteck",
-     "near": "stürzte sich",
-     "wrong": "hinausgelehnt",
-     "wrong2": "sehnsüchtig"
+     "near": "das Schlupfloch",
+     "wrong": "das Verlies",
+     "wrong2": "das Winkelchen"
     }
    }
   },
@@ -412,15 +412,15 @@
    "mc": {
     "de_es": {
      "correct": "vigilar",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "custodiar",
+     "wrong": "observar",
+     "wrong2": "descuidar"
     },
     "es_de": {
      "correct": "bewachen",
-     "near": "die Eule",
-     "wrong": "schießen",
-     "wrong2": "Rotznase"
+     "near": "im Auge behalten",
+     "wrong": "beaufsichtigen",
+     "wrong2": "unbeaufsichtigt lassen"
     }
    }
   },
@@ -447,15 +447,15 @@
    "mc": {
     "de_es": {
      "correct": "entre susurros",
-     "near": "entre susuros",
-     "wrong": "tiraba del baúl",
-     "wrong2": "el rellano"
+     "near": "en voz baja",
+     "wrong": "a gritos",
+     "wrong2": "en un murmullo"
     },
     "es_de": {
      "correct": "flüsternd",
-     "near": "schnaubte",
-     "wrong": "atemlos",
-     "wrong2": "wütend"
+     "near": "im Flüsterton",
+     "wrong": "laut",
+     "wrong2": "murmelnd"
     }
    }
   },
@@ -482,15 +482,15 @@
    "mc": {
     "de_es": {
      "correct": "inundado",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "impregnado de",
+     "wrong": "lleno de",
+     "wrong2": "vacío de"
     },
     "es_de": {
      "correct": "erfüllt, überflutet",
-     "near": "der Vorratsschrank",
-     "wrong": "der Treppenabsatz",
-     "wrong2": "schluckte (Subj.)"
+     "near": "erfüllt von",
+     "wrong": "voll von",
+     "wrong2": "leer von"
     }
    }
   },
@@ -517,15 +517,15 @@
    "mc": {
     "de_es": {
      "correct": "el búho",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "el mochuelo",
+     "wrong": "el cárabo",
+     "wrong2": "el milano"
     },
     "es_de": {
      "correct": "die Eule",
-     "near": "bewachen",
-     "wrong": "schießen",
-     "wrong2": "Rotznase"
+     "near": "die Schleiereule",
+     "wrong": "die Krähe",
+     "wrong2": "die Elster"
     }
    }
   },
@@ -552,15 +552,15 @@
    "mc": {
     "de_es": {
      "correct": "la lechuza",
-     "near": "tiraba del baúl",
-     "wrong": "se fue de la lengua",
-     "wrong2": "la escarcha"
+     "near": "la corneja",
+     "wrong": "la urraca",
+     "wrong2": "la golondrina"
     },
     "es_de": {
      "correct": "die Schleiereule",
-     "near": "völlig verblüfft",
-     "wrong": "betrunken machen",
-     "wrong2": "ihm gleichkommen"
+     "near": "die Krähe",
+     "wrong": "die Elster",
+     "wrong2": "die Schwalbe"
     }
    }
   },
@@ -587,15 +587,15 @@
    "mc": {
     "de_es": {
      "correct": "emborrachar",
-     "near": "emborachar",
-     "wrong": "tosió",
-     "wrong2": "lo asieron"
+     "near": "embriagar",
+     "wrong": "aturdir",
+     "wrong2": "dejar sobrio"
     },
     "es_de": {
      "correct": "betrunken machen",
-     "near": "völlig verblüfft",
-     "wrong": "die Schleiereule",
-     "wrong2": "ihm gleichkommen"
+     "near": "berauschen",
+     "wrong": "benebeln",
+     "wrong2": "nüchtern lassen"
     }
    }
   },
@@ -622,15 +622,15 @@
    "mc": {
     "de_es": {
      "correct": "la valentía",
-     "near": "tiraba del baúl",
-     "wrong": "se fue de la lengua",
-     "wrong2": "la escarcha"
+     "near": "la osadía",
+     "wrong": "la cobardía",
+     "wrong2": "la temeridad"
     },
     "es_de": {
      "correct": "der Mut",
-     "near": "zog an der Truhe",
-     "wrong": "der Treppenabsatz",
-     "wrong2": "der Raureif"
+     "near": "der Schneid",
+     "wrong": "der Wagemut",
+     "wrong2": "der Kleinmut"
     }
    }
   },
@@ -657,15 +657,15 @@
    "mc": {
     "de_es": {
      "correct": "torcida",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "chueco",
+     "wrong": "derecho",
+     "wrong2": "doblado"
     },
     "es_de": {
      "correct": "schief",
-     "near": "Zwerge",
-     "wrong": "rosige",
-     "wrong2": "knarrt"
+     "near": "verdreht",
+     "wrong": "gerade",
+     "wrong2": "verbogen"
     }
    }
   },
@@ -692,15 +692,15 @@
    "mc": {
     "de_es": {
      "correct": "tras",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "después de",
+     "wrong": "detrás de",
+     "wrong2": "antes de"
     },
     "es_de": {
      "correct": "nach",
-     "near": "fand",
-     "wrong": "lag",
-     "wrong2": "schief"
+     "near": "hinter",
+     "wrong": "nachher",
+     "wrong2": "vor"
     }
    }
   },
@@ -727,15 +727,15 @@
    "mc": {
     "de_es": {
      "correct": "el roble",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "el cedro",
+     "wrong": "el pino",
+     "wrong2": "el fresno"
     },
     "es_de": {
      "correct": "die Eiche",
-     "near": "angelehnt",
-     "wrong": "stotterte",
-     "wrong2": "stolperte"
+     "near": "die Zeder",
+     "wrong": "die Kiefer",
+     "wrong2": "die Esche"
     }
    }
   },
@@ -762,15 +762,15 @@
    "mc": {
     "de_es": {
      "correct": "la flecha",
-     "near": "tiraba del baúl",
-     "wrong": "se fue de la lengua",
-     "wrong2": "la escarcha"
+     "near": "la saeta",
+     "wrong": "la jabalina",
+     "wrong2": "la lanza"
     },
     "es_de": {
      "correct": "der Pfeil",
-     "near": "angelehnt",
-     "wrong": "stotterte",
-     "wrong2": "stolperte"
+     "near": "der Bolzen",
+     "wrong": "der Speer",
+     "wrong2": "der Wurfspieß"
     }
    }
   },
@@ -797,15 +797,15 @@
    "mc": {
     "de_es": {
      "correct": "disparar",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "apuntar",
+     "wrong": "recargar",
+     "wrong2": "guardar el arma"
     },
     "es_de": {
      "correct": "schießen",
-     "near": "bewachen",
-     "wrong": "die Eule",
-     "wrong2": "Rotznase"
+     "near": "abfeuern",
+     "wrong": "zielen",
+     "wrong2": "nachladen"
     }
    }
   },
@@ -832,15 +832,15 @@
    "mc": {
     "de_es": {
      "correct": "con rabia",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "con ira",
+     "wrong": "con furia",
+     "wrong2": "con calma"
     },
     "es_de": {
      "correct": "wütend",
-     "near": "zog an der Truhe",
-     "wrong": "der Treppenabsatz",
-     "wrong2": "der Raureif"
+     "near": "voller Wut",
+     "wrong": "voller Zorn",
+     "wrong2": "ganz ruhig"
     }
    }
   },
@@ -867,15 +867,15 @@
    "mc": {
     "de_es": {
      "correct": "mugió",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "bramó",
+     "wrong": "baló",
+     "wrong2": "ladró"
     },
     "es_de": {
      "correct": "muhte, brüllte",
-     "near": "ringelten sich",
-     "wrong": "der Geheimgang",
-     "wrong2": "die Ereignisse"
+     "near": "brüllte",
+     "wrong": "blökte",
+     "wrong2": "bellte"
     }
    }
   },
@@ -902,15 +902,15 @@
    "mc": {
     "de_es": {
      "correct": "ortiga",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "la zarza",
+     "wrong": "la malva",
+     "wrong2": "la hiedra venenosa"
     },
     "es_de": {
      "correct": "die Brennnessel",
-     "near": "sie packten ihn",
-     "wrong": "ihn festhaltend",
-     "wrong2": "völlig verblüfft"
+     "near": "die Brombeere",
+     "wrong": "die Malve",
+     "wrong2": "die Distel"
     }
    }
   },
@@ -937,15 +937,15 @@
    "mc": {
     "de_es": {
      "correct": "entreabierta",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "entornado",
+     "wrong": "cerrado",
+     "wrong2": "abierto del todo"
     },
     "es_de": {
      "correct": "angelehnt",
-     "near": "die Eiche",
-     "wrong": "der Pfeil",
-     "wrong2": "stotterte"
+     "near": "halb geöffnet",
+     "wrong": "geschlossen",
+     "wrong2": "weit offen"
     }
    }
   },
@@ -972,15 +972,15 @@
    "mc": {
     "de_es": {
      "correct": "dio una palmada",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "dio un aplauso",
+     "wrong": "dio un golpecito",
+     "wrong2": "se quedó inmóvil"
     },
     "es_de": {
      "correct": "klatschte in die Hände",
-     "near": "er hat sich verplappert",
-     "wrong": "die Stirn runzelnd",
-     "wrong2": "zog an der Truhe"
+     "near": "klatschte einmal",
+     "wrong": "klopfte leicht",
+     "wrong2": "rührte sich nicht"
     }
    }
   },
@@ -1007,15 +1007,15 @@
    "mc": {
     "de_es": {
      "correct": "igualarlo",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "alcanzarlo",
+     "wrong": "superarlo",
+     "wrong2": "quedarse atrás"
     },
     "es_de": {
      "correct": "ihm gleichkommen",
-     "near": "völlig verblüfft",
-     "wrong": "die Schleiereule",
-     "wrong2": "betrunken machen"
+     "near": "ihn erreichen",
+     "wrong": "ihn übertreffen",
+     "wrong2": "hinter ihm zurückbleiben"
     }
    }
   },
@@ -1042,15 +1042,15 @@
    "mc": {
     "de_es": {
      "correct": "de un trago",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "de un sorbo",
+     "wrong": "a sorbos",
+     "wrong2": "poco a poco"
     },
     "es_de": {
      "correct": "in einem Zug",
-     "near": "ein Seilende",
-     "wrong": "in Sicherheit",
-     "wrong2": "flüsternd"
+     "near": "in einem Schluck",
+     "wrong": "in kleinen Schlucken",
+     "wrong2": "ganz langsam"
     }
    }
   },
@@ -1077,15 +1077,15 @@
    "mc": {
     "de_es": {
      "correct": "se estremeció",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "tembló",
+     "wrong": "se sobresaltó",
+     "wrong2": "se quedó tieso"
     },
     "es_de": {
      "correct": "erzitterte",
-     "near": "leuchteten",
-     "wrong": "das Rätsel",
-     "wrong2": "der Kessel"
+     "near": "zitterte",
+     "wrong": "zuckte zusammen",
+     "wrong2": "blieb starr"
     }
    }
   },
@@ -1112,15 +1112,15 @@
    "mc": {
     "de_es": {
      "correct": "tragara",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "escupiera",
+     "wrong": "bebiera",
+     "wrong2": "devorara"
     },
     "es_de": {
      "correct": "schluckte (Subj.)",
-     "near": "der Treppenabsatz",
-     "wrong": "hat mich bestraft",
-     "wrong2": "freut mich (sehr)"
+     "near": "hinunterschluckte",
+     "wrong": "ausspuckte",
+     "wrong2": "tränke"
     }
    }
   },
@@ -1147,15 +1147,15 @@
    "mc": {
     "de_es": {
      "correct": "las llamas",
-     "near": "las lamas",
-     "wrong": "las yamas",
-     "wrong2": "tiraba del baúl"
+     "near": "las brasas",
+     "wrong": "las chispas",
+     "wrong2": "las llamaradas"
     },
     "es_de": {
      "correct": "die Flammen",
-     "near": "sehnsüchtig",
-     "wrong": "die Schreie",
-     "wrong2": "die Krallen"
+     "near": "die Glut",
+     "wrong": "die Funken",
+     "wrong2": "die Feuerzungen"
     }
    }
   },
@@ -1182,15 +1182,15 @@
    "mc": {
     "de_es": {
      "correct": "se lanzó",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "se arrojó",
+     "wrong": "se tiró",
+     "wrong2": "se retrajo"
     },
     "es_de": {
      "correct": "stürzte sich",
-     "near": "das Versteck",
-     "wrong": "hinausgelehnt",
-     "wrong2": "der Raureif"
+     "near": "warf sich",
+     "wrong": "ließ sich fallen",
+     "wrong2": "zog sich zurück"
     }
    }
   },
@@ -1217,15 +1217,15 @@
    "mc": {
     "de_es": {
      "correct": "giró en redondo",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "se volvió de inmediato",
+     "wrong": "dio media vuelta",
+     "wrong2": "siguió derecho adelante"
     },
     "es_de": {
      "correct": "drehte sich auf der Stelle um",
-     "near": "er hat sich verplappert",
-     "wrong": "klatschte in die Hände",
-     "wrong2": "die Stirn runzelnd"
+     "near": "drehte sich rasch um",
+     "wrong": "machte kehrt auf der Stelle",
+     "wrong2": "ging geradeaus weiter"
     }
    }
   },
@@ -1252,15 +1252,15 @@
    "mc": {
     "de_es": {
      "correct": "anhelante",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "ansioso",
+     "wrong": "impaciente",
+     "wrong2": "indiferente"
     },
     "es_de": {
      "correct": "sehnsüchtig",
-     "near": "der Raureif",
-     "wrong": "die Flammen",
-     "wrong2": "das Gesicht"
+     "near": "voller Sehnsucht",
+     "wrong": "ungeduldig",
+     "wrong2": "gleichgültig"
     }
    }
   },
@@ -1287,15 +1287,15 @@
    "mc": {
     "de_es": {
      "correct": "el rostro",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "el semblante",
+     "wrong": "el perfil",
+     "wrong2": "el gesto serio"
     },
     "es_de": {
      "correct": "das Gesicht",
-     "near": "sehnsüchtig",
-     "wrong": "stürzte sich",
-     "wrong2": "das Versteck"
+     "near": "das Antlitz",
+     "wrong": "das Profil",
+     "wrong2": "das Angesicht"
     }
    }
   },
@@ -1322,15 +1322,15 @@
    "mc": {
     "de_es": {
      "correct": "tartamudeó",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "balbuceó",
+     "wrong": "habló claro",
+     "wrong2": "se calló"
     },
     "es_de": {
      "correct": "stotterte",
-     "near": "die Eiche",
-     "wrong": "der Pfeil",
-     "wrong2": "angelehnt"
+     "near": "sprach klar",
+     "wrong": "schwieg",
+     "wrong2": "stammelte"
     }
    }
   },
@@ -1357,15 +1357,15 @@
    "mc": {
     "de_es": {
      "correct": "se enroscaron",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "se enrollaron",
+     "wrong": "se estiraron",
+     "wrong2": "se aflojaron"
     },
     "es_de": {
      "correct": "ringelten sich",
-     "near": "muhte, brüllte",
-     "wrong": "der Geheimgang",
-     "wrong2": "die Ereignisse"
+     "near": "wanden sich",
+     "wrong": "streckten sich",
+     "wrong2": "lockerten sich"
     }
    }
   },
@@ -1392,15 +1392,15 @@
    "mc": {
     "de_es": {
      "correct": "sujetándolo",
-     "near": "tosió",
-     "wrong": "tiraba del baúl",
-     "wrong2": "lo asieron"
+     "near": "sosteniéndolo",
+     "wrong": "soltándolo",
+     "wrong2": "empujándolo"
     },
     "es_de": {
      "correct": "ihn festhaltend",
-     "near": "sie packten ihn",
-     "wrong": "die Brennnessel",
-     "wrong2": "völlig verblüfft"
+     "near": "ihn haltend",
+     "wrong": "ihn loslassend",
+     "wrong2": "ihn stoßend"
     }
    }
   },
@@ -1427,15 +1427,15 @@
    "mc": {
     "de_es": {
      "correct": "tropezó",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "resbaló",
+     "wrong": "se mantuvo en pie",
+     "wrong2": "cayó al suelo"
     },
     "es_de": {
      "correct": "stolperte",
-     "near": "die Eiche",
-     "wrong": "der Pfeil",
-     "wrong2": "angelehnt"
+     "near": "rutschte aus",
+     "wrong": "blieb stehen",
+     "wrong2": "fiel hin"
     }
    }
   },
@@ -1462,15 +1462,15 @@
    "mc": {
     "de_es": {
      "correct": "me castigó",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "me reprendió",
+     "wrong": "me perdonó",
+     "wrong2": "me premió"
     },
     "es_de": {
      "correct": "hat mich bestraft",
-     "near": "der Treppenabsatz",
-     "wrong": "schluckte (Subj.)",
-     "wrong2": "freut mich (sehr)"
+     "near": "hat mich getadelt",
+     "wrong": "hat mir verziehen",
+     "wrong2": "hat mich belohnt"
     }
    }
   },
@@ -1497,15 +1497,15 @@
    "mc": {
     "de_es": {
      "correct": "resplandecían",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "brillaban",
+     "wrong": "se apagaban",
+     "wrong2": "palidecían"
     },
     "es_de": {
      "correct": "leuchteten",
-     "near": "erzitterte",
-     "wrong": "das Rätsel",
-     "wrong2": "der Kessel"
+     "near": "glänzten",
+     "wrong": "erloschen",
+     "wrong2": "verblassten"
     }
    }
   },
@@ -1532,15 +1532,15 @@
    "mc": {
     "de_es": {
      "correct": "enanos",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "duendes",
+     "wrong": "gigantes",
+     "wrong2": "ogros"
     },
     "es_de": {
      "correct": "Zwerge",
-     "near": "zog an der Truhe",
-     "wrong": "der Treppenabsatz",
-     "wrong2": "der Raureif"
+     "near": "Kobolde",
+     "wrong": "Riesen",
+     "wrong2": "Oger"
     }
    }
   },
@@ -1567,15 +1567,15 @@
    "mc": {
     "de_es": {
      "correct": "yacía",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "estaba tendido",
+     "wrong": "se incorporó",
+     "wrong2": "se sentó"
     },
     "es_de": {
      "correct": "lag",
-     "near": "nach",
-     "wrong": "fand",
-     "wrong2": "schief"
+     "near": "lag ausgestreckt",
+     "wrong": "richtete sich auf",
+     "wrong2": "setzte sich"
     }
    }
   },
@@ -1602,15 +1602,15 @@
    "mc": {
     "de_es": {
      "correct": "el acertijo",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "el enigma",
+     "wrong": "el misterio",
+     "wrong2": "el acierto"
     },
     "es_de": {
      "correct": "das Rätsel",
-     "near": "erzitterte",
-     "wrong": "leuchteten",
-     "wrong2": "angelehnt"
+     "near": "das Geheimnis",
+     "wrong": "das Orakel",
+     "wrong2": "das Sinnbild"
     }
    }
   },
@@ -1637,15 +1637,15 @@
    "mc": {
     "de_es": {
      "correct": "a salvo",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "a resguardo",
+     "wrong": "en peligro",
+     "wrong2": "fuera de peligro"
     },
     "es_de": {
      "correct": "in Sicherheit",
-     "near": "in einem Zug",
-     "wrong": "ein Seilende",
-     "wrong2": "zog an der Truhe"
+     "near": "in Gefahr",
+     "wrong": "außer Gefahr",
+     "wrong2": "in Geborgenheit"
     }
    }
   },
@@ -1672,15 +1672,15 @@
    "mc": {
     "de_es": {
      "correct": "el pasadizo",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "el túnel",
+     "wrong": "el corredor",
+     "wrong2": "el pasaje oculto"
     },
     "es_de": {
      "correct": "der Geheimgang",
-     "near": "muhte, brüllte",
-     "wrong": "ringelten sich",
-     "wrong2": "sie packten ihn"
+     "near": "der Tunnel",
+     "wrong": "der Gang",
+     "wrong2": "der Stollen"
     }
    }
   },
@@ -1707,15 +1707,15 @@
    "mc": {
     "de_es": {
      "correct": "el baúl",
-     "near": "el rellano",
-     "wrong": "se fue de la lengua",
-     "wrong2": "sin aliento"
+     "near": "el cofre",
+     "wrong": "el arcón",
+     "wrong2": "el cajón"
     },
     "es_de": {
      "correct": "die Truhe",
-     "near": "die Eiche",
-     "wrong": "angelehnt",
-     "wrong2": "stotterte"
+     "near": "die Kiste",
+     "wrong": "die Lade",
+     "wrong2": "die Kommode"
     }
    }
   },
@@ -1742,15 +1742,15 @@
    "mc": {
     "de_es": {
      "correct": "el caldero",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "el perol",
+     "wrong": "el cazo",
+     "wrong2": "el puchero"
     },
     "es_de": {
      "correct": "der Kessel",
-     "near": "erzitterte",
-     "wrong": "leuchteten",
-     "wrong2": "der Raureif"
+     "near": "der Kochtopf",
+     "wrong": "der große Topf",
+     "wrong2": "der Grapen"
     }
    }
   },
@@ -1777,15 +1777,15 @@
    "mc": {
     "de_es": {
      "correct": "huesudo",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "osudo",
+     "wrong": "rollizo",
+     "wrong2": "esquelético"
     },
     "es_de": {
      "correct": "knochig",
-     "near": "hustete",
-     "wrong": "der Mut",
-     "wrong2": "finster"
+     "near": "rundlich",
+     "wrong": "skelettartig",
+     "wrong2": "dürr"
     }
    }
   },
@@ -1812,15 +1812,15 @@
    "mc": {
     "de_es": {
      "correct": "sonrosadas",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "sonrojadas",
+     "wrong": "pálidas",
+     "wrong2": "amoratadas"
     },
     "es_de": {
      "correct": "rosige",
-     "near": "schief",
-     "wrong": "Zwerge",
-     "wrong2": "knarrt"
+     "near": "rosig vor Wärme",
+     "wrong": "blass",
+     "wrong2": "bläulich"
     }
    }
   },
@@ -1847,15 +1847,15 @@
    "mc": {
     "de_es": {
      "correct": "tenebroso",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "lúgubre",
+     "wrong": "luminoso",
+     "wrong2": "sombreado"
     },
     "es_de": {
      "correct": "finster",
-     "near": "hustete",
-     "wrong": "der Mut",
-     "wrong2": "knochig"
+     "near": "düster",
+     "wrong": "hell",
+     "wrong2": "schattig"
     }
    }
   },
@@ -1882,15 +1882,15 @@
    "mc": {
     "de_es": {
      "correct": "abatido",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "desanimado",
+     "wrong": "alentado",
+     "wrong2": "sereno"
     },
     "es_de": {
      "correct": "niedergeschlagen",
-     "near": "völlig verblüfft",
-     "wrong": "die Schleiereule",
-     "wrong2": "betrunken machen"
+     "near": "ermutigt",
+     "wrong": "gefasst",
+     "wrong2": "mutlos"
     }
    }
   },
@@ -1917,15 +1917,15 @@
    "mc": {
     "de_es": {
      "correct": "de puntillas",
-     "near": "de puntilas",
-     "wrong": "de puntiyas",
-     "wrong2": "tiraba del baúl"
+     "near": "en puntas de pie",
+     "wrong": "a grandes pasos",
+     "wrong2": "arrastrando los pies"
     },
     "es_de": {
      "correct": "auf Zehenspitzen",
-     "near": "zog an der Truhe",
-     "wrong": "die Stirn runzelnd",
-     "wrong2": "in Sicherheit"
+     "near": "auf den Zehenspitzen",
+     "wrong": "mit großen Schritten",
+     "wrong2": "schlurfend"
     }
    }
   },
@@ -1952,15 +1952,15 @@
    "mc": {
     "de_es": {
      "correct": "la alacena",
-     "near": "tiraba del baúl",
-     "wrong": "se fue de la lengua",
-     "wrong2": "la escarcha"
+     "near": "la despensa",
+     "wrong": "la bodega",
+     "wrong2": "la troje"
     },
     "es_de": {
      "correct": "der Vorratsschrank",
-     "near": "der Treppenabsatz",
-     "wrong": "erfüllt, überflutet",
-     "wrong2": "schluckte (Subj.)"
+     "near": "der Speiseschrank",
+     "wrong": "der Schrank",
+     "wrong2": "der Vorratsraum"
     }
    }
   },
@@ -1987,15 +1987,15 @@
    "mc": {
     "de_es": {
      "correct": "dio un bufido",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "resopló",
+     "wrong": "gruñó",
+     "wrong2": "suspiró"
     },
     "es_de": {
      "correct": "schnaubte",
-     "near": "flüsternd",
-     "wrong": "atemlos",
-     "wrong2": "wütend"
+     "near": "knurrte",
+     "wrong": "seufzte",
+     "wrong2": "fauchte"
     }
    }
   },
@@ -2022,15 +2022,15 @@
    "mc": {
     "de_es": {
      "correct": "me ilusiona",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "me alegra",
+     "wrong": "me preocupa",
+     "wrong2": "me da igual"
     },
     "es_de": {
      "correct": "freut mich (sehr)",
-     "near": "der Treppenabsatz",
-     "wrong": "schluckte (Subj.)",
-     "wrong2": "hat mich bestraft"
+     "near": "macht mir Hoffnung",
+     "wrong": "macht mir Sorgen",
+     "wrong2": "ist mir egal"
     }
    }
   },
@@ -2057,15 +2057,15 @@
    "mc": {
     "de_es": {
      "correct": "tramando",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "urdir",
+     "wrong": "tramar un plan",
+     "wrong2": "actuar de frente"
     },
     "es_de": {
      "correct": "aushecken",
-     "near": "die Eiche",
-     "wrong": "der Pfeil",
-     "wrong2": "angelehnt"
+     "near": "im Schilde führen",
+     "wrong": "einen Plan schmieden",
+     "wrong2": "offen handeln"
     }
    }
   },
@@ -2092,15 +2092,15 @@
    "mc": {
     "de_es": {
      "correct": "los alaridos",
-     "near": "tiraba del baúl",
-     "wrong": "se fue de la lengua",
-     "wrong2": "sin aliento"
+     "near": "los gritos",
+     "wrong": "los lamentos",
+     "wrong2": "los aullidos"
     },
     "es_de": {
      "correct": "die Schreie",
-     "near": "die Flammen",
-     "wrong": "sehnsüchtig",
-     "wrong2": "die Krallen"
+     "near": "die Wehrufe",
+     "wrong": "die Klagerufe",
+     "wrong2": "die Hilferufe"
     }
    }
   },
@@ -2127,15 +2127,15 @@
    "mc": {
     "de_es": {
      "correct": "repentino",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "súbito",
+     "wrong": "gradual",
+     "wrong2": "inesperado"
     },
     "es_de": {
      "correct": "plötzlich",
-     "near": "die Eiche",
-     "wrong": "der Pfeil",
-     "wrong2": "angelehnt"
+     "near": "jäh",
+     "wrong": "allmählich",
+     "wrong2": "unerwartet"
     }
    }
   },
@@ -2162,15 +2162,15 @@
    "mc": {
     "de_es": {
      "correct": "mocoso",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "llorón",
+     "wrong": "malcriado",
+     "wrong2": "bien portado"
     },
     "es_de": {
      "correct": "Rotznase",
-     "near": "bewachen",
-     "wrong": "die Eule",
-     "wrong2": "schießen"
+     "near": "verzogenes Kind",
+     "wrong": "braves Kind",
+     "wrong2": "Heulsuse"
     }
    }
   },
@@ -2197,15 +2197,15 @@
    "mc": {
     "de_es": {
      "correct": "frunciendo el entrecejo",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "sonriendo",
+     "wrong": "con el rostro sereno",
+     "wrong2": "alzó las cejas"
     },
     "es_de": {
      "correct": "die Stirn runzelnd",
-     "near": "zog an der Truhe",
-     "wrong": "auf Zehenspitzen",
-     "wrong2": "klatschte in die Hände"
+     "near": "lächelnd",
+     "wrong": "mit ruhigem Gesicht",
+     "wrong2": "die Brauen hochziehend"
     }
    }
   },
@@ -2232,15 +2232,15 @@
    "mc": {
     "de_es": {
      "correct": "halló",
-     "near": "haló",
-     "wrong": "hayó",
-     "wrong2": "tosió"
+     "near": "encontró",
+     "wrong": "buscó",
+     "wrong2": "perdió"
     },
     "es_de": {
      "correct": "fand",
-     "near": "nach",
-     "wrong": "lag",
-     "wrong2": "schief"
+     "near": "fand endlich",
+     "wrong": "suchte",
+     "wrong2": "verlor"
     }
    }
   },
@@ -2267,15 +2267,15 @@
    "mc": {
     "de_es": {
      "correct": "se apiadó",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "se compadeció",
+     "wrong": "fue implacable",
+     "wrong2": "se enterneció"
     },
     "es_de": {
      "correct": "erbarmte sich",
-     "near": "hinausgelehnt",
-     "wrong": "die Haarnadel",
-     "wrong2": "stürzte sich"
+     "near": "hatte Mitleid",
+     "wrong": "blieb unerbittlich",
+     "wrong2": "wurde weich"
     }
    }
   },
@@ -2302,15 +2302,15 @@
    "mc": {
     "de_es": {
      "correct": "sucesos",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "los acontecimientos",
+     "wrong": "los incidentes",
+     "wrong2": "los episodios"
     },
     "es_de": {
      "correct": "die Ereignisse",
-     "near": "muhte, brüllte",
-     "wrong": "ringelten sich",
-     "wrong2": "sie packten ihn"
+     "near": "die Begebenheiten",
+     "wrong": "die Zwischenfälle",
+     "wrong2": "die Episoden"
     }
    }
   },
@@ -2337,15 +2337,15 @@
    "mc": {
     "de_es": {
      "correct": "un cuenco",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "un tazón",
+     "wrong": "un bol",
+     "wrong2": "un platón"
     },
     "es_de": {
      "correct": "die Schale",
-     "near": "erzitterte",
-     "wrong": "leuchteten",
-     "wrong2": "die Eiche"
+     "near": "die Schüssel",
+     "wrong": "die Terrine",
+     "wrong2": "die Kumme"
     }
    }
   },
@@ -2372,15 +2372,15 @@
    "mc": {
     "de_es": {
      "correct": "cruje",
-     "near": "tosió",
-     "wrong": "lo asieron",
-     "wrong2": "se abalanzó"
+     "near": "chilla",
+     "wrong": "guarda silencio",
+     "wrong2": "rechina"
     },
     "es_de": {
      "correct": "knarrt",
-     "near": "schief",
-     "wrong": "Zwerge",
-     "wrong2": "rosige"
+     "near": "knirscht",
+     "wrong": "quietscht",
+     "wrong2": "bleibt still"
     }
    }
   },
@@ -2407,15 +2407,15 @@
    "mc": {
     "de_es": {
      "correct": "el seto",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "el cerco",
+     "wrong": "el vallado",
+     "wrong2": "el matorral"
     },
     "es_de": {
      "correct": "die Hecke",
-     "near": "die Eiche",
-     "wrong": "angelehnt",
-     "wrong2": "stotterte"
+     "near": "die Umfriedung",
+     "wrong": "die Einfriedung",
+     "wrong2": "die Buschreihe"
     }
    }
   },
@@ -2442,15 +2442,15 @@
    "mc": {
     "de_es": {
      "correct": "el césped",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "el prado",
+     "wrong": "el pasto",
+     "wrong2": "el jardín"
     },
     "es_de": {
      "correct": "der Rasen",
-     "near": "der Pfeil",
-     "wrong": "angelehnt",
-     "wrong2": "stotterte"
+     "near": "der Anger",
+     "wrong": "der Garten",
+     "wrong2": "der Wiesengrund"
     }
    }
   },
@@ -2477,15 +2477,15 @@
    "mc": {
     "de_es": {
      "correct": "las garras",
-     "near": "las garas",
-     "wrong": "tiraba del baúl",
-     "wrong2": "se fue de la lengua"
+     "near": "las zarpas",
+     "wrong": "las uñas",
+     "wrong2": "las pezuñas"
     },
     "es_de": {
      "correct": "die Krallen",
-     "near": "die Flammen",
-     "wrong": "sehnsüchtig",
-     "wrong2": "die Schreie"
+     "near": "die Klauen",
+     "wrong": "die Reißzähne",
+     "wrong2": "die Pranken"
     }
    }
   },
@@ -2512,15 +2512,15 @@
    "mc": {
     "de_es": {
      "correct": "una horquilla",
-     "near": "una horquila",
-     "wrong": "una horquiya",
-     "wrong2": "tiraba del baúl"
+     "near": "una hebilla",
+     "wrong": "una pinza",
+     "wrong2": "una aguja"
     },
     "es_de": {
      "correct": "die Haarnadel",
-     "near": "hinausgelehnt",
-     "wrong": "erbarmte sich",
-     "wrong2": "stürzte sich"
+     "near": "die Haarspange",
+     "wrong": "die Klammer",
+     "wrong2": "die Nadel"
     }
    }
   },
@@ -2547,15 +2547,15 @@
    "mc": {
     "de_es": {
      "correct": "un cabo de cuerda",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "un trozo de soga",
+     "wrong": "un nudo",
+     "wrong2": "un cordel"
     },
     "es_de": {
      "correct": "ein Seilende",
-     "near": "in einem Zug",
-     "wrong": "in Sicherheit",
-     "wrong2": "flüsternd"
+     "near": "ein Seilstück",
+     "wrong": "ein Knoten",
+     "wrong2": "eine Schnur"
     }
    }
   },
@@ -2582,15 +2582,15 @@
    "mc": {
     "de_es": {
      "correct": "inanición",
-     "near": "tiraba del baúl",
-     "wrong": "el rellano",
-     "wrong2": "se fue de la lengua"
+     "near": "el ayuno",
+     "wrong": "el desfallecimiento",
+     "wrong2": "el extenuamiento"
     },
     "es_de": {
      "correct": "das Verhungern",
-     "near": "muhte, brüllte",
-     "wrong": "ringelten sich",
-     "wrong2": "sie packten ihn"
+     "near": "das Siechtum",
+     "wrong": "das Dahinsiechen",
+     "wrong2": "das Verzehren"
     }
    }
   }
