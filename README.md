@@ -92,3 +92,9 @@ Fortschritt in `localStorage` (`calichino.state.v1`). „Fortschritt sichern“ 
 
 ## Lokal testen
 `python3 -m http.server 8765` im Ordner, dann `http://localhost:8765/`. (Service Worker braucht https oder localhost.)
+
+## Veröffentlichung (GitHub Pages)
+Live: https://helenav.github.io/calichino/ · Repo: https://github.com/HelenaV/calichino (Branch `main`, Root).
+Update: Karten in `tools/src/` ändern → `python3 tools/build_packs.py` → `git add -A && git commit -m "…" && git push`.
+Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_VERSION` in `sw.js` erhöhen.
+`tools/` ist per `.gitignore` nicht im Repo (liegt nur auf der Box unter /workspace/calichino-app/tools).
