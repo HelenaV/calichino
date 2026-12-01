@@ -34,15 +34,15 @@
    "mc": {
     "de_es": {
      "correct": "aguacatero",
-     "near": "aguacate",
-     "wrong": "aguacero",
-     "wrong2": "aguaceros"
+     "near": "está pendiente",
+     "wrong": "guardián",
+     "wrong2": "hocico"
     },
     "es_de": {
      "correct": "Straßenhund",
-     "near": "Avocado",
-     "wrong": "Platzregen",
-     "wrong2": "Platzregen (Pl.)"
+     "near": "passt auf",
+     "wrong": "Wachhund",
+     "wrong2": "Schnauze"
     }
    },
    "themes": [
@@ -75,15 +75,15 @@
    "mc": {
     "de_es": {
      "correct": "manchado",
-     "near": "mandado",
-     "wrong": "mancha",
-     "wrong2": "manchas"
+     "near": "peludo",
+     "wrong": "manso",
+     "wrong2": "inquieto"
     },
     "es_de": {
      "correct": "gefleckt",
-     "near": "Besorgung",
-     "wrong": "Fleck",
-     "wrong2": "Flecken"
+     "near": "flauschig",
+     "wrong": "zahm",
+     "wrong2": "unruhig"
     }
    },
    "themes": [
@@ -116,15 +116,15 @@
    "mc": {
     "de_es": {
      "correct": "peludo",
-     "near": "pelado",
-     "wrong": "pesado",
-     "wrong2": "pesada"
+     "near": "manchado",
+     "wrong": "manso",
+     "wrong2": "inquieto"
     },
     "es_de": {
      "correct": "flauschig",
-     "near": "geschoren",
-     "wrong": "schwer",
-     "wrong2": "schwer (sie)"
+     "near": "gefleckt",
+     "wrong": "zahm",
+     "wrong2": "unruhig"
     }
    },
    "themes": [
@@ -157,15 +157,15 @@
    "mc": {
     "de_es": {
      "correct": "manso",
-     "near": "manco",
-     "wrong": "mando",
-     "wrong2": "mandos"
+     "near": "manchado",
+     "wrong": "peludo",
+     "wrong2": "inquieto"
     },
     "es_de": {
      "correct": "zahm",
-     "near": "einarmig",
-     "wrong": "Fernbedienung",
-     "wrong2": "Fernbedienungen"
+     "near": "gefleckt",
+     "wrong": "flauschig",
+     "wrong2": "unruhig"
     }
    },
    "themes": [
@@ -198,15 +198,15 @@
    "mc": {
     "de_es": {
      "correct": "inquieto",
-     "near": "quieto",
-     "wrong": "inquilino",
-     "wrong2": "inquilinos"
+     "near": "manchado",
+     "wrong": "peludo",
+     "wrong2": "manso"
     },
     "es_de": {
      "correct": "unruhig",
-     "near": "still",
-     "wrong": "Mieter",
-     "wrong2": "Mieter (Pl.)"
+     "near": "gefleckt",
+     "wrong": "flauschig",
+     "wrong2": "zahm"
     }
    },
    "themes": [
@@ -239,15 +239,15 @@
    "mc": {
     "de_es": {
      "correct": "peleón",
-     "near": "pelón",
-     "wrong": "pelotón",
-     "wrong2": "pelotones"
+     "near": "manchado",
+     "wrong": "peludo",
+     "wrong2": "manso"
     },
     "es_de": {
      "correct": "rauflustig",
-     "near": "glatzköpfig",
-     "wrong": "Trupp",
-     "wrong2": "Trupps"
+     "near": "gefleckt",
+     "wrong": "flauschig",
+     "wrong2": "zahm"
     }
    },
    "themes": [
@@ -280,15 +280,15 @@
    "mc": {
     "de_es": {
      "correct": "está pendiente",
-     "near": "está pendiendo",
-     "wrong": "está prendido",
-     "wrong2": "están prendidos"
+     "near": "aguacatero",
+     "wrong": "guardián",
+     "wrong2": "hocico"
     },
     "es_de": {
      "correct": "passt auf",
-     "near": "hängt herunter",
-     "wrong": "ist eingeschaltet",
-     "wrong2": "sind eingeschaltet"
+     "near": "Straßenhund",
+     "wrong": "Wachhund",
+     "wrong2": "Schnauze"
     }
    },
    "themes": [
@@ -321,15 +321,15 @@
    "mc": {
     "de_es": {
      "correct": "guardián",
-     "near": "guardia",
-     "wrong": "jardín",
-     "wrong2": "jardines"
+     "near": "aguacatero",
+     "wrong": "está pendiente",
+     "wrong2": "hocico"
     },
     "es_de": {
      "correct": "Wachhund",
-     "near": "Wache",
-     "wrong": "Garten",
-     "wrong2": "Gärten"
+     "near": "Straßenhund",
+     "wrong": "passt auf",
+     "wrong2": "Schnauze"
     }
    },
    "themes": [
@@ -362,15 +362,15 @@
    "mc": {
     "de_es": {
      "correct": "torpe",
-     "near": "torre",
-     "wrong": "tropa",
-     "wrong2": "tropas"
+     "near": "manchado",
+     "wrong": "peludo",
+     "wrong2": "manso"
     },
     "es_de": {
      "correct": "tapsig",
-     "near": "Turm",
-     "wrong": "Truppe",
-     "wrong2": "Truppen"
+     "near": "gefleckt",
+     "wrong": "flauschig",
+     "wrong2": "zahm"
     }
    },
    "themes": [
@@ -403,15 +403,15 @@
    "mc": {
     "de_es": {
      "correct": "aventado",
-     "near": "aventurado",
-     "wrong": "ventilado",
-     "wrong2": "ventilada"
+     "near": "manchado",
+     "wrong": "peludo",
+     "wrong2": "manso"
     },
     "es_de": {
      "correct": "draufgängerisch",
-     "near": "gewagt",
-     "wrong": "belüftet",
-     "wrong2": "belüftet (sie)"
+     "near": "gefleckt",
+     "wrong": "flauschig",
+     "wrong2": "zahm"
     }
    },
    "themes": [
@@ -444,15 +444,15 @@
    "mc": {
     "de_es": {
      "correct": "arañar",
-     "near": "araña",
-     "wrong": "arreglar",
-     "wrong2": "arreglé"
+     "near": "manchado",
+     "wrong": "peludo",
+     "wrong2": "manso"
     },
     "es_de": {
      "correct": "kratzen",
-     "near": "Spinne",
-     "wrong": "reparieren",
-     "wrong2": "ich reparierte"
+     "near": "gefleckt",
+     "wrong": "flauschig",
+     "wrong2": "zahm"
     }
    },
    "themes": [
@@ -485,15 +485,15 @@
    "mc": {
     "de_es": {
      "correct": "aullar",
-     "near": "hallar",
-     "wrong": "ahuyentar",
-     "wrong2": "ahuyenté"
+     "near": "aular",
+     "wrong": "auyar",
+     "wrong2": "manchado"
     },
     "es_de": {
      "correct": "heulen",
-     "near": "finden",
-     "wrong": "verscheuchen",
-     "wrong2": "ich verscheuchte"
+     "near": "gefleckt",
+     "wrong": "flauschig",
+     "wrong2": "zahm"
     }
    },
    "themes": [
@@ -526,15 +526,15 @@
    "mc": {
     "de_es": {
      "correct": "gime",
-     "near": "gira",
-     "wrong": "grita",
-     "wrong2": "gritan"
+     "near": "manchado",
+     "wrong": "peludo",
+     "wrong2": "manso"
     },
     "es_de": {
      "correct": "winselt",
-     "near": "dreht sich",
-     "wrong": "schreit",
-     "wrong2": "schreien"
+     "near": "gefleckt",
+     "wrong": "flauschig",
+     "wrong2": "zahm"
     }
    },
    "themes": [
@@ -567,15 +567,15 @@
    "mc": {
     "de_es": {
      "correct": "gruñe",
-     "near": "gruñón",
-     "wrong": "gira",
-     "wrong2": "giran"
+     "near": "manchado",
+     "wrong": "peludo",
+     "wrong2": "manso"
     },
     "es_de": {
      "correct": "knurrt",
-     "near": "Brummbär",
-     "wrong": "dreht sich",
-     "wrong2": "drehen sich"
+     "near": "gefleckt",
+     "wrong": "flauschig",
+     "wrong2": "zahm"
     }
    },
    "themes": [
@@ -608,15 +608,15 @@
    "mc": {
     "de_es": {
      "correct": "roer",
-     "near": "romper",
-     "wrong": "rodar",
-     "wrong2": "rodó"
+     "near": "manchado",
+     "wrong": "peludo",
+     "wrong2": "manso"
     },
     "es_de": {
      "correct": "nagen",
-     "near": "kaputtmachen",
-     "wrong": "rollen",
-     "wrong2": "rollte"
+     "near": "gefleckt",
+     "wrong": "flauschig",
+     "wrong2": "zahm"
     }
    },
    "themes": [
@@ -649,15 +649,15 @@
    "mc": {
     "de_es": {
      "correct": "persigue",
-     "near": "persiste",
-     "wrong": "prosigue",
-     "wrong2": "prosiguen"
+     "near": "manchado",
+     "wrong": "peludo",
+     "wrong2": "manso"
     },
     "es_de": {
      "correct": "jagt",
-     "near": "beharrt",
-     "wrong": "fährt fort",
-     "wrong2": "fahren fort"
+     "near": "gefleckt",
+     "wrong": "flauschig",
+     "wrong2": "zahm"
     }
    },
    "themes": [
@@ -695,15 +695,15 @@
    "mc": {
     "de_es": {
      "correct": "montañear",
-     "near": "montar",
-     "wrong": "montañero",
-     "wrong2": "montañeros"
+     "near": "manchado",
+     "wrong": "peludo",
+     "wrong2": "manso"
     },
     "es_de": {
      "correct": "jagen gehen",
-     "near": "reiten",
-     "wrong": "Bergsteiger",
-     "wrong2": "Bergsteiger (Pl.)"
+     "near": "gefleckt",
+     "wrong": "flauschig",
+     "wrong2": "zahm"
     }
    },
    "themes": [
@@ -736,15 +736,15 @@
    "mc": {
     "de_es": {
      "correct": "hocico",
-     "near": "hechizo",
-     "wrong": "hoyito",
-     "wrong2": "hoyitos"
+     "near": "aguacatero",
+     "wrong": "está pendiente",
+     "wrong2": "guardián"
     },
     "es_de": {
      "correct": "Schnauze",
-     "near": "Zauber",
-     "wrong": "Löchlein",
-     "wrong2": "Löchlein (Pl.)"
+     "near": "Straßenhund",
+     "wrong": "passt auf",
+     "wrong2": "Wachhund"
     }
    },
    "themes": [
@@ -777,15 +777,15 @@
    "mc": {
     "de_es": {
      "correct": "cola",
-     "near": "cala",
-     "wrong": "bola",
-     "wrong2": "bolas"
+     "near": "aguacatero",
+     "wrong": "está pendiente",
+     "wrong2": "guardián"
     },
     "es_de": {
      "correct": "Schwanz",
-     "near": "Bucht",
-     "wrong": "Kugel",
-     "wrong2": "Kugeln"
+     "near": "Straßenhund",
+     "wrong": "passt auf",
+     "wrong2": "Wachhund"
     }
    },
    "themes": [
@@ -818,15 +818,15 @@
    "mc": {
     "de_es": {
      "correct": "patas",
-     "near": "papas",
-     "wrong": "patos",
-     "wrong2": "pato"
+     "near": "aguacatero",
+     "wrong": "está pendiente",
+     "wrong2": "guardián"
     },
     "es_de": {
      "correct": "Pfoten",
-     "near": "Kartoffeln",
-     "wrong": "Enten",
-     "wrong2": "Ente"
+     "near": "Straßenhund",
+     "wrong": "passt auf",
+     "wrong2": "Wachhund"
     }
    },
    "themes": [
@@ -859,15 +859,15 @@
    "mc": {
     "de_es": {
      "correct": "anda jugando",
-     "near": "anda jurando",
-     "wrong": "anda juntando",
-     "wrong2": "andan juntando"
+     "near": "aguacatero",
+     "wrong": "está pendiente",
+     "wrong2": "guardián"
     },
     "es_de": {
      "correct": "tollt herum",
-     "near": "schwört herum",
-     "wrong": "sammelt",
-     "wrong2": "sammeln"
+     "near": "Straßenhund",
+     "wrong": "passt auf",
+     "wrong2": "Wachhund"
     }
    },
    "themes": [
@@ -900,15 +900,15 @@
    "mc": {
     "de_es": {
      "correct": "hizo popó",
-     "near": "hizo pipí",
-     "wrong": "hizo pucho",
-     "wrong2": "hicieron pucho"
+     "near": "aguacatero",
+     "wrong": "está pendiente",
+     "wrong2": "guardián"
     },
     "es_de": {
      "correct": "hat sein Geschäft gemacht",
-     "near": "hat Pipi gemacht",
-     "wrong": "hat Krümel gemacht",
-     "wrong2": "haben Krümel gemacht"
+     "near": "kräftig, muskulös",
+     "wrong": "draufgängerisch",
+     "wrong2": "eine Riesenmenge (vulgär)"
     }
    },
    "themes": [
@@ -941,15 +941,15 @@
    "mc": {
     "de_es": {
      "correct": "está en celo",
-     "near": "está en cielo",
-     "wrong": "está celosa",
-     "wrong2": "están celosas"
+     "near": "aguacatero",
+     "wrong": "está pendiente",
+     "wrong2": "guardián"
     },
     "es_de": {
      "correct": "ist läufig",
-     "near": "ist im Himmel",
-     "wrong": "ist eifersüchtig",
-     "wrong2": "sind eifersüchtig"
+     "near": "Straßenhund",
+     "wrong": "passt auf",
+     "wrong2": "Wachhund"
     }
    },
    "themes": [
@@ -982,15 +982,15 @@
    "mc": {
     "de_es": {
      "correct": "cruzar",
-     "near": "cruzarse",
-     "wrong": "cazar",
-     "wrong2": "cazaron"
+     "near": "aguacatero",
+     "wrong": "está pendiente",
+     "wrong2": "guardián"
     },
     "es_de": {
      "correct": "verpaaren",
-     "near": "sich begegnen",
-     "wrong": "jagen",
-     "wrong2": "jagten"
+     "near": "Straßenhund",
+     "wrong": "passt auf",
+     "wrong2": "Wachhund"
     }
    },
    "themes": [
@@ -1023,15 +1023,15 @@
    "mc": {
     "de_es": {
      "correct": "flaco",
-     "near": "flojo",
-     "wrong": "franco",
-     "wrong2": "franca"
+     "near": "manchado",
+     "wrong": "peludo",
+     "wrong2": "manso"
     },
     "es_de": {
      "correct": "dünn",
-     "near": "faul / locker",
-     "wrong": "offen",
-     "wrong2": "offen (sie)"
+     "near": "gefleckt",
+     "wrong": "flauschig",
+     "wrong2": "zahm"
     }
    },
    "themes": [
@@ -1068,15 +1068,15 @@
    "mc": {
     "de_es": {
      "correct": "cholo",
-     "near": "chulo",
-     "wrong": "chelo",
-     "wrong2": "chelos"
+     "near": "manchado",
+     "wrong": "peludo",
+     "wrong2": "manso"
     },
     "es_de": {
      "correct": "kräftig, muskulös",
-     "near": "hübsch (SV)",
-     "wrong": "hellhäutig (SV)",
-     "wrong2": "Hellhäutige"
+     "near": "gefleckt",
+     "wrong": "flauschig",
+     "wrong2": "zahm"
     }
    },
    "themes": [

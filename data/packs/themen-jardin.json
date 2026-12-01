@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "mata",
-     "near": "mate",
-     "wrong": "meta",
-     "wrong2": "maleta"
+     "near": "tallo",
+     "wrong": "hojas",
+     "wrong2": "polen"
     },
     "es_de": {
      "correct": "Pflanze",
-     "near": "Mate-Tee",
-     "wrong": "Ziel",
-     "wrong2": "Koffer"
+     "near": "Stängel",
+     "wrong": "Blätter",
+     "wrong2": "Pollen"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "regar",
-     "near": "regalar",
-     "wrong": "rogar",
-     "wrong2": "rezar"
+     "near": "sembrar",
+     "wrong": "se marchitaron",
+     "wrong2": "se secó"
     },
     "es_de": {
      "correct": "gießen",
-     "near": "schenken",
-     "wrong": "bitten",
-     "wrong2": "beten"
+     "near": "säen",
+     "wrong": "sind verwelkt",
+     "wrong2": "ist vertrocknet"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "tallo",
-     "near": "talla",
-     "wrong": "taller",
-     "wrong2": "tallado"
+     "near": "talo",
+     "wrong": "tayo",
+     "wrong2": "mata"
     },
     "es_de": {
      "correct": "Stängel",
-     "near": "Größe",
-     "wrong": "Werkstatt",
-     "wrong2": "geschnitzt"
+     "near": "Pflanze",
+     "wrong": "Blätter",
+     "wrong2": "Pollen"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "hojas",
-     "near": "ojos",
-     "wrong": "hojaldres",
-     "wrong2": "ollas"
+     "near": "mata",
+     "wrong": "tallo",
+     "wrong2": "polen"
     },
     "es_de": {
      "correct": "Blätter",
-     "near": "Augen",
-     "wrong": "Blätterteig",
-     "wrong2": "Töpfe"
+     "near": "Pflanze",
+     "wrong": "Stängel",
+     "wrong2": "Pollen"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "polen",
-     "near": "pollo",
-     "wrong": "polvo",
-     "wrong2": "polea"
+     "near": "mata",
+     "wrong": "tallo",
+     "wrong2": "hojas"
     },
     "es_de": {
      "correct": "Pollen",
-     "near": "Hähnchen",
-     "wrong": "Staub",
-     "wrong2": "Rolle"
+     "near": "Pflanze",
+     "wrong": "Stängel",
+     "wrong2": "Blätter"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "sembrar",
-     "near": "sombrear",
-     "wrong": "semblar",
-     "wrong2": "asombrar"
+     "near": "regar",
+     "wrong": "se marchitaron",
+     "wrong2": "se secó"
     },
     "es_de": {
      "correct": "säen",
-     "near": "beschatten",
-     "wrong": "wirken",
-     "wrong2": "erstaunen"
+     "near": "gießen",
+     "wrong": "sind verwelkt",
+     "wrong2": "ist vertrocknet"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "se marchitaron",
-     "near": "se marcharon",
-     "wrong": "se maquillaron",
-     "wrong2": "se mancharon"
+     "near": "regar",
+     "wrong": "sembrar",
+     "wrong2": "se secó"
     },
     "es_de": {
      "correct": "sind verwelkt",
-     "near": "sind gegangen",
-     "wrong": "haben sich geschminkt",
-     "wrong2": "haben sich bekleckert"
+     "near": "gießen",
+     "wrong": "säen",
+     "wrong2": "ist vertrocknet"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "se secó",
-     "near": "se sacó",
-     "wrong": "se sentó",
-     "wrong2": "se soltó"
+     "near": "regar",
+     "wrong": "sembrar",
+     "wrong2": "se marchitaron"
     },
     "es_de": {
      "correct": "ist vertrocknet",
-     "near": "hat sich herausgenommen",
-     "wrong": "hat sich gesetzt",
-     "wrong2": "hat sich gelöst"
+     "near": "gießen",
+     "wrong": "säen",
+     "wrong2": "sind verwelkt"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "maceta",
-     "near": "maleta",
-     "wrong": "mesita",
-     "wrong2": "marqueta"
+     "near": "mata",
+     "wrong": "tallo",
+     "wrong2": "hojas"
     },
     "es_de": {
      "correct": "Blumentopf",
-     "near": "Koffer",
-     "wrong": "Tischchen",
-     "wrong2": "Barren"
+     "near": "Pflanze",
+     "wrong": "Stängel",
+     "wrong2": "Blätter"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "flores",
-     "near": "floras",
-     "wrong": "flojos",
-     "wrong2": "flechas"
+     "near": "mata",
+     "wrong": "tallo",
+     "wrong2": "hojas"
     },
     "es_de": {
      "correct": "Blüten",
-     "near": "Floren",
-     "wrong": "faul",
-     "wrong2": "Pfeile"
+     "near": "Pflanze",
+     "wrong": "Stängel",
+     "wrong2": "Blätter"
     }
    },
    "themes": [
@@ -440,15 +440,15 @@
    "mc": {
     "de_es": {
      "correct": "arrancar el monte",
-     "near": "arrancar el monto",
-     "wrong": "arrastrar el monte",
-     "wrong2": "arrastrar el monto"
+     "near": "arancar el monte",
+     "wrong": "mata",
+     "wrong2": "tallo"
     },
     "es_de": {
      "correct": "Unkraut jäten",
-     "near": "den Betrag ausreißen",
-     "wrong": "den Berg ziehen",
-     "wrong2": "den Betrag schleppen"
+     "near": "Pflanze",
+     "wrong": "Stängel",
+     "wrong2": "Blätter"
     }
    },
    "themes": [
@@ -481,15 +481,15 @@
    "mc": {
     "de_es": {
      "correct": "cosecha",
-     "near": "cosecho",
-     "wrong": "cocina",
-     "wrong2": "costura"
+     "near": "mata",
+     "wrong": "tallo",
+     "wrong2": "hojas"
     },
     "es_de": {
      "correct": "Ernte",
-     "near": "ich ernte",
-     "wrong": "Küche",
-     "wrong2": "Naht"
+     "near": "Pflanze",
+     "wrong": "Stängel",
+     "wrong2": "Blätter"
     }
    },
    "themes": [
@@ -522,15 +522,15 @@
    "mc": {
     "de_es": {
      "correct": "hormigas",
-     "near": "horquillas",
-     "wrong": "hormonas",
-     "wrong2": "hornillas"
+     "near": "mata",
+     "wrong": "tallo",
+     "wrong2": "hojas"
     },
     "es_de": {
      "correct": "Ameisen",
-     "near": "Haarnadeln",
-     "wrong": "Hormone",
-     "wrong2": "Kochplatten"
+     "near": "Pflanze",
+     "wrong": "Stängel",
+     "wrong2": "Blätter"
     }
    },
    "themes": [

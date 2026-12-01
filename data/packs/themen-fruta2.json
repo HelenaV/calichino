@@ -33,15 +33,15 @@
    "mc": {
     "de_es": {
      "correct": "pintón",
-     "near": "pintado",
-     "wrong": "pinto",
-     "wrong2": "pintos"
+     "near": "sazón",
+     "wrong": "sancochar",
+     "wrong2": "ayote"
     },
     "es_de": {
      "correct": "halbreif",
-     "near": "angemalt",
-     "wrong": "gescheckt",
-     "wrong2": "gescheckte"
+     "near": "vorkochen",
+     "wrong": "Kürbis",
+     "wrong2": "das Maisfeld"
     }
    },
    "themes": [
@@ -78,15 +78,15 @@
    "mc": {
     "de_es": {
      "correct": "sazón",
-     "near": "sazonado",
-     "wrong": "razón",
-     "wrong2": "razones"
+     "near": "pintón",
+     "wrong": "sancochar",
+     "wrong2": "ayote"
     },
     "es_de": {
      "correct": "ausgewachsen, noch hart",
-     "near": "gewürzt",
-     "wrong": "Grund",
-     "wrong2": "Gründe"
+     "near": "das Maisfeld",
+     "wrong": "einen Kuchen",
+     "wrong2": "zur Bestellung hinzufügen"
     }
    },
    "themes": [
@@ -122,15 +122,15 @@
    "mc": {
     "de_es": {
      "correct": "sancochar",
-     "near": "salchichar",
-     "wrong": "sancocharon",
-     "wrong2": "salpicaron"
+     "near": "pintón",
+     "wrong": "sazón",
+     "wrong2": "ayote"
     },
     "es_de": {
      "correct": "vorkochen",
-     "near": "(falsch)",
-     "wrong": "sie kochten vor",
-     "wrong2": "sie spritzten"
+     "near": "halbreif",
+     "wrong": "Erdnüsse",
+     "wrong2": "Landhuhn"
     }
    },
    "themes": [
@@ -168,15 +168,15 @@
    "mc": {
     "de_es": {
      "correct": "ayote",
-     "near": "elote",
-     "wrong": "azote",
-     "wrong2": "azotes"
+     "near": "la milpa",
+     "wrong": "tocino",
+     "wrong2": "maní"
     },
     "es_de": {
      "correct": "Kürbis",
-     "near": "Maiskolben",
-     "wrong": "Peitschenhieb",
-     "wrong2": "Peitschenhiebe"
+     "near": "das Maisfeld",
+     "wrong": "Speck",
+     "wrong2": "Erdnüsse"
     }
    },
    "themes": [
@@ -212,15 +212,15 @@
    "mc": {
     "de_es": {
      "correct": "la milpa",
-     "near": "la mirla",
-     "wrong": "la mitad",
-     "wrong2": "las mitades"
+     "near": "ayote",
+     "wrong": "tocino",
+     "wrong2": "maní"
     },
     "es_de": {
      "correct": "das Maisfeld",
-     "near": "die Amsel",
-     "wrong": "die Hälfte",
-     "wrong2": "die Hälften"
+     "near": "Kürbis",
+     "wrong": "Speck",
+     "wrong2": "Erdnüsse"
     }
    },
    "themes": [
@@ -253,15 +253,15 @@
    "mc": {
     "de_es": {
      "correct": "tocino",
-     "near": "cocino",
-     "wrong": "tocado",
-     "wrong2": "tocados"
+     "near": "ayote",
+     "wrong": "la milpa",
+     "wrong2": "maní"
     },
     "es_de": {
      "correct": "Speck",
-     "near": "ich koche",
-     "wrong": "Kopfputz",
-     "wrong2": "Kopfputze"
+     "near": "Kürbis",
+     "wrong": "das Maisfeld",
+     "wrong2": "Erdnüsse"
     }
    },
    "themes": [
@@ -298,15 +298,15 @@
    "mc": {
     "de_es": {
      "correct": "maní",
-     "near": "manía",
-     "wrong": "maíz",
-     "wrong2": "maíces"
+     "near": "ayote",
+     "wrong": "la milpa",
+     "wrong2": "tocino"
     },
     "es_de": {
      "correct": "Erdnüsse",
-     "near": "Macke",
-     "wrong": "Mais",
-     "wrong2": "Maissorten"
+     "near": "Kürbis",
+     "wrong": "das Maisfeld",
+     "wrong2": "Speck"
     }
    },
    "themes": [
@@ -342,15 +342,15 @@
    "mc": {
     "de_es": {
      "correct": "un queque",
-     "near": "un queso",
-     "wrong": "un quehacer",
-     "wrong2": "unos quehaceres"
+     "near": "ayote",
+     "wrong": "tocino",
+     "wrong2": "maní"
     },
     "es_de": {
      "correct": "einen Kuchen",
-     "near": "einen Käse",
-     "wrong": "eine Aufgabe",
-     "wrong2": "Hausarbeiten"
+     "near": "Kürbis",
+     "wrong": "Speck",
+     "wrong2": "Erdnüsse"
     }
    },
    "themes": [
@@ -387,15 +387,15 @@
    "mc": {
     "de_es": {
      "correct": "gallina india",
-     "near": "gallina de India",
-     "wrong": "gallina de granja",
-     "wrong2": "gallinas de granja"
+     "near": "galina india",
+     "wrong": "gayina india",
+     "wrong2": "ayote"
     },
     "es_de": {
      "correct": "Landhuhn",
-     "near": "Huhn aus Indien",
-     "wrong": "Masthuhn",
-     "wrong2": "Masthühner"
+     "near": "Kürbis",
+     "wrong": "das Maisfeld",
+     "wrong2": "Speck"
     }
    },
    "themes": [
@@ -428,15 +428,15 @@
    "mc": {
     "de_es": {
      "correct": "agregar al pedido",
-     "near": "agregar al pedazo",
-     "wrong": "agradar al pedido",
-     "wrong2": "agradaron al pedido"
+     "near": "ayote",
+     "wrong": "la milpa",
+     "wrong2": "tocino"
     },
     "es_de": {
      "correct": "zur Bestellung hinzufügen",
-     "near": "zum Stück hinzufügen",
-     "wrong": "der Bestellung gefallen",
-     "wrong2": "gefielen der Bestellung"
+     "near": "ausgewachsen, noch hart",
+     "wrong": "eine Riesenmenge (vulgär)",
+     "wrong2": "ich bin gerade angekommen"
     }
    },
    "themes": [

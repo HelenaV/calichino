@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "la sucursal",
-     "near": "la sucursales",
-     "wrong": "el surtido",
-     "wrong2": "los surtidos"
+     "near": "despidieron",
+     "wrong": "la denuncia",
+     "wrong2": "al cuartel"
     },
     "es_de": {
      "correct": "die Filiale",
-     "near": "(falsch)",
-     "wrong": "das Sortiment",
-     "wrong2": "die Sortimente"
+     "near": "nach Hause (Lieferung)",
+     "wrong": "die Voraussetzungen",
+     "wrong2": "eine Überweisung machen"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "a domicilio",
-     "near": "al domicilio",
-     "wrong": "a dominio",
-     "wrong2": "a dominó"
+     "near": "la sucursal",
+     "wrong": "el trámite",
+     "wrong2": "los requisitos"
     },
     "es_de": {
      "correct": "nach Hause (Lieferung)",
-     "near": "zur Wohnadresse",
-     "wrong": "zur Herrschaft",
-     "wrong2": "zum Domino"
+     "near": "das Formular ausfüllen",
+     "wrong": "eine Überweisung machen",
+     "wrong2": "ist in den roten Zahlen"
     }
    },
    "themes": [
@@ -115,15 +115,15 @@
    "mc": {
     "de_es": {
      "correct": "lastimosamente",
-     "near": "lastimadamente",
-     "wrong": "lentamente",
-     "wrong2": "lentas"
+     "near": "se jubiló",
+     "wrong": "despidieron",
+     "wrong2": "vence"
     },
     "es_de": {
      "correct": "leider",
-     "near": "(falsch) verletzterweise",
-     "wrong": "langsam",
-     "wrong2": "die Langsamen"
+     "near": "haben entlassen",
+     "wrong": "läuft ab",
+     "wrong2": "wird abgeschlossen"
     }
    },
    "themes": [
@@ -156,15 +156,15 @@
    "mc": {
     "de_es": {
      "correct": "Esperamos se encuentre muy bien",
-     "near": "Esperamos se encuentra muy bien",
-     "wrong": "Esperamos que encuentre bien",
-     "wrong2": "Esperaron que encontrara bien"
+     "near": "hacer una transferencia",
+     "wrong": "está en números rojos",
+     "wrong2": "llenar el formulario"
     },
     "es_de": {
      "correct": "Wir hoffen, es geht Ihnen gut",
-     "near": "(falsch, Indikativ)",
-     "wrong": "Wir hoffen, dass Sie gut finden",
-     "wrong2": "Sie hofften, dass er gut fand"
+     "near": "eine Überweisung machen",
+     "wrong": "ist in den roten Zahlen",
+     "wrong2": "nach Hause (Lieferung)"
     }
    },
    "themes": [
@@ -197,15 +197,15 @@
    "mc": {
     "de_es": {
      "correct": "el trámite",
-     "near": "la trampa",
-     "wrong": "el tramo",
-     "wrong2": "los tramos"
+     "near": "a domicilio",
+     "wrong": "el DUI",
+     "wrong2": "cita"
     },
     "es_de": {
      "correct": "der Behördengang",
-     "near": "die Falle",
-     "wrong": "der Abschnitt",
-     "wrong2": "die Abschnitte"
+     "near": "der Ausweis (SV)",
+     "wrong": "haben entlassen",
+     "wrong2": "einem Schlepper"
     }
    },
    "themes": [
@@ -238,15 +238,15 @@
    "mc": {
     "de_es": {
      "correct": "los requisitos",
-     "near": "los requesones",
-     "wrong": "los requiebros",
-     "wrong2": "el requiebro"
+     "near": "lastimosamente",
+     "wrong": "despidieron",
+     "wrong2": "al cuartel"
     },
     "es_de": {
      "correct": "die Voraussetzungen",
-     "near": "die Quarkportionen",
-     "wrong": "die Komplimente",
-     "wrong2": "das Kompliment"
+     "near": "die Filiale",
+     "wrong": "nach Hause (Lieferung)",
+     "wrong2": "Wir hoffen, es geht Ihnen gut"
     }
    },
    "themes": [
@@ -283,15 +283,15 @@
    "mc": {
     "de_es": {
      "correct": "el DUI",
-     "near": "el dúo",
-     "wrong": "el duelo",
-     "wrong2": "los duelos"
+     "near": "a domicilio",
+     "wrong": "el trámite",
+     "wrong2": "cita"
     },
     "es_de": {
      "correct": "der Ausweis (SV)",
-     "near": "das Duo",
-     "wrong": "die Trauer",
-     "wrong2": "die Duelle"
+     "near": "der Behördengang",
+     "wrong": "haben entlassen",
+     "wrong2": "einem Schlepper"
     }
    },
    "themes": [
@@ -324,15 +324,15 @@
    "mc": {
     "de_es": {
      "correct": "cita",
-     "near": "cinta",
-     "wrong": "tinta",
-     "wrong2": "tintas"
+     "near": "la sucursal",
+     "wrong": "a domicilio",
+     "wrong2": "el trámite"
     },
     "es_de": {
      "correct": "einen Termin",
-     "near": "ein Band",
-     "wrong": "Tinte",
-     "wrong2": "Tinten"
+     "near": "nach Hause (Lieferung)",
+     "wrong": "der Behördengang",
+     "wrong2": "der Ausweis (SV)"
     }
    },
    "themes": [
@@ -365,15 +365,15 @@
    "mc": {
     "de_es": {
      "correct": "hacer una transferencia",
-     "near": "hacer una transparencia",
-     "wrong": "hacer una diferencia",
-     "wrong2": "hicieron una diferencia"
+     "near": "está en números rojos",
+     "wrong": "llenar el formulario",
+     "wrong2": "Esperamos se encuentre muy bien"
     },
     "es_de": {
      "correct": "eine Überweisung machen",
-     "near": "eine Folie machen",
-     "wrong": "einen Unterschied machen",
-     "wrong2": "sie machten einen Unterschied"
+     "near": "die Filiale",
+     "wrong": "nach Hause (Lieferung)",
+     "wrong2": "Wir hoffen, es geht Ihnen gut"
     }
    },
    "themes": [
@@ -407,15 +407,15 @@
    "mc": {
     "de_es": {
      "correct": "retirar dinero",
-     "near": "retirarse",
-     "wrong": "retrasar dinero",
-     "wrong2": "retrasaron dinero"
+     "near": "la sucursal",
+     "wrong": "a domicilio",
+     "wrong2": "el trámite"
     },
     "es_de": {
      "correct": "Geld abheben",
-     "near": "sich zurückziehen",
-     "wrong": "Geld verzögern",
-     "wrong2": "sie verzögerten Geld"
+     "near": "die Filiale",
+     "wrong": "nach Hause (Lieferung)",
+     "wrong2": "der Behördengang"
     }
    },
    "themes": [
@@ -449,15 +449,15 @@
    "mc": {
     "de_es": {
      "correct": "se jubiló",
-     "near": "se juntó",
-     "wrong": "se jubilan",
-     "wrong2": "se juntan"
+     "near": "lastimosamente",
+     "wrong": "despidieron",
+     "wrong2": "vence"
     },
     "es_de": {
      "correct": "ist in Rente gegangen",
-     "near": "hat sich getroffen",
-     "wrong": "gehen in Rente",
-     "wrong2": "treffen sich"
+     "near": "die Anzeige (Polizei)",
+     "wrong": "die Voraussetzungen",
+     "wrong2": "angehen (ein Thema)"
     }
    },
    "themes": [
@@ -491,15 +491,15 @@
    "mc": {
     "de_es": {
      "correct": "despidieron",
-     "near": "despedimos",
-     "wrong": "despegaron",
-     "wrong2": "desplegaron"
+     "near": "lastimosamente",
+     "wrong": "se jubiló",
+     "wrong2": "vence"
     },
     "es_de": {
      "correct": "haben entlassen",
-     "near": "wir haben entlassen",
-     "wrong": "sind abgehoben",
-     "wrong2": "haben aufgeklappt"
+     "near": "einem Schlepper",
+     "wrong": "der Behördengang",
+     "wrong2": "der Ausweis (SV)"
     }
    },
    "themes": [
@@ -533,15 +533,15 @@
    "mc": {
     "de_es": {
      "correct": "vence",
-     "near": "vende",
-     "wrong": "venció",
-     "wrong2": "vendió"
+     "near": "lastimosamente",
+     "wrong": "se jubiló",
+     "wrong2": "despidieron"
     },
     "es_de": {
      "correct": "läuft ab",
-     "near": "verkauft",
-     "wrong": "lief ab",
-     "wrong2": "verkaufte"
+     "near": "der Beleg",
+     "wrong": "leider",
+     "wrong2": "die Steuer"
     }
    },
    "themes": [
@@ -574,15 +574,15 @@
    "mc": {
     "de_es": {
      "correct": "el comprobante",
-     "near": "el comprador",
-     "wrong": "la compra",
-     "wrong2": "las compras"
+     "near": "a domicilio",
+     "wrong": "el trámite",
+     "wrong2": "el DUI"
     },
     "es_de": {
      "correct": "der Beleg",
-     "near": "der Käufer",
-     "wrong": "der Einkauf",
-     "wrong2": "die Einkäufe"
+     "near": "nach Hause (Lieferung)",
+     "wrong": "der Behördengang",
+     "wrong2": "der Ausweis (SV)"
     }
    },
    "themes": [
@@ -615,15 +615,15 @@
    "mc": {
     "de_es": {
      "correct": "llenar el formulario",
-     "near": "llevar el formulario",
-     "wrong": "llorar el formulario",
-     "wrong2": "lloraron el formulario"
+     "near": "lenar el formulario",
+     "wrong": "yenar el formulario",
+     "wrong2": "la sucursal"
     },
     "es_de": {
      "correct": "das Formular ausfüllen",
-     "near": "das Formular mitnehmen",
-     "wrong": "(falsch)",
-     "wrong2": "(falsch, Pl.)"
+     "near": "nach Hause (Lieferung)",
+     "wrong": "Wir hoffen, es geht Ihnen gut",
+     "wrong2": "Geld abheben"
     }
    },
    "themes": [
@@ -656,15 +656,15 @@
    "mc": {
     "de_es": {
      "correct": "un terreno",
-     "near": "un terrón",
-     "wrong": "una ternera",
-     "wrong2": "unas terneras"
+     "near": "un tereno",
+     "wrong": "a domicilio",
+     "wrong2": "el trámite"
     },
     "es_de": {
      "correct": "ein Grundstück",
-     "near": "ein Erdklumpen",
-     "wrong": "ein Kalb",
-     "wrong2": "Kälber"
+     "near": "die Filiale",
+     "wrong": "nach Hause (Lieferung)",
+     "wrong2": "der Behördengang"
     }
    },
    "themes": [
@@ -697,15 +697,15 @@
    "mc": {
     "de_es": {
      "correct": "está en números rojos",
-     "near": "está en números romanos",
-     "wrong": "está al rojo vivo",
-     "wrong2": "estaban al rojo vivo"
+     "near": "llenar el formulario",
+     "wrong": "hacer una transferencia",
+     "wrong2": "retirar dinero"
     },
     "es_de": {
      "correct": "ist in den roten Zahlen",
-     "near": "ist in römischen Zahlen",
-     "wrong": "ist rotglühend",
-     "wrong2": "waren rotglühend"
+     "near": "die Filiale",
+     "wrong": "nach Hause (Lieferung)",
+     "wrong2": "Wir hoffen, es geht Ihnen gut"
     }
    },
    "themes": [
@@ -738,15 +738,15 @@
    "mc": {
     "de_es": {
      "correct": "culminará",
-     "near": "culpará",
-     "wrong": "cultivará",
-     "wrong2": "cultivarán"
+     "near": "lastimosamente",
+     "wrong": "se jubiló",
+     "wrong2": "despidieron"
     },
     "es_de": {
      "correct": "wird abgeschlossen",
-     "near": "wird beschuldigen",
-     "wrong": "wird anbauen",
-     "wrong2": "werden anbauen"
+     "near": "leider",
+     "wrong": "ist in Rente gegangen",
+     "wrong2": "haben entlassen"
     }
    },
    "themes": [
@@ -779,15 +779,15 @@
    "mc": {
     "de_es": {
      "correct": "abordar",
-     "near": "bordar",
-     "wrong": "abortar",
-     "wrong2": "abortaron"
+     "near": "lastimosamente",
+     "wrong": "se jubiló",
+     "wrong2": "despidieron"
     },
     "es_de": {
      "correct": "angehen (ein Thema)",
-     "near": "sticken",
-     "wrong": "abbrechen / abtreiben",
-     "wrong2": "sie brachen ab"
+     "near": "leider",
+     "wrong": "ist in Rente gegangen",
+     "wrong2": "haben entlassen"
     }
    },
    "themes": [
@@ -820,15 +820,15 @@
    "mc": {
     "de_es": {
      "correct": "destaca",
-     "near": "destapa",
-     "wrong": "destacan",
-     "wrong2": "destapan"
+     "near": "lastimosamente",
+     "wrong": "se jubiló",
+     "wrong2": "despidieron"
     },
     "es_de": {
      "correct": "hebt hervor",
-     "near": "deckt auf",
-     "wrong": "heben hervor",
-     "wrong2": "decken auf"
+     "near": "leider",
+     "wrong": "ist in Rente gegangen",
+     "wrong2": "haben entlassen"
     }
    },
    "themes": [
@@ -861,15 +861,15 @@
    "mc": {
     "de_es": {
      "correct": "el rechazo",
-     "near": "el retazo",
-     "wrong": "el regazo",
-     "wrong2": "los regazos"
+     "near": "a domicilio",
+     "wrong": "el trámite",
+     "wrong2": "el DUI"
     },
     "es_de": {
      "correct": "die Ablehnung",
-     "near": "der Stoffrest",
-     "wrong": "der Schoß",
-     "wrong2": "die Schöße"
+     "near": "die Filiale",
+     "wrong": "nach Hause (Lieferung)",
+     "wrong2": "die Voraussetzungen"
     }
    },
    "themes": [
@@ -903,15 +903,15 @@
    "mc": {
     "de_es": {
      "correct": "un coyote",
-     "near": "un coyol",
-     "wrong": "una coyunda",
-     "wrong2": "unas coyundas"
+     "near": "a domicilio",
+     "wrong": "el trámite",
+     "wrong2": "el DUI"
     },
     "es_de": {
      "correct": "einem Schlepper",
-     "near": "einer Coyol-Palmfrucht",
-     "wrong": "einem Jochriemen",
-     "wrong2": "Jochriemen"
+     "near": "haben entlassen",
+     "wrong": "der Behördengang",
+     "wrong2": "der Ausweis (SV)"
     }
    },
    "themes": [
@@ -944,15 +944,15 @@
    "mc": {
     "de_es": {
      "correct": "al cuartel",
-     "near": "al cartel",
-     "wrong": "al cuarto",
-     "wrong2": "a los cuartos"
+     "near": "la sucursal",
+     "wrong": "a domicilio",
+     "wrong2": "el trámite"
     },
     "es_de": {
      "correct": "in die Kaserne",
-     "near": "zum Kartell",
-     "wrong": "ins Zimmer",
-     "wrong2": "in die Zimmer"
+     "near": "die Filiale",
+     "wrong": "nach Hause (Lieferung)",
+     "wrong2": "der Behördengang"
     }
    },
    "themes": [
@@ -985,15 +985,15 @@
    "mc": {
     "de_es": {
      "correct": "el régimen de excepción",
-     "near": "el régimen de exención",
-     "wrong": "la dieta de excepción",
-     "wrong2": "las dietas de excepción"
+     "near": "lastimosamente",
+     "wrong": "el comprobante",
+     "wrong2": "hacer una transferencia"
     },
     "es_de": {
      "correct": "der Ausnahmezustand",
-     "near": "die Steuerbefreiungsregelung",
-     "wrong": "die Ausnahmediät",
-     "wrong2": "die Ausnahmediäten"
+     "near": "nach Hause (Lieferung)",
+     "wrong": "Wir hoffen, es geht Ihnen gut",
+     "wrong2": "der Behördengang"
     }
    },
    "themes": [
@@ -1026,15 +1026,15 @@
    "mc": {
     "de_es": {
      "correct": "una multa",
-     "near": "una muleta",
-     "wrong": "una mula",
-     "wrong2": "unas mulas"
+     "near": "la sucursal",
+     "wrong": "a domicilio",
+     "wrong2": "cita"
     },
     "es_de": {
      "correct": "ein Bußgeld",
-     "near": "eine Krücke",
-     "wrong": "ein Maultier",
-     "wrong2": "Maultiere"
+     "near": "die Filiale",
+     "wrong": "nach Hause (Lieferung)",
+     "wrong2": "der Behördengang"
     }
    },
    "themes": [
@@ -1067,15 +1067,15 @@
    "mc": {
     "de_es": {
      "correct": "el impuesto",
-     "near": "el puesto",
-     "wrong": "impuso",
-     "wrong2": "impusieron"
+     "near": "a domicilio",
+     "wrong": "el trámite",
+     "wrong2": "el DUI"
     },
     "es_de": {
      "correct": "die Steuer",
-     "near": "der Stand",
-     "wrong": "er setzte durch",
-     "wrong2": "sie setzten durch"
+     "near": "die Filiale",
+     "wrong": "nach Hause (Lieferung)",
+     "wrong2": "die Voraussetzungen"
     }
    },
    "themes": [
@@ -1108,15 +1108,15 @@
    "mc": {
     "de_es": {
      "correct": "la denuncia",
-     "near": "la renuncia",
-     "wrong": "el anuncio",
-     "wrong2": "los anuncios"
+     "near": "la sucursal",
+     "wrong": "a domicilio",
+     "wrong2": "cita"
     },
     "es_de": {
      "correct": "die Anzeige (Polizei)",
-     "near": "die Kündigung / der Verzicht",
-     "wrong": "die Werbung",
-     "wrong2": "die Anzeigen (Werbung)"
+     "near": "die Filiale",
+     "wrong": "nach Hause (Lieferung)",
+     "wrong2": "Wir hoffen, es geht Ihnen gut"
     }
    },
    "themes": [

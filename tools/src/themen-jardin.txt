@@ -2,8 +2,8 @@
 
 @ la mata | die Pflanze, der Busch
 R: 2
-ES: mata ; mate ; meta ; maleta
-DE: Pflanze ; Mate-Tee ; Ziel ; Koffer
+ES: mata ; tallo ; hojas ; polen
+DE: Pflanze ; Stängel ; Blätter ; Pollen
 S: La [[mata]] de tomate ya tiene flores. || Die Tomaten[[pflanze]] blüht schon.
 S: Riega las [[matas]] del patio, por favor. || Gieß bitte die [[Pflanzen]] im Hof.
 S: Esa [[mata]] de chile da mucho. || Diese Chili[[pflanze]] trägt viel.
@@ -11,8 +11,8 @@ N: mata = Pflanze, Busch, Staude (Mittelamerika sehr üblich: una mata de guineo
 
 @ regar | gießen
 R: 2
-ES: regar ; regalar ; rogar ; rezar
-DE: gießen ; schenken ; bitten ; beten
+ES: regar ; sembrar ; se marchitaron ; se secó
+DE: gießen ; säen ; sind verwelkt ; ist vertrocknet
 S: En verano hay que [[regar]] todos los días. || In der Trockenzeit muss man jeden Tag [[gießen]].
 S: Ya [[regué]] las matas, no te preocupes. || Ich habe die Pflanzen schon [[gegossen]], keine Sorge.
 S: En invierno no hace falta [[regar]], la lluvia lo hace. || In der Regenzeit muss man nicht [[gießen]], das macht der Regen.
@@ -20,8 +20,8 @@ N: regar (e → ie) = gießen, bewässern: riego, riegas, regué. Nicht verwechs
 
 @ el tallo | der Stängel, der Stiel
 R: 3
-ES: tallo ; talla ; taller ; tallado
-DE: Stängel ; Größe ; Werkstatt ; geschnitzt
+ES: tallo ; talo ; tayo ; mata
+DE: Stängel ; Pflanze ; Blätter ; Pollen
 S: El [[tallo]] del girasol está bien grueso. || Der [[Stängel]] der Sonnenblume ist richtig dick.
 S: Corta las rosas con el [[tallo]] largo. || Schneide die Rosen mit langem [[Stiel]].
 S: El viento quebró el [[tallo]] de la mata de tomate. || Der Wind hat den [[Stängel]] der Tomatenpflanze geknickt.
@@ -29,8 +29,8 @@ N: tallo = Stängel, Stiel (bei Blumen und Pflanzen). Der Stiel einer Frucht hei
 
 @ la hoja | das Blatt
 R: 1
-ES: hojas ; ojos ; hojaldres ; ollas
-DE: Blätter ; Augen ; Blätterteig ; Töpfe
+ES: hojas ; mata ; tallo ; polen
+DE: Blätter ; Pflanze ; Stängel ; Pollen
 S: Las [[hojas]] del tomate se están poniendo amarillas. || Die [[Blätter]] der Tomate werden gelb.
 S: Barre las [[hojas]] del patio, por favor. || Feg bitte die [[Blätter]] im Hof zusammen.
 S: Los tamales se envuelven en [[hoja]] de plátano. || Tamales wickelt man in Bananen[[blatt]] ein.
@@ -38,8 +38,8 @@ N: hoja = Blatt (Pflanze, auch Papier). Ojo: „ojos“ (Augen) klingt ähnlich,
 
 @ el polen | der Pollen
 R: 3
-ES: polen ; pollo ; polvo ; polea
-DE: Pollen ; Hähnchen ; Staub ; Rolle
+ES: polen ; mata ; tallo ; hojas
+DE: Pollen ; Pflanze ; Stängel ; Blätter
 S: Las abejas llevan el [[polen]] de flor en flor. || Die Bienen tragen den [[Pollen]] von Blüte zu Blüte.
 S: Tengo alergia al [[polen]]. || Ich bin allergisch gegen [[Pollen]].
 S: El carro quedó amarillo de tanto [[polen]]. || Das Auto war ganz gelb von all dem [[Blütenstaub]].
@@ -47,8 +47,8 @@ N: el polen = Pollen, Blütenstaub (männlich!). „Polinizar“ = bestäuben.
 
 @ sembrar | säen, pflanzen
 R: 2
-ES: sembrar ; sombrear ; semblar ; asombrar
-DE: säen ; beschatten ; wirken ; erstaunen
+ES: sembrar ; regar ; se marchitaron ; se secó
+DE: säen ; gießen ; sind verwelkt ; ist vertrocknet
 S: Vamos a [[sembrar]] maíz cuando empiece el invierno. || Wir werden Mais [[säen]], wenn die Regenzeit beginnt.
 S: [[Sembré]] dos palos de limón en el patio. || Ich habe zwei Zitronenbäume im Hof [[gepflanzt]].
 S: Mi abuela [[siembra]] de todo en su huerta. || Meine Oma [[pflanzt]] alles Mögliche in ihrem Gemüsegarten an.
@@ -56,8 +56,8 @@ N: sembrar (e → ie) = säen, pflanzen: siembro, sembré. In SV wird traditione
 
 @ marchitarse | welken
 R: 3
-ES: se marchitaron ; se marcharon ; se maquillaron ; se mancharon
-DE: sind verwelkt ; sind gegangen ; haben sich geschminkt ; haben sich bekleckert
+ES: se marchitaron ; regar ; sembrar ; se secó
+DE: sind verwelkt ; gießen ; säen ; ist vertrocknet
 S: Las flores [[se marchitaron]] con tanto sol. || Die Blumen [[sind]] bei so viel Sonne [[verwelkt]].
 S: Ponlas en agua para que no [[se marchiten]]. || Stell sie ins Wasser, damit sie nicht [[welken]].
 S: La rosa ya [[se marchitó]]. || Die Rose [[ist]] schon [[verwelkt]].
@@ -65,8 +65,8 @@ N: marchitarse = welken (reflexiv). Viele Pflanzen-Vorgänge sind reflexiv: se s
 
 @ secarse | vertrocknen
 R: 2
-ES: se secó ; se sacó ; se sentó ; se soltó
-DE: ist vertrocknet ; hat sich herausgenommen ; hat sich gesetzt ; hat sich gelöst
+ES: se secó ; regar ; sembrar ; se marchitaron
+DE: ist vertrocknet ; gießen ; säen ; sind verwelkt
 S: La mata de albahaca [[se secó]] mientras estábamos de viaje. || Das Basilikum [[ist vertrocknet]], während wir verreist waren.
 S: Si no la riegas, [[se seca]]. || Wenn du sie nicht gießt, [[vertrocknet]] sie.
 S: El pasto [[se secó]] en verano. || Der Rasen [[ist]] in der Trockenzeit [[vertrocknet]].
@@ -74,8 +74,8 @@ N: secarse = vertrocknen, trocknen (reflexiv). „Secar“ (ohne se) = etwas tro
 
 @ la maceta | der Blumentopf
 R: 2
-ES: maceta ; maleta ; mesita ; marqueta
-DE: Blumentopf ; Koffer ; Tischchen ; Barren
+ES: maceta ; mata ; tallo ; hojas
+DE: Blumentopf ; Pflanze ; Stängel ; Blätter
 S: Pon el chile en una [[maceta]] más grande. || Setz die Chili in einen größeren [[Blumentopf]].
 S: Tengo hierbas en [[macetas]] en el balcón. || Ich habe Kräuter in [[Töpfen]] auf dem Balkon.
 S: Se quebró la [[maceta]] con el viento. || Der [[Blumentopf]] ist im Wind zerbrochen.
@@ -83,8 +83,8 @@ N: maceta = Blumentopf. In SV hört man auch „el macetero“. Die Erde heißt 
 
 @ la flor | die Blüte, die Blume
 R: 1
-ES: flores ; floras ; flojos ; flechas
-DE: Blüten ; Floren ; faul ; Pfeile
+ES: flores ; mata ; tallo ; hojas
+DE: Blüten ; Pflanze ; Stängel ; Blätter
 S: El palo de mango está lleno de [[flores]]. || Der Mangobaum ist voller [[Blüten]].
 S: Le llevé [[flores]] a mi suegra. || Ich habe meiner Schwiegermutter [[Blumen]] mitgebracht.
 S: La flor de izote es la [[flor]] nacional. || Die Izote-Blüte ist die National[[blume]].
@@ -93,8 +93,8 @@ N: flor = Blume und Blüte. Flor de izote = Nationalblume von El Salvador, wird 
 @ las hierbas / el monte | das Unkraut
 Y: Wendung
 R: 3
-ES: arrancar el monte ; arrancar el monto ; arrastrar el monte ; arrastrar el monto
-DE: Unkraut jäten ; den Betrag ausreißen ; den Berg ziehen ; den Betrag schleppen
+ES: arrancar el monte ; arancar el monte ; mata ; tallo
+DE: Unkraut jäten ; Pflanze ; Stängel ; Blätter
 S: Este fin de semana voy a [[arrancar el monte]] del jardín. || Am Wochenende werde ich im Garten [[Unkraut jäten]].
 S: Con tanta lluvia crece el [[monte]] rapidísimo. || Bei so viel Regen wächst das [[Unkraut]] superschnell.
 S: Le pagué a un muchacho para que [[chapodara]] el terreno. || Ich habe einen jungen Mann bezahlt, damit er das Grundstück [[freischneidet]].
@@ -102,8 +102,8 @@ N: el monte = in SV auch das Unkraut / wild wachsende Gestrüpp. Arrancar = ausr
 
 @ la cosecha | die Ernte
 R: 3
-ES: cosecha ; cosecho ; cocina ; costura
-DE: Ernte ; ich ernte ; Küche ; Naht
+ES: cosecha ; mata ; tallo ; hojas
+DE: Ernte ; Pflanze ; Stängel ; Blätter
 S: Este año la [[cosecha]] de tomates fue buenísima. || Dieses Jahr war die Tomaten[[ernte]] super.
 S: En noviembre empieza la [[cosecha]] del café. || Im November beginnt die Kaffee[[ernte]].
 S: Ya [[cosechamos]] los primeros chiles. || Wir [[haben]] die ersten Chilis schon [[geerntet]].
@@ -111,8 +111,8 @@ N: la cosecha = die Ernte, cosechar = ernten. Die Kaffeeernte (corta de café) l
 
 @ la abeja / la hormiga | die Biene / die Ameise
 R: 2
-ES: hormigas ; horquillas ; hormonas ; hornillas
-DE: Ameisen ; Haarnadeln ; Hormone ; Kochplatten
+ES: hormigas ; mata ; tallo ; hojas
+DE: Ameisen ; Pflanze ; Stängel ; Blätter
 S: Las [[hormigas]] se están comiendo las hojas del limón. || Die [[Ameisen]] fressen die Blätter vom Zitronenbaum.
 S: Hay un nido de [[abejas]] en el palo de mango. || Im Mangobaum ist ein [[Bienen]]nest.
 S: Cuidado, esas [[hormigas]] pican. || Vorsicht, diese [[Ameisen]] beißen.

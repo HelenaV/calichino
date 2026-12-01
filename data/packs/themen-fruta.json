@@ -31,15 +31,15 @@
    "mc": {
     "de_es": {
      "correct": "guineos",
-     "near": "guineas",
-     "wrong": "güisquiles",
-     "wrong2": "güisquil"
+     "near": "maduros",
+     "wrong": "está pasada",
+     "wrong2": "jocotes"
     },
     "es_de": {
      "correct": "Bananen",
-     "near": "Perlhühner",
-     "wrong": "Chayoten",
-     "wrong2": "Chayote"
+     "near": "reif",
+     "wrong": "ist überreif",
+     "wrong2": "Jocotes"
     }
    },
    "themes": [
@@ -72,15 +72,15 @@
    "mc": {
     "de_es": {
      "correct": "maduros",
-     "near": "madurados",
-     "wrong": "verdes",
-     "wrong2": "verdeados"
+     "near": "guineos",
+     "wrong": "está pasada",
+     "wrong2": "jocotes"
     },
     "es_de": {
      "correct": "reif",
-     "near": "gereift worden",
-     "wrong": "unreif",
-     "wrong2": "begrünt"
+     "near": "Bananen",
+     "wrong": "ist überreif",
+     "wrong2": "Jocotes"
     }
    },
    "themes": [
@@ -113,15 +113,15 @@
    "mc": {
     "de_es": {
      "correct": "está pasada",
-     "near": "está pesada",
-     "wrong": "está picada",
-     "wrong2": "está pegada"
+     "near": "guineos",
+     "wrong": "maduros",
+     "wrong2": "jocotes"
     },
     "es_de": {
      "correct": "ist überreif",
-     "near": "ist schwer",
-     "wrong": "ist angefressen",
-     "wrong2": "ist angeklebt"
+     "near": "Bananen",
+     "wrong": "reif",
+     "wrong2": "Jocotes"
     }
    },
    "themes": [
@@ -155,15 +155,15 @@
    "mc": {
     "de_es": {
      "correct": "jocotes",
-     "near": "jicotes",
-     "wrong": "zapotes",
-     "wrong2": "sapotes"
+     "near": "guineos",
+     "wrong": "maduros",
+     "wrong2": "está pasada"
     },
     "es_de": {
      "correct": "Jocotes",
-     "near": "Hummeln",
-     "wrong": "Sapoten",
-     "wrong2": "Kröten"
+     "near": "Bananen",
+     "wrong": "reif",
+     "wrong2": "ist überreif"
     }
    },
    "themes": [
@@ -197,15 +197,15 @@
    "mc": {
     "de_es": {
      "correct": "marañón",
-     "near": "maratón",
-     "wrong": "melón",
-     "wrong2": "millón"
+     "near": "guineos",
+     "wrong": "maduros",
+     "wrong2": "está pasada"
     },
     "es_de": {
      "correct": "Cashewfrucht",
-     "near": "Marathon",
-     "wrong": "Melone",
-     "wrong2": "Million"
+     "near": "Bananen",
+     "wrong": "reif",
+     "wrong2": "ist überreif"
     }
    },
    "themes": [
@@ -239,15 +239,15 @@
    "mc": {
     "de_es": {
      "correct": "güisquil",
-     "near": "guisquil",
-     "wrong": "ejote",
-     "wrong2": "elote"
+     "near": "guineos",
+     "wrong": "maduros",
+     "wrong2": "está pasada"
     },
     "es_de": {
      "correct": "Chayote",
-     "near": "Schayote",
-     "wrong": "grüne Bohne",
-     "wrong2": "Maiskolben"
+     "near": "Bananen",
+     "wrong": "reif",
+     "wrong2": "ist überreif"
     }
    },
    "themes": [
@@ -280,15 +280,15 @@
    "mc": {
     "de_es": {
      "correct": "ejotes",
-     "near": "elotes",
-     "wrong": "ajos",
-     "wrong2": "ajíes"
+     "near": "guineos",
+     "wrong": "maduros",
+     "wrong2": "está pasada"
     },
     "es_de": {
      "correct": "grüne Bohnen",
-     "near": "Maiskolben",
-     "wrong": "Knoblauch",
-     "wrong2": "Chilis"
+     "near": "Bananen",
+     "wrong": "reif",
+     "wrong2": "ist überreif"
     }
    },
    "themes": [
@@ -322,15 +322,15 @@
    "mc": {
     "de_es": {
      "correct": "chile verde",
-     "near": "chile rojo",
-     "wrong": "ajo verde",
-     "wrong2": "ajo rojo"
+     "near": "guineos",
+     "wrong": "maduros",
+     "wrong2": "está pasada"
     },
     "es_de": {
      "correct": "grüne Paprika",
-     "near": "rote Chili",
-     "wrong": "grüner Knoblauch",
-     "wrong2": "roter Knoblauch"
+     "near": "Bananen",
+     "wrong": "reif",
+     "wrong2": "ist überreif"
     }
    },
    "themes": [
@@ -364,15 +364,15 @@
    "mc": {
     "de_es": {
      "correct": "alguashte",
-     "near": "aguacate",
-     "wrong": "alpiste",
-     "wrong2": "ajonjolí"
+     "near": "guineos",
+     "wrong": "maduros",
+     "wrong2": "está pasada"
     },
     "es_de": {
      "correct": "gemahlene Kürbiskerne",
-     "near": "Avocado",
-     "wrong": "Vogelfutter",
-     "wrong2": "Sesam"
+     "near": "grüne Paprika",
+     "wrong": "ist überreif",
+     "wrong2": "Cashewfrucht"
     }
    },
    "themes": [
@@ -405,15 +405,15 @@
    "mc": {
     "de_es": {
      "correct": "pelar",
-     "near": "pelear",
-     "wrong": "pegar",
-     "wrong2": "pagar"
+     "near": "guineos",
+     "wrong": "maduros",
+     "wrong2": "está pasada"
     },
     "es_de": {
      "correct": "schälen",
-     "near": "streiten",
-     "wrong": "kleben",
-     "wrong2": "bezahlen"
+     "near": "Bananen",
+     "wrong": "reif",
+     "wrong2": "ist überreif"
     }
    },
    "themes": [
@@ -446,15 +446,15 @@
    "mc": {
     "de_es": {
      "correct": "cáscara",
-     "near": "cascada",
-     "wrong": "carcasa",
-     "wrong2": "cáscaras de"
+     "near": "guineos",
+     "wrong": "maduros",
+     "wrong2": "está pasada"
     },
     "es_de": {
      "correct": "Schale",
-     "near": "Wasserfall",
-     "wrong": "Gehäuse",
-     "wrong2": "Schalen von"
+     "near": "Bananen",
+     "wrong": "reif",
+     "wrong2": "ist überreif"
     }
    },
    "themes": [
@@ -487,15 +487,15 @@
    "mc": {
     "de_es": {
      "correct": "semilla",
-     "near": "sémola",
-     "wrong": "señal",
-     "wrong2": "semana"
+     "near": "semila",
+     "wrong": "semiya",
+     "wrong2": "guineos"
     },
     "es_de": {
      "correct": "Kern",
-     "near": "Grieß",
-     "wrong": "Zeichen",
-     "wrong2": "Woche"
+     "near": "Bananen",
+     "wrong": "reif",
+     "wrong2": "ist überreif"
     }
    },
    "themes": [
@@ -528,15 +528,15 @@
    "mc": {
     "de_es": {
      "correct": "están en temporada",
-     "near": "están en tempestad",
-     "wrong": "están en oferta",
-     "wrong2": "están en ofertas"
+     "near": "guineos",
+     "wrong": "maduros",
+     "wrong2": "está pasada"
     },
     "es_de": {
      "correct": "haben Saison",
-     "near": "sind im Sturm",
-     "wrong": "sind im Angebot",
-     "wrong2": "sind in Angeboten"
+     "near": "Bananen",
+     "wrong": "reif",
+     "wrong2": "ist überreif"
     }
    },
    "themes": [
@@ -569,15 +569,15 @@
    "mc": {
     "de_es": {
      "correct": "un racimo de",
-     "near": "un racismo de",
-     "wrong": "un ramo de",
-     "wrong2": "un remo de"
+     "near": "guineos",
+     "wrong": "maduros",
+     "wrong2": "está pasada"
     },
     "es_de": {
      "correct": "eine Staude",
-     "near": "ein Rassismus von",
-     "wrong": "ein Strauß",
-     "wrong2": "ein Ruder"
+     "near": "Bananen",
+     "wrong": "reif",
+     "wrong2": "ist überreif"
     }
    },
    "themes": [

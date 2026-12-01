@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "el pecho",
-     "near": "la pechuga",
-     "wrong": "el techo",
-     "wrong2": "los techos"
+     "near": "pechuga",
+     "wrong": "el pulgar",
+     "wrong2": "un puño"
     },
     "es_de": {
      "correct": "die Brust",
-     "near": "die Hähnchenbrust",
-     "wrong": "das Dach",
-     "wrong2": "die Dächer"
+     "near": "Hähnchenbrust",
+     "wrong": "die Backen",
+     "wrong2": "eine Handvoll"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "pechuga",
-     "near": "pecho",
-     "wrong": "lechuga",
-     "wrong2": "lechugas"
+     "near": "el pecho",
+     "wrong": "los cachetes",
+     "wrong2": "el pulgar"
     },
     "es_de": {
      "correct": "Hähnchenbrust",
-     "near": "Brust",
-     "wrong": "Salat",
-     "wrong2": "Salatköpfe"
+     "near": "die Brust",
+     "wrong": "die Backen",
+     "wrong2": "der Daumen"
     }
    },
    "themes": [
@@ -115,15 +115,15 @@
    "mc": {
     "de_es": {
      "correct": "los cachetes",
-     "near": "los cohetes",
-     "wrong": "los cachitos",
-     "wrong2": "el cohete"
+     "near": "pechuga",
+     "wrong": "está mamado",
+     "wrong2": "chiches"
     },
     "es_de": {
      "correct": "die Backen",
-     "near": "die Raketen",
-     "wrong": "die Stückchen",
-     "wrong2": "die Rakete"
+     "near": "die Brust",
+     "wrong": "Hähnchenbrust",
+     "wrong2": "eine Handvoll"
     }
    },
    "themes": [
@@ -156,15 +156,15 @@
    "mc": {
     "de_es": {
      "correct": "el pulgar",
-     "near": "la pulga",
-     "wrong": "el pulgón",
-     "wrong2": "los pulgones"
+     "near": "el pecho",
+     "wrong": "pechuga",
+     "wrong2": "un puño"
     },
     "es_de": {
      "correct": "der Daumen",
-     "near": "der Floh",
-     "wrong": "die Blattlaus",
-     "wrong2": "die Blattläuse"
+     "near": "Hähnchenbrust",
+     "wrong": "der Ellbogen",
+     "wrong2": "der Rücken"
     }
    },
    "themes": [
@@ -197,15 +197,15 @@
    "mc": {
     "de_es": {
      "correct": "un puño",
-     "near": "un paño",
-     "wrong": "un pañal",
-     "wrong2": "unos pañales"
+     "near": "el pecho",
+     "wrong": "pechuga",
+     "wrong2": "el pulgar"
     },
     "es_de": {
      "correct": "eine Handvoll",
-     "near": "ein Tuch",
-     "wrong": "eine Windel",
-     "wrong2": "Windeln"
+     "near": "die Brust",
+     "wrong": "Hähnchenbrust",
+     "wrong2": "die Backen"
     }
    },
    "themes": [
@@ -238,15 +238,15 @@
    "mc": {
     "de_es": {
      "correct": "la muñeca",
-     "near": "la muñeco",
-     "wrong": "la mueca",
-     "wrong2": "las muecas"
+     "near": "pechuga",
+     "wrong": "la rodilla",
+     "wrong2": "la espalda"
     },
     "es_de": {
      "correct": "das Handgelenk",
-     "near": "(falsch)",
-     "wrong": "die Grimasse",
-     "wrong2": "die Grimassen"
+     "near": "Hähnchenbrust",
+     "wrong": "das Knie",
+     "wrong2": "ist muskulös"
     }
    },
    "themes": [
@@ -279,15 +279,15 @@
    "mc": {
     "de_es": {
      "correct": "el hombro",
-     "near": "el hombre",
-     "wrong": "el hambre",
-     "wrong2": "los hombres"
+     "near": "el pecho",
+     "wrong": "pechuga",
+     "wrong2": "el pulgar"
     },
     "es_de": {
      "correct": "die Schulter",
-     "near": "der Mann",
-     "wrong": "der Hunger",
-     "wrong2": "die Männer"
+     "near": "die Brust",
+     "wrong": "Hähnchenbrust",
+     "wrong2": "die Backen"
     }
    },
    "themes": [
@@ -320,15 +320,15 @@
    "mc": {
     "de_es": {
      "correct": "la rodilla",
-     "near": "la rodaja",
-     "wrong": "la orilla",
-     "wrong2": "las orillas"
+     "near": "la rodila",
+     "wrong": "la rodiya",
+     "wrong2": "pechuga"
     },
     "es_de": {
      "correct": "das Knie",
-     "near": "die Scheibe",
-     "wrong": "das Ufer",
-     "wrong2": "die Ufer"
+     "near": "Hähnchenbrust",
+     "wrong": "das Handgelenk",
+     "wrong2": "ist muskulös"
     }
    },
    "themes": [
@@ -361,15 +361,15 @@
    "mc": {
     "de_es": {
      "correct": "el codo",
-     "near": "el coco",
-     "wrong": "el lodo",
-     "wrong2": "los lodos"
+     "near": "el pecho",
+     "wrong": "pechuga",
+     "wrong2": "el pulgar"
     },
     "es_de": {
      "correct": "der Ellbogen",
-     "near": "die Kokosnuss",
-     "wrong": "der Schlamm",
-     "wrong2": "die Schlämme"
+     "near": "Hähnchenbrust",
+     "wrong": "der Daumen",
+     "wrong2": "der Rücken"
     }
    },
    "themes": [
@@ -402,15 +402,15 @@
    "mc": {
     "de_es": {
      "correct": "la espalda",
-     "near": "la espada",
-     "wrong": "el espacio",
-     "wrong2": "los espacios"
+     "near": "pechuga",
+     "wrong": "la muñeca",
+     "wrong2": "la rodilla"
     },
     "es_de": {
      "correct": "der Rücken",
-     "near": "das Schwert",
-     "wrong": "der Platz",
-     "wrong2": "die Plätze"
+     "near": "Hähnchenbrust",
+     "wrong": "der Daumen",
+     "wrong2": "der Ellbogen"
     }
    },
    "themes": [
@@ -443,15 +443,15 @@
    "mc": {
     "de_es": {
      "correct": "el tobillo",
-     "near": "el tomillo",
-     "wrong": "el tornillo",
-     "wrong2": "los tornillos"
+     "near": "el tobilo",
+     "wrong": "el tobiyo",
+     "wrong2": "el pecho"
     },
     "es_de": {
      "correct": "der Knöchel",
-     "near": "der Thymian",
-     "wrong": "die Schraube",
-     "wrong2": "die Schrauben"
+     "near": "Hähnchenbrust",
+     "wrong": "der Daumen",
+     "wrong2": "der Ellbogen"
     }
    },
    "themes": [
@@ -484,15 +484,15 @@
    "mc": {
     "de_es": {
      "correct": "la barba",
-     "near": "la barra",
-     "wrong": "el barbudo",
-     "wrong2": "los barbudos"
+     "near": "pechuga",
+     "wrong": "la muñeca",
+     "wrong2": "la rodilla"
     },
     "es_de": {
      "correct": "der Bart",
-     "near": "die Stange",
-     "wrong": "der Bärtige",
-     "wrong2": "die Bärtigen"
+     "near": "Hähnchenbrust",
+     "wrong": "der Daumen",
+     "wrong2": "der Ellbogen"
     }
    },
    "themes": [
@@ -525,15 +525,15 @@
    "mc": {
     "de_es": {
      "correct": "una cicatriz",
-     "near": "unas cicatrices",
-     "wrong": "una actriz",
-     "wrong2": "unas actrices"
+     "near": "pechuga",
+     "wrong": "la muñeca",
+     "wrong2": "la rodilla"
     },
     "es_de": {
      "correct": "eine Narbe",
-     "near": "Narben",
-     "wrong": "eine Schauspielerin",
-     "wrong2": "Schauspielerinnen"
+     "near": "die Brust",
+     "wrong": "Hähnchenbrust",
+     "wrong2": "die Backen"
     }
    },
    "themes": [
@@ -566,15 +566,15 @@
    "mc": {
     "de_es": {
      "correct": "flacucho",
-     "near": "flaco",
-     "wrong": "fachudo",
-     "wrong2": "fachudos"
+     "near": "el pecho",
+     "wrong": "pechuga",
+     "wrong2": "los cachetes"
     },
     "es_de": {
      "correct": "schmächtig",
-     "near": "dünn",
-     "wrong": "schlampig angezogen",
-     "wrong2": "schlampig Angezogene"
+     "near": "die Brust",
+     "wrong": "Hähnchenbrust",
+     "wrong2": "die Backen"
     }
    },
    "themes": [
@@ -611,15 +611,15 @@
    "mc": {
     "de_es": {
      "correct": "está mamado",
-     "near": "está mamando",
-     "wrong": "está mareado",
-     "wrong2": "están mareados"
+     "near": "el pecho",
+     "wrong": "pechuga",
+     "wrong2": "los cachetes"
     },
     "es_de": {
      "correct": "ist muskulös",
-     "near": "trinkt gerade (an der Brust)",
-     "wrong": "ist schwindlig",
-     "wrong2": "sind schwindlig"
+     "near": "die Brust",
+     "wrong": "Hähnchenbrust",
+     "wrong2": "die Backen"
     }
    },
    "themes": [
@@ -655,15 +655,15 @@
    "mc": {
     "de_es": {
      "correct": "chiches",
-     "near": "chiche",
-     "wrong": "chicharras",
-     "wrong2": "chicharra"
+     "near": "el pecho",
+     "wrong": "pechuga",
+     "wrong2": "los cachetes"
     },
     "es_de": {
      "correct": "Titten (vulgär)",
-     "near": "einfach (SV)",
-     "wrong": "Zikaden",
-     "wrong2": "Zikade"
+     "near": "die Brust",
+     "wrong": "Hähnchenbrust",
+     "wrong2": "die Backen"
     }
    },
    "themes": [
@@ -696,15 +696,15 @@
    "mc": {
     "de_es": {
      "correct": "la cabeza",
-     "near": "la cara",
-     "wrong": "la cabeza del cuerpo",
-     "wrong2": "las caras"
+     "near": "pechuga",
+     "wrong": "la muñeca",
+     "wrong2": "la rodilla"
     },
     "es_de": {
      "correct": "der Kopf",
-     "near": "das Gesicht",
-     "wrong": "der Körperkopf",
-     "wrong2": "die Gesichter"
+     "near": "Hähnchenbrust",
+     "wrong": "der Daumen",
+     "wrong2": "der Ellbogen"
     }
    },
    "themes": [
@@ -737,15 +737,15 @@
    "mc": {
     "de_es": {
      "correct": "la cara",
-     "near": "la cabeza",
-     "wrong": "la cara de la persona",
-     "wrong2": "las cabezas"
+     "near": "pechuga",
+     "wrong": "la muñeca",
+     "wrong2": "la rodilla"
     },
     "es_de": {
      "correct": "das Gesicht",
-     "near": "der Kopf",
-     "wrong": "das Gesicht der Person",
-     "wrong2": "die Köpfe"
+     "near": "Hähnchenbrust",
+     "wrong": "das Handgelenk",
+     "wrong2": "das Knie"
     }
    },
    "themes": [
@@ -778,15 +778,15 @@
    "mc": {
     "de_es": {
      "correct": "el ojo",
-     "near": "la oreja",
-     "wrong": "el ojo de la cara",
-     "wrong2": "las orejas"
+     "near": "el pecho",
+     "wrong": "pechuga",
+     "wrong2": "el pulgar"
     },
     "es_de": {
      "correct": "das Auge",
-     "near": "das Ohr",
-     "wrong": "das Auge im Gesicht",
-     "wrong2": "die Ohren"
+     "near": "Hähnchenbrust",
+     "wrong": "das Handgelenk",
+     "wrong2": "das Knie"
     }
    },
    "themes": [
@@ -819,15 +819,15 @@
    "mc": {
     "de_es": {
      "correct": "la oreja",
-     "near": "el oído interno",
-     "wrong": "la oreja de la cabeza",
-     "wrong2": "los oídos internos"
+     "near": "pechuga",
+     "wrong": "la muñeca",
+     "wrong2": "la rodilla"
     },
     "es_de": {
      "correct": "das (äußere) Ohr",
-     "near": "das Innenohr / Gehör",
-     "wrong": "das Ohr am Kopf",
-     "wrong2": "die Innenohren"
+     "near": "Hähnchenbrust",
+     "wrong": "das Handgelenk",
+     "wrong2": "das Knie"
     }
    },
    "themes": [
@@ -860,15 +860,15 @@
    "mc": {
     "de_es": {
      "correct": "la nariz",
-     "near": "la boca",
-     "wrong": "la nariz de la cara",
-     "wrong2": "las bocas"
+     "near": "pechuga",
+     "wrong": "la muñeca",
+     "wrong2": "la rodilla"
     },
     "es_de": {
      "correct": "die Nase",
-     "near": "der Mund",
-     "wrong": "die Nase im Gesicht",
-     "wrong2": "die Münder"
+     "near": "die Brust",
+     "wrong": "Hähnchenbrust",
+     "wrong2": "die Backen"
     }
    },
    "themes": [
@@ -901,15 +901,15 @@
    "mc": {
     "de_es": {
      "correct": "la boca",
-     "near": "la nariz",
-     "wrong": "la boca de la cara",
-     "wrong2": "las narices"
+     "near": "pechuga",
+     "wrong": "la muñeca",
+     "wrong2": "la rodilla"
     },
     "es_de": {
      "correct": "der Mund",
-     "near": "die Nase",
-     "wrong": "der Mund im Gesicht",
-     "wrong2": "die Nasen"
+     "near": "Hähnchenbrust",
+     "wrong": "der Daumen",
+     "wrong2": "der Ellbogen"
     }
    },
    "themes": [
@@ -942,15 +942,15 @@
    "mc": {
     "de_es": {
      "correct": "el diente",
-     "near": "la lengua",
-     "wrong": "el diente de adelante",
-     "wrong2": "las lenguas"
+     "near": "el pecho",
+     "wrong": "pechuga",
+     "wrong2": "el pulgar"
     },
     "es_de": {
      "correct": "der Zahn",
-     "near": "die Zunge",
-     "wrong": "der vordere Zahn",
-     "wrong2": "die Zungen"
+     "near": "Hähnchenbrust",
+     "wrong": "der Daumen",
+     "wrong2": "der Ellbogen"
     }
    },
    "themes": [
@@ -983,15 +983,15 @@
    "mc": {
     "de_es": {
      "correct": "el cuello",
-     "near": "la espalda",
-     "wrong": "el cuello de la persona",
-     "wrong2": "las espaldas"
+     "near": "el cuelo",
+     "wrong": "el cueyo",
+     "wrong2": "el pecho"
     },
     "es_de": {
      "correct": "der Hals",
-     "near": "der Rücken",
-     "wrong": "der Hals der Person",
-     "wrong2": "die Rücken"
+     "near": "Hähnchenbrust",
+     "wrong": "der Daumen",
+     "wrong2": "der Ellbogen"
     }
    },
    "themes": [
@@ -1024,15 +1024,15 @@
    "mc": {
     "de_es": {
      "correct": "la mano",
-     "near": "el pie",
-     "wrong": "la mano de la persona",
-     "wrong2": "los pies"
+     "near": "pechuga",
+     "wrong": "la muñeca",
+     "wrong2": "la rodilla"
     },
     "es_de": {
      "correct": "die Hand",
-     "near": "der Fuß",
-     "wrong": "die Hand der Person",
-     "wrong2": "die Füße"
+     "near": "die Brust",
+     "wrong": "Hähnchenbrust",
+     "wrong2": "die Backen"
     }
    },
    "themes": [
@@ -1065,15 +1065,15 @@
    "mc": {
     "de_es": {
      "correct": "el pie",
-     "near": "la mano",
-     "wrong": "el pie de la persona",
-     "wrong2": "las manos"
+     "near": "el pecho",
+     "wrong": "pechuga",
+     "wrong2": "el pulgar"
     },
     "es_de": {
      "correct": "der Fuß",
-     "near": "die Hand",
-     "wrong": "der Fuß der Person",
-     "wrong2": "die Hände"
+     "near": "Hähnchenbrust",
+     "wrong": "der Daumen",
+     "wrong2": "der Ellbogen"
     }
    },
    "themes": [
@@ -1106,15 +1106,15 @@
    "mc": {
     "de_es": {
      "correct": "el brazo",
-     "near": "la pierna",
-     "wrong": "el brazo de la persona",
-     "wrong2": "las piernas"
+     "near": "el pecho",
+     "wrong": "pechuga",
+     "wrong2": "el pulgar"
     },
     "es_de": {
      "correct": "der Arm",
-     "near": "das Bein",
-     "wrong": "der Arm der Person",
-     "wrong2": "die Beine"
+     "near": "Hähnchenbrust",
+     "wrong": "der Daumen",
+     "wrong2": "der Ellbogen"
     }
    },
    "themes": [
@@ -1147,15 +1147,15 @@
    "mc": {
     "de_es": {
      "correct": "la pierna",
-     "near": "el brazo",
-     "wrong": "la pierna de la persona",
-     "wrong2": "los brazos"
+     "near": "pechuga",
+     "wrong": "la muñeca",
+     "wrong2": "la rodilla"
     },
     "es_de": {
      "correct": "das Bein",
-     "near": "der Arm",
-     "wrong": "das Bein der Person",
-     "wrong2": "die Arme"
+     "near": "Hähnchenbrust",
+     "wrong": "das Handgelenk",
+     "wrong2": "das Knie"
     }
    },
    "themes": [
@@ -1189,14 +1189,14 @@
     "de_es": {
      "correct": "el estómago",
      "near": "el pecho",
-     "wrong": "el estómago de la persona",
-     "wrong2": "los pechos"
+     "wrong": "pechuga",
+     "wrong2": "el pulgar"
     },
     "es_de": {
      "correct": "der Magen",
-     "near": "die Brust",
-     "wrong": "der Magen der Person",
-     "wrong2": "die Brüste"
+     "near": "Hähnchenbrust",
+     "wrong": "der Daumen",
+     "wrong2": "der Ellbogen"
     }
    },
    "themes": [
@@ -1229,15 +1229,15 @@
    "mc": {
     "de_es": {
      "correct": "el pelo",
-     "near": "la barba",
-     "wrong": "el pelo de la cabeza",
-     "wrong2": "las barbas"
+     "near": "el pecho",
+     "wrong": "pechuga",
+     "wrong2": "el pulgar"
     },
     "es_de": {
      "correct": "das Haar",
-     "near": "der Bart",
-     "wrong": "das Kopfhaar",
-     "wrong2": "die Bärte"
+     "near": "Hähnchenbrust",
+     "wrong": "das Handgelenk",
+     "wrong2": "das Knie"
     }
    },
    "themes": [

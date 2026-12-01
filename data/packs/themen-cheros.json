@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "El amigo",
-     "near": "el chero formal",
-     "wrong": "el amigo de la casa",
-     "wrong2": "los cheros formales"
+     "near": "Invitó",
+     "wrong": "Acompañe",
+     "wrong2": "Se despidió"
     },
     "es_de": {
      "correct": "der Freund",
-     "near": "(zu förmlich für chero)",
-     "wrong": "der Freund vom Haus",
-     "wrong2": "(unüblich)"
+     "near": "hat eingeladen",
+     "wrong": "begleiten Sie",
+     "wrong2": "hat sich verabschiedet"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "Invitó",
-     "near": "invitaron de más",
-     "wrong": "invita",
-     "wrong2": "invitaron"
+     "near": "Acompañe",
+     "wrong": "Se despidió",
+     "wrong2": "El amigo"
     },
     "es_de": {
      "correct": "hat eingeladen",
-     "near": "haben zusätzlich eingeladen",
-     "wrong": "lädt ein",
-     "wrong2": "haben eingeladen"
+     "near": "begleiten Sie",
+     "wrong": "hat sich verabschiedet",
+     "wrong2": "der Freund"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "Acompañe",
-     "near": "acompañen",
-     "wrong": "acompaña",
-     "wrong2": "acompañaron"
+     "near": "Invitó",
+     "wrong": "Se despidió",
+     "wrong2": "El amigo"
     },
     "es_de": {
      "correct": "begleiten Sie",
-     "near": "begleiten Sie (Plural)",
-     "wrong": "begleitet",
-     "wrong2": "haben begleitet"
+     "near": "hat eingeladen",
+     "wrong": "hat sich verabschiedet",
+     "wrong2": "der Freund"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "Se despidió",
-     "near": "se despidieron tarde",
-     "wrong": "se despide",
-     "wrong2": "se despidieron"
+     "near": "Invitó",
+     "wrong": "Acompañe",
+     "wrong2": "El amigo"
     },
     "es_de": {
      "correct": "hat sich verabschiedet",
-     "near": "haben sich spät verabschiedet",
-     "wrong": "verabschiedet sich",
-     "wrong2": "haben sich verabschiedet"
+     "near": "hat eingeladen",
+     "wrong": "begleiten Sie",
+     "wrong2": "der Freund"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "Paso por",
-     "near": "paso por ya",
-     "wrong": "pasa por",
-     "wrong2": "pasaron por"
+     "near": "nos vemos",
+     "wrong": "El amigo",
+     "wrong2": "Invitó"
     },
     "es_de": {
      "correct": "ich hole ab",
-     "near": "ich hole schon ab",
-     "wrong": "er holt ab",
-     "wrong2": "haben abgeholt"
+     "near": "wir sehen uns",
+     "wrong": "der Freund",
+     "wrong2": "hat eingeladen"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "nos vemos",
-     "near": "nos vimos ya",
-     "wrong": "nos veamos",
-     "wrong2": "nos vieron"
+     "near": "Paso por",
+     "wrong": "El amigo",
+     "wrong2": "Invitó"
     },
     "es_de": {
      "correct": "wir sehen uns",
-     "near": "wir haben uns schon gesehen",
-     "wrong": "sehen wir uns (Subjuntivo)",
-     "wrong2": "sie haben uns gesehen"
+     "near": "ich hole ab",
+     "wrong": "der Freund",
+     "wrong2": "hat eingeladen"
     }
    },
    "themes": [

@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "se soltó",
-     "near": "se sentó",
-     "wrong": "se salió",
-     "wrong2": "se salieron"
+     "near": "soltar",
+     "wrong": "encerrar",
+     "wrong2": "se zafó"
     },
     "es_de": {
      "correct": "hat sich losgerissen",
-     "near": "hat sich gesetzt",
-     "wrong": "ist rausgegangen",
-     "wrong2": "sind rausgegangen"
+     "near": "loslassen",
+     "wrong": "einsperren",
+     "wrong2": "hat sich herausgewunden"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "soltar",
-     "near": "saltar",
-     "wrong": "sultán",
-     "wrong2": "sultanes"
+     "near": "se soltó",
+     "wrong": "encerrar",
+     "wrong2": "se zafó"
     },
     "es_de": {
      "correct": "loslassen",
-     "near": "springen",
-     "wrong": "Sultan",
-     "wrong2": "Sultane"
+     "near": "hat sich losgerissen",
+     "wrong": "einsperren",
+     "wrong2": "hat sich herausgewunden"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "encerrar",
-     "near": "encender",
-     "wrong": "enterrar",
-     "wrong2": "enterré"
+     "near": "encerar",
+     "wrong": "se soltó",
+     "wrong2": "soltar"
     },
     "es_de": {
      "correct": "einsperren",
-     "near": "einschalten",
-     "wrong": "begraben",
-     "wrong2": "ich begrub"
+     "near": "hat sich losgerissen",
+     "wrong": "loslassen",
+     "wrong2": "hat sich herausgewunden"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "se zafó",
-     "near": "se zampó",
-     "wrong": "se safó",
-     "wrong2": "se salvó"
+     "near": "se soltó",
+     "wrong": "soltar",
+     "wrong2": "encerrar"
     },
     "es_de": {
      "correct": "hat sich herausgewunden",
-     "near": "hat verschlungen",
-     "wrong": "(falsche Schreibung)",
-     "wrong2": "hat sich gerettet"
+     "near": "hat sich losgerissen",
+     "wrong": "loslassen",
+     "wrong2": "einsperren"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "se fugó",
-     "near": "se fumó",
-     "wrong": "se fue",
-     "wrong2": "se fueron"
+     "near": "se soltó",
+     "wrong": "soltar",
+     "wrong2": "encerrar"
     },
     "es_de": {
      "correct": "ist ausgebüxt",
-     "near": "hat geraucht",
-     "wrong": "ist gegangen",
-     "wrong2": "sind gegangen"
+     "near": "hat sich losgerissen",
+     "wrong": "loslassen",
+     "wrong2": "einsperren"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "se coló",
-     "near": "se coloró",
-     "wrong": "se cayó",
-     "wrong2": "se cayeron"
+     "near": "se soltó",
+     "wrong": "soltar",
+     "wrong2": "encerrar"
     },
     "es_de": {
      "correct": "hat sich hineingeschlichen",
-     "near": "hat sich gefärbt",
-     "wrong": "ist hingefallen",
-     "wrong2": "sind hingefallen"
+     "near": "ist gehüpft / gesprungen",
+     "wrong": "hat sich herausgewunden",
+     "wrong2": "hat gerungen / gezerrt"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "se metió por un huequito",
-     "near": "se metió por un hueso",
-     "wrong": "se mató por un huevito",
-     "wrong2": "se mataron por un huevito"
+     "near": "se quedó atorado",
+     "wrong": "¡Que cumplas muchos más!",
+     "wrong2": "las traje de contrabando"
     },
     "es_de": {
      "correct": "hat sich durch eine Lücke gezwängt",
-     "near": "ist für einen Knochen hineingegangen",
-     "wrong": "hat sich für ein Eichen umgebracht",
-     "wrong2": "haben sich für ein Eichen umgebracht"
+     "near": "ist stecken geblieben",
+     "wrong": "hat sich hineingeschlichen",
+     "wrong2": "ist gehüpft / gesprungen"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "hueco",
-     "near": "hueso",
-     "wrong": "huevo",
-     "wrong2": "huevos"
+     "near": "hoyo",
+     "wrong": "es bien viva",
+     "wrong2": "¡Apártate!"
     },
     "es_de": {
      "correct": "Lücke",
-     "near": "Knochen",
-     "wrong": "Ei",
-     "wrong2": "Eier"
+     "near": "Loch",
+     "wrong": "ist echt gewitzt",
+     "wrong2": "Geh zur Seite!"
     }
    },
    "themes": [
@@ -359,15 +359,15 @@
    "mc": {
     "de_es": {
      "correct": "hoyo",
-     "near": "hoy",
-     "wrong": "ojo",
-     "wrong2": "ojos"
+     "near": "hueco",
+     "wrong": "es bien viva",
+     "wrong2": "¡Apártate!"
     },
     "es_de": {
      "correct": "Loch",
-     "near": "heute",
-     "wrong": "Auge",
-     "wrong2": "Augen"
+     "near": "Lücke",
+     "wrong": "ist echt gewitzt",
+     "wrong2": "Geh zur Seite!"
     }
    },
    "themes": [
@@ -401,15 +401,15 @@
    "mc": {
     "de_es": {
      "correct": "escarbar",
-     "near": "escapar",
-     "wrong": "escalar",
-     "wrong2": "escalé"
+     "near": "se soltó",
+     "wrong": "soltar",
+     "wrong2": "encerrar"
     },
     "es_de": {
      "correct": "buddeln",
-     "near": "entkommen",
-     "wrong": "klettern",
-     "wrong2": "ich kletterte"
+     "near": "hat sich losgerissen",
+     "wrong": "loslassen",
+     "wrong2": "einsperren"
     }
    },
    "themes": [
@@ -442,15 +442,15 @@
    "mc": {
     "de_es": {
      "correct": "estrecho",
-     "near": "derecho",
-     "wrong": "estrella",
-     "wrong2": "estrellas"
+     "near": "se soltó",
+     "wrong": "soltar",
+     "wrong2": "encerrar"
     },
     "es_de": {
      "correct": "eng",
-     "near": "rechts / gerade",
-     "wrong": "Stern",
-     "wrong2": "Sterne"
+     "near": "loslassen",
+     "wrong": "einsperren",
+     "wrong2": "ist ausgebüxt"
     }
    },
    "themes": [
@@ -483,15 +483,15 @@
    "mc": {
     "de_es": {
      "correct": "mañoso",
-     "near": "mañana",
-     "wrong": "mohoso",
-     "wrong2": "mohosa"
+     "near": "se soltó",
+     "wrong": "soltar",
+     "wrong2": "encerrar"
     },
     "es_de": {
      "correct": "gerissen",
-     "near": "morgen",
-     "wrong": "schimmelig",
-     "wrong2": "schimmelig (sie)"
+     "near": "loslassen",
+     "wrong": "einsperren",
+     "wrong2": "ist ausgebüxt"
     }
    },
    "themes": [
@@ -524,15 +524,15 @@
    "mc": {
     "de_es": {
      "correct": "travieso",
-     "near": "traviesa",
-     "wrong": "través",
-     "wrong2": "traviesas"
+     "near": "se soltó",
+     "wrong": "soltar",
+     "wrong2": "encerrar"
     },
     "es_de": {
      "correct": "frech",
-     "near": "frech (sie)",
-     "wrong": "Quere",
-     "wrong2": "Schwellen"
+     "near": "loslassen",
+     "wrong": "einsperren",
+     "wrong2": "ist ausgebüxt"
     }
    },
    "themes": [
@@ -565,15 +565,15 @@
    "mc": {
     "de_es": {
      "correct": "es bien viva",
-     "near": "es bien vieja",
-     "wrong": "está bien viva",
-     "wrong2": "están bien vivas"
+     "near": "¡Apártate!",
+     "wrong": "se quedó atorado",
+     "wrong2": "Se escondió"
     },
     "es_de": {
      "correct": "ist echt gewitzt",
-     "near": "ist echt alt",
-     "wrong": "lebt noch voll",
-     "wrong2": "leben noch voll"
+     "near": "Lücke",
+     "wrong": "Loch",
+     "wrong2": "Geh zur Seite!"
     }
    },
    "themes": [
@@ -606,15 +606,15 @@
    "mc": {
     "de_es": {
      "correct": "trepar",
-     "near": "tropezar",
-     "wrong": "tapar",
-     "wrong2": "tapé"
+     "near": "se soltó",
+     "wrong": "soltar",
+     "wrong2": "encerrar"
     },
     "es_de": {
      "correct": "klettern",
-     "near": "stolpern",
-     "wrong": "zudecken",
-     "wrong2": "ich deckte zu"
+     "near": "hat sich losgerissen",
+     "wrong": "loslassen",
+     "wrong2": "einsperren"
     }
    },
    "themes": [
@@ -647,15 +647,15 @@
    "mc": {
     "de_es": {
      "correct": "saltó",
-     "near": "soltó",
-     "wrong": "salió",
-     "wrong2": "salieron"
+     "near": "se soltó",
+     "wrong": "soltar",
+     "wrong2": "encerrar"
     },
     "es_de": {
      "correct": "ist gesprungen",
-     "near": "hat losgelassen",
-     "wrong": "ist rausgegangen",
-     "wrong2": "sind rausgegangen"
+     "near": "hat sich losgerissen",
+     "wrong": "loslassen",
+     "wrong2": "einsperren"
     }
    },
    "themes": [
@@ -688,15 +688,15 @@
    "mc": {
     "de_es": {
      "correct": "¡Apártate!",
-     "near": "¡Apúrate!",
-     "wrong": "¡Aparécete!",
-     "wrong2": "¡Aparézcanse!"
+     "near": "es bien viva",
+     "wrong": "se quedó atorado",
+     "wrong2": "el candado"
     },
     "es_de": {
      "correct": "Geh zur Seite!",
-     "near": "Beeil dich!",
-     "wrong": "Zeig dich!",
-     "wrong2": "Zeigt euch!"
+     "near": "Lücke",
+     "wrong": "Loch",
+     "wrong2": "ist echt gewitzt"
     }
    },
    "themes": [
@@ -729,15 +729,15 @@
    "mc": {
     "de_es": {
      "correct": "huyó",
-     "near": "huyeron lejos más",
-     "wrong": "huye",
-     "wrong2": "huyeron"
+     "near": "se soltó",
+     "wrong": "soltar",
+     "wrong2": "encerrar"
     },
     "es_de": {
      "correct": "ist geflohen",
-     "near": "sind noch weiter geflohen",
-     "wrong": "flieht",
-     "wrong2": "sind geflohen"
+     "near": "hat sich losgerissen",
+     "wrong": "loslassen",
+     "wrong2": "einsperren"
     }
    },
    "themes": [
@@ -770,15 +770,15 @@
    "mc": {
     "de_es": {
      "correct": "Se escapó",
-     "near": "se escaparon otra vez más",
-     "wrong": "se escapa",
-     "wrong2": "se escaparon"
+     "near": "se soltó",
+     "wrong": "soltar",
+     "wrong2": "encerrar"
     },
     "es_de": {
      "correct": "ist entwischt",
-     "near": "sind noch einmal entwischt",
-     "wrong": "entwischt",
-     "wrong2": "sind entwischt"
+     "near": "hat sich losgerissen",
+     "wrong": "loslassen",
+     "wrong2": "einsperren"
     }
    },
    "themes": [
@@ -811,15 +811,15 @@
    "mc": {
     "de_es": {
      "correct": "Se escondió",
-     "near": "se escondieron mejor",
-     "wrong": "se esconde",
-     "wrong2": "se escondieron"
+     "near": "se soltó",
+     "wrong": "soltar",
+     "wrong2": "encerrar"
     },
     "es_de": {
      "correct": "hat sich versteckt",
-     "near": "haben sich besser versteckt",
-     "wrong": "versteckt sich",
-     "wrong2": "haben sich versteckt"
+     "near": "hat sich losgerissen",
+     "wrong": "loslassen",
+     "wrong2": "einsperren"
     }
    },
    "themes": [
@@ -852,15 +852,15 @@
    "mc": {
     "de_es": {
      "correct": "la jaula",
-     "near": "el corral",
-     "wrong": "la jaula del perico",
-     "wrong2": "los corrales"
+     "near": "hueco",
+     "wrong": "hoyo",
+     "wrong2": "es bien viva"
     },
     "es_de": {
      "correct": "der Käfig",
-     "near": "der (offene) Pferch / Stall",
-     "wrong": "der Sittichkäfig",
-     "wrong2": "die Pferche"
+     "near": "Lücke",
+     "wrong": "Loch",
+     "wrong2": "ist echt gewitzt"
     }
    },
    "themes": [
@@ -893,15 +893,15 @@
    "mc": {
     "de_es": {
      "correct": "la cerca",
-     "near": "la reja",
-     "wrong": "la cerca del solar",
-     "wrong2": "las rejas"
+     "near": "hueco",
+     "wrong": "hoyo",
+     "wrong2": "es bien viva"
     },
     "es_de": {
      "correct": "der Zaun",
-     "near": "das Gitter",
-     "wrong": "der Zaun ums Grundstück",
-     "wrong2": "die Gitter"
+     "near": "Lücke",
+     "wrong": "Loch",
+     "wrong2": "ist echt gewitzt"
     }
    },
    "themes": [
@@ -934,15 +934,15 @@
    "mc": {
     "de_es": {
      "correct": "la reja",
-     "near": "la cerca",
-     "wrong": "la reja de la ventana",
-     "wrong2": "las cercas"
+     "near": "hueco",
+     "wrong": "hoyo",
+     "wrong2": "es bien viva"
     },
     "es_de": {
      "correct": "das Gitter",
-     "near": "der Zaun",
-     "wrong": "das Fenstergitter",
-     "wrong2": "die Zäune"
+     "near": "Lücke",
+     "wrong": "Loch",
+     "wrong2": "ist echt gewitzt"
     }
    },
    "themes": [
@@ -976,14 +976,14 @@
     "de_es": {
      "correct": "el candado",
      "near": "el cerrojo",
-     "wrong": "el candado del portón",
-     "wrong2": "los cerrojos"
+     "wrong": "Se escapó",
+     "wrong2": "Se escondió"
     },
     "es_de": {
      "correct": "das Vorhängeschloss",
-     "near": "der Riegel",
-     "wrong": "das Schloss am Tor",
-     "wrong2": "die Riegel"
+     "near": "Lücke",
+     "wrong": "Loch",
+     "wrong2": "ist echt gewitzt"
     }
    },
    "themes": [
@@ -1017,14 +1017,14 @@
     "de_es": {
      "correct": "el cerrojo",
      "near": "el candado",
-     "wrong": "el cerrojo de la puerta",
-     "wrong2": "los candados"
+     "wrong": "Se escapó",
+     "wrong2": "Se escondió"
     },
     "es_de": {
      "correct": "der Riegel",
-     "near": "das Vorhängeschloss",
-     "wrong": "der Türiegel",
-     "wrong2": "die Vorhängeschlösser"
+     "near": "Lücke",
+     "wrong": "Loch",
+     "wrong2": "ist echt gewitzt"
     }
    },
    "themes": [
@@ -1060,15 +1060,15 @@
    "mc": {
     "de_es": {
      "correct": "brincó",
-     "near": "brincaron alto",
-     "wrong": "brinca",
-     "wrong2": "brincaron"
+     "near": "se soltó",
+     "wrong": "soltar",
+     "wrong2": "encerrar"
     },
     "es_de": {
      "correct": "ist gehüpft / gesprungen",
-     "near": "sind höher gesprungen",
-     "wrong": "hüpft",
-     "wrong2": "sind gesprungen"
+     "near": "hat sich losgerissen",
+     "wrong": "loslassen",
+     "wrong2": "einsperren"
     }
    },
    "themes": [
@@ -1101,15 +1101,15 @@
    "mc": {
     "de_es": {
      "correct": "se quedó atorado",
-     "near": "se quedaron atorado",
-     "wrong": "se queda atorado",
-     "wrong2": "se quedaron atorados mal"
+     "near": "se soltó",
+     "wrong": "soltar",
+     "wrong2": "encerrar"
     },
     "es_de": {
      "correct": "ist stecken geblieben",
-     "near": "(falsch, Kongruenz)",
-     "wrong": "bleibt stecken",
-     "wrong2": "(Numerus gemischt)"
+     "near": "hat sich losgerissen",
+     "wrong": "loslassen",
+     "wrong2": "einsperren"
     }
    },
    "themes": [
@@ -1142,15 +1142,15 @@
    "mc": {
     "de_es": {
      "correct": "Forcejeó",
-     "near": "forcejearon bravo",
-     "wrong": "forcejea",
-     "wrong2": "forcejearon"
+     "near": "se soltó",
+     "wrong": "soltar",
+     "wrong2": "encerrar"
     },
     "es_de": {
      "correct": "hat gerungen / gezerrt",
-     "near": "haben heftig gezerrt",
-     "wrong": "zerrt",
-     "wrong2": "haben gezerrt"
+     "near": "hat sich losgerissen",
+     "wrong": "loslassen",
+     "wrong2": "einsperren"
     }
    },
    "themes": [
@@ -1183,15 +1183,15 @@
    "mc": {
     "de_es": {
      "correct": "Atajó",
-     "near": "atajaron justo",
-     "wrong": "ataja",
-     "wrong2": "atajaron"
+     "near": "se soltó",
+     "wrong": "soltar",
+     "wrong2": "encerrar"
     },
     "es_de": {
      "correct": "hat abgefangen",
-     "near": "haben gerade noch abgefangen",
-     "wrong": "fängt ab",
-     "wrong2": "haben abgefangen"
+     "near": "hat sich losgerissen",
+     "wrong": "loslassen",
+     "wrong2": "einsperren"
     }
    },
    "themes": [
@@ -1224,15 +1224,15 @@
    "mc": {
     "de_es": {
      "correct": "el portillo",
-     "near": "el portón",
-     "wrong": "el portillo de la cerca",
-     "wrong2": "los portones"
+     "near": "Se escondió",
+     "wrong": "el candado",
+     "wrong2": "el cerrojo"
     },
     "es_de": {
      "correct": "die kleine Pforte",
-     "near": "das große Tor",
-     "wrong": "die Pforte im Zaun",
-     "wrong2": "die großen Tore"
+     "near": "Lücke",
+     "wrong": "Loch",
+     "wrong2": "ist echt gewitzt"
     }
    },
    "themes": [

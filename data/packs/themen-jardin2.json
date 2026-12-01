@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "plantar",
-     "near": "plantear",
-     "wrong": "platicar",
-     "wrong2": "platicamos"
+     "near": "acolchar",
+     "wrong": "cavar",
+     "wrong2": "podar"
     },
     "es_de": {
      "correct": "pflanzen",
-     "near": "aufwerfen (Frage)",
-     "wrong": "plaudern",
-     "wrong2": "wir plaudern"
+     "near": "umpflanzen",
+     "wrong": "mulchen",
+     "wrong2": "graben"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "plántulas",
-     "near": "plantillas",
-     "wrong": "pantallas",
-     "wrong2": "pantalla"
+     "near": "mantillo",
+     "wrong": "da el sol",
+     "wrong2": "tamiz"
     },
     "es_de": {
      "correct": "Sämling",
-     "near": "Schablone",
-     "wrong": "Bildschirm",
-     "wrong2": "Bildschirme"
+     "near": "mulchen",
+     "wrong": "Unkraut",
+     "wrong2": "pflanzen"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "trasplantar",
-     "near": "traspasar",
-     "wrong": "transportar",
-     "wrong2": "transporté"
+     "near": "plantar",
+     "wrong": "acolchar",
+     "wrong2": "cavar"
     },
     "es_de": {
      "correct": "umpflanzen",
-     "near": "übertragen",
-     "wrong": "transportieren",
-     "wrong2": "ich transportierte"
+     "near": "pflanzen",
+     "wrong": "mulchen",
+     "wrong2": "graben"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "mantillo",
-     "near": "mantel",
-     "wrong": "martillo",
-     "wrong2": "martillos"
+     "near": "mantilo",
+     "wrong": "mantiyo",
+     "wrong2": "plántulas"
     },
     "es_de": {
      "correct": "Mulch",
-     "near": "Tischdecke",
-     "wrong": "Hammer",
-     "wrong2": "Hämmer"
+     "near": "Sämling",
+     "wrong": "Sieb",
+     "wrong2": "Schaufel"
     }
    },
    "themes": [
@@ -195,15 +195,15 @@
    "mc": {
     "de_es": {
      "correct": "acolchar",
-     "near": "acolchonar",
-     "wrong": "aconsejar",
-     "wrong2": "aconsejé"
+     "near": "plantar",
+     "wrong": "trasplantar",
+     "wrong2": "cavar"
     },
     "es_de": {
      "correct": "mulchen",
-     "near": "polstern",
-     "wrong": "raten",
-     "wrong2": "ich riet"
+     "near": "pflanzen",
+     "wrong": "umpflanzen",
+     "wrong2": "graben"
     }
    },
    "themes": [
@@ -236,15 +236,15 @@
    "mc": {
     "de_es": {
      "correct": "da el sol",
-     "near": "da la sal",
-     "wrong": "da el sello",
-     "wrong2": "dan el sello"
+     "near": "plántulas",
+     "wrong": "mantillo",
+     "wrong2": "tamiz"
     },
     "es_de": {
      "correct": "scheint die Sonne hin",
-     "near": "gibt das Salz",
-     "wrong": "gibt den Stempel",
-     "wrong2": "geben den Stempel"
+     "near": "Gestrüpp wegschlagen",
+     "wrong": "zurückschneiden",
+     "wrong2": "freigeräumt"
     }
    },
    "themes": [
@@ -277,15 +277,15 @@
    "mc": {
     "de_es": {
      "correct": "tamiz",
-     "near": "matiz",
-     "wrong": "maíz",
-     "wrong2": "maíces"
+     "near": "plántulas",
+     "wrong": "mantillo",
+     "wrong2": "da el sol"
     },
     "es_de": {
      "correct": "Sieb",
-     "near": "Nuance",
-     "wrong": "Mais",
-     "wrong2": "Maissorten"
+     "near": "Sämling",
+     "wrong": "Mulch",
+     "wrong2": "Schaufel"
     }
    },
    "themes": [
@@ -318,15 +318,15 @@
    "mc": {
     "de_es": {
      "correct": "cavar",
-     "near": "cobrar",
-     "wrong": "clavar",
-     "wrong2": "clavo"
+     "near": "plantar",
+     "wrong": "trasplantar",
+     "wrong2": "acolchar"
     },
     "es_de": {
      "correct": "graben",
-     "near": "kassieren",
-     "wrong": "einschlagen",
-     "wrong2": "Nagel"
+     "near": "pflanzen",
+     "wrong": "umpflanzen",
+     "wrong2": "mulchen"
     }
    },
    "themes": [
@@ -359,15 +359,15 @@
    "mc": {
     "de_es": {
      "correct": "pala",
-     "near": "palo",
-     "wrong": "bala",
-     "wrong2": "balas"
+     "near": "plántulas",
+     "wrong": "mantillo",
+     "wrong2": "da el sol"
     },
     "es_de": {
      "correct": "Schaufel",
-     "near": "Stock",
-     "wrong": "Kugel",
-     "wrong2": "Kugeln"
+     "near": "pflanzen",
+     "wrong": "Schlauch",
+     "wrong2": "nützlich"
     }
    },
    "themes": [
@@ -400,15 +400,15 @@
    "mc": {
     "de_es": {
      "correct": "rastrillo",
-     "near": "rastro",
-     "wrong": "ladrillo",
-     "wrong2": "ladrillos"
+     "near": "rastrilo",
+     "wrong": "rastriyo",
+     "wrong2": "plántulas"
     },
     "es_de": {
      "correct": "Rechen",
-     "near": "Spur",
-     "wrong": "Ziegel",
-     "wrong2": "Ziegelsteine"
+     "near": "Sämling",
+     "wrong": "Mulch",
+     "wrong2": "Sieb"
     }
    },
    "themes": [
@@ -441,15 +441,15 @@
    "mc": {
     "de_es": {
      "correct": "manguera",
-     "near": "manera",
-     "wrong": "madera",
-     "wrong2": "maderas"
+     "near": "plántulas",
+     "wrong": "mantillo",
+     "wrong2": "da el sol"
     },
     "es_de": {
      "correct": "Schlauch",
-     "near": "Art und Weise",
-     "wrong": "Holz",
-     "wrong2": "Hölzer"
+     "near": "pflanzen",
+     "wrong": "Schaufel",
+     "wrong2": "nützlich"
     }
    },
    "themes": [
@@ -482,15 +482,15 @@
    "mc": {
     "de_es": {
      "correct": "regadera",
-     "near": "regalada",
-     "wrong": "ropero",
-     "wrong2": "roperos"
+     "near": "plántulas",
+     "wrong": "mantillo",
+     "wrong2": "da el sol"
     },
     "es_de": {
      "correct": "Gießkanne",
-     "near": "geschenkt",
-     "wrong": "Kleiderschrank",
-     "wrong2": "Kleiderschränke"
+     "near": "schädlich",
+     "wrong": "pflanzen",
+     "wrong2": "umpflanzen"
     }
    },
    "themes": [
@@ -523,15 +523,15 @@
    "mc": {
     "de_es": {
      "correct": "podar",
-     "near": "poder",
-     "wrong": "pudrir",
-     "wrong2": "pudrió"
+     "near": "plantar",
+     "wrong": "trasplantar",
+     "wrong2": "acolchar"
     },
     "es_de": {
      "correct": "zurückschneiden",
-     "near": "können",
-     "wrong": "verfaulen",
-     "wrong2": "verfaulte"
+     "near": "pflanzen",
+     "wrong": "umpflanzen",
+     "wrong2": "mulchen"
     }
    },
    "themes": [
@@ -568,15 +568,15 @@
    "mc": {
     "de_es": {
      "correct": "chapodar",
-     "near": "chapotear",
-     "wrong": "chapear",
-     "wrong2": "chapeado"
+     "near": "plantar",
+     "wrong": "trasplantar",
+     "wrong2": "acolchar"
     },
     "es_de": {
      "correct": "Gestrüpp wegschlagen",
-     "near": "planschen",
-     "wrong": "mit der Machete mähen",
-     "wrong2": "verkleidet"
+     "near": "scheint die Sonne hin",
+     "wrong": "zurückschneiden",
+     "wrong2": "freigeräumt"
     }
    },
    "themes": [
@@ -609,15 +609,15 @@
    "mc": {
     "de_es": {
      "correct": "despejado",
-     "near": "despegado",
-     "wrong": "despeinado",
-     "wrong2": "despeinada"
+     "near": "plantar",
+     "wrong": "trasplantar",
+     "wrong2": "acolchar"
     },
     "es_de": {
      "correct": "freigeräumt",
-     "near": "abgelöst",
-     "wrong": "zerzaust",
-     "wrong2": "zerzaust (sie)"
+     "near": "pflanzen",
+     "wrong": "umpflanzen",
+     "wrong2": "mulchen"
     }
    },
    "themes": [
@@ -650,15 +650,15 @@
    "mc": {
     "de_es": {
      "correct": "maleza",
-     "near": "maceta",
-     "wrong": "maleta",
-     "wrong2": "maletas"
+     "near": "plántulas",
+     "wrong": "mantillo",
+     "wrong2": "da el sol"
     },
     "es_de": {
      "correct": "Unkraut",
-     "near": "Blumentopf",
-     "wrong": "Koffer",
-     "wrong2": "Koffer (Pl.)"
+     "near": "Sämling",
+     "wrong": "mulchen",
+     "wrong2": "pflanzen"
     }
    },
    "themes": [
@@ -691,15 +691,15 @@
    "mc": {
     "de_es": {
      "correct": "brote",
-     "near": "bote",
-     "wrong": "broche",
-     "wrong2": "broches"
+     "near": "plántulas",
+     "wrong": "mantillo",
+     "wrong2": "da el sol"
     },
     "es_de": {
      "correct": "Trieb",
-     "near": "Boot",
-     "wrong": "Brosche",
-     "wrong2": "Broschen"
+     "near": "Sämling",
+     "wrong": "Mulch",
+     "wrong2": "Sieb"
     }
    },
    "themes": [
@@ -732,15 +732,15 @@
    "mc": {
     "de_es": {
      "correct": "yema",
-     "near": "llama",
-     "wrong": "gema",
-     "wrong2": "gemas"
+     "near": "plántulas",
+     "wrong": "mantillo",
+     "wrong2": "da el sol"
     },
     "es_de": {
      "correct": "Knospe",
-     "near": "Flamme",
-     "wrong": "Edelstein",
-     "wrong2": "Edelsteine"
+     "near": "Sämling",
+     "wrong": "Mulch",
+     "wrong2": "Sieb"
     }
    },
    "themes": [
@@ -773,15 +773,15 @@
    "mc": {
     "de_es": {
      "correct": "fruto",
-     "near": "fruta",
-     "wrong": "frito",
-     "wrong2": "fritos"
+     "near": "plántulas",
+     "wrong": "mantillo",
+     "wrong2": "da el sol"
     },
     "es_de": {
      "correct": "Frucht",
-     "near": "Obst",
-     "wrong": "frittiert",
-     "wrong2": "frittiert (Pl.)"
+     "near": "Sämling",
+     "wrong": "Mulch",
+     "wrong2": "Sieb"
     }
    },
    "themes": [
@@ -814,15 +814,15 @@
    "mc": {
     "de_es": {
      "correct": "plagas",
-     "near": "plazas",
-     "wrong": "playas",
-     "wrong2": "playa"
+     "near": "plántulas",
+     "wrong": "mantillo",
+     "wrong2": "da el sol"
     },
     "es_de": {
      "correct": "Schädlinge",
-     "near": "Plätze",
-     "wrong": "Strände",
-     "wrong2": "Strand"
+     "near": "umpflanzen",
+     "wrong": "kümmerlich",
+     "wrong2": "Maiskolben"
     }
    },
    "themes": [
@@ -855,15 +855,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Qué le echaron aquí?",
-     "near": "¿Qué le hecharon aquí?",
-     "wrong": "¿Quién le echó aquí?",
-     "wrong2": "¿Quiénes echaron aquí?"
+     "near": "trasplantar",
+     "wrong": "beneficioso",
+     "wrong2": "mientras sean felices"
     },
     "es_de": {
      "correct": "Was wurde hier gespritzt?",
-     "near": "Was wurde hier gemacht?",
-     "wrong": "Wer hat hier geworfen?",
-     "wrong2": "Wer hat hier rausgeworfen?"
+     "near": "Sämling",
+     "wrong": "Mulch",
+     "wrong2": "scheint die Sonne hin"
     }
    },
    "themes": [
@@ -896,15 +896,15 @@
    "mc": {
     "de_es": {
      "correct": "dañino",
-     "near": "dañado",
-     "wrong": "danés",
-     "wrong2": "daneses"
+     "near": "plantar",
+     "wrong": "trasplantar",
+     "wrong2": "acolchar"
     },
     "es_de": {
      "correct": "schädlich",
-     "near": "beschädigt",
-     "wrong": "dänisch",
-     "wrong2": "Dänen"
+     "near": "pflanzen",
+     "wrong": "umpflanzen",
+     "wrong2": "mulchen"
     }
    },
    "themes": [
@@ -937,15 +937,15 @@
    "mc": {
     "de_es": {
      "correct": "beneficioso",
-     "near": "beneficiado",
-     "wrong": "bondadoso",
-     "wrong2": "bondadosa"
+     "near": "plantar",
+     "wrong": "trasplantar",
+     "wrong2": "acolchar"
     },
     "es_de": {
      "correct": "nützlich",
-     "near": "begünstigt",
-     "wrong": "gütig",
-     "wrong2": "gütig (sie)"
+     "near": "pflanzen",
+     "wrong": "umpflanzen",
+     "wrong2": "mulchen"
     }
    },
    "themes": [
@@ -978,15 +978,15 @@
    "mc": {
     "de_es": {
      "correct": "raquítico",
-     "near": "rústico",
-     "wrong": "ruidoso",
-     "wrong2": "ruidosa"
+     "near": "plantar",
+     "wrong": "trasplantar",
+     "wrong2": "acolchar"
     },
     "es_de": {
      "correct": "kümmerlich",
-     "near": "rustikal",
-     "wrong": "laut",
-     "wrong2": "laut (sie)"
+     "near": "pflanzen",
+     "wrong": "umpflanzen",
+     "wrong2": "mulchen"
     }
    },
    "themes": [
@@ -1024,15 +1024,15 @@
    "mc": {
     "de_es": {
      "correct": "elotes",
-     "near": "lotes",
-     "wrong": "olotes",
-     "wrong2": "olote"
+     "near": "plántulas",
+     "wrong": "mantillo",
+     "wrong2": "da el sol"
     },
     "es_de": {
      "correct": "Maiskolben",
-     "near": "Grundstück",
-     "wrong": "entkörnter Kolben",
-     "wrong2": "entkörnte Kolben"
+     "near": "umpflanzen",
+     "wrong": "Schädlinge",
+     "wrong2": "kümmerlich"
     }
    },
    "themes": [
@@ -1065,15 +1065,15 @@
    "mc": {
     "de_es": {
      "correct": "arvejas",
-     "near": "ovejas",
-     "wrong": "orejas",
-     "wrong2": "oreja"
+     "near": "plántulas",
+     "wrong": "mantillo",
+     "wrong2": "da el sol"
     },
     "es_de": {
      "correct": "Erbsen",
-     "near": "Schafe",
-     "wrong": "Ohren",
-     "wrong2": "Ohr"
+     "near": "Sämling",
+     "wrong": "Mulch",
+     "wrong2": "Sieb"
     }
    },
    "themes": [
@@ -1106,15 +1106,15 @@
    "mc": {
     "de_es": {
      "correct": "balde",
-     "near": "balcón",
-     "wrong": "valle",
-     "wrong2": "valles"
+     "near": "plántulas",
+     "wrong": "mantillo",
+     "wrong2": "da el sol"
     },
     "es_de": {
      "correct": "Eimer",
-     "near": "Balkon",
-     "wrong": "Tal",
-     "wrong2": "Täler"
+     "near": "Sämling",
+     "wrong": "Mulch",
+     "wrong2": "Sieb"
     }
    },
    "themes": [
@@ -1152,15 +1152,15 @@
    "mc": {
     "de_es": {
      "correct": "cumbo",
-     "near": "cumbia",
-     "wrong": "rumbo",
-     "wrong2": "rumbos"
+     "near": "plántulas",
+     "wrong": "mantillo",
+     "wrong2": "da el sol"
     },
     "es_de": {
      "correct": "Eimer",
-     "near": "Cumbia (Tanz)",
-     "wrong": "Richtung",
-     "wrong2": "Richtungen"
+     "near": "Sämling",
+     "wrong": "Mulch",
+     "wrong2": "Sieb"
     }
    },
    "themes": [

@@ -31,15 +31,15 @@
    "mc": {
     "de_es": {
      "correct": "me cayó bien",
-     "near": "me cayó mal",
-     "wrong": "me quedó bien",
-     "wrong2": "me quedó mal"
+     "near": "me dio risa",
+     "wrong": "al rato",
+     "wrong2": "iba a"
     },
     "es_de": {
      "correct": "war mir sympathisch",
-     "near": "war mir unsympathisch",
-     "wrong": "stand mir gut",
-     "wrong2": "stand mir schlecht"
+     "near": "Was du nicht sagst!",
+     "wrong": "gab mir die Schuld",
+     "wrong2": "ich war kurz davor"
     }
    },
    "themes": [
@@ -72,15 +72,15 @@
    "mc": {
     "de_es": {
      "correct": "me dio risa",
-     "near": "me dio prisa",
-     "wrong": "me dio rabia",
-     "wrong2": "me dio rabias"
+     "near": "me cayó bien",
+     "wrong": "al rato",
+     "wrong2": "iba a"
     },
     "es_de": {
      "correct": "ich musste lachen",
-     "near": "ich hatte es eilig",
-     "wrong": "ich wurde wütend",
-     "wrong2": "ich wurde rasend"
+     "near": "ich wollte gerade",
+     "wrong": "ich habe Lust auf",
+     "wrong2": "eine Runde drehen"
     }
    },
    "themes": [
@@ -113,15 +113,15 @@
    "mc": {
     "de_es": {
      "correct": "al rato",
-     "near": "a ratos",
-     "wrong": "al revés",
-     "wrong2": "a la vez"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "iba a"
     },
     "es_de": {
      "correct": "nachher",
-     "near": "ab und zu",
-     "wrong": "umgekehrt",
-     "wrong2": "gleichzeitig"
+     "near": "endlich",
+     "wrong": "wieder",
+     "wrong2": "es fehlt"
     }
    },
    "themes": [
@@ -155,15 +155,15 @@
    "mc": {
     "de_es": {
      "correct": "iba a",
-     "near": "voy a",
-     "wrong": "iba de",
-     "wrong2": "voy de"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "ich wollte gerade",
-     "near": "ich werde gleich",
-     "wrong": "ich ging als",
-     "wrong2": "ich gehe als"
+     "near": "ich musste lachen",
+     "wrong": "ich habe Lust auf",
+     "wrong2": "eine Runde drehen"
     }
    },
    "themes": [
@@ -197,15 +197,15 @@
    "mc": {
     "de_es": {
      "correct": "¡No me digas!",
-     "near": "¡No me dices!",
-     "wrong": "¡No me dejes!",
-     "wrong2": "¡No me dejas!"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "Was du nicht sagst!",
-     "near": "Du sagst es mir nicht!",
-     "wrong": "Verlass mich nicht!",
-     "wrong2": "Du verlässt mich nicht!"
+     "near": "war mir sympathisch",
+     "wrong": "gab mir die Schuld",
+     "wrong2": "ich war kurz davor"
     }
    },
    "themes": [
@@ -239,15 +239,15 @@
    "mc": {
     "de_es": {
      "correct": "se hizo el loco",
-     "near": "se hizo loco",
-     "wrong": "se hizo el fuerte",
-     "wrong2": "se hizo fuerte"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "tat so, als merke er nichts",
-     "near": "wurde verrückt",
-     "wrong": "spielte den Starken",
-     "wrong2": "wurde stark"
+     "near": "das hat nichts damit zu tun",
+     "wrong": "ich habe die Nase voll von",
+     "wrong2": "er bringt mich auf die Palme"
     }
    },
    "themes": [
@@ -281,15 +281,15 @@
    "mc": {
     "de_es": {
      "correct": "volvió a",
-     "near": "volvió de",
-     "wrong": "dejó de",
-     "wrong2": "dejó a"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "wieder",
-     "near": "kam zurück von",
-     "wrong": "hörte auf",
-     "wrong2": "verließ"
+     "near": "sobald",
+     "wrong": "nachher",
+     "wrong2": "endlich"
     }
    }
   },
@@ -320,15 +320,15 @@
    "mc": {
     "de_es": {
      "correct": "me echó la culpa",
-     "near": "me echó la cuenta",
-     "wrong": "me dio la mano",
-     "wrong2": "me dio las manos"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "gab mir die Schuld",
-     "near": "schob mir die Rechnung zu",
-     "wrong": "gab mir die Hand",
-     "wrong2": "gab mir die Hände"
+     "near": "ich war kurz davor",
+     "wrong": "war mir sympathisch",
+     "wrong2": "ich musste lachen"
     }
    },
    "themes": [
@@ -361,15 +361,15 @@
    "mc": {
     "de_es": {
      "correct": "ando con prisa",
-     "near": "ando con pisto",
-     "wrong": "ando de viaje",
-     "wrong2": "ando de viajes"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "ich bin in Eile",
-     "near": "ich habe Geld dabei",
-     "wrong": "ich bin auf Reisen",
-     "wrong2": "ich mache Reisen"
+     "near": "Wie wär's, wenn",
+     "wrong": "vor zwei Jahren",
+     "wrong2": "das ist mir egal"
     }
    },
    "themes": [
@@ -403,15 +403,15 @@
    "mc": {
     "de_es": {
      "correct": "seguimos en las mismas",
-     "near": "seguimos en los mismos",
-     "wrong": "seguimos a la orden",
-     "wrong2": "seguimos a las órdenes"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "wir sind keinen Schritt weiter",
-     "near": "wir sind bei denselben Leuten",
-     "wrong": "wir stehen zu Diensten",
-     "wrong2": "wir stehen zu Befehl"
+     "near": "er bringt mich auf die Palme",
+     "wrong": "Das hat gerade noch gefehlt!",
+     "wrong2": "tat so, als merke er nichts"
     }
    }
   },
@@ -442,15 +442,15 @@
    "mc": {
     "de_es": {
      "correct": "¡Qué pena!",
-     "near": "¡Qué penas!",
-     "wrong": "¡Qué pera!",
-     "wrong2": "¡Qué peras!"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "Wie schade!",
-     "near": "Was für Sorgen!",
-     "wrong": "Was für eine Birne!",
-     "wrong2": "Was für Birnen!"
+     "near": "vielleicht",
+     "wrong": "ich vermisse",
+     "wrong2": "plötzlich"
     }
    },
    "themes": [
@@ -484,15 +484,15 @@
    "mc": {
     "de_es": {
      "correct": "de repente",
-     "near": "de pariente",
-     "wrong": "poco a poco",
-     "wrong2": "poco y poco"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "plötzlich",
-     "near": "letztlich",
-     "wrong": "allmählich",
-     "wrong2": "nach und nach"
+     "near": "ich nehme",
+     "wrong": "vielleicht",
+     "wrong2": "es fehlt"
     }
    },
    "themes": [
@@ -525,15 +525,15 @@
    "mc": {
     "de_es": {
      "correct": "no me hace caso",
-     "near": "no me hace casa",
-     "wrong": "no me hace falta",
-     "wrong2": "no me hace faltas"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "er hört nicht auf mich",
-     "near": "er baut mir kein Haus",
-     "wrong": "ich brauche ihn nicht",
-     "wrong2": "mir fehlt nichts"
+     "near": "wir haben uns geeinigt",
+     "wrong": "wir verstehen uns gut",
+     "wrong2": "das kostet ein Vermögen"
     }
    },
    "themes": [
@@ -566,15 +566,15 @@
    "mc": {
     "de_es": {
      "correct": "tengo ganas de",
-     "near": "tengo gana a",
-     "wrong": "tengo miedo de",
-     "wrong2": "tengo miedos a"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "ich habe Lust auf",
-     "near": "ich gewinne bei",
-     "wrong": "ich habe Angst vor",
-     "wrong2": "ich fürchte mich vor"
+     "near": "ich musste lachen",
+     "wrong": "ich wollte gerade",
+     "wrong2": "eine Runde drehen"
     }
    }
   },
@@ -605,15 +605,15 @@
    "mc": {
     "de_es": {
      "correct": "me da igual",
-     "near": "me da iguana",
-     "wrong": "me da lo mismo de",
-     "wrong2": "me da por igual"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "das ist mir egal",
-     "near": "das gibt mir einen Leguan",
-     "wrong": "ist mir dasselbe von",
-     "wrong2": "ich neige gleich dazu"
+     "near": "ich musste lachen",
+     "wrong": "ich wollte gerade",
+     "wrong2": "ich bin in Eile"
     }
    }
   },
@@ -644,15 +644,15 @@
    "mc": {
     "de_es": {
      "correct": "nos pusimos de acuerdo",
-     "near": "nos pusimos de acordar",
-     "wrong": "nos pusimos de pie",
-     "wrong2": "nos pusimos a pie"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "wir haben uns geeinigt",
-     "near": "wir haben uns erinnert",
-     "wrong": "wir standen auf",
-     "wrong2": "wir gingen zu Fuß"
+     "near": "er hört nicht auf mich",
+     "wrong": "wir verstehen uns gut",
+     "wrong2": "das kostet ein Vermögen"
     }
    },
    "themes": [
@@ -686,15 +686,15 @@
    "mc": {
     "de_es": {
      "correct": "estaba a punto de",
-     "near": "estaba a puntos de",
-     "wrong": "estaba al punto",
-     "wrong2": "estaba en punto"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "ich war kurz davor",
-     "near": "ich hatte Punkte von",
-     "wrong": "ich war auf den Punkt",
-     "wrong2": "ich war pünktlich"
+     "near": "gab mir die Schuld",
+     "wrong": "war mir sympathisch",
+     "wrong2": "ich musste lachen"
     }
    },
    "themes": [
@@ -728,15 +728,15 @@
    "mc": {
     "de_es": {
      "correct": "no tiene nada que ver",
-     "near": "no tiene nada que ser",
-     "wrong": "no tiene nada que hacer",
-     "wrong2": "no tiene nada que dar"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "das hat nichts damit zu tun",
-     "near": "das muss nichts sein",
-     "wrong": "er hat nichts zu tun",
-     "wrong2": "er hat nichts zu geben"
+     "near": "tat so, als merke er nichts",
+     "wrong": "ich habe die Nase voll von",
+     "wrong2": "er bringt mich auf die Palme"
     }
    }
   },
@@ -767,15 +767,15 @@
    "mc": {
     "de_es": {
      "correct": "nos llevamos bien",
-     "near": "nos llevamos bienes",
-     "wrong": "nos dejamos bien",
-     "wrong2": "nos dejamos bienes"
+     "near": "nos levamos bien",
+     "wrong": "nos yevamos bien",
+     "wrong2": "me cayó bien"
     },
     "es_de": {
      "correct": "wir verstehen uns gut",
-     "near": "wir nehmen Güter mit",
-     "wrong": "wir lassen uns gut",
-     "wrong2": "wir hinterlassen Güter"
+     "near": "ich bin einverstanden",
+     "wrong": "Kommt nicht in Frage!",
+     "wrong2": "er hört nicht auf mich"
     }
    },
    "themes": [
@@ -809,15 +809,15 @@
    "mc": {
     "de_es": {
      "correct": "a lo mejor",
-     "near": "a la mejor",
-     "wrong": "a lo menor",
-     "wrong2": "a lo menos"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "vielleicht",
-     "near": "zum Besten",
-     "wrong": "zum Geringsten",
-     "wrong2": "zumindest"
+     "near": "Wie schade!",
+     "wrong": "plötzlich",
+     "wrong2": "ich nehme"
     }
    },
    "themes": [
@@ -851,15 +851,15 @@
    "mc": {
     "de_es": {
      "correct": "por si acaso",
-     "near": "por si a caso",
-     "wrong": "por casualidad",
-     "wrong2": "por casualidades"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "für alle Fälle",
-     "near": "falls zu Hause",
-     "wrong": "zufällig",
-     "wrong2": "durch Zufälle"
+     "near": "ich bin in Eile",
+     "wrong": "es lohnt sich",
+     "wrong2": "Wie wär's, wenn"
     }
    },
    "themes": [
@@ -894,15 +894,15 @@
    "mc": {
     "de_es": {
      "correct": "vale la pena",
-     "near": "vale la pana",
-     "wrong": "da la pena",
-     "wrong2": "da las penas"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "es lohnt sich",
-     "near": "es gilt der Kord",
-     "wrong": "es ist peinlich",
-     "wrong2": "es tut leid"
+     "near": "du hast recht",
+     "wrong": "für alle Fälle",
+     "wrong2": "ich vermisse"
     }
    }
   },
@@ -933,15 +933,15 @@
    "mc": {
     "de_es": {
      "correct": "hace falta",
-     "near": "hace falto",
-     "wrong": "hace caso",
-     "wrong2": "hace casos"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "es fehlt",
-     "near": "es ist fehlerhaft",
-     "wrong": "er hört darauf",
-     "wrong2": "er beachtet Fälle"
+     "near": "nachher",
+     "wrong": "plötzlich",
+     "wrong2": "ich nehme"
     }
    }
   },
@@ -972,15 +972,15 @@
    "mc": {
     "de_es": {
      "correct": "me quedo con",
-     "near": "me quedo en",
-     "wrong": "me paso con",
-     "wrong2": "me paso en"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "ich nehme",
-     "near": "ich bleibe in",
-     "wrong": "ich übertreibe mit",
-     "wrong2": "ich verbringe in"
+     "near": "plötzlich",
+     "wrong": "vielleicht",
+     "wrong2": "es fehlt"
     }
    }
   },
@@ -1011,15 +1011,15 @@
    "mc": {
     "de_es": {
      "correct": "estoy harta de",
-     "near": "estoy harto a",
-     "wrong": "estoy hecha de",
-     "wrong2": "estoy hecho a"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "ich habe die Nase voll von",
-     "near": "ich bin satt an",
-     "wrong": "ich bin gemacht aus",
-     "wrong2": "ich bin gewöhnt an"
+     "near": "du nimmst mich auf den Arm",
+     "wrong": "tat so, als merke er nichts",
+     "wrong2": "das hat nichts damit zu tun"
     }
    },
    "themes": [
@@ -1054,15 +1054,15 @@
    "mc": {
     "de_es": {
      "correct": "echo de menos",
-     "near": "echo a menos",
-     "wrong": "echo de más",
-     "wrong2": "echo a más"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "ich vermisse",
-     "near": "ich werfe weniger",
-     "wrong": "ich habe zu viel hineingetan",
-     "wrong2": "ich werfe mehr"
+     "near": "Wie schade!",
+     "wrong": "es lohnt sich",
+     "wrong2": "du hast recht"
     }
    },
    "themes": [
@@ -1095,15 +1095,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Qué tal si",
-     "near": "¿Qué tan si",
-     "wrong": "¿Qué tal sí",
-     "wrong2": "¿Qué pasa si"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "Wie wär's, wenn",
-     "near": "Wie sehr, wenn",
-     "wrong": "Wie geht's, ja",
-     "wrong2": "Was passiert, wenn"
+     "near": "ich bin in Eile",
+     "wrong": "vor zwei Jahren",
+     "wrong2": "das ist mir egal"
     }
    },
    "themes": [
@@ -1137,15 +1137,15 @@
    "mc": {
     "de_es": {
      "correct": "dar una vuelta",
-     "near": "dar un vuelto",
-     "wrong": "dar la vuelta a",
-     "wrong2": "dar vueltas"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "eine Runde drehen",
-     "near": "Wechselgeld geben",
-     "wrong": "umdrehen",
-     "wrong2": "im Kreis drehen"
+     "near": "ich musste lachen",
+     "wrong": "ich wollte gerade",
+     "wrong2": "ich habe Lust auf"
     }
    },
    "themes": [
@@ -1179,15 +1179,15 @@
    "mc": {
     "de_es": {
      "correct": "vamos al grano",
-     "near": "vamos al grande",
-     "wrong": "vamos al rano",
-     "wrong2": "vamos a la grana"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "kommen wir zur Sache",
-     "near": "gehen wir zum Großen",
-     "wrong": "gehen wir zum Frosch",
-     "wrong2": "gehen wir zum Scharlach"
+     "near": "es regnet in Strömen",
+     "wrong": "war mir sympathisch",
+     "wrong2": "Was du nicht sagst!"
     }
    }
   },
@@ -1218,15 +1218,15 @@
    "mc": {
     "de_es": {
      "correct": "cuesta un ojo de la cara",
-     "near": "cuesta un ojo de la cama",
-     "wrong": "cuesta un pelo de la cara",
-     "wrong2": "cuesta un pelo de la cama"
+     "near": "me estás tomando el pelo",
+     "wrong": "está lloviendo a cántaros",
+     "wrong2": "seguimos en las mismas"
     },
     "es_de": {
      "correct": "das kostet ein Vermögen",
-     "near": "kostet ein Auge vom Bett",
-     "wrong": "kostet ein Haar vom Gesicht",
-     "wrong2": "kostet ein Haar vom Bett"
+     "near": "So ein Glück aber auch!",
+     "wrong": "er hört nicht auf mich",
+     "wrong2": "wir haben uns geeinigt"
     }
    },
    "themes": [
@@ -1260,15 +1260,15 @@
    "mc": {
     "de_es": {
      "correct": "me saca de quicio",
-     "near": "me saca de quiso",
-     "wrong": "me saca de casa",
-     "wrong2": "me saca de cosas"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "er bringt mich auf die Palme",
-     "near": "er holt mich aus dem Wollen",
-     "wrong": "er holt mich aus dem Haus",
-     "wrong2": "er holt mich aus Sachen"
+     "near": "Das hat gerade noch gefehlt!",
+     "wrong": "tat so, als merke er nichts",
+     "wrong2": "das hat nichts damit zu tun"
     }
    },
    "themes": [
@@ -1302,15 +1302,15 @@
    "mc": {
     "de_es": {
      "correct": "metí la pata",
-     "near": "metí la pala",
-     "wrong": "metí la mano",
-     "wrong2": "metí las manos"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "ich bin ins Fettnäpfchen getreten",
-     "near": "ich habe die Schaufel reingesteckt",
-     "wrong": "ich habe mich eingemischt",
-     "wrong2": "ich habe die Hände reingesteckt"
+     "near": "wir sind keinen Schritt weiter",
+     "wrong": "er bringt mich auf die Palme",
+     "wrong2": "Das hat gerade noch gefehlt!"
     }
    },
    "themes": [
@@ -1344,15 +1344,15 @@
    "mc": {
     "de_es": {
      "correct": "me estás tomando el pelo",
-     "near": "me estás tomando el pecho",
-     "wrong": "me estás tirando el pelo",
-     "wrong2": "me estás tirando el pecho"
+     "near": "cuesta un ojo de la cara",
+     "wrong": "está lloviendo a cántaros",
+     "wrong2": "seguimos en las mismas"
     },
     "es_de": {
      "correct": "du nimmst mich auf den Arm",
-     "near": "du nimmst mir die Brust",
-     "wrong": "du ziehst mich an den Haaren",
-     "wrong2": "du wirfst mir die Brust"
+     "near": "ich habe die Nase voll von",
+     "wrong": "tat so, als merke er nichts",
+     "wrong2": "das hat nichts damit zu tun"
     }
    },
    "themes": [
@@ -1386,15 +1386,15 @@
    "mc": {
     "de_es": {
      "correct": "está lloviendo a cántaros",
-     "near": "está lloviendo a cantores",
-     "wrong": "está lloviendo a ratos",
-     "wrong2": "está lloviendo a gatos"
+     "near": "está loviendo a cántaros",
+     "wrong": "está yoviendo a cántaros",
+     "wrong2": "me cayó bien"
     },
     "es_de": {
      "correct": "es regnet in Strömen",
-     "near": "es regnet Sänger",
-     "wrong": "es regnet ab und zu",
-     "wrong2": "es regnet Katzen"
+     "near": "kommen wir zur Sache",
+     "wrong": "war mir sympathisch",
+     "wrong2": "Was du nicht sagst!"
     }
    },
    "themes": [
@@ -1427,15 +1427,15 @@
    "mc": {
     "de_es": {
      "correct": "estoy de acuerdo",
-     "near": "estoy de acordado",
-     "wrong": "estoy de turno",
-     "wrong2": "estoy de turnos"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "ich bin einverstanden",
-     "near": "ich bin erinnert",
-     "wrong": "ich habe Dienst",
-     "wrong2": "ich habe Schichten"
+     "near": "wir verstehen uns gut",
+     "wrong": "Kommt nicht in Frage!",
+     "wrong2": "er hört nicht auf mich"
     }
    },
    "themes": [
@@ -1469,15 +1469,15 @@
    "mc": {
     "de_es": {
      "correct": "¡Ni hablar!",
-     "near": "¡Ni hablado!",
-     "wrong": "¡Ni modo!",
-     "wrong2": "¡Ni modos!"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "Kommt nicht in Frage!",
-     "near": "Nicht gesprochen!",
-     "wrong": "Da kann man nichts machen!",
-     "wrong2": "Keine Arten!"
+     "near": "wir verstehen uns gut",
+     "wrong": "ich bin einverstanden",
+     "wrong2": "er hört nicht auf mich"
     }
    }
   },
@@ -1507,15 +1507,15 @@
    "mc": {
     "de_es": {
      "correct": "en cuanto",
-     "near": "en cuento",
-     "wrong": "en tanto",
-     "wrong2": "en tantos"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "sobald",
-     "near": "im Märchen",
-     "wrong": "während",
-     "wrong2": "in so vielen"
+     "near": "wieder",
+     "wrong": "nachher",
+     "wrong2": "endlich"
     }
    },
    "themes": [
@@ -1550,15 +1550,15 @@
    "mc": {
     "de_es": {
      "correct": "tienes razón",
-     "near": "tienes ración",
-     "wrong": "tienes ganas",
-     "wrong2": "tienes gana"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "du hast recht",
-     "near": "du hast eine Portion",
-     "wrong": "du hast Lust",
-     "wrong2": "du gewinnst"
+     "near": "es lohnt sich",
+     "wrong": "für alle Fälle",
+     "wrong2": "ich vermisse"
     }
    }
   },
@@ -1589,15 +1589,15 @@
    "mc": {
     "de_es": {
      "correct": "hace dos años",
-     "near": "hacen dos años",
-     "wrong": "desde dos años",
-     "wrong2": "desde hace dos años"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "vor zwei Jahren",
-     "near": "machen zwei Jahre",
-     "wrong": "ab zwei Jahren",
-     "wrong2": "seit zwei Jahren"
+     "near": "ich bin in Eile",
+     "wrong": "Wie wär's, wenn",
+     "wrong2": "das ist mir egal"
     }
    },
    "themes": [
@@ -1630,15 +1630,15 @@
    "mc": {
     "de_es": {
      "correct": "llevo tres años",
-     "near": "traigo tres años",
-     "wrong": "tengo tres años",
-     "wrong2": "tengo tres anillos"
+     "near": "levo tres años",
+     "wrong": "yevo tres años",
+     "wrong2": "me cayó bien"
     },
     "es_de": {
      "correct": "ich bin seit drei Jahren",
-     "near": "ich bringe drei Jahre",
-     "wrong": "ich bin drei Jahre alt",
-     "wrong2": "ich habe drei Ringe"
+     "near": "das kostet ein Vermögen",
+     "wrong": "So ein Glück aber auch!",
+     "wrong2": "er hört nicht auf mich"
     }
    },
    "themes": [
@@ -1672,15 +1672,15 @@
    "mc": {
     "de_es": {
      "correct": "por fin",
-     "near": "por fino",
-     "wrong": "para siempre",
-     "wrong2": "por siempre"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "endlich",
-     "near": "unendlich",
-     "wrong": "für immer",
-     "wrong2": "auf ewig"
+     "near": "nachher",
+     "wrong": "wieder",
+     "wrong2": "es fehlt"
     }
    },
    "themes": [
@@ -1714,15 +1714,15 @@
    "mc": {
     "de_es": {
      "correct": "¡Qué suerte la mía!",
-     "near": "¡Qué suerte la tuya!",
-     "wrong": "¡Qué suelte la mía!",
-     "wrong2": "¡Qué sorpresa la mía!"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "So ein Glück aber auch!",
-     "near": "Hast du ein Glück!",
-     "wrong": "Lass meine los!",
-     "wrong2": "Was für eine Überraschung für mich!"
+     "near": "das kostet ein Vermögen",
+     "wrong": "er hört nicht auf mich",
+     "wrong2": "wir haben uns geeinigt"
     }
    },
    "themes": [
@@ -1757,15 +1757,15 @@
    "mc": {
     "de_es": {
      "correct": "¡Lo que faltaba!",
-     "near": "¡Lo que falta!",
-     "wrong": "¡Lo que fallaba!",
-     "wrong2": "¡Lo que faltará!"
+     "near": "me cayó bien",
+     "wrong": "me dio risa",
+     "wrong2": "al rato"
     },
     "es_de": {
      "correct": "Das hat gerade noch gefehlt!",
-     "near": "Was noch fehlt!",
-     "wrong": "Was versagt hat!",
-     "wrong2": "Was fehlen wird!"
+     "near": "er bringt mich auf die Palme",
+     "wrong": "tat so, als merke er nichts",
+     "wrong2": "das hat nichts damit zu tun"
     }
    },
    "themes": [

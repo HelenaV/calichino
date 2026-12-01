@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "ni el uno ni el otro",
-     "near": "o el uno o el otro",
-     "wrong": "tanto el uno como el otro",
-     "wrong2": "ni uno más"
+     "near": "tanto él como ella",
+     "wrong": "a menos que",
+     "wrong2": "mientras sean felices"
     },
     "es_de": {
      "correct": "weder der eine noch der andere",
-     "near": "entweder der eine oder der andere",
-     "wrong": "sowohl der eine als auch der andere",
-     "wrong2": "keiner mehr"
+     "near": "sowohl er als auch sie",
+     "wrong": "es sei denn",
+     "wrong2": "solange sie glücklich sind"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "tanto él como ella",
-     "near": "tan él como ella",
-     "wrong": "ni él ni ella",
-     "wrong2": "o él o ella"
+     "near": "tanto él como ela",
+     "wrong": "tanto él como eya",
+     "wrong2": "ni el uno ni el otro"
     },
     "es_de": {
      "correct": "sowohl er als auch sie",
-     "near": "(falsch) so er wie sie",
-     "wrong": "weder er noch sie",
-     "wrong2": "entweder er oder sie"
+     "near": "weder der eine noch der andere",
+     "wrong": "es sei denn",
+     "wrong2": "solange sie glücklich sind"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "a menos que",
-     "near": "a más que",
-     "wrong": "al menos",
-     "wrong2": "por lo menos"
+     "near": "ni el uno ni el otro",
+     "wrong": "tanto él como ella",
+     "wrong2": "mientras sean felices"
     },
     "es_de": {
      "correct": "es sei denn",
-     "near": "(falsch)",
-     "wrong": "wenigstens",
-     "wrong2": "mindestens"
+     "near": "sowohl er als auch sie",
+     "wrong": "da (ja)",
+     "wrong2": "sobald / kaum"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "mientras sean felices",
-     "near": "mientras son felices",
-     "wrong": "mientras sea feliz",
-     "wrong2": "siempre que fueran felices"
+     "near": "ni el uno ni el otro",
+     "wrong": "tanto él como ella",
+     "wrong2": "a menos que"
     },
     "es_de": {
      "correct": "solange sie glücklich sind",
-     "near": "während sie glücklich sind",
-     "wrong": "solange er glücklich ist",
-     "wrong2": "sofern sie glücklich wären"
+     "near": "weder der eine noch der andere",
+     "wrong": "sowohl er als auch sie",
+     "wrong2": "es sei denn"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "ya que",
-     "near": "ya no",
-     "wrong": "aunque",
-     "wrong2": "aun así"
+     "near": "ni el uno ni el otro",
+     "wrong": "tanto él como ella",
+     "wrong2": "a menos que"
     },
     "es_de": {
      "correct": "da (ja)",
-     "near": "nicht mehr",
-     "wrong": "obwohl",
-     "wrong2": "trotzdem"
+     "near": "es sei denn",
+     "wrong": "sobald / kaum",
+     "wrong2": "abgesehen davon"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "apenas",
-     "near": "a penas",
-     "wrong": "a pena",
-     "wrong2": "las penas"
+     "near": "ni el uno ni el otro",
+     "wrong": "tanto él como ella",
+     "wrong2": "a menos que"
     },
     "es_de": {
      "correct": "sobald / kaum",
-     "near": "(falsch geschrieben)",
-     "wrong": "zur Strafe",
-     "wrong2": "die Leiden"
+     "near": "sowohl er als auch sie",
+     "wrong": "es sei denn",
+     "wrong2": "solange sie glücklich sind"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "aparte de eso",
-     "near": "a pesar de eso",
-     "wrong": "a partir de eso",
-     "wrong2": "a partir de esos"
+     "near": "ni el uno ni el otro",
+     "wrong": "tanto él como ella",
+     "wrong2": "a menos que"
     },
     "es_de": {
      "correct": "abgesehen davon",
-     "near": "trotzdem",
-     "wrong": "ab da",
-     "wrong2": "ab diesen"
+     "near": "sowohl er als auch sie",
+     "wrong": "es sei denn",
+     "wrong2": "solange sie glücklich sind"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "en vez de",
-     "near": "a la vez",
-     "wrong": "en vez",
-     "wrong2": "tal vez"
+     "near": "ni el uno ni el otro",
+     "wrong": "tanto él como ella",
+     "wrong2": "a menos que"
     },
     "es_de": {
      "correct": "statt",
-     "near": "gleichzeitig",
-     "wrong": "(unvollständig)",
-     "wrong2": "vielleicht"
+     "near": "es sei denn",
+     "wrong": "da (ja)",
+     "wrong2": "sobald / kaum"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "aunque llueva",
-     "near": "aunque llueve",
-     "wrong": "aun así llueve",
-     "wrong2": "ya que llueve"
+     "near": "aunque lueva",
+     "wrong": "aunque yueva",
+     "wrong2": "ni el uno ni el otro"
     },
     "es_de": {
      "correct": "auch wenn es regnen sollte",
-     "near": "obwohl es regnet",
-     "wrong": "trotzdem regnet es",
-     "wrong2": "da es regnet"
+     "near": "weder der eine noch der andere",
+     "wrong": "sowohl er als auch sie",
+     "wrong2": "es sei denn"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "sin embargo",
-     "near": "sin embarazo",
-     "wrong": "sin cargo",
-     "wrong2": "sin cargos"
+     "near": "ni el uno ni el otro",
+     "wrong": "tanto él como ella",
+     "wrong2": "a menos que"
     },
     "es_de": {
      "correct": "jedoch",
-     "near": "ohne Schwangerschaft",
-     "wrong": "kostenlos",
-     "wrong2": "ohne Anklagen"
+     "near": "es sei denn",
+     "wrong": "da (ja)",
+     "wrong2": "sobald / kaum"
     }
    },
    "themes": [
@@ -440,15 +440,15 @@
    "mc": {
     "de_es": {
      "correct": "o sea",
-     "near": "o sí",
-     "wrong": "ojalá",
-     "wrong2": "ojo"
+     "near": "ya que",
+     "wrong": "apenas",
+     "wrong2": "sino"
     },
     "es_de": {
      "correct": "also, das heißt",
-     "near": "oder ja",
-     "wrong": "hoffentlich",
-     "wrong2": "Achtung"
+     "near": "sowohl er als auch sie",
+     "wrong": "es sei denn",
+     "wrong2": "solange sie glücklich sind"
     }
    },
    "themes": [
@@ -481,15 +481,15 @@
    "mc": {
     "de_es": {
      "correct": "así que",
-     "near": "así como",
-     "wrong": "a lo que",
-     "wrong2": "a los que"
+     "near": "ni el uno ni el otro",
+     "wrong": "tanto él como ella",
+     "wrong2": "a menos que"
     },
     "es_de": {
      "correct": "also, deshalb",
-     "near": "so wie",
-     "wrong": "worauf",
-     "wrong2": "zu denen"
+     "near": "sowohl er als auch sie",
+     "wrong": "es sei denn",
+     "wrong2": "solange sie glücklich sind"
     }
    },
    "themes": [
@@ -522,15 +522,15 @@
    "mc": {
     "de_es": {
      "correct": "por lo menos",
-     "near": "a lo más",
-     "wrong": "por lo visto",
-     "wrong2": "por los vistos"
+     "near": "ni el uno ni el otro",
+     "wrong": "tanto él como ella",
+     "wrong2": "a menos que"
     },
     "es_de": {
      "correct": "mindestens",
-     "near": "höchstens",
-     "wrong": "anscheinend",
-     "wrong2": "(falsch)"
+     "near": "jedenfalls",
+     "wrong": "es sei denn",
+     "wrong2": "anscheinend"
     }
    },
    "themes": [
@@ -563,15 +563,15 @@
    "mc": {
     "de_es": {
      "correct": "ni siquiera",
-     "near": "si quiera",
-     "wrong": "siquiera",
-     "wrong2": "ni quiera"
+     "near": "ni el uno ni el otro",
+     "wrong": "tanto él como ella",
+     "wrong2": "a menos que"
     },
     "es_de": {
      "correct": "nicht einmal",
-     "near": "wenn er wollte",
-     "wrong": "wenigstens",
-     "wrong2": "er soll nicht wollen"
+     "near": "sowohl er als auch sie",
+     "wrong": "es sei denn",
+     "wrong2": "solange sie glücklich sind"
     }
    },
    "themes": [
@@ -604,15 +604,15 @@
    "mc": {
     "de_es": {
      "correct": "se ve que",
-     "near": "se cree que",
-     "wrong": "se dice que",
-     "wrong2": "se dicen que"
+     "near": "ni el uno ni el otro",
+     "wrong": "tanto él como ella",
+     "wrong2": "a menos que"
     },
     "es_de": {
      "correct": "anscheinend",
-     "near": "man glaubt, dass",
-     "wrong": "man sagt, dass",
-     "wrong2": "(falsch, Plural)"
+     "near": "sowohl er als auch sie",
+     "wrong": "es sei denn",
+     "wrong2": "da (ja)"
     }
    },
    "themes": [
@@ -645,15 +645,15 @@
    "mc": {
     "de_es": {
      "correct": "tal como",
-     "near": "tal vez",
-     "wrong": "tan como",
-     "wrong2": "tanto como"
+     "near": "ni el uno ni el otro",
+     "wrong": "tanto él como ella",
+     "wrong2": "a menos que"
     },
     "es_de": {
      "correct": "genau so wie",
-     "near": "vielleicht",
-     "wrong": "(falsch)",
-     "wrong2": "so viel wie"
+     "near": "sowohl er als auch sie",
+     "wrong": "es sei denn",
+     "wrong2": "solange sie glücklich sind"
     }
    },
    "themes": [
@@ -686,15 +686,15 @@
    "mc": {
     "de_es": {
      "correct": "no hay por qué",
-     "near": "no hay porque",
-     "wrong": "¿por qué no hay?",
-     "wrong2": "¿por qué no hubo?"
+     "near": "ni el uno ni el otro",
+     "wrong": "tanto él como ella",
+     "wrong2": "a menos que"
     },
     "es_de": {
      "correct": "es gibt keinen Grund",
-     "near": "(falsch geschrieben)",
-     "wrong": "warum gibt es keins?",
-     "wrong2": "warum gab es keins?"
+     "near": "weder der eine noch der andere",
+     "wrong": "sowohl er als auch sie",
+     "wrong2": "es sei denn"
     }
    },
    "themes": [
@@ -727,15 +727,15 @@
    "mc": {
     "de_es": {
      "correct": "de todos modos",
-     "near": "de todos lados",
-     "wrong": "de un modo",
-     "wrong2": "de unos modos"
+     "near": "ni el uno ni el otro",
+     "wrong": "tanto él como ella",
+     "wrong2": "a menos que"
     },
     "es_de": {
      "correct": "jedenfalls",
-     "near": "von überall",
-     "wrong": "auf eine Art",
-     "wrong2": "(falsch, Plural)"
+     "near": "mindestens",
+     "wrong": "es sei denn",
+     "wrong2": "anscheinend"
     }
    },
    "themes": [
@@ -768,15 +768,15 @@
    "mc": {
     "de_es": {
      "correct": "en cambio",
-     "near": "en cambios",
-     "wrong": "el cambio",
-     "wrong2": "de cambio"
+     "near": "ni el uno ni el otro",
+     "wrong": "tanto él como ella",
+     "wrong2": "a menos que"
     },
     "es_de": {
      "correct": "hingegen",
-     "near": "in Wechseln",
-     "wrong": "das Wechselgeld",
-     "wrong2": "vom Wechsel"
+     "near": "da (ja)",
+     "wrong": "sondern",
+     "wrong2": "deshalb"
     }
    },
    "themes": [
@@ -809,15 +809,15 @@
    "mc": {
     "de_es": {
      "correct": "sino",
-     "near": "si no",
-     "wrong": "sin",
-     "wrong2": "signo"
+     "near": "o sea",
+     "wrong": "ya que",
+     "wrong2": "apenas"
     },
     "es_de": {
      "correct": "sondern",
-     "near": "wenn nicht",
-     "wrong": "ohne",
-     "wrong2": "Zeichen"
+     "near": "es sei denn",
+     "wrong": "da (ja)",
+     "wrong2": "sobald / kaum"
     }
    },
    "themes": [
@@ -850,15 +850,15 @@
    "mc": {
     "de_es": {
      "correct": "para que lo sepa",
-     "near": "para que lo sabe",
-     "wrong": "para lo que sepa",
-     "wrong2": "porque lo sabe"
+     "near": "ni el uno ni el otro",
+     "wrong": "tanto él como ella",
+     "wrong2": "a menos que"
     },
     "es_de": {
      "correct": "damit Sie es wissen",
-     "near": "(falsch, Indikativ)",
-     "wrong": "wofür Sie es wissen",
-     "wrong2": "weil Sie es wissen"
+     "near": "weder der eine noch der andere",
+     "wrong": "sowohl er als auch sie",
+     "wrong2": "es sei denn"
     }
    },
    "themes": [
@@ -891,15 +891,15 @@
    "mc": {
     "de_es": {
      "correct": "hasta que llegue",
-     "near": "hasta que llega",
-     "wrong": "desde que llegue",
-     "wrong2": "desde que llegó"
+     "near": "hasta que legue",
+     "wrong": "hasta que yegue",
+     "wrong2": "ni el uno ni el otro"
     },
     "es_de": {
      "correct": "bis er kommt",
-     "near": "bis er (jedes Mal) kommt",
-     "wrong": "(falsch) seit er komme",
-     "wrong2": "seit er gekommen ist"
+     "near": "sowohl er als auch sie",
+     "wrong": "es sei denn",
+     "wrong2": "solange sie glücklich sind"
     }
    },
    "themes": [
@@ -932,15 +932,15 @@
    "mc": {
     "de_es": {
      "correct": "además",
-     "near": "aparte mal formado",
-     "wrong": "además de ya",
-     "wrong2": "ademases"
+     "near": "ni el uno ni el otro",
+     "wrong": "tanto él como ella",
+     "wrong2": "a menos que"
     },
     "es_de": {
      "correct": "außerdem",
-     "near": "(schlecht gebildet)",
-     "wrong": "schon außerdem",
-     "wrong2": "(falsch, Plural)"
+     "near": "hingegen",
+     "wrong": "da (ja)",
+     "wrong2": "sondern"
     }
    },
    "themes": [
@@ -973,15 +973,15 @@
    "mc": {
     "de_es": {
      "correct": "por eso",
-     "near": "por eso ya",
-     "wrong": "por esos",
-     "wrong2": "por esa mal"
+     "near": "ni el uno ni el otro",
+     "wrong": "tanto él como ella",
+     "wrong2": "a menos que"
     },
     "es_de": {
      "correct": "deshalb",
-     "near": "schon deshalb",
-     "wrong": "deshalb (falscher Plural)",
-     "wrong2": "deshalb (falsches Femininum)"
+     "near": "es sei denn",
+     "wrong": "da (ja)",
+     "wrong2": "sobald / kaum"
     }
    },
    "themes": [
@@ -1014,15 +1014,15 @@
    "mc": {
     "de_es": {
      "correct": "a pesar de",
-     "near": "a pesar de ya",
-     "wrong": "a pesares de",
-     "wrong2": "a pesar del mal"
+     "near": "ni el uno ni el otro",
+     "wrong": "tanto él como ella",
+     "wrong2": "a menos que"
     },
     "es_de": {
      "correct": "trotz",
-     "near": "schon trotz",
-     "wrong": "(falsch, Plural)",
-     "wrong2": "(überladen)"
+     "near": "es sei denn",
+     "wrong": "da (ja)",
+     "wrong2": "sobald / kaum"
     }
    },
    "themes": [
@@ -1055,15 +1055,15 @@
    "mc": {
     "de_es": {
      "correct": "es decir",
-     "near": "o sea mal usado aquí",
-     "wrong": "es decir ya",
-     "wrong2": "son decir"
+     "near": "ni el uno ni el otro",
+     "wrong": "tanto él como ella",
+     "wrong2": "a menos que"
     },
     "es_de": {
      "correct": "das heißt",
-     "near": "(o sea an falscher Stelle)",
-     "wrong": "schon das heißt",
-     "wrong2": "(falsch gebildet)"
+     "near": "mindestens",
+     "wrong": "jedenfalls",
+     "wrong2": "hingegen"
     }
    },
    "themes": [
@@ -1096,15 +1096,15 @@
    "mc": {
     "de_es": {
      "correct": "con tal de que",
-     "near": "con tal que ya",
-     "wrong": "con tal de que + indicativo mal",
-     "wrong2": "con tales de que"
+     "near": "ni el uno ni el otro",
+     "wrong": "tanto él como ella",
+     "wrong2": "a menos que"
     },
     "es_de": {
      "correct": "sofern / wenn nur",
-     "near": "(verkürzt, oft auch gehört)",
-     "wrong": "(falsch, Indikativ-Zwang)",
-     "wrong2": "(falsch, Plural)"
+     "near": "abgesehen davon",
+     "wrong": "also, das heißt",
+     "wrong2": "damit Sie es wissen"
     }
    },
    "themes": [
@@ -1137,15 +1137,15 @@
    "mc": {
     "de_es": {
      "correct": "no solo… sino también",
-     "near": "no solo… pero también",
-     "wrong": "no solo… sino también ya",
-     "wrong2": "no solo… sino tambiéns"
+     "near": "ni el uno ni el otro",
+     "wrong": "tanto él como ella",
+     "wrong2": "a menos que"
     },
     "es_de": {
      "correct": "nicht nur …, sondern auch",
-     "near": "(falsch: pero statt sino)",
-     "wrong": "schon nicht nur …, sondern auch",
-     "wrong2": "(falsch gebildet)"
+     "near": "weder der eine noch der andere",
+     "wrong": "sowohl er als auch sie",
+     "wrong2": "es sei denn"
     }
    },
    "themes": [

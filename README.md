@@ -45,7 +45,7 @@ Ein Paket `data/packs/<id>.json` = `{ pack, deck, title, source, cards: [...] }`
 ```
 - `[[…]]` markiert das Zielwort (im Satz hervorgehoben bzw. als Lücke bei DE→ES).
 - `mc.de_es.correct` muss exakt dem markierten Text im spanischen Ankersatz entsprechen (wird geprüft).
-- `near` = Fast-richtig-Variante (falsche Person/Zeit/Endung, Schreibfehler), `wrong` + `wrong2` = klar falsches Wort + Ähnlich-Variante davon.
+- `near` = die nächste echte Falle (Nachbarwort, konkurrierende Zeitform, typischer Rechtschreibfehler). `wrong` + `wrong2` = weitere echte Fallen aus demselben Feld, nicht grammatische Varianten der richtigen Antwort und keine Platzhalter wie „(falsch)“.
 
 ## Neue Karten hinzufügen (z. B. aus dem Notizbuch)
 1. Neue Datei `tools/src/notizbuch-01.txt` anlegen (Format unten) und in `PACKS` in `tools/build_packs.py` eine Zeile ergänzen, z. B.
@@ -149,6 +149,15 @@ Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` i
 - Konjugation hat einen eigenen Block auf dem Startbildschirm: Lückensatz, die richtige Verbform aus 4 antippen. Erst die fälligen Formen (nach Verb sortiert), sonst eine Runde mit 12 neuen; zählt nicht zum Tageslimit neuer Karten. Konjugation ist nicht mehr in den normalen Runden.
 - Neue Wendung: „le está costando la vida“.
 - Tests: `tools/tests/v16.test.mjs` (Migration, Schritte, Themen-Gruppierung, Satzbausteine, Konjugation); `scan-builder.mjs` prüft alle Satzbaustein-Sätze auf 375×667.
+
+## v1.9.0 – bessere Ablenker, Sitzungskopf, keine Doppelkarten
+
+- Alle Multiple-Choice-Ablenker überarbeitet: drei echte Fallen auf derselben grammatischen Höhe (Genus, Numerus, Wortart), aus demselben Feld. Keine Platzhalter mehr wie „(falsch)“ oder „(falsch, Plural)“.
+- Rechtschreibfallen bei DE→ES, wo das spanische Wort typische Fallgruben hat (ll/l/y, r-Stellung, b/v …), z. B. mantequila, armadiyo, crocodilo. Neue Karten: el armadillo, el cocodrilo.
+- Konjugation: Verb, Zeitform und Person stehen erst nach dem Antworten in der Erklärung. Die Auswahl mischt konkurrierende Zeitformen desselben Verbs und eine erfundene, typische Fehlform (fue / era / ha sido / fuió). Kurze Begründung, warum die Zeit passt.
+- In der Runde steht oben Thema und Modus (Neu / Wiederholen). Eine richtig beantwortete Karte kommt in derselben Runde nicht wieder. Vorziehen gilt nicht für Karten, die heute schon dran waren, und nie für die Stufe Neu. Zurück-Pfeil zeigt beantwortete Karten noch einmal (nur zum Lesen).
+- „regelmäßig“ im Sinne von Gewohnheit heißt jetzt „gewohnheitsmäßig“ (iba, veíamos).
+- Tests: `tools/tests/v19.test.mjs` und `tools/tests/lint_distractors.py`.
 
 ## v1.8.0 – Themen auf rund 30 Karten
 

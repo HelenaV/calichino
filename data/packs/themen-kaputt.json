@@ -33,15 +33,15 @@
    "mc": {
     "de_es": {
      "correct": "se arruinó",
-     "near": "se arrugó",
-     "wrong": "se arrimó",
-     "wrong2": "se arrimaron"
+     "near": "se aruinó",
+     "wrong": "se dañó",
+     "wrong2": "se fregó"
     },
     "es_de": {
      "correct": "ist kaputtgegangen",
-     "near": "ist zerknittert",
-     "wrong": "hat sich angelehnt",
-     "wrong2": "haben sich angelehnt"
+     "near": "funktioniert nicht",
+     "wrong": "hat sich verklemmt",
+     "wrong2": "ist durchgebrannt"
     }
    },
    "themes": [
@@ -74,15 +74,15 @@
    "mc": {
     "de_es": {
      "correct": "se dañó",
-     "near": "se dañaron",
-     "wrong": "se bañó",
-     "wrong2": "se bañaron"
+     "near": "se arruinó",
+     "wrong": "se fregó",
+     "wrong2": "se jodió"
     },
     "es_de": {
      "correct": "ist beschädigt",
-     "near": "sind beschädigt",
-     "wrong": "hat sich gebadet",
-     "wrong2": "haben gebadet"
+     "near": "ist kaputt (m)",
+     "wrong": "ist zerbrochen",
+     "wrong2": "ist noch ganz"
     }
    },
    "themes": [
@@ -119,15 +119,15 @@
    "mc": {
     "de_es": {
      "correct": "se fregó",
-     "near": "se fugó",
-     "wrong": "se frenó",
-     "wrong2": "se frenaron"
+     "near": "se arruinó",
+     "wrong": "se dañó",
+     "wrong2": "se jodió"
     },
     "es_de": {
      "correct": "ist hinüber",
-     "near": "ist abgehauen",
-     "wrong": "hat gebremst",
-     "wrong2": "haben gebremst"
+     "near": "ist noch ganz",
+     "wrong": "ist abgenutzt",
+     "wrong2": "geht nicht an"
     }
    },
    "themes": [
@@ -161,15 +161,15 @@
    "mc": {
     "de_es": {
      "correct": "se jodió",
-     "near": "se jodieron",
-     "wrong": "se joroba",
-     "wrong2": "se jorobó"
+     "near": "se arruinó",
+     "wrong": "se dañó",
+     "wrong2": "se fregó"
     },
     "es_de": {
      "correct": "ist im Arsch (vulgär)",
-     "near": "sind im Arsch (vulgär)",
-     "wrong": "nervt",
-     "wrong2": "ist bucklig geworden"
+     "near": "in Stücke (zerbrochen)",
+     "wrong": "man muss es ersetzen",
+     "wrong2": "ist entzweigegangen"
     }
    },
    "themes": [
@@ -202,15 +202,15 @@
    "mc": {
     "de_es": {
      "correct": "está roto",
-     "near": "está rota",
-     "wrong": "está listo",
-     "wrong2": "está lista"
+     "near": "se arruinó",
+     "wrong": "se dañó",
+     "wrong2": "se fregó"
     },
     "es_de": {
      "correct": "ist kaputt (m)",
-     "near": "ist kaputt (f)",
-     "wrong": "ist fertig (m)",
-     "wrong2": "ist fertig (f)"
+     "near": "ist beschädigt",
+     "wrong": "ist zerbrochen",
+     "wrong2": "ist noch ganz"
     }
    },
    "themes": [
@@ -243,15 +243,15 @@
    "mc": {
     "de_es": {
      "correct": "hecho pedazos",
-     "near": "hecho pedidos",
-     "wrong": "echo pedazos",
-     "wrong2": "echó pedidos"
+     "near": "se arruinó",
+     "wrong": "se dañó",
+     "wrong2": "se fregó"
     },
     "es_de": {
      "correct": "in Stücke (zerbrochen)",
-     "near": "zu Bestellungen gemacht",
-     "wrong": "ich werfe Stücke",
-     "wrong2": "er warf Bestellungen"
+     "near": "ist im Arsch (vulgär)",
+     "wrong": "streikt / geht schlecht",
+     "wrong2": "es ist nichts mehr übrig"
     }
    },
    "themes": [
@@ -284,15 +284,15 @@
    "mc": {
     "de_es": {
      "correct": "se quemó",
-     "near": "se quedó",
-     "wrong": "se quejó",
-     "wrong2": "se quejaron"
+     "near": "se arruinó",
+     "wrong": "se dañó",
+     "wrong2": "se fregó"
     },
     "es_de": {
      "correct": "ist durchgebrannt",
-     "near": "ist geblieben",
-     "wrong": "hat sich beschwert",
-     "wrong2": "haben sich beschwert"
+     "near": "ist kaputtgegangen",
+     "wrong": "funktioniert nicht",
+     "wrong2": "hat sich verklemmt"
     }
    },
    "themes": [
@@ -325,15 +325,15 @@
    "mc": {
     "de_es": {
      "correct": "cayó un rayo",
-     "near": "cayó un rato",
-     "wrong": "cayó una raya",
-     "wrong2": "cayeron unas rayas"
+     "near": "se arruinó",
+     "wrong": "se dañó",
+     "wrong2": "se fregó"
     },
     "es_de": {
      "correct": "ein Blitz hat eingeschlagen",
-     "near": "(falsch) fiel eine Weile",
-     "wrong": "fiel ein Strich",
-     "wrong2": "fielen Striche"
+     "near": "ist nicht mehr zu reparieren",
+     "wrong": "ist ein einziges Desaster",
+     "wrong2": "es ist nichts mehr übrig"
     }
    },
    "themes": [
@@ -366,15 +366,15 @@
    "mc": {
     "de_es": {
      "correct": "está entero",
-     "near": "está enterado",
-     "wrong": "está enterrado",
-     "wrong2": "están enterrados"
+     "near": "se arruinó",
+     "wrong": "se dañó",
+     "wrong2": "se fregó"
     },
     "es_de": {
      "correct": "ist noch ganz",
-     "near": "weiß Bescheid",
-     "wrong": "ist begraben",
-     "wrong2": "sind begraben"
+     "near": "ist abgenutzt",
+     "wrong": "geht nicht an",
+     "wrong2": "ist beschädigt"
     }
    },
    "themes": [
@@ -407,15 +407,15 @@
    "mc": {
     "de_es": {
      "correct": "ya se acabó",
-     "near": "ya se acabaron",
-     "wrong": "ya se acercó",
-     "wrong2": "ya se acostó"
+     "near": "se arruinó",
+     "wrong": "se dañó",
+     "wrong2": "se fregó"
     },
     "es_de": {
      "correct": "ist alle",
-     "near": "sind alle",
-     "wrong": "ist schon näher gekommen",
-     "wrong2": "hat sich schon hingelegt"
+     "near": "ist hinüber",
+     "wrong": "ist noch ganz",
+     "wrong2": "ist abgenutzt"
     }
    },
    "themes": [
@@ -448,15 +448,15 @@
    "mc": {
     "de_es": {
      "correct": "ya no queda",
-     "near": "ya no quedan",
-     "wrong": "ya no quiere",
-     "wrong2": "ya no quieren"
+     "near": "se arruinó",
+     "wrong": "se dañó",
+     "wrong2": "se fregó"
     },
     "es_de": {
      "correct": "es ist nichts mehr übrig",
-     "near": "es sind keine mehr übrig",
-     "wrong": "will nicht mehr",
-     "wrong2": "wollen nicht mehr"
+     "near": "streikt / geht schlecht",
+     "wrong": "ist ein einziges Desaster",
+     "wrong2": "in Stücke (zerbrochen)"
     }
    },
    "themes": [
@@ -489,15 +489,15 @@
    "mc": {
     "de_es": {
      "correct": "está gastado",
-     "near": "está gestado",
-     "wrong": "ha gastado",
-     "wrong2": "han gastado"
+     "near": "se arruinó",
+     "wrong": "se dañó",
+     "wrong2": "se fregó"
     },
     "es_de": {
      "correct": "ist abgenutzt",
-     "near": "ist ausgetragen (Schwangerschaft)",
-     "wrong": "hat ausgegeben",
-     "wrong2": "haben ausgegeben"
+     "near": "ist noch ganz",
+     "wrong": "geht nicht an",
+     "wrong2": "ist beschädigt"
     }
    },
    "themes": [
@@ -530,15 +530,15 @@
    "mc": {
     "de_es": {
      "correct": "no sirve",
-     "near": "no sirven",
-     "wrong": "no sube",
-     "wrong2": "no suben"
+     "near": "se arruinó",
+     "wrong": "se dañó",
+     "wrong2": "se fregó"
     },
     "es_de": {
      "correct": "funktioniert nicht",
-     "near": "funktionieren nicht",
-     "wrong": "geht nicht hoch",
-     "wrong2": "gehen nicht hoch"
+     "near": "ist kaputtgegangen",
+     "wrong": "hat sich verklemmt",
+     "wrong2": "ist durchgebrannt"
     }
    },
    "themes": [
@@ -571,15 +571,15 @@
    "mc": {
     "de_es": {
      "correct": "se trabó",
-     "near": "se tragó",
-     "wrong": "se trabaja",
-     "wrong2": "se trabajan"
+     "near": "se arruinó",
+     "wrong": "se dañó",
+     "wrong2": "se fregó"
     },
     "es_de": {
      "correct": "hat sich verklemmt",
-     "near": "hat verschluckt",
-     "wrong": "man arbeitet",
-     "wrong2": "man arbeitet (Pl.)"
+     "near": "ist kaputtgegangen",
+     "wrong": "funktioniert nicht",
+     "wrong2": "ist durchgebrannt"
     }
    },
    "themes": [
@@ -612,15 +612,15 @@
    "mc": {
     "de_es": {
      "correct": "se rompió",
-     "near": "se rompieron mal",
-     "wrong": "se rompe",
-     "wrong2": "se rompieron"
+     "near": "se arruinó",
+     "wrong": "se dañó",
+     "wrong2": "se fregó"
     },
     "es_de": {
      "correct": "ist zerbrochen",
-     "near": "(falsch, Plural ohne Bezug)",
-     "wrong": "zerbricht",
-     "wrong2": "sind zerbrochen"
+     "near": "ist beschädigt",
+     "wrong": "ist kaputt (m)",
+     "wrong2": "ist noch ganz"
     }
    },
    "themes": [
@@ -653,15 +653,15 @@
    "mc": {
     "de_es": {
      "correct": "se partió",
-     "near": "se partieron mal",
-     "wrong": "se parte",
-     "wrong2": "se partieron"
+     "near": "se arruinó",
+     "wrong": "se dañó",
+     "wrong2": "se fregó"
     },
     "es_de": {
      "correct": "ist entzweigegangen",
-     "near": "(falsch, Plural ohne Bezug)",
-     "wrong": "geht entzwei",
-     "wrong2": "sind entzweigegangen"
+     "near": "ist kaputtgegangen",
+     "wrong": "funktioniert nicht",
+     "wrong2": "hat sich verklemmt"
     }
    },
    "themes": [
@@ -694,15 +694,15 @@
    "mc": {
     "de_es": {
      "correct": "se quebró",
-     "near": "se quebraron mal",
-     "wrong": "se quiebra",
-     "wrong2": "se quebraron"
+     "near": "se arruinó",
+     "wrong": "se dañó",
+     "wrong2": "se fregó"
     },
     "es_de": {
      "correct": "ist zerbrochen",
-     "near": "(falsch, Plural ohne Bezug)",
-     "wrong": "zerbricht",
-     "wrong2": "sind zerbrochen"
+     "near": "ist beschädigt",
+     "wrong": "ist kaputt (m)",
+     "wrong2": "ist noch ganz"
     }
    },
    "themes": [
@@ -735,15 +735,15 @@
    "mc": {
     "de_es": {
      "correct": "no enciende",
-     "near": "no encienden mal",
-     "wrong": "no encienda",
-     "wrong2": "no encendieron mal"
+     "near": "se arruinó",
+     "wrong": "se dañó",
+     "wrong2": "se fregó"
     },
     "es_de": {
      "correct": "geht nicht an",
-     "near": "(falsch, Plural ohne Bezug)",
-     "wrong": "(Subjuntivo)",
-     "wrong2": "sind nicht angegangen (ohne Bezug)"
+     "near": "ist noch ganz",
+     "wrong": "ist abgenutzt",
+     "wrong2": "ist beschädigt"
     }
    },
    "themes": [
@@ -776,15 +776,15 @@
    "mc": {
     "de_es": {
      "correct": "no funciona",
-     "near": "no funcionan mal",
-     "wrong": "no funcione",
-     "wrong2": "no funcionaron mal"
+     "near": "se arruinó",
+     "wrong": "se dañó",
+     "wrong2": "se fregó"
     },
     "es_de": {
      "correct": "funktioniert nicht",
-     "near": "(falsch, Plural ohne Bezug)",
-     "wrong": "(Subjuntivo)",
-     "wrong2": "haben nicht funktioniert (ohne Bezug)"
+     "near": "ist kaputtgegangen",
+     "wrong": "hat sich verklemmt",
+     "wrong2": "ist durchgebrannt"
     }
    },
    "themes": [
@@ -817,15 +817,15 @@
    "mc": {
     "de_es": {
      "correct": "está fallando",
-     "near": "está fallando ya",
-     "wrong": "está fallan",
-     "wrong2": "están fallando mal"
+     "near": "está falando",
+     "wrong": "está fayando",
+     "wrong2": "se arruinó"
     },
     "es_de": {
      "correct": "streikt / geht schlecht",
-     "near": "streikt schon",
-     "wrong": "(falsch gebildet)",
-     "wrong2": "(falsch, Numerus ohne Bezug)"
+     "near": "in Stücke (zerbrochen)",
+     "wrong": "es ist nichts mehr übrig",
+     "wrong2": "ist im Arsch (vulgär)"
     }
    },
    "themes": [
@@ -858,15 +858,15 @@
    "mc": {
     "de_es": {
      "correct": "no tiene arreglo",
-     "near": "no tiene arreglos",
-     "wrong": "no tiene arreglo ya",
-     "wrong2": "no tienen arreglo mal"
+     "near": "no tiene areglo",
+     "wrong": "se arruinó",
+     "wrong2": "se dañó"
     },
     "es_de": {
      "correct": "ist nicht mehr zu reparieren",
-     "near": "hat keine Reparaturen",
-     "wrong": "ist schon nicht mehr zu reparieren",
-     "wrong2": "(falsch, Numerus ohne Bezug)"
+     "near": "ein Blitz hat eingeschlagen",
+     "wrong": "ist ein einziges Desaster",
+     "wrong2": "es ist nichts mehr übrig"
     }
    },
    "themes": [
@@ -899,15 +899,15 @@
    "mc": {
     "de_es": {
      "correct": "Arregle",
-     "near": "arreglen",
-     "wrong": "arregla",
-     "wrong2": "arreglaron"
+     "near": "Aregle",
+     "wrong": "Repare",
+     "wrong2": "Componga"
     },
     "es_de": {
      "correct": "richten Sie",
-     "near": "richten Sie (Plural)",
-     "wrong": "richtet",
-     "wrong2": "haben gerichtet"
+     "near": "reparieren Sie",
+     "wrong": "das Ersatzteil",
+     "wrong2": "ist hinüber"
     }
    },
    "themes": [
@@ -940,15 +940,15 @@
    "mc": {
     "de_es": {
      "correct": "Repare",
-     "near": "reparen",
-     "wrong": "repara",
-     "wrong2": "repararon"
+     "near": "Arregle",
+     "wrong": "Componga",
+     "wrong2": "se arruinó"
     },
     "es_de": {
      "correct": "reparieren Sie",
-     "near": "reparieren Sie (Plural)",
-     "wrong": "repariert",
-     "wrong2": "haben repariert"
+     "near": "das Ersatzteil",
+     "wrong": "richten Sie",
+     "wrong2": "ist beschädigt"
     }
    },
    "themes": [
@@ -984,15 +984,15 @@
    "mc": {
     "de_es": {
      "correct": "Componga",
-     "near": "compongan",
-     "wrong": "compone",
-     "wrong2": "compusieron"
+     "near": "Arregle",
+     "wrong": "Repare",
+     "wrong2": "se arruinó"
     },
     "es_de": {
      "correct": "reparieren Sie",
-     "near": "reparieren Sie (Plural)",
-     "wrong": "repariert",
-     "wrong2": "haben repariert"
+     "near": "das Ersatzteil",
+     "wrong": "richten Sie",
+     "wrong2": "ist beschädigt"
     }
    },
    "themes": [
@@ -1025,15 +1025,15 @@
    "mc": {
     "de_es": {
      "correct": "el repuesto",
-     "near": "el desperdicio",
-     "wrong": "el repuesto del aparato",
-     "wrong2": "los desperdicios"
+     "near": "se arruinó",
+     "wrong": "se dañó",
+     "wrong2": "se fregó"
     },
     "es_de": {
      "correct": "das Ersatzteil",
-     "near": "der Abfall",
-     "wrong": "das Ersatzteil des Geräts",
-     "wrong2": "die Abfälle"
+     "near": "reparieren Sie",
+     "wrong": "richten Sie",
+     "wrong2": "ist beschädigt"
     }
    },
    "themes": [
@@ -1066,15 +1066,15 @@
    "mc": {
     "de_es": {
      "correct": "hay que cambiarlo",
-     "near": "hay que cambiarlos ya",
-     "wrong": "hay que cambiarlo ya",
-     "wrong2": "hay que cambiarla mal"
+     "near": "se arruinó",
+     "wrong": "se dañó",
+     "wrong2": "se fregó"
     },
     "es_de": {
      "correct": "man muss es ersetzen",
-     "near": "man muss sie schon ersetzen",
-     "wrong": "man muss es schon ersetzen",
-     "wrong2": "(falsch, Femininum ohne Bezug)"
+     "near": "ist im Arsch (vulgär)",
+     "wrong": "ist entzweigegangen",
+     "wrong2": "ist kaputtgegangen"
     }
    },
    "themes": [
@@ -1107,15 +1107,15 @@
    "mc": {
     "de_es": {
      "correct": "está hecho un desastre",
-     "near": "está hecha un desastre mal",
-     "wrong": "está hecho un desastre ya",
-     "wrong2": "están hecho un desastre"
+     "near": "a duras penas funciona",
+     "wrong": "hay que cambiarlo",
+     "wrong2": "no tiene arreglo"
     },
     "es_de": {
      "correct": "ist ein einziges Desaster",
-     "near": "(falsch, Kongruenz)",
-     "wrong": "ist schon ein Desaster",
-     "wrong2": "(falsch, Numerus)"
+     "near": "es ist nichts mehr übrig",
+     "wrong": "ein Blitz hat eingeschlagen",
+     "wrong2": "streikt / geht schlecht"
     }
    },
    "themes": [
@@ -1148,15 +1148,15 @@
    "mc": {
     "de_es": {
      "correct": "a duras penas funciona",
-     "near": "a duras pena funciona",
-     "wrong": "a duras penas funciona ya",
-     "wrong2": "a duras penas funcionan mal"
+     "near": "está hecho un desastre",
+     "wrong": "hay que cambiarlo",
+     "wrong2": "no tiene arreglo"
     },
     "es_de": {
      "correct": "funktioniert nur mit Mühe und Not",
-     "near": "(falsch, Singular pena)",
-     "wrong": "funktioniert schon nur noch mühsam",
-     "wrong2": "(falsch, Numerus ohne Bezug)"
+     "near": "ist nicht mehr zu reparieren",
+     "wrong": "ein Blitz hat eingeschlagen",
+     "wrong2": "ist ein einziges Desaster"
     }
    },
    "themes": [

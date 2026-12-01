@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "el estante",
-     "near": "la estantería",
-     "wrong": "el estante de palo",
-     "wrong2": "las estanterías"
+     "near": "Pruébeselo",
+     "wrong": "el carrito",
+     "wrong2": "el cajero"
     },
     "es_de": {
      "correct": "das Regal",
-     "near": "die Regalwand / das große Gestell",
-     "wrong": "das Holzregal",
-     "wrong2": "die Regalwände"
+     "near": "ist im Angebot",
+     "wrong": "im Großhandel",
+     "wrong2": "ist gut sortiert"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "la caja",
-     "near": "el cajero",
-     "wrong": "la caja rápida",
-     "wrong2": "los cajeros"
+     "near": "está en oferta",
+     "wrong": "por mayor",
+     "wrong2": "al detalle"
     },
     "es_de": {
      "correct": "die Kasse",
-     "near": "der Kassierer / der Geldautomat",
-     "wrong": "die Schnellkasse",
-     "wrong2": "die Geldautomaten"
+     "near": "ist im Angebot",
+     "wrong": "die Umkleide",
+     "wrong2": "im Großhandel"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "el cajero",
-     "near": "la caja",
-     "wrong": "el cajero automático",
-     "wrong2": "las cajas"
+     "near": "el estante",
+     "wrong": "Pruébeselo",
+     "wrong2": "el carrito"
     },
     "es_de": {
      "correct": "der Kassierer",
-     "near": "die Kasse",
-     "wrong": "der Geldautomat",
-     "wrong2": "die Kassen"
+     "near": "der Zahlungsbeleg",
+     "wrong": "ist im Angebot",
+     "wrong2": "der Nachlass"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "el comprobante de pago",
-     "near": "el comprobante de pagos",
-     "wrong": "el comprobante del pago",
-     "wrong2": "los comprobantes de pagos"
+     "near": "le devuelven el dinero",
+     "wrong": "¿en qué le puedo ayudar?",
+     "wrong2": "está bien surtido"
     },
     "es_de": {
      "correct": "der Zahlungsbeleg",
-     "near": "(falsch, Plural)",
-     "wrong": "der Beleg der (einen) Zahlung",
-     "wrong2": "(falsch)"
+     "near": "der Kassierer",
+     "wrong": "ist im Angebot",
+     "wrong2": "der Nachlass"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "está en oferta",
-     "near": "está de oferta",
-     "wrong": "está en ofertas",
-     "wrong2": "están de ofertas"
+     "near": "el estante",
+     "wrong": "la caja",
+     "wrong2": "el cajero"
     },
     "es_de": {
      "correct": "ist im Angebot",
-     "near": "(falsch, de)",
-     "wrong": "ist in den Angeboten",
-     "wrong2": "(falsch)"
+     "near": "das Regal",
+     "wrong": "die Kasse",
+     "wrong2": "der Kassierer"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "el descuento",
-     "near": "la descuenta",
-     "wrong": "el descuento de empleado",
-     "wrong2": "las descuentas"
+     "near": "el mostrador",
+     "wrong": "ya se agotó",
+     "wrong2": "el probador"
     },
     "es_de": {
      "correct": "der Nachlass",
-     "near": "(falsch, Femininum)",
-     "wrong": "der Mitarbeiterpreis",
-     "wrong2": "(falsch, Plural)"
+     "near": "der Kassierer",
+     "wrong": "der Zahlungsbeleg",
+     "wrong2": "ist im Angebot"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "ya se agotó",
-     "near": "ya se agotó el arroz",
-     "wrong": "ya se agotaron",
-     "wrong2": "ya se ahogó"
+     "near": "Pruébeselo",
+     "wrong": "lo puedo cambiar",
+     "wrong2": "el estante"
     },
     "es_de": {
      "correct": "ist schon ausverkauft",
-     "near": "der Reis ist schon ausverkauft",
-     "wrong": "sie sind schon ausverkauft",
-     "wrong2": "ist schon ertrunken"
+     "near": "probieren Sie es an",
+     "wrong": "ich kann es umtauschen",
+     "wrong2": "das Regal"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "Pruébeselo",
-     "near": "pruébeselo ya",
-     "wrong": "pruébesela",
-     "wrong2": "pruébenselo"
+     "near": "ya se agotó",
+     "wrong": "lo puedo cambiar",
+     "wrong2": "el estante"
     },
     "es_de": {
      "correct": "probieren Sie es an",
-     "near": "probieren Sie es schon an",
-     "wrong": "probieren Sie sie an",
-     "wrong2": "probieren Sie es an (Plural)"
+     "near": "ist schon ausverkauft",
+     "wrong": "ich kann es umtauschen",
+     "wrong2": "das Regal"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "el probador",
-     "near": "la probadora",
-     "wrong": "el probador de ropa",
-     "wrong2": "las probadoras"
+     "near": "ya se agotó",
+     "wrong": "el estante",
+     "wrong2": "el descuento"
     },
     "es_de": {
      "correct": "die Umkleide",
-     "near": "(falsch, Femininum)",
-     "wrong": "die Kleiderumkleide",
-     "wrong2": "(falsch, Plural)"
+     "near": "die Kasse",
+     "wrong": "ist im Angebot",
+     "wrong2": "im Großhandel"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "lo puedo cambiar",
-     "near": "lo puedo cambiar aún",
-     "wrong": "lo puedo cammiar",
-     "wrong2": "lo podemos cammiar"
+     "near": "ya se agotó",
+     "wrong": "Pruébeselo",
+     "wrong2": "el estante"
     },
     "es_de": {
      "correct": "ich kann es umtauschen",
-     "near": "ich kann es noch umtauschen",
-     "wrong": "(falsch, Schreibweise)",
-     "wrong2": "(falsch)"
+     "near": "ist schon ausverkauft",
+     "wrong": "probieren Sie es an",
+     "wrong2": "das Regal"
     }
    },
    "themes": [
@@ -440,15 +440,15 @@
    "mc": {
     "de_es": {
      "correct": "le devuelven el dinero",
-     "near": "le devuelven los dineros",
-     "wrong": "le devuelve el dinero",
-     "wrong2": "le devuelven el dinero ya"
+     "near": "el comprobante de pago",
+     "wrong": "la fecha de vencimiento",
+     "wrong2": "¿en qué le puedo ayudar?"
     },
     "es_de": {
      "correct": "sie erstatten Ihnen das Geld",
-     "near": "(falsch, Plural)",
-     "wrong": "er erstattet Ihnen das Geld",
-     "wrong2": "sie erstatten Ihnen das Geld schon"
+     "near": "womit kann ich Ihnen helfen?",
+     "wrong": "im Einzelhandel / einzeln",
+     "wrong2": "zwei zum Preis von einem"
     }
    },
    "themes": [
@@ -481,15 +481,15 @@
    "mc": {
     "de_es": {
      "correct": "el mostrador",
-     "near": "la mostradora",
-     "wrong": "el mostrador de quesos",
-     "wrong2": "las mostradoras"
+     "near": "el descuento",
+     "wrong": "ya se agotó",
+     "wrong2": "el probador"
     },
     "es_de": {
      "correct": "der Ladentisch",
-     "near": "(falsch, Femininum)",
-     "wrong": "die Käsetheke",
-     "wrong2": "(falsch, Plural)"
+     "near": "der Kassierer",
+     "wrong": "der Zahlungsbeleg",
+     "wrong2": "ist im Angebot"
     }
    },
    "themes": [
@@ -522,15 +522,15 @@
    "mc": {
     "de_es": {
      "correct": "por mayor",
-     "near": "de mayor",
-     "wrong": "por mayores",
-     "wrong2": "a mayor"
+     "near": "el estante",
+     "wrong": "la caja",
+     "wrong2": "el cajero"
     },
     "es_de": {
      "correct": "im Großhandel",
-     "near": "von größer",
-     "wrong": "für Größere",
-     "wrong2": "auf größer"
+     "near": "das Regal",
+     "wrong": "die Kasse",
+     "wrong2": "der Kassierer"
     }
    },
    "themes": [
@@ -563,15 +563,15 @@
    "mc": {
     "de_es": {
      "correct": "al detalle",
-     "near": "al detalles",
-     "wrong": "a detalle",
-     "wrong2": "a los detalles"
+     "near": "al detale",
+     "wrong": "al detaye",
+     "wrong2": "el estante"
     },
     "es_de": {
      "correct": "im Einzelhandel / einzeln",
-     "near": "(falsch, Plural)",
-     "wrong": "(falsch, Präposition)",
-     "wrong2": "(falsch)"
+     "near": "zwei zum Preis von einem",
+     "wrong": "sie erstatten Ihnen das Geld",
+     "wrong2": "womit kann ich Ihnen helfen?"
     }
    },
    "themes": [
@@ -604,15 +604,15 @@
    "mc": {
     "de_es": {
      "correct": "está bien surtido",
-     "near": "está bien surtida",
-     "wrong": "está bien surtido de",
-     "wrong2": "están bien surtido"
+     "near": "el estante",
+     "wrong": "la caja",
+     "wrong2": "el cajero"
     },
     "es_de": {
      "correct": "ist gut sortiert",
-     "near": "(falsch, Femininum ohne Bezug)",
-     "wrong": "ist gut sortiert mit (ohne Ergänzung)",
-     "wrong2": "(falsch, Kongruenz)"
+     "near": "das Regal",
+     "wrong": "die Kasse",
+     "wrong2": "der Kassierer"
     }
    },
    "themes": [
@@ -648,15 +648,15 @@
    "mc": {
     "de_es": {
      "correct": "la pulpería",
-     "near": "el pulpero",
-     "wrong": "la pulpería del barrio",
-     "wrong2": "los pulperos"
+     "near": "la caja",
+     "wrong": "está en oferta",
+     "wrong2": "ya se agotó"
     },
     "es_de": {
      "correct": "der kleine Laden",
-     "near": "der Ladenbesitzer",
-     "wrong": "der Laden im Viertel",
-     "wrong2": "die Ladenbesitzer"
+     "near": "der Kassierer",
+     "wrong": "der Zahlungsbeleg",
+     "wrong2": "ist im Angebot"
     }
    },
    "themes": [
@@ -689,15 +689,15 @@
    "mc": {
     "de_es": {
      "correct": "el carrito",
-     "near": "la carreta",
-     "wrong": "el carrito del súper",
-     "wrong2": "las carretas"
+     "near": "el carito",
+     "wrong": "el estante",
+     "wrong2": "el cajero"
     },
     "es_de": {
      "correct": "der Einkaufswagen",
-     "near": "der Karren",
-     "wrong": "der Supermarkt-Wagen",
-     "wrong2": "die Karren"
+     "near": "der Kassierer",
+     "wrong": "der Zahlungsbeleg",
+     "wrong2": "ist im Angebot"
     }
    },
    "themes": [
@@ -730,15 +730,15 @@
    "mc": {
     "de_es": {
      "correct": "la etiqueta",
-     "near": "el rótulo",
-     "wrong": "la etiqueta del precio",
-     "wrong2": "los rótulos"
+     "near": "la caja",
+     "wrong": "está en oferta",
+     "wrong2": "le devuelven el dinero"
     },
     "es_de": {
      "correct": "das Etikett",
-     "near": "das Schild / die Aufschrift",
-     "wrong": "das Preisetikett",
-     "wrong2": "die Schilder"
+     "near": "das Regal",
+     "wrong": "ist im Angebot",
+     "wrong2": "im Großhandel"
     }
    },
    "themes": [
@@ -771,15 +771,15 @@
    "mc": {
     "de_es": {
      "correct": "la fecha de vencimiento",
-     "near": "la fecha de vencida",
-     "wrong": "la fecha del vencimiento",
-     "wrong2": "las fechas de vencida"
+     "near": "la caja",
+     "wrong": "está en oferta",
+     "wrong2": "le devuelven el dinero"
     },
     "es_de": {
      "correct": "das Ablaufdatum",
-     "near": "(falsch gebildet: vencida)",
-     "wrong": "das Datum des Ablaufs",
-     "wrong2": "(falsch, Plural)"
+     "near": "ist im Angebot",
+     "wrong": "ist gut sortiert",
+     "wrong2": "ist abgelaufen"
     }
    },
    "themes": [
@@ -812,15 +812,15 @@
    "mc": {
     "de_es": {
      "correct": "la garantía",
-     "near": "el garantizado",
-     "wrong": "la garantía del producto",
-     "wrong2": "los garantizados"
+     "near": "la caja",
+     "wrong": "está en oferta",
+     "wrong2": "le devuelven el dinero"
     },
     "es_de": {
      "correct": "die Garantie",
-     "near": "das Garantierte",
-     "wrong": "die Produktgarantie",
-     "wrong2": "die Garantierten"
+     "near": "die Kasse",
+     "wrong": "ist im Angebot",
+     "wrong2": "die Umkleide"
     }
    },
    "themes": [
@@ -853,15 +853,15 @@
    "mc": {
     "de_es": {
      "correct": "la promoción",
-     "near": "el promocional",
-     "wrong": "la promoción del día",
-     "wrong2": "los promocionales"
+     "near": "la caja",
+     "wrong": "está en oferta",
+     "wrong2": "le devuelven el dinero"
     },
     "es_de": {
      "correct": "die Aktion",
-     "near": "das Werbemittel",
-     "wrong": "die Tagesaktion",
-     "wrong2": "die Werbemittel"
+     "near": "die Kasse",
+     "wrong": "ist im Angebot",
+     "wrong2": "die Umkleide"
     }
    },
    "themes": [
@@ -894,15 +894,15 @@
    "mc": {
     "de_es": {
      "correct": "el dos por uno",
-     "near": "el dos por un",
-     "wrong": "el dos por dos",
-     "wrong2": "los dos por un"
+     "near": "está en oferta",
+     "wrong": "está vencido",
+     "wrong2": "pagar al contado"
     },
     "es_de": {
      "correct": "zwei zum Preis von einem",
-     "near": "(falsch: un)",
-     "wrong": "zwei zum Preis von zwei",
-     "wrong2": "(falsch, Plural)"
+     "near": "im Einzelhandel / einzeln",
+     "wrong": "sie erstatten Ihnen das Geld",
+     "wrong2": "womit kann ich Ihnen helfen?"
     }
    },
    "themes": [
@@ -935,15 +935,15 @@
    "mc": {
     "de_es": {
      "correct": "está caro",
-     "near": "está caros",
-     "wrong": "está cara el precio",
-     "wrong2": "están caros"
+     "near": "el estante",
+     "wrong": "la caja",
+     "wrong2": "el cajero"
     },
     "es_de": {
      "correct": "es ist teuer",
-     "near": "(falsch, Plural)",
-     "wrong": "(falsch, Kongruenz)",
-     "wrong2": "sie sind teuer"
+     "near": "das Regal",
+     "wrong": "die Kasse",
+     "wrong2": "der Kassierer"
     }
    },
    "themes": [
@@ -976,15 +976,15 @@
    "mc": {
     "de_es": {
      "correct": "¿en qué le puedo ayudar?",
-     "near": "¿en qué le puedo ayudo?",
-     "wrong": "¿en qué le puedo ayudar a?",
-     "wrong2": "¿en qué les puedo ayudo?"
+     "near": "la fecha de vencimiento",
+     "wrong": "el comprobante de pago",
+     "wrong2": "le devuelven el dinero"
     },
     "es_de": {
      "correct": "womit kann ich Ihnen helfen?",
-     "near": "(falsch, Verbform)",
-     "wrong": "(falsch: ayudar a)",
-     "wrong2": "(falsch, Verbform und Numerus)"
+     "near": "sie erstatten Ihnen das Geld",
+     "wrong": "im Einzelhandel / einzeln",
+     "wrong2": "zwei zum Preis von einem"
     }
    },
    "themes": [
@@ -1017,15 +1017,15 @@
    "mc": {
     "de_es": {
      "correct": "El supermercado",
-     "near": "la súper",
-     "wrong": "el supermercado grande",
-     "wrong2": "las súper"
+     "near": "lo puedo cambiar",
+     "wrong": "el descuento",
+     "wrong2": "el mostrador"
     },
     "es_de": {
      "correct": "der Supermarkt",
-     "near": "(kurz, unübliches Femininum)",
-     "wrong": "der große Supermarkt",
-     "wrong2": "(falsch, Plural)"
+     "near": "der Kassierer",
+     "wrong": "der Zahlungsbeleg",
+     "wrong2": "ist im Angebot"
     }
    },
    "themes": [
@@ -1058,15 +1058,15 @@
    "mc": {
     "de_es": {
      "correct": "está vencido",
-     "near": "está vencida la fecha",
-     "wrong": "está vencido ya",
-     "wrong2": "están vencido"
+     "near": "el estante",
+     "wrong": "la caja",
+     "wrong2": "el cajero"
     },
     "es_de": {
      "correct": "ist abgelaufen",
-     "near": "das Datum ist abgelaufen",
-     "wrong": "ist schon abgelaufen",
-     "wrong2": "(falsch, Kongruenz)"
+     "near": "das Regal",
+     "wrong": "die Kasse",
+     "wrong2": "der Kassierer"
     }
    },
    "themes": [
@@ -1099,15 +1099,15 @@
    "mc": {
     "de_es": {
      "correct": "la marca",
-     "near": "el marco",
-     "wrong": "la marca del producto",
-     "wrong2": "los marcos"
+     "near": "la caja",
+     "wrong": "Pruébeselo",
+     "wrong2": "ya se agotó"
     },
     "es_de": {
      "correct": "die Marke",
-     "near": "der Rahmen",
-     "wrong": "die Produktmarke",
-     "wrong2": "die Rahmen"
+     "near": "die Kasse",
+     "wrong": "ist im Angebot",
+     "wrong2": "die Umkleide"
     }
    },
    "themes": [
@@ -1140,15 +1140,15 @@
    "mc": {
     "de_es": {
      "correct": "pagar al contado",
-     "near": "pagar al contados",
-     "wrong": "pagar al contado ya",
-     "wrong2": "pagar a los contados"
+     "near": "el estante",
+     "wrong": "la caja",
+     "wrong2": "el cajero"
     },
     "es_de": {
      "correct": "auf einmal zahlen",
-     "near": "(falsch, Plural)",
-     "wrong": "schon auf einmal zahlen",
-     "wrong2": "(falsch gebildet)"
+     "near": "das Regal",
+     "wrong": "die Kasse",
+     "wrong2": "der Kassierer"
     }
    },
    "themes": [

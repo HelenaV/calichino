@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "advertir",
-     "near": "advertí",
-     "wrong": "divertir",
-     "wrong2": "divertí"
+     "near": "arrastre",
+     "wrong": "arrancar",
+     "wrong2": "ablandar"
     },
     "es_de": {
      "correct": "warnen",
-     "near": "ich warnte",
-     "wrong": "amüsieren",
-     "wrong2": "ich amüsierte"
+     "near": "weich machen",
+     "wrong": "sich nähern",
+     "wrong2": "sich entfernen"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "arrastre",
-     "near": "arreste",
-     "wrong": "arrase",
-     "wrong2": "arrasen"
+     "near": "arastre",
+     "wrong": "advertir",
+     "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "ziehen Sie (über den Boden)",
-     "near": "verhaften Sie",
-     "wrong": "verwüsten Sie",
-     "wrong2": "sie sollen verwüsten"
+     "near": "warnen",
+     "wrong": "ausreißen / anspringen",
+     "wrong2": "weich machen"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "arrancar",
-     "near": "arrinconar",
-     "wrong": "arrancaron",
-     "wrong2": "arrinconaron"
+     "near": "arancar",
+     "wrong": "advertir",
+     "wrong2": "arrastre"
     },
     "es_de": {
      "correct": "ausreißen / anspringen",
-     "near": "in die Ecke drängen",
-     "wrong": "sie rissen aus",
-     "wrong2": "sie drängten in die Ecke"
+     "near": "warnen",
+     "wrong": "ziehen Sie (über den Boden)",
+     "wrong2": "weich machen"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "ablandar",
-     "near": "ablandó",
-     "wrong": "aplanar",
-     "wrong2": "aplanó"
+     "near": "advertir",
+     "wrong": "arrastre",
+     "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "weich machen",
-     "near": "wurde weich",
-     "wrong": "einebnen",
-     "wrong2": "ebnete ein"
+     "near": "warnen",
+     "wrong": "ausreißen / anspringen",
+     "wrong2": "sich nähern"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "acercarse",
-     "near": "acercarte",
-     "wrong": "acortarse",
-     "wrong2": "acortarte"
+     "near": "advertir",
+     "wrong": "arrastre",
+     "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "sich nähern",
-     "near": "dich nähern",
-     "wrong": "kürzer werden",
-     "wrong2": "dich kürzer machen"
+     "near": "warnen",
+     "wrong": "ausreißen / anspringen",
+     "wrong2": "weich machen"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "alejarse",
-     "near": "alegrarse",
-     "wrong": "aliviarse",
-     "wrong2": "aliviarte"
+     "near": "advertir",
+     "wrong": "arrastre",
+     "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "sich entfernen",
-     "near": "sich freuen",
-     "wrong": "gesund werden",
-     "wrong2": "dich erholen"
+     "near": "warnen",
+     "wrong": "ziehen Sie (über den Boden)",
+     "wrong2": "ausreißen / anspringen"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "arrepentirse",
-     "near": "arrepentí",
-     "wrong": "repetirse",
-     "wrong2": "repetí"
+     "near": "arepentirse",
+     "wrong": "advertir",
+     "wrong2": "arrastre"
     },
     "es_de": {
      "correct": "bereuen",
-     "near": "(falsch)",
-     "wrong": "sich wiederholen",
-     "wrong2": "ich wiederholte"
+     "near": "warnen",
+     "wrong": "weich machen",
+     "wrong2": "sich nähern"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "me atrasé",
-     "near": "me atraqué",
-     "wrong": "me atrasó",
-     "wrong2": "me atracó"
+     "near": "advertir",
+     "wrong": "arrastre",
+     "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "ich habe mich verspätet",
-     "near": "(falsch)",
-     "wrong": "es hat mich aufgehalten",
-     "wrong2": "er hat mich überfallen"
+     "near": "warnen",
+     "wrong": "ziehen Sie (über den Boden)",
+     "wrong2": "ausreißen / anspringen"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "acabo de llegar",
-     "near": "acabé de llegar",
-     "wrong": "acabo de llevar",
-     "wrong2": "acabé de llevar"
+     "near": "acabo de legar",
+     "wrong": "acabo de yegar",
+     "wrong2": "dejó de llover"
     },
     "es_de": {
      "correct": "ich bin gerade angekommen",
-     "near": "ich bin fertig mit Ankommen",
-     "wrong": "ich habe gerade gebracht",
-     "wrong2": "ich war fertig mit Bringen"
+     "near": "es hat aufgehört zu regnen",
+     "wrong": "sie fing an zu weinen",
+     "wrong2": "ging los"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "dejó de llover",
-     "near": "dejó llover",
-     "wrong": "deja de llover",
-     "wrong2": "dejan de llorar"
+     "near": "dejó de lover",
+     "wrong": "dejó de yover",
+     "wrong2": "acabo de llegar"
     },
     "es_de": {
      "correct": "es hat aufgehört zu regnen",
-     "near": "es ließ regnen",
-     "wrong": "es hört auf zu regnen",
-     "wrong2": "sie hören auf zu weinen"
+     "near": "ich bin gerade angekommen",
+     "wrong": "sie fing an zu weinen",
+     "wrong2": "ging los"
     }
    },
    "themes": [
@@ -440,15 +440,15 @@
    "mc": {
     "de_es": {
      "correct": "se puso a llorar",
-     "near": "se puso llorando",
-     "wrong": "se paró a llorar",
-     "wrong2": "se pararon a llorar"
+     "near": "se puso a lorar",
+     "wrong": "se puso a yorar",
+     "wrong2": "acabo de llegar"
     },
     "es_de": {
      "correct": "sie fing an zu weinen",
-     "near": "(falsch)",
-     "wrong": "sie blieb stehen, um zu weinen",
-     "wrong2": "sie blieben stehen, um zu weinen"
+     "near": "ich bin gerade angekommen",
+     "wrong": "es hat aufgehört zu regnen",
+     "wrong2": "ging los"
     }
    },
    "themes": [
@@ -481,15 +481,15 @@
    "mc": {
     "de_es": {
      "correct": "echó a andar",
-     "near": "echó a anidar",
-     "wrong": "hecho a andar",
-     "wrong2": "echaron a nadar"
+     "near": "acabo de llegar",
+     "wrong": "dejó de llover",
+     "wrong2": "se puso a llorar"
     },
     "es_de": {
      "correct": "ging los",
-     "near": "fing an zu nisten",
-     "wrong": "(falsch geschrieben)",
-     "wrong2": "fingen an zu schwimmen"
+     "near": "sie fing an zu weinen",
+     "wrong": "wurde (schließlich)",
+     "wrong2": "es regnet immer noch"
     }
    },
    "themes": [
@@ -522,15 +522,15 @@
    "mc": {
     "de_es": {
      "correct": "llegó a ser",
-     "near": "llegó a estar",
-     "wrong": "llevó a ser",
-     "wrong2": "llevaron a ser"
+     "near": "legó a ser",
+     "wrong": "yegó a ser",
+     "wrong2": "acabo de llegar"
     },
     "es_de": {
      "correct": "wurde (schließlich)",
-     "near": "war schließlich (Zustand)",
-     "wrong": "(falsch)",
-     "wrong2": "(falsch, Plural)"
+     "near": "ich bin gerade angekommen",
+     "wrong": "es hat aufgehört zu regnen",
+     "wrong2": "sie fing an zu weinen"
     }
    },
    "themes": [
@@ -564,15 +564,15 @@
    "mc": {
     "de_es": {
      "correct": "sigue lloviendo",
-     "near": "sigue llovido",
-     "wrong": "sigue llevando",
-     "wrong2": "siguen llevando"
+     "near": "sigue loviendo",
+     "wrong": "sigue yoviendo",
+     "wrong2": "acabo de llegar"
     },
     "es_de": {
      "correct": "es regnet immer noch",
-     "near": "(falsch)",
-     "wrong": "er trägt immer noch",
-     "wrong2": "sie tragen immer noch"
+     "near": "ich bin gerade angekommen",
+     "wrong": "es hat aufgehört zu regnen",
+     "wrong2": "sie fing an zu weinen"
     }
    },
    "themes": [
@@ -605,15 +605,15 @@
    "mc": {
     "de_es": {
      "correct": "revisar",
-     "near": "revisé",
-     "wrong": "revivir",
-     "wrong2": "reviví"
+     "near": "advertir",
+     "wrong": "arrastre",
+     "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "überprüfen",
-     "near": "ich habe überprüft",
-     "wrong": "wiederaufleben",
-     "wrong2": "ich lebte wieder auf"
+     "near": "sich nähern",
+     "wrong": "ermutigen",
+     "wrong2": "versuchen"
     }
    },
    "themes": [
@@ -646,15 +646,15 @@
    "mc": {
     "de_es": {
      "correct": "pertenece",
-     "near": "permanece",
-     "wrong": "pertenezco",
-     "wrong2": "permanezco"
+     "near": "advertir",
+     "wrong": "arrastre",
+     "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "gehört",
-     "near": "bleibt",
-     "wrong": "ich gehöre",
-     "wrong2": "ich bleibe"
+     "near": "warnen",
+     "wrong": "weich machen",
+     "wrong2": "sich nähern"
     }
    },
    "themes": [
@@ -687,15 +687,15 @@
    "mc": {
     "de_es": {
      "correct": "le conviene",
-     "near": "le convence",
-     "wrong": "le convino",
-     "wrong2": "le convenció"
+     "near": "advertir",
+     "wrong": "arrastre",
+     "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "es lohnt sich für Sie",
-     "near": "es überzeugt Sie",
-     "wrong": "es lohnte sich für Sie",
-     "wrong2": "es überzeugte Sie"
+     "near": "warnen",
+     "wrong": "ziehen Sie (über den Boden)",
+     "wrong2": "ausreißen / anspringen"
     }
    },
    "themes": [
@@ -729,15 +729,15 @@
    "mc": {
     "de_es": {
      "correct": "precisar",
-     "near": "presionar",
-     "wrong": "precisó",
-     "wrong2": "presionó"
+     "near": "advertir",
+     "wrong": "arrastre",
+     "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "genauer sagen",
-     "near": "drücken",
-     "wrong": "präzisierte",
-     "wrong2": "drückte"
+     "near": "warnen",
+     "wrong": "ziehen Sie (über den Boden)",
+     "wrong2": "ausreißen / anspringen"
     }
    },
    "themes": [
@@ -770,15 +770,15 @@
    "mc": {
     "de_es": {
      "correct": "se enteró",
-     "near": "se enterró",
-     "wrong": "me enteré",
-     "wrong2": "me enterré"
+     "near": "advertir",
+     "wrong": "arrastre",
+     "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "haben erfahren",
-     "near": "hat sich begraben",
-     "wrong": "ich habe erfahren",
-     "wrong2": "ich habe mich begraben"
+     "near": "warnen",
+     "wrong": "ziehen Sie (über den Boden)",
+     "wrong2": "ausreißen / anspringen"
     }
    },
    "themes": [
@@ -811,15 +811,15 @@
    "mc": {
     "de_es": {
      "correct": "animar",
-     "near": "animal",
-     "wrong": "anima",
-     "wrong2": "animales"
+     "near": "advertir",
+     "wrong": "arrastre",
+     "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "ermutigen",
-     "near": "Tier",
-     "wrong": "ermutigt",
-     "wrong2": "Tiere"
+     "near": "versuchen",
+     "wrong": "verlieren",
+     "wrong2": "vermeiden"
     }
    },
    "themes": [
@@ -852,15 +852,15 @@
    "mc": {
     "de_es": {
      "correct": "destrozó",
-     "near": "destrozaron",
-     "wrong": "destronó",
-     "wrong2": "destronaron"
+     "near": "advertir",
+     "wrong": "arrastre",
+     "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "hat zerfetzt",
-     "near": "haben zerfetzt",
-     "wrong": "hat entthront",
-     "wrong2": "haben entthront"
+     "near": "warnen",
+     "wrong": "ausreißen / anspringen",
+     "wrong2": "weich machen"
     }
    },
    "themes": [
@@ -893,15 +893,15 @@
    "mc": {
     "de_es": {
      "correct": "terminar",
-     "near": "terminarse mal",
-     "wrong": "continuar",
-     "wrong2": "continuarse mal"
+     "near": "advertir",
+     "wrong": "arrastre",
+     "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "beenden",
-     "near": "sich beenden (unüblich hier)",
-     "wrong": "fortfahren",
-     "wrong2": "sich fortfahren (falsch)"
+     "near": "warnen",
+     "wrong": "weich machen",
+     "wrong2": "sich nähern"
     }
    },
    "themes": [
@@ -934,15 +934,15 @@
    "mc": {
     "de_es": {
      "correct": "intentar",
-     "near": "intentarse mal",
-     "wrong": "lograr de entrada",
-     "wrong2": "lograrse de entrada"
+     "near": "advertir",
+     "wrong": "arrastre",
+     "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "versuchen",
-     "near": "sich versuchen (unüblich hier)",
-     "wrong": "sofort schaffen",
-     "wrong2": "sich sofort schaffen (falsch)"
+     "near": "ermutigen",
+     "wrong": "verlieren",
+     "wrong2": "vermeiden"
     }
    },
    "themes": [
@@ -975,15 +975,15 @@
    "mc": {
     "de_es": {
      "correct": "esperar",
-     "near": "esperarse mal",
-     "wrong": "apresurarse",
-     "wrong2": "apresurarse mal form"
+     "near": "advertir",
+     "wrong": "arrastre",
+     "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "warten / erwarten",
-     "near": "sich warten (unüblich)",
-     "wrong": "sich beeilen",
-     "wrong2": "(falsch gebildet)"
+     "near": "warnen",
+     "wrong": "ziehen Sie (über den Boden)",
+     "wrong2": "ausreißen / anspringen"
     }
    },
    "themes": [
@@ -1016,15 +1016,15 @@
    "mc": {
     "de_es": {
      "correct": "buscar",
-     "near": "buscarse mal",
-     "wrong": "encontrar de una",
-     "wrong2": "encontrarse de una"
+     "near": "advertir",
+     "wrong": "arrastre",
+     "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "suchen",
-     "near": "sich suchen (anderer Sinn)",
-     "wrong": "sofort finden",
-     "wrong2": "sich sofort finden (anderer Sinn)"
+     "near": "warnen",
+     "wrong": "weich machen",
+     "wrong2": "sich nähern"
     }
    },
    "themes": [
@@ -1057,15 +1057,15 @@
    "mc": {
     "de_es": {
      "correct": "perder",
-     "near": "perderse el objeto mal",
-     "wrong": "ganar de entrada",
-     "wrong2": "ganarse de entrada"
+     "near": "advertir",
+     "wrong": "arrastre",
+     "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "verlieren",
-     "near": "sich verlieren (Objekt unüblich)",
-     "wrong": "sofort gewinnen",
-     "wrong2": "sich sofort gewinnen (falsch)"
+     "near": "ermutigen",
+     "wrong": "versuchen",
+     "wrong2": "vermeiden"
     }
    },
    "themes": [
@@ -1098,15 +1098,15 @@
    "mc": {
     "de_es": {
      "correct": "ganar",
-     "near": "ganarse mal aquí",
-     "wrong": "perder de entrada",
-     "wrong2": "perderse de entrada"
+     "near": "advertir",
+     "wrong": "arrastre",
+     "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "gewinnen / verdienen",
-     "near": "sich gewinnen (unüblich hier)",
-     "wrong": "sofort verlieren",
-     "wrong2": "sich sofort verlieren (falsch)"
+     "near": "warnen",
+     "wrong": "ziehen Sie (über den Boden)",
+     "wrong2": "ausreißen / anspringen"
     }
    },
    "themes": [
@@ -1139,15 +1139,15 @@
    "mc": {
     "de_es": {
      "correct": "ayudar",
-     "near": "ayudarse solo mal",
-     "wrong": "estorbar",
-     "wrong2": "estorbándose mal"
+     "near": "advertir",
+     "wrong": "arrastre",
+     "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "helfen",
-     "near": "sich allein helfen (anderer Sinn)",
-     "wrong": "behindern",
-     "wrong2": "sich behindern (anderer Sinn)"
+     "near": "warnen",
+     "wrong": "weich machen",
+     "wrong2": "sich nähern"
     }
    },
    "themes": [
@@ -1180,15 +1180,15 @@
    "mc": {
     "de_es": {
      "correct": "decidir",
-     "near": "decidirse ya dicho mal",
-     "wrong": "dudar",
-     "wrong2": "dudarse mal"
+     "near": "advertir",
+     "wrong": "arrastre",
+     "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "entscheiden",
-     "near": "sich schon entscheiden (Form)",
-     "wrong": "zweifeln",
-     "wrong2": "sich zweifeln (falsch)"
+     "near": "warnen",
+     "wrong": "ausreißen / anspringen",
+     "wrong2": "weich machen"
     }
    },
    "themes": [
@@ -1221,15 +1221,15 @@
    "mc": {
     "de_es": {
      "correct": "evitar",
-     "near": "evitarse mal",
-     "wrong": "provocar",
-     "wrong2": "provocarse mal"
+     "near": "advertir",
+     "wrong": "arrastre",
+     "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "vermeiden",
-     "near": "sich vermeiden (unüblich)",
-     "wrong": "verursachen / provozieren",
-     "wrong2": "sich provozieren (anderer Sinn)"
+     "near": "ermutigen",
+     "wrong": "versuchen",
+     "wrong2": "verlieren"
     }
    },
    "themes": [

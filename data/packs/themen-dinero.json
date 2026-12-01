@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "el efectivo",
-     "near": "la efectiva",
-     "wrong": "el efectivo en caja",
-     "wrong2": "las efectivas"
+     "near": "el billete",
+     "wrong": "el sueldo",
+     "wrong2": "el préstamo"
     },
     "es_de": {
      "correct": "das Bargeld",
-     "near": "(falsch, Femininum)",
-     "wrong": "der Kassenbestand",
-     "wrong2": "(falsch, Plural)"
+     "near": "es reicht mir nicht",
+     "wrong": "bitte in bar",
+     "wrong2": "das Kleingeld"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "el billete",
-     "near": "la billetera",
-     "wrong": "el billete de veinte",
-     "wrong2": "las billeteras"
+     "near": "el bilete",
+     "wrong": "el biyete",
+     "wrong2": "el efectivo"
     },
     "es_de": {
      "correct": "der Geldschein",
-     "near": "das Portemonnaie",
-     "wrong": "der Zwanzig-Schein",
-     "wrong2": "die Portemonnaies"
+     "near": "der Lohn / das Gehalt",
+     "wrong": "der Kredit",
+     "wrong2": "es reicht mir nicht"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "la moneda",
-     "near": "el monedero",
-     "wrong": "la moneda de veinticinco",
-     "wrong2": "los monederos"
+     "near": "la deuda",
+     "wrong": "la cuota",
+     "wrong2": "no tengo a mano"
     },
     "es_de": {
      "correct": "die Münze",
-     "near": "der Münzbeutel / das Portemonnaie",
-     "wrong": "das 25-Cent-Stück",
-     "wrong2": "die Münzbeutel"
+     "near": "die Schuld",
+     "wrong": "die Rate / der Beitrag",
+     "wrong2": "es reicht mir nicht"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "el sueldo",
-     "near": "la suelda",
-     "wrong": "el sueldo mínimo",
-     "wrong2": "las sueldas"
+     "near": "el efectivo",
+     "wrong": "el billete",
+     "wrong2": "el préstamo"
     },
     "es_de": {
      "correct": "der Lohn / das Gehalt",
-     "near": "(falsch, Femininum)",
-     "wrong": "der Mindestlohn",
-     "wrong2": "(falsch, Plural)"
+     "near": "ich schulde Ihnen zehn",
+     "wrong": "der Geldautomat",
+     "wrong2": "der Geldschein"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "la deuda",
-     "near": "el debido",
-     "wrong": "la deuda pendiente",
-     "wrong2": "los debidos"
+     "near": "la moneda",
+     "wrong": "la cuota",
+     "wrong2": "no tengo a mano"
     },
     "es_de": {
      "correct": "die Schuld",
-     "near": "das Geschuldete / festgesetzt",
-     "wrong": "die offene Schuld",
-     "wrong2": "die Geschuldeten"
+     "near": "die Münze",
+     "wrong": "die Rate / der Beitrag",
+     "wrong2": "es reicht mir nicht"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "Le debo diez",
-     "near": "le debo diez dólares",
-     "wrong": "le debe diez",
-     "wrong2": "le deben diez"
+     "near": "Gastó",
+     "wrong": "Deposite",
+     "wrong2": "el efectivo"
     },
     "es_de": {
      "correct": "ich schulde Ihnen zehn",
-     "near": "ich schulde Ihnen zehn Dollar",
-     "wrong": "er schuldet Ihnen zehn",
-     "wrong2": "sie schulden Ihnen zehn"
+     "near": "hat ausgegeben",
+     "wrong": "zahlen Sie ein",
+     "wrong2": "das Bargeld"
     }
    },
    "themes": [
@@ -272,19 +272,19 @@
      "de": "[[Der Beitrag]] für die Schule wird am Monatsanfang gezahlt."
     }
    ],
-   "note": "la cuota = Rate (Kredit, Kauf) oder regelmäßiger Beitrag (Schule, Verein). atrasarse con = in Rückstand geraten. el préstamo = Kredit, Darlehen.",
+   "note": "la cuota = Rate (Kredit, Kauf) oder wiederkehrender Beitrag (Schule, Verein). atrasarse con = in Rückstand geraten. el préstamo = Kredit, Darlehen.",
    "mc": {
     "de_es": {
      "correct": "la cuota",
-     "near": "el cuota",
-     "wrong": "la cuota mensual",
-     "wrong2": "los cuotas"
+     "near": "la moneda",
+     "wrong": "la deuda",
+     "wrong2": "no tengo a mano"
     },
     "es_de": {
      "correct": "die Rate / der Beitrag",
-     "near": "(falsch, Artikel)",
-     "wrong": "die Monatsrate",
-     "wrong2": "(falsch, Plural)"
+     "near": "ich schulde Ihnen zehn",
+     "wrong": "die Anzahlung / der Vorschuss",
+     "wrong2": "die Kreditkarte"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "el préstamo",
-     "near": "la prestamo",
-     "wrong": "el préstamo personal",
-     "wrong2": "las prestamos"
+     "near": "el efectivo",
+     "wrong": "el billete",
+     "wrong2": "el sueldo"
     },
     "es_de": {
      "correct": "der Kredit",
-     "near": "(falsch, Artikel / Akzent)",
-     "wrong": "der Privatkredit",
-     "wrong2": "(falsch, Plural)"
+     "near": "der Geldschein",
+     "wrong": "der Lohn / das Gehalt",
+     "wrong2": "es reicht mir nicht"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "el adelanto",
-     "near": "la adelanta",
-     "wrong": "el adelanto de sueldo",
-     "wrong2": "las adelantas"
+     "near": "el efectivo",
+     "wrong": "el billete",
+     "wrong2": "el sueldo"
     },
     "es_de": {
      "correct": "die Anzahlung / der Vorschuss",
-     "near": "(falsch, Femininum)",
-     "wrong": "der Gehaltsvorschuss",
-     "wrong2": "(falsch, Plural)"
+     "near": "ich schulde Ihnen zehn",
+     "wrong": "die Rate / der Beitrag",
+     "wrong2": "die Kreditkarte"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "no tengo a mano",
-     "near": "no tengo de mano",
-     "wrong": "no tengo al mano",
-     "wrong2": "no tengo a manos"
+     "near": "el efectivo",
+     "wrong": "el billete",
+     "wrong2": "la moneda"
     },
     "es_de": {
      "correct": "ich habe gerade nichts zur Hand",
-     "near": "(falsch, de)",
-     "wrong": "(falsch, Artikel)",
-     "wrong2": "(falsch, Plural)"
+     "near": "ich habe mir von Ihnen geliehen",
+     "wrong": "ist mit den Zahlungen im Rückstand",
+     "wrong2": "es reicht mir nicht"
     }
    },
    "themes": [
@@ -440,15 +440,15 @@
    "mc": {
     "de_es": {
      "correct": "Le pedí prestado",
-     "near": "le pedí prestados",
-     "wrong": "le pedí prestado el dinero",
-     "wrong2": "le pedí prestados dineros"
+     "near": "el efectivo",
+     "wrong": "el billete",
+     "wrong2": "la moneda"
     },
     "es_de": {
      "correct": "ich habe mir von Ihnen geliehen",
-     "near": "(falsch, Plural)",
-     "wrong": "ich habe mir das Geld von Ihnen geliehen",
-     "wrong2": "(falsch)"
+     "near": "ich habe gerade nichts zur Hand",
+     "wrong": "ist mit den Zahlungen im Rückstand",
+     "wrong2": "es reicht mir nicht"
     }
    },
    "themes": [
@@ -481,15 +481,15 @@
    "mc": {
     "de_es": {
      "correct": "está atrasado con los pagos",
-     "near": "está atrásado con los pagos",
-     "wrong": "está atrasado de los pagos",
-     "wrong2": "están atrasados de pagos"
+     "near": "en efectivo, por favor",
+     "wrong": "Le pedí prestado",
+     "wrong2": "no tengo a mano"
     },
     "es_de": {
      "correct": "ist mit den Zahlungen im Rückstand",
-     "near": "(falsch, Akzent)",
-     "wrong": "(falsch, de)",
-     "wrong2": "(falsch)"
+     "near": "ich habe gerade nichts zur Hand",
+     "wrong": "ich habe mir von Ihnen geliehen",
+     "wrong2": "es reicht mir nicht"
     }
    },
    "themes": [
@@ -522,15 +522,15 @@
    "mc": {
     "de_es": {
      "correct": "no me alcanza",
-     "near": "no me alcanzan",
-     "wrong": "no le alcanza",
-     "wrong2": "no le alcanzan"
+     "near": "el efectivo",
+     "wrong": "el billete",
+     "wrong2": "la moneda"
     },
     "es_de": {
      "correct": "es reicht mir nicht",
-     "near": "(falsch, Plural)",
-     "wrong": "es reicht ihm nicht",
-     "wrong2": "(falsch, ihm + Plural)"
+     "near": "das Bargeld",
+     "wrong": "der Geldschein",
+     "wrong2": "die Münze"
     }
    },
    "themes": [
@@ -563,15 +563,15 @@
    "mc": {
     "de_es": {
      "correct": "El alquiler",
-     "near": "la alquilera",
-     "wrong": "el alquiler atrasado",
-     "wrong2": "las alquileras"
+     "near": "el efectivo",
+     "wrong": "el billete",
+     "wrong2": "el sueldo"
     },
     "es_de": {
      "correct": "die Miete",
-     "near": "(falsch, Femininum)",
-     "wrong": "die nachzuzahlende Miete",
-     "wrong2": "(falsch, Plural)"
+     "near": "die Münze",
+     "wrong": "die Schuld",
+     "wrong2": "die Bank"
     }
    },
    "themes": [
@@ -604,15 +604,15 @@
    "mc": {
     "de_es": {
      "correct": "en efectivo, por favor",
-     "near": "en efectivos, por favor",
-     "wrong": "al efectivo, por favor",
-     "wrong2": "a efectivos, por favor"
+     "near": "está atrasado con los pagos",
+     "wrong": "Le pedí prestado",
+     "wrong2": "no tengo a mano"
     },
     "es_de": {
      "correct": "bitte in bar",
-     "near": "(falsch, Plural)",
-     "wrong": "(falsch, al)",
-     "wrong2": "(falsch)"
+     "near": "das Bargeld",
+     "wrong": "der Geldschein",
+     "wrong2": "die Münze"
     }
    },
    "themes": [
@@ -645,15 +645,15 @@
    "mc": {
     "de_es": {
      "correct": "la tarjeta de débito",
-     "near": "la tarjeta de débita",
-     "wrong": "la tarjeta del débito",
-     "wrong2": "las tarjetas de débita"
+     "near": "la tarjeta de crédito",
+     "wrong": "Le debo diez",
+     "wrong2": "en efectivo, por favor"
     },
     "es_de": {
      "correct": "die Debitkarte",
-     "near": "(falsch: débita)",
-     "wrong": "die Karte des Debits",
-     "wrong2": "(falsch, Plural)"
+     "near": "hat ausgegeben",
+     "wrong": "zahlen Sie ein",
+     "wrong2": "die Kreditkarte"
     }
    },
    "themes": [
@@ -686,15 +686,15 @@
    "mc": {
     "de_es": {
      "correct": "la tarjeta de crédito",
-     "near": "la tarjeta de credencia",
-     "wrong": "la tarjeta del crédito",
-     "wrong2": "las tarjetas de credencia"
+     "near": "la tarjeta de débito",
+     "wrong": "Le debo diez",
+     "wrong2": "en efectivo, por favor"
     },
     "es_de": {
      "correct": "die Kreditkarte",
-     "near": "(falsch: credencia)",
-     "wrong": "die Karte des Kredits",
-     "wrong2": "(falsch, Plural)"
+     "near": "die Debitkarte",
+     "wrong": "hat ausgegeben",
+     "wrong2": "zahlen Sie ein"
     }
    },
    "themes": [
@@ -727,15 +727,15 @@
    "mc": {
     "de_es": {
      "correct": "el banco",
-     "near": "la banca",
-     "wrong": "el banco de la esquina",
-     "wrong2": "las bancas"
+     "near": "el efectivo",
+     "wrong": "el billete",
+     "wrong2": "el sueldo"
     },
     "es_de": {
      "correct": "die Bank",
-     "near": "das Bankwesen / die Sitzbank (je nach Kontext)",
-     "wrong": "die Bank an der Ecke",
-     "wrong2": "die Sitzbänke"
+     "near": "die Münze",
+     "wrong": "die Miete",
+     "wrong2": "die Schuld"
     }
    },
    "themes": [
@@ -768,15 +768,15 @@
    "mc": {
     "de_es": {
      "correct": "el cajero automático",
-     "near": "la cajera automática",
-     "wrong": "el cajero de automático",
-     "wrong2": "las cajeras automáticas"
+     "near": "el efectivo",
+     "wrong": "el billete",
+     "wrong2": "el sueldo"
     },
     "es_de": {
      "correct": "der Geldautomat",
-     "near": "die automatische Kassiererin",
-     "wrong": "(falsch gebildet)",
-     "wrong2": "die automatischen Kassiererinnen"
+     "near": "der Geldschein",
+     "wrong": "der Lohn / das Gehalt",
+     "wrong2": "der Kredit"
     }
    },
    "themes": [
@@ -809,15 +809,15 @@
    "mc": {
     "de_es": {
      "correct": "Gastó",
-     "near": "gastaron mal",
-     "wrong": "gasta",
-     "wrong2": "gastaron"
+     "near": "Le debo diez",
+     "wrong": "Deposite",
+     "wrong2": "el efectivo"
     },
     "es_de": {
      "correct": "hat ausgegeben",
-     "near": "haben schlecht ausgegeben",
-     "wrong": "gibt aus",
-     "wrong2": "haben ausgegeben"
+     "near": "ich schulde Ihnen zehn",
+     "wrong": "zahlen Sie ein",
+     "wrong2": "das Bargeld"
     }
    },
    "themes": [
@@ -850,15 +850,15 @@
    "mc": {
     "de_es": {
      "correct": "el gasto",
-     "near": "la gasta",
-     "wrong": "el gasto de la casa",
-     "wrong2": "las gastas"
+     "near": "el efectivo",
+     "wrong": "el billete",
+     "wrong2": "el sueldo"
     },
     "es_de": {
      "correct": "die Ausgabe",
-     "near": "(falsch, Femininum)",
-     "wrong": "die Haushaltsausgabe",
-     "wrong2": "(falsch, Plural)"
+     "near": "die Schuld",
+     "wrong": "die Münze",
+     "wrong2": "die Miete"
     }
    },
    "themes": [
@@ -891,15 +891,15 @@
    "mc": {
     "de_es": {
      "correct": "Deposite",
-     "near": "depositen",
-     "wrong": "deposita",
-     "wrong2": "depositan"
+     "near": "Le debo diez",
+     "wrong": "Gastó",
+     "wrong2": "el efectivo"
     },
     "es_de": {
      "correct": "zahlen Sie ein",
-     "near": "zahlen Sie (Plural) ein",
-     "wrong": "zahlt ein",
-     "wrong2": "zahlen ein"
+     "near": "ich schulde Ihnen zehn",
+     "wrong": "hat ausgegeben",
+     "wrong2": "das Bargeld"
     }
    },
    "themes": [
@@ -932,15 +932,15 @@
    "mc": {
     "de_es": {
      "correct": "el suelto",
-     "near": "la suelta",
-     "wrong": "el suelto de monedas",
-     "wrong2": "las sueltas"
+     "near": "el efectivo",
+     "wrong": "el billete",
+     "wrong2": "el sueldo"
     },
     "es_de": {
      "correct": "das Kleingeld",
-     "near": "(falsch, Femininum)",
-     "wrong": "das Münzgeld",
-     "wrong2": "(falsch, Plural)"
+     "near": "das Bargeld",
+     "wrong": "es reicht mir nicht",
+     "wrong2": "bitte in bar"
     }
    },
    "themes": [
@@ -973,15 +973,15 @@
    "mc": {
     "de_es": {
      "correct": "el saldo",
-     "near": "la saldo",
-     "wrong": "el saldo de la cuenta",
-     "wrong2": "las saldos"
+     "near": "el efectivo",
+     "wrong": "el billete",
+     "wrong2": "el sueldo"
     },
     "es_de": {
      "correct": "der Kontostand",
-     "near": "(falsch, Femininum)",
-     "wrong": "der Kontostand des Kontos",
-     "wrong2": "(falsch, Plural)"
+     "near": "der Geldschein",
+     "wrong": "der Lohn / das Gehalt",
+     "wrong2": "der Kredit"
     }
    },
    "themes": [
@@ -1014,15 +1014,15 @@
    "mc": {
     "de_es": {
      "correct": "el presupuesto",
-     "near": "la presupuesta",
-     "wrong": "el presupuesto del mes",
-     "wrong2": "las presupuestas"
+     "near": "el efectivo",
+     "wrong": "el billete",
+     "wrong2": "el sueldo"
     },
     "es_de": {
      "correct": "das Budget",
-     "near": "(falsch, Femininum)",
-     "wrong": "das Monatsbudget",
-     "wrong2": "(falsch, Plural)"
+     "near": "das Bargeld",
+     "wrong": "es reicht mir nicht",
+     "wrong2": "bitte in bar"
     }
    },
    "themes": [
@@ -1055,15 +1055,15 @@
    "mc": {
     "de_es": {
      "correct": "sacar dinero",
-     "near": "sacar dineros",
-     "wrong": "sacar el dinero ya",
-     "wrong2": "sacar de dineros"
+     "near": "el efectivo",
+     "wrong": "el billete",
+     "wrong2": "la moneda"
     },
     "es_de": {
      "correct": "Geld abheben",
-     "near": "(falsch, Plural)",
-     "wrong": "das Geld schon abheben",
-     "wrong2": "(falsch gebildet)"
+     "near": "das Bargeld",
+     "wrong": "der Geldschein",
+     "wrong2": "die Münze"
     }
    },
    "themes": [

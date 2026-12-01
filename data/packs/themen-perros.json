@@ -31,14 +31,14 @@
     "de_es": {
      "correct": "correa",
      "near": "corea",
-     "wrong": "carrera",
-     "wrong2": "correo"
+     "wrong": "collar",
+     "wrong2": "concentrado"
     },
     "es_de": {
      "correct": "Leine",
-     "near": "Korea",
-     "wrong": "Rennen",
-     "wrong2": "Post"
+     "near": "Halsband",
+     "wrong": "Trockenfutter",
+     "wrong2": "der Wassernapf"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "collar",
-     "near": "callar",
-     "wrong": "cuello",
-     "wrong2": "cuellos"
+     "near": "colar",
+     "wrong": "coyar",
+     "wrong2": "correa"
     },
     "es_de": {
      "correct": "Halsband",
-     "near": "schweigen",
-     "wrong": "Hals",
-     "wrong2": "Hälse"
+     "near": "Leine",
+     "wrong": "Trockenfutter",
+     "wrong2": "der Wassernapf"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "concentrado",
-     "near": "concertado",
-     "wrong": "contrato",
-     "wrong2": "contrata"
+     "near": "correa",
+     "wrong": "collar",
+     "wrong2": "el plato del agua"
     },
     "es_de": {
      "correct": "Trockenfutter",
-     "near": "vereinbart",
-     "wrong": "Vertrag",
-     "wrong2": "Auftrag"
+     "near": "Leine",
+     "wrong": "Halsband",
+     "wrong2": "der Wassernapf"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "el plato del agua",
-     "near": "el plato de la gua",
-     "wrong": "el pato del agua",
-     "wrong2": "el palo del agua"
+     "near": "correa",
+     "wrong": "collar",
+     "wrong2": "concentrado"
     },
     "es_de": {
      "correct": "der Wassernapf",
-     "near": "der Teller vom Gua",
-     "wrong": "die Wasserente",
-     "wrong2": "der Wasserstock"
+     "near": "Leine",
+     "wrong": "Halsband",
+     "wrong2": "Trockenfutter"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "es bravo",
-     "near": "está bravo",
-     "wrong": "es bueno",
-     "wrong2": "está bueno"
+     "near": "correa",
+     "wrong": "collar",
+     "wrong2": "concentrado"
     },
     "es_de": {
      "correct": "ist bissig",
-     "near": "ist gerade wütend",
-     "wrong": "ist lieb",
-     "wrong2": "ist gerade gut"
+     "near": "Leine",
+     "wrong": "Halsband",
+     "wrong2": "Trockenfutter"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "juguetón",
-     "near": "juguete",
-     "wrong": "jugador",
-     "wrong2": "jugoso"
+     "near": "correa",
+     "wrong": "collar",
+     "wrong2": "concentrado"
     },
     "es_de": {
      "correct": "verspielt",
-     "near": "Spielzeug",
-     "wrong": "Spieler",
-     "wrong2": "saftig"
+     "near": "Leine",
+     "wrong": "Halsband",
+     "wrong2": "Trockenfutter"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "cariñosa",
-     "near": "cariñada",
-     "wrong": "carnosa",
-     "wrong2": "cremosa"
+     "near": "correa",
+     "wrong": "collar",
+     "wrong2": "concentrado"
     },
     "es_de": {
      "correct": "verschmust",
-     "near": "geliebkost",
-     "wrong": "fleischig",
-     "wrong2": "cremig"
+     "near": "Leine",
+     "wrong": "Halsband",
+     "wrong2": "Trockenfutter"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "miedoso",
-     "near": "mimoso",
-     "wrong": "mentiroso",
-     "wrong2": "meloso"
+     "near": "ladra",
+     "wrong": "mordió",
+     "wrong2": "correa"
     },
     "es_de": {
      "correct": "ängstlich",
-     "near": "verwöhnt",
-     "wrong": "lügnerisch",
-     "wrong2": "zuckersüß"
+     "near": "bellt",
+     "wrong": "hat gebissen",
+     "wrong2": "Leine"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "ladra",
-     "near": "labra",
-     "wrong": "ladrón",
-     "wrong2": "lada"
+     "near": "miedoso",
+     "wrong": "mordió",
+     "wrong2": "correa"
     },
     "es_de": {
      "correct": "bellt",
-     "near": "pflügt",
-     "wrong": "Dieb",
-     "wrong2": "Seite"
+     "near": "ängstlich",
+     "wrong": "hat gebissen",
+     "wrong2": "Leine"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "mordió",
-     "near": "murió",
-     "wrong": "mordía",
-     "wrong2": "moría"
+     "near": "miedoso",
+     "wrong": "ladra",
+     "wrong2": "correa"
     },
     "es_de": {
      "correct": "hat gebissen",
-     "near": "ist gestorben",
-     "wrong": "biss (oft)",
-     "wrong2": "starb gerade"
+     "near": "ängstlich",
+     "wrong": "bellt",
+     "wrong2": "Leine"
     }
    },
    "themes": [
@@ -440,15 +440,15 @@
    "mc": {
     "de_es": {
      "correct": "sacar a pasear",
-     "near": "sacar a pesar",
-     "wrong": "salir a pasar",
-     "wrong2": "salir a pesar"
+     "near": "correa",
+     "wrong": "collar",
+     "wrong2": "concentrado"
     },
     "es_de": {
      "correct": "Gassi gehen",
-     "near": "zum Wiegen bringen",
-     "wrong": "vorbeigehen",
-     "wrong2": "trotzdem rausgehen"
+     "near": "Leine",
+     "wrong": "Halsband",
+     "wrong2": "Trockenfutter"
     }
    },
    "themes": [
@@ -481,15 +481,15 @@
    "mc": {
     "de_es": {
      "correct": "cachorros",
-     "near": "cacharros",
-     "wrong": "cachetes",
-     "wrong2": "cochinos"
+     "near": "cachoros",
+     "wrong": "correa",
+     "wrong2": "collar"
     },
     "es_de": {
      "correct": "Welpen",
-     "near": "Töpfe",
-     "wrong": "Backen",
-     "wrong2": "Schweine"
+     "near": "Leine",
+     "wrong": "Halsband",
+     "wrong2": "Trockenfutter"
     }
    },
    "themes": [
@@ -522,15 +522,15 @@
    "mc": {
     "de_es": {
      "correct": "veterinario",
-     "near": "vegetariano",
-     "wrong": "voluntario",
-     "wrong2": "vecindario"
+     "near": "correa",
+     "wrong": "collar",
+     "wrong2": "concentrado"
     },
     "es_de": {
      "correct": "Tierarzt",
-     "near": "Vegetarier",
-     "wrong": "Freiwilliger",
-     "wrong2": "Nachbarschaft"
+     "near": "Leine",
+     "wrong": "Halsband",
+     "wrong2": "Trockenfutter"
     }
    },
    "themes": [
@@ -563,15 +563,15 @@
    "mc": {
     "de_es": {
      "correct": "pulgas y garrapatas",
-     "near": "pulgas y garapiñadas",
-     "wrong": "pulgadas y garras",
-     "wrong2": "pulpos y garras"
+     "near": "pulgas y garapatas",
+     "wrong": "correa",
+     "wrong2": "collar"
     },
     "es_de": {
      "correct": "Flöhe und Zecken",
-     "near": "Flöhe und gebrannte Mandeln",
-     "wrong": "Zoll und Krallen",
-     "wrong2": "Kraken und Krallen"
+     "near": "Leine",
+     "wrong": "Halsband",
+     "wrong2": "Trockenfutter"
     }
    },
    "themes": [
@@ -604,15 +604,15 @@
    "mc": {
     "de_es": {
      "correct": "¡Quieto",
-     "near": "¡Quiero",
-     "wrong": "¡Suelta",
-     "wrong2": "¡Suelto"
+     "near": "correa",
+     "wrong": "collar",
+     "wrong2": "concentrado"
     },
     "es_de": {
      "correct": "Bleib",
-     "near": "Ich will",
-     "wrong": "Lass los",
-     "wrong2": "Lose"
+     "near": "Leine",
+     "wrong": "Halsband",
+     "wrong2": "Trockenfutter"
     }
    },
    "themes": [

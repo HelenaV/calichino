@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "Mi suegra",
-     "near": "mi suegro",
-     "wrong": "mis suegras",
-     "wrong2": "mis suegros mayores"
+     "near": "El yerno",
+     "wrong": "El nieto",
+     "wrong2": "el ahijado"
     },
     "es_de": {
      "correct": "meine Schwiegermutter",
-     "near": "mein Schwiegervater",
-     "wrong": "meine Schwiegermütter",
-     "wrong2": "meine älteren Schwiegereltern"
+     "near": "der Schwiegersohn",
+     "wrong": "der Enkel",
+     "wrong2": "der Patensohn"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "Mi cuñado",
-     "near": "mi cuñada",
-     "wrong": "mis cuñados",
-     "wrong2": "mis cuñadas mayores"
+     "near": "El compadre",
+     "wrong": "la piñata",
+     "wrong2": "de parte de"
     },
     "es_de": {
      "correct": "mein Schwager",
-     "near": "meine Schwägerin",
-     "wrong": "meine Schwäger",
-     "wrong2": "meine älteren Schwägerinnen"
+     "near": "der Compadre",
+     "wrong": "die Piñata",
+     "wrong2": "von / im Auftrag von"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "El yerno",
-     "near": "la nuera",
-     "wrong": "los yernos",
-     "wrong2": "las nueras mayores"
+     "near": "Mi suegra",
+     "wrong": "El nieto",
+     "wrong2": "el ahijado"
     },
     "es_de": {
      "correct": "der Schwiegersohn",
-     "near": "die Schwiegertochter",
-     "wrong": "die Schwiegersöhne",
-     "wrong2": "die älteren Schwiegertöchter"
+     "near": "meine Schwiegermutter",
+     "wrong": "der Enkel",
+     "wrong2": "der Patensohn"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "El nieto",
-     "near": "la nieta",
-     "wrong": "los nietos",
-     "wrong2": "las nietas mayores"
+     "near": "Mi suegra",
+     "wrong": "El yerno",
+     "wrong2": "el ahijado"
     },
     "es_de": {
      "correct": "der Enkel",
-     "near": "die Enkelin",
-     "wrong": "die Enkel",
-     "wrong2": "die älteren Enkelinnen"
+     "near": "meine Schwiegermutter",
+     "wrong": "der Schwiegersohn",
+     "wrong2": "der Patensohn"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "el ahijado",
-     "near": "la ahijada",
-     "wrong": "los ahijados",
-     "wrong2": "las ahijadas mayores"
+     "near": "Mi suegra",
+     "wrong": "El yerno",
+     "wrong2": "El nieto"
     },
     "es_de": {
      "correct": "der Patensohn",
-     "near": "die Patentochter",
-     "wrong": "die Patenkinder",
-     "wrong2": "die älteren Patentöchter"
+     "near": "meine Schwiegermutter",
+     "wrong": "der Schwiegersohn",
+     "wrong2": "der Enkel"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "El padrino",
-     "near": "la madrina",
-     "wrong": "los padrinos",
-     "wrong2": "las madrinas mayores"
+     "near": "Mi suegra",
+     "wrong": "El yerno",
+     "wrong2": "El nieto"
     },
     "es_de": {
      "correct": "der Pate",
-     "near": "die Patin",
-     "wrong": "die Paten",
-     "wrong2": "die älteren Patinnen"
+     "near": "meine Schwiegermutter",
+     "wrong": "der Schwiegersohn",
+     "wrong2": "der Enkel"
     }
    },
    "themes": [
@@ -279,15 +279,15 @@
    "mc": {
     "de_es": {
      "correct": "El compadre",
-     "near": "la comadre",
-     "wrong": "los compadres",
-     "wrong2": "las comadres mayores"
+     "near": "Mi cuñado",
+     "wrong": "de parte de",
+     "wrong2": "Mi suegra"
     },
     "es_de": {
      "correct": "der Compadre",
-     "near": "die Comadre",
-     "wrong": "die Compadres",
-     "wrong2": "die älteren Comadres"
+     "near": "mein Schwager",
+     "wrong": "von / im Auftrag von",
+     "wrong2": "meine Schwiegermutter"
     }
    },
    "themes": [
@@ -320,15 +320,15 @@
    "mc": {
     "de_es": {
      "correct": "el cumpleaños",
-     "near": "la cumpleaños",
-     "wrong": "el cumpleaños número",
-     "wrong2": "las cumpleaños"
+     "near": "el palo encebado",
+     "wrong": "Festejamos en casa",
+     "wrong2": "El bautizo"
     },
     "es_de": {
      "correct": "der Geburtstag",
-     "near": "(falsch, Artikel)",
-     "wrong": "der wievielte Geburtstag",
-     "wrong2": "(falsch, Plural)"
+     "near": "mein Schwager",
+     "wrong": "der Patensohn",
+     "wrong2": "der Compadre"
     }
    },
    "themes": [
@@ -361,15 +361,15 @@
    "mc": {
     "de_es": {
      "correct": "la Navidad",
-     "near": "el Navidad",
-     "wrong": "las Navidades",
-     "wrong2": "los Navidades"
+     "near": "la posada",
+     "wrong": "Festejamos en casa",
+     "wrong2": "La boda"
     },
     "es_de": {
      "correct": "Weihnachten",
-     "near": "(falsch, Artikel)",
-     "wrong": "die Weihnachtstage",
-     "wrong2": "(falsch, Maskulinum)"
+     "near": "der Geburtstag",
+     "wrong": "die Posada",
+     "wrong2": "das Patronatsfest"
     }
    },
    "themes": [
@@ -405,15 +405,15 @@
    "mc": {
     "de_es": {
      "correct": "la posada",
-     "near": "el posado",
-     "wrong": "la posada navideña",
-     "wrong2": "los posados"
+     "near": "la Navidad",
+     "wrong": "Festejamos en casa",
+     "wrong2": "La boda"
     },
     "es_de": {
      "correct": "die Posada",
-     "near": "(falsch, Maskulinum)",
-     "wrong": "die Weihnachts-Posada",
-     "wrong2": "(falsch, Plural)"
+     "near": "Weihnachten",
+     "wrong": "Wir feiern zu Hause",
+     "wrong2": "die Hochzeit"
     }
    },
    "themes": [
@@ -449,15 +449,15 @@
    "mc": {
     "de_es": {
      "correct": "la piñata",
-     "near": "el piñata",
-     "wrong": "la piñata de cumpleaños",
-     "wrong2": "los piñatas"
+     "near": "Mi cuñado",
+     "wrong": "de parte de",
+     "wrong2": "La cuñada"
     },
     "es_de": {
      "correct": "die Piñata",
-     "near": "(falsch, Artikel)",
-     "wrong": "die Geburtstags-Piñata",
-     "wrong2": "(falsch, Plural)"
+     "near": "mein Schwager",
+     "wrong": "von / im Auftrag von",
+     "wrong2": "die Schwägerin"
     }
    },
    "themes": [
@@ -493,15 +493,15 @@
    "mc": {
     "de_es": {
      "correct": "las fiestas patronales",
-     "near": "los fiestas patronales",
-     "wrong": "las fiestas patronal",
-     "wrong2": "los fiestas patronal"
+     "near": "Festejamos en casa",
+     "wrong": "Mi suegra",
+     "wrong2": "Mi cuñado"
     },
     "es_de": {
      "correct": "das Patronatsfest",
-     "near": "(falsch, Artikel)",
-     "wrong": "(falsch, Numerus)",
-     "wrong2": "(falsch)"
+     "near": "Weihnachten",
+     "wrong": "Wir feiern zu Hause",
+     "wrong2": "meine Schwiegermutter"
     }
    },
    "themes": [
@@ -538,15 +538,15 @@
    "mc": {
     "de_es": {
      "correct": "el palo encebado",
-     "near": "el palo encebado del pueblo",
-     "wrong": "la palo encebada",
-     "wrong2": "las palos encebadas"
+     "near": "el cumpleaños",
+     "wrong": "Festejamos en casa",
+     "wrong2": "El bautizo"
     },
     "es_de": {
      "correct": "der geschmierte Kletterbaum",
-     "near": "der Kletterbaum des Ortes",
-     "wrong": "(falsch, Artikel)",
-     "wrong2": "(falsch, Plural)"
+     "near": "meine Schwiegermutter",
+     "wrong": "Wir feiern zu Hause",
+     "wrong2": "der Schwiegervater"
     }
    },
    "themes": [
@@ -582,15 +582,15 @@
    "mc": {
     "de_es": {
      "correct": "Festejamos en casa",
-     "near": "Festejamos en casita",
-     "wrong": "Festejamos las casa",
-     "wrong2": "Festejan en casita"
+     "near": "el cumpleaños",
+     "wrong": "la Navidad",
+     "wrong2": "la posada"
     },
     "es_de": {
      "correct": "Wir feiern zu Hause",
-     "near": "Wir feiern im Häuschen",
-     "wrong": "(falsch)",
-     "wrong2": "Sie feiern im Häuschen"
+     "near": "der Geburtstag",
+     "wrong": "Weihnachten",
+     "wrong2": "die Posada"
     }
    },
    "themes": [
@@ -623,15 +623,15 @@
    "mc": {
     "de_es": {
      "correct": "de parte de",
-     "near": "de partes de",
-     "wrong": "de parte del",
-     "wrong2": "de partes del"
+     "near": "por parte de",
+     "wrong": "en nombre de",
+     "wrong2": "a nombre de"
     },
     "es_de": {
      "correct": "von / im Auftrag von",
-     "near": "(falsch, Plural)",
-     "wrong": "von dem",
-     "wrong2": "(falsch)"
+     "near": "im Namen von",
+     "wrong": "in Vertretung von",
+     "wrong2": "auf Wunsch von"
     }
    },
    "themes": [
@@ -664,15 +664,15 @@
    "mc": {
     "de_es": {
      "correct": "El suegro",
-     "near": "la suegra",
-     "wrong": "el suegro del esposo",
-     "wrong2": "las suegras"
+     "near": "el cuñado",
+     "wrong": "el yerno",
+     "wrong2": "el vecino"
     },
     "es_de": {
      "correct": "der Schwiegervater",
-     "near": "die Schwiegermutter",
-     "wrong": "der Schwiegervater des Ehemanns",
-     "wrong2": "die Schwiegermütter"
+     "near": "der Schwager",
+     "wrong": "der Schwiegersohn",
+     "wrong2": "der Nachbar"
     }
    },
    "themes": [
@@ -705,15 +705,15 @@
    "mc": {
     "de_es": {
      "correct": "La nuera",
-     "near": "el yerno",
-     "wrong": "la nuera de la casa",
-     "wrong2": "los yernos"
+     "near": "Mi suegra",
+     "wrong": "La madrina",
+     "wrong2": "la comadre"
     },
     "es_de": {
      "correct": "die Schwiegertochter",
-     "near": "der Schwiegersohn",
-     "wrong": "die Schwiegertochter im Haus",
-     "wrong2": "die Schwiegersöhne"
+     "near": "meine Schwiegermutter",
+     "wrong": "die Patin",
+     "wrong2": "die Comadre"
     }
    },
    "themes": [
@@ -746,15 +746,15 @@
    "mc": {
     "de_es": {
      "correct": "La cuñada",
-     "near": "el cuñado",
-     "wrong": "la cuñada de parte de",
-     "wrong2": "los cuñados"
+     "near": "Mi cuñado",
+     "wrong": "la piñata",
+     "wrong2": "de parte de"
     },
     "es_de": {
      "correct": "die Schwägerin",
-     "near": "der Schwager",
-     "wrong": "die Schwägerin vonseiten",
-     "wrong2": "die Schwager"
+     "near": "mein Schwager",
+     "wrong": "die Piñata",
+     "wrong2": "von / im Auftrag von"
     }
    },
    "themes": [
@@ -787,15 +787,15 @@
    "mc": {
     "de_es": {
      "correct": "La madrina",
-     "near": "el padrino",
-     "wrong": "la madrina del niño",
-     "wrong2": "los padrinos"
+     "near": "Mi suegra",
+     "wrong": "La nuera",
+     "wrong2": "la comadre"
     },
     "es_de": {
      "correct": "die Patin",
-     "near": "der Pate",
-     "wrong": "die Patin des Kindes",
-     "wrong2": "die Paten"
+     "near": "meine Schwiegermutter",
+     "wrong": "die Schwiegertochter",
+     "wrong2": "die Comadre"
     }
    },
    "themes": [
@@ -831,15 +831,15 @@
    "mc": {
     "de_es": {
      "correct": "la comadre",
-     "near": "el compadre",
-     "wrong": "la comadre de la familia",
-     "wrong2": "los compadres"
+     "near": "Mi suegra",
+     "wrong": "La nuera",
+     "wrong2": "La madrina"
     },
     "es_de": {
      "correct": "die Comadre",
-     "near": "der Compadre",
-     "wrong": "die Comadre der Familie",
-     "wrong2": "die Compadres"
+     "near": "meine Schwiegermutter",
+     "wrong": "die Schwiegertochter",
+     "wrong2": "die Patin"
     }
    },
    "themes": [
@@ -872,15 +872,15 @@
    "mc": {
     "de_es": {
      "correct": "El sobrino",
-     "near": "la sobrina",
-     "wrong": "el sobrino del tío",
-     "wrong2": "las sobrinas"
+     "near": "Mi suegra",
+     "wrong": "El yerno",
+     "wrong2": "El nieto"
     },
     "es_de": {
      "correct": "der Neffe",
-     "near": "die Nichte",
-     "wrong": "der Neffe des Onkels",
-     "wrong2": "die Nichten"
+     "near": "meine Schwiegermutter",
+     "wrong": "der Schwiegersohn",
+     "wrong2": "der Enkel"
     }
    },
    "themes": [
@@ -913,15 +913,15 @@
    "mc": {
     "de_es": {
      "correct": "El tío",
-     "near": "la tía",
-     "wrong": "el tío de parte de",
-     "wrong2": "las tías"
+     "near": "Mi suegra",
+     "wrong": "El yerno",
+     "wrong2": "El nieto"
     },
     "es_de": {
      "correct": "der Onkel",
-     "near": "die Tante",
-     "wrong": "der Onkel vonseiten",
-     "wrong2": "die Tanten"
+     "near": "meine Schwiegermutter",
+     "wrong": "der Schwiegersohn",
+     "wrong2": "der Enkel"
     }
    },
    "themes": [
@@ -954,15 +954,15 @@
    "mc": {
     "de_es": {
      "correct": "La tía",
-     "near": "el tío",
-     "wrong": "la tía de parte de",
-     "wrong2": "los tíos"
+     "near": "Mi suegra",
+     "wrong": "La nuera",
+     "wrong2": "La madrina"
     },
     "es_de": {
      "correct": "die Tante",
-     "near": "der Onkel",
-     "wrong": "die Tante vonseiten",
-     "wrong2": "die Onkel und Tanten"
+     "near": "meine Schwiegermutter",
+     "wrong": "die Schwiegertochter",
+     "wrong2": "die Patin"
     }
    },
    "themes": [
@@ -995,15 +995,15 @@
    "mc": {
     "de_es": {
      "correct": "El primo",
-     "near": "la prima",
-     "wrong": "el primo de parte de",
-     "wrong2": "las primas"
+     "near": "Mi suegra",
+     "wrong": "El yerno",
+     "wrong2": "El nieto"
     },
     "es_de": {
      "correct": "der Cousin",
-     "near": "die Cousine",
-     "wrong": "der Cousin vonseiten",
-     "wrong2": "die Cousinen"
+     "near": "meine Schwiegermutter",
+     "wrong": "der Schwiegersohn",
+     "wrong2": "der Enkel"
     }
    },
    "themes": [
@@ -1036,15 +1036,15 @@
    "mc": {
     "de_es": {
      "correct": "La prima",
-     "near": "el primo",
-     "wrong": "la prima de parte de",
-     "wrong2": "los primos"
+     "near": "Mi suegra",
+     "wrong": "La nuera",
+     "wrong2": "La madrina"
     },
     "es_de": {
      "correct": "die Cousine",
-     "near": "der Cousin",
-     "wrong": "die Cousine vonseiten",
-     "wrong2": "die Cousins"
+     "near": "meine Schwiegermutter",
+     "wrong": "die Schwiegertochter",
+     "wrong2": "die Patin"
     }
    },
    "themes": [
@@ -1077,15 +1077,15 @@
    "mc": {
     "de_es": {
      "correct": "La boda",
-     "near": "el velorio",
-     "wrong": "la boda civil",
-     "wrong2": "los velorios"
+     "near": "la Navidad",
+     "wrong": "la posada",
+     "wrong2": "Festejamos en casa"
     },
     "es_de": {
      "correct": "die Hochzeit",
-     "near": "die Totenwache",
-     "wrong": "die standesamtliche Trauung",
-     "wrong2": "die Totenwachen"
+     "near": "Weihnachten",
+     "wrong": "die Posada",
+     "wrong2": "Wir feiern zu Hause"
     }
    },
    "themes": [
@@ -1118,15 +1118,15 @@
    "mc": {
     "de_es": {
      "correct": "El bautizo",
-     "near": "la boda",
-     "wrong": "el bautizo del niño",
-     "wrong2": "las bodas"
+     "near": "el cumpleaños",
+     "wrong": "el palo encebado",
+     "wrong2": "Festejamos en casa"
     },
     "es_de": {
      "correct": "die Taufe",
-     "near": "die Hochzeit",
-     "wrong": "die Taufe des Kindes",
-     "wrong2": "die Hochzeiten"
+     "near": "Weihnachten",
+     "wrong": "die Posada",
+     "wrong2": "Wir feiern zu Hause"
     }
    },
    "themes": [

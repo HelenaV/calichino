@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "embarazada",
-     "near": "avergonzada",
-     "wrong": "enamorada",
-     "wrong2": "enamorado"
+     "near": "realizar",
+     "wrong": "actualmente",
+     "wrong2": "molestar"
     },
     "es_de": {
      "correct": "schwanger",
-     "near": "beschämt",
-     "wrong": "verliebt",
-     "wrong2": "verlobt"
+     "near": "Kleingeld",
+     "wrong": "bestellen",
+     "wrong2": "mir fehlt"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "me da pena",
-     "near": "me da penas",
-     "wrong": "me da hambre",
-     "wrong2": "me da hambres"
+     "near": "carpeta",
+     "wrong": "carpa",
+     "wrong2": "me di cuenta"
     },
     "es_de": {
      "correct": "es ist mir peinlich",
-     "near": "es tut mir weh",
-     "wrong": "ich habe Hunger",
-     "wrong2": "ich habe Durst"
+     "near": "Erfrischungsgetränk",
+     "wrong": "ich habe vergessen",
+     "wrong2": "wir haben vereinbart"
     }
    },
    "themes": [
@@ -113,15 +113,15 @@
    "mc": {
     "de_es": {
      "correct": "carpeta",
-     "near": "carpa",
-     "wrong": "alfombra",
-     "wrong2": "alfombrilla"
+     "near": "me da pena",
+     "wrong": "carpa",
+     "wrong2": "me di cuenta"
     },
     "es_de": {
      "correct": "Mappe",
-     "near": "Zelt",
-     "wrong": "Teppich",
-     "wrong2": "Fußmatte"
+     "near": "Stand",
+     "wrong": "Pfund",
+     "wrong2": "Blech"
     }
    }
   },
@@ -151,15 +151,15 @@
    "mc": {
     "de_es": {
      "correct": "carpa",
-     "near": "carpeta",
-     "wrong": "mesa",
-     "wrong2": "mesita"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "me di cuenta"
     },
     "es_de": {
      "correct": "Zelt",
      "near": "Mappe",
-     "wrong": "Tisch",
-     "wrong2": "Tischchen"
+     "wrong": "merkte ich",
+     "wrong2": "Erfolg"
     }
    }
   },
@@ -189,15 +189,15 @@
    "mc": {
     "de_es": {
      "correct": "me di cuenta",
-     "near": "me di cuento",
-     "wrong": "me acordé",
-     "wrong2": "me acordó"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "merkte ich",
-     "near": "erzählte ich",
-     "wrong": "erinnerte ich mich",
-     "wrong2": "erinnerte er sich"
+     "near": "Bestellung",
+     "wrong": "was kostet",
+     "wrong2": "beeil dich"
     }
    },
    "themes": [
@@ -230,15 +230,15 @@
    "mc": {
     "de_es": {
      "correct": "realizar",
-     "near": "realisar",
-     "wrong": "reciclar",
-     "wrong2": "reclinar"
+     "near": "embarazada",
+     "wrong": "actualmente",
+     "wrong2": "molestar"
     },
     "es_de": {
      "correct": "veranstalten",
-     "near": "bemerken",
-     "wrong": "recyceln",
-     "wrong2": "zurücklehnen"
+     "near": "ruhen lassen",
+     "wrong": "herausfinden",
+     "wrong2": "ist ergiebig"
     }
    },
    "themes": [
@@ -271,15 +271,15 @@
    "mc": {
     "de_es": {
      "correct": "actualmente",
-     "near": "actualmiente",
-     "wrong": "realmente",
-     "wrong2": "realmiente"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "molestar"
     },
     "es_de": {
      "correct": "derzeit",
-     "near": "tatsächlich",
-     "wrong": "wirklich",
-     "wrong2": "eigentlich"
+     "near": "bediene",
+     "wrong": "Erfolg",
+     "wrong2": "stören"
     }
    }
   },
@@ -309,15 +309,15 @@
    "mc": {
     "de_es": {
      "correct": "éxito",
-     "near": "exito",
-     "wrong": "salida",
-     "wrong2": "salido"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Erfolg",
-     "near": "Ergebnis",
-     "wrong": "Ausgang",
-     "wrong2": "Ausfahrt"
+     "near": "stören",
+     "wrong": "reicht",
+     "wrong2": "sparen"
     }
    },
    "themes": [
@@ -350,15 +350,15 @@
    "mc": {
     "de_es": {
      "correct": "molestar",
-     "near": "molestear",
-     "wrong": "mostrar",
-     "wrong2": "mostrear"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "stören",
-     "near": "belästigen (sexuell)",
-     "wrong": "zeigen",
-     "wrong2": "vorzeigen"
+     "near": "Erfolg",
+     "wrong": "reicht",
+     "wrong2": "sparen"
     }
    }
   },
@@ -388,15 +388,15 @@
    "mc": {
     "de_es": {
      "correct": "puesto",
-     "near": "puesta",
-     "wrong": "pueblo",
-     "wrong2": "pueblito"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Stand",
-     "near": "Sonnenuntergang",
-     "wrong": "Dorf",
-     "wrong2": "Dörfchen"
+     "near": "Mappe",
+     "wrong": "Pfund",
+     "wrong2": "Blech"
     }
    },
    "themes": [
@@ -429,15 +429,15 @@
    "mc": {
     "de_es": {
      "correct": "vuelto",
-     "near": "vuelta",
-     "wrong": "recibo",
-     "wrong2": "recibido"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Wechselgeld",
-     "near": "Runde",
-     "wrong": "Quittung",
-     "wrong2": "erhalten"
+     "near": "ausverkauft",
+     "wrong": "blieb übrig",
+     "wrong2": "Trockenzeit"
     }
    },
    "themes": [
@@ -471,15 +471,15 @@
    "mc": {
     "de_es": {
      "correct": "cambio",
-     "near": "cambia",
-     "wrong": "cuenta",
-     "wrong2": "cuento"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "Kleingeld",
-     "near": "Wechsel",
-     "wrong": "Rechnung",
-     "wrong2": "Geschichte"
+     "near": "schwanger",
+     "wrong": "bestellen",
+     "wrong2": "mir fehlt"
     }
    },
    "themes": [
@@ -512,15 +512,15 @@
    "mc": {
     "de_es": {
      "correct": "rebajita",
-     "near": "rebanadita",
-     "wrong": "propinita",
-     "wrong2": "propina"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "kleiner Rabatt",
-     "near": "kleine Scheibe",
-     "wrong": "kleines Trinkgeld",
-     "wrong2": "Trinkgeld"
+     "near": "habe geschafft",
+     "wrong": "normalerweise",
+     "wrong2": "Schlange stehen"
     }
    },
    "themes": [
@@ -553,15 +553,15 @@
    "mc": {
     "de_es": {
      "correct": "fiado",
-     "near": "fiando",
-     "wrong": "fijado",
-     "wrong2": "fijando"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "auf Pump",
-     "near": "vertrauend",
-     "wrong": "festgelegt",
-     "wrong2": "festlegend"
+     "near": "Rechnung",
+     "wrong": "schlagen",
+     "wrong2": "Backform"
     }
    },
    "themes": [
@@ -594,15 +594,15 @@
    "mc": {
     "de_es": {
      "correct": "encargar",
-     "near": "encargarse",
-     "wrong": "cargar",
-     "wrong2": "cargo"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "bestellen",
-     "near": "sich kümmern",
-     "wrong": "tragen",
-     "wrong2": "Amt"
+     "near": "schwanger",
+     "wrong": "Kleingeld",
+     "wrong2": "mir fehlt"
     }
    }
   },
@@ -632,15 +632,15 @@
    "mc": {
     "de_es": {
      "correct": "pedido",
-     "near": "perdido",
-     "wrong": "partido",
-     "wrong2": "parido"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Bestellung",
-     "near": "verloren",
-     "wrong": "Spiel",
-     "wrong2": "geboren"
+     "near": "merkte ich",
+     "wrong": "was kostet",
+     "wrong2": "beeil dich"
     }
    },
    "themes": [
@@ -673,15 +673,15 @@
    "mc": {
     "de_es": {
      "correct": "libra",
-     "near": "libro",
-     "wrong": "onza",
-     "wrong2": "once"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Pfund",
-     "near": "Buch",
-     "wrong": "Unze",
-     "wrong2": "elf"
+     "near": "Mappe",
+     "wrong": "Stand",
+     "wrong2": "Blech"
     }
    },
    "themes": [
@@ -714,15 +714,15 @@
    "mc": {
     "de_es": {
      "correct": "a cómo está",
-     "near": "a cómo estás",
-     "wrong": "a qué hora es",
-     "wrong2": "a qué horas"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "was kostet",
-     "near": "wie geht es",
-     "wrong": "um wie viel Uhr ist",
-     "wrong2": "um wie viel Uhr"
+     "near": "merkte ich",
+     "wrong": "Bestellung",
+     "wrong2": "beeil dich"
     }
    },
    "themes": [
@@ -755,15 +755,15 @@
    "mc": {
     "de_es": {
      "correct": "factura",
-     "near": "fractura",
-     "wrong": "fatiga",
-     "wrong2": "fatigada"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Rechnung",
-     "near": "Knochenbruch",
-     "wrong": "Müdigkeit",
-     "wrong2": "erschöpft"
+     "near": "auf Pump",
+     "wrong": "schlagen",
+     "wrong2": "Backform"
     }
    },
    "themes": [
@@ -796,15 +796,15 @@
    "mc": {
     "de_es": {
      "correct": "agotado",
-     "near": "agotador",
-     "wrong": "ahogado",
-     "wrong2": "ahogada"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "ausverkauft",
-     "near": "anstrengend",
-     "wrong": "ertrunken",
-     "wrong2": "ertrunken (sie)"
+     "near": "Wechselgeld",
+     "wrong": "blieb übrig",
+     "wrong2": "Trockenzeit"
     }
    },
    "themes": [
@@ -838,15 +838,15 @@
    "mc": {
     "de_es": {
      "correct": "sobró",
-     "near": "sobra",
-     "wrong": "soñó",
-     "wrong2": "sueña"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "blieb übrig",
-     "near": "bleibt übrig",
-     "wrong": "träumte",
-     "wrong2": "träumt"
+     "near": "Wechselgeld",
+     "wrong": "ausverkauft",
+     "wrong2": "Trockenzeit"
     }
    },
    "themes": [
@@ -879,15 +879,15 @@
    "mc": {
     "de_es": {
      "correct": "me falta",
-     "near": "me faltan",
-     "wrong": "me sobra",
-     "wrong2": "me sobran"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "mir fehlt",
-     "near": "mir fehlen",
-     "wrong": "ich habe übrig",
-     "wrong2": "ich habe zu viel"
+     "near": "schwanger",
+     "wrong": "Kleingeld",
+     "wrong2": "bestellen"
     }
    }
   },
@@ -917,15 +917,15 @@
    "mc": {
     "de_es": {
      "correct": "alcanza",
-     "near": "alcance",
-     "wrong": "avanza",
-     "wrong2": "avance"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "reicht",
-     "near": "reiche",
-     "wrong": "kommt voran",
-     "wrong2": "Fortschritt"
+     "near": "Erfolg",
+     "wrong": "stören",
+     "wrong2": "sparen"
     }
    }
   },
@@ -955,15 +955,15 @@
    "mc": {
     "de_es": {
      "correct": "ahorrar",
-     "near": "ahorcar",
-     "wrong": "borrar",
-     "wrong2": "borrón"
+     "near": "ahorar",
+     "wrong": "embarazada",
+     "wrong2": "realizar"
     },
     "es_de": {
      "correct": "sparen",
-     "near": "erhängen",
-     "wrong": "löschen",
-     "wrong2": "Klecks"
+     "near": "Erfolg",
+     "wrong": "stören",
+     "wrong2": "reicht"
     }
    },
    "themes": [
@@ -996,15 +996,15 @@
    "mc": {
     "de_es": {
      "correct": "prestar",
-     "near": "prestarse",
-     "wrong": "pegar",
-     "wrong2": "pagar"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "leihen",
-     "near": "sich hergeben",
-     "wrong": "kleben",
-     "wrong2": "bezahlen"
+     "near": "Erfolg",
+     "wrong": "stören",
+     "wrong2": "reicht"
     }
    },
    "themes": [
@@ -1037,15 +1037,15 @@
    "mc": {
     "de_es": {
      "correct": "cobrar",
-     "near": "cobrador",
-     "wrong": "colgar",
-     "wrong2": "colgado"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "verlangen",
-     "near": "Kassierer",
-     "wrong": "aufhängen",
-     "wrong2": "aufgehängt"
+     "near": "schwanger",
+     "wrong": "Kleingeld",
+     "wrong2": "bestellen"
     }
    },
    "themes": [
@@ -1078,15 +1078,15 @@
    "mc": {
     "de_es": {
      "correct": "levadura",
-     "near": "levantura",
-     "wrong": "verdura",
-     "wrong2": "verduras"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Hefe",
-     "near": "Anheben",
-     "wrong": "Gemüse",
-     "wrong2": "Gemüsesorten"
+     "near": "Zelt",
+     "wrong": "Topf",
+     "wrong2": "Mappe"
     }
    },
    "themes": [
@@ -1119,15 +1119,15 @@
    "mc": {
     "de_es": {
      "correct": "amasar",
-     "near": "amansar",
-     "wrong": "asar",
-     "wrong2": "asado"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "kneten",
-     "near": "zähmen",
-     "wrong": "grillen",
-     "wrong2": "gegrillt"
+     "near": "Erfolg",
+     "wrong": "stören",
+     "wrong2": "reicht"
     }
    },
    "themes": [
@@ -1160,15 +1160,15 @@
    "mc": {
     "de_es": {
      "correct": "hornear",
-     "near": "horno",
-     "wrong": "freír",
-     "wrong2": "frito"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "backen",
-     "near": "Ofen",
-     "wrong": "frittieren",
-     "wrong2": "frittiert"
+     "near": "Erfolg",
+     "wrong": "stören",
+     "wrong2": "reicht"
     }
    },
    "themes": [
@@ -1201,15 +1201,15 @@
    "mc": {
     "de_es": {
      "correct": "mantequilla",
-     "near": "mantequera",
-     "wrong": "mantel",
-     "wrong2": "manteles"
+     "near": "mantequila",
+     "wrong": "mantequiya",
+     "wrong2": "margarina"
     },
     "es_de": {
      "correct": "Butter",
-     "near": "Butterdose",
-     "wrong": "Tischdecke",
-     "wrong2": "Tischdecken"
+     "near": "Margarine",
+     "wrong": "Schmalz",
+     "wrong2": "Sahne"
     }
    },
    "themes": [
@@ -1242,15 +1242,15 @@
    "mc": {
     "de_es": {
      "correct": "batir",
-     "near": "batido",
-     "wrong": "bañar",
-     "wrong2": "bañado"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "schlagen",
-     "near": "Milchshake",
-     "wrong": "baden",
-     "wrong2": "gebadet"
+     "near": "auf Pump",
+     "wrong": "Rechnung",
+     "wrong2": "Backform"
     }
    },
    "themes": [
@@ -1283,15 +1283,15 @@
    "mc": {
     "de_es": {
      "correct": "derretir",
-     "near": "derrotar",
-     "wrong": "repetir",
-     "wrong2": "repartir"
+     "near": "deretir",
+     "wrong": "embarazada",
+     "wrong2": "realizar"
     },
     "es_de": {
      "correct": "schmelzen",
-     "near": "besiegen",
-     "wrong": "wiederholen",
-     "wrong2": "verteilen"
+     "near": "schwanger",
+     "wrong": "Kleingeld",
+     "wrong2": "bestellen"
     }
    },
    "themes": [
@@ -1324,15 +1324,15 @@
    "mc": {
     "de_es": {
      "correct": "molde",
-     "near": "moldes",
-     "wrong": "moho",
-     "wrong2": "mojo"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Backform",
-     "near": "Backformen",
-     "wrong": "Schimmel",
-     "wrong2": "Soße"
+     "near": "auf Pump",
+     "wrong": "Rechnung",
+     "wrong2": "schlagen"
     }
    },
    "themes": [
@@ -1365,15 +1365,15 @@
    "mc": {
     "de_es": {
      "correct": "dejar reposar",
-     "near": "dejar reposo",
-     "wrong": "dejar pasar",
-     "wrong2": "dejar paso"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "ruhen lassen",
-     "near": "Ruhe lassen",
-     "wrong": "vorbeilassen",
-     "wrong2": "Platz machen"
+     "near": "veranstalten",
+     "wrong": "herausfinden",
+     "wrong2": "ist ergiebig"
     }
    },
    "themes": [
@@ -1406,15 +1406,15 @@
    "mc": {
     "de_es": {
      "correct": "quemado",
-     "near": "quemada",
-     "wrong": "quedado",
-     "wrong2": "quedada"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "verbrannt",
-     "near": "verbrannt (sie)",
-     "wrong": "geblieben",
-     "wrong2": "geblieben (sie)"
+     "near": "schwanger",
+     "wrong": "Kleingeld",
+     "wrong2": "bestellen"
     }
    },
    "themes": [
@@ -1447,15 +1447,15 @@
    "mc": {
     "de_es": {
      "correct": "crudo",
-     "near": "cruda",
-     "wrong": "duro",
-     "wrong2": "dura"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "roh",
-     "near": "verkatert",
-     "wrong": "hart",
-     "wrong2": "streng"
+     "near": "Zelt",
+     "wrong": "Hefe",
+     "wrong2": "Topf"
     }
    },
    "themes": [
@@ -1489,15 +1489,15 @@
    "mc": {
     "de_es": {
      "correct": "bandeja",
-     "near": "bandera",
-     "wrong": "botella",
-     "wrong2": "botellita"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Blech",
-     "near": "Fahne",
-     "wrong": "Flasche",
-     "wrong2": "Fläschchen"
+     "near": "Mappe",
+     "wrong": "Stand",
+     "wrong2": "Pfund"
     }
    },
    "themes": [
@@ -1530,15 +1530,15 @@
    "mc": {
     "de_es": {
      "correct": "olla",
-     "near": "hoya",
-     "wrong": "sartén",
-     "wrong2": "sartenes"
+     "near": "ola",
+     "wrong": "oya",
+     "wrong2": "me da pena"
     },
     "es_de": {
      "correct": "Topf",
-     "near": "Grube",
-     "wrong": "Pfanne",
-     "wrong2": "Pfannen"
+     "near": "Zelt",
+     "wrong": "Hefe",
+     "wrong2": "Mappe"
     }
    },
    "themes": [
@@ -1572,15 +1572,15 @@
    "mc": {
     "de_es": {
      "correct": "hervir",
-     "near": "herir",
-     "wrong": "servir",
-     "wrong2": "seguir"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "kochen",
-     "near": "verletzen",
-     "wrong": "servieren",
-     "wrong2": "folgen"
+     "near": "Erfolg",
+     "wrong": "stören",
+     "wrong2": "reicht"
     }
    },
    "themes": [
@@ -1614,15 +1614,15 @@
    "mc": {
     "de_es": {
      "correct": "pica",
-     "near": "pega",
-     "wrong": "pesca",
-     "wrong2": "peca"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "schneide",
-     "near": "klebe",
-     "wrong": "fische",
-     "wrong2": "sündige"
+     "near": "auf Pump",
+     "wrong": "Rechnung",
+     "wrong2": "schlagen"
     }
    },
    "themes": [
@@ -1655,15 +1655,15 @@
    "mc": {
     "de_es": {
      "correct": "aprovechar",
-     "near": "aprobar",
-     "wrong": "aportar",
-     "wrong2": "apartar"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "nutzen",
-     "near": "bestehen",
-     "wrong": "beitragen",
-     "wrong2": "beiseitelegen"
+     "near": "Erfolg",
+     "wrong": "stören",
+     "wrong2": "reicht"
     }
    }
   },
@@ -1693,15 +1693,15 @@
    "mc": {
     "de_es": {
      "correct": "suelo",
-     "near": "solo",
-     "wrong": "sueño",
-     "wrong2": "seño"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "normalerweise",
-     "near": "allein",
-     "wrong": "träume",
-     "wrong2": "Frau (Lehrerin)"
+     "near": "veranstalten",
+     "wrong": "kleiner Rabatt",
+     "wrong2": "ruhen lassen"
     }
    }
   },
@@ -1731,15 +1731,15 @@
    "mc": {
     "de_es": {
      "correct": "dónde queda",
-     "near": "dónde quedas",
-     "wrong": "dónde cae",
-     "wrong2": "dónde caes"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "wo liegt",
-     "near": "wo bleibst du",
-     "wrong": "wo fällt",
-     "wrong2": "wo fällst du"
+     "near": "auf Pump",
+     "wrong": "Rechnung",
+     "wrong2": "schlagen"
     }
    },
    "themes": [
@@ -1773,15 +1773,15 @@
    "mc": {
     "de_es": {
      "correct": "tarda",
-     "near": "tarde",
-     "wrong": "carga",
-     "wrong2": "cargue"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "dauert",
-     "near": "spät",
-     "wrong": "lädt",
-     "wrong2": "lade"
+     "near": "Erfolg",
+     "wrong": "stören",
+     "wrong2": "reicht"
     }
    },
    "themes": [
@@ -1814,15 +1814,15 @@
    "mc": {
     "de_es": {
      "correct": "averiguar",
-     "near": "averiar",
-     "wrong": "avisar",
-     "wrong2": "aviso"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "herausfinden",
-     "near": "beschädigen",
-     "wrong": "Bescheid geben",
-     "wrong2": "Anzeige"
+     "near": "veranstalten",
+     "wrong": "ruhen lassen",
+     "wrong2": "ist ergiebig"
     }
    },
    "themes": [
@@ -1855,15 +1855,15 @@
    "mc": {
     "de_es": {
      "correct": "logré",
-     "near": "logro",
-     "wrong": "lloré",
-     "wrong2": "lloro"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "habe geschafft",
-     "near": "Erfolg",
-     "wrong": "habe geweint",
-     "wrong2": "ich weine"
+     "near": "kleiner Rabatt",
+     "wrong": "normalerweise",
+     "wrong2": "Schlange stehen"
     }
    },
    "themes": [
@@ -1896,15 +1896,15 @@
    "mc": {
     "de_es": {
      "correct": "rinde",
-     "near": "rende",
-     "wrong": "ríe",
-     "wrong2": "rie"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "ist ergiebig",
-     "near": "gibt auf",
-     "wrong": "lacht",
-     "wrong2": "lachte"
+     "near": "veranstalten",
+     "wrong": "ruhen lassen",
+     "wrong2": "herausfinden"
     }
    },
    "themes": [
@@ -1937,15 +1937,15 @@
    "mc": {
     "de_es": {
      "correct": "aguanto",
-     "near": "aguanta",
-     "wrong": "agarro",
-     "wrong2": "agarra"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "halte aus",
-     "near": "hält aus",
-     "wrong": "greife",
-     "wrong2": "greift"
+     "near": "schwanger",
+     "wrong": "Kleingeld",
+     "wrong2": "bestellen"
     }
    },
    "themes": [
@@ -1978,15 +1978,15 @@
    "mc": {
     "de_es": {
      "correct": "invierno",
-     "near": "infierno",
-     "wrong": "verano",
-     "wrong2": "veranito"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Regenzeit",
-     "near": "Hölle",
-     "wrong": "Trockenzeit",
-     "wrong2": "kurze Trockenphase"
+     "near": "schwanger",
+     "wrong": "Kleingeld",
+     "wrong2": "bestellen"
     }
    },
    "themes": [
@@ -2019,15 +2019,15 @@
    "mc": {
     "de_es": {
      "correct": "verano",
-     "near": "veranito",
-     "wrong": "invierno",
-     "wrong2": "infierno"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Trockenzeit",
-     "near": "Sommerchen",
-     "wrong": "Regenzeit",
-     "wrong2": "Hölle"
+     "near": "Wechselgeld",
+     "wrong": "ausverkauft",
+     "wrong2": "blieb übrig"
     }
    },
    "themes": [
@@ -2060,15 +2060,15 @@
    "mc": {
     "de_es": {
      "correct": "cuadras",
-     "near": "cuadros",
-     "wrong": "cuartas",
-     "wrong2": "cuartos"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Blocks",
-     "near": "Bilder",
-     "wrong": "Viertel",
-     "wrong2": "Zimmer"
+     "near": "Erfolg",
+     "wrong": "stören",
+     "wrong2": "reicht"
     }
    },
    "themes": [
@@ -2101,15 +2101,15 @@
    "mc": {
     "de_es": {
      "correct": "pasaje",
-     "near": "paisaje",
-     "wrong": "pasillo",
-     "wrong2": "pasito"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Fahrpreis",
-     "near": "Landschaft",
-     "wrong": "Flur",
-     "wrong2": "Schrittchen"
+     "near": "schwanger",
+     "wrong": "Kleingeld",
+     "wrong2": "bestellen"
     }
    },
    "themes": [
@@ -2142,15 +2142,15 @@
    "mc": {
     "de_es": {
      "correct": "mandados",
-     "near": "mandatos",
-     "wrong": "recados",
-     "wrong2": "recatos"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Besorgungen",
-     "near": "Aufträge (offiziell)",
-     "wrong": "Nachrichten",
-     "wrong2": "Zurückhaltung"
+     "near": "Wechselgeld",
+     "wrong": "ausverkauft",
+     "wrong2": "blieb übrig"
     }
    }
   },
@@ -2180,15 +2180,15 @@
    "mc": {
     "de_es": {
      "correct": "hacer fila",
-     "near": "hacer filo",
-     "wrong": "hacer falta",
-     "wrong2": "hacer falto"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Schlange stehen",
-     "near": "schärfen",
-     "wrong": "nötig sein",
-     "wrong2": "fehlen (falsch)"
+     "near": "kleiner Rabatt",
+     "wrong": "habe geschafft",
+     "wrong2": "normalerweise"
     }
    },
    "themes": [
@@ -2221,15 +2221,15 @@
    "mc": {
     "de_es": {
      "correct": "se fue la luz",
-     "near": "se fue la lluvia",
-     "wrong": "se fue el agua",
-     "wrong2": "se fue al agua"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "der Strom ist weg",
-     "near": "der Regen ist weg",
-     "wrong": "das Wasser ist weg",
-     "wrong2": "er ging ins Wasser"
+     "near": "ich erinnere mich",
+     "wrong": "ich habe vergessen",
+     "wrong2": "es ist mir peinlich"
     }
    },
    "themes": [
@@ -2264,15 +2264,15 @@
    "mc": {
     "de_es": {
      "correct": "atiendo",
-     "near": "entiendo",
-     "wrong": "tiendo",
-     "wrong2": "tienda"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "bediene",
-     "near": "verstehe",
-     "wrong": "hänge auf",
-     "wrong2": "Laden"
+     "near": "derzeit",
+     "wrong": "Erfolg",
+     "wrong2": "stören"
     }
    }
   },
@@ -2302,15 +2302,15 @@
    "mc": {
     "de_es": {
      "correct": "fresco",
-     "near": "fresa",
-     "wrong": "frasco",
-     "wrong2": "frasquito"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Erfrischungsgetränk",
-     "near": "Erdbeere",
-     "wrong": "Glas (Behälter)",
-     "wrong2": "Gläschen"
+     "near": "es ist mir peinlich",
+     "wrong": "ich habe vergessen",
+     "wrong2": "wir haben vereinbart"
     }
    },
    "themes": [
@@ -2343,15 +2343,15 @@
    "mc": {
     "de_es": {
      "correct": "se lo envuelvo",
-     "near": "se lo devuelvo",
-     "wrong": "se lo vuelvo",
-     "wrong2": "se lo resuelvo"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "soll ich es einpacken",
-     "near": "soll ich es zurückgeben",
-     "wrong": "soll ich es wiederholen",
-     "wrong2": "soll ich es lösen"
+     "near": "wir haben vereinbart",
+     "wrong": "es ist mir peinlich",
+     "wrong2": "Erfrischungsgetränk"
     }
    },
    "themes": [
@@ -2384,15 +2384,15 @@
    "mc": {
     "de_es": {
      "correct": "apúrate",
-     "near": "apúrete",
-     "wrong": "asústate",
-     "wrong2": "asúste"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "beeil dich",
-     "near": "beeilen Sie sich",
-     "wrong": "erschreck dich",
-     "wrong2": "erschrecken Sie"
+     "near": "merkte ich",
+     "wrong": "Bestellung",
+     "wrong2": "was kostet"
     }
    },
    "themes": [
@@ -2425,15 +2425,15 @@
    "mc": {
     "de_es": {
      "correct": "extraño",
-     "near": "extrañó",
-     "wrong": "engaño",
-     "wrong2": "engañó"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "vermisse",
-     "near": "vermisste",
-     "wrong": "betrüge",
-     "wrong2": "betrog"
+     "near": "auf Pump",
+     "wrong": "Rechnung",
+     "wrong2": "schlagen"
     }
    },
    "themes": [
@@ -2467,15 +2467,15 @@
    "mc": {
     "de_es": {
      "correct": "se me olvidó",
-     "near": "se me olvidé",
-     "wrong": "se me cayó",
-     "wrong2": "se me cayé"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "ich habe vergessen",
-     "near": "ich vergesse",
-     "wrong": "mir ist runtergefallen",
-     "wrong2": "mir fällt runter"
+     "near": "es ist mir peinlich",
+     "wrong": "der Strom ist weg",
+     "wrong2": "Erfrischungsgetränk"
     }
    },
    "themes": [
@@ -2508,15 +2508,15 @@
    "mc": {
     "de_es": {
      "correct": "descompuesto",
-     "near": "descompuesta",
-     "wrong": "compuesto",
-     "wrong2": "compuesta"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "kaputt",
-     "near": "kaputt (sie)",
-     "wrong": "repariert",
-     "wrong2": "repariert (sie)"
+     "near": "Erfolg",
+     "wrong": "stören",
+     "wrong2": "reicht"
     }
    },
    "themes": [
@@ -2549,15 +2549,15 @@
    "mc": {
     "de_es": {
      "correct": "aguacero",
-     "near": "aguacate",
-     "wrong": "agujero",
-     "wrong2": "agujita"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Regenguss",
-     "near": "Avocado",
-     "wrong": "Loch",
-     "wrong2": "Nädelchen"
+     "near": "schwanger",
+     "wrong": "Kleingeld",
+     "wrong2": "bestellen"
     }
    },
    "themes": [
@@ -2590,15 +2590,15 @@
    "mc": {
     "de_es": {
      "correct": "clientela",
-     "near": "clienta",
-     "wrong": "cliente",
-     "wrong2": "clientes"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Kundschaft",
-     "near": "Kundin",
-     "wrong": "Kunde",
-     "wrong2": "Kunden"
+     "near": "merkte ich",
+     "wrong": "Bestellung",
+     "wrong2": "was kostet"
     }
    },
    "themes": [
@@ -2631,15 +2631,15 @@
    "mc": {
     "de_es": {
      "correct": "casera",
-     "near": "casero",
-     "wrong": "cocinera",
-     "wrong2": "cocinero"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Stammkundin",
-     "near": "Vermieter",
-     "wrong": "Köchin",
-     "wrong2": "Koch"
+     "near": "Wechselgeld",
+     "wrong": "ausverkauft",
+     "wrong2": "blieb übrig"
     }
    },
    "themes": [
@@ -2672,15 +2672,15 @@
    "mc": {
     "de_es": {
      "correct": "casero",
-     "near": "caserío",
-     "wrong": "carero",
-     "wrong2": "carera"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "hausgemacht",
-     "near": "Weiler",
-     "wrong": "teuer verkaufend",
-     "wrong2": "teuer verkaufend (sie)"
+     "near": "Wechselgeld",
+     "wrong": "ausverkauft",
+     "wrong2": "blieb übrig"
     }
    },
    "themes": [
@@ -2713,15 +2713,15 @@
    "mc": {
     "de_es": {
      "correct": "ratito",
-     "near": "ratón",
-     "wrong": "rato",
-     "wrong2": "ratos"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Weilchen",
-     "near": "Maus",
-     "wrong": "Weile",
-     "wrong2": "Weilen"
+     "near": "auf Pump",
+     "wrong": "Rechnung",
+     "wrong2": "schlagen"
     }
    },
    "themes": [
@@ -2754,15 +2754,15 @@
    "mc": {
     "de_es": {
      "correct": "nos mudamos",
-     "near": "nos mudemos",
-     "wrong": "nos mojamos",
-     "wrong2": "nos mojemos"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "wir zogen um",
-     "near": "wir ziehen um (Subj.)",
-     "wrong": "wir wurden nass",
-     "wrong2": "wir werden nass (Subj.)"
+     "near": "veranstalten",
+     "wrong": "ruhen lassen",
+     "wrong2": "herausfinden"
     }
    }
   },
@@ -2792,15 +2792,15 @@
    "mc": {
     "de_es": {
      "correct": "me acuerdo",
-     "near": "me acordo",
-     "wrong": "me acuesto",
-     "wrong2": "me acosto"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "ich erinnere mich",
-     "near": "ich erinnerte mich",
-     "wrong": "ich gehe ins Bett",
-     "wrong2": "ich ging ins Bett"
+     "near": "der Strom ist weg",
+     "wrong": "ich habe vergessen",
+     "wrong2": "es ist mir peinlich"
     }
    },
    "themes": [
@@ -2833,15 +2833,15 @@
    "mc": {
     "de_es": {
      "correct": "quedamos en",
-     "near": "quedamos con",
-     "wrong": "dejamos en",
-     "wrong2": "dejamos de"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "wir haben vereinbart",
-     "near": "wir sind verabredet mit",
-     "wrong": "wir haben gelassen in",
-     "wrong2": "wir haben aufgehört"
+     "near": "es ist mir peinlich",
+     "wrong": "Erfrischungsgetränk",
+     "wrong2": "soll ich es einpacken"
     }
    },
    "themes": [
@@ -2874,15 +2874,15 @@
    "mc": {
     "de_es": {
      "correct": "propina",
-     "near": "propia",
-     "wrong": "pepita",
-     "wrong2": "pepitas"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Trinkgeld",
-     "near": "eigene",
-     "wrong": "Kern",
-     "wrong2": "Kerne"
+     "near": "schwanger",
+     "wrong": "Kleingeld",
+     "wrong2": "bestellen"
     }
    }
   },
@@ -2912,15 +2912,15 @@
    "mc": {
     "de_es": {
      "correct": "ganancia",
-     "near": "ganas",
-     "wrong": "garantía",
-     "wrong2": "garantías"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Gewinn",
-     "near": "Lust",
-     "wrong": "Garantie",
-     "wrong2": "Garantien"
+     "near": "Erfolg",
+     "wrong": "stören",
+     "wrong2": "reicht"
     }
    },
    "themes": [
@@ -2953,15 +2953,15 @@
    "mc": {
     "de_es": {
      "correct": "huele a",
-     "near": "hole a",
-     "wrong": "sabe a",
-     "wrong2": "sabe de"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "riecht nach",
-     "near": "roch nach",
-     "wrong": "schmeckt nach",
-     "wrong2": "weiß von"
+     "near": "Wechselgeld",
+     "wrong": "ausverkauft",
+     "wrong2": "blieb übrig"
     }
    },
    "themes": [
@@ -2994,15 +2994,15 @@
    "mc": {
     "de_es": {
      "correct": "colonia",
-     "near": "colonial",
-     "wrong": "colina",
-     "wrong2": "colinas"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Wohnviertel",
-     "near": "kolonial",
-     "wrong": "Hügel",
-     "wrong2": "Hügel (Pl.)"
+     "near": "Wechselgeld",
+     "wrong": "ausverkauft",
+     "wrong2": "blieb übrig"
     }
    }
   },
@@ -3032,15 +3032,15 @@
    "mc": {
     "de_es": {
      "correct": "recibo",
-     "near": "recibí",
-     "wrong": "receta",
-     "wrong2": "recetas"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Quittung",
-     "near": "ich erhielt",
-     "wrong": "Rezept",
-     "wrong2": "Rezepte"
+     "near": "auf Pump",
+     "wrong": "Rechnung",
+     "wrong2": "schlagen"
     }
    },
    "themes": [
@@ -3075,15 +3075,15 @@
    "mc": {
     "de_es": {
      "correct": "reclamar",
-     "near": "reclinar",
-     "wrong": "llamar",
-     "wrong2": "llamarse"
+     "near": "embarazada",
+     "wrong": "realizar",
+     "wrong2": "actualmente"
     },
     "es_de": {
      "correct": "reklamieren",
-     "near": "zurücklehnen",
-     "wrong": "anrufen",
-     "wrong2": "heißen"
+     "near": "Wechselgeld",
+     "wrong": "ausverkauft",
+     "wrong2": "blieb übrig"
     }
    },
    "themes": [
@@ -3116,15 +3116,15 @@
    "mc": {
     "de_es": {
      "correct": "permiso",
-     "near": "permito",
-     "wrong": "pésimo",
-     "wrong2": "pésima"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Genehmigung",
-     "near": "ich erlaube",
-     "wrong": "miserabel",
-     "wrong2": "miserabel (sie)"
+     "near": "Wechselgeld",
+     "wrong": "ausverkauft",
+     "wrong2": "blieb übrig"
     }
    },
    "themes": [
@@ -3157,15 +3157,15 @@
    "mc": {
     "de_es": {
      "correct": "sacar la cuenta",
-     "near": "sacar el cuento",
-     "wrong": "sacar la basura",
-     "wrong2": "sacar las basuras"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "ausrechnen",
-     "near": "die Geschichte rausholen",
-     "wrong": "den Müll rausbringen",
-     "wrong2": "die Müllsäcke rausbringen"
+     "near": "merkte ich",
+     "wrong": "Bestellung",
+     "wrong2": "was kostet"
     }
    }
   },
@@ -3195,15 +3195,15 @@
    "mc": {
     "de_es": {
      "correct": "sombrilla",
-     "near": "sombrero",
-     "wrong": "sombra",
-     "wrong2": "sombrita"
+     "near": "sombrila",
+     "wrong": "sombriya",
+     "wrong2": "me da pena"
     },
     "es_de": {
      "correct": "Regenschirm",
-     "near": "Hut",
-     "wrong": "Schatten",
-     "wrong2": "bisschen Schatten"
+     "near": "Wechselgeld",
+     "wrong": "ausverkauft",
+     "wrong2": "blieb übrig"
     }
    },
    "themes": [
@@ -3236,15 +3236,15 @@
    "mc": {
     "de_es": {
      "correct": "tambo",
-     "near": "tambor",
-     "wrong": "tubo",
-     "wrong2": "tuba"
+     "near": "me da pena",
+     "wrong": "carpeta",
+     "wrong2": "carpa"
     },
     "es_de": {
      "correct": "Gasflasche",
-     "near": "Trommel",
-     "wrong": "Rohr",
-     "wrong2": "Tuba"
+     "near": "merkte ich",
+     "wrong": "Bestellung",
+     "wrong2": "was kostet"
     }
    },
    "themes": [

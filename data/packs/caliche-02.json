@@ -34,15 +34,15 @@
    "mc": {
     "de_es": {
      "correct": "el cuchumbo",
-     "near": "el cucurucho",
-     "wrong": "el cumbo",
-     "wrong2": "los cucuruchos"
+     "near": "el guacal",
+     "wrong": "el pichel",
+     "wrong2": "hacer la cacha"
     },
     "es_de": {
      "correct": "der Eimer",
-     "near": "die Tüte (Waffel)",
-     "wrong": "der Eimer / Krug",
-     "wrong2": "die Tüten"
+     "near": "der Krug",
+     "wrong": "es versuchen",
+     "wrong2": "der Kram"
     }
    },
    "themes": [
@@ -79,15 +79,15 @@
    "mc": {
     "de_es": {
      "correct": "el guacal",
-     "near": "el guacamol",
-     "wrong": "el guapo",
-     "wrong2": "los guapos"
+     "near": "el cuchumbo",
+     "wrong": "el pichel",
+     "wrong2": "hacer la cacha"
     },
     "es_de": {
      "correct": "die Schüssel",
-     "near": "die Guacamole",
-     "wrong": "der Hübsche",
-     "wrong2": "die Hübschen"
+     "near": "die (gebogene) Machete",
+     "wrong": "es versuchen",
+     "wrong2": "Was für ein Chaos!"
     }
    },
    "themes": [
@@ -124,15 +124,15 @@
    "mc": {
     "de_es": {
      "correct": "el pichel",
-     "near": "el pincel",
-     "wrong": "el pichón",
-     "wrong2": "los pichones"
+     "near": "el cuchumbo",
+     "wrong": "el guacal",
+     "wrong2": "hacer la cacha"
     },
     "es_de": {
      "correct": "der Krug",
-     "near": "der Pinsel",
-     "wrong": "die junge Taube",
-     "wrong2": "die jungen Tauben"
+     "near": "der Eimer",
+     "wrong": "es versuchen",
+     "wrong2": "der Kram"
     }
    },
    "themes": [
@@ -169,15 +169,15 @@
    "mc": {
     "de_es": {
      "correct": "la cuma",
-     "near": "la cama",
-     "wrong": "la cima",
-     "wrong2": "las cimas"
+     "near": "hacer la cacha",
+     "wrong": "la birria",
+     "wrong2": "¡Qué despelote!"
     },
     "es_de": {
      "correct": "die (gebogene) Machete",
-     "near": "das Bett",
-     "wrong": "der Gipfel",
-     "wrong2": "die Gipfel"
+     "near": "die Schüssel",
+     "wrong": "es versuchen",
+     "wrong2": "Was für ein Chaos!"
     }
    },
    "themes": [
@@ -214,15 +214,15 @@
    "mc": {
     "de_es": {
      "correct": "hacer la cacha",
-     "near": "hacer la cama",
-     "wrong": "hacer la caja",
-     "wrong2": "hacer las cajas"
+     "near": "el cuchumbo",
+     "wrong": "el guacal",
+     "wrong2": "el pichel"
     },
     "es_de": {
      "correct": "es versuchen",
-     "near": "das Bett machen",
-     "wrong": "die Kasse machen",
-     "wrong2": "die Kassen machen"
+     "near": "der Eimer",
+     "wrong": "die Schüssel",
+     "wrong2": "der Krug"
     }
    }
   },
@@ -256,15 +256,15 @@
    "mc": {
     "de_es": {
      "correct": "chambroso",
-     "near": "chamuscado",
-     "wrong": "chambeador",
-     "wrong2": "chambeadores"
+     "near": "cerote",
+     "wrong": "el cuchumbo",
+     "wrong2": "el guacal"
     },
     "es_de": {
      "correct": "tratschhaft",
-     "near": "angesengt",
-     "wrong": "fleißig",
-     "wrong2": "fleißige"
+     "near": "Mistkerl (vulgär)",
+     "wrong": "der Eimer",
+     "wrong2": "die Schüssel"
     }
    },
    "themes": [
@@ -301,15 +301,15 @@
    "mc": {
     "de_es": {
      "correct": "la birria",
-     "near": "la bilis",
-     "wrong": "la burra",
-     "wrong2": "las burras"
+     "near": "la biria",
+     "wrong": "la cuma",
+     "wrong2": "hacer la cacha"
     },
     "es_de": {
      "correct": "das Bier (SV)",
-     "near": "die Galle",
-     "wrong": "die Eselin",
-     "wrong2": "die Eselinnen"
+     "near": "es versuchen",
+     "wrong": "Was für ein Chaos!",
+     "wrong2": "ich habe Pech"
     }
    },
    "themes": [
@@ -346,15 +346,15 @@
    "mc": {
     "de_es": {
      "correct": "los tanates",
-     "near": "los tomates",
-     "wrong": "los tamales",
-     "wrong2": "el tamal"
+     "near": "hacer la cacha",
+     "wrong": "¡Qué despelote!",
+     "wrong2": "estoy salada"
     },
     "es_de": {
      "correct": "der Kram",
-     "near": "die Tomaten",
-     "wrong": "die Tamales",
-     "wrong2": "der Tamal"
+     "near": "der Eimer",
+     "wrong": "der Krug",
+     "wrong2": "es versuchen"
     }
    }
   },
@@ -387,15 +387,15 @@
    "mc": {
     "de_es": {
      "correct": "¡Qué despelote!",
-     "near": "¡Qué desplome!",
-     "wrong": "¡Qué despegue!",
-     "wrong2": "¡Qué despegues!"
+     "near": "el cuchumbo",
+     "wrong": "el guacal",
+     "wrong2": "el pichel"
     },
     "es_de": {
      "correct": "Was für ein Chaos!",
-     "near": "Was für ein Einsturz!",
-     "wrong": "Was für ein Start!",
-     "wrong2": "Was für Starts!"
+     "near": "der Eimer",
+     "wrong": "die Schüssel",
+     "wrong2": "der Krug"
     }
    },
    "themes": [
@@ -431,15 +431,15 @@
    "mc": {
     "de_es": {
      "correct": "estoy salada",
-     "near": "estoy saldada",
-     "wrong": "estoy sola",
-     "wrong2": "estamos solas"
+     "near": "el cuchumbo",
+     "wrong": "el guacal",
+     "wrong2": "el pichel"
     },
     "es_de": {
      "correct": "ich habe Pech",
-     "near": "ich bin abbezahlt",
-     "wrong": "ich bin allein",
-     "wrong2": "wir sind allein"
+     "near": "der Eimer",
+     "wrong": "die Schüssel",
+     "wrong2": "der Krug"
     }
    }
   },
@@ -473,15 +473,15 @@
    "mc": {
     "de_es": {
      "correct": "el cadejo",
-     "near": "el cangrejo",
-     "wrong": "el conejo",
-     "wrong2": "los conejos"
+     "near": "el cuchumbo",
+     "wrong": "el guacal",
+     "wrong2": "el pichel"
     },
     "es_de": {
      "correct": "der Cadejo",
-     "near": "der Krebs",
-     "wrong": "das Kaninchen",
-     "wrong2": "die Kaninchen"
+     "near": "der Eimer",
+     "wrong": "der Krug",
+     "wrong2": "es versuchen"
     }
    },
    "themes": [
@@ -518,15 +518,15 @@
    "mc": {
     "de_es": {
      "correct": "el cusuco",
-     "near": "el cucuyo",
-     "wrong": "el cuco",
-     "wrong2": "los cucos"
+     "near": "el cuchumbo",
+     "wrong": "el guacal",
+     "wrong2": "el pichel"
     },
     "es_de": {
      "correct": "das Gürteltier",
-     "near": "das Glühwürmchen",
-     "wrong": "der Kuckuck",
-     "wrong2": "die Kuckucke"
+     "near": "es versuchen",
+     "wrong": "das Bier (SV)",
+     "wrong2": "Was für ein Chaos!"
     }
    },
    "themes": [
@@ -563,15 +563,15 @@
    "mc": {
     "de_es": {
      "correct": "el garrobo",
-     "near": "el garrote",
-     "wrong": "el algarrobo",
-     "wrong2": "los garrotes"
+     "near": "el garobo",
+     "wrong": "el cuchumbo",
+     "wrong2": "el guacal"
     },
     "es_de": {
      "correct": "der Schwarzleguan",
-     "near": "der Knüppel",
-     "wrong": "der Johannisbrotbaum",
-     "wrong2": "die Knüppel"
+     "near": "der Eimer",
+     "wrong": "der Krug",
+     "wrong2": "es versuchen"
     }
    },
    "themes": [
@@ -607,15 +607,15 @@
    "mc": {
     "de_es": {
      "correct": "un vergo de",
-     "near": "un verso de",
-     "wrong": "un vaso de",
-     "wrong2": "unos vasos de"
+     "near": "el cuchumbo",
+     "wrong": "el guacal",
+     "wrong2": "el pichel"
     },
     "es_de": {
      "correct": "eine Riesenmenge (vulgär)",
-     "near": "ein Vers von",
-     "wrong": "ein Glas",
-     "wrong2": "Gläser"
+     "near": "die Schüssel",
+     "wrong": "die (gebogene) Machete",
+     "wrong2": "es versuchen"
     }
    }
   },
@@ -648,15 +648,15 @@
    "mc": {
     "de_es": {
      "correct": "cerote",
-     "near": "cerrote",
-     "wrong": "cerco",
-     "wrong2": "cercos"
+     "near": "chambroso",
+     "wrong": "el cuchumbo",
+     "wrong2": "el guacal"
     },
     "es_de": {
      "correct": "Mistkerl (vulgär)",
-     "near": "(falsch geschrieben)",
-     "wrong": "Zaun",
-     "wrong2": "Zäune"
+     "near": "tratschhaft",
+     "wrong": "der Eimer",
+     "wrong2": "die Schüssel"
     }
    }
   },
@@ -691,15 +691,15 @@
    "mc": {
     "de_es": {
      "correct": "los cuilios",
-     "near": "los cuyos",
-     "wrong": "los cuellos",
-     "wrong2": "el cuello"
+     "near": "hacer la cacha",
+     "wrong": "los tanates",
+     "wrong2": "¡Qué despelote!"
     },
     "es_de": {
      "correct": "die Bullen",
-     "near": "die Meerschweinchen",
-     "wrong": "die Hälse",
-     "wrong2": "der Hals"
+     "near": "die Schüssel",
+     "wrong": "die (gebogene) Machete",
+     "wrong2": "es versuchen"
     }
    }
   }

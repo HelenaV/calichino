@@ -18,13 +18,13 @@
    "rank": 2,
    "kind": "konjugation",
    "anchor": {
-    "es": "La fiesta de cumpleaños [[fue]] increíble.",
-    "de": "Die Geburtstagsfeier [[war]] unglaublich."
+    "es": "Ayer la fiesta de cumpleaños [[fue]] increíble.",
+    "de": "Gestern [[war]] die Geburtstagsfeier unglaublich."
    },
    "alts": [
     {
-     "es": "El concierto [[fue]] en el Estadio Cuscatlán.",
-     "de": "Das Konzert [[war]] im Estadio Cuscatlán."
+     "es": "El concierto de anoche [[fue]] en el Estadio Cuscatlán.",
+     "de": "Das Konzert gestern Abend [[war]] im Estadio Cuscatlán."
     },
     {
      "es": "¿Quién [[fue]] el que trajo las pupusas?",
@@ -35,15 +35,15 @@
    "mc": {
     "de_es": {
      "correct": "fue",
-     "near": "fui",
-     "wrong": "hizo",
-     "wrong2": "hice"
+     "near": "era",
+     "wrong": "ha sido",
+     "wrong2": "fuió"
     },
     "es_de": {
      "correct": "war",
-     "near": "ist",
-     "wrong": "machte",
-     "wrong2": "macht"
+     "near": "war (früher)",
+     "wrong": "ist gewesen",
+     "wrong2": "wird sein"
     }
    }
   },
@@ -78,15 +78,15 @@
    "mc": {
     "de_es": {
      "correct": "era",
-     "near": "eras",
-     "wrong": "iba",
-     "wrong2": "ibas"
+     "near": "fui",
+     "wrong": "he sido",
+     "wrong2": "eraba"
     },
     "es_de": {
      "correct": "war",
-     "near": "bin",
-     "wrong": "ging",
-     "wrong2": "gehe"
+     "near": "einmal, abgeschlossen",
+     "wrong": "ist gewesen",
+     "wrong2": "wird sein"
     }
    }
   },
@@ -121,15 +121,15 @@
    "mc": {
     "de_es": {
      "correct": "sea",
-     "near": "seya",
-     "wrong": "tenga",
-     "wrong2": "tienga"
+     "near": "es",
+     "wrong": "fuera",
+     "wrong2": "seya"
     },
     "es_de": {
      "correct": "ist",
-     "near": "war",
-     "wrong": "hat",
-     "wrong2": "hatte"
+     "near": "jetzt",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -164,15 +164,15 @@
    "mc": {
     "de_es": {
      "correct": "sé",
-     "near": "se",
-     "wrong": "ten",
-     "wrong2": "tiene"
+     "near": "eres",
+     "wrong": "seas",
+     "wrong2": "se"
     },
     "es_de": {
      "correct": "sei",
-     "near": "bist",
-     "wrong": "hab",
-     "wrong2": "hast"
+     "near": "jetzt",
+     "wrong": "sei / wäre",
+     "wrong2": "wird"
     }
    }
   },
@@ -207,15 +207,15 @@
    "mc": {
     "de_es": {
      "correct": "será",
-     "near": "serás",
-     "wrong": "estará",
-     "wrong2": "estarás"
+     "near": "sería",
+     "wrong": "es",
+     "wrong2": "seréá"
     },
     "es_de": {
      "correct": "wird sein",
      "near": "wäre",
-     "wrong": "wird stehen",
-     "wrong2": "würde stehen"
+     "wrong": "jetzt",
+     "wrong2": "passt nicht"
     }
    }
   },
@@ -250,15 +250,15 @@
    "mc": {
     "de_es": {
      "correct": "estuve",
-     "near": "estuvé",
-     "wrong": "tuve",
-     "wrong2": "tuvé"
+     "near": "estaba",
+     "wrong": "he estado",
+     "wrong2": "estuyé"
     },
     "es_de": {
      "correct": "war",
-     "near": "bin",
-     "wrong": "hatte",
-     "wrong2": "habe"
+     "near": "war (früher)",
+     "wrong": "ist gewesen",
+     "wrong2": "wird sein"
     }
    }
   },
@@ -293,15 +293,15 @@
    "mc": {
     "de_es": {
      "correct": "estábamos",
-     "near": "estabamos",
-     "wrong": "éramos",
-     "wrong2": "erabamos"
+     "near": "estuvimos",
+     "wrong": "hemos estado",
+     "wrong2": "estabamos"
     },
     "es_de": {
      "correct": "waren",
-     "near": "sind",
-     "wrong": "gingen",
-     "wrong2": "gehen"
+     "near": "einmal, abgeschlossen",
+     "wrong": "ist gewesen",
+     "wrong2": "wird sein"
     }
    }
   },
@@ -337,14 +337,14 @@
     "de_es": {
      "correct": "estés",
      "near": "estás",
-     "wrong": "seas",
-     "wrong2": "ses"
+     "wrong": "estuviste",
+     "wrong2": "estáses"
     },
     "es_de": {
      "correct": "bist",
-     "near": "warst",
-     "wrong": "heißt",
-     "wrong2": "hießt"
+     "near": "jetzt",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -379,15 +379,15 @@
    "mc": {
     "de_es": {
      "correct": "estaría",
-     "near": "estería",
-     "wrong": "tendría",
-     "wrong2": "tenería"
+     "near": "estaré",
+     "wrong": "estaba",
+     "wrong2": "estería"
     },
     "es_de": {
      "correct": "wäre",
-     "near": "bin",
-     "wrong": "hätte",
-     "wrong2": "habe"
+     "near": "wird",
+     "wrong": "früher, gewohnheitsmäßig",
+     "wrong2": "würde"
     }
    }
   },
@@ -422,22 +422,22 @@
    "mc": {
     "de_es": {
      "correct": "fuimos",
-     "near": "fueron",
-     "wrong": "vinimos",
-     "wrong2": "venimos"
+     "near": "íbamos",
+     "wrong": "hemos ido",
+     "wrong2": "iamos"
     },
     "es_de": {
      "correct": "gingen",
-     "near": "gehen",
-     "wrong": "kamen",
-     "wrong2": "kommen"
+     "near": "war (früher)",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
   {
    "deck": "verben",
    "term": "iba",
-   "meaning": "ich ging (regelmäßig)",
+   "meaning": "ich ging (gewohnheitsmäßig)",
    "verb": {
     "inf": "ir",
     "tense": "Imperfecto",
@@ -465,15 +465,15 @@
    "mc": {
     "de_es": {
      "correct": "iba",
-     "near": "ía",
-     "wrong": "venía",
-     "wrong2": "vinía"
+     "near": "fui",
+     "wrong": "he ido",
+     "wrong2": "ía"
     },
     "es_de": {
      "correct": "ging",
-     "near": "gehe",
-     "wrong": "kam",
-     "wrong2": "komme"
+     "near": "einmal, abgeschlossen",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -508,15 +508,15 @@
    "mc": {
     "de_es": {
      "correct": "vayas",
-     "near": "vayes",
-     "wrong": "vengas",
-     "wrong2": "vienes"
+     "near": "vas",
+     "wrong": "fuiste",
+     "wrong2": "vayes"
     },
     "es_de": {
      "correct": "geh",
-     "near": "gehst",
-     "wrong": "komm",
-     "wrong2": "kommst"
+     "near": "jetzt",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -551,15 +551,15 @@
    "mc": {
     "de_es": {
      "correct": "ve",
-     "near": "vé",
-     "wrong": "ven",
-     "wrong2": "viene"
+     "near": "vas",
+     "wrong": "vayas",
+     "wrong2": "vé"
     },
     "es_de": {
      "correct": "geh",
-     "near": "gehst",
-     "wrong": "komm",
-     "wrong2": "kommst"
+     "near": "jetzt",
+     "wrong": "sei / wäre",
+     "wrong2": "wird"
     }
    }
   },
@@ -594,15 +594,15 @@
    "mc": {
     "de_es": {
      "correct": "vaya",
-     "near": "valla",
-     "wrong": "venga",
-     "wrong2": "vienga"
+     "near": "va",
+     "wrong": "fue",
+     "wrong2": "valla"
     },
     "es_de": {
      "correct": "gehen Sie",
-     "near": "gingen Sie",
-     "wrong": "kommen Sie",
-     "wrong2": "kamen Sie"
+     "near": "jetzt",
+     "wrong": "sei / wäre",
+     "wrong2": "wird"
     }
    }
   },
@@ -637,15 +637,15 @@
    "mc": {
     "de_es": {
      "correct": "tuvimos",
-     "near": "tenimos",
-     "wrong": "vinimos",
-     "wrong2": "venimos"
+     "near": "teníamos",
+     "wrong": "hemos tenido",
+     "wrong2": "tenimos"
     },
     "es_de": {
      "correct": "hatten",
-     "near": "haben",
-     "wrong": "kamen",
-     "wrong2": "kommen"
+     "near": "war (früher)",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -680,15 +680,15 @@
    "mc": {
     "de_es": {
      "correct": "tendrás",
-     "near": "tenerás",
-     "wrong": "vendrás",
-     "wrong2": "venirás"
+     "near": "tendrías",
+     "wrong": "tienes",
+     "wrong2": "tenerás"
     },
     "es_de": {
      "correct": "wirst haben",
-     "near": "hättest",
-     "wrong": "wirst kommen",
-     "wrong2": "würdest kommen"
+     "near": "würde",
+     "wrong": "jetzt",
+     "wrong2": "wird"
     }
    }
   },
@@ -723,15 +723,15 @@
    "mc": {
     "de_es": {
      "correct": "tendría",
-     "near": "tenería",
-     "wrong": "vendría",
-     "wrong2": "venería"
+     "near": "tendré",
+     "wrong": "tenía",
+     "wrong2": "tenería"
     },
     "es_de": {
      "correct": "hätte",
-     "near": "habe",
-     "wrong": "käme",
-     "wrong2": "komme"
+     "near": "wird",
+     "wrong": "früher, gewohnheitsmäßig",
+     "wrong2": "würde"
     }
    }
   },
@@ -766,15 +766,15 @@
    "mc": {
     "de_es": {
      "correct": "tenga",
-     "near": "tienga",
-     "wrong": "venga",
-     "wrong2": "vienga"
+     "near": "tiene",
+     "wrong": "tuvo",
+     "wrong2": "tengaí"
     },
     "es_de": {
      "correct": "haben Sie",
-     "near": "hatten Sie",
-     "wrong": "kommen Sie",
-     "wrong2": "kamen Sie"
+     "near": "jetzt",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -809,15 +809,15 @@
    "mc": {
     "de_es": {
      "correct": "ten",
-     "near": "tiene",
-     "wrong": "ven",
-     "wrong2": "viene"
+     "near": "tienes",
+     "wrong": "tengas",
+     "wrong2": "tiene"
     },
     "es_de": {
      "correct": "hab",
-     "near": "hast",
-     "wrong": "komm",
-     "wrong2": "kommst"
+     "near": "jetzt",
+     "wrong": "sei / wäre",
+     "wrong2": "wird"
     }
    }
   },
@@ -852,15 +852,15 @@
    "mc": {
     "de_es": {
      "correct": "hizo",
-     "near": "hació",
-     "wrong": "dijo",
-     "wrong2": "decío"
+     "near": "hacía",
+     "wrong": "ha hecho",
+     "wrong2": "hació"
     },
     "es_de": {
      "correct": "machte",
-     "near": "macht",
-     "wrong": "sagte",
-     "wrong2": "sagt"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -895,15 +895,15 @@
    "mc": {
     "de_es": {
      "correct": "haré",
-     "near": "haceré",
-     "wrong": "diré",
-     "wrong2": "deciré"
+     "near": "haría",
+     "wrong": "hago",
+     "wrong2": "haceré"
     },
     "es_de": {
      "correct": "werde machen",
-     "near": "würde machen",
-     "wrong": "werde sagen",
-     "wrong2": "würde sagen"
+     "near": "würde",
+     "wrong": "jetzt",
+     "wrong2": "wird"
     }
    }
   },
@@ -938,15 +938,15 @@
    "mc": {
     "de_es": {
      "correct": "haz",
-     "near": "has",
-     "wrong": "di",
-     "wrong2": "dí"
+     "near": "haces",
+     "wrong": "hagas",
+     "wrong2": "hace"
     },
     "es_de": {
      "correct": "mach",
-     "near": "machst",
-     "wrong": "sag",
-     "wrong2": "sagst"
+     "near": "jetzt",
+     "wrong": "sei / wäre",
+     "wrong2": "wird"
     }
    }
   },
@@ -982,14 +982,14 @@
     "de_es": {
      "correct": "hagas",
      "near": "haces",
-     "wrong": "digas",
-     "wrong2": "dices"
+     "wrong": "hiciste",
+     "wrong2": "hacesas"
     },
     "es_de": {
      "correct": "mach",
-     "near": "machst",
-     "wrong": "sag",
-     "wrong2": "sagst"
+     "near": "jetzt",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -1024,15 +1024,15 @@
    "mc": {
     "de_es": {
      "correct": "haría",
-     "near": "hacería",
-     "wrong": "diría",
-     "wrong2": "decería"
+     "near": "hará",
+     "wrong": "hacía",
+     "wrong2": "hacería"
     },
     "es_de": {
      "correct": "würden Sie machen",
-     "near": "machen Sie",
-     "wrong": "würden Sie sagen",
-     "wrong2": "sagen Sie"
+     "near": "wird",
+     "wrong": "früher, gewohnheitsmäßig",
+     "wrong2": "würde"
     }
    }
   },
@@ -1067,15 +1067,15 @@
    "mc": {
     "de_es": {
      "correct": "pude",
-     "near": "podí",
-     "wrong": "quise",
-     "wrong2": "quierí"
+     "near": "podía",
+     "wrong": "he podido",
+     "wrong2": "podí"
     },
     "es_de": {
      "correct": "konnte",
-     "near": "kann",
-     "wrong": "wollte",
-     "wrong2": "will"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -1110,15 +1110,15 @@
    "mc": {
     "de_es": {
      "correct": "podría",
-     "near": "podería",
-     "wrong": "querría",
-     "wrong2": "quiería"
+     "near": "podrá",
+     "wrong": "podía",
+     "wrong2": "podería"
     },
     "es_de": {
      "correct": "könnten Sie",
-     "near": "können Sie",
-     "wrong": "wollten Sie",
-     "wrong2": "wollen Sie"
+     "near": "wird",
+     "wrong": "früher, gewohnheitsmäßig",
+     "wrong2": "würde"
     }
    }
   },
@@ -1153,15 +1153,15 @@
    "mc": {
     "de_es": {
      "correct": "podremos",
-     "near": "poderemos",
-     "wrong": "sabremos",
-     "wrong2": "saberemos"
+     "near": "podríamos",
+     "wrong": "podemos",
+     "wrong2": "poderemos"
     },
     "es_de": {
      "correct": "werden können",
-     "near": "könnten",
-     "wrong": "werden wissen",
-     "wrong2": "würden wissen"
+     "near": "würde",
+     "wrong": "jetzt",
+     "wrong2": "wird"
     }
    }
   },
@@ -1196,15 +1196,15 @@
    "mc": {
     "de_es": {
      "correct": "puedan",
-     "near": "podan",
-     "wrong": "quieran",
-     "wrong2": "queran"
+     "near": "pueden",
+     "wrong": "pudieron",
+     "wrong2": "puedenes"
     },
     "es_de": {
      "correct": "könnt",
-     "near": "konntet",
-     "wrong": "wollt",
-     "wrong2": "wolltet"
+     "near": "jetzt",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -1239,15 +1239,15 @@
    "mc": {
     "de_es": {
      "correct": "quiso",
-     "near": "querió",
-     "wrong": "pudo",
-     "wrong2": "podió"
+     "near": "quería",
+     "wrong": "ha querido",
+     "wrong2": "querió"
     },
     "es_de": {
      "correct": "wollte",
-     "near": "will",
-     "wrong": "konnte",
-     "wrong2": "kann"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -1282,15 +1282,15 @@
    "mc": {
     "de_es": {
      "correct": "quería",
-     "near": "quiería",
-     "wrong": "podía",
-     "wrong2": "puedía"
+     "near": "quise",
+     "wrong": "he querido",
+     "wrong2": "quisía"
     },
     "es_de": {
      "correct": "wollte",
-     "near": "will",
-     "wrong": "konnte",
-     "wrong2": "kann"
+     "near": "einmal, abgeschlossen",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -1325,15 +1325,15 @@
    "mc": {
     "de_es": {
      "correct": "querrá",
-     "near": "quererá",
-     "wrong": "podrá",
-     "wrong2": "poderá"
+     "near": "querría",
+     "wrong": "quiere",
+     "wrong2": "quererá"
     },
     "es_de": {
      "correct": "wird wollen",
-     "near": "würde wollen",
-     "wrong": "wird können",
-     "wrong2": "würde können"
+     "near": "würde",
+     "wrong": "jetzt",
+     "wrong2": "wird"
     }
    }
   },
@@ -1368,15 +1368,15 @@
    "mc": {
     "de_es": {
      "correct": "quieras",
-     "near": "queras",
-     "wrong": "puedas",
-     "wrong2": "podas"
+     "near": "quieres",
+     "wrong": "quisiste",
+     "wrong2": "queres"
     },
     "es_de": {
      "correct": "willst",
-     "near": "wolltest",
-     "wrong": "kannst",
-     "wrong2": "konntest"
+     "near": "jetzt",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -1411,15 +1411,15 @@
    "mc": {
     "de_es": {
      "correct": "dijeron",
-     "near": "dijieron",
-     "wrong": "hicieron",
-     "wrong2": "hiceron"
+     "near": "decían",
+     "wrong": "han dicho",
+     "wrong2": "decieron"
     },
     "es_de": {
      "correct": "sagten",
-     "near": "sagen",
-     "wrong": "machten",
-     "wrong2": "machen"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -1454,15 +1454,15 @@
    "mc": {
     "de_es": {
      "correct": "diré",
-     "near": "deciré",
-     "wrong": "haré",
-     "wrong2": "haceré"
+     "near": "diría",
+     "wrong": "digo",
+     "wrong2": "deciré"
     },
     "es_de": {
      "correct": "werde sagen",
-     "near": "würde sagen",
-     "wrong": "werde machen",
-     "wrong2": "würde machen"
+     "near": "würde",
+     "wrong": "jetzt",
+     "wrong2": "wird"
     }
    }
   },
@@ -1497,15 +1497,15 @@
    "mc": {
     "de_es": {
      "correct": "dígame",
-     "near": "dígeme",
-     "wrong": "hágame",
-     "wrong2": "háceme"
+     "near": "me dijo",
+     "wrong": "me diría",
+     "wrong2": "dícame"
     },
     "es_de": {
      "correct": "sagen Sie mir",
-     "near": "sagten Sie mir",
-     "wrong": "machen Sie mir",
-     "wrong2": "machten Sie mir"
+     "near": "jetzt",
+     "wrong": "sei / wäre",
+     "wrong2": "wird"
     }
    }
   },
@@ -1541,14 +1541,14 @@
     "de_es": {
      "correct": "digas",
      "near": "dices",
-     "wrong": "hagas",
-     "wrong2": "haces"
+     "wrong": "dijiste",
+     "wrong2": "deciste"
     },
     "es_de": {
      "correct": "sag",
-     "near": "sagst",
-     "wrong": "mach",
-     "wrong2": "machst"
+     "near": "jetzt",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -1583,15 +1583,15 @@
    "mc": {
     "de_es": {
      "correct": "di",
-     "near": "dí",
-     "wrong": "haz",
-     "wrong2": "has"
+     "near": "dices",
+     "wrong": "digas",
+     "wrong2": "dice"
     },
     "es_de": {
      "correct": "sag",
-     "near": "sagst",
-     "wrong": "mach",
-     "wrong2": "machst"
+     "near": "jetzt",
+     "wrong": "sei / wäre",
+     "wrong2": "wird"
     }
    }
   },
@@ -1626,15 +1626,15 @@
    "mc": {
     "de_es": {
      "correct": "vino",
-     "near": "venió",
-     "wrong": "tuvo",
-     "wrong2": "tenió"
+     "near": "venía",
+     "wrong": "ha venido",
+     "wrong2": "venió"
     },
     "es_de": {
      "correct": "kam",
-     "near": "kommt",
-     "wrong": "hatte",
-     "wrong2": "hat"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -1669,15 +1669,15 @@
    "mc": {
     "de_es": {
      "correct": "vendrán",
-     "near": "venirán",
-     "wrong": "tendrán",
-     "wrong2": "tenirán"
+     "near": "vienen",
+     "wrong": "vinieron",
+     "wrong2": "venirán"
     },
     "es_de": {
      "correct": "werden kommen",
-     "near": "würden kommen",
-     "wrong": "werden haben",
-     "wrong2": "würden haben"
+     "near": "würde",
+     "wrong": "jetzt",
+     "wrong2": "wird"
     }
    }
   },
@@ -1712,15 +1712,15 @@
    "mc": {
     "de_es": {
      "correct": "ven",
-     "near": "vien",
-     "wrong": "ten",
-     "wrong2": "tien"
+     "near": "vienes",
+     "wrong": "vengas",
+     "wrong2": "viene"
     },
     "es_de": {
      "correct": "komm",
-     "near": "kommst",
-     "wrong": "hab",
-     "wrong2": "hast"
+     "near": "jetzt",
+     "wrong": "sei / wäre",
+     "wrong2": "wird"
     }
    }
   },
@@ -1755,15 +1755,15 @@
    "mc": {
     "de_es": {
      "correct": "venga",
-     "near": "vienga",
-     "wrong": "tenga",
-     "wrong2": "tienga"
+     "near": "viene",
+     "wrong": "vino",
+     "wrong2": "vengue"
     },
     "es_de": {
      "correct": "kommt",
-     "near": "kam",
-     "wrong": "hat",
-     "wrong2": "hatte"
+     "near": "jetzt",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -1798,15 +1798,15 @@
    "mc": {
     "de_es": {
      "correct": "puse",
-     "near": "poní",
-     "wrong": "supe",
-     "wrong2": "sabí"
+     "near": "ponía",
+     "wrong": "he puesto",
+     "wrong2": "poní"
     },
     "es_de": {
      "correct": "legte",
-     "near": "lege",
-     "wrong": "wusste",
-     "wrong2": "weiß"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -1841,15 +1841,15 @@
    "mc": {
     "de_es": {
      "correct": "pon",
-     "near": "pone",
-     "wrong": "sal",
-     "wrong2": "sale"
+     "near": "pones",
+     "wrong": "pongas",
+     "wrong2": "pone"
     },
     "es_de": {
      "correct": "stell",
-     "near": "stellst",
-     "wrong": "geh raus",
-     "wrong2": "gehst raus"
+     "near": "jetzt",
+     "wrong": "sei / wäre",
+     "wrong2": "wird"
     }
    }
   },
@@ -1884,15 +1884,15 @@
    "mc": {
     "de_es": {
      "correct": "pondré",
-     "near": "poneré",
-     "wrong": "tendré",
-     "wrong2": "teneré"
+     "near": "pondría",
+     "wrong": "pongo",
+     "wrong2": "poneré"
     },
     "es_de": {
      "correct": "werde stellen",
-     "near": "würde stellen",
-     "wrong": "werde haben",
-     "wrong2": "würde haben"
+     "near": "würde",
+     "wrong": "jetzt",
+     "wrong2": "wird"
     }
    }
   },
@@ -1927,15 +1927,15 @@
    "mc": {
     "de_es": {
      "correct": "ponga",
-     "near": "pona",
-     "wrong": "salga",
-     "wrong2": "sala"
+     "near": "pone",
+     "wrong": "puso",
+     "wrong2": "pongá"
     },
     "es_de": {
      "correct": "stellen Sie",
-     "near": "stellten Sie",
-     "wrong": "gehen Sie raus",
-     "wrong2": "gingen Sie raus"
+     "near": "jetzt",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -1970,15 +1970,15 @@
    "mc": {
     "de_es": {
      "correct": "supe",
-     "near": "sabí",
-     "wrong": "puse",
-     "wrong2": "poní"
+     "near": "sabía",
+     "wrong": "he sabido",
+     "wrong2": "sabí"
     },
     "es_de": {
      "correct": "erfuhr",
-     "near": "weiß",
-     "wrong": "legte",
-     "wrong2": "lege"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -2013,15 +2013,15 @@
    "mc": {
     "de_es": {
      "correct": "sabrás",
-     "near": "saberás",
-     "wrong": "podrás",
-     "wrong2": "poderás"
+     "near": "sabrías",
+     "wrong": "sabes",
+     "wrong2": "saberás"
     },
     "es_de": {
      "correct": "wirst wissen",
-     "near": "würdest wissen",
-     "wrong": "wirst können",
-     "wrong2": "würdest können"
+     "near": "würde",
+     "wrong": "jetzt",
+     "wrong2": "wird"
     }
    }
   },
@@ -2056,15 +2056,15 @@
    "mc": {
     "de_es": {
      "correct": "sepa",
-     "near": "saba",
-     "wrong": "quepa",
-     "wrong2": "caba"
+     "near": "sé",
+     "wrong": "supe",
+     "wrong2": "sabeba"
     },
     "es_de": {
      "correct": "weiß",
-     "near": "wusste",
-     "wrong": "passe",
-     "wrong2": "passte"
+     "near": "jetzt",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -2099,15 +2099,15 @@
    "mc": {
     "de_es": {
      "correct": "sabría",
-     "near": "sabería",
-     "wrong": "podría",
-     "wrong2": "podería"
+     "near": "sabrá",
+     "wrong": "sabía",
+     "wrong2": "sabería"
     },
     "es_de": {
      "correct": "wüssten Sie",
-     "near": "wissen Sie",
-     "wrong": "könnten Sie",
-     "wrong2": "können Sie"
+     "near": "wird",
+     "wrong": "früher, gewohnheitsmäßig",
+     "wrong2": "würde"
     }
    }
   },
@@ -2142,15 +2142,15 @@
    "mc": {
     "de_es": {
      "correct": "salió",
-     "near": "salío",
-     "wrong": "subió",
-     "wrong2": "subío"
+     "near": "salía",
+     "wrong": "ha salido",
+     "wrong2": "salíó"
     },
     "es_de": {
      "correct": "wurde",
-     "near": "wird",
-     "wrong": "stieg",
-     "wrong2": "steigt"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -2185,15 +2185,15 @@
    "mc": {
     "de_es": {
      "correct": "saldremos",
-     "near": "saliremos",
-     "wrong": "pondremos",
-     "wrong2": "poneremos"
+     "near": "saldríamos",
+     "wrong": "salimos",
+     "wrong2": "saliremos"
     },
     "es_de": {
      "correct": "werden losfahren",
-     "near": "würden losfahren",
-     "wrong": "werden stellen",
-     "wrong2": "würden stellen"
+     "near": "würde",
+     "wrong": "jetzt",
+     "wrong2": "wird"
     }
    }
   },
@@ -2228,15 +2228,15 @@
    "mc": {
     "de_es": {
      "correct": "sal",
-     "near": "sale",
-     "wrong": "pon",
-     "wrong2": "pone"
+     "near": "sales",
+     "wrong": "salgas",
+     "wrong2": "sale"
     },
     "es_de": {
      "correct": "geh raus",
-     "near": "gehst raus",
-     "wrong": "stell",
-     "wrong2": "stellst"
+     "near": "jetzt",
+     "wrong": "sei / wäre",
+     "wrong2": "wird"
     }
    }
   },
@@ -2271,15 +2271,15 @@
    "mc": {
     "de_es": {
      "correct": "saldría",
-     "near": "saliría",
-     "wrong": "valdría",
-     "wrong2": "valería"
+     "near": "saldré",
+     "wrong": "salía",
+     "wrong2": "salería"
     },
     "es_de": {
      "correct": "würde rausgehen",
-     "near": "gehe raus",
-     "wrong": "wäre wert",
-     "wrong2": "ist wert"
+     "near": "wird",
+     "wrong": "früher, gewohnheitsmäßig",
+     "wrong2": "würde"
     }
    }
   },
@@ -2314,15 +2314,15 @@
    "mc": {
     "de_es": {
      "correct": "dio",
-     "near": "dió",
-     "wrong": "vio",
-     "wrong2": "vió"
+     "near": "daba",
+     "wrong": "ha dado",
+     "wrong2": "dió"
     },
     "es_de": {
      "correct": "gab",
-     "near": "gibt",
-     "wrong": "sah",
-     "wrong2": "sieht"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -2357,15 +2357,15 @@
    "mc": {
     "de_es": {
      "correct": "dé",
-     "near": "de",
-     "wrong": "esté",
-     "wrong2": "este"
+     "near": "da",
+     "wrong": "dio",
+     "wrong2": "de"
     },
     "es_de": {
      "correct": "geben",
-     "near": "gaben",
-     "wrong": "sind",
-     "wrong2": "waren"
+     "near": "jetzt",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -2400,15 +2400,15 @@
    "mc": {
     "de_es": {
      "correct": "deme",
-     "near": "dame",
-     "wrong": "tráigame",
-     "wrong2": "tráeme"
+     "near": "me da",
+     "wrong": "me daba",
+     "wrong2": "dame"
     },
     "es_de": {
      "correct": "geben Sie mir",
-     "near": "gib mir",
-     "wrong": "bringen Sie mir",
-     "wrong2": "bring mir"
+     "near": "jetzt",
+     "wrong": "sei / wäre",
+     "wrong2": "wird"
     }
    }
   },
@@ -2443,22 +2443,22 @@
    "mc": {
     "de_es": {
      "correct": "vi",
-     "near": "ví",
-     "wrong": "di",
-     "wrong2": "dí"
+     "near": "veía",
+     "wrong": "he visto",
+     "wrong2": "ví"
     },
     "es_de": {
      "correct": "sah",
-     "near": "sehe",
-     "wrong": "gab",
-     "wrong2": "gebe"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
   {
    "deck": "verben",
    "term": "veíamos",
-   "meaning": "wir sahen (regelmäßig)",
+   "meaning": "wir sahen (gewohnheitsmäßig)",
    "verb": {
     "inf": "ver",
     "tense": "Imperfecto",
@@ -2486,15 +2486,15 @@
    "mc": {
     "de_es": {
      "correct": "veíamos",
-     "near": "víamos",
-     "wrong": "leíamos",
-     "wrong2": "líamos"
+     "near": "vimos",
+     "wrong": "hemos visto",
+     "wrong2": "víamos"
     },
     "es_de": {
      "correct": "sahen",
-     "near": "sehen",
-     "wrong": "lasen",
-     "wrong2": "lesen"
+     "near": "einmal, abgeschlossen",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -2529,15 +2529,15 @@
    "mc": {
     "de_es": {
      "correct": "veamos",
-     "near": "veámos",
-     "wrong": "vayamos",
-     "wrong2": "váyamos"
+     "near": "vemos",
+     "wrong": "vimos",
+     "wrong2": "veamosos"
     },
     "es_de": {
      "correct": "sehen",
-     "near": "sahen",
-     "wrong": "gehen",
-     "wrong2": "gingen"
+     "near": "jetzt",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -2572,15 +2572,15 @@
    "mc": {
     "de_es": {
      "correct": "traigo",
-     "near": "trao",
-     "wrong": "caigo",
-     "wrong2": "cao"
+     "near": "traje",
+     "wrong": "traeré",
+     "wrong2": "trao"
     },
     "es_de": {
      "correct": "bringe",
-     "near": "brachte",
-     "wrong": "falle",
-     "wrong2": "fiel"
+     "near": "einmal, abgeschlossen",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -2615,15 +2615,15 @@
    "mc": {
     "de_es": {
      "correct": "trajo",
-     "near": "trajió",
-     "wrong": "dijo",
-     "wrong2": "dijió"
+     "near": "traía",
+     "wrong": "ha traído",
+     "wrong2": "traío"
     },
     "es_de": {
      "correct": "brachte",
-     "near": "bringt",
-     "wrong": "sagte",
-     "wrong2": "sagt"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -2658,15 +2658,15 @@
    "mc": {
     "de_es": {
      "correct": "trae",
-     "near": "trai",
-     "wrong": "cae",
-     "wrong2": "cai"
+     "near": "traes",
+     "wrong": "traigas",
+     "wrong2": "trai"
     },
     "es_de": {
      "correct": "bring",
-     "near": "bringst",
-     "wrong": "fall",
-     "wrong2": "fällst"
+     "near": "jetzt",
+     "wrong": "sei / wäre",
+     "wrong2": "wird"
     }
    }
   },
@@ -2702,14 +2702,14 @@
     "de_es": {
      "correct": "traigas",
      "near": "traes",
-     "wrong": "caigas",
-     "wrong2": "caes"
+     "wrong": "trajiste",
+     "wrong2": "traiste"
     },
     "es_de": {
      "correct": "bringst",
-     "near": "brachtest",
-     "wrong": "fällst",
-     "wrong2": "fielst"
+     "near": "jetzt",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -2744,15 +2744,15 @@
    "mc": {
     "de_es": {
      "correct": "conozco",
-     "near": "conoco",
-     "wrong": "parezco",
-     "wrong2": "pareco"
+     "near": "conocí",
+     "wrong": "conoceré",
+     "wrong2": "conozo"
     },
     "es_de": {
      "correct": "kenne",
-     "near": "kannte",
-     "wrong": "ähnle",
-     "wrong2": "ähnelte"
+     "near": "einmal, abgeschlossen",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -2787,15 +2787,15 @@
    "mc": {
     "de_es": {
      "correct": "conocí",
-     "near": "conozí",
-     "wrong": "parecí",
-     "wrong2": "parezí"
+     "near": "conocía",
+     "wrong": "he conocido",
+     "wrong2": "conocé"
     },
     "es_de": {
      "correct": "lernte kennen",
-     "near": "kenne",
-     "wrong": "ähnelte",
-     "wrong2": "ähnle"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -2830,15 +2830,15 @@
    "mc": {
     "de_es": {
      "correct": "conozca",
-     "near": "conoca",
-     "wrong": "parezca",
-     "wrong2": "pareca"
+     "near": "conoce",
+     "wrong": "conoció",
+     "wrong2": "conocera"
     },
     "es_de": {
      "correct": "kennt",
-     "near": "kannte",
-     "wrong": "aussieht",
-     "wrong2": "aussah"
+     "near": "jetzt",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -2873,15 +2873,15 @@
    "mc": {
     "de_es": {
      "correct": "conocíamos",
-     "near": "conozcíamos",
-     "wrong": "sabíamos",
-     "wrong2": "sabiamos"
+     "near": "conocimos",
+     "wrong": "hemos conocido",
+     "wrong2": "conozcíamos"
     },
     "es_de": {
      "correct": "kannten",
-     "near": "kennen",
-     "wrong": "wussten",
-     "wrong2": "wissen"
+     "near": "einmal, abgeschlossen",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -2916,15 +2916,15 @@
    "mc": {
     "de_es": {
      "correct": "pido",
-     "near": "pedo",
-     "wrong": "sigo",
-     "wrong2": "sego"
+     "near": "pedí",
+     "wrong": "pediré",
+     "wrong2": "pedo"
     },
     "es_de": {
      "correct": "bestelle",
-     "near": "bestellte",
-     "wrong": "folge",
-     "wrong2": "folgte"
+     "near": "einmal, abgeschlossen",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -2959,15 +2959,15 @@
    "mc": {
     "de_es": {
      "correct": "pidió",
-     "near": "pedió",
-     "wrong": "siguió",
-     "wrong2": "seguió"
+     "near": "pedía",
+     "wrong": "ha pedido",
+     "wrong2": "pedió"
     },
     "es_de": {
      "correct": "bestellte",
-     "near": "bestellt",
-     "wrong": "folgte",
-     "wrong2": "folgt"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -3002,15 +3002,15 @@
    "mc": {
     "de_es": {
      "correct": "pidieron",
-     "near": "pedieron",
-     "wrong": "sirvieron",
-     "wrong2": "servieron"
+     "near": "pedían",
+     "wrong": "piden",
+     "wrong2": "pedieron"
     },
     "es_de": {
      "correct": "bestellten",
-     "near": "bestellen",
-     "wrong": "servierten",
-     "wrong2": "servieren"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -3045,15 +3045,15 @@
    "mc": {
     "de_es": {
      "correct": "pidas",
-     "near": "pedas",
-     "wrong": "sigas",
-     "wrong2": "segas"
+     "near": "pides",
+     "wrong": "pediste",
+     "wrong2": "pedes"
     },
     "es_de": {
      "correct": "bittest",
-     "near": "batest",
-     "wrong": "folgst",
-     "wrong2": "folgtest"
+     "near": "jetzt",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -3088,15 +3088,15 @@
    "mc": {
     "de_es": {
      "correct": "durmió",
-     "near": "dormió",
-     "wrong": "murió",
-     "wrong2": "morió"
+     "near": "dormía",
+     "wrong": "ha dormido",
+     "wrong2": "dormió"
     },
     "es_de": {
      "correct": "schlief",
-     "near": "schläft",
-     "wrong": "starb",
-     "wrong2": "stirbt"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -3131,15 +3131,15 @@
    "mc": {
     "de_es": {
      "correct": "durmieron",
-     "near": "dormieron",
-     "wrong": "murieron",
-     "wrong2": "morieron"
+     "near": "dormían",
+     "wrong": "duermen",
+     "wrong2": "dormieron"
     },
     "es_de": {
      "correct": "schliefen",
-     "near": "schlafen",
-     "wrong": "starben",
-     "wrong2": "sterben"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -3174,15 +3174,15 @@
    "mc": {
     "de_es": {
      "correct": "duermas",
-     "near": "dormas",
-     "wrong": "mueras",
-     "wrong2": "moras"
+     "near": "duermes",
+     "wrong": "dormiste",
+     "wrong2": "dormas"
     },
     "es_de": {
      "correct": "schläfst",
-     "near": "schliefst",
-     "wrong": "stirbst",
-     "wrong2": "starbst"
+     "near": "jetzt",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -3217,15 +3217,15 @@
    "mc": {
     "de_es": {
      "correct": "sigo",
-     "near": "sego",
-     "wrong": "pido",
-     "wrong2": "pedo"
+     "near": "seguí",
+     "wrong": "seguiré",
+     "wrong2": "siguo"
     },
     "es_de": {
      "correct": "mache weiter",
-     "near": "machte weiter",
-     "wrong": "bitte",
-     "wrong2": "bat"
+     "near": "einmal, abgeschlossen",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -3260,15 +3260,15 @@
    "mc": {
     "de_es": {
      "correct": "siguió",
-     "near": "seguió",
-     "wrong": "pidió",
-     "wrong2": "pedió"
+     "near": "seguía",
+     "wrong": "ha seguido",
+     "wrong2": "seguíó"
     },
     "es_de": {
      "correct": "machte weiter",
-     "near": "macht weiter",
-     "wrong": "bat",
-     "wrong2": "bittet"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -3303,15 +3303,15 @@
    "mc": {
     "de_es": {
      "correct": "sigue",
-     "near": "sige",
-     "wrong": "pide",
-     "wrong2": "pede"
+     "near": "sigues",
+     "wrong": "sigas",
+     "wrong2": "segue"
     },
     "es_de": {
      "correct": "mach weiter",
-     "near": "machst weiter",
-     "wrong": "bestell",
-     "wrong2": "bestellst"
+     "near": "jetzt",
+     "wrong": "sei / wäre",
+     "wrong2": "wird"
     }
    }
   },
@@ -3346,15 +3346,15 @@
    "mc": {
     "de_es": {
      "correct": "sigas",
-     "near": "siguas",
-     "wrong": "pidas",
-     "wrong2": "pedas"
+     "near": "sigues",
+     "wrong": "seguiste",
+     "wrong2": "segas"
     },
     "es_de": {
      "correct": "weitermachst",
-     "near": "weitermachtest",
-     "wrong": "bittest",
-     "wrong2": "batest"
+     "near": "jetzt",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -3389,15 +3389,15 @@
    "mc": {
     "de_es": {
      "correct": "oigo",
-     "near": "oyo",
-     "wrong": "traigo",
-     "wrong2": "trayo"
+     "near": "oí",
+     "wrong": "oiré",
+     "wrong2": "oyo"
     },
     "es_de": {
      "correct": "höre",
-     "near": "hörte",
-     "wrong": "bringe",
-     "wrong2": "brachte"
+     "near": "einmal, abgeschlossen",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -3432,15 +3432,15 @@
    "mc": {
     "de_es": {
      "correct": "oyes",
-     "near": "oíes",
-     "wrong": "traes",
-     "wrong2": "traíes"
+     "near": "oíste",
+     "wrong": "oirás",
+     "wrong2": "oes"
     },
     "es_de": {
      "correct": "hörst",
-     "near": "hörtest",
-     "wrong": "bringst",
-     "wrong2": "brachtest"
+     "near": "einmal, abgeschlossen",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -3475,15 +3475,15 @@
    "mc": {
     "de_es": {
      "correct": "oyó",
-     "near": "oió",
-     "wrong": "leyó",
-     "wrong2": "leió"
+     "near": "oía",
+     "wrong": "ha oído",
+     "wrong2": "oió"
     },
     "es_de": {
      "correct": "hörte",
-     "near": "hört",
-     "wrong": "las",
-     "wrong2": "liest"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -3518,15 +3518,15 @@
    "mc": {
     "de_es": {
      "correct": "oye",
-     "near": "oya",
-     "wrong": "mira",
-     "wrong2": "mire"
+     "near": "oyes",
+     "wrong": "oigas",
+     "wrong2": "oí"
     },
     "es_de": {
      "correct": "hör mal",
-     "near": "hören Sie mal",
-     "wrong": "schau mal",
-     "wrong2": "schauen Sie mal"
+     "near": "jetzt",
+     "wrong": "sei / wäre",
+     "wrong2": "wird"
     }
    }
   },
@@ -3561,15 +3561,15 @@
    "mc": {
     "de_es": {
      "correct": "quepo",
-     "near": "cabo",
-     "wrong": "sepo",
-     "wrong2": "sabo"
+     "near": "cupe",
+     "wrong": "cabré",
+     "wrong2": "cabo"
     },
     "es_de": {
      "correct": "passe hinein",
-     "near": "passte hinein",
-     "wrong": "weiß",
-     "wrong2": "wusste"
+     "near": "einmal, abgeschlossen",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -3604,15 +3604,15 @@
    "mc": {
     "de_es": {
      "correct": "cabe",
-     "near": "cabé",
-     "wrong": "sabe",
-     "wrong2": "sabé"
+     "near": "cupo",
+     "wrong": "cabrá",
+     "wrong2": "cabeo"
     },
     "es_de": {
      "correct": "passt",
-     "near": "passte",
-     "wrong": "schmeckt",
-     "wrong2": "schmeckte"
+     "near": "einmal, abgeschlossen",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -3647,15 +3647,15 @@
    "mc": {
     "de_es": {
      "correct": "cabrán",
-     "near": "caberán",
-     "wrong": "sabrán",
-     "wrong2": "saberán"
+     "near": "caben",
+     "wrong": "cupieron",
+     "wrong2": "caberán"
     },
     "es_de": {
      "correct": "werden passen",
-     "near": "würden passen",
-     "wrong": "werden wissen",
-     "wrong2": "würden wissen"
+     "near": "würde",
+     "wrong": "jetzt",
+     "wrong2": "wird"
     }
    }
   },
@@ -3690,15 +3690,15 @@
    "mc": {
     "de_es": {
      "correct": "anduve",
-     "near": "andé",
-     "wrong": "tuve",
-     "wrong2": "tuvé"
+     "near": "andaba",
+     "wrong": "he andado",
+     "wrong2": "andé"
     },
     "es_de": {
      "correct": "lief herum",
-     "near": "laufe herum",
-     "wrong": "hatte",
-     "wrong2": "habe"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -3733,15 +3733,15 @@
    "mc": {
     "de_es": {
      "correct": "anduvieron",
-     "near": "andaron",
-     "wrong": "tuvieron",
-     "wrong2": "teneron"
+     "near": "andaban",
+     "wrong": "andan",
+     "wrong2": "andaron"
     },
     "es_de": {
      "correct": "wart unterwegs",
-     "near": "seid unterwegs",
-     "wrong": "hattet",
-     "wrong2": "habt"
+     "near": "war (früher)",
+     "wrong": "ist gewesen",
+     "wrong2": "wird sein"
     }
    }
   },
@@ -3776,15 +3776,15 @@
    "mc": {
     "de_es": {
      "correct": "andas",
-     "near": "andes",
-     "wrong": "traes",
-     "wrong2": "traigas"
+     "near": "anduviste",
+     "wrong": "andarás",
+     "wrong2": "andaste"
     },
     "es_de": {
      "correct": "hast dabei",
-     "near": "hattest dabei",
-     "wrong": "bringst",
-     "wrong2": "brachtest"
+     "near": "einmal, abgeschlossen",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -3819,15 +3819,15 @@
    "mc": {
     "de_es": {
      "correct": "hubo",
-     "near": "hubió",
-     "wrong": "fue",
-     "wrong2": "fué"
+     "near": "había",
+     "wrong": "ha habido",
+     "wrong2": "habió"
     },
     "es_de": {
      "correct": "gab es",
-     "near": "gibt es",
-     "wrong": "war",
-     "wrong2": "ist"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -3862,15 +3862,15 @@
    "mc": {
     "de_es": {
      "correct": "habrá",
-     "near": "haberá",
-     "wrong": "podrá",
-     "wrong2": "poderá"
+     "near": "habría",
+     "wrong": "hay",
+     "wrong2": "haberá"
     },
     "es_de": {
      "correct": "wird es geben",
-     "near": "würde es geben",
-     "wrong": "wird können",
-     "wrong2": "würde können"
+     "near": "würde",
+     "wrong": "jetzt",
+     "wrong2": "wird"
     }
    }
   },
@@ -3905,15 +3905,15 @@
    "mc": {
     "de_es": {
      "correct": "haya",
-     "near": "halla",
-     "wrong": "vaya",
-     "wrong2": "valla"
+     "near": "hay",
+     "wrong": "hubiera",
+     "wrong2": "haiga"
     },
     "es_de": {
      "correct": "gibt",
-     "near": "gab",
-     "wrong": "geht",
-     "wrong2": "ging"
+     "near": "jetzt",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -3948,15 +3948,15 @@
    "mc": {
     "de_es": {
      "correct": "volvió",
-     "near": "vuelvió",
-     "wrong": "movió",
-     "wrong2": "muevió"
+     "near": "volvía",
+     "wrong": "ha vuelto",
+     "wrong2": "vuelvió"
     },
     "es_de": {
      "correct": "kam zurück",
-     "near": "kommt zurück",
-     "wrong": "bewegte",
-     "wrong2": "bewegt"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -3991,15 +3991,15 @@
    "mc": {
     "de_es": {
      "correct": "vuelvas",
-     "near": "volvas",
-     "wrong": "muevas",
-     "wrong2": "movas"
+     "near": "vuelves",
+     "wrong": "volviste",
+     "wrong2": "volvas"
     },
     "es_de": {
      "correct": "zurückkommst",
-     "near": "zurückkamst",
-     "wrong": "bewegst",
-     "wrong2": "bewegtest"
+     "near": "jetzt",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -4034,15 +4034,15 @@
    "mc": {
     "de_es": {
      "correct": "encontraron",
-     "near": "encuentraron",
-     "wrong": "contaron",
-     "wrong2": "cuentaron"
+     "near": "encontraban",
+     "wrong": "encuentran",
+     "wrong2": "encuentraron"
     },
     "es_de": {
      "correct": "fanden",
-     "near": "finden",
-     "wrong": "zählten",
-     "wrong2": "zählen"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -4077,15 +4077,15 @@
    "mc": {
     "de_es": {
      "correct": "empezamos",
-     "near": "empiezamos",
-     "wrong": "terminamos",
-     "wrong2": "termenamos"
+     "near": "empezaremos",
+     "wrong": "empezábamos",
+     "wrong2": "empiezamos"
     },
     "es_de": {
      "correct": "fangen an",
-     "near": "fingen an",
-     "wrong": "hören auf",
-     "wrong2": "hörten auf"
+     "near": "einmal, abgeschlossen",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   },
@@ -4120,15 +4120,15 @@
    "mc": {
     "de_es": {
      "correct": "empecé",
-     "near": "empezé",
-     "wrong": "comencé",
-     "wrong2": "comenzé"
+     "near": "empezaba",
+     "wrong": "he empezado",
+     "wrong2": "empezé"
     },
     "es_de": {
      "correct": "fing an",
-     "near": "fange an",
-     "wrong": "begann",
-     "wrong2": "beginne"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -4163,15 +4163,15 @@
    "mc": {
     "de_es": {
      "correct": "sintió",
-     "near": "sentió",
-     "wrong": "mintió",
-     "wrong2": "mentió"
+     "near": "sentía",
+     "wrong": "ha sentido",
+     "wrong2": "sentió"
     },
     "es_de": {
      "correct": "fühlte sich",
-     "near": "fühlt sich",
-     "wrong": "log",
-     "wrong2": "lügt"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -4206,15 +4206,15 @@
    "mc": {
     "de_es": {
      "correct": "construyeron",
-     "near": "construieron",
-     "wrong": "destruyeron",
-     "wrong2": "destruieron"
+     "near": "construían",
+     "wrong": "construyen",
+     "wrong2": "construieron"
     },
     "es_de": {
      "correct": "bauten",
-     "near": "bauen",
-     "wrong": "zerstörten",
-     "wrong2": "zerstören"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -4249,15 +4249,15 @@
    "mc": {
     "de_es": {
      "correct": "cayó",
-     "near": "caió",
-     "wrong": "calló",
-     "wrong2": "callió"
+     "near": "caía",
+     "wrong": "ha caído",
+     "wrong2": "caió"
     },
     "es_de": {
      "correct": "fiel",
-     "near": "fällt",
-     "wrong": "schwieg",
-     "wrong2": "schweigt"
+     "near": "früher, gewohnheitsmäßig",
+     "wrong": "habe/hat …",
+     "wrong2": "wird"
     }
    }
   },
@@ -4292,15 +4292,15 @@
    "mc": {
     "de_es": {
      "correct": "sirve",
-     "near": "serve",
-     "wrong": "sigue",
-     "wrong2": "sege"
+     "near": "sirvió",
+     "wrong": "servirá",
+     "wrong2": "serve"
     },
     "es_de": {
      "correct": "funktioniert",
-     "near": "funktionierte",
-     "wrong": "geht weiter",
-     "wrong2": "ging weiter"
+     "near": "einmal, abgeschlossen",
+     "wrong": "wird",
+     "wrong2": "würde"
     }
    }
   }

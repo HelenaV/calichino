@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "La llanta",
-     "near": "el llanto",
-     "wrong": "la llanta de refacción",
-     "wrong2": "los llantos"
+     "near": "La lanta",
+     "wrong": "La yanta",
+     "wrong2": "hay mucho tráfico"
     },
     "es_de": {
      "correct": "der Reifen",
-     "near": "das Weinen",
-     "wrong": "der Ersatzreifen",
-     "wrong2": "die Weinereien"
+     "near": "der Ersatzreifen",
+     "wrong": "hat eine Reifenpanne",
+     "wrong2": "der Stau"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "la llanta de refacción",
-     "near": "la llanta de reacción",
-     "wrong": "la llanta de refacciones",
-     "wrong2": "las llantas de reacción"
+     "near": "la lanta de refacción",
+     "wrong": "la yanta de refacción",
+     "wrong2": "La llanta"
     },
     "es_de": {
      "correct": "der Ersatzreifen",
-     "near": "der Reaktionsreifen",
-     "wrong": "die Ersatzreifen (falsch, Plural im feststehenden Ausdruck)",
-     "wrong2": "die Reaktionsreifen"
+     "near": "der Reifen",
+     "wrong": "hat eine Reifenpanne",
+     "wrong2": "der Stau"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "se le pinchó la llanta",
-     "near": "se le pintó la llanta",
-     "wrong": "se le pinchó el llanto",
-     "wrong2": "se le pintaron las llantas"
+     "near": "se le pinchó la lanta",
+     "wrong": "se le pinchó la yanta",
+     "wrong2": "La llanta"
     },
     "es_de": {
      "correct": "hat eine Reifenpanne",
-     "near": "hat den Reifen lackiert",
-     "wrong": "hat das Weinen durchstochen",
-     "wrong2": "hat die Reifen lackiert"
+     "near": "der Reifen",
+     "wrong": "der Ersatzreifen",
+     "wrong2": "die Bremse"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "el freno",
-     "near": "la frena",
-     "wrong": "el freno de mano",
-     "wrong2": "las frenas"
+     "near": "se le pinchó la llanta",
+     "wrong": "el atasco",
+     "wrong2": "hay mucho tráfico"
     },
     "es_de": {
      "correct": "die Bremse",
-     "near": "(falsch, Femininum)",
-     "wrong": "die Handbremse",
-     "wrong2": "(falsch, Plural)"
+     "near": "hat eine Reifenpanne",
+     "wrong": "es ist viel Verkehr",
+     "wrong2": "die Bodenschwelle"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "el atasco",
-     "near": "la atascada",
-     "wrong": "el atasco de tráfico",
-     "wrong2": "las atascadas"
+     "near": "se le pinchó la llanta",
+     "wrong": "el freno",
+     "wrong2": "hay mucho tráfico"
     },
     "es_de": {
      "correct": "der Stau",
-     "near": "das Feststecken (selten)",
-     "wrong": "der Verkehrsstau",
-     "wrong2": "die Feststeckereien"
+     "near": "der Reifen",
+     "wrong": "der Ersatzreifen",
+     "wrong2": "hat eine Reifenpanne"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "hay mucho tráfico",
-     "near": "hay muchos tráficos",
-     "wrong": "hay mucha tráfico",
-     "wrong2": "hay muchas tráficos"
+     "near": "La llanta",
+     "wrong": "la llanta de refacción",
+     "wrong2": "se le pinchó la llanta"
     },
     "es_de": {
      "correct": "es ist viel Verkehr",
-     "near": "(falsch, Plural)",
-     "wrong": "(falsch, Kongruenz)",
-     "wrong2": "(falsch)"
+     "near": "der Reifen",
+     "wrong": "der Ersatzreifen",
+     "wrong2": "hat eine Reifenpanne"
     }
    },
    "themes": [
@@ -279,15 +279,15 @@
    "mc": {
     "de_es": {
      "correct": "Parqueé aquí",
-     "near": "parqué aquí",
-     "wrong": "parqueé acá atrás",
-     "wrong2": "parqué acá"
+     "near": "La llanta",
+     "wrong": "la llanta de refacción",
+     "wrong2": "se le pinchó la llanta"
     },
     "es_de": {
      "correct": "ich habe hier geparkt",
-     "near": "(falsch, Betonung / span. Form)",
-     "wrong": "ich habe hinten geparkt",
-     "wrong2": "(falsch)"
+     "near": "der Reifen",
+     "wrong": "der Ersatzreifen",
+     "wrong2": "hat eine Reifenpanne"
     }
    },
    "themes": [
@@ -323,15 +323,15 @@
    "mc": {
     "de_es": {
      "correct": "el parqueo",
-     "near": "la parqueo",
-     "wrong": "el parqueo techado",
-     "wrong2": "las parqueos"
+     "near": "el volante",
+     "wrong": "el atasco",
+     "wrong2": "el túmulo"
     },
     "es_de": {
      "correct": "der Parkplatz",
-     "near": "(falsch, Artikel)",
-     "wrong": "der überdachte Parkplatz",
-     "wrong2": "(falsch, Plural)"
+     "near": "der Reifen",
+     "wrong": "der Ersatzreifen",
+     "wrong2": "hat eine Reifenpanne"
     }
    },
    "themes": [
@@ -368,15 +368,15 @@
    "mc": {
     "de_es": {
      "correct": "el túmulo",
-     "near": "el túnel",
-     "wrong": "el túmulo de la entrada",
-     "wrong2": "los túneles"
+     "near": "el atasco",
+     "wrong": "el tanque",
+     "wrong2": "el desvío"
     },
     "es_de": {
      "correct": "die Bodenschwelle",
-     "near": "der Tunnel",
-     "wrong": "die Schwelle an der Einfahrt",
-     "wrong2": "die Tunnel"
+     "near": "hat eine Reifenpanne",
+     "wrong": "die Bremse",
+     "wrong2": "es ist viel Verkehr"
     }
    },
    "themes": [
@@ -409,15 +409,15 @@
    "mc": {
     "de_es": {
      "correct": "el tanque",
-     "near": "la tanqueta",
-     "wrong": "el tanque lleno",
-     "wrong2": "las tanquetas"
+     "near": "el atasco",
+     "wrong": "el túmulo",
+     "wrong2": "el desvío"
     },
     "es_de": {
      "correct": "der Tank",
-     "near": "der kleine Panzer / der Tankwagen",
-     "wrong": "der volle Tank",
-     "wrong2": "die kleinen Panzer"
+     "near": "der Reifen",
+     "wrong": "der Ersatzreifen",
+     "wrong2": "hat eine Reifenpanne"
     }
    },
    "themes": [
@@ -450,15 +450,15 @@
    "mc": {
     "de_es": {
      "correct": "cargar gasolina",
-     "near": "cargar la gasolina",
-     "wrong": "cargar gasolinas",
-     "wrong2": "carguen la gasolina"
+     "near": "La llanta",
+     "wrong": "la llanta de refacción",
+     "wrong2": "se le pinchó la llanta"
     },
     "es_de": {
      "correct": "tanken",
-     "near": "(falsch, Artikel)",
-     "wrong": "(falsch, Plural)",
-     "wrong2": "tanken Sie (Plural, mit Artikel)"
+     "near": "der Reifen",
+     "wrong": "der Ersatzreifen",
+     "wrong2": "hat eine Reifenpanne"
     }
    },
    "themes": [
@@ -491,15 +491,15 @@
    "mc": {
     "de_es": {
      "correct": "el desvío",
-     "near": "la desvío",
-     "wrong": "el desvío hacia",
-     "wrong2": "las desvíos"
+     "near": "el atasco",
+     "wrong": "el túmulo",
+     "wrong2": "el tanque"
     },
     "es_de": {
      "correct": "die Abfahrt / Umleitung",
-     "near": "(falsch, Artikel)",
-     "wrong": "die Abfahrt in Richtung",
-     "wrong2": "(falsch, Plural)"
+     "near": "hat eine Reifenpanne",
+     "wrong": "die Bremse",
+     "wrong2": "es ist viel Verkehr"
     }
    },
    "themes": [
@@ -532,15 +532,15 @@
    "mc": {
     "de_es": {
      "correct": "dé la vuelta",
-     "near": "dé la vueltas",
-     "wrong": "da la vuelta",
-     "wrong2": "dan las vueltas"
+     "near": "La llanta",
+     "wrong": "la llanta de refacción",
+     "wrong2": "se le pinchó la llanta"
     },
     "es_de": {
      "correct": "wenden Sie",
-     "near": "(falsch, Plural)",
-     "wrong": "er wendet",
-     "wrong2": "sie drehen Runden"
+     "near": "der Reifen",
+     "wrong": "der Ersatzreifen",
+     "wrong2": "hat eine Reifenpanne"
     }
    },
    "themes": [
@@ -573,15 +573,15 @@
    "mc": {
     "de_es": {
      "correct": "ceda el paso",
-     "near": "ceda el pase",
-     "wrong": "ceda los pasos",
-     "wrong2": "cedan el pase"
+     "near": "La llanta",
+     "wrong": "la llanta de refacción",
+     "wrong2": "se le pinchó la llanta"
     },
     "es_de": {
      "correct": "gewähren Sie Vorfahrt",
-     "near": "gewähren Sie den Pass",
-     "wrong": "gewähren Sie die Schritte",
-     "wrong2": "gewähren Sie den Pass (Plural)"
+     "near": "der Reifen",
+     "wrong": "der Ersatzreifen",
+     "wrong2": "hat eine Reifenpanne"
     }
    },
    "themes": [
@@ -614,15 +614,15 @@
    "mc": {
     "de_es": {
      "correct": "el choque",
-     "near": "la choca",
-     "wrong": "el choque frontal",
-     "wrong2": "las chocas"
+     "near": "el atasco",
+     "wrong": "el túmulo",
+     "wrong2": "el tanque"
     },
     "es_de": {
      "correct": "der Zusammenstoß",
-     "near": "(falsch, Femininum)",
-     "wrong": "der Frontalzusammenstoß",
-     "wrong2": "(falsch, Plural)"
+     "near": "der Reifen",
+     "wrong": "der Ersatzreifen",
+     "wrong2": "hat eine Reifenpanne"
     }
    },
    "themes": [
@@ -655,15 +655,15 @@
    "mc": {
     "de_es": {
      "correct": "maneje con cuidado",
-     "near": "maneje con cuidados",
-     "wrong": "maneja con cuidado",
-     "wrong2": "manejan con cuidados"
+     "near": "La llanta",
+     "wrong": "la llanta de refacción",
+     "wrong2": "se le pinchó la llanta"
     },
     "es_de": {
      "correct": "fahren Sie vorsichtig",
-     "near": "(falsch, Plural)",
-     "wrong": "er fährt vorsichtig",
-     "wrong2": "sie fahren mit Sorglichkeiten"
+     "near": "der Reifen",
+     "wrong": "der Ersatzreifen",
+     "wrong2": "hat eine Reifenpanne"
     }
    },
    "themes": [
@@ -696,15 +696,15 @@
    "mc": {
     "de_es": {
      "correct": "el volante",
-     "near": "la volanta",
-     "wrong": "el volante del carro",
-     "wrong2": "las volantas"
+     "near": "el parqueo",
+     "wrong": "el atasco",
+     "wrong2": "el túmulo"
     },
     "es_de": {
      "correct": "das Lenkrad",
-     "near": "(falsch, Femininum)",
-     "wrong": "das Lenkrad des Autos",
-     "wrong2": "(falsch, Plural)"
+     "near": "hat eine Reifenpanne",
+     "wrong": "es ist viel Verkehr",
+     "wrong2": "tanken"
     }
    },
    "themes": [
@@ -737,15 +737,15 @@
    "mc": {
     "de_es": {
      "correct": "el acelerador",
-     "near": "el aceleramiento",
-     "wrong": "la aceleradora",
-     "wrong2": "los aceleramientos"
+     "near": "el parabrisas",
+     "wrong": "Parqueé aquí",
+     "wrong2": "El mecánico"
     },
     "es_de": {
      "correct": "das Gaspedal",
-     "near": "das Beschleunigen",
-     "wrong": "(falsch, Femininum)",
-     "wrong2": "die Beschleunigungsvorgänge"
+     "near": "hat eine Reifenpanne",
+     "wrong": "es ist viel Verkehr",
+     "wrong2": "tanken"
     }
    },
    "themes": [
@@ -781,15 +781,15 @@
    "mc": {
     "de_es": {
      "correct": "la cajuela",
-     "near": "el cajuelón",
-     "wrong": "la cajuela del carro",
-     "wrong2": "los cajuelones"
+     "near": "La llanta",
+     "wrong": "la llanta de refacción",
+     "wrong2": "se le pinchó la llanta"
     },
     "es_de": {
      "correct": "der Kofferraum",
-     "near": "(falsch, Vergrößerung)",
-     "wrong": "der Kofferraum des Autos",
-     "wrong2": "(falsch, Plural)"
+     "near": "der Reifen",
+     "wrong": "der Ersatzreifen",
+     "wrong2": "hat eine Reifenpanne"
     }
    },
    "themes": [
@@ -822,15 +822,15 @@
    "mc": {
     "de_es": {
      "correct": "el parabrisas",
-     "near": "la parabrisa",
-     "wrong": "el parabrisas roto",
-     "wrong2": "las parabrisas"
+     "near": "el acelerador",
+     "wrong": "Parqueé aquí",
+     "wrong2": "El mecánico"
     },
     "es_de": {
      "correct": "die Windschutzscheibe",
-     "near": "(falsch, Form)",
-     "wrong": "die kaputte Windschutzscheibe",
-     "wrong2": "(falsch, Artikel)"
+     "near": "hat eine Reifenpanne",
+     "wrong": "die Bremse",
+     "wrong2": "es ist viel Verkehr"
     }
    },
    "themes": [
@@ -863,15 +863,15 @@
    "mc": {
     "de_es": {
      "correct": "El mecánico",
-     "near": "la mecánica",
-     "wrong": "el mecánico de autos",
-     "wrong2": "las mecánicas"
+     "near": "el semáforo",
+     "wrong": "Parqueé aquí",
+     "wrong2": "el parqueo"
     },
     "es_de": {
      "correct": "der Mechaniker",
-     "near": "die Mechanikerin / die Mechanik",
-     "wrong": "der Automechaniker",
-     "wrong2": "die Mechanikerinnen"
+     "near": "der Reifen",
+     "wrong": "der Ersatzreifen",
+     "wrong2": "hat eine Reifenpanne"
     }
    },
    "themes": [
@@ -904,15 +904,15 @@
    "mc": {
     "de_es": {
      "correct": "la licencia de conducir",
-     "near": "la licencia de conducción",
-     "wrong": "la licencia de conductor",
-     "wrong2": "las licencias de conductor"
+     "near": "La llanta",
+     "wrong": "la llanta de refacción",
+     "wrong2": "se le pinchó la llanta"
     },
     "es_de": {
      "correct": "der Führerschein",
-     "near": "(fast, weniger üblich)",
-     "wrong": "der Ausweis des Fahrers",
-     "wrong2": "(falsch, Plural)"
+     "near": "der Reifen",
+     "wrong": "der Ersatzreifen",
+     "wrong2": "hat eine Reifenpanne"
     }
    },
    "themes": [
@@ -945,15 +945,15 @@
    "mc": {
     "de_es": {
      "correct": "el semáforo",
-     "near": "la semáfora",
-     "wrong": "el semáforo en rojo",
-     "wrong2": "las semáforas"
+     "near": "El mecánico",
+     "wrong": "Parqueé aquí",
+     "wrong2": "el parqueo"
     },
     "es_de": {
      "correct": "die Ampel",
-     "near": "(falsch, Femininum)",
-     "wrong": "die rote Ampel",
-     "wrong2": "(falsch, Plural)"
+     "near": "hat eine Reifenpanne",
+     "wrong": "die Bremse",
+     "wrong2": "es ist viel Verkehr"
     }
    },
    "themes": [
@@ -986,15 +986,15 @@
    "mc": {
     "de_es": {
      "correct": "el carril",
-     "near": "la carrilera",
-     "wrong": "el carril de la izquierda",
-     "wrong2": "las carrileras"
+     "near": "el atasco",
+     "wrong": "el túmulo",
+     "wrong2": "el tanque"
     },
     "es_de": {
      "correct": "die Fahrspur",
-     "near": "das Gleis / die Schiene (regional)",
-     "wrong": "die linke Spur",
-     "wrong2": "die Schienen"
+     "near": "hat eine Reifenpanne",
+     "wrong": "die Bremse",
+     "wrong2": "es ist viel Verkehr"
     }
    },
    "themes": [
@@ -1030,15 +1030,15 @@
    "mc": {
     "de_es": {
      "correct": "el pito",
-     "near": "la pita",
-     "wrong": "el pito del carro",
-     "wrong2": "las pitas"
+     "near": "el freno",
+     "wrong": "el atasco",
+     "wrong2": "hay mucho tráfico"
     },
     "es_de": {
      "correct": "die Hupe",
-     "near": "die Schnur (schon als pita bekannt)",
-     "wrong": "die Autohupe",
-     "wrong2": "die Schnüre"
+     "near": "hat eine Reifenpanne",
+     "wrong": "die Bremse",
+     "wrong2": "es ist viel Verkehr"
     }
    },
    "themes": [
@@ -1074,15 +1074,15 @@
    "mc": {
     "de_es": {
      "correct": "Toque pito",
-     "near": "toque el pito ya",
-     "wrong": "toque pitos",
-     "wrong2": "toquen pito"
+     "near": "La llanta",
+     "wrong": "la llanta de refacción",
+     "wrong2": "se le pinchó la llanta"
     },
     "es_de": {
      "correct": "hupen Sie",
-     "near": "hupen Sie schon",
-     "wrong": "(falsch, Plural)",
-     "wrong2": "hupen Sie (Plural)"
+     "near": "der Reifen",
+     "wrong": "der Ersatzreifen",
+     "wrong2": "hat eine Reifenpanne"
     }
    },
    "themes": [
@@ -1115,15 +1115,15 @@
    "mc": {
     "de_es": {
      "correct": "la curva",
-     "near": "el curvo",
-     "wrong": "la curva cerrada",
-     "wrong2": "los curvos"
+     "near": "La llanta",
+     "wrong": "la llanta de refacción",
+     "wrong2": "se le pinchó la llanta"
     },
     "es_de": {
      "correct": "die Kurve",
-     "near": "(falsch, Maskulinum)",
-     "wrong": "die enge Kurve",
-     "wrong2": "(falsch, Plural)"
+     "near": "hat eine Reifenpanne",
+     "wrong": "die Bremse",
+     "wrong2": "es ist viel Verkehr"
     }
    },
    "themes": [
@@ -1156,15 +1156,15 @@
    "mc": {
     "de_es": {
      "correct": "el peatón",
-     "near": "la peatona",
-     "wrong": "el peatón de la acera",
-     "wrong2": "las peatonas"
+     "near": "el atasco",
+     "wrong": "el túmulo",
+     "wrong2": "el tanque"
     },
     "es_de": {
      "correct": "der Fußgänger",
-     "near": "die Fußgängerin (selten so gesagt)",
-     "wrong": "der Fußgänger auf dem Bürgersteig",
-     "wrong2": "(falsch, Plural)"
+     "near": "der Reifen",
+     "wrong": "der Ersatzreifen",
+     "wrong2": "hat eine Reifenpanne"
     }
    },
    "themes": [
@@ -1200,15 +1200,15 @@
    "mc": {
     "de_es": {
      "correct": "se pasó el alto",
-     "near": "se pasó el alto ya",
-     "wrong": "se pasó los altos",
-     "wrong2": "se pasaron el alto"
+     "near": "La llanta",
+     "wrong": "la llanta de refacción",
+     "wrong2": "se le pinchó la llanta"
     },
     "es_de": {
      "correct": "ist über das Haltzeichen gefahren",
-     "near": "ist schon über das Haltzeichen gefahren",
-     "wrong": "(falsch, Plural)",
-     "wrong2": "sie sind über das Haltzeichen gefahren"
+     "near": "gewähren Sie Vorfahrt",
+     "wrong": "fahren Sie vorsichtig",
+     "wrong2": "hat eine Reifenpanne"
     }
    },
    "themes": [
@@ -1244,15 +1244,15 @@
    "mc": {
     "de_es": {
      "correct": "la reversa",
-     "near": "el reverso",
-     "wrong": "la reversa del carro",
-     "wrong2": "los reversos"
+     "near": "La llanta",
+     "wrong": "la llanta de refacción",
+     "wrong2": "se le pinchó la llanta"
     },
     "es_de": {
      "correct": "der Rückwärtsgang",
-     "near": "die Rückseite",
-     "wrong": "der Rückwärtsgang des Autos",
-     "wrong2": "die Rückseiten"
+     "near": "der Reifen",
+     "wrong": "der Ersatzreifen",
+     "wrong2": "hat eine Reifenpanne"
     }
    },
    "themes": [

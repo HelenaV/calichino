@@ -31,14 +31,14 @@
     "de_es": {
      "correct": "el chisme",
      "near": "el chismoso",
-     "wrong": "el chisme del barrio",
-     "wrong2": "los chismosos"
+     "wrong": "El rumor",
+     "wrong2": "Entre nos"
     },
     "es_de": {
      "correct": "der Klatsch",
-     "near": "der Klatschtante / Schwätzer",
-     "wrong": "der Klatsch aus der Nachbarschaft",
-     "wrong2": "die Schwätzer"
+     "near": "der Schwätzer",
+     "wrong": "ganz unter uns",
+     "wrong2": "es spricht sich herum"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "chismea",
-     "near": "chismearon feo",
-     "wrong": "chismee",
-     "wrong2": "chismearon"
+     "near": "el chisme",
+     "wrong": "el chismoso",
+     "wrong2": "El rumor"
     },
     "es_de": {
      "correct": "tratscht",
-     "near": "haben übel getratscht",
-     "wrong": "tratschen Sie",
-     "wrong2": "haben getratscht"
+     "near": "der Klatsch",
+     "wrong": "der Schwätzer",
+     "wrong2": "das Gerücht"
     }
    },
    "themes": [
@@ -113,14 +113,14 @@
     "de_es": {
      "correct": "el chismoso",
      "near": "el chisme",
-     "wrong": "el chismoso del barrio",
-     "wrong2": "los chismes"
+     "wrong": "El rumor",
+     "wrong2": "Entre nos"
     },
     "es_de": {
      "correct": "der Schwätzer",
      "near": "der Klatsch",
-     "wrong": "der Schwätzer aus der Nachbarschaft",
-     "wrong2": "die Gerüchte"
+     "wrong": "ganz unter uns",
+     "wrong2": "es spricht sich herum"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "El rumor",
-     "near": "el chisme alegre",
-     "wrong": "el rumor del pueblo",
-     "wrong2": "los chismes alegres"
+     "near": "el chisme",
+     "wrong": "el chismoso",
+     "wrong2": "Entre nos"
     },
     "es_de": {
      "correct": "das Gerücht",
-     "near": "der fröhliche Klatsch",
-     "wrong": "das Gerücht im Ort",
-     "wrong2": "die fröhlichen Klatschgeschichten"
+     "near": "ganz unter uns",
+     "wrong": "es spricht sich herum",
+     "wrong2": "hinter dem Rücken reden"
     }
    },
    "themes": [
@@ -197,15 +197,15 @@
    "mc": {
     "de_es": {
      "correct": "Entre nos",
-     "near": "entre nosotros ya",
-     "wrong": "entre nos ya",
-     "wrong2": "entre nosa"
+     "near": "el chisme",
+     "wrong": "el chismoso",
+     "wrong2": "El rumor"
     },
     "es_de": {
      "correct": "ganz unter uns",
-     "near": "schon unter uns (länger)",
-     "wrong": "schon unter uns gesagt",
-     "wrong2": "(falsch gebildet)"
+     "near": "der Klatsch",
+     "wrong": "der Schwätzer",
+     "wrong2": "das Gerücht"
     }
    },
    "themes": [
@@ -238,15 +238,15 @@
    "mc": {
     "de_es": {
      "correct": "se corre la voz",
-     "near": "se corren las voces",
-     "wrong": "se corre la voz ya",
-     "wrong2": "se corre los voz"
+     "near": "se core la voz",
+     "wrong": "el chisme",
+     "wrong2": "el chismoso"
     },
     "es_de": {
      "correct": "es spricht sich herum",
-     "near": "(falsch, Plural)",
-     "wrong": "es spricht sich schon herum",
-     "wrong2": "(falsch, Kongruenz)"
+     "near": "der Klatsch",
+     "wrong": "der Schwätzer",
+     "wrong2": "das Gerücht"
     }
    },
    "themes": [
@@ -279,15 +279,15 @@
    "mc": {
     "de_es": {
      "correct": "hablar a espaldas",
-     "near": "hablar a la espalda",
-     "wrong": "hablar a espaldas ya",
-     "wrong2": "hablar a espaldos"
+     "near": "el chisme",
+     "wrong": "el chismoso",
+     "wrong2": "El rumor"
     },
     "es_de": {
      "correct": "hinter dem Rücken reden",
-     "near": "(unüblicher Singular)",
-     "wrong": "schon hinter dem Rücken reden",
-     "wrong2": "(falsch gebildet)"
+     "near": "es spricht sich herum",
+     "wrong": "ganz unter uns",
+     "wrong2": "der Schwätzer"
     }
    },
    "themes": [

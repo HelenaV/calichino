@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "me duele",
-     "near": "me dolió",
-     "wrong": "me dolía",
-     "wrong2": "me duela"
+     "near": "tiene calentura",
+     "wrong": "gripe",
+     "wrong2": "consulta"
     },
     "es_de": {
      "correct": "tut mir weh",
-     "near": "tat mir weh (einmal)",
-     "wrong": "tat mir (lange) weh",
-     "wrong2": "mir wehtue (Subj.)"
+     "near": "hat Fieber",
+     "wrong": "Erkältung",
+     "wrong2": "Sprechstunde"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "tiene calentura",
-     "near": "tiene calentador",
-     "wrong": "tiene caladura",
-     "wrong2": "tiene calidad"
+     "near": "me duele",
+     "wrong": "gripe",
+     "wrong2": "consulta"
     },
     "es_de": {
      "correct": "hat Fieber",
-     "near": "hat einen Boiler",
-     "wrong": "hat einen Riss",
-     "wrong2": "hat Qualität"
+     "near": "tut mir weh",
+     "wrong": "Erkältung",
+     "wrong2": "Sprechstunde"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "gripe",
-     "near": "grupo",
-     "wrong": "grifo",
-     "wrong2": "grito"
+     "near": "me duele",
+     "wrong": "tiene calentura",
+     "wrong2": "consulta"
     },
     "es_de": {
      "correct": "Erkältung",
-     "near": "Gruppe",
-     "wrong": "Wasserhahn",
-     "wrong2": "Schrei"
+     "near": "tut mir weh",
+     "wrong": "hat Fieber",
+     "wrong2": "Sprechstunde"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "consulta",
-     "near": "consuelo",
-     "wrong": "consulado",
-     "wrong2": "conducta"
+     "near": "me duele",
+     "wrong": "tiene calentura",
+     "wrong2": "gripe"
     },
     "es_de": {
      "correct": "Sprechstunde",
-     "near": "Trost",
-     "wrong": "Konsulat",
-     "wrong2": "Verhalten"
+     "near": "tut mir weh",
+     "wrong": "hat Fieber",
+     "wrong2": "Erkältung"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "receta",
-     "near": "recreo",
-     "wrong": "respeta",
-     "wrong2": "reseña"
+     "near": "me duele",
+     "wrong": "tiene calentura",
+     "wrong2": "gripe"
     },
     "es_de": {
      "correct": "Rezept",
-     "near": "Pause",
-     "wrong": "respektiert",
-     "wrong2": "Rezension"
+     "near": "tut mir weh",
+     "wrong": "hat Fieber",
+     "wrong2": "Erkältung"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "pastillas",
-     "near": "pastelitos",
-     "wrong": "pasillos",
-     "wrong2": "pestañas"
+     "near": "pastilas",
+     "wrong": "pastiyas",
+     "wrong2": "me duele"
     },
     "es_de": {
      "correct": "Tabletten",
-     "near": "Teigtaschen",
-     "wrong": "Flure",
-     "wrong2": "Wimpern"
+     "near": "tut mir weh",
+     "wrong": "hat Fieber",
+     "wrong2": "Erkältung"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "me siento",
-     "near": "me sienta",
-     "wrong": "me sentí",
-     "wrong2": "me sentó"
+     "near": "me duele",
+     "wrong": "tiene calentura",
+     "wrong2": "gripe"
     },
     "es_de": {
      "correct": "ich fühle mich",
-     "near": "es steht mir",
-     "wrong": "ich fühlte mich",
-     "wrong2": "er setzte mich"
+     "near": "tut mir weh",
+     "wrong": "hat Fieber",
+     "wrong2": "Erkältung"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "estoy resfriada",
-     "near": "estoy refrescada",
-     "wrong": "soy resfriada",
-     "wrong2": "estoy rechazada"
+     "near": "me duele",
+     "wrong": "tiene calentura",
+     "wrong2": "gripe"
     },
     "es_de": {
      "correct": "ich bin erkältet",
-     "near": "ich bin erfrischt",
-     "wrong": "ich bin (immer) erkältet",
-     "wrong2": "ich bin abgelehnt"
+     "near": "tut mir weh",
+     "wrong": "hat Fieber",
+     "wrong2": "Erkältung"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "presión",
-     "near": "prisión",
-     "wrong": "precio",
-     "wrong2": "pasión"
+     "near": "me duele",
+     "wrong": "tiene calentura",
+     "wrong2": "gripe"
     },
     "es_de": {
      "correct": "Blutdruck",
-     "near": "Gefängnis",
-     "wrong": "Preis",
-     "wrong2": "Leidenschaft"
+     "near": "tut mir weh",
+     "wrong": "hat Fieber",
+     "wrong2": "Erkältung"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "¡Salud!",
-     "near": "¡Saludos!",
-     "wrong": "¡Saluda!",
-     "wrong2": "¡Salado!"
+     "near": "me duele",
+     "wrong": "tiene calentura",
+     "wrong2": "gripe"
     },
     "es_de": {
      "correct": "Gesundheit!",
-     "near": "Grüße!",
-     "wrong": "Grüß!",
-     "wrong2": "Salzig!"
+     "near": "tut mir weh",
+     "wrong": "hat Fieber",
+     "wrong2": "Erkältung"
     }
    },
    "themes": [

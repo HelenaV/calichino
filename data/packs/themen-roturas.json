@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "la grieta",
-     "near": "la greña",
-     "wrong": "la grieta del suelo",
-     "wrong2": "las greñas"
+     "near": "la raja",
+     "wrong": "la rendija",
+     "wrong2": "se le hizo un hueco"
     },
     "es_de": {
      "correct": "der Riss",
-     "near": "die zerzauste Mähne",
-     "wrong": "der Bodenriss",
-     "wrong2": "die Mähnen"
+     "near": "der Sprung / Spalt",
+     "wrong": "der schmale Spalt",
+     "wrong2": "der große Fleck"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "la raja",
-     "near": "la raya",
-     "wrong": "la raja de leña",
-     "wrong2": "las rayas"
+     "near": "la grieta",
+     "wrong": "la rendija",
+     "wrong2": "se le hizo un hueco"
     },
     "es_de": {
      "correct": "der Sprung / Spalt",
-     "near": "der Strich / die Linie",
-     "wrong": "der Holzscheit",
-     "wrong2": "die Linien"
+     "near": "der Riss",
+     "wrong": "der schmale Spalt",
+     "wrong2": "der Schnitt / die Kerbe"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "la rendija",
-     "near": "la rendeja",
-     "wrong": "la rendija de la puerta",
-     "wrong2": "las rendejas"
+     "near": "la grieta",
+     "wrong": "la raja",
+     "wrong2": "se le hizo un hueco"
     },
     "es_de": {
      "correct": "der schmale Spalt",
-     "near": "(falsch, Wortbildung)",
-     "wrong": "der Türspalt",
-     "wrong2": "(falsch, Plural)"
+     "near": "der Riss",
+     "wrong": "der Sprung / Spalt",
+     "wrong2": "der Schnitt / die Kerbe"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "el agujero",
-     "near": "la agujeta",
-     "wrong": "el agujero de la cerradura",
-     "wrong2": "las agujetas"
+     "near": "el tajo",
+     "wrong": "el manchón",
+     "wrong2": "el desgarrón"
     },
     "es_de": {
      "correct": "das Loch",
-     "near": "der Schnürsenkel / der Muskelkater",
-     "wrong": "das Schlüsselloch",
-     "wrong2": "die Schnürsenkel"
+     "near": "hat ein Loch bekommen",
+     "wrong": "sieht jämmerlich aus",
+     "wrong2": "ist in Stücke gegangen"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "el tajo",
-     "near": "el tajo de carne",
-     "wrong": "la taja",
-     "wrong2": "las tajas"
+     "near": "el agujero",
+     "wrong": "el manchón",
+     "wrong2": "el desgarrón"
     },
     "es_de": {
      "correct": "der Schnitt / die Kerbe",
-     "near": "das Fleischstück / die Fleischerei",
-     "wrong": "(falsch, Femininum)",
-     "wrong2": "(falsch, Plural)"
+     "near": "der Riss",
+     "wrong": "der Sprung / Spalt",
+     "wrong2": "der schmale Spalt"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "el manchón",
-     "near": "la mancha",
-     "wrong": "el manchón de humedad",
-     "wrong2": "las manchas"
+     "near": "el agujero",
+     "wrong": "el tajo",
+     "wrong2": "el desgarrón"
     },
     "es_de": {
      "correct": "der große Fleck",
-     "near": "der (kleinere) Fleck",
-     "wrong": "der große Feuchtigkeitsfleck",
-     "wrong2": "die Flecken"
+     "near": "der Riss",
+     "wrong": "der Sprung / Spalt",
+     "wrong2": "der schmale Spalt"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "se manchó",
-     "near": "se manchó de lodo",
-     "wrong": "se marchó",
-     "wrong2": "se marcharon"
+     "near": "se está descascarando",
+     "wrong": "Tape el hueco",
+     "wrong2": "remiende esto"
     },
     "es_de": {
      "correct": "ist fleckig geworden",
-     "near": "ist von Schlamm fleckig geworden",
-     "wrong": "ist gegangen",
-     "wrong2": "sie sind gegangen"
+     "near": "blättert ab",
+     "wrong": "stopfen Sie das Loch zu",
+     "wrong2": "flicken Sie das"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "el desgarrón",
-     "near": "el desgarro",
-     "wrong": "el desgarrón de la tela",
-     "wrong2": "los desgarros"
+     "near": "el desgarón",
+     "wrong": "el agujero",
+     "wrong2": "el tajo"
     },
     "es_de": {
      "correct": "der Stoffriss",
-     "near": "der Muskelfaserriss / das Zerreißen",
-     "wrong": "der Riss im Stoff",
-     "wrong2": "die Muskelfaserrisse"
+     "near": "der Riss",
+     "wrong": "der Sprung / Spalt",
+     "wrong2": "der schmale Spalt"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "se está descascarando",
-     "near": "se está descansando",
-     "wrong": "se está descascarando la pared",
-     "wrong2": "se están descansando"
+     "near": "se manchó",
+     "wrong": "Tape el hueco",
+     "wrong2": "remiende esto"
     },
     "es_de": {
      "correct": "blättert ab",
-     "near": "ruht sich aus",
-     "wrong": "die Wand blättert ab",
-     "wrong2": "sie ruhen sich aus"
+     "near": "ist fleckig geworden",
+     "wrong": "stopfen Sie das Loch zu",
+     "wrong2": "flicken Sie das"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "Tape el hueco",
-     "near": "tape el hueco ya",
-     "wrong": "tape los huecos",
-     "wrong2": "tapan el hueco"
+     "near": "se manchó",
+     "wrong": "se está descascarando",
+     "wrong2": "remiende esto"
     },
     "es_de": {
      "correct": "stopfen Sie das Loch zu",
-     "near": "stopfen Sie das Loch schon zu",
-     "wrong": "stopfen Sie die Löcher zu",
-     "wrong2": "sie stopfen das Loch zu"
+     "near": "ist fleckig geworden",
+     "wrong": "blättert ab",
+     "wrong2": "flicken Sie das"
     }
    },
    "themes": [
@@ -440,15 +440,15 @@
    "mc": {
     "de_es": {
      "correct": "se le hizo un hueco",
-     "near": "se le hizo un hoyo",
-     "wrong": "se le hizo un hueco grande",
-     "wrong2": "se le hicieron hoyos"
+     "near": "la grieta",
+     "wrong": "la raja",
+     "wrong2": "la rendija"
     },
     "es_de": {
      "correct": "hat ein Loch bekommen",
-     "near": "hat ein Erdloch bekommen",
-     "wrong": "hat ein großes Loch bekommen",
-     "wrong2": "haben Erdlöcher bekommen"
+     "near": "der Riss",
+     "wrong": "der Sprung / Spalt",
+     "wrong2": "der schmale Spalt"
     }
    },
    "themes": [
@@ -481,15 +481,15 @@
    "mc": {
     "de_es": {
      "correct": "de cabo a rabo",
-     "near": "de cabo a rabo el pantalón",
-     "wrong": "de cabo al rabo",
-     "wrong2": "de cabos a rabos"
+     "near": "la grieta",
+     "wrong": "la raja",
+     "wrong2": "la rendija"
     },
     "es_de": {
      "correct": "von einem Ende zum anderen",
-     "near": "die Hose von einem Ende zum anderen",
-     "wrong": "(falsch, Artikel)",
-     "wrong2": "(falsch, Plural)"
+     "near": "der Riss",
+     "wrong": "der Sprung / Spalt",
+     "wrong2": "der schmale Spalt"
     }
    },
    "themes": [
@@ -522,15 +522,15 @@
    "mc": {
     "de_es": {
      "correct": "ni un rasguño",
-     "near": "ni un rasguño siquiera",
-     "wrong": "ni una rasguña",
-     "wrong2": "ni unas rasguñas"
+     "near": "la grieta",
+     "wrong": "la raja",
+     "wrong2": "la rendija"
     },
     "es_de": {
      "correct": "nicht einmal ein Kratzer",
-     "near": "nicht einmal irgendein Kratzer",
-     "wrong": "(falsch, Femininum)",
-     "wrong2": "(falsch, Plural)"
+     "near": "der Riss",
+     "wrong": "der Sprung / Spalt",
+     "wrong2": "der schmale Spalt"
     }
    },
    "themes": [
@@ -563,15 +563,15 @@
    "mc": {
     "de_es": {
      "correct": "está hecho una lástima",
-     "near": "está hecha una lástima la camisa",
-     "wrong": "está hecho una lastima",
-     "wrong2": "está hecha un lástima"
+     "near": "se le hizo un hueco",
+     "wrong": "de cabo a rabo",
+     "wrong2": "se hizo trizas"
     },
     "es_de": {
      "correct": "sieht jämmerlich aus",
-     "near": "das Hemd sieht jämmerlich aus",
-     "wrong": "(falsch, ohne Akzent)",
-     "wrong2": "(falsch, Artikel)"
+     "near": "der Riss",
+     "wrong": "der Sprung / Spalt",
+     "wrong2": "der schmale Spalt"
     }
    },
    "themes": [
@@ -604,15 +604,15 @@
    "mc": {
     "de_es": {
      "correct": "remiende esto",
-     "near": "remiende esta tela",
-     "wrong": "rinda esto",
-     "wrong2": "rindan esto"
+     "near": "se manchó",
+     "wrong": "se está descascarando",
+     "wrong2": "Tape el hueco"
     },
     "es_de": {
      "correct": "flicken Sie das",
-     "near": "flicken Sie diesen Stoff",
-     "wrong": "bringen Sie das ein",
-     "wrong2": "sie bringen das ein"
+     "near": "ist fleckig geworden",
+     "wrong": "blättert ab",
+     "wrong2": "stopfen Sie das Loch zu"
     }
    },
    "themes": [
@@ -645,15 +645,15 @@
    "mc": {
     "de_es": {
      "correct": "se cuarteó",
-     "near": "se cuarteó ya",
-     "wrong": "se cuartearon",
-     "wrong2": "se corteó"
+     "near": "se manchó",
+     "wrong": "se está descascarando",
+     "wrong2": "Tape el hueco"
     },
     "es_de": {
      "correct": "hat Risse bekommen",
-     "near": "hat schon Risse bekommen",
-     "wrong": "haben Risse bekommen",
-     "wrong2": "(falsch, Wortbildung)"
+     "near": "ist fleckig geworden",
+     "wrong": "blättert ab",
+     "wrong2": "stopfen Sie das Loch zu"
     }
    },
    "themes": [
@@ -686,15 +686,15 @@
    "mc": {
     "de_es": {
      "correct": "se astilló",
-     "near": "se astilló ya",
-     "wrong": "se astillaron",
-     "wrong2": "se astilló de"
+     "near": "se astiló",
+     "wrong": "se astiyó",
+     "wrong2": "se manchó"
     },
     "es_de": {
      "correct": "ist gesplittert",
-     "near": "ist schon gesplittert",
-     "wrong": "sind gesplittert",
-     "wrong2": "(falsch, de)"
+     "near": "ist fleckig geworden",
+     "wrong": "blättert ab",
+     "wrong2": "stopfen Sie das Loch zu"
     }
    },
    "themes": [
@@ -727,15 +727,15 @@
    "mc": {
     "de_es": {
      "correct": "el parche",
-     "near": "la parcha",
-     "wrong": "el parche del pantalón",
-     "wrong2": "las parchas"
+     "near": "el agujero",
+     "wrong": "el tajo",
+     "wrong2": "el manchón"
     },
     "es_de": {
      "correct": "der Flicken / das Pflaster",
-     "near": "(falsch, Femininum)",
-     "wrong": "der Hosenflicken",
-     "wrong2": "(falsch, Plural)"
+     "near": "der Riss",
+     "wrong": "der Sprung / Spalt",
+     "wrong2": "der schmale Spalt"
     }
    },
    "themes": [
@@ -771,15 +771,15 @@
    "mc": {
     "de_es": {
      "correct": "Parche la llanta",
-     "near": "parche la llanta ya",
-     "wrong": "parche las llantas",
-     "wrong2": "parchan la llanta"
+     "near": "Parche la lanta",
+     "wrong": "Parche la yanta",
+     "wrong2": "se manchó"
     },
     "es_de": {
      "correct": "flicken Sie den Reifen",
-     "near": "flicken Sie den Reifen schon",
-     "wrong": "flicken Sie die Reifen",
-     "wrong2": "sie flicken den Reifen"
+     "near": "ist fleckig geworden",
+     "wrong": "blättert ab",
+     "wrong2": "stopfen Sie das Loch zu"
     }
    },
    "themes": [
@@ -812,15 +812,15 @@
    "mc": {
     "de_es": {
      "correct": "la masilla",
-     "near": "el masillo",
-     "wrong": "la masilla de pared",
-     "wrong2": "los masillos"
+     "near": "la masila",
+     "wrong": "la masiya",
+     "wrong2": "la grieta"
     },
     "es_de": {
      "correct": "die Spachtelmasse / der Kitt",
-     "near": "(falsch, Maskulinum)",
-     "wrong": "die Wandspachtelmasse",
-     "wrong2": "(falsch, Plural)"
+     "near": "hat ein Loch bekommen",
+     "wrong": "von einem Ende zum anderen",
+     "wrong2": "nicht einmal ein Kratzer"
     }
    },
    "themes": [
@@ -853,15 +853,15 @@
    "mc": {
     "de_es": {
      "correct": "Selle la rendija",
-     "near": "selle la rendija ya",
-     "wrong": "selle las rendijas",
-     "wrong2": "sellan la rendija"
+     "near": "Sele la rendija",
+     "wrong": "Seye la rendija",
+     "wrong2": "se manchó"
     },
     "es_de": {
      "correct": "dichten Sie den Spalt ab",
-     "near": "dichten Sie den Spalt schon ab",
-     "wrong": "dichten Sie die Spalten ab",
-     "wrong2": "sie dichten den Spalt ab"
+     "near": "ist fleckig geworden",
+     "wrong": "blättert ab",
+     "wrong2": "stopfen Sie das Loch zu"
     }
    },
    "themes": [
@@ -894,15 +894,15 @@
    "mc": {
     "de_es": {
      "correct": "se abolló",
-     "near": "se abolló ya",
-     "wrong": "se abollaron",
-     "wrong2": "se abrió"
+     "near": "se aboló",
+     "wrong": "se aboyó",
+     "wrong2": "se manchó"
     },
     "es_de": {
      "correct": "wurde verbeult",
-     "near": "wurde schon verbeult",
-     "wrong": "wurden verbeult",
-     "wrong2": "wurde geöffnet"
+     "near": "ist fleckig geworden",
+     "wrong": "blättert ab",
+     "wrong2": "stopfen Sie das Loch zu"
     }
    },
    "themes": [
@@ -938,15 +938,15 @@
    "mc": {
     "de_es": {
      "correct": "el rayón",
-     "near": "la raya",
-     "wrong": "el rayón de la pintura",
-     "wrong2": "las rayas"
+     "near": "el agujero",
+     "wrong": "el tajo",
+     "wrong2": "el manchón"
     },
     "es_de": {
      "correct": "der Kratzer",
-     "near": "der Strich / die Linie",
-     "wrong": "der Lackkratzer",
-     "wrong2": "die Linien"
+     "near": "der Riss",
+     "wrong": "der Sprung / Spalt",
+     "wrong2": "der schmale Spalt"
     }
    },
    "themes": [
@@ -979,15 +979,15 @@
    "mc": {
     "de_es": {
      "correct": "se rayó",
-     "near": "se rayó ya",
-     "wrong": "se rayaron",
-     "wrong2": "se rió"
+     "near": "la raja",
+     "wrong": "el tajo",
+     "wrong2": "el rayón"
     },
     "es_de": {
      "correct": "ist zerkratzt",
-     "near": "ist schon zerkratzt",
-     "wrong": "sind zerkratzt",
-     "wrong2": "hat gelacht"
+     "near": "ist fleckig geworden",
+     "wrong": "blättert ab",
+     "wrong2": "stopfen Sie das Loch zu"
     }
    },
    "themes": [
@@ -1020,15 +1020,15 @@
    "mc": {
     "de_es": {
      "correct": "se hizo trizas",
-     "near": "se hizo triza",
-     "wrong": "se hizo trizas ya",
-     "wrong2": "se hicieron triza"
+     "near": "la grieta",
+     "wrong": "la raja",
+     "wrong2": "la rendija"
     },
     "es_de": {
      "correct": "ist in Stücke gegangen",
-     "near": "(falsch, Singular)",
-     "wrong": "ist schon in Stücke gegangen",
-     "wrong2": "(falsch, Plural + Singular)"
+     "near": "der Riss",
+     "wrong": "der Sprung / Spalt",
+     "wrong2": "der schmale Spalt"
     }
    },
    "themes": [
@@ -1064,15 +1064,15 @@
    "mc": {
     "de_es": {
      "correct": "el desconchón",
-     "near": "la desconcha",
-     "wrong": "el desconchón de la pared",
-     "wrong2": "las desconchas"
+     "near": "el agujero",
+     "wrong": "el tajo",
+     "wrong2": "el manchón"
     },
     "es_de": {
      "correct": "die abgeschlagene Stelle",
-     "near": "(falsch, Femininum)",
-     "wrong": "die abgeschlagene Stelle an der Wand",
-     "wrong2": "(falsch, Plural)"
+     "near": "hat ein Loch bekommen",
+     "wrong": "von einem Ende zum anderen",
+     "wrong2": "nicht einmal ein Kratzer"
     }
    },
    "themes": [
@@ -1105,15 +1105,15 @@
    "mc": {
     "de_es": {
      "correct": "se resquebrajó",
-     "near": "se resquebrajó ya",
-     "wrong": "se resquebrajaron",
-     "wrong2": "se resquebré"
+     "near": "se manchó",
+     "wrong": "se está descascarando",
+     "wrong2": "Tape el hueco"
     },
     "es_de": {
      "correct": "hat einen feinen Sprung bekommen",
-     "near": "hat schon einen feinen Sprung bekommen",
-     "wrong": "haben feine Sprünge bekommen",
-     "wrong2": "(falsch, Form)"
+     "near": "ist fleckig geworden",
+     "wrong": "blättert ab",
+     "wrong2": "stopfen Sie das Loch zu"
     }
    },
    "themes": [

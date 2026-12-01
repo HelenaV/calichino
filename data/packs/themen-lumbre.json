@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "la vela",
-     "near": "el velo",
-     "wrong": "la vela de cumpleaños",
-     "wrong2": "los velos"
+     "near": "la llama",
+     "wrong": "Ya dio luz",
+     "wrong2": "échele agua"
     },
     "es_de": {
      "correct": "die Kerze",
-     "near": "der Schleier",
-     "wrong": "die Geburtstagskerze",
-     "wrong2": "die Schleier"
+     "near": "die Flamme",
+     "wrong": "die Glut",
+     "wrong2": "die Petroleumlampe"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "el fósforo",
-     "near": "la fósfora",
-     "wrong": "el fósforo usado",
-     "wrong2": "las fósforas"
+     "near": "el encendedor",
+     "wrong": "el humo",
+     "wrong2": "el tizón"
     },
     "es_de": {
      "correct": "das Streichholz",
-     "near": "(falsch, Femininum)",
-     "wrong": "das gebrauchte Streichholz",
-     "wrong2": "(falsch, Plural)"
+     "near": "das Feuerzeug",
+     "wrong": "gießen Sie Wasser darauf",
+     "wrong2": "schüren Sie das Feuer"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "el encendedor",
-     "near": "la encendedora",
-     "wrong": "el encendedor de cocina",
-     "wrong2": "las encendedoras"
+     "near": "el fósforo",
+     "wrong": "el humo",
+     "wrong2": "el tizón"
     },
     "es_de": {
      "correct": "das Feuerzeug",
-     "near": "(falsch, Femininum)",
-     "wrong": "das Küchenfeuerzeug",
-     "wrong2": "(falsch, Plural)"
+     "near": "das Streichholz",
+     "wrong": "gießen Sie Wasser darauf",
+     "wrong2": "schüren Sie das Feuer"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "Encienda el fuego",
-     "near": "encienda el fuego ya",
-     "wrong": "encienda los fuegos",
-     "wrong2": "enciendan el fuego"
+     "near": "arde",
+     "wrong": "alumbra",
+     "wrong2": "la vela"
     },
     "es_de": {
      "correct": "zünden Sie das Feuer an",
-     "near": "zünden Sie das Feuer schon an",
-     "wrong": "zünden Sie die Feuer an",
-     "wrong2": "zünden Sie das Feuer an (Plural)"
+     "near": "brennt",
+     "wrong": "leuchtet / beleuchtet",
+     "wrong2": "die Kerze"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "la llama",
-     "near": "el llamo",
-     "wrong": "la llama del fuego",
-     "wrong2": "los llamos"
+     "near": "la lama",
+     "wrong": "la yama",
+     "wrong2": "la vela"
     },
     "es_de": {
      "correct": "die Flamme",
-     "near": "(falsch, Maskulinum)",
-     "wrong": "die Feuerflamme",
-     "wrong2": "(falsch, Plural)"
+     "near": "die Kerze",
+     "wrong": "die Glut",
+     "wrong2": "die Petroleumlampe"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "las brasas",
-     "near": "los brasos",
-     "wrong": "la brasa",
-     "wrong2": "el braso"
+     "near": "Ya dio luz",
+     "wrong": "échele agua",
+     "wrong2": "Atice el fuego"
     },
     "es_de": {
      "correct": "die Glut",
-     "near": "(falsch, Maskulinum)",
-     "wrong": "die einzelne Glutstelle",
-     "wrong2": "(falsch)"
+     "near": "die Kerze",
+     "wrong": "die Flamme",
+     "wrong2": "die Petroleumlampe"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "el humo",
-     "near": "la humareda",
-     "wrong": "el humo de leña",
-     "wrong2": "las humaredas"
+     "near": "el fósforo",
+     "wrong": "el encendedor",
+     "wrong2": "el tizón"
     },
     "es_de": {
      "correct": "der Rauch",
-     "near": "die dichte Rauchwolke",
-     "wrong": "der Holzrauch",
-     "wrong2": "die Rauchwolken"
+     "near": "der Glutbrand",
+     "wrong": "der Strom ist wieder da",
+     "wrong2": "schüren Sie das Feuer"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "el tizón",
-     "near": "la tizne",
-     "wrong": "el tizón de leña",
-     "wrong2": "las tiznes"
+     "near": "el fósforo",
+     "wrong": "el encendedor",
+     "wrong2": "el humo"
     },
     "es_de": {
      "correct": "der Glutbrand",
-     "near": "der Ruß / die Schwärze",
-     "wrong": "das glimmende Holzstück",
-     "wrong2": "die Rußflecken"
+     "near": "der Rauch",
+     "wrong": "der Strom ist wieder da",
+     "wrong2": "gießen Sie Wasser darauf"
     }
    },
    "themes": [
@@ -361,15 +361,15 @@
    "mc": {
     "de_es": {
      "correct": "el quinqué",
-     "near": "la quinqué",
-     "wrong": "el quinqué de petróleo",
-     "wrong2": "las quinqués"
+     "near": "el fósforo",
+     "wrong": "el encendedor",
+     "wrong2": "el humo"
     },
     "es_de": {
      "correct": "die Petroleumlampe",
-     "near": "(falsch, Artikel)",
-     "wrong": "die Petroleumlampe (mit Bestimmung)",
-     "wrong2": "(falsch, Plural)"
+     "near": "die Kerze",
+     "wrong": "die Flamme",
+     "wrong2": "die Glut"
     }
    },
    "themes": [
@@ -402,15 +402,15 @@
    "mc": {
     "de_es": {
      "correct": "Ya dio luz",
-     "near": "ya dio la luz",
-     "wrong": "ya dieron luz",
-     "wrong2": "ya dieron la luz"
+     "near": "la vela",
+     "wrong": "el fósforo",
+     "wrong2": "el encendedor"
     },
     "es_de": {
      "correct": "der Strom ist wieder da",
-     "near": "(falsch, Artikel, oft unüblich)",
-     "wrong": "sie haben Strom gegeben",
-     "wrong2": "(falsch)"
+     "near": "der Rauch",
+     "wrong": "der Glutbrand",
+     "wrong2": "gießen Sie Wasser darauf"
     }
    },
    "themes": [
@@ -443,15 +443,15 @@
    "mc": {
     "de_es": {
      "correct": "échele agua",
-     "near": "échele aguas",
-     "wrong": "échale agua",
-     "wrong2": "échanle agua"
+     "near": "la vela",
+     "wrong": "el fósforo",
+     "wrong2": "el encendedor"
     },
     "es_de": {
      "correct": "gießen Sie Wasser darauf",
-     "near": "(falsch, Plural)",
-     "wrong": "(falsch, tú)",
-     "wrong2": "(falsch)"
+     "near": "die Kerze",
+     "wrong": "das Streichholz",
+     "wrong2": "das Feuerzeug"
     }
    },
    "themes": [
@@ -484,15 +484,15 @@
    "mc": {
     "de_es": {
      "correct": "Atice el fuego",
-     "near": "atice los fuegos",
-     "wrong": "atiza el fuego",
-     "wrong2": "atizan los fuegos"
+     "near": "la vela",
+     "wrong": "el fósforo",
+     "wrong2": "el encendedor"
     },
     "es_de": {
      "correct": "schüren Sie das Feuer",
-     "near": "schüren Sie die Feuer",
-     "wrong": "er schürt das Feuer",
-     "wrong2": "sie schüren die Feuer"
+     "near": "die Kerze",
+     "wrong": "das Streichholz",
+     "wrong2": "das Feuerzeug"
     }
    },
    "themes": [
@@ -525,15 +525,15 @@
    "mc": {
     "de_es": {
      "correct": "Tenga cuidado con el fuego",
-     "near": "tenga cuidados con el fuego",
-     "wrong": "tiene cuidado con el fuego",
-     "wrong2": "tienen cuidados con el fuego"
+     "near": "Atice el fuego",
+     "wrong": "Encienda el fuego",
+     "wrong2": "se quitó un peso de encima"
     },
     "es_de": {
      "correct": "seien Sie vorsichtig mit dem Feuer",
-     "near": "(falsch, Plural)",
-     "wrong": "er ist vorsichtig mit dem Feuer",
-     "wrong2": "(falsch)"
+     "near": "gießen Sie Wasser darauf",
+     "wrong": "der Strom ist wieder da",
+     "wrong2": "schüren Sie das Feuer"
     }
    },
    "themes": [
@@ -566,15 +566,15 @@
    "mc": {
     "de_es": {
      "correct": "la estufa",
-     "near": "el estufa",
-     "wrong": "la estufa de leña",
-     "wrong2": "los estufas"
+     "near": "la vela",
+     "wrong": "la llama",
+     "wrong2": "Ya dio luz"
     },
     "es_de": {
      "correct": "der Herd / Ofen",
-     "near": "(falsch, Artikel)",
-     "wrong": "der Holzherd",
-     "wrong2": "(falsch, Plural)"
+     "near": "der Rauch",
+     "wrong": "der Glutbrand",
+     "wrong2": "der Strom ist wieder da"
     }
    },
    "themes": [
@@ -607,15 +607,15 @@
    "mc": {
     "de_es": {
      "correct": "La leña",
-     "near": "el leño",
-     "wrong": "la leña seca",
-     "wrong2": "los leños"
+     "near": "la vela",
+     "wrong": "la llama",
+     "wrong2": "Ya dio luz"
     },
     "es_de": {
      "correct": "das Brennholz",
-     "near": "der Holzklotz / das Scheit",
-     "wrong": "das trockene Brennholz",
-     "wrong2": "die Scheite"
+     "near": "das Streichholz",
+     "wrong": "das Feuerzeug",
+     "wrong2": "gießen Sie Wasser darauf"
     }
    },
    "themes": [
@@ -648,15 +648,15 @@
    "mc": {
     "de_es": {
      "correct": "el fuego",
-     "near": "la llama",
-     "wrong": "el fuego grande",
-     "wrong2": "las llamas"
+     "near": "el fósforo",
+     "wrong": "el encendedor",
+     "wrong2": "el humo"
     },
     "es_de": {
      "correct": "das Feuer",
-     "near": "die Flamme",
-     "wrong": "das große Feuer",
-     "wrong2": "die Flammen"
+     "near": "das Streichholz",
+     "wrong": "das Brennholz",
+     "wrong2": "brennt"
     }
    },
    "themes": [
@@ -689,15 +689,15 @@
    "mc": {
     "de_es": {
      "correct": "El incendio",
-     "near": "el fuego",
-     "wrong": "el incendio de la casa",
-     "wrong2": "los fuegos"
+     "near": "el fósforo",
+     "wrong": "el encendedor",
+     "wrong2": "el humo"
     },
     "es_de": {
      "correct": "der Brand",
-     "near": "das Feuer",
-     "wrong": "der Hausbrand",
-     "wrong2": "die Feuer"
+     "near": "der Rauch",
+     "wrong": "der Funke",
+     "wrong2": "brennt"
     }
    },
    "themes": [
@@ -730,15 +730,15 @@
    "mc": {
     "de_es": {
      "correct": "La chispa",
-     "near": "la llama",
-     "wrong": "la chispa del fuego",
-     "wrong2": "las llamas"
+     "near": "la vela",
+     "wrong": "la llama",
+     "wrong2": "Ya dio luz"
     },
     "es_de": {
      "correct": "der Funke",
-     "near": "die Flamme",
-     "wrong": "der Feuerfunke",
-     "wrong2": "die Flammen"
+     "near": "der Rauch",
+     "wrong": "der Brand",
+     "wrong2": "brennt"
     }
    },
    "themes": [
@@ -771,15 +771,15 @@
    "mc": {
     "de_es": {
      "correct": "arde",
-     "near": "ardieron fuerte",
-     "wrong": "arda",
-     "wrong2": "ardieron"
+     "near": "Encienda el fuego",
+     "wrong": "alumbra",
+     "wrong2": "la vela"
     },
     "es_de": {
      "correct": "brennt",
-     "near": "brannten heftig",
-     "wrong": "solle brennen",
-     "wrong2": "brannten"
+     "near": "die Kerze",
+     "wrong": "das Streichholz",
+     "wrong2": "das Feuerzeug"
     }
    },
    "themes": [
@@ -812,15 +812,15 @@
    "mc": {
     "de_es": {
      "correct": "la linterna",
-     "near": "el foco",
-     "wrong": "la linterna de mano",
-     "wrong2": "los focos"
+     "near": "la vela",
+     "wrong": "la llama",
+     "wrong2": "Ya dio luz"
     },
     "es_de": {
      "correct": "die Taschenlampe",
-     "near": "die Glühbirne / der Scheinwerfer",
-     "wrong": "die Handtaschenlampe",
-     "wrong2": "die Glühbirnen"
+     "near": "die Kerze",
+     "wrong": "die Flamme",
+     "wrong2": "die Glut"
     }
    },
    "themes": [
@@ -856,15 +856,15 @@
    "mc": {
     "de_es": {
      "correct": "el foco",
-     "near": "la linterna",
-     "wrong": "el foco del techo",
-     "wrong2": "las linternas"
+     "near": "el fósforo",
+     "wrong": "el encendedor",
+     "wrong2": "el humo"
     },
     "es_de": {
      "correct": "die Glühbirne",
-     "near": "die Taschenlampe",
-     "wrong": "die Deckenbirne",
-     "wrong2": "die Taschenlampen"
+     "near": "die Kerze",
+     "wrong": "die Flamme",
+     "wrong2": "die Glut"
     }
    },
    "themes": [
@@ -900,15 +900,15 @@
    "mc": {
     "de_es": {
      "correct": "el bombillo",
-     "near": "el foco de mano",
-     "wrong": "el bombillo del techo",
-     "wrong2": "los focos de mano"
+     "near": "el bombilo",
+     "wrong": "el bombiyo",
+     "wrong2": "el fósforo"
     },
     "es_de": {
      "correct": "die Glühbirne",
-     "near": "die Handlampe",
-     "wrong": "die Deckenbirne",
-     "wrong2": "die Handlampen"
+     "near": "die Kerze",
+     "wrong": "die Flamme",
+     "wrong2": "die Glut"
     }
    },
    "themes": [
@@ -941,15 +941,15 @@
    "mc": {
     "de_es": {
      "correct": "La lámpara",
-     "near": "la linterna",
-     "wrong": "la lámpara de mesa",
-     "wrong2": "las linternas"
+     "near": "la vela",
+     "wrong": "la llama",
+     "wrong2": "Ya dio luz"
     },
     "es_de": {
      "correct": "die Lampe",
-     "near": "die Taschenlampe",
-     "wrong": "die Tischlampe",
-     "wrong2": "die Taschenlampen"
+     "near": "die Kerze",
+     "wrong": "die Flamme",
+     "wrong2": "die Glut"
     }
    },
    "themes": [
@@ -982,15 +982,15 @@
    "mc": {
     "de_es": {
      "correct": "alumbra",
-     "near": "alumbraron fuerte",
-     "wrong": "alumbre",
-     "wrong2": "alumbraron"
+     "near": "Encienda el fuego",
+     "wrong": "arde",
+     "wrong2": "la vela"
     },
     "es_de": {
      "correct": "leuchtet / beleuchtet",
-     "near": "leuchteten stark",
-     "wrong": "leuchten Sie",
-     "wrong2": "leuchteten"
+     "near": "zünden Sie das Feuer an",
+     "wrong": "brennt",
+     "wrong2": "die Kerze"
     }
    },
    "themes": [
@@ -1023,15 +1023,15 @@
    "mc": {
     "de_es": {
      "correct": "la ceniza",
-     "near": "la brasa",
-     "wrong": "la ceniza del fuego",
-     "wrong2": "las brasas"
+     "near": "la vela",
+     "wrong": "la llama",
+     "wrong2": "Ya dio luz"
     },
     "es_de": {
      "correct": "die Asche",
-     "near": "die Glut",
-     "wrong": "die Feuerasche",
-     "wrong2": "die Glutstücke"
+     "near": "die Kerze",
+     "wrong": "die Flamme",
+     "wrong2": "die Glut"
     }
    },
    "themes": [
@@ -1064,15 +1064,15 @@
    "mc": {
     "de_es": {
      "correct": "el carbón",
-     "near": "la leña",
-     "wrong": "el carbón para asar",
-     "wrong2": "las leñas"
+     "near": "el fósforo",
+     "wrong": "el encendedor",
+     "wrong2": "el humo"
     },
     "es_de": {
      "correct": "die Holzkohle",
-     "near": "das Brennholz",
-     "wrong": "die Grillkohle",
-     "wrong2": "die Brennhölzer"
+     "near": "die Kerze",
+     "wrong": "die Flamme",
+     "wrong2": "die Glut"
     }
    },
    "themes": [
@@ -1108,15 +1108,15 @@
    "mc": {
     "de_es": {
      "correct": "el fogón",
-     "near": "la estufa",
-     "wrong": "el fogón de leña",
-     "wrong2": "las estufas"
+     "near": "el fósforo",
+     "wrong": "el encendedor",
+     "wrong2": "el humo"
     },
     "es_de": {
      "correct": "die Feuerstelle / der Holzherd",
-     "near": "der Herd (Gas, Elektro)",
-     "wrong": "der Holz-Fogón",
-     "wrong2": "die Herde"
+     "near": "die Herdplatte / der Brenner",
+     "wrong": "zünden Sie das Feuer an",
+     "wrong2": "leuchtet / beleuchtet"
     }
    },
    "themes": [
@@ -1149,15 +1149,15 @@
    "mc": {
     "de_es": {
      "correct": "la hornilla",
-     "near": "la estufa",
-     "wrong": "la hornilla de la estufa",
-     "wrong2": "las estufas"
+     "near": "la hornila",
+     "wrong": "la horniya",
+     "wrong2": "la vela"
     },
     "es_de": {
      "correct": "die Herdplatte / der Brenner",
-     "near": "der Herd",
-     "wrong": "die Platte des Herds",
-     "wrong2": "die Herde"
+     "near": "die Feuerstelle / der Holzherd",
+     "wrong": "zünden Sie das Feuer an",
+     "wrong2": "leuchtet / beleuchtet"
     }
    },
    "themes": [

@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "el apagón",
-     "near": "el apagado",
-     "wrong": "el pegamento",
-     "wrong2": "el pegado"
+     "near": "el corte de luz",
+     "wrong": "el voltaje",
+     "wrong2": "de golpe"
     },
     "es_de": {
      "correct": "der Stromausfall",
-     "near": "ausgeschaltet",
-     "wrong": "der Kleber",
-     "wrong2": "geklebt"
+     "near": "der Strom",
+     "wrong": "der Sicherungskasten",
+     "wrong2": "schlagartig"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "el corte de luz",
-     "near": "el corte de pelo",
-     "wrong": "la corte",
-     "wrong2": "las cortes"
+     "near": "el apagón",
+     "wrong": "el voltaje",
+     "wrong2": "de golpe"
     },
     "es_de": {
      "correct": "die Stromabschaltung",
-     "near": "der Haarschnitt",
-     "wrong": "der (Königs-)Hof / das Gericht",
-     "wrong2": "die Gerichte"
+     "near": "eine Stromstörung",
+     "wrong": "die Spannung",
+     "wrong2": "schlagartig"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "una falla eléctrica",
-     "near": "una falda eléctrica",
-     "wrong": "un fallo médico",
-     "wrong2": "unos fallos médicos"
+     "near": "una fala eléctrica",
+     "wrong": "una faya eléctrica",
+     "wrong2": "la corriente"
     },
     "es_de": {
      "correct": "eine Stromstörung",
-     "near": "ein elektrischer Rock",
-     "wrong": "ein ärztliches Urteil",
-     "wrong2": "ärztliche Urteile"
+     "near": "die Stromabschaltung",
+     "wrong": "die Spannung",
+     "wrong2": "schlagartig"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "la corriente",
-     "near": "la correa",
-     "wrong": "el corriente",
-     "wrong2": "los corrientes"
+     "near": "la coriente",
+     "wrong": "una falla eléctrica",
+     "wrong2": "la caja de breakers"
     },
     "es_de": {
      "correct": "der Strom",
-     "near": "die Leine",
-     "wrong": "laufend (Monat)",
-     "wrong2": "die Laufenden"
+     "near": "der Sicherungskasten",
+     "wrong": "schlagartig",
+     "wrong2": "Energie sparen"
     }
    },
    "themes": [
@@ -197,15 +197,15 @@
    "mc": {
     "de_es": {
      "correct": "la caja de breakers",
-     "near": "la caja de cambios",
-     "wrong": "la caja fuerte",
-     "wrong2": "las cajas fuertes"
+     "near": "una falla eléctrica",
+     "wrong": "la corriente",
+     "wrong2": "de golpe"
     },
     "es_de": {
      "correct": "der Sicherungskasten",
-     "near": "das Getriebe",
-     "wrong": "der Tresor",
-     "wrong2": "die Tresore"
+     "near": "der Stromausfall",
+     "wrong": "der Strom",
+     "wrong2": "schlagartig"
     }
    },
    "themes": [
@@ -238,15 +238,15 @@
    "mc": {
     "de_es": {
      "correct": "el voltaje",
-     "near": "el vendaje",
-     "wrong": "el viaje",
-     "wrong2": "los viajes"
+     "near": "el apagón",
+     "wrong": "el corte de luz",
+     "wrong2": "de golpe"
     },
     "es_de": {
      "correct": "die Spannung",
-     "near": "der Verband",
-     "wrong": "die Reise",
-     "wrong2": "die Reisen"
+     "near": "die Stromabschaltung",
+     "wrong": "eine Stromstörung",
+     "wrong2": "schlagartig"
     }
    },
    "themes": [
@@ -279,15 +279,15 @@
    "mc": {
     "de_es": {
      "correct": "de golpe",
-     "near": "de golpes",
-     "wrong": "a golpes",
-     "wrong2": "un golpe"
+     "near": "el apagón",
+     "wrong": "el corte de luz",
+     "wrong2": "una falla eléctrica"
     },
     "es_de": {
      "correct": "schlagartig",
-     "near": "aus Schlägen",
-     "wrong": "mit Schlägen",
-     "wrong2": "ein Schlag"
+     "near": "der Stromausfall",
+     "wrong": "die Stromabschaltung",
+     "wrong2": "eine Stromstörung"
     }
    },
    "themes": [
@@ -320,15 +320,15 @@
    "mc": {
     "de_es": {
      "correct": "ahorrar energía",
-     "near": "ahorcar energía",
-     "wrong": "ahogar la energía",
-     "wrong2": "ahogaron la energía"
+     "near": "ahorar energía",
+     "wrong": "el apagón",
+     "wrong2": "el corte de luz"
     },
     "es_de": {
      "correct": "Energie sparen",
-     "near": "(falsch) Energie erhängen",
-     "wrong": "die Energie ersticken",
-     "wrong2": "erstickten die Energie"
+     "near": "der Stromausfall",
+     "wrong": "die Stromabschaltung",
+     "wrong2": "eine Stromstörung"
     }
    },
    "themes": [
@@ -364,15 +364,15 @@
    "mc": {
     "de_es": {
      "correct": "prenda la luz",
-     "near": "prenda la ropa",
-     "wrong": "prende la luz",
-     "wrong2": "prenden la luz"
+     "near": "el apagón",
+     "wrong": "el corte de luz",
+     "wrong2": "una falla eléctrica"
     },
     "es_de": {
      "correct": "schalten Sie das Licht ein",
-     "near": "(falsch) Kleidungsstück das Licht",
-     "wrong": "schalte das Licht ein",
-     "wrong2": "sie schalten das Licht ein"
+     "near": "der Stromausfall",
+     "wrong": "die Stromabschaltung",
+     "wrong2": "eine Stromstörung"
     }
    },
    "themes": [
@@ -406,15 +406,15 @@
    "mc": {
     "de_es": {
      "correct": "por accidente",
-     "near": "a propósito",
-     "wrong": "por ocasión",
-     "wrong2": "por ocasiones"
+     "near": "el apagón",
+     "wrong": "el corte de luz",
+     "wrong2": "una falla eléctrica"
     },
     "es_de": {
      "correct": "aus Versehen",
-     "near": "absichtlich",
-     "wrong": "(falsch) zur Gelegenheit",
-     "wrong2": "(falsch) zu Gelegenheiten"
+     "near": "der Stromausfall",
+     "wrong": "die Stromabschaltung",
+     "wrong2": "eine Stromstörung"
     }
    },
    "themes": [
@@ -447,15 +447,15 @@
    "mc": {
     "de_es": {
      "correct": "la captura",
-     "near": "la captación",
-     "wrong": "la cápsula",
-     "wrong2": "las cápsulas"
+     "near": "una falla eléctrica",
+     "wrong": "la corriente",
+     "wrong2": "la caja de breakers"
     },
     "es_de": {
      "correct": "der Screenshot",
-     "near": "die Erfassung",
-     "wrong": "die Kapsel",
-     "wrong2": "die Kapseln"
+     "near": "der Stromausfall",
+     "wrong": "der Strom",
+     "wrong2": "der Sicherungskasten"
     }
    },
    "themes": [
@@ -488,15 +488,15 @@
    "mc": {
     "de_es": {
      "correct": "deslice",
-     "near": "desliza",
-     "wrong": "deslíe",
-     "wrong2": "deslía"
+     "near": "Conecte",
+     "wrong": "Desconecte",
+     "wrong2": "Reinicie"
     },
     "es_de": {
      "correct": "wischen Sie",
-     "near": "er wischt",
-     "wrong": "er löst auf",
-     "wrong2": "lösen Sie auf"
+     "near": "schließen Sie an",
+     "wrong": "stecken Sie ab",
+     "wrong2": "starten Sie neu"
     }
    },
    "themes": [
@@ -529,15 +529,15 @@
    "mc": {
     "de_es": {
      "correct": "no hay señal",
-     "near": "no hay seña",
-     "wrong": "no hay sal",
-     "wrong2": "no hay sol"
+     "near": "el apagón",
+     "wrong": "el corte de luz",
+     "wrong2": "una falla eléctrica"
     },
     "es_de": {
      "correct": "es gibt keinen Empfang",
-     "near": "es gibt kein Zeichen",
-     "wrong": "es gibt kein Salz",
-     "wrong2": "es gibt keine Sonne"
+     "near": "der Stromausfall",
+     "wrong": "die Stromabschaltung",
+     "wrong2": "eine Stromstörung"
     }
    },
    "themes": [
@@ -570,15 +570,15 @@
    "mc": {
     "de_es": {
      "correct": "recargar saldo",
-     "near": "recargar salsa",
-     "wrong": "recordar saldo",
-     "wrong2": "recordaron saldos"
+     "near": "el apagón",
+     "wrong": "el corte de luz",
+     "wrong2": "una falla eléctrica"
     },
     "es_de": {
      "correct": "Guthaben aufladen",
-     "near": "Soße nachfüllen",
-     "wrong": "Guthaben erinnern",
-     "wrong2": "erinnerten Salden"
+     "near": "der Stromausfall",
+     "wrong": "die Stromabschaltung",
+     "wrong2": "eine Stromstörung"
     }
    },
    "themes": [
@@ -611,15 +611,15 @@
    "mc": {
     "de_es": {
      "correct": "el cargador",
-     "near": "el cargado",
-     "wrong": "la cargadora",
-     "wrong2": "los cargados"
+     "near": "el apagón",
+     "wrong": "el corte de luz",
+     "wrong2": "el voltaje"
     },
     "es_de": {
      "correct": "das Ladegerät",
-     "near": "geladen",
-     "wrong": "der Radlader",
-     "wrong2": "die Geladenen"
+     "near": "stecken Sie ab",
+     "wrong": "wischen Sie",
+     "wrong2": "starten Sie neu"
     }
    },
    "themes": [
@@ -652,15 +652,15 @@
    "mc": {
     "de_es": {
      "correct": "el enchufe",
-     "near": "el tomacorriente",
-     "wrong": "el enchufe del aparato",
-     "wrong2": "los tomacorrientes"
+     "near": "el apagón",
+     "wrong": "el corte de luz",
+     "wrong2": "el voltaje"
     },
     "es_de": {
      "correct": "der Stecker",
-     "near": "die Steckdose",
-     "wrong": "der Gerätestecker",
-     "wrong2": "die Steckdosen"
+     "near": "der Stromausfall",
+     "wrong": "der Strom",
+     "wrong2": "der Sicherungskasten"
     }
    },
    "themes": [
@@ -696,15 +696,15 @@
    "mc": {
     "de_es": {
      "correct": "El tomacorriente",
-     "near": "el enchufe suelto",
-     "wrong": "el tomacorriente de la pared",
-     "wrong2": "los enchufes sueltos"
+     "near": "El tomacoriente",
+     "wrong": "el apagón",
+     "wrong2": "el corte de luz"
     },
     "es_de": {
      "correct": "die Steckdose",
-     "near": "der einzelne Stecker",
-     "wrong": "die Wandsteckdose",
-     "wrong2": "die einzelnen Stecker"
+     "near": "die Stromabschaltung",
+     "wrong": "eine Stromstörung",
+     "wrong2": "die Spannung"
     }
    },
    "themes": [
@@ -737,15 +737,15 @@
    "mc": {
     "de_es": {
      "correct": "El interruptor",
-     "near": "el enchufe",
-     "wrong": "el interruptor de la luz",
-     "wrong2": "los enchufes"
+     "near": "El interuptor",
+     "wrong": "el apagón",
+     "wrong2": "el corte de luz"
     },
     "es_de": {
      "correct": "der Schalter",
-     "near": "der Stecker",
-     "wrong": "der Lichtschalter",
-     "wrong2": "die Stecker"
+     "near": "der Stromausfall",
+     "wrong": "der Strom",
+     "wrong2": "der Sicherungskasten"
     }
    },
    "themes": [
@@ -778,15 +778,15 @@
    "mc": {
     "de_es": {
      "correct": "la extensión",
-     "near": "el cargador",
-     "wrong": "la extensión eléctrica",
-     "wrong2": "los cargadores"
+     "near": "una falla eléctrica",
+     "wrong": "la corriente",
+     "wrong2": "la caja de breakers"
     },
     "es_de": {
      "correct": "das Verlängerungskabel",
-     "near": "das Ladegerät",
-     "wrong": "die elektrische Verlängerung",
-     "wrong2": "die Ladegeräte"
+     "near": "schlagartig",
+     "wrong": "Energie sparen",
+     "wrong2": "schalten Sie das Licht ein"
     }
    },
    "themes": [
@@ -819,15 +819,15 @@
    "mc": {
     "de_es": {
      "correct": "el aparato",
-     "near": "el repuesto suelto",
-     "wrong": "el aparato eléctrico",
-     "wrong2": "los repuestos sueltos"
+     "near": "el apagón",
+     "wrong": "el corte de luz",
+     "wrong2": "el voltaje"
     },
     "es_de": {
      "correct": "das Gerät",
-     "near": "das einzelne Ersatzteil",
-     "wrong": "das Elektrogerät",
-     "wrong2": "die einzelnen Ersatzteile"
+     "near": "schlagartig",
+     "wrong": "Energie sparen",
+     "wrong2": "aus Versehen"
     }
    },
    "themes": [
@@ -860,15 +860,15 @@
    "mc": {
     "de_es": {
      "correct": "la pila (batería)",
-     "near": "la pila (de lavar)",
-     "wrong": "la pila de la linterna",
-     "wrong2": "las pilas (de lavar)"
+     "near": "una falla eléctrica",
+     "wrong": "la corriente",
+     "wrong2": "la caja de breakers"
     },
     "es_de": {
      "correct": "die Batterie",
-     "near": "das Waschbecken",
-     "wrong": "die Taschenlampenbatterie",
-     "wrong2": "die Waschbecken"
+     "near": "die Stromabschaltung",
+     "wrong": "eine Stromstörung",
+     "wrong2": "die Spannung"
     }
    },
    "themes": [
@@ -901,15 +901,15 @@
    "mc": {
     "de_es": {
      "correct": "está descargado",
-     "near": "está descargada el aparato mal",
-     "wrong": "está descargado ya",
-     "wrong2": "están descargado"
+     "near": "el apagón",
+     "wrong": "el corte de luz",
+     "wrong2": "una falla eléctrica"
     },
     "es_de": {
      "correct": "ist leer",
-     "near": "(falsch, Kongruenz)",
-     "wrong": "ist schon leer",
-     "wrong2": "(falsch, Numerus)"
+     "near": "der Stromausfall",
+     "wrong": "die Stromabschaltung",
+     "wrong2": "eine Stromstörung"
     }
    },
    "themes": [
@@ -942,15 +942,15 @@
    "mc": {
     "de_es": {
      "correct": "Conecte",
-     "near": "conecten",
-     "wrong": "conecta",
-     "wrong2": "conectaron"
+     "near": "deslice",
+     "wrong": "Reinicie",
+     "wrong2": "el apagón"
     },
     "es_de": {
      "correct": "schließen Sie an",
-     "near": "schließen Sie (Plural) an",
-     "wrong": "schließt an",
-     "wrong2": "haben angeschlossen"
+     "near": "wischen Sie",
+     "wrong": "stecken Sie ab",
+     "wrong2": "starten Sie neu"
     }
    },
    "themes": [
@@ -983,15 +983,15 @@
    "mc": {
     "de_es": {
      "correct": "Desconecte",
-     "near": "desconecten",
-     "wrong": "desconecta",
-     "wrong2": "desconectaron"
+     "near": "deslice",
+     "wrong": "Conecte",
+     "wrong2": "Reinicie"
     },
     "es_de": {
      "correct": "stecken Sie ab",
-     "near": "stecken Sie (Plural) ab",
-     "wrong": "steckt ab",
-     "wrong2": "haben abgesteckt"
+     "near": "wischen Sie",
+     "wrong": "schließen Sie an",
+     "wrong2": "starten Sie neu"
     }
    },
    "themes": [
@@ -1024,15 +1024,15 @@
    "mc": {
     "de_es": {
      "correct": "el medidor",
-     "near": "la caja de breakers",
-     "wrong": "el medidor de la luz",
-     "wrong2": "las cajas de breakers"
+     "near": "el apagón",
+     "wrong": "el corte de luz",
+     "wrong2": "el voltaje"
     },
     "es_de": {
      "correct": "der Zähler",
-     "near": "der Sicherungskasten",
-     "wrong": "der Stromzähler",
-     "wrong2": "die Sicherungskästen"
+     "near": "der Stromausfall",
+     "wrong": "der Strom",
+     "wrong2": "der Sicherungskasten"
     }
    },
    "themes": [
@@ -1065,15 +1065,15 @@
    "mc": {
     "de_es": {
      "correct": "La factura de luz",
-     "near": "la factura del agua sola",
-     "wrong": "la factura de la luz",
-     "wrong2": "las facturas del agua sola"
+     "near": "una falla eléctrica",
+     "wrong": "la corriente",
+     "wrong2": "la caja de breakers"
     },
     "es_de": {
      "correct": "die Stromrechnung",
-     "near": "nur die Wasserrechnung",
-     "wrong": "die Rechnung fürs Licht",
-     "wrong2": "nur die Wasserrechnungen"
+     "near": "die Stromabschaltung",
+     "wrong": "eine Stromstörung",
+     "wrong2": "die Spannung"
     }
    },
    "themes": [
@@ -1109,15 +1109,15 @@
    "mc": {
     "de_es": {
      "correct": "Le dio un toque",
-     "near": "le dieron un toque ya",
-     "wrong": "le da un toque",
-     "wrong2": "le dieron un toque"
+     "near": "el apagón",
+     "wrong": "el corte de luz",
+     "wrong2": "una falla eléctrica"
     },
     "es_de": {
      "correct": "hat einen Stromschlag bekommen",
-     "near": "haben schon einen Stromschlag bekommen",
-     "wrong": "bekommt einen Stromschlag",
-     "wrong2": "haben einen Stromschlag bekommen"
+     "near": "schalten Sie das Licht ein",
+     "wrong": "es gibt keinen Empfang",
+     "wrong2": "Guthaben aufladen"
     }
    },
    "themes": [
@@ -1150,15 +1150,15 @@
    "mc": {
     "de_es": {
      "correct": "el ventilador",
-     "near": "el aire acondicionado",
-     "wrong": "el ventilador de techo",
-     "wrong2": "los aires acondicionados"
+     "near": "el apagón",
+     "wrong": "el corte de luz",
+     "wrong2": "el voltaje"
     },
     "es_de": {
      "correct": "der Ventilator",
-     "near": "die Klimaanlage",
-     "wrong": "der Deckenventilator",
-     "wrong2": "die Klimaanlagen"
+     "near": "der Stromausfall",
+     "wrong": "der Strom",
+     "wrong2": "der Sicherungskasten"
     }
    },
    "themes": [
@@ -1191,15 +1191,15 @@
    "mc": {
     "de_es": {
      "correct": "Reinicie",
-     "near": "reinicien",
-     "wrong": "reinicia",
-     "wrong2": "reiniciaron"
+     "near": "deslice",
+     "wrong": "Conecte",
+     "wrong2": "Desconecte"
     },
     "es_de": {
      "correct": "starten Sie neu",
-     "near": "starten Sie (Plural) neu",
-     "wrong": "startet neu",
-     "wrong2": "haben neu gestartet"
+     "near": "wischen Sie",
+     "wrong": "schließen Sie an",
+     "wrong2": "stecken Sie ab"
     }
    },
    "themes": [

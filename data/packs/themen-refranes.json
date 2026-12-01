@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "vale por dos",
-     "near": "vale para dos",
-     "wrong": "va por dos",
-     "wrong2": "van por dos"
+     "near": "oídos sordos",
+     "wrong": "poco aprieta",
+     "wrong2": "se anda lejos"
     },
     "es_de": {
      "correct": "ist doppelt so viel wert",
-     "near": "reicht für zwei",
-     "wrong": "geht für zwei",
-     "wrong2": "gehen für zwei"
+     "near": "als nie",
+     "wrong": "wird von der Strömung mitgerissen",
+     "wrong2": "das nicht auch Gutes bringt"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "que nunca",
-     "near": "que siempre",
-     "wrong": "que nada",
-     "wrong2": "que nadie"
+     "near": "vale por dos",
+     "wrong": "por bien no venga",
+     "wrong2": "Al que madruga"
     },
     "es_de": {
      "correct": "als nie",
-     "near": "als immer",
-     "wrong": "als nichts",
-     "wrong2": "als niemand"
+     "near": "Wer früh aufsteht",
+     "wrong": "Herz, das nicht fühlt",
+     "wrong2": "kommt man weit"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "se lo lleva la corriente",
-     "near": "se lo lleva el corriente",
-     "wrong": "se lo trae la corriente",
-     "wrong2": "se los lleva el viento"
+     "near": "se lo leva la corriente",
+     "wrong": "se lo yeva la corriente",
+     "wrong2": "vale por dos"
     },
     "es_de": {
      "correct": "wird von der Strömung mitgerissen",
-     "near": "(falsch, Artikel)",
-     "wrong": "wird von der Strömung gebracht",
-     "wrong2": "nimmt der Wind mit"
+     "near": "ist doppelt so viel wert",
+     "wrong": "als nie",
+     "wrong2": "das nicht auch Gutes bringt"
     }
    },
    "themes": [
@@ -136,32 +136,32 @@
    "rank": 4,
    "kind": "wendung",
    "anchor": {
-    "es": "Perdí el bus, pero vi a una amiga. No hay mal que [[por bien no venga]].",
-    "de": "Bus verpasst, aber eine Freundin getroffen. Kein Unglück, [[das nicht auch sein Gutes hat]]."
+    "es": "Perdí el bus. No hay mal que [[por bien no venga]].",
+    "de": "Bus verpasst. Kein Unglück, [[das nicht auch sein Gutes hat]]."
    },
    "alts": [
     {
-     "es": "Se fue la luz y por fin platicamos en familia. No hay mal que [[por bien no venga]].",
-     "de": "Der Strom fiel aus, und endlich haben wir als Familie geredet. Alles [[hat auch sein Gutes]]."
+     "es": "Se fue la luz. No hay mal que [[por bien no venga]].",
+     "de": "Der Strom fiel aus. Alles [[hat auch sein Gutes]]."
     },
     {
-     "es": "Me despidieron y ahora tengo mi propio negocio. No hay mal que [[por bien no venga]].",
-     "de": "Ich wurde entlassen und habe jetzt mein eigenes Geschäft. Jedes Unglück [[hat auch sein Gutes]]."
+     "es": "Me despidieron. No hay mal que [[por bien no venga]].",
+     "de": "Ich flog raus. Jedes Unglück [[hat auch sein Gutes]]."
     }
    ],
    "note": "Wörtlich: Kein Übel, das nicht für etwas Gutes käme. Subjuntivo „venga“ (nur gedacht).",
    "mc": {
     "de_es": {
      "correct": "por bien no venga",
-     "near": "por bien no viene",
-     "wrong": "para bien no venga",
-     "wrong2": "por mal no venga"
+     "near": "no entran moscas",
+     "wrong": "hay mucho trecho",
+     "wrong2": "que cien volando"
     },
     "es_de": {
      "correct": "das nicht auch Gutes bringt",
-     "near": "(falsch, Indikativ)",
-     "wrong": "(falsch) für das Gute",
-     "wrong2": "das nicht durch Schlechtes kommt"
+     "near": "ist doppelt so viel wert",
+     "wrong": "als nie",
+     "wrong2": "wird von der Strömung mitgerissen"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "Al que madruga",
-     "near": "Al que madura",
-     "wrong": "Al que maneja",
-     "wrong2": "A los que manejan"
+     "near": "pocas palabras",
+     "wrong": "se anda lejos",
+     "wrong2": "déjala correr"
     },
     "es_de": {
      "correct": "Wer früh aufsteht",
-     "near": "Wer reif wird",
-     "wrong": "Wer fährt",
-     "wrong2": "Die, die fahren"
+     "near": "ist doppelt so viel wert",
+     "wrong": "als nie",
+     "wrong2": "das nicht auch Gutes bringt"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "no entran moscas",
-     "near": "no entran mozos",
-     "wrong": "no salen moscas",
-     "wrong2": "no salen mozos"
+     "near": "hay mucho trecho",
+     "wrong": "que cien volando",
+     "wrong2": "cuchillo de palo"
     },
     "es_de": {
      "correct": "kommen keine Fliegen rein",
-     "near": "kommen keine Kellner rein",
-     "wrong": "kommen keine Fliegen raus",
-     "wrong2": "kommen keine Kellner raus"
+     "near": "ist doppelt so viel wert",
+     "wrong": "als nie",
+     "wrong2": "wird von der Strömung mitgerissen"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "corazón que no siente",
-     "near": "corazón que no sienta",
-     "wrong": "razón que no siente",
-     "wrong2": "razones que no sienten"
+     "near": "vale por dos",
+     "wrong": "que nunca",
+     "wrong2": "se lo lleva la corriente"
     },
     "es_de": {
      "correct": "Herz, das nicht fühlt",
-     "near": "(falsch, Subjuntivo)",
-     "wrong": "Vernunft, die nicht fühlt",
-     "wrong2": "Gründe, die nicht fühlen"
+     "near": "ist doppelt so viel wert",
+     "wrong": "als nie",
+     "wrong2": "wird von der Strömung mitgerissen"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "se anda lejos",
-     "near": "se anda cerca",
-     "wrong": "se ando lejos",
-     "wrong2": "se andan cerca"
+     "near": "déjala correr",
+     "wrong": "piedras lleva",
+     "wrong2": "vale por dos"
     },
     "es_de": {
      "correct": "kommt man weit",
-     "near": "kommt man nah",
-     "wrong": "(falsch)",
-     "wrong2": "(falsch, Plural) kommt man nah"
+     "near": "ist doppelt so viel wert",
+     "wrong": "als nie",
+     "wrong2": "das nicht auch Gutes bringt"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "no muerde",
-     "near": "no muere",
-     "wrong": "no mueve",
-     "wrong2": "no mueven"
+     "near": "vale por dos",
+     "wrong": "que nunca",
+     "wrong2": "por bien no venga"
     },
     "es_de": {
      "correct": "beißt nicht",
-     "near": "stirbt nicht",
-     "wrong": "bewegt nicht",
-     "wrong2": "bewegen nicht"
+     "near": "taube Ohren",
+     "wrong": "macht dick",
+     "wrong2": "wenige Worte"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "no se le mira el diente",
-     "near": "no se le mira el lente",
-     "wrong": "no se le da el diente",
-     "wrong2": "no se les da la gente"
+     "near": "vale por dos",
+     "wrong": "que nunca",
+     "wrong2": "se lo lleva la corriente"
     },
     "es_de": {
      "correct": "schaut man nicht auf den Zahn",
-     "near": "schaut man nicht auf die Linse",
-     "wrong": "gibt man den Zahn nicht",
-     "wrong2": "gibt man die Leute nicht"
+     "near": "ist doppelt so viel wert",
+     "wrong": "als nie",
+     "wrong2": "wird von der Strömung mitgerissen"
     }
    },
    "themes": [
@@ -440,15 +440,15 @@
    "mc": {
     "de_es": {
      "correct": "con su tema",
-     "near": "con su tela",
-     "wrong": "con su teja",
-     "wrong2": "con sus tejas"
+     "near": "tal astilla",
+     "wrong": "vale por dos",
+     "wrong2": "oídos sordos"
     },
     "es_de": {
      "correct": "mit seinem Thema",
-     "near": "mit seinem Stoff",
-     "wrong": "mit seinem Ziegel",
-     "wrong2": "mit seinen Ziegeln"
+     "near": "ist doppelt so viel wert",
+     "wrong": "als nie",
+     "wrong2": "das nicht auch Gutes bringt"
     }
    },
    "themes": [
@@ -481,15 +481,15 @@
    "mc": {
     "de_es": {
      "correct": "y te diré quién eres",
-     "near": "y te diré dónde estás",
-     "wrong": "y te dirá quién eres",
-     "wrong2": "y te dirán dónde están"
+     "near": "vale por dos",
+     "wrong": "que nunca",
+     "wrong2": "se lo lleva la corriente"
     },
     "es_de": {
      "correct": "und ich sage dir, wer du bist",
-     "near": "und ich sage dir, wo du bist",
-     "wrong": "und er sagt dir, wer du bist",
-     "wrong2": "und sie sagen dir, wo sie sind"
+     "near": "ist doppelt so viel wert",
+     "wrong": "als nie",
+     "wrong2": "wird von der Strömung mitgerissen"
     }
    },
    "themes": [
@@ -522,15 +522,15 @@
    "mc": {
     "de_es": {
      "correct": "no gana",
-     "near": "no gane",
-     "wrong": "no gusta",
-     "wrong2": "no gustan"
+     "near": "vale por dos",
+     "wrong": "que nunca",
+     "wrong2": "por bien no venga"
     },
     "es_de": {
      "correct": "gewinnt nicht",
-     "near": "(falsch, Subjuntivo)",
-     "wrong": "gefällt nicht",
-     "wrong2": "gefallen nicht"
+     "near": "ist doppelt so viel wert",
+     "wrong": "als nie",
+     "wrong2": "das nicht auch Gutes bringt"
     }
    },
    "themes": [
@@ -563,15 +563,15 @@
    "mc": {
     "de_es": {
      "correct": "hay mucho trecho",
-     "near": "hay mucho techo",
-     "wrong": "hay mucho hecho",
-     "wrong2": "hay muchos hechos"
+     "near": "no entran moscas",
+     "wrong": "que cien volando",
+     "wrong2": "cuchillo de palo"
     },
     "es_de": {
      "correct": "ist es ein weiter Weg",
-     "near": "gibt es viel Dach",
-     "wrong": "ist viel gemacht",
-     "wrong2": "gibt es viele Tatsachen"
+     "near": "ist doppelt so viel wert",
+     "wrong": "als nie",
+     "wrong2": "wird von der Strömung mitgerissen"
     }
    },
    "themes": [
@@ -604,15 +604,15 @@
    "mc": {
     "de_es": {
      "correct": "salió a pedir de boca",
-     "near": "salió a pedir la boca",
-     "wrong": "salió a perder la boca",
-     "wrong2": "salieron a perder la boca"
+     "near": "vale por dos",
+     "wrong": "que nunca",
+     "wrong2": "se lo lleva la corriente"
     },
     "es_de": {
      "correct": "hat bestens geklappt",
-     "near": "(falsch) ging den Mund verlangen",
-     "wrong": "(falsch) ging den Mund verlieren",
-     "wrong2": "(falsch, Plural)"
+     "near": "ist doppelt so viel wert",
+     "wrong": "als nie",
+     "wrong2": "wird von der Strömung mitgerissen"
     }
    },
    "themes": [
@@ -646,15 +646,15 @@
    "mc": {
     "de_es": {
      "correct": "engorda",
-     "near": "engaña",
-     "wrong": "enfría",
-     "wrong2": "enfrían"
+     "near": "vale por dos",
+     "wrong": "que nunca",
+     "wrong2": "por bien no venga"
     },
     "es_de": {
      "correct": "macht dick",
-     "near": "täuscht",
-     "wrong": "kühlt ab",
-     "wrong2": "kühlen ab"
+     "near": "beißt nicht",
+     "wrong": "taube Ohren",
+     "wrong2": "stimmt zu"
     }
    },
    "themes": [
@@ -687,15 +687,15 @@
    "mc": {
     "de_es": {
      "correct": "que cien volando",
-     "near": "que sin volando",
-     "wrong": "que cien bailando",
-     "wrong2": "que cientos bailando"
+     "near": "no entran moscas",
+     "wrong": "hay mucho trecho",
+     "wrong2": "cuchillo de palo"
     },
     "es_de": {
      "correct": "als hundert fliegend",
-     "near": "(falsch) als ohne fliegend",
-     "wrong": "als hundert tanzend",
-     "wrong2": "als hunderte tanzend"
+     "near": "ist doppelt so viel wert",
+     "wrong": "als nie",
+     "wrong2": "wird von der Strömung mitgerissen"
     }
    },
    "themes": [
@@ -728,15 +728,15 @@
    "mc": {
     "de_es": {
      "correct": "amanece más temprano",
-     "near": "amanece más tarde",
-     "wrong": "amanecen más temprano",
-     "wrong2": "amaneció más temprano"
+     "near": "vale por dos",
+     "wrong": "que nunca",
+     "wrong2": "se lo lleva la corriente"
     },
     "es_de": {
      "correct": "kommt der Morgen nicht früher",
-     "near": "kommt der Morgen später",
-     "wrong": "kommen die Morgen früher",
-     "wrong2": "der Morgen kam früher"
+     "near": "ist doppelt so viel wert",
+     "wrong": "als nie",
+     "wrong2": "wird von der Strömung mitgerissen"
     }
    },
    "themes": [
@@ -769,15 +769,15 @@
    "mc": {
     "de_es": {
      "correct": "déjala correr",
-     "near": "déjalo correr mal",
-     "wrong": "déjalas correr",
-     "wrong2": "déjela correr mal"
+     "near": "déjala corer",
+     "wrong": "vale por dos",
+     "wrong2": "que nunca"
     },
     "es_de": {
      "correct": "lass es laufen",
-     "near": "lass ihn laufen (falscher Bezug)",
-     "wrong": "lass sie (Plural) laufen",
-     "wrong2": "lassen Sie es laufen (Formwechsel)"
+     "near": "ist doppelt so viel wert",
+     "wrong": "als nie",
+     "wrong2": "das nicht auch Gutes bringt"
     }
    },
    "themes": [
@@ -810,15 +810,15 @@
    "mc": {
     "de_es": {
      "correct": "oídos sordos",
-     "near": "ojos sordos",
-     "wrong": "oído sordo",
-     "wrong2": "oídos ciegos"
+     "near": "vale por dos",
+     "wrong": "poco aprieta",
+     "wrong2": "se anda lejos"
     },
     "es_de": {
      "correct": "taube Ohren",
-     "near": "taube Augen",
-     "wrong": "ein taubes Ohr",
-     "wrong2": "blinde Ohren"
+     "near": "beißt nicht",
+     "wrong": "macht dick",
+     "wrong2": "wenige Worte"
     }
    },
    "themes": [
@@ -851,15 +851,15 @@
    "mc": {
     "de_es": {
      "correct": "cuchillo de palo",
-     "near": "cuchillo de hierro",
-     "wrong": "cuchillos de palo",
-     "wrong2": "cuchillo del palo"
+     "near": "cuchilo de palo",
+     "wrong": "cuchiyo de palo",
+     "wrong2": "vale por dos"
     },
     "es_de": {
      "correct": "ein Messer aus Holz",
-     "near": "ein Messer aus Eisen",
-     "wrong": "Messer aus Holz",
-     "wrong2": "das Messer vom Stock"
+     "near": "ist doppelt so viel wert",
+     "wrong": "als nie",
+     "wrong2": "wird von der Strömung mitgerissen"
     }
    },
    "themes": [
@@ -892,15 +892,15 @@
    "mc": {
     "de_es": {
      "correct": "el que no quiere ver",
-     "near": "el que no puede ver",
-     "wrong": "los que no quieren ver",
-     "wrong2": "el que no quería ver"
+     "near": "vale por dos",
+     "wrong": "que nunca",
+     "wrong2": "se lo lleva la corriente"
     },
     "es_de": {
      "correct": "der nicht sehen will",
-     "near": "der nicht sehen kann",
-     "wrong": "die nicht sehen wollen",
-     "wrong2": "der nicht sehen wollte"
+     "near": "ist doppelt so viel wert",
+     "wrong": "als nie",
+     "wrong2": "wird von der Strömung mitgerissen"
     }
    },
    "themes": [
@@ -933,15 +933,15 @@
    "mc": {
     "de_es": {
      "correct": "poco aprieta",
-     "near": "poco aprietas",
-     "wrong": "poca aprieta",
-     "wrong2": "pocos aprieta"
+     "near": "vale por dos",
+     "wrong": "oídos sordos",
+     "wrong2": "se anda lejos"
     },
     "es_de": {
      "correct": "drückt wenig fest / richtet wenig aus",
-     "near": "(tú-Form, nicht die Sprichwortform)",
-     "wrong": "(falsch, Kongruenz)",
-     "wrong2": "(falsch, Numerus)"
+     "near": "ist doppelt so viel wert",
+     "wrong": "als nie",
+     "wrong2": "wird von der Strömung mitgerissen"
     }
    },
    "themes": [
@@ -974,15 +974,15 @@
    "mc": {
     "de_es": {
      "correct": "pocas palabras",
-     "near": "pocas palabras ya",
-     "wrong": "poca palabra",
-     "wrong2": "pocos palabras"
+     "near": "Al que madruga",
+     "wrong": "se anda lejos",
+     "wrong2": "déjala correr"
     },
     "es_de": {
      "correct": "wenige Worte",
-     "near": "schon wenige Worte",
-     "wrong": "wenig Wort",
-     "wrong2": "(falsch, Kongruenz)"
+     "near": "beißt nicht",
+     "wrong": "gewinnt nicht",
+     "wrong2": "taube Ohren"
     }
    },
    "themes": [
@@ -1015,15 +1015,15 @@
    "mc": {
     "de_es": {
      "correct": "lo que puedes hacer hoy",
-     "near": "lo que puedes hacer ayer",
-     "wrong": "lo que puede hacer hoy",
-     "wrong2": "lo que podías hacer hoy"
+     "near": "vale por dos",
+     "wrong": "que nunca",
+     "wrong2": "se lo lleva la corriente"
     },
     "es_de": {
      "correct": "was du heute tun kannst",
-     "near": "was du gestern tun kannst",
-     "wrong": "was Sie heute tun können (Formwechsel)",
-     "wrong2": "was du heute tun konntest"
+     "near": "ist doppelt so viel wert",
+     "wrong": "als nie",
+     "wrong2": "wird von der Strömung mitgerissen"
     }
    },
    "themes": [
@@ -1056,15 +1056,15 @@
    "mc": {
     "de_es": {
      "correct": "piedras lleva",
-     "near": "piedra lleva",
-     "wrong": "piedras llevan",
-     "wrong2": "piedras llevaba"
+     "near": "piedras leva",
+     "wrong": "piedras yeva",
+     "wrong2": "vale por dos"
     },
     "es_de": {
      "correct": "führt er Steine mit sich",
-     "near": "führt er einen Stein mit sich",
-     "wrong": "führen sie Steine mit sich",
-     "wrong2": "führte er Steine mit sich"
+     "near": "ist doppelt so viel wert",
+     "wrong": "als nie",
+     "wrong2": "wird von der Strömung mitgerissen"
     }
    },
    "themes": [
@@ -1097,15 +1097,15 @@
    "mc": {
     "de_es": {
      "correct": "tal astilla",
-     "near": "tal astillas",
-     "wrong": "teles astilla",
-     "wrong2": "tal astillo"
+     "near": "tal astila",
+     "wrong": "tal astiya",
+     "wrong2": "vale por dos"
     },
     "es_de": {
      "correct": "solch ein Splitter / so der Splitter",
-     "near": "solche Splitter",
-     "wrong": "(falsch gebildet)",
-     "wrong2": "(falsch, Maskulinum)"
+     "near": "ist doppelt so viel wert",
+     "wrong": "als nie",
+     "wrong2": "wird von der Strömung mitgerissen"
     }
    },
    "themes": [
@@ -1138,15 +1138,15 @@
    "mc": {
     "de_es": {
      "correct": "otorga",
-     "near": "otorgan",
-     "wrong": "otorgó",
-     "wrong2": "otorgas"
+     "near": "vale por dos",
+     "wrong": "que nunca",
+     "wrong2": "por bien no venga"
     },
     "es_de": {
      "correct": "stimmt zu",
-     "near": "stimmen zu",
-     "wrong": "stimmte zu",
-     "wrong2": "stimmst zu"
+     "near": "als nie",
+     "wrong": "Wer früh aufsteht",
+     "wrong2": "Herz, das nicht fühlt"
     }
    },
    "themes": [
@@ -1179,15 +1179,15 @@
    "mc": {
     "de_es": {
      "correct": "todo lo que reluce",
-     "near": "todo lo que reluce ya",
-     "wrong": "toda lo que reluce",
-     "wrong2": "todos lo que reluce"
+     "near": "por bien no venga",
+     "wrong": "no entran moscas",
+     "wrong2": "y te diré quién eres"
     },
     "es_de": {
      "correct": "alles, was glänzt",
-     "near": "schon alles, was glänzt",
-     "wrong": "(falsch, Kongruenz)",
-     "wrong2": "(falsch, Numerus)"
+     "near": "ist doppelt so viel wert",
+     "wrong": "als nie",
+     "wrong2": "das nicht auch Gutes bringt"
     }
    },
    "themes": [
@@ -1220,15 +1220,15 @@
    "mc": {
     "de_es": {
      "correct": "pecho",
-     "near": "pechos",
-     "wrong": "el pecho",
-     "wrong2": "peché"
+     "near": "vale por dos",
+     "wrong": "que nunca",
+     "wrong2": "por bien no venga"
     },
     "es_de": {
      "correct": "die Brust / aufrecht tragen",
-     "near": "die Brüste",
-     "wrong": "die Brust (mit Artikel)",
-     "wrong2": "(falsch gebildet)"
+     "near": "ist doppelt so viel wert",
+     "wrong": "als nie",
+     "wrong2": "wird von der Strömung mitgerissen"
     }
    },
    "themes": [

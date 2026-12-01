@@ -34,15 +34,15 @@
    "mc": {
     "de_es": {
      "correct": "el chorro",
-     "near": "el churro",
-     "wrong": "la chorra",
-     "wrong2": "los churros"
+     "near": "el choro",
+     "wrong": "el caño",
+     "wrong2": "moho"
     },
     "es_de": {
      "correct": "der Wasserhahn",
-     "near": "der Churro (Gebäck)",
-     "wrong": "(vulgär, Spanien)",
-     "wrong2": "die Churros"
+     "near": "ein Leck",
+     "wrong": "Schimmel",
+     "wrong2": "der Klapptisch"
     }
    },
    "themes": [
@@ -79,15 +79,15 @@
    "mc": {
     "de_es": {
      "correct": "la pila",
-     "near": "las pilas",
-     "wrong": "la pala",
-     "wrong2": "las palas"
+     "near": "una fuga",
+     "wrong": "moho",
+     "wrong2": "la mesa plegable"
     },
     "es_de": {
      "correct": "das Wasserbecken",
-     "near": "die Batterien",
-     "wrong": "die Schaufel",
-     "wrong2": "die Schaufeln"
+     "near": "das Rohr",
+     "wrong": "ein Leck",
+     "wrong2": "Schimmel"
     }
    },
    "themes": [
@@ -121,15 +121,15 @@
    "mc": {
     "de_es": {
      "correct": "el caño",
-     "near": "la caña",
-     "wrong": "el año",
-     "wrong2": "los años"
+     "near": "el chorro",
+     "wrong": "moho",
+     "wrong2": "el portón"
     },
     "es_de": {
      "correct": "das Rohr",
-     "near": "das Zuckerrohr",
-     "wrong": "das Jahr",
-     "wrong2": "die Jahre"
+     "near": "das Wasserbecken",
+     "wrong": "ein Leck",
+     "wrong2": "Schimmel"
     }
    },
    "themes": [
@@ -162,15 +162,15 @@
    "mc": {
     "de_es": {
      "correct": "una fuga",
-     "near": "unas fugas",
-     "wrong": "una funda",
-     "wrong2": "unas fundas"
+     "near": "la pila",
+     "wrong": "moho",
+     "wrong2": "la mesa plegable"
     },
     "es_de": {
      "correct": "ein Leck",
-     "near": "Lecks",
-     "wrong": "eine Hülle",
-     "wrong2": "Hüllen"
+     "near": "der Wasserhahn",
+     "wrong": "das Wasserbecken",
+     "wrong2": "das Rohr"
     }
    },
    "themes": [
@@ -203,15 +203,15 @@
    "mc": {
     "de_es": {
      "correct": "moho",
-     "near": "mojo",
-     "wrong": "modo",
-     "wrong2": "modos"
+     "near": "el chorro",
+     "wrong": "la pila",
+     "wrong2": "el caño"
     },
     "es_de": {
      "correct": "Schimmel",
-     "near": "Mojo-Soße",
-     "wrong": "Art und Weise",
-     "wrong2": "Arten"
+     "near": "der Wasserhahn",
+     "wrong": "das Wasserbecken",
+     "wrong2": "das Rohr"
     }
    },
    "themes": [
@@ -244,15 +244,15 @@
    "mc": {
     "de_es": {
      "correct": "pegar",
-     "near": "pagar",
-     "wrong": "pelar",
-     "wrong2": "pesar"
+     "near": "remojar",
+     "wrong": "enjuagar",
+     "wrong2": "fregar"
     },
     "es_de": {
      "correct": "kleben",
-     "near": "bezahlen",
-     "wrong": "schälen",
-     "wrong2": "wiegen"
+     "near": "ablösen / abheben",
+     "wrong": "einweichen",
+     "wrong2": "ausspülen"
     }
    },
    "themes": [
@@ -285,15 +285,15 @@
    "mc": {
     "de_es": {
      "correct": "despegar",
-     "near": "desplegar",
-     "wrong": "despedir",
-     "wrong2": "despertar"
+     "near": "pegar",
+     "wrong": "remojar",
+     "wrong2": "enjuagar"
     },
     "es_de": {
      "correct": "ablösen / abheben",
-     "near": "aufklappen",
-     "wrong": "verabschieden / entlassen",
-     "wrong2": "aufwecken"
+     "near": "kleben",
+     "wrong": "einweichen",
+     "wrong2": "ausspülen"
     }
    },
    "themes": [
@@ -326,15 +326,15 @@
    "mc": {
     "de_es": {
      "correct": "la mesa plegable",
-     "near": "la mesa pegable",
-     "wrong": "la mesa pagable",
-     "wrong2": "las mesas pagables"
+     "near": "la pila",
+     "wrong": "una fuga",
+     "wrong2": "moho"
     },
     "es_de": {
      "correct": "der Klapptisch",
-     "near": "(falsch) der Klebetisch",
-     "wrong": "der bezahlbare Tisch",
-     "wrong2": "die bezahlbaren Tische"
+     "near": "der Wasserhahn",
+     "wrong": "ein Leck",
+     "wrong2": "Schimmel"
     }
    },
    "themes": [
@@ -367,15 +367,15 @@
    "mc": {
     "de_es": {
      "correct": "remojar",
-     "near": "mojar",
-     "wrong": "recoger",
-     "wrong2": "recortar"
+     "near": "pegar",
+     "wrong": "despegar",
+     "wrong2": "enjuagar"
     },
     "es_de": {
      "correct": "einweichen",
-     "near": "nass machen",
-     "wrong": "aufsammeln",
-     "wrong2": "zurechtschneiden"
+     "near": "kleben",
+     "wrong": "ablösen / abheben",
+     "wrong2": "ausspülen"
     }
    },
    "themes": [
@@ -408,15 +408,15 @@
    "mc": {
     "de_es": {
      "correct": "enjuagar",
-     "near": "enjugar",
-     "wrong": "enjaular",
-     "wrong2": "enjaulan"
+     "near": "pegar",
+     "wrong": "despegar",
+     "wrong2": "remojar"
     },
     "es_de": {
      "correct": "ausspülen",
-     "near": "abtrocknen (Tränen)",
-     "wrong": "einsperren (Käfig)",
-     "wrong2": "sie sperren ein"
+     "near": "kleben",
+     "wrong": "ablösen / abheben",
+     "wrong2": "einweichen"
     }
    },
    "themes": [
@@ -449,15 +449,15 @@
    "mc": {
     "de_es": {
      "correct": "fregar",
-     "near": "frenar",
-     "wrong": "freír",
-     "wrong2": "fruncir"
+     "near": "pegar",
+     "wrong": "despegar",
+     "wrong2": "remojar"
     },
     "es_de": {
      "correct": "scheuern",
-     "near": "bremsen",
-     "wrong": "frittieren",
-     "wrong2": "runzeln"
+     "near": "kleben",
+     "wrong": "ablösen / abheben",
+     "wrong2": "einweichen"
     }
    },
    "themes": [
@@ -490,15 +490,15 @@
    "mc": {
     "de_es": {
      "correct": "barrer",
-     "near": "barrar",
-     "wrong": "borrar",
-     "wrong2": "borraron"
+     "near": "barer",
+     "wrong": "pegar",
+     "wrong2": "despegar"
     },
     "es_de": {
      "correct": "fegen",
-     "near": "(falsch)",
-     "wrong": "löschen",
-     "wrong2": "sie löschten"
+     "near": "kleben",
+     "wrong": "ablösen / abheben",
+     "wrong2": "einweichen"
     }
    },
    "themes": [
@@ -534,15 +534,15 @@
    "mc": {
     "de_es": {
      "correct": "trapear",
-     "near": "trepar",
-     "wrong": "tapar",
-     "wrong2": "tropezar"
+     "near": "pegar",
+     "wrong": "despegar",
+     "wrong2": "remojar"
     },
     "es_de": {
      "correct": "wischen",
-     "near": "klettern",
-     "wrong": "zudecken",
-     "wrong2": "stolpern"
+     "near": "kleben",
+     "wrong": "ablösen / abheben",
+     "wrong2": "einweichen"
     }
    },
    "themes": [
@@ -575,15 +575,15 @@
    "mc": {
     "de_es": {
      "correct": "lijar",
-     "near": "fijar",
-     "wrong": "lijo",
-     "wrong2": "fijo"
+     "near": "pegar",
+     "wrong": "despegar",
+     "wrong2": "remojar"
     },
     "es_de": {
      "correct": "schleifen",
-     "near": "befestigen",
-     "wrong": "ich schleife",
-     "wrong2": "fest"
+     "near": "kleben",
+     "wrong": "ablösen / abheben",
+     "wrong2": "einweichen"
     }
    },
    "themes": [
@@ -616,15 +616,15 @@
    "mc": {
     "de_es": {
      "correct": "el portón",
-     "near": "la portada",
-     "wrong": "el portal",
-     "wrong2": "los portales"
+     "near": "el chorro",
+     "wrong": "el caño",
+     "wrong2": "moho"
     },
     "es_de": {
      "correct": "das Tor",
-     "near": "die Titelseite",
-     "wrong": "das Portal",
-     "wrong2": "die Portale"
+     "near": "das Wasserbecken",
+     "wrong": "das Rohr",
+     "wrong2": "ein Leck"
     }
    },
    "themes": [
@@ -657,15 +657,15 @@
    "mc": {
     "de_es": {
      "correct": "el taller",
-     "near": "el tallo",
-     "wrong": "la talla",
-     "wrong2": "las tallas"
+     "near": "el taler",
+     "wrong": "el tayer",
+     "wrong2": "el chorro"
     },
     "es_de": {
      "correct": "die Werkstatt",
-     "near": "der Stängel",
-     "wrong": "die Größe (Kleidung)",
-     "wrong2": "die Größen"
+     "near": "ein Leck",
+     "wrong": "Schimmel",
+     "wrong2": "Stoff"
     }
    },
    "themes": [
@@ -698,15 +698,15 @@
    "mc": {
     "de_es": {
      "correct": "tela",
-     "near": "tele",
-     "wrong": "teja",
-     "wrong2": "tejas"
+     "near": "el chorro",
+     "wrong": "la pila",
+     "wrong2": "el caño"
     },
     "es_de": {
      "correct": "Stoff",
-     "near": "Fernseher",
-     "wrong": "Dachziegel",
-     "wrong2": "Dachziegel (Pl.)"
+     "near": "der Wasserhahn",
+     "wrong": "das Wasserbecken",
+     "wrong2": "das Rohr"
     }
    },
    "themes": [
@@ -740,15 +740,15 @@
    "mc": {
     "de_es": {
      "correct": "el bidón",
-     "near": "el bombón",
-     "wrong": "el botón",
-     "wrong2": "los botones"
+     "near": "el chorro",
+     "wrong": "el caño",
+     "wrong2": "moho"
     },
     "es_de": {
      "correct": "der Kanister",
-     "near": "die Praline",
-     "wrong": "der Knopf",
-     "wrong2": "die Knöpfe"
+     "near": "der Wasserhahn",
+     "wrong": "ein Leck",
+     "wrong2": "Schimmel"
     }
    },
    "themes": [
@@ -782,15 +782,15 @@
    "mc": {
     "de_es": {
      "correct": "El techo",
-     "near": "la pared",
-     "wrong": "el techo de la casa",
-     "wrong2": "las paredes"
+     "near": "el chorro",
+     "wrong": "el caño",
+     "wrong2": "moho"
     },
     "es_de": {
      "correct": "das Dach",
-     "near": "die Wand",
-     "wrong": "das Hausdach",
-     "wrong2": "die Wände"
+     "near": "das Wasserbecken",
+     "wrong": "das Rohr",
+     "wrong2": "ein Leck"
     }
    },
    "themes": [
@@ -823,15 +823,15 @@
    "mc": {
     "de_es": {
      "correct": "la pared",
-     "near": "el techo",
-     "wrong": "la pared de la sala",
-     "wrong2": "los techos"
+     "near": "la pila",
+     "wrong": "una fuga",
+     "wrong2": "moho"
     },
     "es_de": {
      "correct": "die Wand",
-     "near": "das Dach",
-     "wrong": "die Wohnzimmerwand",
-     "wrong2": "die Dächer"
+     "near": "ein Leck",
+     "wrong": "Schimmel",
+     "wrong2": "die Werkstatt"
     }
    },
    "themes": [
@@ -864,15 +864,15 @@
    "mc": {
     "de_es": {
      "correct": "el piso",
-     "near": "el suelo del campo",
-     "wrong": "el piso de la casa",
-     "wrong2": "los suelos del campo"
+     "near": "el chorro",
+     "wrong": "el caño",
+     "wrong2": "moho"
     },
     "es_de": {
      "correct": "der Fußboden",
-     "near": "der Erdboden draußen",
-     "wrong": "der Hausboden",
-     "wrong2": "die Erdböden draußen"
+     "near": "der Wasserhahn",
+     "wrong": "ein Leck",
+     "wrong2": "Schimmel"
     }
    },
    "themes": [
@@ -905,15 +905,15 @@
    "mc": {
     "de_es": {
      "correct": "la ventana",
-     "near": "la puerta",
-     "wrong": "la ventana de la sala",
-     "wrong2": "las puertas"
+     "near": "la pila",
+     "wrong": "una fuga",
+     "wrong2": "moho"
     },
     "es_de": {
      "correct": "das Fenster",
-     "near": "die Tür",
-     "wrong": "das Wohnzimmerfenster",
-     "wrong2": "die Türen"
+     "near": "das Wasserbecken",
+     "wrong": "das Rohr",
+     "wrong2": "ein Leck"
     }
    },
    "themes": [
@@ -946,15 +946,15 @@
    "mc": {
     "de_es": {
      "correct": "la puerta",
-     "near": "el portón",
-     "wrong": "la puerta de la casa",
-     "wrong2": "los portones"
+     "near": "la pila",
+     "wrong": "una fuga",
+     "wrong2": "moho"
     },
     "es_de": {
      "correct": "die Tür",
-     "near": "das große Hoftor",
-     "wrong": "die Haustür",
-     "wrong2": "die Hoftore"
+     "near": "ein Leck",
+     "wrong": "Schimmel",
+     "wrong2": "die Werkstatt"
     }
    },
    "themes": [
@@ -987,15 +987,15 @@
    "mc": {
     "de_es": {
      "correct": "la escoba",
-     "near": "el trapeador",
-     "wrong": "la escoba de palo",
-     "wrong2": "los trapeadores"
+     "near": "la pila",
+     "wrong": "una fuga",
+     "wrong2": "moho"
     },
     "es_de": {
      "correct": "der Besen",
-     "near": "der Wischmopp",
-     "wrong": "der Stielbesen",
-     "wrong2": "die Wischmopps"
+     "near": "der Wasserhahn",
+     "wrong": "ein Leck",
+     "wrong2": "Schimmel"
     }
    },
    "themes": [
@@ -1028,15 +1028,15 @@
    "mc": {
     "de_es": {
      "correct": "la llave (de la puerta)",
-     "near": "la llave de tuercas",
-     "wrong": "la llave de la puerta principal",
-     "wrong2": "las llaves de tuercas"
+     "near": "la lave (de la puerta)",
+     "wrong": "la yave (de la puerta)",
+     "wrong2": "la pila"
     },
     "es_de": {
      "correct": "der Türschlüssel",
-     "near": "der Schraubenschlüssel",
-     "wrong": "der Schlüssel der Haustür",
-     "wrong2": "die Schraubenschlüssel"
+     "near": "der Wasserhahn",
+     "wrong": "ein Leck",
+     "wrong2": "Schimmel"
     }
    },
    "themes": [

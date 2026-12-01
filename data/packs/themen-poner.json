@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "dejó",
-     "near": "dijo",
-     "wrong": "bajó",
-     "wrong2": "bajaron"
+     "near": "pon",
+     "wrong": "metí",
+     "wrong2": "échale"
     },
     "es_de": {
      "correct": "hat dagelassen",
-     "near": "hat gesagt",
-     "wrong": "ist runtergegangen",
-     "wrong2": "sind runtergegangen"
+     "near": "stell",
+     "wrong": "habe hineingetan",
+     "wrong2": "gib dazu"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "pon",
-     "near": "pan",
-     "wrong": "pin",
-     "wrong2": "pines"
+     "near": "dejó",
+     "wrong": "metí",
+     "wrong2": "échale"
     },
     "es_de": {
      "correct": "stell",
-     "near": "Brot",
-     "wrong": "PIN",
-     "wrong2": "PINs"
+     "near": "hat dagelassen",
+     "wrong": "habe hineingetan",
+     "wrong2": "gib dazu"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "metí",
-     "near": "mentí",
-     "wrong": "medí",
-     "wrong2": "midió"
+     "near": "dejó",
+     "wrong": "pon",
+     "wrong2": "échale"
     },
     "es_de": {
      "correct": "habe hineingetan",
-     "near": "habe gelogen",
-     "wrong": "habe gemessen",
-     "wrong2": "hat gemessen"
+     "near": "hat dagelassen",
+     "wrong": "stell",
+     "wrong2": "gib dazu"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "échale",
-     "near": "ábrele",
-     "wrong": "échate",
-     "wrong2": "échense"
+     "near": "dejó",
+     "wrong": "pon",
+     "wrong2": "metí"
     },
     "es_de": {
      "correct": "gib dazu",
-     "near": "mach ihm auf",
-     "wrong": "leg dich hin",
-     "wrong2": "legt euch hin"
+     "near": "hat dagelassen",
+     "wrong": "stell",
+     "wrong2": "habe hineingetan"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "sacó",
-     "near": "secó",
-     "wrong": "sacudió",
-     "wrong2": "sacudieron"
+     "near": "dejó",
+     "wrong": "pon",
+     "wrong2": "metí"
     },
     "es_de": {
      "correct": "hat herausgeholt",
-     "near": "hat getrocknet",
-     "wrong": "hat geschüttelt",
-     "wrong2": "haben geschüttelt"
+     "near": "hat dagelassen",
+     "wrong": "stell",
+     "wrong2": "habe hineingetan"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "quitaron",
-     "near": "quedaron",
-     "wrong": "citaron",
-     "wrong2": "citamos"
+     "near": "dejó",
+     "wrong": "pon",
+     "wrong2": "metí"
     },
     "es_de": {
      "correct": "haben weggenommen",
-     "near": "sind geblieben",
-     "wrong": "haben vorgeladen",
-     "wrong2": "wir haben vorgeladen"
+     "near": "hat dagelassen",
+     "wrong": "stell",
+     "wrong2": "habe hineingetan"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "tiró",
-     "near": "tuvo",
-     "wrong": "giró",
-     "wrong2": "giraron"
+     "near": "dejó",
+     "wrong": "pon",
+     "wrong2": "metí"
     },
     "es_de": {
      "correct": "hat geworfen",
-     "near": "hatte",
-     "wrong": "hat sich gedreht",
-     "wrong2": "haben sich gedreht"
+     "near": "hat dagelassen",
+     "wrong": "stell",
+     "wrong2": "habe hineingetan"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "botaron",
-     "near": "borraron",
-     "wrong": "votaron",
-     "wrong2": "votamos"
+     "near": "dejó",
+     "wrong": "pon",
+     "wrong2": "metí"
     },
     "es_de": {
      "correct": "haben weggeworfen",
-     "near": "haben gelöscht",
-     "wrong": "haben gewählt",
-     "wrong2": "wir haben gewählt"
+     "near": "hat dagelassen",
+     "wrong": "stell",
+     "wrong2": "habe hineingetan"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "se me cayó",
-     "near": "se me calló",
-     "wrong": "se me acabó",
-     "wrong2": "se nos acabó"
+     "near": "dejó",
+     "wrong": "pon",
+     "wrong2": "metí"
     },
     "es_de": {
      "correct": "ist mir runtergefallen",
-     "near": "ist mir verstummt",
-     "wrong": "ist mir ausgegangen",
-     "wrong2": "ist uns ausgegangen"
+     "near": "hat dagelassen",
+     "wrong": "stell",
+     "wrong2": "habe hineingetan"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "guarda",
-     "near": "aguarda",
-     "wrong": "guardia",
-     "wrong2": "guardias"
+     "near": "dejó",
+     "wrong": "pon",
+     "wrong2": "metí"
     },
     "es_de": {
      "correct": "räum weg",
-     "near": "warte",
-     "wrong": "Wache",
-     "wrong2": "Wachen"
+     "near": "hat dagelassen",
+     "wrong": "stell",
+     "wrong2": "habe hineingetan"
     }
    },
    "themes": [
@@ -440,15 +440,15 @@
    "mc": {
     "de_es": {
      "correct": "cuelga",
-     "near": "cuela",
-     "wrong": "cuenta",
-     "wrong2": "cuentan"
+     "near": "dejó",
+     "wrong": "pon",
+     "wrong2": "metí"
     },
     "es_de": {
      "correct": "häng auf",
-     "near": "seiht ab",
-     "wrong": "zählt",
-     "wrong2": "zählen"
+     "near": "hat dagelassen",
+     "wrong": "stell",
+     "wrong2": "habe hineingetan"
     }
    },
    "themes": [
@@ -481,15 +481,15 @@
    "mc": {
     "de_es": {
      "correct": "ordenas",
-     "near": "ordeñas",
-     "wrong": "adornas",
-     "wrong2": "adornan"
+     "near": "dejó",
+     "wrong": "pon",
+     "wrong2": "metí"
     },
     "es_de": {
      "correct": "räumst auf",
-     "near": "melkst",
-     "wrong": "schmückst",
-     "wrong2": "schmücken"
+     "near": "hat dagelassen",
+     "wrong": "stell",
+     "wrong2": "habe hineingetan"
     }
    },
    "themes": [
@@ -522,15 +522,15 @@
    "mc": {
     "de_es": {
      "correct": "no le cabe más",
-     "near": "no le sabe más",
-     "wrong": "no le cae más",
-     "wrong2": "no les cae más"
+     "near": "de pie",
+     "wrong": "de lado",
+     "wrong2": "de cabeza"
     },
     "es_de": {
      "correct": "es passt nichts mehr rein",
-     "near": "es schmeckt ihm nicht mehr",
-     "wrong": "es fällt ihm nicht mehr zu",
-     "wrong2": "es fällt ihnen nicht mehr zu"
+     "near": "stehend",
+     "wrong": "seitlich / auf die Seite",
+     "wrong2": "kopfüber / auf den Kopf"
     }
    },
    "themes": [
@@ -563,15 +563,15 @@
    "mc": {
     "de_es": {
      "correct": "está acostado",
-     "near": "está acosado",
-     "wrong": "está costoso",
-     "wrong2": "están costosos"
+     "near": "dejó",
+     "wrong": "pon",
+     "wrong2": "metí"
     },
     "es_de": {
      "correct": "liegt",
-     "near": "wird belästigt",
-     "wrong": "ist teuer",
-     "wrong2": "sind teuer"
+     "near": "hat dagelassen",
+     "wrong": "stell",
+     "wrong2": "habe hineingetan"
     }
    },
    "themes": [
@@ -604,15 +604,15 @@
    "mc": {
     "de_es": {
      "correct": "Coloque",
-     "near": "coloquen",
-     "wrong": "coloca",
-     "wrong2": "colocaron"
+     "near": "dejó",
+     "wrong": "pon",
+     "wrong2": "metí"
     },
     "es_de": {
      "correct": "stellen Sie",
-     "near": "stellen Sie (Plural)",
-     "wrong": "stellt",
-     "wrong2": "haben gestellt"
+     "near": "hat dagelassen",
+     "wrong": "stell",
+     "wrong2": "habe hineingetan"
     }
    },
    "themes": [
@@ -645,15 +645,15 @@
    "mc": {
     "de_es": {
      "correct": "Acomode",
-     "near": "acomoden",
-     "wrong": "acomoda",
-     "wrong2": "acomodaron"
+     "near": "dejó",
+     "wrong": "pon",
+     "wrong2": "metí"
     },
     "es_de": {
      "correct": "rücken Sie zurecht",
-     "near": "rücken Sie (Plural) zurecht",
-     "wrong": "rückt zurecht",
-     "wrong2": "haben zurechtgerückt"
+     "near": "hat dagelassen",
+     "wrong": "stell",
+     "wrong2": "habe hineingetan"
     }
    },
    "themes": [
@@ -686,15 +686,15 @@
    "mc": {
     "de_es": {
      "correct": "Vacíe",
-     "near": "vacíen",
-     "wrong": "vacía",
-     "wrong2": "vaciaron"
+     "near": "dejó",
+     "wrong": "pon",
+     "wrong2": "metí"
     },
     "es_de": {
      "correct": "leeren Sie",
-     "near": "leeren Sie (Plural)",
-     "wrong": "leert",
-     "wrong2": "haben geleert"
+     "near": "hat dagelassen",
+     "wrong": "stell",
+     "wrong2": "habe hineingetan"
     }
    },
    "themes": [
@@ -727,15 +727,15 @@
    "mc": {
     "de_es": {
      "correct": "Llene",
-     "near": "llenen",
-     "wrong": "llena",
-     "wrong2": "llenaron"
+     "near": "Lene",
+     "wrong": "Yene",
+     "wrong2": "dejó"
     },
     "es_de": {
      "correct": "füllen Sie",
-     "near": "füllen Sie (Plural)",
-     "wrong": "füllt",
-     "wrong2": "haben gefüllt"
+     "near": "hat dagelassen",
+     "wrong": "stell",
+     "wrong2": "habe hineingetan"
     }
    },
    "themes": [
@@ -768,15 +768,15 @@
    "mc": {
     "de_es": {
      "correct": "Derramó",
-     "near": "derramaron todo",
-     "wrong": "derrama",
-     "wrong2": "derramaron"
+     "near": "Deramó",
+     "wrong": "dejó",
+     "wrong2": "pon"
     },
     "es_de": {
      "correct": "hat verschüttet",
-     "near": "haben alles verschüttet",
-     "wrong": "verschüttet",
-     "wrong2": "haben verschüttet"
+     "near": "hat dagelassen",
+     "wrong": "stell",
+     "wrong2": "habe hineingetan"
     }
    },
    "themes": [
@@ -809,15 +809,15 @@
    "mc": {
     "de_es": {
      "correct": "Vierta",
-     "near": "viertan",
-     "wrong": "vierte",
-     "wrong2": "vertieron"
+     "near": "dejó",
+     "wrong": "pon",
+     "wrong2": "metí"
     },
     "es_de": {
      "correct": "gießen Sie",
-     "near": "gießen Sie (Plural)",
-     "wrong": "gießt",
-     "wrong2": "haben gegossen"
+     "near": "hat dagelassen",
+     "wrong": "stell",
+     "wrong2": "habe hineingetan"
     }
    },
    "themes": [
@@ -850,15 +850,15 @@
    "mc": {
     "de_es": {
      "correct": "Apile",
-     "near": "apilen",
-     "wrong": "apila",
-     "wrong2": "apilaron"
+     "near": "dejó",
+     "wrong": "pon",
+     "wrong2": "metí"
     },
     "es_de": {
      "correct": "stapeln Sie",
-     "near": "stapeln Sie (Plural)",
-     "wrong": "stapelt",
-     "wrong2": "haben gestapelt"
+     "near": "hat dagelassen",
+     "wrong": "stell",
+     "wrong2": "habe hineingetan"
     }
    },
    "themes": [
@@ -894,15 +894,15 @@
    "mc": {
     "de_es": {
      "correct": "Voltee",
-     "near": "volteen",
-     "wrong": "voltea",
-     "wrong2": "voltearon"
+     "near": "dejó",
+     "wrong": "pon",
+     "wrong2": "metí"
     },
     "es_de": {
      "correct": "drehen Sie um",
-     "near": "drehen Sie (Plural) um",
-     "wrong": "dreht um",
-     "wrong2": "haben umgedreht"
+     "near": "hat dagelassen",
+     "wrong": "stell",
+     "wrong2": "habe hineingetan"
     }
    },
    "themes": [
@@ -935,15 +935,15 @@
    "mc": {
     "de_es": {
      "correct": "de pie",
-     "near": "de pies",
-     "wrong": "de pie ya",
-     "wrong2": "de píe"
+     "near": "no le cabe más",
+     "wrong": "de lado",
+     "wrong2": "de cabeza"
     },
     "es_de": {
      "correct": "stehend",
-     "near": "(falsch, Plural)",
-     "wrong": "schon stehend",
-     "wrong2": "(falsch, Akzent)"
+     "near": "hat liegen lassen",
+     "wrong": "hat dagelassen",
+     "wrong2": "stell"
     }
    },
    "themes": [
@@ -976,15 +976,15 @@
    "mc": {
     "de_es": {
      "correct": "de lado",
-     "near": "de lados",
-     "wrong": "de lado ya",
-     "wrong2": "de ladó"
+     "near": "no le cabe más",
+     "wrong": "de pie",
+     "wrong2": "de cabeza"
     },
     "es_de": {
      "correct": "seitlich / auf die Seite",
-     "near": "(falsch, Plural)",
-     "wrong": "schon auf die Seite",
-     "wrong2": "(falsch, Akzent)"
+     "near": "es passt nichts mehr rein",
+     "wrong": "stehend",
+     "wrong2": "kopfüber / auf den Kopf"
     }
    },
    "themes": [
@@ -1017,15 +1017,15 @@
    "mc": {
     "de_es": {
      "correct": "de cabeza",
-     "near": "de cabezas",
-     "wrong": "de cabeza ya",
-     "wrong2": "de cabezá"
+     "near": "no le cabe más",
+     "wrong": "de pie",
+     "wrong2": "de lado"
     },
     "es_de": {
      "correct": "kopfüber / auf den Kopf",
-     "near": "(falsch, Plural)",
-     "wrong": "schon kopfüber",
-     "wrong2": "(falsch, Akzent)"
+     "near": "es passt nichts mehr rein",
+     "wrong": "stehend",
+     "wrong2": "seitlich / auf die Seite"
     }
    },
    "themes": [
@@ -1058,15 +1058,15 @@
    "mc": {
     "de_es": {
      "correct": "Deseche",
-     "near": "desechen",
-     "wrong": "desecha",
-     "wrong2": "desecharon"
+     "near": "dejó",
+     "wrong": "pon",
+     "wrong2": "metí"
     },
     "es_de": {
      "correct": "werfen Sie weg",
-     "near": "werfen Sie (Plural) weg",
-     "wrong": "wirft weg",
-     "wrong2": "haben weggeworfen"
+     "near": "hat dagelassen",
+     "wrong": "stell",
+     "wrong2": "habe hineingetan"
     }
    },
    "themes": [
@@ -1099,15 +1099,15 @@
    "mc": {
     "de_es": {
      "correct": "Dejó tirado",
-     "near": "dejaron tirado mal",
-     "wrong": "deja tirado",
-     "wrong2": "dejaron tirados mal"
+     "near": "no le cabe más",
+     "wrong": "de pie",
+     "wrong2": "de lado"
     },
     "es_de": {
      "correct": "hat liegen lassen",
-     "near": "(falsch, Kongruenz)",
-     "wrong": "lässt liegen",
-     "wrong2": "(Numerus gemischt)"
+     "near": "es passt nichts mehr rein",
+     "wrong": "stehend",
+     "wrong2": "seitlich / auf die Seite"
     }
    },
    "themes": [
@@ -1140,15 +1140,15 @@
    "mc": {
     "de_es": {
      "correct": "Apoye",
-     "near": "apoyen",
-     "wrong": "apoya",
-     "wrong2": "apoyaron"
+     "near": "dejó",
+     "wrong": "pon",
+     "wrong2": "metí"
     },
     "es_de": {
      "correct": "lehnen Sie an",
-     "near": "lehnen Sie (Plural) an",
-     "wrong": "lehnt an",
-     "wrong2": "haben angelehnt"
+     "near": "hat dagelassen",
+     "wrong": "stell",
+     "wrong2": "habe hineingetan"
     }
    },
    "themes": [
@@ -1181,15 +1181,15 @@
    "mc": {
     "de_es": {
      "correct": "Cubra",
-     "near": "cubran",
-     "wrong": "cubre",
-     "wrong2": "cubrieron"
+     "near": "dejó",
+     "wrong": "pon",
+     "wrong2": "metí"
     },
     "es_de": {
      "correct": "decken Sie ab",
-     "near": "decken Sie (Plural) ab",
-     "wrong": "deckt ab",
-     "wrong2": "haben abgedeckt"
+     "near": "hat dagelassen",
+     "wrong": "stell",
+     "wrong2": "habe hineingetan"
     }
    },
    "themes": [
@@ -1222,15 +1222,15 @@
    "mc": {
     "de_es": {
      "correct": "Destape",
-     "near": "destapen",
-     "wrong": "destapa",
-     "wrong2": "destaparon"
+     "near": "dejó",
+     "wrong": "pon",
+     "wrong2": "metí"
     },
     "es_de": {
      "correct": "machen Sie auf / decken Sie ab",
-     "near": "machen Sie (Plural) auf",
-     "wrong": "macht auf",
-     "wrong2": "haben aufgemacht"
+     "near": "ist mir runtergefallen",
+     "wrong": "rücken Sie zurecht",
+     "wrong2": "haben weggenommen"
     }
    },
    "themes": [

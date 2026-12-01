@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "¿me podría decir",
-     "near": "¿me podía decir",
-     "wrong": "¿me pudo decir",
-     "wrong2": "¿me puede decir"
+     "near": "¿Qué significa",
+     "wrong": "¿Cómo se dice",
+     "wrong2": "¿Me lo repite"
     },
     "es_de": {
      "correct": "könnten Sie mir sagen",
-     "near": "konnten Sie mir sagen",
-     "wrong": "haben Sie mir sagen können",
-     "wrong2": "können Sie mir sagen"
+     "near": "Was bedeutet",
+     "wrong": "Wie sagt man",
+     "wrong2": "Wiederholen Sie es"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Qué significa",
-     "near": "¿Qué signo es",
-     "wrong": "¿Qué sigue",
-     "wrong2": "¿Qué simula"
+     "near": "¿me podría decir",
+     "wrong": "¿Cómo se dice",
+     "wrong2": "¿Me lo repite"
     },
     "es_de": {
      "correct": "Was bedeutet",
-     "near": "Welches Zeichen ist",
-     "wrong": "Was kommt danach",
-     "wrong2": "Was täuscht vor"
+     "near": "könnten Sie mir sagen",
+     "wrong": "Wie sagt man",
+     "wrong2": "Wiederholen Sie es"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Cómo se dice",
-     "near": "¿Cómo se hace",
-     "wrong": "¿Cómo se dio",
-     "wrong2": "¿Cómo le dice"
+     "near": "¿me podría decir",
+     "wrong": "¿Qué significa",
+     "wrong2": "¿Me lo repite"
     },
     "es_de": {
      "correct": "Wie sagt man",
-     "near": "Wie macht man",
-     "wrong": "Wie kam es",
-     "wrong2": "Wie sagt er zu ihm"
+     "near": "könnten Sie mir sagen",
+     "wrong": "Was bedeutet",
+     "wrong2": "Wiederholen Sie es"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Me lo repite",
-     "near": "¿Me lo reparte",
-     "wrong": "¿Me lo repitió",
-     "wrong2": "¿Me lo regala"
+     "near": "¿me podría decir",
+     "wrong": "¿Qué significa",
+     "wrong2": "¿Cómo se dice"
     },
     "es_de": {
      "correct": "Wiederholen Sie es",
-     "near": "Verteilen Sie es mir",
-     "wrong": "Hat er es wiederholt",
-     "wrong2": "Schenken Sie es mir"
+     "near": "könnten Sie mir sagen",
+     "wrong": "Was bedeutet",
+     "wrong2": "Wie sagt man"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Usted sabe si",
-     "near": "¿Usted sabía si",
-     "wrong": "¿Usted supo si",
-     "wrong2": "¿Usted sabrá si"
+     "near": "¿me podría decir",
+     "wrong": "¿Qué significa",
+     "wrong2": "¿Cómo se dice"
     },
     "es_de": {
      "correct": "Wissen Sie, ob",
-     "near": "Wussten Sie, ob",
-     "wrong": "Haben Sie erfahren, ob",
-     "wrong2": "Ob Sie wohl wissen, ob"
+     "near": "könnten Sie mir sagen",
+     "wrong": "Was bedeutet",
+     "wrong2": "Wie sagt man"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Le puedo preguntar algo",
-     "near": "¿Le puedo pedir algo",
-     "wrong": "¿Le puedo prestar algo",
-     "wrong2": "¿Le puedo pagar algo"
+     "near": "¿me podría decir",
+     "wrong": "¿Qué significa",
+     "wrong2": "¿Cómo se dice"
     },
     "es_de": {
      "correct": "Darf ich Sie etwas fragen",
-     "near": "Darf ich Sie um etwas bitten",
-     "wrong": "Darf ich Ihnen etwas leihen",
-     "wrong2": "Darf ich Ihnen etwas zahlen"
+     "near": "könnten Sie mir sagen",
+     "wrong": "Was bedeutet",
+     "wrong2": "Wie sagt man"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Me haría el favor de",
-     "near": "¿Me hacía el favor de",
-     "wrong": "¿Me hizo el favor de",
-     "wrong2": "¿Me hará el favor de"
+     "near": "¿me podría decir",
+     "wrong": "¿Qué significa",
+     "wrong2": "¿Cómo se dice"
     },
     "es_de": {
      "correct": "Würden Sie mir den Gefallen tun",
-     "near": "Taten Sie mir immer den Gefallen",
-     "wrong": "Haben Sie mir den Gefallen getan",
-     "wrong2": "Werden Sie mir den Gefallen tun"
+     "near": "können Sie langsamer sprechen?",
+     "wrong": "ich habe es nicht verstanden",
+     "wrong2": "Darf ich Sie etwas fragen"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "¿A qué hora",
-     "near": "¿Qué hora",
-     "wrong": "¿A qué ahora",
-     "wrong2": "¿A cada hora"
+     "near": "¿me podría decir",
+     "wrong": "¿Qué significa",
+     "wrong2": "¿Cómo se dice"
     },
     "es_de": {
      "correct": "Um wie viel Uhr",
-     "near": "Wie spät",
-     "wrong": "Wozu jetzt",
-     "wrong2": "Jede Stunde"
+     "near": "könnten Sie mir sagen",
+     "wrong": "Was bedeutet",
+     "wrong2": "Wie sagt man"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "¿cómo se escribe?",
-     "near": "¿cómo se escriba?",
-     "wrong": "¿cómo se escribe ya?",
-     "wrong2": "¿cómo se escriben mal?"
+     "near": "¿me podría decir",
+     "wrong": "¿Qué significa",
+     "wrong2": "¿Cómo se dice"
     },
     "es_de": {
      "correct": "wie schreibt man das?",
-     "near": "(falsch, Subjuntivo)",
-     "wrong": "wie schreibt man das schon?",
-     "wrong2": "(andere Form)"
+     "near": "könnten Sie mir sagen",
+     "wrong": "Was bedeutet",
+     "wrong2": "Wie sagt man"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Puede hablar más despacio?",
-     "near": "¿puede hablar más despacio usted ya?",
-     "wrong": "¿puedes hablar más despacio?",
-     "wrong2": "¿pueden hablar más despacios?"
+     "near": "¿Le puedo preguntar algo",
+     "wrong": "¿Me haría el favor de",
+     "wrong2": "Perdón, una pregunta"
     },
     "es_de": {
      "correct": "können Sie langsamer sprechen?",
-     "near": "(überladen)",
-     "wrong": "kannst du langsamer sprechen?",
-     "wrong2": "(falsch, Kongruenz)"
+     "near": "Würden Sie mir den Gefallen tun",
+     "wrong": "ich habe es nicht verstanden",
+     "wrong2": "Darf ich Sie etwas fragen"
     }
    },
    "themes": [
@@ -440,15 +440,15 @@
    "mc": {
     "de_es": {
      "correct": "No entendí",
-     "near": "no entendí ya",
-     "wrong": "no entendía mal",
-     "wrong2": "no entendimos mal"
+     "near": "¿me podría decir",
+     "wrong": "¿Qué significa",
+     "wrong2": "¿Cómo se dice"
     },
     "es_de": {
      "correct": "ich habe es nicht verstanden",
-     "near": "ich habe es schon nicht verstanden",
-     "wrong": "ich verstand es falsch",
-     "wrong2": "wir haben es falsch verstanden"
+     "near": "können Sie langsamer sprechen?",
+     "wrong": "Darf ich Sie etwas fragen",
+     "wrong2": "Würden Sie mir den Gefallen tun"
     }
    },
    "themes": [
@@ -481,15 +481,15 @@
    "mc": {
     "de_es": {
      "correct": "¿qué quiere decir?",
-     "near": "¿qué quiere dices?",
-     "wrong": "¿qué quiere decir ya?",
-     "wrong2": "¿qué quieren dices?"
+     "near": "¿me podría decir",
+     "wrong": "¿Qué significa",
+     "wrong2": "¿Cómo se dice"
     },
     "es_de": {
      "correct": "was bedeutet das?",
-     "near": "(falsch, Form)",
-     "wrong": "was bedeutet das schon?",
-     "wrong2": "(falsch)"
+     "near": "könnten Sie mir sagen",
+     "wrong": "Was bedeutet",
+     "wrong2": "Wie sagt man"
     }
    },
    "themes": [
@@ -522,15 +522,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Me puede mostrar?",
-     "near": "¿me puede muestro?",
-     "wrong": "¿me puede mostrar ya?",
-     "wrong2": "¿me pueden muestro?"
+     "near": "¿me podría decir",
+     "wrong": "¿Qué significa",
+     "wrong2": "¿Cómo se dice"
     },
     "es_de": {
      "correct": "können Sie es mir zeigen?",
-     "near": "(falsch, Form)",
-     "wrong": "können Sie es mir schon zeigen?",
-     "wrong2": "(falsch)"
+     "near": "könnten Sie mir sagen",
+     "wrong": "Was bedeutet",
+     "wrong2": "Wie sagt man"
     }
    },
    "themes": [
@@ -563,15 +563,15 @@
    "mc": {
     "de_es": {
      "correct": "Perdón, una pregunta",
-     "near": "perdón, unas pregunta",
-     "wrong": "perdón, una pregunta ya",
-     "wrong2": "perdón, unos preguntas"
+     "near": "¿me podría decir",
+     "wrong": "¿Qué significa",
+     "wrong2": "¿Cómo se dice"
     },
     "es_de": {
      "correct": "Verzeihung, eine Frage",
-     "near": "(falsch: unas pregunta)",
-     "wrong": "Verzeihung, schon eine Frage",
-     "wrong2": "(falsch: unos preguntas)"
+     "near": "könnten Sie mir sagen",
+     "wrong": "Was bedeutet",
+     "wrong2": "Wie sagt man"
     }
    },
    "themes": [
@@ -604,15 +604,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Me puede ayudar?",
-     "near": "¿me puede ayudo?",
-     "wrong": "¿me puede ayudar ya?",
-     "wrong2": "¿me pueden ayudo?"
+     "near": "¿me podría decir",
+     "wrong": "¿Qué significa",
+     "wrong2": "¿Cómo se dice"
     },
     "es_de": {
      "correct": "können Sie mir helfen?",
-     "near": "(falsch, Form)",
-     "wrong": "können Sie mir schon helfen?",
-     "wrong2": "(falsch)"
+     "near": "könnten Sie mir sagen",
+     "wrong": "Was bedeutet",
+     "wrong2": "Wie sagt man"
     }
    },
    "themes": [
@@ -645,15 +645,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Qué le parece?",
-     "near": "¿qué le parezco?",
-     "wrong": "¿qué le parece ya?",
-     "wrong2": "¿qué les parezco?"
+     "near": "¿me podría decir",
+     "wrong": "¿Qué significa",
+     "wrong2": "¿Cómo se dice"
     },
     "es_de": {
      "correct": "was halten Sie davon?",
-     "near": "(falsch: parezco)",
-     "wrong": "was halten Sie schon davon?",
-     "wrong2": "(falsch)"
+     "near": "könnten Sie mir sagen",
+     "wrong": "Was bedeutet",
+     "wrong2": "Wie sagt man"
     }
    },
    "themes": [
@@ -686,15 +686,15 @@
    "mc": {
     "de_es": {
      "correct": "No oí bien",
-     "near": "no oí bien ya",
-     "wrong": "no oía bien mal",
-     "wrong2": "no oímos bien mal"
+     "near": "¿me podría decir",
+     "wrong": "¿Qué significa",
+     "wrong2": "¿Cómo se dice"
     },
     "es_de": {
      "correct": "ich habe nicht gut gehört",
-     "near": "ich habe schon nicht gut gehört",
-     "wrong": "ich hörte schlecht",
-     "wrong2": "wir haben schlecht gehört"
+     "near": "könnten Sie mir sagen",
+     "wrong": "Was bedeutet",
+     "wrong2": "Wie sagt man"
     }
    },
    "themes": [
@@ -727,15 +727,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Me permite?",
-     "near": "¿me permites usted?",
-     "wrong": "¿me permite ya?",
-     "wrong2": "¿me permiten mal?"
+     "near": "¿me podría decir",
+     "wrong": "¿Qué significa",
+     "wrong2": "¿Cómo se dice"
     },
     "es_de": {
      "correct": "darf ich, erlauben Sie?",
-     "near": "(Mischung tú und usted)",
-     "wrong": "darf ich schon?",
-     "wrong2": "(andere Form)"
+     "near": "könnten Sie mir sagen",
+     "wrong": "Was bedeutet",
+     "wrong2": "Wie sagt man"
     }
    },
    "themes": [
@@ -768,15 +768,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Le molesta si…?",
-     "near": "¿le molesta sí…?",
-     "wrong": "¿le molesta si ya…?",
-     "wrong2": "¿les molesta sí…?"
+     "near": "¿me podría decir",
+     "wrong": "¿Qué significa",
+     "wrong2": "¿Cómo se dice"
     },
     "es_de": {
      "correct": "stört es Sie, wenn …?",
-     "near": "(falsch: sí statt si)",
-     "wrong": "stört es Sie, wenn schon …?",
-     "wrong2": "(falsch)"
+     "near": "könnten Sie mir sagen",
+     "wrong": "Was bedeutet",
+     "wrong2": "Wie sagt man"
     }
    },
    "themes": [
@@ -809,15 +809,15 @@
    "mc": {
     "de_es": {
      "correct": "¿cómo llego a…?",
-     "near": "¿cómo llego a ya…?",
-     "wrong": "¿cómo llegue a…?",
-     "wrong2": "¿cómo llegamos a mal?"
+     "near": "¿cómo lego a…?",
+     "wrong": "¿cómo yego a…?",
+     "wrong2": "¿me podría decir"
     },
     "es_de": {
      "correct": "wie komme ich zu …?",
-     "near": "wie komme ich schon zu …?",
-     "wrong": "(falsch, Subjuntivo)",
-     "wrong2": "(andere Form)"
+     "near": "könnten Sie mir sagen",
+     "wrong": "Was bedeutet",
+     "wrong2": "Wie sagt man"
     }
    },
    "themes": [

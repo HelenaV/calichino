@@ -34,15 +34,15 @@
    "mc": {
     "de_es": {
      "correct": "chambre",
-     "near": "chambra",
-     "wrong": "hambre",
-     "wrong2": "hombre"
+     "near": "qué onda",
+     "wrong": "va pues",
+     "wrong2": "a la gran"
     },
     "es_de": {
      "correct": "Klatsch",
-     "near": "Arbeit",
-     "wrong": "Hunger",
-     "wrong2": "Mann"
+     "near": "Mensch!",
+     "wrong": "dreckig",
+     "wrong2": "Schwein"
     }
    },
    "themes": [
@@ -79,15 +79,15 @@
    "mc": {
     "de_es": {
      "correct": "chivo",
-     "near": "chivato",
-     "wrong": "chuco",
-     "wrong2": "chuca"
+     "near": "pisto",
+     "wrong": "puchica",
+     "wrong2": "puya"
     },
     "es_de": {
      "correct": "super",
-     "near": "Petze",
-     "wrong": "dreckig",
-     "wrong2": "dreckig (sie)"
+     "near": "Junge",
+     "wrong": "Mist!",
+     "wrong2": "okay!"
     }
    },
    "themes": [
@@ -124,15 +124,15 @@
    "mc": {
     "de_es": {
      "correct": "cipote",
-     "near": "cipotes",
-     "wrong": "chucho",
-     "wrong2": "chuchos"
+     "near": "bicho",
+     "wrong": "chero",
+     "wrong2": "chirís"
     },
     "es_de": {
      "correct": "Junge",
-     "near": "Jungs",
-     "wrong": "Hund",
-     "wrong2": "Hunde"
+     "near": "Kind",
+     "wrong": "Kumpel",
+     "wrong2": "Knirps"
     }
    },
    "themes": [
@@ -170,15 +170,15 @@
    "mc": {
     "de_es": {
      "correct": "bicho",
-     "near": "bicha",
-     "wrong": "bicicleta",
-     "wrong2": "bici"
+     "near": "cipote",
+     "wrong": "chero",
+     "wrong2": "chirís"
     },
     "es_de": {
      "correct": "Kind",
-     "near": "Mädchen",
-     "wrong": "Fahrrad",
-     "wrong2": "Rad"
+     "near": "Junge",
+     "wrong": "Kumpel",
+     "wrong2": "Knirps"
     }
    },
    "themes": [
@@ -215,15 +215,15 @@
    "mc": {
     "de_es": {
      "correct": "pisto",
-     "near": "pista",
-     "wrong": "pasto",
-     "wrong2": "pasta"
+     "near": "chivo",
+     "wrong": "puchica",
+     "wrong2": "puya"
     },
     "es_de": {
      "correct": "Kohle (Geld)",
-     "near": "Spur",
-     "wrong": "Gras",
-     "wrong2": "Nudeln"
+     "near": "Guatemalteke",
+     "wrong": "Loroco-Blüte",
+     "wrong2": "so Gott will"
     }
    }
   },
@@ -257,15 +257,15 @@
    "mc": {
     "de_es": {
      "correct": "chero",
-     "near": "chera",
-     "wrong": "cero",
-     "wrong2": "ceros"
+     "near": "cipote",
+     "wrong": "bicho",
+     "wrong2": "chirís"
     },
     "es_de": {
      "correct": "Kumpel",
-     "near": "Freundin",
-     "wrong": "null",
-     "wrong2": "Nullen"
+     "near": "Junge",
+     "wrong": "Kind",
+     "wrong2": "Knirps"
     }
    },
    "themes": [
@@ -302,15 +302,15 @@
    "mc": {
     "de_es": {
      "correct": "qué onda",
-     "near": "qué ondas",
-     "wrong": "qué hora",
-     "wrong2": "qué horas"
+     "near": "chambre",
+     "wrong": "va pues",
+     "wrong2": "a la gran"
     },
     "es_de": {
      "correct": "was geht",
-     "near": "was geht so",
-     "wrong": "wie spät",
-     "wrong2": "wie viel Uhr"
+     "near": "Wahnsinn",
+     "wrong": "arbeiten",
+     "wrong2": "Truthahn"
     }
    },
    "themes": [
@@ -347,15 +347,15 @@
    "mc": {
     "de_es": {
      "correct": "va pues",
-     "near": "vaya pues",
-     "wrong": "va bien",
-     "wrong2": "vamos bien"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "a la gran"
     },
     "es_de": {
      "correct": "alles klar",
-     "near": "na dann",
-     "wrong": "läuft gut",
-     "wrong2": "wir sind gut dabei"
+     "near": "Honduraner",
+     "wrong": "Maiskuchen",
+     "wrong2": "wie hübsch"
     }
    },
    "themes": [
@@ -393,15 +393,15 @@
    "mc": {
     "de_es": {
      "correct": "a la gran",
-     "near": "a lo grande",
-     "wrong": "a la mar",
-     "wrong2": "a lo mejor"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "Wahnsinn",
-     "near": "im großen Stil",
-     "wrong": "ins Meer",
-     "wrong2": "vielleicht"
+     "near": "was geht",
+     "wrong": "arbeiten",
+     "wrong2": "Truthahn"
     }
    },
    "themes": [
@@ -438,15 +438,15 @@
    "mc": {
     "de_es": {
      "correct": "puchica",
-     "near": "pucha",
-     "wrong": "pechuga",
-     "wrong2": "pechugas"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puya"
     },
     "es_de": {
      "correct": "Mensch!",
-     "near": "Mist! (kurz)",
-     "wrong": "Hähnchenbrust",
-     "wrong2": "Hähnchenbrüste"
+     "near": "Klatsch",
+     "wrong": "dreckig",
+     "wrong2": "Schwein"
     }
    },
    "themes": [
@@ -485,15 +485,15 @@
    "mc": {
     "de_es": {
      "correct": "puya",
-     "near": "poya",
-     "wrong": "playa",
-     "wrong2": "playita"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "Mist!",
-     "near": "Hühnchen",
-     "wrong": "Strand",
-     "wrong2": "Strändchen"
+     "near": "super",
+     "wrong": "Junge",
+     "wrong2": "okay!"
     }
    }
   },
@@ -527,15 +527,15 @@
    "mc": {
     "de_es": {
      "correct": "chucho",
-     "near": "chucha",
-     "wrong": "chancho",
-     "wrong2": "chancha"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "Hund",
-     "near": "Hündin",
-     "wrong": "Schwein",
-     "wrong2": "Sau"
+     "near": "Kind",
+     "wrong": "klar",
+     "wrong2": "faul"
     }
    },
    "themes": [
@@ -572,15 +572,15 @@
    "mc": {
     "de_es": {
      "correct": "ahorita",
-     "near": "ahora",
-     "wrong": "afuerita",
-     "wrong2": "afuera"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "gleich",
-     "near": "jetzt",
-     "wrong": "gleich draußen",
-     "wrong2": "draußen"
+     "near": "Kumpel",
+     "wrong": "albern",
+     "wrong2": "Haufen"
     }
    },
    "themes": [
@@ -616,15 +616,15 @@
    "mc": {
     "de_es": {
      "correct": "dale",
-     "near": "dame",
-     "wrong": "vale",
-     "wrong2": "valle"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "okay!",
-     "near": "gib mir",
-     "wrong": "einverstanden (Spanien)",
-     "wrong2": "Tal"
+     "near": "super",
+     "wrong": "Junge",
+     "wrong2": "Mist!"
     }
    },
    "themes": [
@@ -661,15 +661,15 @@
    "mc": {
     "de_es": {
      "correct": "mande",
-     "near": "manda",
-     "wrong": "manden",
-     "wrong2": "mandé"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "wie bitte",
-     "near": "er schickt",
-     "wrong": "schicken Sie",
-     "wrong2": "ich schickte"
+     "near": "Dingsbums",
+     "wrong": "gemischte",
+     "wrong2": "Raspeleis"
     }
    },
    "themes": [
@@ -706,15 +706,15 @@
    "mc": {
     "de_es": {
      "correct": "bayunco",
-     "near": "bayunca",
-     "wrong": "bajito",
-     "wrong2": "bajita"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "albern",
-     "near": "albern (sie)",
-     "wrong": "klein",
-     "wrong2": "klein (sie)"
+     "near": "Kumpel",
+     "wrong": "gleich",
+     "wrong2": "Haufen"
     }
    }
   },
@@ -748,15 +748,15 @@
    "mc": {
     "de_es": {
      "correct": "cachimbo",
-     "near": "cachimba",
-     "wrong": "cacharro",
-     "wrong2": "cacharros"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "Haufen",
-     "near": "Pfeife",
-     "wrong": "Kram",
-     "wrong2": "Gerümpel"
+     "near": "Kumpel",
+     "wrong": "gleich",
+     "wrong2": "albern"
     }
    }
   },
@@ -791,15 +791,15 @@
    "mc": {
     "de_es": {
      "correct": "cachimbón",
-     "near": "cachimbo",
-     "wrong": "cajón",
-     "wrong2": "cajones"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "spitze",
-     "near": "Haufen",
-     "wrong": "Schublade",
-     "wrong2": "Schubladen"
+     "near": "Kumpel",
+     "wrong": "gleich",
+     "wrong2": "albern"
     }
    },
    "themes": [
@@ -836,15 +836,15 @@
    "mc": {
     "de_es": {
      "correct": "chunche",
-     "near": "chunches",
-     "wrong": "chiche",
-     "wrong2": "chiches"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "Dingsbums",
-     "near": "Kram",
-     "wrong": "einfach",
-     "wrong2": "einfache"
+     "near": "wie bitte",
+     "wrong": "gemischte",
+     "wrong2": "Raspeleis"
     }
    }
   },
@@ -878,15 +878,15 @@
    "mc": {
     "de_es": {
      "correct": "chela",
-     "near": "chele",
-     "wrong": "chula",
-     "wrong2": "chulo"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "Blonde (Hellhäutige)",
-     "near": "Blonder",
-     "wrong": "Hübsche",
-     "wrong2": "Hübscher"
+     "near": "stellen Sie sich vor",
+     "wrong": "Freundin (Partnerin)",
+     "wrong2": "krass geil (vulgär)"
     }
    }
   },
@@ -920,15 +920,15 @@
    "mc": {
     "de_es": {
      "correct": "guanaca",
-     "near": "guanaco",
-     "wrong": "chapina",
-     "wrong2": "chapín"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "Salvadorianerin",
-     "near": "Salvadorianer",
-     "wrong": "Guatemaltekin",
-     "wrong2": "Guatemalteke"
+     "near": "Reis mit Bohnen",
+     "wrong": "ist mir wurscht",
+     "wrong2": "na, wie läuft's"
     }
    }
   },
@@ -961,15 +961,15 @@
    "mc": {
     "de_es": {
      "correct": "chapín",
-     "near": "chapina",
-     "wrong": "catracho",
-     "wrong2": "catracha"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "Guatemalteke",
-     "near": "Guatemaltekin",
-     "wrong": "Honduraner",
-     "wrong2": "Honduranerin"
+     "near": "Kohle (Geld)",
+     "wrong": "Loroco-Blüte",
+     "wrong2": "so Gott will"
     }
    }
   },
@@ -1002,15 +1002,15 @@
    "mc": {
     "de_es": {
      "correct": "catracho",
-     "near": "catracha",
-     "wrong": "chapín",
-     "wrong2": "chapina"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "Honduraner",
-     "near": "Honduranerin",
-     "wrong": "Guatemalteke",
-     "wrong2": "Guatemaltekin"
+     "near": "alles klar",
+     "wrong": "Maiskuchen",
+     "wrong2": "wie hübsch"
     }
    }
   },
@@ -1045,15 +1045,15 @@
    "mc": {
     "de_es": {
      "correct": "maje",
-     "near": "majo",
-     "wrong": "mae",
-     "wrong2": "mai"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "Typ",
-     "near": "nett (Spanien)",
-     "wrong": "Alter (Costa Rica)",
-     "wrong2": "Mai"
+     "near": "Job",
+     "wrong": "Kind",
+     "wrong2": "Hund"
     }
    },
    "themes": [
@@ -1091,15 +1091,15 @@
    "mc": {
     "de_es": {
      "correct": "se hace el maje",
-     "near": "se hizo el maje",
-     "wrong": "se hace el fuerte",
-     "wrong2": "se hizo el fuerte"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "stellt sich dumm",
-     "near": "stellte sich dumm",
-     "wrong": "spielt den Starken",
-     "wrong2": "spielte den Starken"
+     "near": "Salvadorianerin",
+     "wrong": "Reis mit Bohnen",
+     "wrong2": "ist mir wurscht"
     }
    }
   },
@@ -1132,15 +1132,15 @@
    "mc": {
     "de_es": {
      "correct": "chamba",
-     "near": "chambra",
-     "wrong": "chancla",
-     "wrong2": "chanclas"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "Job",
-     "near": "Bluse",
-     "wrong": "Badelatsche",
-     "wrong2": "Badelatschen"
+     "near": "Typ",
+     "wrong": "Kind",
+     "wrong2": "Hund"
     }
    },
    "themes": [
@@ -1176,15 +1176,15 @@
    "mc": {
     "de_es": {
      "correct": "chambear",
-     "near": "chambrear",
-     "wrong": "chamuscar",
-     "wrong2": "chamuscado"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "arbeiten",
-     "near": "klatschen",
-     "wrong": "ansengen",
-     "wrong2": "angesengt"
+     "near": "was geht",
+     "wrong": "Wahnsinn",
+     "wrong2": "Truthahn"
     }
    },
    "themes": [
@@ -1222,15 +1222,15 @@
    "mc": {
     "de_es": {
      "correct": "revueltas",
-     "near": "revueltos",
-     "wrong": "resueltas",
-     "wrong2": "resueltos"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "gemischte",
-     "near": "Rühreier",
-     "wrong": "entschlossene",
-     "wrong2": "gelöste"
+     "near": "wie bitte",
+     "wrong": "Dingsbums",
+     "wrong2": "Raspeleis"
     }
    },
    "themes": [
@@ -1268,15 +1268,15 @@
    "mc": {
     "de_es": {
      "correct": "curtido",
-     "near": "cortado",
-     "wrong": "cuidado",
-     "wrong2": "cuidada"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "eingelegter Krautsalat",
-     "near": "geschnitten",
-     "wrong": "Vorsicht",
-     "wrong2": "gepflegt"
+     "near": "habe mich aufgeschürft",
+     "wrong": "Blonde (Hellhäutige)",
+     "wrong2": "stellen Sie sich vor"
     }
    },
    "themes": [
@@ -1314,15 +1314,15 @@
    "mc": {
     "de_es": {
      "correct": "loroco",
-     "near": "loro",
-     "wrong": "locro",
-     "wrong2": "loco"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "Loroco-Blüte",
-     "near": "Papagei",
-     "wrong": "Eintopf",
-     "wrong2": "verrückt"
+     "near": "Kohle (Geld)",
+     "wrong": "Guatemalteke",
+     "wrong2": "so Gott will"
     }
    },
    "themes": [
@@ -1360,15 +1360,15 @@
    "mc": {
     "de_es": {
      "correct": "minuta",
-     "near": "minuto",
-     "wrong": "menudo",
-     "wrong2": "menuda"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "Raspeleis",
-     "near": "Minute",
-     "wrong": "Kutteln",
-     "wrong2": "winzig"
+     "near": "wie bitte",
+     "wrong": "Dingsbums",
+     "wrong2": "gemischte"
     }
    },
    "themes": [
@@ -1406,15 +1406,15 @@
    "mc": {
     "de_es": {
      "correct": "riguas",
-     "near": "rigas",
-     "wrong": "tamales",
-     "wrong2": "tamalitos"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "Maiskuchen",
-     "near": "Riegel",
-     "wrong": "Tamales",
-     "wrong2": "kleine Tamales"
+     "near": "alles klar",
+     "wrong": "Honduraner",
+     "wrong2": "wie hübsch"
     }
    },
    "themes": [
@@ -1452,15 +1452,15 @@
    "mc": {
     "de_es": {
      "correct": "atol",
-     "near": "atole",
-     "wrong": "arroz",
-     "wrong2": "arroces"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "Maistrunk",
-     "near": "Maistrunk (Mexiko)",
-     "wrong": "Reis",
-     "wrong2": "Reissorten"
+     "near": "wie bitte",
+     "wrong": "Dingsbums",
+     "wrong2": "gemischte"
     }
    },
    "themes": [
@@ -1497,15 +1497,15 @@
    "mc": {
     "de_es": {
      "correct": "shucas",
-     "near": "secas",
-     "wrong": "chulas",
-     "wrong2": "chulos"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "dreckig",
-     "near": "trocken",
-     "wrong": "hübsch",
-     "wrong2": "niedlich"
+     "near": "Klatsch",
+     "wrong": "Mensch!",
+     "wrong2": "Schwein"
     }
    }
   },
@@ -1540,15 +1540,15 @@
    "mc": {
     "de_es": {
      "correct": "casamiento",
-     "near": "casamentero",
-     "wrong": "cumplimiento",
-     "wrong2": "cumplido"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "Reis mit Bohnen",
-     "near": "Heiratsvermittler",
-     "wrong": "Erfüllung",
-     "wrong2": "Kompliment"
+     "near": "Salvadorianerin",
+     "wrong": "ist mir wurscht",
+     "wrong2": "na, wie läuft's"
     }
    },
    "themes": [
@@ -1586,15 +1586,15 @@
    "mc": {
     "de_es": {
      "correct": "chompipe",
-     "near": "chumpe",
-     "wrong": "chimpancé",
-     "wrong2": "chimpancés"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "Truthahn",
-     "near": "Truthahn (kurz)",
-     "wrong": "Schimpanse",
-     "wrong2": "Schimpansen"
+     "near": "was geht",
+     "wrong": "Wahnsinn",
+     "wrong2": "arbeiten"
     }
    },
    "themes": [
@@ -1631,15 +1631,15 @@
    "mc": {
     "de_es": {
      "correct": "tunco",
-     "near": "tuno",
-     "wrong": "zope",
-     "wrong2": "zopilote"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "Schwein",
-     "near": "Kaktusfeige",
-     "wrong": "Geier",
-     "wrong2": "Truthahngeier"
+     "near": "Klatsch",
+     "wrong": "Mensch!",
+     "wrong2": "dreckig"
     }
    },
    "themes": [
@@ -1676,15 +1676,15 @@
    "mc": {
     "de_es": {
      "correct": "zopes",
-     "near": "sopas",
-     "wrong": "tuncos",
-     "wrong2": "tuncas"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "Geier",
-     "near": "Suppen",
-     "wrong": "Schweine",
-     "wrong2": "Säue"
+     "near": "super",
+     "wrong": "Junge",
+     "wrong2": "Mist!"
     }
    },
    "themes": [
@@ -1721,15 +1721,15 @@
    "mc": {
     "de_es": {
      "correct": "piscuchas",
-     "near": "pizcas",
-     "wrong": "pelotas",
-     "wrong2": "pelotitas"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "Drachen",
-     "near": "Prisen",
-     "wrong": "Bälle",
-     "wrong2": "Bällchen"
+     "near": "Klatsch",
+     "wrong": "Mensch!",
+     "wrong2": "dreckig"
     }
    },
    "themes": [
@@ -1766,15 +1766,15 @@
    "mc": {
     "de_es": {
      "correct": "chumpa",
-     "near": "chompa",
-     "wrong": "chancla",
-     "wrong2": "chanclas"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "Jacke",
-     "near": "Pulli (Andenländer)",
-     "wrong": "Badelatsche",
-     "wrong2": "Badelatschen"
+     "near": "super",
+     "wrong": "Junge",
+     "wrong2": "Mist!"
     }
    }
   },
@@ -1808,15 +1808,15 @@
    "mc": {
     "de_es": {
      "correct": "caites",
-     "near": "caitos",
-     "wrong": "cuentos",
-     "wrong2": "cuentitos"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "Sandalen",
-     "near": "Sandälchen",
-     "wrong": "Geschichten",
-     "wrong2": "Geschichtchen"
+     "near": "was geht",
+     "wrong": "Wahnsinn",
+     "wrong2": "arbeiten"
     }
    }
   },
@@ -1850,15 +1850,15 @@
    "mc": {
     "de_es": {
      "correct": "de choto",
-     "near": "de chiste",
-     "wrong": "de gana",
-     "wrong2": "de ganas"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "gratis",
-     "near": "zum Spaß",
-     "wrong": "aus Lust",
-     "wrong2": "mit Lust"
+     "near": "Kumpel",
+     "wrong": "gleich",
+     "wrong2": "albern"
     }
    },
    "themes": [
@@ -1895,15 +1895,15 @@
    "mc": {
     "de_es": {
      "correct": "pacha",
-     "near": "pancha",
-     "wrong": "pacho",
-     "wrong2": "pancho"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "Babyflasche",
-     "near": "Name (Francisca)",
-     "wrong": "Name (Francisco)",
-     "wrong2": "Hotdog"
+     "near": "volle Pulle",
+     "wrong": "zu Diensten",
+     "wrong2": "Kohle (Geld)"
     }
    }
   },
@@ -1937,15 +1937,15 @@
    "mc": {
     "de_es": {
      "correct": "guaro",
-     "near": "guaso",
-     "wrong": "agua",
-     "wrong2": "aguas"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "Schnaps",
-     "near": "Bauer (Chile)",
-     "wrong": "Wasser",
-     "wrong2": "Gewässer"
+     "near": "Klatsch",
+     "wrong": "Mensch!",
+     "wrong2": "dreckig"
     }
    }
   },
@@ -1979,15 +1979,15 @@
    "mc": {
     "de_es": {
      "correct": "bolo",
-     "near": "bola",
-     "wrong": "bello",
-     "wrong2": "bella"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "betrunken",
-     "near": "Kugel",
-     "wrong": "schön",
-     "wrong2": "schöne"
+     "near": "wie bitte",
+     "wrong": "Dingsbums",
+     "wrong2": "gemischte"
     }
    }
   },
@@ -2021,15 +2021,15 @@
    "mc": {
     "de_es": {
      "correct": "de goma",
-     "near": "de gorra",
-     "wrong": "de gala",
-     "wrong2": "de galas"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "verkatert",
-     "near": "umsonst",
-     "wrong": "festlich",
-     "wrong2": "in Festkleidung"
+     "near": "wie bitte",
+     "wrong": "Dingsbums",
+     "wrong2": "gemischte"
     }
    }
   },
@@ -2063,15 +2063,15 @@
    "mc": {
     "de_es": {
      "correct": "chiche",
-     "near": "chicle",
-     "wrong": "yuca",
-     "wrong2": "yucas"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "einfach",
-     "near": "Kaugummi",
-     "wrong": "schwer",
-     "wrong2": "Yucas"
+     "near": "Klatsch",
+     "wrong": "Mensch!",
+     "wrong2": "dreckig"
     }
    }
   },
@@ -2105,15 +2105,15 @@
    "mc": {
     "de_es": {
      "correct": "yuca",
-     "near": "yuco",
-     "wrong": "chiche",
-     "wrong2": "chiches"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "schwierig",
-     "near": "Maniokwurzel",
-     "wrong": "einfach",
-     "wrong2": "einfache"
+     "near": "wie bitte",
+     "wrong": "Dingsbums",
+     "wrong2": "gemischte"
     }
    }
   },
@@ -2147,15 +2147,15 @@
    "mc": {
     "de_es": {
      "correct": "chirís",
-     "near": "chirrido",
-     "wrong": "cipote",
-     "wrong2": "cipota"
+     "near": "cipote",
+     "wrong": "bicho",
+     "wrong2": "chero"
     },
     "es_de": {
      "correct": "Knirps",
-     "near": "Quietschen",
-     "wrong": "Junge",
-     "wrong2": "Mädchen"
+     "near": "Junge",
+     "wrong": "Kind",
+     "wrong2": "Kumpel"
     }
    },
    "themes": [
@@ -2192,15 +2192,15 @@
    "mc": {
     "de_es": {
      "correct": "colocho",
-     "near": "colocha",
-     "wrong": "colchón",
-     "wrong2": "colchones"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "lockig",
-     "near": "Lockige",
-     "wrong": "Matratze",
-     "wrong2": "Matratzen"
+     "near": "Kumpel",
+     "wrong": "gleich",
+     "wrong2": "albern"
     }
    }
   },
@@ -2234,15 +2234,15 @@
    "mc": {
     "de_es": {
      "correct": "me chimé",
-     "near": "me chimó",
-     "wrong": "me quemé",
-     "wrong2": "me quemó"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "habe mich aufgeschürft",
-     "near": "hat mich aufgeschürft",
-     "wrong": "habe mich verbrannt",
-     "wrong2": "hat mich verbrannt"
+     "near": "eingelegter Krautsalat",
+     "wrong": "Blonde (Hellhäutige)",
+     "wrong2": "stellen Sie sich vor"
     }
    },
    "themes": [
@@ -2279,15 +2279,15 @@
    "mc": {
     "de_es": {
      "correct": "chulón",
-     "near": "chulo",
-     "wrong": "pelón",
-     "wrong2": "pelona"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "nackt",
-     "near": "hübsch",
-     "wrong": "glatzköpfig",
-     "wrong2": "Glatzköpfige"
+     "near": "super",
+     "wrong": "Junge",
+     "wrong2": "Mist!"
     }
    }
   },
@@ -2321,15 +2321,15 @@
    "mc": {
     "de_es": {
      "correct": "nombre",
-     "near": "nombré",
-     "wrong": "hombre",
-     "wrong2": "hombres"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "ach was",
-     "near": "ich nannte",
-     "wrong": "Mensch",
-     "wrong2": "Männer"
+     "near": "Klatsch",
+     "wrong": "Mensch!",
+     "wrong2": "dreckig"
     }
    },
    "themes": [
@@ -2366,15 +2366,15 @@
    "mc": {
     "de_es": {
      "correct": "simón",
-     "near": "Simona",
-     "wrong": "sí señor",
-     "wrong2": "sí señora"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "klar",
-     "near": "Simona",
-     "wrong": "jawohl, mein Herr",
-     "wrong2": "jawohl, meine Dame"
+     "near": "Kind",
+     "wrong": "Hund",
+     "wrong2": "faul"
     }
    },
    "themes": [
@@ -2412,15 +2412,15 @@
    "mc": {
     "de_es": {
      "correct": "cabal",
-     "near": "caballo",
-     "wrong": "canal",
-     "wrong2": "canales"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "genau",
-     "near": "Pferd",
-     "wrong": "Kanal",
-     "wrong2": "Kanäle"
+     "near": "super",
+     "wrong": "Junge",
+     "wrong2": "Mist!"
     }
    },
    "themes": [
@@ -2456,15 +2456,15 @@
    "mc": {
     "de_es": {
      "correct": "fíjese que",
-     "near": "fíjate que",
-     "wrong": "mírese que",
-     "wrong2": "mírate que"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "stellen Sie sich vor",
-     "near": "stell dir vor",
-     "wrong": "sehen Sie sich an",
-     "wrong2": "sieh dich an"
+     "near": "Blonde (Hellhäutige)",
+     "wrong": "Freundin (Partnerin)",
+     "wrong2": "krass geil (vulgär)"
     }
    },
    "themes": [
@@ -2501,15 +2501,15 @@
    "mc": {
     "de_es": {
      "correct": "primero Dios",
-     "near": "primer Dios",
-     "wrong": "por Dios",
-     "wrong2": "para Dios"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "so Gott will",
-     "near": "erster Gott",
-     "wrong": "um Gottes willen",
-     "wrong2": "für Gott"
+     "near": "Kohle (Geld)",
+     "wrong": "Guatemalteke",
+     "wrong2": "Loroco-Blüte"
     }
    },
    "themes": [
@@ -2545,15 +2545,15 @@
    "mc": {
     "de_es": {
      "correct": "con mucho gusto",
-     "near": "con mucho gasto",
-     "wrong": "con mucha gente",
-     "wrong2": "con mucho gente"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "gern geschehen",
-     "near": "mit vielen Ausgaben",
-     "wrong": "mit vielen Leuten",
-     "wrong2": "mit viel Leute"
+     "near": "so ein Problem",
+     "wrong": "vergelt's Gott",
+     "wrong2": "(meine) Kleine"
     }
    },
    "themes": [
@@ -2589,15 +2589,15 @@
    "mc": {
     "de_es": {
      "correct": "ya mero",
-     "near": "ya merito",
-     "wrong": "ya mismo",
-     "wrong2": "ya misma"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "gleich",
-     "near": "gleich gleich",
-     "wrong": "sofort",
-     "wrong2": "sofort (falsch)"
+     "near": "Kumpel",
+     "wrong": "albern",
+     "wrong2": "Haufen"
     }
    },
    "themes": [
@@ -2634,15 +2634,15 @@
    "mc": {
     "de_es": {
      "correct": "ni modo",
-     "near": "ni moda",
-     "wrong": "ni mono",
-     "wrong2": "ni mona"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "da kann man nichts machen",
-     "near": "nicht mal Mode",
-     "wrong": "nicht mal ein Affe",
-     "wrong2": "nicht mal eine Äffin"
+     "near": "guten Morgen, wie geht's",
+     "wrong": "eingelegter Krautsalat",
+     "wrong2": "habe mich aufgeschürft"
     }
    },
    "themes": [
@@ -2678,15 +2678,15 @@
    "mc": {
     "de_es": {
      "correct": "qué chulo",
-     "near": "qué chula",
-     "wrong": "qué chulón",
-     "wrong2": "qué chulona"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "wie hübsch",
-     "near": "wie hübsch (sie)",
-     "wrong": "wie nackt",
-     "wrong2": "wie nackt (sie)"
+     "near": "alles klar",
+     "wrong": "Honduraner",
+     "wrong2": "Maiskuchen"
     }
    },
    "themes": [
@@ -2723,15 +2723,15 @@
    "mc": {
     "de_es": {
      "correct": "babosadas",
-     "near": "babosas",
-     "wrong": "bolsas",
-     "wrong2": "bolsitas"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "Blödsinn",
-     "near": "Nacktschnecken",
-     "wrong": "Tüten",
-     "wrong2": "Tütchen"
+     "near": "was geht",
+     "wrong": "Wahnsinn",
+     "wrong2": "arbeiten"
     }
    },
    "themes": [
@@ -2769,15 +2769,15 @@
    "mc": {
     "de_es": {
      "correct": "dar jalón",
-     "near": "dar jalea",
-     "wrong": "dar un jalón",
-     "wrong2": "dar jabón"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "mitnehmen",
-     "near": "Marmelade geben",
-     "wrong": "einen Ruck geben",
-     "wrong2": "Seife geben"
+     "near": "wie bitte",
+     "wrong": "Dingsbums",
+     "wrong2": "gemischte"
     }
    },
    "themes": [
@@ -2814,15 +2814,15 @@
    "mc": {
     "de_es": {
      "correct": "ponte las pilas",
-     "near": "ponte las pinzas",
-     "wrong": "ponte la camisa",
-     "wrong2": "ponte las camisas"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "halt dich ran",
-     "near": "nimm die Zange",
-     "wrong": "zieh das Hemd an",
-     "wrong2": "zieh die Hemden an"
+     "near": "Schluss jetzt",
+     "wrong": "geben Sie mir",
+     "wrong2": "Kohle (Geld)"
     }
    },
    "themes": [
@@ -2859,15 +2859,15 @@
    "mc": {
     "de_es": {
      "correct": "ponte buzo",
-     "near": "ponte bueno",
-     "wrong": "ponte bravo",
-     "wrong2": "ponte brava"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "pass auf",
-     "near": "werd gesund",
-     "wrong": "werd wütend",
-     "wrong2": "werd wütend (sie)"
+     "near": "was geht",
+     "wrong": "Wahnsinn",
+     "wrong2": "arbeiten"
     }
    }
   },
@@ -2901,15 +2901,15 @@
    "mc": {
     "de_es": {
      "correct": "trucha",
-     "near": "trucho",
-     "wrong": "lucha",
-     "wrong2": "lucho"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "auf Zack",
-     "near": "gefälscht",
-     "wrong": "Kampf",
-     "wrong2": "ich kämpfe"
+     "near": "was geht",
+     "wrong": "Wahnsinn",
+     "wrong2": "arbeiten"
     }
    }
   },
@@ -2944,15 +2944,15 @@
    "mc": {
     "de_es": {
      "correct": "paja",
-     "near": "paje",
-     "wrong": "pasa",
-     "wrong2": "pasas"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "Quatsch",
-     "near": "Stroh",
-     "wrong": "Rosine",
-     "wrong2": "Rosinen"
+     "near": "Klatsch",
+     "wrong": "Mensch!",
+     "wrong2": "dreckig"
     }
    },
    "themes": [
@@ -2989,15 +2989,15 @@
    "mc": {
     "de_es": {
      "correct": "a todo mecate",
-     "near": "a todo metate",
-     "wrong": "a todo pulmón",
-     "wrong2": "a todo pulmones"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "volle Pulle",
-     "near": "auf dem ganzen Mahlstein",
-     "wrong": "aus voller Lunge",
-     "wrong2": "aus vollen Lungen"
+     "near": "Babyflasche",
+     "wrong": "zu Diensten",
+     "wrong2": "Kohle (Geld)"
     }
    },
    "themes": [
@@ -3035,15 +3035,15 @@
    "mc": {
     "de_es": {
      "correct": "jaña",
-     "near": "jaula",
-     "wrong": "chera",
-     "wrong2": "cheras"
+     "near": "cipote",
+     "wrong": "bicho",
+     "wrong2": "chero"
     },
     "es_de": {
      "correct": "Freundin (Partnerin)",
-     "near": "Käfig",
-     "wrong": "Kumpeline",
-     "wrong2": "Kumpelinen"
+     "near": "Blonde (Hellhäutige)",
+     "wrong": "stellen Sie sich vor",
+     "wrong2": "krass geil (vulgär)"
     }
    },
    "themes": [
@@ -3081,15 +3081,15 @@
    "mc": {
     "de_es": {
      "correct": "mara",
-     "near": "marea",
-     "wrong": "gente",
-     "wrong2": "gentes"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "Leute",
-     "near": "Gezeiten",
-     "wrong": "Menschen",
-     "wrong2": "Völker"
+     "near": "super",
+     "wrong": "Junge",
+     "wrong2": "Mist!"
     }
    }
   },
@@ -3124,15 +3124,15 @@
    "mc": {
     "de_es": {
      "correct": "me vale",
-     "near": "me valle",
-     "wrong": "me cae",
-     "wrong2": "me caen"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "ist mir wurscht",
-     "near": "mein Tal",
-     "wrong": "fällt mir",
-     "wrong2": "fallen mir"
+     "near": "Salvadorianerin",
+     "wrong": "Reis mit Bohnen",
+     "wrong2": "na, wie läuft's"
     }
    },
    "themes": [
@@ -3169,15 +3169,15 @@
    "mc": {
     "de_es": {
      "correct": "me da cólera",
-     "near": "me da cola",
-     "wrong": "me da pena",
-     "wrong2": "me da penas"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "macht mich wütend",
-     "near": "gibt mir Cola",
-     "wrong": "ist mir peinlich",
-     "wrong2": "macht mir Kummer"
+     "near": "seien Sie so lieb",
+     "wrong": "stellt sich dumm",
+     "wrong2": "Salvadorianerin"
     }
    },
    "themes": [
@@ -3214,15 +3214,15 @@
    "mc": {
     "de_es": {
      "correct": "ya estuvo",
-     "near": "ya estuve",
-     "wrong": "ya merito",
-     "wrong2": "ya mero"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "Schluss jetzt",
-     "near": "ich war schon",
-     "wrong": "gleich",
-     "wrong2": "fast"
+     "near": "halt dich ran",
+     "wrong": "geben Sie mir",
+     "wrong2": "Kohle (Geld)"
     }
    },
    "themes": [
@@ -3259,15 +3259,15 @@
    "mc": {
     "de_es": {
      "correct": "echando los perros",
-     "near": "echando los pelos",
-     "wrong": "echando la mano",
-     "wrong2": "echando las manos"
+     "near": "echando los peros",
+     "wrong": "chambre",
+     "wrong2": "qué onda"
     },
     "es_de": {
      "correct": "baggert an",
-     "near": "lässt Haare",
-     "wrong": "hilft",
-     "wrong2": "hilft mit den Händen"
+     "near": "alles klar",
+     "wrong": "Honduraner",
+     "wrong2": "Maiskuchen"
     }
    },
    "themes": [
@@ -3304,15 +3304,15 @@
    "mc": {
     "de_es": {
      "correct": "pelado",
-     "near": "pelada",
-     "wrong": "pesado",
-     "wrong2": "pesada"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "pleite",
-     "near": "Glatze",
-     "wrong": "nervig",
-     "wrong2": "nervige"
+     "near": "Kumpel",
+     "wrong": "gleich",
+     "wrong2": "albern"
     }
    }
   },
@@ -3345,15 +3345,15 @@
    "mc": {
     "de_es": {
      "correct": "haragán",
-     "near": "haragana",
-     "wrong": "huracán",
-     "wrong2": "huracanes"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "faul",
-     "near": "faule",
-     "wrong": "Hurrikan",
-     "wrong2": "Hurrikane"
+     "near": "Kind",
+     "wrong": "Hund",
+     "wrong2": "klar"
     }
    }
   },
@@ -3386,15 +3386,15 @@
    "mc": {
     "de_es": {
      "correct": "qué pereza",
-     "near": "qué pureza",
-     "wrong": "qué peso",
-     "wrong2": "qué pesos"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "keine Lust",
-     "near": "wie rein",
-     "wrong": "was für ein Gewicht",
-     "wrong2": "was für Pesos"
+     "near": "alles klar",
+     "wrong": "Honduraner",
+     "wrong2": "Maiskuchen"
     }
    }
   },
@@ -3428,15 +3428,15 @@
    "mc": {
     "de_es": {
      "correct": "cherada",
-     "near": "cherado",
-     "wrong": "charada",
-     "wrong2": "charadas"
+     "near": "cipote",
+     "wrong": "bicho",
+     "wrong2": "chero"
     },
     "es_de": {
      "correct": "Clique",
-     "near": "Kumpel",
-     "wrong": "Scharade",
-     "wrong2": "Scharaden"
+     "near": "Junge",
+     "wrong": "Kind",
+     "wrong2": "Kumpel"
     }
    },
    "themes": [
@@ -3473,15 +3473,15 @@
    "mc": {
     "de_es": {
      "correct": "va",
-     "near": "van",
-     "wrong": "ve",
-     "wrong2": "ves"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "okay",
-     "near": "sie gehen",
-     "wrong": "geh",
-     "wrong2": "du siehst"
+     "near": "Kind",
+     "wrong": "Hund",
+     "wrong2": "klar"
     }
    },
    "themes": [
@@ -3517,15 +3517,15 @@
    "mc": {
     "de_es": {
      "correct": "cómo amaneció",
-     "near": "cómo anocheció",
-     "wrong": "cómo amaneció el día",
-     "wrong2": "cómo amanecieron los días"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "guten Morgen, wie geht's",
-     "near": "guten Abend, wie geht's",
-     "wrong": "wie war der Tagesbeginn",
-     "wrong2": "wie waren die Tagesanfänge"
+     "near": "da kann man nichts machen",
+     "wrong": "eingelegter Krautsalat",
+     "wrong2": "habe mich aufgeschürft"
     }
    },
    "themes": [
@@ -3561,15 +3561,15 @@
    "mc": {
     "de_es": {
      "correct": "regáleme",
-     "near": "regálame",
-     "wrong": "regáñeme",
-     "wrong2": "regáñame"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "geben Sie mir",
-     "near": "gib mir",
-     "wrong": "schimpfen Sie mich",
-     "wrong2": "schimpf mich"
+     "near": "halt dich ran",
+     "wrong": "Schluss jetzt",
+     "wrong2": "Kohle (Geld)"
     }
    },
    "themes": [
@@ -3607,15 +3607,15 @@
    "mc": {
     "de_es": {
      "correct": "pijudo",
-     "near": "peludo",
-     "wrong": "chivo",
-     "wrong2": "chiva"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "krass geil (vulgär)",
-     "near": "haarig",
-     "wrong": "super (harmlos)",
-     "wrong2": "Ziege"
+     "near": "Pupusas essen gehen",
+     "wrong": "Freundin (Kumpelin)",
+     "wrong2": "Blonde (Hellhäutige)"
     }
    }
   },
@@ -3649,15 +3649,15 @@
    "mc": {
     "de_es": {
      "correct": "echa la mano",
-     "near": "echa las manos",
-     "wrong": "echa la masa",
-     "wrong2": "echa las masas"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "helfen Sie",
-     "near": "geben Sie die Hände",
-     "wrong": "geben Sie den Teig",
-     "wrong2": "geben Sie die Teige"
+     "near": "alles klar",
+     "wrong": "Honduraner",
+     "wrong2": "Maiskuchen"
     }
    }
   },
@@ -3691,15 +3691,15 @@
    "mc": {
     "de_es": {
      "correct": "qué clavo",
-     "near": "qué calvo",
-     "wrong": "qué chivo",
-     "wrong2": "qué chiva"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "so ein Problem",
-     "near": "wie kahl",
-     "wrong": "wie super",
-     "wrong2": "wie toll (sie)"
+     "near": "gern geschehen",
+     "wrong": "vergelt's Gott",
+     "wrong2": "(meine) Kleine"
     }
    },
    "themes": [
@@ -3736,15 +3736,15 @@
    "mc": {
     "de_es": {
      "correct": "bolado",
-     "near": "bolo",
-     "wrong": "volado",
-     "wrong2": "volada"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "Sache",
-     "near": "betrunken",
-     "wrong": "Münzwurf",
-     "wrong2": "Flug"
+     "near": "super",
+     "wrong": "Junge",
+     "wrong2": "Mist!"
     }
    }
   },
@@ -3779,15 +3779,15 @@
    "mc": {
     "de_es": {
      "correct": "pupusear",
-     "near": "pupusero",
-     "wrong": "pasear",
-     "wrong2": "paseo"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "Pupusas essen gehen",
-     "near": "Pupusa-Verkäufer",
-     "wrong": "spazieren gehen",
-     "wrong2": "Spaziergang"
+     "near": "krass geil (vulgär)",
+     "wrong": "Freundin (Kumpelin)",
+     "wrong2": "Blonde (Hellhäutige)"
     }
    },
    "themes": [
@@ -3823,15 +3823,15 @@
    "mc": {
     "de_es": {
      "correct": "quiubo",
-     "near": "quiubos",
-     "wrong": "quién",
-     "wrong2": "quiénes"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "na, wie läuft's",
-     "near": "na, ihr",
-     "wrong": "wer",
-     "wrong2": "wer (mehrere)"
+     "near": "Salvadorianerin",
+     "wrong": "Reis mit Bohnen",
+     "wrong2": "ist mir wurscht"
     }
    },
    "themes": [
@@ -3868,15 +3868,15 @@
    "mc": {
     "de_es": {
      "correct": "no sea malo",
-     "near": "no sea mal",
-     "wrong": "no sea tonto",
-     "wrong2": "no sea tonta"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "seien Sie so lieb",
-     "near": "seien Sie nicht schlecht",
-     "wrong": "seien Sie nicht dumm",
-     "wrong2": "seien Sie nicht dumm (sie)"
+     "near": "macht mich wütend",
+     "wrong": "stellt sich dumm",
+     "wrong2": "Salvadorianerin"
     }
    },
    "themes": [
@@ -3912,15 +3912,15 @@
    "mc": {
     "de_es": {
      "correct": "a la orden",
-     "near": "a las órdenes",
-     "wrong": "al orden",
-     "wrong2": "a la hora"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "zu Diensten",
-     "near": "zu Befehl",
-     "wrong": "in Ordnung (Sachen)",
-     "wrong2": "pünktlich"
+     "near": "Babyflasche",
+     "wrong": "volle Pulle",
+     "wrong2": "Kohle (Geld)"
     }
    },
    "themes": [
@@ -3957,15 +3957,15 @@
    "mc": {
     "de_es": {
      "correct": "Dios se lo pague",
-     "near": "Dios se lo pagué",
-     "wrong": "Dios lo bendiga",
-     "wrong2": "Dios la bendiga"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "vergelt's Gott",
-     "near": "Gott hat es bezahlt",
-     "wrong": "Gott segne ihn",
-     "wrong2": "Gott segne sie"
+     "near": "gern geschehen",
+     "wrong": "so ein Problem",
+     "wrong2": "(meine) Kleine"
     }
    },
    "themes": [
@@ -4003,15 +4003,15 @@
    "mc": {
     "de_es": {
      "correct": "No ando pisto",
-     "near": "No traigo pista",
-     "wrong": "No tengo prisa",
-     "wrong2": "No tengo prisas"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "Ich habe kein Geld dabei",
-     "near": "Ich habe keine Spur",
-     "wrong": "Ich habe es nicht eilig",
-     "wrong2": "Ich bin nicht in Eile"
+     "near": "Sei nicht so geizig",
+     "wrong": "guten Morgen, wie geht's",
+     "wrong2": "da kann man nichts machen"
     }
    },
    "themes": [
@@ -4049,15 +4049,15 @@
    "mc": {
     "de_es": {
      "correct": "No seas chucho",
-     "near": "No seas chuco",
-     "wrong": "No seas flojo",
-     "wrong2": "No seas floja"
+     "near": "chambre",
+     "wrong": "qué onda",
+     "wrong2": "va pues"
     },
     "es_de": {
      "correct": "Sei nicht so geizig",
-     "near": "Sei nicht so dreckig",
-     "wrong": "Sei nicht so faul",
-     "wrong2": "Sei nicht so faul (zu ihr)"
+     "near": "Ich habe kein Geld dabei",
+     "wrong": "krass geil (vulgär)",
+     "wrong2": "Pupusas essen gehen"
     }
    }
   },
@@ -4091,15 +4091,15 @@
    "mc": {
     "de_es": {
      "correct": "chera",
-     "near": "chero",
-     "wrong": "cera",
-     "wrong2": "ceras"
+     "near": "cipote",
+     "wrong": "bicho",
+     "wrong2": "chero"
     },
     "es_de": {
      "correct": "Freundin (Kumpelin)",
-     "near": "Kumpel",
-     "wrong": "Wachs",
-     "wrong2": "Wachse"
+     "near": "krass geil (vulgär)",
+     "wrong": "Pupusas essen gehen",
+     "wrong2": "Blonde (Hellhäutige)"
     }
    },
    "themes": [
@@ -4137,15 +4137,15 @@
    "mc": {
     "de_es": {
      "correct": "cherita",
-     "near": "cherito",
-     "wrong": "cerita",
-     "wrong2": "ceritas"
+     "near": "chivo",
+     "wrong": "pisto",
+     "wrong2": "puchica"
     },
     "es_de": {
      "correct": "(meine) Kleine",
-     "near": "(mein) Kleiner",
-     "wrong": "Wachsfigürchen",
-     "wrong2": "Wachsfigürchen (Pl.)"
+     "near": "gern geschehen",
+     "wrong": "so ein Problem",
+     "wrong2": "vergelt's Gott"
     }
    },
    "themes": [

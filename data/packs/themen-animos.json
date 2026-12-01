@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "está de mal humor",
-     "near": "está de malo humor",
-     "wrong": "está de malos humores",
-     "wrong2": "están de malo humor"
+     "near": "está de buen humor",
+     "wrong": "Ya estoy harto",
+     "wrong2": "me siento aliviado"
     },
     "es_de": {
      "correct": "ist schlecht gelaunt",
-     "near": "(falsch, Kongruenz)",
-     "wrong": "(falsch, Plural)",
-     "wrong2": "(falsch)"
+     "near": "ist gut gelaunt",
+     "wrong": "ich habe die Nase voll",
+     "wrong2": "ich bin erleichtert"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "está de buen humor",
-     "near": "está de bueno humor",
-     "wrong": "está de buenos humores",
-     "wrong2": "están de bueno humor"
+     "near": "está de mal humor",
+     "wrong": "Ya estoy harto",
+     "wrong2": "me siento aliviado"
     },
     "es_de": {
      "correct": "ist gut gelaunt",
-     "near": "(falsch, Kongruenz)",
-     "wrong": "(falsch, Plural)",
-     "wrong2": "(falsch)"
+     "near": "ist schlecht gelaunt",
+     "wrong": "ich habe die Nase voll",
+     "wrong2": "ich bin erleichtert"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "Ya estoy harto",
-     "near": "ya estoy harto de",
-     "wrong": "ya estoy harta",
-     "wrong2": "ya estoy hartos"
+     "near": "está de mal humor",
+     "wrong": "está de buen humor",
+     "wrong2": "me siento aliviado"
     },
     "es_de": {
      "correct": "ich habe die Nase voll",
-     "near": "ich habe die Nase voll von (ohne Ergänzung)",
-     "wrong": "ich habe die Nase voll (fem.)",
-     "wrong2": "(falsch, Plural)"
+     "near": "ist schlecht gelaunt",
+     "wrong": "ist gut gelaunt",
+     "wrong2": "ich bin erleichtert"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "me siento aliviado",
-     "near": "me siento aliviada",
-     "wrong": "me siento aliviado ya",
-     "wrong2": "me siento aliviados"
+     "near": "está de mal humor",
+     "wrong": "está de buen humor",
+     "wrong2": "Ya estoy harto"
     },
     "es_de": {
      "correct": "ich bin erleichtert",
-     "near": "ich bin erleichtert (fem.)",
-     "wrong": "ich bin schon erleichtert",
-     "wrong2": "(falsch, Plural)"
+     "near": "ist schlecht gelaunt",
+     "wrong": "ist gut gelaunt",
+     "wrong2": "ich habe die Nase voll"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "Me siento decepcionado",
-     "near": "me siento decepción",
-     "wrong": "me siento decepcionada",
-     "wrong2": "me siento decepciones"
+     "near": "está de mal humor",
+     "wrong": "está de buen humor",
+     "wrong2": "Ya estoy harto"
     },
     "es_de": {
      "correct": "ich bin enttäuscht",
-     "near": "ich fühle Enttäuschung",
-     "wrong": "ich bin enttäuscht (fem.)",
-     "wrong2": "(falsch, Plural)"
+     "near": "ist schlecht gelaunt",
+     "wrong": "ist gut gelaunt",
+     "wrong2": "ich habe die Nase voll"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "se ofendió",
-     "near": "se ofendió conmigo",
-     "wrong": "se ofendió de",
-     "wrong2": "se ofendieron de"
+     "near": "Se enojó",
+     "wrong": "Se alegró",
+     "wrong2": "está de mal humor"
     },
     "es_de": {
      "correct": "ist beleidigt",
-     "near": "ist von mir beleidigt",
-     "wrong": "(falsch, de)",
-     "wrong2": "(falsch)"
+     "near": "wurde böse",
+     "wrong": "hat sich gefreut",
+     "wrong2": "ist schlecht gelaunt"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "Me da vergüenza",
-     "near": "me da vergüenzas",
-     "wrong": "me da la vergüenza",
-     "wrong2": "me dan vergüenzas"
+     "near": "está de mal humor",
+     "wrong": "está de buen humor",
+     "wrong2": "Ya estoy harto"
     },
     "es_de": {
      "correct": "es ist mir peinlich",
-     "near": "(falsch, Plural)",
-     "wrong": "(falsch, Artikel)",
-     "wrong2": "(falsch)"
+     "near": "ist schlecht gelaunt",
+     "wrong": "ist gut gelaunt",
+     "wrong2": "ich habe die Nase voll"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "está nervioso",
-     "near": "está nerviosa",
-     "wrong": "está nervioso ya",
-     "wrong2": "están nerviosos"
+     "near": "está de mal humor",
+     "wrong": "está de buen humor",
+     "wrong2": "Ya estoy harto"
     },
     "es_de": {
      "correct": "ist nervös",
-     "near": "ist nervös (fem.)",
-     "wrong": "ist schon nervös",
-     "wrong2": "sie sind nervös"
+     "near": "ist schlecht gelaunt",
+     "wrong": "ist gut gelaunt",
+     "wrong2": "ich habe die Nase voll"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "está celoso",
-     "near": "está celosa",
-     "wrong": "está celoso de",
-     "wrong2": "están celosos de"
+     "near": "está de mal humor",
+     "wrong": "está de buen humor",
+     "wrong2": "Ya estoy harto"
     },
     "es_de": {
      "correct": "ist eifersüchtig",
-     "near": "ist eifersüchtig (fem.)",
-     "wrong": "ist eifersüchtig auf (ohne Objekt)",
-     "wrong2": "sie sind eifersüchtig auf"
+     "near": "ist schlecht gelaunt",
+     "wrong": "ist gut gelaunt",
+     "wrong2": "ich habe die Nase voll"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "Está orgulloso de",
-     "near": "está orgullosa de",
-     "wrong": "está orgulloso en",
-     "wrong2": "está orgullosa en"
+     "near": "Está orguloso de",
+     "wrong": "Está orguyoso de",
+     "wrong2": "está de mal humor"
     },
     "es_de": {
      "correct": "ist stolz auf",
-     "near": "ist stolz auf (fem.)",
-     "wrong": "(falsch, en)",
-     "wrong2": "(falsch, en) · ·"
+     "near": "ist schlecht gelaunt",
+     "wrong": "ist gut gelaunt",
+     "wrong2": "ich habe die Nase voll"
     }
    },
    "themes": [
@@ -440,15 +440,15 @@
    "mc": {
     "de_es": {
      "correct": "me da pena ajena",
-     "near": "me da pena ajena de",
-     "wrong": "me da penas ajenas",
-     "wrong2": "me dan pena ajena"
+     "near": "está de mal humor",
+     "wrong": "está de buen humor",
+     "wrong2": "Ya estoy harto"
     },
     "es_de": {
      "correct": "ich schäme mich fremd",
-     "near": "ich schäme mich fremd wegen (ohne Objekt unnötig)",
-     "wrong": "(falsch, Plural)",
-     "wrong2": "(falsch, Kongruenz)"
+     "near": "ist schlecht gelaunt",
+     "wrong": "ist gut gelaunt",
+     "wrong2": "ich habe die Nase voll"
     }
    },
    "themes": [
@@ -481,15 +481,15 @@
    "mc": {
     "de_es": {
      "correct": "se quitó un peso de encima",
-     "near": "se quitó un peso de encima ya",
-     "wrong": "se quitó el peso de encima",
-     "wrong2": "se quitaron pesos de encima"
+     "near": "está de mal humor",
+     "wrong": "está de buen humor",
+     "wrong2": "Ya estoy harto"
     },
     "es_de": {
      "correct": "ist eine Last losgeworden",
-     "near": "ist schon eine Last losgeworden",
-     "wrong": "ist die Last losgeworden",
-     "wrong2": "(falsch, Plural)"
+     "near": "ist schlecht gelaunt",
+     "wrong": "ist gut gelaunt",
+     "wrong2": "ich habe die Nase voll"
     }
    },
    "themes": [
@@ -522,15 +522,15 @@
    "mc": {
     "de_es": {
      "correct": "Se tragó el enojo",
-     "near": "se tragó los enojos",
-     "wrong": "se traga el enojo",
-     "wrong2": "se tragan el enojo"
+     "near": "está de mal humor",
+     "wrong": "está de buen humor",
+     "wrong2": "Ya estoy harto"
     },
     "es_de": {
      "correct": "hat den Ärger hinuntergeschluckt",
-     "near": "(falsch, Plural)",
-     "wrong": "schluckt den Ärger hinunter",
-     "wrong2": "sie schlucken den Ärger hinunter"
+     "near": "ist schlecht gelaunt",
+     "wrong": "ist gut gelaunt",
+     "wrong2": "ich habe die Nase voll"
     }
    },
    "themes": [
@@ -564,15 +564,15 @@
    "mc": {
     "de_es": {
      "correct": "está hecho una furia",
-     "near": "está hecha una furia",
-     "wrong": "está hecho unas furias",
-     "wrong2": "está hecha un furia"
+     "near": "está de mal humor",
+     "wrong": "está de buen humor",
+     "wrong2": "Ya estoy harto"
     },
     "es_de": {
      "correct": "ist außer sich vor Wut",
-     "near": "ist außer sich vor Wut (fem.)",
-     "wrong": "(falsch, Plural)",
-     "wrong2": "(falsch, Artikel)"
+     "near": "ist schlecht gelaunt",
+     "wrong": "ist gut gelaunt",
+     "wrong2": "ich habe die Nase voll"
     }
    },
    "themes": [
@@ -605,15 +605,15 @@
    "mc": {
     "de_es": {
      "correct": "no sabía cómo quedarse",
-     "near": "no sabía cómo quedarse ahí",
-     "wrong": "no sabía cómo quedarse uno",
-     "wrong2": "no sabían cómo quedarse"
+     "near": "está de mal humor",
+     "wrong": "está de buen humor",
+     "wrong2": "Ya estoy harto"
     },
     "es_de": {
      "correct": "wusste nicht, wie er dastehen sollte",
-     "near": "wusste nicht, wie er dort dastehen sollte",
-     "wrong": "(falsch)",
-     "wrong2": "sie wussten nicht, wie sie dastehen sollten"
+     "near": "hat den Ärger hinuntergeschluckt",
+     "wrong": "ist schlecht gelaunt / hat Pech",
+     "wrong2": "ist eine Last losgeworden"
     }
    },
    "themes": [
@@ -646,15 +646,15 @@
    "mc": {
     "de_es": {
      "correct": "está preocupado",
-     "near": "está preocupada el asunto",
-     "wrong": "está preocupado de más",
-     "wrong2": "están preocupado"
+     "near": "está de mal humor",
+     "wrong": "está de buen humor",
+     "wrong2": "Ya estoy harto"
     },
     "es_de": {
      "correct": "ist besorgt",
-     "near": "(falsch, Kongruenz)",
-     "wrong": "ist überbesorgt",
-     "wrong2": "(falsch, Numerus)"
+     "near": "ist schlecht gelaunt",
+     "wrong": "ist gut gelaunt",
+     "wrong2": "ich habe die Nase voll"
     }
    },
    "themes": [
@@ -687,15 +687,15 @@
    "mc": {
     "de_es": {
      "correct": "está emocionado",
-     "near": "está emocionada el día",
-     "wrong": "está emocionado de más",
-     "wrong2": "están emocionado"
+     "near": "está de mal humor",
+     "wrong": "está de buen humor",
+     "wrong2": "Ya estoy harto"
     },
     "es_de": {
      "correct": "ist aufgeregt / bewegt",
-     "near": "(falsch, Kongruenz)",
-     "wrong": "ist übermäßig aufgeregt",
-     "wrong2": "(falsch, Numerus)"
+     "near": "ist schlecht gelaunt",
+     "wrong": "ist gut gelaunt",
+     "wrong2": "ich habe die Nase voll"
     }
    },
    "themes": [
@@ -728,15 +728,15 @@
    "mc": {
     "de_es": {
      "correct": "está aburrido",
-     "near": "está aburrida el día",
-     "wrong": "está aburrido de más",
-     "wrong2": "están aburrido"
+     "near": "está aburido",
+     "wrong": "está de mal humor",
+     "wrong2": "está de buen humor"
     },
     "es_de": {
      "correct": "ist gelangweilt",
-     "near": "(falsch, Kongruenz)",
-     "wrong": "ist übermäßig gelangweilt",
-     "wrong2": "(falsch, Numerus)"
+     "near": "ist schlecht gelaunt",
+     "wrong": "ist gut gelaunt",
+     "wrong2": "ich habe die Nase voll"
     }
    },
    "themes": [
@@ -769,15 +769,15 @@
    "mc": {
     "de_es": {
      "correct": "tiene miedo",
-     "near": "tiene miedos",
-     "wrong": "tiene miedo de ya",
-     "wrong2": "tienen miedo de más"
+     "near": "está de mal humor",
+     "wrong": "está de buen humor",
+     "wrong2": "Ya estoy harto"
     },
     "es_de": {
      "correct": "hat Angst",
-     "near": "hat Ängste (unüblich hier)",
-     "wrong": "hat schon Angst",
-     "wrong2": "haben übermäßig Angst"
+     "near": "ist schlecht gelaunt",
+     "wrong": "ist gut gelaunt",
+     "wrong2": "ich habe die Nase voll"
     }
    },
    "themes": [
@@ -810,15 +810,15 @@
    "mc": {
     "de_es": {
      "correct": "Se enojó",
-     "near": "se enojaron feo",
-     "wrong": "se enoja",
-     "wrong2": "se enojaron"
+     "near": "se ofendió",
+     "wrong": "Se alegró",
+     "wrong2": "está de mal humor"
     },
     "es_de": {
      "correct": "wurde böse",
-     "near": "wurden übel böse",
-     "wrong": "wird böse",
-     "wrong2": "wurden böse"
+     "near": "ist beleidigt",
+     "wrong": "hat sich gefreut",
+     "wrong2": "ist schlecht gelaunt"
     }
    },
    "themes": [
@@ -851,15 +851,15 @@
    "mc": {
     "de_es": {
      "correct": "está tenso",
-     "near": "está tensa el asunto",
-     "wrong": "está tenso de más",
-     "wrong2": "están tenso"
+     "near": "está de mal humor",
+     "wrong": "está de buen humor",
+     "wrong2": "Ya estoy harto"
     },
     "es_de": {
      "correct": "ist angespannt",
-     "near": "(falsch, Kongruenz)",
-     "wrong": "ist übermäßig angespannt",
-     "wrong2": "(falsch, Numerus)"
+     "near": "ist schlecht gelaunt",
+     "wrong": "ist gut gelaunt",
+     "wrong2": "ich habe die Nase voll"
     }
    },
    "themes": [
@@ -892,15 +892,15 @@
    "mc": {
     "de_es": {
      "correct": "tiene envidia",
-     "near": "tiene envidias",
-     "wrong": "tiene envidia de ya",
-     "wrong2": "tienen envidia de más"
+     "near": "está de mal humor",
+     "wrong": "está de buen humor",
+     "wrong2": "Ya estoy harto"
     },
     "es_de": {
      "correct": "ist neidisch",
-     "near": "hat Neidereien",
-     "wrong": "ist schon neidisch",
-     "wrong2": "sind übermäßig neidisch"
+     "near": "ist schlecht gelaunt",
+     "wrong": "ist gut gelaunt",
+     "wrong2": "ich habe die Nase voll"
     }
    },
    "themes": [
@@ -933,15 +933,15 @@
    "mc": {
     "de_es": {
      "correct": "está agobiado",
-     "near": "está agobiada el trabajo",
-     "wrong": "está agobiado de más",
-     "wrong2": "están agobiado"
+     "near": "está de mal humor",
+     "wrong": "está de buen humor",
+     "wrong2": "Ya estoy harto"
     },
     "es_de": {
      "correct": "ist überlastet",
-     "near": "(falsch, Kongruenz)",
-     "wrong": "ist übermäßig überlastet",
-     "wrong2": "(falsch, Numerus)"
+     "near": "ist schlecht gelaunt",
+     "wrong": "ist gut gelaunt",
+     "wrong2": "ich habe die Nase voll"
     }
    },
    "themes": [
@@ -974,15 +974,15 @@
    "mc": {
     "de_es": {
      "correct": "está relajado",
-     "near": "está relajada el día",
-     "wrong": "está relajado de más",
-     "wrong2": "están relajado"
+     "near": "está de mal humor",
+     "wrong": "está de buen humor",
+     "wrong2": "Ya estoy harto"
     },
     "es_de": {
      "correct": "ist entspannt",
-     "near": "(falsch, Kongruenz)",
-     "wrong": "ist übermäßig entspannt",
-     "wrong2": "(falsch, Numerus)"
+     "near": "ist schlecht gelaunt",
+     "wrong": "ist gut gelaunt",
+     "wrong2": "ich habe die Nase voll"
     }
    },
    "themes": [
@@ -1018,15 +1018,15 @@
    "mc": {
     "de_es": {
      "correct": "está de malas",
-     "near": "está de mala",
-     "wrong": "está de malas ya",
-     "wrong2": "están de mala"
+     "near": "está de mal humor",
+     "wrong": "está de buen humor",
+     "wrong2": "Ya estoy harto"
     },
     "es_de": {
      "correct": "ist schlecht gelaunt / hat Pech",
-     "near": "(falsch: de mala)",
-     "wrong": "ist schon schlecht gelaunt",
-     "wrong2": "(falsch, Numerus)"
+     "near": "ist schlecht gelaunt",
+     "wrong": "ist gut gelaunt",
+     "wrong2": "ich habe die Nase voll"
     }
    },
    "themes": [
@@ -1059,15 +1059,15 @@
    "mc": {
     "de_es": {
      "correct": "Se alegró",
-     "near": "se alegraron mucho más",
-     "wrong": "se alegra",
-     "wrong2": "se alegraron"
+     "near": "se ofendió",
+     "wrong": "Se enojó",
+     "wrong2": "está de mal humor"
     },
     "es_de": {
      "correct": "hat sich gefreut",
-     "near": "haben sich noch mehr gefreut",
-     "wrong": "freut sich",
-     "wrong2": "haben sich gefreut"
+     "near": "ist beleidigt",
+     "wrong": "wurde böse",
+     "wrong2": "ist schlecht gelaunt"
     }
    },
    "themes": [
@@ -1100,15 +1100,15 @@
    "mc": {
     "de_es": {
      "correct": "da lástima",
-     "near": "dan lástimas",
-     "wrong": "da lástima ya",
-     "wrong2": "dan lástima de más"
+     "near": "está de mal humor",
+     "wrong": "está de buen humor",
+     "wrong2": "Ya estoy harto"
     },
     "es_de": {
      "correct": "erregt Mitleid",
-     "near": "erregen Mitleide",
-     "wrong": "erregt schon Mitleid",
-     "wrong2": "erregen übermäßig Mitleid"
+     "near": "ist schlecht gelaunt",
+     "wrong": "ist gut gelaunt",
+     "wrong2": "ich habe die Nase voll"
     }
    },
    "themes": [

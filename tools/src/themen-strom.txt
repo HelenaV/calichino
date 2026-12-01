@@ -2,8 +2,8 @@
 
 @ el apagón | der Stromausfall (großflächig)
 R: 3
-ES: el apagón ; el apagado ; el pegamento ; el pegado
-DE: der Stromausfall ; ausgeschaltet ; der Kleber ; geklebt
+ES: el apagón ; el corte de luz ; el voltaje ; de golpe
+DE: der Stromausfall ; der Strom ; der Sicherungskasten ; schlagartig
 S: Con [[el apagón]] se descongeló todo el congelador. || Durch [[den Stromausfall]] ist der ganze Gefrierschrank aufgetaut.
 S: Hubo [[un apagón]] en todo el país. || Es gab [[einen Stromausfall]] im ganzen Land.
 S: Durante [[el apagón]] usamos velas. || Während [[des Stromausfalls]] haben wir Kerzen benutzt.
@@ -11,8 +11,8 @@ N: el apagón (von apagar = ausschalten, -ón = groß) = großer Stromausfall, B
 
 @ el corte de luz | die (geplante) Stromabschaltung
 R: 3
-ES: el corte de luz ; el corte de pelo ; la corte ; las cortes
-DE: die Stromabschaltung ; der Haarschnitt ; der (Königs-)Hof / das Gericht ; die Gerichte
+ES: el corte de luz ; el apagón ; el voltaje ; de golpe
+DE: die Stromabschaltung ; eine Stromstörung ; die Spannung ; schlagartig
 S: Avisaron que [[el corte de luz]] es mañana de ocho a doce. || Sie haben angekündigt, dass [[die Stromabschaltung]] morgen von acht bis zwölf ist.
 S: ¿Es una falla eléctrica o [[un corte programado]]? || Ist das eine Störung oder [[eine geplante Abschaltung]]?
 S: Avisaron del [[corte de agua]] por la radio. || Sie haben die [[Wasserabschaltung]] im Radio angekündigt.
@@ -21,16 +21,16 @@ N: el corte = der Schnitt, die Unterbrechung. corte programado = geplante Abscha
 @ una falla eléctrica | eine Stromstörung
 R: 4
 T: passiv
-ES: una falla eléctrica ; una falda eléctrica ; un fallo médico ; unos fallos médicos
-DE: eine Stromstörung ; ein elektrischer Rock ; ein ärztliches Urteil ; ärztliche Urteile
+ES: una falla eléctrica ; una fala eléctrica ; una faya eléctrica ; la corriente
+DE: eine Stromstörung ; die Stromabschaltung ; die Spannung ; schlagartig
 S: Por [[una falla eléctrica]] no hay servicio en la colonia. || Wegen [[einer Stromstörung]] gibt es in der Siedlung keinen Strom.
 S: La compañía de luz reporta [[fallas]] en la zona. || Der Stromversorger meldet [[Störungen]] in der Gegend.
 N: la falla (LatAm) = Störung, Defekt; fallar = versagen, ausfallen. In Spanien eher: el fallo. Achtung: el fallo kann auch „Urteil“ heißen (Gericht).
 
 @ la corriente | der Strom (elektrisch)
 R: 3
-ES: la corriente ; la correa ; el corriente ; los corrientes
-DE: der Strom ; die Leine ; laufend (Monat) ; die Laufenden
+ES: la corriente ; la coriente ; una falla eléctrica ; la caja de breakers
+DE: der Strom ; der Sicherungskasten ; schlagartig ; Energie sparen
 S: Antes de cambiar el foco, quite [[la corriente]]. || Bevor Sie die Glühbirne wechseln, schalten Sie [[den Strom]] ab.
 S: Ese cable tiene [[corriente]], no lo toque. || Das Kabel [[steht unter Strom]], fassen Sie es nicht an.
 S: Me dio [[un toque de corriente]]. || Ich habe [[einen Stromschlag]] bekommen.
@@ -39,8 +39,8 @@ N: la corriente = der (elektrische) Strom, auch Strömung im Fluss. Im Alltag sa
 @ la caja de breakers | der Sicherungskasten
 R: 3
 T: latam
-ES: la caja de breakers ; la caja de cambios ; la caja fuerte ; las cajas fuertes
-DE: der Sicherungskasten ; das Getriebe ; der Tresor ; die Tresore
+ES: la caja de breakers ; una falla eléctrica ; la corriente ; de golpe
+DE: der Sicherungskasten ; der Stromausfall ; der Strom ; schlagartig
 S: Se fue la luz solo en la cocina, revise [[la caja de breakers]]. || Nur in der Küche ist der Strom weg, schauen Sie im [[Sicherungskasten]] nach.
 S: [[Se botó el breaker]] cuando prendí la plancha. || [[Die Sicherung ist rausgeflogen]], als ich das Bügeleisen eingeschaltet habe.
 S: Hay que subir [[el breaker]] otra vez. || Man muss [[die Sicherung]] wieder reinmachen.
@@ -49,8 +49,8 @@ N: In Mittelamerika sagt man englisch el breaker (sprich: „brékar“) für di
 @ el voltaje | die Spannung
 R: 4
 T: passiv
-ES: el voltaje ; el vendaje ; el viaje ; los viajes
-DE: die Spannung ; der Verband ; die Reise ; die Reisen
+ES: el voltaje ; el apagón ; el corte de luz ; de golpe
+DE: die Spannung ; die Stromabschaltung ; eine Stromstörung ; schlagartig
 S: En esta powerbank [[el voltaje]] baja poco a poco. || Bei dieser Powerbank sinkt [[die Spannung]] nach und nach.
 S: Los cambios de [[voltaje]] arruinan los aparatos. || [[Spannungsschwankungen]] machen die Geräte kaputt.
 N: el voltaje = elektrische Spannung. Gegen Schwankungen nutzt man un regulador de voltaje. ¡Se apagó de golpe! = Es ging schlagartig aus.
@@ -58,8 +58,8 @@ N: el voltaje = elektrische Spannung. Gegen Schwankungen nutzt man un regulador 
 @ de golpe | schlagartig, auf einen Schlag
 Y: Wendung
 R: 3
-ES: de golpe ; de golpes ; a golpes ; un golpe
-DE: schlagartig ; aus Schlägen ; mit Schlägen ; ein Schlag
+ES: de golpe ; el apagón ; el corte de luz ; una falla eléctrica
+DE: schlagartig ; der Stromausfall ; die Stromabschaltung ; eine Stromstörung
 S: La batería no se apaga [[de golpe]]; avisa antes. || Der Akku geht nicht [[schlagartig]] aus; er warnt vorher.
 S: Soltó la cuerda [[de golpe]]. || Er ließ das Seil [[auf einmal]] los.
 S: No se lo tome todo [[de golpe]]. || Trinken Sie es nicht alles [[auf einmal]].
@@ -68,8 +68,8 @@ N: el golpe = Schlag, Stoß, Druckstelle. de golpe = plötzlich, auf einmal. de 
 @ ahorrar energía | Energie sparen
 Y: Wendung
 R: 2
-ES: ahorrar energía ; ahorcar energía ; ahogar la energía ; ahogaron la energía
-DE: Energie sparen ; (falsch) Energie erhängen ; die Energie ersticken ; erstickten die Energie
+ES: ahorrar energía ; ahorar energía ; el apagón ; el corte de luz
+DE: Energie sparen ; der Stromausfall ; die Stromabschaltung ; eine Stromstörung
 S: Apague la luz para [[ahorrar energía]]. || Machen Sie das Licht aus, um [[Strom zu sparen]].
 S: El modo de [[ahorro de energía]] dura más. || Der [[Energiesparmodus]] hält länger.
 S: Desconecto el cargador para [[ahorrar]] un poco. || Ich ziehe das Ladegerät aus der Steckdose, um ein bisschen [[zu sparen]].
@@ -79,8 +79,8 @@ N: ahorrar = sparen (Geld, Zeit, Strom); el ahorro = die Ersparnis. ahorcar = er
 Y: Wendung
 R: 2
 T: latam
-ES: prenda la luz ; prenda la ropa ; prende la luz ; prenden la luz
-DE: schalten Sie das Licht ein ; (falsch) Kleidungsstück das Licht ; schalte das Licht ein ; sie schalten das Licht ein
+ES: prenda la luz ; el apagón ; el corte de luz ; una falla eléctrica
+DE: schalten Sie das Licht ein ; der Stromausfall ; die Stromabschaltung ; eine Stromstörung
 S: [[Prenda la luz]], por favor, no veo nada. || [[Machen Sie]] bitte [[das Licht an]], ich sehe nichts.
 S: ¿Puede [[apagar]] el ventilador? || Können Sie den Ventilator [[ausschalten]]?
 S: El celular no [[prende]]. || Das Handy [[geht nicht an]].
@@ -89,8 +89,8 @@ N: In Lateinamerika: prender = einschalten (auch Feuer anzünden), apagar = auss
 @ por accidente | aus Versehen
 Y: Wendung
 R: 2
-ES: por accidente ; a propósito ; por ocasión ; por ocasiones
-DE: aus Versehen ; absichtlich ; (falsch) zur Gelegenheit ; (falsch) zu Gelegenheiten
+ES: por accidente ; el apagón ; el corte de luz ; una falla eléctrica
+DE: aus Versehen ; der Stromausfall ; die Stromabschaltung ; eine Stromstörung
 S: Presionó el botón [[por accidente]]. || Er hat den Knopf [[aus Versehen]] gedrückt.
 S: Perdón, lo borré [[sin querer]]. || Entschuldigung, ich habe es [[aus Versehen]] gelöscht.
 S: ¡No lo hizo [[a propósito]]! || Er hat es nicht [[absichtlich]] gemacht!
@@ -98,8 +98,8 @@ N: por accidente / sin querer = aus Versehen; a propósito = absichtlich (und: �
 
 @ la captura de pantalla | der Screenshot
 R: 3
-ES: la captura ; la captación ; la cápsula ; las cápsulas
-DE: der Screenshot ; die Erfassung ; die Kapsel ; die Kapseln
+ES: la captura ; una falla eléctrica ; la corriente ; la caja de breakers
+DE: der Screenshot ; der Stromausfall ; der Strom ; der Sicherungskasten
 S: En [[la captura]] que le acabo de mandar se ve justo esta pantalla. || Auf [[dem Screenshot]], den ich Ihnen gerade geschickt habe, sieht man genau diese Seite.
 S: Tómele [[captura]] al recibo. || Machen Sie [[einen Screenshot]] von der Quittung.
 S: Le mando [[un pantallazo]]. || Ich schicke Ihnen [[einen Screenshot]].
@@ -107,8 +107,8 @@ N: la captura (de pantalla) = Screenshot; tomar/hacer captura. Ebenso üblich: e
 
 @ deslizar | wischen, schieben
 R: 3
-ES: deslice ; desliza ; deslíe ; deslía
-DE: wischen Sie ; er wischt ; er löst auf ; lösen Sie auf
+ES: deslice ; Conecte ; Desconecte ; Reinicie
+DE: wischen Sie ; schließen Sie an ; stecken Sie ab ; starten Sie neu
 S: [[Deslice]] a la izquierda para ver más fotos. || [[Wischen Sie]] nach links, um mehr Fotos zu sehen.
 S: Toque las tres rayitas y [[deslice]] hacia abajo. || Tippen Sie auf die drei Striche und [[scrollen Sie]] nach unten.
 S: La tapa [[se desliza]] hacia un lado. || Der Deckel [[lässt sich]] zur Seite [[schieben]].
@@ -117,8 +117,8 @@ N: deslizar = gleiten lassen, wischen; deslizarse = rutschen, gleiten. las tres 
 @ no hay señal | es gibt keinen Empfang
 Y: Wendung
 R: 2
-ES: no hay señal ; no hay seña ; no hay sal ; no hay sol
-DE: es gibt keinen Empfang ; es gibt kein Zeichen ; es gibt kein Salz ; es gibt keine Sonne
+ES: no hay señal ; el apagón ; el corte de luz ; una falla eléctrica
+DE: es gibt keinen Empfang ; der Stromausfall ; die Stromabschaltung ; eine Stromstörung
 S: Aquí [[no hay señal]], salga a la calle. || Hier [[gibt es keinen Empfang]], gehen Sie raus auf die Straße.
 S: No consigo [[señal]] en el patio. || Im Hof bekomme ich [[keinen Empfang]].
 S: Se me cortó la llamada, [[se fue la señal]]. || Das Gespräch ist abgebrochen, [[der Empfang war weg]].
@@ -127,8 +127,8 @@ N: la señal = Signal, Empfang, Zeichen; la seña = Handzeichen, (SV) Anzahlung.
 @ recargar saldo | Guthaben aufladen
 Y: Wendung
 R: 3
-ES: recargar saldo ; recargar salsa ; recordar saldo ; recordaron saldos
-DE: Guthaben aufladen ; Soße nachfüllen ; Guthaben erinnern ; erinnerten Salden
+ES: recargar saldo ; el apagón ; el corte de luz ; una falla eléctrica
+DE: Guthaben aufladen ; der Stromausfall ; die Stromabschaltung ; eine Stromstörung
 S: Tengo que [[recargar saldo]] en la tienda. || Ich muss im Laden [[Guthaben aufladen]].
 S: Se me acabó [[el saldo]] a media llamada. || Mitten im Gespräch war mein [[Guthaben]] alle.
 S: ¿Me hace [[una recarga]] de cinco dólares? || Machen Sie mir [[eine Aufladung]] über fünf Dollar?
@@ -136,8 +136,8 @@ N: el saldo = Guthaben, Kontostand (auch Bank). la recarga = Aufladung (Prepaid)
 
 @ el cargador | das Ladegerät
 R: 2
-ES: el cargador ; el cargado ; la cargadora ; los cargados
-DE: das Ladegerät ; geladen ; der Radlader ; die Geladenen
+ES: el cargador ; el apagón ; el corte de luz ; el voltaje
+DE: das Ladegerät ; stecken Sie ab ; wischen Sie ; starten Sie neu
 S: ¿Me presta [[el cargador]]? Ya casi no tengo batería. || Leihen Sie mir [[das Ladegerät]]? Ich habe fast keinen Akku mehr.
 S: Pongo el celular [[a cargar]] en la noche. || Ich lade das Handy nachts [[auf]].
 S: El enchufe no sirve, use [[la extensión]]. || Die Steckdose geht nicht, nehmen Sie [[das Verlängerungskabel]].
@@ -145,8 +145,8 @@ N: cargar = laden (Akku) und tragen. poner a cargar = aufladen. el enchufe / el 
 
 @ el enchufe | der Stecker
 R: 2
-ES: el enchufe ; el tomacorriente ; el enchufe del aparato ; los tomacorrientes
-DE: der Stecker ; die Steckdose ; der Gerätestecker ; die Steckdosen
+ES: el enchufe ; el apagón ; el corte de luz ; el voltaje
+DE: der Stecker ; der Stromausfall ; der Strom ; der Sicherungskasten
 S: Saque [[el enchufe]] antes de limpiar el aparato. || Ziehen Sie [[den Stecker]], bevor Sie das Gerät putzen.
 S: [[El enchufe]] está flojo y se sale solo. || [[Der Stecker]] sitzt locker und rutscht von selbst raus.
 S: No jale el cable, tome [[el enchufe]]. || Ziehen Sie nicht am Kabel, fassen Sie [[den Stecker]] an.
@@ -155,8 +155,8 @@ N: el enchufe = der Stecker (am Kabel). el tomacorriente ist die Dose in der Wan
 @ el tomacorriente | die Steckdose
 R: 3
 T: latam
-ES: El tomacorriente ; el enchufe suelto ; el tomacorriente de la pared ; los enchufes sueltos
-DE: die Steckdose ; der einzelne Stecker ; die Wandsteckdose ; die einzelnen Stecker
+ES: El tomacorriente ; El tomacoriente ; el apagón ; el corte de luz
+DE: die Steckdose ; die Stromabschaltung ; eine Stromstörung ; die Spannung
 S: [[El tomacorriente]] no tiene corriente, pruebe el otro. || [[Die Steckdose]] hat keinen Strom, versuchen Sie die andere.
 S: No sobrecargue [[el tomacorriente]] con tantas extensiones. || Überlasten Sie [[die Steckdose]] nicht mit so vielen Verlängerungen.
 S: [[El tomacorriente]] de la cocina está detrás de la estufa. || [[Die Steckdose]] in der Küche ist hinter dem Herd.
@@ -164,8 +164,8 @@ N: el tomacorriente (auch: el tomacorriente, a veces el contacto) = Steckdose. s
 
 @ el interruptor | der (Licht-)Schalter
 R: 2
-ES: El interruptor ; el enchufe ; el interruptor de la luz ; los enchufes
-DE: der Schalter ; der Stecker ; der Lichtschalter ; die Stecker
+ES: El interruptor ; El interuptor ; el apagón ; el corte de luz
+DE: der Schalter ; der Stromausfall ; der Strom ; der Sicherungskasten
 S: [[El interruptor]] de la sala no prende la luz. || [[Der Schalter]] im Wohnzimmer schaltet das Licht nicht ein.
 S: Cambie [[el interruptor]], ya está flojo. || Wechseln Sie [[den Schalter]], er sitzt schon locker.
 S: [[El interruptor]] está junto a la puerta, no detrás. || [[Der Schalter]] ist neben der Tür, nicht dahinter.
@@ -173,8 +173,8 @@ N: el interruptor = Schalter, typisch fürs Licht. prender / apagar schon bekann
 
 @ la extensión | das Verlängerungskabel
 R: 2
-ES: la extensión ; el cargador ; la extensión eléctrica ; los cargadores
-DE: das Verlängerungskabel ; das Ladegerät ; die elektrische Verlängerung ; die Ladegeräte
+ES: la extensión ; una falla eléctrica ; la corriente ; la caja de breakers
+DE: das Verlängerungskabel ; schlagartig ; Energie sparen ; schalten Sie das Licht ein
 S: Traiga [[la extensión]], que el cable no alcanza. || Holen Sie [[das Verlängerungskabel]], das Kabel reicht nicht.
 S: No deje [[la extensión]] en el patio si va a llover. || Lassen Sie [[das Verlängerungskabel]] nicht im Hof, wenn es regnen wird.
 S: [[La extensión]] está pelada, es peligroso usarla. || [[Das Verlängerungskabel]] ist isolationsgeschädigt, es ist gefährlich, es zu benutzen.
@@ -182,8 +182,8 @@ N: la extensión = Verlängerungskabel. el cargador (schon bekannt) lädt ein Ge
 
 @ el aparato | das (elektrische) Gerät
 R: 2
-ES: el aparato ; el repuesto suelto ; el aparato eléctrico ; los repuestos sueltos
-DE: das Gerät ; das einzelne Ersatzteil ; das Elektrogerät ; die einzelnen Ersatzteile
+ES: el aparato ; el apagón ; el corte de luz ; el voltaje
+DE: das Gerät ; schlagartig ; Energie sparen ; aus Versehen
 S: Desenchufe [[el aparato]] si se va la luz seguido. || Ziehen Sie [[das Gerät]] ab, wenn der Strom häufig ausfällt.
 S: [[El aparato]] hace un ruido raro, no lo use. || [[Das Gerät]] macht ein merkwürdiges Geräusch, benutzen Sie es nicht.
 S: ¿Qué [[aparato]] está gastando tanta corriente? || Welches [[Gerät]] verbraucht so viel Strom?
@@ -191,8 +191,8 @@ N: el aparato = Gerät, oft elektrisch. desenchufar = den Stecker ziehen. se fue
 
 @ la pila (batería) | die Batterie, das Batteriezellchen
 R: 2
-ES: la pila (batería) ; la pila (de lavar) ; la pila de la linterna ; las pilas (de lavar)
-DE: die Batterie ; das Waschbecken ; die Taschenlampenbatterie ; die Waschbecken
+ES: la pila (batería) ; una falla eléctrica ; la corriente ; la caja de breakers
+DE: die Batterie ; die Stromabschaltung ; eine Stromstörung ; die Spannung
 S: Se le acabó [[la pila (batería)]] a la linterna. || In der Taschenlampe ist [[die Batterie]] alle.
 S: Compre [[la pila (batería)]] del tamaño correcto. || Kaufen Sie [[die Batterie]] in der richtigen Größe.
 S: [[La pila (batería)]] está descargada, por eso no enciende. || [[Die Batterie]] ist leer, darum geht es nicht an.
@@ -201,8 +201,8 @@ N: la pila (batería) = Batterie. Sehr wichtig: la pila ohne Zusatz ist in El Sa
 @ está descargado | ist leer (Akku / Batterie)
 Y: Wendung
 R: 2
-ES: está descargado ; está descargada el aparato mal ; está descargado ya ; están descargado
-DE: ist leer ; (falsch, Kongruenz) ; ist schon leer ; (falsch, Numerus)
+ES: está descargado ; el apagón ; el corte de luz ; una falla eléctrica
+DE: ist leer ; der Stromausfall ; die Stromabschaltung ; eine Stromstörung
 S: El celular [[está descargado]], no puedo llamar. || Das Handy [[ist leer]], ich kann nicht anrufen.
 S: Si [[está descargado]], déjelo en el cargador un rato. || Wenn es [[leer ist]], lassen Sie es eine Weile am Ladegerät.
 S: La linterna [[está descargada]], hay que ponerle pilas nuevas. || Die Taschenlampe [[ist leer]], man muss neue Batterien einlegen.
@@ -210,8 +210,8 @@ N: estar descargado / descargada = der Akku oder die Batterie ist leer. el carga
 
 @ conectar | anschließen, verbinden
 R: 2
-ES: Conecte ; conecten ; conecta ; conectaron
-DE: schließen Sie an ; schließen Sie (Plural) an ; schließt an ; haben angeschlossen
+ES: Conecte ; deslice ; Reinicie ; el apagón
+DE: schließen Sie an ; wischen Sie ; stecken Sie ab ; starten Sie neu
 S: [[Conecte]] el cargador primero a la pared, luego al celular. || [[Schließen Sie]] das Ladegerät zuerst an der Wand [[an]], dann am Handy.
 S: No [[conecte]] tantas cosas en la misma extensión. || [[Schließen Sie]] nicht so viele Dinge an dieselbe Verlängerung [[an]].
 S: Ya [[conecté]] la impresora, pero no funciona. || Ich [[habe]] den Drucker schon [[angeschlossen]], aber er funktioniert nicht.
@@ -219,8 +219,8 @@ N: conectar = anschließen, verbinden. desconectar ist das Gegenstück.
 
 @ desconectar | abstecken, trennen
 R: 2
-ES: Desconecte ; desconecten ; desconecta ; desconectaron
-DE: stecken Sie ab ; stecken Sie (Plural) ab ; steckt ab ; haben abgesteckt
+ES: Desconecte ; deslice ; Conecte ; Reinicie
+DE: stecken Sie ab ; wischen Sie ; schließen Sie an ; starten Sie neu
 S: [[Desconecte]] todo antes de hacer el arreglo. || [[Stecken Sie]] alles [[ab]], bevor Sie an die Reparatur gehen.
 S: Se [[desconectó]] el internet con el apagón. || Das Internet [[ist]] beim Stromausfall [[weggegangen]].
 S: [[Desconecte]] la extensión cuando no la use. || [[Stecken Sie]] das Verlängerungskabel [[ab]], wenn Sie es nicht brauchen.
@@ -228,8 +228,8 @@ N: desconectar = den Anschluss trennen, abstecken. el apagón schon bekannt.
 
 @ el medidor | der (Strom-)Zähler
 R: 3
-ES: el medidor ; la caja de breakers ; el medidor de la luz ; las cajas de breakers
-DE: der Zähler ; der Sicherungskasten ; der Stromzähler ; die Sicherungskästen
+ES: el medidor ; el apagón ; el corte de luz ; el voltaje
+DE: der Zähler ; der Stromausfall ; der Strom ; der Sicherungskasten
 S: Vino a leer [[el medidor]] de la luz. || Jemand war da, um [[den Stromzähler]] abzulesen.
 S: [[El medidor]] está atrás, junto al portón. || [[Der Zähler]] ist hinten, neben dem Tor.
 S: Si [[el medidor]] gira rápido, algo está gastando mucho. || Wenn [[der Zähler]] schnell läuft, verbraucht irgendetwas viel.
@@ -238,8 +238,8 @@ N: el medidor = Zähler, hier typisch der Stromzähler. la caja de breakers (sch
 @ la factura de luz | die Stromrechnung
 Y: Wendung
 R: 2
-ES: La factura de luz ; la factura del agua sola ; la factura de la luz ; las facturas del agua sola
-DE: die Stromrechnung ; nur die Wasserrechnung ; die Rechnung fürs Licht ; nur die Wasserrechnungen
+ES: La factura de luz ; una falla eléctrica ; la corriente ; la caja de breakers
+DE: die Stromrechnung ; die Stromabschaltung ; eine Stromstörung ; die Spannung
 S: [[La factura de luz]] vino más alta este mes. || [[Die Stromrechnung]] war diesen Monat höher.
 S: Hay que pagar [[la factura de luz]] antes de que la corten. || Man muss [[die Stromrechnung]] bezahlen, bevor sie abstellen.
 S: Revise [[la factura de luz]], a veces hay un error. || Prüfen Sie [[die Stromrechnung]], manchmal ist ein Fehler drin.
@@ -249,8 +249,8 @@ N: la factura de luz = Stromrechnung. la factura allgemein ist schon bekannt. co
 Y: Wendung
 R: 3
 T: latam
-ES: Le dio un toque ; le dieron un toque ya ; le da un toque ; le dieron un toque
-DE: hat einen Stromschlag bekommen ; haben schon einen Stromschlag bekommen ; bekommt einen Stromschlag ; haben einen Stromschlag bekommen
+ES: Le dio un toque ; el apagón ; el corte de luz ; una falla eléctrica
+DE: hat einen Stromschlag bekommen ; schalten Sie das Licht ein ; es gibt keinen Empfang ; Guthaben aufladen
 S: [[Le dio un toque]] al tocar el enchufe mojado. || Er [[hat einen Stromschlag bekommen]], als er den nassen Stecker anfasste.
 S: Cuidado, a ella [[le dio un toque]] con esa extensión pelada. || Vorsicht, sie [[hat]] an dieser beschädigten Verlängerung [[einen Schlag bekommen]].
 S: Si [[le da un toque]], suelte de una vez y no toque otra vez. || Wenn Sie [[einen Stromschlag bekommen]], lassen Sie sofort los und fassen Sie nicht noch einmal an.
@@ -258,8 +258,8 @@ N: darle un toque (eléctrico) = einen Stromschlag bekommen. de una vez schon be
 
 @ el ventilador | der Ventilator, der Lüfter
 R: 2
-ES: el ventilador ; el aire acondicionado ; el ventilador de techo ; los aires acondicionados
-DE: der Ventilator ; die Klimaanlage ; der Deckenventilator ; die Klimaanlagen
+ES: el ventilador ; el apagón ; el corte de luz ; el voltaje
+DE: der Ventilator ; der Stromausfall ; der Strom ; der Sicherungskasten
 S: Encienda [[el ventilador]], que está un calor. || Machen Sie [[den Ventilator]] an, es ist sehr heiß.
 S: [[El ventilador]] hace ruido, tal vez hay que aceitarlo. || [[Der Ventilator]] macht ein Geräusch, vielleicht muss man ihn ölen.
 S: Apague [[el ventilador]] al salir, para no gastar luz. || Schalten Sie [[den Ventilator]] aus, wenn Sie gehen, damit kein Strom verbraucht wird.
@@ -267,8 +267,8 @@ N: el ventilador = Ventilator. In manchen Gegenden auch el abanico (eigentlich d
 
 @ reiniciar | neu starten, neu booten
 R: 3
-ES: Reinicie ; reinicien ; reinicia ; reiniciaron
-DE: starten Sie neu ; starten Sie (Plural) neu ; startet neu ; haben neu gestartet
+ES: Reinicie ; deslice ; Conecte ; Desconecte
+DE: starten Sie neu ; wischen Sie ; schließen Sie an ; stecken Sie ab
 S: [[Reinicie]] el router si no hay señal. || [[Starten Sie]] den Router neu, wenn kein Empfang da ist.
 S: El celular se trabó, hay que [[reiniciarlo]]. || Das Handy hat sich aufgehängt, man muss es [[neu starten]].
 S: Ya lo [[reinicié]] dos veces y sigue igual. || Ich [[habe]] es schon zweimal [[neu gestartet]], und es bleibt gleich.

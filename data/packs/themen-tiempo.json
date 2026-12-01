@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "desde hace",
-     "near": "desde hacía",
-     "wrong": "hasta hace",
-     "wrong2": "hasta hacía"
+     "near": "¿Desde cuándo",
+     "wrong": "¿Cuánto llevas aquí?",
+     "wrong2": "hacía tiempo que"
     },
     "es_de": {
      "correct": "seit",
-     "near": "seit damals",
-     "wrong": "bis vor",
-     "wrong2": "bis damals vor"
+     "near": "Seit wann",
+     "wrong": "seit Kurzem",
+     "wrong2": "Wie oft"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Desde cuándo",
-     "near": "¿Hasta cuándo",
-     "wrong": "¿De dónde",
-     "wrong2": "¿Hasta dónde"
+     "near": "¿Cuánto dura?",
+     "wrong": "me dio tiempo",
+     "wrong2": "cuando llueve"
     },
     "es_de": {
      "correct": "Seit wann",
-     "near": "Bis wann",
-     "wrong": "Woher",
-     "wrong2": "Bis wohin"
+     "near": "seit",
+     "wrong": "seit Kurzem",
+     "wrong2": "Wie oft"
     }
    },
    "themes": [
@@ -113,15 +113,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Cuánto llevas aquí?",
-     "near": "¿Cuánto llevas así?",
-     "wrong": "¿Cuánto lavas aquí?",
-     "wrong2": "¿Cuánto lavan aquí?"
+     "near": "¿cuánto levas aquí?",
+     "wrong": "¿cuánto yevas aquí?",
+     "wrong2": "desde hace"
     },
     "es_de": {
      "correct": "Wie lange bist du schon hier?",
-     "near": "Wie lange bist du schon so?",
-     "wrong": "Wie viel wäschst du hier?",
-     "wrong2": "Wie viel waschen sie hier?"
+     "near": "seit",
+     "wrong": "Seit wann",
+     "wrong2": "wir haben uns lange nicht gesehen"
     }
    },
    "themes": [
@@ -154,15 +154,15 @@
    "mc": {
     "de_es": {
      "correct": "hace mucho que no nos vemos",
-     "near": "hace mucho que nos vemos",
-     "wrong": "hace poco que no nos vemos",
-     "wrong2": "hacía poco que nos veíamos"
+     "near": "a la mañana siguiente",
+     "wrong": "¿Cuánto llevas aquí?",
+     "wrong2": "hacía tiempo que"
     },
     "es_de": {
      "correct": "wir haben uns lange nicht gesehen",
-     "near": "wir sehen uns seit Langem",
-     "wrong": "wir haben uns kurz nicht gesehen",
-     "wrong2": "wir sahen uns erst seit Kurzem"
+     "near": "seit",
+     "wrong": "Seit wann",
+     "wrong2": "Wie lange bist du schon hier?"
     }
    },
    "themes": [
@@ -195,15 +195,15 @@
    "mc": {
     "de_es": {
      "correct": "hacía tiempo que",
-     "near": "hace tiempo que",
-     "wrong": "hacía tanto que",
-     "wrong2": "hacían tanto que"
+     "near": "desde hace",
+     "wrong": "¿Desde cuándo",
+     "wrong2": "¿Cuánto llevas aquí?"
     },
     "es_de": {
      "correct": "es war schon lange her, dass",
-     "near": "seit Langem",
-     "wrong": "es war so lange her",
-     "wrong2": "(falsch) sie machten so viel"
+     "near": "seit",
+     "wrong": "Seit wann",
+     "wrong2": "Wie lange bist du schon hier?"
     }
    },
    "themes": [
@@ -236,15 +236,15 @@
    "mc": {
     "de_es": {
      "correct": "desde hace poco",
-     "near": "desde hace un poco",
-     "wrong": "hace un poco",
-     "wrong2": "hacía un poco"
+     "near": "desde hace",
+     "wrong": "¿Desde cuándo",
+     "wrong2": "¿Cuánto llevas aquí?"
     },
     "es_de": {
      "correct": "seit Kurzem",
-     "near": "seit einem Weilchen",
-     "wrong": "vorhin",
-     "wrong2": "damals vorhin"
+     "near": "seit",
+     "wrong": "Seit wann",
+     "wrong2": "Wie oft"
     }
    },
    "themes": [
@@ -277,15 +277,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Cada cuánto",
-     "near": "¿Cada cuál",
-     "wrong": "¿Cuánto cuesta",
-     "wrong2": "¿Cuánto cuestan"
+     "near": "desde hace",
+     "wrong": "¿Desde cuándo",
+     "wrong2": "¿Cuánto llevas aquí?"
     },
     "es_de": {
      "correct": "Wie oft",
-     "near": "Welcher jeweils",
-     "wrong": "Wie viel kostet",
-     "wrong2": "Wie viel kosten"
+     "near": "seit",
+     "wrong": "Seit wann",
+     "wrong2": "seit Kurzem"
     }
    },
    "themes": [
@@ -319,15 +319,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Cuánto dura?",
-     "near": "¿Cuánto duele?",
-     "wrong": "¿Cuánto da?",
-     "wrong2": "¿Cuánto dan?"
+     "near": "desde hace",
+     "wrong": "¿Desde cuándo",
+     "wrong2": "¿Cuánto llevas aquí?"
     },
     "es_de": {
      "correct": "Wie lange dauert es?",
-     "near": "Wie sehr tut es weh?",
-     "wrong": "Wie viel ergibt es?",
-     "wrong2": "Wie viel geben sie?"
+     "near": "(immer) wenn es regnet",
+     "wrong": "am nächsten Morgen",
+     "wrong2": "in letzter Minute"
     }
    },
    "themes": [
@@ -361,15 +361,15 @@
    "mc": {
     "de_es": {
      "correct": "durante",
-     "near": "duradero",
-     "wrong": "adelante",
-     "wrong2": "delante"
+     "near": "Todavía",
+     "wrong": "desde hace",
+     "wrong2": "¿Desde cuándo"
     },
     "es_de": {
      "correct": "während",
-     "near": "dauerhaft",
-     "wrong": "vorwärts",
-     "wrong2": "vorne"
+     "near": "noch",
+     "wrong": "seit",
+     "wrong2": "Seit wann"
     }
    },
    "themes": [
@@ -402,15 +402,15 @@
    "mc": {
     "de_es": {
      "correct": "ya era hora",
-     "near": "ya es tarde",
-     "wrong": "ya era otra",
-     "wrong2": "ya eran otras"
+     "near": "desde hace",
+     "wrong": "¿Desde cuándo",
+     "wrong2": "¿Cuánto llevas aquí?"
     },
     "es_de": {
      "correct": "wurde auch Zeit",
-     "near": "es ist schon spät",
-     "wrong": "es war schon eine andere",
-     "wrong2": "es waren schon andere"
+     "near": "in letzter Minute",
+     "wrong": "am nächsten Morgen",
+     "wrong2": "seit Kurzem"
     }
    },
    "themes": [
@@ -443,15 +443,15 @@
    "mc": {
     "de_es": {
      "correct": "me dio tiempo",
-     "near": "me dio miedo",
-     "wrong": "me dio pena",
-     "wrong2": "nos dio pena"
+     "near": "desde hace",
+     "wrong": "¿Desde cuándo",
+     "wrong2": "¿Cuánto llevas aquí?"
     },
     "es_de": {
      "correct": "ich habe es zeitlich geschafft",
-     "near": "ich hatte Angst",
-     "wrong": "es war mir peinlich",
-     "wrong2": "es war uns peinlich"
+     "near": "seit",
+     "wrong": "Seit wann",
+     "wrong2": "Wie lange bist du schon hier?"
     }
    },
    "themes": [
@@ -484,15 +484,15 @@
    "mc": {
     "de_es": {
      "correct": "cuando llueve",
-     "near": "si llueve",
-     "wrong": "cuando llueva",
-     "wrong2": "si lloviera"
+     "near": "cuando lueve",
+     "wrong": "cuando yueve",
+     "wrong2": "desde hace"
     },
     "es_de": {
      "correct": "(immer) wenn es regnet",
-     "near": "falls es regnet",
-     "wrong": "sobald es regnet",
-     "wrong2": "falls es regnen würde"
+     "near": "Wie lange dauert es?",
+     "wrong": "am nächsten Morgen",
+     "wrong2": "in letzter Minute"
     }
    },
    "themes": [
@@ -525,15 +525,15 @@
    "mc": {
     "de_es": {
      "correct": "a la mañana siguiente",
-     "near": "a la mañana siguiendo",
-     "wrong": "a la semana siguiente",
-     "wrong2": "a las semanas siguientes"
+     "near": "desde hace",
+     "wrong": "¿Desde cuándo",
+     "wrong2": "¿Cuánto llevas aquí?"
     },
     "es_de": {
      "correct": "am nächsten Morgen",
-     "near": "morgens folgend",
-     "wrong": "in der Woche darauf",
-     "wrong2": "in den Wochen darauf"
+     "near": "in letzter Minute",
+     "wrong": "Wie lange dauert es?",
+     "wrong2": "wurde auch Zeit"
     }
    },
    "themes": [
@@ -566,15 +566,15 @@
    "mc": {
     "de_es": {
      "correct": "a tiempo",
-     "near": "al tiempo",
-     "wrong": "a la vez",
-     "wrong2": "a veces"
+     "near": "desde hace",
+     "wrong": "¿Desde cuándo",
+     "wrong2": "¿Cuánto llevas aquí?"
     },
     "es_de": {
      "correct": "rechtzeitig",
-     "near": "gleichzeitig (selten)",
-     "wrong": "gleichzeitig",
-     "wrong2": "manchmal"
+     "near": "seit",
+     "wrong": "Seit wann",
+     "wrong2": "seit Kurzem"
     }
    },
    "themes": [
@@ -607,15 +607,15 @@
    "mc": {
     "de_es": {
      "correct": "De vez en cuando",
-     "near": "de veces en cuando",
-     "wrong": "de vez en cuando ya",
-     "wrong2": "de vez en cuantos"
+     "near": "desde hace",
+     "wrong": "¿Desde cuándo",
+     "wrong2": "¿Cuánto llevas aquí?"
     },
     "es_de": {
      "correct": "ab und zu",
-     "near": "(falsch gebildet)",
-     "wrong": "schon ab und zu",
-     "wrong2": "(falsch, Plural)"
+     "near": "seit",
+     "wrong": "Seit wann",
+     "wrong2": "seit Kurzem"
     }
    },
    "themes": [
@@ -648,15 +648,15 @@
    "mc": {
     "de_es": {
      "correct": "a última hora",
-     "near": "a último hora",
-     "wrong": "a última hora ya",
-     "wrong2": "a últimas horas"
+     "near": "desde hace",
+     "wrong": "¿Desde cuándo",
+     "wrong2": "¿Cuánto llevas aquí?"
     },
     "es_de": {
      "correct": "in letzter Minute",
-     "near": "(falsch, Kongruenz)",
-     "wrong": "schon in letzter Minute",
-     "wrong2": "(falsch, Plural)"
+     "near": "am nächsten Morgen",
+     "wrong": "wurde auch Zeit",
+     "wrong2": "Wie lange dauert es?"
     }
    },
    "themes": [
@@ -689,15 +689,15 @@
    "mc": {
     "de_es": {
      "correct": "de antemano",
-     "near": "de antemanera",
-     "wrong": "de antemano ya",
-     "wrong2": "de antemanos"
+     "near": "desde hace",
+     "wrong": "¿Desde cuándo",
+     "wrong2": "¿Cuánto llevas aquí?"
     },
     "es_de": {
      "correct": "im Voraus",
-     "near": "(falsch gebildet)",
-     "wrong": "schon im Voraus",
-     "wrong2": "(falsch, Plural)"
+     "near": "seit",
+     "wrong": "Seit wann",
+     "wrong2": "seit Kurzem"
     }
    },
    "themes": [
@@ -730,15 +730,15 @@
    "mc": {
     "de_es": {
      "correct": "A menudo",
-     "near": "a menuda",
-     "wrong": "a menudo ya",
-     "wrong2": "a menudos"
+     "near": "desde hace",
+     "wrong": "¿Desde cuándo",
+     "wrong2": "¿Cuánto llevas aquí?"
     },
     "es_de": {
      "correct": "häufig",
-     "near": "(falsch, Femininum)",
-     "wrong": "schon häufig",
-     "wrong2": "(falsch, Plural)"
+     "near": "seit",
+     "wrong": "Seit wann",
+     "wrong2": "seit Kurzem"
     }
    },
    "themes": [
@@ -771,15 +771,15 @@
    "mc": {
     "de_es": {
      "correct": "Todavía",
-     "near": "todavía no más",
-     "wrong": "todavía ya",
-     "wrong2": "todavías"
+     "near": "durante",
+     "wrong": "desde hace",
+     "wrong2": "¿Desde cuándo"
     },
     "es_de": {
      "correct": "noch",
-     "near": "(falsch: no más)",
-     "wrong": "schon noch",
-     "wrong2": "(falsch, Plural)"
+     "near": "während",
+     "wrong": "seit",
+     "wrong2": "Seit wann"
     }
    },
    "themes": [
@@ -812,15 +812,15 @@
    "mc": {
     "de_es": {
      "correct": "Ya no",
-     "near": "ya no más ahora",
-     "wrong": "ya no ya",
-     "wrong2": "ya nos"
+     "near": "desde hace",
+     "wrong": "¿Desde cuándo",
+     "wrong2": "hacía tiempo que"
     },
     "es_de": {
      "correct": "nicht mehr",
-     "near": "(überladen)",
-     "wrong": "schon nicht mehr",
-     "wrong2": "(falsch: nos)"
+     "near": "seit",
+     "wrong": "Seit wann",
+     "wrong2": "seit Kurzem"
     }
    },
    "themes": [
@@ -853,15 +853,15 @@
    "mc": {
     "de_es": {
      "correct": "Dentro de poco",
-     "near": "dentro de pocos",
-     "wrong": "dentro de poco ya",
-     "wrong2": "dentro de poca"
+     "near": "desde hace",
+     "wrong": "¿Desde cuándo",
+     "wrong2": "¿Cuánto llevas aquí?"
     },
     "es_de": {
      "correct": "in Kürze",
-     "near": "in wenigen (ohne Nomen)",
-     "wrong": "schon in Kürze",
-     "wrong2": "(falsch, Femininum)"
+     "near": "seit",
+     "wrong": "Seit wann",
+     "wrong2": "seit Kurzem"
     }
    },
    "themes": [

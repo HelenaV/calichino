@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "el martillo",
-     "near": "la martilla",
-     "wrong": "el martilleo",
-     "wrong2": "las martillas"
+     "near": "el martilo",
+     "wrong": "el martiyo",
+     "wrong2": "el clavo"
     },
     "es_de": {
      "correct": "der Hammer",
-     "near": "(falsch, Femininum)",
-     "wrong": "das Hämmern",
-     "wrong2": "(falsch, Plural feminin)"
+     "near": "der Nagel",
+     "wrong": "der Schraubenzieher",
+     "wrong2": "der Bohreinsatz"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "el clavo",
-     "near": "la clava",
-     "wrong": "el clavo de olor",
-     "wrong2": "las clavas"
+     "near": "el martillo",
+     "wrong": "el tornillo",
+     "wrong2": "el destornillador"
     },
     "es_de": {
      "correct": "der Nagel",
-     "near": "(falsch, Femininum)",
-     "wrong": "die Gewürznelke",
-     "wrong2": "(falsch, Plural feminin)"
+     "near": "der Hammer",
+     "wrong": "der Schraubenzieher",
+     "wrong2": "der Bohreinsatz"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "el tornillo",
-     "near": "la tuerca",
-     "wrong": "el tornillo de banco",
-     "wrong2": "las tuercas"
+     "near": "el tornilo",
+     "wrong": "el torniyo",
+     "wrong2": "el martillo"
     },
     "es_de": {
      "correct": "die Schraube",
-     "near": "die Mutter (Schraube)",
-     "wrong": "der Schraubstock",
-     "wrong2": "die Muttern"
+     "near": "die Zange",
+     "wrong": "die Säge",
+     "wrong2": "die Handsäge"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "la tuerca",
-     "near": "el tuerca",
-     "wrong": "la tuerca de recambio",
-     "wrong2": "los tuercas"
+     "near": "la sierra",
+     "wrong": "la broca",
+     "wrong2": "Apriete el tornillo"
     },
     "es_de": {
      "correct": "die Mutter",
-     "near": "(falsch, Artikel)",
-     "wrong": "die Ersatzmutter",
-     "wrong2": "(falsch, Maskulinum Plural)"
+     "near": "die Schraube",
+     "wrong": "die Zange",
+     "wrong2": "die Säge"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "el destornillador",
-     "near": "el destornillamiento",
-     "wrong": "la destornilladora",
-     "wrong2": "los destornillamientos"
+     "near": "el destornilador",
+     "wrong": "el destorniyador",
+     "wrong2": "el martillo"
     },
     "es_de": {
      "correct": "der Schraubenzieher",
-     "near": "das Abschrauben",
-     "wrong": "(falsch, Femininum)",
-     "wrong2": "die Abschraubvorgänge"
+     "near": "lockern Sie ein wenig",
+     "wrong": "der Schraubenschlüssel",
+     "wrong2": "der Bohreinsatz"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "el alicate",
-     "near": "la alicata",
-     "wrong": "el alicate de presión",
-     "wrong2": "las alicatas"
+     "near": "el martillo",
+     "wrong": "el clavo",
+     "wrong2": "el tornillo"
     },
     "es_de": {
      "correct": "die Zange",
-     "near": "(falsch, Femininum)",
-     "wrong": "die Gripzange",
-     "wrong2": "(falsch, Plural feminin)"
+     "near": "die Schraube",
+     "wrong": "die Säge",
+     "wrong2": "die Handsäge"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "las pinzas",
-     "near": "los pinzos",
-     "wrong": "la pinza",
-     "wrong2": "el pinzo"
+     "near": "está flojo",
+     "wrong": "Mida dos veces",
+     "wrong2": "Apriete el tornillo"
     },
     "es_de": {
      "correct": "die kleine Zange / Pinzette",
-     "near": "(falsch, Maskulinum)",
-     "wrong": "die einzelne Zange",
-     "wrong2": "(falsch)"
+     "near": "ziehen Sie die Schraube fest",
+     "wrong": "nageln Sie diese Leiste fest",
+     "wrong2": "schärfen Sie das Messer"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "la sierra",
-     "near": "el serrucho",
-     "wrong": "la siembra",
-     "wrong2": "los serruchos"
+     "near": "la siera",
+     "wrong": "la broca",
+     "wrong2": "está flojo"
     },
     "es_de": {
      "correct": "die Säge",
-     "near": "die Handsäge (kurze)",
-     "wrong": "die Aussaat",
-     "wrong2": "die Handsägen"
+     "near": "die Schraube",
+     "wrong": "die Zange",
+     "wrong2": "die Handsäge"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "el serrucho",
-     "near": "la sierra",
-     "wrong": "el serrín",
-     "wrong2": "las sierras"
+     "near": "el serucho",
+     "wrong": "el martillo",
+     "wrong2": "el clavo"
     },
     "es_de": {
      "correct": "die Handsäge",
-     "near": "die (große) Säge",
-     "wrong": "das Sägemehl",
-     "wrong2": "die Sägen"
+     "near": "die Schraube",
+     "wrong": "die Zange",
+     "wrong2": "die Säge"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "el taladro",
-     "near": "la taladradora",
-     "wrong": "el taladro de banco",
-     "wrong2": "las taladradoras"
+     "near": "el martillo",
+     "wrong": "el clavo",
+     "wrong2": "el tornillo"
     },
     "es_de": {
      "correct": "der Bohrer / die Bohrmaschine",
-     "near": "(seltenes Femininum)",
-     "wrong": "die Tischbohrmaschine",
-     "wrong2": "(falsch, Plural)"
+     "near": "ziehen Sie die Schraube fest",
+     "wrong": "nageln Sie diese Leiste fest",
+     "wrong2": "schärfen Sie das Messer"
     }
    },
    "themes": [
@@ -440,15 +440,15 @@
    "mc": {
     "de_es": {
      "correct": "la broca",
-     "near": "el broche",
-     "wrong": "la brocha",
-     "wrong2": "los broches"
+     "near": "la sierra",
+     "wrong": "está flojo",
+     "wrong2": "la rosca"
     },
     "es_de": {
      "correct": "der Bohreinsatz",
-     "near": "die Brosche / der Verschluss",
-     "wrong": "der Pinsel",
-     "wrong2": "die Broschen"
+     "near": "der Hammer",
+     "wrong": "der Nagel",
+     "wrong2": "der Schraubenzieher"
     }
    },
    "themes": [
@@ -481,15 +481,15 @@
    "mc": {
     "de_es": {
      "correct": "el taco",
-     "near": "el taco de billar",
-     "wrong": "la taca",
-     "wrong2": "las tacas"
+     "near": "el martillo",
+     "wrong": "el clavo",
+     "wrong2": "el tornillo"
     },
     "es_de": {
      "correct": "der Dübel",
-     "near": "der Billardqueue",
-     "wrong": "(falsch, Femininum)",
-     "wrong2": "(falsch, Plural)"
+     "near": "der Hammer",
+     "wrong": "der Nagel",
+     "wrong2": "der Schraubenzieher"
     }
    },
    "themes": [
@@ -522,15 +522,15 @@
    "mc": {
     "de_es": {
      "correct": "Apriete el tornillo",
-     "near": "apriete el tornillo flojo",
-     "wrong": "aprisa el tornillo",
-     "wrong2": "aprisa los tornillos"
+     "near": "Apriete el tornilo",
+     "wrong": "Apriete el torniyo",
+     "wrong2": "Clave este listón"
     },
     "es_de": {
      "correct": "ziehen Sie die Schraube fest",
-     "near": "ziehen Sie die lockere Schraube fest",
-     "wrong": "(falsch, eilt)",
-     "wrong2": "(falsch, Plural + eilt)"
+     "near": "nageln Sie diese Leiste fest",
+     "wrong": "schrauben Sie hier fest",
+     "wrong2": "der Hammer"
     }
    },
    "themes": [
@@ -563,15 +563,15 @@
    "mc": {
     "de_es": {
      "correct": "Afloje un poco",
-     "near": "afloje un pocito",
-     "wrong": "aflote un poco",
-     "wrong2": "afloten un poco"
+     "near": "Afile el cuchillo",
+     "wrong": "se oxidó",
+     "wrong2": "el martillo"
     },
     "es_de": {
      "correct": "lockern Sie ein wenig",
-     "near": "(falsch, Verkleinerung)",
-     "wrong": "(falsch, treiben)",
-     "wrong2": "(falsch)"
+     "near": "schärfen Sie das Messer",
+     "wrong": "ist gerostet",
+     "wrong2": "der Hammer"
     }
    },
    "themes": [
@@ -604,15 +604,15 @@
    "mc": {
     "de_es": {
      "correct": "está flojo",
-     "near": "está flaco",
-     "wrong": "está floja la silla",
-     "wrong2": "están flacos"
+     "near": "el martillo",
+     "wrong": "el clavo",
+     "wrong2": "el tornillo"
     },
     "es_de": {
      "correct": "ist locker",
-     "near": "ist dünn / mager",
-     "wrong": "der Stuhl ist locker",
-     "wrong2": "sie sind mager"
+     "near": "der Hammer",
+     "wrong": "der Nagel",
+     "wrong2": "die Schraube"
     }
    },
    "themes": [
@@ -645,15 +645,15 @@
    "mc": {
     "de_es": {
      "correct": "la rosca",
-     "near": "el roscado",
-     "wrong": "la rosca de pan",
-     "wrong2": "los roscados"
+     "near": "la sierra",
+     "wrong": "la broca",
+     "wrong2": "está flojo"
     },
     "es_de": {
      "correct": "das Gewinde",
-     "near": "das Gewindeschneiden",
-     "wrong": "der Hefekranz",
-     "wrong2": "die Gewindearbeiten"
+     "near": "ist locker",
+     "wrong": "das Maßband",
+     "wrong2": "das Sägemehl"
     }
    },
    "themes": [
@@ -686,15 +686,15 @@
    "mc": {
     "de_es": {
      "correct": "la llave de tuercas",
-     "near": "la llave de tuerca",
-     "wrong": "la llave de puertas",
-     "wrong2": "las llaves de puerta"
+     "near": "la lave de tuercas",
+     "wrong": "la yave de tuercas",
+     "wrong2": "la sierra"
     },
     "es_de": {
      "correct": "der Schraubenschlüssel",
-     "near": "(falsch, Singular tuerca)",
-     "wrong": "der Türschlüssel",
-     "wrong2": "die Türschlüssel"
+     "near": "der Hammer",
+     "wrong": "der Nagel",
+     "wrong2": "der Schraubenzieher"
     }
    },
    "themes": [
@@ -727,15 +727,15 @@
    "mc": {
     "de_es": {
      "correct": "el nivel",
-     "near": "la nivel",
-     "wrong": "el nivel de burbuja",
-     "wrong2": "las niveles"
+     "near": "el martillo",
+     "wrong": "el clavo",
+     "wrong2": "el tornillo"
     },
     "es_de": {
      "correct": "die Wasserwaage",
-     "near": "(falsch, Artikel)",
-     "wrong": "die Libellen-Wasserwaage",
-     "wrong2": "(falsch, Plural)"
+     "near": "die Handschuhe",
+     "wrong": "die Schraube",
+     "wrong2": "die Handsäge"
     }
    },
    "themes": [
@@ -768,15 +768,15 @@
    "mc": {
     "de_es": {
      "correct": "la cinta métrica",
-     "near": "la cinta metrica",
-     "wrong": "el cincho métrico",
-     "wrong2": "los cinchos métricos"
+     "near": "la sierra",
+     "wrong": "la broca",
+     "wrong2": "está flojo"
     },
     "es_de": {
      "correct": "das Maßband",
-     "near": "(falsch, ohne Akzent)",
-     "wrong": "(falsch, cincho)",
-     "wrong2": "(falsch, Plural)"
+     "near": "ist locker",
+     "wrong": "das Gewinde",
+     "wrong2": "das Sägemehl"
     }
    },
    "themes": [
@@ -809,15 +809,15 @@
    "mc": {
     "de_es": {
      "correct": "la escalera",
-     "near": "el escalón",
-     "wrong": "la escalera de mano",
-     "wrong2": "los escalones"
+     "near": "la sierra",
+     "wrong": "la broca",
+     "wrong2": "está flojo"
     },
     "es_de": {
      "correct": "die Leiter / Treppe",
-     "near": "die Stufe",
-     "wrong": "die Anlegeleiter",
-     "wrong2": "die Stufen"
+     "near": "lockern Sie ein wenig",
+     "wrong": "die Wasserwaage",
+     "wrong2": "schärfen Sie das Messer"
     }
    },
    "themes": [
@@ -850,15 +850,15 @@
    "mc": {
     "de_es": {
      "correct": "Afile el cuchillo",
-     "near": "afile el cuchillo ya",
-     "wrong": "afile los cuchillos",
-     "wrong2": "afilan el cuchillo"
+     "near": "Afile el cuchilo",
+     "wrong": "Afile el cuchiyo",
+     "wrong2": "Afloje un poco"
     },
     "es_de": {
      "correct": "schärfen Sie das Messer",
-     "near": "schärfen Sie das Messer schon",
-     "wrong": "schärfen Sie die Messer",
-     "wrong2": "sie schärfen das Messer"
+     "near": "lockern Sie ein wenig",
+     "wrong": "ist gerostet",
+     "wrong2": "der Hammer"
     }
    },
    "themes": [
@@ -891,15 +891,15 @@
    "mc": {
     "de_es": {
      "correct": "Clave este listón",
-     "near": "clave este listón ya",
-     "wrong": "clave estos listones",
-     "wrong2": "clavan este listón"
+     "near": "Apriete el tornillo",
+     "wrong": "Atornille aquí",
+     "wrong2": "el martillo"
     },
     "es_de": {
      "correct": "nageln Sie diese Leiste fest",
-     "near": "nageln Sie diese Leiste schon fest",
-     "wrong": "nageln Sie diese Leisten fest",
-     "wrong2": "sie nageln diese Leiste fest"
+     "near": "ziehen Sie die Schraube fest",
+     "wrong": "schrauben Sie hier fest",
+     "wrong2": "der Hammer"
     }
    },
    "themes": [
@@ -932,15 +932,15 @@
    "mc": {
     "de_es": {
      "correct": "Atornille aquí",
-     "near": "atornille acá",
-     "wrong": "atornille aquí ya",
-     "wrong2": "atornillen acá"
+     "near": "Atornile aquí",
+     "wrong": "Atorniye aquí",
+     "wrong2": "Apriete el tornillo"
     },
     "es_de": {
      "correct": "schrauben Sie hier fest",
-     "near": "schrauben Sie dort fest (acá)",
-     "wrong": "schrauben Sie hier schon fest",
-     "wrong2": "schrauben Sie dort fest (Plural)"
+     "near": "ziehen Sie die Schraube fest",
+     "wrong": "nageln Sie diese Leiste fest",
+     "wrong2": "der Hammer"
     }
    },
    "themes": [
@@ -973,15 +973,15 @@
    "mc": {
     "de_es": {
      "correct": "el aserrín",
-     "near": "la aserrín",
-     "wrong": "el aserrín fino",
-     "wrong2": "las aserrines"
+     "near": "el aserín",
+     "wrong": "el martillo",
+     "wrong2": "el clavo"
     },
     "es_de": {
      "correct": "das Sägemehl",
-     "near": "(falsch, Artikel)",
-     "wrong": "das feine Sägemehl",
-     "wrong2": "(falsch, Plural)"
+     "near": "ist locker",
+     "wrong": "das Gewinde",
+     "wrong2": "das Maßband"
     }
    },
    "themes": [
@@ -1014,15 +1014,15 @@
    "mc": {
     "de_es": {
      "correct": "los guantes",
-     "near": "las guantes",
-     "wrong": "el guante",
-     "wrong2": "la guante"
+     "near": "está flojo",
+     "wrong": "Mida dos veces",
+     "wrong2": "Apriete el tornillo"
     },
     "es_de": {
      "correct": "die Handschuhe",
-     "near": "(falsch, Artikel)",
-     "wrong": "der (einzelne) Handschuh",
-     "wrong2": "(falsch, Femininum)"
+     "near": "die Wasserwaage",
+     "wrong": "die Schraube",
+     "wrong2": "die Handsäge"
     }
    },
    "themes": [
@@ -1055,15 +1055,15 @@
    "mc": {
     "de_es": {
      "correct": "la caja de herramientas",
-     "near": "la caja de herramienta",
-     "wrong": "el cajón de herramientas",
-     "wrong2": "los cajones de herramienta"
+     "near": "la caja de heramientas",
+     "wrong": "la sierra",
+     "wrong2": "la broca"
     },
     "es_de": {
      "correct": "der Werkzeugkasten",
-     "near": "(falsch, Singular)",
-     "wrong": "die Werkzeugschublade",
-     "wrong2": "(falsch, Plural)"
+     "near": "der Hammer",
+     "wrong": "der Nagel",
+     "wrong2": "der Schraubenzieher"
     }
    },
    "themes": [
@@ -1096,15 +1096,15 @@
    "mc": {
     "de_es": {
      "correct": "Mida dos veces",
-     "near": "mida dos vez",
-     "wrong": "mida dos veces ya",
-     "wrong2": "midan dos vez"
+     "near": "el martillo",
+     "wrong": "el clavo",
+     "wrong2": "el tornillo"
     },
     "es_de": {
      "correct": "messen Sie zweimal",
-     "near": "(falsch, vez)",
-     "wrong": "messen Sie schon zweimal",
-     "wrong2": "(falsch, Plural + vez)"
+     "near": "der Hammer",
+     "wrong": "der Nagel",
+     "wrong2": "die Schraube"
     }
    },
    "themes": [
@@ -1137,15 +1137,15 @@
    "mc": {
     "de_es": {
      "correct": "la escuadra",
-     "near": "el escuadra",
-     "wrong": "la escuadra de carpintero",
-     "wrong2": "los escuadras"
+     "near": "la sierra",
+     "wrong": "la broca",
+     "wrong2": "está flojo"
     },
     "es_de": {
      "correct": "der Winkel",
-     "near": "(falsch, Artikel)",
-     "wrong": "der Zimmermannswinkel",
-     "wrong2": "(falsch, Plural)"
+     "near": "der Hammer",
+     "wrong": "der Nagel",
+     "wrong2": "der Schraubenzieher"
     }
    },
    "themes": [
@@ -1178,15 +1178,15 @@
    "mc": {
     "de_es": {
      "correct": "se oxidó",
-     "near": "se oxidó ya",
-     "wrong": "se oxidaron",
-     "wrong2": "se odió"
+     "near": "Afloje un poco",
+     "wrong": "Afile el cuchillo",
+     "wrong2": "el martillo"
     },
     "es_de": {
      "correct": "ist gerostet",
-     "near": "ist schon gerostet",
-     "wrong": "sind gerostet",
-     "wrong2": "wurde gehasst"
+     "near": "lockern Sie ein wenig",
+     "wrong": "schärfen Sie das Messer",
+     "wrong2": "der Hammer"
     }
    },
    "themes": [
@@ -1219,15 +1219,15 @@
    "mc": {
     "de_es": {
      "correct": "la lija",
-     "near": "el lijado",
-     "wrong": "la lija fina",
-     "wrong2": "los lijados"
+     "near": "la sierra",
+     "wrong": "la broca",
+     "wrong2": "está flojo"
     },
     "es_de": {
      "correct": "das Schleifpapier",
-     "near": "das Schleifen",
-     "wrong": "das feine Schleifpapier",
-     "wrong2": "die Schleifvorgänge"
+     "near": "ist locker",
+     "wrong": "das Gewinde",
+     "wrong2": "das Maßband"
     }
    },
    "themes": [
