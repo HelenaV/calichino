@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "la sartén",
-     "near": "la tapa",
-     "wrong": "Pique la cebolla",
-     "wrong2": "Córtelo en rodajas"
+     "near": "la cacerola",
+     "wrong": "la fuente",
+     "wrong2": "la plancha"
     },
     "es_de": {
      "correct": "die Pfanne",
-     "near": "die Gabel",
-     "wrong": "die Tasse",
-     "wrong2": "die Zwiebel"
+     "near": "die Auflaufform",
+     "wrong": "die Schüssel",
+     "wrong2": "die Platte"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "la cacerola",
-     "near": "la sartén",
-     "wrong": "la tapa",
-     "wrong2": "Ralle el queso"
+     "near": "la olla",
+     "wrong": "la sartén",
+     "wrong2": "la fuente"
     },
     "es_de": {
      "correct": "der Kochtopf",
-     "near": "der Deckel",
-     "wrong": "reiben Sie den Käse",
-     "wrong2": "hacken Sie die Zwiebel"
+     "near": "der Kessel",
+     "wrong": "der Eimer",
+     "wrong2": "der Krug"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "la tapa",
-     "near": "la sartén",
-     "wrong": "Pique la cebolla",
-     "wrong2": "Córtelo en rodajas"
+     "near": "la base",
+     "wrong": "la asa",
+     "wrong2": "la orilla"
     },
     "es_de": {
      "correct": "der Deckel",
-     "near": "hacken Sie die Zwiebel",
-     "wrong": "ist genau richtig",
-     "wrong2": "der Löffel"
+     "near": "der Boden",
+     "wrong": "der Henkel",
+     "wrong2": "der Rand"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "el colador",
-     "near": "el cucharón",
-     "wrong": "el tenedor",
-     "wrong2": "Pique la cebolla"
+     "near": "el tablero",
+     "wrong": "el paño",
+     "wrong2": "el cesto"
     },
     "es_de": {
      "correct": "das Sieb",
-     "near": "hacken Sie die Zwiebel",
-     "wrong": "das Schneidebrett",
-     "wrong2": "das Würzen / die Würze"
+     "near": "das Brett",
+     "wrong": "das Tuch",
+     "wrong2": "das Netz"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "el cucharón",
-     "near": "el colador",
-     "wrong": "el tenedor",
-     "wrong2": "Pique la cebolla"
+     "near": "el tenedor",
+     "wrong": "el cazo",
+     "wrong2": "el pincho"
     },
     "es_de": {
      "correct": "die Schöpfkelle",
-     "near": "die Würzbasis",
-     "wrong": "reiben Sie den Käse",
-     "wrong2": "die Zwiebel"
+     "near": "die Gabel",
+     "wrong": "die Zange",
+     "wrong2": "die Kelle"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "el tenedor",
-     "near": "el colador",
-     "wrong": "el cucharón",
-     "wrong2": "Pique la cebolla"
+     "near": "el cuchillo",
+     "wrong": "el pincho",
+     "wrong2": "el palillo"
     },
     "es_de": {
      "correct": "die Gabel",
-     "near": "die Tasse",
-     "wrong": "die Pfanne",
-     "wrong2": "die Zwiebel"
+     "near": "die Klinge",
+     "wrong": "die Zange",
+     "wrong2": "die Serviette"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "Ralle el queso",
-     "near": "Rale el queso",
-     "wrong": "Raye el queso",
-     "wrong2": "revuelva la sopa"
+     "near": "Corte el queso",
+     "wrong": "Derrita el queso",
+     "wrong2": "Guarde el queso"
     },
     "es_de": {
      "correct": "reiben Sie den Käse",
-     "near": "rühren Sie die Suppe um",
-     "wrong": "lassen Sie die Bohnen abtropfen",
-     "wrong2": "dünsten Sie die Zwiebel an"
+     "near": "schneiden Sie den Käse",
+     "wrong": "schmelzen Sie den Käse",
+     "wrong2": "räumen Sie den Käse weg"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "Pique la cebolla",
-     "near": "Pique la cebola",
-     "wrong": "Pique la ceboya",
-     "wrong2": "la sartén"
+     "near": "Corte la cebolla en aros",
+     "wrong": "Deje la cebolla entera",
+     "wrong2": "Ase la cebolla"
     },
     "es_de": {
      "correct": "hacken Sie die Zwiebel",
-     "near": "das Würzen / die Würze",
-     "wrong": "rühren Sie die Suppe um",
-     "wrong2": "grillen Sie das Huhn"
+     "near": "schneiden Sie die Zwiebel in Ringe",
+     "wrong": "lassen Sie die Zwiebel ganz",
+     "wrong2": "braten Sie die Zwiebel"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "Córtelo en rodajas",
-     "near": "la sartén",
-     "wrong": "la tapa",
-     "wrong2": "el colador"
+     "near": "Córtelo en cubitos",
+     "wrong": "Tritúrelo",
+     "wrong2": "Déjelo entero"
     },
     "es_de": {
      "correct": "Schneiden Sie es in Scheiben",
-     "near": "ist genau richtig",
-     "wrong": "braten Sie das Ei",
-     "wrong2": "dünsten Sie die Zwiebel an"
+     "near": "schneiden Sie sie in Würfel",
+     "wrong": "zerdrücken Sie sie",
+     "wrong2": "lassen Sie sie ganz"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "el tablero",
-     "near": "el colador",
-     "wrong": "el cucharón",
-     "wrong2": "el tenedor"
+     "near": "el paño",
+     "wrong": "el charol",
+     "wrong2": "el platón"
     },
     "es_de": {
      "correct": "das Schneidebrett",
-     "near": "das Sieb",
-     "wrong": "hacken Sie die Zwiebel",
-     "wrong2": "Schneiden Sie es in Scheiben"
+     "near": "das Geschirrtuch",
+     "wrong": "das Tablett",
+     "wrong2": "das Blech"
     }
    },
    "themes": [
@@ -440,15 +440,15 @@
    "mc": {
     "de_es": {
      "correct": "revuelva la sopa",
-     "near": "Ralle el queso",
-     "wrong": "escurra el frijol",
-     "wrong2": "sofría la cebolla"
+     "near": "deje quieta la sopa",
+     "wrong": "cubra la sopa",
+     "wrong2": "pruebe la sopa"
     },
     "es_de": {
      "correct": "rühren Sie die Suppe um",
-     "near": "reiben Sie den Käse",
-     "wrong": "lassen Sie die Bohnen abtropfen",
-     "wrong2": "dünsten Sie die Zwiebel an"
+     "near": "lassen Sie die Suppe stehen",
+     "wrong": "decken Sie die Suppe ab",
+     "wrong2": "probieren Sie die Suppe"
     }
    },
    "themes": [
@@ -481,15 +481,15 @@
    "mc": {
     "de_es": {
      "correct": "escurra el frijol",
-     "near": "escura el frijol",
-     "wrong": "Ralle el queso",
-     "wrong2": "revuelva la sopa"
+     "near": "enjuague el frijol",
+     "wrong": "cueza el frijol",
+     "wrong2": "mache el frijol"
     },
     "es_de": {
      "correct": "lassen Sie die Bohnen abtropfen",
-     "near": "reiben Sie den Käse",
-     "wrong": "rühren Sie die Suppe um",
-     "wrong2": "dünsten Sie die Zwiebel an"
+     "near": "spülen Sie die Bohnen",
+     "wrong": "kochen Sie die Bohnen",
+     "wrong2": "stampfen Sie die Bohnen"
     }
    },
    "themes": [
@@ -522,15 +522,15 @@
    "mc": {
     "de_es": {
      "correct": "sofría la cebolla",
-     "near": "sofría la cebola",
-     "wrong": "sofría la ceboya",
-     "wrong2": "Ralle el queso"
+     "near": "hierva la cebolla",
+     "wrong": "fría la cebolla cruda",
+     "wrong2": "deje cruda la cebolla"
     },
     "es_de": {
      "correct": "dünsten Sie die Zwiebel an",
-     "near": "reiben Sie den Käse",
-     "wrong": "rühren Sie die Suppe um",
-     "wrong2": "lassen Sie die Bohnen abtropfen"
+     "near": "kochen Sie die Zwiebel",
+     "wrong": "braten Sie die Zwiebel scharf",
+     "wrong2": "lassen Sie die Zwiebel roh"
     }
    },
    "themes": [
@@ -567,15 +567,15 @@
    "mc": {
     "de_es": {
      "correct": "el recaudo",
-     "near": "el colador",
-     "wrong": "el cucharón",
-     "wrong2": "el tenedor"
+     "near": "el caldo",
+     "wrong": "el adobo",
+     "wrong2": "el aliño"
     },
     "es_de": {
      "correct": "die Würzbasis",
-     "near": "die Pfanne",
-     "wrong": "die Schöpfkelle",
-     "wrong2": "die Gabel"
+     "near": "die Brühe",
+     "wrong": "die Beize",
+     "wrong2": "die Marinade"
     }
    },
    "themes": [
@@ -608,15 +608,15 @@
    "mc": {
     "de_es": {
      "correct": "el sazón",
-     "near": "el colador",
-     "wrong": "el cucharón",
-     "wrong2": "el tenedor"
+     "near": "el aroma",
+     "wrong": "el salado",
+     "wrong2": "el agua"
     },
     "es_de": {
      "correct": "das Würzen / die Würze",
-     "near": "das Sieb",
-     "wrong": "hacken Sie die Zwiebel",
-     "wrong2": "Schneiden Sie es in Scheiben"
+     "near": "das Aroma / die Note",
+     "wrong": "das Salz / die Schärfe",
+     "wrong2": "das Wasser / die Blässe"
     }
    },
    "themes": [
@@ -649,15 +649,15 @@
    "mc": {
     "de_es": {
      "correct": "está en su punto",
-     "near": "la sartén",
-     "wrong": "la tapa",
-     "wrong2": "el colador"
+     "near": "está crudo",
+     "wrong": "está pasado",
+     "wrong2": "está soso"
     },
     "es_de": {
      "correct": "ist genau richtig",
-     "near": "die Pfanne",
-     "wrong": "der Deckel",
-     "wrong2": "das Sieb"
+     "near": "ist noch roh",
+     "wrong": "ist verkocht",
+     "wrong2": "ist ungewürzt"
     }
    },
    "themes": [
@@ -690,15 +690,15 @@
    "mc": {
     "de_es": {
      "correct": "el cuchillo",
-     "near": "el cuchilo",
-     "wrong": "el cuchiyo",
-     "wrong2": "el colador"
+     "near": "el hacha",
+     "wrong": "el palo",
+     "wrong2": "el paño"
     },
     "es_de": {
      "correct": "das Messer",
-     "near": "das Sieb",
-     "wrong": "hacken Sie die Zwiebel",
-     "wrong2": "das Schneidebrett"
+     "near": "das Beil",
+     "wrong": "das Lineal",
+     "wrong2": "das Tuch"
     }
    },
    "themes": [
@@ -731,15 +731,15 @@
    "mc": {
     "de_es": {
      "correct": "la cuchara",
-     "near": "la sartén",
-     "wrong": "la tapa",
-     "wrong2": "Pique la cebolla"
+     "near": "la espátula",
+     "wrong": "la varilla",
+     "wrong2": "la pala"
     },
     "es_de": {
      "correct": "der Löffel",
-     "near": "der Deckel",
-     "wrong": "hacken Sie die Zwiebel",
-     "wrong2": "ist genau richtig"
+     "near": "der Spatel",
+     "wrong": "der Quirl",
+     "wrong2": "der Pinsel"
     }
    },
    "themes": [
@@ -772,15 +772,15 @@
    "mc": {
     "de_es": {
      "correct": "el plato",
-     "near": "el colador",
-     "wrong": "el cucharón",
-     "wrong2": "el tenedor"
+     "near": "el cuenco",
+     "wrong": "el platón",
+     "wrong2": "el salvamanteles"
     },
     "es_de": {
      "correct": "der Teller",
-     "near": "der Deckel",
-     "wrong": "hacken Sie die Zwiebel",
-     "wrong2": "ist genau richtig"
+     "near": "der Napf",
+     "wrong": "der Deckel",
+     "wrong2": "der Untersatz"
     }
    },
    "themes": [
@@ -813,15 +813,15 @@
    "mc": {
     "de_es": {
      "correct": "el vaso",
-     "near": "el colador",
-     "wrong": "el cucharón",
-     "wrong2": "el tenedor"
+     "near": "el jarro",
+     "wrong": "el tazón",
+     "wrong2": "el copón"
     },
     "es_de": {
      "correct": "das Trinkglas",
-     "near": "das Sieb",
-     "wrong": "hacken Sie die Zwiebel",
-     "wrong2": "das Schneidebrett"
+     "near": "das Tässchen",
+     "wrong": "das Karaffchen",
+     "wrong2": "das Schälchen"
     }
    },
    "themes": [
@@ -854,15 +854,15 @@
    "mc": {
     "de_es": {
      "correct": "la taza",
-     "near": "la sartén",
-     "wrong": "la tapa",
-     "wrong2": "Pique la cebolla"
+     "near": "la jícara",
+     "wrong": "la jarra",
+     "wrong2": "la botella"
     },
     "es_de": {
      "correct": "die Tasse",
-     "near": "die Pfanne",
-     "wrong": "die Schöpfkelle",
-     "wrong2": "die Gabel"
+     "near": "die Schale",
+     "wrong": "die Karaffe",
+     "wrong2": "die Flasche"
     }
    },
    "themes": [
@@ -895,15 +895,15 @@
    "mc": {
     "de_es": {
      "correct": "Fría el huevo",
-     "near": "la sartén",
-     "wrong": "la tapa",
-     "wrong2": "el colador"
+     "near": "Hierva el huevo",
+     "wrong": "Asa el huevo",
+     "wrong2": "Deje crudo el huevo"
     },
     "es_de": {
      "correct": "braten Sie das Ei",
-     "near": "die Pfanne",
-     "wrong": "der Deckel",
-     "wrong2": "das Sieb"
+     "near": "kochen Sie das Ei",
+     "wrong": "backen Sie das Ei",
+     "wrong2": "lassen Sie das Ei roh"
     }
    },
    "themes": [
@@ -936,15 +936,15 @@
    "mc": {
     "de_es": {
      "correct": "Ase el pollo",
-     "near": "Ase el polo",
-     "wrong": "Ase el poyo",
-     "wrong2": "Ralle el queso"
+     "near": "Fría el pollo",
+     "wrong": "Hierva el pollo",
+     "wrong2": "Hornee el pollo"
     },
     "es_de": {
      "correct": "grillen Sie das Huhn",
-     "near": "reiben Sie den Käse",
-     "wrong": "rühren Sie die Suppe um",
-     "wrong2": "lassen Sie die Bohnen abtropfen"
+     "near": "braten Sie das Huhn",
+     "wrong": "kochen Sie das Huhn",
+     "wrong2": "backen Sie das Huhn"
     }
    },
    "themes": [
@@ -977,15 +977,15 @@
    "mc": {
     "de_es": {
      "correct": "el aceite",
-     "near": "el colador",
-     "wrong": "el cucharón",
-     "wrong2": "el tenedor"
+     "near": "el sebo",
+     "wrong": "el agua",
+     "wrong2": "el aderezo"
     },
     "es_de": {
      "correct": "das Öl",
-     "near": "das Sieb",
-     "wrong": "das Schneidebrett",
-     "wrong2": "ist genau richtig"
+     "near": "das Fett",
+     "wrong": "das Wasser",
+     "wrong2": "das Dressing"
     }
    },
    "themes": [
@@ -1018,15 +1018,15 @@
    "mc": {
     "de_es": {
      "correct": "el ajo",
-     "near": "el colador",
-     "wrong": "el cucharón",
-     "wrong2": "el tenedor"
+     "near": "el jengibre",
+     "wrong": "el puerro",
+     "wrong2": "el comino"
     },
     "es_de": {
      "correct": "der Knoblauch",
-     "near": "der Deckel",
-     "wrong": "hacken Sie die Zwiebel",
-     "wrong2": "ist genau richtig"
+     "near": "der Ingwer",
+     "wrong": "der Lauch",
+     "wrong2": "der Kümmel"
     }
    },
    "themes": [
@@ -1059,15 +1059,15 @@
    "mc": {
     "de_es": {
      "correct": "la cebolla",
-     "near": "la cebola",
-     "wrong": "la ceboya",
-     "wrong2": "la sartén"
+     "near": "la chalota",
+     "wrong": "la vaina",
+     "wrong2": "la raíz"
     },
     "es_de": {
      "correct": "die Zwiebel",
-     "near": "die Pfanne",
-     "wrong": "die Schöpfkelle",
-     "wrong2": "die Gabel"
+     "near": "die Schalotte",
+     "wrong": "die Schote",
+     "wrong2": "die Wurzel"
     }
    },
    "themes": [
@@ -1100,15 +1100,15 @@
    "mc": {
     "de_es": {
      "correct": "el refrigerador",
-     "near": "el colador",
-     "wrong": "el cucharón",
-     "wrong2": "el tenedor"
+     "near": "el congelador",
+     "wrong": "el horno",
+     "wrong2": "el armario"
     },
     "es_de": {
      "correct": "der Kühlschrank",
-     "near": "der Knoblauch",
-     "wrong": "der Kochtopf",
-     "wrong2": "reiben Sie den Käse"
+     "near": "der Gefrierschrank",
+     "wrong": "der Ofen",
+     "wrong2": "der Schrank"
     }
    },
    "themes": [
@@ -1141,15 +1141,15 @@
    "mc": {
     "de_es": {
      "correct": "Caliente la sopa",
-     "near": "Ralle el queso",
-     "wrong": "revuelva la sopa",
-     "wrong2": "escurra el frijol"
+     "near": "Hierva la sopa",
+     "wrong": "Enfríe la sopa",
+     "wrong2": "Sirva la sopa fría"
     },
     "es_de": {
      "correct": "wärmen Sie die Suppe",
-     "near": "reiben Sie den Käse",
-     "wrong": "rühren Sie die Suppe um",
-     "wrong2": "lassen Sie die Bohnen abtropfen"
+     "near": "kochen Sie die Suppe",
+     "wrong": "kühlen Sie die Suppe",
+     "wrong2": "servieren Sie die Suppe kalt"
     }
    },
    "themes": [

@@ -33,15 +33,15 @@
    "mc": {
     "de_es": {
      "correct": "pintón",
-     "near": "sazón",
-     "wrong": "sancochar",
-     "wrong2": "ayote"
+     "near": "maduro",
+     "wrong": "verde",
+     "wrong2": "podrido"
     },
     "es_de": {
      "correct": "halbreif",
-     "near": "vorkochen",
-     "wrong": "Kürbis",
-     "wrong2": "das Maisfeld"
+     "near": "reif",
+     "wrong": "unreif",
+     "wrong2": "faul"
     }
    },
    "themes": [
@@ -78,15 +78,15 @@
    "mc": {
     "de_es": {
      "correct": "sazón",
-     "near": "pintón",
-     "wrong": "sancochar",
-     "wrong2": "ayote"
+     "near": "blanda",
+     "wrong": "pintona",
+     "wrong2": "verde"
     },
     "es_de": {
      "correct": "ausgewachsen, noch hart",
-     "near": "das Maisfeld",
-     "wrong": "einen Kuchen",
-     "wrong2": "zur Bestellung hinzufügen"
+     "near": "schon weich, ganz süß",
+     "wrong": "halbreif, noch sauer",
+     "wrong2": "noch ganz grün"
     }
    },
    "themes": [
@@ -122,15 +122,15 @@
    "mc": {
     "de_es": {
      "correct": "sancochar",
-     "near": "pintón",
-     "wrong": "sazón",
-     "wrong2": "ayote"
+     "near": "freír",
+     "wrong": "asar",
+     "wrong2": "comer crudo"
     },
     "es_de": {
      "correct": "vorkochen",
-     "near": "halbreif",
-     "wrong": "Erdnüsse",
-     "wrong2": "Landhuhn"
+     "near": "anbraten",
+     "wrong": "grillen",
+     "wrong2": "roh essen"
     }
    },
    "themes": [
@@ -168,15 +168,15 @@
    "mc": {
     "de_es": {
      "correct": "ayote",
-     "near": "la milpa",
-     "wrong": "tocino",
-     "wrong2": "maní"
+     "near": "el güisquil",
+     "wrong": "el pipián",
+     "wrong2": "el plátano"
     },
     "es_de": {
      "correct": "Kürbis",
-     "near": "das Maisfeld",
-     "wrong": "Speck",
-     "wrong2": "Erdnüsse"
+     "near": "Chayote",
+     "wrong": "Kochbanane",
+     "wrong2": "Süßkartoffel"
     }
    },
    "themes": [
@@ -212,15 +212,15 @@
    "mc": {
     "de_es": {
      "correct": "la milpa",
-     "near": "ayote",
-     "wrong": "tocino",
-     "wrong2": "maní"
+     "near": "la parcela",
+     "wrong": "la siembra",
+     "wrong2": "la era"
     },
     "es_de": {
      "correct": "das Maisfeld",
-     "near": "Kürbis",
-     "wrong": "Speck",
-     "wrong2": "Erdnüsse"
+     "near": "das Kaffeefeld",
+     "wrong": "das Weideland",
+     "wrong2": "das Baugrundstück"
     }
    },
    "themes": [
@@ -253,15 +253,15 @@
    "mc": {
     "de_es": {
      "correct": "tocino",
-     "near": "ayote",
-     "wrong": "la milpa",
-     "wrong2": "maní"
+     "near": "el jamón",
+     "wrong": "la carne molida",
+     "wrong2": "el queso"
     },
     "es_de": {
      "correct": "Speck",
-     "near": "Kürbis",
-     "wrong": "das Maisfeld",
-     "wrong2": "Erdnüsse"
+     "near": "Schinken",
+     "wrong": "Hackfleisch",
+     "wrong2": "Käse"
     }
    },
    "themes": [
@@ -298,15 +298,15 @@
    "mc": {
     "de_es": {
      "correct": "maní",
-     "near": "ayote",
-     "wrong": "la milpa",
-     "wrong2": "tocino"
+     "near": "el pipián",
+     "wrong": "el pepitoria",
+     "wrong2": "el maíz tostado"
     },
     "es_de": {
      "correct": "Erdnüsse",
-     "near": "Kürbis",
-     "wrong": "das Maisfeld",
-     "wrong2": "Speck"
+     "near": "Kürbiskerne",
+     "wrong": "gerösteter Mais",
+     "wrong2": "Sonnenblumenkerne"
     }
    },
    "themes": [
@@ -342,15 +342,15 @@
    "mc": {
     "de_es": {
      "correct": "un queque",
-     "near": "ayote",
-     "wrong": "tocino",
-     "wrong2": "maní"
+     "near": "un pastelito",
+     "wrong": "un pan dulce",
+     "wrong2": "un budín"
     },
     "es_de": {
      "correct": "einen Kuchen",
-     "near": "Kürbis",
-     "wrong": "Speck",
-     "wrong2": "Erdnüsse"
+     "near": "einen Keks",
+     "wrong": "einen Stollen",
+     "wrong2": "einen Zopf"
     }
    },
    "themes": [
@@ -387,15 +387,15 @@
    "mc": {
     "de_es": {
      "correct": "gallina india",
-     "near": "galina india",
-     "wrong": "gayina india",
-     "wrong2": "ayote"
+     "near": "gallina de granja",
+     "wrong": "pollo de engorde",
+     "wrong2": "pavo"
     },
     "es_de": {
      "correct": "Landhuhn",
-     "near": "Kürbis",
-     "wrong": "das Maisfeld",
-     "wrong2": "Speck"
+     "near": "Legehuhn",
+     "wrong": "Masthähnchen",
+     "wrong2": "Truthahn"
     }
    },
    "themes": [
@@ -428,15 +428,15 @@
    "mc": {
     "de_es": {
      "correct": "agregar al pedido",
-     "near": "ayote",
-     "wrong": "la milpa",
-     "wrong2": "tocino"
+     "near": "quitar del pedido",
+     "wrong": "anotar aparte",
+     "wrong2": "cancelar el pedido"
     },
     "es_de": {
      "correct": "zur Bestellung hinzufügen",
-     "near": "ausgewachsen, noch hart",
-     "wrong": "eine Riesenmenge (vulgär)",
-     "wrong2": "ich bin gerade angekommen"
+     "near": "von der Bestellung streichen",
+     "wrong": "getrennt notieren",
+     "wrong2": "die Bestellung stornieren"
     }
    },
    "themes": [

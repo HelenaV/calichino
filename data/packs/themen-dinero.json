@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "el efectivo",
-     "near": "el billete",
-     "wrong": "el sueldo",
-     "wrong2": "el préstamo"
+     "near": "el crédito",
+     "wrong": "el vale",
+     "wrong2": "el giro"
     },
     "es_de": {
      "correct": "das Bargeld",
-     "near": "es reicht mir nicht",
-     "wrong": "bitte in bar",
-     "wrong2": "das Kleingeld"
+     "near": "das Guthaben",
+     "wrong": "das Giralgeld",
+     "wrong2": "das Tauschmittel"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "el billete",
-     "near": "el bilete",
-     "wrong": "el biyete",
-     "wrong2": "el efectivo"
+     "near": "el cheque",
+     "wrong": "el vale",
+     "wrong2": "el cupón"
     },
     "es_de": {
      "correct": "der Geldschein",
-     "near": "der Lohn / das Gehalt",
-     "wrong": "der Kredit",
-     "wrong2": "es reicht mir nicht"
+     "near": "der Scheck",
+     "wrong": "der Gutschein",
+     "wrong2": "der Coupon"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "la moneda",
-     "near": "la deuda",
-     "wrong": "la cuota",
-     "wrong2": "no tengo a mano"
+     "near": "la ficha",
+     "wrong": "la plaquita",
+     "wrong2": "la medalla"
     },
     "es_de": {
      "correct": "die Münze",
-     "near": "die Schuld",
-     "wrong": "die Rate / der Beitrag",
-     "wrong2": "es reicht mir nicht"
+     "near": "die Marke",
+     "wrong": "die Plakette",
+     "wrong2": "die Medaille"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "el sueldo",
-     "near": "el efectivo",
-     "wrong": "el billete",
+     "near": "el bono",
+     "wrong": "el extra",
      "wrong2": "el préstamo"
     },
     "es_de": {
      "correct": "der Lohn / das Gehalt",
-     "near": "ich schulde Ihnen zehn",
-     "wrong": "der Geldautomat",
-     "wrong2": "der Geldschein"
+     "near": "der Zuschlag / das Extra",
+     "wrong": "der Bonus / das Trinkgeld",
+     "wrong2": "der Kredit / das Darlehen"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "la deuda",
-     "near": "la moneda",
-     "wrong": "la cuota",
-     "wrong2": "no tengo a mano"
+     "near": "la factura",
+     "wrong": "la cuenta",
+     "wrong2": "la mora"
     },
     "es_de": {
      "correct": "die Schuld",
-     "near": "die Münze",
-     "wrong": "die Rate / der Beitrag",
-     "wrong2": "es reicht mir nicht"
+     "near": "die Rechnung",
+     "wrong": "die Ersparnis",
+     "wrong2": "die Gutschrift"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "Le debo diez",
-     "near": "Gastó",
-     "wrong": "Deposite",
-     "wrong2": "el efectivo"
+     "near": "Le pago diez",
+     "wrong": "Le regalo diez",
+     "wrong2": "Le cobro diez"
     },
     "es_de": {
      "correct": "ich schulde Ihnen zehn",
-     "near": "hat ausgegeben",
-     "wrong": "zahlen Sie ein",
-     "wrong2": "das Bargeld"
+     "near": "ich zahle Ihnen zehn",
+     "wrong": "ich schenke Ihnen zehn",
+     "wrong2": "ich berechne Ihnen zehn"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "la cuota",
-     "near": "la moneda",
-     "wrong": "la deuda",
-     "wrong2": "no tengo a mano"
+     "near": "la multa",
+     "wrong": "la penalización",
+     "wrong2": "la prima"
     },
     "es_de": {
      "correct": "die Rate / der Beitrag",
-     "near": "ich schulde Ihnen zehn",
-     "wrong": "die Anzahlung / der Vorschuss",
-     "wrong2": "die Kreditkarte"
+     "near": "die Einmalzahlung / das Pauschale",
+     "wrong": "die Strafe / das Bußgeld",
+     "wrong2": "die Gebühr / das Aufgeld"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "el préstamo",
-     "near": "el efectivo",
-     "wrong": "el billete",
-     "wrong2": "el sueldo"
+     "near": "el ahorro",
+     "wrong": "el anticipo",
+     "wrong2": "el donativo"
     },
     "es_de": {
      "correct": "der Kredit",
-     "near": "der Geldschein",
-     "wrong": "der Lohn / das Gehalt",
-     "wrong2": "es reicht mir nicht"
+     "near": "der Vorschuss",
+     "wrong": "der Zuschuss",
+     "wrong2": "der Fond"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "el adelanto",
-     "near": "el efectivo",
-     "wrong": "el billete",
-     "wrong2": "el sueldo"
+     "near": "el saldo",
+     "wrong": "el reembolso",
+     "wrong2": "el recargo"
     },
     "es_de": {
      "correct": "die Anzahlung / der Vorschuss",
-     "near": "ich schulde Ihnen zehn",
-     "wrong": "die Rate / der Beitrag",
-     "wrong2": "die Kreditkarte"
+     "near": "die Restzahlung / der Ausgleich",
+     "wrong": "die Rückerstattung / der Refund",
+     "wrong2": "die Gebühr / der Aufschlag"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "no tengo a mano",
-     "near": "el efectivo",
-     "wrong": "el billete",
-     "wrong2": "la moneda"
+     "near": "tengo efectivo",
+     "wrong": "le pago mañana",
+     "wrong2": "no le debo nada"
     },
     "es_de": {
      "correct": "ich habe gerade nichts zur Hand",
-     "near": "ich habe mir von Ihnen geliehen",
-     "wrong": "ist mit den Zahlungen im Rückstand",
-     "wrong2": "es reicht mir nicht"
+     "near": "ich habe Bargeld dabei",
+     "wrong": "ich zahle Ihnen am Freitag",
+     "wrong2": "ich schulde Ihnen nichts"
     }
    },
    "themes": [
@@ -440,15 +440,15 @@
    "mc": {
     "de_es": {
      "correct": "Le pedí prestado",
-     "near": "el efectivo",
-     "wrong": "el billete",
-     "wrong2": "la moneda"
+     "near": "Le di prestado",
+     "wrong": "Le devolví",
+     "wrong2": "Le regalé"
     },
     "es_de": {
      "correct": "ich habe mir von Ihnen geliehen",
-     "near": "ich habe gerade nichts zur Hand",
-     "wrong": "ist mit den Zahlungen im Rückstand",
-     "wrong2": "es reicht mir nicht"
+     "near": "ich habe Ihnen geliehen",
+     "wrong": "ich habe es zurückgegeben",
+     "wrong2": "ich habe es geschenkt"
     }
    },
    "themes": [
@@ -481,15 +481,15 @@
    "mc": {
     "de_es": {
      "correct": "está atrasado con los pagos",
-     "near": "en efectivo, por favor",
-     "wrong": "Le pedí prestado",
-     "wrong2": "no tengo a mano"
+     "near": "está al día con los pagos",
+     "wrong": "está adelantado con los pagos",
+     "wrong2": "ya liquidó todo"
     },
     "es_de": {
      "correct": "ist mit den Zahlungen im Rückstand",
-     "near": "ich habe gerade nichts zur Hand",
-     "wrong": "ich habe mir von Ihnen geliehen",
-     "wrong2": "es reicht mir nicht"
+     "near": "ist mit den Zahlungen auf dem Laufenden",
+     "wrong": "ist mit den Zahlungen im Voraus",
+     "wrong2": "hat schon alles beglichen"
     }
    },
    "themes": [
@@ -522,15 +522,15 @@
    "mc": {
     "de_es": {
      "correct": "no me alcanza",
-     "near": "el efectivo",
-     "wrong": "el billete",
-     "wrong2": "la moneda"
+     "near": "me sobra",
+     "wrong": "me alcanza justo",
+     "wrong2": "no me hace falta"
     },
     "es_de": {
      "correct": "es reicht mir nicht",
-     "near": "das Bargeld",
-     "wrong": "der Geldschein",
-     "wrong2": "die Münze"
+     "near": "es bleibt mir übrig",
+     "wrong": "es reicht mir gerade",
+     "wrong2": "ich brauche es nicht"
     }
    },
    "themes": [
@@ -563,15 +563,15 @@
    "mc": {
     "de_es": {
      "correct": "El alquiler",
-     "near": "el efectivo",
-     "wrong": "el billete",
-     "wrong2": "el sueldo"
+     "near": "El depósito",
+     "wrong": "El recibo",
+     "wrong2": "El adelanto"
     },
     "es_de": {
      "correct": "die Miete",
-     "near": "die Münze",
-     "wrong": "die Schuld",
-     "wrong2": "die Bank"
+     "near": "die Hypothek",
+     "wrong": "die Kaution",
+     "wrong2": "die Stromrechnung"
     }
    },
    "themes": [
@@ -604,15 +604,15 @@
    "mc": {
     "de_es": {
      "correct": "en efectivo, por favor",
-     "near": "está atrasado con los pagos",
-     "wrong": "Le pedí prestado",
-     "wrong2": "no tengo a mano"
+     "near": "con tarjeta, por favor",
+     "wrong": "por transferencia, por favor",
+     "wrong2": "más tarde, por favor"
     },
     "es_de": {
      "correct": "bitte in bar",
-     "near": "das Bargeld",
-     "wrong": "der Geldschein",
-     "wrong2": "die Münze"
+     "near": "bitte mit Karte",
+     "wrong": "bitte per Überweisung",
+     "wrong2": "bitte später"
     }
    },
    "themes": [
@@ -646,14 +646,14 @@
     "de_es": {
      "correct": "la tarjeta de débito",
      "near": "la tarjeta de crédito",
-     "wrong": "Le debo diez",
-     "wrong2": "en efectivo, por favor"
+     "wrong": "la tarjeta de puntos",
+     "wrong2": "la tarjeta de cliente"
     },
     "es_de": {
      "correct": "die Debitkarte",
-     "near": "hat ausgegeben",
-     "wrong": "zahlen Sie ein",
-     "wrong2": "die Kreditkarte"
+     "near": "die Kreditkarte",
+     "wrong": "die Guthabenkarte",
+     "wrong2": "die Kundenkarte"
     }
    },
    "themes": [
@@ -687,14 +687,14 @@
     "de_es": {
      "correct": "la tarjeta de crédito",
      "near": "la tarjeta de débito",
-     "wrong": "Le debo diez",
-     "wrong2": "en efectivo, por favor"
+     "wrong": "la tarjeta de puntos",
+     "wrong2": "la tarjeta de cliente"
     },
     "es_de": {
      "correct": "die Kreditkarte",
      "near": "die Debitkarte",
-     "wrong": "hat ausgegeben",
-     "wrong2": "zahlen Sie ein"
+     "wrong": "die Guthabenkarte",
+     "wrong2": "die Kundenkarte"
     }
    },
    "themes": [
@@ -727,15 +727,15 @@
    "mc": {
     "de_es": {
      "correct": "el banco",
-     "near": "el efectivo",
-     "wrong": "el billete",
-     "wrong2": "el sueldo"
+     "near": "el cajero",
+     "wrong": "el fondo",
+     "wrong2": "el prestamista"
     },
     "es_de": {
      "correct": "die Bank",
-     "near": "die Münze",
-     "wrong": "die Miete",
-     "wrong2": "die Schuld"
+     "near": "die Sparkasse",
+     "wrong": "die Genossenschaft",
+     "wrong2": "die Wechselstube"
     }
    },
    "themes": [
@@ -768,15 +768,15 @@
    "mc": {
     "de_es": {
      "correct": "el cajero automático",
-     "near": "el efectivo",
-     "wrong": "el billete",
-     "wrong2": "el sueldo"
+     "near": "el módulo",
+     "wrong": "el kiosco",
+     "wrong2": "el mostrador"
     },
     "es_de": {
      "correct": "der Geldautomat",
-     "near": "der Geldschein",
-     "wrong": "der Lohn / das Gehalt",
-     "wrong2": "der Kredit"
+     "near": "der Schalter",
+     "wrong": "der Bankwagen",
+     "wrong2": "der Counter"
     }
    },
    "themes": [
@@ -809,15 +809,15 @@
    "mc": {
     "de_es": {
      "correct": "Gastó",
-     "near": "Le debo diez",
-     "wrong": "Deposite",
-     "wrong2": "el efectivo"
+     "near": "Ahorró",
+     "wrong": "Invirtió",
+     "wrong2": "Perdió"
     },
     "es_de": {
      "correct": "hat ausgegeben",
-     "near": "ich schulde Ihnen zehn",
-     "wrong": "zahlen Sie ein",
-     "wrong2": "das Bargeld"
+     "near": "hat gespart",
+     "wrong": "hat angelegt",
+     "wrong2": "hat verloren"
     }
    },
    "themes": [
@@ -850,15 +850,15 @@
    "mc": {
     "de_es": {
      "correct": "el gasto",
-     "near": "el efectivo",
-     "wrong": "el billete",
-     "wrong2": "el sueldo"
+     "near": "el ingreso",
+     "wrong": "el ahorro",
+     "wrong2": "el saldo"
     },
     "es_de": {
      "correct": "die Ausgabe",
-     "near": "die Schuld",
-     "wrong": "die Münze",
-     "wrong2": "die Miete"
+     "near": "die Einnahme",
+     "wrong": "die Ersparnis",
+     "wrong2": "die Rücklage"
     }
    },
    "themes": [
@@ -891,15 +891,15 @@
    "mc": {
     "de_es": {
      "correct": "Deposite",
-     "near": "Le debo diez",
-     "wrong": "Gastó",
-     "wrong2": "el efectivo"
+     "near": "Retire",
+     "wrong": "Transfiera",
+     "wrong2": "Gaste"
     },
     "es_de": {
      "correct": "zahlen Sie ein",
-     "near": "ich schulde Ihnen zehn",
-     "wrong": "hat ausgegeben",
-     "wrong2": "das Bargeld"
+     "near": "heben Sie ab",
+     "wrong": "überweisen Sie",
+     "wrong2": "geben Sie aus"
     }
    },
    "themes": [
@@ -932,15 +932,15 @@
    "mc": {
     "de_es": {
      "correct": "el suelto",
-     "near": "el efectivo",
-     "wrong": "el billete",
-     "wrong2": "el sueldo"
+     "near": "el billete grande",
+     "wrong": "el crédito",
+     "wrong2": "el vale"
     },
     "es_de": {
      "correct": "das Kleingeld",
-     "near": "das Bargeld",
-     "wrong": "es reicht mir nicht",
-     "wrong2": "bitte in bar"
+     "near": "das Grobgeld",
+     "wrong": "das Guthaben",
+     "wrong2": "das Gutscheinrest"
     }
    },
    "themes": [
@@ -973,15 +973,15 @@
    "mc": {
     "de_es": {
      "correct": "el saldo",
-     "near": "el efectivo",
-     "wrong": "el billete",
-     "wrong2": "el sueldo"
+     "near": "el límite",
+     "wrong": "el descubierto",
+     "wrong2": "el margen"
     },
     "es_de": {
      "correct": "der Kontostand",
-     "near": "der Geldschein",
-     "wrong": "der Lohn / das Gehalt",
-     "wrong2": "der Kredit"
+     "near": "der Kreditrahmen",
+     "wrong": "der Schuldsaldo",
+     "wrong2": "der Verfügungsrahmen"
     }
    },
    "themes": [
@@ -1014,15 +1014,15 @@
    "mc": {
     "de_es": {
      "correct": "el presupuesto",
-     "near": "el efectivo",
-     "wrong": "el billete",
-     "wrong2": "el sueldo"
+     "near": "el gasto real",
+     "wrong": "el deficit",
+     "wrong2": "el sobrante"
     },
     "es_de": {
      "correct": "das Budget",
-     "near": "das Bargeld",
-     "wrong": "es reicht mir nicht",
-     "wrong2": "bitte in bar"
+     "near": "das Ist-Konto",
+     "wrong": "das Defizit",
+     "wrong2": "das Restgeld"
     }
    },
    "themes": [
@@ -1055,15 +1055,15 @@
    "mc": {
     "de_es": {
      "correct": "sacar dinero",
-     "near": "el efectivo",
-     "wrong": "el billete",
-     "wrong2": "la moneda"
+     "near": "depositar dinero",
+     "wrong": "transferir dinero",
+     "wrong2": "gastar dinero"
     },
     "es_de": {
      "correct": "Geld abheben",
-     "near": "das Bargeld",
-     "wrong": "der Geldschein",
-     "wrong2": "die Münze"
+     "near": "Geld einzahlen",
+     "wrong": "Geld überweisen",
+     "wrong2": "Geld ausgeben"
     }
    },
    "themes": [
