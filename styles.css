@@ -110,7 +110,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .counter{color:var(--muted);font-size:13px;min-width:40px;text-align:right}
 .card-area{flex:1;display:flex;flex-direction:column;min-height:0;position:relative;gap:10px}
 .card{flex:1;display:flex;flex-direction:column;background:var(--card);border-radius:24px;padding:16px 18px;
-  overflow-y:auto;min-height:0;position:relative;will-change:transform}
+  overflow:hidden;min-height:0;position:relative;will-change:transform}
 .card-top{display:flex;align-items:center;justify-content:space-between;min-height:30px;margin-bottom:6px}
 .pips{display:flex;gap:5px}
 .pips i{width:7px;height:7px;border-radius:50%;background:var(--line)}
@@ -119,7 +119,14 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .ic{width:34px;height:34px;border-radius:50%;font-size:17px;color:var(--muted);display:flex;align-items:center;justify-content:center}
 .ic.on{color:var(--amber)}
 .ic svg{width:19px;height:19px}
-.hero{flex:1;display:flex;flex-direction:column;justify-content:center;min-height:0}
+/* fixed sentence spot: top bar + reserved verdict row + sentence; only what is below changes */
+.verdict{height:64px;flex:none;display:flex;align-items:center;justify-content:center}
+.v{display:flex;align-items:center;gap:10px;font-size:24px;font-weight:900;letter-spacing:.2px;animation:pop .28s cubic-bezier(.2,1.4,.4,1)}
+.v svg{width:56px;height:56px;flex:none}
+.v.good{color:var(--good)} .v.bad{color:var(--bad)} .v.near{color:var(--near)}
+@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.hero{flex:none;display:flex;flex-direction:column}
 .sentence{font-size:25px;line-height:1.35;font-weight:600}
 .sentence.speak{cursor:pointer}
 .spk{display:inline-block;width:20px;height:20px;color:var(--muted);margin-left:6px;vertical-align:-2px;opacity:.7}
@@ -128,16 +135,24 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .hl{color:var(--amber);font-weight:800}
 .gap{display:inline-block;min-width:70px;border-bottom:3px solid var(--amber);color:var(--amber)}
 .hint{margin-top:10px;font-size:14px;color:var(--muted)}
-.known-row{display:flex;justify-content:center;gap:18px;margin:8px 0 2px}
+.known-row{display:flex;justify-content:center;gap:18px;margin:auto 0 2px;padding-top:8px}
 .known-row button{font-size:14px;color:var(--muted);padding:6px 4px;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
 .opts{display:grid;grid-template-columns:1fr 1fr;gap:8px;flex:none}
 .opt{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:10px;font-size:17px;font-weight:600;
   min-height:74px;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.25;hyphens:auto;-webkit-hyphens:auto}
-.opt.correct{border-color:var(--good);color:var(--good);background:#222a19}
-.opt.wrong{border-color:var(--bad);color:var(--bad);background:#2e1d18}
-.opt.dim{opacity:.4}
-.answer{margin-top:10px;border-top:1px solid var(--line);padding-top:12px}
+.opt{transition:opacity .18s,transform .18s}
+.opt.gone{opacity:0;transform:scale(.94);pointer-events:none}
+.opt.correct{border:3px solid var(--good);color:var(--text);background:#222a19}
+.opt.correct::before{content:"✓";font-weight:900;color:var(--good);margin-right:8px;font-size:20px}
+.opt.wrong{border:1.5px dashed var(--bad);color:var(--muted);background:transparent;text-decoration:line-through;text-decoration-thickness:2px;opacity:.75}
+.opt.wrong::before{content:"✗";font-weight:900;color:var(--bad);margin-right:8px;font-size:20px;display:inline-block;text-decoration:none}
+.opts.kept{animation:fadein .2s ease-out}
+.opts.kept.one{grid-template-columns:1fr}
+.opts.kept .opt{min-height:54px;pointer-events:none}
+.answer{flex:1;min-height:0;overflow-y:auto;margin-top:12px;border-top:1px solid var(--line);padding-top:10px;animation:fadein .25s ease-out}
 .answer .sentence{font-size:20px}
+.sentence.tr{font-size:20px;font-weight:600}
+.sentence.sec.filled{color:var(--text)}
 .feedback{font-weight:800;font-size:16px;margin-bottom:6px}
 .feedback.good{color:var(--good)} .feedback.bad{color:var(--bad)} .feedback.near{color:var(--near)}
 .term-line{font-size:17px;margin:8px 0 2px}
@@ -147,7 +162,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .tone{display:inline-block;margin-top:8px;font-size:14px;color:var(--near);background:rgba(255,207,110,.1);border-radius:8px;padding:3px 8px}
 .origin{margin-top:8px;padding:8px 10px;border-left:3px solid var(--amber);background:rgba(255,179,71,.08);border-radius:6px;font-size:14px;line-height:1.45}
 .origin b{color:var(--amber);display:block;font-size:12px;margin-bottom:2px}
-.flip-hint{text-align:center;color:var(--muted);font-size:13px;opacity:.6;margin-top:8px}
+.flip-hint{text-align:center;color:var(--muted);font-size:13px;opacity:.6;margin-top:auto;padding-top:8px}
 .actions{display:flex;gap:10px;flex:none}
 .actions button{flex:1;border-radius:16px;padding:15px 8px;font-size:17px;font-weight:700}
 .act-no{background:#2e1d18;color:var(--bad)}
@@ -171,5 +186,10 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 @media (max-height:700px){
   .sentence{font-size:22px} .opt{min-height:62px;font-size:16px} .card{padding:14px 16px}
+  .verdict{height:48px} .v svg{width:44px;height:44px} .v{font-size:21px}
+  .opts.kept .opt{min-height:44px;padding:6px 10px} .sentence.tr,.answer .sentence{font-size:18px}
+  .answer{margin-top:8px;padding-top:8px}
+  .note{font-size:14px;line-height:1.36;margin-top:5px} .origin{font-size:13px;line-height:1.38;margin-top:6px;padding:6px 9px} .term-line{font-size:16px;margin-top:4px}
+  .actions button{padding:12px 8px} #session{gap:8px} .card-area{gap:8px} .card{padding:12px 16px}
   .block{padding:14px;gap:10px} .theme-emoji{font-size:34px} .theme-title{font-size:20px}
 }

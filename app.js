@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.4.0';
+const APP_VERSION = '1.4.1';
 const STORE_KEY = 'calichino.state.v1';
 const DECKS = {
   verben:    { label: 'Verben' },
@@ -477,8 +477,12 @@ function personHint(card) {
   if (!card.verb || !card.verb.person || card.verb.person.includes('unpersönlich')) return '';
   return `<div class="hint">${esc(card.verb.person)}</div>`;
 }
+// the "term = meaning" line is skipped when it would only repeat the two highlighted parts of the sentence pair
+function marked(s) { return (String(s).match(/\[\[(.+?)\]\]/g) || []).map(x => x.slice(2, -2)).join(' '); }
+function norm(s) { return String(s).toLowerCase().replace(/[¡!¿?.,;:()]/g, '').replace(/\s+/g, ' ').trim(); }
 function explainHTML(card, sent) {
-  let h = `<div class="term-line"><b>${esc(card.term)}</b> = ${esc(card.meaning)}</div>`;
+  const same = sent && norm(marked(sent.es)) === norm(card.term) && norm(marked(sent.de)) === norm(card.meaning);
+  let h = same ? '' : `<div class="term-line"><b>${esc(card.term)}</b> = ${esc(card.meaning)}</div>`;
   if (card.verb) h += `<div class="verbtag">${esc(card.verb.inf)} · ${esc(card.verb.tense)} · ${esc(card.verb.person)}</div>`;
   if (card.tone === 'ironisch') h += `<div class="tone">😉 ironisch gemeint</div>`;
   if (card.note) h += `<div class="note">${esc(card.note)}</div>`;
@@ -545,7 +549,18 @@ function bindKnown(root, card, item) {
   });
 }
 
-// --- multiple choice: hero sentence + 2×2 tiles, no scrolling ---
+// --- verdict: big shape-coded symbol above the sentence (readable under a red night filter) ---
+const VERDICT_OK = '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="currentColor"/><path d="M13.5 24.5l7 7 14-15" fill="none" stroke="#14110f" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const VERDICT_NO = '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="4.5"/><path d="M16.5 16.5l15 15M31.5 16.5l-15 15" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/></svg>';
+function verdictHTML(kind) {
+  if (kind === 'correct') return `<div class="v good">${VERDICT_OK}<span>Richtig</span></div>`;
+  return `<div class="v ${kind === 'near' ? 'near' : 'bad'}">${VERDICT_NO}<span>${kind === 'near' ? 'Knapp daneben' : 'Falsch'}</span></div>`;
+}
+// The sentence sits at a fixed spot (top bar, reserved verdict row, sentence). Nothing above it ever changes height,
+// so answering or flipping only changes what is BELOW the sentence.
+const VERDICT_SLOT = '<div class="verdict" aria-live="polite"></div>';
+
+// --- multiple choice: sentence + 2×2 tiles; after answering only the relevant tile(s) stay ---
 function renderMC(card, item, dir, stage) {
   const sent = card.anchor;
   const mc = card.mc[dir];
@@ -557,8 +572,8 @@ function renderMC(card, item, dir, stage) {
   const hero = dir === 'es_de'
     ? esHTML(sent.es) + personHint(card)
     : `<div class="sentence">${hl(sent.de)}</div><div class="sentence sec">${gapped(sent.es)}</div>${verbHint(card)}`;
-  area.innerHTML = `<div class="card mc">${topHTML(stage, isNew)}<div class="hero">${hero}</div>
-    ${isNew ? knownRowHTML() : ''}<div class="answer" hidden></div></div>
+  area.innerHTML = `<div class="card mc">${topHTML(stage, isNew)}${VERDICT_SLOT}<div class="hero">${hero}</div>
+    <div class="answer" hidden></div>${isNew ? knownRowHTML() : ''}</div>
     <div class="opts">${opts.map((o, i) => `<button class="opt" data-i="${i}">${esc(o.t)}</button>`).join('')}</div>
     <div class="actions" hidden><button class="act-next">Weiter</button></div>`;
   const root = area.querySelector('.card');
@@ -569,25 +584,35 @@ function renderMC(card, item, dir, stage) {
     if (answered) return; answered = true;
     const o = opts[+btn.dataset.i];
     const correct = o.k === 'correct';
-    area.querySelectorAll('.opt').forEach((b, i) => {
-      if (opts[i].k === 'correct') b.classList.add('correct');
-      else if (b === btn) b.classList.add('wrong'); else b.classList.add('dim');
-    });
-    const kr = root.querySelector('.known-row'); if (kr) kr.remove();
     onMCResult(card, item, correct, o.k);
-    const fb = correct ? '<div class="feedback good">✓ Richtig</div>' :
-      `<div class="feedback ${o.k === 'near' ? 'near' : 'bad'}">${o.k === 'near' ? 'Knapp daneben' : 'Leider falsch'} – richtig: ${esc(mc.correct)}</div>`;
+    // 1) the verdict: big, above the sentence, in its reserved row
+    root.querySelector('.verdict').innerHTML = verdictHTML(correct ? 'correct' : o.k);
+    const kr = root.querySelector('.known-row'); if (kr) kr.remove();
+    // 2) tiles: keep the right one (and her pick if it was wrong), the rest fade out
+    const boxes = area.querySelectorAll('.opt');
+    boxes.forEach((b, i) => {
+      if (opts[i].k === 'correct') b.classList.add('correct');
+      else if (b === btn) b.classList.add('wrong'); else b.classList.add('gone');
+    });
+    // 3) below the sentence: translation + explanation fade in (the sentence itself never moves)
+    if (dir === 'de_es') {
+      const sec = root.querySelector('.sentence.sec');
+      if (sec) { sec.outerHTML = esHTML(sent.es, 'sec filled'); }
+    }
     const ans = root.querySelector('.answer');
-    ans.innerHTML = fb + (dir === 'es_de' ? `<div class="sentence">${hl(sent.de)}</div>` : esHTML(sent.es)) + explainHTML(card, sent);
+    ans.innerHTML = (dir === 'es_de' ? `<div class="sentence tr">${hl(sent.de)}</div>` : '') + explainHTML(card, sent);
     ans.hidden = false;
-    root.querySelector('.hero').style.flex = 'none';
-    bindCard(ans, card, sent);
-    // after a short look at the coloured tiles, the tiles make room for the explanation
+    bindCard(root, card, sent);
     setTimeout(() => {
-      area.querySelector('.opts').hidden = true;
+      const keep = [...boxes].filter(b => !b.classList.contains('gone'));
+      const optsEl = area.querySelector('.opts');
+      // her wrong pick first, then the right one, so the row reads "you said X · right is Y"
+      keep.sort((x, y) => (x.classList.contains('wrong') ? -1 : 0) - (y.classList.contains('wrong') ? -1 : 0));
+      optsEl.innerHTML = ''; keep.forEach(b => optsEl.appendChild(b));
+      optsEl.classList.add('kept', keep.length === 1 ? 'one' : 'two');
       const act = area.querySelector('.actions'); act.hidden = false;
       act.querySelector('.act-next').onclick = advance;
-    }, correct ? 350 : 900);
+    }, 220);
   });
 }
 function onMCResult(card, item, correct, kind) {
@@ -618,7 +643,7 @@ function renderFlip(card, item, dir, stage) {
   const front = dir === 'es_de' ? esHTML(sent.es) + personHint(card)
     : `<div class="sentence">${hl(sent.de)}</div>${verbHint(card)}`;
   const showHint = (state.meta.flips || 0) < 5;
-  area.innerHTML = `<div class="card flip">${topHTML(stage, false)}
+  area.innerHTML = `<div class="card flip">${topHTML(stage, false)}${VERDICT_SLOT}
     <div class="swipe-label yes">GEWUSST</div><div class="swipe-label no">NOCHMAL</div>
     <div class="hero">${front}</div>
     <div class="answer" hidden></div>
@@ -631,9 +656,8 @@ function renderFlip(card, item, dir, stage) {
     if (flipped) return; flipped = true;
     state.meta.flips = (state.meta.flips || 0) + 1; saveState();
     const ans = root.querySelector('.answer');
-    ans.innerHTML = (dir === 'es_de' ? `<div class="sentence">${hl(sent.de)}</div>` : esHTML(sent.es)) + explainHTML(card, sent);
+    ans.innerHTML = (dir === 'es_de' ? `<div class="sentence tr">${hl(sent.de)}</div>` : esHTML(sent.es, 'tr')) + explainHTML(card, sent);
     ans.hidden = false;
-    root.querySelector('.hero').style.flex = 'none';
     bindCard(ans, card, sent);
     const h = root.querySelector('.flip-hint'); if (h) h.remove();
   };
@@ -703,7 +727,7 @@ function nextPlace() {
   updateProgress();
   const card = byId[session.queue[session.pos].id];
   const area = $('cardArea');
-  area.innerHTML = `<div class="card place">${topHTML(null)}
+  area.innerHTML = `<div class="card place">${topHTML(null)}${VERDICT_SLOT}
     <div class="swipe-label yes">KENN ICH</div><div class="swipe-label no">LERNEN</div>
     <div class="hero">${esHTML(card.anchor.es)}
     <div class="place-de">${hl(card.anchor.de)}</div></div>

@@ -19,7 +19,7 @@ H = {
 'e-estar-a-punto-de': 'Wörtlich „am Punkt sein, zu …“ – genau an dem Punkt, an dem es gleich passiert. Deutsch: „auf dem Sprung sein“.',
 'e-ni-hablar': 'Wörtlich „nicht einmal reden“ – darüber wird gar nicht erst gesprochen. Deutsch: „kommt nicht in Frage“.',
 'e-de-repente': 'Von lateinisch repente = „plötzlich“. Steckt auch im Wort repentino (plötzlich, unerwartet).',
-'e-caer-bien': 'Wörtlich „gut fallen“ – jemand „landet“ gut bei dir. Wie das deutsche „bei jemandem gut ankommen“. Darum auch mit Dativ wie gustar: me cae bien.',
+'e-caer-bien': 'Wörtlich „gut fallen“ – jemand „landet“ gut bei dir, wie im Deutschen „bei jemandem gut ankommen“.',
 'c-ponerse-las-pilas': 'Wörtlich „sich die Batterien einlegen“ – wie ein Spielzeug, das mit frischen Batterien wieder losflitzt.',
 'c-echar-la-mano': 'Wörtlich „die Hand hinwerfen / hinstrecken“ – mit anfassen. Deutsch: „jemandem unter die Arme greifen“.',
 'c-primero-dios': 'Wörtlich „zuerst Gott“: erst kommt, was Gott will, dann mein Plan. Gleiche Idee wie das deutsche „so Gott will“.',

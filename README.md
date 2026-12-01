@@ -117,6 +117,12 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 - Startseite: Streak, „Heute neu“ (Thema antippen = wechseln), „Wiederholung“ und unten eine Leiste mit Einstufen · Gemerkt · Mehr.
 - Karten können `tone: "ironisch"` haben (Quelle `I:`). Auf der Rückseite steht dann „😉 ironisch gemeint“.
 
+## v1.4.1 – ruhige Antwort
+- Der Satz steht immer an derselben Stelle (Kopfzeile, reservierte Ergebniszeile, Satz). Antworten oder Umdrehen ändert nur, was darunter steht.
+- Nach der Antwort erscheint über dem Satz ein großes Symbol, an der Form erkennbar (gefüllter Kreis mit ✓ = richtig, Ring mit ✗ = falsch/knapp daneben), lesbar auch mit Rotfilter und wenig Helligkeit.
+- Von den vier Kacheln bleibt nur die richtige (bei Fehlern zusätzlich die eigene, durchgestrichen); Übersetzung und Erklärung blenden darunter ein.
+- „Begriff = Bedeutung“ entfällt, wenn es nur die markierten Satzteile wiederholt. `tools/tests/scan-all.mjs` prüft alle Karten auf 375×667.
+
 ## Quellen & Werkzeuge (`tools/`)
 - `tools/src/*.txt`: Kartenquellen. `@ Begriff | Bedeutung`, dann `ES:`/`DE:` (je 4 Optionen), `S:` (Satz ES || DE, Ziel in `[[ ]]`), `N:` Notiz, optional `Y:` Typ, `R:` Rang, `H:` Herleitung, `I:` Ton.
 - `python3 tools/build_packs.py` baut `data/` und prüft alles (mit `--check` nur prüfen). Themen und ihre Zuordnung stehen in `THEMES` im Skript.

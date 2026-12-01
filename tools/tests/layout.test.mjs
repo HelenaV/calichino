@@ -21,7 +21,8 @@ for (const [w, h] of [[390, 844], [375, 667]]) {
     const els = [...document.querySelectorAll('.screen.active .opts, .screen.active .actions:not([hidden]), .screen.active .card')];
     const bottom = Math.max(...els.map(e => e.getBoundingClientRect().bottom));
     const card = document.querySelector('.screen.active .card');
-    return { page: de.scrollHeight <= H + 1, bottom: bottom <= H + 1, cardOverflow: card ? card.scrollHeight - card.clientHeight : 0 };
+    const ans = document.querySelector('.screen.active .answer:not([hidden])');
+    return { page: de.scrollHeight <= H + 1, bottom: bottom <= H + 1, cardOverflow: card ? card.scrollHeight - card.clientHeight : 0, answerOverflow: ans ? ans.scrollHeight - ans.clientHeight : 0 };
   });
   // seed: some due reviews + a streak so home looks real
   await page.evaluate(() => { const C = window.__calichino; const t = C.today();
@@ -65,6 +66,28 @@ for (const [w, h] of [[390, 844], [375, 667]]) {
   f = await fits(); ok(f.page && f.bottom, `${tag} MC answered fits page ${JSON.stringify(f)}`);
   await page.screenshot({ path: `${OUT}/mc-answered-${tag}.png` });
   await page.click('#quitBtn');
+  // v1.4.1: answered states – sentence must not move, verdict above it, only kept tiles remain
+  const sentTop = () => page.evaluate(() => { const r = document.querySelector('.card .hero .sentence').getBoundingClientRect(); return Math.round(r.top * 10) / 10; });
+  for (const [label, pick, id] of [['correct', 'correct', null], ['wrong', 'wrong', null], ['longest-wrong', 'near', 'e-hacer-falta']]) {
+    await page.click('#startBtn'); await page.waitForSelector('.card.mc');
+    if (id) { await page.evaluate(id => { const s = window.__calichino.session; s.queue.splice(s.pos + 1, 0, { id, side: 'p', kind: 'new' }); }, id);
+      await page.evaluate(() => document.querySelector('[data-k="sure"]').click()); await page.waitForSelector('.card.mc'); }
+    const before = await sentTop();
+    await page.evaluate(pick => { const C = window.__calichino; const s = C.session; const it = s.queue[s.pos]; const card = C.cards.find(c => c.id === it.id);
+      const want = card.mc[it.side === 'p' ? 'es_de' : 'de_es'][pick]; [...document.querySelectorAll('.opt')].find(b => b.textContent === want).click(); }, pick);
+    await page.waitForSelector('.act-next', { visible: true }); await new Promise(r => setTimeout(r, 350));
+    const after = await sentTop();
+    const info = await page.evaluate(() => ({ verdict: document.querySelector('.verdict .v')?.textContent, tiles: document.querySelectorAll('.opts .opt').length,
+      vh: document.querySelector('.verdict svg')?.getBoundingClientRect().height }));
+    f = await fits();
+    ok(Math.abs(before - after) < 0.5, `${tag} MC ${label}: sentence stays (${before} → ${after})`);
+    ok(info.verdict === (pick === 'correct' ? 'Richtig' : pick === 'near' ? 'Knapp daneben' : 'Falsch') && info.vh >= 44, `${tag} MC ${label}: big verdict "${info.verdict}" ${info.vh}px`);
+    ok(info.tiles === (pick === 'correct' ? 1 : 2), `${tag} MC ${label}: ${info.tiles} tile(s) kept`);
+    ok(f.page && f.bottom, `${tag} MC ${label} fits page ${JSON.stringify(f)}`);
+    console.log(`INFO ${tag} MC ${label} explanation inner overflow: ${f.answerOverflow}px`);
+    await page.screenshot({ path: `${OUT}/mc-${label}-${tag}.png` });
+    await page.click('#quitBtn');
+  }
   // flip front/back (review of hacer falta with long note)
   await page.click('#reviewBtn'); await page.waitForSelector('.card');
   await page.evaluate(() => { const s = window.__calichino.session; const i = s.queue.findIndex(q => q.id === 'e-hacer-falta'); const [x] = s.queue.splice(i, 1); s.queue.splice(s.pos, 0, x); });
@@ -77,8 +100,11 @@ for (const [w, h] of [[390, 844], [375, 667]]) {
   await page.click('#reviewBtn'); await page.waitForSelector('.card.flip');
   f = await fits(); ok(f.page && f.bottom && f.cardOverflow <= 0, `${tag} flip front fits ${JSON.stringify(f)}`);
   await page.screenshot({ path: `${OUT}/flip-front-${tag}.png` });
+  const fb = await sentTop();
   await page.click('.card.flip .card-top'); await page.waitForSelector('.answer:not([hidden])');
-  f = await fits(); ok(f.page && f.bottom, `${tag} flip back page fits (card inner overflow ${f.cardOverflow}px)`);
+  await new Promise(r => setTimeout(r, 400));
+  const fa = await sentTop(); ok(Math.abs(fb - fa) < 0.5, `${tag} flip: sentence stays (${fb} → ${fa})`);
+  f = await fits(); ok(f.page && f.bottom, `${tag} flip back page fits (explanation inner overflow ${f.answerOverflow}px)`);
   await page.screenshot({ path: `${OUT}/flip-back-${tag}.png` });
   await page.click('#quitBtn');
   // placement
