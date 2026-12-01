@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.0.0';
+const APP_VERSION = '1.1.0';
 const STORE_KEY = 'calichino.state.v1';
 const DECKS = {
   verben:    { label: 'Verben' },
@@ -134,6 +134,8 @@ function newCards() {
   list.forEach(c => (groups[c.deck] = groups[c.deck] || []).push(c));
   const keys = Object.keys(groups), mixed = [];
   for (let i = 0; mixed.length < list.length; i++) keys.forEach(k => { if (groups[k][i]) mixed.push(groups[k][i]); });
+  // easier / more frequent cards first (rank 1 = leicht … 5 = schwer); stable sort keeps the deck mix
+  mixed.sort((a, b) => (a.rank || 3) - (b.rank || 3));
   // cards flagged "lernen" in placement come first
   const flagged = c => prog(c.id) && prog(c.id).q;
   return mixed.filter(flagged).concat(mixed.filter(c => !flagged(c)));

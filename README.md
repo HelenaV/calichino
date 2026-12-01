@@ -33,6 +33,7 @@ Ein Paket `data/packs/<id>.json` = `{ pack, deck, title, source, cards: [...] }`
   "term": "tuvimos", "meaning": "wir hatten",
   "verb": { "inf": "tener", "tense": "Indefinido", "person": "nosotros" },   // nur Verbkarten
   "tags": ["caliche", "derb"],                   // optional (caliche, latam, derb, vulgär, essen …)
+  "rank": 2,                                     // 1 = sehr häufig/leicht … 5 = selten/schwer (aus build_packs.py)
   "anchor": { "es": "Ayer [[tuvimos]] mucha clientela.", "de": "Gestern [[hatten]] wir viel Kundschaft." },
   "alts":   [ { "es": "…[[tuvimos]]…", "de": "…[[mussten]]…" }, { "es": "…", "de": "…" } ],
   "note": "Erklärung: Gebrauch, Register, Caliche-Hinweis …",
@@ -85,6 +86,8 @@ Skalierung: Pakete à 100–300 Karten; ~4000 Karten ≈ 15–25 Pakete, ca. 4�
 - Richtung wechselt pro Abfrage (ES→DE verstehen / DE→ES sagen). Verbkarten zeigen bei DE→ES Infinitiv · Zeit · Person.
 - Neue Karte: **„Kenn ich sowieso“** = für immer aussortiert (in „Aussortiert“ auf dem Home-Bildschirm wiederherstellbar), **„Ziemlich sicher“** = sofort Stufe 6 (Wiedervorlage in ~3 Monaten). Beides zählt nicht zum Tageslimit.
 - **Schnell einstufen**: 40 unbekannte Karten am Stück durchwischen (Lernen / Ziemlich sicher / Kenn ich sowieso) – für den großen Wortschatz gedacht.
+- Neue Karten und „Schnell einstufen“ kommen nach `rank` sortiert (leicht/häufig zuerst), gemischt über die Stapel. Ranks: Verben automatisch aus Verbhäufigkeit + Zeit, sonst Listen `RANK` in `tools/build_packs.py` (Standard 3).
+- Absolute A1/A2-Basics wurden entfernt (Liste in `tools/removed-a1a2.txt`, wiederherstellbar).
 - Ein „Tag“ beginnt um 03:00 Uhr. Neue Karten pro Tag: Standard 15 (Home, ±5). Neue Karten werden aus allen gewählten Stapeln gemischt.
 
 ## Speicher & Backup

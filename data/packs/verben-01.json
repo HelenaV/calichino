@@ -6,46 +6,6 @@
  "cards": [
   {
    "deck": "verben",
-   "term": "somos",
-   "meaning": "wir sind",
-   "verb": {
-    "inf": "ser",
-    "tense": "Presente",
-    "person": "nosotros"
-   },
-   "id": "v-ser-presente-nosotros",
-   "anchor": {
-    "es": "Nosotros [[somos]] de Alemania, pero vivimos en Comasagua.",
-    "de": "Wir [[sind]] aus Deutschland, aber wir leben in Comasagua."
-   },
-   "alts": [
-    {
-     "es": "Mi hermana y yo [[somos]] muy diferentes.",
-     "de": "Meine Schwester und ich [[sind]] sehr verschieden."
-    },
-    {
-     "es": "En la familia [[somos]] cinco.",
-     "de": "In der Familie [[sind]] wir fünf."
-    }
-   ],
-   "note": "ser = Herkunft, Identität, Eigenschaften (estar = Zustand, Ort). „Semos“ hört man auf dem Land, gilt aber als falsch.",
-   "mc": {
-    "de_es": {
-     "correct": "somos",
-     "near": "semos",
-     "wrong": "tenemos",
-     "wrong2": "tenimos"
-    },
-    "es_de": {
-     "correct": "sind",
-     "near": "waren",
-     "wrong": "haben",
-     "wrong2": "hatten"
-    }
-   }
-  },
-  {
-   "deck": "verben",
    "term": "fue",
    "meaning": "war (einmalig, abgeschlossen)",
    "verb": {
@@ -54,6 +14,7 @@
     "person": "él/ella"
    },
    "id": "v-ser-indefinido-el-ella",
+   "rank": 2,
    "anchor": {
     "es": "La fiesta de cumpleaños [[fue]] increíble.",
     "de": "Die Geburtstagsfeier [[war]] unglaublich."
@@ -94,6 +55,7 @@
     "person": "yo"
    },
    "id": "v-ser-imperfecto-yo",
+   "rank": 2,
    "anchor": {
     "es": "Cuando [[era]] niña, vivía en un pueblo cerca de Núremberg.",
     "de": "Als ich ein Kind [[war]], lebte ich in einem Dorf bei Nürnberg."
@@ -134,6 +96,7 @@
     "person": "él/ella"
    },
    "id": "v-ser-subjuntivo-el-ella",
+   "rank": 4,
    "anchor": {
     "es": "Ojalá que el pastel no [[sea]] muy caro.",
     "de": "Hoffentlich [[ist]] der Kuchen nicht zu teuer."
@@ -174,6 +137,7 @@
     "person": "tú"
    },
    "id": "v-ser-imperativo-tu",
+   "rank": 3,
    "anchor": {
     "es": "[[Sé]] paciente con los clientes nuevos.",
     "de": "[[Sei]] geduldig mit den neuen Kunden."
@@ -214,6 +178,7 @@
     "person": "él/ella"
    },
    "id": "v-ser-futuro-el-ella",
+   "rank": 3,
    "anchor": {
     "es": "Mañana [[será]] un día largo en el mercado.",
     "de": "Morgen [[wird]] ein langer Tag auf dem Markt [[sein]]."
@@ -246,46 +211,6 @@
   },
   {
    "deck": "verben",
-   "term": "estoy",
-   "meaning": "ich bin (Zustand/Ort)",
-   "verb": {
-    "inf": "estar",
-    "tense": "Presente",
-    "person": "yo"
-   },
-   "id": "v-estar-presente-yo",
-   "anchor": {
-    "es": "Hoy [[estoy]] muy cansada, me levanté a las cuatro.",
-    "de": "Heute [[bin]] ich sehr müde, ich bin um vier aufgestanden."
-   },
-   "alts": [
-    {
-     "es": "[[Estoy]] en el puesto, ven cuando quieras.",
-     "de": "Ich [[bin]] am Stand, komm, wann du willst."
-    },
-    {
-     "es": "Ya casi [[estoy]] lista.",
-     "de": "Ich [[bin]] fast fertig."
-    }
-   ],
-   "note": "estar für Zustand, Ort, Ergebnis. „Estoy lista“ = ich bin fertig; „soy lista“ = ich bin schlau.",
-   "mc": {
-    "de_es": {
-     "correct": "estoy",
-     "near": "esto",
-     "wrong": "soy",
-     "wrong2": "so"
-    },
-    "es_de": {
-     "correct": "bin",
-     "near": "war",
-     "wrong": "heiße",
-     "wrong2": "hieß"
-    }
-   }
-  },
-  {
-   "deck": "verben",
    "term": "estuve",
    "meaning": "ich war (begrenzte Zeit)",
    "verb": {
@@ -294,6 +219,7 @@
     "person": "yo"
    },
    "id": "v-estar-indefinido-yo",
+   "rank": 2,
    "anchor": {
     "es": "El año pasado [[estuve]] tres semanas en Guatemala.",
     "de": "Letztes Jahr [[war]] ich drei Wochen in Guatemala."
@@ -334,6 +260,7 @@
     "person": "nosotros"
    },
    "id": "v-estar-imperfecto-nosotros",
+   "rank": 2,
    "anchor": {
     "es": "[[Estábamos]] cenando cuando se fue la luz.",
     "de": "Wir [[waren]] beim Abendessen, als der Strom ausfiel."
@@ -374,6 +301,7 @@
     "person": "tú"
    },
    "id": "v-estar-subjuntivo-tu",
+   "rank": 4,
    "anchor": {
     "es": "Espero que [[estés]] bien.",
     "de": "Ich hoffe, dass es dir gut geht (dass du gut [[bist]])."
@@ -414,6 +342,7 @@
     "person": "yo"
    },
    "id": "v-estar-condicional-yo",
+   "rank": 3,
    "anchor": {
     "es": "Sin ti, yo no [[estaría]] aquí.",
     "de": "Ohne dich [[wäre]] ich nicht hier."
@@ -446,46 +375,6 @@
   },
   {
    "deck": "verben",
-   "term": "vamos",
-   "meaning": "wir gehen / fahren",
-   "verb": {
-    "inf": "ir",
-    "tense": "Presente",
-    "person": "nosotros"
-   },
-   "id": "v-ir-presente-nosotros",
-   "anchor": {
-    "es": "Los sábados [[vamos]] temprano al mercado.",
-    "de": "Samstags [[gehen]] wir früh auf den Markt."
-   },
-   "alts": [
-    {
-     "es": "¿[[Vamos]] a la playa el domingo?",
-     "de": "[[Gehen]] wir am Sonntag an den Strand?"
-    },
-    {
-     "es": "[[Vamos]] a comer pupusas, ¿va?",
-     "de": "Wir [[gehen]] Pupusas essen, okay?"
-    }
-   ],
-   "note": "„Vamos a + Infinitiv“ = wir werden / lass uns. „vemos“ ist von ver (sehen).",
-   "mc": {
-    "de_es": {
-     "correct": "vamos",
-     "near": "vemos",
-     "wrong": "venimos",
-     "wrong2": "vinimos"
-    },
-    "es_de": {
-     "correct": "gehen",
-     "near": "gingen",
-     "wrong": "kommen",
-     "wrong2": "kamen"
-    }
-   }
-  },
-  {
-   "deck": "verben",
    "term": "fuimos",
    "meaning": "wir gingen / fuhren",
    "verb": {
@@ -494,6 +383,7 @@
     "person": "nosotros"
    },
    "id": "v-ir-indefinido-nosotros",
+   "rank": 2,
    "anchor": {
     "es": "Ayer [[fuimos]] al Puerto de La Libertad.",
     "de": "Gestern [[fuhren]] wir zum Hafen von La Libertad."
@@ -534,6 +424,7 @@
     "person": "yo"
    },
    "id": "v-ir-imperfecto-yo",
+   "rank": 2,
    "anchor": {
     "es": "De niña [[iba]] todos los días en bicicleta a la escuela.",
     "de": "Als Kind [[fuhr]] ich jeden Tag mit dem Rad zur Schule."
@@ -574,6 +465,7 @@
     "person": "tú"
    },
    "id": "v-ir-subjuntivo-tu",
+   "rank": 4,
    "anchor": {
     "es": "No [[vayas]] sola de noche por esa calle.",
     "de": "[[Geh]] nachts nicht allein durch diese Straße."
@@ -614,6 +506,7 @@
     "person": "tú"
    },
    "id": "v-ir-imperativo-tu",
+   "rank": 3,
    "anchor": {
     "es": "[[Ve]] a la tienda y trae dos libras de azúcar.",
     "de": "[[Geh]] in den Laden und bring zwei Pfund Zucker."
@@ -654,6 +547,7 @@
     "person": "usted"
    },
    "id": "v-ir-imperativo-usted",
+   "rank": 3,
    "anchor": {
     "es": "[[Vaya]] derecho y en la esquina doble a la izquierda.",
     "de": "[[Gehen Sie]] geradeaus und biegen Sie an der Ecke links ab."
@@ -686,46 +580,6 @@
   },
   {
    "deck": "verben",
-   "term": "tengo",
-   "meaning": "ich habe",
-   "verb": {
-    "inf": "tener",
-    "tense": "Presente",
-    "person": "yo"
-   },
-   "id": "v-tener-presente-yo",
-   "anchor": {
-    "es": "Hoy [[tengo]] pan de banano y pastel de zanahoria.",
-    "de": "Heute [[habe]] ich Bananenbrot und Karottenkuchen."
-   },
-   "alts": [
-    {
-     "es": "[[Tengo]] que irme, ya es tarde.",
-     "de": "Ich muss gehen (ich [[habe]] zu gehen), es ist schon spät."
-    },
-    {
-     "es": "No [[tengo]] cambio, ¿tiene billete más pequeño?",
-     "de": "Ich [[habe]] kein Wechselgeld, haben Sie einen kleineren Schein?"
-    }
-   ],
-   "note": "tener que + Infinitiv = müssen. yo-Form mit -g-: tengo, vengo, pongo, salgo, hago, digo.",
-   "mc": {
-    "de_es": {
-     "correct": "tengo",
-     "near": "teno",
-     "wrong": "vengo",
-     "wrong2": "veno"
-    },
-    "es_de": {
-     "correct": "habe",
-     "near": "hatte",
-     "wrong": "komme",
-     "wrong2": "kam"
-    }
-   }
-  },
-  {
-   "deck": "verben",
    "term": "tuvimos",
    "meaning": "wir hatten",
    "verb": {
@@ -734,6 +588,7 @@
     "person": "nosotros"
    },
    "id": "v-tener-indefinido-nosotros",
+   "rank": 2,
    "anchor": {
     "es": "Ayer [[tuvimos]] mucha clientela en el mercado.",
     "de": "Gestern [[hatten]] wir viel Kundschaft auf dem Markt."
@@ -774,6 +629,7 @@
     "person": "tú"
    },
    "id": "v-tener-futuro-tu",
+   "rank": 3,
    "anchor": {
     "es": "Mañana [[tendrás]] tu pedido listo a las diez.",
     "de": "Morgen [[wirst]] du deine Bestellung um zehn fertig [[haben]]."
@@ -814,6 +670,7 @@
     "person": "yo"
    },
    "id": "v-tener-condicional-yo",
+   "rank": 3,
    "anchor": {
     "es": "Si vendiera más, [[tendría]] un local propio.",
     "de": "Wenn ich mehr verkaufen würde, [[hätte]] ich einen eigenen Laden."
@@ -854,6 +711,7 @@
     "person": "usted"
    },
    "id": "v-tener-subjuntivo-usted",
+   "rank": 4,
    "anchor": {
     "es": "Que [[tenga]] buen día.",
     "de": "Einen schönen Tag noch (dass Sie einen guten Tag [[haben]])."
@@ -894,6 +752,7 @@
     "person": "tú"
    },
    "id": "v-tener-imperativo-tu",
+   "rank": 3,
    "anchor": {
     "es": "[[Ten]] cuidado, el horno está caliente.",
     "de": "Pass auf (= [[hab]] Vorsicht), der Ofen ist heiß."
@@ -926,46 +785,6 @@
   },
   {
    "deck": "verben",
-   "term": "hago",
-   "meaning": "ich mache",
-   "verb": {
-    "inf": "hacer",
-    "tense": "Presente",
-    "person": "yo"
-   },
-   "id": "v-hacer-presente-yo",
-   "anchor": {
-    "es": "Los viernes [[hago]] la masa para el pan del sábado.",
-    "de": "Freitags [[mache]] ich den Teig für das Brot vom Samstag."
-   },
-   "alts": [
-    {
-     "es": "¿Qué [[hago]] con estas bananas tan maduras?",
-     "de": "Was [[mache]] ich mit diesen so reifen Bananen?"
-    },
-    {
-     "es": "Yo [[hago]] el café, tú pones la mesa.",
-     "de": "Ich [[mache]] den Kaffee, du deckst den Tisch."
-    }
-   ],
-   "note": "yo-Form mit -g-. „Hacer“ auch für Wetter: hace calor, hace frío.",
-   "mc": {
-    "de_es": {
-     "correct": "hago",
-     "near": "haco",
-     "wrong": "digo",
-     "wrong2": "dico"
-    },
-    "es_de": {
-     "correct": "mache",
-     "near": "machte",
-     "wrong": "sage",
-     "wrong2": "sagte"
-    }
-   }
-  },
-  {
-   "deck": "verben",
    "term": "hizo",
    "meaning": "er/sie machte",
    "verb": {
@@ -974,6 +793,7 @@
     "person": "él/ella"
    },
    "id": "v-hacer-indefinido-el-ella",
+   "rank": 2,
    "anchor": {
     "es": "Mi vecina [[hizo]] tamales para todo el barrio.",
     "de": "Meine Nachbarin [[machte]] Tamales für das ganze Viertel."
@@ -1014,6 +834,7 @@
     "person": "yo"
    },
    "id": "v-hacer-futuro-yo",
+   "rank": 3,
    "anchor": {
     "es": "Mañana [[haré]] dos pasteles de chocolate.",
     "de": "Morgen [[werde]] ich zwei Schokoladenkuchen [[machen]]."
@@ -1054,6 +875,7 @@
     "person": "tú"
    },
    "id": "v-hacer-imperativo-tu",
+   "rank": 3,
    "anchor": {
     "es": "[[Haz]] lo que quieras, a mí me da igual.",
     "de": "[[Mach]], was du willst, mir ist es egal."
@@ -1094,6 +916,7 @@
     "person": "tú"
    },
    "id": "v-hacer-subjuntivo-tu",
+   "rank": 4,
    "anchor": {
     "es": "No [[hagas]] tanto ruido, el niño está durmiendo.",
     "de": "[[Mach]] nicht so viel Lärm, das Kind schläft."
@@ -1134,6 +957,7 @@
     "person": "usted"
    },
    "id": "v-hacer-condicional-usted",
+   "rank": 3,
    "anchor": {
     "es": "¿Me [[haría]] un pastel para el sábado?",
     "de": "[[Würden Sie]] mir einen Kuchen für Samstag [[machen]]?"
@@ -1166,46 +990,6 @@
   },
   {
    "deck": "verben",
-   "term": "puedes",
-   "meaning": "du kannst",
-   "verb": {
-    "inf": "poder",
-    "tense": "Presente",
-    "person": "tú"
-   },
-   "id": "v-poder-presente-tu",
-   "anchor": {
-    "es": "¿Me [[puedes]] ayudar con las cajas?",
-    "de": "[[Kannst]] du mir mit den Kisten helfen?"
-   },
-   "alts": [
-    {
-     "es": "Si quieres, [[puedes]] pagar mañana.",
-     "de": "Wenn du willst, [[kannst]] du morgen bezahlen."
-    },
-    {
-     "es": "Aquí no [[puedes]] estacionar.",
-     "de": "Hier [[kannst]] du nicht parken."
-    }
-   ],
-   "note": "o → ue im Stamm (puedo, puedes, puede, podemos, pueden). „Podes“ ohne ue ist falsch.",
-   "mc": {
-    "de_es": {
-     "correct": "puedes",
-     "near": "podes",
-     "wrong": "quieres",
-     "wrong2": "queres"
-    },
-    "es_de": {
-     "correct": "kannst",
-     "near": "konntest",
-     "wrong": "willst",
-     "wrong2": "wolltest"
-    }
-   }
-  },
-  {
-   "deck": "verben",
    "term": "pude",
    "meaning": "ich konnte (es gelang / gelang nicht)",
    "verb": {
@@ -1214,6 +998,7 @@
     "person": "yo"
    },
    "id": "v-poder-indefinido-yo",
+   "rank": 2,
    "anchor": {
     "es": "Ayer no [[pude]] dormir por el calor.",
     "de": "Gestern [[konnte]] ich wegen der Hitze nicht schlafen."
@@ -1254,6 +1039,7 @@
     "person": "usted"
    },
    "id": "v-poder-condicional-usted",
+   "rank": 3,
    "anchor": {
     "es": "¿[[Podría]] repetirlo más despacio, por favor?",
     "de": "[[Könnten Sie]] das bitte langsamer wiederholen?"
@@ -1294,6 +1080,7 @@
     "person": "nosotros"
    },
    "id": "v-poder-futuro-nosotros",
+   "rank": 3,
    "anchor": {
     "es": "Con el horno nuevo [[podremos]] hornear el doble.",
     "de": "Mit dem neuen Ofen [[werden]] wir doppelt so viel backen [[können]]."
@@ -1334,6 +1121,7 @@
     "person": "ustedes"
    },
    "id": "v-poder-subjuntivo-ustedes",
+   "rank": 4,
    "anchor": {
     "es": "Les doy mi número para que [[puedan]] hacer pedidos.",
     "de": "Ich gebe euch meine Nummer, damit ihr Bestellungen machen [[könnt]]."
@@ -1366,46 +1154,6 @@
   },
   {
    "deck": "verben",
-   "term": "quiero",
-   "meaning": "ich will / möchte",
-   "verb": {
-    "inf": "querer",
-    "tense": "Presente",
-    "person": "yo"
-   },
-   "id": "v-querer-presente-yo",
-   "anchor": {
-    "es": "[[Quiero]] dos pupusas revueltas y una de queso con loroco.",
-    "de": "Ich [[will]] zwei Pupusas revueltas und eine mit Käse und Loroco."
-   },
-   "alts": [
-    {
-     "es": "No [[quiero]] molestar, pero ¿me ayuda?",
-     "de": "Ich [[will]] nicht stören, aber helfen Sie mir?"
-    },
-    {
-     "es": "Te [[quiero]] mucho.",
-     "de": "Ich hab dich sehr lieb (= ich [[will]] dich sehr)."
-    }
-   ],
-   "note": "e → ie. „Te quiero“ = ich hab dich lieb (Familie, Freunde, Partner); „te amo“ ist viel stärker.",
-   "mc": {
-    "de_es": {
-     "correct": "quiero",
-     "near": "quero",
-     "wrong": "puedo",
-     "wrong2": "podo"
-    },
-    "es_de": {
-     "correct": "will",
-     "near": "wollte",
-     "wrong": "kann",
-     "wrong2": "konnte"
-    }
-   }
-  },
-  {
-   "deck": "verben",
    "term": "quiso",
    "meaning": "er/sie wollte nicht (weigerte sich)",
    "verb": {
@@ -1414,6 +1162,7 @@
     "person": "él/ella"
    },
    "id": "v-querer-indefinido-el-ella",
+   "rank": 2,
    "anchor": {
     "es": "El señor no [[quiso]] pagar lo que pedía.",
     "de": "Der Herr [[wollte]] nicht zahlen, was ich verlangte."
@@ -1454,6 +1203,7 @@
     "person": "yo"
    },
    "id": "v-querer-imperfecto-yo",
+   "rank": 2,
    "anchor": {
     "es": "Buenos días, [[quería]] preguntar por el precio del aguacate.",
     "de": "Guten Tag, ich [[wollte]] nach dem Preis der Avocado fragen."
@@ -1494,6 +1244,7 @@
     "person": "él/ella"
    },
    "id": "v-querer-futuro-el-ella",
+   "rank": 3,
    "anchor": {
     "es": "Seguro que tu mamá [[querrá]] probar el pastel.",
     "de": "Sicher [[wird]] deine Mama den Kuchen probieren [[wollen]]."
@@ -1534,6 +1285,7 @@
     "person": "tú"
    },
    "id": "v-querer-subjuntivo-tu",
+   "rank": 4,
    "anchor": {
     "es": "Ven cuando [[quieras]].",
     "de": "Komm, wann du [[willst]]."
@@ -1566,46 +1318,6 @@
   },
   {
    "deck": "verben",
-   "term": "dice",
-   "meaning": "er/sie sagt",
-   "verb": {
-    "inf": "decir",
-    "tense": "Presente",
-    "person": "él/ella"
-   },
-   "id": "v-decir-presente-el-ella",
-   "anchor": {
-    "es": "Mi vecino [[dice]] que mañana va a llover.",
-    "de": "Mein Nachbar [[sagt]], dass es morgen regnet."
-   },
-   "alts": [
-    {
-     "es": "¿Cómo se [[dice]] „Streusel“ en español?",
-     "de": "Wie [[sagt]] man „Streusel“ auf Spanisch?"
-    },
-    {
-     "es": "La gente [[dice]] que el pan de aquí es el mejor.",
-     "de": "Die Leute [[sagen]], dass das Brot hier das beste ist."
-    }
-   ],
-   "note": "e → i: digo, dices, dice, decimos, dicen. „¿Cómo se dice…?“ ist Gold wert.",
-   "mc": {
-    "de_es": {
-     "correct": "dice",
-     "near": "dece",
-     "wrong": "hace",
-     "wrong2": "hice"
-    },
-    "es_de": {
-     "correct": "sagt",
-     "near": "sagte",
-     "wrong": "macht",
-     "wrong2": "machte"
-    }
-   }
-  },
-  {
-   "deck": "verben",
    "term": "dijeron",
    "meaning": "sie sagten",
    "verb": {
@@ -1614,6 +1326,7 @@
     "person": "ellos/ellas"
    },
    "id": "v-decir-indefinido-ellos-ellas",
+   "rank": 2,
    "anchor": {
     "es": "Me [[dijeron]] que el mercado abre a las seis.",
     "de": "Sie [[sagten]] mir, dass der Markt um sechs öffnet."
@@ -1654,6 +1367,7 @@
     "person": "yo"
    },
    "id": "v-decir-futuro-yo",
+   "rank": 3,
    "anchor": {
     "es": "Te lo [[diré]] mañana, ahora no puedo.",
     "de": "Ich [[werde]] es dir morgen [[sagen]], jetzt kann ich nicht."
@@ -1694,6 +1408,7 @@
     "person": "usted"
    },
    "id": "v-decir-imperativo-usted",
+   "rank": 3,
    "anchor": {
     "es": "[[Dígame]], ¿en qué le puedo ayudar?",
     "de": "[[Sagen Sie mir]], womit kann ich Ihnen helfen?"
@@ -1734,6 +1449,7 @@
     "person": "tú"
    },
    "id": "v-decir-subjuntivo-tu",
+   "rank": 4,
    "anchor": {
     "es": "No le [[digas]] a nadie lo del regalo.",
     "de": "[[Sag]] niemandem etwas vom Geschenk."
@@ -1774,6 +1490,7 @@
     "person": "tú"
    },
    "id": "v-decir-imperativo-tu",
+   "rank": 3,
    "anchor": {
     "es": "[[Di]] la verdad, ¿te comiste el último pedazo?",
     "de": "[[Sag]] die Wahrheit, hast du das letzte Stück gegessen?"
@@ -1806,46 +1523,6 @@
   },
   {
    "deck": "verben",
-   "term": "vienes",
-   "meaning": "du kommst",
-   "verb": {
-    "inf": "venir",
-    "tense": "Presente",
-    "person": "tú"
-   },
-   "id": "v-venir-presente-tu",
-   "anchor": {
-    "es": "¿[[Vienes]] mañana al mercado?",
-    "de": "[[Kommst]] du morgen auf den Markt?"
-   },
-   "alts": [
-    {
-     "es": "¿De dónde [[vienes]] tan contenta?",
-     "de": "Wo [[kommst]] du so fröhlich her?"
-    },
-    {
-     "es": "Si [[vienes]] temprano, te guardo pan caliente.",
-     "de": "Wenn du früh [[kommst]], lege ich dir warmes Brot zurück."
-    }
-   ],
-   "note": "e → ie: vengo, vienes, viene, venimos, vienen.",
-   "mc": {
-    "de_es": {
-     "correct": "vienes",
-     "near": "venes",
-     "wrong": "tienes",
-     "wrong2": "tenes"
-    },
-    "es_de": {
-     "correct": "kommst",
-     "near": "kamst",
-     "wrong": "hast",
-     "wrong2": "hattest"
-    }
-   }
-  },
-  {
-   "deck": "verben",
    "term": "vino",
    "meaning": "er/sie kam",
    "verb": {
@@ -1854,6 +1531,7 @@
     "person": "él/ella"
    },
    "id": "v-venir-indefinido-el-ella",
+   "rank": 3,
    "anchor": {
     "es": "Mi suegra [[vino]] a visitarnos el domingo.",
     "de": "Meine Schwiegermutter [[kam]] uns am Sonntag besuchen."
@@ -1894,6 +1572,7 @@
     "person": "ellos/ellas"
    },
    "id": "v-venir-futuro-ellos-ellas",
+   "rank": 4,
    "anchor": {
     "es": "Mis primos [[vendrán]] de Alemania en diciembre.",
     "de": "Meine Cousins [[werden]] im Dezember aus Deutschland [[kommen]]."
@@ -1934,6 +1613,7 @@
     "person": "tú"
    },
    "id": "v-venir-imperativo-tu",
+   "rank": 4,
    "anchor": {
     "es": "[[Ven]], te quiero enseñar algo.",
     "de": "[[Komm]], ich will dir etwas zeigen."
@@ -1974,6 +1654,7 @@
     "person": "él/ella"
    },
    "id": "v-venir-subjuntivo-el-ella",
+   "rank": 5,
    "anchor": {
     "es": "Dile que [[venga]] mañana temprano.",
     "de": "Sag ihm, dass er morgen früh [[kommen]] soll."
@@ -2006,46 +1687,6 @@
   },
   {
    "deck": "verben",
-   "term": "pongo",
-   "meaning": "ich lege / stelle",
-   "verb": {
-    "inf": "poner",
-    "tense": "Presente",
-    "person": "yo"
-   },
-   "id": "v-poner-presente-yo",
-   "anchor": {
-    "es": "[[Pongo]] los pasteles en la vitrina a las siete.",
-    "de": "Ich [[stelle]] die Kuchen um sieben in die Vitrine."
-   },
-   "alts": [
-    {
-     "es": "¿Dónde [[pongo]] las bolsas?",
-     "de": "Wo [[stelle]] ich die Tüten hin?"
-    },
-    {
-     "es": "Siempre [[pongo]] un poco de canela en el café.",
-     "de": "Ich [[gebe]] immer ein bisschen Zimt in den Kaffee."
-    }
-   ],
-   "note": "poner = stellen, legen, setzen, hineingeben. yo-Form pongo.",
-   "mc": {
-    "de_es": {
-     "correct": "pongo",
-     "near": "poneo",
-     "wrong": "salgo",
-     "wrong2": "saleo"
-    },
-    "es_de": {
-     "correct": "lege",
-     "near": "legte",
-     "wrong": "gehe raus",
-     "wrong2": "ging raus"
-    }
-   }
-  },
-  {
-   "deck": "verben",
    "term": "puse",
    "meaning": "ich legte / stellte",
    "verb": {
@@ -2054,6 +1695,7 @@
     "person": "yo"
    },
    "id": "v-poner-indefinido-yo",
+   "rank": 3,
    "anchor": {
     "es": "¿Dónde [[puse]] las llaves?",
     "de": "Wo [[habe]] ich die Schlüssel hingelegt?"
@@ -2094,6 +1736,7 @@
     "person": "tú"
    },
    "id": "v-poner-imperativo-tu",
+   "rank": 4,
    "anchor": {
     "es": "[[Pon]] el agua a hervir, por favor.",
     "de": "[[Stell]] bitte das Wasser zum Kochen auf."
@@ -2134,6 +1777,7 @@
     "person": "yo"
    },
    "id": "v-poner-futuro-yo",
+   "rank": 4,
    "anchor": {
     "es": "[[Pondré]] el puesto al lado de la iglesia.",
     "de": "Ich [[werde]] den Stand neben der Kirche [[aufstellen]]."
@@ -2174,6 +1818,7 @@
     "person": "usted"
    },
    "id": "v-poner-subjuntivo-usted",
+   "rank": 5,
    "anchor": {
     "es": "Por favor, no [[ponga]] la bolsa en la mesa.",
     "de": "Bitte [[stellen Sie]] die Tasche nicht auf den Tisch."
@@ -2206,46 +1851,6 @@
   },
   {
    "deck": "verben",
-   "term": "sé",
-   "meaning": "ich weiß",
-   "verb": {
-    "inf": "saber",
-    "tense": "Presente",
-    "person": "yo"
-   },
-   "id": "v-saber-presente-yo",
-   "anchor": {
-    "es": "No [[sé]] cuánto cuesta la libra de queso hoy.",
-    "de": "Ich [[weiß]] nicht, was das Pfund Käse heute kostet."
-   },
-   "alts": [
-    {
-     "es": "Ya [[sé]], ya sé, ya voy.",
-     "de": "Ich [[weiß]] schon, ich weiß, ich komme ja."
-    },
-    {
-     "es": "[[Sé]] hacer pan, pero no tortillas.",
-     "de": "Ich [[kann]] Brot backen, aber keine Tortillas."
-    }
-   ],
-   "note": "yo sé (mit Akzent). saber + Infinitiv = etwas können (gelernt). „Sabo“ sagen Kinder.",
-   "mc": {
-    "de_es": {
-     "correct": "sé",
-     "near": "sabo",
-     "wrong": "veo",
-     "wrong2": "vío"
-    },
-    "es_de": {
-     "correct": "weiß",
-     "near": "wusste",
-     "wrong": "sehe",
-     "wrong2": "sah"
-    }
-   }
-  },
-  {
-   "deck": "verben",
    "term": "supe",
    "meaning": "ich erfuhr",
    "verb": {
@@ -2254,6 +1859,7 @@
     "person": "yo"
    },
    "id": "v-saber-indefinido-yo",
+   "rank": 2,
    "anchor": {
     "es": "Ayer [[supe]] que mi vecina está embarazada.",
     "de": "Gestern [[erfuhr]] ich, dass meine Nachbarin schwanger ist."
@@ -2294,6 +1900,7 @@
     "person": "tú"
    },
    "id": "v-saber-futuro-tu",
+   "rank": 3,
    "anchor": {
     "es": "Mañana [[sabrás]] el resultado.",
     "de": "Morgen [[wirst]] du das Ergebnis [[wissen]]."
@@ -2334,6 +1941,7 @@
     "person": "yo"
    },
    "id": "v-saber-subjuntivo-yo",
+   "rank": 4,
    "anchor": {
     "es": "Que yo [[sepa]], el mercado abre el domingo.",
     "de": "Soviel ich [[weiß]], ist der Markt sonntags offen."
@@ -2374,6 +1982,7 @@
     "person": "usted"
    },
    "id": "v-saber-condicional-usted",
+   "rank": 3,
    "anchor": {
     "es": "¿[[Sabría]] decirme dónde queda la farmacia?",
     "de": "[[Wüssten Sie]], wo die Apotheke ist?"
@@ -2406,46 +2015,6 @@
   },
   {
    "deck": "verben",
-   "term": "salgo",
-   "meaning": "ich gehe raus / fahre los",
-   "verb": {
-    "inf": "salir",
-    "tense": "Presente",
-    "person": "yo"
-   },
-   "id": "v-salir-presente-yo",
-   "anchor": {
-    "es": "[[Salgo]] de la casa a las cinco para llegar a tiempo.",
-    "de": "Ich [[fahre]] um fünf von zu Hause [[los]], um pünktlich anzukommen."
-   },
-   "alts": [
-    {
-     "es": "Los domingos no [[salgo]], descanso.",
-     "de": "Sonntags [[gehe]] ich nicht [[aus]], ich ruhe mich aus."
-    },
-    {
-     "es": "Si [[salgo]] temprano, te llamo.",
-     "de": "Wenn ich früh [[rauskomme]], rufe ich dich an."
-    }
-   ],
-   "note": "yo-Form mit -g-: salgo. salir de = verlassen, losfahren von.",
-   "mc": {
-    "de_es": {
-     "correct": "salgo",
-     "near": "salo",
-     "wrong": "pongo",
-     "wrong2": "pono"
-    },
-    "es_de": {
-     "correct": "fahre los",
-     "near": "fuhr los",
-     "wrong": "stelle",
-     "wrong2": "stellte"
-    }
-   }
-  },
-  {
-   "deck": "verben",
    "term": "salió",
    "meaning": "er/sie ging raus / es lief",
    "verb": {
@@ -2454,6 +2023,7 @@
     "person": "él/ella"
    },
    "id": "v-salir-indefinido-el-ella",
+   "rank": 3,
    "anchor": {
     "es": "El pastel [[salió]] perfecto.",
     "de": "Der Kuchen [[wurde]] perfekt."
@@ -2494,6 +2064,7 @@
     "person": "nosotros"
    },
    "id": "v-salir-futuro-nosotros",
+   "rank": 4,
    "anchor": {
     "es": "[[Saldremos]] a las seis para evitar el tráfico.",
     "de": "Wir [[werden]] um sechs [[losfahren]], um den Verkehr zu vermeiden."
@@ -2534,6 +2105,7 @@
     "person": "tú"
    },
    "id": "v-salir-imperativo-tu",
+   "rank": 4,
    "anchor": {
     "es": "[[Sal]] de la cocina, que te quemas.",
     "de": "[[Geh raus]] aus der Küche, sonst verbrennst du dich."
@@ -2574,6 +2146,7 @@
     "person": "yo"
    },
    "id": "v-salir-condicional-yo",
+   "rank": 4,
    "anchor": {
     "es": "Con este calor yo no [[saldría]] al mediodía.",
     "de": "Bei dieser Hitze [[würde]] ich mittags nicht [[rausgehen]]."
@@ -2606,46 +2179,6 @@
   },
   {
    "deck": "verben",
-   "term": "doy",
-   "meaning": "ich gebe",
-   "verb": {
-    "inf": "dar",
-    "tense": "Presente",
-    "person": "yo"
-   },
-   "id": "v-dar-presente-yo",
-   "anchor": {
-    "es": "Le [[doy]] tres por un dólar.",
-    "de": "Ich [[gebe]] Ihnen drei für einen Dollar."
-   },
-   "alts": [
-    {
-     "es": "Siempre le [[doy]] de comer al chucho del vecino.",
-     "de": "Ich [[gebe]] dem Hund des Nachbarn immer zu essen."
-    },
-    {
-     "es": "Te [[doy]] mi número por si acaso.",
-     "de": "Ich [[gebe]] dir meine Nummer, für alle Fälle."
-    }
-   ],
-   "note": "yo-Form auf -oy wie soy, estoy, voy. Markt-Klassiker: „Le doy tres por un dólar“.",
-   "mc": {
-    "de_es": {
-     "correct": "doy",
-     "near": "do",
-     "wrong": "voy",
-     "wrong2": "vo"
-    },
-    "es_de": {
-     "correct": "gebe",
-     "near": "gab",
-     "wrong": "gehe",
-     "wrong2": "ging"
-    }
-   }
-  },
-  {
-   "deck": "verben",
    "term": "dio",
    "meaning": "er/sie gab",
    "verb": {
@@ -2654,6 +2187,7 @@
     "person": "él/ella"
    },
    "id": "v-dar-indefinido-el-ella",
+   "rank": 2,
    "anchor": {
     "es": "La señora me [[dio]] la receta de las quesadillas.",
     "de": "Die Frau [[gab]] mir das Rezept für die Quesadillas (salvadorianischer Käsekuchen)."
@@ -2694,6 +2228,7 @@
     "person": "usted"
    },
    "id": "v-dar-subjuntivo-usted",
+   "rank": 4,
    "anchor": {
     "es": "Le pido que me [[dé]] un recibo, por favor.",
     "de": "Ich bitte Sie, mir eine Quittung zu [[geben]]."
@@ -2734,6 +2269,7 @@
     "person": "usted"
    },
    "id": "v-dar-imperativo-usted",
+   "rank": 3,
    "anchor": {
     "es": "[[Deme]] una libra de frijoles, por favor.",
     "de": "[[Geben Sie mir]] bitte ein Pfund Bohnen."
@@ -2766,46 +2302,6 @@
   },
   {
    "deck": "verben",
-   "term": "veo",
-   "meaning": "ich sehe",
-   "verb": {
-    "inf": "ver",
-    "tense": "Presente",
-    "person": "yo"
-   },
-   "id": "v-ver-presente-yo",
-   "anchor": {
-    "es": "No [[veo]] bien sin mis lentes.",
-    "de": "Ich [[sehe]] ohne meine Brille nicht gut."
-   },
-   "alts": [
-    {
-     "es": "Ya [[veo]] que hay mucha gente hoy.",
-     "de": "Ich [[sehe]] schon, dass heute viele Leute da sind."
-    },
-    {
-     "es": "Te [[veo]] mañana en el parque.",
-     "de": "Ich [[sehe]] dich morgen im Park."
-    }
-   ],
-   "note": "yo veo (mit e). „Nos vemos“ = bis bald. „Lentes“ = Brille in Lateinamerika (Spanien: gafas).",
-   "mc": {
-    "de_es": {
-     "correct": "veo",
-     "near": "vo",
-     "wrong": "leo",
-     "wrong2": "lo"
-    },
-    "es_de": {
-     "correct": "sehe",
-     "near": "sah",
-     "wrong": "lese",
-     "wrong2": "las"
-    }
-   }
-  },
-  {
-   "deck": "verben",
    "term": "vi",
    "meaning": "ich sah",
    "verb": {
@@ -2814,6 +2310,7 @@
     "person": "yo"
    },
    "id": "v-ver-indefinido-yo",
+   "rank": 2,
    "anchor": {
     "es": "Ayer [[vi]] un torogoz en el jardín.",
     "de": "Gestern [[sah]] ich einen Torogoz (Nationalvogel) im Garten."
@@ -2854,6 +2351,7 @@
     "person": "nosotros"
    },
    "id": "v-ver-imperfecto-nosotros",
+   "rank": 2,
    "anchor": {
     "es": "De niños [[veíamos]] caricaturas todas las mañanas.",
     "de": "Als Kinder [[sahen]] wir jeden Morgen Zeichentrick."
@@ -2894,6 +2392,7 @@
     "person": "nosotros"
    },
    "id": "v-ver-subjuntivo-nosotros",
+   "rank": 4,
    "anchor": {
     "es": "Te lo cuento cuando nos [[veamos]].",
     "de": "Ich erzähle es dir, wenn wir uns [[sehen]]."
@@ -2934,6 +2433,7 @@
     "person": "yo"
    },
    "id": "v-traer-presente-yo",
+   "rank": 2,
    "anchor": {
     "es": "Hoy le [[traigo]] pan dulce recién hecho.",
     "de": "Heute [[bringe]] ich Ihnen frisch gebackenes Süßgebäck."
@@ -2974,6 +2474,7 @@
     "person": "él/ella"
    },
    "id": "v-traer-indefinido-el-ella",
+   "rank": 3,
    "anchor": {
     "es": "Mi amiga me [[trajo]] mangos de su finca.",
     "de": "Meine Freundin [[brachte]] mir Mangos von ihrer Finca."
@@ -3014,6 +2515,7 @@
     "person": "tú"
    },
    "id": "v-traer-imperativo-tu",
+   "rank": 4,
    "anchor": {
     "es": "[[Trae]] la escoba, por favor.",
     "de": "[[Bring]] bitte den Besen."
@@ -3054,6 +2556,7 @@
     "person": "tú"
    },
    "id": "v-traer-subjuntivo-tu",
+   "rank": 5,
    "anchor": {
     "es": "No [[traigas]] nada, ya tenemos de todo.",
     "de": "[[Bring]] nichts mit, wir haben schon alles."
@@ -3094,6 +2597,7 @@
     "person": "yo"
    },
    "id": "v-conocer-presente-yo",
+   "rank": 2,
    "anchor": {
     "es": "[[Conozco]] a la señora que vende el queso.",
     "de": "Ich [[kenne]] die Frau, die den Käse verkauft."
@@ -3134,6 +2638,7 @@
     "person": "yo"
    },
    "id": "v-conocer-indefinido-yo",
+   "rank": 3,
    "anchor": {
     "es": "[[Conocí]] a mi esposo en una feria.",
     "de": "Ich [[lernte]] meinen Mann auf einem Jahrmarkt [[kennen]]."
@@ -3174,6 +2679,7 @@
     "person": "él/ella"
    },
    "id": "v-conocer-subjuntivo-el-ella",
+   "rank": 5,
    "anchor": {
     "es": "¿Hay alguien que [[conozca]] un buen mecánico?",
     "de": "Gibt es jemanden, der einen guten Mechaniker [[kennt]]?"
@@ -3214,6 +2720,7 @@
     "person": "nosotros"
    },
    "id": "v-conocer-imperfecto-nosotros",
+   "rank": 3,
    "anchor": {
     "es": "Ya nos [[conocíamos]] del colegio.",
     "de": "Wir [[kannten]] uns schon aus der Schule."
@@ -3254,6 +2761,7 @@
     "person": "yo"
    },
    "id": "v-pedir-presente-yo",
+   "rank": 2,
    "anchor": {
     "es": "Siempre [[pido]] un licuado de mango.",
     "de": "Ich [[bestelle]] immer einen Mango-Smoothie."
@@ -3294,6 +2802,7 @@
     "person": "él/ella"
    },
    "id": "v-pedir-indefinido-el-ella",
+   "rank": 3,
    "anchor": {
     "es": "El cliente [[pidió]] un pastel para cincuenta personas.",
     "de": "Der Kunde [[bestellte]] einen Kuchen für fünfzig Personen."
@@ -3334,6 +2843,7 @@
     "person": "ellos/ellas"
    },
    "id": "v-pedir-indefinido-ellos-ellas",
+   "rank": 3,
    "anchor": {
     "es": "Mis vecinos [[pidieron]] dos docenas de panes.",
     "de": "Meine Nachbarn [[bestellten]] zwei Dutzend Brote."
@@ -3374,6 +2884,7 @@
     "person": "tú"
    },
    "id": "v-pedir-subjuntivo-tu",
+   "rank": 5,
    "anchor": {
     "es": "Quiero que [[pidas]] perdón.",
     "de": "Ich will, dass du um Verzeihung [[bittest]]."
@@ -3406,46 +2917,6 @@
   },
   {
    "deck": "verben",
-   "term": "duermo",
-   "meaning": "ich schlafe",
-   "verb": {
-    "inf": "dormir",
-    "tense": "Presente",
-    "person": "yo"
-   },
-   "id": "v-dormir-presente-yo",
-   "anchor": {
-    "es": "Con este calor no [[duermo]] bien.",
-    "de": "Bei dieser Hitze [[schlafe]] ich nicht gut."
-   },
-   "alts": [
-    {
-     "es": "Los domingos [[duermo]] hasta las siete.",
-     "de": "Sonntags [[schlafe]] ich bis sieben."
-    },
-    {
-     "es": "Si tomo café de noche, no [[duermo]].",
-     "de": "Wenn ich abends Kaffee trinke, [[schlafe]] ich nicht."
-    }
-   ],
-   "note": "o → ue: duermo, duermes, duerme, dormimos, duermen. „Muero“ (morir) hat dasselbe Muster: me muero de hambre.",
-   "mc": {
-    "de_es": {
-     "correct": "duermo",
-     "near": "dormo",
-     "wrong": "muero",
-     "wrong2": "moro"
-    },
-    "es_de": {
-     "correct": "schlafe",
-     "near": "schlief",
-     "wrong": "sterbe",
-     "wrong2": "starb"
-    }
-   }
-  },
-  {
-   "deck": "verben",
    "term": "durmió",
    "meaning": "er/sie schlief",
    "verb": {
@@ -3454,6 +2925,7 @@
     "person": "él/ella"
    },
    "id": "v-dormir-indefinido-el-ella",
+   "rank": 3,
    "anchor": {
     "es": "El bebé [[durmió]] toda la noche.",
     "de": "Das Baby [[schlief]] die ganze Nacht."
@@ -3494,6 +2966,7 @@
     "person": "ellos/ellas"
    },
    "id": "v-dormir-indefinido-ellos-ellas",
+   "rank": 3,
    "anchor": {
     "es": "Los niños [[durmieron]] en la hamaca.",
     "de": "Die Kinder [[schliefen]] in der Hängematte."
@@ -3534,6 +3007,7 @@
     "person": "tú"
    },
    "id": "v-dormir-subjuntivo-tu",
+   "rank": 5,
    "anchor": {
     "es": "Que [[duermas]] bien.",
     "de": "Schlaf gut (dass du gut [[schläfst]])."
@@ -3574,6 +3048,7 @@
     "person": "yo"
    },
    "id": "v-seguir-presente-yo",
+   "rank": 2,
    "anchor": {
     "es": "[[Sigo]] vendiendo los sábados, aunque llueva.",
     "de": "Ich [[verkaufe]] samstags [[weiter]], auch wenn es regnet."
@@ -3614,6 +3089,7 @@
     "person": "él/ella"
    },
    "id": "v-seguir-indefinido-el-ella",
+   "rank": 3,
    "anchor": {
     "es": "Aunque estaba cansada, [[siguió]] trabajando.",
     "de": "Obwohl sie müde war, [[arbeitete]] sie [[weiter]]."
@@ -3654,6 +3130,7 @@
     "person": "tú"
    },
    "id": "v-seguir-imperativo-tu",
+   "rank": 4,
    "anchor": {
     "es": "[[Sigue]] derecho hasta la iglesia.",
     "de": "[[Geh]] geradeaus [[weiter]] bis zur Kirche."
@@ -3694,6 +3171,7 @@
     "person": "tú"
    },
    "id": "v-seguir-subjuntivo-tu",
+   "rank": 5,
    "anchor": {
     "es": "Espero que [[sigas]] con tus clases de español.",
     "de": "Ich hoffe, dass du mit deinem Spanischkurs [[weitermachst]]."
@@ -3734,6 +3212,7 @@
     "person": "yo"
    },
    "id": "v-oir-presente-yo",
+   "rank": 3,
    "anchor": {
     "es": "No te [[oigo]], hay mucho ruido en el mercado.",
     "de": "Ich [[höre]] dich nicht, es ist sehr laut auf dem Markt."
@@ -3774,6 +3253,7 @@
     "person": "tú"
    },
    "id": "v-oir-presente-tu",
+   "rank": 3,
    "anchor": {
     "es": "¿[[Oyes]] eso? Creo que viene el camión de la basura.",
     "de": "[[Hörst]] du das? Ich glaube, der Müllwagen kommt."
@@ -3814,6 +3294,7 @@
     "person": "él/ella"
    },
    "id": "v-oir-indefinido-el-ella",
+   "rank": 4,
    "anchor": {
     "es": "Nadie [[oyó]] nada anoche.",
     "de": "Niemand [[hörte]] letzte Nacht etwas."
@@ -3854,6 +3335,7 @@
     "person": "tú"
    },
    "id": "v-oir-imperativo-tu",
+   "rank": 5,
    "anchor": {
     "es": "[[Oye]], ¿tienes un minuto?",
     "de": "[[Hör mal]], hast du eine Minute?"
@@ -3894,6 +3376,7 @@
     "person": "yo"
    },
    "id": "v-caber-presente-yo",
+   "rank": 3,
    "anchor": {
     "es": "Si me hago a un lado, [[quepo]] en el carro.",
     "de": "Wenn ich zur Seite rücke, [[passe]] ich ins Auto."
@@ -3934,6 +3417,7 @@
     "person": "él/ella"
    },
    "id": "v-caber-presente-el-ella",
+   "rank": 3,
    "anchor": {
     "es": "El pastel no [[cabe]] en la refri.",
     "de": "Der Kuchen [[passt]] nicht in den Kühlschrank."
@@ -3974,6 +3458,7 @@
     "person": "ellos/ellas"
    },
    "id": "v-caber-futuro-ellos-ellas",
+   "rank": 5,
    "anchor": {
     "es": "¿[[Cabrán]] todas las sillas en el carro?",
     "de": "[[Werden]] alle Stühle ins Auto [[passen]]?"
@@ -4014,6 +3499,7 @@
     "person": "yo"
    },
    "id": "v-andar-indefinido-yo",
+   "rank": 4,
    "anchor": {
     "es": "Ayer [[anduve]] todo el día buscando harina de trigo.",
     "de": "Gestern [[lief]] ich den ganzen Tag [[herum]] und suchte Weizenmehl."
@@ -4054,6 +3540,7 @@
     "person": "ustedes / ellos"
    },
    "id": "v-andar-indefinido-ustedes-ellos",
+   "rank": 4,
    "anchor": {
     "es": "¿Dónde [[anduvieron]] todo el día?",
     "de": "Wo [[wart]] ihr den ganzen Tag [[unterwegs]]?"
@@ -4094,6 +3581,7 @@
     "person": "tú"
    },
    "id": "v-andar-presente-tu",
+   "rank": 3,
    "anchor": {
     "es": "¿[[Andas]] pisto? Se me olvidó la cartera.",
     "de": "[[Hast]] du Geld [[dabei]]? Ich habe den Geldbeutel vergessen."
@@ -4126,46 +3614,6 @@
   },
   {
    "deck": "verben",
-   "term": "hay",
-   "meaning": "es gibt",
-   "verb": {
-    "inf": "haber",
-    "tense": "Presente",
-    "person": "(unpersönlich)"
-   },
-   "id": "v-haber-presente-unpersonlich",
-   "anchor": {
-    "es": "¿[[Hay]] pan francés hoy?",
-    "de": "[[Gibt es]] heute Brötchen (pan francés)?"
-   },
-   "alts": [
-    {
-     "es": "No [[hay]] agua desde ayer.",
-     "de": "Es [[gibt]] seit gestern kein Wasser."
-    },
-    {
-     "es": "[[Hay]] que llegar temprano para conseguir puesto.",
-     "de": "Man muss früh kommen (es [[gibt]] zu kommen), um einen Platz zu bekommen."
-    }
-   ],
-   "note": "hay = es gibt (unveränderlich, auch Plural: hay muchos). hay que + Infinitiv = man muss. „¡Ay!“ ist der Ausruf.",
-   "mc": {
-    "de_es": {
-     "correct": "hay",
-     "near": "ay",
-     "wrong": "está",
-     "wrong2": "están"
-    },
-    "es_de": {
-     "correct": "gibt es",
-     "near": "gab es",
-     "wrong": "ist",
-     "wrong2": "sind"
-    }
-   }
-  },
-  {
-   "deck": "verben",
    "term": "hubo",
    "meaning": "es gab (einmalig)",
    "verb": {
@@ -4174,6 +3622,7 @@
     "person": "(unpersönlich)"
    },
    "id": "v-haber-indefinido-unpersonlich",
+   "rank": 2,
    "anchor": {
     "es": "Anoche [[hubo]] un temblor fuerte.",
     "de": "Letzte Nacht [[gab es]] ein starkes Erdbeben."
@@ -4214,6 +3663,7 @@
     "person": "(unpersönlich)"
    },
    "id": "v-haber-futuro-unpersonlich",
+   "rank": 3,
    "anchor": {
     "es": "Mañana [[habrá]] pupusas en la casa comunal.",
     "de": "Morgen [[wird es]] Pupusas im Gemeindehaus [[geben]]."
@@ -4254,6 +3704,7 @@
     "person": "(unpersönlich)"
    },
    "id": "v-haber-subjuntivo-unpersonlich",
+   "rank": 4,
    "anchor": {
     "es": "Ojalá que [[haya]] buses todavía.",
     "de": "Hoffentlich [[gibt]] es noch Busse."
@@ -4286,46 +3737,6 @@
   },
   {
    "deck": "verben",
-   "term": "vuelvo",
-   "meaning": "ich komme zurück",
-   "verb": {
-    "inf": "volver",
-    "tense": "Presente",
-    "person": "yo"
-   },
-   "id": "v-volver-presente-yo",
-   "anchor": {
-    "es": "Ahorita [[vuelvo]], no se vaya.",
-    "de": "Ich [[komme]] gleich [[zurück]], gehen Sie nicht weg."
-   },
-   "alts": [
-    {
-     "es": "[[Vuelvo]] a Alemania en enero para visitar.",
-     "de": "Im Januar [[fliege]] ich zu Besuch nach Deutschland [[zurück]]."
-    },
-    {
-     "es": "Si no [[vuelvo]] a las seis, cierra tú.",
-     "de": "Wenn ich um sechs nicht [[zurück]] bin, schließ du ab."
-    }
-   ],
-   "note": "o → ue. volver a + Infinitiv = etwas wieder tun: vuelvo a intentarlo. „Ahorita vuelvo“ – kann auch „irgendwann“ heißen 😉.",
-   "mc": {
-    "de_es": {
-     "correct": "vuelvo",
-     "near": "volvo",
-     "wrong": "muevo",
-     "wrong2": "movo"
-    },
-    "es_de": {
-     "correct": "komme zurück",
-     "near": "kam zurück",
-     "wrong": "bewege",
-     "wrong2": "bewegte"
-    }
-   }
-  },
-  {
-   "deck": "verben",
    "term": "volvió",
    "meaning": "er/sie kam zurück",
    "verb": {
@@ -4334,6 +3745,7 @@
     "person": "él/ella"
    },
    "id": "v-volver-indefinido-el-ella",
+   "rank": 3,
    "anchor": {
     "es": "Mi hijo [[volvió]] tarde de la fiesta.",
     "de": "Mein Sohn [[kam]] spät von der Feier [[zurück]]."
@@ -4374,6 +3786,7 @@
     "person": "tú"
    },
    "id": "v-volver-subjuntivo-tu",
+   "rank": 5,
    "anchor": {
     "es": "Espero que [[vuelvas]] pronto.",
     "de": "Ich hoffe, dass du bald [[zurückkommst]]."
@@ -4406,46 +3819,6 @@
   },
   {
    "deck": "verben",
-   "term": "encuentro",
-   "meaning": "ich finde",
-   "verb": {
-    "inf": "encontrar",
-    "tense": "Presente",
-    "person": "yo"
-   },
-   "id": "v-encontrar-presente-yo",
-   "anchor": {
-    "es": "No [[encuentro]] mis llaves por ningún lado.",
-    "de": "Ich [[finde]] meine Schlüssel nirgends."
-   },
-   "alts": [
-    {
-     "es": "Aquí [[encuentro]] todo lo que necesito.",
-     "de": "Hier [[finde]] ich alles, was ich brauche."
-    },
-    {
-     "es": "[[Encuentro]] muy bonito este pueblo.",
-     "de": "Ich [[finde]] dieses Dorf sehr schön."
-    }
-   ],
-   "note": "o → ue. Achtung: „encontrar“ für Meinung (finden = meinen) klingt eher deutsch – üblicher ist „me parece muy bonito“.",
-   "mc": {
-    "de_es": {
-     "correct": "encuentro",
-     "near": "encontro",
-     "wrong": "cuento",
-     "wrong2": "conto"
-    },
-    "es_de": {
-     "correct": "finde",
-     "near": "fand",
-     "wrong": "zähle",
-     "wrong2": "zählte"
-    }
-   }
-  },
-  {
-   "deck": "verben",
    "term": "encontraron",
    "meaning": "sie fanden",
    "verb": {
@@ -4454,6 +3827,7 @@
     "person": "ellos/ellas"
    },
    "id": "v-encontrar-indefinido-ellos-ellas",
+   "rank": 3,
    "anchor": {
     "es": "Por fin [[encontraron]] al perro perdido.",
     "de": "Endlich [[fanden]] sie den verlorenen Hund."
@@ -4494,6 +3868,7 @@
     "person": "nosotros"
    },
    "id": "v-empezar-presente-nosotros",
+   "rank": 2,
    "anchor": {
     "es": "[[Empezamos]] a hornear a las tres de la mañana.",
     "de": "Wir [[fangen]] um drei Uhr morgens mit dem Backen [[an]]."
@@ -4534,6 +3909,7 @@
     "person": "yo"
    },
    "id": "v-empezar-indefinido-yo",
+   "rank": 3,
    "anchor": {
     "es": "[[Empecé]] a vender en el mercado hace dos años.",
     "de": "Ich [[fing]] vor zwei Jahren [[an]], auf dem Markt zu verkaufen."
@@ -4566,46 +3942,6 @@
   },
   {
    "deck": "verben",
-   "term": "siento",
-   "meaning": "ich fühle (mich)",
-   "verb": {
-    "inf": "sentir",
-    "tense": "Presente",
-    "person": "yo"
-   },
-   "id": "v-sentir-presente-yo",
-   "anchor": {
-    "es": "Hoy me [[siento]] mucho mejor.",
-    "de": "Heute [[fühle]] ich [[mich]] viel besser."
-   },
-   "alts": [
-    {
-     "es": "Lo [[siento]] mucho, no sabía.",
-     "de": "Es [[tut]] mir sehr [[leid]], ich wusste es nicht."
-    },
-    {
-     "es": "[[Siento]] que va a llover.",
-     "de": "Ich [[habe]] das [[Gefühl]], dass es regnen wird."
-    }
-   ],
-   "note": "e → ie. „Lo siento“ = tut mir leid. Achtung: siento kommt auch von sentarse (ich setze mich: me siento).",
-   "mc": {
-    "de_es": {
-     "correct": "siento",
-     "near": "sento",
-     "wrong": "miento",
-     "wrong2": "mento"
-    },
-    "es_de": {
-     "correct": "fühle mich",
-     "near": "fühlte mich",
-     "wrong": "lüge",
-     "wrong2": "log"
-    }
-   }
-  },
-  {
-   "deck": "verben",
    "term": "sintió",
    "meaning": "er/sie fühlte (sich)",
    "verb": {
@@ -4614,6 +3950,7 @@
     "person": "él/ella"
    },
    "id": "v-sentir-indefinido-el-ella",
+   "rank": 3,
    "anchor": {
     "es": "Después de comer, se [[sintió]] mal.",
     "de": "Nach dem Essen [[fühlte]] sie [[sich]] schlecht."
@@ -4646,46 +3983,6 @@
   },
   {
    "deck": "verben",
-   "term": "juegan",
-   "meaning": "sie spielen",
-   "verb": {
-    "inf": "jugar",
-    "tense": "Presente",
-    "person": "ellos/ellas"
-   },
-   "id": "v-jugar-presente-ellos-ellas",
-   "anchor": {
-    "es": "Los cipotes [[juegan]] fútbol en la calle hasta que oscurece.",
-    "de": "Die Kinder [[spielen]] auf der Straße Fußball, bis es dunkel wird."
-   },
-   "alts": [
-    {
-     "es": "Los sábados [[juegan]] lotería en la casa de la abuela.",
-     "de": "Samstags [[spielen]] sie bei der Oma Lotería."
-    },
-    {
-     "es": "¿A qué hora [[juegan]] el Alianza y el Águila?",
-     "de": "Um wie viel Uhr [[spielen]] Alianza und Águila?"
-    }
-   ],
-   "note": "Einziges Verb mit u → ue: juego, juegas, juegan. In Lateinamerika oft ohne „al“: jugar fútbol.",
-   "mc": {
-    "de_es": {
-     "correct": "juegan",
-     "near": "jugan",
-     "wrong": "juzgan",
-     "wrong2": "juegüan"
-    },
-    "es_de": {
-     "correct": "spielen",
-     "near": "spielten",
-     "wrong": "urteilen",
-     "wrong2": "urteilten"
-    }
-   }
-  },
-  {
-   "deck": "verben",
    "term": "construyeron",
    "meaning": "sie bauten",
    "verb": {
@@ -4694,6 +3991,7 @@
     "person": "ellos/ellas"
    },
    "id": "v-construir-indefinido-ellos-ellas",
+   "rank": 4,
    "anchor": {
     "es": "Mis vecinos [[construyeron]] un horno de leña en el patio.",
     "de": "Meine Nachbarn [[bauten]] einen Holzofen im Hof."
@@ -4734,6 +4032,7 @@
     "person": "él/ella"
    },
    "id": "v-caer-indefinido-el-ella",
+   "rank": 4,
    "anchor": {
     "es": "Se me [[cayó]] el pastel al piso.",
     "de": "Mir [[ist]] der Kuchen auf den Boden [[gefallen]]."
@@ -4774,6 +4073,7 @@
     "person": "él/ella"
    },
    "id": "v-servir-presente-el-ella",
+   "rank": 2,
    "anchor": {
     "es": "Esta licuadora ya no [[sirve]].",
     "de": "Dieser Mixer [[funktioniert]] nicht mehr."
