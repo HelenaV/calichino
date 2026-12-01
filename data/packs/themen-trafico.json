@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "el freno",
-     "near": "se le pinchó la llanta",
-     "wrong": "el atasco",
-     "wrong2": "hay mucho tráfico"
+     "near": "el acelerador",
+     "wrong": "el embrague",
+     "wrong2": "el pedal"
     },
     "es_de": {
      "correct": "die Bremse",
-     "near": "hat eine Reifenpanne",
-     "wrong": "es ist viel Verkehr",
-     "wrong2": "die Bodenschwelle"
+     "near": "die Kupplung",
+     "wrong": "die Pedalerie",
+     "wrong2": "die Gangschaltung"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "hay mucho tráfico",
-     "near": "La llanta",
-     "wrong": "la llanta de refacción",
-     "wrong2": "se le pinchó la llanta"
+     "near": "hay un atasco",
+     "wrong": "hay poco tráfico",
+     "wrong2": "está despejado el tráfico"
     },
     "es_de": {
      "correct": "es ist viel Verkehr",
-     "near": "der Reifen",
-     "wrong": "der Ersatzreifen",
-     "wrong2": "hat eine Reifenpanne"
+     "near": "es ist Stau",
+     "wrong": "es ist wenig Verkehr",
+     "wrong2": "die Straße ist frei"
     }
    },
    "themes": [
@@ -368,15 +368,15 @@
    "mc": {
     "de_es": {
      "correct": "el túmulo",
-     "near": "el atasco",
-     "wrong": "el tanque",
-     "wrong2": "el desvío"
+     "near": "el tope",
+     "wrong": "el bache",
+     "wrong2": "el resalto"
     },
     "es_de": {
      "correct": "die Bodenschwelle",
-     "near": "hat eine Reifenpanne",
-     "wrong": "die Bremse",
-     "wrong2": "es ist viel Verkehr"
+     "near": "die Schwelle",
+     "wrong": "die Bodenwelle",
+     "wrong2": "die Fahrbahnrippe"
     }
    },
    "themes": [
@@ -491,15 +491,15 @@
    "mc": {
     "de_es": {
      "correct": "el desvío",
-     "near": "el atasco",
-     "wrong": "el túmulo",
-     "wrong2": "el tanque"
+     "near": "el rodeo",
+     "wrong": "el atajo",
+     "wrong2": "el recorte"
     },
     "es_de": {
      "correct": "die Abfahrt / Umleitung",
-     "near": "hat eine Reifenpanne",
-     "wrong": "die Bremse",
-     "wrong2": "es ist viel Verkehr"
+     "near": "die Umleitung",
+     "wrong": "die Abfahrt",
+     "wrong2": "die direkte Strecke"
     }
    },
    "themes": [
@@ -696,15 +696,15 @@
    "mc": {
     "de_es": {
      "correct": "el volante",
-     "near": "el parqueo",
-     "wrong": "el atasco",
-     "wrong2": "el túmulo"
+     "near": "el claxon",
+     "wrong": "el tablero",
+     "wrong2": "el mando"
     },
     "es_de": {
      "correct": "das Lenkrad",
-     "near": "hat eine Reifenpanne",
-     "wrong": "es ist viel Verkehr",
-     "wrong2": "tanken"
+     "near": "das Hornknopf",
+     "wrong": "das Armaturenbrett",
+     "wrong2": "das Lenkgestänge"
     }
    },
    "themes": [
@@ -737,15 +737,15 @@
    "mc": {
     "de_es": {
      "correct": "el acelerador",
-     "near": "el parabrisas",
-     "wrong": "Parqueé aquí",
-     "wrong2": "El mecánico"
+     "near": "el freno",
+     "wrong": "el embrague",
+     "wrong2": "el pedal"
     },
     "es_de": {
      "correct": "das Gaspedal",
-     "near": "hat eine Reifenpanne",
-     "wrong": "es ist viel Verkehr",
-     "wrong2": "tanken"
+     "near": "das Bremspedal",
+     "wrong": "das Kupplungspedal",
+     "wrong2": "das Pedal"
     }
    },
    "themes": [
@@ -822,15 +822,15 @@
    "mc": {
     "de_es": {
      "correct": "el parabrisas",
-     "near": "el acelerador",
-     "wrong": "Parqueé aquí",
-     "wrong2": "El mecánico"
+     "near": "el cristal lateral",
+     "wrong": "el cristal trasero",
+     "wrong2": "el espejo"
     },
     "es_de": {
      "correct": "die Windschutzscheibe",
-     "near": "hat eine Reifenpanne",
-     "wrong": "die Bremse",
-     "wrong2": "es ist viel Verkehr"
+     "near": "die Seitenscheibe",
+     "wrong": "die Heckscheibe",
+     "wrong2": "die Frontscheibe"
     }
    },
    "themes": [
@@ -945,15 +945,15 @@
    "mc": {
     "de_es": {
      "correct": "el semáforo",
-     "near": "El mecánico",
-     "wrong": "Parqueé aquí",
-     "wrong2": "el parqueo"
+     "near": "el cruce",
+     "wrong": "el paso peatonal",
+     "wrong2": "el giro"
     },
     "es_de": {
      "correct": "die Ampel",
-     "near": "hat eine Reifenpanne",
-     "wrong": "die Bremse",
-     "wrong2": "es ist viel Verkehr"
+     "near": "die Haltelinie",
+     "wrong": "die Vorfahrtstafel",
+     "wrong2": "die Kreuzung"
     }
    },
    "themes": [
@@ -986,15 +986,15 @@
    "mc": {
     "de_es": {
      "correct": "el carril",
-     "near": "el atasco",
-     "wrong": "el túmulo",
-     "wrong2": "el tanque"
+     "near": "el acotamiento",
+     "wrong": "el arcén",
+     "wrong2": "el sentido"
     },
     "es_de": {
      "correct": "die Fahrspur",
-     "near": "hat eine Reifenpanne",
-     "wrong": "die Bremse",
-     "wrong2": "es ist viel Verkehr"
+     "near": "die linke Spur",
+     "wrong": "die Gegenfahrbahn",
+     "wrong2": "die Standspur"
     }
    },
    "themes": [
@@ -1030,15 +1030,15 @@
    "mc": {
     "de_es": {
      "correct": "el pito",
-     "near": "el freno",
-     "wrong": "el atasco",
-     "wrong2": "hay mucho tráfico"
+     "near": "el claxon",
+     "wrong": "el timbre",
+     "wrong2": "el avisador"
     },
     "es_de": {
      "correct": "die Hupe",
-     "near": "hat eine Reifenpanne",
-     "wrong": "die Bremse",
-     "wrong2": "es ist viel Verkehr"
+     "near": "die Alarmanlage",
+     "wrong": "die Klingel",
+     "wrong2": "die Sirene"
     }
    },
    "themes": [
@@ -1115,15 +1115,15 @@
    "mc": {
     "de_es": {
      "correct": "la curva",
-     "near": "La llanta",
-     "wrong": "la llanta de refacción",
-     "wrong2": "se le pinchó la llanta"
+     "near": "la recta",
+     "wrong": "la pendiente",
+     "wrong2": "la horquilla"
     },
     "es_de": {
      "correct": "die Kurve",
-     "near": "hat eine Reifenpanne",
-     "wrong": "die Bremse",
-     "wrong2": "es ist viel Verkehr"
+     "near": "die Gerade",
+     "wrong": "die Steigung",
+     "wrong2": "die Spitzkehre"
     }
    },
    "themes": [

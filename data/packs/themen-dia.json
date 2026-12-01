@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "¡Qué día más aburrido!",
-     "near": "¡qué día más aburido!",
-     "wrong": "¡Ay, no!",
-     "wrong2": "¿Cómo te fue?"
+     "near": "¡Qué día más pesado!",
+     "wrong": "¡Qué día más largo!",
+     "wrong2": "¡Qué día más bueno!"
     },
     "es_de": {
      "correct": "Was für ein langweiliger Tag!",
-     "near": "Oh nein!",
-     "wrong": "Wie ist es (dir) gelaufen?",
-     "wrong2": "Verpassen wir (gerade) etwas?"
+     "near": "Was für ein anstrengender Tag!",
+     "wrong": "Was für ein langer Tag!",
+     "wrong2": "Was für ein schöner Tag!"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Cómo te fue?",
-     "near": "¡Ay, no!",
-     "wrong": "¡Qué día más aburrido!",
-     "wrong2": "¿Nos perdemos algo?"
+     "near": "¿Cómo le fue?",
+     "wrong": "¿Cómo te ha ido?",
+     "wrong2": "¿Qué tal te fue?"
     },
     "es_de": {
      "correct": "Wie ist es (dir) gelaufen?",
-     "near": "Oh nein!",
-     "wrong": "Was für ein langweiliger Tag!",
-     "wrong2": "Verpassen wir (gerade) etwas?"
+     "near": "Wie war es bei Ihnen?",
+     "wrong": "Wie ist es gelaufen?",
+     "wrong2": "Wie ist es ausgegangen?"
     }
    },
    "themes": [
@@ -154,15 +154,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Nos perdemos algo?",
-     "near": "¡Ay, no!",
-     "wrong": "¡Qué día más aburrido!",
-     "wrong2": "¿Cómo te fue?"
+     "near": "¿Se nos escapa algo?",
+     "wrong": "¿Pasa algo?",
+     "wrong2": "¿Todo bien?"
     },
     "es_de": {
      "correct": "Verpassen wir (gerade) etwas?",
-     "near": "Oh nein!",
-     "wrong": "Was für ein langweiliger Tag!",
-     "wrong2": "Wie ist es (dir) gelaufen?"
+     "near": "Verpassen wir etwas?",
+     "wrong": "Ist etwas los?",
+     "wrong2": "Ist alles in Ordnung?"
     }
    },
    "themes": [
@@ -195,15 +195,15 @@
    "mc": {
     "de_es": {
      "correct": "No es culpa de ella",
-     "near": "No es culpa de ela",
-     "wrong": "No es culpa de eya",
-     "wrong2": "¡Ay, no!"
+     "near": "No tiene la culpa",
+     "wrong": "Es culpa de ella",
+     "wrong2": "Ella no tiene nada que ver"
     },
     "es_de": {
      "correct": "Sie kann nichts dafür",
-     "near": "Oh nein!",
-     "wrong": "Was für ein langweiliger Tag!",
-     "wrong2": "Wie ist es (dir) gelaufen?"
+     "near": "Sie hat keine Schuld",
+     "wrong": "Sie ist schuld",
+     "wrong2": "Sie hat nichts damit zu tun"
     }
    },
    "themes": [
@@ -236,15 +236,15 @@
    "mc": {
     "de_es": {
      "correct": "¡Cuesta!",
-     "near": "¡Ay, no!",
-     "wrong": "me alegra",
-     "wrong2": "¡Órale!"
+     "near": "¡Está difícil!",
+     "wrong": "¡Qué pesado!",
+     "wrong2": "¡Qué fácil!"
     },
     "es_de": {
      "correct": "Das ist mühsam!",
-     "near": "Oh nein!",
-     "wrong": "Was für ein langweiliger Tag!",
-     "wrong2": "Wie ist es (dir) gelaufen?"
+     "near": "Das ist schwer!",
+     "wrong": "Das ist anstrengend!",
+     "wrong2": "Das ist leicht!"
     }
    },
    "themes": [
@@ -278,15 +278,15 @@
    "mc": {
     "de_es": {
      "correct": "es el colmo",
-     "near": "¡Ay, no!",
-     "wrong": "¡Qué día más aburrido!",
-     "wrong2": "¿Cómo te fue?"
+     "near": "es demasiado",
+     "wrong": "no es para tanto",
+     "wrong2": "ya basta"
     },
     "es_de": {
      "correct": "das ist die Höhe",
-     "near": "Oh nein!",
-     "wrong": "Was für ein langweiliger Tag!",
-     "wrong2": "Wie ist es (dir) gelaufen?"
+     "near": "jetzt reicht es",
+     "wrong": "das ist zu viel",
+     "wrong2": "das ist nicht so schlimm"
     }
    },
    "themes": [
@@ -319,15 +319,15 @@
    "mc": {
     "de_es": {
      "correct": "me alegra",
-     "near": "es inútil",
-     "wrong": "Qué bueno",
-     "wrong2": "Menos mal"
+     "near": "me da gusto",
+     "wrong": "me da pena",
+     "wrong2": "me da igual"
     },
     "es_de": {
      "correct": "es freut mich",
-     "near": "Oh nein!",
-     "wrong": "Wie ist es (dir) gelaufen?",
-     "wrong2": "Sie kann nichts dafür"
+     "near": "es tut mir leid",
+     "wrong": "es ist mir egal",
+     "wrong2": "es macht mich stolz"
     }
    },
    "themes": [
@@ -360,15 +360,15 @@
    "mc": {
     "de_es": {
      "correct": "eres un sol",
-     "near": "¡Ay, no!",
-     "wrong": "¡Qué día más aburrido!",
-     "wrong2": "¿Cómo te fue?"
+     "near": "eres un encanto",
+     "wrong": "eres un amor",
+     "wrong2": "eres insoportable"
     },
     "es_de": {
      "correct": "du bist ein Schatz",
-     "near": "Oh nein!",
-     "wrong": "Was für ein langweiliger Tag!",
-     "wrong2": "Wie ist es (dir) gelaufen?"
+     "near": "du bist ein Engel",
+     "wrong": "du bist unerträglich",
+     "wrong2": "du bist ein Goldstück"
     }
    },
    "themes": [
@@ -404,15 +404,15 @@
    "mc": {
     "de_es": {
      "correct": "¡Órale!",
-     "near": "¡Ay, no!",
-     "wrong": "¿Cómo te fue?",
-     "wrong2": "¿Nos perdemos algo?"
+     "near": "¡Ándale!",
+     "wrong": "¡Vamos!",
+     "wrong2": "¡Ya Basta!"
     },
     "es_de": {
      "correct": "Los! / Na gut!",
-     "near": "Oh nein!",
-     "wrong": "Wie ist es (dir) gelaufen?",
-     "wrong2": "Sie kann nichts dafür"
+     "near": "Los, weiter!",
+     "wrong": "Na dann gut!",
+     "wrong2": "Hört auf!"
     }
    },
    "themes": [
@@ -535,15 +535,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Cómo quedó?",
-     "near": "¡Ay, no!",
-     "wrong": "¡Qué día más aburrido!",
-     "wrong2": "¿Cómo te fue?"
+     "near": "¿Cómo le quedó?",
+     "wrong": "¿Cómo quedó al final?",
+     "wrong2": "¿Salió bien?"
     },
     "es_de": {
      "correct": "Wie ist es geworden?",
-     "near": "Oh nein!",
-     "wrong": "Was für ein langweiliger Tag!",
-     "wrong2": "Wie ist es (dir) gelaufen?"
+     "near": "Wie ist es geworden am Ende?",
+     "wrong": "Wie sieht es aus?",
+     "wrong2": "Ist es gut geworden?"
     }
    },
    "themes": [
@@ -576,15 +576,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Cómo salió?",
-     "near": "¡Ay, no!",
-     "wrong": "¡Qué día más aburrido!",
-     "wrong2": "¿Cómo te fue?"
+     "near": "¿Cómo resultó?",
+     "wrong": "¿Cómo acabó?",
+     "wrong2": "¿Salió mal?"
     },
     "es_de": {
      "correct": "Wie ist es ausgegangen?",
-     "near": "Oh nein!",
-     "wrong": "Was für ein langweiliger Tag!",
-     "wrong2": "Wie ist es (dir) gelaufen?"
+     "near": "Wie ist es ausgegangen am Ende?",
+     "wrong": "Wie ist es geworden?",
+     "wrong2": "Ist es schiefgegangen?"
     }
    },
    "themes": [
@@ -658,15 +658,15 @@
    "mc": {
     "de_es": {
      "correct": "¡Con razón!",
-     "near": "¡Ay, no!",
-     "wrong": "¡Qué día más aburrido!",
-     "wrong2": "¿Cómo te fue?"
+     "near": "¡Por eso!",
+     "wrong": "¡Claro!",
+     "wrong2": "¡No me extraña!"
     },
     "es_de": {
      "correct": "Kein Wunder!",
-     "near": "Oh nein!",
-     "wrong": "Wie ist es (dir) gelaufen?",
-     "wrong2": "Sie kann nichts dafür"
+     "near": "Ach, deshalb!",
+     "wrong": "Kein Wunder also!",
+     "wrong2": "Das wundert mich nicht!"
     }
    },
    "themes": [
@@ -699,15 +699,15 @@
    "mc": {
     "de_es": {
      "correct": "¡Qué casualidad!",
-     "near": "¡Ay, no!",
-     "wrong": "¡Qué día más aburrido!",
-     "wrong2": "¿Cómo te fue?"
+     "near": "¡Qué coincidencia!",
+     "wrong": "¡Qué sorpresa!",
+     "wrong2": "¡Qué raro!"
     },
     "es_de": {
      "correct": "Was für ein Zufall!",
-     "near": "Oh nein!",
-     "wrong": "Was für ein langweiliger Tag!",
-     "wrong2": "Wie ist es (dir) gelaufen?"
+     "near": "Was für ein Zufall aber auch!",
+     "wrong": "Was für eine Überraschung!",
+     "wrong2": "Was für ein seltsamer Fall!"
     }
    },
    "themes": [
@@ -740,15 +740,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Y eso?",
-     "near": "¡Ay, no!",
-     "wrong": "¿Cómo te fue?",
-     "wrong2": "¿Nos perdemos algo?"
+     "near": "¿Y eso por qué?",
+     "wrong": "¿Cómo así?",
+     "wrong2": "¿Y ahora?"
     },
     "es_de": {
      "correct": "Wieso das denn?",
-     "near": "Oh nein!",
-     "wrong": "Was für ein langweiliger Tag!",
-     "wrong2": "Wie ist es (dir) gelaufen?"
+     "near": "Wieso denn das?",
+     "wrong": "Wie kommt das?",
+     "wrong2": "Und jetzt?"
     }
    },
    "themes": [
@@ -786,15 +786,15 @@
    "mc": {
     "de_es": {
      "correct": "¡Nos vidrios!",
-     "near": "¡Ay, no!",
-     "wrong": "¡Qué día más aburrido!",
-     "wrong2": "¿Cómo te fue?"
+     "near": "¡Nos vemos!",
+     "wrong": "¡Hasta luego!",
+     "wrong2": "¡Quédese!"
     },
     "es_de": {
      "correct": "Man sieht sich!",
-     "near": "Oh nein!",
-     "wrong": "Was für ein langweiliger Tag!",
-     "wrong2": "Wie ist es (dir) gelaufen?"
+     "near": "Man sieht sich bald!",
+     "wrong": "Bis später!",
+     "wrong2": "Bleiben Sie noch!"
     }
    },
    "themes": [
@@ -868,15 +868,15 @@
    "mc": {
     "de_es": {
      "correct": "Me llega visita",
-     "near": "Me lega visita",
-     "wrong": "Me yega visita",
-     "wrong2": "¡Ay, no!"
+     "near": "Me van a visitar",
+     "wrong": "Tengo visita",
+     "wrong2": "Estoy solo"
     },
     "es_de": {
      "correct": "Ich bekomme Besuch",
-     "near": "Oh nein!",
-     "wrong": "Was für ein langweiliger Tag!",
-     "wrong2": "Wie ist es (dir) gelaufen?"
+     "near": "Ich erwarte Besuch",
+     "wrong": "Ich habe Besuch",
+     "wrong2": "Ich bin allein"
     }
    },
    "themes": [
@@ -909,15 +909,15 @@
    "mc": {
     "de_es": {
      "correct": "es inútil",
-     "near": "me alegra",
-     "wrong": "Qué bueno",
-     "wrong2": "Menos mal"
+     "near": "no tiene caso",
+     "wrong": "vale la pena",
+     "wrong2": "no sirve de nada"
     },
     "es_de": {
      "correct": "es ist zwecklos",
-     "near": "Oh nein!",
-     "wrong": "Was für ein langweiliger Tag!",
-     "wrong2": "Wie ist es (dir) gelaufen?"
+     "near": "es hat keinen Zweck",
+     "wrong": "es hat keinen Sinn",
+     "wrong2": "es lohnt sich"
     }
    },
    "themes": [
@@ -950,15 +950,15 @@
    "mc": {
     "de_es": {
      "correct": "Qué bueno",
-     "near": "me alegra",
-     "wrong": "es inútil",
-     "wrong2": "Menos mal"
+     "near": "qué bien",
+     "wrong": "qué lástima",
+     "wrong2": "qué horrible"
     },
     "es_de": {
      "correct": "wie schön / wie gut",
-     "near": "Oh nein!",
-     "wrong": "Was für ein langweiliger Tag!",
-     "wrong2": "Wie ist es (dir) gelaufen?"
+     "near": "wie gut",
+     "wrong": "wie schade",
+     "wrong2": "wie schrecklich"
     }
    },
    "themes": [
@@ -1032,15 +1032,15 @@
    "mc": {
     "de_es": {
      "correct": "no hay problema",
-     "near": "¡Ay, no!",
-     "wrong": "¡Qué día más aburrido!",
-     "wrong2": "¿Cómo te fue?"
+     "near": "no hay de qué",
+     "wrong": "con mucho gusto",
+     "wrong2": "hay un problema"
     },
     "es_de": {
      "correct": "kein Problem",
-     "near": "Oh nein!",
-     "wrong": "Wie ist es (dir) gelaufen?",
-     "wrong2": "Sie kann nichts dafür"
+     "near": "selbstverständlich",
+     "wrong": "es gibt ein Problem",
+     "wrong2": "gerne geschehen"
     }
    },
    "themes": [
@@ -1073,15 +1073,15 @@
    "mc": {
     "de_es": {
      "correct": "está bien",
-     "near": "me alegra",
-     "wrong": "es inútil",
-     "wrong2": "Qué bueno"
+     "near": "está mal",
+     "wrong": "está perfecto",
+     "wrong2": "queda bien"
     },
     "es_de": {
      "correct": "in Ordnung / gut so",
-     "near": "Oh nein!",
-     "wrong": "Was für ein langweiliger Tag!",
-     "wrong2": "Wie ist es (dir) gelaufen?"
+     "near": "ist gut so",
+     "wrong": "ist falsch so",
+     "wrong2": "ist perfekt so"
     }
    },
    "themes": [

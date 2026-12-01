@@ -859,15 +859,15 @@
    "mc": {
     "de_es": {
      "correct": "anda jugando",
-     "near": "aguacatero",
-     "wrong": "está pendiente",
-     "wrong2": "guardián"
+     "near": "anda correteando",
+     "wrong": "anda durmiendo",
+     "wrong2": "anda escondido"
     },
     "es_de": {
      "correct": "tollt herum",
-     "near": "Straßenhund",
-     "wrong": "passt auf",
-     "wrong2": "Wachhund"
+     "near": "tollt im Hof herum",
+     "wrong": "schläft gerade",
+     "wrong2": "hat sich versteckt"
     }
    },
    "themes": [
@@ -900,15 +900,15 @@
    "mc": {
     "de_es": {
      "correct": "hizo popó",
-     "near": "aguacatero",
-     "wrong": "está pendiente",
-     "wrong2": "guardián"
+     "near": "hizo pipí",
+     "wrong": "hizo un charco",
+     "wrong2": "no hizo nada"
     },
     "es_de": {
      "correct": "hat sein Geschäft gemacht",
-     "near": "kräftig, muskulös",
-     "wrong": "draufgängerisch",
-     "wrong2": "eine Riesenmenge (vulgär)"
+     "near": "hat Pipi gemacht",
+     "wrong": "hat eine Pfütze gemacht",
+     "wrong2": "hat nichts gemacht"
     }
    },
    "themes": [

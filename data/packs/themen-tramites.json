@@ -156,15 +156,15 @@
    "mc": {
     "de_es": {
      "correct": "Esperamos se encuentre muy bien",
-     "near": "hacer una transferencia",
-     "wrong": "está en números rojos",
-     "wrong2": "llenar el formulario"
+     "near": "Esperamos que se encuentre mejor",
+     "wrong": "Quedamos atentos a su respuesta",
+     "wrong2": "Reciba un cordial saludo"
     },
     "es_de": {
      "correct": "Wir hoffen, es geht Ihnen gut",
-     "near": "eine Überweisung machen",
-     "wrong": "ist in den roten Zahlen",
-     "wrong2": "nach Hause (Lieferung)"
+     "near": "Wir hoffen auf Ihre baldige Genesung",
+     "wrong": "Mit freundlichen Grüßen",
+     "wrong2": "Wir bleiben auf Ihre Nachricht"
     }
    },
    "themes": [
@@ -238,15 +238,15 @@
    "mc": {
     "de_es": {
      "correct": "los requisitos",
-     "near": "lastimosamente",
-     "wrong": "despidieron",
-     "wrong2": "al cuartel"
+     "near": "los documentos",
+     "wrong": "los comprobantes",
+     "wrong2": "los recaudos"
     },
     "es_de": {
      "correct": "die Voraussetzungen",
-     "near": "die Filiale",
-     "wrong": "nach Hause (Lieferung)",
-     "wrong2": "Wir hoffen, es geht Ihnen gut"
+     "near": "die Unterlagen",
+     "wrong": "die Bescheinigungen",
+     "wrong2": "die Nachweise"
     }
    },
    "themes": [
@@ -365,15 +365,15 @@
    "mc": {
     "de_es": {
      "correct": "hacer una transferencia",
-     "near": "está en números rojos",
-     "wrong": "llenar el formulario",
-     "wrong2": "Esperamos se encuentre muy bien"
+     "near": "hacer un depósito",
+     "wrong": "retirar dinero",
+     "wrong2": "pagar en efectivo"
     },
     "es_de": {
      "correct": "eine Überweisung machen",
-     "near": "die Filiale",
-     "wrong": "nach Hause (Lieferung)",
-     "wrong2": "Wir hoffen, es geht Ihnen gut"
+     "near": "eine Einzahlung machen",
+     "wrong": "Geld abheben",
+     "wrong2": "bar bezahlen"
     }
    },
    "themes": [
@@ -615,15 +615,15 @@
    "mc": {
     "de_es": {
      "correct": "llenar el formulario",
-     "near": "lenar el formulario",
-     "wrong": "yenar el formulario",
-     "wrong2": "la sucursal"
+     "near": "llenar la solicitud",
+     "wrong": "firmar el formulario",
+     "wrong2": "entregar el formulario"
     },
     "es_de": {
      "correct": "das Formular ausfüllen",
-     "near": "nach Hause (Lieferung)",
-     "wrong": "Wir hoffen, es geht Ihnen gut",
-     "wrong2": "Geld abheben"
+     "near": "den Antrag ausfüllen",
+     "wrong": "das Formular unterschreiben",
+     "wrong2": "das Formular abgeben"
     }
    },
    "themes": [
@@ -697,15 +697,15 @@
    "mc": {
     "de_es": {
      "correct": "está en números rojos",
-     "near": "llenar el formulario",
-     "wrong": "hacer una transferencia",
-     "wrong2": "retirar dinero"
+     "near": "está en números negros",
+     "wrong": "está endeudado",
+     "wrong2": "está al día"
     },
     "es_de": {
      "correct": "ist in den roten Zahlen",
-     "near": "die Filiale",
-     "wrong": "nach Hause (Lieferung)",
-     "wrong2": "Wir hoffen, es geht Ihnen gut"
+     "near": "ist in den schwarzen Zahlen",
+     "wrong": "ist verschuldet",
+     "wrong2": "ist auf dem Laufenden"
     }
    },
    "themes": [
@@ -985,15 +985,15 @@
    "mc": {
     "de_es": {
      "correct": "el régimen de excepción",
-     "near": "lastimosamente",
-     "wrong": "el comprobante",
-     "wrong2": "hacer una transferencia"
+     "near": "el toque de queda",
+     "wrong": "el estado de emergencia",
+     "wrong2": "el estado de sitio"
     },
     "es_de": {
      "correct": "der Ausnahmezustand",
-     "near": "nach Hause (Lieferung)",
-     "wrong": "Wir hoffen, es geht Ihnen gut",
-     "wrong2": "der Behördengang"
+     "near": "der Notstand",
+     "wrong": "der Belagerungszustand",
+     "wrong2": "der Kriegszustand"
     }
    },
    "themes": [
@@ -1108,15 +1108,15 @@
    "mc": {
     "de_es": {
      "correct": "la denuncia",
-     "near": "la sucursal",
-     "wrong": "a domicilio",
-     "wrong2": "cita"
+     "near": "la queja",
+     "wrong": "la demanda",
+     "wrong2": "la querella"
     },
     "es_de": {
      "correct": "die Anzeige (Polizei)",
-     "near": "die Filiale",
-     "wrong": "nach Hause (Lieferung)",
-     "wrong2": "Wir hoffen, es geht Ihnen gut"
+     "near": "die Beschwerde",
+     "wrong": "die Klage",
+     "wrong2": "die Anklage"
     }
    },
    "themes": [

@@ -359,15 +359,15 @@
    "mc": {
     "de_es": {
      "correct": "se inundó",
-     "near": "está nublado",
-     "wrong": "hace un calor",
-     "wrong2": "truenos"
+     "near": "se anegó",
+     "wrong": "se desbordó",
+     "wrong2": "se secó"
     },
     "es_de": {
      "correct": "wurde überschwemmt",
-     "near": "es ist bewölkt",
-     "wrong": "es ist so heiß",
-     "wrong2": "Donner"
+     "near": "ist über die Ufer getreten",
+     "wrong": "ist ausgetrocknet",
+     "wrong2": "stand unter Wasser"
     }
    },
    "themes": [
@@ -400,15 +400,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Cómo va a estar el tiempo",
-     "near": "está resbaloso",
-     "wrong": "se quitó un peso de encima",
-     "wrong2": "Tenga cuidado con el fuego"
+     "near": "¿Va a llover?",
+     "wrong": "¿Va a escampiar?",
+     "wrong2": "¿Va a hacer calor?"
     },
     "es_de": {
      "correct": "Wie wird das Wetter",
-     "near": "es ist bewölkt",
-     "wrong": "es ist so heiß",
-     "wrong2": "Donner"
+     "near": "Wird es Regen geben?",
+     "wrong": "Wird es aufklaren?",
+     "wrong2": "Wird es heiß werden?"
     }
    },
    "themes": [
@@ -441,15 +441,15 @@
    "mc": {
     "de_es": {
      "correct": "La lluvia",
-     "near": "La luvia",
-     "wrong": "La yuvia",
-     "wrong2": "está nublado"
+     "near": "la llovizna",
+     "wrong": "la tormenta",
+     "wrong2": "la granizada"
     },
     "es_de": {
      "correct": "der Regen",
-     "near": "es ist bewölkt",
-     "wrong": "es ist so heiß",
-     "wrong2": "Donner"
+     "near": "der Platzregen",
+     "wrong": "der Nieselregen",
+     "wrong2": "der Schauer"
     }
    },
    "themes": [
@@ -482,15 +482,15 @@
    "mc": {
     "de_es": {
      "correct": "La llovizna",
-     "near": "La lovizna",
-     "wrong": "La yovizna",
-     "wrong2": "está nublado"
+     "near": "la lluvia",
+     "wrong": "la neblina",
+     "wrong2": "la bruma"
     },
     "es_de": {
      "correct": "der Nieselregen",
-     "near": "es ist bewölkt",
-     "wrong": "es ist so heiß",
-     "wrong2": "Donner"
+     "near": "der Regen",
+     "wrong": "der Tau",
+     "wrong2": "der Nebel"
     }
    },
    "themes": [
@@ -523,15 +523,15 @@
    "mc": {
     "de_es": {
      "correct": "El lodo",
-     "near": "está nublado",
-     "wrong": "hace un calor",
-     "wrong2": "truenos"
+     "near": "el fango",
+     "wrong": "el charco",
+     "wrong2": "el polvo"
     },
     "es_de": {
      "correct": "der Schlamm",
-     "near": "es ist bewölkt",
-     "wrong": "es ist so heiß",
-     "wrong2": "Donner"
+     "near": "der Morast",
+     "wrong": "der Matsch",
+     "wrong2": "der Staub"
     }
    },
    "themes": [
@@ -646,15 +646,15 @@
    "mc": {
     "de_es": {
      "correct": "el arcoíris",
-     "near": "está nublado",
-     "wrong": "hace un calor",
-     "wrong2": "truenos"
+     "near": "el relámpago",
+     "wrong": "el trueno",
+     "wrong2": "el nubarrón"
     },
     "es_de": {
      "correct": "der Regenbogen",
-     "near": "es ist bewölkt",
-     "wrong": "es ist so heiß",
-     "wrong2": "Donner"
+     "near": "der Blitz",
+     "wrong": "der Donner",
+     "wrong2": "der Wolkenbruch"
     }
    },
    "themes": [
@@ -687,15 +687,15 @@
    "mc": {
     "de_es": {
      "correct": "La brisa",
-     "near": "está nublado",
-     "wrong": "hace un calor",
-     "wrong2": "truenos"
+     "near": "la calma",
+     "wrong": "la ráfaga",
+     "wrong2": "la ventisca"
     },
     "es_de": {
      "correct": "die Brise",
-     "near": "es ist bewölkt",
-     "wrong": "es ist so heiß",
-     "wrong2": "Donner"
+     "near": "die Windstille",
+     "wrong": "die Böe",
+     "wrong2": "die Zugluft"
     }
    },
    "themes": [
@@ -728,15 +728,15 @@
    "mc": {
     "de_es": {
      "correct": "El rocío",
-     "near": "está nublado",
-     "wrong": "hace un calor",
-     "wrong2": "truenos"
+     "near": "el sereno",
+     "wrong": "el vaho",
+     "wrong2": "el relente"
     },
     "es_de": {
      "correct": "der Tau",
-     "near": "es ist bewölkt",
-     "wrong": "es ist so heiß",
-     "wrong2": "Donner"
+     "near": "der Raureif",
+     "wrong": "der Nieselregen",
+     "wrong2": "der Nebel"
     }
    },
    "themes": [
@@ -769,15 +769,15 @@
    "mc": {
     "de_es": {
      "correct": "el paraguas",
-     "near": "está nublado",
-     "wrong": "hace un calor",
-     "wrong2": "truenos"
+     "near": "el impermeable",
+     "wrong": "el capote",
+     "wrong2": "el toldo"
     },
     "es_de": {
      "correct": "der Regenschirm",
-     "near": "es ist bewölkt",
-     "wrong": "es ist so heiß",
-     "wrong2": "Donner"
+     "near": "der Regenmantel",
+     "wrong": "der Sonnenschirm",
+     "wrong2": "der Umhang"
     }
    },
    "themes": [
@@ -892,15 +892,15 @@
    "mc": {
     "de_es": {
      "correct": "El chaparrón",
-     "near": "El chaparón",
-     "wrong": "está nublado",
-     "wrong2": "hace un calor"
+     "near": "el aguacero",
+     "wrong": "el temporal",
+     "wrong2": "el chubasco"
     },
     "es_de": {
      "correct": "der Schauer",
-     "near": "es ist bewölkt",
-     "wrong": "es ist so heiß",
-     "wrong2": "Donner"
+     "near": "der Platzregen",
+     "wrong": "der Nieselregen",
+     "wrong2": "der Dauerregen"
     }
    },
    "themes": [
@@ -933,15 +933,15 @@
    "mc": {
     "de_es": {
      "correct": "El cielo",
-     "near": "está nublado",
-     "wrong": "hace un calor",
-     "wrong2": "truenos"
+     "near": "el horizonte",
+     "wrong": "el firmamento",
+     "wrong2": "el celaje"
     },
     "es_de": {
      "correct": "der Himmel",
-     "near": "es ist bewölkt",
-     "wrong": "es ist so heiß",
-     "wrong2": "Donner"
+     "near": "der Horizont",
+     "wrong": "der Äther",
+     "wrong2": "der Dunstkreis"
     }
    },
    "themes": [
@@ -1015,15 +1015,15 @@
    "mc": {
     "de_es": {
      "correct": "la creciente",
-     "near": "está nublado",
-     "wrong": "hace un calor",
-     "wrong2": "truenos"
+     "near": "la inundación",
+     "wrong": "la bajante",
+     "wrong2": "la sequía"
     },
     "es_de": {
      "correct": "das Hochwasser",
-     "near": "es ist bewölkt",
-     "wrong": "es ist so heiß",
-     "wrong2": "Donner"
+     "near": "das Niedrigwasser",
+     "wrong": "das Flutwasser",
+     "wrong2": "das Stauwasser"
     }
    },
    "themes": [

@@ -77,7 +77,7 @@ N: gotera = undichte Stelle im Dach (von gota = Tropfen). Balde = Eimer.
 @ se inundó | wurde überschwemmt
 R: 3
 ES: se inundó ; se anegó ; se desbordó ; se secó
-DE: wurde überschwemmt ; wurde überschwemmt ganz ; ist über die Ufer getreten ; ist ausgetrocknet
+DE: wurde überschwemmt ; ist über die Ufer getreten ; ist ausgetrocknet ; stand unter Wasser
 S: Con la tormenta [[se inundó]] la calle. || Durch das Gewitter [[wurde]] die Straße [[überschwemmt]].
 S: El patio [[se inunda]] cada vez que llueve fuerte. || Der Hof [[steht]] jedes Mal [[unter Wasser]], wenn es stark regnet.
 S: Las casas cerca del río [[se inundaron]]. || Die Häuser am Fluss [[wurden überschwemmt]].
@@ -95,7 +95,7 @@ N: el tiempo = Zeit und Wetter. In SV sagt man oft auch „el clima“ für das 
 
 @ la lluvia | der Regen
 R: 1
-ES: La lluvia ; el aguacero ; la llovizna ; el chaparrón
+ES: La lluvia ; la llovizna ; la tormenta ; la granizada
 DE: der Regen ; der Platzregen ; der Nieselregen ; der Schauer
 S: [[La lluvia]] no para desde anoche. || [[Der Regen]] hört seit letzter Nacht nicht auf.
 S: Con [[esta lluvia]] mejor no salga. || Bei [[diesem Regen]] gehen Sie besser nicht raus.
@@ -104,7 +104,7 @@ N: la lluvia = Regen allgemein. el aguacero = kräftiger Platzregen. el invierno
 
 @ la llovizna | der Nieselregen
 R: 2
-ES: La llovizna ; la lluvia ; el rocío ; la neblina
+ES: La llovizna ; la lluvia ; la neblina ; la bruma
 DE: der Nieselregen ; der Regen ; der Tau ; der Nebel
 S: [[La llovizna]] no moja mucho, pero no para. || [[Der Nieselregen]] macht nicht sehr nass, aber er hört nicht auf.
 S: Solo es [[llovizna]], no hace falta chumpa. || Es ist nur [[Nieselregen]], eine Jacke braucht man nicht unbedingt.
@@ -114,7 +114,7 @@ N: la llovizna = Nieselregen, feiner leichter Regen. Deutlich schwächer als el 
 @ el lodo | der Schlamm
 R: 2
 ES: El lodo ; el fango ; el charco ; el polvo
-DE: der Schlamm ; der Morast ; die Pfütze ; der Staub
+DE: der Schlamm ; der Morast ; der Matsch ; der Staub
 S: [[El lodo]] quedó en toda la calle después del aguacero. || [[Der Schlamm]] lag nach dem Platzregen auf der ganzen Straße.
 S: Limpie [[el lodo]] de los zapatos antes de entrar. || Machen Sie [[den Schlamm]] von den Schuhen, bevor Sie eintreten.
 S: Con tanto [[lodo]] se resbala uno en la entrada. || Bei so viel [[Schlamm]] rutscht man am Eingang aus.
@@ -142,8 +142,8 @@ N: hace frío = es ist kalt (Wetter). Contrast: hace un calor. estar frío besch
 
 @ el arcoíris | der Regenbogen
 R: 2
-ES: el arcoíris ; el relámpago ; el trueno ; la nube
-DE: der Regenbogen ; der Blitz ; der Donner ; die Wolke
+ES: el arcoíris ; el relámpago ; el trueno ; el nubarrón
+DE: der Regenbogen ; der Blitz ; der Donner ; der Wolkenbruch
 S: Salga a ver [[el arcoíris]], se ve entero. || Kommen Sie raus, [[den Regenbogen]] sehen, er ist ganz zu sehen.
 S: Después de escampar salió [[el arcoíris]]. || Nachdem es aufgeklart hatte, kam [[der Regenbogen]].
 S: Los niños corrieron a ver [[el arcoíris]]. || Die Kinder sind gerannt, um [[den Regenbogen]] zu sehen.
@@ -151,8 +151,8 @@ N: el arcoíris (auch el arco iris) = Regenbogen. escampar = aufklaren: der Rege
 
 @ la brisa | die Brise, der leichte Wind
 R: 2
-ES: La brisa ; el viento ; el vendaval ; la calma
-DE: die Brise ; der Wind ; der Sturm ; die Windstille
+ES: La brisa ; la calma ; la ráfaga ; la ventisca
+DE: die Brise ; die Windstille ; die Böe ; die Zugluft
 S: [[La brisa]] es agradable, no es viento fuerte. || [[Die Brise]] ist angenehm, das ist kein starker Wind.
 S: [[La brisa]] de la noche ya se siente fresca. || [[Die Brise]] in der Nacht fühlt sich schon kühl an.
 S: Con [[esta brisa]] se seca más rápido la ropa. || Bei [[dieser Brise]] trocknet die Wäsche schneller.
@@ -160,7 +160,7 @@ N: la brisa = leichte Brise, schwächer als hace viento.
 
 @ el rocío | der Tau
 R: 3
-ES: El rocío ; la escarcha ; la llovizna ; la niebla
+ES: El rocío ; el sereno ; el vaho ; el relente
 DE: der Tau ; der Raureif ; der Nieselregen ; der Nebel
 S: [[El rocío]] deja el pasto mojado en la mañana. || [[Der Tau]] macht das Gras morgens nass.
 S: [[El rocío]] se ve en las hojas temprano. || [[Den Tau]] sieht man früh auf den Blättern.
@@ -169,7 +169,7 @@ N: el rocío = Tau, die Feuchtigkeit am Morgen auf Gras und Blättern. Nicht das
 
 @ el paraguas | der Regenschirm
 R: 2
-ES: el paraguas ; el impermeable ; la sombrilla ; el capote
+ES: el paraguas ; el impermeable ; el capote ; el toldo
 DE: der Regenschirm ; der Regenmantel ; der Sonnenschirm ; der Umhang
 S: Lleve [[el paraguas]], se ve que va a llover. || Nehmen Sie [[den Regenschirm]] mit, es sieht nach Regen aus.
 S: Se le voló [[el paraguas]] con el viento. || [[Der Regenschirm]] ist ihm im Wind weggeflogen.
@@ -196,7 +196,7 @@ N: resbaloso / resbaladizo = rutschig. resbalar = ausrutschen. trapear = (nass) 
 
 @ el chaparrón | der kurze, heftige Schauer
 R: 3
-ES: El chaparrón ; el aguacero ; la llovizna ; el temporal
+ES: El chaparrón ; el aguacero ; el temporal ; el chubasco
 DE: der Schauer ; der Platzregen ; der Nieselregen ; der Dauerregen
 S: [[El chaparrón]] duró diez minutos y ya escampó. || [[Der Schauer]] dauerte zehn Minuten, dann hatte es aufgeklart.
 S: [[El chaparrón]] mojó toda la ropa del tendedero. || [[Der Schauer]] hat die ganze Wäsche auf der Leine nass gemacht.
@@ -205,8 +205,8 @@ N: el chaparrón = kurzer, heftiger Schauer. Noch kürzer und oft überraschend 
 
 @ el cielo | der Himmel (Wetter / über uns)
 R: 1
-ES: El cielo ; el horizonte ; la nube ; el firmamento
-DE: der Himmel ; der Horizont ; der bewölkte Himmel ; der Sternenhimmel
+ES: El cielo ; el horizonte ; el firmamento ; el celaje
+DE: der Himmel ; der Horizont ; der Äther ; der Dunstkreis
 S: [[El cielo]] está muy oscuro, va a llover. || [[Der Himmel]] ist sehr dunkel, es wird regnen.
 S: Mire [[el cielo]], ya se está despejando. || Schauen Sie [[zum Himmel]], es klart schon auf.
 S: Con [[este cielo]] no salgo sin sombrilla. || Bei [[diesem Himmel]] gehe ich nicht ohne Schirm raus.
@@ -224,7 +224,7 @@ N: anublarse / nublarse = sich bewölken. está nublado beschreibt den Zustand; 
 @ la creciente | das Hochwasser, das Anschwellen des Flusses
 R: 3
 ES: la creciente ; la inundación ; la bajante ; la sequía
-DE: das Hochwasser ; das Hochwasser am Fluss ; das Niedrigwasser ; die Dürre
+DE: das Hochwasser ; das Niedrigwasser ; das Flutwasser ; das Stauwasser
 S: Con tanta lluvia viene [[la creciente]] del río. || Bei so viel Regen kommt [[das Hochwasser]] des Flusses.
 S: Por [[la creciente]] no se puede pasar el puente. || Wegen [[des Hochwassers]] kann man nicht über die Brücke.
 S: [[La creciente]] se llevó palos y basura río abajo. || [[Das Hochwasser]] hat Hölzer und Müll den Fluss hinunter mitgenommen.
