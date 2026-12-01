@@ -31,14 +31,14 @@
     "de_es": {
      "correct": "cuerda",
      "near": "soga",
-     "wrong": "mecate",
-     "wrong2": "lazo"
+     "wrong": "pita",
+     "wrong2": "cadena"
     },
     "es_de": {
      "correct": "Schnur",
-     "near": "dickes Seil",
+     "near": "Bindfaden",
      "wrong": "Seil",
-     "wrong2": "Faden"
+     "wrong2": "Kette"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "soga",
-     "near": "cuerda",
-     "wrong": "mecate",
-     "wrong2": "lazo"
+     "near": "mecate",
+     "wrong": "hilo",
+     "wrong2": "tabla"
     },
     "es_de": {
      "correct": "dickes Seil",
-     "near": "Schnur",
-     "wrong": "Seil",
-     "wrong2": "Faden"
+     "near": "dickes Tau",
+     "wrong": "dünner Faden",
+     "wrong2": "Brett"
     }
    },
    "themes": [
@@ -117,15 +117,15 @@
    "mc": {
     "de_es": {
      "correct": "mecate",
-     "near": "cuerda",
-     "wrong": "soga",
-     "wrong2": "lazo"
+     "near": "lazo",
+     "wrong": "alambre",
+     "wrong2": "caucho"
     },
     "es_de": {
      "correct": "Seil",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Faden"
+     "near": "Strick",
+     "wrong": "Draht",
+     "wrong2": "Gummiband"
     }
    },
    "themes": [
@@ -159,14 +159,14 @@
     "de_es": {
      "correct": "lazo",
      "near": "cuerda",
-     "wrong": "soga",
-     "wrong2": "mecate"
+     "wrong": "barra",
+     "wrong2": "cadena"
     },
     "es_de": {
      "correct": "Seil",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Faden"
+     "near": "Wäscheleine",
+     "wrong": "Stange",
+     "wrong2": "Kette"
     }
    },
    "themes": [
@@ -199,15 +199,15 @@
    "mc": {
     "de_es": {
      "correct": "hilo",
-     "near": "cuerda",
-     "wrong": "soga",
-     "wrong2": "mecate"
+     "near": "cordón",
+     "wrong": "cuerda",
+     "wrong2": "alambre"
     },
     "es_de": {
      "correct": "Faden",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Seil"
+     "near": "Garn",
+     "wrong": "Schnur",
+     "wrong2": "Draht"
     }
    },
    "themes": [
@@ -240,15 +240,15 @@
    "mc": {
     "de_es": {
      "correct": "cordón",
-     "near": "cuerda",
-     "wrong": "soga",
-     "wrong2": "mecate"
+     "near": "hilo",
+     "wrong": "correa",
+     "wrong2": "cadena"
     },
     "es_de": {
      "correct": "Schnürsenkel",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Seil"
+     "near": "Riemen",
+     "wrong": "Kette",
+     "wrong2": "Faden"
     }
    },
    "themes": [
@@ -282,14 +282,14 @@
     "de_es": {
      "correct": "pita",
      "near": "cuerda",
-     "wrong": "soga",
-     "wrong2": "mecate"
+     "wrong": "cinta",
+     "wrong2": "alambre"
     },
     "es_de": {
      "correct": "Schnur",
-     "near": "dickes Seil",
-     "wrong": "Seil",
-     "wrong2": "Faden"
+     "near": "Bindfaden",
+     "wrong": "Klebeband",
+     "wrong2": "Draht"
     }
    },
    "themes": [
@@ -322,15 +322,15 @@
    "mc": {
     "de_es": {
      "correct": "cable",
-     "near": "cuerda",
-     "wrong": "soga",
-     "wrong2": "mecate"
+     "near": "alambre",
+     "wrong": "tubo",
+     "wrong2": "hilo"
     },
     "es_de": {
      "correct": "Kabel",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Seil"
+     "near": "Leitung",
+     "wrong": "Schlauch",
+     "wrong2": "Faden"
     }
    },
    "themes": [
@@ -363,15 +363,15 @@
    "mc": {
     "de_es": {
      "correct": "alambre",
-     "near": "cuerda",
-     "wrong": "soga",
-     "wrong2": "mecate"
+     "near": "cable",
+     "wrong": "cuerda",
+     "wrong2": "listón"
     },
     "es_de": {
      "correct": "Draht",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Seil"
+     "near": "Metallstift",
+     "wrong": "Seil",
+     "wrong2": "Brett"
     }
    },
    "themes": [
@@ -404,15 +404,15 @@
    "mc": {
     "de_es": {
      "correct": "alambre de púas",
-     "near": "cuerda",
-     "wrong": "soga",
-     "wrong2": "mecate"
+     "near": "malla de alambre",
+     "wrong": "cerca de madera",
+     "wrong2": "muro de block"
     },
     "es_de": {
      "correct": "Stacheldraht",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Seil"
+     "near": "Maschendraht",
+     "wrong": "Holzzaun",
+     "wrong2": "Mauer"
     }
    },
    "themes": [
@@ -445,15 +445,15 @@
    "mc": {
     "de_es": {
      "correct": "nudo",
-     "near": "cuerda",
-     "wrong": "soga",
-     "wrong2": "mecate"
+     "near": "lazo corredizo",
+     "wrong": "lazada",
+     "wrong2": "rizo"
     },
     "es_de": {
      "correct": "Knoten",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Seil"
+     "near": "Schlinge",
+     "wrong": "Schleife",
+     "wrong2": "Locke"
     }
    },
    "themes": [
@@ -486,15 +486,15 @@
    "mc": {
     "de_es": {
      "correct": "amarrar",
-     "near": "amarar",
-     "wrong": "cuerda",
-     "wrong2": "soga"
+     "near": "atar",
+     "wrong": "desatar",
+     "wrong2": "cortar"
     },
     "es_de": {
      "correct": "festbinden",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Seil"
+     "near": "zubinden",
+     "wrong": "aufmachen",
+     "wrong2": "zuschneiden"
     }
    },
    "themes": [
@@ -527,15 +527,15 @@
    "mc": {
     "de_es": {
      "correct": "desatar",
-     "near": "se enredó",
-     "wrong": "Enrolle",
-     "wrong2": "cuerda"
+     "near": "desanudar",
+     "wrong": "amarrar",
+     "wrong2": "cortar"
     },
     "es_de": {
      "correct": "losbinden",
-     "near": "hat sich verheddert",
-     "wrong": "rollen Sie auf",
-     "wrong2": "Schnur"
+     "near": "aufknoten",
+     "wrong": "festzurren",
+     "wrong2": "durchtrennen"
     }
    },
    "themes": [
@@ -568,15 +568,15 @@
    "mc": {
     "de_es": {
      "correct": "se enredó",
-     "near": "desatar",
-     "wrong": "Enrolle",
-     "wrong2": "cuerda"
+     "near": "se enmarañó",
+     "wrong": "se soltó",
+     "wrong2": "quedó libre"
     },
     "es_de": {
      "correct": "hat sich verheddert",
-     "near": "losbinden",
-     "wrong": "rollen Sie auf",
-     "wrong2": "Schnur"
+     "near": "hat sich verknotet",
+     "wrong": "hat sich gelöst",
+     "wrong2": "blieb frei"
     }
    },
    "themes": [
@@ -609,15 +609,15 @@
    "mc": {
     "de_es": {
      "correct": "palo",
-     "near": "cuerda",
-     "wrong": "soga",
-     "wrong2": "mecate"
+     "near": "rama",
+     "wrong": "piedra",
+     "wrong2": "hueso"
     },
     "es_de": {
      "correct": "Stock",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Seil"
+     "near": "Ast",
+     "wrong": "Stein",
+     "wrong2": "Knochen"
     }
    },
    "themes": [
@@ -650,15 +650,15 @@
    "mc": {
     "de_es": {
      "correct": "vara",
-     "near": "cuerda",
-     "wrong": "soga",
-     "wrong2": "mecate"
+     "near": "barra",
+     "wrong": "escalera",
+     "wrong2": "canasta"
     },
     "es_de": {
      "correct": "Rute",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Seil"
+     "near": "Gerte",
+     "wrong": "Leiter",
+     "wrong2": "Korb"
     }
    },
    "themes": [
@@ -691,15 +691,15 @@
    "mc": {
     "de_es": {
      "correct": "barra",
-     "near": "bara",
-     "wrong": "cuerda",
-     "wrong2": "soga"
+     "near": "varilla",
+     "wrong": "asiento",
+     "wrong2": "puerta"
     },
     "es_de": {
      "correct": "Stange",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Seil"
+     "near": "Haltegriff",
+     "wrong": "Lehne",
+     "wrong2": "Geländer"
     }
    },
    "themes": [
@@ -733,9 +733,9 @@
     "de_es": null,
     "es_de": {
      "correct": "Metallstab",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Seil"
+     "near": "Bewehrungsstahl",
+     "wrong": "Bretter",
+     "wrong2": "Seile"
     }
    },
    "themes": [
@@ -768,15 +768,15 @@
    "mc": {
     "de_es": {
      "correct": "listón",
-     "near": "cuerda",
-     "wrong": "soga",
-     "wrong2": "mecate"
+     "near": "tablilla",
+     "wrong": "tabla",
+     "wrong2": "clavo"
     },
     "es_de": {
      "correct": "Holzlatte",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Seil"
+     "near": "Leiste",
+     "wrong": "Brett",
+     "wrong2": "Nagel"
     }
    },
    "themes": [
@@ -809,15 +809,15 @@
    "mc": {
     "de_es": {
      "correct": "tabla",
-     "near": "cuerda",
-     "wrong": "soga",
-     "wrong2": "mecate"
+     "near": "plancha",
+     "wrong": "losa",
+     "wrong2": "tela"
     },
     "es_de": {
      "correct": "Brett",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Seil"
+     "near": "Holzplatte",
+     "wrong": "Steinplatte",
+     "wrong2": "Tuch"
     }
    },
    "themes": [
@@ -850,15 +850,15 @@
    "mc": {
     "de_es": {
      "correct": "rama",
-     "near": "cuerda",
-     "wrong": "soga",
-     "wrong2": "mecate"
+     "near": "ramita",
+     "wrong": "tronco",
+     "wrong2": "hoja"
     },
     "es_de": {
      "correct": "Ast",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Seil"
+     "near": "Zweig",
+     "wrong": "Stamm",
+     "wrong2": "Blatt"
     }
    },
    "themes": [
@@ -891,15 +891,15 @@
    "mc": {
     "de_es": {
      "correct": "ramita",
-     "near": "cuerda",
-     "wrong": "soga",
-     "wrong2": "mecate"
+     "near": "brote",
+     "wrong": "hoja",
+     "wrong2": "raíz"
     },
     "es_de": {
      "correct": "Zweig",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Seil"
+     "near": "Trieb",
+     "wrong": "Blatt",
+     "wrong2": "Wurzel"
     }
    },
    "themes": [
@@ -932,15 +932,15 @@
    "mc": {
     "de_es": {
      "correct": "tronco",
-     "near": "cuerda",
-     "wrong": "soga",
-     "wrong2": "mecate"
+     "near": "tallo",
+     "wrong": "rama",
+     "wrong2": "raíz"
     },
     "es_de": {
      "correct": "Stamm",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Seil"
+     "near": "Baumstumpf",
+     "wrong": "Ast",
+     "wrong2": "Wurzelstock"
     }
    },
    "themes": [
@@ -973,15 +973,15 @@
    "mc": {
     "de_es": {
      "correct": "poste",
-     "near": "cuerda",
-     "wrong": "soga",
-     "wrong2": "mecate"
+     "near": "pilar",
+     "wrong": "árbol",
+     "wrong2": "cerco"
     },
     "es_de": {
      "correct": "Mast",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Seil"
+     "near": "Pfosten",
+     "wrong": "Baum",
+     "wrong2": "Zaun"
     }
    },
    "themes": [
@@ -1017,15 +1017,15 @@
    "mc": {
     "de_es": {
      "correct": "estaca",
-     "near": "cuerda",
-     "wrong": "soga",
-     "wrong2": "mecate"
+     "near": "poste",
+     "wrong": "piedra",
+     "wrong2": "cuerda"
     },
     "es_de": {
      "correct": "Pflock",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Seil"
+     "near": "Pfahl",
+     "wrong": "Stein",
+     "wrong2": "Schnur"
     }
    },
    "themes": [
@@ -1058,15 +1058,15 @@
    "mc": {
     "de_es": {
      "correct": "mango",
-     "near": "cuerda",
-     "wrong": "soga",
-     "wrong2": "mecate"
+     "near": "empuñadura",
+     "wrong": "hoja",
+     "wrong2": "vaina"
     },
     "es_de": {
      "correct": "Stiel",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Seil"
+     "near": "Griffstück",
+     "wrong": "Klinge",
+     "wrong2": "Scheide"
     }
    },
    "themes": [
@@ -1099,15 +1099,15 @@
    "mc": {
     "de_es": {
      "correct": "astilla",
-     "near": "astila",
-     "wrong": "astiya",
-     "wrong2": "cuerda"
+     "near": "viruta",
+     "wrong": "clavo",
+     "wrong2": "espina"
     },
     "es_de": {
      "correct": "Splitter",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Seil"
+     "near": "Holzspan",
+     "wrong": "Nagel",
+     "wrong2": "Dorn"
     }
    },
    "themes": [
@@ -1140,15 +1140,15 @@
    "mc": {
     "de_es": {
      "correct": "la cadena",
-     "near": "cuerda",
-     "wrong": "soga",
-     "wrong2": "mecate"
+     "near": "la traba",
+     "wrong": "la cuerda",
+     "wrong2": "la correa"
     },
     "es_de": {
      "correct": "die Kette",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Seil"
+     "near": "die Schlossöse",
+     "wrong": "die Schnur",
+     "wrong2": "die Leine"
     }
    },
    "themes": [
@@ -1181,15 +1181,15 @@
    "mc": {
     "de_es": {
      "correct": "el gancho",
-     "near": "cuerda",
-     "wrong": "soga",
-     "wrong2": "mecate"
+     "near": "el clavo",
+     "wrong": "el botón",
+     "wrong2": "el aro"
     },
     "es_de": {
      "correct": "der Haken",
-     "near": "Schnur",
-     "wrong": "dickes Seil",
-     "wrong2": "Seil"
+     "near": "der Nagel",
+     "wrong": "der Knopf",
+     "wrong2": "der Ring"
     }
    },
    "themes": [
@@ -1222,15 +1222,15 @@
    "mc": {
     "de_es": {
      "correct": "Enrolle",
-     "near": "Enrole",
-     "wrong": "Enroye",
-     "wrong2": "desatar"
+     "near": "Devane",
+     "wrong": "Cuelgue",
+     "wrong2": "Corte"
     },
     "es_de": {
      "correct": "rollen Sie auf",
-     "near": "losbinden",
-     "wrong": "hat sich verheddert",
-     "wrong2": "Schnur"
+     "near": "wickeln Sie auf",
+     "wrong": "hängen Sie auf",
+     "wrong2": "schneiden Sie ab"
     }
    },
    "themes": [

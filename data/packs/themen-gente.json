@@ -31,14 +31,14 @@
     "de_es": {
      "correct": "atrevido",
      "near": "descarado",
-     "wrong": "malcriado",
-     "wrong2": "desgraciado"
+     "wrong": "tímido",
+     "wrong2": "prudente"
     },
     "es_de": {
      "correct": "dreist",
-     "near": "tut so",
-     "wrong": "geizig",
-     "wrong2": "stolz"
+     "near": "mutig",
+     "wrong": "schüchtern",
+     "wrong2": "behutsam"
     }
    },
    "themes": [
@@ -72,14 +72,14 @@
     "de_es": {
      "correct": "descarado",
      "near": "atrevido",
-     "wrong": "malcriado",
-     "wrong2": "desgraciado"
+     "wrong": "respetuoso",
+     "wrong2": "educado"
     },
     "es_de": {
      "correct": "unverschämt",
-     "near": "egoistisch",
-     "wrong": "bescheiden",
-     "wrong2": "schüchtern"
+     "near": "ungezogen",
+     "wrong": "höflich",
+     "wrong2": "zurückhaltend"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "malcriado",
-     "near": "atrevido",
-     "wrong": "descarado",
-     "wrong2": "desgraciado"
+     "near": "grosero",
+     "wrong": "bien portado",
+     "wrong2": "educado"
     },
     "es_de": {
      "correct": "ungezogen",
-     "near": "großzügig",
-     "wrong": "Mistkerl",
-     "wrong2": "betrügen"
+     "near": "frech",
+     "wrong": "brav",
+     "wrong2": "höflich"
     }
    },
    "themes": [
@@ -156,15 +156,15 @@
    "mc": {
     "de_es": {
      "correct": "desgraciado",
-     "near": "atrevido",
-     "wrong": "descarado",
-     "wrong2": "malcriado"
+     "near": "granuja",
+     "wrong": "buen tipo",
+     "wrong2": "inocente"
     },
     "es_de": {
      "correct": "Mistkerl",
-     "near": "betrügen",
-     "wrong": "der Deal",
-     "wrong2": "knuddeln"
+     "near": "Halunke",
+     "wrong": "Ehrenmann",
+     "wrong2": "Tropf"
     }
    },
    "themes": [
@@ -197,15 +197,15 @@
    "mc": {
     "de_es": {
      "correct": "engañar",
-     "near": "atrevido",
-     "wrong": "descarado",
-     "wrong2": "malcriado"
+     "near": "estafar",
+     "wrong": "ser honesto",
+     "wrong2": "aclarar"
     },
     "es_de": {
      "correct": "betrügen",
-     "near": "Mistkerl",
-     "wrong": "der Deal",
-     "wrong2": "knuddeln"
+     "near": "täuschen",
+     "wrong": "aufklären",
+     "wrong2": "warnen"
     }
    },
    "themes": [
@@ -238,15 +238,15 @@
    "mc": {
     "de_es": {
      "correct": "el trato",
-     "near": "confío en ti",
-     "wrong": "buena gente",
-     "wrong2": "atrevido"
+     "near": "el acuerdo",
+     "wrong": "el pacto",
+     "wrong2": "el rechazo"
     },
     "es_de": {
      "correct": "der Deal",
-     "near": "ich vertraue dir",
-     "wrong": "ein guter Mensch",
-     "wrong2": "dreist"
+     "near": "der Pakt",
+     "wrong": "der Streit",
+     "wrong2": "der Widerruf"
     }
    },
    "themes": [
@@ -280,15 +280,15 @@
    "mc": {
     "de_es": {
      "correct": "finge",
-     "near": "atrevido",
-     "wrong": "descarado",
-     "wrong2": "malcriado"
+     "near": "aparenta",
+     "wrong": "admite",
+     "wrong2": "ignora"
     },
     "es_de": {
      "correct": "tut so",
-     "near": "dreist",
-     "wrong": "geizig",
-     "wrong2": "stolz"
+     "near": "gibt vor",
+     "wrong": "gibt zu",
+     "wrong2": "übersieht es"
     }
    },
    "themes": [
@@ -321,15 +321,15 @@
    "mc": {
     "de_es": {
      "correct": "confío en ti",
-     "near": "el trato",
-     "wrong": "buena gente",
-     "wrong2": "atrevido"
+     "near": "confío en usted",
+     "wrong": "desconfío de ti",
+     "wrong2": "dudo de ti"
     },
     "es_de": {
      "correct": "ich vertraue dir",
-     "near": "der Deal",
-     "wrong": "ein guter Mensch",
-     "wrong2": "dreist"
+     "near": "ich glaube dir",
+     "wrong": "ich misstraue dir",
+     "wrong2": "ich bezweifle dich"
     }
    },
    "themes": [
@@ -366,15 +366,15 @@
    "mc": {
     "de_es": {
      "correct": "apapachar",
-     "near": "atrevido",
-     "wrong": "descarado",
-     "wrong2": "malcriado"
+     "near": "acariciar",
+     "wrong": "rechazar",
+     "wrong2": "ignorar"
     },
     "es_de": {
      "correct": "knuddeln",
-     "near": "Mistkerl",
-     "wrong": "betrügen",
-     "wrong2": "der Deal"
+     "near": "streicheln",
+     "wrong": "wegstoßen",
+     "wrong2": "meiden"
     }
    },
    "themes": [
@@ -411,15 +411,15 @@
    "mc": {
     "de_es": {
      "correct": "platicar",
-     "near": "atrevido",
-     "wrong": "descarado",
-     "wrong2": "malcriado"
+     "near": "conversar",
+     "wrong": "callar",
+     "wrong2": "discutir"
     },
     "es_de": {
      "correct": "plaudern",
-     "near": "Mistkerl",
-     "wrong": "betrügen",
-     "wrong2": "der Deal"
+     "near": "schwatzen",
+     "wrong": "schweigen",
+     "wrong2": "streiten"
     }
    },
    "themes": [
@@ -452,15 +452,15 @@
    "mc": {
     "de_es": {
      "correct": "parranda",
-     "near": "paranda",
-     "wrong": "atrevido",
-     "wrong2": "descarado"
+     "near": "una juerga",
+     "wrong": "una velada",
+     "wrong2": "una vigilia"
     },
     "es_de": {
      "correct": "Sauftour",
-     "near": "Mistkerl",
-     "wrong": "betrügen",
-     "wrong2": "der Deal"
+     "near": "Zechtour",
+     "wrong": "Nachtschicht",
+     "wrong2": "Ruheabend"
     }
    },
    "themes": [
@@ -494,15 +494,15 @@
    "mc": {
     "de_es": {
      "correct": "orgulloso",
-     "near": "orguloso",
-     "wrong": "orguyoso",
-     "wrong2": "atrevido"
+     "near": "altivo",
+     "wrong": "humilde",
+     "wrong2": "avergonzado"
     },
     "es_de": {
      "correct": "stolz",
-     "near": "dreist",
-     "wrong": "tut so",
-     "wrong2": "lügt"
+     "near": "eingebildet",
+     "wrong": "bescheiden",
+     "wrong2": "beschämt"
     }
    },
    "themes": [
@@ -539,15 +539,15 @@
    "mc": {
     "de_es": {
      "correct": "pasmado",
-     "near": "atrevido",
-     "wrong": "descarado",
-     "wrong2": "malcriado"
+     "near": "atónito",
+     "wrong": "indiferente",
+     "wrong2": "atento"
     },
     "es_de": {
      "correct": "baff, schwerfällig",
-     "near": "ehrlich / anständig",
-     "wrong": "ich vertraue dir",
-     "wrong2": "unhöflich / grob"
+     "near": "verdutzt, träge",
+     "wrong": "ungerührt, wach",
+     "wrong2": "aufmerksam, flink"
     }
    },
    "themes": [
@@ -583,15 +583,15 @@
    "mc": {
     "de_es": {
      "correct": "chiflar",
-     "near": "atrevido",
-     "wrong": "descarado",
-     "wrong2": "malcriado"
+     "near": "silbar",
+     "wrong": "cantar",
+     "wrong2": "tararear"
     },
     "es_de": {
      "correct": "pfeifen",
-     "near": "fleißig",
-     "wrong": "dreist",
-     "wrong2": "Mistkerl"
+     "near": "flöten",
+     "wrong": "singen",
+     "wrong2": "summen"
     }
    },
    "themes": [
@@ -624,15 +624,15 @@
    "mc": {
     "de_es": {
      "correct": "miente",
-     "near": "atrevido",
-     "wrong": "descarado",
-     "wrong2": "malcriado"
+     "near": "inventa",
+     "wrong": "dice la verdad",
+     "wrong2": "se calla"
     },
     "es_de": {
      "correct": "lügt",
-     "near": "faul",
-     "wrong": "stolz",
-     "wrong2": "dreist"
+     "near": "flunkert",
+     "wrong": "sagt die Wahrheit",
+     "wrong2": "schweigt"
     }
    },
    "themes": [
@@ -666,15 +666,15 @@
    "mc": {
     "de_es": {
      "correct": "pendejo",
-     "near": "atrevido",
-     "wrong": "descarado",
-     "wrong2": "malcriado"
+     "near": "idiota",
+     "wrong": "listo",
+     "wrong2": "prudente"
     },
     "es_de": {
      "correct": "Idiot (vulgär)",
-     "near": "ich vertraue dir",
-     "wrong": "unhöflich / grob",
-     "wrong2": "unverschämt"
+     "near": "Trottel (derb)",
+     "wrong": "Schlaukopf",
+     "wrong2": "Kluger"
     }
    },
    "themes": [
@@ -707,15 +707,15 @@
    "mc": {
     "de_es": {
      "correct": "tacaño",
-     "near": "atrevido",
-     "wrong": "descarado",
-     "wrong2": "malcriado"
+     "near": "roñoso",
+     "wrong": "generoso",
+     "wrong2": "derrochador"
     },
     "es_de": {
      "correct": "geizig",
-     "near": "dreist",
-     "wrong": "tut so",
-     "wrong2": "stolz"
+     "near": "knauserig",
+     "wrong": "großzügig",
+     "wrong2": "verschwenderisch"
     }
    },
    "themes": [
@@ -748,15 +748,15 @@
    "mc": {
     "de_es": {
      "correct": "generoso",
-     "near": "atrevido",
-     "wrong": "descarado",
-     "wrong2": "malcriado"
+     "near": "dadivoso",
+     "wrong": "tacaño",
+     "wrong2": "egoísta"
     },
     "es_de": {
      "correct": "großzügig",
-     "near": "ungezogen",
-     "wrong": "Mistkerl",
-     "wrong2": "betrügen"
+     "near": "freigiebig",
+     "wrong": "geizig",
+     "wrong2": "selbstsüchtig"
     }
    },
    "themes": [
@@ -789,15 +789,15 @@
    "mc": {
     "de_es": {
      "correct": "perezoso",
-     "near": "atrevido",
-     "wrong": "descarado",
-     "wrong2": "malcriado"
+     "near": "flojo",
+     "wrong": "trabajador",
+     "wrong2": "diligente"
     },
     "es_de": {
      "correct": "faul",
-     "near": "lügt",
-     "wrong": "stolz",
-     "wrong2": "dreist"
+     "near": "träge",
+     "wrong": "fleißig",
+     "wrong2": "emsig"
     }
    },
    "themes": [
@@ -830,15 +830,15 @@
    "mc": {
     "de_es": {
      "correct": "trabajador",
-     "near": "atrevido",
-     "wrong": "descarado",
-     "wrong2": "malcriado"
+     "near": "diligente",
+     "wrong": "perezoso",
+     "wrong2": "vago"
     },
     "es_de": {
      "correct": "fleißig",
-     "near": "pfeifen",
-     "wrong": "dreist",
-     "wrong2": "Mistkerl"
+     "near": "emsig",
+     "wrong": "faul",
+     "wrong2": "nachlässig"
     }
    },
    "themes": [
@@ -871,15 +871,15 @@
    "mc": {
     "de_es": {
      "correct": "honrado",
-     "near": "atrevido",
-     "wrong": "descarado",
-     "wrong2": "malcriado"
+     "near": "honesto",
+     "wrong": "tramposo",
+     "wrong2": "corrupto"
     },
     "es_de": {
      "correct": "ehrlich / anständig",
-     "near": "baff, schwerfällig",
-     "wrong": "höflich / gut erzogen",
-     "wrong2": "ich vertraue dir"
+     "near": "aufrichtig / redlich",
+     "wrong": "verlogen / unredlich",
+     "wrong2": "korrupt / zwielichtig"
     }
    },
    "themes": [
@@ -912,15 +912,15 @@
    "mc": {
     "de_es": {
      "correct": "grosero",
-     "near": "atrevido",
-     "wrong": "descarado",
-     "wrong2": "malcriado"
+     "near": "maleducado",
+     "wrong": "educado",
+     "wrong2": "amable"
     },
     "es_de": {
      "correct": "unhöflich / grob",
-     "near": "ich vertraue dir",
-     "wrong": "baff, schwerfällig",
-     "wrong2": "Idiot (vulgär)"
+     "near": "barsch / schroff",
+     "wrong": "höflich / freundlich",
+     "wrong2": "sanft / liebenswürdig"
     }
    },
    "themes": [
@@ -953,15 +953,15 @@
    "mc": {
     "de_es": {
      "correct": "educado",
-     "near": "atrevido",
-     "wrong": "descarado",
-     "wrong2": "malcriado"
+     "near": "cortés",
+     "wrong": "grosero",
+     "wrong2": "descortés"
     },
     "es_de": {
      "correct": "höflich / gut erzogen",
-     "near": "ehrlich / anständig",
-     "wrong": "baff, schwerfällig",
-     "wrong2": "ich vertraue dir"
+     "near": "artig / zuvorkommend",
+     "wrong": "unhöflich / grob",
+     "wrong2": "barsch / schroff"
     }
    },
    "themes": [
@@ -994,15 +994,15 @@
    "mc": {
     "de_es": {
      "correct": "egoísta",
-     "near": "atrevido",
-     "wrong": "descarado",
-     "wrong2": "malcriado"
+     "near": "ególatra",
+     "wrong": "solidario",
+     "wrong2": "generoso"
     },
     "es_de": {
      "correct": "egoistisch",
-     "near": "bescheiden",
-     "wrong": "schüchtern",
-     "wrong2": "schweigsam"
+     "near": "selbstsüchtig",
+     "wrong": "solidarisch",
+     "wrong2": "großzügig"
     }
    },
    "themes": [
@@ -1035,15 +1035,15 @@
    "mc": {
     "de_es": {
      "correct": "humilde",
-     "near": "atrevido",
-     "wrong": "descarado",
-     "wrong2": "malcriado"
+     "near": "sencillo",
+     "wrong": "presumido",
+     "wrong2": "arrogante"
     },
     "es_de": {
      "correct": "bescheiden",
-     "near": "egoistisch",
-     "wrong": "schüchtern",
-     "wrong2": "schweigsam"
+     "near": "schlicht",
+     "wrong": "angeberisch",
+     "wrong2": "arrogant"
     }
    },
    "themes": [
@@ -1076,15 +1076,15 @@
    "mc": {
     "de_es": {
      "correct": "tímido",
-     "near": "atrevido",
-     "wrong": "descarado",
-     "wrong2": "malcriado"
+     "near": "vergonzoso",
+     "wrong": "atrevido",
+     "wrong2": "sociable"
     },
     "es_de": {
      "correct": "schüchtern",
-     "near": "egoistisch",
-     "wrong": "bescheiden",
-     "wrong2": "schweigsam"
+     "near": "scheu",
+     "wrong": "dreist",
+     "wrong2": "gesprächig"
     }
    },
    "themes": [
@@ -1117,15 +1117,15 @@
    "mc": {
     "de_es": {
      "correct": "responsable",
-     "near": "atrevido",
-     "wrong": "descarado",
-     "wrong2": "malcriado"
+     "near": "cumplido",
+     "wrong": "incumplido",
+     "wrong2": "informal"
     },
     "es_de": {
      "correct": "verantwortlich / zuverlässig",
-     "near": "naseweis / sich einmischend",
-     "wrong": "höflich / gut erzogen",
-     "wrong2": "ehrlich / anständig"
+     "near": "pflichtbewusst / verlässlich",
+     "wrong": "unzuverlässig / nachlässig",
+     "wrong2": "leichtsinnig / unbeständig"
     }
    },
    "themes": [
@@ -1161,15 +1161,15 @@
    "mc": {
     "de_es": {
      "correct": "metiche",
-     "near": "atrevido",
-     "wrong": "descarado",
-     "wrong2": "malcriado"
+     "near": "entrometido",
+     "wrong": "discreto",
+     "wrong2": "indiferente"
     },
     "es_de": {
      "correct": "naseweis / sich einmischend",
-     "near": "verantwortlich / zuverlässig",
-     "wrong": "höflich / gut erzogen",
-     "wrong2": "ehrlich / anständig"
+     "near": "vorwitzig / aufdringlich",
+     "wrong": "diskret / zurückhaltend",
+     "wrong2": "unbeteiligt / distanziert"
     }
    },
    "themes": [
@@ -1202,15 +1202,15 @@
    "mc": {
     "de_es": {
      "correct": "callado",
-     "near": "calado",
-     "wrong": "cayado",
-     "wrong2": "atrevido"
+     "near": "silencioso",
+     "wrong": "hablador",
+     "wrong2": "gritón"
     },
     "es_de": {
      "correct": "schweigsam",
-     "near": "egoistisch",
-     "wrong": "bescheiden",
-     "wrong2": "schüchtern"
+     "near": "still",
+     "wrong": "gesprächig",
+     "wrong2": "laut"
     }
    },
    "themes": [
@@ -1246,15 +1246,15 @@
    "mc": {
     "de_es": {
      "correct": "buena gente",
-     "near": "el trato",
-     "wrong": "confío en ti",
-     "wrong2": "atrevido"
+     "near": "una buena persona",
+     "wrong": "mala gente",
+     "wrong2": "un vividor"
     },
     "es_de": {
      "correct": "ein guter Mensch",
-     "near": "der Deal",
-     "wrong": "ich vertraue dir",
-     "wrong2": "dreist"
+     "near": "ein anständiger Kerl",
+     "wrong": "ein übler Mensch",
+     "wrong2": "ein egoistischer Typ"
     }
    },
    "themes": [
