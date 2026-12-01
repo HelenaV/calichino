@@ -35,7 +35,7 @@ for (const [w, h] of [[390, 844], [375, 667]]) {
   // worst-case MC: longest options, both directions
   const worst = await page.evaluate(() => {
     const C = window.__calichino; let best = null, bl = 0;
-    C.cards.forEach(c => ['es_de', 'de_es'].forEach(d => { const m = c.mc[d]; const l = Math.max(m.correct.length, m.near.length, m.wrong.length, m.wrong2.length) * 2 + (d === 'de_es' ? c.anchor.es.length + c.anchor.de.length : c.anchor.es.length);
+    C.cards.forEach(c => ['es_de', 'de_es'].forEach(d => { const m = c.mc[d]; if (!m) return; const l = Math.max(m.correct.length, m.near.length, m.wrong.length, m.wrong2.length) * 2 + (d === 'de_es' ? c.anchor.es.length + c.anchor.de.length : c.anchor.es.length);
       if (l > bl) { bl = l; best = { id: c.id, side: d === 'es_de' ? 'p' : 'a' }; } }));
     return best; });
   for (const side of ['p', 'a']) {

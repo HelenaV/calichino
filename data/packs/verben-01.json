@@ -16,6 +16,7 @@
    "id": "v-ser-indefinido-el-ella",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "La fiesta de cumpleaños [[fue]] increíble.",
     "de": "Die Geburtstagsfeier [[war]] unglaublich."
@@ -44,10 +45,7 @@
      "wrong": "machte",
      "wrong2": "macht"
     }
-   },
-   "themes": [
-    "ayer"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -61,6 +59,7 @@
    "id": "v-ser-imperfecto-yo",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "Cuando yo [[era]] niña, vivía en un pueblo cerca de Núremberg.",
     "de": "Als ich ein Kind [[war]], lebte ich in einem Dorf bei Nürnberg."
@@ -89,10 +88,7 @@
      "wrong": "ging",
      "wrong2": "gehe"
     }
-   },
-   "themes": [
-    "infancia"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -106,6 +102,7 @@
    "id": "v-ser-subjuntivo-el-ella",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "Ojalá que el pastel no [[sea]] muy caro.",
     "de": "Hoffentlich [[ist]] der Kuchen nicht zu teuer."
@@ -134,10 +131,7 @@
      "wrong": "hat",
      "wrong2": "hatte"
     }
-   },
-   "themes": [
-    "deseos"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -151,6 +145,7 @@
    "id": "v-ser-imperativo-tu",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "[[Sé]] paciente con los clientes nuevos.",
     "de": "[[Sei]] geduldig mit den neuen Kunden."
@@ -193,6 +188,7 @@
    "id": "v-ser-futuro-el-ella",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "Mañana [[será]] un día largo en el mercado.",
     "de": "Morgen [[wird]] ein langer Tag auf dem Markt [[sein]]."
@@ -221,10 +217,7 @@
      "wrong": "wird stehen",
      "wrong2": "würde stehen"
     }
-   },
-   "themes": [
-    "planes"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -238,6 +231,7 @@
    "id": "v-estar-indefinido-yo",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "El año pasado [[estuve]] tres semanas en Guatemala.",
     "de": "Letztes Jahr [[war]] ich drei Wochen in Guatemala."
@@ -266,10 +260,7 @@
      "wrong": "hatte",
      "wrong2": "habe"
     }
-   },
-   "themes": [
-    "ayer"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -283,6 +274,7 @@
    "id": "v-estar-imperfecto-nosotros",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "[[Estábamos]] cenando cuando se fue la luz.",
     "de": "Wir [[waren]] beim Abendessen, als der Strom ausfiel."
@@ -311,10 +303,7 @@
      "wrong": "gingen",
      "wrong2": "gehen"
     }
-   },
-   "themes": [
-    "infancia"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -328,6 +317,7 @@
    "id": "v-estar-subjuntivo-tu",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "Espero que [[estés]] bien.",
     "de": "Ich hoffe, dass es dir gut geht (dass du gut [[bist]])."
@@ -356,10 +346,7 @@
      "wrong": "heißt",
      "wrong2": "hießt"
     }
-   },
-   "themes": [
-    "deseos"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -373,6 +360,7 @@
    "id": "v-estar-condicional-yo",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "Sin ti, yo no [[estaría]] aquí.",
     "de": "Ohne dich [[wäre]] ich nicht hier."
@@ -415,6 +403,7 @@
    "id": "v-ir-indefinido-nosotros",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "Ayer [[fuimos]] al Puerto de La Libertad.",
     "de": "Gestern [[fuhren]] wir zum Hafen von La Libertad."
@@ -443,10 +432,7 @@
      "wrong": "kamen",
      "wrong2": "kommen"
     }
-   },
-   "themes": [
-    "ayer"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -460,6 +446,7 @@
    "id": "v-ir-imperfecto-yo",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "De niña, yo [[iba]] todos los días en bicicleta a la escuela.",
     "de": "Als Kind [[fuhr]] ich jeden Tag mit dem Rad zur Schule."
@@ -488,10 +475,7 @@
      "wrong": "kam",
      "wrong2": "komme"
     }
-   },
-   "themes": [
-    "infancia"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -505,6 +489,7 @@
    "id": "v-ir-subjuntivo-tu",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "No [[vayas]] sola de noche por esa calle.",
     "de": "[[Geh]] nachts nicht allein durch diese Straße."
@@ -547,6 +532,7 @@
    "id": "v-ir-imperativo-tu",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "[[Ve]] a la tienda y trae dos libras de azúcar.",
     "de": "[[Geh]] in den Laden und bring zwei Pfund Zucker."
@@ -589,6 +575,7 @@
    "id": "v-ir-imperativo-usted",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "[[Vaya]] derecho y en la esquina doble a la izquierda.",
     "de": "[[Gehen Sie]] geradeaus und biegen Sie an der Ecke links ab."
@@ -617,10 +604,7 @@
      "wrong": "kommen Sie",
      "wrong2": "kamen Sie"
     }
-   },
-   "themes": [
-    "bus"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -634,6 +618,7 @@
    "id": "v-tener-indefinido-nosotros",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "Ayer [[tuvimos]] mucha clientela en el mercado.",
     "de": "Gestern [[hatten]] wir viel Kundschaft auf dem Markt."
@@ -662,10 +647,7 @@
      "wrong": "kamen",
      "wrong2": "kommen"
     }
-   },
-   "themes": [
-    "ayer"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -679,6 +661,7 @@
    "id": "v-tener-futuro-tu",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "Mañana [[tendrás]] tu pedido listo a las diez.",
     "de": "Morgen [[wirst]] du deine Bestellung um zehn fertig [[haben]]."
@@ -707,10 +690,7 @@
      "wrong": "wirst kommen",
      "wrong2": "würdest kommen"
     }
-   },
-   "themes": [
-    "planes"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -724,6 +704,7 @@
    "id": "v-tener-condicional-yo",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "Si yo vendiera más, [[tendría]] un local propio.",
     "de": "Wenn ich mehr verkaufen würde, [[hätte]] ich einen eigenen Laden."
@@ -766,6 +747,7 @@
    "id": "v-tener-subjuntivo-usted",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "Que [[tenga]] buen día.",
     "de": "Einen schönen Tag noch (dass Sie einen guten Tag [[haben]])."
@@ -794,10 +776,7 @@
      "wrong": "kommen Sie",
      "wrong2": "kamen Sie"
     }
-   },
-   "themes": [
-    "deseos"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -811,6 +790,7 @@
    "id": "v-tener-imperativo-tu",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "[[Ten]] cuidado, el horno está caliente.",
     "de": "Pass auf (= [[hab]] Vorsicht), der Ofen ist heiß."
@@ -853,6 +833,7 @@
    "id": "v-hacer-indefinido-el-ella",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "Mi vecina [[hizo]] tamales para todo el barrio.",
     "de": "Meine Nachbarin [[machte]] Tamales für das ganze Viertel."
@@ -881,10 +862,7 @@
      "wrong": "sagte",
      "wrong2": "sagt"
     }
-   },
-   "themes": [
-    "ayer"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -898,6 +876,7 @@
    "id": "v-hacer-futuro-yo",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "Mañana [[haré]] dos pasteles de chocolate.",
     "de": "Morgen [[werde]] ich zwei Schokoladenkuchen [[machen]]."
@@ -926,10 +905,7 @@
      "wrong": "werde sagen",
      "wrong2": "würde sagen"
     }
-   },
-   "themes": [
-    "horno"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -943,6 +919,7 @@
    "id": "v-hacer-imperativo-tu",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "[[Haz]] lo que quieras, a mí me da igual.",
     "de": "[[Mach]], was du willst, mir ist es egal."
@@ -985,6 +962,7 @@
    "id": "v-hacer-subjuntivo-tu",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "No [[hagas]] tanto ruido, el niño está durmiendo.",
     "de": "[[Mach]] nicht so viel Lärm, das Kind schläft."
@@ -1027,6 +1005,7 @@
    "id": "v-hacer-condicional-usted",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "Doña Marta, ¿me [[haría]] un pastel para el sábado?",
     "de": "[[Würden Sie]] mir einen Kuchen für Samstag [[machen]]?"
@@ -1055,10 +1034,7 @@
      "wrong": "würden Sie sagen",
      "wrong2": "sagen Sie"
     }
-   },
-   "themes": [
-    "preguntar"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -1072,6 +1048,7 @@
    "id": "v-poder-indefinido-yo",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "Ayer no [[pude]] dormir por el calor.",
     "de": "Gestern [[konnte]] ich wegen der Hitze nicht schlafen."
@@ -1100,10 +1077,7 @@
      "wrong": "wollte",
      "wrong2": "will"
     }
-   },
-   "themes": [
-    "ayer"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -1117,6 +1091,7 @@
    "id": "v-poder-condicional-usted",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "Señora, ¿[[podría]] repetirlo más despacio, por favor?",
     "de": "[[Könnten Sie]] das bitte langsamer wiederholen?"
@@ -1145,10 +1120,7 @@
      "wrong": "wollten Sie",
      "wrong2": "wollen Sie"
     }
-   },
-   "themes": [
-    "preguntar"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -1162,6 +1134,7 @@
    "id": "v-poder-futuro-nosotros",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "Con el horno nuevo [[podremos]] hornear el doble.",
     "de": "Mit dem neuen Ofen [[werden]] wir doppelt so viel backen [[können]]."
@@ -1190,10 +1163,7 @@
      "wrong": "werden wissen",
      "wrong2": "würden wissen"
     }
-   },
-   "themes": [
-    "horno"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -1207,6 +1177,7 @@
    "id": "v-poder-subjuntivo-ustedes",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "Les doy mi número para que [[puedan]] hacer pedidos.",
     "de": "Ich gebe euch meine Nummer, damit ihr Bestellungen machen [[könnt]]."
@@ -1249,6 +1220,7 @@
    "id": "v-querer-indefinido-el-ella",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "El señor no [[quiso]] pagar lo que pedía.",
     "de": "Der Herr [[wollte]] nicht zahlen, was ich verlangte."
@@ -1277,10 +1249,7 @@
      "wrong": "konnte",
      "wrong2": "kann"
     }
-   },
-   "themes": [
-    "ayer"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -1294,6 +1263,7 @@
    "id": "v-querer-imperfecto-yo",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "Buenos días, yo [[quería]] preguntar por el precio del aguacate.",
     "de": "Guten Tag, ich [[wollte]] nach dem Preis der Avocado fragen."
@@ -1322,10 +1292,7 @@
      "wrong": "konnte",
      "wrong2": "kann"
     }
-   },
-   "themes": [
-    "preguntar"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -1339,6 +1306,7 @@
    "id": "v-querer-futuro-el-ella",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "Seguro que tu mamá [[querrá]] probar el pastel.",
     "de": "Sicher [[wird]] deine Mama den Kuchen probieren [[wollen]]."
@@ -1367,10 +1335,7 @@
      "wrong": "wird können",
      "wrong2": "würde können"
     }
-   },
-   "themes": [
-    "planes"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -1384,6 +1349,7 @@
    "id": "v-querer-subjuntivo-tu",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "Ven cuando [[quieras]].",
     "de": "Komm, wann du [[willst]]."
@@ -1426,6 +1392,7 @@
    "id": "v-decir-indefinido-ellos-ellas",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "Me [[dijeron]] que el mercado abre a las seis.",
     "de": "Sie [[sagten]] mir, dass der Markt um sechs öffnet."
@@ -1454,11 +1421,7 @@
      "wrong": "machten",
      "wrong2": "machen"
     }
-   },
-   "themes": [
-    "ayer",
-    "chisme"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -1472,6 +1435,7 @@
    "id": "v-decir-futuro-yo",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "Te lo [[diré]] mañana, ahora no puedo.",
     "de": "Ich [[werde]] es dir morgen [[sagen]], jetzt kann ich nicht."
@@ -1500,10 +1464,7 @@
      "wrong": "werde machen",
      "wrong2": "würde machen"
     }
-   },
-   "themes": [
-    "planes"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -1517,6 +1478,7 @@
    "id": "v-decir-imperativo-usted",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "[[Dígame]], ¿en qué le puedo ayudar?",
     "de": "[[Sagen Sie mir]], womit kann ich Ihnen helfen?"
@@ -1545,10 +1507,7 @@
      "wrong": "machen Sie mir",
      "wrong2": "machten Sie mir"
     }
-   },
-   "themes": [
-    "preguntar"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -1562,6 +1521,7 @@
    "id": "v-decir-subjuntivo-tu",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "No le [[digas]] a nadie lo del regalo.",
     "de": "[[Sag]] niemandem etwas vom Geschenk."
@@ -1604,6 +1564,7 @@
    "id": "v-decir-imperativo-tu",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "[[Di]] la verdad, ¿te comiste el último pedazo?",
     "de": "[[Sag]] die Wahrheit, hast du das letzte Stück gegessen?"
@@ -1646,6 +1607,7 @@
    "id": "v-venir-indefinido-el-ella",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "Mi suegra [[vino]] a visitarnos el domingo.",
     "de": "Meine Schwiegermutter [[kam]] uns am Sonntag besuchen."
@@ -1674,10 +1636,7 @@
      "wrong": "hatte",
      "wrong2": "hat"
     }
-   },
-   "themes": [
-    "ayer"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -1691,6 +1650,7 @@
    "id": "v-venir-futuro-ellos-ellas",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "Mis primos [[vendrán]] de Alemania en diciembre.",
     "de": "Meine Cousins [[werden]] im Dezember aus Deutschland [[kommen]]."
@@ -1719,10 +1679,7 @@
      "wrong": "werden haben",
      "wrong2": "würden haben"
     }
-   },
-   "themes": [
-    "planes"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -1736,6 +1693,7 @@
    "id": "v-venir-imperativo-tu",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "[[Ven]], te quiero enseñar algo.",
     "de": "[[Komm]], ich will dir etwas zeigen."
@@ -1764,10 +1722,7 @@
      "wrong": "hab",
      "wrong2": "hast"
     }
-   },
-   "themes": [
-    "perros"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -1781,6 +1736,7 @@
    "id": "v-venir-subjuntivo-el-ella",
    "type": "Wort",
    "rank": 5,
+   "kind": "konjugation",
    "anchor": {
     "es": "Dile que [[venga]] mañana temprano.",
     "de": "Sag ihm, dass er morgen früh [[kommen]] soll."
@@ -1823,6 +1779,7 @@
    "id": "v-poner-indefinido-yo",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "¿Dónde [[puse]] las llaves?",
     "de": "Wo [[habe]] ich die Schlüssel hingelegt?"
@@ -1851,10 +1808,7 @@
      "wrong": "wusste",
      "wrong2": "weiß"
     }
-   },
-   "themes": [
-    "ayer"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -1868,6 +1822,7 @@
    "id": "v-poner-imperativo-tu",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "[[Pon]] el agua a hervir, por favor.",
     "de": "[[Stell]] bitte das Wasser zum Kochen auf."
@@ -1896,10 +1851,7 @@
      "wrong": "geh raus",
      "wrong2": "gehst raus"
     }
-   },
-   "themes": [
-    "horno"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -1913,6 +1865,7 @@
    "id": "v-poner-futuro-yo",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "[[Pondré]] el puesto al lado de la iglesia.",
     "de": "Ich [[werde]] den Stand neben der Kirche [[aufstellen]]."
@@ -1941,10 +1894,7 @@
      "wrong": "werde haben",
      "wrong2": "würde haben"
     }
-   },
-   "themes": [
-    "planes"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -1958,6 +1908,7 @@
    "id": "v-poner-subjuntivo-usted",
    "type": "Wort",
    "rank": 5,
+   "kind": "konjugation",
    "anchor": {
     "es": "Por favor, no [[ponga]] la bolsa en la mesa.",
     "de": "Bitte [[stellen Sie]] die Tasche nicht auf den Tisch."
@@ -2000,6 +1951,7 @@
    "id": "v-saber-indefinido-yo",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "Ayer [[supe]] que mi vecina está embarazada.",
     "de": "Gestern [[erfuhr]] ich, dass meine Nachbarin schwanger ist."
@@ -2028,11 +1980,7 @@
      "wrong": "legte",
      "wrong2": "lege"
     }
-   },
-   "themes": [
-    "ayer",
-    "chisme"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -2046,6 +1994,7 @@
    "id": "v-saber-futuro-tu",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "Mañana [[sabrás]] el resultado.",
     "de": "Morgen [[wirst]] du das Ergebnis [[wissen]]."
@@ -2074,10 +2023,7 @@
      "wrong": "wirst können",
      "wrong2": "würdest können"
     }
-   },
-   "themes": [
-    "planes"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -2091,6 +2037,7 @@
    "id": "v-saber-subjuntivo-yo",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "Que yo [[sepa]], el mercado abre el domingo.",
     "de": "Soviel ich [[weiß]], ist der Markt sonntags offen."
@@ -2133,6 +2080,7 @@
    "id": "v-saber-condicional-usted",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "Disculpe, ¿[[sabría]] decirme dónde queda la farmacia?",
     "de": "[[Wüssten Sie]], wo die Apotheke ist?"
@@ -2161,10 +2109,7 @@
      "wrong": "könnten Sie",
      "wrong2": "können Sie"
     }
-   },
-   "themes": [
-    "preguntar"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -2178,6 +2123,7 @@
    "id": "v-salir-indefinido-el-ella",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "El pastel [[salió]] perfecto.",
     "de": "Der Kuchen [[wurde]] perfekt."
@@ -2206,11 +2152,7 @@
      "wrong": "stieg",
      "wrong2": "steigt"
     }
-   },
-   "themes": [
-    "ayer",
-    "horno"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -2224,6 +2166,7 @@
    "id": "v-salir-futuro-nosotros",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "[[Saldremos]] a las seis para evitar el tráfico.",
     "de": "Wir [[werden]] um sechs [[losfahren]], um den Verkehr zu vermeiden."
@@ -2252,10 +2195,7 @@
      "wrong": "werden stellen",
      "wrong2": "würden stellen"
     }
-   },
-   "themes": [
-    "bus"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -2269,6 +2209,7 @@
    "id": "v-salir-imperativo-tu",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "[[Sal]] de la cocina, que te quemas.",
     "de": "[[Geh raus]] aus der Küche, sonst verbrennst du dich."
@@ -2297,10 +2238,7 @@
      "wrong": "stell",
      "wrong2": "stellst"
     }
-   },
-   "themes": [
-    "horno"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -2314,6 +2252,7 @@
    "id": "v-salir-condicional-yo",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "Con este calor yo no [[saldría]] al mediodía.",
     "de": "Bei dieser Hitze [[würde]] ich mittags nicht [[rausgehen]]."
@@ -2356,6 +2295,7 @@
    "id": "v-dar-indefinido-el-ella",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "La señora me [[dio]] la receta de las quesadillas.",
     "de": "Die Frau [[gab]] mir das Rezept für die Quesadillas (salvadorianischer Käsekuchen)."
@@ -2384,10 +2324,7 @@
      "wrong": "sah",
      "wrong2": "sieht"
     }
-   },
-   "themes": [
-    "ayer"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -2401,6 +2338,7 @@
    "id": "v-dar-subjuntivo-usted",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "Le pido que me [[dé]] un recibo, por favor.",
     "de": "Ich bitte Sie, mir eine Quittung zu [[geben]]."
@@ -2443,6 +2381,7 @@
    "id": "v-dar-imperativo-usted",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "[[Deme]] una libra de frijoles, por favor.",
     "de": "[[Geben Sie mir]] bitte ein Pfund Bohnen."
@@ -2471,10 +2410,7 @@
      "wrong": "bringen Sie mir",
      "wrong2": "bring mir"
     }
-   },
-   "themes": [
-    "preise"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -2488,6 +2424,7 @@
    "id": "v-ver-indefinido-yo",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "Ayer [[vi]] un torogoz en el jardín.",
     "de": "Gestern [[sah]] ich einen Torogoz (Nationalvogel) im Garten."
@@ -2516,11 +2453,7 @@
      "wrong": "gab",
      "wrong2": "gebe"
     }
-   },
-   "themes": [
-    "jardin",
-    "animales"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -2534,6 +2467,7 @@
    "id": "v-ver-imperfecto-nosotros",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "De niños [[veíamos]] caricaturas todas las mañanas.",
     "de": "Als Kinder [[sahen]] wir jeden Morgen Zeichentrick."
@@ -2562,10 +2496,7 @@
      "wrong": "lasen",
      "wrong2": "lesen"
     }
-   },
-   "themes": [
-    "infancia"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -2579,6 +2510,7 @@
    "id": "v-ver-subjuntivo-nosotros",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "Te lo cuento cuando nos [[veamos]].",
     "de": "Ich erzähle es dir, wenn wir uns [[sehen]]."
@@ -2621,6 +2553,7 @@
    "id": "v-traer-presente-yo",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "Hoy le [[traigo]] pan dulce recién hecho.",
     "de": "Heute [[bringe]] ich Ihnen frisch gebackenes Süßgebäck."
@@ -2649,10 +2582,7 @@
      "wrong": "falle",
      "wrong2": "fiel"
     }
-   },
-   "themes": [
-    "preise"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -2666,6 +2596,7 @@
    "id": "v-traer-indefinido-el-ella",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "Mi amiga me [[trajo]] mangos de su finca.",
     "de": "Meine Freundin [[brachte]] mir Mangos von ihrer Finca."
@@ -2694,10 +2625,7 @@
      "wrong": "sagte",
      "wrong2": "sagt"
     }
-   },
-   "themes": [
-    "ayer"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -2711,6 +2639,7 @@
    "id": "v-traer-imperativo-tu",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "[[Trae]] la escoba, por favor.",
     "de": "[[Bring]] bitte den Besen."
@@ -2739,10 +2668,7 @@
      "wrong": "fall",
      "wrong2": "fällst"
     }
-   },
-   "themes": [
-    "perros"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -2756,6 +2682,7 @@
    "id": "v-traer-subjuntivo-tu",
    "type": "Wort",
    "rank": 5,
+   "kind": "konjugation",
    "anchor": {
     "es": "No [[traigas]] nada, ya tenemos de todo.",
     "de": "[[Bring]] nichts [[mit]], wir haben schon alles."
@@ -2798,6 +2725,7 @@
    "id": "v-conocer-presente-yo",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "[[Conozco]] a la señora que vende el queso.",
     "de": "Ich [[kenne]] die Frau, die den Käse verkauft."
@@ -2840,6 +2768,7 @@
    "id": "v-conocer-indefinido-yo",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "[[Conocí]] a mi esposo en una feria.",
     "de": "Ich [[lernte]] meinen Mann auf einem Jahrmarkt [[kennen]]."
@@ -2868,10 +2797,7 @@
      "wrong": "ähnelte",
      "wrong2": "ähnle"
     }
-   },
-   "themes": [
-    "ayer"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -2885,6 +2811,7 @@
    "id": "v-conocer-subjuntivo-el-ella",
    "type": "Wort",
    "rank": 5,
+   "kind": "konjugation",
    "anchor": {
     "es": "¿Hay alguien que [[conozca]] un buen mecánico?",
     "de": "Gibt es jemanden, der einen guten Mechaniker [[kennt]]?"
@@ -2927,6 +2854,7 @@
    "id": "v-conocer-imperfecto-nosotros",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "Ya nos [[conocíamos]] del colegio.",
     "de": "Wir [[kannten]] uns schon aus der Schule."
@@ -2955,10 +2883,7 @@
      "wrong": "wussten",
      "wrong2": "wissen"
     }
-   },
-   "themes": [
-    "infancia"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -2972,6 +2897,7 @@
    "id": "v-pedir-presente-yo",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "Siempre [[pido]] un licuado de mango.",
     "de": "Ich [[bestelle]] immer einen Mango-Smoothie."
@@ -3014,6 +2940,7 @@
    "id": "v-pedir-indefinido-el-ella",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "El cliente [[pidió]] un pastel para cincuenta personas.",
     "de": "Der Kunde [[bestellte]] einen Kuchen für fünfzig Personen."
@@ -3042,10 +2969,7 @@
      "wrong": "folgte",
      "wrong2": "folgt"
     }
-   },
-   "themes": [
-    "ayer"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -3059,6 +2983,7 @@
    "id": "v-pedir-indefinido-ellos-ellas",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "Mis vecinos [[pidieron]] dos docenas de panes.",
     "de": "Meine Nachbarn [[bestellten]] zwei Dutzend Brote."
@@ -3087,10 +3012,7 @@
      "wrong": "servierten",
      "wrong2": "servieren"
     }
-   },
-   "themes": [
-    "ayer"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -3104,6 +3026,7 @@
    "id": "v-pedir-subjuntivo-tu",
    "type": "Wort",
    "rank": 5,
+   "kind": "konjugation",
    "anchor": {
     "es": "Quiero que [[pidas]] perdón.",
     "de": "Ich will, dass du um Verzeihung [[bittest]]."
@@ -3146,6 +3069,7 @@
    "id": "v-dormir-indefinido-el-ella",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "El bebé [[durmió]] toda la noche.",
     "de": "Das Baby [[schlief]] die ganze Nacht."
@@ -3174,10 +3098,7 @@
      "wrong": "starb",
      "wrong2": "stirbt"
     }
-   },
-   "themes": [
-    "ayer"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -3191,6 +3112,7 @@
    "id": "v-dormir-indefinido-ellos-ellas",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "Los niños [[durmieron]] en la hamaca.",
     "de": "Die Kinder [[schliefen]] in der Hängematte."
@@ -3219,10 +3141,7 @@
      "wrong": "starben",
      "wrong2": "sterben"
     }
-   },
-   "themes": [
-    "ayer"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -3236,6 +3155,7 @@
    "id": "v-dormir-subjuntivo-tu",
    "type": "Wort",
    "rank": 5,
+   "kind": "konjugation",
    "anchor": {
     "es": "Que [[duermas]] bien.",
     "de": "Schlaf gut (dass du gut [[schläfst]])."
@@ -3264,10 +3184,7 @@
      "wrong": "stirbst",
      "wrong2": "starbst"
     }
-   },
-   "themes": [
-    "deseos"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -3281,6 +3198,7 @@
    "id": "v-seguir-presente-yo",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "[[Sigo]] vendiendo los sábados, aunque llueva.",
     "de": "Ich [[verkaufe]] samstags [[weiter]], auch wenn es regnet."
@@ -3323,6 +3241,7 @@
    "id": "v-seguir-indefinido-el-ella",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "Aunque estaba cansada, ella [[siguió]] trabajando.",
     "de": "Obwohl sie müde war, [[arbeitete]] sie [[weiter]]."
@@ -3351,10 +3270,7 @@
      "wrong": "bat",
      "wrong2": "bittet"
     }
-   },
-   "themes": [
-    "ayer"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -3368,6 +3284,7 @@
    "id": "v-seguir-imperativo-tu",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "[[Sigue]] derecho hasta la iglesia.",
     "de": "[[Geh]] geradeaus [[weiter]] bis zur Kirche."
@@ -3396,10 +3313,7 @@
      "wrong": "bestell",
      "wrong2": "bestellst"
     }
-   },
-   "themes": [
-    "bus"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -3413,6 +3327,7 @@
    "id": "v-seguir-subjuntivo-tu",
    "type": "Wort",
    "rank": 5,
+   "kind": "konjugation",
    "anchor": {
     "es": "Espero que [[sigas]] con tus clases de español.",
     "de": "Ich hoffe, dass du mit deinem Spanischkurs [[weitermachst]]."
@@ -3455,6 +3370,7 @@
    "id": "v-oir-presente-yo",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "No te [[oigo]], hay mucho ruido en el mercado.",
     "de": "Ich [[höre]] dich nicht, es ist sehr laut auf dem Markt."
@@ -3497,6 +3413,7 @@
    "id": "v-oir-presente-tu",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "¿[[Oyes]] eso? Creo que viene el camión de la basura.",
     "de": "[[Hörst]] du das? Ich glaube, der Müllwagen kommt."
@@ -3539,6 +3456,7 @@
    "id": "v-oir-indefinido-el-ella",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "Nadie [[oyó]] nada anoche.",
     "de": "Niemand [[hörte]] letzte Nacht etwas."
@@ -3567,10 +3485,7 @@
      "wrong": "las",
      "wrong2": "liest"
     }
-   },
-   "themes": [
-    "ayer"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -3584,6 +3499,7 @@
    "id": "v-oir-imperativo-tu",
    "type": "Wort",
    "rank": 5,
+   "kind": "konjugation",
    "anchor": {
     "es": "[[Oye]], ¿tienes un minuto?",
     "de": "[[Hör mal]], hast du eine Minute?"
@@ -3626,6 +3542,7 @@
    "id": "v-caber-presente-yo",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "Si me hago a un lado, [[quepo]] en el carro.",
     "de": "Wenn ich zur Seite rücke, [[passe]] ich ins Auto."
@@ -3668,6 +3585,7 @@
    "id": "v-caber-presente-el-ella",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "El pastel no [[cabe]] en la refri.",
     "de": "Der Kuchen [[passt]] nicht in den Kühlschrank."
@@ -3696,10 +3614,7 @@
      "wrong": "schmeckt",
      "wrong2": "schmeckte"
     }
-   },
-   "themes": [
-    "horno"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -3713,6 +3628,7 @@
    "id": "v-caber-futuro-ellos-ellas",
    "type": "Wort",
    "rank": 5,
+   "kind": "konjugation",
    "anchor": {
     "es": "¿[[Cabrán]] todas las sillas en el carro?",
     "de": "[[Werden]] alle Stühle ins Auto [[passen]]?"
@@ -3755,6 +3671,7 @@
    "id": "v-andar-indefinido-yo",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "Ayer [[anduve]] todo el día buscando harina de trigo.",
     "de": "Gestern [[lief]] ich den ganzen Tag [[herum]] und suchte Weizenmehl."
@@ -3783,10 +3700,7 @@
      "wrong": "hatte",
      "wrong2": "habe"
     }
-   },
-   "themes": [
-    "ayer"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -3800,6 +3714,7 @@
    "id": "v-andar-indefinido-ustedes-ellos",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "¿Dónde [[anduvieron]] todo el día?",
     "de": "Wo [[wart]] ihr den ganzen Tag [[unterwegs]]?"
@@ -3828,10 +3743,7 @@
      "wrong": "hattet",
      "wrong2": "habt"
     }
-   },
-   "themes": [
-    "ayer"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -3845,6 +3757,7 @@
    "id": "v-andar-presente-tu",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "¿[[Andas]] pisto? Se me olvidó la cartera.",
     "de": "[[Hast]] du Geld [[dabei]]? Ich habe den Geldbeutel vergessen."
@@ -3887,6 +3800,7 @@
    "id": "v-haber-indefinido-unpersonlich",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "Anoche [[hubo]] un temblor fuerte.",
     "de": "Letzte Nacht [[gab es]] ein starkes Erdbeben."
@@ -3915,11 +3829,7 @@
      "wrong": "war",
      "wrong2": "ist"
     }
-   },
-   "themes": [
-    "ayer",
-    "lluvia"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -3933,6 +3843,7 @@
    "id": "v-haber-futuro-unpersonlich",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "Mañana [[habrá]] pupusas en la casa comunal.",
     "de": "Morgen [[wird es]] Pupusas im Gemeindehaus [[geben]]."
@@ -3961,10 +3872,7 @@
      "wrong": "wird können",
      "wrong2": "würde können"
     }
-   },
-   "themes": [
-    "planes"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -3978,6 +3886,7 @@
    "id": "v-haber-subjuntivo-unpersonlich",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "Ojalá que [[haya]] buses todavía.",
     "de": "Hoffentlich [[gibt]] es noch Busse."
@@ -4006,10 +3915,7 @@
      "wrong": "geht",
      "wrong2": "ging"
     }
-   },
-   "themes": [
-    "deseos"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -4023,6 +3929,7 @@
    "id": "v-volver-indefinido-el-ella",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "Mi hijo [[volvió]] tarde de la fiesta.",
     "de": "Mein Sohn [[kam]] spät von der Feier [[zurück]]."
@@ -4051,10 +3958,7 @@
      "wrong": "bewegte",
      "wrong2": "bewegt"
     }
-   },
-   "themes": [
-    "ayer"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -4068,6 +3972,7 @@
    "id": "v-volver-subjuntivo-tu",
    "type": "Wort",
    "rank": 5,
+   "kind": "konjugation",
    "anchor": {
     "es": "Espero que [[vuelvas]] pronto.",
     "de": "Ich hoffe, dass du bald [[zurückkommst]]."
@@ -4096,10 +4001,7 @@
      "wrong": "bewegst",
      "wrong2": "bewegtest"
     }
-   },
-   "themes": [
-    "deseos"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -4113,6 +4015,7 @@
    "id": "v-encontrar-indefinido-ellos-ellas",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "Por fin mis vecinos [[encontraron]] al perro perdido.",
     "de": "Endlich [[fanden]] meine Nachbarn den verlorenen Hund."
@@ -4141,10 +4044,7 @@
      "wrong": "zählten",
      "wrong2": "zählen"
     }
-   },
-   "themes": [
-    "perros"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -4158,6 +4058,7 @@
    "id": "v-empezar-presente-nosotros",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "[[Empezamos]] a hornear a las tres de la mañana.",
     "de": "Wir [[fangen]] um drei Uhr morgens mit dem Backen [[an]]."
@@ -4186,10 +4087,7 @@
      "wrong": "hören auf",
      "wrong2": "hörten auf"
     }
-   },
-   "themes": [
-    "horno"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -4203,6 +4101,7 @@
    "id": "v-empezar-indefinido-yo",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "[[Empecé]] a vender en el mercado hace dos años.",
     "de": "Ich [[fing]] vor zwei Jahren [[an]], auf dem Markt zu verkaufen."
@@ -4231,10 +4130,7 @@
      "wrong": "begann",
      "wrong2": "beginne"
     }
-   },
-   "themes": [
-    "ayer"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -4248,6 +4144,7 @@
    "id": "v-sentir-indefinido-el-ella",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "Después de comer, mi hija se [[sintió]] mal.",
     "de": "Nach dem Essen [[fühlte]] sich meine Tochter schlecht."
@@ -4276,10 +4173,7 @@
      "wrong": "log",
      "wrong2": "lügt"
     }
-   },
-   "themes": [
-    "salud"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -4293,6 +4187,7 @@
    "id": "v-construir-indefinido-ellos-ellas",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "Mis vecinos [[construyeron]] un horno de leña en el patio.",
     "de": "Meine Nachbarn [[bauten]] einen Holzofen im Hof."
@@ -4321,10 +4216,7 @@
      "wrong": "zerstörten",
      "wrong2": "zerstören"
     }
-   },
-   "themes": [
-    "horno"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -4338,6 +4230,7 @@
    "id": "v-caer-indefinido-el-ella",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "Se me [[cayó]] el pastel al piso.",
     "de": "Mir [[ist]] der Kuchen auf den Boden [[gefallen]]."
@@ -4366,10 +4259,7 @@
      "wrong": "schwieg",
      "wrong2": "schweigt"
     }
-   },
-   "themes": [
-    "ayer"
-   ]
+   }
   },
   {
    "deck": "verben",
@@ -4383,6 +4273,7 @@
    "id": "v-servir-presente-el-ella",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "Esta licuadora ya no [[sirve]].",
     "de": "Dieser Mixer [[funktioniert]] nicht mehr."

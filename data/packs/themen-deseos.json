@@ -12,6 +12,7 @@
    "id": "t-que-le-vaya-bien",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "Gracias por la compra, [[¡que le vaya bien!]]",
     "de": "Danke für den Einkauf, [[alles Gute!]]"
@@ -52,6 +53,7 @@
    "id": "t-que-se-mejore",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "Supe que estuvo enferma, [[¡que se mejore!]]",
     "de": "Ich habe gehört, dass Sie krank waren, [[gute Besserung!]]"
@@ -92,6 +94,7 @@
    "id": "t-que-lo-disfrute",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "Aquí tiene su pan dulce, [[¡que lo disfrute!]]",
     "de": "Hier ist Ihr süßes Brot, [[lassen Sie es sich schmecken!]]"
@@ -133,6 +136,7 @@
    "id": "t-buen-provecho",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "Entré al comedor y les dije: [[¡buen provecho!]]",
     "de": "Ich kam in den Speiseraum und sagte zu ihnen: [[Guten Appetit!]]"
@@ -174,6 +178,7 @@
    "id": "t-que-dios-la-bendiga",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "Muchas gracias, señora, [[¡que Dios la bendiga!]]",
     "de": "Vielen Dank, meine Dame, [[Gott segne Sie!]]"
@@ -214,6 +219,7 @@
    "id": "t-que-cumplas-muchos-mas",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "¡Feliz cumpleaños, [[que cumplas muchos más]]!",
     "de": "Alles Gute zum Geburtstag, [[auf viele weitere Jahre]]!"
@@ -255,6 +261,7 @@
    "id": "t-ojala",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "[[Ojalá]] que no llueva el sábado, tengo el puesto.",
     "de": "[[Hoffentlich]] regnet es am Samstag nicht, ich habe den Stand."
@@ -296,6 +303,7 @@
    "id": "t-espero-que",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "[[Espero que]] le guste el pastel.",
     "de": "[[Ich hoffe, dass]] Ihnen der Kuchen schmeckt."
@@ -337,6 +345,7 @@
    "id": "t-con-permiso",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "[[Con permiso]], ¿me deja pasar?",
     "de": "[[Entschuldigung]], lassen Sie mich durch?"
@@ -378,6 +387,7 @@
    "id": "t-pase-adelante",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "Buenas tardes, [[pase adelante]], siéntese.",
     "de": "Guten Tag, [[kommen Sie herein]], setzen Sie sich."
@@ -418,6 +428,7 @@
    "id": "t-muy-amable",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "Gracias por ayudarme, [[muy amable]].",
     "de": "Danke für Ihre Hilfe, [[sehr freundlich]]."

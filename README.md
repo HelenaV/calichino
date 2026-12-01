@@ -47,7 +47,7 @@ Ein Paket `data/packs/<id>.json` = `{ pack, deck, title, source, cards: [...] }`
 - `mc.de_es.correct` muss exakt dem markierten Text im spanischen Ankersatz entsprechen (wird geprüft).
 - `near` = Fast-richtig-Variante (falsche Person/Zeit/Endung, Schreibfehler), `wrong` + `wrong2` = klar falsches Wort + Ähnlich-Variante davon.
 
-## Neue Karten hinzufügen (z. B. aus [Name]s Notizbuch)
+## Neue Karten hinzufügen (z. B. aus dem Notizbuch)
 1. Neue Datei `tools/src/notizbuch-01.txt` anlegen (Format unten) und in `PACKS` in `tools/build_packs.py` eine Zeile ergänzen, z. B.
    `('notizbuch-01', 'notizbuch-01', 'wortschatz', 'Notizbuch 1', 'notizbuch')`.
 2. `python3 tools/build_packs.py` → validiert (Marker, 4 verschiedene Optionen je Richtung, keine Duplikate, kein vos) und schreibt `data/`.
@@ -123,8 +123,15 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 - Von den vier Kacheln bleibt nur die richtige (bei Fehlern zusätzlich die eigene, durchgestrichen); Übersetzung und Erklärung blenden darunter ein.
 - „Begriff = Bedeutung“ entfällt, wenn es nur die markierten Satzteile wiederholt. `tools/tests/scan-all.mjs` prüft alle Karten auf 375×667.
 
+## v1.5.0 – Lernpakete, Literatur, 32 Themen
+- Lernpakete: Vokabeln, Wendungen, Konjugation, Literatur (Feld `kind`). Caliche ist kein Paket mehr, sondern ein Icon (🫓) auf echten Salvadorianismen (`caliche: true`).
+- `passiveOnly`: Literatur und Fachwörter (Amt, Bank, Zeitung) sowie vulgäre Wörter werden nur Spanisch → Deutsch abgefragt.
+- Themen bestehen nur aus Vokabeln und Wendungen (Konjugationskarten werden beim Bauen herausgefiltert). Neue Themen aus dem Lernheft und Grok-Chat und eigener B2-/Caliche-Wortschatz: Schnüre & Stöcke, Boden, Ausbüxen, Geben/Nehmen, Hinstellen/Wegwerfen, Zeit, Kaputt & alle, Strom & Technik, Haus & Reparaturen, Amt & Bank, Satzverbinder, Sprichwörter, Körper, Kleine Sätze, Menschen, Verben, Wäsche & Kleidung. „Was gestern passiert ist“ ist in „Zeit“ aufgegangen.
+- 929 Karten. Stufenlogik und Wiederholung unverändert.
+- Themenplanung für künftige Pakete: `tools/THEMEN-ROADMAP.md`.
+
 ## Quellen & Werkzeuge (`tools/`)
-- `tools/src/*.txt`: Kartenquellen. `@ Begriff | Bedeutung`, dann `ES:`/`DE:` (je 4 Optionen), `S:` (Satz ES || DE, Ziel in `[[ ]]`), `N:` Notiz, optional `Y:` Typ, `R:` Rang, `H:` Herleitung, `I:` Ton.
+- `tools/src/*.txt`: Kartenquellen. `@ Begriff | Bedeutung`, dann `ES:`/`DE:` (je 4 Optionen), `S:` (Satz ES || DE, Ziel in `[[ ]]`), `N:` Notiz, optional `Y:` Typ, `R:` Rang, `H:` Herleitung, `I:` Ton, `T:` Tags (`caliche`, `latam`, `derb`, `vulgär`, `passiv`). Dateien `literatur-*.txt` sind automatisch nur passiv.
 - `python3 tools/build_packs.py` baut `data/` und prüft alles (mit `--check` nur prüfen). Themen und ihre Zuordnung stehen in `THEMES` im Skript.
 - `python3 tools/herleitungen.py` trägt die gepflegten Herleitungen (H:) in die Quellen ein.
 - `cd tools/tests && npm install && npm test`: Browsertests (puppeteer-core, lokales Chrome, `CHROME=` für einen anderen Pfad).

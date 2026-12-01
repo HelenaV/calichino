@@ -1,0 +1,856 @@
+{
+ "pack": "themen-suelo",
+ "deck": "themen",
+ "title": "Thema: Boden & Bodenleben",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "la lombriz de tierra",
+   "meaning": "der Regenwurm",
+   "id": "t-la-lombriz-de-tierra",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Donde hay [[lombriz de tierra]], el suelo está sano.",
+    "de": "Wo es [[Regenwürmer]] gibt, ist der Boden gesund."
+   },
+   "alts": [
+    {
+     "es": "Encontré una [[lombriz]] enorme al cavar.",
+     "de": "Beim Graben habe ich einen riesigen [[Regenwurm]] gefunden."
+    },
+    {
+     "es": "Las [[lombrices]] salen cuando llueve mucho.",
+     "de": "Die [[Regenwürmer]] kommen heraus, wenn es viel regnet."
+    }
+   ],
+   "note": "lombriz (Pl. lombrices) = Wurm, Regenwurm. Wurmfarm = la lombricera, Wurmhumus = el humus de lombriz. Darmwürmer heißen auch lombrices – „tiene lombrices“.",
+   "mc": {
+    "de_es": {
+     "correct": "lombriz de tierra",
+     "near": "lombriz de tierna",
+     "wrong": "lechuga de tierra",
+     "wrong2": "lechugas de tierra"
+    },
+    "es_de": {
+     "correct": "Regenwurm",
+     "near": "zarter Wurm",
+     "wrong": "Erdsalat",
+     "wrong2": "Erdsalate"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la lombricera",
+   "meaning": "die Wurmkiste, die Wurmfarm",
+   "id": "t-la-lombricera",
+   "tags": [
+    "passiv"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "En la [[lombricera]] echo las cáscaras de la cocina.",
+    "de": "In die [[Wurmkiste]] kommen die Küchenschalen."
+   },
+   "alts": [
+    {
+     "es": "La [[lombricera]] no debe estar al sol.",
+     "de": "Die [[Wurmkiste]] darf nicht in der Sonne stehen."
+    }
+   ],
+   "note": "lombricera = Wurmkiste/-farm zur Herstellung von humus de lombriz (Wurmhumus).",
+   "mc": {
+    "de_es": null,
+    "es_de": {
+     "correct": "Wurmkiste",
+     "near": "Wurmloch",
+     "wrong": "Schublade",
+     "wrong2": "Schubladen"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el hongo",
+   "meaning": "der Pilz",
+   "id": "t-el-hongo",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Con tanta lluvia le salió un [[hongo]] a la hoja.",
+    "de": "Bei so viel Regen hat das Blatt einen [[Pilz]] bekommen."
+   },
+   "alts": [
+    {
+     "es": "Los [[hongos]] del suelo ayudan a las raíces.",
+     "de": "Die Boden[[pilze]] helfen den Wurzeln."
+    },
+    {
+     "es": "Al tronco le salieron [[hongos]] blancos.",
+     "de": "Am Stamm sind weiße [[Pilze]] gewachsen."
+    }
+   ],
+   "note": "hongo = Pilz (auch Speisepilz in LatAm; in Spanien eher seta). Pilzgeflecht = el micelio, Schimmel = el moho, Pilzmittel = el fungicida.",
+   "mc": {
+    "de_es": {
+     "correct": "hongo",
+     "near": "hombro",
+     "wrong": "hondo",
+     "wrong2": "honda"
+    },
+    "es_de": {
+     "correct": "Pilz",
+     "near": "Schulter",
+     "wrong": "tief",
+     "wrong2": "tief (sie)"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "descomponerse",
+   "meaning": "sich zersetzen, verrotten",
+   "id": "t-descomponerse",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "La materia orgánica [[se descompone]] más rápido con calor y humedad.",
+    "de": "Organisches Material [[zersetzt sich]] bei Wärme und Feuchtigkeit schneller."
+   },
+   "alts": [
+    {
+     "es": "Las hojas [[se descomponen]] en pocas semanas.",
+     "de": "Die Blätter [[verrotten]] in wenigen Wochen."
+    },
+    {
+     "es": "El plástico no [[se descompone]].",
+     "de": "Plastik [[zersetzt sich]] nicht."
+    }
+   ],
+   "note": "descomponerse = sich zersetzen, verrotten. Achtung: Bei Geräten heißt descompuesto „kaputt“ – „la refri se descompuso“. Faulen, stinken = pudrirse.",
+   "mc": {
+    "de_es": {
+     "correct": "se descompone",
+     "near": "se compone",
+     "wrong": "se descuida",
+     "wrong2": "se descuidan"
+    },
+    "es_de": {
+     "correct": "zersetzt sich",
+     "near": "besteht aus",
+     "wrong": "wird vernachlässigt",
+     "wrong2": "werden vernachlässigt"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "pudrirse",
+   "meaning": "(ver)faulen",
+   "id": "t-pudrirse",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El guineo [[se pudrió]] en la bolsa.",
+    "de": "Die Banane [[ist]] in der Tüte [[verfault]]."
+   },
+   "alts": [
+    {
+     "es": "Con tanta agua las raíces se [[pudren]].",
+     "de": "Bei so viel Wasser [[faulen]] die Wurzeln."
+    },
+    {
+     "es": "Esa tabla ya está [[podrida]].",
+     "de": "Das Brett ist schon [[morsch]]."
+    }
+   ],
+   "note": "pudrirse = (ver)faulen; podrido = faul, verfault, morsch. Verwechsler: podar = (zurück)schneiden.",
+   "mc": {
+    "de_es": {
+     "correct": "se pudrió",
+     "near": "se podó",
+     "wrong": "se pidió",
+     "wrong2": "se pidieron"
+    },
+    "es_de": {
+     "correct": "ist verfault",
+     "near": "wurde beschnitten",
+     "wrong": "wurde bestellt",
+     "wrong2": "wurden bestellt"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la raíz",
+   "meaning": "die Wurzel",
+   "id": "t-la-raiz",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Esta mata tiene la [[raíz]] muy honda.",
+    "de": "Diese Pflanze hat eine sehr tiefe [[Wurzel]]."
+   },
+   "alts": [
+    {
+     "es": "La tierra se queda pegada a las [[raíces]] como si fueran rastas.",
+     "de": "Die Erde bleibt an den [[Wurzeln]] kleben, als wären es Dreadlocks."
+    },
+    {
+     "es": "Arranca el monte de [[raíz]].",
+     "de": "Reiß das Unkraut mit der [[Wurzel]] aus."
+    }
+   ],
+   "note": "la raíz (Pl. las raíces) = Wurzel. „De raíz“ = mit Stumpf und Stiel. Wurzelhaare = los pelos radicales.",
+   "mc": {
+    "de_es": {
+     "correct": "raíz",
+     "near": "maíz",
+     "wrong": "raza",
+     "wrong2": "razas"
+    },
+    "es_de": {
+     "correct": "Wurzel",
+     "near": "Mais",
+     "wrong": "Rasse",
+     "wrong2": "Rassen"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "origin": "radical kommt von lat. radix, radicis = Wurzel – auch „radikal“ heißt ursprünglich „an die Wurzel gehend“.",
+   "term": "los pelos radicales",
+   "meaning": "die Wurzelhaare",
+   "id": "t-los-pelos-radicales",
+   "tags": [
+    "passiv"
+   ],
+   "type": "Wort",
+   "rank": 5,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Los [[pelos radicales]] absorben el agua y los nutrientes.",
+    "de": "Die [[Wurzelhaare]] nehmen Wasser und Nährstoffe auf."
+   },
+   "alts": [
+    {
+     "es": "Al trasplantar se rompen muchos [[pelos radicales]].",
+     "de": "Beim Umpflanzen reißen viele [[Wurzelhaare]] ab."
+    }
+   ],
+   "note": "radical hier = „zur Wurzel gehörig“ (lateinisch radix = Wurzel), nicht „radikal“.",
+   "mc": {
+    "de_es": null,
+    "es_de": {
+     "correct": "Wurzelhaare",
+     "near": "radikale Haare",
+     "wrong": "Kopfhaare",
+     "wrong2": "Haarwurzeln"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la materia orgánica",
+   "meaning": "das organische Material",
+   "id": "t-la-materia-organica",
+   "tags": [
+    "passiv"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Un suelo con mucha [[materia orgánica]] guarda mejor el agua.",
+    "de": "Ein Boden mit viel [[organischem Material]] speichert Wasser besser."
+   },
+   "alts": [
+    {
+     "es": "Las lombrices se alimentan de [[materia orgánica]].",
+     "de": "Regenwürmer ernähren sich von [[organischem Material]]."
+    }
+   ],
+   "note": "materia = Stoff, Material (auch Schulfach). materia orgánica = Humus, Pflanzenreste, alles Lebende/Abgestorbene im Boden.",
+   "mc": {
+    "de_es": null,
+    "es_de": {
+     "correct": "organisches Material",
+     "near": "organisierte Materie",
+     "wrong": "Schulfach",
+     "wrong2": "Schulfächer"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el abono",
+   "meaning": "der Dünger",
+   "id": "t-el-abono",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Le eché [[abono]] al tomate y ya está floreando.",
+    "de": "Ich habe der Tomate [[Dünger]] gegeben, und sie blüht schon."
+   },
+   "alts": [
+    {
+     "es": "El estiércol de gallina es buen [[abono]].",
+     "de": "Hühnermist ist guter [[Dünger]]."
+    },
+    {
+     "es": "Prefiero [[abono]] orgánico, no químico.",
+     "de": "Ich nehme lieber organischen [[Dünger]], keinen chemischen."
+    }
+   ],
+   "note": "abono = Dünger; abonar = düngen. Kunstdünger = abono químico / fertilizante (z. B. NPK). abonar heißt auch „einzahlen, anzahlen“ („abonar a la cuenta“).",
+   "mc": {
+    "de_es": {
+     "correct": "abono",
+     "near": "abuelo",
+     "wrong": "bono",
+     "wrong2": "bonos"
+    },
+    "es_de": {
+     "correct": "Dünger",
+     "near": "Großvater",
+     "wrong": "Gutschein",
+     "wrong2": "Gutscheine"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el abono verde",
+   "meaning": "die Gründüngung",
+   "id": "t-el-abono-verde",
+   "tags": [
+    "passiv"
+   ],
+   "type": "Wort",
+   "rank": 5,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Sembramos frijol como [[abono verde]] entre las cosechas.",
+    "de": "Wir säen Bohnen als [[Gründüngung]] zwischen den Ernten."
+   },
+   "alts": [
+    {
+     "es": "El [[abono verde]] protege el suelo y le da nitrógeno.",
+     "de": "Die [[Gründüngung]] schützt den Boden und liefert Stickstoff."
+    }
+   ],
+   "note": "abono verde / cultivo de cobertura = Pflanzen, die man sät, um den Boden zu bedecken und zu verbessern, nicht um sie zu ernten.",
+   "mc": {
+    "de_es": null,
+    "es_de": {
+     "correct": "Gründüngung",
+     "near": "grüner Gutschein",
+     "wrong": "Grünfutter",
+     "wrong2": "grüne Farbe"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "los cultivos de cobertura",
+   "meaning": "die Deckfrüchte, Zwischenfrüchte",
+   "id": "t-los-cultivos-de-cobertura",
+   "tags": [
+    "passiv"
+   ],
+   "type": "Wort",
+   "rank": 5,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Los [[cultivos de cobertura]] evitan que la lluvia se lleve la tierra.",
+    "de": "Die [[Deckfrüchte]] verhindern, dass der Regen die Erde wegschwemmt."
+   },
+   "alts": [
+    {
+     "es": "Entre el maíz pusimos [[cultivos de cobertura]].",
+     "de": "Zwischen den Mais haben wir [[Zwischenfrüchte]] gesetzt."
+    }
+   ],
+   "note": "cultivo = Anbau, Kultur(pflanze). cultivos comerciales = für den Verkauf angebaute Pflanzen (cash crops). cobertura = Bedeckung.",
+   "mc": {
+    "de_es": null,
+    "es_de": {
+     "correct": "Deckfrüchte",
+     "near": "Kulturberichte",
+     "wrong": "Erntehelfer",
+     "wrong2": "Erntehelferinnen"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el monocultivo",
+   "meaning": "die Monokultur",
+   "id": "t-el-monocultivo",
+   "tags": [
+    "passiv"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "El [[monocultivo]] de caña cansa la tierra.",
+    "de": "Die Zuckerrohr-[[Monokultur]] laugt den Boden aus."
+   },
+   "alts": [
+    {
+     "es": "En la milpa no hay [[monocultivo]]: maíz, frijol y ayote crecen juntos.",
+     "de": "In der Milpa gibt es keine [[Monokultur]]: Mais, Bohnen und Kürbis wachsen zusammen."
+    }
+   ],
+   "note": "monocultivo ↔ policultivo (Mischkultur). Die traditionelle milpa ist ein klassischer policultivo.",
+   "mc": {
+    "de_es": null,
+    "es_de": {
+     "correct": "Monokultur",
+     "near": "Einzelbeet",
+     "wrong": "Mischkultur",
+     "wrong2": "Mischkulturen"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el suelo desnudo",
+   "meaning": "der offene (unbedeckte) Boden",
+   "id": "t-el-suelo-desnudo",
+   "tags": [
+    "passiv"
+   ],
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "El [[suelo desnudo]] se seca y se lava con la lluvia.",
+    "de": "[[Offener Boden]] trocknet aus und wird vom Regen ausgewaschen."
+   },
+   "alts": [
+    {
+     "es": "Nunca dejes el [[suelo desnudo]], cúbrelo con monte seco.",
+     "de": "Lass den Boden nie [[offen]], deck ihn mit trockenem Gras ab."
+    }
+   ],
+   "note": "suelo desnudo / descubierto = unbedeckter Boden. Gegenteil: suelo cubierto, cubierto de vegetación (bewachsen).",
+   "mc": {
+    "de_es": null,
+    "es_de": {
+     "correct": "offener Boden",
+     "near": "nackter Fuß",
+     "wrong": "gedeckter Boden",
+     "wrong2": "bewachsener Boden"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el suelo fértil",
+   "meaning": "der fruchtbare Boden",
+   "id": "t-el-suelo-fertil",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "En la costa hay [[suelo fértil]] por la ceniza del volcán.",
+    "de": "An der Küste gibt es [[fruchtbaren Boden]] wegen der Vulkanasche."
+   },
+   "alts": [
+    {
+     "es": "Con compost el suelo se vuelve más [[fértil]].",
+     "de": "Mit Kompost wird der Boden [[fruchtbarer]]."
+    },
+    {
+     "es": "La [[fertilidad]] del suelo depende de la vida que tiene.",
+     "de": "Die [[Fruchtbarkeit]] des Bodens hängt vom Leben darin ab."
+    }
+   ],
+   "note": "fértil = fruchtbar; la fertilidad del suelo = Bodenfruchtbarkeit. Achtung: suelo = Boden, sueldo = Gehalt.",
+   "mc": {
+    "de_es": {
+     "correct": "suelo fértil",
+     "near": "suelo fácil",
+     "wrong": "sueldo fijo",
+     "wrong2": "sueldos fijos"
+    },
+    "es_de": {
+     "correct": "fruchtbarer Boden",
+     "near": "leichter Boden",
+     "wrong": "festes Gehalt",
+     "wrong2": "feste Gehälter"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el terrón",
+   "meaning": "der Erdklumpen, die Krümel",
+   "id": "t-el-terron",
+   "tags": [
+    "passiv"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Las bacterias pegan la tierra y se forman [[terrones]] que no se deshacen con la lluvia.",
+    "de": "Die Bakterien verkleben die Erde, und es bilden sich [[Krümel]], die beim Regen nicht zerfallen."
+   },
+   "alts": [
+    {
+     "es": "Rompe los [[terrones]] grandes con el rastrillo.",
+     "de": "Zerkleinere die großen [[Erdklumpen]] mit dem Rechen."
+    }
+   ],
+   "note": "terrón = Erdklumpen, Krümel (auch Würfelzucker: un terrón de azúcar). Gute Bodenstruktur = muchos terrones pequeños y estables.",
+   "mc": {
+    "de_es": null,
+    "es_de": {
+     "correct": "Erdklumpen",
+     "near": "Grundstück",
+     "wrong": "Schrecken",
+     "wrong2": "Schreckensmomente"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la capa",
+   "meaning": "die Schicht",
+   "id": "t-la-capa",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Pon una [[capa]] de humus encima de la tierra.",
+    "de": "Leg eine [[Schicht]] Humus auf die Erde."
+   },
+   "alts": [
+    {
+     "es": "El mantillo forma una [[capa]] protectora.",
+     "de": "Der Mulch bildet eine Schutz[[schicht]]."
+    },
+    {
+     "es": "Se puso una [[capa]] para la lluvia.",
+     "de": "Er hat sich einen Regen[[umhang]] angezogen."
+    }
+   ],
+   "note": "capa = Schicht, Lage (auch Umhang/Cape). Beet anlegen = hacer una cama (de siembra).",
+   "mc": {
+    "de_es": {
+     "correct": "capa",
+     "near": "copa",
+     "wrong": "cama",
+     "wrong2": "camas"
+    },
+    "es_de": {
+     "correct": "Schicht",
+     "near": "Glas (Pokal)",
+     "wrong": "Bett",
+     "wrong2": "Betten"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el compost",
+   "meaning": "der Kompost",
+   "id": "t-el-compost",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Le echo [[compost]] a cada hoyo antes de sembrar.",
+    "de": "Ich gebe vor dem Säen [[Kompost]] in jedes Loch."
+   },
+   "alts": [
+    {
+     "es": "La compostera ya está llena, el [[compost]] está listo.",
+     "de": "Der Komposthaufen ist voll, der [[Kompost]] ist fertig."
+    },
+    {
+     "es": "Las cáscaras de huevo sirven para el [[compost]].",
+     "de": "Eierschalen eignen sich für den [[Kompost]]."
+    }
+   ],
+   "note": "el compost (auch el compostaje = das Kompostieren). Komposthaufen/-behälter = la compostera. Ernterückstände = los rastrojos.",
+   "mc": {
+    "de_es": {
+     "correct": "compost",
+     "near": "compás",
+     "wrong": "compra",
+     "wrong2": "compras"
+    },
+    "es_de": {
+     "correct": "Kompost",
+     "near": "Zirkel",
+     "wrong": "Einkauf",
+     "wrong2": "Einkäufe"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "los rastrojos",
+   "meaning": "die Ernterückstände, die Stoppeln",
+   "id": "t-los-rastrojos",
+   "tags": [
+    "passiv"
+   ],
+   "type": "Wort",
+   "rank": 5,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "No quemen los [[rastrojos]], déjenlos como cobertura.",
+    "de": "Verbrennt die [[Ernterückstände]] nicht, lasst sie als Bodendecke liegen."
+   },
+   "alts": [
+    {
+     "es": "Después de la cosecha quedan los [[rastrojos]] del maíz.",
+     "de": "Nach der Ernte bleiben die Mais[[stoppeln]]."
+    }
+   ],
+   "note": "rastrojo = Stoppeln, Erntereste auf dem Feld. Auf dem Land in SV werden sie oft verbrannt (la quema) – für den Boden schlecht.",
+   "mc": {
+    "de_es": null,
+    "es_de": {
+     "correct": "Ernterückstände",
+     "near": "Spuren",
+     "wrong": "Rechen",
+     "wrong2": "Stoppelbart"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el veneno",
+   "meaning": "das Gift",
+   "id": "t-el-veneno",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Aquí no usamos [[veneno]], ni para el monte.",
+    "de": "Hier benutzen wir kein [[Gift]], auch nicht gegen Unkraut."
+   },
+   "alts": [
+    {
+     "es": "Le echaron [[veneno]] y se murieron las abejas.",
+     "de": "Sie haben [[Gift]] gespritzt, und die Bienen sind gestorben."
+    },
+    {
+     "es": "Ese hongo es [[veneno]], no lo toques.",
+     "de": "Dieser Pilz ist [[giftig]], fass ihn nicht an."
+    }
+   ],
+   "note": "veneno = Gift; venenoso = giftig. Im Garten-Alltag sagt man oft einfach „veneno“ für Herbizid (herbicida), Insektizid oder Pilzmittel (fungicida). Glyphosat = el glifosato.",
+   "mc": {
+    "de_es": {
+     "correct": "veneno",
+     "near": "verano",
+     "wrong": "vecino",
+     "wrong2": "vecinos"
+    },
+    "es_de": {
+     "correct": "Gift",
+     "near": "Sommer",
+     "wrong": "Nachbar",
+     "wrong2": "Nachbarn"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la harina de roca",
+   "meaning": "das Steinmehl",
+   "id": "t-la-harina-de-roca",
+   "tags": [
+    "passiv"
+   ],
+   "type": "Wort",
+   "rank": 5,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "La [[harina de roca]] le devuelve minerales al suelo.",
+    "de": "[[Steinmehl]] gibt dem Boden Mineralien zurück."
+   },
+   "alts": [
+    {
+     "es": "Mezcla la [[harina de roca]] con el compost.",
+     "de": "Misch das [[Steinmehl]] unter den Kompost."
+    }
+   ],
+   "note": "harina = Mehl, roca = Fels. Maismehl für Tortillas = la masa / harina de maíz.",
+   "mc": {
+    "de_es": null,
+    "es_de": {
+     "correct": "Steinmehl",
+     "near": "Felsenmehl-Brot",
+     "wrong": "Maismehl",
+     "wrong2": "Weizenmehl"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "alimentar",
+   "meaning": "ernähren, füttern",
+   "id": "t-alimentar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Hay que [[alimentar]] a los perros dos veces al día.",
+    "de": "Man muss die Hunde zweimal am Tag [[füttern]]."
+   },
+   "alts": [
+    {
+     "es": "Las plantas [[alimentan]] a los microbios con azúcares de las raíces.",
+     "de": "Die Pflanzen [[ernähren]] die Mikroben mit Zucker aus den Wurzeln."
+    },
+    {
+     "es": "Con lo que gano apenas puedo [[alimentar]] a mi familia.",
+     "de": "Mit dem, was ich verdiene, kann ich kaum meine Familie [[ernähren]]."
+    }
+   ],
+   "note": "alimentar = ernähren, füttern (auch Geräte: alimentar = mit Strom versorgen). Im Alltag beim Hund oft: darle de comer al perro.",
+   "mc": {
+    "de_es": {
+     "correct": "alimentar",
+     "near": "aumentar",
+     "wrong": "alimento",
+     "wrong2": "alimentos"
+    },
+    "es_de": {
+     "correct": "ernähren",
+     "near": "vermehren",
+     "wrong": "Nahrung",
+     "wrong2": "Lebensmittel"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "proveer",
+   "meaning": "versorgen, liefern",
+   "id": "t-proveer",
+   "tags": [
+    "passiv"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Los hongos le [[proveen]] agua y nutrientes a la planta.",
+    "de": "Die Pilze [[versorgen]] die Pflanze mit Wasser und Nährstoffen."
+   },
+   "alts": [
+    {
+     "es": "La alcaldía [[provee]] el agua dos veces por semana.",
+     "de": "Die Gemeinde [[liefert]] zweimal pro Woche Wasser."
+    }
+   ],
+   "note": "proveer (a alguien de algo) = versorgen, bereitstellen; el proveedor = Lieferant (auch Internetanbieter). Partizip: provisto/proveído.",
+   "mc": {
+    "de_es": null,
+    "es_de": {
+     "correct": "versorgen",
+     "near": "vorsehen",
+     "wrong": "beweisen",
+     "wrong2": "bewiesen"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  }
+ ]
+}

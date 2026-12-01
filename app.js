@@ -2,15 +2,21 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.4.1';
+const APP_VERSION = '1.5.0';
 const STORE_KEY = 'calichino.state.v1';
+// learning packs (v1.5): what a card IS, independent of the source file it came from.
+// Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
 const DECKS = {
-  verben:    { label: 'Verben' },
-  wortschatz:{ label: 'Wortschatz' },
-  caliche:   { label: 'Caliche & Idiome' },
-  wendungen: { label: 'Wendungen' },
-  themen:    { label: 'Themen' }
+  vokabel:     { label: 'Vokabeln' },
+  wendung:     { label: 'Wendungen' },
+  konjugation: { label: 'Konjugation' },
+  literatur:   { label: 'Literatur' }
 };
+function kindOf(c) {
+  if (c.deck === 'literatur') return 'literatur';
+  return c.kind || (c.verb ? 'konjugation' : c.type === 'Wendung' ? 'wendung' : 'vokabel');
+}
+function passiveOnly(c) { return !!(c && (c.passiveOnly || c.deck === 'literatur')); }
 // each card has two sides, tracked separately: p = passiv (ES→DE, Verstehen), a = aktiv (DE→ES, Abrufen)
 const SIDES = ['p', 'a'];
 const SIDE_DIR = { p: 'es_de', a: 'de_es' };
@@ -38,7 +44,7 @@ function defaultState() {
     // days: {dayNumber: {n: new session done, r: review done}}; streak counts days with n
     meta: { newDay: -1, newCount: 0, knownPacks: [], days: {}, best: 0, themePick: null },
     marks: [],  // "Wendung merken": [{id, es, de, term, t}] – independent of any rating
-    settings: { newPerDay: 15, decks: Object.keys(DECKS), slow: false }
+    settings: { newPerDay: 15, kinds: Object.keys(DECKS), slow: false }
   };
 }
 // v1 stored one progress object per card. v2 splits it into passive + active.
@@ -74,10 +80,11 @@ function loadState() {
 function normalizeState(s) {
   const d = defaultState();
   const st = { ...d, ...s, meta: { ...d.meta, ...s.meta }, settings: { ...d.settings, ...s.settings } };
-  // decks added in a later release are switched on automatically
-  const seen = st.meta.knownDecks || ['verben', 'wortschatz', 'caliche'];
-  Object.keys(DECKS).forEach(k => { if (!seen.includes(k) && !st.settings.decks.includes(k)) st.settings.decks.push(k); });
-  st.meta.knownDecks = Object.keys(DECKS);
+  // packs (kinds) added in a later release are switched on automatically
+  if (!Array.isArray(st.settings.kinds)) st.settings.kinds = Object.keys(DECKS);
+  const seen = st.meta.knownKinds || [];
+  Object.keys(DECKS).forEach(k => { if (!seen.includes(k) && !st.settings.kinds.includes(k)) st.settings.kinds.push(k); });
+  st.meta.knownKinds = Object.keys(DECKS);
   if (!Array.isArray(st.marks)) st.marks = [];
   if (!st.meta.days || typeof st.meta.days !== 'object') st.meta.days = {};
   return st;
@@ -140,8 +147,8 @@ function ensure(id, side) {
 }
 function isNew(id, side) { const p = prog(id, side); return !p || (!p.s && !p.x); }
 function isRetired(id, side) { const p = prog(id, side); return !!(p && p.x); }
-function fullyRetired(id) { return isRetired(id, 'p') && isRetired(id, 'a'); }
-function activeCards() { const ds = state.settings.decks; return cards.filter(c => ds.includes(c.deck)); }
+function fullyRetired(id) { return isRetired(id, 'p') && (passiveOnly(byId[id]) || isRetired(id, 'a')); }
+function activeCards() { const ks = state.settings.kinds; return cards.filter(c => ks.includes(kindOf(c))); }
 function unitKey(u) { return u.id + ':' + u.side; }
 
 // ---------- speech ----------
@@ -197,11 +204,11 @@ function newUnits(allDecks) {
   const list = [];
   (allDecks ? cards : activeCards()).forEach(c => {
     if (isNew(c.id, 'p')) list.push({ id: c.id, side: 'p', c });
-    if (isNew(c.id, 'a') && activeReady(c.id)) list.push({ id: c.id, side: 'a', c });
+    if (!passiveOnly(c) && isNew(c.id, 'a') && activeReady(c.id)) list.push({ id: c.id, side: 'a', c });
   });
   // round-robin across decks so a session mixes Verben / Wortschatz / Caliche / Wendungen
   const groups = {};
-  list.forEach(u => (groups[u.c.deck] = groups[u.c.deck] || []).push(u));
+  list.forEach(u => { const k = kindOf(u.c); (groups[k] = groups[k] || []).push(u); });
   const keys = Object.keys(groups), mixed = [];
   for (let i = 0; mixed.length < list.length; i++) keys.forEach(k => { if (groups[k][i]) mixed.push(groups[k][i]); });
   // easier / more frequent cards first (rank 1 = leicht … 5 = schwer); stable sort keeps the deck mix
@@ -247,12 +254,12 @@ function renderHome() {
   // deck chips
   const chips = $('deckChips'); chips.innerHTML = '';
   Object.keys(DECKS).forEach(k => {
-    const n = cards.filter(c => c.deck === k && !fullyRetired(c.id)).length;
+    const n = cards.filter(c => kindOf(c) === k && !fullyRetired(c.id)).length;
     const b = document.createElement('button');
-    b.className = 'chip' + (state.settings.decks.includes(k) ? ' on' : '');
+    b.className = 'chip' + (state.settings.kinds.includes(k) ? ' on' : '');
     b.innerHTML = esc(DECKS[k].label) + ' <small>' + n + '</small>';
     b.onclick = () => {
-      const ds = state.settings.decks;
+      const ds = state.settings.kinds;
       if (ds.includes(k)) { if (ds.length > 1) ds.splice(ds.indexOf(k), 1); else toast('Mindestens ein Stapel'); }
       else ds.push(k);
       saveState(); renderHome();
@@ -263,7 +270,7 @@ function renderHome() {
   const ac = activeCards();
   const rows = SIDES.map(side => {
     const counts = { N: 0, 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0 };
-    ac.forEach(c => { const p = prog(c.id, side); if (p && p.x) return; counts[p && p.s ? p.s : 'N']++; });
+    ac.forEach(c => { if (side === 'a' && passiveOnly(c)) return; const p = prog(c.id, side); if (p && p.x) return; counts[p && p.s ? p.s : 'N']++; });
     return { side, counts };
   });
   const max = Math.max(1, ...rows.flatMap(r => Object.values(r.counts)));
@@ -447,8 +454,10 @@ function pipsHTML(stage, isNew) {
   for (let i = 1; i <= 6; i++) h += `<i class="${!isNew && i <= stage ? 'on' : ''}"></i>`;
   return h + '</div>';
 }
+let curCard = null;   // set by the renderers so the card chrome can show the Caliche mark
 function topHTML(stage, isNew) {
-  return `<div class="card-top">${stage == null ? '<span></span>' : pipsHTML(stage, isNew)}<div class="icons">` +
+  const cal = curCard && curCard.caliche ? '<span class="cal" title="Caliche – so sagt man es in El Salvador" aria-label="Caliche">🫓</span>' : '';
+  return `<div class="card-top"><div class="tl">${stage == null ? '' : pipsHTML(stage, isNew)}${cal}</div><div class="icons">` +
     `<button class="ic" data-mark aria-label="Wendung merken">${ICON_STAR}</button>` +
     `<button class="ic" data-ask aria-label="Calichino fragen">${ICON_ASK}</button></div></div>`;
 }
@@ -485,6 +494,8 @@ function explainHTML(card, sent) {
   let h = same ? '' : `<div class="term-line"><b>${esc(card.term)}</b> = ${esc(card.meaning)}</div>`;
   if (card.verb) h += `<div class="verbtag">${esc(card.verb.inf)} · ${esc(card.verb.tense)} · ${esc(card.verb.person)}</div>`;
   if (card.tone === 'ironisch') h += `<div class="tone">😉 ironisch gemeint</div>`;
+  if (card.tone === 'vulgär') h += `<div class="tone vulg">⚠️ vulgär – nur unter Freunden</div>`;
+  if (card.caliche) h += `<div class="tone cal-note">🫓 Caliche – typisch salvadorianisch</div>`;
   if (card.note) h += `<div class="note">${esc(card.note)}</div>`;
   if (card.origin) h += `<div class="origin"><b>💡 Herleitung</b>${esc(card.origin)}</div>`;
   return h;
@@ -562,6 +573,7 @@ const VERDICT_SLOT = '<div class="verdict" aria-live="polite"></div>';
 
 // --- multiple choice: sentence + 2×2 tiles; after answering only the relevant tile(s) stay ---
 function renderMC(card, item, dir, stage) {
+  curCard = card;
   const sent = card.anchor;
   const mc = card.mc[dir];
   const opts = shuffle([
@@ -637,6 +649,7 @@ function onMCResult(card, item, correct, kind) {
 
 // --- flip card ---
 function renderFlip(card, item, dir, stage) {
+  curCard = card;
   const p = prog(card.id, item.side);
   const sent = sentenceFor(card, stage, p);
   const area = $('cardArea');
@@ -726,6 +739,7 @@ function nextPlace() {
   }
   updateProgress();
   const card = byId[session.queue[session.pos].id];
+  curCard = card;
   const area = $('cardArea');
   area.innerHTML = `<div class="card place">${topHTML(null)}${VERDICT_SLOT}
     <div class="swipe-label yes">KENN ICH</div><div class="swipe-label no">LERNEN</div>

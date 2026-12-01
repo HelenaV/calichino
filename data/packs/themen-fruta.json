@@ -11,6 +11,8 @@
    "id": "t-el-guineo",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Regáleme una docena de [[guineos]] maduros.",
     "de": "Geben Sie mir ein Dutzend reife [[Bananen]]."
@@ -51,6 +53,7 @@
    "id": "t-maduro-verde",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "¿Tiene mangos [[maduros]]? Son para hoy.",
     "de": "Haben Sie [[reife]] Mangos? Sie sind für heute."
@@ -91,6 +94,7 @@
    "id": "t-estar-pasado",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "Esta papaya ya [[está pasada]], huele fuerte.",
     "de": "Diese Papaya [[ist]] schon [[überreif]], sie riecht streng."
@@ -131,6 +135,8 @@
    "id": "t-el-jocote",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "En marzo hay [[jocotes]] por todos lados.",
     "de": "Im März gibt es überall [[Jocotes]]."
@@ -171,6 +177,8 @@
    "id": "t-el-maranon",
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "El fresco de [[marañón]] es mi favorito.",
     "de": "Der Saft aus [[Cashewfrucht]] ist mein Lieblingsgetränk."
@@ -211,6 +219,8 @@
    "id": "t-el-guisquil",
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Échele [[güisquil]] a la sopa de res.",
     "de": "Tun Sie [[Chayote]] in die Rindfleischsuppe."
@@ -251,6 +261,7 @@
    "id": "t-el-ejote",
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "Los [[ejotes]] con huevo son un desayuno típico.",
     "de": "[[Grüne Bohnen]] mit Ei sind ein typisches Frühstück."
@@ -291,6 +302,8 @@
    "id": "t-el-chile-verde",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
+   "caliche": true,
    "anchor": {
     "es": "Para el curtido no le eche [[chile verde]].",
     "de": "Für den Curtido tun Sie keine [[grüne Paprika]] rein."
@@ -331,6 +344,8 @@
    "id": "t-el-alguashte",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Al mango verde le echo sal, limón y [[alguashte]].",
     "de": "Auf die grüne Mango tue ich Salz, Limette und [[gemahlene Kürbiskerne]]."
@@ -371,6 +386,7 @@
    "id": "t-pelar",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "¿Me ayudas a [[pelar]] las naranjas?",
     "de": "Hilfst du mir, die Orangen zu [[schälen]]?"
@@ -411,6 +427,7 @@
    "id": "t-la-cascara",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "No bote la [[cáscara]] de la piña, sirve para hacer chicha.",
     "de": "Werfen Sie die Ananas[[schale]] nicht weg, man macht Chicha daraus."
@@ -451,6 +468,7 @@
    "id": "t-la-semilla",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Saca la [[semilla]] del aguacate con una cuchara.",
     "de": "Hol den [[Kern]] der Avocado mit einem Löffel raus."
@@ -491,6 +509,7 @@
    "id": "t-estar-en-temporada",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "Ahorita los mangos [[están en temporada]] y salen baratos.",
     "de": "Gerade [[haben]] Mangos [[Saison]] und sind billig."
@@ -531,6 +550,7 @@
    "id": "t-un-racimo-de",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "Compré [[un racimo de]] guineos para toda la semana.",
     "de": "Ich habe [[eine Staude]] Bananen für die ganze Woche gekauft."

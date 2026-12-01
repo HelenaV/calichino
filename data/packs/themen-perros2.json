@@ -1,0 +1,1087 @@
+{
+ "pack": "themen-perros2",
+ "deck": "themen",
+ "title": "Thema: Hunde: Charakter & Ausrüstung",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "el aguacatero",
+   "meaning": "der Straßenhund (SV)",
+   "id": "t-el-aguacatero",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "Ese chucho es [[aguacatero]], pero es bien noble.",
+    "de": "Der Hund ist ein [[Straßenhund]], aber er ist richtig gutmütig."
+   },
+   "alts": [
+    {
+     "es": "Adoptamos un [[aguacatero]] que vivía en el mercado.",
+     "de": "Wir haben einen [[Straßenhund]] adoptiert, der auf dem Markt gelebt hat."
+    },
+    {
+     "es": "Los [[aguacateros]] son los más inteligentes.",
+     "de": "Die [[Straßenmischlinge]] sind die schlauesten."
+    }
+   ],
+   "note": "aguacatero = in El Salvador der Straßenhund/Mischling ohne Rasse – liebevoll-spöttisch. Auch: chucho callejero. In anderen Ländern heißt der Mischling z. B. zaguate (Mittelamerika) oder perro criollo.",
+   "mc": {
+    "de_es": {
+     "correct": "aguacatero",
+     "near": "aguacate",
+     "wrong": "aguacero",
+     "wrong2": "aguaceros"
+    },
+    "es_de": {
+     "correct": "Straßenhund",
+     "near": "Avocado",
+     "wrong": "Platzregen",
+     "wrong2": "Platzregen (Pl.)"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "manchado",
+   "meaning": "gefleckt, gescheckt",
+   "id": "t-manchado",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El cachorro [[manchado]] es el más travieso.",
+    "de": "Der [[gescheckte]] Welpe ist der frechste."
+   },
+   "alts": [
+    {
+     "es": "Mi perra es blanca, [[manchada]] de café.",
+     "de": "Meine Hündin ist weiß, braun [[gefleckt]]."
+    },
+    {
+     "es": "Tiene la cara [[manchada]] de negro.",
+     "de": "Er hat ein schwarz [[geflecktes]] Gesicht."
+    }
+   ],
+   "note": "manchado = gefleckt (la mancha = Fleck). Bei Tieren auch pinto (gescheckt). Farbe Braun heißt in SV meist café, nicht marrón.",
+   "mc": {
+    "de_es": {
+     "correct": "manchado",
+     "near": "mandado",
+     "wrong": "mancha",
+     "wrong2": "manchas"
+    },
+    "es_de": {
+     "correct": "gefleckt",
+     "near": "Besorgung",
+     "wrong": "Fleck",
+     "wrong2": "Flecken"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "peludo",
+   "meaning": "(stark) behaart, flauschig",
+   "id": "t-peludo",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ese perro tan [[peludo]] sufre con el calor.",
+    "de": "Der Hund, der so [[flauschig]] ist, leidet unter der Hitze."
+   },
+   "alts": [
+    {
+     "es": "Mi chucha es [[peluda]] y suelta pelo por todos lados.",
+     "de": "Meine Hündin ist sehr [[haarig]] und verliert überall Haare."
+    },
+    {
+     "es": "El cachorro está bien [[peludito]].",
+     "de": "Der Welpe ist richtig [[flauschig]]."
+    }
+   ],
+   "note": "peludo = stark behaart, flauschig. Fell = el pelo (bei Hunden), pelo largo / corto / suave / áspero (rau). Haare verlieren = soltar pelo. pelado = geschoren, kahl (in SV auch: pleite).",
+   "mc": {
+    "de_es": {
+     "correct": "peludo",
+     "near": "pelado",
+     "wrong": "pesado",
+     "wrong2": "pesada"
+    },
+    "es_de": {
+     "correct": "flauschig",
+     "near": "geschoren",
+     "wrong": "schwer",
+     "wrong2": "schwer (sie)"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "manso",
+   "meaning": "zahm, sanft",
+   "id": "t-manso",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No tengas miedo, ese perro es [[manso]].",
+    "de": "Hab keine Angst, der Hund ist [[zahm]]."
+   },
+   "alts": [
+    {
+     "es": "Es bravo con los extraños, pero [[manso]] con los niños.",
+     "de": "Er ist scharf zu Fremden, aber [[sanft]] mit Kindern."
+    },
+    {
+     "es": "El caballo es bien [[manso]], te puedes subir.",
+     "de": "Das Pferd ist ganz [[zahm]], du kannst aufsteigen."
+    }
+   ],
+   "note": "manso = zahm, sanft, friedlich (Gegenteil: bravo). „Más manso que un cordero“ = lammfromm.",
+   "mc": {
+    "de_es": {
+     "correct": "manso",
+     "near": "manco",
+     "wrong": "mando",
+     "wrong2": "mandos"
+    },
+    "es_de": {
+     "correct": "zahm",
+     "near": "einarmig",
+     "wrong": "Fernbedienung",
+     "wrong2": "Fernbedienungen"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "inquieto",
+   "meaning": "unruhig, zappelig",
+   "id": "t-inquieto",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El perro está [[inquieto]], creo que viene tormenta.",
+    "de": "Der Hund ist [[unruhig]], ich glaube, es kommt ein Gewitter."
+   },
+   "alts": [
+    {
+     "es": "Ese cachorro es muy [[inquieto]], no para nunca.",
+     "de": "Dieser Welpe ist sehr [[zappelig]], er hält nie still."
+    },
+    {
+     "es": "Anoche estuve [[inquieta]] y no pude dormir.",
+     "de": "Letzte Nacht war ich [[unruhig]] und konnte nicht schlafen."
+    }
+   ],
+   "note": "inquieto = unruhig, zappelig (Gegenteil: quieto = still, ruhig). „¡Quieto!“ = Bleib! / Still! beim Hund.",
+   "mc": {
+    "de_es": {
+     "correct": "inquieto",
+     "near": "quieto",
+     "wrong": "inquilino",
+     "wrong2": "inquilinos"
+    },
+    "es_de": {
+     "correct": "unruhig",
+     "near": "still",
+     "wrong": "Mieter",
+     "wrong2": "Mieter (Pl.)"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "peleón",
+   "meaning": "rauflustig, streitsüchtig",
+   "id": "t-peleon",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El macho es [[peleón]], no lo sueltes con otros perros.",
+    "de": "Der Rüde ist [[rauflustig]], lass ihn nicht mit anderen Hunden frei laufen."
+   },
+   "alts": [
+    {
+     "es": "Ese gato es bien [[peleón]].",
+     "de": "Der Kater ist richtig [[streitsüchtig]]."
+    },
+    {
+     "es": "Mi sobrino es [[peleón]] con su hermana.",
+     "de": "Mein Neffe ist [[streitlustig]] mit seiner Schwester."
+    }
+   ],
+   "note": "peleón = rauflustig (pelear = kämpfen, streiten; la pelea = Rauferei, Streit). pelón = glatzköpfig.",
+   "mc": {
+    "de_es": {
+     "correct": "peleón",
+     "near": "pelón",
+     "wrong": "pelotón",
+     "wrong2": "pelotones"
+    },
+    "es_de": {
+     "correct": "rauflustig",
+     "near": "glatzköpfig",
+     "wrong": "Trupp",
+     "wrong2": "Trupps"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "estar pendiente",
+   "meaning": "aufpassen, aufmerksam sein",
+   "id": "t-estar-pendiente",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "La perra [[está pendiente]] de todo lo que pasa en la calle.",
+    "de": "Die Hündin [[passt]] auf alles [[auf]], was auf der Straße passiert."
+   },
+   "alts": [
+    {
+     "es": "[[Estate pendiente]] del pan, que no se queme.",
+     "de": "[[Pass]] auf das Brot [[auf]], damit es nicht verbrennt."
+    },
+    {
+     "es": "Te aviso, [[estoy pendiente]] del teléfono.",
+     "de": "Ich sag dir Bescheid, ich [[achte]] aufs Telefon."
+    }
+   ],
+   "note": "estar pendiente (de algo) = aufpassen, ein Auge darauf haben – sehr häufig in Lateinamerika. „Es buen guardián“ = er ist ein guter Wachhund. pendiente als Nomen = Ohrring (Spanien) bzw. Abhang/offene Sache.",
+   "mc": {
+    "de_es": {
+     "correct": "está pendiente",
+     "near": "está pendiendo",
+     "wrong": "está prendido",
+     "wrong2": "están prendidos"
+    },
+    "es_de": {
+     "correct": "passt auf",
+     "near": "hängt herunter",
+     "wrong": "ist eingeschaltet",
+     "wrong2": "sind eingeschaltet"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el guardián",
+   "meaning": "der Wächter, der Wachhund",
+   "id": "t-el-guardian",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Este chucho es buen [[guardián]], ladra a cualquier ruido.",
+    "de": "Dieser Hund ist ein guter [[Wachhund]], er bellt bei jedem Geräusch."
+   },
+   "alts": [
+    {
+     "es": "Ponemos al perro de [[guardián]] en el portón.",
+     "de": "Wir stellen den Hund als [[Wächter]] ans Tor."
+    },
+    {
+     "es": "El [[guardián]] del parqueo nos cuidó el carro.",
+     "de": "Der [[Wächter]] auf dem Parkplatz hat auf unser Auto aufgepasst."
+    }
+   ],
+   "note": "guardián = Wächter, Hüter; perro guardián = Wachhund. Am Parkplatz in SV: el vigilante / el cuidador de carros.",
+   "mc": {
+    "de_es": {
+     "correct": "guardián",
+     "near": "guardia",
+     "wrong": "jardín",
+     "wrong2": "jardines"
+    },
+    "es_de": {
+     "correct": "Wachhund",
+     "near": "Wache",
+     "wrong": "Garten",
+     "wrong2": "Gärten"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "torpe",
+   "meaning": "ungeschickt, tapsig",
+   "id": "t-torpe",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El cachorro todavía es [[torpe]], se tropieza con sus patas.",
+    "de": "Der Welpe ist noch [[tapsig]], er stolpert über seine Pfoten."
+   },
+   "alts": [
+    {
+     "es": "¡Qué [[torpe]] soy! Se me cayó otra vez el vaso.",
+     "de": "Wie [[ungeschickt]] ich bin! Mir ist schon wieder das Glas runtergefallen."
+    },
+    {
+     "es": "Es un poco [[torpe]] con las manos.",
+     "de": "Er ist etwas [[ungeschickt]] mit den Händen."
+    }
+   ],
+   "note": "torpe = ungeschickt, unbeholfen, tapsig (auch: begriffsstutzig). Gegenteil: hábil, ágil.",
+   "mc": {
+    "de_es": {
+     "correct": "torpe",
+     "near": "torre",
+     "wrong": "tropa",
+     "wrong2": "tropas"
+    },
+    "es_de": {
+     "correct": "tapsig",
+     "near": "Turm",
+     "wrong": "Truppe",
+     "wrong2": "Truppen"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "aventado",
+   "meaning": "draufgängerisch, wagemutig",
+   "id": "t-aventado",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No seas tan [[aventado]] con la moto.",
+    "de": "Sei nicht so [[waghalsig]] mit dem Motorrad."
+   },
+   "alts": [
+    {
+     "es": "Esa perra es bien [[aventada]], se tira al río sin pensarlo.",
+     "de": "Die Hündin ist echt [[draufgängerisch]], sie springt ohne Zögern in den Fluss."
+    },
+    {
+     "es": "Mi hermano siempre fue el más [[aventado]] de la familia.",
+     "de": "Mein Bruder war immer der [[Wagemutigste]] der Familie."
+    }
+   ],
+   "note": "aventado = in Mexiko und Mittelamerika: draufgängerisch, mutig, sich in alles hineinstürzend (von aventarse = sich stürzen, wagen). Allgemeiner: atrevido.",
+   "mc": {
+    "de_es": {
+     "correct": "aventado",
+     "near": "aventurado",
+     "wrong": "ventilado",
+     "wrong2": "ventilada"
+    },
+    "es_de": {
+     "correct": "draufgängerisch",
+     "near": "gewagt",
+     "wrong": "belüftet",
+     "wrong2": "belüftet (sie)"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "arañar",
+   "meaning": "kratzen",
+   "id": "t-aranar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No dejes que el cachorro empiece a [[arañar]] el sillón.",
+    "de": "Lass den Welpen nicht anfangen, am Sessel zu [[kratzen]]."
+   },
+   "alts": [
+    {
+     "es": "El perro [[araña]] la puerta cuando quiere entrar.",
+     "de": "Der Hund [[kratzt]] an der Tür, wenn er rein will."
+    },
+    {
+     "es": "El gato me [[arañó]] el brazo.",
+     "de": "Die Katze hat mich am Arm [[gekratzt]]."
+    }
+   ],
+   "note": "arañar = kratzen (mit Krallen); el arañazo = Kratzer. Sich jucken-kratzen = rascarse. la araña = Spinne.",
+   "mc": {
+    "de_es": {
+     "correct": "arañar",
+     "near": "araña",
+     "wrong": "arreglar",
+     "wrong2": "arreglé"
+    },
+    "es_de": {
+     "correct": "kratzen",
+     "near": "Spinne",
+     "wrong": "reparieren",
+     "wrong2": "ich reparierte"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "aullar",
+   "meaning": "heulen (Hund, Wolf)",
+   "id": "t-aullar",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Los perros empiezan a [[aullar]] cuando pasa la ambulancia.",
+    "de": "Die Hunde fangen an zu [[heulen]], wenn der Krankenwagen vorbeifährt."
+   },
+   "alts": [
+    {
+     "es": "Anoche un chucho [[aulló]] toda la noche.",
+     "de": "Letzte Nacht hat ein Hund die ganze Nacht [[geheult]]."
+    },
+    {
+     "es": "Cuando la dejo sola, [[aúlla]].",
+     "de": "Wenn ich sie allein lasse, [[heult]] sie."
+    }
+   ],
+   "note": "aullar = heulen; el aullido = Geheul. Bellen = ladrar, knurren = gruñir, winseln = gemir/chillar.",
+   "mc": {
+    "de_es": {
+     "correct": "aullar",
+     "near": "hallar",
+     "wrong": "ahuyentar",
+     "wrong2": "ahuyenté"
+    },
+    "es_de": {
+     "correct": "heulen",
+     "near": "finden",
+     "wrong": "verscheuchen",
+     "wrong2": "ich verscheuchte"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "gemir",
+   "meaning": "winseln, wimmern, stöhnen",
+   "id": "t-gemir",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El cachorro [[gime]] en la noche porque extraña a su mamá.",
+    "de": "Der Welpe [[winselt]] nachts, weil er seine Mama vermisst."
+   },
+   "alts": [
+    {
+     "es": "La perra [[gimió]] cuando la vacunaron.",
+     "de": "Die Hündin hat [[gewimmert]], als sie geimpft wurde."
+    },
+    {
+     "es": "Lo escuché [[gemir]] detrás de la puerta.",
+     "de": "Ich habe ihn hinter der Tür [[winseln]] hören."
+    }
+   ],
+   "note": "gemir (e→i: gime, gimió) = winseln, wimmern, stöhnen. Bei Hunden im Alltag oft auch: llorar oder chillar.",
+   "mc": {
+    "de_es": {
+     "correct": "gime",
+     "near": "gira",
+     "wrong": "grita",
+     "wrong2": "gritan"
+    },
+    "es_de": {
+     "correct": "winselt",
+     "near": "dreht sich",
+     "wrong": "schreit",
+     "wrong2": "schreien"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "gruñir",
+   "meaning": "knurren",
+   "id": "t-grunir",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Si le tocas la comida, [[gruñe]].",
+    "de": "Wenn du sein Futter anfasst, [[knurrt]] er."
+   },
+   "alts": [
+    {
+     "es": "La perra le [[gruñó]] al cartero.",
+     "de": "Die Hündin hat den Briefträger [[angeknurrt]]."
+    },
+    {
+     "es": "Mi estómago [[gruñe]] de hambre.",
+     "de": "Mein Magen [[knurrt]] vor Hunger."
+    }
+   ],
+   "note": "gruñir = knurren (auch Schwein: grunzen). gruñón = Brummbär, Griesgram.",
+   "mc": {
+    "de_es": {
+     "correct": "gruñe",
+     "near": "gruñón",
+     "wrong": "gira",
+     "wrong2": "giran"
+    },
+    "es_de": {
+     "correct": "knurrt",
+     "near": "Brummbär",
+     "wrong": "dreht sich",
+     "wrong2": "drehen sich"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "roer",
+   "meaning": "nagen, abnagen",
+   "id": "t-roer",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Al perro le encanta [[roer]] huesos.",
+    "de": "Der Hund [[nagt]] wahnsinnig gern an Knochen."
+   },
+   "alts": [
+    {
+     "es": "El cachorro está mudando dientes y quiere [[roer]] todo.",
+     "de": "Der Welpe zahnt und will an allem [[nagen]]."
+    },
+    {
+     "es": "Los ratones [[royeron]] la bolsa del maíz.",
+     "de": "Die Mäuse haben den Maissack [[angenagt]]."
+    }
+   ],
+   "note": "roer = nagen (Präteritum: royó, royeron). Kauknochen = el hueso para morder / el mordedor. Nagetier = el roedor.",
+   "mc": {
+    "de_es": {
+     "correct": "roer",
+     "near": "romper",
+     "wrong": "rodar",
+     "wrong2": "rodó"
+    },
+    "es_de": {
+     "correct": "nagen",
+     "near": "kaputtmachen",
+     "wrong": "rollen",
+     "wrong2": "rollte"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "perseguir",
+   "meaning": "verfolgen, jagen",
+   "id": "t-perseguir",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Mi perro [[persigue]] a todas las motos.",
+    "de": "Mein Hund [[jagt]] jedem Motorrad hinterher."
+   },
+   "alts": [
+    {
+     "es": "La perra [[persiguió]] a un garrobo hasta el monte.",
+     "de": "Die Hündin hat einen Leguan bis ins Gestrüpp [[verfolgt]]."
+    },
+    {
+     "es": "No dejes que [[persiga]] a las gallinas.",
+     "de": "Lass ihn nicht die Hühner [[jagen]]."
+    }
+   ],
+   "note": "perseguir (e→i) = verfolgen, hinterherjagen. Jagen gehen (Jagd) = ir a cazar. garrobo = Leguan-Art in SV.",
+   "mc": {
+    "de_es": {
+     "correct": "persigue",
+     "near": "persiste",
+     "wrong": "prosigue",
+     "wrong2": "prosiguen"
+    },
+    "es_de": {
+     "correct": "jagt",
+     "near": "beharrt",
+     "wrong": "fährt fort",
+     "wrong2": "fahren fort"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "origin": "montaña heißt im ländlichen Mittelamerika nicht nur „Berg“, sondern auch „Wald, Busch“ – montañear = in den Busch gehen.",
+   "term": "montañear",
+   "meaning": "(mit Hunden) im Wald jagen gehen",
+   "id": "t-montanear",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 5,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "Los domingos el vecino se va a [[montañear]] con sus chuchos.",
+    "de": "Sonntags geht der Nachbar mit seinen Hunden [[jagen]]."
+   },
+   "alts": [
+    {
+     "es": "Antes la gente [[montañeaba]] para conseguir carne.",
+     "de": "Früher sind die Leute [[jagen gegangen]], um an Fleisch zu kommen."
+    },
+    {
+     "es": "Ese perro es bueno para [[montañear]].",
+     "de": "Der Hund taugt gut zum [[Jagen]]."
+    }
+   ],
+   "note": "Auf dem Land in SV: mit Hunden in den Busch zum Jagen gehen. Allgemein: ir a cazar.",
+   "mc": {
+    "de_es": {
+     "correct": "montañear",
+     "near": "montar",
+     "wrong": "montañero",
+     "wrong2": "montañeros"
+    },
+    "es_de": {
+     "correct": "jagen gehen",
+     "near": "reiten",
+     "wrong": "Bergsteiger",
+     "wrong2": "Bergsteiger (Pl.)"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el hocico",
+   "meaning": "die Schnauze",
+   "id": "t-el-hocico",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El perro metió el [[hocico]] en la bolsa del pan.",
+    "de": "Der Hund hat die [[Schnauze]] in die Brottüte gesteckt."
+   },
+   "alts": [
+    {
+     "es": "Tiene el [[hocico]] blanco porque ya está viejito.",
+     "de": "Er hat eine weiße [[Schnauze]], weil er schon alt ist."
+    },
+    {
+     "es": "Le picó una abeja en el [[hocico]].",
+     "de": "Eine Biene hat ihn in die [[Schnauze]] gestochen."
+    }
+   ],
+   "note": "hocico = Schnauze, Maul (Tier). Beim Menschen derb: „¡Cierra el hocico!“ = Halt die Klappe! Pfote = la pata, Schwanz = la cola.",
+   "mc": {
+    "de_es": {
+     "correct": "hocico",
+     "near": "hechizo",
+     "wrong": "hoyito",
+     "wrong2": "hoyitos"
+    },
+    "es_de": {
+     "correct": "Schnauze",
+     "near": "Zauber",
+     "wrong": "Löchlein",
+     "wrong2": "Löchlein (Pl.)"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la cola",
+   "meaning": "der Schwanz",
+   "id": "t-la-cola",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Cuando llego, mueve la [[cola]] de alegría.",
+    "de": "Wenn ich komme, wedelt er vor Freude mit dem [[Schwanz]]."
+   },
+   "alts": [
+    {
+     "es": "Ten cuidado, no le pises la [[cola]].",
+     "de": "Pass auf, tritt ihm nicht auf den [[Schwanz]]."
+    },
+    {
+     "es": "Se mordía la [[cola]] dando vueltas.",
+     "de": "Er hat sich im Kreis drehend in den [[Schwanz]] gebissen."
+    }
+   ],
+   "note": "la cola = Schwanz (Tier); mover la cola = wedeln. Auch: Warteschlange (Spanien; in LatAm la fila) und Kleber.",
+   "mc": {
+    "de_es": {
+     "correct": "cola",
+     "near": "cala",
+     "wrong": "bola",
+     "wrong2": "bolas"
+    },
+    "es_de": {
+     "correct": "Schwanz",
+     "near": "Bucht",
+     "wrong": "Kugel",
+     "wrong2": "Kugeln"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "las patas",
+   "meaning": "die Pfoten, die Beine (Tier)",
+   "id": "t-las-patas",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Límpiale las [[patas]] antes de que entre a la casa.",
+    "de": "Mach ihm die [[Pfoten]] sauber, bevor er ins Haus kommt."
+   },
+   "alts": [
+    {
+     "es": "Se lastimó una [[pata]] con un vidrio.",
+     "de": "Er hat sich eine [[Pfote]] an einer Scherbe verletzt."
+    },
+    {
+     "es": "El cachorro tiene las [[patas]] enormes, va a ser grande.",
+     "de": "Der Welpe hat riesige [[Pfoten]], er wird groß."
+    }
+   ],
+   "note": "la pata = Pfote, Bein (Tier, Möbel: la pata de la mesa). Beim Menschen umgangssprachlich: „meter la pata“ = ins Fettnäpfchen treten.",
+   "mc": {
+    "de_es": {
+     "correct": "patas",
+     "near": "papas",
+     "wrong": "patos",
+     "wrong2": "pato"
+    },
+    "es_de": {
+     "correct": "Pfoten",
+     "near": "Kartoffeln",
+     "wrong": "Enten",
+     "wrong2": "Ente"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "andar jugando",
+   "meaning": "herumtollen, am Spielen sein",
+   "id": "t-andar-jugando",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El cachorro [[anda jugando]] en el patio con una botella.",
+    "de": "Der Welpe [[tollt]] mit einer Flasche im Hof [[herum]]."
+   },
+   "alts": [
+    {
+     "es": "Los cipotes [[andan jugando]] pelota en la calle.",
+     "de": "Die Kinder [[spielen]] auf der Straße Fußball."
+    },
+    {
+     "es": "¿Dónde [[andabas jugando]] que vienes todo sucio?",
+     "de": "Wo hast du [[herumgespielt]], dass du so dreckig kommst?"
+    }
+   ],
+   "note": "andar + Gerundio = gerade/herum etwas tun (lateinamerikanisch, lockerer als estar + Gerundio): ando buscando, anda jugando.",
+   "mc": {
+    "de_es": {
+     "correct": "anda jugando",
+     "near": "anda jurando",
+     "wrong": "anda juntando",
+     "wrong2": "andan juntando"
+    },
+    "es_de": {
+     "correct": "tollt herum",
+     "near": "schwört herum",
+     "wrong": "sammelt",
+     "wrong2": "sammeln"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "hacer popó",
+   "meaning": "sein Geschäft machen (Kot)",
+   "id": "t-hacer-popo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El cachorro [[hizo popó]] en la sala otra vez.",
+    "de": "Der Welpe [[hat]] schon wieder im Wohnzimmer [[sein Geschäft gemacht]]."
+   },
+   "alts": [
+    {
+     "es": "Recoge el [[popó]] del perro, por favor.",
+     "de": "Heb bitte den Hunde[[haufen]] auf."
+    },
+    {
+     "es": "Lo saco temprano para que haga [[pipí]].",
+     "de": "Ich gehe früh mit ihm raus, damit er [[Pipi]] macht."
+    }
+   ],
+   "note": "Kindlich-neutral: popó / caca (Kot), pipí (Urin). hacer popó / hacer pipí. Gehobener: hacer sus necesidades.",
+   "mc": {
+    "de_es": {
+     "correct": "hizo popó",
+     "near": "hizo pipí",
+     "wrong": "hizo pucho",
+     "wrong2": "hicieron pucho"
+    },
+    "es_de": {
+     "correct": "hat sein Geschäft gemacht",
+     "near": "hat Pipi gemacht",
+     "wrong": "hat Krümel gemacht",
+     "wrong2": "haben Krümel gemacht"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "estar en celo",
+   "meaning": "läufig sein",
+   "id": "t-estar-en-celo",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "La perra [[está en celo]], no la saques sin correa.",
+    "de": "Die Hündin [[ist läufig]], geh nicht ohne Leine mit ihr raus."
+   },
+   "alts": [
+    {
+     "es": "Cuando la perra [[estaba en celo]], todos los chuchos venían al portón.",
+     "de": "Als die Hündin [[läufig war]], kamen alle Hunde ans Tor."
+    },
+    {
+     "es": "¿Cada cuánto [[entra en celo]]?",
+     "de": "Wie oft [[wird]] sie [[läufig]]?"
+    }
+   ],
+   "note": "el celo = Läufigkeit, Brunst (estar en celo). Achtung: celoso/a = eifersüchtig, los celos = Eifersucht. Kastrieren = castrar / esterilizar.",
+   "mc": {
+    "de_es": {
+     "correct": "está en celo",
+     "near": "está en cielo",
+     "wrong": "está celosa",
+     "wrong2": "están celosas"
+    },
+    "es_de": {
+     "correct": "ist läufig",
+     "near": "ist im Himmel",
+     "wrong": "ist eifersüchtig",
+     "wrong2": "sind eifersüchtig"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "cruzar (a los perros)",
+   "meaning": "(Hunde) verpaaren, decken lassen",
+   "id": "t-cruzar-a-los-perros",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No quiero [[cruzar]] a mi perra todavía.",
+    "de": "Ich will meine Hündin noch nicht [[decken lassen]]."
+   },
+   "alts": [
+    {
+     "es": "La [[cruzaron]] con un pastor alemán.",
+     "de": "Sie haben sie mit einem Schäferhund [[verpaart]]."
+    },
+    {
+     "es": "El veterinario dice que no es bueno [[cruzarla]] tan joven.",
+     "de": "Der Tierarzt sagt, es ist nicht gut, sie so jung [[decken zu lassen]]."
+    }
+   ],
+   "note": "cruzar = (über)queren; bei Tieren: kreuzen, verpaaren, decken lassen. la cruza (LatAm) / el cruce = Kreuzung, Mischling.",
+   "mc": {
+    "de_es": {
+     "correct": "cruzar",
+     "near": "cruzarse",
+     "wrong": "cazar",
+     "wrong2": "cazaron"
+    },
+    "es_de": {
+     "correct": "verpaaren",
+     "near": "sich begegnen",
+     "wrong": "jagen",
+     "wrong2": "jagten"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "flaco",
+   "meaning": "dünn, mager",
+   "id": "t-flaco",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ese chucho está muy [[flaco]], se le ven las costillas.",
+    "de": "Der Hund ist sehr [[mager]], man sieht seine Rippen."
+   },
+   "alts": [
+    {
+     "es": "Mi hermano siempre fue [[flaco]].",
+     "de": "Mein Bruder war schon immer [[dünn]]."
+    },
+    {
+     "es": "Estás más [[flaca]], ¿estás comiendo bien?",
+     "de": "Du bist [[dünner]] geworden, isst du gut?"
+    }
+   ],
+   "note": "flaco = dünn, mager (Mensch, Tier). Schmächtig = flacucho. In LatAm auch Kosewort: „flaca“. flojo = locker, faul.",
+   "mc": {
+    "de_es": {
+     "correct": "flaco",
+     "near": "flojo",
+     "wrong": "franco",
+     "wrong2": "franca"
+    },
+    "es_de": {
+     "correct": "dünn",
+     "near": "faul / locker",
+     "wrong": "offen",
+     "wrong2": "offen (sie)"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "cholo",
+   "meaning": "kräftig, muskulös",
+   "id": "t-cholo",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "Ese perro está bien [[cholo]], mire qué patas.",
+    "de": "Der Hund ist richtig [[kräftig]], schauen Sie mal die Pfoten an."
+   },
+   "alts": [
+    {
+     "es": "Desde que hace ejercicio, su hermano anda bien [[cholo]].",
+     "de": "Seit er trainiert, ist sein Bruder richtig [[muskulös]]."
+    },
+    {
+     "es": "El cachorro creció y ya está [[cholo]].",
+     "de": "Der Welpe ist gewachsen und schon richtig [[stämmig]]."
+    }
+   ],
+   "note": "In El Salvador: cholo = kräftig, muskulös, stämmig (Mensch und Tier), meist mit estar: „está bien cholo“. Ähnlich: mamado. Vorsicht: In anderen Ländern Lateinamerikas (Peru, Bolivien, Mexiko, USA) ist „cholo“ eine ethnische Bezeichnung und oft abwertend – dort nicht so benutzen. chulo (SV) = hübsch, chele = hellhäutig.",
+   "mc": {
+    "de_es": {
+     "correct": "cholo",
+     "near": "chulo",
+     "wrong": "chelo",
+     "wrong2": "chelos"
+    },
+    "es_de": {
+     "correct": "kräftig, muskulös",
+     "near": "hübsch (SV)",
+     "wrong": "hellhäutig (SV)",
+     "wrong2": "Hellhäutige"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  }
+ ]
+}

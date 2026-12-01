@@ -1,0 +1,1170 @@
+{
+ "pack": "themen-jardin2",
+ "deck": "themen",
+ "title": "Thema: Im Garten",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "plantar",
+   "meaning": "(ein)pflanzen",
+   "id": "t-plantar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Vamos a [[plantar]] los chiles aquí, donde da más sol.",
+    "de": "Wir [[pflanzen]] die Chilis hier, wo mehr Sonne ist."
+   },
+   "alts": [
+    {
+     "es": "¿Cuándo [[plantaste]] ese aguacate?",
+     "de": "Wann hast du diese Avocado [[gepflanzt]]?"
+    },
+    {
+     "es": "[[Planté]] tres matas de güisquil en la cerca.",
+     "de": "Ich habe drei Chayote-Pflanzen am Zaun [[gepflanzt]]."
+    }
+   ],
+   "note": "sembrar = säen (Samen in die Erde), plantar = eine Pflanze/Setzling einpflanzen. Im Alltag sagt man in SV aber auch oft sembrar für beides.",
+   "mc": {
+    "de_es": {
+     "correct": "plantar",
+     "near": "plantear",
+     "wrong": "platicar",
+     "wrong2": "platicamos"
+    },
+    "es_de": {
+     "correct": "pflanzen",
+     "near": "aufwerfen (Frage)",
+     "wrong": "plaudern",
+     "wrong2": "wir plaudern"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la plántula",
+   "meaning": "der Sämling, die Jungpflanze",
+   "id": "t-la-plantula",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Las [[plántulas]] de tomate ya tienen cuatro hojas.",
+    "de": "Die Tomaten[[sämlinge]] haben schon vier Blätter."
+   },
+   "alts": [
+    {
+     "es": "Riega las [[plántulas]] con cuidado, son muy delicadas.",
+     "de": "Gieß die [[Jungpflanzen]] vorsichtig, sie sind sehr empfindlich."
+    },
+    {
+     "es": "Hay que trasplantar las [[plántulas]] antes de que se estiren.",
+     "de": "Man muss die [[Sämlinge]] umpflanzen, bevor sie vergeilen."
+    }
+   ],
+   "note": "plántula = Sämling. Im Alltag auch: el plantín, la plantita, el pilón (Setzling mit Erdballen).",
+   "mc": {
+    "de_es": {
+     "correct": "plántulas",
+     "near": "plantillas",
+     "wrong": "pantallas",
+     "wrong2": "pantalla"
+    },
+    "es_de": {
+     "correct": "Sämling",
+     "near": "Schablone",
+     "wrong": "Bildschirm",
+     "wrong2": "Bildschirme"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "trasplantar",
+   "meaning": "umpflanzen",
+   "id": "t-trasplantar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Hoy voy a [[trasplantar]] las plántulas a macetas más grandes.",
+    "de": "Heute [[pflanze]] ich die Sämlinge in größere Töpfe [[um]]."
+   },
+   "alts": [
+    {
+     "es": "Si lo [[trasplantas]] al mediodía, se marchita.",
+     "de": "Wenn du es mittags [[umpflanzt]], welkt es."
+    },
+    {
+     "es": "Lo [[trasplantamos]] cuando empezó a llover.",
+     "de": "Wir haben es [[umgepflanzt]], als der Regen anfing."
+    }
+   ],
+   "note": "trasplantar = umpflanzen (auch Organe transplantieren). Beste Zeit: am Nachmittag oder bei Regenwetter, damit die Pflanze nicht welkt.",
+   "mc": {
+    "de_es": {
+     "correct": "trasplantar",
+     "near": "traspasar",
+     "wrong": "transportar",
+     "wrong2": "transporté"
+    },
+    "es_de": {
+     "correct": "umpflanzen",
+     "near": "übertragen",
+     "wrong": "transportieren",
+     "wrong2": "ich transportierte"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el mantillo",
+   "meaning": "der Mulch",
+   "id": "t-el-mantillo",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Pon [[mantillo]] alrededor de las matas para que no se seque la tierra.",
+    "de": "Leg [[Mulch]] um die Pflanzen, damit die Erde nicht austrocknet."
+   },
+   "alts": [
+    {
+     "es": "El [[mantillo]] de hojas secas protege el suelo.",
+     "de": "Der [[Mulch]] aus trockenem Laub schützt den Boden."
+    },
+    {
+     "es": "Debajo del [[mantillo]] la tierra sigue húmeda.",
+     "de": "Unter dem [[Mulch]] bleibt die Erde feucht."
+    }
+   ],
+   "note": "mantillo = Mulch(schicht). Mulchen = acolchar (wörtlich „polstern“) oder poner mantillo / cubrir el suelo. Achtung: martillo = Hammer.",
+   "mc": {
+    "de_es": {
+     "correct": "mantillo",
+     "near": "mantel",
+     "wrong": "martillo",
+     "wrong2": "martillos"
+    },
+    "es_de": {
+     "correct": "Mulch",
+     "near": "Tischdecke",
+     "wrong": "Hammer",
+     "wrong2": "Hämmer"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "origin": "colcha = Bettdecke, Steppdecke: Man „deckt“ den Boden mit einer Schicht zu – wie mit einer Decke.",
+   "term": "acolchar",
+   "meaning": "mulchen",
+   "id": "t-acolchar",
+   "type": "Wort",
+   "rank": 5,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Hay que [[acolchar]] antes de que pegue el sol fuerte.",
+    "de": "Man muss [[mulchen]], bevor die Sonne richtig brennt."
+   },
+   "alts": [
+    {
+     "es": "Si [[acolchas]] bien, casi no tienes que regar.",
+     "de": "Wenn du gut [[mulchst]], musst du fast nicht gießen."
+    },
+    {
+     "es": "[[Acolchamos]] las camas con monte seco.",
+     "de": "Wir haben die Beete mit trockenem Grasschnitt [[gemulcht]]."
+    }
+   ],
+   "note": "acolchar = mit Mulch abdecken (wörtlich: polstern, steppen – la colcha = Steppdecke). Gleichbedeutend: cubrir el suelo.",
+   "mc": {
+    "de_es": {
+     "correct": "acolchar",
+     "near": "acolchonar",
+     "wrong": "aconsejar",
+     "wrong2": "aconsejé"
+    },
+    "es_de": {
+     "correct": "mulchen",
+     "near": "polstern",
+     "wrong": "raten",
+     "wrong2": "ich riet"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "dar el sol",
+   "meaning": "Sonne abbekommen, sonnig sein",
+   "id": "t-dar-el-sol",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Porque aquí [[da el sol]] en la mañana, las matas crecen mejor.",
+    "de": "Weil hier morgens [[die Sonne hinscheint]], wachsen die Pflanzen besser."
+   },
+   "alts": [
+    {
+     "es": "En ese rincón nunca [[da el sol]].",
+     "de": "In diese Ecke [[scheint]] nie [[die Sonne]]."
+    },
+    {
+     "es": "Pon la maceta donde [[le dé el sol]] un rato.",
+     "de": "Stell den Topf dorthin, wo er eine Weile [[Sonne abbekommt]]."
+    }
+   ],
+   "note": "dar el sol (en un lugar) = dort scheint die Sonne hin. „Aquí da más sol en la mañana“ = hier gibt es morgens mehr Sonne. Gegenteil: estar en la sombra.",
+   "mc": {
+    "de_es": {
+     "correct": "da el sol",
+     "near": "da la sal",
+     "wrong": "da el sello",
+     "wrong2": "dan el sello"
+    },
+    "es_de": {
+     "correct": "scheint die Sonne hin",
+     "near": "gibt das Salz",
+     "wrong": "gibt den Stempel",
+     "wrong2": "geben den Stempel"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el tamiz",
+   "meaning": "das Sieb (grob, für Erde)",
+   "id": "t-el-tamiz",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Pasa la tierra por el [[tamiz]] para sacar las piedras.",
+    "de": "Gib die Erde durch das [[Sieb]], um die Steine rauszuholen."
+   },
+   "alts": [
+    {
+     "es": "El compost fino se saca con un [[tamiz]].",
+     "de": "Den feinen Kompost holt man mit einem [[Sieb]] heraus."
+    },
+    {
+     "es": "Hice un [[tamiz]] con una malla de alambre.",
+     "de": "Ich habe ein [[Sieb]] aus Drahtgitter gebaut."
+    }
+   ],
+   "note": "tamiz = Sieb (für Erde, Mehl); sieben = tamizar. In der Küche sagt man eher el colador (Nudelsieb) oder el cedazo.",
+   "mc": {
+    "de_es": {
+     "correct": "tamiz",
+     "near": "matiz",
+     "wrong": "maíz",
+     "wrong2": "maíces"
+    },
+    "es_de": {
+     "correct": "Sieb",
+     "near": "Nuance",
+     "wrong": "Mais",
+     "wrong2": "Maissorten"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "cavar",
+   "meaning": "graben",
+   "id": "t-cavar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Hay que [[cavar]] un hoyo para el palo de limón.",
+    "de": "Man muss ein Loch für den Zitronenbaum [[graben]]."
+   },
+   "alts": [
+    {
+     "es": "El perro [[cavó]] debajo de la cerca.",
+     "de": "Der Hund hat unter dem Zaun [[gegraben]]."
+    },
+    {
+     "es": "[[Cava]] más hondo, las raíces son largas.",
+     "de": "[[Grab]] tiefer, die Wurzeln sind lang."
+    }
+   ],
+   "note": "cavar = graben (Loch, Beet). Spaten einstechen = clavar la pala. Ein Hund, der scharrt: escarbar.",
+   "mc": {
+    "de_es": {
+     "correct": "cavar",
+     "near": "cobrar",
+     "wrong": "clavar",
+     "wrong2": "clavo"
+    },
+    "es_de": {
+     "correct": "graben",
+     "near": "kassieren",
+     "wrong": "einschlagen",
+     "wrong2": "Nagel"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la pala",
+   "meaning": "die Schaufel",
+   "id": "t-la-pala",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Pásame la [[pala]], voy a mover la tierra.",
+    "de": "Gib mir die [[Schaufel]], ich schaufle die Erde um."
+   },
+   "alts": [
+    {
+     "es": "Con la [[pala]] de punta es más fácil cavar.",
+     "de": "Mit dem [[Spaten]] ist das Graben leichter."
+    },
+    {
+     "es": "Dejé la [[pala]] junto al portón.",
+     "de": "Ich habe die [[Schaufel]] neben dem Tor gelassen."
+    }
+   ],
+   "note": "la pala = Schaufel; la pala de punta = Spitzschaufel/Spaten (zum Einstechen). Achtung: el palo = Stock. Den Spaten einstechen = clavar la pala.",
+   "mc": {
+    "de_es": {
+     "correct": "pala",
+     "near": "palo",
+     "wrong": "bala",
+     "wrong2": "balas"
+    },
+    "es_de": {
+     "correct": "Schaufel",
+     "near": "Stock",
+     "wrong": "Kugel",
+     "wrong2": "Kugeln"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el rastrillo",
+   "meaning": "der Rechen, die Harke",
+   "id": "t-el-rastrillo",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Junta las hojas secas con el [[rastrillo]].",
+    "de": "Recht das trockene Laub mit dem [[Rechen]] zusammen."
+   },
+   "alts": [
+    {
+     "es": "Al [[rastrillo]] se le quebraron dos dientes.",
+     "de": "Am [[Rechen]] sind zwei Zinken abgebrochen."
+    },
+    {
+     "es": "Pasa el [[rastrillo]] para emparejar la tierra.",
+     "de": "Geh mit dem [[Rechen]] drüber, um die Erde zu glätten."
+    }
+   ],
+   "note": "rastrillo = Rechen; rastrillar = rechen. In Mexiko heißt rastrillo auch Rasierer!",
+   "mc": {
+    "de_es": {
+     "correct": "rastrillo",
+     "near": "rastro",
+     "wrong": "ladrillo",
+     "wrong2": "ladrillos"
+    },
+    "es_de": {
+     "correct": "Rechen",
+     "near": "Spur",
+     "wrong": "Ziegel",
+     "wrong2": "Ziegelsteine"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la manguera",
+   "meaning": "der Gartenschlauch",
+   "id": "t-la-manguera",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "La [[manguera]] tiene una fuga.",
+    "de": "Der [[Schlauch]] hat ein Leck."
+   },
+   "alts": [
+    {
+     "es": "Riega con la [[manguera]], es más rápido.",
+     "de": "Gieß mit dem [[Schlauch]], das geht schneller."
+    },
+    {
+     "es": "El cachorro mordió la [[manguera]] otra vez.",
+     "de": "Der Welpe hat schon wieder in den [[Schlauch]] gebissen."
+    }
+   ],
+   "note": "manguera = Schlauch. Undichte Stelle = una fuga („tiene una fuga“, auch beim Rohr: la tubería tiene una fuga). Wasserhahn in SV = el chorro.",
+   "mc": {
+    "de_es": {
+     "correct": "manguera",
+     "near": "manera",
+     "wrong": "madera",
+     "wrong2": "maderas"
+    },
+    "es_de": {
+     "correct": "Schlauch",
+     "near": "Art und Weise",
+     "wrong": "Holz",
+     "wrong2": "Hölzer"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la regadera",
+   "meaning": "die Gießkanne",
+   "id": "t-la-regadera",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Llena la [[regadera]] y riega las plántulas.",
+    "de": "Füll die [[Gießkanne]] und gieß die Sämlinge."
+   },
+   "alts": [
+    {
+     "es": "La [[regadera]] tiene un hoyito y gotea.",
+     "de": "Die [[Gießkanne]] hat ein Löchlein und tropft."
+    },
+    {
+     "es": "Con la [[regadera]] el agua sale más suave.",
+     "de": "Mit der [[Gießkanne]] kommt das Wasser sanfter heraus."
+    }
+   ],
+   "note": "regadera = Gießkanne (von regar). In Mexiko und Teilen Mittelamerikas auch: die Dusche!",
+   "mc": {
+    "de_es": {
+     "correct": "regadera",
+     "near": "regalada",
+     "wrong": "ropero",
+     "wrong2": "roperos"
+    },
+    "es_de": {
+     "correct": "Gießkanne",
+     "near": "geschenkt",
+     "wrong": "Kleiderschrank",
+     "wrong2": "Kleiderschränke"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "podar",
+   "meaning": "zurückschneiden, beschneiden",
+   "id": "t-podar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Hay que [[podar]] el limón después de la cosecha.",
+    "de": "Man muss den Zitronenbaum nach der Ernte [[zurückschneiden]]."
+   },
+   "alts": [
+    {
+     "es": "[[Podé]] las rosas y ya tienen brotes nuevos.",
+     "de": "Ich habe die Rosen [[geschnitten]], und sie haben schon neue Triebe."
+    },
+    {
+     "es": "Si no lo [[podas]], se pone muy alto.",
+     "de": "Wenn du ihn nicht [[zurückschneidest]], wird er zu hoch."
+    }
+   ],
+   "note": "podar = Bäume/Sträucher schneiden. Gras/Gestrüpp kurz machen → chapodar (SV) oder cortar el monte; Rasen mähen → cortar la grama.",
+   "mc": {
+    "de_es": {
+     "correct": "podar",
+     "near": "poder",
+     "wrong": "pudrir",
+     "wrong2": "pudrió"
+    },
+    "es_de": {
+     "correct": "zurückschneiden",
+     "near": "können",
+     "wrong": "verfaulen",
+     "wrong2": "verfaulte"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "chapodar",
+   "meaning": "Gestrüpp wegschlagen, freischneiden",
+   "id": "t-chapodar",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "Mañana viene don Toño a [[chapodar]] el monte del terreno.",
+    "de": "Morgen kommt Don Toño, um das Gestrüpp auf dem Grundstück [[wegzuschlagen]]."
+   },
+   "alts": [
+    {
+     "es": "Después de [[chapodar]], el terreno quedó despejado.",
+     "de": "Nach dem [[Freischneiden]] war das Grundstück frei."
+    },
+    {
+     "es": "Hay que [[chapodar]] antes de que se llene de culebras.",
+     "de": "Man muss [[freischneiden]], bevor es voller Schlangen ist."
+    }
+   ],
+   "note": "chapodar = in SV/Mittelamerika: Gestrüpp und hohes Gras mit der Machete wegschlagen, freischneiden. Ähnlich: chapear. Allgemein: limpiar el terreno, cortar el monte.",
+   "mc": {
+    "de_es": {
+     "correct": "chapodar",
+     "near": "chapotear",
+     "wrong": "chapear",
+     "wrong2": "chapeado"
+    },
+    "es_de": {
+     "correct": "Gestrüpp wegschlagen",
+     "near": "planschen",
+     "wrong": "mit der Machete mähen",
+     "wrong2": "verkleidet"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "despejado",
+   "meaning": "frei, freigeräumt / wolkenlos",
+   "id": "t-despejado",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Este terreno está [[despejado]], ya se puede sembrar.",
+    "de": "Dieses Grundstück ist [[freigeräumt]], man kann schon säen."
+   },
+   "alts": [
+    {
+     "es": "Hoy el cielo está [[despejado]].",
+     "de": "Heute ist der Himmel [[wolkenlos]]."
+    },
+    {
+     "es": "Deja el pasillo [[despejado]], por favor.",
+     "de": "Lass den Flur bitte [[frei]]."
+    }
+   ],
+   "note": "despejado = frei (Platz, Weg), klar/wolkenlos (Himmel). Verwechsler: despegado = abgelöst (von despegar), despeinado = zerzaust.",
+   "mc": {
+    "de_es": {
+     "correct": "despejado",
+     "near": "despegado",
+     "wrong": "despeinado",
+     "wrong2": "despeinada"
+    },
+    "es_de": {
+     "correct": "freigeräumt",
+     "near": "abgelöst",
+     "wrong": "zerzaust",
+     "wrong2": "zerzaust (sie)"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la maleza",
+   "meaning": "das Unkraut, das Gestrüpp",
+   "id": "t-la-maleza",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "La [[maleza]] le quita el agua al maíz.",
+    "de": "Das [[Unkraut]] nimmt dem Mais das Wasser weg."
+   },
+   "alts": [
+    {
+     "es": "Hay que controlar la [[maleza]] sin veneno.",
+     "de": "Man muss das [[Unkraut]] ohne Gift in Schach halten."
+    },
+    {
+     "es": "El terreno estaba lleno de [[maleza]].",
+     "de": "Das Grundstück war voller [[Gestrüpp]]."
+    }
+   ],
+   "note": "Klassischer Verwechsler: maleza (Unkraut) – maceta (Blumentopf) – maleta (Koffer). In SV sagt man im Alltag meist el monte für Unkraut/Gestrüpp.",
+   "mc": {
+    "de_es": {
+     "correct": "maleza",
+     "near": "maceta",
+     "wrong": "maleta",
+     "wrong2": "maletas"
+    },
+    "es_de": {
+     "correct": "Unkraut",
+     "near": "Blumentopf",
+     "wrong": "Koffer",
+     "wrong2": "Koffer (Pl.)"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el brote",
+   "meaning": "der Trieb, der Spross",
+   "id": "t-el-brote",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No cortes ese [[brote]], de ahí sale la flor.",
+    "de": "Schneid diesen [[Trieb]] nicht ab, da kommt die Blüte heraus."
+   },
+   "alts": [
+    {
+     "es": "Ya le salieron [[brotes]] nuevos al rosal.",
+     "de": "Am Rosenstrauch sind schon neue [[Triebe]] gekommen."
+    },
+    {
+     "es": "Las hormigas se comen los [[brotes]] tiernos.",
+     "de": "Die Ameisen fressen die zarten [[Triebe]]."
+    }
+   ],
+   "note": "brote = Trieb, Spross (brotar = sprießen). Auch: Ausbruch (un brote de dengue). Knospe → la yema / el botón.",
+   "mc": {
+    "de_es": {
+     "correct": "brote",
+     "near": "bote",
+     "wrong": "broche",
+     "wrong2": "broches"
+    },
+    "es_de": {
+     "correct": "Trieb",
+     "near": "Boot",
+     "wrong": "Brosche",
+     "wrong2": "Broschen"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la yema",
+   "meaning": "die Knospe / das Eigelb / die Fingerkuppe",
+   "id": "t-la-yema",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Para el pastel solo uso la [[yema]] del huevo.",
+    "de": "Für den Kuchen nehme ich nur das [[Eigelb]]."
+   },
+   "alts": [
+    {
+     "es": "En invierno las [[yemas]] se hinchan y luego brotan.",
+     "de": "In der Regenzeit schwellen die [[Knospen]] an und treiben dann aus."
+    },
+    {
+     "es": "Me corté la [[yema]] del dedo.",
+     "de": "Ich habe mir in die [[Fingerkuppe]] geschnitten."
+    }
+   ],
+   "note": "yema = (Blatt-)Knospe, Eigelb, Fingerkuppe – immer „das Weiche in der Mitte/an der Spitze“. Eiweiß = la clara. Blütenknospe auch: el botón.",
+   "mc": {
+    "de_es": {
+     "correct": "yema",
+     "near": "llama",
+     "wrong": "gema",
+     "wrong2": "gemas"
+    },
+    "es_de": {
+     "correct": "Knospe",
+     "near": "Flamme",
+     "wrong": "Edelstein",
+     "wrong2": "Edelsteine"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el fruto",
+   "meaning": "die Frucht (der Pflanze)",
+   "id": "t-el-fruto",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El güisquil ya está dando [[fruto]].",
+    "de": "Der Chayote trägt schon [[Früchte]]."
+   },
+   "alts": [
+    {
+     "es": "El [[fruto]] del marañón tiene la semilla afuera.",
+     "de": "Bei der [[Frucht]] des Cashewbaums sitzt der Samen außen."
+    },
+    {
+     "es": "Su esfuerzo dio [[fruto]].",
+     "de": "Ihre Mühe hat [[Früchte]] getragen."
+    }
+   ],
+   "note": "el fruto = Frucht im botanischen/übertragenen Sinn („dar fruto“). la fruta = Obst zum Essen. Tomate und Chile sind frutos, aber keine frutas.",
+   "mc": {
+    "de_es": {
+     "correct": "fruto",
+     "near": "fruta",
+     "wrong": "frito",
+     "wrong2": "fritos"
+    },
+    "es_de": {
+     "correct": "Frucht",
+     "near": "Obst",
+     "wrong": "frittiert",
+     "wrong2": "frittiert (Pl.)"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "las plagas",
+   "meaning": "die Schädlinge",
+   "id": "t-las-plagas",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Este año hay muchas [[plagas]] en el maíz.",
+    "de": "Dieses Jahr gibt es viele [[Schädlinge]] im Mais."
+   },
+   "alts": [
+    {
+     "es": "El microbioma del suelo mantiene las [[plagas]] bajo control.",
+     "de": "Das Bodenleben hält die [[Schädlinge]] in Schach."
+    },
+    {
+     "es": "La gallina se come las [[plagas]] del jardín.",
+     "de": "Die Henne frisst die [[Schädlinge]] im Garten."
+    }
+   ],
+   "note": "plaga = Schädling, Plage (auch Mehrzahl: las plagas). Ungeziefer im Alltag: los bichos, gehobener: las alimañas. Schädlingsgift = el plaguicida.",
+   "mc": {
+    "de_es": {
+     "correct": "plagas",
+     "near": "plazas",
+     "wrong": "playas",
+     "wrong2": "playa"
+    },
+    "es_de": {
+     "correct": "Schädlinge",
+     "near": "Plätze",
+     "wrong": "Strände",
+     "wrong2": "Strand"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿Qué le echaron aquí?",
+   "meaning": "Was wurde hier gespritzt?",
+   "id": "t-que-le-echaron-aqui",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Las matas están amarillas. [[¿Qué le echaron aquí?]]",
+    "de": "Die Pflanzen sind gelb. [[Was wurde hier gespritzt?]]"
+   },
+   "alts": [
+    {
+     "es": "Aquí no crece nada, [[¿qué le echaron?]]",
+     "de": "Hier wächst nichts, [[was haben sie hier gespritzt?]]"
+    },
+    {
+     "es": "El vecino me preguntó [[qué le echaba]] yo a las matas.",
+     "de": "Der Nachbar hat mich gefragt, [[was ich]] den Pflanzen [[gebe]]."
+    }
+   ],
+   "note": "echar(le) algo a … = etwas auf/in … tun, geben, streuen, sprühen. Bei Pflanzen: düngen oder spritzen. Formeller: ¿Qué aplicaron aquí? Achtung: echar ohne h (hecho kommt von hacer).",
+   "mc": {
+    "de_es": {
+     "correct": "¿Qué le echaron aquí?",
+     "near": "¿Qué le hecharon aquí?",
+     "wrong": "¿Quién le echó aquí?",
+     "wrong2": "¿Quiénes echaron aquí?"
+    },
+    "es_de": {
+     "correct": "Was wurde hier gespritzt?",
+     "near": "Was wurde hier gemacht?",
+     "wrong": "Wer hat hier geworfen?",
+     "wrong2": "Wer hat hier rausgeworfen?"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "dañino",
+   "meaning": "schädlich",
+   "id": "t-danino",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El veneno es [[dañino]] para las abejas.",
+    "de": "Das Gift ist [[schädlich]] für die Bienen."
+   },
+   "alts": [
+    {
+     "es": "No todos los bichos son [[dañinos]].",
+     "de": "Nicht alle Krabbeltiere sind [[schädlich]]."
+    },
+    {
+     "es": "Fumar es [[dañino]] para la salud.",
+     "de": "Rauchen ist [[schädlich]] für die Gesundheit."
+    }
+   ],
+   "note": "dañino = schädlich; Gegenteil: beneficioso (förderlich, nützlich). dañado = beschädigt; se dañó = ist kaputtgegangen.",
+   "mc": {
+    "de_es": {
+     "correct": "dañino",
+     "near": "dañado",
+     "wrong": "danés",
+     "wrong2": "daneses"
+    },
+    "es_de": {
+     "correct": "schädlich",
+     "near": "beschädigt",
+     "wrong": "dänisch",
+     "wrong2": "Dänen"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "beneficioso",
+   "meaning": "nützlich, förderlich",
+   "id": "t-beneficioso",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El compost es [[beneficioso]] para cualquier mata.",
+    "de": "Kompost ist für jede Pflanze [[förderlich]]."
+   },
+   "alts": [
+    {
+     "es": "La lombriz es muy [[beneficiosa]] para la tierra.",
+     "de": "Der Regenwurm ist sehr [[nützlich]] für die Erde."
+    },
+    {
+     "es": "Ese acuerdo fue [[beneficioso]] para los dos.",
+     "de": "Diese Vereinbarung war für beide [[vorteilhaft]]."
+    }
+   ],
+   "note": "beneficioso = nützlich, förderlich, vorteilhaft. Gegenteil: dañino / perjudicial. Insekten: los insectos benéficos = Nützlinge.",
+   "mc": {
+    "de_es": {
+     "correct": "beneficioso",
+     "near": "beneficiado",
+     "wrong": "bondadoso",
+     "wrong2": "bondadosa"
+    },
+    "es_de": {
+     "correct": "nützlich",
+     "near": "begünstigt",
+     "wrong": "gütig",
+     "wrong2": "gütig (sie)"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "raquítico",
+   "meaning": "kümmerlich, mickrig",
+   "id": "t-raquitico",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Sin sol, el tomate se quedó [[raquítico]].",
+    "de": "Ohne Sonne ist die Tomate [[kümmerlich]] geblieben."
+   },
+   "alts": [
+    {
+     "es": "Este perrito está [[raquítico]], hay que darle de comer.",
+     "de": "Dieser Hund ist [[mickrig]], man muss ihn füttern."
+    },
+    {
+     "es": "Las matas en maceta se ven [[raquíticas]].",
+     "de": "Die Topfpflanzen sehen [[kümmerlich]] aus."
+    }
+   ],
+   "note": "raquítico = kümmerlich, schwach entwickelt (Pflanze, Tier, auch Lohn: un sueldo raquítico). Gegenteil: vigoroso, frondoso. Verwelkt = marchito.",
+   "mc": {
+    "de_es": {
+     "correct": "raquítico",
+     "near": "rústico",
+     "wrong": "ruidoso",
+     "wrong2": "ruidosa"
+    },
+    "es_de": {
+     "correct": "kümmerlich",
+     "near": "rustikal",
+     "wrong": "laut",
+     "wrong2": "laut (sie)"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "origin": "Aus dem Nahuatl: elotl = Maiskolben (auch olote kommt von olotl).",
+   "term": "el elote",
+   "meaning": "der (junge) Maiskolben",
+   "id": "t-el-elote",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "Compré [[elotes]] para hacer atol.",
+    "de": "Ich habe [[Maiskolben]] gekauft, um Atol zu machen."
+   },
+   "alts": [
+    {
+     "es": "Los [[elotes]] asados con limón y sal son lo máximo.",
+     "de": "Gegrillte [[Maiskolben]] mit Limette und Salz sind das Größte."
+    },
+    {
+     "es": "Ya están tiernos los [[elotes]] de la milpa.",
+     "de": "Die [[Maiskolben]] auf dem Maisfeld sind schon zart."
+    }
+   ],
+   "note": "elote = junger, frischer Maiskolben (Mexiko, Mittelamerika). Die Pflanze/das Korn = el maíz, das Maisfeld = la milpa, der leere Kolben = el olote. Elote loco = Maiskolben mit Mayo, Senf und Käse.",
+   "mc": {
+    "de_es": {
+     "correct": "elotes",
+     "near": "lotes",
+     "wrong": "olotes",
+     "wrong2": "olote"
+    },
+    "es_de": {
+     "correct": "Maiskolben",
+     "near": "Grundstück",
+     "wrong": "entkörnter Kolben",
+     "wrong2": "entkörnte Kolben"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "las arvejas",
+   "meaning": "die Erbsen",
+   "id": "t-las-arvejas",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Le eché [[arvejas]] al arroz.",
+    "de": "Ich habe [[Erbsen]] in den Reis getan."
+   },
+   "alts": [
+    {
+     "es": "Las [[arvejas]] trepan por la cerca.",
+     "de": "Die [[Erbsen]] ranken am Zaun hoch."
+    },
+    {
+     "es": "Sembramos [[arvejas]] como abono verde.",
+     "de": "Wir haben [[Erbsen]] als Gründüngung gesät."
+    }
+   ],
+   "note": "arveja = Erbse (Lateinamerika); in Spanien guisante. Klangverwechsler: oveja (Schaf), oreja (Ohr).",
+   "mc": {
+    "de_es": {
+     "correct": "arvejas",
+     "near": "ovejas",
+     "wrong": "orejas",
+     "wrong2": "oreja"
+    },
+    "es_de": {
+     "correct": "Erbsen",
+     "near": "Schafe",
+     "wrong": "Ohren",
+     "wrong2": "Ohr"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el balde",
+   "meaning": "der Eimer",
+   "id": "t-el-balde",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Trae un [[balde]] de agua para los perros.",
+    "de": "Bring einen [[Eimer]] Wasser für die Hunde."
+   },
+   "alts": [
+    {
+     "es": "El [[balde]] tiene un hoyo.",
+     "de": "Der [[Eimer]] hat ein Loch."
+    },
+    {
+     "es": "Echamos el compost en un [[balde]].",
+     "de": "Wir tun den Kompost in einen [[Eimer]]."
+    }
+   ],
+   "note": "Eimer: el balde (LatAm), la cubeta (Mex/CA), in SV umgangssprachlich auch el cumbo oder el cuchumbo. „De balde“ = umsonst, vergeblich.",
+   "mc": {
+    "de_es": {
+     "correct": "balde",
+     "near": "balcón",
+     "wrong": "valle",
+     "wrong2": "valles"
+    },
+    "es_de": {
+     "correct": "Eimer",
+     "near": "Balkon",
+     "wrong": "Tal",
+     "wrong2": "Täler"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el cumbo",
+   "meaning": "der Eimer (SV)",
+   "id": "t-el-cumbo",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "Llena el [[cumbo]] en la pila.",
+    "de": "Füll den [[Eimer]] an der Pila."
+   },
+   "alts": [
+    {
+     "es": "Se me cayó el [[cumbo]] con la masa.",
+     "de": "Mir ist der [[Eimer]] mit dem Teig runtergefallen."
+    },
+    {
+     "es": "Pásame ese [[cumbo]] para el agua de los chuchos.",
+     "de": "Gib mir den [[Eimer]] da für das Wasser der Hunde."
+    }
+   ],
+   "note": "cumbo = in El Salvador umgangssprachlich Eimer (auch Behälter, Kanister). Ebenfalls gehört: el cuchumbo. Standard: el balde / la cubeta.",
+   "mc": {
+    "de_es": {
+     "correct": "cumbo",
+     "near": "cumbia",
+     "wrong": "rumbo",
+     "wrong2": "rumbos"
+    },
+    "es_de": {
+     "correct": "Eimer",
+     "near": "Cumbia (Tanz)",
+     "wrong": "Richtung",
+     "wrong2": "Richtungen"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,674 @@
+{
+ "pack": "themen-cuerpo",
+ "deck": "themen",
+ "title": "Thema: Körper & Aussehen",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "el pecho",
+   "meaning": "die Brust",
+   "id": "t-el-pecho",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Me duele [[el pecho]] cuando respiro hondo.",
+    "de": "Mir tut [[die Brust]] weh, wenn ich tief einatme."
+   },
+   "alts": [
+    {
+     "es": "El perro tiene una mancha blanca en [[el pecho]].",
+     "de": "Der Hund hat einen weißen Fleck auf [[der Brust]]."
+    },
+    {
+     "es": "Le está dando [[pecho]] al bebé.",
+     "de": "Sie [[stillt]] das Baby."
+    }
+   ],
+   "note": "el pecho = Brust(korb) beim Menschen und Tier; dar pecho = stillen. la pechuga = Brust von Geflügel (pechuga de pollo) – für Menschen nur scherzhaft.",
+   "mc": {
+    "de_es": {
+     "correct": "el pecho",
+     "near": "la pechuga",
+     "wrong": "el techo",
+     "wrong2": "los techos"
+    },
+    "es_de": {
+     "correct": "die Brust",
+     "near": "die Hähnchenbrust",
+     "wrong": "das Dach",
+     "wrong2": "die Dächer"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la pechuga",
+   "meaning": "die Hähnchenbrust",
+   "id": "t-la-pechuga",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Deme una libra de [[pechuga]] sin hueso.",
+    "de": "Geben Sie mir ein Pfund [[Hähnchenbrust]] ohne Knochen."
+   },
+   "alts": [
+    {
+     "es": "[[La pechuga]] sale más cara que el muslo.",
+     "de": "[[Die Brust]] kostet mehr als die Keule."
+    },
+    {
+     "es": "Hice [[pechuga]] a la plancha con arroz.",
+     "de": "Ich habe gegrillte [[Hähnchenbrust]] mit Reis gemacht."
+    }
+   ],
+   "note": "la pechuga = Geflügelbrust; el muslo = Keule, el ala = Flügel, la pierna = Unterschenkel. la lechuga = Salat.",
+   "mc": {
+    "de_es": {
+     "correct": "pechuga",
+     "near": "pecho",
+     "wrong": "lechuga",
+     "wrong2": "lechugas"
+    },
+    "es_de": {
+     "correct": "Hähnchenbrust",
+     "near": "Brust",
+     "wrong": "Salat",
+     "wrong2": "Salatköpfe"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el cachete",
+   "meaning": "die Wange, die Backe",
+   "id": "t-el-cachete",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "La niña tiene [[los cachetes]] rojos del sol.",
+    "de": "Das Mädchen hat von der Sonne rote [[Backen]]."
+   },
+   "alts": [
+    {
+     "es": "Le dio un beso en [[el cachete]].",
+     "de": "Sie gab ihm einen Kuss auf [[die Wange]]."
+    },
+    {
+     "es": "¡Qué [[cachetón]] está el bebé!",
+     "de": "Was für [[Pausbacken]] das Baby hat!"
+    }
+   ],
+   "note": "el cachete = Backe, Wange (LatAm, umgangssprachlich); Lehrbuch: la mejilla. cachetón = pausbäckig. una cachetada = Ohrfeige. el cohete = Rakete (an Silvester!).",
+   "mc": {
+    "de_es": {
+     "correct": "los cachetes",
+     "near": "los cohetes",
+     "wrong": "los cachitos",
+     "wrong2": "el cohete"
+    },
+    "es_de": {
+     "correct": "die Backen",
+     "near": "die Raketen",
+     "wrong": "die Stückchen",
+     "wrong2": "die Rakete"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el pulgar",
+   "meaning": "der Daumen",
+   "id": "t-el-pulgar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Me machuqué [[el pulgar]] con el martillo.",
+    "de": "Ich habe mir [[den Daumen]] mit dem Hammer gequetscht."
+   },
+   "alts": [
+    {
+     "es": "Le hizo un [[pulgar arriba]].",
+     "de": "Er hat ihm [[Daumen hoch]] gezeigt."
+    },
+    {
+     "es": "Se cortó [[el dedo gordo]] pelando papas.",
+     "de": "Er hat sich beim Kartoffelschälen in [[den Daumen]] geschnitten."
+    }
+   ],
+   "note": "el pulgar = Daumen (auch el dedo gordo, das aber auch der große Zeh sein kann). la pulga = Floh, el pulgón = Blattlaus. machucar (LatAm) = quetschen.",
+   "mc": {
+    "de_es": {
+     "correct": "el pulgar",
+     "near": "la pulga",
+     "wrong": "el pulgón",
+     "wrong2": "los pulgones"
+    },
+    "es_de": {
+     "correct": "der Daumen",
+     "near": "der Floh",
+     "wrong": "die Blattlaus",
+     "wrong2": "die Blattläuse"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el puño",
+   "meaning": "die Faust / eine Handvoll",
+   "id": "t-el-puno",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Échele [[un puño]] de sal a la olla.",
+    "de": "Geben Sie [[eine Handvoll]] Salz in den Topf."
+   },
+   "alts": [
+    {
+     "es": "Golpeó la mesa con [[el puño]].",
+     "de": "Er schlug mit [[der Faust]] auf den Tisch."
+    },
+    {
+     "es": "Agarre [[un puñito]] de semillas.",
+     "de": "Nehmen Sie [[eine kleine Handvoll]] Samen."
+    }
+   ],
+   "note": "el puño = Faust, auch Handvoll (un puño de arroz) und Manschette. un puñado = Handvoll. el paño = Tuch.",
+   "mc": {
+    "de_es": {
+     "correct": "un puño",
+     "near": "un paño",
+     "wrong": "un pañal",
+     "wrong2": "unos pañales"
+    },
+    "es_de": {
+     "correct": "eine Handvoll",
+     "near": "ein Tuch",
+     "wrong": "eine Windel",
+     "wrong2": "Windeln"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la muñeca",
+   "meaning": "das Handgelenk / die Puppe",
+   "id": "t-la-muneca",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Me torcí [[la muñeca]] cargando las bandejas.",
+    "de": "Ich habe mir [[das Handgelenk]] beim Tragen der Bleche verstaucht."
+   },
+   "alts": [
+    {
+     "es": "La niña juega con su [[muñeca]].",
+     "de": "Das Mädchen spielt mit seiner [[Puppe]]."
+    },
+    {
+     "es": "Lleva el reloj en [[la muñeca]] izquierda.",
+     "de": "Er trägt die Uhr am linken [[Handgelenk]]."
+    }
+   ],
+   "note": "la muñeca = Handgelenk und Puppe; el muñeco = Puppe/Figur (Junge), muñeco de nieve = Schneemann. la mueca = Grimasse. torcerse = sich verstauchen.",
+   "mc": {
+    "de_es": {
+     "correct": "la muñeca",
+     "near": "la muñeco",
+     "wrong": "la mueca",
+     "wrong2": "las muecas"
+    },
+    "es_de": {
+     "correct": "das Handgelenk",
+     "near": "(falsch)",
+     "wrong": "die Grimasse",
+     "wrong2": "die Grimassen"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el hombro",
+   "meaning": "die Schulter",
+   "id": "t-el-hombro",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Cargue la bolsa en [[el hombro]].",
+    "de": "Tragen Sie die Tasche auf [[der Schulter]]."
+   },
+   "alts": [
+    {
+     "es": "Me miró por encima del [[hombro]].",
+     "de": "Er sah mich von oben herab an (wörtl. über die [[Schulter]])."
+    },
+    {
+     "es": "Me duele [[el hombro]] de tanto amasar.",
+     "de": "Mir tut [[die Schulter]] vom vielen Kneten weh."
+    }
+   ],
+   "note": "el hombro = Schulter; encogerse de hombros = mit den Schultern zucken; mirar por encima del hombro = von oben herab ansehen. el hombre = Mann, el hambre = Hunger.",
+   "mc": {
+    "de_es": {
+     "correct": "el hombro",
+     "near": "el hombre",
+     "wrong": "el hambre",
+     "wrong2": "los hombres"
+    },
+    "es_de": {
+     "correct": "die Schulter",
+     "near": "der Mann",
+     "wrong": "der Hunger",
+     "wrong2": "die Männer"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la rodilla",
+   "meaning": "das Knie",
+   "id": "t-la-rodilla",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Me raspé [[la rodilla]] en el jardín.",
+    "de": "Ich habe mir im Garten [[das Knie]] aufgeschürft."
+   },
+   "alts": [
+    {
+     "es": "Me puse de [[rodillas]] para sembrar.",
+     "de": "Ich bin auf die [[Knie]] gegangen, um zu säen."
+    },
+    {
+     "es": "Póngase hielo en [[la rodilla]].",
+     "de": "Legen Sie Eis auf [[das Knie]]."
+    }
+   ],
+   "note": "la rodilla = Knie; de rodillas = kniend; arrodillarse = sich hinknien. la rodaja = Scheibe (Zitrone), la orilla = Ufer, Rand.",
+   "mc": {
+    "de_es": {
+     "correct": "la rodilla",
+     "near": "la rodaja",
+     "wrong": "la orilla",
+     "wrong2": "las orillas"
+    },
+    "es_de": {
+     "correct": "das Knie",
+     "near": "die Scheibe",
+     "wrong": "das Ufer",
+     "wrong2": "die Ufer"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el codo",
+   "meaning": "der Ellbogen / geizig (ugs.)",
+   "id": "t-el-codo",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Me pegué en [[el codo]] con la puerta.",
+    "de": "Ich habe mir [[den Ellbogen]] an der Tür gestoßen."
+   },
+   "alts": [
+    {
+     "es": "No pongas [[los codos]] en la mesa.",
+     "de": "Stütz [[die Ellbogen]] nicht auf den Tisch."
+    },
+    {
+     "es": "No le pida nada, es bien [[codo]].",
+     "de": "Bitten Sie ihn um nichts, er ist echt [[geizig]]."
+    }
+   ],
+   "note": "el codo = Ellbogen. In Lateinamerika (auch SV): ser codo = geizig sein – man klopft dazu auf den eigenen Ellbogen. el lodo = Schlamm.",
+   "mc": {
+    "de_es": {
+     "correct": "el codo",
+     "near": "el coco",
+     "wrong": "el lodo",
+     "wrong2": "los lodos"
+    },
+    "es_de": {
+     "correct": "der Ellbogen",
+     "near": "die Kokosnuss",
+     "wrong": "der Schlamm",
+     "wrong2": "die Schlämme"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la espalda",
+   "meaning": "der Rücken",
+   "id": "t-la-espalda",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Me duele [[la espalda]] de tanto cargar.",
+    "de": "Mir tut [[der Rücken]] vom vielen Tragen weh."
+   },
+   "alts": [
+    {
+     "es": "Acuéstese de [[espaldas]].",
+     "de": "Legen Sie sich auf den [[Rücken]]."
+    },
+    {
+     "es": "Me habló a [[mis espaldas]].",
+     "de": "Er hat [[hinter meinem Rücken]] über mich geredet."
+    }
+   ],
+   "note": "la espalda = Rücken; a espaldas de alguien = hinter jemandes Rücken. la espada = Schwert.",
+   "mc": {
+    "de_es": {
+     "correct": "la espalda",
+     "near": "la espada",
+     "wrong": "el espacio",
+     "wrong2": "los espacios"
+    },
+    "es_de": {
+     "correct": "der Rücken",
+     "near": "das Schwert",
+     "wrong": "der Platz",
+     "wrong2": "die Plätze"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el tobillo",
+   "meaning": "der Knöchel",
+   "id": "t-el-tobillo",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Se torció [[el tobillo]] bajando las gradas.",
+    "de": "Er hat sich auf der Treppe [[den Knöchel]] verstaucht."
+   },
+   "alts": [
+    {
+     "es": "Tengo [[el tobillo]] hinchado.",
+     "de": "Mein [[Knöchel]] ist geschwollen."
+    },
+    {
+     "es": "El agua del río nos llegaba al [[tobillo]].",
+     "de": "Das Flusswasser ging uns bis zum [[Knöchel]]."
+    }
+   ],
+   "note": "el tobillo = Fußknöchel. el tomillo = Thymian, el tornillo = Schraube. las gradas (LatAm) = Treppe/Stufen, hinchado = geschwollen.",
+   "mc": {
+    "de_es": {
+     "correct": "el tobillo",
+     "near": "el tomillo",
+     "wrong": "el tornillo",
+     "wrong2": "los tornillos"
+    },
+    "es_de": {
+     "correct": "der Knöchel",
+     "near": "der Thymian",
+     "wrong": "die Schraube",
+     "wrong2": "die Schrauben"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la barba",
+   "meaning": "der Bart",
+   "id": "t-la-barba",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Mi esposo se dejó crecer [[la barba]].",
+    "de": "Mein Mann hat sich [[einen Bart]] wachsen lassen."
+   },
+   "alts": [
+    {
+     "es": "Tiene [[bigote]] pero no barba.",
+     "de": "Er hat [[einen Schnurrbart]], aber keinen Vollbart."
+    },
+    {
+     "es": "Ese señor [[barbudo]] vende cocos.",
+     "de": "Der [[bärtige]] Herr verkauft Kokosnüsse."
+    }
+   ],
+   "note": "la barba = Bart, el bigote = Schnurrbart (el mostacho = großer Schnauzer), barbudo = bärtig. tener mucho vello = stark behaart sein (el vello = Körperhaar, el pelo = Kopfhaar/Fell).",
+   "mc": {
+    "de_es": {
+     "correct": "la barba",
+     "near": "la barra",
+     "wrong": "el barbudo",
+     "wrong2": "los barbudos"
+    },
+    "es_de": {
+     "correct": "der Bart",
+     "near": "die Stange",
+     "wrong": "der Bärtige",
+     "wrong2": "die Bärtigen"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la cicatriz",
+   "meaning": "die Narbe",
+   "id": "t-la-cicatriz",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Tengo [[una cicatriz]] en la rodilla de cuando era niña.",
+    "de": "Ich habe [[eine Narbe]] am Knie aus meiner Kindheit."
+   },
+   "alts": [
+    {
+     "es": "La herida ya [[cicatrizó]].",
+     "de": "Die Wunde [[ist]] schon [[verheilt]]."
+    },
+    {
+     "es": "El perro tiene [[cicatrices]] de peleas.",
+     "de": "Der Hund hat [[Narben]] von Kämpfen."
+    }
+   ],
+   "note": "la cicatriz (Plural: cicatrices) = Narbe; cicatrizar = vernarben, verheilen. la herida = Wunde.",
+   "mc": {
+    "de_es": {
+     "correct": "una cicatriz",
+     "near": "unas cicatrices",
+     "wrong": "una actriz",
+     "wrong2": "unas actrices"
+    },
+    "es_de": {
+     "correct": "eine Narbe",
+     "near": "Narben",
+     "wrong": "eine Schauspielerin",
+     "wrong2": "Schauspielerinnen"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "flacucho",
+   "meaning": "schmächtig, dürr",
+   "id": "t-flacucho",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ese chucho está [[flacucho]], dele de comer.",
+    "de": "Der Hund ist ganz [[dürr]], geben Sie ihm zu essen."
+   },
+   "alts": [
+    {
+     "es": "De niño era [[flacucho]] y ahora es grandote.",
+     "de": "Als Kind war er [[schmächtig]], und jetzt ist er ein Riese."
+    },
+    {
+     "es": "La perrita llegó [[flaquita]] y ahora está gordita.",
+     "de": "Die kleine Hündin kam [[ganz dünn]] an und ist jetzt pummelig."
+    }
+   ],
+   "note": "flaco = dünn; flacucho = (abwertend-liebevoll) schmächtig, dürr; flaquito = zärtlich. -ucho macht etwas klein und ein bisschen kläglich: casucha, papelucho. fachudo (SV/CA) = schlampig gekleidet.",
+   "mc": {
+    "de_es": {
+     "correct": "flacucho",
+     "near": "flaco",
+     "wrong": "fachudo",
+     "wrong2": "fachudos"
+    },
+    "es_de": {
+     "correct": "schmächtig",
+     "near": "dünn",
+     "wrong": "schlampig angezogen",
+     "wrong2": "schlampig Angezogene"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "estar mamado",
+   "meaning": "muskulös sein",
+   "id": "t-estar-mamado",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "caliche": true,
+   "anchor": {
+    "es": "Desde que va al gimnasio [[está mamado]].",
+    "de": "Seit er ins Fitnessstudio geht, [[ist er voll muskulös]]."
+   },
+   "alts": [
+    {
+     "es": "¡Uy, qué [[mamado]] está tu hermano!",
+     "de": "Wow, wie [[muskulös]] dein Bruder ist!"
+    },
+    {
+     "es": "Ese perro [[está mamado]], se ve bien fuerte.",
+     "de": "Der Hund [[ist ein Muskelpaket]], er sieht richtig stark aus."
+    }
+   ],
+   "note": "In El Salvador/Mittelamerika: mamado = muskulös, durchtrainiert. Vorsicht, in anderen Ländern heißt mamado „betrunken“ oder „fertig“. Neutral: Tiene fuerza / Es fuerte. mamar = an der Brust trinken.",
+   "mc": {
+    "de_es": {
+     "correct": "está mamado",
+     "near": "está mamando",
+     "wrong": "está mareado",
+     "wrong2": "están mareados"
+    },
+    "es_de": {
+     "correct": "ist muskulös",
+     "near": "trinkt gerade (an der Brust)",
+     "wrong": "ist schwindlig",
+     "wrong2": "sind schwindlig"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "las chiches",
+   "meaning": "die Brüste (vulgär)",
+   "id": "t-las-chiches",
+   "tags": [
+    "caliche",
+    "vulgär",
+    "passiv"
+   ],
+   "type": "Wendung",
+   "rank": 5,
+   "kind": "wendung",
+   "caliche": true,
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Ese maje solo habla de [[chiches]], qué aburrido.",
+    "de": "Der Typ redet nur von [[Titten]], wie langweilig."
+   },
+   "alts": [
+    {
+     "es": "Esa palabra, [[chiches]], mejor no la diga en el mercado.",
+     "de": "Dieses Wort, [[Titten]], sagen Sie lieber nicht auf dem Markt."
+    }
+   ],
+   "note": "VULGÄR: las chiches = Brüste (Mittelamerika/Mexiko). Nicht verwechseln mit chiche (SV) = einfach, leicht („Está chiche“). Neutral: el pecho, los senos.",
+   "mc": {
+    "de_es": {
+     "correct": "chiches",
+     "near": "chiche",
+     "wrong": "chicharras",
+     "wrong2": "chicharra"
+    },
+    "es_de": {
+     "correct": "Titten (vulgär)",
+     "near": "einfach (SV)",
+     "wrong": "Zikaden",
+     "wrong2": "Zikade"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  }
+ ]
+}

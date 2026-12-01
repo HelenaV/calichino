@@ -1,0 +1,705 @@
+{
+ "pack": "themen-escape",
+ "deck": "themen",
+ "title": "Thema: Ausbüxen & Durchzwängen",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "soltarse",
+   "meaning": "sich losmachen, sich losreißen",
+   "id": "t-soltarse",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "La perra [[se soltó]] de la correa y salió corriendo.",
+    "de": "Die Hündin [[hat sich]] von der Leine [[losgerissen]] und ist weggerannt."
+   },
+   "alts": [
+    {
+     "es": "Amárralo bien, que siempre [[se suelta]].",
+     "de": "Bind ihn gut fest, er [[macht sich]] immer [[los]]."
+    },
+    {
+     "es": "[[Se soltó]] el tornillo de la puerta.",
+     "de": "Die Schraube an der Tür [[hat sich gelöst]]."
+    }
+   ],
+   "note": "soltarse = sich losmachen, sich lösen (Hund, Schraube, Knoten). soltar (a alguien/algo) = loslassen, freilassen: „Suelta al perro“ = Lass den Hund frei / los.",
+   "mc": {
+    "de_es": {
+     "correct": "se soltó",
+     "near": "se sentó",
+     "wrong": "se salió",
+     "wrong2": "se salieron"
+    },
+    "es_de": {
+     "correct": "hat sich losgerissen",
+     "near": "hat sich gesetzt",
+     "wrong": "ist rausgegangen",
+     "wrong2": "sind rausgegangen"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "soltar",
+   "meaning": "loslassen, freilassen",
+   "id": "t-soltar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No lo vayas a [[soltar]] en la calle.",
+    "de": "Lass ihn bloß nicht auf der Straße [[frei]]."
+   },
+   "alts": [
+    {
+     "es": "[[Suelta]] la cuerda cuando te diga.",
+     "de": "[[Lass]] das Seil [[los]], wenn ich es dir sage."
+    },
+    {
+     "es": "En la noche [[soltamos]] a los perros en el patio.",
+     "de": "Nachts [[lassen]] wir die Hunde im Hof [[frei]]."
+    }
+   ],
+   "note": "soltar (o→ue: suelto, suelta) = loslassen, freilassen, auch „etwas rauslassen“ (soltar una carcajada = loslachen). Gegenteil: encerrar (einsperren), amarrar (anbinden).",
+   "mc": {
+    "de_es": {
+     "correct": "soltar",
+     "near": "saltar",
+     "wrong": "sultán",
+     "wrong2": "sultanes"
+    },
+    "es_de": {
+     "correct": "loslassen",
+     "near": "springen",
+     "wrong": "Sultan",
+     "wrong2": "Sultane"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "encerrar",
+   "meaning": "einsperren",
+   "id": "t-encerrar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Cuando viene visita, tengo que [[encerrar]] a los perros.",
+    "de": "Wenn Besuch kommt, muss ich die Hunde [[einsperren]]."
+   },
+   "alts": [
+    {
+     "es": "La [[encerré]] en el cuarto por los cohetes.",
+     "de": "Ich habe sie wegen der Böller ins Zimmer [[gesperrt]]."
+    },
+    {
+     "es": "No le gusta estar [[encerrado]].",
+     "de": "Er ist nicht gern [[eingesperrt]]."
+    }
+   ],
+   "note": "encerrar (e→ie: encierro) = einsperren, einschließen. „Encerrarse“ = sich einschließen, sich zurückziehen.",
+   "mc": {
+    "de_es": {
+     "correct": "encerrar",
+     "near": "encender",
+     "wrong": "enterrar",
+     "wrong2": "enterré"
+    },
+    "es_de": {
+     "correct": "einsperren",
+     "near": "einschalten",
+     "wrong": "begraben",
+     "wrong2": "ich begrub"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "zafarse",
+   "meaning": "sich herauswinden, entwischen",
+   "id": "t-zafarse",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Le puse el collar, pero [[se zafó]] y salió corriendo.",
+    "de": "Ich habe ihm das Halsband angelegt, aber er [[hat sich herausgewunden]] und ist weggelaufen."
+   },
+   "alts": [
+    {
+     "es": "Ese perro se [[zafa]] de cualquier arnés.",
+     "de": "Der Hund [[windet sich]] aus jedem Geschirr [[heraus]]."
+    },
+    {
+     "es": "Siempre se [[zafa]] de lavar los platos.",
+     "de": "Er [[drückt sich]] immer vorm Abwaschen."
+    }
+   ],
+   "note": "zafarse = sich aus etwas herauswinden (Halsband, Griff), entwischen; übertragen: sich vor etwas drücken. Auch: ausrenken („se me zafó el hombro“ = meine Schulter ist ausgerenkt).",
+   "mc": {
+    "de_es": {
+     "correct": "se zafó",
+     "near": "se zampó",
+     "wrong": "se safó",
+     "wrong2": "se salvó"
+    },
+    "es_de": {
+     "correct": "hat sich herausgewunden",
+     "near": "hat verschlungen",
+     "wrong": "(falsche Schreibung)",
+     "wrong2": "hat sich gerettet"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "fugarse",
+   "meaning": "ausbüxen, ausbrechen",
+   "id": "t-fugarse",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "La perra [[se fugó]] por debajo del portón.",
+    "de": "Die Hündin [[ist]] unter dem Tor durch [[ausgebüxt]]."
+   },
+   "alts": [
+    {
+     "es": "Dos presos [[se fugaron]] de la cárcel.",
+     "de": "Zwei Häftlinge [[sind]] aus dem Gefängnis [[ausgebrochen]]."
+    },
+    {
+     "es": "Si dejas el portón abierto, se [[fuga]].",
+     "de": "Wenn du das Tor offen lässt, [[büxt]] er [[aus]]."
+    }
+   ],
+   "note": "fugarse = ausbrechen, abhauen (auch Liebespaar: durchbrennen). Bei Hunden sagt man im Alltag auch: se escapó, se salió, se fue a la calle. la fuga = Flucht, auch Leck (la manguera tiene una fuga).",
+   "mc": {
+    "de_es": {
+     "correct": "se fugó",
+     "near": "se fumó",
+     "wrong": "se fue",
+     "wrong2": "se fueron"
+    },
+    "es_de": {
+     "correct": "ist ausgebüxt",
+     "near": "hat geraucht",
+     "wrong": "ist gegangen",
+     "wrong2": "sind gegangen"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "colarse",
+   "meaning": "sich durchmogeln, sich hineinschleichen",
+   "id": "t-colarse",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El cachorro [[se coló]] en la cocina cuando abrí la puerta.",
+    "de": "Der Welpe [[hat sich]] in die Küche [[geschlichen]], als ich die Tür aufgemacht habe."
+   },
+   "alts": [
+    {
+     "es": "Un señor se [[coló]] en la fila del banco.",
+     "de": "Ein Herr [[hat sich]] in der Bankschlange [[vorgedrängelt]]."
+    },
+    {
+     "es": "Quiso [[colarse]] por un espacio bien estrecho.",
+     "de": "Er wollte sich durch eine ganz enge Stelle [[durchquetschen]]."
+    }
+   ],
+   "note": "colarse (o→ue: se cuela) = sich hineinschleichen, vordrängeln, durch eine Lücke schlüpfen. colar = abseihen (el colador = Sieb).",
+   "mc": {
+    "de_es": {
+     "correct": "se coló",
+     "near": "se coloró",
+     "wrong": "se cayó",
+     "wrong2": "se cayeron"
+    },
+    "es_de": {
+     "correct": "hat sich hineingeschlichen",
+     "near": "hat sich gefärbt",
+     "wrong": "ist hingefallen",
+     "wrong2": "sind hingefallen"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "meterse por un huequito",
+   "meaning": "sich durch eine Lücke zwängen",
+   "id": "t-meterse-por-un-huequito",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "No sé cómo, pero la perra [[se metió por un huequito]] de la cerca.",
+    "de": "Ich weiß nicht wie, aber die Hündin [[hat sich durch eine Lücke]] im Zaun [[gezwängt]]."
+   },
+   "alts": [
+    {
+     "es": "El gato [[se mete por un huequito]] del techo.",
+     "de": "Die Katze [[schlüpft durch ein Loch]] im Dach."
+    },
+    {
+     "es": "El cachorro se [[metió por un hueco]] y no podía salir.",
+     "de": "Der Welpe [[ist in eine Lücke gekrochen]] und kam nicht mehr raus."
+    }
+   ],
+   "note": "meterse por = durch etwas hindurchschlüpfen. hueco = Loch, Lücke, Hohlraum; huequito = kleine Lücke. hoyo = Loch im Boden.",
+   "mc": {
+    "de_es": {
+     "correct": "se metió por un huequito",
+     "near": "se metió por un hueso",
+     "wrong": "se mató por un huevito",
+     "wrong2": "se mataron por un huevito"
+    },
+    "es_de": {
+     "correct": "hat sich durch eine Lücke gezwängt",
+     "near": "ist für einen Knochen hineingegangen",
+     "wrong": "hat sich für ein Eichen umgebracht",
+     "wrong2": "haben sich für ein Eichen umgebracht"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el hueco",
+   "meaning": "das Loch, die Lücke",
+   "id": "t-el-hueco",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Hay un [[hueco]] en la cerca, por ahí se sale.",
+    "de": "Im Zaun ist eine [[Lücke]], da kommt er raus."
+   },
+   "alts": [
+    {
+     "es": "Tapa ese [[hueco]] con una tabla.",
+     "de": "Stopf dieses [[Loch]] mit einem Brett zu."
+    },
+    {
+     "es": "Busca un [[hueco]] en tu agenda para vernos.",
+     "de": "Such eine [[Lücke]] in deinem Kalender, damit wir uns sehen."
+    }
+   ],
+   "note": "hueco = Loch, Lücke, Hohlraum (auch hohl als Adjektiv). Loch im Boden = el hoyo, Loch in Stoff = el agujero / el hoyo. Klangverwechsler: hueso (Knochen), huevo (Ei).",
+   "mc": {
+    "de_es": {
+     "correct": "hueco",
+     "near": "hueso",
+     "wrong": "huevo",
+     "wrong2": "huevos"
+    },
+    "es_de": {
+     "correct": "Lücke",
+     "near": "Knochen",
+     "wrong": "Ei",
+     "wrong2": "Eier"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el hoyo",
+   "meaning": "das Loch (im Boden)",
+   "id": "t-el-hoyo",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El perro hizo un [[hoyo]] debajo de la cerca.",
+    "de": "Der Hund hat ein [[Loch]] unter dem Zaun gegraben."
+   },
+   "alts": [
+    {
+     "es": "Cuidado, hay un [[hoyo]] en la calle.",
+     "de": "Vorsicht, auf der Straße ist ein [[Schlagloch]]."
+    },
+    {
+     "es": "Haz un [[hoyo]] y siembra el palo de limón.",
+     "de": "Grab ein [[Loch]] und pflanz den Zitronenbaum."
+    }
+   ],
+   "note": "hoyo = Loch (meist im Boden, Straße). In SV auch für Löcher in Kleidung oder Zaun gebräuchlich. Verwandt: hoyuelo = Grübchen.",
+   "mc": {
+    "de_es": {
+     "correct": "hoyo",
+     "near": "hoy",
+     "wrong": "ojo",
+     "wrong2": "ojos"
+    },
+    "es_de": {
+     "correct": "Loch",
+     "near": "heute",
+     "wrong": "Auge",
+     "wrong2": "Augen"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "escarbar",
+   "meaning": "scharren, buddeln",
+   "id": "t-escarbar",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Siempre quiere [[escarbar]] debajo del portón.",
+    "de": "Er will immer unter dem Tor [[durchbuddeln]]."
+   },
+   "alts": [
+    {
+     "es": "La perra [[escarba]] en el jardín buscando lombrices.",
+     "de": "Die Hündin [[buddelt]] im Garten nach Würmern."
+    },
+    {
+     "es": "Las gallinas [[escarban]] la tierra todo el día.",
+     "de": "Die Hühner [[scharren]] den ganzen Tag in der Erde."
+    }
+   ],
+   "note": "escarbar = scharren, buddeln (Hund, Huhn); übertragen: herumstochern („no escarbes en el pasado“). Richtig graben (mit Schaufel) = cavar.",
+   "mc": {
+    "de_es": {
+     "correct": "escarbar",
+     "near": "escapar",
+     "wrong": "escalar",
+     "wrong2": "escalé"
+    },
+    "es_de": {
+     "correct": "buddeln",
+     "near": "entkommen",
+     "wrong": "klettern",
+     "wrong2": "ich kletterte"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "estrecho",
+   "meaning": "eng, schmal",
+   "id": "t-estrecho",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El pasillo es tan [[estrecho]] que no cabe la refri.",
+    "de": "Der Flur ist so [[eng]], dass der Kühlschrank nicht durchpasst."
+   },
+   "alts": [
+    {
+     "es": "El perro pasó por un espacio bien [[estrecho]].",
+     "de": "Der Hund ist durch eine ganz [[enge]] Stelle geschlüpft."
+    },
+    {
+     "es": "Esa calle es muy [[estrecha]] para el camión.",
+     "de": "Die Straße ist zu [[schmal]] für den Lastwagen."
+    }
+   ],
+   "note": "estrecho = eng, schmal (Raum, Durchgang); auch Meerenge. Bei Kleidung sagt man eher: me queda apretado / ajustado. Gegenteil: ancho.",
+   "mc": {
+    "de_es": {
+     "correct": "estrecho",
+     "near": "derecho",
+     "wrong": "estrella",
+     "wrong2": "estrellas"
+    },
+    "es_de": {
+     "correct": "eng",
+     "near": "rechts / gerade",
+     "wrong": "Stern",
+     "wrong2": "Sterne"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "mañoso",
+   "meaning": "durchtrieben, gerissen (Tier, Kind)",
+   "id": "t-manoso",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ese gato [[mañoso]] se roba el pan.",
+    "de": "Der [[gerissene]] Kater klaut das Brot."
+   },
+   "alts": [
+    {
+     "es": "Esa perra es bien [[mañosa]], sabe abrir el portón.",
+     "de": "Die Hündin ist ganz schön [[gerissen]], sie kann das Tor öffnen."
+    },
+    {
+     "es": "El niño se hace el enfermo, es bien [[mañoso]].",
+     "de": "Der Junge spielt den Kranken, er ist ganz schön [[durchtrieben]]."
+    }
+   ],
+   "note": "mañoso = in LatAm: mit Tricks und Unarten, durchtrieben, verwöhnt-schlau (auch: wählerisch beim Essen). Von maña = Geschick, List. Neutraler: listo, astuto.",
+   "mc": {
+    "de_es": {
+     "correct": "mañoso",
+     "near": "mañana",
+     "wrong": "mohoso",
+     "wrong2": "mohosa"
+    },
+    "es_de": {
+     "correct": "gerissen",
+     "near": "morgen",
+     "wrong": "schimmelig",
+     "wrong2": "schimmelig (sie)"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "travieso",
+   "meaning": "frech, unartig (verspielt)",
+   "id": "t-travieso",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ese cachorro es [[travieso]], ya se comió mi zapato.",
+    "de": "Der Welpe ist [[frech]], er hat schon meinen Schuh gefressen."
+   },
+   "alts": [
+    {
+     "es": "Mi hija era muy [[traviesa]] de pequeña.",
+     "de": "Meine Tochter war als Kind sehr [[frech]]."
+    },
+    {
+     "es": "No seas [[travieso]], deja al gato en paz.",
+     "de": "Sei nicht so [[frech]], lass die Katze in Ruhe."
+    }
+   ],
+   "note": "travieso = unartig, verspielt-frech (liebevoll, bei Kindern und Tieren); la travesura = Streich. Respektlos-frech = malcriado, dreist = atrevido / descarado.",
+   "mc": {
+    "de_es": {
+     "correct": "travieso",
+     "near": "traviesa",
+     "wrong": "través",
+     "wrong2": "traviesas"
+    },
+    "es_de": {
+     "correct": "frech",
+     "near": "frech (sie)",
+     "wrong": "Quere",
+     "wrong2": "Schwellen"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ser bien vivo",
+   "meaning": "echt gewitzt, pfiffig sein",
+   "id": "t-ser-bien-vivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "La perra encontró cómo abrir la puerta: [[es bien viva]].",
+    "de": "Die Hündin hat rausgefunden, wie man die Tür öffnet: [[Sie ist echt gewitzt]]."
+   },
+   "alts": [
+    {
+     "es": "Ese vendedor [[es bien vivo]], siempre te cobra de más.",
+     "de": "Der Verkäufer [[ist ganz schön gerissen]], er verlangt immer zu viel."
+    },
+    {
+     "es": "No te dejes engañar, él [[es muy vivo]].",
+     "de": "Lass dich nicht reinlegen, er [[ist sehr gewieft]]."
+    }
+   ],
+   "note": "ser vivo = gewitzt, schlau, gerissen (ser!). estar vivo = am Leben sein. Ein klassischer ser/estar-Unterschied. Oft leicht negativ: jemand, der seinen Vorteil sucht.",
+   "mc": {
+    "de_es": {
+     "correct": "es bien viva",
+     "near": "es bien vieja",
+     "wrong": "está bien viva",
+     "wrong2": "están bien vivas"
+    },
+    "es_de": {
+     "correct": "ist echt gewitzt",
+     "near": "ist echt alt",
+     "wrong": "lebt noch voll",
+     "wrong2": "leben noch voll"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "trepar",
+   "meaning": "klettern (an etwas hoch)",
+   "id": "t-trepar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "La perra aprendió a [[trepar]] la cerca.",
+    "de": "Die Hündin hat gelernt, über den Zaun zu [[klettern]]."
+   },
+   "alts": [
+    {
+     "es": "El gato [[trepó]] al palo de mango.",
+     "de": "Die Katze [[ist]] auf den Mangobaum [[geklettert]]."
+    },
+    {
+     "es": "El güisquil [[trepa]] por el alambre.",
+     "de": "Der Chayote [[rankt]] am Draht hoch."
+    }
+   ],
+   "note": "trepar = klettern, hochklettern (auch Pflanzen: ranken; la trepadora = Kletterpflanze). Sport-Klettern = escalar, auf etwas steigen = subirse a.",
+   "mc": {
+    "de_es": {
+     "correct": "trepar",
+     "near": "tropezar",
+     "wrong": "tapar",
+     "wrong2": "tapé"
+    },
+    "es_de": {
+     "correct": "klettern",
+     "near": "stolpern",
+     "wrong": "zudecken",
+     "wrong2": "ich deckte zu"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "saltar",
+   "meaning": "springen",
+   "id": "t-saltar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "La perra [[saltó]] la cerca como si nada.",
+    "de": "Die Hündin [[ist]] einfach so über den Zaun [[gesprungen]]."
+   },
+   "alts": [
+    {
+     "es": "No dejes que te [[salte]] encima.",
+     "de": "Lass nicht zu, dass er an dir [[hochspringt]]."
+    },
+    {
+     "es": "El cachorro [[salta]] de alegría cuando llego.",
+     "de": "Der Welpe [[springt]] vor Freude, wenn ich komme."
+    }
+   ],
+   "note": "saltar = springen; saltarse = überspringen, auslassen (saltarse una comida). Verwechsler: soltar = loslassen.",
+   "mc": {
+    "de_es": {
+     "correct": "saltó",
+     "near": "soltó",
+     "wrong": "salió",
+     "wrong2": "salieron"
+    },
+    "es_de": {
+     "correct": "ist gesprungen",
+     "near": "hat losgelassen",
+     "wrong": "ist rausgegangen",
+     "wrong2": "sind rausgegangen"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¡Apártate!",
+   "meaning": "Geh zur Seite! / Weg da!",
+   "id": "t-apartate",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[¡Apártate!]] Viene el carro.",
+    "de": "[[Geh zur Seite!]] Da kommt ein Auto."
+   },
+   "alts": [
+    {
+     "es": "[[Apártese]], por favor, que voy con la olla caliente.",
+     "de": "[[Gehen Sie]] bitte [[zur Seite]], ich komme mit dem heißen Topf."
+    },
+    {
+     "es": "[[Aparta]] al perro de la puerta.",
+     "de": "[[Schieb]] den Hund von der Tür [[weg]]."
+    }
+   ],
+   "note": "apartarse = zur Seite gehen, Platz machen; apartar = beiseiteschieben, auch zurücklegen („¿Me lo aparta?“ = Legen Sie es mir zurück?). Verwechsler: ¡Apúrate! = Beeil dich!",
+   "mc": {
+    "de_es": {
+     "correct": "¡Apártate!",
+     "near": "¡Apúrate!",
+     "wrong": "¡Aparécete!",
+     "wrong2": "¡Aparézcanse!"
+    },
+    "es_de": {
+     "correct": "Geh zur Seite!",
+     "near": "Beeil dich!",
+     "wrong": "Zeig dich!",
+     "wrong2": "Zeigt euch!"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  }
+ ]
+}

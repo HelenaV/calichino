@@ -1,0 +1,1118 @@
+{
+ "pack": "themen-cuerdas",
+ "deck": "themen",
+ "title": "Thema: Schnüre, Seile, Draht & Stöcke",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "la cuerda",
+   "meaning": "die Schnur, das Seil",
+   "id": "t-la-cuerda",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Pásame la [[cuerda]] para amarrar las cajas.",
+    "de": "Gib mir die [[Schnur]], um die Kisten festzubinden."
+   },
+   "alts": [
+    {
+     "es": "Colgamos la ropa en una [[cuerda]] entre dos palos.",
+     "de": "Wir hängen die Wäsche an eine [[Leine]] zwischen zwei Pfosten."
+    },
+    {
+     "es": "A la guitarra se le reventó una [[cuerda]].",
+     "de": "An der Gitarre ist eine [[Saite]] gerissen."
+    }
+   ],
+   "note": "cuerda = das Allerweltswort: Schnur, Leine, Seil, auch Gitarrensaite und Uhr-Aufzug („darle cuerda al reloj“). Dicker → soga, aus Naturfaser → mecate, dünn zum Nähen → hilo.",
+   "mc": {
+    "de_es": {
+     "correct": "cuerda",
+     "near": "cuerpo",
+     "wrong": "cuenta",
+     "wrong2": "cuentas"
+    },
+    "es_de": {
+     "correct": "Schnur",
+     "near": "Körper",
+     "wrong": "Rechnung",
+     "wrong2": "Rechnungen"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la soga",
+   "meaning": "das (dicke) Seil, der Strick",
+   "id": "t-la-soga",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Para sacar el carro del lodo usamos una [[soga]] gruesa.",
+    "de": "Um das Auto aus dem Schlamm zu ziehen, haben wir ein dickes [[Seil]] genommen."
+   },
+   "alts": [
+    {
+     "es": "La [[soga]] del pozo ya está podrida.",
+     "de": "Das [[Seil]] am Brunnen ist schon morsch."
+    },
+    {
+     "es": "Amarraron la vaca con una [[soga]].",
+     "de": "Sie haben die Kuh mit einem [[Strick]] angebunden."
+    }
+   ],
+   "note": "soga = dickes, starkes Seil (zum Ziehen, Anbinden, am Brunnen). Faustregel: cuerda = allgemein, soga = dick und schwer. „Estar con la soga al cuello“ = das Wasser steht einem bis zum Hals.",
+   "mc": {
+    "de_es": {
+     "correct": "soga",
+     "near": "sopa",
+     "wrong": "sota",
+     "wrong2": "sotas"
+    },
+    "es_de": {
+     "correct": "dickes Seil",
+     "near": "Suppe",
+     "wrong": "Bube (Karte)",
+     "wrong2": "Buben"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "origin": "Aus dem Nahuatl: mecatl = Schnur, Seil – wie tomate (tomatl) und aguacate (ahuacatl).",
+   "term": "el mecate",
+   "meaning": "das Seil (aus Faser), der Strick",
+   "id": "t-el-mecate",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "Amarra la leña con un [[mecate]].",
+    "de": "Bind das Brennholz mit einem [[Strick]] zusammen."
+   },
+   "alts": [
+    {
+     "es": "El perro mordió el [[mecate]] y se soltó.",
+     "de": "Der Hund hat den [[Strick]] durchgebissen und sich losgemacht."
+    },
+    {
+     "es": "Compré diez varas de [[mecate]] en la ferretería.",
+     "de": "Ich habe zehn Meter [[Seil]] im Eisenwarenladen gekauft."
+    }
+   ],
+   "note": "mecate = in El Salvador, Mittelamerika und Mexiko das übliche Wort für Seil/Strick, ursprünglich aus Agave- oder Pitafaser. Daher auch „a todo mecate“ = mit voller Kraft.",
+   "mc": {
+    "de_es": {
+     "correct": "mecate",
+     "near": "mecapal",
+     "wrong": "tomate",
+     "wrong2": "tomates"
+    },
+    "es_de": {
+     "correct": "Seil",
+     "near": "Stirnband zum Tragen",
+     "wrong": "Tomate",
+     "wrong2": "Tomaten"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el lazo",
+   "meaning": "das Seil, der Strick (LatAm) / die Schleife",
+   "id": "t-el-lazo",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Tiende la ropa en el [[lazo]] del patio.",
+    "de": "Häng die Wäsche an das [[Seil]] im Hof."
+   },
+   "alts": [
+    {
+     "es": "Le puso un [[lazo]] rojo al regalo.",
+     "de": "Sie hat eine rote [[Schleife]] an das Geschenk gemacht."
+    },
+    {
+     "es": "El vaquero agarró el ternero con el [[lazo]].",
+     "de": "Der Viehhirte hat das Kalb mit dem [[Lasso]] gefangen."
+    }
+   ],
+   "note": "lazo = in Mittelamerika oft einfach „Seil“, z. B. die Wäscheleine im Hof. Sonst: Schleife, Lasso, im übertragenen Sinn auch Band (los lazos familiares).",
+   "mc": {
+    "de_es": {
+     "correct": "lazo",
+     "near": "lazos",
+     "wrong": "vaso",
+     "wrong2": "vasos"
+    },
+    "es_de": {
+     "correct": "Seil",
+     "near": "Seile",
+     "wrong": "Glas",
+     "wrong2": "Gläser"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el hilo",
+   "meaning": "der Faden, das Garn",
+   "id": "t-el-hilo",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Necesito [[hilo]] blanco para coser este botón.",
+    "de": "Ich brauche weißen [[Faden]], um diesen Knopf anzunähen."
+   },
+   "alts": [
+    {
+     "es": "Se me enredó el [[hilo]] de la máquina.",
+     "de": "Mir hat sich der [[Faden]] der Nähmaschine verheddert."
+    },
+    {
+     "es": "Perdí el [[hilo]] de la conversación.",
+     "de": "Ich habe den [[Faden]] des Gesprächs verloren."
+    }
+   ],
+   "note": "hilo = Faden, Garn (Nähen, auch Zahnseide: hilo dental). „Perder el hilo“ = den Faden verlieren – genau wie im Deutschen.",
+   "mc": {
+    "de_es": {
+     "correct": "hilo",
+     "near": "hijo",
+     "wrong": "hielo",
+     "wrong2": "hielos"
+    },
+    "es_de": {
+     "correct": "Faden",
+     "near": "Sohn",
+     "wrong": "Eis",
+     "wrong2": "Eiswürfel"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el cordón",
+   "meaning": "der Schnürsenkel, die Kordel",
+   "id": "t-el-cordon",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Amárrate el [[cordón]], te vas a caer.",
+    "de": "Bind deinen [[Schnürsenkel]] zu, du fällst noch hin."
+   },
+   "alts": [
+    {
+     "es": "El cachorro se comió el [[cordón]] de mi zapato.",
+     "de": "Der Welpe hat den [[Schnürsenkel]] von meinem Schuh gefressen."
+    },
+    {
+     "es": "La bolsa se cierra con un [[cordón]].",
+     "de": "Die Tasche wird mit einer [[Kordel]] zugezogen."
+    }
+   ],
+   "note": "cordón = Schnürsenkel, Kordel, dünne gedrehte Schnur. Auch Absperrung (cordón policial) und Nabelschnur (cordón umbilical).",
+   "mc": {
+    "de_es": {
+     "correct": "cordón",
+     "near": "corazón",
+     "wrong": "cartón",
+     "wrong2": "cartones"
+    },
+    "es_de": {
+     "correct": "Schnürsenkel",
+     "near": "Herz",
+     "wrong": "Karton",
+     "wrong2": "Kartons"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la pita",
+   "meaning": "die Bindfaden-Schnur (aus Agave)",
+   "id": "t-la-pita",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Amarra las bolsas con [[pita]].",
+    "de": "Bind die Tüten mit [[Bindfaden]] zu."
+   },
+   "alts": [
+    {
+     "es": "En el mercado venden rollos de [[pita]] para las piñatas.",
+     "de": "Auf dem Markt verkaufen sie Rollen [[Schnur]] für die Piñatas."
+    },
+    {
+     "es": "La [[pita]] de la piscucha se reventó.",
+     "de": "Die [[Schnur]] vom Drachen ist gerissen."
+    }
+   ],
+   "note": "pita = in Mittelamerika die dünne, billige Schnur (ursprünglich Agavefaser) zum Zubinden – z. B. für Drachen (piscucha). „Pila“ = Batterie, aber in SV auch das Waschbecken im Hof.",
+   "mc": {
+    "de_es": {
+     "correct": "pita",
+     "near": "pista",
+     "wrong": "pila",
+     "wrong2": "pilas"
+    },
+    "es_de": {
+     "correct": "Schnur",
+     "near": "Spur",
+     "wrong": "Batterie",
+     "wrong2": "Batterien"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el cable",
+   "meaning": "das Kabel",
+   "id": "t-el-cable",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El perro mordió el [[cable]] del cargador.",
+    "de": "Der Hund hat das [[Kabel]] vom Ladegerät angeknabbert."
+   },
+   "alts": [
+    {
+     "es": "Hay un [[cable]] suelto en el poste.",
+     "de": "Am Mast hängt ein loses [[Kabel]]."
+    },
+    {
+     "es": "¿Tienes un [[cable]] para conectar la tele?",
+     "de": "Hast du ein [[Kabel]], um den Fernseher anzuschließen?"
+    }
+   ],
+   "note": "cable = Kabel (Strom, Daten). Für Metalldraht ohne Isolierung → alambre. Kabelfernsehen = „el cable“.",
+   "mc": {
+    "de_es": {
+     "correct": "cable",
+     "near": "calle",
+     "wrong": "cabe",
+     "wrong2": "caben"
+    },
+    "es_de": {
+     "correct": "Kabel",
+     "near": "Straße",
+     "wrong": "passt",
+     "wrong2": "passen"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el alambre",
+   "meaning": "der Draht",
+   "id": "t-el-alambre",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Arreglé la cerca con un pedazo de [[alambre]].",
+    "de": "Ich habe den Zaun mit einem Stück [[Draht]] geflickt."
+   },
+   "alts": [
+    {
+     "es": "Tendemos la ropa en el [[alambre]] del patio.",
+     "de": "Wir hängen die Wäsche auf den [[Draht]] im Hof."
+    },
+    {
+     "es": "Ese [[alambre]] está muy delgado, se va a quebrar.",
+     "de": "Dieser [[Draht]] ist zu dünn, er wird brechen."
+    }
+   ],
+   "note": "alambre = Draht (Metall, nicht isoliert). Isoliert mit Strom → cable. In SV hängt die Wäsche oft am Draht: el alambre de la ropa.",
+   "mc": {
+    "de_es": {
+     "correct": "alambre",
+     "near": "hambre",
+     "wrong": "alarma",
+     "wrong2": "alarmas"
+    },
+    "es_de": {
+     "correct": "Draht",
+     "near": "Hunger",
+     "wrong": "Alarm",
+     "wrong2": "Alarme"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el alambre de púas",
+   "meaning": "der Stacheldraht",
+   "id": "t-el-alambre-de-puas",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El terreno está cercado con [[alambre de púas]].",
+    "de": "Das Grundstück ist mit [[Stacheldraht]] eingezäunt."
+   },
+   "alts": [
+    {
+     "es": "La perra se raspó con el [[alambre de púas]].",
+     "de": "Die Hündin hat sich am [[Stacheldraht]] aufgeschürft."
+    },
+    {
+     "es": "Cuidado con la camisa, ahí hay [[alambre de púas]].",
+     "de": "Pass auf dein Hemd auf, da ist [[Stacheldraht]]."
+    }
+   ],
+   "note": "púa = Stachel, Spitze (auch Gitarrenplektrum). alambre de púas = Stacheldraht. Zaun = la cerca (aus Holz/Draht) oder el muro (gemauert).",
+   "mc": {
+    "de_es": {
+     "correct": "alambre de púas",
+     "near": "alambre de puños",
+     "wrong": "alambre de pesca",
+     "wrong2": "hilo de pesca"
+    },
+    "es_de": {
+     "correct": "Stacheldraht",
+     "near": "Faustdraht",
+     "wrong": "Angelschnur",
+     "wrong2": "Angelfaden"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el nudo",
+   "meaning": "der Knoten",
+   "id": "t-el-nudo",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Haz un [[nudo]] fuerte para que no se suelte.",
+    "de": "Mach einen festen [[Knoten]], damit es nicht aufgeht."
+   },
+   "alts": [
+    {
+     "es": "No puedo deshacer este [[nudo]].",
+     "de": "Ich kriege diesen [[Knoten]] nicht auf."
+    },
+    {
+     "es": "Tengo un [[nudo]] en la garganta.",
+     "de": "Ich habe einen [[Kloß]] im Hals."
+    }
+   ],
+   "note": "el nudo = Knoten. Knoten machen = hacer un nudo, aufmachen = deshacer / desatar el nudo. „Nudo en la garganta“ = Kloß im Hals.",
+   "mc": {
+    "de_es": {
+     "correct": "nudo",
+     "near": "mudo",
+     "wrong": "nido",
+     "wrong2": "nidos"
+    },
+    "es_de": {
+     "correct": "Knoten",
+     "near": "stumm",
+     "wrong": "Nest",
+     "wrong2": "Nester"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "amarrar",
+   "meaning": "festbinden, zubinden",
+   "id": "t-amarrar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "¿Me ayudas a [[amarrar]] las bolsas?",
+    "de": "Hilfst du mir, die Tüten [[zuzubinden]]?"
+   },
+   "alts": [
+    {
+     "es": "[[Amarra]] bien al perro antes de que llegue la visita.",
+     "de": "[[Bind]] den Hund gut [[an]], bevor der Besuch kommt."
+    },
+    {
+     "es": "El caballo estaba [[amarrado]] a un palo.",
+     "de": "Das Pferd war an einem Pfosten [[angebunden]]."
+    }
+   ],
+   "note": "amarrar = in Lateinamerika das übliche Wort für (fest)binden, anbinden, zubinden. In Spanien eher atar. Schnürsenkel binden: amarrarse los zapatos.",
+   "mc": {
+    "de_es": {
+     "correct": "amarrar",
+     "near": "amargar",
+     "wrong": "agarrar",
+     "wrong2": "agarrarse"
+    },
+    "es_de": {
+     "correct": "festbinden",
+     "near": "verbittern",
+     "wrong": "packen",
+     "wrong2": "sich festhalten"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "desatar",
+   "meaning": "losbinden, aufknoten",
+   "id": "t-desatar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No logro [[desatar]] el nudo del mecate.",
+    "de": "Ich kriege den Knoten im Seil nicht [[auf]]."
+   },
+   "alts": [
+    {
+     "es": "[[Desata]] al perro, ya se fueron.",
+     "de": "[[Bind]] den Hund [[los]], sie sind schon weg."
+    },
+    {
+     "es": "Se le [[desataron]] los zapatos.",
+     "de": "Ihm sind die Schuhe [[aufgegangen]]."
+    }
+   ],
+   "note": "desatar = losbinden, aufknoten (Gegenteil von atar/amarrar). Auch: auslösen („se desató una tormenta“ = ein Sturm brach los).",
+   "mc": {
+    "de_es": {
+     "correct": "desatar",
+     "near": "desatascar",
+     "wrong": "desarmar",
+     "wrong2": "desarmado"
+    },
+    "es_de": {
+     "correct": "losbinden",
+     "near": "entstopfen",
+     "wrong": "auseinandernehmen",
+     "wrong2": "zerlegt"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "enredarse",
+   "meaning": "sich verheddern",
+   "id": "t-enredarse",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "La correa [[se enredó]] en las patas del perro.",
+    "de": "Die Leine [[hat sich]] in den Beinen des Hundes [[verheddert]]."
+   },
+   "alts": [
+    {
+     "es": "Siempre se me [[enredan]] los cables del cargador.",
+     "de": "Mir [[verheddern]] sich immer die Ladekabel."
+    },
+    {
+     "es": "Ella tiene el pelo largo y se le [[enreda]] con el viento.",
+     "de": "Sie hat lange Haare, und sie [[verfilzen]] im Wind."
+    }
+   ],
+   "note": "enredarse = sich verheddern, verfilzen, verwickeln. Übertragen: un enredo = ein Durcheinander, eine verwickelte Geschichte.",
+   "mc": {
+    "de_es": {
+     "correct": "se enredó",
+     "near": "se enteró",
+     "wrong": "se entregó",
+     "wrong2": "se entregaron"
+    },
+    "es_de": {
+     "correct": "hat sich verheddert",
+     "near": "hat erfahren",
+     "wrong": "hat sich gestellt",
+     "wrong2": "haben sich gestellt"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el palo",
+   "meaning": "der Stock, der Pfosten / (LatAm) der Baum",
+   "id": "t-el-palo",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El perro trajo un [[palo]] para que se lo tire.",
+    "de": "Der Hund hat einen [[Stock]] gebracht, damit ich ihn werfe."
+   },
+   "alts": [
+    {
+     "es": "Pon dos [[palos]] y amarra el mecate entre ellos.",
+     "de": "Stell zwei [[Pfosten]] auf und bind das Seil dazwischen."
+    },
+    {
+     "es": "Ese [[palo]] de mango da frutas todo el año.",
+     "de": "Dieser Mango[[baum]] trägt das ganze Jahr Früchte."
+    }
+   ],
+   "note": "palo = Stock, Stecken, Holzpfosten. In El Salvador und Mittelamerika heißt palo auch Baum: un palo de mango, de aguacate, de jocote. Besenstiel = el palo de la escoba.",
+   "mc": {
+    "de_es": {
+     "correct": "palo",
+     "near": "pato",
+     "wrong": "pelo",
+     "wrong2": "pelos"
+    },
+    "es_de": {
+     "correct": "Stock",
+     "near": "Ente",
+     "wrong": "Haar",
+     "wrong2": "Haare"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la vara",
+   "meaning": "die Rute, die (dünne) Stange",
+   "id": "t-la-vara",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Bajó los mangos con una [[vara]] larga.",
+    "de": "Er hat die Mangos mit einer langen [[Stange]] heruntergeholt."
+   },
+   "alts": [
+    {
+     "es": "Corta una [[vara]] de bambú para el tomate.",
+     "de": "Schneid eine Bambus[[stange]] für die Tomate ab."
+    },
+    {
+     "es": "Antes los maestros pegaban con una [[vara]].",
+     "de": "Früher haben die Lehrer mit einem [[Stock]] geschlagen."
+    }
+   ],
+   "note": "vara = lange, dünne Rute oder Stange (Holz, Bambus), z. B. etwa 2 m als Tomatenstange oder zum Früchte-Pflücken. Kurz und angespitzt → estaca, Metall → varilla, klein → palito. varita = Stäbchen, Zauberstab (varita mágica). Alte Maßeinheit: una vara ≈ 84 cm.",
+   "mc": {
+    "de_es": {
+     "correct": "vara",
+     "near": "vaca",
+     "wrong": "barba",
+     "wrong2": "barbas"
+    },
+    "es_de": {
+     "correct": "Rute",
+     "near": "Kuh",
+     "wrong": "Bart",
+     "wrong2": "Bärte"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la barra",
+   "meaning": "die (Metall-)Stange, der Riegel",
+   "id": "t-la-barra",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Agárrate de la [[barra]], el bus frena duro.",
+    "de": "Halt dich an der [[Stange]] fest, der Bus bremst heftig."
+   },
+   "alts": [
+    {
+     "es": "Compré una [[barra]] de chocolate.",
+     "de": "Ich habe eine [[Tafel]] Schokolade gekauft."
+    },
+    {
+     "es": "Las ventanas tienen [[barras]] de hierro.",
+     "de": "Die Fenster haben Eisen[[stangen]]."
+    }
+   ],
+   "note": "barra = feste, gerade Stange (meist Metall), auch Riegel/Tafel (barra de chocolate, de jabón) und Theke. Unterschied: barra = dick, starr, Metall; vara = dünn, biegsam, Holz.",
+   "mc": {
+    "de_es": {
+     "correct": "barra",
+     "near": "barro",
+     "wrong": "varas",
+     "wrong2": "vara de pescar"
+    },
+    "es_de": {
+     "correct": "Stange",
+     "near": "Schlamm",
+     "wrong": "Ruten",
+     "wrong2": "Angelrute"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la varilla",
+   "meaning": "der Metallstab, das Stäbchen",
+   "id": "t-la-varilla",
+   "tags": [
+    "passiv"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Para la columna necesitan [[varillas]] de hierro.",
+    "de": "Für die Säule brauchen sie [[Bewehrungsstäbe]] aus Eisen."
+   },
+   "alts": [
+    {
+     "es": "Se quebró una [[varilla]] del paraguas.",
+     "de": "Eine [[Strebe]] vom Regenschirm ist gebrochen."
+    }
+   ],
+   "note": "varilla = dünner Stab, meist Metall: Bewehrungseisen auf dem Bau, Schirmstrebe, Messstab (varilla del aceite = Ölmessstab).",
+   "mc": {
+    "de_es": null,
+    "es_de": {
+     "correct": "Metallstab",
+     "near": "Stäbchen aus Holz",
+     "wrong": "Rolle",
+     "wrong2": "Röllchen"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el listón",
+   "meaning": "die (Holz-)Latte, die Leiste",
+   "id": "t-el-liston",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Clava un [[listón]] para reforzar la puerta.",
+    "de": "Nagel eine [[Latte]] an, um die Tür zu verstärken."
+   },
+   "alts": [
+    {
+     "es": "El techo de lámina va sobre [[listones]] de madera.",
+     "de": "Das Wellblechdach liegt auf Holz[[latten]]."
+    },
+    {
+     "es": "Le puse un [[listón]] rojo al pelo de la niña.",
+     "de": "Ich habe dem Mädchen ein rotes [[Band]] ins Haar gemacht."
+    }
+   ],
+   "note": "listón = Holzlatte, Leiste. In Lateinamerika auch Band/Haarband. Brett = la tabla, Balken = la viga.",
+   "mc": {
+    "de_es": {
+     "correct": "listón",
+     "near": "limón",
+     "wrong": "listo",
+     "wrong2": "listos"
+    },
+    "es_de": {
+     "correct": "Holzlatte",
+     "near": "Zitrone",
+     "wrong": "fertig",
+     "wrong2": "fertig (Pl.)"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la tabla",
+   "meaning": "das Brett",
+   "id": "t-la-tabla",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Pon una [[tabla]] sobre el hoyo para que nadie se caiga.",
+    "de": "Leg ein [[Brett]] über das Loch, damit niemand reinfällt."
+   },
+   "alts": [
+    {
+     "es": "Corta la cebolla en la [[tabla]], no en la mesa.",
+     "de": "Schneid die Zwiebel auf dem [[Brett]], nicht auf dem Tisch."
+    },
+    {
+     "es": "Esa [[tabla]] está podrida.",
+     "de": "Das [[Brett]] ist morsch."
+    }
+   ],
+   "note": "tabla = Brett (auch Schneidebrett: tabla de picar; Tabelle). Kleiner/schmal → listón; dick und tragend → viga.",
+   "mc": {
+    "de_es": {
+     "correct": "tabla",
+     "near": "tabaco",
+     "wrong": "tapa",
+     "wrong2": "tapas"
+    },
+    "es_de": {
+     "correct": "Brett",
+     "near": "Tabak",
+     "wrong": "Deckel",
+     "wrong2": "Deckel (Pl.)"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la rama",
+   "meaning": "der Ast",
+   "id": "t-la-rama",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Se quebró una [[rama]] con el viento.",
+    "de": "Beim Wind ist ein [[Ast]] abgebrochen."
+   },
+   "alts": [
+    {
+     "es": "El gato se subió a la [[rama]] más alta.",
+     "de": "Die Katze ist auf den höchsten [[Ast]] geklettert."
+    },
+    {
+     "es": "Hay que cortar las [[ramas]] que tocan el cable.",
+     "de": "Man muss die [[Äste]] abschneiden, die das Kabel berühren."
+    }
+   ],
+   "note": "rama = Ast. Kleiner → ramita (Zweig). Achtung: el ramo = Blumenstrauß. Stamm = tronco, Stängel = tallo.",
+   "mc": {
+    "de_es": {
+     "correct": "rama",
+     "near": "cama",
+     "wrong": "ramo",
+     "wrong2": "ramos"
+    },
+    "es_de": {
+     "correct": "Ast",
+     "near": "Bett",
+     "wrong": "Strauß",
+     "wrong2": "Sträuße"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la ramita",
+   "meaning": "der Zweig",
+   "id": "t-la-ramita",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ponle una [[ramita]] de hierbabuena al fresco.",
+    "de": "Gib einen [[Zweig]] Minze in den Fruchtsaft."
+   },
+   "alts": [
+    {
+     "es": "Junta unas [[ramitas]] secas para prender el fuego.",
+     "de": "Sammel ein paar trockene [[Zweige]], um das Feuer anzuzünden."
+    },
+    {
+     "es": "El pájaro hizo su nido con [[ramitas]].",
+     "de": "Der Vogel hat sein Nest aus [[Zweigen]] gebaut."
+    }
+   ],
+   "note": "ramita = Zweig (kleine rama). Kräuterzweig: una ramita de hierbabuena / de romero.",
+   "mc": {
+    "de_es": {
+     "correct": "ramita",
+     "near": "ramito",
+     "wrong": "cajita",
+     "wrong2": "cajitas"
+    },
+    "es_de": {
+     "correct": "Zweig",
+     "near": "Sträußchen",
+     "wrong": "Schächtelchen",
+     "wrong2": "Schächtelchen (Pl.)"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el tronco",
+   "meaning": "der (Baum-)Stamm",
+   "id": "t-el-tronco",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El [[tronco]] del palo de mango es muy grueso.",
+    "de": "Der [[Stamm]] des Mangobaums ist sehr dick."
+   },
+   "alts": [
+    {
+     "es": "Nos sentamos en un [[tronco]] a descansar.",
+     "de": "Wir haben uns auf einen [[Baumstamm]] gesetzt, um auszuruhen."
+    },
+    {
+     "es": "Pinta el [[tronco]] con cal para las hormigas.",
+     "de": "Streich den [[Stamm]] gegen die Ameisen mit Kalk an."
+    }
+   ],
+   "note": "tronco = Baumstamm (auch Rumpf beim Menschen). Ordnung: tronco (Stamm) → rama (Ast) → ramita (Zweig) → hoja (Blatt). Bei krautigen Pflanzen: tallo (Stängel).",
+   "mc": {
+    "de_es": {
+     "correct": "tronco",
+     "near": "trono",
+     "wrong": "tranca",
+     "wrong2": "trancas"
+    },
+    "es_de": {
+     "correct": "Stamm",
+     "near": "Thron",
+     "wrong": "Riegel",
+     "wrong2": "Riegel (Pl.)"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el poste",
+   "meaning": "der Mast, der Pfosten",
+   "id": "t-el-poste",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Se cayó un [[poste]] de luz en la esquina.",
+    "de": "An der Ecke ist ein Strom[[mast]] umgefallen."
+   },
+   "alts": [
+    {
+     "es": "Amarramos la hamaca a un [[poste]].",
+     "de": "Wir haben die Hängematte an einen [[Pfosten]] gebunden."
+    },
+    {
+     "es": "El perro se orina en cada [[poste]].",
+     "de": "Der Hund pinkelt an jeden [[Pfahl]]."
+    }
+   ],
+   "note": "poste = Mast, Pfosten (Strom, Telefon, Zaun). Achtung: el postre = Nachtisch. Kleiner Holzpfosten im Garten → estaca.",
+   "mc": {
+    "de_es": {
+     "correct": "poste",
+     "near": "postre",
+     "wrong": "posta",
+     "wrong2": "postal"
+    },
+    "es_de": {
+     "correct": "Mast",
+     "near": "Nachtisch",
+     "wrong": "Staffel",
+     "wrong2": "Postkarte"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la estaca",
+   "meaning": "der Pflock, der Pfahl",
+   "id": "t-la-estaca",
+   "tags": [
+    "src-chat"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Clava una [[estaca]] al lado del tomate para que no se caiga.",
+    "de": "Schlag einen [[Pflock]] neben der Tomate ein, damit sie nicht umfällt."
+   },
+   "alts": [
+    {
+     "es": "Marcaron el terreno con [[estacas]].",
+     "de": "Sie haben das Grundstück mit [[Pflöcken]] abgesteckt."
+    },
+    {
+     "es": "Amarra la cabra a la [[estaca]].",
+     "de": "Bind die Ziege an den [[Pflock]]."
+    }
+   ],
+   "note": "estaca = kurzer, angespitzter Pflock (in die Erde gesteckt), z. B. etwa 40 cm zum Markieren im Beet. Die langen Stangen (etwa 2 m) für Tomaten heißen varas – so sagen es die Nachbarn auf dem Land. Auch Steckling: plantar de estaca.",
+   "mc": {
+    "de_es": {
+     "correct": "estaca",
+     "near": "escala",
+     "wrong": "estaba",
+     "wrong2": "estaban"
+    },
+    "es_de": {
+     "correct": "Pflock",
+     "near": "Leiter",
+     "wrong": "war",
+     "wrong2": "waren"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el mango (de una herramienta)",
+   "meaning": "der Stiel, der Griff",
+   "id": "t-el-mango-de-una-herramienta",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Se quebró el [[mango]] del machete.",
+    "de": "Der [[Griff]] von der Machete ist abgebrochen."
+   },
+   "alts": [
+    {
+     "es": "Agarra la pala por el [[mango]], no por la punta.",
+     "de": "Fass die Schaufel am [[Stiel]] an, nicht an der Spitze."
+    },
+    {
+     "es": "El [[mango]] de la sartén se calienta mucho.",
+     "de": "Der [[Griff]] der Pfanne wird sehr heiß."
+    }
+   ],
+   "note": "el mango = Stiel/Griff eines Werkzeugs – und natürlich die Mango. Besenstiel sagt man aber meist el palo de la escoba. la manga = Ärmel.",
+   "mc": {
+    "de_es": {
+     "correct": "mango",
+     "near": "manga",
+     "wrong": "mancha",
+     "wrong2": "manchas"
+    },
+    "es_de": {
+     "correct": "Stiel",
+     "near": "Ärmel",
+     "wrong": "Fleck",
+     "wrong2": "Flecken"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la astilla",
+   "meaning": "der Splitter",
+   "id": "t-la-astilla",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Se me metió una [[astilla]] en el dedo.",
+    "de": "Ich habe mir einen [[Splitter]] in den Finger eingezogen."
+   },
+   "alts": [
+    {
+     "es": "Lija la tabla para que no tenga [[astillas]].",
+     "de": "Schleif das Brett ab, damit es keine [[Splitter]] hat."
+    },
+    {
+     "es": "Saca la [[astilla]] con una pinza.",
+     "de": "Zieh den [[Splitter]] mit einer Pinzette raus."
+    }
+   ],
+   "note": "astilla = Holzsplitter. Sprichwort: „De tal palo, tal astilla“ = Der Apfel fällt nicht weit vom Stamm (wörtlich: wie der Stock, so der Splitter).",
+   "mc": {
+    "de_es": {
+     "correct": "astilla",
+     "near": "ardilla",
+     "wrong": "estrella",
+     "wrong2": "estrellas"
+    },
+    "es_de": {
+     "correct": "Splitter",
+     "near": "Eichhörnchen",
+     "wrong": "Stern",
+     "wrong2": "Sterne"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  }
+ ]
+}

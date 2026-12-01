@@ -9,7 +9,7 @@
    "title": "Unregelmäßige Verben 1",
    "source": "calichino-v1",
    "count": 100,
-   "rev": "44d88327"
+   "rev": "f3346ba1"
   },
   {
    "id": "wortschatz-01",
@@ -18,7 +18,7 @@
    "title": "Wortschatz B1/B2 – Alltag, Markt & Backen",
    "source": "calichino-v1",
    "count": 80,
-   "rev": "6217da84"
+   "rev": "bfdd5a71"
   },
   {
    "id": "caliche-01",
@@ -27,7 +27,7 @@
    "title": "Caliche & lateinamerikanische Ausdrücke 1",
    "source": "calichino-v1",
    "count": 94,
-   "rev": "7afd2d3b"
+   "rev": "8e36d989"
   },
   {
    "id": "wendungen-01",
@@ -36,7 +36,34 @@
    "title": "Alltagswendungen 1",
    "source": "calichino-v1.2",
    "count": 43,
-   "rev": "0e4fd4a6"
+   "rev": "9ebd602e"
+  },
+  {
+   "id": "caliche-02",
+   "file": "packs/caliche-02.json",
+   "deck": "caliche",
+   "title": "Caliche & Mittelamerika 2",
+   "source": "calichino-v1.5",
+   "count": 16,
+   "rev": "1e3247b1"
+  },
+  {
+   "id": "wendungen-02",
+   "file": "packs/wendungen-02.json",
+   "deck": "wendungen",
+   "title": "Alltagswendungen 2",
+   "source": "calichino-v1.5",
+   "count": 12,
+   "rev": "0ba0d0b5"
+  },
+  {
+   "id": "literatur-01",
+   "file": "packs/literatur-01.json",
+   "deck": "literatur",
+   "title": "Literatur 1 – Wörter aus dem Lesen (nur passiv)",
+   "source": "calichino-v1.5",
+   "count": 74,
+   "rev": "f0ee42f2"
   },
   {
    "id": "themen-markt",
@@ -45,7 +72,7 @@
    "title": "Thema: Preise & Handeln",
    "source": "calichino-v1.3",
    "count": 13,
-   "rev": "fc7adabb"
+   "rev": "5bf6dfa4"
   },
   {
    "id": "themen-fruta",
@@ -54,7 +81,16 @@
    "title": "Thema: Obst, Gemüse & Essen",
    "source": "calichino-v1.3",
    "count": 14,
-   "rev": "a32e7577"
+   "rev": "b1891ad8"
+  },
+  {
+   "id": "themen-fruta2",
+   "file": "packs/themen-fruta2.json",
+   "deck": "themen",
+   "title": "Thema: Obst, Gemüse & Essen",
+   "source": "calichino-v1.5",
+   "count": 10,
+   "rev": "d14ee28c"
   },
   {
    "id": "themen-infancia",
@@ -63,7 +99,7 @@
    "title": "Thema: Als ich klein war",
    "source": "calichino-v1.3",
    "count": 10,
-   "rev": "2641c129"
+   "rev": "c2976c36"
   },
   {
    "id": "themen-perros",
@@ -72,7 +108,16 @@
    "title": "Thema: Hunde: Charakter & Ausrüstung",
    "source": "calichino-v1.3",
    "count": 15,
-   "rev": "43ba4176"
+   "rev": "1698f986"
+  },
+  {
+   "id": "themen-perros2",
+   "file": "packs/themen-perros2.json",
+   "deck": "themen",
+   "title": "Thema: Hunde: Charakter & Ausrüstung",
+   "source": "calichino-v1.5",
+   "count": 26,
+   "rev": "392fc1fd"
   },
   {
    "id": "themen-jardin",
@@ -81,7 +126,25 @@
    "title": "Thema: Im Garten",
    "source": "calichino-v1.3",
    "count": 13,
-   "rev": "9b7d6207"
+   "rev": "dc06dfb7"
+  },
+  {
+   "id": "themen-jardin2",
+   "file": "packs/themen-jardin2.json",
+   "deck": "themen",
+   "title": "Thema: Im Garten",
+   "source": "calichino-v1.5",
+   "count": 28,
+   "rev": "53ac12a4"
+  },
+  {
+   "id": "themen-tiempo",
+   "file": "packs/themen-tiempo.json",
+   "deck": "themen",
+   "title": "Thema: Zeit: seit wann, wie lange, wie oft",
+   "source": "calichino-v1.5",
+   "count": 14,
+   "rev": "1b6cd901"
   },
   {
    "id": "themen-deseos",
@@ -90,7 +153,7 @@
    "title": "Thema: Gute Wünsche & Höflichkeit",
    "source": "calichino-v1.3",
    "count": 11,
-   "rev": "7f515d72"
+   "rev": "1389554d"
   },
   {
    "id": "themen-preguntar",
@@ -99,7 +162,7 @@
    "title": "Thema: Nachfragen & Bitten",
    "source": "calichino-v1.3",
    "count": 8,
-   "rev": "6cfedba0"
+   "rev": "d7b97cae"
   },
   {
    "id": "themen-lluvia",
@@ -108,7 +171,7 @@
    "title": "Thema: Regenzeit & Wetter",
    "source": "calichino-v1.3",
    "count": 10,
-   "rev": "1b3d64ec"
+   "rev": "6c2fdf40"
   },
   {
    "id": "themen-salud",
@@ -117,7 +180,16 @@
    "title": "Thema: Beim Arzt",
    "source": "calichino-v1.3",
    "count": 10,
-   "rev": "63ab32d3"
+   "rev": "94076c49"
+  },
+  {
+   "id": "themen-salud2",
+   "file": "packs/themen-salud2.json",
+   "deck": "themen",
+   "title": "Thema: Beim Arzt",
+   "source": "calichino-v1.5",
+   "count": 8,
+   "rev": "d656e655"
   },
   {
    "id": "themen-bus",
@@ -126,7 +198,7 @@
    "title": "Thema: Unterwegs",
    "source": "calichino-v1.3",
    "count": 9,
-   "rev": "c25b13b5"
+   "rev": "a58c8d9f"
   },
   {
    "id": "themen-animales",
@@ -135,7 +207,151 @@
    "title": "Thema: Tiere",
    "source": "calichino-v1.3",
    "count": 10,
-   "rev": "3b9c8ab2"
+   "rev": "4a46abae"
+  },
+  {
+   "id": "themen-cuerdas",
+   "file": "packs/themen-cuerdas.json",
+   "deck": "themen",
+   "title": "Thema: Schnüre, Seile, Draht & Stöcke",
+   "source": "calichino-v1.5",
+   "count": 27,
+   "rev": "a7b7e955"
+  },
+  {
+   "id": "themen-suelo",
+   "file": "packs/themen-suelo.json",
+   "deck": "themen",
+   "title": "Thema: Boden & Bodenleben",
+   "source": "calichino-v1.5",
+   "count": 22,
+   "rev": "88e26632"
+  },
+  {
+   "id": "themen-escape",
+   "file": "packs/themen-escape.json",
+   "deck": "themen",
+   "title": "Thema: Ausbüxen & Durchzwängen",
+   "source": "calichino-v1.5",
+   "count": 17,
+   "rev": "887700ec"
+  },
+  {
+   "id": "themen-llevar",
+   "file": "packs/themen-llevar.json",
+   "deck": "themen",
+   "title": "Thema: Geben, Nehmen, Holen",
+   "source": "calichino-v1.5",
+   "count": 19,
+   "rev": "abf70c71"
+  },
+  {
+   "id": "themen-poner",
+   "file": "packs/themen-poner.json",
+   "deck": "themen",
+   "title": "Thema: Hinstellen, Reintun, Wegwerfen",
+   "source": "calichino-v1.5",
+   "count": 14,
+   "rev": "ec8f1aa3"
+  },
+  {
+   "id": "themen-kaputt",
+   "file": "packs/themen-kaputt.json",
+   "deck": "themen",
+   "title": "Thema: Kaputt & alle",
+   "source": "calichino-v1.5",
+   "count": 14,
+   "rev": "c3fb0611"
+  },
+  {
+   "id": "themen-strom",
+   "file": "packs/themen-strom.json",
+   "deck": "themen",
+   "title": "Thema: Strom & Technik",
+   "source": "calichino-v1.5",
+   "count": 15,
+   "rev": "afbbcab2"
+  },
+  {
+   "id": "themen-casa",
+   "file": "packs/themen-casa.json",
+   "deck": "themen",
+   "title": "Thema: Haus, Putzen & Reparaturen",
+   "source": "calichino-v1.5",
+   "count": 18,
+   "rev": "541c2c79"
+  },
+  {
+   "id": "themen-tramites",
+   "file": "packs/themen-tramites.json",
+   "deck": "themen",
+   "title": "Thema: Amt, Bank & Nachrichten",
+   "source": "calichino-v1.5",
+   "count": 27,
+   "rev": "212cb20e"
+  },
+  {
+   "id": "themen-conectores",
+   "file": "packs/themen-conectores.json",
+   "deck": "themen",
+   "title": "Thema: Satzverbinder",
+   "source": "calichino-v1.5",
+   "count": 22,
+   "rev": "6d85db67"
+  },
+  {
+   "id": "themen-refranes",
+   "file": "packs/themen-refranes.json",
+   "deck": "themen",
+   "title": "Thema: Sprichwörter",
+   "source": "calichino-v1.5",
+   "count": 17,
+   "rev": "94176ddd"
+  },
+  {
+   "id": "themen-cuerpo",
+   "file": "packs/themen-cuerpo.json",
+   "deck": "themen",
+   "title": "Thema: Körper & Aussehen",
+   "source": "calichino-v1.5",
+   "count": 16,
+   "rev": "1a58c1b8"
+  },
+  {
+   "id": "themen-dia",
+   "file": "packs/themen-dia.json",
+   "deck": "themen",
+   "title": "Thema: Kleine Sätze für jeden Tag",
+   "source": "calichino-v1.5",
+   "count": 22,
+   "rev": "473e0ab0"
+  },
+  {
+   "id": "themen-gente",
+   "file": "packs/themen-gente.json",
+   "deck": "themen",
+   "title": "Thema: Menschen & Charakter",
+   "source": "calichino-v1.5",
+   "count": 16,
+   "rev": "56cf0b17"
+  },
+  {
+   "id": "themen-ropa",
+   "file": "packs/themen-ropa.json",
+   "deck": "themen",
+   "title": "Thema: Wäsche, Kleidung & Stoffe",
+   "source": "calichino-v1.5",
+   "count": 14,
+   "rev": "ddab76ab"
+  },
+  {
+   "id": "themen-acciones",
+   "file": "packs/themen-acciones.json",
+   "deck": "themen",
+   "title": "Thema: Verben für jeden Tag",
+   "source": "calichino-v1.5",
+   "count": 21,
+   "rev": "ca233fe7"
   }
  ],
  "themes": [
@@ -151,42 +367,42 @@
    "emoji": "🥭",
    "title": "Obst, Gemüse & Essen",
    "focus": "estar + Zustand (maduro, pasado) & Mengen",
-   "count": 24
+   "count": 34
   },
   {
    "id": "infancia",
    "emoji": "🧒",
    "title": "Als ich klein war",
    "focus": "Imperfecto: Gewohnheiten von früher",
-   "count": 22
+   "count": 14
   },
   {
    "id": "perros",
    "emoji": "🐕",
    "title": "Hunde: Charakter & Ausrüstung",
    "focus": "ser vs. estar & Imperativ",
-   "count": 21
+   "count": 45
   },
   {
    "id": "jardin",
    "emoji": "🌱",
    "title": "Im Garten",
    "focus": "Reflexiv mit se: se secó, se marchitó",
-   "count": 17
+   "count": 45
   },
   {
-   "id": "ayer",
-   "emoji": "📅",
-   "title": "Was gestern passiert ist",
-   "focus": "Indefinido: abgeschlossene Ereignisse",
-   "count": 30
+   "id": "tiempo",
+   "emoji": "⏳",
+   "title": "Zeit: seit wann, wie lange, wie oft",
+   "focus": "hace / desde hace / llevar + Zeit",
+   "count": 23
   },
   {
    "id": "deseos",
    "emoji": "💐",
    "title": "Gute Wünsche & Höflichkeit",
    "focus": "que + Subjuntivo für Wünsche",
-   "count": 22
+   "count": 16
   },
   {
    "id": "preguntar",
@@ -200,28 +416,28 @@
    "emoji": "🌧️",
    "title": "Regenzeit & Wetter",
    "focus": "Wetter mit hacer / estar / haber",
-   "count": 16
+   "count": 15
   },
   {
    "id": "horno",
    "emoji": "🍞",
    "title": "In der Backstube",
    "focus": "Imperativ tú & Küchenverben",
-   "count": 23
+   "count": 15
   },
   {
    "id": "salud",
    "emoji": "🩺",
    "title": "Beim Arzt",
    "focus": "doler funktioniert wie gustar",
-   "count": 14
+   "count": 21
   },
   {
    "id": "bus",
    "emoji": "🚌",
    "title": "Unterwegs",
    "focus": "Präpositionen & Wegbeschreibung",
-   "count": 21
+   "count": 18
   },
   {
    "id": "chisme",
@@ -235,20 +451,132 @@
    "emoji": "🦎",
    "title": "Tiere",
    "focus": "Vergleiche: más … que, tan … como",
-   "count": 15
+   "count": 16
   },
   {
    "id": "cheros",
    "emoji": "👯",
    "title": "Mit Freunden",
    "focus": "Caliche-Grüße & Verabredungen",
-   "count": 21
+   "count": 24
   },
   {
    "id": "planes",
    "emoji": "💼",
    "title": "Arbeit & Pläne",
    "focus": "Futuro & ir a + Infinitiv",
+   "count": 18
+  },
+  {
+   "id": "cuerdas",
+   "emoji": "🪢",
+   "title": "Schnüre, Seile, Draht & Stöcke",
+   "focus": "Genus & Verkleinerung: palo / palito, rama / ramita",
+   "count": 27
+  },
+  {
+   "id": "suelo",
+   "emoji": "🪱",
+   "title": "Boden & Bodenleben",
+   "focus": "Passiv mit se: se descompone, se forma",
+   "count": 22
+  },
+  {
+   "id": "escape",
+   "emoji": "🐾",
+   "title": "Ausbüxen & Durchzwängen",
+   "focus": "Reflexive Verben: se zafó, se coló, se metió",
+   "count": 17
+  },
+  {
+   "id": "llevar",
+   "emoji": "🤲",
+   "title": "Geben, Nehmen, Holen",
+   "focus": "llevar vs. traer, Pronomen: se lo llevo",
+   "count": 19
+  },
+  {
+   "id": "poner",
+   "emoji": "📦",
+   "title": "Hinstellen, Reintun, Wegwerfen",
+   "focus": "poner / meter / echar / dejar – und se me cayó",
+   "count": 14
+  },
+  {
+   "id": "kaputt",
+   "emoji": "🔧",
+   "title": "Kaputt & alle",
+   "focus": "se me … (ohne Schuld): se me arruinó, se acabó",
+   "count": 16
+  },
+  {
+   "id": "strom",
+   "emoji": "⚡",
+   "title": "Strom & Technik",
+   "focus": "Imperativ usted: prenda, deslice, revise",
+   "count": 16
+  },
+  {
+   "id": "casa",
+   "emoji": "🏠",
+   "title": "Haus, Putzen & Reparaturen",
+   "focus": "hay que + Infinitiv",
+   "count": 23
+  },
+  {
+   "id": "tramites",
+   "emoji": "🏦",
+   "title": "Amt, Bank & Nachrichten",
+   "focus": "Höfliches usted & Passiv in der Zeitung",
+   "count": 31
+  },
+  {
+   "id": "conectores",
+   "emoji": "🔗",
+   "title": "Satzverbinder",
+   "focus": "Wann Subjuntivo? aunque, para que, hasta que",
+   "count": 24
+  },
+  {
+   "id": "refranes",
+   "emoji": "📜",
+   "title": "Sprichwörter",
+   "focus": "Feste Formen: más vale …, el que …",
+   "count": 17
+  },
+  {
+   "id": "cuerpo",
+   "emoji": "💪",
+   "title": "Körper & Aussehen",
+   "focus": "doler & Reflexiv: me torcí el tobillo",
+   "count": 16
+  },
+  {
+   "id": "dia",
+   "emoji": "☀️",
+   "title": "Kleine Sätze für jeden Tag",
+   "focus": "Ausrufe mit ¡Qué …!",
+   "count": 25
+  },
+  {
+   "id": "gente",
+   "emoji": "🧑‍🤝‍🧑",
+   "title": "Menschen & Charakter",
+   "focus": "ser + Charakter, Steigerung mit bien",
+   "count": 16
+  },
+  {
+   "id": "ropa",
+   "emoji": "👕",
+   "title": "Wäsche, Kleidung & Stoffe",
+   "focus": "quedar bei Kleidung: me queda flojo",
+   "count": 16
+  },
+  {
+   "id": "acciones",
+   "emoji": "🏃",
+   "title": "Verben für jeden Tag",
+   "focus": "Verb + Präposition: acabar de, dejar de, ponerse a",
    "count": 21
   }
  ]

@@ -1,0 +1,871 @@
+{
+ "pack": "themen-acciones",
+ "deck": "themen",
+ "title": "Thema: Verben für jeden Tag",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "advertir",
+   "meaning": "warnen",
+   "id": "t-advertir",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Le quiero [[advertir]] que el perro muerde.",
+    "de": "Ich möchte Sie [[warnen]], dass der Hund beißt."
+   },
+   "alts": [
+    {
+     "es": "Ya están [[prevenidos]]: mañana no hay agua.",
+     "de": "Sie sind [[vorgewarnt]]: Morgen gibt es kein Wasser."
+    },
+    {
+     "es": "Se lo [[advertí]], pero no me hizo caso.",
+     "de": "Ich [[habe]] ihn [[gewarnt]], aber er hat nicht auf mich gehört."
+    }
+   ],
+   "note": "advertir (e→ie/i) = warnen, hinweisen; la advertencia = Warnung. prevenir = vorbeugen, vorwarnen (estar prevenido = gewarnt sein). divertir = unterhalten.",
+   "mc": {
+    "de_es": {
+     "correct": "advertir",
+     "near": "advertí",
+     "wrong": "divertir",
+     "wrong2": "divertí"
+    },
+    "es_de": {
+     "correct": "warnen",
+     "near": "ich warnte",
+     "wrong": "amüsieren",
+     "wrong2": "ich amüsierte"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "arrastrar",
+   "meaning": "schleifen, ziehen",
+   "id": "t-arrastrar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No [[arrastre]] la silla, que raya el piso.",
+    "de": "[[Ziehen]] Sie den Stuhl nicht [[über den Boden]], das zerkratzt ihn."
+   },
+   "alts": [
+    {
+     "es": "El perro [[arrastró]] la cobija hasta el patio.",
+     "de": "Der Hund [[hat]] die Decke bis in den Hof [[geschleift]]."
+    },
+    {
+     "es": "La corriente [[arrastró]] el árbol.",
+     "de": "Die Strömung [[riss]] den Baum [[mit]]."
+    }
+   ],
+   "note": "arrastrar = schleifen, hinter sich herziehen, mitreißen; arrastrarse = kriechen. la cobija (LatAm) = Decke. arrestar = verhaften.",
+   "mc": {
+    "de_es": {
+     "correct": "arrastre",
+     "near": "arreste",
+     "wrong": "arrase",
+     "wrong2": "arrasen"
+    },
+    "es_de": {
+     "correct": "ziehen Sie (über den Boden)",
+     "near": "verhaften Sie",
+     "wrong": "verwüsten Sie",
+     "wrong2": "sie sollen verwüsten"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "arrancar",
+   "meaning": "ausreißen / anspringen (Motor)",
+   "id": "t-arrancar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Hay que [[arrancar]] la maleza con raíz.",
+    "de": "Man muss das Unkraut mit Wurzel [[ausreißen]]."
+   },
+   "alts": [
+    {
+     "es": "El carro no [[arranca]].",
+     "de": "Das Auto [[springt]] nicht [[an]]."
+    },
+    {
+     "es": "El bus [[arrancó]] antes de que me subiera.",
+     "de": "Der Bus [[fuhr los]], bevor ich eingestiegen war."
+    }
+   ],
+   "note": "arrancar = (her)ausreißen; Motor: anspringen; Fahrzeug: losfahren. el arranque = Start, Anlasser.",
+   "mc": {
+    "de_es": {
+     "correct": "arrancar",
+     "near": "arrinconar",
+     "wrong": "arrancaron",
+     "wrong2": "arrinconaron"
+    },
+    "es_de": {
+     "correct": "ausreißen / anspringen",
+     "near": "in die Ecke drängen",
+     "wrong": "sie rissen aus",
+     "wrong2": "sie drängten in die Ecke"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ablandar",
+   "meaning": "weich machen, weich werden",
+   "id": "t-ablandar",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Hay que [[ablandar]] la carne antes de cocinarla.",
+    "de": "Man muss das Fleisch vor dem Kochen [[weich klopfen]]."
+   },
+   "alts": [
+    {
+     "es": "El pan se [[ablandó]] con el vapor.",
+     "de": "Das Brot [[ist]] durch den Dampf [[weich geworden]]."
+    },
+    {
+     "es": "Con lágrimas no me va a [[ablandar]].",
+     "de": "Mit Tränen [[erweichen]] Sie mich nicht."
+    }
+   ],
+   "note": "blando = weich → ablandar = weich machen, erweichen (auch übertragen). Gegenteil: endurecer = hart werden. aplanar = flach machen.",
+   "mc": {
+    "de_es": {
+     "correct": "ablandar",
+     "near": "ablandó",
+     "wrong": "aplanar",
+     "wrong2": "aplanó"
+    },
+    "es_de": {
+     "correct": "weich machen",
+     "near": "wurde weich",
+     "wrong": "einebnen",
+     "wrong2": "ebnete ein"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "acercarse",
+   "meaning": "sich nähern, herankommen",
+   "id": "t-acercarse",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Al perro le da miedo [[acercarse]] al río.",
+    "de": "Der Hund traut sich nicht, [[sich]] dem Fluss [[zu nähern]]."
+   },
+   "alts": [
+    {
+     "es": "[[Acérquese]], que no la escucho.",
+     "de": "[[Kommen Sie näher]], ich höre Sie nicht."
+    },
+    {
+     "es": "[[Se acerca]] la Navidad.",
+     "de": "Weihnachten [[rückt näher]]."
+    }
+   ],
+   "note": "cerca (nah) → acercarse = sich nähern; lejos (weit) → alejarse = sich entfernen. acortar = kürzen.",
+   "mc": {
+    "de_es": {
+     "correct": "acercarse",
+     "near": "acercarte",
+     "wrong": "acortarse",
+     "wrong2": "acortarte"
+    },
+    "es_de": {
+     "correct": "sich nähern",
+     "near": "dich nähern",
+     "wrong": "kürzer werden",
+     "wrong2": "dich kürzer machen"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "alejarse",
+   "meaning": "sich entfernen",
+   "id": "t-alejarse",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El perro no quiere [[alejarse]] de la casa.",
+    "de": "Der Hund will sich nicht vom Haus [[entfernen]]."
+   },
+   "alts": [
+    {
+     "es": "[[Aléjese]] del cable, tiene corriente.",
+     "de": "[[Gehen Sie weg]] vom Kabel, es steht unter Strom."
+    },
+    {
+     "es": "Las nubes [[se alejaron]] y salió el sol.",
+     "de": "Die Wolken [[zogen ab]], und die Sonne kam heraus."
+    }
+   ],
+   "note": "alejarse (de) = sich entfernen, weggehen; lejos = weit weg. alegrarse = sich freuen, aliviarse (LatAm) = gesund werden.",
+   "mc": {
+    "de_es": {
+     "correct": "alejarse",
+     "near": "alegrarse",
+     "wrong": "aliviarse",
+     "wrong2": "aliviarte"
+    },
+    "es_de": {
+     "correct": "sich entfernen",
+     "near": "sich freuen",
+     "wrong": "gesund werden",
+     "wrong2": "dich erholen"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "arrepentirse",
+   "meaning": "bereuen",
+   "id": "t-arrepentirse",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Tarde o temprano va a [[arrepentirse]].",
+    "de": "Früher oder später wird er es [[bereuen]]."
+   },
+   "alts": [
+    {
+     "es": "[[Me arrepiento]] de no haber estudiado.",
+     "de": "Ich [[bereue]], nicht studiert zu haben."
+    },
+    {
+     "es": "Dijo que sí y después [[se arrepintió]].",
+     "de": "Er hat ja gesagt und es sich dann [[anders überlegt]]."
+    }
+   ],
+   "note": "arrepentirse de (e→ie/i: me arrepiento, se arrepintió) = bereuen; auch: einen Rückzieher machen. el arrepentimiento = Reue.",
+   "mc": {
+    "de_es": {
+     "correct": "arrepentirse",
+     "near": "arrepentí",
+     "wrong": "repetirse",
+     "wrong2": "repetí"
+    },
+    "es_de": {
+     "correct": "bereuen",
+     "near": "(falsch)",
+     "wrong": "sich wiederholen",
+     "wrong2": "ich wiederholte"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "atrasarse",
+   "meaning": "sich verspäten, nachgehen",
+   "id": "t-atrasarse",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Perdón, [[me atrasé]] por el tráfico.",
+    "de": "Entschuldigung, [[ich habe mich]] wegen des Verkehrs [[verspätet]]."
+   },
+   "alts": [
+    {
+     "es": "El reloj [[se atrasa]] cinco minutos.",
+     "de": "Die Uhr [[geht]] fünf Minuten [[nach]]."
+    },
+    {
+     "es": "Estoy [[atrasada]] con los pagos.",
+     "de": "Ich bin mit den Zahlungen [[im Rückstand]]."
+    }
+   ],
+   "note": "atrás = hinten → atrasarse = sich verspäten (oft mit Schuld), zurückbleiben; atrasado = verspätet, im Rückstand. tardar = (lange) brauchen (ohne Schuld). atracar = überfallen.",
+   "mc": {
+    "de_es": {
+     "correct": "me atrasé",
+     "near": "me atraqué",
+     "wrong": "me atrasó",
+     "wrong2": "me atracó"
+    },
+    "es_de": {
+     "correct": "ich habe mich verspätet",
+     "near": "(falsch)",
+     "wrong": "es hat mich aufgehalten",
+     "wrong2": "er hat mich überfallen"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "acabar de",
+   "meaning": "gerade (eben) etwas getan haben",
+   "id": "t-acabar-de",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Acabo de llegar]], deme un minuto.",
+    "de": "[[Ich bin gerade angekommen]], geben Sie mir eine Minute."
+   },
+   "alts": [
+    {
+     "es": "[[Lo acabo de ver]] en la tienda.",
+     "de": "[[Ich habe ihn gerade eben]] im Laden [[gesehen]]."
+    },
+    {
+     "es": "[[Estaban acabando de]] cenar cuando llegamos.",
+     "de": "Sie [[waren gerade fertig]] mit dem Abendessen, als wir kamen."
+    }
+   ],
+   "note": "acabar de + Infinitiv im Präsens = gerade eben etwas getan haben: acabo de comer. Im Indefinido heißt es „fertig werden mit“: acabé de comer = ich aß zu Ende.",
+   "mc": {
+    "de_es": {
+     "correct": "acabo de llegar",
+     "near": "acabé de llegar",
+     "wrong": "acabo de llevar",
+     "wrong2": "acabé de llevar"
+    },
+    "es_de": {
+     "correct": "ich bin gerade angekommen",
+     "near": "ich bin fertig mit Ankommen",
+     "wrong": "ich habe gerade gebracht",
+     "wrong2": "ich war fertig mit Bringen"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "dejar de",
+   "meaning": "aufhören zu",
+   "id": "t-dejar-de",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Por fin [[dejó de llover]].",
+    "de": "Endlich [[hat es aufgehört zu regnen]]."
+   },
+   "alts": [
+    {
+     "es": "[[Deje de]] ladrar, chucho.",
+     "de": "[[Hör auf]] zu bellen, Köter."
+    },
+    {
+     "es": "[[No dejes de]] llamarme.",
+     "de": "[[Vergiss nicht]], mich anzurufen."
+    }
+   ],
+   "note": "dejar de + Infinitiv = aufhören zu; no dejar de = nicht versäumen. dejar + Infinitiv (ohne de) = lassen: déjame pasar.",
+   "mc": {
+    "de_es": {
+     "correct": "dejó de llover",
+     "near": "dejó llover",
+     "wrong": "deja de llover",
+     "wrong2": "dejan de llorar"
+    },
+    "es_de": {
+     "correct": "es hat aufgehört zu regnen",
+     "near": "es ließ regnen",
+     "wrong": "es hört auf zu regnen",
+     "wrong2": "sie hören auf zu weinen"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ponerse a",
+   "meaning": "anfangen zu",
+   "id": "t-ponerse-a",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Cuando vio al perro, la niña [[se puso a llorar]].",
+    "de": "Als sie den Hund sah, [[fing]] das Mädchen [[an zu weinen]]."
+   },
+   "alts": [
+    {
+     "es": "[[Me puse a]] limpiar y se me pasó la mañana.",
+     "de": "[[Ich habe angefangen]] zu putzen, und der Vormittag war weg."
+    },
+    {
+     "es": "De repente [[se puso a]] llover.",
+     "de": "Plötzlich [[fing es an]] zu regnen."
+    }
+   ],
+   "note": "ponerse a + Infinitiv = (plötzlich) anfangen zu. Ähnlich: echarse a reír / llorar = in Lachen / Tränen ausbrechen; echar a andar = losgehen.",
+   "mc": {
+    "de_es": {
+     "correct": "se puso a llorar",
+     "near": "se puso llorando",
+     "wrong": "se paró a llorar",
+     "wrong2": "se pararon a llorar"
+    },
+    "es_de": {
+     "correct": "sie fing an zu weinen",
+     "near": "(falsch)",
+     "wrong": "sie blieb stehen, um zu weinen",
+     "wrong2": "sie blieben stehen, um zu weinen"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "echar a andar",
+   "meaning": "losgehen / in Gang setzen",
+   "id": "t-echar-a-andar",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Se despidió y [[echó a andar]] hacia el pueblo.",
+    "de": "Er verabschiedete sich und [[ging los]] Richtung Dorf."
+   },
+   "alts": [
+    {
+     "es": "Por fin [[echamos a andar]] el proyecto.",
+     "de": "Endlich [[haben wir]] das Projekt [[in Gang gebracht]]."
+    },
+    {
+     "es": "El bebé ya [[echó a andar]].",
+     "de": "Das Baby [[hat]] schon [[laufen gelernt]]."
+    }
+   ],
+   "note": "echar a + Infinitiv = losgehen mit etwas: echar a andar (losgehen, in Gang setzen), echar a correr (losrennen). echar a perder = verderben.",
+   "mc": {
+    "de_es": {
+     "correct": "echó a andar",
+     "near": "echó a anidar",
+     "wrong": "hecho a andar",
+     "wrong2": "echaron a nadar"
+    },
+    "es_de": {
+     "correct": "ging los",
+     "near": "fing an zu nisten",
+     "wrong": "(falsch geschrieben)",
+     "wrong2": "fingen an zu schwimmen"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "llegar a ser",
+   "meaning": "(es schaffen,) etwas zu werden",
+   "id": "t-llegar-a-ser",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Con mucho esfuerzo, [[llegó a ser]] médico.",
+    "de": "Mit viel Mühe [[wurde]] er [[schließlich]] Arzt."
+   },
+   "alts": [
+    {
+     "es": "Si [[llega a ser]] un problema, me avisa.",
+     "de": "Falls es [[zum]] Problem [[wird]], sagen Sie mir Bescheid."
+    },
+    {
+     "es": "Nunca [[llegué a]] conocerlo.",
+     "de": "Ich [[habe]] ihn nie [[kennengelernt]]."
+    }
+   ],
+   "note": "llegar a ser = es (mit der Zeit) zu etwas bringen, werden. llegar a + Infinitiv = es so weit bringen, dass …: si llega a llover = falls es tatsächlich regnet.",
+   "mc": {
+    "de_es": {
+     "correct": "llegó a ser",
+     "near": "llegó a estar",
+     "wrong": "llevó a ser",
+     "wrong2": "llevaron a ser"
+    },
+    "es_de": {
+     "correct": "wurde (schließlich)",
+     "near": "war schließlich (Zustand)",
+     "wrong": "(falsch)",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "planes",
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "seguir + Gerundio",
+   "meaning": "immer noch etwas tun",
+   "id": "t-seguir-gerundio",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Sigue lloviendo]], mejor esperamos.",
+    "de": "[[Es regnet immer noch]], warten wir lieber."
+   },
+   "alts": [
+    {
+     "es": "¿[[Sigues trabajando]] en el mercado?",
+     "de": "[[Arbeitest]] du [[immer noch]] auf dem Markt?"
+    },
+    {
+     "es": "El perro [[sigue ladrando]].",
+     "de": "Der Hund [[bellt immer noch]]."
+    }
+   ],
+   "note": "seguir / continuar + Gerundio = weiterhin, immer noch etwas tun. Verneint: seguir sin + Infinitiv: sigue sin llover = es regnet immer noch nicht.",
+   "mc": {
+    "de_es": {
+     "correct": "sigue lloviendo",
+     "near": "sigue llovido",
+     "wrong": "sigue llevando",
+     "wrong2": "siguen llevando"
+    },
+    "es_de": {
+     "correct": "es regnet immer noch",
+     "near": "(falsch)",
+     "wrong": "er trägt immer noch",
+     "wrong2": "sie tragen immer noch"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "revisar",
+   "meaning": "überprüfen, nachschauen",
+   "id": "t-revisar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El mecánico va a [[revisar]] los frenos.",
+    "de": "Der Mechaniker wird die Bremsen [[überprüfen]]."
+   },
+   "alts": [
+    {
+     "es": "[[Revise]] bien el vuelto.",
+     "de": "[[Prüfen Sie]] das Wechselgeld genau."
+    },
+    {
+     "es": "Voy a [[chequear]] si llegó el mensaje.",
+     "de": "Ich [[schaue nach]], ob die Nachricht angekommen ist."
+    }
+   ],
+   "note": "revisar = (über)prüfen, durchsehen, nachschauen; la revisión = Kontrolle, Inspektion. chequear (LatAm) = checken. revivir = wiederaufleben.",
+   "mc": {
+    "de_es": {
+     "correct": "revisar",
+     "near": "revisé",
+     "wrong": "revivir",
+     "wrong2": "reviví"
+    },
+    "es_de": {
+     "correct": "überprüfen",
+     "near": "ich habe überprüft",
+     "wrong": "wiederaufleben",
+     "wrong2": "ich lebte wieder auf"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "pertenecer",
+   "meaning": "gehören (zu)",
+   "id": "t-pertenecer",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Esta tapa [[pertenece]] a la olla grande.",
+    "de": "Dieser Deckel [[gehört]] zum großen Topf."
+   },
+   "alts": [
+    {
+     "es": "El terreno [[pertenece]] a la familia desde hace años.",
+     "de": "Das Grundstück [[gehört]] der Familie seit Jahren."
+    },
+    {
+     "es": "¿De quién [[es]] este perro?",
+     "de": "Wem [[gehört]] dieser Hund?"
+    }
+   ],
+   "note": "pertenecer a = gehören zu (formeller), las pertenencias = Habseligkeiten. Im Alltag einfach: ser de – „Es de mi vecino.“ Wo gehört das hin? – ¿Dónde va esto?",
+   "mc": {
+    "de_es": {
+     "correct": "pertenece",
+     "near": "permanece",
+     "wrong": "pertenezco",
+     "wrong2": "permanezco"
+    },
+    "es_de": {
+     "correct": "gehört",
+     "near": "bleibt",
+     "wrong": "ich gehöre",
+     "wrong2": "ich bleibe"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "convenir",
+   "meaning": "passen, sich lohnen",
+   "id": "t-convenir",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Le conviene]] comprar por mayor, sale más barato.",
+    "de": "[[Es lohnt sich für Sie]], im Großhandel zu kaufen, das ist billiger."
+   },
+   "alts": [
+    {
+     "es": "¿A qué hora [[le conviene]]?",
+     "de": "Welche Uhrzeit [[passt Ihnen]]?"
+    },
+    {
+     "es": "No [[me conviene]] ir el lunes.",
+     "de": "Montag [[passt mir]] nicht."
+    }
+   ],
+   "note": "convenir (wie venir: conviene, convino) = passen, zweckmäßig sein, sich lohnen; conveniente = günstig, ratsam. convencer = überzeugen.",
+   "mc": {
+    "de_es": {
+     "correct": "le conviene",
+     "near": "le convence",
+     "wrong": "le convino",
+     "wrong2": "le convenció"
+    },
+    "es_de": {
+     "correct": "es lohnt sich für Sie",
+     "near": "es überzeugt Sie",
+     "wrong": "es lohnte sich für Sie",
+     "wrong2": "es überzeugte Sie"
+    }
+   },
+   "themes": [
+    "planes",
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "precisar",
+   "meaning": "genauer sagen / brauchen",
+   "id": "t-precisar",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "¿Me puede [[precisar]] la hora de entrega?",
+    "de": "Können Sie mir die Lieferzeit [[genauer sagen]]?"
+   },
+   "alts": [
+    {
+     "es": "Quiero [[precisar]] algo: no dije que no.",
+     "de": "Ich möchte etwas [[klarstellen]]: Ich habe nicht nein gesagt."
+    },
+    {
+     "es": "Se [[precisa]] ayudante.",
+     "de": "Helfer [[gesucht]]."
+    }
+   ],
+   "note": "precisar = präzisieren, klarstellen; in Anzeigen: brauchen (se precisa = gesucht). preciso = genau, nötig. presionar = drücken, Druck ausüben.",
+   "mc": {
+    "de_es": {
+     "correct": "precisar",
+     "near": "presionar",
+     "wrong": "precisó",
+     "wrong2": "presionó"
+    },
+    "es_de": {
+     "correct": "genauer sagen",
+     "near": "drücken",
+     "wrong": "präzisierte",
+     "wrong2": "drückte"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "enterarse",
+   "meaning": "erfahren, mitkriegen",
+   "id": "t-enterarse",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "¿Cómo [[se enteró]]?",
+    "de": "Wie [[haben Sie]] das [[erfahren]]?"
+   },
+   "alts": [
+    {
+     "es": "[[Me enteré]] por la vecina.",
+     "de": "[[Ich habe es]] von der Nachbarin [[erfahren]]."
+    },
+    {
+     "es": "No [[me enteré]] de nada.",
+     "de": "Ich [[habe]] nichts [[mitgekriegt]]."
+    }
+   ],
+   "note": "enterarse (de) = erfahren, mitbekommen; enterado = informiert. enterrar = begraben (ein r ⇔ zwei r!).",
+   "mc": {
+    "de_es": {
+     "correct": "se enteró",
+     "near": "se enterró",
+     "wrong": "me enteré",
+     "wrong2": "me enterré"
+    },
+    "es_de": {
+     "correct": "haben erfahren",
+     "near": "hat sich begraben",
+     "wrong": "ich habe erfahren",
+     "wrong2": "ich habe mich begraben"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "animar",
+   "meaning": "ermutigen, aufmuntern",
+   "id": "t-animar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Siempre trata de [[animar]] a los demás.",
+    "de": "Er versucht immer, die anderen [[aufzumuntern]]."
+   },
+   "alts": [
+    {
+     "es": "¡[[Anímese]]! Venga a la fiesta.",
+     "de": "[[Geben Sie sich einen Ruck]]! Kommen Sie zum Fest."
+    },
+    {
+     "es": "Mi amiga me [[animó]] a aprender español.",
+     "de": "Meine Freundin [[hat]] mich [[ermutigt]], Spanisch zu lernen."
+    }
+   ],
+   "note": "animar = aufmuntern, ermutigen, Stimmung machen; animarse = sich aufraffen, sich trauen. ¡Ánimo! = Kopf hoch! el ánimo = Stimmung.",
+   "mc": {
+    "de_es": {
+     "correct": "animar",
+     "near": "animal",
+     "wrong": "anima",
+     "wrong2": "animales"
+    },
+    "es_de": {
+     "correct": "ermutigen",
+     "near": "Tier",
+     "wrong": "ermutigt",
+     "wrong2": "Tiere"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "destrozar",
+   "meaning": "zerfetzen, kaputt machen",
+   "id": "t-destrozar",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El perro [[destrozó]] el cojín.",
+    "de": "Der Hund [[hat]] das Kissen [[zerfetzt]]."
+   },
+   "alts": [
+    {
+     "es": "La tormenta [[destrozó]] el techo.",
+     "de": "Der Sturm [[hat]] das Dach [[zerstört]]."
+    },
+    {
+     "es": "Estoy [[destrozada]], no dormí nada.",
+     "de": "Ich bin [[fix und fertig]], ich habe gar nicht geschlafen."
+    }
+   ],
+   "note": "des- + trozo (Stück) = in Stücke reißen, zerfetzen; destruir = zerstören (allgemeiner). destrozado = zerfetzt; erschöpft; am Boden zerstört.",
+   "mc": {
+    "de_es": {
+     "correct": "destrozó",
+     "near": "destrozaron",
+     "wrong": "destronó",
+     "wrong2": "destronaron"
+    },
+    "es_de": {
+     "correct": "hat zerfetzt",
+     "near": "haben zerfetzt",
+     "wrong": "hat entthront",
+     "wrong2": "haben entthront"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  }
+ ]
+}

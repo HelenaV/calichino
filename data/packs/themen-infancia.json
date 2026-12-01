@@ -16,6 +16,7 @@
    "id": "t-jugar-imperfecto-nosotros",
    "type": "Wort",
    "rank": 3,
+   "kind": "konjugation",
    "anchor": {
     "es": "De niños, mi hermano y yo [[jugábamos]] en el bosque todas las tardes.",
     "de": "Als Kinder [[spielten]] mein Bruder und ich jeden Nachmittag im Wald."
@@ -44,10 +45,7 @@
      "wrong": "würden spielen",
      "wrong2": "sollen spielen"
     }
-   },
-   "themes": [
-    "infancia"
-   ]
+   }
   },
   {
    "deck": "themen",
@@ -61,6 +59,7 @@
    "id": "t-vivir-imperfecto-yo",
    "type": "Wort",
    "rank": 4,
+   "kind": "konjugation",
    "anchor": {
     "es": "Cuando yo era niña, [[vivía]] en una casa con un jardín grande.",
     "de": "Als ich ein Kind war, [[wohnte]] ich in einem Haus mit großem Garten."
@@ -89,10 +88,7 @@
      "wrong": "würde wohnen",
      "wrong2": "wohne (Subj.)"
     }
-   },
-   "themes": [
-    "infancia"
-   ]
+   }
   },
   {
    "deck": "themen",
@@ -106,6 +102,7 @@
    "id": "t-tener-imperfecto-yo",
    "type": "Wort",
    "rank": 2,
+   "kind": "konjugation",
    "anchor": {
     "es": "Cuando yo [[tenía]] ocho años, me regalaron un perro.",
     "de": "Als ich acht Jahre alt [[war]], hat man mir einen Hund geschenkt."
@@ -134,10 +131,7 @@
      "wrong": "hätte",
      "wrong2": "habe (Subj.)"
     }
-   },
-   "themes": [
-    "infancia"
-   ]
+   }
   },
   {
    "deck": "themen",
@@ -146,6 +140,7 @@
    "id": "t-de-nina",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "[[De niña]] me encantaba ayudar a mi abuela en la cocina.",
     "de": "[[Als Kind]] habe ich meiner Oma total gern in der Küche geholfen."
@@ -186,6 +181,7 @@
    "id": "t-me-encantaba",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "De niña [[me encantaba]] trepar a los árboles.",
     "de": "Als Kind [[habe ich es geliebt]], auf Bäume zu klettern."
@@ -226,6 +222,7 @@
    "id": "t-siempre-todos-los-dias",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "[[Todos los domingos]] íbamos a comer donde la abuela.",
     "de": "[[Jeden Sonntag]] gingen wir zur Oma essen."
@@ -266,6 +263,7 @@
    "id": "t-portarse-bien-mal",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "En la escuela [[me portaba mal]] y me castigaban.",
     "de": "In der Schule [[war ich unartig]] und wurde bestraft."
@@ -306,6 +304,7 @@
    "id": "t-crecer",
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "Yo [[crecí]] en un pueblo pequeño cerca de Núremberg.",
     "de": "Ich [[bin]] in einem kleinen Dorf bei Nürnberg [[aufgewachsen]]."
@@ -346,6 +345,7 @@
    "id": "t-los-recuerdos",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Tengo muy bonitos [[recuerdos]] de mi infancia.",
     "de": "Ich habe sehr schöne [[Erinnerungen]] an meine Kindheit."
@@ -386,6 +386,7 @@
    "id": "t-la-travesura",
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "Una vez hice una [[travesura]] y me quedé sin postre.",
     "de": "Einmal habe ich einen [[Streich]] gespielt und bekam keinen Nachtisch."

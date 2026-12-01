@@ -1,0 +1,707 @@
+{
+ "pack": "caliche-02",
+ "deck": "caliche",
+ "title": "Caliche & Mittelamerika 2",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "caliche",
+   "term": "el cuchumbo",
+   "meaning": "der Eimer",
+   "id": "c-el-cuchumbo",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "Traiga [[el cuchumbo]] para sacar agua de la pila.",
+    "de": "Bringen Sie [[den Eimer]], um Wasser aus dem Becken zu schöpfen."
+   },
+   "alts": [
+    {
+     "es": "Echamos el monte en [[un cuchumbo]].",
+     "de": "Wir haben das Unkraut in [[einen Eimer]] geworfen."
+    },
+    {
+     "es": "Ponga [[el cuchumbo]] debajo de la gotera.",
+     "de": "Stellen Sie [[den Eimer]] unter die undichte Stelle."
+    }
+   ],
+   "note": "In SV: el cuchumbo / el cumbo = Eimer (Lehrbuch: el balde, la cubeta). el cucurucho = Eistüte, Spitztüte.",
+   "mc": {
+    "de_es": {
+     "correct": "el cuchumbo",
+     "near": "el cucurucho",
+     "wrong": "el cumbo",
+     "wrong2": "los cucuruchos"
+    },
+    "es_de": {
+     "correct": "der Eimer",
+     "near": "die Tüte (Waffel)",
+     "wrong": "der Eimer / Krug",
+     "wrong2": "die Tüten"
+    }
+   },
+   "themes": [
+    "casa"
+   ]
+  },
+  {
+   "deck": "caliche",
+   "term": "el guacal",
+   "meaning": "die Schüssel (Kalebasse)",
+   "id": "c-el-guacal",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "Sírvame el fresco en [[el guacal]].",
+    "de": "Servieren Sie mir das Erfrischungsgetränk in [[der Schüssel]]."
+   },
+   "alts": [
+    {
+     "es": "Lave [[los guacales]] después de comer.",
+     "de": "Spülen Sie [[die Schüsseln]] nach dem Essen."
+    },
+    {
+     "es": "Le di agua al perro en [[un guacal]].",
+     "de": "Ich habe dem Hund Wasser in [[einer Schüssel]] gegeben."
+    }
+   ],
+   "note": "el guacal (Nahuatl huacalli) = Schüssel, ursprünglich aus der Kalebassenfrucht (morro), heute oft aus Plastik. In Mexiko heißt huacal eine Holzkiste.",
+   "mc": {
+    "de_es": {
+     "correct": "el guacal",
+     "near": "el guacamol",
+     "wrong": "el guapo",
+     "wrong2": "los guapos"
+    },
+    "es_de": {
+     "correct": "die Schüssel",
+     "near": "die Guacamole",
+     "wrong": "der Hübsche",
+     "wrong2": "die Hübschen"
+    }
+   },
+   "themes": [
+    "casa"
+   ]
+  },
+  {
+   "deck": "caliche",
+   "term": "el pichel",
+   "meaning": "der Krug",
+   "id": "c-el-pichel",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "[[El pichel]] está en la refri.",
+    "de": "[[Der Krug]] steht im Kühlschrank."
+   },
+   "alts": [
+    {
+     "es": "Prepare [[un pichel]] de fresco de tamarindo.",
+     "de": "Machen Sie [[einen Krug]] Tamarindensaft."
+    },
+    {
+     "es": "Se quebró [[el pichel]] de vidrio.",
+     "de": "[[Der]] Glas[[krug]] ist zerbrochen."
+    }
+   ],
+   "note": "el pichel = (Wasser-, Saft-)Krug – in Mittelamerika ganz normal. Spanien: la jarra. la refri = Kühlschrank (SV, kurz für refrigeradora).",
+   "mc": {
+    "de_es": {
+     "correct": "el pichel",
+     "near": "el pincel",
+     "wrong": "el pichón",
+     "wrong2": "los pichones"
+    },
+    "es_de": {
+     "correct": "der Krug",
+     "near": "der Pinsel",
+     "wrong": "die junge Taube",
+     "wrong2": "die jungen Tauben"
+    }
+   },
+   "themes": [
+    "casa"
+   ]
+  },
+  {
+   "deck": "caliche",
+   "term": "la cuma",
+   "meaning": "die gebogene Machete",
+   "id": "c-la-cuma",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "Chapodó el monte con [[la cuma]].",
+    "de": "Er hat das Gestrüpp mit [[der Machete]] gerodet."
+   },
+   "alts": [
+    {
+     "es": "Afile [[el corvo]] antes de ir a la milpa.",
+     "de": "Schärfen Sie [[die Machete]], bevor Sie aufs Maisfeld gehen."
+    },
+    {
+     "es": "Guarde [[la cuma]] donde no la alcancen los niños.",
+     "de": "Bewahren Sie [[die Machete]] so auf, dass die Kinder nicht drankommen."
+    }
+   ],
+   "note": "In SV heißt die Machete el corvo; la cuma ist die kurze, vorne gebogene Form zum Chapodar. Lehrbuch: el machete.",
+   "mc": {
+    "de_es": {
+     "correct": "la cuma",
+     "near": "la cama",
+     "wrong": "la cima",
+     "wrong2": "las cimas"
+    },
+    "es_de": {
+     "correct": "die (gebogene) Machete",
+     "near": "das Bett",
+     "wrong": "der Gipfel",
+     "wrong2": "die Gipfel"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
+  },
+  {
+   "deck": "caliche",
+   "term": "hacer la cacha",
+   "meaning": "sich Mühe geben, es versuchen",
+   "id": "c-hacer-la-cacha",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "caliche": true,
+   "anchor": {
+    "es": "No sé si lo logro, pero voy a [[hacer la cacha]].",
+    "de": "Ich weiß nicht, ob ich es schaffe, aber ich [[versuche es]]."
+   },
+   "alts": [
+    {
+     "es": "[[Hágale la cacha]], seguro que le dan el trabajo.",
+     "de": "[[Versuchen Sie es]], bestimmt kriegen Sie die Stelle."
+    },
+    {
+     "es": "[[Hicimos la cacha]] de llegar temprano.",
+     "de": "[[Wir haben uns bemüht]], früh da zu sein."
+    }
+   ],
+   "note": "hacer la cacha (SV/Guatemala) = es versuchen, sich ins Zeug legen. Allgemein: hacer el intento, echarle ganas.",
+   "mc": {
+    "de_es": {
+     "correct": "hacer la cacha",
+     "near": "hacer la cama",
+     "wrong": "hacer la caja",
+     "wrong2": "hacer las cajas"
+    },
+    "es_de": {
+     "correct": "es versuchen",
+     "near": "das Bett machen",
+     "wrong": "die Kasse machen",
+     "wrong2": "die Kassen machen"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "chambroso",
+   "meaning": "tratschhaft",
+   "id": "c-chambroso",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "No le cuente nada, es bien [[chambroso]].",
+    "de": "Erzählen Sie ihm nichts, er ist eine [[Tratschtante]]."
+   },
+   "alts": [
+    {
+     "es": "Las vecinas [[chambrosas]] ya saben todo.",
+     "de": "Die [[tratschenden]] Nachbarinnen wissen schon alles."
+    },
+    {
+     "es": "Ya anda [[con el chambre]] por toda la colonia.",
+     "de": "Er verbreitet [[den Tratsch]] schon in der ganzen Siedlung."
+    }
+   ],
+   "note": "el chambre (SV) = Klatsch, Tratsch; chambroso = tratschhaft. Sinngleich: chismoso.",
+   "mc": {
+    "de_es": {
+     "correct": "chambroso",
+     "near": "chamuscado",
+     "wrong": "chambeador",
+     "wrong2": "chambeadores"
+    },
+    "es_de": {
+     "correct": "tratschhaft",
+     "near": "angesengt",
+     "wrong": "fleißig",
+     "wrong2": "fleißige"
+    }
+   },
+   "themes": [
+    "cheros"
+   ]
+  },
+  {
+   "deck": "caliche",
+   "term": "la birria",
+   "meaning": "das Bier (ugs.)",
+   "id": "c-la-birria",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "[[La birria]] ya está helada.",
+    "de": "[[Das Bier]] ist schon eiskalt."
+   },
+   "alts": [
+    {
+     "es": "Trajeron [[las birrias]] para el partido.",
+     "de": "Sie haben [[die Biere]] fürs Spiel mitgebracht."
+    },
+    {
+     "es": "¿Nos tomamos [[una birria]] bien helada?",
+     "de": "Trinken wir [[ein]] eiskaltes [[Bier]]?"
+    }
+   ],
+   "note": "la birria (SV) = Bier (aus engl. beer). Vorsicht: In Mexiko ist birria ein Fleischeintopf! In Spanien: la birra. helado = eiskalt.",
+   "mc": {
+    "de_es": {
+     "correct": "la birria",
+     "near": "la bilis",
+     "wrong": "la burra",
+     "wrong2": "las burras"
+    },
+    "es_de": {
+     "correct": "das Bier (SV)",
+     "near": "die Galle",
+     "wrong": "die Eselin",
+     "wrong2": "die Eselinnen"
+    }
+   },
+   "themes": [
+    "cheros"
+   ]
+  },
+  {
+   "deck": "caliche",
+   "term": "los tanates",
+   "meaning": "der Kram, das Gepäck",
+   "id": "c-los-tanates",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "Recoja [[los tanates]], que ya nos vamos.",
+    "de": "Packen Sie [[den Kram]] zusammen, wir gehen gleich."
+   },
+   "alts": [
+    {
+     "es": "Llegó con [[todos sus tanates]] a vivir con nosotros.",
+     "de": "Er kam mit [[seinem ganzen Hab und Gut]], um bei uns zu wohnen."
+    },
+    {
+     "es": "Agarre [[sus tanates]] y vámonos.",
+     "de": "Nehmen Sie [[Ihren Kram]] und los geht's."
+    }
+   ],
+   "note": "los tanates (Mittelamerika, aus dem Nahuatl) = Bündel, Siebensachen, Kram. Neutral: las cosas, el equipaje.",
+   "mc": {
+    "de_es": {
+     "correct": "los tanates",
+     "near": "los tomates",
+     "wrong": "los tamales",
+     "wrong2": "el tamal"
+    },
+    "es_de": {
+     "correct": "der Kram",
+     "near": "die Tomaten",
+     "wrong": "die Tamales",
+     "wrong2": "der Tamal"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "¡Qué despelote!",
+   "meaning": "Was für ein Durcheinander!",
+   "id": "c-que-despelote",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Después de la fiesta, [[¡qué despelote!]]",
+    "de": "Nach dem Fest – [[was für ein Chaos!]]"
+   },
+   "alts": [
+    {
+     "es": "El tráfico está hecho [[un despelote]].",
+     "de": "Der Verkehr ist [[ein einziges Durcheinander]]."
+    },
+    {
+     "es": "Los perros dejaron [[un despelote]] en el patio.",
+     "de": "Die Hunde haben im Hof [[ein Chaos]] hinterlassen."
+    }
+   ],
+   "note": "el despelote (LatAm, ugs.) = Chaos, Durcheinander, Tohuwabohu. Sinngleich: el desorden, el relajo.",
+   "mc": {
+    "de_es": {
+     "correct": "¡Qué despelote!",
+     "near": "¡Qué desplome!",
+     "wrong": "¡Qué despegue!",
+     "wrong2": "¡Qué despegues!"
+    },
+    "es_de": {
+     "correct": "Was für ein Chaos!",
+     "near": "Was für ein Einsturz!",
+     "wrong": "Was für ein Start!",
+     "wrong2": "Was für Starts!"
+    }
+   },
+   "themes": [
+    "casa"
+   ]
+  },
+  {
+   "deck": "caliche",
+   "term": "estar salado",
+   "meaning": "Pech haben",
+   "id": "c-estar-salado",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Se me arruinó el carro otra vez. [[¡Estoy salada!]]",
+    "de": "Mein Auto ist schon wieder kaputt. [[Ich hab echt Pech!]]"
+   },
+   "alts": [
+    {
+     "es": "Ese equipo [[está salado]], nunca gana.",
+     "de": "Die Mannschaft [[hat Pech]], sie gewinnt nie."
+    },
+    {
+     "es": "¡Qué [[salado]]! Perdió el bus por un minuto.",
+     "de": "So ein [[Pech]]! Er hat den Bus um eine Minute verpasst."
+    }
+   ],
+   "note": "estar salado (Mittelamerika/Karibik) = vom Pech verfolgt sein (wörtlich: versalzen). Gegenteil: tener suerte. In Spanien heißt salado „witzig, charmant“.",
+   "mc": {
+    "de_es": {
+     "correct": "estoy salada",
+     "near": "estoy saldada",
+     "wrong": "estoy sola",
+     "wrong2": "estamos solas"
+    },
+    "es_de": {
+     "correct": "ich habe Pech",
+     "near": "ich bin abbezahlt",
+     "wrong": "ich bin allein",
+     "wrong2": "wir sind allein"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "el cadejo",
+   "meaning": "der Cadejo (Geisterhund)",
+   "id": "c-el-cadejo",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "Dicen que [[el cadejo]] blanco cuida a los borrachos.",
+    "de": "Man sagt, [[der]] weiße [[Cadejo]] beschützt die Betrunkenen."
+   },
+   "alts": [
+    {
+     "es": "Mi abuela contaba historias del [[cadejo]] negro.",
+     "de": "Meine Oma erzählte Geschichten vom schwarzen [[Cadejo]]."
+    },
+    {
+     "es": "De niña me daba miedo [[el cadejo]].",
+     "de": "Als Kind hatte ich Angst vor [[dem Cadejo]]."
+    }
+   ],
+   "note": "Figur der salvadorianischen Sagenwelt: ein großer Hund mit glühenden Augen. Der weiße Cadejo beschützt nachts Wanderer, der schwarze bringt Unheil. Weitere Gestalten: la Siguanaba, el Cipitío.",
+   "mc": {
+    "de_es": {
+     "correct": "el cadejo",
+     "near": "el cangrejo",
+     "wrong": "el conejo",
+     "wrong2": "los conejos"
+    },
+    "es_de": {
+     "correct": "der Cadejo",
+     "near": "der Krebs",
+     "wrong": "das Kaninchen",
+     "wrong2": "die Kaninchen"
+    }
+   },
+   "themes": [
+    "perros"
+   ]
+  },
+  {
+   "deck": "caliche",
+   "term": "el cusuco",
+   "meaning": "das Gürteltier",
+   "id": "c-el-cusuco",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "[[El cusuco]] hizo un hoyo en el jardín.",
+    "de": "[[Das Gürteltier]] hat ein Loch im Garten gegraben."
+   },
+   "alts": [
+    {
+     "es": "Anoche vimos [[un cusuco]] cruzando la calle.",
+     "de": "Letzte Nacht sahen wir [[ein Gürteltier]] über die Straße laufen."
+    },
+    {
+     "es": "[[El cusuco]] sale de noche a buscar comida.",
+     "de": "[[Das Gürteltier]] kommt nachts zur Futtersuche heraus."
+    }
+   ],
+   "note": "el cusuco (SV/Honduras) = Gürteltier; Lehrbuch: el armadillo. el cucuyo = Leuchtkäfer.",
+   "mc": {
+    "de_es": {
+     "correct": "el cusuco",
+     "near": "el cucuyo",
+     "wrong": "el cuco",
+     "wrong2": "los cucos"
+    },
+    "es_de": {
+     "correct": "das Gürteltier",
+     "near": "das Glühwürmchen",
+     "wrong": "der Kuckuck",
+     "wrong2": "die Kuckucke"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "caliche",
+   "term": "el garrobo",
+   "meaning": "der Schwarzleguan",
+   "id": "c-el-garrobo",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "[[El garrobo]] toma sol en el muro.",
+    "de": "[[Der Leguan]] sonnt sich auf der Mauer."
+   },
+   "alts": [
+    {
+     "es": "Los perros persiguen [[al garrobo]].",
+     "de": "Die Hunde jagen [[den Leguan]]."
+    },
+    {
+     "es": "Un [[garrobo]] se metió al techo.",
+     "de": "Ein [[Leguan]] ist aufs Dach geklettert."
+    }
+   ],
+   "note": "el garrobo = Schwarzleguan (dunkel, kleiner als die grüne iguana); in SV überall auf Mauern und Dächern. el garrote = Knüppel.",
+   "mc": {
+    "de_es": {
+     "correct": "el garrobo",
+     "near": "el garrote",
+     "wrong": "el algarrobo",
+     "wrong2": "los garrotes"
+    },
+    "es_de": {
+     "correct": "der Schwarzleguan",
+     "near": "der Knüppel",
+     "wrong": "der Johannisbrotbaum",
+     "wrong2": "die Knüppel"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "caliche",
+   "term": "un vergo de",
+   "meaning": "eine Menge (vulgär)",
+   "id": "c-un-vergo-de",
+   "tags": [
+    "caliche",
+    "vulgär",
+    "passiv"
+   ],
+   "type": "Wendung",
+   "rank": 5,
+   "kind": "wendung",
+   "caliche": true,
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Había [[un vergo de]] gente en el mercado.",
+    "de": "Auf dem Markt waren [[verdammt viele]] Leute."
+   },
+   "alts": [
+    {
+     "es": "Tengo [[un vergo de]] trabajo.",
+     "de": "Ich habe [[saumäßig viel]] Arbeit."
+    }
+   ],
+   "note": "VULGÄR (von verga = Penis): un vergo de = Unmenge. Sehr häufig bei jungen Leuten in SV, aber nicht am Stand benutzen! Harmlos: un montón de, un cachimbo de.",
+   "mc": {
+    "de_es": {
+     "correct": "un vergo de",
+     "near": "un verso de",
+     "wrong": "un vaso de",
+     "wrong2": "unos vasos de"
+    },
+    "es_de": {
+     "correct": "eine Riesenmenge (vulgär)",
+     "near": "ein Vers von",
+     "wrong": "ein Glas",
+     "wrong2": "Gläser"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "cerote",
+   "meaning": "Mistkerl (vulgär)",
+   "id": "c-cerote",
+   "tags": [
+    "caliche",
+    "vulgär",
+    "passiv"
+   ],
+   "type": "Wort",
+   "rank": 5,
+   "kind": "vokabel",
+   "caliche": true,
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Ese [[cerote]] no me ha pagado.",
+    "de": "Dieser [[Mistkerl]] hat mich nicht bezahlt."
+   },
+   "alts": [
+    {
+     "es": "¡Qué [[cerote]]! Me dejó plantada.",
+     "de": "So ein [[Mistkerl]]! Er hat mich versetzt."
+    }
+   ],
+   "note": "VULGÄR (SV/Guatemala): cerote = Mistkerl; eigentlich „Kotklumpen“. Unter Freunden manchmal auch freundschaftlich-derb. Selbst lieber nicht benutzen.",
+   "mc": {
+    "de_es": {
+     "correct": "cerote",
+     "near": "cerrote",
+     "wrong": "cerco",
+     "wrong2": "cercos"
+    },
+    "es_de": {
+     "correct": "Mistkerl (vulgär)",
+     "near": "(falsch geschrieben)",
+     "wrong": "Zaun",
+     "wrong2": "Zäune"
+    }
+   }
+  },
+  {
+   "deck": "caliche",
+   "term": "los cuilios",
+   "meaning": "die Bullen (Polizei)",
+   "id": "c-los-cuilios",
+   "tags": [
+    "caliche",
+    "derb"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "Ahí vienen [[los cuilios]].",
+    "de": "Da kommen [[die Bullen]]."
+   },
+   "alts": [
+    {
+     "es": "[[Los cuilios]] pararon el bus en la carretera.",
+     "de": "[[Die Polizei]] hat den Bus auf der Landstraße angehalten."
+    },
+    {
+     "es": "Le preguntamos a [[los cuilios]] por la dirección.",
+     "de": "Wir haben [[die Polizisten]] nach dem Weg gefragt."
+    }
+   ],
+   "note": "los cuilios (SV, ugs.-abwertend) = die Polizisten. Neutral: la policía, los agentes. Gut zum Verstehen, selbst besser „la policía“ sagen.",
+   "mc": {
+    "de_es": {
+     "correct": "los cuilios",
+     "near": "los cuyos",
+     "wrong": "los cuellos",
+     "wrong2": "el cuello"
+    },
+    "es_de": {
+     "correct": "die Bullen",
+     "near": "die Meerschweinchen",
+     "wrong": "die Hälse",
+     "wrong2": "der Hals"
+    }
+   }
+  }
+ ]
+}

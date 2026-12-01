@@ -11,6 +11,7 @@
    "id": "t-me-duele",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "Doctor, [[me duele]] la espalda desde ayer.",
     "de": "Herr Doktor, [[mir tut]] seit gestern der Rücken [[weh]]."
@@ -51,6 +52,7 @@
    "id": "t-tener-calentura",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "El niño [[tiene calentura]] desde anoche.",
     "de": "Das Kind [[hat]] seit gestern Abend [[Fieber]]."
@@ -91,6 +93,7 @@
    "id": "t-la-gripe",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "Estoy con [[gripe]], mejor no me abraces.",
     "de": "Ich habe eine [[Erkältung]], umarm mich lieber nicht."
@@ -131,6 +134,7 @@
    "id": "t-la-consulta",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Tengo [[consulta]] con la doctora a las diez.",
     "de": "Ich habe um zehn einen [[Termin]] bei der Ärztin."
@@ -171,6 +175,7 @@
    "id": "t-la-receta",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "El doctor me dio una [[receta]] para la farmacia.",
     "de": "Der Arzt hat mir ein [[Rezept]] für die Apotheke gegeben."
@@ -211,6 +216,7 @@
    "id": "t-la-pastilla",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "Tómese dos [[pastillas]] al día, después de comer.",
     "de": "Nehmen Sie zwei [[Tabletten]] am Tag, nach dem Essen."
@@ -251,6 +257,7 @@
    "id": "t-sentirse-mal",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "Hoy no voy al puesto, [[me siento]] mal.",
     "de": "Heute gehe ich nicht zum Stand, [[ich fühle mich]] schlecht."
@@ -291,6 +298,7 @@
    "id": "t-estar-resfriado",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "[[Estoy resfriada]], tengo la nariz tapada.",
     "de": "[[Ich bin erkältet]], meine Nase ist zu."
@@ -331,6 +339,7 @@
    "id": "t-la-presion",
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "A mi mamá se le subió la [[presión]].",
     "de": "Bei meiner Mama ist der [[Blutdruck]] gestiegen."
@@ -371,6 +380,7 @@
    "id": "t-salud",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "[[¡Salud!]] – Gracias. (después de estornudar)",
     "de": "[[Gesundheit!]] – Danke. (nach dem Niesen)"

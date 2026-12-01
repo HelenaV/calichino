@@ -16,64 +16,83 @@ PACKS = [  # id, file stem, deck, title, source
     ('wortschatz-01', 'wortschatz-01', 'wortschatz', 'Wortschatz B1/B2 – Alltag, Markt & Backen', 'calichino-v1'),
     ('caliche-01', 'caliche-01', 'caliche', 'Caliche & lateinamerikanische Ausdrücke 1', 'calichino-v1'),
     ('wendungen-01', 'wendungen-01', 'wendungen', 'Alltagswendungen 1', 'calichino-v1.2'),
+    ('caliche-02', 'caliche-02', 'caliche', 'Caliche & Mittelamerika 2', 'calichino-v1.5'),
+    ('wendungen-02', 'wendungen-02', 'wendungen', 'Alltagswendungen 2', 'calichino-v1.5'),
+    ('literatur-01', 'literatur-01', 'literatur', 'Literatur 1 – Wörter aus dem Lesen (nur passiv)', 'calichino-v1.5'),
 ]
-PREFIX = {'verben': 'v', 'wortschatz': 'w', 'caliche': 'c', 'wendungen': 'e', 'themen': 't'}
+PREFIX = {'verben': 'v', 'wortschatz': 'w', 'caliche': 'c', 'wendungen': 'e', 'themen': 't', 'literatur': 'l'}
+OLD_THEME_FILES = set('themen-markt themen-fruta themen-infancia themen-perros themen-jardin themen-deseos themen-preguntar themen-lluvia themen-salud themen-bus themen-animales'.split())
+# genuinely Salvadoran items in files that predate the T: caliche convention
+CALICHE_IDS = set('t-el-guineo t-el-jocote t-el-maranon t-el-guisquil t-el-alguashte t-el-torogoz t-la-tacuacina t-cuanto-se-hace t-el-chile-verde c-ya-estuvo c-andar-pelado'.split())
 
 # ---- Themen des Tages: id, emoji, title, grammar focus, own source file (or None), existing ids that belong to it ----
 THEMES = [
  ('preise', '🛒', 'Preise & Handeln', 'usted-Formen & Pronomen: se lo dejo, ¿me lo deja?', 'themen-markt',
   'w-el-puesto w-el-vuelto w-cambio w-la-rebajita w-fiado w-el-pedido w-la-libra w-a-como-esta w-agotado w-sobrar w-cobrar '
   'w-la-ganancia w-la-clientela w-la-casera w-se-lo-envuelvo w-el-recibo e-costar-un-ojo-de-la-cara c-regaleme c-a-la-orden '
-  'c-no-andar-pisto c-de-choto v-dar-imperativo-usted v-traer-presente-yo'),
- ('fruta', '🥭', 'Obst, Gemüse & Essen', 'estar + Zustand (maduro, pasado) & Mengen', 'themen-fruta',
+  'c-no-andar-pisto c-de-choto t-agregar-al-pedido t-el-tocino '),
+ ('fruta', '🥭', 'Obst, Gemüse & Essen', 'estar + Zustand (maduro, pasado) & Mengen', 'themen-fruta themen-fruta2',
   'c-el-loroco c-el-curtido c-las-riguas c-el-atol-de-elote c-la-pupusa-revuelta c-el-casamiento w-picar w-crudo w-un-fresco c-la-minuta'),
  ('infancia', '🧒', 'Als ich klein war', 'Imperfecto: Gewohnheiten von früher', 'themen-infancia',
-  'v-ser-imperfecto-yo v-ir-imperfecto-yo v-ver-imperfecto-nosotros v-conocer-imperfecto-nosotros v-estar-imperfecto-nosotros '
+  ''
   'c-la-piscucha c-cipote c-bicho c-chiris w-acordarse e-echar-de-menos w-extranar'),
- ('perros', '🐕', 'Hunde: Charakter & Ausrüstung', 'ser vs. estar & Imperativ', 'themen-perros',
-  'c-chucho e-hacer-caso v-traer-imperativo-tu v-venir-imperativo-tu v-encontrar-indefinido-ellos-ellas c-ya-estuvo'),
- ('jardin', '🌱', 'Im Garten', 'Reflexiv mit se: se secó, se marchitó', 'themen-jardin',
-  'w-huele-a v-ver-indefinido-yo c-que-chulo w-el-verano'),
- ('ayer', '📅', 'Was gestern passiert ist', 'Indefinido: abgeschlossene Ereignisse', None,
-  'v-ser-indefinido-el-ella v-estar-indefinido-yo v-ir-indefinido-nosotros v-tener-indefinido-nosotros v-hacer-indefinido-el-ella '
-  'v-poder-indefinido-yo v-querer-indefinido-el-ella v-decir-indefinido-ellos-ellas v-venir-indefinido-el-ella v-poner-indefinido-yo '
-  'v-saber-indefinido-yo v-salir-indefinido-el-ella v-dar-indefinido-el-ella v-traer-indefinido-el-ella v-conocer-indefinido-yo '
-  'v-pedir-indefinido-el-ella v-pedir-indefinido-ellos-ellas v-dormir-indefinido-el-ella v-dormir-indefinido-ellos-ellas '
-  'v-seguir-indefinido-el-ella v-oir-indefinido-el-ella v-andar-indefinido-yo v-andar-indefinido-ustedes-ellos v-haber-indefinido-unpersonlich '
-  'v-volver-indefinido-el-ella v-empezar-indefinido-yo v-caer-indefinido-el-ella e-de-repente w-se-me-olvido w-me-di-cuenta'),
+ ('perros', '🐕', 'Hunde: Charakter & Ausrüstung', 'ser vs. estar & Imperativ', 'themen-perros themen-perros2',
+  'c-chucho e-hacer-caso c-ya-estuvo c-el-cadejo'),
+ ('jardin', '🌱', 'Im Garten', 'Reflexiv mit se: se secó, se marchitó', 'themen-jardin themen-jardin2',
+  'w-huele-a c-que-chulo w-el-verano c-la-cuma'),
+ ('tiempo', '⏳', 'Zeit: seit wann, wie lange, wie oft', 'hace / desde hace / llevar + Zeit', 'themen-tiempo',
+  'e-hace-zeit e-llevar-zeit e-de-repente e-por-fin e-al-rato c-ya-mero c-ahorita w-el-ratito e-en-cuanto'),
  ('deseos', '💐', 'Gute Wünsche & Höflichkeit', 'que + Subjuntivo für Wünsche', 'themen-deseos',
-  'v-tener-subjuntivo-usted v-dormir-subjuntivo-tu v-estar-subjuntivo-tu v-volver-subjuntivo-tu v-ser-subjuntivo-el-ella '
-  'v-haber-subjuntivo-unpersonlich c-con-mucho-gusto c-dios-se-lo-pague c-primero-dios c-como-amanecio e-que-pena'),
+  ''
+  'c-con-mucho-gusto c-dios-se-lo-pague c-primero-dios c-como-amanecio e-que-pena'),
  ('preguntar', '❓', 'Nachfragen & Bitten', 'Condicional & höfliche Fragen', 'themen-preguntar',
-  'v-poder-condicional-usted v-saber-condicional-usted v-hacer-condicional-usted v-decir-imperativo-usted v-querer-imperfecto-yo '
-  'c-mande c-no-sea-malo w-donde-queda w-averiguar c-fijese-que'),
+  ''
+  'c-mande c-no-sea-malo w-donde-queda w-averiguar c-fijese-que t-desde-cuando t-cada-cuanto t-cuanto-dura t-y-eso t-como-te-fue'),
  ('lluvia', '🌧️', 'Regenzeit & Wetter', 'Wetter mit hacer / estar / haber', 'themen-lluvia',
-  'w-el-invierno w-el-aguacero e-llover-a-cantaros w-se-fue-la-luz w-la-sombrilla v-haber-indefinido-unpersonlich'),
+  'w-el-invierno w-el-aguacero e-llover-a-cantaros w-se-fue-la-luz w-la-sombrilla '),
  ('horno', '🍞', 'In der Backstube', 'Imperativ tú & Küchenverben', None,
   'w-la-levadura w-amasar w-hornear w-la-mantequilla w-batir w-derretir w-el-molde w-dejar-reposar w-quemado w-crudo w-la-bandeja '
-  'w-la-olla w-hervir w-rendir w-casero v-empezar-presente-nosotros v-poner-imperativo-tu v-salir-indefinido-el-ella v-hacer-futuro-yo '
-  'v-poder-futuro-nosotros v-caber-presente-el-ella v-salir-imperativo-tu v-construir-indefinido-ellos-ellas'),
- ('salud', '🩺', 'Beim Arzt', 'doler funktioniert wie gustar', 'themen-salud',
-  'v-sentir-indefinido-el-ella w-embarazada c-me-chime w-aguantar'),
+  'w-la-olla w-hervir w-rendir w-casero '
+  ''),
+ ('salud', '🩺', 'Beim Arzt', 'doler funktioniert wie gustar', 'themen-salud themen-salud2',
+  'w-embarazada c-me-chime w-aguantar'),
  ('bus', '🚌', 'Unterwegs', 'Präpositionen & Wegbeschreibung', 'themen-bus',
-  'w-el-pasaje w-la-cuadra w-donde-queda w-hacer-fila v-ir-imperativo-usted v-seguir-imperativo-tu w-tardar c-dar-jalon '
-  'v-salir-futuro-nosotros c-ya-mero w-apurarse e-andar-con-prisa'),
+  'w-el-pasaje w-la-cuadra w-donde-queda w-hacer-fila w-tardar c-dar-jalon '
+  'c-ya-mero w-apurarse e-andar-con-prisa'),
  ('chisme', '💬', 'Gefühle & Tratsch', 'Gefühle wie gustar: me cae bien, me da …', None,
   'c-el-chambre e-caer-bien e-dar-risa e-no-me-digas e-hacerse-el-loco e-echar-la-culpa e-sacar-de-quicio e-meter-la-pata '
-  'e-tomar-el-pelo e-estar-harto-de c-me-da-colera c-me-vale w-me-da-pena c-hablar-paja c-a-la-gran c-puchica c-una-babosada '
-  'v-saber-indefinido-yo v-decir-indefinido-ellos-ellas c-echar-los-perros e-llevarse-bien e-que-suerte-la-mia e-lo-que-faltaba'),
+  'w-se-me-olvido w-me-di-cuenta e-tomar-el-pelo e-estar-harto-de c-me-da-colera c-me-vale w-me-da-pena c-hablar-paja c-a-la-gran c-puchica c-una-babosada '
+  'c-echar-los-perros e-llevarse-bien e-que-suerte-la-mia e-lo-que-faltaba'),
  ('animales', '🦎', 'Tiere', 'Vergleiche: más … que, tan … como', 'themen-animales',
-  'c-el-zope c-el-tunco c-el-chompipe c-chucho v-ver-indefinido-yo'),
+  'c-el-zope c-el-tunco c-el-chompipe c-chucho c-el-cusuco c-el-garrobo '),
  ('cheros', '👯', 'Mit Freunden', 'Caliche-Grüße & Verabredungen', None,
   'c-chero c-chera c-cherita c-que-onda c-quiubo c-va-pues c-dale c-va c-la-cherada c-maje c-chivo c-cachimbon c-simon c-cabal '
-  'c-nombre e-que-tal-si e-dar-una-vuelta c-pupusear e-ponerse-de-acuerdo e-estar-de-acuerdo c-mi-jana'),
+  'c-nombre e-que-tal-si e-dar-una-vuelta c-pupusear e-ponerse-de-acuerdo e-estar-de-acuerdo c-mi-jana c-la-birria e-hacer-bulla c-chambroso'),
  ('planes', '💼', 'Arbeit & Pläne', 'Futuro & ir a + Infinitiv', None,
-  'c-chamba c-chambear c-ponerse-las-pilas c-a-todo-mecate e-estar-a-punto-de e-iba-a-infinitiv v-poner-futuro-yo v-decir-futuro-yo '
-  'v-venir-futuro-ellos-ellas v-tener-futuro-tu v-saber-futuro-tu v-ser-futuro-el-ella v-querer-futuro-el-ella v-haber-futuro-unpersonlich '
-  'w-lograr w-ahorrar w-el-exito w-realizar w-quedamos-en e-por-si-acaso e-a-lo-mejor'),
+  'c-chamba c-chambear c-ponerse-las-pilas c-a-todo-mecate e-estar-a-punto-de e-iba-a-infinitiv '
+  ''
+  'w-lograr w-ahorrar w-el-exito w-realizar w-quedamos-en e-por-si-acaso e-a-lo-mejor t-despedir t-jubilarse t-llegar-a-ser t-el-trato t-convenir'),
+ ('cuerdas', '🪢', 'Schnüre, Seile, Draht & Stöcke', 'Genus & Verkleinerung: palo / palito, rama / ramita', 'themen-cuerdas', ''),
+ ('suelo', '🪱', 'Boden & Bodenleben', 'Passiv mit se: se descompone, se forma', 'themen-suelo', ''),
+ ('escape', '🐾', 'Ausbüxen & Durchzwängen', 'Reflexive Verben: se zafó, se coló, se metió', 'themen-escape', ''),
+ ('llevar', '🤲', 'Geben, Nehmen, Holen', 'llevar vs. traer, Pronomen: se lo llevo', 'themen-llevar', ''),
+ ('poner', '📦', 'Hinstellen, Reintun, Wegwerfen', 'poner / meter / echar / dejar – und se me cayó', 'themen-poner', ''),
+ ('kaputt', '🔧', 'Kaputt & alle', 'se me … (ohne Schuld): se me arruinó, se acabó', 'themen-kaputt', 'w-descompuesto c-ya-estuvo'),
+ ('strom', '⚡', 'Strom & Technik', 'Imperativ usted: prenda, deslice, revise', 'themen-strom', 'w-se-fue-la-luz'),
+ ('casa', '🏠', 'Haus, Putzen & Reparaturen', 'hay que + Infinitiv', 'themen-casa', 't-la-gotera c-el-cuchumbo c-el-guacal c-el-pichel c-que-despelote'),
+ ('tramites', '🏦', 'Amt, Bank & Nachrichten', 'Höfliches usted & Passiv in der Zeitung', 'themen-tramites', 'w-la-factura w-el-recibo w-reclamar w-el-permiso'),
+ ('conectores', '🔗', 'Satzverbinder', 'Wann Subjuntivo? aunque, para que, hasta que', 'themen-conectores', 'e-por-si-acaso e-en-cuanto'),
+ ('refranes', '📜', 'Sprichwörter', 'Feste Formen: más vale …, el que …', 'themen-refranes', ''),
+ ('cuerpo', '💪', 'Körper & Aussehen', 'doler & Reflexiv: me torcí el tobillo', 'themen-cuerpo', ''),
+ ('dia', '☀️', 'Kleine Sätze für jeden Tag', 'Ausrufe mit ¡Qué …!', 'themen-dia', 'c-puchica c-ni-modo c-que-clavo'),
+ ('gente', '🧑‍🤝‍🧑', 'Menschen & Charakter', 'ser + Charakter, Steigerung mit bien', 'themen-gente', ''),
+ ('ropa', '👕', 'Wäsche, Kleidung & Stoffe', 'quedar bei Kleidung: me queda flojo', 'themen-ropa', 't-la-tela t-la-pila'),
+ ('acciones', '🏃', 'Verben für jeden Tag', 'Verb + Präposition: acabar de, dejar de, ponerse a', 'themen-acciones', ''),
 ]
 for _t in THEMES:
-    if _t[4]: PACKS.append((_t[4], _t[4], 'themen', f'Thema: {_t[2]}', 'calichino-v1.3'))
+    for _stem in (_t[4] or '').split():
+        if _stem not in [p[1] for p in PACKS]:
+            PACKS.append((_stem, _stem, 'literatur' if _stem.startswith('literatur') else 'themen', f'Thema: {_t[2]}', 'calichino-v1.3' if _stem in OLD_THEME_FILES else 'calichino-v1.5'))
 
 
 # ---- difficulty / frequency rank: 1 = sehr häufig/leicht … 5 = selten/schwer ----
@@ -103,6 +122,8 @@ RANK = {
  5: 'c-chiris c-colocho c-me-chime c-chulon c-mi-jana c-la-cherada c-a-todo-mecate c-pijudo',
 }
 RANK_OF = {cid: r for r, ids in RANK.items() for cid in ids.split()}
+
+DUP_OK = set()   # ids allowed to share a term with an earlier card (different meaning)
 
 def rank_for(c):
     if 'verb' in c:
@@ -169,6 +190,10 @@ def parse(path, deck):
         if ctype and ctype not in ('Wort', 'Wendung'): raise ValueError(f'{path.name}: bad Y: {ctype!r}')
         c['type'] = ctype or ('Wort' if 'verb' in c else infer_type(c['term']))
         c['rank'] = rank_for(c); c.pop('_rank', None)
+        # v1.5 data model: kind (learning pack), caliche flag, passive-only flag
+        c['kind'] = 'konjugation' if 'verb' in c else ('wendung' if c['type'] == 'Wendung' else 'vokabel')
+        if 'caliche' in tags or c['id'] in CALICHE_IDS: c['caliche'] = True
+        if 'passiv' in tags or deck == 'literatur': c['passiveOnly'] = True
         c['anchor'] = sents[0] if sents else None
         c['alts'] = sents[1:]
         c['note'] = note
@@ -192,20 +217,22 @@ def validate(all_cards):
         if not c['anchor']: e('no anchor'); continue
         if norm(c['anchor']['es']) in anchors: e('duplicate anchor sentence')
         anchors.add(norm(c['anchor']['es']))
-        if not (2 <= len(c['alts']) <= 3): e(f'{len(c["alts"])} alt sentences (want 2-3)')
+        if not ((1 if c.get('passiveOnly') else 2) <= len(c['alts']) <= 3): e(f'{len(c["alts"])} alt sentences (want 2-3, passive 1-3)')
         for s in [c['anchor']] + c['alts']:
             for lang in ('es', 'de'):
                 if not s.get(lang): e(f'empty {lang} sentence')
                 elif '[[' not in s[lang]: e(f'no [[marker]] in {lang}: {s[lang]}')
                 if s.get(lang, '').count('[[') != s.get(lang, '').count(']]'): e(f'unbalanced marker: {s[lang]}')
-        for d in ('de_es', 'es_de'):
+        po = c.get('passiveOnly')
+        if not po and not (2 <= len(c['alts']) <= 3): pass
+        for d in (('es_de',) if po else ('de_es', 'es_de')):
             o = c['mc'].get(d)
             if not isinstance(o, dict): e(f'mc {d} needs exactly 4 options'); continue
             vals = [o['correct'], o['near'], o['wrong'], o['wrong2']]
             if any(not v for v in vals): e(f'mc {d} empty option')
             if len({norm(v) for v in vals}) != 4: e(f'mc {d} options not distinct: {vals}')
             if any('~' in v for v in vals): e(f'mc {d} placeholder')
-        if norm(marked(c['anchor']['es'])) != norm(c['mc']['de_es']['correct']):
+        if isinstance(c['mc'].get('de_es'), dict) and norm(marked(c['anchor']['es'])) != norm(c['mc']['de_es']['correct']):
             e(f"anchor ES marker {marked(c['anchor']['es'])!r} != correct {c['mc']['de_es']['correct']!r}")
         blob = json.dumps(c, ensure_ascii=False)
         if VOS.search(blob.replace('vosotros', '')): e(f'vos form found: {VOS.search(blob).group(0)}')
@@ -225,15 +252,28 @@ def main():
     byid = {c['id']: c for c in allc}
     theme_meta = []
     for tid, emoji, title, focus, stem, extra in THEMES:
-        own = packs[stem][4] if stem else []
-        for c in own: c.setdefault('themes', []).append(tid)
+        own = [c for st in (stem or '').split() for c in packs[st][4]]
+        for c in own:
+            if c['kind'] != 'konjugation': c.setdefault('themes', []).append(tid)  # themes = Vokabeln + Wendungen only
         for cid in extra.split():
             if cid not in byid: errs_pre.append(f'theme {tid}: unknown id {cid}'); continue
+            if byid[cid]['kind'] == 'konjugation': errs_pre.append(f'theme {tid}: {cid} is a Konjugation card (themes = Vokabeln + Wendungen only)'); continue
             if tid not in byid[cid].setdefault('themes', []): byid[cid]['themes'].append(tid)
         n = sum(1 for c in allc if tid in c.get('themes', []))
         theme_meta.append({'id': tid, 'emoji': emoji, 'title': title, 'focus': focus, 'count': n})
     index['themes'] = theme_meta
     errs = errs_pre + validate(allc)
+    # duplicate terms across packs (article / punctuation / Caliche spelling variants ignored)
+    def tkey(t):
+        t = norm(t.split('/')[0]); w = t.split()
+        if w and w[0] in ARTICLES: w = w[1:]
+        return ' '.join(w)
+    seen = {}
+    for c in allc:
+        if c['kind'] == 'konjugation': continue
+        k = tkey(c['term'])
+        if k in seen and c['id'] not in DUP_OK: errs.append(f"{c['id']}: same term as {seen[k]} ({c['term']!r})")
+        seen.setdefault(k, c['id'])
     for t in theme_meta: print(f"theme {t['id']:10s} {t['count']:3d}")
     print('with Herleitung:', sum(1 for c in allc if c.get('origin')))
     for pid, (stem, deck, title, source, cards) in packs.items():
@@ -241,6 +281,8 @@ def main():
     print(f'total {len(allc)} cards')
     from collections import Counter
     print('types', sorted(Counter(c["type"] for c in allc).items()))
+    print('kinds', sorted(Counter(('literatur' if c['deck'] == 'literatur' else c['kind']) for c in allc).items()))
+    print('caliche', sum(1 for c in allc if c.get('caliche')), '· passiveOnly', sum(1 for c in allc if c.get('passiveOnly')))
     print('rank distribution', sorted(Counter(c["rank"] for c in allc).items()))
     unknown = [k for k in RANK_OF if k not in {c['id'] for c in allc}]
     if unknown: errs.append('RANK ids not found: ' + ' '.join(unknown))

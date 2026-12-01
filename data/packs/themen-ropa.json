@@ -1,0 +1,582 @@
+{
+ "pack": "themen-ropa",
+ "deck": "themen",
+ "title": "Thema: Wäsche, Kleidung & Stoffe",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "tender la ropa",
+   "meaning": "Wäsche aufhängen",
+   "id": "t-tender-la-ropa",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Voy a [[tender la ropa]] antes de que llueva.",
+    "de": "Ich [[hänge]] noch [[die Wäsche auf]], bevor es regnet."
+   },
+   "alts": [
+    {
+     "es": "[[Tienda la ropa]] a la sombra para que no se destiña.",
+     "de": "[[Hängen Sie die Wäsche]] im Schatten [[auf]], damit sie nicht ausbleicht."
+    },
+    {
+     "es": "Ya se secó la ropa del [[tendedero]].",
+     "de": "Die Wäsche auf der [[Leine]] ist schon trocken."
+    }
+   ],
+   "note": "tender (e→ie) = ausbreiten, aufhängen; el tendedero = Wäscheleine/-ständer; los ganchos de ropa = Wäscheklammern (SV), Spanien: las pinzas.",
+   "mc": {
+    "de_es": {
+     "correct": "tender la ropa",
+     "near": "tener la ropa",
+     "wrong": "tender la roca",
+     "wrong2": "tienden las rocas"
+    },
+    "es_de": {
+     "correct": "die Wäsche aufhängen",
+     "near": "die Wäsche haben",
+     "wrong": "den Felsen ausbreiten",
+     "wrong2": "sie breiten die Felsen aus"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "desteñirse",
+   "meaning": "ausbleichen, abfärben",
+   "id": "t-destenirse",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "La camisa roja [[se destiñó]] y manchó todo.",
+    "de": "Das rote Hemd [[hat abgefärbt]] und alles verfärbt."
+   },
+   "alts": [
+    {
+     "es": "Con tanto sol, la cortina [[se destiñó]].",
+     "de": "Bei der vielen Sonne [[ist]] der Vorhang [[ausgeblichen]]."
+    },
+    {
+     "es": "Lave aparte la ropa que [[destiñe]].",
+     "de": "Waschen Sie Kleidung, die [[abfärbt]], getrennt."
+    }
+   ],
+   "note": "teñir = färben → desteñirse = Farbe verlieren, ausbleichen, abfärben. destinar = bestimmen, zuweisen.",
+   "mc": {
+    "de_es": {
+     "correct": "se destiñó",
+     "near": "se destinó",
+     "wrong": "se despintó",
+     "wrong2": "se destinaron"
+    },
+    "es_de": {
+     "correct": "ist ausgeblichen",
+     "near": "wurde bestimmt",
+     "wrong": "hat Farbe verloren (Lack)",
+     "wrong2": "wurden bestimmt"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "deshilacharse",
+   "meaning": "ausfransen",
+   "id": "t-deshilacharse",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El borde del pantalón [[se deshilachó]].",
+    "de": "Der Hosensaum [[ist ausgefranst]]."
+   },
+   "alts": [
+    {
+     "es": "La toalla vieja ya está [[deshilachada]].",
+     "de": "Das alte Handtuch ist schon [[ausgefranst]]."
+    },
+    {
+     "es": "Corte los hilos sueltos para que no [[se deshilache]].",
+     "de": "Schneiden Sie die losen Fäden ab, damit es nicht [[ausfranst]]."
+    }
+   ],
+   "note": "el hilo = Faden → deshilacharse = ausfransen; deshilachado = ausgefranst. deshacerse = sich auflösen.",
+   "mc": {
+    "de_es": {
+     "correct": "se deshilachó",
+     "near": "se deshizo",
+     "wrong": "se deshiló",
+     "wrong2": "se deshicieron"
+    },
+    "es_de": {
+     "correct": "ist ausgefranst",
+     "near": "hat sich aufgelöst",
+     "wrong": "hat sich aufgeribbelt",
+     "wrong2": "haben sich aufgelöst"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el algodón",
+   "meaning": "die Baumwolle",
+   "id": "t-el-algodon",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El algodón]] encoge si lo lava con agua caliente.",
+    "de": "[[Baumwolle]] läuft ein, wenn man sie heiß wäscht."
+   },
+   "alts": [
+    {
+     "es": "Para este calor, mejor ropa de [[algodón]].",
+     "de": "Bei dieser Hitze besser Kleidung aus [[Baumwolle]]."
+    },
+    {
+     "es": "La sábana es de [[algodón]] puro.",
+     "de": "Das Laken ist aus reiner [[Baumwolle]]."
+    }
+   ],
+   "note": "el algodón (arab.) = Baumwolle, auch Watte. Andere Stoffe: el lino (Leinen), la seda (Seide), la lana (Wolle), el poliéster. el almidón = (Wäsche-)Stärke.",
+   "mc": {
+    "de_es": {
+     "correct": "el algodón",
+     "near": "el alquitrán",
+     "wrong": "el almidón",
+     "wrong2": "los almidones"
+    },
+    "es_de": {
+     "correct": "die Baumwolle",
+     "near": "der Teer",
+     "wrong": "die Stärke",
+     "wrong2": "die Stärken"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "encoger",
+   "meaning": "einlaufen",
+   "id": "t-encoger",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "La camiseta [[encogió]] en la lavadora.",
+    "de": "Das T-Shirt [[ist]] in der Waschmaschine [[eingelaufen]]."
+   },
+   "alts": [
+    {
+     "es": "Lávelo en frío para que no [[encoja]].",
+     "de": "Waschen Sie es kalt, damit es nicht [[einläuft]]."
+    },
+    {
+     "es": "[[Se encogió]] de hombros.",
+     "de": "Er [[zuckte]] mit den Schultern."
+    }
+   ],
+   "note": "encoger(se) = schrumpfen, einlaufen; encogerse de hombros = mit den Schultern zucken. escoger = auswählen.",
+   "mc": {
+    "de_es": {
+     "correct": "encogió",
+     "near": "escogió",
+     "wrong": "encogieron",
+     "wrong2": "escogieron"
+    },
+    "es_de": {
+     "correct": "ist eingelaufen",
+     "near": "hat ausgesucht",
+     "wrong": "sind eingelaufen",
+     "wrong2": "haben ausgesucht"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la funda",
+   "meaning": "der Bezug, die Hülle",
+   "id": "t-la-funda",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Cambie [[la funda]] de la almohada.",
+    "de": "Wechseln Sie [[den]] Kissen[[bezug]]."
+   },
+   "alts": [
+    {
+     "es": "Compré [[una funda]] para el celular.",
+     "de": "Ich habe [[eine Hülle]] fürs Handy gekauft."
+    },
+    {
+     "es": "Las [[fundas]] del sillón se lavan aparte.",
+     "de": "Die Sessel[[bezüge]] wäscht man separat."
+    }
+   ],
+   "note": "la funda = Bezug, Hülle (funda de almohada = Kissenbezug). la sábana = Laken, la cobija = Decke. la fonda = einfaches Lokal.",
+   "mc": {
+    "de_es": {
+     "correct": "la funda",
+     "near": "la fonda",
+     "wrong": "la fuente",
+     "wrong2": "las fuentes"
+    },
+    "es_de": {
+     "correct": "der Bezug",
+     "near": "die einfache Gaststätte",
+     "wrong": "der Brunnen",
+     "wrong2": "die Brunnen"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la camisa",
+   "meaning": "das Hemd",
+   "id": "t-la-camisa",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Plánchele [[la camisa]] para la boda.",
+    "de": "Bügeln Sie ihm [[das Hemd]] für die Hochzeit."
+   },
+   "alts": [
+    {
+     "es": "Se le cayó un botón a [[la camisa]].",
+     "de": "Am [[Hemd]] ist ein Knopf abgegangen."
+    },
+    {
+     "es": "Prefiero [[la camiseta]] para trabajar en el jardín.",
+     "de": "Für die Gartenarbeit nehme ich lieber [[das T-Shirt]]."
+    }
+   ],
+   "note": "la camisa = Hemd, la camiseta = T-Shirt (in SV auch: la camisa de manga corta), la blusa = Bluse, el pantalón = Hose, la falda (SV: la nagua) = Rock.",
+   "mc": {
+    "de_es": {
+     "correct": "la camisa",
+     "near": "la camiseta",
+     "wrong": "la cama",
+     "wrong2": "las camas"
+    },
+    "es_de": {
+     "correct": "das Hemd",
+     "near": "das T-Shirt",
+     "wrong": "das Bett",
+     "wrong2": "die Betten"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "planchar",
+   "meaning": "bügeln",
+   "id": "t-planchar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No me gusta [[planchar]], tardo mucho.",
+    "de": "Ich [[bügle]] nicht gern, ich brauche ewig."
+   },
+   "alts": [
+    {
+     "es": "La blusa está toda arrugada, hay que [[plancharla]].",
+     "de": "Die Bluse ist ganz zerknittert, man muss sie [[bügeln]]."
+    },
+    {
+     "es": "Desconecte [[la plancha]] al terminar.",
+     "de": "Ziehen Sie den Stecker [[vom Bügeleisen]], wenn Sie fertig sind."
+    }
+   ],
+   "note": "la plancha = Bügeleisen (und Grillplatte: a la plancha). arrugado = zerknittert, la arruga = Falte.",
+   "mc": {
+    "de_es": {
+     "correct": "planchar",
+     "near": "plantar",
+     "wrong": "plancha",
+     "wrong2": "planta"
+    },
+    "es_de": {
+     "correct": "bügeln",
+     "near": "pflanzen",
+     "wrong": "bügelt",
+     "wrong2": "pflanzt"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la mancha",
+   "meaning": "der Fleck",
+   "id": "t-la-mancha",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Tengo [[una mancha]] de café en la blusa.",
+    "de": "Ich habe [[einen]] Kaffee[[fleck]] auf der Bluse."
+   },
+   "alts": [
+    {
+     "es": "Esa [[mancha]] no sale ni con cloro.",
+     "de": "Der [[Fleck]] geht nicht mal mit Chlor raus."
+    },
+    {
+     "es": "Remoje la ropa [[manchada]] con jabón.",
+     "de": "Weichen Sie die [[fleckige]] Wäsche mit Seife ein."
+    }
+   ],
+   "note": "la mancha = Fleck (auch Fellfleck: manchado); manchar = beflecken. quitar la mancha = Fleck entfernen. la manga = Ärmel (manga corta / larga).",
+   "mc": {
+    "de_es": {
+     "correct": "una mancha",
+     "near": "una macha",
+     "wrong": "una manga",
+     "wrong2": "unas mangas"
+    },
+    "es_de": {
+     "correct": "ein Fleck",
+     "near": "(falsch)",
+     "wrong": "ein Ärmel",
+     "wrong2": "Ärmel (Pl.)"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la lavadora",
+   "meaning": "die Waschmaschine",
+   "id": "t-la-lavadora",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Saque la ropa de [[la lavadora]].",
+    "de": "Holen Sie die Wäsche aus [[der Waschmaschine]]."
+   },
+   "alts": [
+    {
+     "es": "[[La lavadora]] no centrifuga bien.",
+     "de": "[[Die Waschmaschine]] schleudert nicht richtig."
+    },
+    {
+     "es": "Llevo los edredones a [[la lavandería]].",
+     "de": "Die Bettdecken bringe ich in [[die Wäscherei]]."
+    }
+   ],
+   "note": "la lavadora = Waschmaschine, la secadora = Trockner, la lavandería = Wäscherei, el lavadero / la pila = Waschstelle. centrifugar = schleudern, el detergente = Waschmittel.",
+   "mc": {
+    "de_es": {
+     "correct": "la lavadora",
+     "near": "la lavandería",
+     "wrong": "el lavadero",
+     "wrong2": "los lavaderos"
+    },
+    "es_de": {
+     "correct": "die Waschmaschine",
+     "near": "die Wäscherei",
+     "wrong": "die Waschstelle",
+     "wrong2": "die Waschstellen"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la costura",
+   "meaning": "die Naht",
+   "id": "t-la-costura",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Se abrió [[la costura]] del pantalón.",
+    "de": "[[Die Naht]] der Hose ist aufgegangen."
+   },
+   "alts": [
+    {
+     "es": "¿Me puede coser este [[ruedo]]?",
+     "de": "Können Sie mir diesen [[Saum]] nähen?"
+    },
+    {
+     "es": "Mi vecina hace arreglos de [[costura]].",
+     "de": "Meine Nachbarin macht Änderungs[[schneiderei]]."
+    }
+   ],
+   "note": "coser = nähen → la costura = Naht, Nähen; la costurera = Schneiderin. el ruedo (LatAm) = Saum (Spanien: el dobladillo). la costumbre = Gewohnheit.",
+   "mc": {
+    "de_es": {
+     "correct": "la costura",
+     "near": "la costumbre",
+     "wrong": "la cortina",
+     "wrong2": "las cortinas"
+    },
+    "es_de": {
+     "correct": "die Naht",
+     "near": "die Gewohnheit",
+     "wrong": "der Vorhang",
+     "wrong2": "die Vorhänge"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el botón",
+   "meaning": "der Knopf",
+   "id": "t-el-boton",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Se me cayó [[el botón]] de la camisa.",
+    "de": "Mir ist [[der Knopf]] vom Hemd abgegangen."
+   },
+   "alts": [
+    {
+     "es": "Abróchese [[los botones]], hace frío.",
+     "de": "Machen Sie [[die Knöpfe]] zu, es ist kalt."
+    },
+    {
+     "es": "El pantalón tiene [[zíper]], no botones.",
+     "de": "Die Hose hat [[einen Reißverschluss]], keine Knöpfe."
+    }
+   ],
+   "note": "el botón = Knopf (auch am Gerät); abrochar = zuknöpfen. el zíper (LatAm) = Reißverschluss (Spanien: la cremallera).",
+   "mc": {
+    "de_es": {
+     "correct": "el botón",
+     "near": "el bote",
+     "wrong": "el bombón",
+     "wrong2": "los bombones"
+    },
+    "es_de": {
+     "correct": "der Knopf",
+     "near": "das Boot / die Dose",
+     "wrong": "die Praline",
+     "wrong2": "die Pralinen"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "quedar flojo",
+   "meaning": "zu weit sein (Kleidung)",
+   "id": "t-quedar-flojo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Este pantalón [[me queda flojo]].",
+    "de": "Diese Hose [[ist mir zu weit]]."
+   },
+   "alts": [
+    {
+     "es": "La blusa [[le queda apretada]].",
+     "de": "Die Bluse [[ist ihr zu eng]]."
+    },
+    {
+     "es": "¿Cómo [[me queda]]? – Le queda pintado.",
+     "de": "Wie [[steht es mir]]? – Es steht Ihnen perfekt."
+    }
+   ],
+   "note": "quedar (bien/mal/flojo/apretado) = passen, sitzen, stehen (Kleidung). flojo = locker, zu weit (auch: faul!); apretado = eng. Le queda pintado = sitzt wie angegossen.",
+   "mc": {
+    "de_es": {
+     "correct": "me queda flojo",
+     "near": "me queda flaco",
+     "wrong": "me queda fijo",
+     "wrong2": "nos quedan fijos"
+    },
+    "es_de": {
+     "correct": "es ist mir zu weit",
+     "near": "es ist mir dünn",
+     "wrong": "es sitzt mir fest",
+     "wrong2": "sie sitzen uns fest"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la talla",
+   "meaning": "die Größe (Kleidung)",
+   "id": "t-la-talla",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "¿Tiene esta camisa en [[talla]] mediana?",
+    "de": "Haben Sie das Hemd in [[Größe]] M?"
+   },
+   "alts": [
+    {
+     "es": "Esa no es mi [[talla]], me queda grande.",
+     "de": "Das ist nicht meine [[Größe]], es ist mir zu groß."
+    },
+    {
+     "es": "Busco zapatos [[número]] treinta y ocho.",
+     "de": "Ich suche Schuhe in [[Größe]] achtunddreißig."
+    }
+   ],
+   "note": "la talla = Kleidergröße (chica, mediana, grande); bei Schuhen: el número. ¿Qué talla usa? = Welche Größe tragen Sie? el tallo = Stängel.",
+   "mc": {
+    "de_es": {
+     "correct": "talla",
+     "near": "tallo",
+     "wrong": "tela",
+     "wrong2": "telas"
+    },
+    "es_de": {
+     "correct": "die Größe",
+     "near": "der Stängel",
+     "wrong": "der Stoff",
+     "wrong2": "die Stoffe"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  }
+ ]
+}

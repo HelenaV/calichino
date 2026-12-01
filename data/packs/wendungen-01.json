@@ -12,6 +12,7 @@
    "id": "e-caer-bien",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "La nueva vecina [[me cayó bien]] desde el primer día.",
     "de": "Die neue Nachbarin [[war mir]] vom ersten Tag an [[sympathisch]]."
@@ -52,6 +53,7 @@
    "id": "e-dar-risa",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "Cuando se cayó el sombrero, [[me dio risa]].",
     "de": "Als der Hut runterfiel, [[musste ich lachen]]."
@@ -92,6 +94,7 @@
    "id": "e-al-rato",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "[[Al rato]] te llamo, ahorita estoy ocupada.",
     "de": "Ich ruf dich [[nachher]] an, gerade bin ich beschäftigt."
@@ -120,7 +123,10 @@
      "wrong": "umgekehrt",
      "wrong2": "gleichzeitig"
     }
-   }
+   },
+   "themes": [
+    "tiempo"
+   ]
   },
   {
    "deck": "wendungen",
@@ -130,6 +136,7 @@
    "id": "e-iba-a-infinitiv",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "Justo [[iba a]] llamarte.",
     "de": "Ich [[wollte]] dich [[gerade]] anrufen."
@@ -171,6 +178,7 @@
    "id": "e-no-me-digas",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "–Me gané la rifa. –[[¡No me digas!]]",
     "de": "–Ich habe die Tombola gewonnen. –[[Was du nicht sagst!]]"
@@ -212,6 +220,7 @@
    "id": "e-hacerse-el-loco",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "Le pedí que pagara y [[se hizo el loco]].",
     "de": "Ich bat ihn zu zahlen, und er [[tat so, als merke er nichts]]."
@@ -253,6 +262,7 @@
    "id": "e-volver-a-infinitiv",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "Esta mañana [[volvió a]] llover.",
     "de": "Heute Morgen hat es [[wieder]] geregnet."
@@ -291,6 +301,7 @@
    "id": "e-echar-la-culpa",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "Se rompió el vaso y [[me echó la culpa]] a mí.",
     "de": "Das Glas ging kaputt, und er [[gab mir die Schuld]]."
@@ -331,6 +342,7 @@
    "id": "e-andar-con-prisa",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "Perdón, no puedo hablar, [[ando con prisa]].",
     "de": "Entschuldige, ich kann nicht reden, [[ich bin in Eile]]."
@@ -372,6 +384,7 @@
    "id": "e-estar-en-las-mismas",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "Hablamos con el dueño, pero [[seguimos en las mismas]].",
     "de": "Wir haben mit dem Besitzer gesprochen, aber [[wir sind keinen Schritt weiter]]."
@@ -410,6 +423,7 @@
    "id": "e-que-pena",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "[[¡Qué pena!]] Ya no me queda pan de banano.",
     "de": "[[Wie schade!]] Ich habe kein Bananenbrot mehr."
@@ -451,6 +465,7 @@
    "id": "e-de-repente",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "Estábamos vendiendo y [[de repente]] empezó a llover.",
     "de": "Wir verkauften gerade und [[plötzlich]] fing es an zu regnen."
@@ -481,7 +496,7 @@
     }
    },
    "themes": [
-    "ayer"
+    "tiempo"
    ]
   },
   {
@@ -491,6 +506,7 @@
    "id": "e-hacer-caso",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "Le digo que se ponga suéter, pero [[no me hace caso]].",
     "de": "Ich sage ihm, er soll einen Pulli anziehen, aber [[er hört nicht auf mich]]."
@@ -531,6 +547,7 @@
    "id": "e-tener-ganas-de",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "[[Tengo ganas de]] una sopa de gallina.",
     "de": "[[Ich habe Lust auf]] eine Hühnersuppe."
@@ -569,6 +586,7 @@
    "id": "e-dar-igual",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "¿Rojo o verde? [[Me da igual]].",
     "de": "Rot oder grün? [[Das ist mir egal]]."
@@ -607,6 +625,7 @@
    "id": "e-ponerse-de-acuerdo",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "Al final [[nos pusimos de acuerdo]] con el precio.",
     "de": "Am Ende [[haben wir uns]] beim Preis [[geeinigt]]."
@@ -648,6 +667,7 @@
    "id": "e-estar-a-punto-de",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "[[Estaba a punto de]] cerrar cuando llegó usted.",
     "de": "[[Ich war kurz davor]] zu schließen, als Sie kamen."
@@ -689,6 +709,7 @@
    "id": "e-tener-que-ver-con",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "Eso [[no tiene nada que ver]] con el precio.",
     "de": "Das [[hat nichts]] mit dem Preis [[zu tun]]."
@@ -727,6 +748,7 @@
    "id": "e-llevarse-bien",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "Mi suegra y yo [[nos llevamos bien]].",
     "de": "Meine Schwiegermutter und ich [[verstehen uns gut]]."
@@ -768,6 +790,7 @@
    "id": "e-a-lo-mejor",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "[[A lo mejor]] mañana llueve.",
     "de": "[[Vielleicht]] regnet es morgen."
@@ -809,6 +832,7 @@
    "id": "e-por-si-acaso",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "Llevo la sombrilla [[por si acaso]].",
     "de": "Ich nehme den Schirm [[für alle Fälle]] mit."
@@ -839,7 +863,8 @@
     }
    },
    "themes": [
-    "planes"
+    "planes",
+    "conectores"
    ]
   },
   {
@@ -850,6 +875,7 @@
    "id": "e-valer-la-pena",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "El viaje a Suchitoto [[vale la pena]].",
     "de": "Der Ausflug nach Suchitoto [[lohnt sich]]."
@@ -888,6 +914,7 @@
    "id": "e-hacer-falta",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "[[Hace falta]] más azúcar en esta masa.",
     "de": "In diesem Teig [[fehlt]] noch Zucker."
@@ -926,6 +953,7 @@
    "id": "e-quedarse-con",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "[[Me quedo con]] el pastel de piña, gracias.",
     "de": "[[Ich nehme]] den Ananaskuchen, danke."
@@ -964,6 +992,7 @@
    "id": "e-estar-harto-de",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "[[Estoy harta de]] tanta lluvia.",
     "de": "[[Ich habe die Nase voll von]] so viel Regen."
@@ -1005,6 +1034,7 @@
    "id": "e-echar-de-menos",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "[[Echo de menos]] el pan alemán.",
     "de": "[[Ich vermisse]] das deutsche Brot."
@@ -1045,6 +1075,7 @@
    "id": "e-que-tal-si",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "[[¿Qué tal si]] vamos al mercado temprano?",
     "de": "[[Wie wär's, wenn]] wir früh auf den Markt gehen?"
@@ -1086,6 +1117,7 @@
    "id": "e-dar-una-vuelta",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "Vamos a [[dar una vuelta]] por el parque.",
     "de": "Lass uns eine [[Runde]] durch den Park [[drehen]]."
@@ -1127,6 +1159,7 @@
    "id": "e-ir-al-grano",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "No tengo mucho tiempo, [[vamos al grano]].",
     "de": "Ich habe nicht viel Zeit, [[kommen wir zur Sache]]."
@@ -1165,6 +1198,7 @@
    "id": "e-costar-un-ojo-de-la-cara",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "La mantequilla importada [[cuesta un ojo de la cara]].",
     "de": "Importierte Butter [[kostet ein Vermögen]]."
@@ -1206,6 +1240,7 @@
    "id": "e-sacar-de-quicio",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "El ruido de la construcción [[me saca de quicio]].",
     "de": "Der Baulärm [[bringt mich auf die Palme]]."
@@ -1247,6 +1282,7 @@
    "id": "e-meter-la-pata",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "Le pregunté si estaba embarazada y [[metí la pata]].",
     "de": "Ich fragte sie, ob sie schwanger sei, und [[bin ins Fettnäpfchen getreten]]."
@@ -1288,6 +1324,7 @@
    "id": "e-tomar-el-pelo",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "¿Cien dólares? [[Me estás tomando el pelo]].",
     "de": "Hundert Dollar? [[Du nimmst mich auf den Arm]]."
@@ -1329,6 +1366,7 @@
    "id": "e-llover-a-cantaros",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "No salgas, [[está lloviendo a cántaros]].",
     "de": "Geh nicht raus, [[es regnet in Strömen]]."
@@ -1369,6 +1407,7 @@
    "id": "e-estar-de-acuerdo",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "[[Estoy de acuerdo]] contigo.",
     "de": "[[Ich bin]] mit dir [[einverstanden]]."
@@ -1410,6 +1449,7 @@
    "id": "e-ni-hablar",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "¿Bajarle a cinco dólares? [[¡Ni hablar!]]",
     "de": "Auf fünf Dollar runtergehen? [[Kommt nicht in Frage!]]"
@@ -1447,6 +1487,7 @@
    "id": "e-en-cuanto",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "Te aviso [[en cuanto]] salga el pan.",
     "de": "Ich sag dir Bescheid, [[sobald]] das Brot rauskommt."
@@ -1475,7 +1516,11 @@
      "wrong": "während",
      "wrong2": "in so vielen"
     }
-   }
+   },
+   "themes": [
+    "tiempo",
+    "conectores"
+   ]
   },
   {
    "deck": "wendungen",
@@ -1485,6 +1530,7 @@
    "id": "e-tener-razon",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "[[Tienes razón]], está muy caro.",
     "de": "[[Du hast recht]], es ist sehr teuer."
@@ -1523,6 +1569,7 @@
    "id": "e-hace-zeit",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "Llegué a El Salvador [[hace dos años]].",
     "de": "Ich bin [[vor zwei Jahren]] nach El Salvador gekommen."
@@ -1551,7 +1598,10 @@
      "wrong": "ab zwei Jahren",
      "wrong2": "seit zwei Jahren"
     }
-   }
+   },
+   "themes": [
+    "tiempo"
+   ]
   },
   {
    "deck": "wendungen",
@@ -1560,6 +1610,7 @@
    "id": "e-llevar-zeit",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "[[Llevo tres años]] viviendo aquí.",
     "de": "[[Ich lebe seit drei Jahren]] hier."
@@ -1588,7 +1639,10 @@
      "wrong": "ich bin drei Jahre alt",
      "wrong2": "ich habe drei Ringe"
     }
-   }
+   },
+   "themes": [
+    "tiempo"
+   ]
   },
   {
    "deck": "wendungen",
@@ -1598,6 +1652,7 @@
    "id": "e-por-fin",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "[[¡Por fin]] llegó la lluvia!",
     "de": "[[Endlich]] kam der Regen!"
@@ -1626,7 +1681,10 @@
      "wrong": "für immer",
      "wrong2": "auf ewig"
     }
-   }
+   },
+   "themes": [
+    "tiempo"
+   ]
   },
   {
    "deck": "wendungen",
@@ -1636,6 +1694,7 @@
    "id": "e-que-suerte-la-mia",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "Se me fue la luz con el pastel en el horno. [[¡Qué suerte la mía!]]",
     "de": "Der Strom ist ausgefallen, während der Kuchen im Ofen war. [[So ein Glück aber auch!]]"
@@ -1678,6 +1737,7 @@
    "id": "e-lo-que-faltaba",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "Ahora se poncha la llanta. [[¡Lo que faltaba!]]",
     "de": "Jetzt ist auch noch der Reifen platt. [[Das hat gerade noch gefehlt!]]"

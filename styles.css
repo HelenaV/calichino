@@ -112,6 +112,10 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .card{flex:1;display:flex;flex-direction:column;background:var(--card);border-radius:24px;padding:16px 18px;
   overflow:hidden;min-height:0;position:relative;will-change:transform}
 .card-top{display:flex;align-items:center;justify-content:space-between;min-height:30px;margin-bottom:6px}
+.tl{display:flex;align-items:center;gap:8px}
+.cal{font-size:16px;line-height:1;opacity:.9}
+.tone.vulg{color:var(--bad);background:rgba(239,107,79,.1)}
+.tone.cal-note{margin-left:6px}
 .pips{display:flex;gap:5px}
 .pips i{width:7px;height:7px;border-radius:50%;background:var(--line)}
 .pips i.on{background:var(--amber)}

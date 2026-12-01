@@ -11,6 +11,7 @@
    "id": "t-la-mata",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "La [[mata]] de tomate ya tiene flores.",
     "de": "Die Tomaten[[pflanze]] blüht schon."
@@ -51,6 +52,7 @@
    "id": "t-regar",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "En verano hay que [[regar]] todos los días.",
     "de": "In der Trockenzeit muss man jeden Tag [[gießen]]."
@@ -91,6 +93,7 @@
    "id": "t-el-tallo",
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "El [[tallo]] del girasol está bien grueso.",
     "de": "Der [[Stängel]] der Sonnenblume ist richtig dick."
@@ -131,6 +134,7 @@
    "id": "t-la-hoja",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "Las [[hojas]] del tomate se están poniendo amarillas.",
     "de": "Die [[Blätter]] der Tomate werden gelb."
@@ -171,6 +175,7 @@
    "id": "t-el-polen",
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "Las abejas llevan el [[polen]] de flor en flor.",
     "de": "Die Bienen tragen den [[Pollen]] von Blüte zu Blüte."
@@ -211,6 +216,7 @@
    "id": "t-sembrar",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Vamos a [[sembrar]] maíz cuando empiece el invierno.",
     "de": "Wir werden Mais [[säen]], wenn die Regenzeit beginnt."
@@ -251,6 +257,7 @@
    "id": "t-marchitarse",
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "Las flores [[se marchitaron]] con tanto sol.",
     "de": "Die Blumen [[sind]] bei so viel Sonne [[verwelkt]]."
@@ -291,6 +298,7 @@
    "id": "t-secarse",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "La mata de albahaca [[se secó]] mientras estábamos de viaje.",
     "de": "Das Basilikum [[ist vertrocknet]], während wir verreist waren."
@@ -331,6 +339,7 @@
    "id": "t-la-maceta",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Pon el chile en una [[maceta]] más grande.",
     "de": "Setz die Chili in einen größeren [[Blumentopf]]."
@@ -371,6 +380,7 @@
    "id": "t-la-flor",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "El palo de mango está lleno de [[flores]].",
     "de": "Der Mangobaum ist voller [[Blüten]]."
@@ -411,6 +421,7 @@
    "id": "t-las-hierbas-el-monte",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "Este fin de semana voy a [[arrancar el monte]] del jardín.",
     "de": "Am Wochenende werde ich im Garten [[Unkraut jäten]]."
@@ -451,6 +462,7 @@
    "id": "t-la-cosecha",
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "Este año la [[cosecha]] de tomates fue buenísima.",
     "de": "Dieses Jahr war die Tomaten[[ernte]] super."
@@ -491,6 +503,7 @@
    "id": "t-la-abeja-la-hormiga",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Las [[hormigas]] se están comiendo las hojas del limón.",
     "de": "Die [[Ameisen]] fressen die Blätter vom Zitronenbaum."

@@ -1,0 +1,336 @@
+{
+ "pack": "themen-salud2",
+ "deck": "themen",
+ "title": "Thema: Beim Arzt",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "la roncha",
+   "meaning": "die Quaddel, der Ausschlag",
+   "id": "t-la-roncha",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Me salieron [[ronchas]] por los zancudos.",
+    "de": "Ich habe von den Mücken [[Quaddeln]] bekommen."
+   },
+   "alts": [
+    {
+     "es": "Tengo [[una roncha]] que me pica mucho.",
+     "de": "Ich habe [[eine Quaddel]], die sehr juckt."
+    },
+    {
+     "es": "Al perro le salió [[una roncha]] en la panza.",
+     "de": "Der Hund hat [[einen Ausschlag]] am Bauch bekommen."
+    }
+   ],
+   "note": "la roncha = Quaddel, Pustel, roter Fleck (Insektenstich, Allergie). picar = jucken / stechen. el sarpullido = Hautausschlag.",
+   "mc": {
+    "de_es": {
+     "correct": "ronchas",
+     "near": "rondas",
+     "wrong": "rachas",
+     "wrong2": "ranchos"
+    },
+    "es_de": {
+     "correct": "Quaddeln",
+     "near": "Runden",
+     "wrong": "Böen",
+     "wrong2": "Hütten"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la ampolla",
+   "meaning": "die Blase (Haut)",
+   "id": "t-la-ampolla",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Me salió [[una ampolla]] de tanto usar la pala.",
+    "de": "Ich habe vom vielen Schaufeln [[eine Blase]] bekommen."
+   },
+   "alts": [
+    {
+     "es": "Los zapatos nuevos me hicieron [[ampollas]].",
+     "de": "Die neuen Schuhe haben mir [[Blasen]] gemacht."
+    },
+    {
+     "es": "La piel [[se ampollaba]] con el sol.",
+     "de": "Die Haut [[warf Blasen]] in der Sonne."
+    }
+   ],
+   "note": "la ampolla = Hautblase, auch Ampulle (Medizin). ampollarse = Blasen werfen. la amapola = Mohn.",
+   "mc": {
+    "de_es": {
+     "correct": "una ampolla",
+     "near": "una ampolleta",
+     "wrong": "una amapola",
+     "wrong2": "unas amapolas"
+    },
+    "es_de": {
+     "correct": "eine Blase",
+     "near": "ein Glühbirnchen / Ampulle",
+     "wrong": "eine Mohnblume",
+     "wrong2": "Mohnblumen"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "un dolor agudo",
+   "meaning": "ein stechender Schmerz",
+   "id": "t-un-dolor-agudo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Sentí [[un dolor agudo]] en la espalda.",
+    "de": "Ich spürte [[einen stechenden Schmerz]] im Rücken."
+   },
+   "alts": [
+    {
+     "es": "¿Es [[un dolor agudo]] o más bien sordo?",
+     "de": "Ist es [[ein stechender]] oder eher ein dumpfer [[Schmerz]]?"
+    },
+    {
+     "es": "Tiene [[una voz aguda]].",
+     "de": "Sie hat [[eine hohe Stimme]]."
+    }
+   ],
+   "note": "agudo = spitz, scharf, hoch (Stimme), akut. Beim Arzt: agudo (stechend) ⇔ sordo (dumpf); crónico = chronisch. agrio = sauer.",
+   "mc": {
+    "de_es": {
+     "correct": "un dolor agudo",
+     "near": "un dolor agrio",
+     "wrong": "un color agudo",
+     "wrong2": "unos colores agrios"
+    },
+    "es_de": {
+     "correct": "ein stechender Schmerz",
+     "near": "ein saurer Schmerz",
+     "wrong": "eine spitze Farbe",
+     "wrong2": "saure Farben"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la venda",
+   "meaning": "der Verband",
+   "id": "t-la-venda",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Póngale [[una venda]] al tobillo.",
+    "de": "Legen Sie einen [[Verband]] um den Knöchel."
+   },
+   "alts": [
+    {
+     "es": "La enfermera me [[vendó]] la mano.",
+     "de": "Die Krankenschwester hat mir die Hand [[verbunden]]."
+    },
+    {
+     "es": "Le alcanzó [[unas vendas]] al herido.",
+     "de": "Sie reichte dem Verletzten [[Verbandszeug]]."
+    }
+   ],
+   "note": "la venda = Binde, Verband; vendar = verbinden; el vendaje = Verband (allgemein). la vena = Vene, la venta = Verkauf.",
+   "mc": {
+    "de_es": {
+     "correct": "una venda",
+     "near": "una vena",
+     "wrong": "una venta",
+     "wrong2": "unas ventas"
+    },
+    "es_de": {
+     "correct": "einen Verband",
+     "near": "eine Ader",
+     "wrong": "einen Verkauf",
+     "wrong2": "Verkäufe"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el moretón",
+   "meaning": "der blaue Fleck",
+   "id": "t-el-moreton",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Tengo [[un moretón]] en la pierna y no sé de qué.",
+    "de": "Ich habe [[einen blauen Fleck]] am Bein und weiß nicht, wovon."
+   },
+   "alts": [
+    {
+     "es": "Quedó con la pierna [[magullada]].",
+     "de": "Sein Bein war [[voller Prellungen]]."
+    },
+    {
+     "es": "Se le hizo [[un moretón]] donde se golpeó.",
+     "de": "Wo er sich gestoßen hat, hat er [[einen blauen Fleck]] bekommen."
+    }
+   ],
+   "note": "el moretón (von morado = lila) = blauer Fleck. magullado = geprellt, voller Blutergüsse. golpearse = sich stoßen.",
+   "mc": {
+    "de_es": {
+     "correct": "un moretón",
+     "near": "un mordisco",
+     "wrong": "un melón",
+     "wrong2": "unos melones"
+    },
+    "es_de": {
+     "correct": "einen blauen Fleck",
+     "near": "einen Biss",
+     "wrong": "eine Melone",
+     "wrong2": "Melonen"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "roncar",
+   "meaning": "schnarchen",
+   "id": "t-roncar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Mi esposo [[ronca]] tan fuerte que no puedo dormir.",
+    "de": "Mein Mann [[schnarcht]] so laut, dass ich nicht schlafen kann."
+   },
+   "alts": [
+    {
+     "es": "El perro [[ronca]] más que una persona.",
+     "de": "Der Hund [[schnarcht]] mehr als ein Mensch."
+    },
+    {
+     "es": "¿Usted [[ronca]]? – Dicen que sí.",
+     "de": "[[Schnarchen]] Sie? – Man sagt ja."
+    }
+   ],
+   "note": "roncar = schnarchen; el ronquido = Schnarchen. ronco = heiser („estoy ronca“).",
+   "mc": {
+    "de_es": {
+     "correct": "ronca",
+     "near": "ronda",
+     "wrong": "roza",
+     "wrong2": "rozan"
+    },
+    "es_de": {
+     "correct": "schnarcht",
+     "near": "dreht seine Runde",
+     "wrong": "streift",
+     "wrong2": "streifen"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "tener sueño",
+   "meaning": "müde sein",
+   "id": "t-tener-sueno",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Tengo sueño]], anoche no dormí bien.",
+    "de": "[[Ich bin müde]], ich habe letzte Nacht schlecht geschlafen."
+   },
+   "alts": [
+    {
+     "es": "Me da [[sueño]] después del almuerzo.",
+     "de": "Nach dem Mittagessen werde ich [[müde]]."
+    },
+    {
+     "es": "Anoche tuve [[un sueño]] rarísimo.",
+     "de": "Letzte Nacht hatte ich [[einen]] total seltsamen [[Traum]]."
+    }
+   ],
+   "note": "el sueño = Schlaf, Müdigkeit und Traum. tener sueño = schläfrig sein; estar cansado = erschöpft sein. soñar con = träumen von.",
+   "mc": {
+    "de_es": {
+     "correct": "tengo sueño",
+     "near": "tengo un sueño",
+     "wrong": "tengo sed",
+     "wrong2": "tengo seis"
+    },
+    "es_de": {
+     "correct": "ich bin müde",
+     "near": "ich habe einen Traum",
+     "wrong": "ich habe Durst",
+     "wrong2": "ich habe sechs"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "estar rendido",
+   "meaning": "völlig erschöpft sein",
+   "id": "t-estar-rendido",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Después del mercado [[estoy rendida]].",
+    "de": "Nach dem Markt [[bin ich völlig erledigt]]."
+   },
+   "alts": [
+    {
+     "es": "Los niños quedaron [[rendidos]] después de la playa.",
+     "de": "Die Kinder waren nach dem Strand [[todmüde]]."
+    },
+    {
+     "es": "Llegó [[rendido]] y se durmió en el sillón.",
+     "de": "Er kam [[völlig erschöpft]] an und schlief im Sessel ein."
+    }
+   ],
+   "note": "rendido = völlig erschöpft (rendirse = aufgeben, sich ergeben). Ähnlich: estoy muerta, estoy hecha pedazos. rentar (LatAm) = mieten.",
+   "mc": {
+    "de_es": {
+     "correct": "estoy rendida",
+     "near": "estoy rentada",
+     "wrong": "estoy rodeada",
+     "wrong2": "estamos rodeadas"
+    },
+    "es_de": {
+     "correct": "ich bin völlig erschöpft",
+     "near": "ich bin gemietet",
+     "wrong": "ich bin umzingelt",
+     "wrong2": "wir sind umzingelt"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  }
+ ]
+}

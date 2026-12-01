@@ -1,5 +1,6 @@
 // Scans EVERY card (both sides) in the answered MC state at 375x667 and lists any whose explanation would need scrolling. Slow (~4 min): node scan-all.mjs
 import puppeteer from 'puppeteer-core';
+const ONLY = process.env.ONLY ? process.env.ONLY.split(',') : null; // e.g. ONLY=id1,id2 node scan-all.mjs
 import { spawn } from 'child_process';
 const srv = spawn('python3', ['-m','http.server','8771','--bind','127.0.0.1'], { cwd: new URL('../..', import.meta.url).pathname, stdio: 'ignore' });
 await new Promise(r => setTimeout(r, 800));
@@ -9,7 +10,7 @@ await page.goto('http://127.0.0.1:8771/index.html', { waitUntil: 'networkidle0' 
 await page.waitForFunction(() => window.__calichino && window.__calichino.cards.length);
 const ids = await page.evaluate(() => window.__calichino.cards.map(c => c.id));
 const res = [];
-for (const side of ['p','a']) {
+for (const side of ['p','a']) { const ids = await page.evaluate((side, only) => window.__calichino.cards.filter(c => (side === 'p' || c.mc.de_es) && (!only || only.includes(c.id))).map(c => c.id), side, ONLY);
   await page.evaluate(() => localStorage.clear()); await page.reload({ waitUntil: 'networkidle0' }); await page.waitForFunction(() => window.__calichino && window.__calichino.cards.length);
   await page.click('#startBtn'); await page.waitForSelector('.card.mc');
   await page.evaluate((ids, side) => { const s = window.__calichino.session; s.queue = [s.queue[0]].concat(ids.map(id => ({ id, side, kind: 'review' }))); s.total = s.queue.length; s.repeats = {}; }, ids, side);

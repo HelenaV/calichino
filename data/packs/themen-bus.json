@@ -11,6 +11,7 @@
    "id": "t-la-parada",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "Me bajo en la próxima [[parada]].",
     "de": "Ich steige an der nächsten [[Haltestelle]] aus."
@@ -51,6 +52,7 @@
    "id": "t-en-la-esquina-por-favor",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "[[¡En la esquina]], por favor, motorista!",
     "de": "[[An der Ecke]] bitte, Fahrer!"
@@ -91,6 +93,7 @@
    "id": "t-bajarse",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "Yo [[me bajo]] en el mercado, ¿y usted?",
     "de": "Ich [[steige]] am Markt [[aus]], und Sie?"
@@ -131,6 +134,7 @@
    "id": "t-este-bus-pasa-por",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "Disculpe, [[¿este bus pasa por]] el centro?",
     "de": "Entschuldigung, [[fährt dieser Bus durch]] das Zentrum?"
@@ -172,6 +176,7 @@
    "id": "t-a-la-vuelta",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "La farmacia está [[a la vuelta]].",
     "de": "Die Apotheke ist [[um die Ecke]]."
@@ -212,6 +217,7 @@
    "id": "t-todo-recto",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "Siga [[todo recto]] dos cuadras y luego a la derecha.",
     "de": "Gehen Sie zwei Blocks [[geradeaus]] und dann rechts."
@@ -252,6 +258,7 @@
    "id": "t-quedar-lejos-cerca",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "El mercado [[queda lejos]], mejor tome un taxi.",
     "de": "Der Markt [[ist weit weg]], nehmen Sie lieber ein Taxi."
@@ -292,6 +299,7 @@
    "id": "t-el-microbus",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "El [[microbús]] es más rápido pero va lleno.",
     "de": "Der [[Kleinbus]] ist schneller, aber voll."
@@ -332,6 +340,8 @@
    "id": "t-cuanto-se-hace",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
+   "caliche": true,
    "anchor": {
     "es": "[[¿Cuánto se hace]] de aquí a Santa Ana?",
     "de": "[[Wie lange braucht man]] von hier nach Santa Ana?"

@@ -11,6 +11,7 @@
    "id": "t-mas-grande-que",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "Mi perro es [[más grande que]] el tuyo.",
     "de": "Mein Hund ist [[größer als]] deiner."
@@ -51,6 +52,7 @@
    "id": "t-tan-como",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "Mi gato es [[tan bravo como]] un perro.",
     "de": "Meine Katze ist [[so wild wie]] ein Hund."
@@ -91,6 +93,7 @@
    "id": "t-la-iguana",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Hay una [[iguana]] tomando sol en el techo.",
     "de": "Auf dem Dach sonnt sich ein [[Leguan]]."
@@ -131,6 +134,7 @@
    "id": "t-el-perico",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Mi vecina tiene un [[perico]] que dice „hola“.",
     "de": "Meine Nachbarin hat einen [[Sittich]], der „hola“ sagt."
@@ -171,6 +175,7 @@
    "id": "t-el-zancudo",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "Con la lluvia salen un montón de [[zancudos]].",
     "de": "Mit dem Regen kommen haufenweise [[Stechmücken]]."
@@ -211,6 +216,8 @@
    "id": "t-la-tacuacina",
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Anoche una [[tacuacina]] se comió los huevos de las gallinas.",
     "de": "Letzte Nacht hat ein [[Opossum]] die Eier der Hühner gefressen."
@@ -251,6 +258,7 @@
    "id": "t-la-gallina",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "Mi [[gallina]] pone un huevo cada día.",
     "de": "Mein [[Huhn]] legt jeden Tag ein Ei."
@@ -291,6 +299,7 @@
    "id": "t-el-mejor-el-peor",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "Este es [[el mejor]] perro del mundo.",
     "de": "Das ist [[der beste]] Hund der Welt."
@@ -331,6 +340,7 @@
    "id": "t-el-colibri",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Un [[colibrí]] viene todas las mañanas a las flores.",
     "de": "Jeden Morgen kommt ein [[Kolibri]] zu den Blüten."
@@ -371,6 +381,8 @@
    "id": "t-el-torogoz",
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "El [[torogoz]] es el pájaro nacional de El Salvador.",
     "de": "Der [[Torogoz]] ist der Nationalvogel von El Salvador."

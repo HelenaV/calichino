@@ -1,0 +1,682 @@
+{
+ "pack": "themen-gente",
+ "deck": "themen",
+ "title": "Thema: Menschen & Charakter",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "atrevido",
+   "meaning": "dreist / mutig",
+   "id": "t-atrevido",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "¡Qué [[atrevido]]! Se metió en la fila sin pedir permiso.",
+    "de": "Wie [[dreist]]! Er hat sich einfach vorgedrängelt."
+   },
+   "alts": [
+    {
+     "es": "Es muy [[atrevida]], siempre prueba cosas nuevas.",
+     "de": "Sie ist sehr [[wagemutig]], probiert immer Neues aus."
+    },
+    {
+     "es": "No [[me atrevo]] a decírselo.",
+     "de": "Ich [[traue mich]] nicht, es ihm zu sagen."
+    }
+   ],
+   "note": "atrevido = kühn, wagemutig – oder frech, dreist (je nach Ton). atreverse a = sich trauen. Steigerung frech: atrevido → descarado (unverschämt) → malcriado (respektlos, schlecht erzogen).",
+   "mc": {
+    "de_es": {
+     "correct": "atrevido",
+     "near": "atrasado",
+     "wrong": "aterrado",
+     "wrong2": "aterrados"
+    },
+    "es_de": {
+     "correct": "dreist",
+     "near": "verspätet",
+     "wrong": "verängstigt",
+     "wrong2": "verängstigte"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "descarado",
+   "meaning": "unverschämt",
+   "id": "t-descarado",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El muy [[descarado]] me cobró de más.",
+    "de": "Der [[unverschämte]] Kerl hat mir zu viel berechnet."
+   },
+   "alts": [
+    {
+     "es": "Mintió [[descaradamente]].",
+     "de": "Er hat [[dreist]] gelogen."
+    },
+    {
+     "es": "¡Qué [[descaro]]!",
+     "de": "Was für eine [[Unverschämtheit]]!"
+    }
+   ],
+   "note": "des- + cara = ohne Gesicht/Scham → unverschämt; el descaro = Unverschämtheit. Gleich: sinvergüenza (der Schamlose). descalzo = barfuß.",
+   "mc": {
+    "de_es": {
+     "correct": "descarado",
+     "near": "descargado",
+     "wrong": "descalzo",
+     "wrong2": "descalzos"
+    },
+    "es_de": {
+     "correct": "unverschämt",
+     "near": "entladen",
+     "wrong": "barfuß",
+     "wrong2": "barfuß (Pl.)"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "malcriado",
+   "meaning": "ungezogen, respektlos",
+   "id": "t-malcriado",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ese niño es bien [[malcriado]], le contesta feo a su mamá.",
+    "de": "Das Kind ist richtig [[ungezogen]], es antwortet seiner Mutter frech."
+   },
+   "alts": [
+    {
+     "es": "No sea [[malcriado]], salude.",
+     "de": "Seien Sie nicht so [[unhöflich]], grüßen Sie."
+    },
+    {
+     "es": "El perro está [[malcriado]], se sube a la cama.",
+     "de": "Der Hund ist [[verzogen]], er springt aufs Bett."
+    }
+   ],
+   "note": "mal + criado (criar = aufziehen) = schlecht erzogen, frech, respektlos. bien criado / bien educado = wohlerzogen.",
+   "mc": {
+    "de_es": {
+     "correct": "malcriado",
+     "near": "mal creado",
+     "wrong": "maltratado",
+     "wrong2": "maltratados"
+    },
+    "es_de": {
+     "correct": "ungezogen",
+     "near": "(falsch) schlecht erschaffen",
+     "wrong": "misshandelt",
+     "wrong2": "misshandelte"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "desgraciado",
+   "meaning": "Mistkerl",
+   "id": "t-desgraciado",
+   "tags": [
+    "derb"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "¡Ese [[desgraciado]] me robó el celular!",
+    "de": "Dieser [[Mistkerl]] hat mir das Handy geklaut!"
+   },
+   "alts": [
+    {
+     "es": "El muy [[desgraciado]] dejó al perro amarrado sin agua.",
+     "de": "Der [[Mistkerl]] hat den Hund ohne Wasser angebunden gelassen."
+    },
+    {
+     "es": "[[Desgraciadamente]] no hay más.",
+     "de": "[[Leider]] gibt es nicht mehr."
+    }
+   ],
+   "note": "desgraciado = unglücklich, aber als Schimpfwort: Mistkerl, Schuft – kräftig, aber nicht vulgär. desgraciadamente = leider. desgranar = entkörnen (Mais).",
+   "mc": {
+    "de_es": {
+     "correct": "desgraciado",
+     "near": "desgranado",
+     "wrong": "agraciado",
+     "wrong2": "agraciados"
+    },
+    "es_de": {
+     "correct": "Mistkerl",
+     "near": "entkörnt",
+     "wrong": "anmutig",
+     "wrong2": "anmutige"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "engañar",
+   "meaning": "betrügen, täuschen",
+   "id": "t-enganar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No se deje [[engañar]], ese precio está inflado.",
+    "de": "Lassen Sie sich nicht [[täuschen]], der Preis ist überhöht."
+   },
+   "alts": [
+    {
+     "es": "Su esposo la [[engañaba]] con otra.",
+     "de": "Ihr Mann [[betrog]] sie mit einer anderen."
+    },
+    {
+     "es": "Las apariencias [[engañan]].",
+     "de": "Der Schein [[trügt]]."
+    }
+   ],
+   "note": "engañar = täuschen, betrügen (auch fremdgehen); el engaño = Täuschung. enseñar = zeigen/lehren.",
+   "mc": {
+    "de_es": {
+     "correct": "engañar",
+     "near": "enseñar",
+     "wrong": "engordar",
+     "wrong2": "engordaron"
+    },
+    "es_de": {
+     "correct": "betrügen",
+     "near": "zeigen, lehren",
+     "wrong": "zunehmen",
+     "wrong2": "sie nahmen zu"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el trato",
+   "meaning": "der Deal, die Abmachung",
+   "id": "t-el-trato",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El trato]] es así: yo pongo el pan y usted el café.",
+    "de": "[[Der Deal]] ist so: Ich bringe das Brot, Sie den Kaffee."
+   },
+   "alts": [
+    {
+     "es": "¡[[Trato hecho]]!",
+     "de": "[[Abgemacht]]!"
+    },
+    {
+     "es": "Ese señor tiene muy buen [[trato]] con los clientes.",
+     "de": "Der Herr hat einen sehr guten [[Umgang]] mit den Kunden."
+    }
+   ],
+   "note": "el trato = Abmachung, Deal und Umgang (buen trato). ¡Trato hecho! = Abgemacht! el trago = Schluck, Drink.",
+   "mc": {
+    "de_es": {
+     "correct": "el trato",
+     "near": "el trazo",
+     "wrong": "el trago",
+     "wrong2": "los tragos"
+    },
+    "es_de": {
+     "correct": "der Deal",
+     "near": "der Strich",
+     "wrong": "der Schluck",
+     "wrong2": "die Drinks"
+    }
+   },
+   "themes": [
+    "planes",
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "fingir",
+   "meaning": "so tun als ob",
+   "id": "t-fingir",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El perro [[finge]] que está dormido.",
+    "de": "Der Hund [[tut so]], als ob er schläft."
+   },
+   "alts": [
+    {
+     "es": "No [[finjas]], sé que estás enojada.",
+     "de": "[[Tu]] nicht [[so]], ich weiß, dass du sauer bist."
+    },
+    {
+     "es": "[[Fingió]] estar enfermo para no ir.",
+     "de": "Er [[hat]] eine Krankheit [[vorgetäuscht]], um nicht hinzugehen."
+    }
+   ],
+   "note": "fingir (g→j vor a/o: finjo, finja) = vortäuschen, so tun als ob. hacerse el dormido = sich schlafend stellen.",
+   "mc": {
+    "de_es": {
+     "correct": "finge",
+     "near": "fija",
+     "wrong": "fingen",
+     "wrong2": "fijan"
+    },
+    "es_de": {
+     "correct": "tut so",
+     "near": "befestigt",
+     "wrong": "tun so",
+     "wrong2": "befestigen"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "confiar en",
+   "meaning": "vertrauen",
+   "id": "t-confiar-en",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Confío en ti]], sé que lo vas a hacer bien.",
+    "de": "[[Ich vertraue dir]], ich weiß, du machst das gut."
+   },
+   "alts": [
+    {
+     "es": "No [[confío en]] ese mecánico.",
+     "de": "Ich [[traue]] dem Mechaniker nicht."
+    },
+    {
+     "es": "Le tengo mucha [[confianza]].",
+     "de": "Ich habe großes [[Vertrauen]] zu ihr."
+    }
+   ],
+   "note": "confiar en alguien = jemandem vertrauen (Akzent: confío, confías, confía). la confianza = Vertrauen; de confianza = vertrauenswürdig. confesar = gestehen.",
+   "mc": {
+    "de_es": {
+     "correct": "confío en ti",
+     "near": "confió en ti",
+     "wrong": "confieso a ti",
+     "wrong2": "confiesan a ti"
+    },
+    "es_de": {
+     "correct": "ich vertraue dir",
+     "near": "er vertraute dir",
+     "wrong": "(falsch) ich gestehe dir",
+     "wrong2": "(falsch) sie gestehen dir"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "origin": "Aus dem Nahuatl papachoa „mit den Händen weich drücken, kneten“ – man knetet jemanden liebevoll.",
+   "term": "apapachar",
+   "meaning": "knuddeln, verwöhnen",
+   "id": "t-apapachar",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Me encanta [[apapachar]] a los perros.",
+    "de": "Ich [[knuddle]] total gern die Hunde."
+   },
+   "alts": [
+    {
+     "es": "Necesito que me [[apapachen]] hoy.",
+     "de": "Ich brauche heute [[Kuscheleinheiten]]."
+    },
+    {
+     "es": "Le dio [[un apapacho]] a su abuela.",
+     "de": "Er hat seine Oma [[fest umarmt]]."
+    }
+   ],
+   "note": "apapachar (Mexiko/Mittelamerika, aus dem Nahuatl) = liebevoll drücken, knuddeln, verwöhnen; el apapacho = Kuscheln, Trost. apachar (SV) = quetschen, drücken.",
+   "mc": {
+    "de_es": {
+     "correct": "apapachar",
+     "near": "apachar",
+     "wrong": "aplastar",
+     "wrong2": "aplastaron"
+    },
+    "es_de": {
+     "correct": "knuddeln",
+     "near": "(SV) quetschen",
+     "wrong": "zerdrücken",
+     "wrong2": "sie zerdrückten"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "platicar",
+   "meaning": "plaudern",
+   "id": "t-platicar",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Venga a [[platicar]] un rato.",
+    "de": "Kommen Sie ein bisschen [[plaudern]]."
+   },
+   "alts": [
+    {
+     "es": "Nos quedamos [[platicando]] hasta tarde.",
+     "de": "Wir haben bis spät [[geplaudert]]."
+    },
+    {
+     "es": "Las vecinas están [[echando el chisme]].",
+     "de": "Die Nachbarinnen [[tratschen]]."
+    }
+   ],
+   "note": "platicar (LatAm) = sich unterhalten, plaudern (Spanien: charlar); la plática = Gespräch. echar el chisme = tratschen; chatear = chatten.",
+   "mc": {
+    "de_es": {
+     "correct": "platicar",
+     "near": "plantar",
+     "wrong": "platear",
+     "wrong2": "platearon"
+    },
+    "es_de": {
+     "correct": "plaudern",
+     "near": "pflanzen",
+     "wrong": "versilbern",
+     "wrong2": "sie versilberten"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "una parranda",
+   "meaning": "eine Feier, Sauftour",
+   "id": "t-una-parranda",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Anoche se fueron de [[parranda]] y hoy andan de goma.",
+    "de": "Gestern Abend waren sie auf [[Sauftour]], und heute haben sie einen Kater."
+   },
+   "alts": [
+    {
+     "es": "¡Qué [[parranda]] la del sábado!",
+     "de": "Was für eine [[Party]] am Samstag!"
+    },
+    {
+     "es": "Mi vecino es bien [[parrandero]].",
+     "de": "Mein Nachbar ist ein richtiger [[Partylöwe]]."
+    }
+   ],
+   "note": "la parranda = ausgelassene Feier, Zug durch die Gemeinde; irse de parranda = feiern gehen; parrandero = Partylöwe. andar de goma (SV) = verkatert sein.",
+   "mc": {
+    "de_es": {
+     "correct": "parranda",
+     "near": "baranda",
+     "wrong": "parada",
+     "wrong2": "paradas"
+    },
+    "es_de": {
+     "correct": "Sauftour",
+     "near": "Geländer",
+     "wrong": "Haltestelle",
+     "wrong2": "Haltestellen"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "orgulloso",
+   "meaning": "stolz",
+   "id": "t-orgulloso",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Es tan [[orgulloso]] que nunca pide ayuda.",
+    "de": "Er ist so [[stolz]], dass er nie um Hilfe bittet."
+   },
+   "alts": [
+    {
+     "es": "Estoy muy [[orgullosa]] de mi hija.",
+     "de": "Ich bin sehr [[stolz]] auf meine Tochter."
+    },
+    {
+     "es": "Lo dijo con [[orgullo]].",
+     "de": "Er sagte es mit [[Stolz]]."
+    }
+   ],
+   "note": "orgulloso de = stolz auf; el orgullo = Stolz. Auch negativ: hochmütig. ojeroso = mit Augenringen (las ojeras).",
+   "mc": {
+    "de_es": {
+     "correct": "orgulloso",
+     "near": "ojeroso",
+     "wrong": "ordenado",
+     "wrong2": "ordenados"
+    },
+    "es_de": {
+     "correct": "stolz",
+     "near": "mit Augenringen",
+     "wrong": "ordentlich",
+     "wrong2": "ordentliche"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "pasmado",
+   "meaning": "baff / träge, schwerfällig",
+   "id": "t-pasmado",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Se quedó [[pasmado]] con la noticia.",
+    "de": "Er war [[baff]] von der Nachricht."
+   },
+   "alts": [
+    {
+     "es": "No sea [[pasmado]], muévase.",
+     "de": "Seien Sie nicht so [[lahm]], bewegen Sie sich."
+    },
+    {
+     "es": "Ando medio [[pasmada]] hoy, no dormí.",
+     "de": "Ich bin heute ganz [[benommen]], ich habe nicht geschlafen."
+    }
+   ],
+   "note": "pasmado = verblüfft, baff (quedarse pasmado); umgangssprachlich in Mittelamerika auch: träge, begriffsstutzig, benommen. el pasmo = Verblüffung.",
+   "mc": {
+    "de_es": {
+     "correct": "pasmado",
+     "near": "pesado",
+     "wrong": "pasado",
+     "wrong2": "pasados"
+    },
+    "es_de": {
+     "correct": "baff, schwerfällig",
+     "near": "schwer, lästig",
+     "wrong": "vergangen, überreif",
+     "wrong2": "überreife"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "chiflar",
+   "meaning": "pfeifen",
+   "id": "t-chiflar",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Mi abuelo sabía [[chiflar]] muy bonito.",
+    "de": "Mein Opa konnte sehr schön [[pfeifen]]."
+   },
+   "alts": [
+    {
+     "es": "Le [[chiflé]] al perro y vino corriendo.",
+     "de": "Ich habe dem Hund [[gepfiffen]], und er kam angerannt."
+    },
+    {
+     "es": "Mi vecino [[chifla]] todo el día.",
+     "de": "Mein Nachbar [[pfeift]] den ganzen Tag."
+    }
+   ],
+   "note": "chiflar (LatAm) = pfeifen (Spanien: silbar); el chiflido = Pfiff. chillar = kreischen.",
+   "mc": {
+    "de_es": {
+     "correct": "chiflar",
+     "near": "chillar",
+     "wrong": "inflar",
+     "wrong2": "inflaron"
+    },
+    "es_de": {
+     "correct": "pfeifen",
+     "near": "kreischen",
+     "wrong": "aufblasen",
+     "wrong2": "sie bliesen auf"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "mentir",
+   "meaning": "lügen",
+   "id": "t-mentir",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ese vendedor [[miente]]: la fruta no es de hoy.",
+    "de": "Der Verkäufer [[lügt]]: Das Obst ist nicht von heute."
+   },
+   "alts": [
+    {
+     "es": "No me gusta que me [[mientan]].",
+     "de": "Ich mag es nicht, wenn man mich [[anlügt]]."
+    },
+    {
+     "es": "Eso es [[mentira]].",
+     "de": "Das ist [[gelogen]]."
+    }
+   ],
+   "note": "mentir (e→ie): miento, mientes, miente; la mentira = Lüge; mentiroso = Lügner. ¡Mentira! = Quatsch, das stimmt nicht!",
+   "mc": {
+    "de_es": {
+     "correct": "miente",
+     "near": "mienta",
+     "wrong": "mete",
+     "wrong2": "meten"
+    },
+    "es_de": {
+     "correct": "lügt",
+     "near": "(Subjuntivo) lüge",
+     "wrong": "steckt rein",
+     "wrong2": "stecken rein"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "pendejo",
+   "meaning": "Idiot (vulgär)",
+   "id": "t-pendejo",
+   "tags": [
+    "vulgär",
+    "passiv"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "No sea [[pendejo]], no le preste dinero.",
+    "de": "Seien Sie nicht so [[blöd]], leihen Sie ihm kein Geld (vulgär)."
+   },
+   "alts": [
+    {
+     "es": "Ese [[pendejo]] chocó mi carro.",
+     "de": "Dieser [[Idiot]] hat mein Auto angefahren."
+    }
+   ],
+   "note": "VULGÄR, aber in SV/Mexiko ständig zu hören: pendejo = Idiot, Trottel; pendejada = Blödsinn. Selbst lieber: baboso, bayunco, tonto. pendiente = aufmerksam (estar pendiente).",
+   "mc": {
+    "de_es": {
+     "correct": "pendejo",
+     "near": "pendiente",
+     "wrong": "pellejo",
+     "wrong2": "pellejos"
+    },
+    "es_de": {
+     "correct": "Idiot (vulgär)",
+     "near": "aufmerksam / ausstehend",
+     "wrong": "Haut, Pelle",
+     "wrong2": "Häute"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  }
+ ]
+}

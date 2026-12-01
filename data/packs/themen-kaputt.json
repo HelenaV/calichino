@@ -1,0 +1,590 @@
+{
+ "pack": "themen-kaputt",
+ "deck": "themen",
+ "title": "Thema: Kaputt & alle",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "se arruinó",
+   "meaning": "ist kaputtgegangen",
+   "id": "t-se-arruino",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "La licuadora [[se arruinó]] otra vez.",
+    "de": "Der Mixer [[ist]] schon wieder [[kaputtgegangen]]."
+   },
+   "alts": [
+    {
+     "es": "Con tanta humedad [[se me arruinó]] la cama.",
+     "de": "Bei der vielen Feuchtigkeit [[ist]] mir das Bett [[kaputtgegangen]]."
+    },
+    {
+     "es": "[[Se arruinó]] la bomba de agua.",
+     "de": "Die Wasserpumpe [[ist kaputt]]."
+    }
+   ],
+   "note": "arruinarse = kaputtgehen – in El Salvador die Alltagsform für Geräte, Möbel, Essen (die Milch se arruinó = ist schlecht geworden). Mit Dativ: se me arruinó = ist mir kaputtgegangen (ohne Schuld). arrugarse = knittern.",
+   "mc": {
+    "de_es": {
+     "correct": "se arruinó",
+     "near": "se arrugó",
+     "wrong": "se arrimó",
+     "wrong2": "se arrimaron"
+    },
+    "es_de": {
+     "correct": "ist kaputtgegangen",
+     "near": "ist zerknittert",
+     "wrong": "hat sich angelehnt",
+     "wrong2": "haben sich angelehnt"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "se dañó",
+   "meaning": "ist beschädigt, geht nicht mehr",
+   "id": "t-se-dano",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Con el rayo [[se dañó]] la refrigeradora.",
+    "de": "Durch den Blitz [[ist]] der Kühlschrank [[kaputtgegangen]]."
+   },
+   "alts": [
+    {
+     "es": "[[Se dañó]] el techo con la tormenta.",
+     "de": "Das Dach [[wurde]] durch den Sturm [[beschädigt]]."
+    },
+    {
+     "es": "Ese mango [[ya se dañó]], tiene un golpe.",
+     "de": "Die Mango [[ist schon hinüber]], sie hat eine Druckstelle."
+    }
+   ],
+   "note": "dañarse = Schaden nehmen, kaputtgehen; auch für Obst: verderben. el daño = der Schaden, dañino = schädlich.",
+   "mc": {
+    "de_es": {
+     "correct": "se dañó",
+     "near": "se dañaron",
+     "wrong": "se bañó",
+     "wrong2": "se bañaron"
+    },
+    "es_de": {
+     "correct": "ist beschädigt",
+     "near": "sind beschädigt",
+     "wrong": "hat sich gebadet",
+     "wrong2": "haben gebadet"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "se fregó",
+   "meaning": "ist hinüber (ugs.)",
+   "id": "t-se-frego",
+   "tags": [
+    "latam",
+    "derb"
+   ],
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El celular se cayó al agua y [[se fregó]].",
+    "de": "Das Handy ist ins Wasser gefallen und [[ist hinüber]]."
+   },
+   "alts": [
+    {
+     "es": "¡[[La fregaron]]! Pintaron la pared del color equivocado.",
+     "de": "[[Sie haben's vermasselt]]! Sie haben die Wand in der falschen Farbe gestrichen."
+    },
+    {
+     "es": "Ya [[se fregó]] el plan del paseo con esta lluvia.",
+     "de": "Mit diesem Regen [[ist]] der Ausflugsplan [[im Eimer]]."
+    }
+   ],
+   "note": "fregar = eigentlich scheuern, abwaschen (fregar los platos). Umgangssprachlich: fregarse = kaputtgehen, la fregaste = du hast es vermasselt, ¡no friegues! = nerv nicht! Derb, aber nicht vulgär. Die vulgäre Steigerung: se jodió.",
+   "mc": {
+    "de_es": {
+     "correct": "se fregó",
+     "near": "se fugó",
+     "wrong": "se frenó",
+     "wrong2": "se frenaron"
+    },
+    "es_de": {
+     "correct": "ist hinüber",
+     "near": "ist abgehauen",
+     "wrong": "hat gebremst",
+     "wrong2": "haben gebremst"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "se jodió",
+   "meaning": "ist im Arsch (vulgär)",
+   "id": "t-se-jodio",
+   "tags": [
+    "vulgär",
+    "passiv"
+   ],
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "El motor [[se jodió]] en plena carretera.",
+    "de": "Der Motor [[hat]] mitten auf der Straße [[den Geist aufgegeben]] (vulgär)."
+   },
+   "alts": [
+    {
+     "es": "Esto [[está jodido]], no hay forma de abrirlo.",
+     "de": "Das [[ist verdammt schwer]], man kriegt es nicht auf."
+    }
+   ],
+   "note": "VULGÄR: joderse = im Arsch sein, kaputtgehen; ¡está jodido! = verdammt schwierig. Hört man ständig, selbst lieber „se arruinó“ oder „se fregó“ sagen. Steigerung: se arruinó → se fregó → se jodió.",
+   "mc": {
+    "de_es": {
+     "correct": "se jodió",
+     "near": "se jodieron",
+     "wrong": "se joroba",
+     "wrong2": "se jorobó"
+    },
+    "es_de": {
+     "correct": "ist im Arsch (vulgär)",
+     "near": "sind im Arsch (vulgär)",
+     "wrong": "nervt",
+     "wrong2": "ist bucklig geworden"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "está roto",
+   "meaning": "ist zerbrochen, kaputt",
+   "id": "t-esta-roto",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El vaso [[está roto]], no lo use.",
+    "de": "Das Glas [[ist kaputt]], benutzen Sie es nicht."
+   },
+   "alts": [
+    {
+     "es": "El caño [[está roto]] y sale agua por todos lados.",
+     "de": "Das Rohr [[ist kaputt]], und überall kommt Wasser raus."
+    },
+    {
+     "es": "Mi sandalia [[está rota]].",
+     "de": "Meine Sandale [[ist kaputt]]."
+    }
+   ],
+   "note": "roto (Partizip von romper, unregelmäßig) = zerbrochen, gerissen, kaputt. se rompió = ist (gerade) kaputtgegangen; está roto = Zustand. Für Geräte sagt man eher: se arruinó / está descompuesto.",
+   "mc": {
+    "de_es": {
+     "correct": "está roto",
+     "near": "está rota",
+     "wrong": "está listo",
+     "wrong2": "está lista"
+    },
+    "es_de": {
+     "correct": "ist kaputt (m)",
+     "near": "ist kaputt (f)",
+     "wrong": "ist fertig (m)",
+     "wrong2": "ist fertig (f)"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "hecho pedazos",
+   "meaning": "in Stücke, völlig zerstört",
+   "id": "t-hecho-pedazos",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El florero quedó [[hecho pedazos]].",
+    "de": "Die Vase ist [[in tausend Stücke]] zerbrochen."
+   },
+   "alts": [
+    {
+     "es": "Después del viaje la caja llegó [[hecha pedazos]].",
+     "de": "Nach der Reise kam die Kiste [[völlig zerfetzt]] an."
+    },
+    {
+     "es": "Estoy [[hecha pedazos]], trabajé todo el día.",
+     "de": "Ich bin [[fix und fertig]], ich habe den ganzen Tag gearbeitet."
+    }
+   ],
+   "note": "el pedazo = das Stück. hecho/a pedazos = in Stücke (gegangen); auch: total erschöpft. Ein Stück Brot: un pedazo de pan. Ein Spruch: „¡Pedazo de …!“ = du Stück …!",
+   "mc": {
+    "de_es": {
+     "correct": "hecho pedazos",
+     "near": "hecho pedidos",
+     "wrong": "echo pedazos",
+     "wrong2": "echó pedidos"
+    },
+    "es_de": {
+     "correct": "in Stücke (zerbrochen)",
+     "near": "zu Bestellungen gemacht",
+     "wrong": "ich werfe Stücke",
+     "wrong2": "er warf Bestellungen"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "se quemó",
+   "meaning": "ist durchgebrannt / verbrannt",
+   "id": "t-se-quemo",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Cayó un rayo y [[se quemó]] el router.",
+    "de": "Ein Blitz hat eingeschlagen und der Router [[ist durchgebrannt]]."
+   },
+   "alts": [
+    {
+     "es": "[[Se quemó]] el foco del baño.",
+     "de": "Die Glühbirne im Bad [[ist durchgebrannt]]."
+    },
+    {
+     "es": "[[Se me quemó]] el pan.",
+     "de": "Mir [[ist]] das Brot [[verbrannt]]."
+    }
+   ],
+   "note": "quemarse = (ver)brennen, durchbrennen (Elektrik, Sicherung, Glühbirne). el foco / el bombillo = Glühbirne. Kurzschluss = un corto (circuito).",
+   "mc": {
+    "de_es": {
+     "correct": "se quemó",
+     "near": "se quedó",
+     "wrong": "se quejó",
+     "wrong2": "se quejaron"
+    },
+    "es_de": {
+     "correct": "ist durchgebrannt",
+     "near": "ist geblieben",
+     "wrong": "hat sich beschwert",
+     "wrong2": "haben sich beschwert"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "cayó un rayo",
+   "meaning": "ein Blitz hat eingeschlagen",
+   "id": "t-cayo-un-rayo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Anoche [[cayó un rayo]] cerca de la casa.",
+    "de": "Letzte Nacht [[hat]] in der Nähe des Hauses [[ein Blitz eingeschlagen]]."
+   },
+   "alts": [
+    {
+     "es": "[[Cayó un rayo]] en el palo de mango.",
+     "de": "[[Der Blitz hat]] in den Mangobaum [[eingeschlagen]]."
+    },
+    {
+     "es": "Desconecte la tele, puede [[caer un rayo]].",
+     "de": "Ziehen Sie den Stecker vom Fernseher, es kann [[ein Blitz einschlagen]]."
+    }
+   ],
+   "note": "el rayo = Blitz (der einschlägt); el relámpago = Blitz (das Leuchten), el trueno = Donner. „Caer un rayo“ – der Blitz fällt. In SV heißt der Baum oft palo: palo de mango = Mangobaum.",
+   "mc": {
+    "de_es": {
+     "correct": "cayó un rayo",
+     "near": "cayó un rato",
+     "wrong": "cayó una raya",
+     "wrong2": "cayeron unas rayas"
+    },
+    "es_de": {
+     "correct": "ein Blitz hat eingeschlagen",
+     "near": "(falsch) fiel eine Weile",
+     "wrong": "fiel ein Strich",
+     "wrong2": "fielen Striche"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "está entero",
+   "meaning": "ist noch ganz",
+   "id": "t-esta-entero",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Se cayó el plato, pero [[está entero]].",
+    "de": "Der Teller ist runtergefallen, aber er [[ist noch ganz]]."
+   },
+   "alts": [
+    {
+     "es": "El paquete llegó [[entero]], gracias a Dios.",
+     "de": "Das Paket ist [[heil]] angekommen, Gott sei Dank."
+    },
+    {
+     "es": "¿El vidrio [[sigue entero]]?",
+     "de": "[[Ist]] die Scheibe [[noch ganz]]?"
+    }
+   ],
+   "note": "entero = ganz, heil, vollständig (un día entero = ein ganzer Tag). intacto = unversehrt (formeller). enterado = informiert, enterrado = begraben.",
+   "mc": {
+    "de_es": {
+     "correct": "está entero",
+     "near": "está enterado",
+     "wrong": "está enterrado",
+     "wrong2": "están enterrados"
+    },
+    "es_de": {
+     "correct": "ist noch ganz",
+     "near": "weiß Bescheid",
+     "wrong": "ist begraben",
+     "wrong2": "sind begraben"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ya se acabó",
+   "meaning": "ist alle, gibt's nicht mehr",
+   "id": "t-ya-se-acabo",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El pan dulce [[ya se acabó]], vuelva mañana.",
+    "de": "Das süße Brot [[ist schon alle]], kommen Sie morgen wieder."
+   },
+   "alts": [
+    {
+     "es": "[[Se acabó]] el gas a media cocinada.",
+     "de": "Mitten beim Kochen [[war]] das Gas [[alle]]."
+    },
+    {
+     "es": "Las semitas [[ya se acabaron]].",
+     "de": "Die Semitas [[sind schon alle]]."
+    }
+   ],
+   "note": "acabarse = zu Ende gehen, alle werden. se me acabó el saldo = mein Guthaben ist alle. Gleichbedeutend: ya no hay / ya no queda.",
+   "mc": {
+    "de_es": {
+     "correct": "ya se acabó",
+     "near": "ya se acabaron",
+     "wrong": "ya se acercó",
+     "wrong2": "ya se acostó"
+    },
+    "es_de": {
+     "correct": "ist alle",
+     "near": "sind alle",
+     "wrong": "ist schon näher gekommen",
+     "wrong2": "hat sich schon hingelegt"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ya no queda",
+   "meaning": "es ist nichts mehr übrig",
+   "id": "t-ya-no-queda",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Ya no queda]] leche, hay que comprar.",
+    "de": "[[Es ist keine]] Milch [[mehr da]], wir müssen welche kaufen."
+   },
+   "alts": [
+    {
+     "es": "[[Ya no quedan]] quesadillas, solo hay semitas.",
+     "de": "[[Es gibt keine]] Quesadillas [[mehr]], nur noch Semitas."
+    },
+    {
+     "es": "¿[[Queda]] café?",
+     "de": "[[Ist noch]] Kaffee [[da]]?"
+    }
+   ],
+   "note": "quedar = übrig sein: queda (Singular), quedan (Plural, Sache ist Subjekt!). ¿Cuánto queda? = Wie viel ist noch übrig? Am Stand: „Ya no hay“ ist die kürzeste Antwort.",
+   "mc": {
+    "de_es": {
+     "correct": "ya no queda",
+     "near": "ya no quedan",
+     "wrong": "ya no quiere",
+     "wrong2": "ya no quieren"
+    },
+    "es_de": {
+     "correct": "es ist nichts mehr übrig",
+     "near": "es sind keine mehr übrig",
+     "wrong": "will nicht mehr",
+     "wrong2": "wollen nicht mehr"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "está gastado",
+   "meaning": "ist abgenutzt, verschlissen",
+   "id": "t-esta-gastado",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Este cuchillo ya [[está gastado]].",
+    "de": "Dieses Messer [[ist]] schon [[abgenutzt]]."
+   },
+   "alts": [
+    {
+     "es": "La llanta [[está gastada]], hay que cambiarla.",
+     "de": "Der Reifen [[ist abgefahren]], er muss gewechselt werden."
+    },
+    {
+     "es": "Las suelas de los zapatos [[están gastadas]].",
+     "de": "Die Schuhsohlen [[sind abgelaufen]]."
+    }
+   ],
+   "note": "gastar = ausgeben (Geld), verbrauchen, abnutzen. gastado = abgenutzt. el gasto = die Ausgabe.",
+   "mc": {
+    "de_es": {
+     "correct": "está gastado",
+     "near": "está gestado",
+     "wrong": "ha gastado",
+     "wrong2": "han gastado"
+    },
+    "es_de": {
+     "correct": "ist abgenutzt",
+     "near": "ist ausgetragen (Schwangerschaft)",
+     "wrong": "hat ausgegeben",
+     "wrong2": "haben ausgegeben"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "no sirve",
+   "meaning": "funktioniert nicht, taugt nichts",
+   "id": "t-no-sirve",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Este control [[no sirve]], le faltan pilas.",
+    "de": "Diese Fernbedienung [[geht nicht]], es fehlen Batterien."
+   },
+   "alts": [
+    {
+     "es": "Esta bomba [[no sirve]], no chupa nada.",
+     "de": "Diese Pumpe [[taugt nichts]], sie saugt überhaupt nicht."
+    },
+    {
+     "es": "¿Para qué [[sirve]] esto?",
+     "de": "Wofür [[ist]] das [[gut]]?"
+    }
+   ],
+   "note": "servir = dienen, taugen, funktionieren. No sirve = funktioniert nicht / bringt nichts. ¿Para qué sirve? = Wozu ist das gut? chupar = saugen (auch: lutschen).",
+   "mc": {
+    "de_es": {
+     "correct": "no sirve",
+     "near": "no sirven",
+     "wrong": "no sube",
+     "wrong2": "no suben"
+    },
+    "es_de": {
+     "correct": "funktioniert nicht",
+     "near": "funktionieren nicht",
+     "wrong": "geht nicht hoch",
+     "wrong2": "gehen nicht hoch"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "se trabó",
+   "meaning": "hat sich verklemmt / ist steckengeblieben",
+   "id": "t-se-trabo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "La puerta [[se trabó]] y no abre.",
+    "de": "Die Tür [[hat sich verklemmt]] und geht nicht auf."
+   },
+   "alts": [
+    {
+     "es": "Ojalá no me [[quede trabado]] en esa calle tan angosta.",
+     "de": "Hoffentlich [[bleibe]] ich in der engen Straße nicht [[stecken]]."
+    },
+    {
+     "es": "[[Se trabó]] el zíper de la mochila.",
+     "de": "Der Reißverschluss vom Rucksack [[klemmt]]."
+    }
+   ],
+   "note": "trabarse = (ver)klemmen, hängenbleiben; quedarse trabado = steckenbleiben (mit dem Auto, in einer Öffnung). Auch beim Reden: se le traba la lengua = er verhaspelt sich. angosto = eng (LatAm).",
+   "mc": {
+    "de_es": {
+     "correct": "se trabó",
+     "near": "se tragó",
+     "wrong": "se trabaja",
+     "wrong2": "se trabajan"
+    },
+    "es_de": {
+     "correct": "hat sich verklemmt",
+     "near": "hat verschluckt",
+     "wrong": "man arbeitet",
+     "wrong2": "man arbeitet (Pl.)"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1126 @@
+{
+ "pack": "themen-tramites",
+ "deck": "themen",
+ "title": "Thema: Amt, Bank & Nachrichten",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "la sucursal",
+   "meaning": "die Filiale",
+   "id": "t-la-sucursal",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Puede pasar a recogerlo a [[la sucursal]] del centro.",
+    "de": "Sie können es in [[der Filiale]] im Zentrum abholen."
+   },
+   "alts": [
+    {
+     "es": "¿A qué hora cierra [[la sucursal]]?",
+     "de": "Wann schließt [[die Filiale]]?"
+    },
+    {
+     "es": "En esa [[agencia]] del banco siempre hay fila.",
+     "de": "In dieser [[Filiale]] der Bank gibt es immer eine Schlange."
+    }
+   ],
+   "note": "la sucursal = Filiale (Laden, Bank, Kurierdienst). Bei Banken sagt man in SV auch la agencia. la matriz = Hauptsitz.",
+   "mc": {
+    "de_es": {
+     "correct": "la sucursal",
+     "near": "la sucursales",
+     "wrong": "el surtido",
+     "wrong2": "los surtidos"
+    },
+    "es_de": {
+     "correct": "die Filiale",
+     "near": "(falsch)",
+     "wrong": "das Sortiment",
+     "wrong2": "die Sortimente"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "a domicilio",
+   "meaning": "nach Hause (geliefert)",
+   "id": "t-a-domicilio",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "¿Tienen servicio [[a domicilio]]?",
+    "de": "Liefern Sie [[nach Hause]]?"
+   },
+   "alts": [
+    {
+     "es": "El mecánico no viene [[a domicilio]].",
+     "de": "Der Mechaniker kommt nicht [[ins Haus]]."
+    },
+    {
+     "es": "Hacemos entregas [[a domicilio]] los sábados.",
+     "de": "Samstags liefern wir [[nach Hause]]."
+    }
+   ],
+   "note": "el domicilio = Wohnsitz (Amtssprache: su domicilio). a domicilio = ins Haus, Lieferservice. el repartidor = Lieferfahrer, la entrega = Lieferung.",
+   "mc": {
+    "de_es": {
+     "correct": "a domicilio",
+     "near": "al domicilio",
+     "wrong": "a dominio",
+     "wrong2": "a dominó"
+    },
+    "es_de": {
+     "correct": "nach Hause (Lieferung)",
+     "near": "zur Wohnadresse",
+     "wrong": "zur Herrschaft",
+     "wrong2": "zum Domino"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "lastimosamente",
+   "meaning": "leider",
+   "id": "t-lastimosamente",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Lastimosamente]] no le pueden entregar hoy, ya que no están en la zona.",
+    "de": "[[Leider]] kann heute nicht geliefert werden, da sie nicht in der Gegend sind."
+   },
+   "alts": [
+    {
+     "es": "[[Lastimosamente]] ya no hay cupo.",
+     "de": "[[Leider]] ist kein Platz mehr frei."
+    },
+    {
+     "es": "[[Desgraciadamente]] perdimos la cosecha.",
+     "de": "[[Leider]] haben wir die Ernte verloren."
+    }
+   ],
+   "note": "In Mittelamerika in Nachrichten und am Telefon das Standardwort für „leider“ (von lástima = Mitleid, ¡qué lástima! = wie schade). Ebenso: lamentablemente, desgraciadamente, por desgracia.",
+   "mc": {
+    "de_es": {
+     "correct": "lastimosamente",
+     "near": "lastimadamente",
+     "wrong": "lentamente",
+     "wrong2": "lentas"
+    },
+    "es_de": {
+     "correct": "leider",
+     "near": "(falsch) verletzterweise",
+     "wrong": "langsam",
+     "wrong2": "die Langsamen"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "Esperamos se encuentre bien",
+   "meaning": "Wir hoffen, es geht Ihnen gut",
+   "id": "t-esperamos-se-encuentre-bien",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Buenos días. [[Esperamos se encuentre muy bien]]. Le escribimos por su pedido.",
+    "de": "Guten Tag. [[Wir hoffen, es geht Ihnen gut]]. Wir schreiben wegen Ihrer Bestellung."
+   },
+   "alts": [
+    {
+     "es": "[[Espero que se encuentre bien]]. Le confirmo la cita para el lunes.",
+     "de": "[[Ich hoffe, es geht Ihnen gut]]. Ich bestätige Ihnen den Termin am Montag."
+    },
+    {
+     "es": "[[Esperamos que se encuentren bien]] en familia.",
+     "de": "[[Wir hoffen, es geht Ihnen allen gut]] in der Familie."
+    }
+   ],
+   "note": "Typischer Einstieg in Geschäftsnachrichten (WhatsApp, Mail). „que“ fällt in diesem Stil oft weg: Esperamos (que) se encuentre … – mit Subjuntivo. encontrarse = sich befinden.",
+   "mc": {
+    "de_es": {
+     "correct": "Esperamos se encuentre muy bien",
+     "near": "Esperamos se encuentra muy bien",
+     "wrong": "Esperamos que encuentre bien",
+     "wrong2": "Esperaron que encontrara bien"
+    },
+    "es_de": {
+     "correct": "Wir hoffen, es geht Ihnen gut",
+     "near": "(falsch, Indikativ)",
+     "wrong": "Wir hoffen, dass Sie gut finden",
+     "wrong2": "Sie hofften, dass er gut fand"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el trámite",
+   "meaning": "der Behördengang, das Verfahren",
+   "id": "t-el-tramite",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El trámite]] del permiso tarda dos semanas.",
+    "de": "[[Das Verfahren]] für die Genehmigung dauert zwei Wochen."
+   },
+   "alts": [
+    {
+     "es": "Hoy tengo que hacer unos [[trámites]] en la alcaldía.",
+     "de": "Heute muss ich ein paar [[Behördengänge]] im Rathaus erledigen."
+    },
+    {
+     "es": "¿Qué [[trámites]] necesito para abrir una cuenta?",
+     "de": "Welche [[Formalitäten]] brauche ich, um ein Konto zu eröffnen?"
+    }
+   ],
+   "note": "el trámite = Formalität, Antrag, Behördengang; tramitar = beantragen, bearbeiten. la alcaldía = Rathaus/Gemeindeverwaltung (el alcalde = Bürgermeister).",
+   "mc": {
+    "de_es": {
+     "correct": "el trámite",
+     "near": "la trampa",
+     "wrong": "el tramo",
+     "wrong2": "los tramos"
+    },
+    "es_de": {
+     "correct": "der Behördengang",
+     "near": "die Falle",
+     "wrong": "der Abschnitt",
+     "wrong2": "die Abschnitte"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el requisito",
+   "meaning": "die Voraussetzung, Unterlage",
+   "id": "t-el-requisito",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "¿Cuáles son [[los requisitos]] para el permiso?",
+    "de": "Was sind [[die Voraussetzungen]] für die Genehmigung?"
+   },
+   "alts": [
+    {
+     "es": "Le falta un [[requisito]]: la copia del DUI.",
+     "de": "Es fehlt Ihnen eine [[Unterlage]]: die Kopie des DUI."
+    },
+    {
+     "es": "Si cumple [[los requisitos]], le aprueban el préstamo.",
+     "de": "Wenn Sie [[die Voraussetzungen]] erfüllen, wird der Kredit bewilligt."
+    }
+   ],
+   "note": "el requisito = Voraussetzung, verlangte Unterlage; cumplir los requisitos = sie erfüllen. el DUI = Documento Único de Identidad, der salvadorianische Personalausweis.",
+   "mc": {
+    "de_es": {
+     "correct": "los requisitos",
+     "near": "los requesones",
+     "wrong": "los requiebros",
+     "wrong2": "el requiebro"
+    },
+    "es_de": {
+     "correct": "die Voraussetzungen",
+     "near": "die Quarkportionen",
+     "wrong": "die Komplimente",
+     "wrong2": "das Kompliment"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el DUI",
+   "meaning": "der salvadorianische Ausweis",
+   "id": "t-el-dui",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "Traiga [[el DUI]] y una copia.",
+    "de": "Bringen Sie [[den Ausweis]] und eine Kopie mit."
+   },
+   "alts": [
+    {
+     "es": "¿Me presta [[su DUI]], por favor?",
+     "de": "Darf ich [[Ihren Ausweis]] sehen, bitte?"
+    },
+    {
+     "es": "Para extranjeros piden [[el carné de residente]].",
+     "de": "Für Ausländer verlangen sie [[die Aufenthaltskarte]]."
+    }
+   ],
+   "note": "DUI (sprich „dui“) = Documento Único de Identidad, die Nummer braucht man überall (Bank, Lieferung, Apotheke). Ausländer: carné de residente, el pasaporte.",
+   "mc": {
+    "de_es": {
+     "correct": "el DUI",
+     "near": "el dúo",
+     "wrong": "el duelo",
+     "wrong2": "los duelos"
+    },
+    "es_de": {
+     "correct": "der Ausweis (SV)",
+     "near": "das Duo",
+     "wrong": "die Trauer",
+     "wrong2": "die Duelle"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la cita",
+   "meaning": "der Termin",
+   "id": "t-la-cita",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Tengo [[cita]] en el banco a las nueve.",
+    "de": "Ich habe um neun [[einen Termin]] bei der Bank."
+   },
+   "alts": [
+    {
+     "es": "Hay que sacar [[cita]] por internet.",
+     "de": "Man muss [[einen Termin]] online machen."
+    },
+    {
+     "es": "Quiero cambiar [[la cita]] para el jueves.",
+     "de": "Ich möchte [[den Termin]] auf Donnerstag verschieben."
+    }
+   ],
+   "note": "la cita = Termin (Arzt, Amt), auch Date und Zitat. sacar / pedir cita = Termin machen. la cinta = Band, Klebeband.",
+   "mc": {
+    "de_es": {
+     "correct": "cita",
+     "near": "cinta",
+     "wrong": "tinta",
+     "wrong2": "tintas"
+    },
+    "es_de": {
+     "correct": "einen Termin",
+     "near": "ein Band",
+     "wrong": "Tinte",
+     "wrong2": "Tinten"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "hacer una transferencia",
+   "meaning": "eine Überweisung machen",
+   "id": "t-hacer-una-transferencia",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Le puedo [[hacer una transferencia]] si prefiere.",
+    "de": "Ich kann Ihnen [[eine Überweisung machen]], wenn Ihnen das lieber ist."
+   },
+   "alts": [
+    {
+     "es": "Ya le [[transferí]] el dinero.",
+     "de": "Ich habe Ihnen das Geld schon [[überwiesen]]."
+    },
+    {
+     "es": "Mándeme el comprobante de [[la transferencia]].",
+     "de": "Schicken Sie mir den Beleg der [[Überweisung]]."
+    }
+   ],
+   "note": "transferir (e→ie) = überweisen; la transferencia = Überweisung; el comprobante = Beleg, Nachweis. Bar: en efectivo.",
+   "mc": {
+    "de_es": {
+     "correct": "hacer una transferencia",
+     "near": "hacer una transparencia",
+     "wrong": "hacer una diferencia",
+     "wrong2": "hicieron una diferencia"
+    },
+    "es_de": {
+     "correct": "eine Überweisung machen",
+     "near": "eine Folie machen",
+     "wrong": "einen Unterschied machen",
+     "wrong2": "sie machten einen Unterschied"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "retirar dinero",
+   "meaning": "Geld abheben",
+   "id": "t-retirar-dinero",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Voy al cajero a [[retirar dinero]].",
+    "de": "Ich gehe zum Automaten, [[Geld abheben]]."
+   },
+   "alts": [
+    {
+     "es": "Puede [[retirar]] el paquete en la sucursal.",
+     "de": "Sie können das Paket in der Filiale [[abholen]]."
+    },
+    {
+     "es": "[[Se retiró]] del trabajo el año pasado.",
+     "de": "Er [[ist]] letztes Jahr [[in Rente gegangen]]."
+    }
+   ],
+   "note": "retirar = abheben (Geld), abholen (Paket), zurückziehen; retirarse = sich zurückziehen, in Rente gehen. el cajero (automático) = Geldautomat.",
+   "mc": {
+    "de_es": {
+     "correct": "retirar dinero",
+     "near": "retirarse",
+     "wrong": "retrasar dinero",
+     "wrong2": "retrasaron dinero"
+    },
+    "es_de": {
+     "correct": "Geld abheben",
+     "near": "sich zurückziehen",
+     "wrong": "Geld verzögern",
+     "wrong2": "sie verzögerten Geld"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "origin": "lat. iubilare „jubeln, jauchzen“ – laut RAE dieselbe Wurzel wie júbilo (Jubel): Wer in Rente geht, hat Grund zum Jubeln.",
+   "term": "jubilarse",
+   "meaning": "in Rente gehen",
+   "id": "t-jubilarse",
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Mi vecino [[se jubiló]] y ahora siembra todo el día.",
+    "de": "Mein Nachbar [[ist in Rente gegangen]] und pflanzt jetzt den ganzen Tag."
+   },
+   "alts": [
+    {
+     "es": "¿A qué edad [[se jubila]] uno aquí?",
+     "de": "Mit wie viel Jahren [[geht]] man hier [[in Rente]]?"
+    },
+    {
+     "es": "Vive de su [[jubilación]].",
+     "de": "Er lebt von seiner [[Rente]]."
+    }
+   ],
+   "note": "jubilarse = in Rente gehen; la jubilación / la pensión = Rente; jubilado = Rentner.",
+   "mc": {
+    "de_es": {
+     "correct": "se jubiló",
+     "near": "se juntó",
+     "wrong": "se jubilan",
+     "wrong2": "se juntan"
+    },
+    "es_de": {
+     "correct": "ist in Rente gegangen",
+     "near": "hat sich getroffen",
+     "wrong": "gehen in Rente",
+     "wrong2": "treffen sich"
+    }
+   },
+   "themes": [
+    "planes",
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "despedir",
+   "meaning": "entlassen / verabschieden",
+   "id": "t-despedir",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "A mi primo lo [[despidieron]] de la fábrica.",
+    "de": "Meinen Cousin [[haben sie]] in der Fabrik [[entlassen]]."
+   },
+   "alts": [
+    {
+     "es": "Bueno, [[me despido]], que tenga buen día.",
+     "de": "Gut, [[ich verabschiede mich]], schönen Tag noch."
+    },
+    {
+     "es": "Hicimos [[una despedida]] para la vecina.",
+     "de": "Wir haben [[eine Abschiedsfeier]] für die Nachbarin gemacht."
+    }
+   ],
+   "note": "despedir (e→i) = entlassen und verabschieden; despedirse = sich verabschieden; el despido = Kündigung; la despedida = Abschied(sfeier).",
+   "mc": {
+    "de_es": {
+     "correct": "despidieron",
+     "near": "despedimos",
+     "wrong": "despegaron",
+     "wrong2": "desplegaron"
+    },
+    "es_de": {
+     "correct": "haben entlassen",
+     "near": "wir haben entlassen",
+     "wrong": "sind abgehoben",
+     "wrong2": "haben aufgeklappt"
+    }
+   },
+   "themes": [
+    "planes",
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "vencer",
+   "meaning": "ablaufen (Frist) / besiegen",
+   "id": "t-vencer",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El permiso [[vence]] a fin de mes.",
+    "de": "Die Genehmigung [[läuft]] Ende des Monats [[ab]]."
+   },
+   "alts": [
+    {
+     "es": "Esta leche ya [[venció]].",
+     "de": "Diese Milch [[ist]] schon [[abgelaufen]]."
+    },
+    {
+     "es": "¿Cuál es la fecha de [[vencimiento]]?",
+     "de": "Was ist das [[Ablaufdatum]]?"
+    }
+   ],
+   "note": "vencer (c→z: venzo) = besiegen, und im Alltag: ablaufen (Frist, Ausweis, Lebensmittel). vencido = abgelaufen, la fecha de vencimiento = Ablauf-/Verfallsdatum.",
+   "mc": {
+    "de_es": {
+     "correct": "vence",
+     "near": "vende",
+     "wrong": "venció",
+     "wrong2": "vendió"
+    },
+    "es_de": {
+     "correct": "läuft ab",
+     "near": "verkauft",
+     "wrong": "lief ab",
+     "wrong2": "verkaufte"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el comprobante",
+   "meaning": "der Beleg",
+   "id": "t-el-comprobante",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Guarde [[el comprobante]] de pago.",
+    "de": "Bewahren Sie [[den Zahlungsbeleg]] auf."
+   },
+   "alts": [
+    {
+     "es": "¿Me manda [[el comprobante]] por WhatsApp?",
+     "de": "Schicken Sie mir [[den Beleg]] per WhatsApp?"
+    },
+    {
+     "es": "Sin [[comprobante]] no le pueden devolver el dinero.",
+     "de": "Ohne [[Beleg]] kann man Ihnen das Geld nicht zurückgeben."
+    }
+   ],
+   "note": "comprobar = überprüfen, nachweisen → el comprobante = Nachweis, Quittung, Beleg (auch de domicilio = Wohnsitznachweis).",
+   "mc": {
+    "de_es": {
+     "correct": "el comprobante",
+     "near": "el comprador",
+     "wrong": "la compra",
+     "wrong2": "las compras"
+    },
+    "es_de": {
+     "correct": "der Beleg",
+     "near": "der Käufer",
+     "wrong": "der Einkauf",
+     "wrong2": "die Einkäufe"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "llenar el formulario",
+   "meaning": "das Formular ausfüllen",
+   "id": "t-llenar-el-formulario",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Primero tiene que [[llenar el formulario]].",
+    "de": "Zuerst müssen Sie [[das Formular ausfüllen]]."
+   },
+   "alts": [
+    {
+     "es": "[[Llene]] este papel y fírmelo aquí.",
+     "de": "[[Füllen Sie]] dieses Blatt [[aus]] und unterschreiben Sie hier."
+    },
+    {
+     "es": "[[Firme]] abajo, por favor.",
+     "de": "[[Unterschreiben Sie]] bitte unten."
+    }
+   ],
+   "note": "llenar = füllen, ausfüllen (LatAm; Spanien: rellenar). firmar = unterschreiben, la firma = Unterschrift.",
+   "mc": {
+    "de_es": {
+     "correct": "llenar el formulario",
+     "near": "llevar el formulario",
+     "wrong": "llorar el formulario",
+     "wrong2": "lloraron el formulario"
+    },
+    "es_de": {
+     "correct": "das Formular ausfüllen",
+     "near": "das Formular mitnehmen",
+     "wrong": "(falsch)",
+     "wrong2": "(falsch, Pl.)"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el terreno",
+   "meaning": "das Grundstück",
+   "id": "t-el-terreno",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Estoy interesada en [[un terreno]] cerca de la playa.",
+    "de": "Ich interessiere mich für [[ein Grundstück]] in der Nähe vom Strand."
+   },
+   "alts": [
+    {
+     "es": "[[El terreno]] tiene agua y luz.",
+     "de": "[[Das Grundstück]] hat Wasser- und Stromanschluss."
+    },
+    {
+     "es": "Venden [[un lote]] de quinientas varas.",
+     "de": "Sie verkaufen [[eine Parzelle]] von fünfhundert Quadrat-varas."
+    }
+   ],
+   "note": "el terreno = Grundstück, Gelände; el lote = Parzelle. In SV misst man Grundstücke oft in varas cuadradas (1 vara ≈ 0,84 m → 1 v² ≈ 0,7 m²).",
+   "mc": {
+    "de_es": {
+     "correct": "un terreno",
+     "near": "un terrón",
+     "wrong": "una ternera",
+     "wrong2": "unas terneras"
+    },
+    "es_de": {
+     "correct": "ein Grundstück",
+     "near": "ein Erdklumpen",
+     "wrong": "ein Kalb",
+     "wrong2": "Kälber"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "estar en números rojos",
+   "meaning": "in den roten Zahlen sein",
+   "id": "t-estar-en-numeros-rojos",
+   "tags": [
+    "passiv"
+   ],
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "La empresa [[está en números rojos]].",
+    "de": "Die Firma [[ist in den roten Zahlen]]."
+   },
+   "alts": [
+    {
+     "es": "Este año la cooperativa [[está perdiendo]] dinero.",
+     "de": "Dieses Jahr [[macht]] die Kooperative [[Verlust]]."
+    }
+   ],
+   "note": "números rojos = Verluste/Minus. perder dinero = Verlust machen; ganar = Gewinn machen; la ganancia / la pérdida.",
+   "mc": {
+    "de_es": {
+     "correct": "está en números rojos",
+     "near": "está en números romanos",
+     "wrong": "está al rojo vivo",
+     "wrong2": "estaban al rojo vivo"
+    },
+    "es_de": {
+     "correct": "ist in den roten Zahlen",
+     "near": "ist in römischen Zahlen",
+     "wrong": "ist rotglühend",
+     "wrong2": "waren rotglühend"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "culminar",
+   "meaning": "abschließen, gipfeln",
+   "id": "t-culminar",
+   "tags": [
+    "passiv"
+   ],
+   "type": "Wort",
+   "rank": 5,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "El proyecto [[culminará]] en diciembre.",
+    "de": "Das Projekt [[wird]] im Dezember [[abgeschlossen]]."
+   },
+   "alts": [
+    {
+     "es": "Con esa obra [[culminó]] su carrera.",
+     "de": "Mit diesem Werk [[krönte]] er seine Laufbahn."
+    }
+   ],
+   "note": "culminar (von lat. culmen = Gipfel) = den Höhepunkt erreichen, abschließen. Typisch in Zeitung und Amtsdeutsch.",
+   "mc": {
+    "de_es": {
+     "correct": "culminará",
+     "near": "culpará",
+     "wrong": "cultivará",
+     "wrong2": "cultivarán"
+    },
+    "es_de": {
+     "correct": "wird abgeschlossen",
+     "near": "wird beschuldigen",
+     "wrong": "wird anbauen",
+     "wrong2": "werden anbauen"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "abordar",
+   "meaning": "angehen (Thema) / an Bord gehen",
+   "id": "t-abordar",
+   "tags": [
+    "passiv"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "El gobierno quiere [[abordar]] el problema del agua.",
+    "de": "Die Regierung will das Wasserproblem [[angehen]]."
+   },
+   "alts": [
+    {
+     "es": "Los pasajeros ya pueden [[abordar]].",
+     "de": "Die Passagiere können jetzt [[an Bord gehen]]."
+    }
+   ],
+   "note": "abordar = an Bord gehen, und übertragen: ein Thema angehen, ansprechen. el bordo = Bordwand. bordar = sticken.",
+   "mc": {
+    "de_es": {
+     "correct": "abordar",
+     "near": "bordar",
+     "wrong": "abortar",
+     "wrong2": "abortaron"
+    },
+    "es_de": {
+     "correct": "angehen (ein Thema)",
+     "near": "sticken",
+     "wrong": "abbrechen / abtreiben",
+     "wrong2": "sie brachen ab"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "destacar",
+   "meaning": "hervorheben",
+   "id": "t-destacar",
+   "tags": [
+    "passiv"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "El informe [[destaca]] la falta de lluvia.",
+    "de": "Der Bericht [[hebt]] den Regenmangel [[hervor]]."
+   },
+   "alts": [
+    {
+     "es": "[[Se destacó]] como la mejor alumna.",
+     "de": "Sie [[tat sich]] als beste Schülerin [[hervor]]."
+    }
+   ],
+   "note": "destacar = hervorheben; destacarse = sich hervortun; destacado = herausragend. destapar = (Flasche) öffnen, aufdecken.",
+   "mc": {
+    "de_es": {
+     "correct": "destaca",
+     "near": "destapa",
+     "wrong": "destacan",
+     "wrong2": "destapan"
+    },
+    "es_de": {
+     "correct": "hebt hervor",
+     "near": "deckt auf",
+     "wrong": "heben hervor",
+     "wrong2": "decken auf"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el rechazo",
+   "meaning": "die Ablehnung",
+   "id": "t-el-rechazo",
+   "tags": [
+    "passiv"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "La propuesta recibió [[el rechazo]] de los vecinos.",
+    "de": "Der Vorschlag stieß auf [[die Ablehnung]] der Anwohner."
+   },
+   "alts": [
+    {
+     "es": "Le [[rechazaron]] la solicitud.",
+     "de": "Sein Antrag [[wurde abgelehnt]]."
+    }
+   ],
+   "note": "rechazar = ablehnen, zurückweisen; el rechazo = Ablehnung. la solicitud = Antrag. el retazo = Stoffrest, el regazo = Schoß.",
+   "mc": {
+    "de_es": {
+     "correct": "el rechazo",
+     "near": "el retazo",
+     "wrong": "el regazo",
+     "wrong2": "los regazos"
+    },
+    "es_de": {
+     "correct": "die Ablehnung",
+     "near": "der Stoffrest",
+     "wrong": "der Schoß",
+     "wrong2": "die Schöße"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el coyote",
+   "meaning": "der Schlepper",
+   "id": "t-el-coyote",
+   "tags": [
+    "passiv",
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Pagaron miles de dólares a [[un coyote]].",
+    "de": "Sie haben einem [[Schlepper]] Tausende Dollar bezahlt."
+   },
+   "alts": [
+    {
+     "es": "Detuvieron a [[un coyote]] en la frontera.",
+     "de": "An der Grenze wurde [[ein Schlepper]] festgenommen."
+    }
+   ],
+   "note": "el coyote = Kojote und (Mittelamerika/Mexiko) Schlepper über die Grenze in die USA. In den Nachrichten oft zusammen mit: migrantes, niños no acompañados (unbegleitete Minderjährige), la frontera.",
+   "mc": {
+    "de_es": {
+     "correct": "un coyote",
+     "near": "un coyol",
+     "wrong": "una coyunda",
+     "wrong2": "unas coyundas"
+    },
+    "es_de": {
+     "correct": "einem Schlepper",
+     "near": "einer Coyol-Palmfrucht",
+     "wrong": "einem Jochriemen",
+     "wrong2": "Jochriemen"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el cuartel",
+   "meaning": "die Kaserne",
+   "id": "t-el-cuartel",
+   "tags": [
+    "passiv"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Los soldados volvieron [[al cuartel]].",
+    "de": "Die Soldaten kehrten [[in die Kaserne]] zurück."
+   },
+   "alts": [
+    {
+     "es": "Cerca del parque está [[el cuartel]] de la policía.",
+     "de": "Beim Park ist [[das Revier]] der Polizei."
+    }
+   ],
+   "note": "el cuartel = Kaserne, Hauptquartier. el cartel (Betonung auf -tel) = Plakat und Drogenkartell. Klingt ähnlich, Zeitungsfalle!",
+   "mc": {
+    "de_es": {
+     "correct": "al cuartel",
+     "near": "al cartel",
+     "wrong": "al cuarto",
+     "wrong2": "a los cuartos"
+    },
+    "es_de": {
+     "correct": "in die Kaserne",
+     "near": "zum Kartell",
+     "wrong": "ins Zimmer",
+     "wrong2": "in die Zimmer"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el régimen de excepción",
+   "meaning": "der Ausnahmezustand",
+   "id": "t-el-regimen-de-excepcion",
+   "tags": [
+    "passiv"
+   ],
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Prorrogaron otra vez [[el régimen de excepción]].",
+    "de": "[[Der Ausnahmezustand]] wurde erneut verlängert."
+   },
+   "alts": [
+    {
+     "es": "Lo detuvieron durante [[el régimen de excepción]].",
+     "de": "Er wurde während [[des Ausnahmezustands]] festgenommen."
+    }
+   ],
+   "note": "Seit 2022 in jeder salvadorianischen Nachrichtensendung: el régimen de excepción, las pandillas (Banden, maras), prorrogar (verlängern), detener (festnehmen). el régimen = auch Diät (estar a régimen).",
+   "mc": {
+    "de_es": {
+     "correct": "el régimen de excepción",
+     "near": "el régimen de exención",
+     "wrong": "la dieta de excepción",
+     "wrong2": "las dietas de excepción"
+    },
+    "es_de": {
+     "correct": "der Ausnahmezustand",
+     "near": "die Steuerbefreiungsregelung",
+     "wrong": "die Ausnahmediät",
+     "wrong2": "die Ausnahmediäten"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la multa",
+   "meaning": "die Geldstrafe, das Bußgeld",
+   "id": "t-la-multa",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Le pusieron [[una multa]] por mal parqueo.",
+    "de": "Er hat [[ein Bußgeld]] fürs Falschparken bekommen."
+   },
+   "alts": [
+    {
+     "es": "Si paga tarde, hay [[multa]].",
+     "de": "Wenn Sie zu spät zahlen, gibt es [[eine Strafgebühr]]."
+    },
+    {
+     "es": "[[La multa]] es de cincuenta dólares.",
+     "de": "[[Die Strafe]] beträgt fünfzig Dollar."
+    }
+   ],
+   "note": "la multa = Geldstrafe, Strafzettel; multar = mit Bußgeld belegen. la muleta = Krücke.",
+   "mc": {
+    "de_es": {
+     "correct": "una multa",
+     "near": "una muleta",
+     "wrong": "una mula",
+     "wrong2": "unas mulas"
+    },
+    "es_de": {
+     "correct": "ein Bußgeld",
+     "near": "eine Krücke",
+     "wrong": "ein Maultier",
+     "wrong2": "Maultiere"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el impuesto",
+   "meaning": "die Steuer",
+   "id": "t-el-impuesto",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El precio ya incluye [[el impuesto]].",
+    "de": "Im Preis ist [[die Steuer]] schon enthalten."
+   },
+   "alts": [
+    {
+     "es": "¿Hay que pagar [[impuestos]] por eso?",
+     "de": "Muss man dafür [[Steuern]] zahlen?"
+    },
+    {
+     "es": "El IVA es [[un impuesto]] del trece por ciento.",
+     "de": "Die Mehrwertsteuer ist [[eine Steuer]] von dreizehn Prozent."
+    }
+   ],
+   "note": "el impuesto (von imponer = auferlegen) = Steuer. el IVA = Mehrwertsteuer (in SV 13 %). Hacienda = Finanzamt.",
+   "mc": {
+    "de_es": {
+     "correct": "el impuesto",
+     "near": "el puesto",
+     "wrong": "impuso",
+     "wrong2": "impusieron"
+    },
+    "es_de": {
+     "correct": "die Steuer",
+     "near": "der Stand",
+     "wrong": "er setzte durch",
+     "wrong2": "sie setzten durch"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la denuncia",
+   "meaning": "die Anzeige",
+   "id": "t-la-denuncia",
+   "tags": [
+    "passiv"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Fue a poner [[la denuncia]] a la policía.",
+    "de": "Er ist zur Polizei gegangen, um [[Anzeige]] zu erstatten."
+   },
+   "alts": [
+    {
+     "es": "La vecina [[denunció]] el robo.",
+     "de": "Die Nachbarin [[hat]] den Diebstahl [[angezeigt]]."
+    }
+   ],
+   "note": "denunciar = anzeigen, melden; la denuncia = Anzeige. la renuncia = Kündigung durch den Arbeitnehmer (renunciar = kündigen, verzichten). el anuncio = Werbung, Inserat.",
+   "mc": {
+    "de_es": {
+     "correct": "la denuncia",
+     "near": "la renuncia",
+     "wrong": "el anuncio",
+     "wrong2": "los anuncios"
+    },
+    "es_de": {
+     "correct": "die Anzeige (Polizei)",
+     "near": "die Kündigung / der Verzicht",
+     "wrong": "die Werbung",
+     "wrong2": "die Anzeigen (Werbung)"
+    }
+   },
+   "themes": [
+    "tramites"
+   ]
+  }
+ ]
+}

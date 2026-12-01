@@ -1,0 +1,782 @@
+{
+ "pack": "themen-llevar",
+ "deck": "themen",
+ "title": "Thema: Geben, Nehmen, Holen",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "llevar (hinbringen)",
+   "meaning": "(hin)bringen, mitnehmen",
+   "id": "t-llevar-hinbringen",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mañana te [[llevo]] el pastel a tu casa.",
+    "de": "Morgen [[bringe]] ich dir den Kuchen nach Hause."
+   },
+   "alts": [
+    {
+     "es": "¿Quieres que te [[lleve]] al centro?",
+     "de": "Soll ich dich ins Zentrum [[mitnehmen]]?"
+    },
+    {
+     "es": "Quiero [[llevarlo]] a la casa.",
+     "de": "Ich will es mit nach Hause [[nehmen]]."
+    }
+   ],
+   "note": "Die Richtung entscheidet: llevar = von hier weg dorthin (hinbringen, mitnehmen), traer = von dort hierher (herbringen). „Te llevo“ = ich bringe dich hin; „Tráemelo“ = bring es mir her.",
+   "mc": {
+    "de_es": {
+     "correct": "llevo",
+     "near": "llego",
+     "wrong": "lavo",
+     "wrong2": "lavas"
+    },
+    "es_de": {
+     "correct": "bringe hin",
+     "near": "komme an",
+     "wrong": "wasche",
+     "wrong2": "wäschst"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "traer",
+   "meaning": "(her)bringen, mitbringen",
+   "id": "t-traer",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Mi vecina me [[trajo]] pan del mercado.",
+    "de": "Meine Nachbarin hat mir Brot vom Markt [[mitgebracht]]."
+   },
+   "alts": [
+    {
+     "es": "[[Trae]] agua, porfa, que tengo sed.",
+     "de": "[[Bring]] bitte Wasser [[her]], ich habe Durst."
+    },
+    {
+     "es": "¿Qué [[traes]] en esa bolsa?",
+     "de": "Was [[hast]] du da in der Tüte [[dabei]]?"
+    }
+   ],
+   "note": "traer = herbringen, mitbringen (zum Sprecher hin). Präteritum unregelmäßig: traje, trajo, trajeron. Ich habe Spielsachen mitgebracht = traje juguetes.",
+   "mc": {
+    "de_es": {
+     "correct": "trajo",
+     "near": "trabajó",
+     "wrong": "trató",
+     "wrong2": "trataron"
+    },
+    "es_de": {
+     "correct": "hat mitgebracht",
+     "near": "hat gearbeitet",
+     "wrong": "hat versucht",
+     "wrong2": "haben versucht"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "llevar puesto",
+   "meaning": "anhaben, tragen (Kleidung)",
+   "id": "t-llevar-puesto",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "La señora [[lleva puesta]] una blusa celeste.",
+    "de": "Die Frau [[hat]] eine hellblaue Bluse [[an]]."
+   },
+   "alts": [
+    {
+     "es": "Hoy [[llevo]] la camisa que me regalaste.",
+     "de": "Heute [[trage]] ich das Hemd, das du mir geschenkt hast."
+    },
+    {
+     "es": "El perro [[llevaba]] un collar rojo.",
+     "de": "Der Hund [[trug]] ein rotes Halsband."
+    }
+   ],
+   "note": "llevar (puesto) = Kleidung, Schmuck, Brille tragen/anhaben. Auch: tener puesto. Ein Kleid anprobieren = probarse.",
+   "mc": {
+    "de_es": {
+     "correct": "lleva puesta",
+     "near": "lleva pesca",
+     "wrong": "llega puesta",
+     "wrong2": "llegan puestas"
+    },
+    "es_de": {
+     "correct": "hat an",
+     "near": "trägt Fisch",
+     "wrong": "kommt fertig an",
+     "wrong2": "kommen fertig an"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿Qué lleva?",
+   "meaning": "Was ist drin? (Rezept, Zutaten)",
+   "id": "t-que-lleva",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Está riquísimo, [[¿qué lleva?]]",
+    "de": "Das ist superlecker, [[was ist da drin?]]"
+   },
+   "alts": [
+    {
+     "es": "La salsa [[lleva]] tomate, cebolla y chile.",
+     "de": "In der Soße [[sind]] Tomaten, Zwiebeln und Chili."
+    },
+    {
+     "es": "¿Este pan [[lleva]] huevo? Mi hija es alérgica.",
+     "de": "[[Ist]] in diesem Brot Ei [[drin]]? Meine Tochter ist allergisch."
+    }
+   ],
+   "note": "llevar = enthalten (bei Speisen, Rezepten). Sehr nützlich am Stand: „¿Qué lleva?“ – „Lleva harina, mantequilla y azúcar.“",
+   "mc": {
+    "de_es": {
+     "correct": "¿Qué lleva?",
+     "near": "¿Qué lava?",
+     "wrong": "¿Quién llega?",
+     "wrong2": "¿Quiénes llegan?"
+    },
+    "es_de": {
+     "correct": "Was ist drin?",
+     "near": "Was wäscht er?",
+     "wrong": "Wer kommt?",
+     "wrong2": "Wer kommt da (Pl.)?"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "para llevar",
+   "meaning": "zum Mitnehmen",
+   "id": "t-para-llevar",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Dos pupusas [[para llevar]], por favor.",
+    "de": "Zwei Pupusas [[zum Mitnehmen]], bitte."
+   },
+   "alts": [
+    {
+     "es": "¿Para comer aquí o [[para llevar]]?",
+     "de": "Zum Hieressen oder [[zum Mitnehmen]]?"
+    },
+    {
+     "es": "¿Me lo envuelve [[para llevar]]?",
+     "de": "Packen Sie es mir [[zum Mitnehmen]] ein?"
+    }
+   ],
+   "note": "para llevar = zum Mitnehmen (Essen, Getränke). In SV hört man auch: „¿Es para aquí o para llevar?“",
+   "mc": {
+    "de_es": {
+     "correct": "para llevar",
+     "near": "para lavar",
+     "wrong": "para llegar",
+     "wrong2": "para llegar tarde"
+    },
+    "es_de": {
+     "correct": "zum Mitnehmen",
+     "near": "zum Waschen",
+     "wrong": "um anzukommen",
+     "wrong2": "um zu spät zu kommen"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "tomar",
+   "meaning": "nehmen (Bus, Medizin) / trinken",
+   "id": "t-tomar",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Siempre [[tomo]] el bus de las seis.",
+    "de": "Ich [[nehme]] immer den Bus um sechs."
+   },
+   "alts": [
+    {
+     "es": "[[Tómate]] la pastilla con agua.",
+     "de": "[[Nimm]] die Tablette mit Wasser."
+    },
+    {
+     "es": "¿Qué vas a [[tomar]]? ¿Un café?",
+     "de": "Was [[trinkst]] du? Einen Kaffee?"
+    }
+   ],
+   "note": "tomar = nehmen (Verkehrsmittel, Medizin, Foto: tomar una foto) und trinken. Etwas greifen, packen = agarrar. Achtung: In Spanien „coger el bus“ – in Lateinamerika vermeiden, dort ist coger vulgär!",
+   "mc": {
+    "de_es": {
+     "correct": "tomo",
+     "near": "toco",
+     "wrong": "tumbo",
+     "wrong2": "tumbas"
+    },
+    "es_de": {
+     "correct": "nehme",
+     "near": "berühre",
+     "wrong": "werfe um",
+     "wrong2": "wirfst um"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "agarrar",
+   "meaning": "packen, greifen, schnappen",
+   "id": "t-agarrar",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Agarra]] la mochila y vámonos ya.",
+    "de": "[[Schnapp]] dir den Rucksack, und los geht's."
+   },
+   "alts": [
+    {
+     "es": "[[Agarra]] eso antes de que se caiga.",
+     "de": "[[Halt]] das [[fest]], bevor es runterfällt."
+    },
+    {
+     "es": "El perro [[agarró]] la pelota en el aire.",
+     "de": "Der Hund hat den Ball in der Luft [[geschnappt]]."
+    }
+   ],
+   "note": "agarrar = packen, greifen, festhalten, schnappen – in Lateinamerika das Alltagswort für „nehmen, greifen“ (statt coger). Auch: „agarrar el bus“, „agarrar una gripe“ (sich eine Grippe holen).",
+   "mc": {
+    "de_es": {
+     "correct": "agarra",
+     "near": "amarra",
+     "wrong": "agrega",
+     "wrong2": "agregan"
+    },
+    "es_de": {
+     "correct": "schnapp dir",
+     "near": "bind fest",
+     "wrong": "füg hinzu",
+     "wrong2": "fügen hinzu"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "conseguir",
+   "meaning": "bekommen, auftreiben, schaffen",
+   "id": "t-conseguir",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Por fin [[conseguí]] trabajo.",
+    "de": "Endlich [[habe]] ich Arbeit [[bekommen]]."
+   },
+   "alts": [
+    {
+     "es": "Aquí no [[consigo]] señal.",
+     "de": "Hier [[kriege]] ich keinen Empfang."
+    },
+    {
+     "es": "¿Dónde [[conseguiste]] esos mangos tan grandes?",
+     "de": "Wo [[hast]] du so große Mangos [[aufgetrieben]]?"
+    }
+   ],
+   "note": "conseguir (e→i: consigo) = bekommen, auftreiben, erreichen; conseguir + Infinitiv = es schaffen, etwas zu tun. Gehobener: obtener, lograr.",
+   "mc": {
+    "de_es": {
+     "correct": "conseguí",
+     "near": "conocí",
+     "wrong": "corregí",
+     "wrong2": "corrigió"
+    },
+    "es_de": {
+     "correct": "habe bekommen",
+     "near": "habe kennengelernt",
+     "wrong": "habe korrigiert",
+     "wrong2": "hat korrigiert"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "recoger",
+   "meaning": "abholen, aufheben, aufsammeln",
+   "id": "t-recoger",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ya [[recogí]] el pedido en la tienda.",
+    "de": "Ich [[habe]] die Bestellung schon im Laden [[abgeholt]]."
+   },
+   "alts": [
+    {
+     "es": "Voy a [[recoger]] a los niños a la escuela.",
+     "de": "Ich [[hole]] die Kinder von der Schule [[ab]]."
+    },
+    {
+     "es": "[[Recoge]] la ropa, que va a llover.",
+     "de": "[[Nimm]] die Wäsche [[rein]], es wird regnen."
+    }
+   ],
+   "note": "recoger = abholen (Personen, Pakete), aufheben (vom Boden), einsammeln, aufräumen. In Mittelamerika sagt man für „abholen“ auch: ir a traer (a los niños).",
+   "mc": {
+    "de_es": {
+     "correct": "recogí",
+     "near": "recorrí",
+     "wrong": "escogí",
+     "wrong2": "escogieron"
+    },
+    "es_de": {
+     "correct": "habe abgeholt",
+     "near": "bin durchgegangen",
+     "wrong": "habe ausgesucht",
+     "wrong2": "haben ausgesucht"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ir a traer",
+   "meaning": "(ab)holen gehen",
+   "id": "t-ir-a-traer",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Voy a ir a traer]] las tortillas, ya vengo.",
+    "de": "[[Ich gehe]] die Tortillas [[holen]], bin gleich zurück."
+   },
+   "alts": [
+    {
+     "es": "¿Quién va a [[ir a traer]] a la niña?",
+     "de": "Wer [[holt]] das Mädchen [[ab]]?"
+    },
+    {
+     "es": "[[Fui a traer]] el gas, pero ya no había.",
+     "de": "[[Ich wollte]] die Gasflasche [[holen]], aber es gab keine mehr."
+    }
+   ],
+   "note": "ir a traer = holen gehen, abholen – typisch mittelamerikanisch (wörtlich: „hingehen, um herzubringen“). In Spanien: ir a buscar / ir a por.",
+   "mc": {
+    "de_es": {
+     "correct": "voy a ir a traer",
+     "near": "voy a ir a tirar",
+     "wrong": "voy a ir a trabajar",
+     "wrong2": "vamos a ir a trabajar"
+    },
+    "es_de": {
+     "correct": "ich gehe holen",
+     "near": "ich gehe wegwerfen",
+     "wrong": "ich gehe arbeiten",
+     "wrong2": "wir gehen arbeiten"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "obtener",
+   "meaning": "erhalten, erlangen",
+   "id": "t-obtener",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Por fin [[obtuvo]] el permiso para el puesto.",
+    "de": "Endlich [[hat]] sie die Genehmigung für den Stand [[erhalten]]."
+   },
+   "alts": [
+    {
+     "es": "Con ese abono [[obtuvimos]] buenos resultados.",
+     "de": "Mit dem Dünger [[haben]] wir gute Ergebnisse [[erzielt]]."
+    },
+    {
+     "es": "Para [[obtener]] el DUI hay que hacer cita.",
+     "de": "Um den Ausweis zu [[bekommen]], muss man einen Termin machen."
+    }
+   ],
+   "note": "obtener (wie tener: obtuve, obtuvo) = erhalten, erlangen – eher formell (Amt, Ergebnisse). Im Alltag: conseguir, sacar („saqué el permiso“).",
+   "mc": {
+    "de_es": {
+     "correct": "obtuvo",
+     "near": "obtenía",
+     "wrong": "obedeció",
+     "wrong2": "obedecieron"
+    },
+    "es_de": {
+     "correct": "hat erhalten",
+     "near": "erhielt (immer)",
+     "wrong": "hat gehorcht",
+     "wrong2": "haben gehorcht"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "devolver",
+   "meaning": "zurückgeben",
+   "id": "t-devolver",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Mañana te tengo que [[devolver]] la olla.",
+    "de": "Morgen muss ich dir den Topf [[zurückgeben]]."
+   },
+   "alts": [
+    {
+     "es": "¿Me [[devuelve]] el cambio, por favor?",
+     "de": "Geben Sie mir bitte das Wechselgeld [[zurück]]?"
+    },
+    {
+     "es": "No le [[devolví]] el libro todavía.",
+     "de": "Ich [[habe]] ihr das Buch noch nicht [[zurückgegeben]]."
+    }
+   ],
+   "note": "devolver (o→ue: devuelvo) = zurückgeben, zurückbringen (auch Ware umtauschen; im Alltag: sich übergeben). Wechselgeld = el vuelto.",
+   "mc": {
+    "de_es": {
+     "correct": "devolver",
+     "near": "desenvolver",
+     "wrong": "resolver",
+     "wrong2": "resolvió"
+    },
+    "es_de": {
+     "correct": "zurückgeben",
+     "near": "auspacken",
+     "wrong": "lösen",
+     "wrong2": "löste"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "entregar",
+   "meaning": "abgeben, aushändigen, liefern",
+   "id": "t-entregar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Tengo que [[entregar]] el pedido antes de las diez.",
+    "de": "Ich muss die Bestellung vor zehn [[abliefern]]."
+   },
+   "alts": [
+    {
+     "es": "[[Entregue]] este papel en la ventanilla.",
+     "de": "[[Geben]] Sie dieses Blatt am Schalter [[ab]]."
+    },
+    {
+     "es": "Ya me [[entregaron]] las llaves de la casa.",
+     "de": "Sie [[haben]] mir schon die Hausschlüssel [[übergeben]]."
+    }
+   ],
+   "note": "entregar = abgeben, übergeben, liefern; la entrega = Lieferung, Übergabe. „Entrega a domicilio“ = Lieferung nach Hause.",
+   "mc": {
+    "de_es": {
+     "correct": "entregar",
+     "near": "entrenar",
+     "wrong": "entender",
+     "wrong2": "entendí"
+    },
+    "es_de": {
+     "correct": "abgeben",
+     "near": "trainieren",
+     "wrong": "verstehen",
+     "wrong2": "ich verstand"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "cargar",
+   "meaning": "tragen, schleppen / aufladen",
+   "id": "t-cargar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ayúdame a [[cargar]] las cajas al carro.",
+    "de": "Hilf mir, die Kisten zum Auto zu [[tragen]]."
+   },
+   "alts": [
+    {
+     "es": "Siempre [[cargo]] al cachorro porque se cansa.",
+     "de": "Ich [[trage]] den Welpen immer, weil er müde wird."
+    },
+    {
+     "es": "Pon a [[cargar]] el celular.",
+     "de": "Häng das Handy zum [[Laden]] an."
+    }
+   ],
+   "note": "cargar = tragen, schleppen (auch ein Kind auf dem Arm), beladen; Akku laden. el cargador = Ladegerät. Vorsicht bei der Aussprache: cagar ist vulgär.",
+   "mc": {
+    "de_es": {
+     "correct": "cargar",
+     "near": "cargo",
+     "wrong": "colgar",
+     "wrong2": "colgué"
+    },
+    "es_de": {
+     "correct": "tragen",
+     "near": "Posten",
+     "wrong": "aufhängen",
+     "wrong2": "ich hängte auf"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "jalar",
+   "meaning": "ziehen (LatAm)",
+   "id": "t-jalar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El perro [[jala]] mucho cuando vamos de paseo.",
+    "de": "Der Hund [[zieht]] stark, wenn wir spazieren gehen."
+   },
+   "alts": [
+    {
+     "es": "No [[jales]] la correa, que lo lastimas.",
+     "de": "[[Zieh]] nicht so an der Leine, du tust ihm weh."
+    },
+    {
+     "es": "[[Jala]] la puerta, no la empujes.",
+     "de": "[[Zieh]] die Tür, drück sie nicht."
+    }
+   ],
+   "note": "jalar = ziehen (Lateinamerika); in Spanien tirar (de). Daher die Türschilder: Hale / Empuje. In SV auch: „jalar“ = miteinander gehen (ein Paar sein).",
+   "mc": {
+    "de_es": {
+     "correct": "jala",
+     "near": "juega",
+     "wrong": "halaga",
+     "wrong2": "halagan"
+    },
+    "es_de": {
+     "correct": "zieht",
+     "near": "spielt",
+     "wrong": "schmeichelt",
+     "wrong2": "schmeicheln"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "empujar",
+   "meaning": "schieben, drücken, stoßen",
+   "id": "t-empujar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ayúdame a [[empujar]] el carro, no arranca.",
+    "de": "Hilf mir, das Auto zu [[schieben]], es springt nicht an."
+   },
+   "alts": [
+    {
+     "es": "No [[empujes]] a tu hermanito.",
+     "de": "[[Schubs]] deinen kleinen Bruder nicht."
+    },
+    {
+     "es": "La gente [[empujaba]] para subirse al bus.",
+     "de": "Die Leute [[drängelten]], um in den Bus zu steigen."
+    }
+   ],
+   "note": "empujar = schieben, drücken, schubsen; el empujón = Schubs. Gegenteil: jalar (LatAm) / tirar (Spanien).",
+   "mc": {
+    "de_es": {
+     "correct": "empujar",
+     "near": "enjuagar",
+     "wrong": "empezar",
+     "wrong2": "empecé"
+    },
+    "es_de": {
+     "correct": "schieben",
+     "near": "ausspülen",
+     "wrong": "anfangen",
+     "wrong2": "ich fing an"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "atrapar",
+   "meaning": "fangen",
+   "id": "t-atrapar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El gato no logra [[atrapar]] al ratón.",
+    "de": "Die Katze schafft es nicht, die Maus zu [[fangen]]."
+   },
+   "alts": [
+    {
+     "es": "[[Atrapé]] al perro antes de que llegara a la calle.",
+     "de": "Ich [[habe]] den Hund [[erwischt]], bevor er die Straße erreichte."
+    },
+    {
+     "es": "Nos [[atrapó]] la lluvia en el mercado.",
+     "de": "Der Regen [[hat]] uns auf dem Markt [[erwischt]]."
+    }
+   ],
+   "note": "atrapar = fangen, erwischen (auch übertragen: Regen, Stau). Ball fangen sagt man oft agarrar la pelota. la trampa = Falle.",
+   "mc": {
+    "de_es": {
+     "correct": "atrapar",
+     "near": "atrasar",
+     "wrong": "trapear",
+     "wrong2": "trapeé"
+    },
+    "es_de": {
+     "correct": "fangen",
+     "near": "verzögern",
+     "wrong": "wischen",
+     "wrong2": "ich wischte"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "arrojar",
+   "meaning": "(weg)werfen, schleudern (gehoben)",
+   "id": "t-arrojar",
+   "tags": [
+    "passiv"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Prohibido [[arrojar]] basura en este lugar.",
+    "de": "Hier ist es verboten, Müll [[wegzuwerfen]]."
+   },
+   "alts": [
+    {
+     "es": "El volcán [[arrojó]] ceniza toda la noche.",
+     "de": "Der Vulkan hat die ganze Nacht Asche [[ausgestoßen]]."
+    }
+   ],
+   "note": "arrojar = werfen, schleudern – gehoben, typisch auf Schildern und in Nachrichten. Im Alltag: tirar, botar, aventar (LatAm). arrojado = mutig, kühn (gehoben).",
+   "mc": {
+    "de_es": null,
+    "es_de": {
+     "correct": "werfen",
+     "near": "arrogant sein",
+     "wrong": "ausrollen",
+     "wrong2": "rollte aus"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "traer de contrabando",
+   "meaning": "(ein)schmuggeln",
+   "id": "t-traer-de-contrabando",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Las semillas [[las traje de contrabando]] en la maleta.",
+    "de": "Die Samen [[habe ich]] im Koffer [[eingeschmuggelt]]."
+   },
+   "alts": [
+    {
+     "es": "Me [[traje]] el queso [[escondido]] en la mochila.",
+     "de": "Ich [[habe]] den Käse versteckt im Rucksack [[mitgebracht]]."
+    },
+    {
+     "es": "Antes [[traían]] la ropa [[de contrabando]] desde Guatemala.",
+     "de": "Früher [[schmuggelten]] sie Kleidung aus Guatemala [[ein]]."
+    }
+   ],
+   "note": "de contrabando = als Schmuggelware; traer de contrabando = einschmuggeln. Locker: traer escondido. el contrabandista = Schmuggler.",
+   "mc": {
+    "de_es": {
+     "correct": "las traje de contrabando",
+     "near": "las traje de contado",
+     "wrong": "las traté de contrabando",
+     "wrong2": "los tratamos de contrabando"
+    },
+    "es_de": {
+     "correct": "ich habe sie eingeschmuggelt",
+     "near": "ich habe sie bar bezahlt",
+     "wrong": "ich habe sie wie Schmuggelware behandelt",
+     "wrong2": "wir haben sie wie Schmuggelware behandelt"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  }
+ ]
+}

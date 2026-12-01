@@ -11,6 +11,7 @@
    "id": "w-embarazada",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "Mi vecina está [[embarazada]] de su segundo hijo.",
     "de": "Meine Nachbarin ist mit ihrem zweiten Kind [[schwanger]]."
@@ -51,6 +52,7 @@
    "id": "w-me-da-pena",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "[[Me da pena]] pedirle otra vez el favor.",
     "de": "[[Es ist mir peinlich]], Sie noch einmal um den Gefallen zu bitten."
@@ -91,6 +93,7 @@
    "id": "w-la-carpeta",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Guardo todas las facturas en una [[carpeta]] azul.",
     "de": "Ich bewahre alle Rechnungen in einer blauen [[Mappe]] auf."
@@ -128,6 +131,7 @@
    "id": "w-la-carpa",
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "Necesito una [[carpa]] nueva para el puesto, la vieja tiene hoyos.",
     "de": "Ich brauche ein neues [[Zeltdach]] für den Stand, das alte hat Löcher."
@@ -165,6 +169,7 @@
    "id": "w-me-di-cuenta",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "No [[me di cuenta]] de que ya era tan tarde.",
     "de": "Ich [[merkte]] nicht, dass es schon so spät war."
@@ -195,7 +200,7 @@
     }
    },
    "themes": [
-    "ayer"
+    "chisme"
    ]
   },
   {
@@ -205,6 +210,7 @@
    "id": "w-realizar",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "La alcaldía va a [[realizar]] una feria el domingo.",
     "de": "Das Rathaus wird am Sonntag einen Markt [[veranstalten]]."
@@ -245,6 +251,7 @@
    "id": "w-actualmente",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "[[Actualmente]] vendo solo los sábados.",
     "de": "[[Derzeit]] verkaufe ich nur samstags."
@@ -282,6 +289,7 @@
    "id": "w-el-exito",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "¡El pastel de zanahoria fue todo un [[éxito]]!",
     "de": "Der Karottenkuchen war ein voller [[Erfolg]]!"
@@ -322,6 +330,7 @@
    "id": "w-molestar",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "Perdón, no quiero [[molestar]], pero ¿tiene cambio?",
     "de": "Entschuldigung, ich will nicht [[stören]], aber haben Sie Wechselgeld?"
@@ -359,6 +368,7 @@
    "id": "w-el-puesto",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "Mi [[puesto]] está al lado de la señora de las flores.",
     "de": "Mein [[Stand]] ist neben der Blumenfrau."
@@ -399,6 +409,7 @@
    "id": "w-el-vuelto",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "Aquí tiene su [[vuelto]], que le vaya bien.",
     "de": "Hier ist Ihr [[Wechselgeld]], alles Gute."
@@ -439,6 +450,7 @@
    "id": "w-cambio",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "¿Tiene [[cambio]] de veinte?",
     "de": "Können Sie zwanzig [[wechseln]] (haben Sie Kleingeld für zwanzig)?"
@@ -479,6 +491,7 @@
    "id": "w-la-rebajita",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "¿No me hace una [[rebajita]] si llevo tres?",
     "de": "Geben Sie mir einen [[kleinen Rabatt]], wenn ich drei nehme?"
@@ -519,6 +532,7 @@
    "id": "w-fiado",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "¿Me lo da [[fiado]]? Le pago el viernes.",
     "de": "Geben Sie es mir [[auf Pump]]? Ich zahle am Freitag."
@@ -559,6 +573,7 @@
    "id": "w-encargar",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "Quiero [[encargar]] un pastel para el cumpleaños de mi hija.",
     "de": "Ich möchte einen Kuchen zum Geburtstag meiner Tochter [[bestellen]]."
@@ -596,6 +611,7 @@
    "id": "w-el-pedido",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Su [[pedido]] estará listo a las diez.",
     "de": "Ihre [[Bestellung]] ist um zehn fertig."
@@ -636,6 +652,7 @@
    "id": "w-la-libra",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "¿A cómo está la [[libra]] de tomate?",
     "de": "Was kostet das [[Pfund]] Tomaten?"
@@ -676,6 +693,7 @@
    "id": "w-a-como-esta",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "¿[[A cómo está]] el aguacate hoy?",
     "de": "[[Was kostet]] heute die Avocado?"
@@ -716,6 +734,7 @@
    "id": "w-la-factura",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "¿Me puede dar [[factura]], por favor?",
     "de": "Können Sie mir bitte eine [[Rechnung]] geben?"
@@ -744,7 +763,10 @@
      "wrong": "Müdigkeit",
      "wrong2": "erschöpft"
     }
-   }
+   },
+   "themes": [
+    "tramites"
+   ]
   },
   {
    "deck": "wortschatz",
@@ -753,6 +775,7 @@
    "id": "w-agotado",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "Lo siento, el pan de canela ya está [[agotado]].",
     "de": "Tut mir leid, das Zimtbrot ist schon [[ausverkauft]]."
@@ -793,6 +816,7 @@
    "id": "w-sobrar",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "Hoy [[sobró]] mucho pan, mañana lo vendo más barato.",
     "de": "Heute [[blieb]] viel Brot [[übrig]], morgen verkaufe ich es billiger."
@@ -833,6 +857,7 @@
    "id": "w-me-falta",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "[[Me falta]] un huevo para terminar el pastel.",
     "de": "[[Mir fehlt]] ein Ei, um den Kuchen fertig zu machen."
@@ -870,6 +895,7 @@
    "id": "w-alcanzar",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "Con lo que gano no me [[alcanza]] para todo.",
     "de": "Mit dem, was ich verdiene, [[reicht]] es mir nicht für alles."
@@ -907,6 +933,7 @@
    "id": "w-ahorrar",
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "Hay que [[ahorrar]] agua en verano.",
     "de": "In der Trockenzeit muss man Wasser [[sparen]]."
@@ -947,6 +974,7 @@
    "id": "w-prestar",
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "¿Me puedes [[prestar]] tu mesa plegable el sábado?",
     "de": "Kannst du mir am Samstag deinen Klapptisch [[leihen]]?"
@@ -984,6 +1012,7 @@
    "id": "w-cobrar",
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "¿Cuánto me va a [[cobrar]] por el pastel grande?",
     "de": "Wie viel [[verlangen]] Sie für den großen Kuchen?"
@@ -1024,6 +1053,7 @@
    "id": "w-la-levadura",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Sin [[levadura]] la masa no crece.",
     "de": "Ohne [[Hefe]] geht der Teig nicht auf."
@@ -1064,6 +1094,7 @@
    "id": "w-amasar",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "Hay que [[amasar]] la masa diez minutos.",
     "de": "Man muss den Teig zehn Minuten [[kneten]]."
@@ -1104,6 +1135,7 @@
    "id": "w-hornear",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "¿Cuánto tiempo hay que [[hornear]] el pastel?",
     "de": "Wie lange muss man den Kuchen [[backen]]?"
@@ -1144,6 +1176,7 @@
    "id": "w-la-mantequilla",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Para la masa de Streusel necesito [[mantequilla]] fría.",
     "de": "Für den Streuselteig brauche ich kalte [[Butter]]."
@@ -1184,6 +1217,7 @@
    "id": "w-batir",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "Hay que [[batir]] los huevos con el azúcar.",
     "de": "Man muss die Eier mit dem Zucker [[schlagen]]."
@@ -1224,6 +1258,7 @@
    "id": "w-derretir",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "Primero hay que [[derretir]] el chocolate.",
     "de": "Zuerst muss man die Schokolade [[schmelzen]]."
@@ -1264,6 +1299,7 @@
    "id": "w-el-molde",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Engrase el [[molde]] con mantequilla.",
     "de": "Fetten Sie die [[Backform]] mit Butter ein."
@@ -1304,6 +1340,7 @@
    "id": "w-dejar-reposar",
    "type": "Wendung",
    "rank": 4,
+   "kind": "wendung",
    "anchor": {
     "es": "Hay que [[dejar reposar]] la masa una hora.",
     "de": "Man muss den Teig eine Stunde [[ruhen lassen]]."
@@ -1344,6 +1381,7 @@
    "id": "w-quemado",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "El pan salió un poco [[quemado]] por abajo.",
     "de": "Das Brot ist unten etwas [[verbrannt]]."
@@ -1384,6 +1422,7 @@
    "id": "w-crudo",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "El pastel todavía está [[crudo]] por dentro.",
     "de": "Der Kuchen ist innen noch [[roh]]."
@@ -1425,6 +1464,7 @@
    "id": "w-la-bandeja",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Saca la [[bandeja]] del horno con cuidado.",
     "de": "Nimm das [[Blech]] vorsichtig aus dem Ofen."
@@ -1465,6 +1505,7 @@
    "id": "w-la-olla",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Pon los frijoles en la [[olla]] de presión.",
     "de": "Gib die Bohnen in den Schnellkoch[[topf]]."
@@ -1505,6 +1546,7 @@
    "id": "w-hervir",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Deja [[hervir]] el agua antes de tomarla.",
     "de": "Lass das Wasser [[kochen]], bevor du es trinkst."
@@ -1545,6 +1587,7 @@
    "id": "w-picar",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "[[Pica]] la cebolla y el tomate bien finito.",
     "de": "[[Schneide]] die Zwiebel und die Tomate ganz fein."
@@ -1585,6 +1628,7 @@
    "id": "w-aprovechar",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "Hay que [[aprovechar]] que hoy hay mucha gente.",
     "de": "Man muss [[ausnutzen]], dass heute viele Leute da sind."
@@ -1622,6 +1666,7 @@
    "id": "w-soler",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "Los domingos [[suelo]] ir a misa temprano.",
     "de": "Sonntags gehe ich [[normalerweise]] früh zur Messe."
@@ -1659,6 +1704,7 @@
    "id": "w-donde-queda",
    "type": "Wendung",
    "rank": 4,
+   "kind": "wendung",
    "anchor": {
     "es": "¿[[Dónde queda]] la clínica?",
     "de": "[[Wo ist]] die Klinik?"
@@ -1700,6 +1746,7 @@
    "id": "w-tardar",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "¿Cuánto [[tarda]] el bus a San Salvador?",
     "de": "Wie lange [[braucht]] der Bus nach San Salvador?"
@@ -1740,6 +1787,7 @@
    "id": "w-averiguar",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "Voy a [[averiguar]] cuánto cuesta el permiso.",
     "de": "Ich werde [[herausfinden]], was die Genehmigung kostet."
@@ -1780,6 +1828,7 @@
    "id": "w-lograr",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "Por fin [[logré]] que la masa quedara suave.",
     "de": "Endlich [[habe]] ich [[geschafft]], dass der Teig weich wird."
@@ -1820,6 +1869,7 @@
    "id": "w-rendir",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "Esta receta [[rinde]] para veinte porciones.",
     "de": "Dieses Rezept [[reicht]] für zwanzig Portionen."
@@ -1860,6 +1910,7 @@
    "id": "w-aguantar",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "No [[aguanto]] este calor.",
     "de": "Ich [[halte]] diese Hitze nicht [[aus]]."
@@ -1900,6 +1951,7 @@
    "id": "w-el-invierno",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "En [[invierno]] llueve casi todas las tardes.",
     "de": "In der [[Regenzeit]] regnet es fast jeden Nachmittag."
@@ -1940,6 +1992,7 @@
    "id": "w-el-verano",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "En [[verano]] los cerros se ponen secos y cafés.",
     "de": "In der [[Trockenzeit]] werden die Hügel trocken und braun."
@@ -1980,6 +2033,7 @@
    "id": "w-la-cuadra",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "La tienda está a dos [[cuadras]] de aquí.",
     "de": "Der Laden ist zwei [[Blocks]] von hier."
@@ -2020,6 +2074,7 @@
    "id": "w-el-pasaje",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "El [[pasaje]] a San Salvador subió a un dólar.",
     "de": "Der [[Fahrpreis]] nach San Salvador ist auf einen Dollar gestiegen."
@@ -2060,6 +2115,7 @@
    "id": "w-el-mandado",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "Voy a hacer unos [[mandados]] al centro.",
     "de": "Ich gehe im Zentrum ein paar [[Besorgungen]] machen."
@@ -2097,6 +2153,7 @@
    "id": "w-hacer-fila",
    "type": "Wendung",
    "rank": 4,
+   "kind": "wendung",
    "anchor": {
     "es": "Tuve que [[hacer fila]] una hora en el banco.",
     "de": "Ich musste eine Stunde in der Bank [[Schlange stehen]]."
@@ -2137,6 +2194,7 @@
    "id": "w-se-fue-la-luz",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "Anoche [[se fue la luz]] por la tormenta.",
     "de": "Letzte Nacht [[fiel der Strom]] wegen des Gewitters [[aus]]."
@@ -2167,7 +2225,8 @@
     }
    },
    "themes": [
-    "lluvia"
+    "lluvia",
+    "strom"
    ]
   },
   {
@@ -2177,6 +2236,7 @@
    "id": "w-atender",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Un momento, ya la [[atiendo]].",
     "de": "Einen Moment, ich [[bediene]] Sie gleich."
@@ -2214,6 +2274,7 @@
    "id": "w-un-fresco",
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "¿Me da un [[fresco]] de marañón, por favor?",
     "de": "Geben Sie mir bitte einen Cashewfrucht-[[Saft]]?"
@@ -2254,6 +2315,7 @@
    "id": "w-se-lo-envuelvo",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "¿[[Se lo envuelvo]] para regalo?",
     "de": "[[Soll ich es]] Ihnen als Geschenk [[einpacken]]?"
@@ -2294,6 +2356,7 @@
    "id": "w-apurarse",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "[[Apúrate]], que se va el bus.",
     "de": "[[Beeil dich]], der Bus fährt gleich."
@@ -2334,6 +2397,7 @@
    "id": "w-extranar",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "A veces [[extraño]] el pan negro de Alemania.",
     "de": "Manchmal [[vermisse]] ich das dunkle Brot aus Deutschland."
@@ -2375,6 +2439,7 @@
    "id": "w-se-me-olvido",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "[[Se me olvidó]] la cartera en la casa.",
     "de": "Ich [[habe]] den Geldbeutel zu Hause [[vergessen]]."
@@ -2405,7 +2470,7 @@
     }
    },
    "themes": [
-    "ayer"
+    "chisme"
    ]
   },
   {
@@ -2415,6 +2480,7 @@
    "id": "w-descompuesto",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "El horno está [[descompuesto]] otra vez.",
     "de": "Der Ofen ist schon wieder [[kaputt]]."
@@ -2443,7 +2509,10 @@
      "wrong": "repariert",
      "wrong2": "repariert (sie)"
     }
-   }
+   },
+   "themes": [
+    "kaputt"
+   ]
   },
   {
    "deck": "wortschatz",
@@ -2452,6 +2521,7 @@
    "id": "w-el-aguacero",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Nos agarró un [[aguacero]] en el camino.",
     "de": "Uns hat unterwegs ein [[Regenguss]] erwischt."
@@ -2492,6 +2562,7 @@
    "id": "w-la-clientela",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Los sábados tengo más [[clientela]].",
     "de": "Samstags habe ich mehr [[Kundschaft]]."
@@ -2532,6 +2603,7 @@
    "id": "w-la-casera",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "¿Qué va a llevar hoy, [[casera]]?",
     "de": "Was nehmen Sie heute, [[meine Liebe]] (Stammkundin)?"
@@ -2572,6 +2644,7 @@
    "id": "w-casero",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "Vendo pan [[casero]] los sábados.",
     "de": "Samstags verkaufe ich [[hausgemachtes]] Brot."
@@ -2612,6 +2685,7 @@
    "id": "w-el-ratito",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Espéreme un [[ratito]], ya vengo.",
     "de": "Warten Sie ein [[Weilchen]], ich komme gleich."
@@ -2640,7 +2714,10 @@
      "wrong": "Weile",
      "wrong2": "Weilen"
     }
-   }
+   },
+   "themes": [
+    "tiempo"
+   ]
   },
   {
    "deck": "wortschatz",
@@ -2649,6 +2726,7 @@
    "id": "w-mudarse",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "[[Nos mudamos]] a Comasagua hace tres años.",
     "de": "Wir [[sind]] vor drei Jahren nach Comasagua [[gezogen]]."
@@ -2686,6 +2764,7 @@
    "id": "w-acordarse",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "No [[me acuerdo]] de su nombre.",
     "de": "Ich [[erinnere mich]] nicht an ihren Namen."
@@ -2726,6 +2805,7 @@
    "id": "w-quedamos-en",
    "type": "Wendung",
    "rank": 4,
+   "kind": "wendung",
    "anchor": {
     "es": "[[Quedamos en]] vernos a las tres en el parque.",
     "de": "[[Wir haben vereinbart]], uns um drei im Park zu treffen."
@@ -2766,6 +2846,7 @@
    "id": "w-la-propina",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "En el restaurante la [[propina]] ya viene en la cuenta.",
     "de": "Im Restaurant ist das [[Trinkgeld]] schon in der Rechnung."
@@ -2803,6 +2884,7 @@
    "id": "w-la-ganancia",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Con el precio del azúcar, la [[ganancia]] es poca.",
     "de": "Beim Zuckerpreis ist der [[Gewinn]] gering."
@@ -2843,6 +2925,7 @@
    "id": "w-huele-a",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "Toda la casa [[huele a]] canela.",
     "de": "Das ganze Haus [[riecht nach]] Zimt."
@@ -2883,6 +2966,7 @@
    "id": "w-la-colonia",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "Vivo en una [[colonia]] tranquila cerca del parque.",
     "de": "Ich wohne in einem ruhigen [[Viertel]] nahe dem Park."
@@ -2920,6 +3004,7 @@
    "id": "w-el-recibo",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "Guarde el [[recibo]] por si acaso.",
     "de": "Bewahren Sie die [[Quittung]] für alle Fälle auf."
@@ -2950,7 +3035,8 @@
     }
    },
    "themes": [
-    "preise"
+    "preise",
+    "tramites"
    ]
   },
   {
@@ -2960,6 +3046,7 @@
    "id": "w-reclamar",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "Voy a [[reclamar]], me cobraron dos veces.",
     "de": "Ich werde [[reklamieren]], sie haben mir doppelt berechnet."
@@ -2988,7 +3075,10 @@
      "wrong": "anrufen",
      "wrong2": "heißen"
     }
-   }
+   },
+   "themes": [
+    "tramites"
+   ]
   },
   {
    "deck": "wortschatz",
@@ -2997,6 +3087,7 @@
    "id": "w-el-permiso",
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "Para vender en la plaza se necesita [[permiso]] de la alcaldía.",
     "de": "Um auf dem Platz zu verkaufen, braucht man eine [[Genehmigung]] vom Rathaus."
@@ -3025,7 +3116,10 @@
      "wrong": "miserabel",
      "wrong2": "miserabel (sie)"
     }
-   }
+   },
+   "themes": [
+    "tramites"
+   ]
   },
   {
    "deck": "wortschatz",
@@ -3034,6 +3128,7 @@
    "id": "w-sacar-la-cuenta",
    "type": "Wendung",
    "rank": 4,
+   "kind": "wendung",
    "anchor": {
     "es": "Déjeme [[sacar la cuenta]]: son tres con cincuenta.",
     "de": "Lassen Sie mich [[ausrechnen]]: das macht drei fünfzig."
@@ -3071,6 +3166,7 @@
    "id": "w-la-sombrilla",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "En invierno nunca salgo sin [[sombrilla]].",
     "de": "In der Regenzeit gehe ich nie ohne [[Regenschirm]] raus."
@@ -3111,6 +3207,7 @@
    "id": "w-el-tambo-de-gas",
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
    "anchor": {
     "es": "Se acabó el [[tambo]] de gas en plena horneada.",
     "de": "Mitten beim Backen war die [[Gasflasche]] leer."

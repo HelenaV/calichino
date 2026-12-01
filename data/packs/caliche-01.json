@@ -14,6 +14,8 @@
    ],
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "No le hagas caso, eso es puro [[chambre]].",
     "de": "Hör nicht drauf, das ist reiner [[Klatsch]]."
@@ -57,6 +59,8 @@
    ],
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "¡Qué [[chivo]] está tu puesto nuevo!",
     "de": "Wie [[super]] dein neuer Stand ist!"
@@ -100,6 +104,8 @@
    ],
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Ese [[cipote]] me ayuda a cargar las cajas.",
     "de": "Der [[Junge]] hilft mir, die Kisten zu tragen."
@@ -143,6 +149,8 @@
    ],
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Mi [[bicho]] ya va a la escuela.",
     "de": "Mein [[Kleiner]] geht schon zur Schule."
@@ -186,6 +194,8 @@
    ],
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Ese señor tiene un montón de [[pisto]].",
     "de": "Der Herr hat einen Haufen [[Geld]]."
@@ -226,6 +236,8 @@
    ],
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Él es mi [[chero]] desde la escuela.",
     "de": "Er ist mein [[Kumpel]] seit der Schule."
@@ -270,6 +282,7 @@
    ],
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "¿[[Qué onda]], cómo te fue en el mercado?",
     "de": "[[Was geht]], wie lief's auf dem Markt?"
@@ -313,6 +326,8 @@
    ],
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
+   "caliche": true,
    "anchor": {
     "es": "–Nos vemos a las ocho. –[[Va pues]].",
     "de": "–Wir sehen uns um acht. –[[Alles klar]]."
@@ -357,6 +372,8 @@
    ],
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
+   "caliche": true,
    "anchor": {
     "es": "¡[[A la gran]], qué calor hace hoy!",
     "de": "[[Wahnsinn]], ist das heiß heute!"
@@ -400,6 +417,8 @@
    ],
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "¡[[Puchica]], se fue la luz otra vez!",
     "de": "[[Mensch]], der Strom ist schon wieder weg!"
@@ -430,7 +449,8 @@
     }
    },
    "themes": [
-    "chisme"
+    "chisme",
+    "dia"
    ]
   },
   {
@@ -444,6 +464,8 @@
    ],
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "¡[[Puya]], qué susto me diste!",
     "de": "[[Mann]], hast du mich erschreckt!"
@@ -484,6 +506,8 @@
    ],
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "El [[chucho]] del vecino ladra toda la noche.",
     "de": "Der [[Köter]] des Nachbarn bellt die ganze Nacht."
@@ -528,6 +552,7 @@
    ],
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "[[Ahorita]] le atiendo, señora.",
     "de": "Ich bediene Sie [[gleich]], meine Dame."
@@ -556,7 +581,10 @@
      "wrong": "gleich draußen",
      "wrong2": "draußen"
     }
-   }
+   },
+   "themes": [
+    "tiempo"
+   ]
   },
   {
    "deck": "caliche",
@@ -568,6 +596,7 @@
    ],
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "–¿Te veo mañana? –¡[[Dale]]!",
     "de": "–Sehen wir uns morgen? –[[Okay]]!"
@@ -612,6 +641,7 @@
    ],
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
    "anchor": {
     "es": "–¡Doña Rosa! –¿[[Mande]]?",
     "de": "–Doña Rosa! –[[Ja, bitte]]?"
@@ -655,6 +685,8 @@
    ],
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "No seas [[bayunco]], ponte serio.",
     "de": "Sei nicht so [[albern]], werd mal ernst."
@@ -695,6 +727,8 @@
    ],
    "type": "Wendung",
    "rank": 4,
+   "kind": "wendung",
+   "caliche": true,
    "anchor": {
     "es": "Había un [[cachimbo]] de gente en la feria.",
     "de": "Es war ein [[Haufen]] Leute auf dem Fest."
@@ -736,6 +770,8 @@
    ],
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "¡Ese gol estuvo [[cachimbón]]!",
     "de": "Das Tor war [[spitze]]!"
@@ -779,6 +815,8 @@
    ],
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Pásame ese [[chunche]] que está en la mesa.",
     "de": "Gib mir mal das [[Dingsbums]], das auf dem Tisch liegt."
@@ -819,6 +857,8 @@
    ],
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "¡Venga, [[chela]], le doy buen precio!",
     "de": "Kommen Sie, [[Blonde]], ich mache Ihnen einen guten Preis!"
@@ -859,6 +899,8 @@
    ],
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Ya hablas como [[guanaca]].",
     "de": "Du sprichst schon wie eine [[Salvadorianerin]]."
@@ -899,6 +941,7 @@
    ],
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "Mi cuñado es [[chapín]], de Quetzaltenango.",
     "de": "Mein Schwager ist [[Guatemalteke]], aus Quetzaltenango."
@@ -939,6 +982,7 @@
    ],
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "El señor de las frutas es [[catracho]].",
     "de": "Der Obsthändler ist [[Honduraner]]."
@@ -980,6 +1024,8 @@
    ],
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Ese [[maje]] me quiso cobrar el doble.",
     "de": "Der [[Typ]] wollte mir das Doppelte abknöpfen."
@@ -1024,6 +1070,8 @@
    ],
    "type": "Wendung",
    "rank": 4,
+   "kind": "wendung",
+   "caliche": true,
    "anchor": {
     "es": "Le pregunté por el pisto y [[se hace el maje]].",
     "de": "Ich habe ihn nach dem Geld gefragt und er [[stellt sich dumm]]."
@@ -1064,6 +1112,7 @@
    ],
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Mi hijo consiguió [[chamba]] en San Salvador.",
     "de": "Mein Sohn hat [[Arbeit]] in San Salvador gefunden."
@@ -1107,6 +1156,7 @@
    ],
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "Los sábados toca [[chambear]] desde temprano.",
     "de": "Samstags heißt es früh [[arbeiten]]."
@@ -1151,6 +1201,8 @@
    ],
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Deme tres pupusas [[revueltas]] y una de frijol con queso.",
     "de": "Geben Sie mir drei [[gemischte]] Pupusas und eine mit Bohnen und Käse."
@@ -1195,6 +1247,8 @@
    ],
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Las pupusas sin [[curtido]] no son pupusas.",
     "de": "Pupusas ohne [[Curtido]] sind keine Pupusas."
@@ -1239,6 +1293,8 @@
    ],
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Una pupusa de queso con [[loroco]], por favor.",
     "de": "Eine Pupusa mit Käse und [[Loroco]], bitte."
@@ -1283,6 +1339,8 @@
    ],
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Con este calor se me antoja una [[minuta]] de tamarindo.",
     "de": "Bei dieser Hitze hätte ich Lust auf ein Tamarinden-[[Raspeleis]]."
@@ -1327,6 +1385,8 @@
    ],
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "En agosto hay [[riguas]] en todas partes.",
     "de": "Im August gibt es überall [[Riguas]]."
@@ -1371,6 +1431,8 @@
    ],
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "En las fiestas de agosto siempre hay [[atol]] de elote.",
     "de": "Bei den Augustfesten gibt es immer [[Atol]] aus jungem Mais."
@@ -1414,6 +1476,8 @@
    ],
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Lávate las manos, las tienes bien [[shucas]].",
     "de": "Wasch dir die Hände, sie sind ganz [[dreckig]]."
@@ -1455,6 +1519,8 @@
    ],
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "De desayuno: huevos, plátano frito y [[casamiento]].",
     "de": "Zum Frühstück: Eier, gebratene Kochbanane und [[Reis mit Bohnen]]."
@@ -1499,6 +1565,8 @@
    ],
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "En Navidad hacemos pan con [[chompipe]].",
     "de": "An Weihnachten machen wir Brot mit [[Truthahn]]."
@@ -1542,6 +1610,8 @@
    ],
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "El vecino mató un [[tunco]] para la fiesta.",
     "de": "Der Nachbar hat ein [[Schwein]] für das Fest geschlachtet."
@@ -1585,6 +1655,8 @@
    ],
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Hay un montón de [[zopes]] sobre el basurero.",
     "de": "Über der Müllkippe sind ein Haufen [[Geier]]."
@@ -1628,6 +1700,8 @@
    ],
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "En octubre los cipotes vuelan [[piscuchas]].",
     "de": "Im Oktober lassen die Kinder [[Drachen]] steigen."
@@ -1671,6 +1745,8 @@
    ],
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Lleva una [[chumpa]], en la noche hace frío en Comasagua.",
     "de": "Nimm eine [[Jacke]] mit, nachts ist es kalt in Comasagua."
@@ -1711,6 +1787,8 @@
    ],
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Para ir al río me pongo los [[caites]].",
     "de": "Um zum Fluss zu gehen, ziehe ich die [[Sandalen]] an."
@@ -1751,6 +1829,8 @@
    ],
    "type": "Wendung",
    "rank": 4,
+   "kind": "wendung",
+   "caliche": true,
    "anchor": {
     "es": "Me dieron el pan [[de choto]] por ser clienta.",
     "de": "Sie haben mir das Brot [[gratis]] gegeben, weil ich Kundin bin."
@@ -1794,6 +1874,8 @@
    ],
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "El bebé no se duerme sin su [[pacha]].",
     "de": "Das Baby schläft nicht ohne seine [[Flasche]] ein."
@@ -1834,6 +1916,8 @@
    ],
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "En las fiestas del pueblo corre el [[guaro]].",
     "de": "Bei den Dorffesten fließt der [[Schnaps]]."
@@ -1874,6 +1958,8 @@
    ],
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "El vecino llegó bien [[bolo]] anoche.",
     "de": "Der Nachbar kam gestern Nacht ganz [[betrunken]] an."
@@ -1914,6 +2000,8 @@
    ],
    "type": "Wendung",
    "rank": 4,
+   "kind": "wendung",
+   "caliche": true,
    "anchor": {
     "es": "Hoy no puedo trabajar, ando [[de goma]].",
     "de": "Heute kann ich nicht arbeiten, ich bin [[verkatert]]."
@@ -1954,6 +2042,8 @@
    ],
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Ese examen estuvo [[chiche]].",
     "de": "Die Prüfung war [[leicht]]."
@@ -1994,6 +2084,8 @@
    ],
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Conjugar los verbos irregulares está [[yuca]].",
     "de": "Die unregelmäßigen Verben zu konjugieren ist [[schwierig]]."
@@ -2034,6 +2126,8 @@
    ],
    "type": "Wort",
    "rank": 5,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Ese [[chirís]] ya quiere ayudar en el puesto.",
     "de": "Der [[Knirps]] will schon am Stand helfen."
@@ -2077,6 +2171,8 @@
    ],
    "type": "Wort",
    "rank": 5,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Mi hija tiene el pelo bien [[colocho]].",
     "de": "Meine Tochter hat ganz [[lockiges]] Haar."
@@ -2117,6 +2213,8 @@
    ],
    "type": "Wendung",
    "rank": 5,
+   "kind": "wendung",
+   "caliche": true,
    "anchor": {
     "es": "[[Me chimé]] la rodilla cuando me caí de la moto.",
     "de": "Ich [[habe mir]] das Knie [[aufgeschürft]], als ich vom Motorrad fiel."
@@ -2160,6 +2258,8 @@
    ],
    "type": "Wort",
    "rank": 5,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "El niño salió [[chulón]] corriendo al patio.",
     "de": "Der Junge rannte [[nackt]] in den Hof."
@@ -2200,6 +2300,8 @@
    ],
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "–¿Te molesta? –¡[[Nombre]], para nada!",
     "de": "–Stört es dich? –[[Ach was]], überhaupt nicht!"
@@ -2244,6 +2346,7 @@
    ],
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "–¿Vamos a la playa? –¡[[Simón]]!",
     "de": "–Fahren wir an den Strand? –[[Klar]]!"
@@ -2288,6 +2391,8 @@
    ],
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "–¿Son tres dólares? –¡[[Cabal]]!",
     "de": "–Sind es drei Dollar? –[[Genau]]!"
@@ -2331,6 +2436,7 @@
    ],
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "[[Fíjese que]] hoy no hice pan de banano, se me acabaron.",
     "de": "[[Wissen Sie]], heute habe ich kein Bananenbrot gemacht, sie sind mir ausgegangen."
@@ -2375,6 +2481,7 @@
    ],
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "Mañana, [[primero Dios]], abro el puesto temprano.",
     "de": "Morgen mache ich, [[so Gott will]], den Stand früh auf."
@@ -2418,6 +2525,7 @@
    ],
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "–Gracias por el pastel. –[[Con mucho gusto]].",
     "de": "–Danke für den Kuchen. –[[Gern geschehen]]."
@@ -2461,6 +2569,7 @@
    ],
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "[[Ya mero]] está listo el pan.",
     "de": "Das Brot ist [[gleich]] fertig."
@@ -2491,6 +2600,7 @@
     }
    },
    "themes": [
+    "tiempo",
     "bus"
    ]
   },
@@ -2504,6 +2614,7 @@
    ],
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "Se acabó el pan, [[ni modo]], mañana hago más.",
     "de": "Das Brot ist aus, [[da kann man nichts machen]], morgen mache ich mehr."
@@ -2532,7 +2643,10 @@
      "wrong": "nicht mal ein Affe",
      "wrong2": "nicht mal eine Äffin"
     }
-   }
+   },
+   "themes": [
+    "dia"
+   ]
   },
   {
    "deck": "caliche",
@@ -2544,6 +2658,7 @@
    ],
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "¡[[Qué chulo]] te quedó el pastel!",
     "de": "[[Wie hübsch]] dein Kuchen geworden ist!"
@@ -2588,6 +2703,7 @@
    ],
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "No digas [[babosadas]], eso no es cierto.",
     "de": "Red keinen [[Blödsinn]], das stimmt nicht."
@@ -2632,6 +2748,8 @@
    ],
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
+   "caliche": true,
    "anchor": {
     "es": "¿Me puede [[dar jalón]] hasta el desvío?",
     "de": "Können Sie mich bis zur Abzweigung [[mitnehmen]]?"
@@ -2676,6 +2794,7 @@
    ],
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "[[Ponte las pilas]], que ya vienen los clientes.",
     "de": "[[Halt dich ran]], die Kunden kommen gleich."
@@ -2719,6 +2838,8 @@
    ],
    "type": "Wendung",
    "rank": 4,
+   "kind": "wendung",
+   "caliche": true,
    "anchor": {
     "es": "[[Ponte buzo]] con el vuelto, a veces te dan mal.",
     "de": "[[Pass auf]] beim Wechselgeld, manchmal geben sie dir falsch raus."
@@ -2759,6 +2880,8 @@
    ],
    "type": "Wendung",
    "rank": 4,
+   "kind": "wendung",
+   "caliche": true,
    "anchor": {
     "es": "Ponte [[trucha]] en el bus, que hay ladrones.",
     "de": "Sei [[auf Zack]] im Bus, es gibt Diebe."
@@ -2800,6 +2923,8 @@
    ],
    "type": "Wendung",
    "rank": 4,
+   "kind": "wendung",
+   "caliche": true,
    "anchor": {
     "es": "No le creas, ese solo [[paja]] habla.",
     "de": "Glaub ihm nicht, der erzählt nur [[Quatsch]]."
@@ -2843,6 +2968,8 @@
    ],
    "type": "Wendung",
    "rank": 5,
+   "kind": "wendung",
+   "caliche": true,
    "anchor": {
     "es": "El vecino tiene la música [[a todo mecate]].",
     "de": "Der Nachbar hat die Musik [[voll aufgedreht]]."
@@ -2887,6 +3014,8 @@
    ],
    "type": "Wendung",
    "rank": 5,
+   "kind": "wendung",
+   "caliche": true,
    "anchor": {
     "es": "Te presento a mi [[jaña]].",
     "de": "Ich stell dir meine [[Freundin]] vor."
@@ -2931,6 +3060,8 @@
    ],
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Había bastante [[mara]] en el partido.",
     "de": "Es waren ziemlich viele [[Leute]] beim Spiel."
@@ -2973,6 +3104,7 @@
    ],
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "Lo que digan los demás, [[me vale]].",
     "de": "Was die anderen sagen, [[ist mir wurscht]]."
@@ -3016,6 +3148,8 @@
    ],
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
+   "caliche": true,
    "anchor": {
     "es": "[[Me da cólera]] que la gente tire basura en la calle.",
     "de": "[[Es macht mich wütend]], dass die Leute Müll auf die Straße werfen."
@@ -3059,6 +3193,8 @@
    ],
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
+   "caliche": true,
    "anchor": {
     "es": "¡[[Ya estuvo]]! Dejen de pelear.",
     "de": "[[Schluss jetzt]]! Hört auf zu streiten."
@@ -3089,7 +3225,8 @@
     }
    },
    "themes": [
-    "perros"
+    "perros",
+    "kaputt"
    ]
   },
   {
@@ -3102,6 +3239,7 @@
    ],
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "Ese muchacho le anda [[echando los perros]] a tu hija.",
     "de": "Der Junge [[baggert]] deine Tochter [[an]]."
@@ -3145,6 +3283,8 @@
    ],
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
+   "caliche": true,
    "anchor": {
     "es": "Este mes ando [[pelado]], no puedo salir.",
     "de": "Diesen Monat bin ich [[pleite]], ich kann nicht ausgehen."
@@ -3185,6 +3325,7 @@
    ],
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "No seas [[haragán]], ayúdame con las cajas.",
     "de": "Sei nicht so [[faul]], hilf mir mit den Kisten."
@@ -3225,6 +3366,7 @@
    ],
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "¡[[Qué pereza]] levantarme a las cuatro!",
     "de": "[[Kein Bock]], um vier aufzustehen!"
@@ -3265,6 +3407,8 @@
    ],
    "type": "Wort",
    "rank": 5,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Vamos a hacer una carne asada con la [[cherada]].",
     "de": "Wir grillen mit der [[Clique]]."
@@ -3308,6 +3452,8 @@
    ],
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Te pago mañana, ¿[[va]]?",
     "de": "Ich zahl dir morgen, [[okay]]?"
@@ -3351,6 +3497,7 @@
    ],
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "Buenos días, doña Marta, ¿[[cómo amaneció]]?",
     "de": "Guten Morgen, Doña Marta, [[wie geht es Ihnen heute]]?"
@@ -3394,6 +3541,7 @@
    ],
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "[[Regáleme]] una libra de queso duro, por favor.",
     "de": "[[Geben Sie mir]] bitte ein Pfund Hartkäse."
@@ -3438,6 +3586,8 @@
    ],
    "type": "Wort",
    "rank": 5,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "¡Qué [[pijudo]] estuvo el concierto!",
     "de": "Das Konzert war [[krass geil]]!"
@@ -3479,6 +3629,7 @@
    ],
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "¿Me [[echa la mano]] con esta mesa, por favor?",
     "de": "[[Helfen Sie]] mir bitte mit diesem Tisch?"
@@ -3519,6 +3670,8 @@
    ],
    "type": "Wendung",
    "rank": 4,
+   "kind": "wendung",
+   "caliche": true,
    "anchor": {
     "es": "¡[[Qué clavo]]! Se me arruinó el horno.",
     "de": "[[So ein Mist]]! Mein Ofen ist kaputtgegangen."
@@ -3547,7 +3700,10 @@
      "wrong": "wie super",
      "wrong2": "wie toll (sie)"
     }
-   }
+   },
+   "themes": [
+    "dia"
+   ]
   },
   {
    "deck": "caliche",
@@ -3559,6 +3715,8 @@
    ],
    "type": "Wort",
    "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "¿Qué [[bolado]] es ese?",
     "de": "Was ist das für ein [[Ding]]?"
@@ -3600,6 +3758,8 @@
    ],
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "¿Vamos a [[pupusear]] el sábado en la noche?",
     "de": "Gehen wir Samstagabend [[Pupusas essen]]?"
@@ -3643,6 +3803,7 @@
    ],
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "¿[[Quiubo]], cómo vas?",
     "de": "[[Na]], wie geht's?"
@@ -3686,6 +3847,8 @@
    ],
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
+   "caliche": true,
    "anchor": {
     "es": "[[No sea malo]], guárdeme un pan para mañana.",
     "de": "[[Seien Sie so lieb]], legen Sie mir ein Brot für morgen zurück."
@@ -3729,6 +3892,7 @@
    ],
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "¡Pase adelante, [[a la orden]]!",
     "de": "Kommen Sie herein, [[was darf's sein]]!"
@@ -3773,6 +3937,7 @@
    ],
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "¡Gracias, [[Dios se lo pague]]!",
     "de": "Danke, [[vergelt's Gott]]!"
@@ -3817,6 +3982,8 @@
    ],
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
+   "caliche": true,
    "anchor": {
     "es": "[[No ando pisto]], ¿me prestas un dólar?",
     "de": "[[Ich habe kein Geld dabei]], leihst du mir einen Dollar?"
@@ -3831,7 +3998,7 @@
      "de": "[[Hast du Geld dabei]]? Ich will ein Raspeleis kaufen."
     }
    ],
-   "note": "Der Knackpunkt ist „andar“: In Mittelamerika heißt andar + Sache „etwas dabeihaben“ (¿Andas carro? = Bist du mit dem Auto da? / ¿Andas sombrilla? = Hast du einen Schirm dabei?). Standard: „No traigo dinero.“ „Pista“ = Spur, „prisa“ = Eile.",
+   "note": "In Mittelamerika heißt andar + Sache „dabeihaben“ (¿Andas sombrilla?). Standard: „No traigo dinero.“ pista = Spur, prisa = Eile.",
    "mc": {
     "de_es": {
      "correct": "No ando pisto",
@@ -3860,6 +4027,8 @@
    ],
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
+   "caliche": true,
    "anchor": {
     "es": "[[No seas chucho]], dame un pedacito de tu pastel.",
     "de": "[[Sei nicht so geizig]], gib mir ein Stückchen von deinem Kuchen."
@@ -3900,6 +4069,8 @@
    ],
    "type": "Wort",
    "rank": 1,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "¡Hola, [[chera]]! ¿Cómo te fue?",
     "de": "Hallo, [[Freundin]]! Wie war's?"
@@ -3944,6 +4115,8 @@
    ],
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
+   "caliche": true,
    "anchor": {
     "es": "Él siempre le dice „mi [[cherita]]“ a su novia.",
     "de": "Er nennt seine Freundin immer „meine [[Kleine]]“."

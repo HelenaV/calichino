@@ -1,0 +1,910 @@
+{
+ "pack": "themen-conectores",
+ "deck": "themen",
+ "title": "Thema: Satzverbinder",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "ni … ni",
+   "meaning": "weder … noch",
+   "id": "t-ni-ni",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "No me gusta [[ni el uno ni el otro]].",
+    "de": "Mir gefällt [[weder der eine noch der andere]]."
+   },
+   "alts": [
+    {
+     "es": "[[Ni]] hace frío [[ni]] calor, está perfecto.",
+     "de": "Es ist [[weder]] kalt [[noch]] heiß, perfekt."
+    },
+    {
+     "es": "[[Ni]] él [[ni]] su hermana vinieron.",
+     "de": "[[Weder]] er [[noch]] seine Schwester sind gekommen."
+    }
+   ],
+   "note": "ni … ni = weder … noch. Steht ni … ni nach dem Verb, braucht es vorne ein no: „No vino ni él ni ella.“ Steht es vorne, fällt das no weg: „Ni él ni ella vinieron.“",
+   "mc": {
+    "de_es": {
+     "correct": "ni el uno ni el otro",
+     "near": "o el uno o el otro",
+     "wrong": "tanto el uno como el otro",
+     "wrong2": "ni uno más"
+    },
+    "es_de": {
+     "correct": "weder der eine noch der andere",
+     "near": "entweder der eine oder der andere",
+     "wrong": "sowohl der eine als auch der andere",
+     "wrong2": "keiner mehr"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "tanto … como",
+   "meaning": "sowohl … als auch",
+   "id": "t-tanto-como",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Tanto él como ella]] trabajan en el mercado.",
+    "de": "[[Sowohl er als auch sie]] arbeiten auf dem Markt."
+   },
+   "alts": [
+    {
+     "es": "Vendemos [[tanto]] pan dulce [[como]] salado.",
+     "de": "Wir verkaufen [[sowohl]] süßes [[als auch]] salziges Brot."
+    },
+    {
+     "es": "Me gustan [[tanto]] los perros [[como]] los gatos.",
+     "de": "Ich mag [[sowohl]] Hunde [[als auch]] Katzen."
+    }
+   ],
+   "note": "tanto A como B = sowohl A als auch B (Verb im Plural). Nicht verwechseln mit dem Vergleich tan … como (so … wie): tan grande como.",
+   "mc": {
+    "de_es": {
+     "correct": "tanto él como ella",
+     "near": "tan él como ella",
+     "wrong": "ni él ni ella",
+     "wrong2": "o él o ella"
+    },
+    "es_de": {
+     "correct": "sowohl er als auch sie",
+     "near": "(falsch) so er wie sie",
+     "wrong": "weder er noch sie",
+     "wrong2": "entweder er oder sie"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "a menos que",
+   "meaning": "es sei denn",
+   "id": "t-a-menos-que",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Vamos a la playa, [[a menos que]] llueva.",
+    "de": "Wir fahren an den Strand, [[es sei denn]], es regnet."
+   },
+   "alts": [
+    {
+     "es": "No abro el domingo, [[a menos que]] haya un pedido grande.",
+     "de": "Sonntags mache ich nicht auf, [[außer]] es gibt eine große Bestellung."
+    },
+    {
+     "es": "[[A menos que]] quieras quedarte aquí para siempre, apúrate.",
+     "de": "[[Wenn du nicht]] für immer hierbleiben willst, beeil dich."
+    }
+   ],
+   "note": "a menos que + Subjuntivo = es sei denn, außer wenn. Gleichbedeutend: a no ser que. Immer Subjuntivo: a menos que llueva, haya, quieras.",
+   "mc": {
+    "de_es": {
+     "correct": "a menos que",
+     "near": "a más que",
+     "wrong": "al menos",
+     "wrong2": "por lo menos"
+    },
+    "es_de": {
+     "correct": "es sei denn",
+     "near": "(falsch)",
+     "wrong": "wenigstens",
+     "wrong2": "mindestens"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "mientras + Subjuntivo",
+   "meaning": "solange",
+   "id": "t-mientras-subjuntivo",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Que hagan lo que quieran, [[mientras sean felices]].",
+    "de": "Sollen sie machen, was sie wollen, [[solange sie glücklich sind]]."
+   },
+   "alts": [
+    {
+     "es": "[[Mientras]] no llueva, podemos sembrar.",
+     "de": "[[Solange]] es nicht regnet, können wir säen."
+    },
+    {
+     "es": "[[Mientras]] yo cocino, tú pones la mesa.",
+     "de": "[[Während]] ich koche, deckst du den Tisch."
+    }
+   ],
+   "note": "mientras + Indikativ = während (gleichzeitig): mientras cocino. mientras + Subjuntivo = solange (Bedingung): mientras sean felices, mientras no llueva.",
+   "mc": {
+    "de_es": {
+     "correct": "mientras sean felices",
+     "near": "mientras son felices",
+     "wrong": "mientras sea feliz",
+     "wrong2": "siempre que fueran felices"
+    },
+    "es_de": {
+     "correct": "solange sie glücklich sind",
+     "near": "während sie glücklich sind",
+     "wrong": "solange er glücklich ist",
+     "wrong2": "sofern sie glücklich wären"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ya que",
+   "meaning": "da (ja), weil",
+   "id": "t-ya-que",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "No le pueden entregar hoy, [[ya que]] no están en la zona.",
+    "de": "Heute kann nicht geliefert werden, [[da]] sie nicht in der Gegend sind."
+   },
+   "alts": [
+    {
+     "es": "[[Ya que]] estás aquí, ayúdame con esto.",
+     "de": "[[Wo]] du schon [[mal]] hier bist, hilf mir dabei."
+    },
+    {
+     "es": "[[Ya que]] no hay agua, lavamos mañana.",
+     "de": "[[Da]] kein Wasser da ist, waschen wir morgen."
+    }
+   ],
+   "note": "ya que = da, weil (der Grund ist bekannt), etwas formeller als porque. Am Satzanfang auch: „wo … schon mal“: Ya que vas al mercado, tráeme limones.",
+   "mc": {
+    "de_es": {
+     "correct": "ya que",
+     "near": "ya no",
+     "wrong": "aunque",
+     "wrong2": "aun así"
+    },
+    "es_de": {
+     "correct": "da (ja)",
+     "near": "nicht mehr",
+     "wrong": "obwohl",
+     "wrong2": "trotzdem"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "apenas",
+   "meaning": "sobald / kaum",
+   "id": "t-apenas",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Apenas]] llegue, le aviso.",
+    "de": "[[Sobald]] ich ankomme, sage ich Ihnen Bescheid."
+   },
+   "alts": [
+    {
+     "es": "[[Apenas]] tengo tiempo para comer.",
+     "de": "Ich habe [[kaum]] Zeit zum Essen."
+    },
+    {
+     "es": "[[Apenas]] había empezado a llover cuando se fue la luz.",
+     "de": "Es hatte [[gerade erst]] angefangen zu regnen, da fiel der Strom aus."
+    }
+   ],
+   "note": "apenas = kaum, gerade erst; in Lateinamerika auch „sobald“ (+ Subjuntivo für Zukunft: apenas llegue). Zusammengeschrieben!",
+   "mc": {
+    "de_es": {
+     "correct": "apenas",
+     "near": "a penas",
+     "wrong": "a pena",
+     "wrong2": "las penas"
+    },
+    "es_de": {
+     "correct": "sobald / kaum",
+     "near": "(falsch geschrieben)",
+     "wrong": "zur Strafe",
+     "wrong2": "die Leiden"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "aparte de eso",
+   "meaning": "abgesehen davon",
+   "id": "t-aparte-de-eso",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El cuarto es pequeño, pero [[aparte de eso]] está bien.",
+    "de": "Das Zimmer ist klein, aber [[abgesehen davon]] ist es gut."
+   },
+   "alts": [
+    {
+     "es": "[[Aparte de]] pan, vendemos café.",
+     "de": "[[Außer]] Brot verkaufen wir Kaffee."
+    },
+    {
+     "es": "[[Aparte de eso]], ¿necesita algo más?",
+     "de": "[[Abgesehen davon]], brauchen Sie noch etwas?"
+    }
+   ],
+   "note": "aparte de = abgesehen von, außer; aparte = extra, getrennt (págueme aparte = zahlen Sie getrennt). a pesar de = trotz.",
+   "mc": {
+    "de_es": {
+     "correct": "aparte de eso",
+     "near": "a pesar de eso",
+     "wrong": "a partir de eso",
+     "wrong2": "a partir de esos"
+    },
+    "es_de": {
+     "correct": "abgesehen davon",
+     "near": "trotzdem",
+     "wrong": "ab da",
+     "wrong2": "ab diesen"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "en vez de",
+   "meaning": "statt, anstatt",
+   "id": "t-en-vez-de",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[En vez de]] quejarse, ayude.",
+    "de": "[[Statt]] sich zu beschweren, helfen Sie mit."
+   },
+   "alts": [
+    {
+     "es": "Use miel [[en vez de]] azúcar.",
+     "de": "Nehmen Sie Honig [[statt]] Zucker."
+    },
+    {
+     "es": "[[En lugar de]] ir en bus, fuimos caminando.",
+     "de": "[[Statt]] mit dem Bus zu fahren, sind wir zu Fuß gegangen."
+    }
+   ],
+   "note": "en vez de / en lugar de + Nomen oder Infinitiv = statt. a la vez = gleichzeitig, tal vez = vielleicht, a veces = manchmal.",
+   "mc": {
+    "de_es": {
+     "correct": "en vez de",
+     "near": "a la vez",
+     "wrong": "en vez",
+     "wrong2": "tal vez"
+    },
+    "es_de": {
+     "correct": "statt",
+     "near": "gleichzeitig",
+     "wrong": "(unvollständig)",
+     "wrong2": "vielleicht"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "aunque + Subjuntivo",
+   "meaning": "auch wenn",
+   "id": "t-aunque-subjuntivo",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mañana abro el puesto [[aunque llueva]].",
+    "de": "Morgen mache ich den Stand auf, [[auch wenn es regnen sollte]]."
+   },
+   "alts": [
+    {
+     "es": "Salimos [[aunque llueve]].",
+     "de": "Wir gehen raus, [[obwohl es regnet]]."
+    },
+    {
+     "es": "[[Aunque]] no tenga ganas, voy a ir.",
+     "de": "[[Auch wenn]] ich keine Lust habe, gehe ich hin."
+    }
+   ],
+   "note": "aunque + Indikativ = obwohl (Tatsache: es regnet gerade). aunque + Subjuntivo = auch wenn (vielleicht, egal ob): aunque llueva.",
+   "mc": {
+    "de_es": {
+     "correct": "aunque llueva",
+     "near": "aunque llueve",
+     "wrong": "aun así llueve",
+     "wrong2": "ya que llueve"
+    },
+    "es_de": {
+     "correct": "auch wenn es regnen sollte",
+     "near": "obwohl es regnet",
+     "wrong": "trotzdem regnet es",
+     "wrong2": "da es regnet"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "sin embargo",
+   "meaning": "jedoch, trotzdem",
+   "id": "t-sin-embargo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Es caro; [[sin embargo]], vale la pena.",
+    "de": "Es ist teuer; [[trotzdem]] lohnt es sich."
+   },
+   "alts": [
+    {
+     "es": "Estudió mucho. [[Sin embargo]], no pasó el examen.",
+     "de": "Sie hat viel gelernt. [[Trotzdem]] hat sie die Prüfung nicht bestanden."
+    },
+    {
+     "es": "El pan salió bien; [[sin embargo]], le falta sal.",
+     "de": "Das Brot ist gut geworden; [[allerdings]] fehlt Salz."
+    }
+   ],
+   "note": "sin embargo = jedoch, trotzdem (geschrieben und gehoben). Mündlich eher: pero, aun así. el embargo = Pfändung, Beschlagnahme.",
+   "mc": {
+    "de_es": {
+     "correct": "sin embargo",
+     "near": "sin embarazo",
+     "wrong": "sin cargo",
+     "wrong2": "sin cargos"
+    },
+    "es_de": {
+     "correct": "jedoch",
+     "near": "ohne Schwangerschaft",
+     "wrong": "kostenlos",
+     "wrong2": "ohne Anklagen"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "o sea",
+   "meaning": "also, das heißt",
+   "id": "t-o-sea",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Viene el lunes, [[o sea]], pasado mañana.",
+    "de": "Er kommt am Montag, [[also]] übermorgen."
+   },
+   "alts": [
+    {
+     "es": "[[O sea]] que no hay pan hoy.",
+     "de": "[[Das heißt]], heute gibt es kein Brot."
+    },
+    {
+     "es": "¿[[O sea]] que ya no viene?",
+     "de": "[[Also]] kommt er nicht mehr?"
+    }
+   ],
+   "note": "o sea = also, das heißt, mit anderen Worten (wörtlich „oder sei es“). Füllwort Nummer eins in Lateinamerika. ¡Ojo! = Pass auf!",
+   "mc": {
+    "de_es": {
+     "correct": "o sea",
+     "near": "o sí",
+     "wrong": "ojalá",
+     "wrong2": "ojo"
+    },
+    "es_de": {
+     "correct": "also, das heißt",
+     "near": "oder ja",
+     "wrong": "hoffentlich",
+     "wrong2": "Achtung"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "así que",
+   "meaning": "also, deshalb",
+   "id": "t-asi-que",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Se fue la luz, [[así que]] cerramos temprano.",
+    "de": "Der Strom ist ausgefallen, [[also]] haben wir früh zugemacht."
+   },
+   "alts": [
+    {
+     "es": "No tengo cambio, [[así que]] pague con tarjeta.",
+     "de": "Ich habe kein Wechselgeld, [[also]] zahlen Sie mit Karte."
+    },
+    {
+     "es": "¿[[Así que]] te vas a mudar?",
+     "de": "[[Du]] ziehst [[also]] um?"
+    }
+   ],
+   "note": "así que = also, deshalb (Folge). Als Frage: ¿Así que …? = … also? Ebenso: por eso, entonces.",
+   "mc": {
+    "de_es": {
+     "correct": "así que",
+     "near": "así como",
+     "wrong": "a lo que",
+     "wrong2": "a los que"
+    },
+    "es_de": {
+     "correct": "also, deshalb",
+     "near": "so wie",
+     "wrong": "worauf",
+     "wrong2": "zu denen"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "por lo menos",
+   "meaning": "mindestens, wenigstens",
+   "id": "t-por-lo-menos",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Necesita sol [[por lo menos]] seis horas al día.",
+    "de": "Es braucht [[mindestens]] sechs Stunden Sonne am Tag."
+   },
+   "alts": [
+    {
+     "es": "[[Por lo menos]] no llovió.",
+     "de": "[[Wenigstens]] hat es nicht geregnet."
+    },
+    {
+     "es": "Llame [[al menos]] una vez antes de venir.",
+     "de": "Rufen Sie [[wenigstens]] einmal an, bevor Sie kommen."
+    }
+   ],
+   "note": "por lo menos / al menos = mindestens, wenigstens. a lo más / como mucho = höchstens. por lo visto = anscheinend.",
+   "mc": {
+    "de_es": {
+     "correct": "por lo menos",
+     "near": "a lo más",
+     "wrong": "por lo visto",
+     "wrong2": "por los vistos"
+    },
+    "es_de": {
+     "correct": "mindestens",
+     "near": "höchstens",
+     "wrong": "anscheinend",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ni siquiera",
+   "meaning": "nicht einmal",
+   "id": "t-ni-siquiera",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Ni siquiera]] me saludó.",
+    "de": "Er hat mich [[nicht einmal]] gegrüßt."
+   },
+   "alts": [
+    {
+     "es": "No tengo [[ni siquiera]] un dólar.",
+     "de": "Ich habe [[nicht einmal]] einen Dollar."
+    },
+    {
+     "es": "[[Ni siquiera]] sabe dónde queda.",
+     "de": "Er weiß [[nicht einmal]], wo das ist."
+    }
+   ],
+   "note": "ni siquiera = nicht einmal. siquiera allein = wenigstens: „Llámame siquiera“. Mündlich kürzer: ni: „Ni me saludó.“",
+   "mc": {
+    "de_es": {
+     "correct": "ni siquiera",
+     "near": "si quiera",
+     "wrong": "siquiera",
+     "wrong2": "ni quiera"
+    },
+    "es_de": {
+     "correct": "nicht einmal",
+     "near": "wenn er wollte",
+     "wrong": "wenigstens",
+     "wrong2": "er soll nicht wollen"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "se ve que",
+   "meaning": "anscheinend, man merkt, dass",
+   "id": "t-se-ve-que",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Se ve que]] el perro tiene hambre.",
+    "de": "[[Man sieht]], der Hund hat Hunger."
+   },
+   "alts": [
+    {
+     "es": "[[Se ve que]] llovió mucho anoche.",
+     "de": "[[Anscheinend]] hat es letzte Nacht viel geregnet."
+    },
+    {
+     "es": "[[Se nota que]] le gusta su trabajo.",
+     "de": "[[Man merkt]], dass ihm seine Arbeit gefällt."
+    }
+   ],
+   "note": "se ve que / se nota que = man sieht / merkt, dass – anscheinend. Ebenso: por lo visto, parece que.",
+   "mc": {
+    "de_es": {
+     "correct": "se ve que",
+     "near": "se cree que",
+     "wrong": "se dice que",
+     "wrong2": "se dicen que"
+    },
+    "es_de": {
+     "correct": "anscheinend",
+     "near": "man glaubt, dass",
+     "wrong": "man sagt, dass",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "tal como",
+   "meaning": "genau so wie",
+   "id": "t-tal-como",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Lo dejé [[tal como]] estaba.",
+    "de": "Ich habe es [[genau so]] gelassen, [[wie]] es war."
+   },
+   "alts": [
+    {
+     "es": "[[Tal como]] estaban las cosas, era mejor irse.",
+     "de": "[[So wie]] die Dinge standen, war es besser zu gehen."
+    },
+    {
+     "es": "Hágalo [[tal como]] le dije.",
+     "de": "Machen Sie es [[genau so, wie]] ich es Ihnen gesagt habe."
+    }
+   ],
+   "note": "tal como = genau so wie; tal cual = genau so (unverändert). tal vez = vielleicht.",
+   "mc": {
+    "de_es": {
+     "correct": "tal como",
+     "near": "tal vez",
+     "wrong": "tan como",
+     "wrong2": "tanto como"
+    },
+    "es_de": {
+     "correct": "genau so wie",
+     "near": "vielleicht",
+     "wrong": "(falsch)",
+     "wrong2": "so viel wie"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "no hay por qué",
+   "meaning": "es gibt keinen Grund",
+   "id": "t-no-hay-por-que",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[No hay por qué]] tener miedo.",
+    "de": "[[Es gibt keinen Grund]], Angst zu haben."
+   },
+   "alts": [
+    {
+     "es": "Nadie [[tiene por qué]] saberlo.",
+     "de": "Niemand [[muss]] das wissen."
+    },
+    {
+     "es": "Gracias. – [[No hay por qué]].",
+     "de": "Danke. – [[Keine Ursache]]."
+    }
+   ],
+   "note": "no hay por qué + Infinitiv = es gibt keinen Grund, zu …; no tener por qué = keinen Grund haben, nicht müssen. Als Antwort auf „gracias“: ¡No hay por qué! = Keine Ursache. Getrennt geschrieben, „qué“ mit Akzent.",
+   "mc": {
+    "de_es": {
+     "correct": "no hay por qué",
+     "near": "no hay porque",
+     "wrong": "¿por qué no hay?",
+     "wrong2": "¿por qué no hubo?"
+    },
+    "es_de": {
+     "correct": "es gibt keinen Grund",
+     "near": "(falsch geschrieben)",
+     "wrong": "warum gibt es keins?",
+     "wrong2": "warum gab es keins?"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "de todos modos",
+   "meaning": "jedenfalls, sowieso",
+   "id": "t-de-todos-modos",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "No sé si viene, pero [[de todos modos]] le guardo pan.",
+    "de": "Ich weiß nicht, ob er kommt, aber ich lege ihm [[jedenfalls]] Brot zurück."
+   },
+   "alts": [
+    {
+     "es": "[[De todas maneras]] gracias.",
+     "de": "[[Trotzdem]] danke."
+    },
+    {
+     "es": "Iba a ir [[de todos modos]].",
+     "de": "Ich wäre [[sowieso]] gegangen."
+    }
+   ],
+   "note": "de todos modos / de todas maneras / de todas formas = jedenfalls, trotzdem, sowieso.",
+   "mc": {
+    "de_es": {
+     "correct": "de todos modos",
+     "near": "de todos lados",
+     "wrong": "de un modo",
+     "wrong2": "de unos modos"
+    },
+    "es_de": {
+     "correct": "jedenfalls",
+     "near": "von überall",
+     "wrong": "auf eine Art",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "en cambio",
+   "meaning": "dagegen, hingegen",
+   "id": "t-en-cambio",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Yo madrugo; mi esposo, [[en cambio]], duerme hasta tarde.",
+    "de": "Ich stehe früh auf; mein Mann [[dagegen]] schläft lange."
+   },
+   "alts": [
+    {
+     "es": "El mango está caro; [[en cambio]], el guineo está regalado.",
+     "de": "Mangos sind teuer; Bananen [[hingegen]] kosten fast nichts."
+    },
+    {
+     "es": "Aquí llueve mucho; [[en cambio]], en la costa casi nada.",
+     "de": "Hier regnet es viel; an der Küste [[dagegen]] fast gar nicht."
+    }
+   ],
+   "note": "en cambio = dagegen, hingegen (Gegensatz). el cambio = Wechselgeld, Änderung.",
+   "mc": {
+    "de_es": {
+     "correct": "en cambio",
+     "near": "en cambios",
+     "wrong": "el cambio",
+     "wrong2": "de cambio"
+    },
+    "es_de": {
+     "correct": "hingegen",
+     "near": "in Wechseln",
+     "wrong": "das Wechselgeld",
+     "wrong2": "vom Wechsel"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "sino",
+   "meaning": "sondern",
+   "id": "t-sino",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "No es azul [[sino]] verde.",
+    "de": "Es ist nicht blau, [[sondern]] grün."
+   },
+   "alts": [
+    {
+     "es": "No vino el lunes [[sino]] el martes.",
+     "de": "Er kam nicht am Montag, [[sondern]] am Dienstag."
+    },
+    {
+     "es": "No solo vende pan, [[sino que]] también hace pasteles.",
+     "de": "Sie verkauft nicht nur Brot, [[sondern]] backt auch Torten."
+    }
+   ],
+   "note": "sino = sondern (nach Verneinung); vor einem konjugierten Verb: sino que. si no (getrennt) = wenn nicht: „Si no llueve, vamos.“",
+   "mc": {
+    "de_es": {
+     "correct": "sino",
+     "near": "si no",
+     "wrong": "sin",
+     "wrong2": "signo"
+    },
+    "es_de": {
+     "correct": "sondern",
+     "near": "wenn nicht",
+     "wrong": "ohne",
+     "wrong2": "Zeichen"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "para que + Subjuntivo",
+   "meaning": "damit",
+   "id": "t-para-que-subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Se lo digo [[para que lo sepa]].",
+    "de": "Ich sage es Ihnen, [[damit Sie es wissen]]."
+   },
+   "alts": [
+    {
+     "es": "Cierre el portón [[para que]] no se salgan los perros.",
+     "de": "Schließen Sie das Tor, [[damit]] die Hunde nicht rauslaufen."
+    },
+    {
+     "es": "Le dejo la llave [[para que]] pueda entrar.",
+     "de": "Ich lasse Ihnen den Schlüssel da, [[damit]] Sie reinkönnen."
+    }
+   ],
+   "note": "para que + Subjuntivo = damit (immer!). para + Infinitiv bei gleicher Person: Vine para ayudar. porque = weil.",
+   "mc": {
+    "de_es": {
+     "correct": "para que lo sepa",
+     "near": "para que lo sabe",
+     "wrong": "para lo que sepa",
+     "wrong2": "porque lo sabe"
+    },
+    "es_de": {
+     "correct": "damit Sie es wissen",
+     "near": "(falsch, Indikativ)",
+     "wrong": "wofür Sie es wissen",
+     "wrong2": "weil Sie es wissen"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "hasta que + Subjuntivo",
+   "meaning": "bis (zukünftig)",
+   "id": "t-hasta-que-subjuntivo",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Espere aquí [[hasta que llegue]] el bus.",
+    "de": "Warten Sie hier, [[bis]] der Bus [[kommt]]."
+   },
+   "alts": [
+    {
+     "es": "No me voy [[hasta que]] me paguen.",
+     "de": "Ich gehe nicht, [[bis]] sie mich bezahlen."
+    },
+    {
+     "es": "Revuelva [[hasta que]] hierva.",
+     "de": "Rühren Sie um, [[bis]] es kocht."
+    }
+   ],
+   "note": "hasta que + Subjuntivo, wenn es um die Zukunft geht (hasta que llegue). Bei Gewohnheit oder Vergangenheit Indikativ: siempre espero hasta que llega; esperé hasta que llegó.",
+   "mc": {
+    "de_es": {
+     "correct": "hasta que llegue",
+     "near": "hasta que llega",
+     "wrong": "desde que llegue",
+     "wrong2": "desde que llegó"
+    },
+    "es_de": {
+     "correct": "bis er kommt",
+     "near": "bis er (jedes Mal) kommt",
+     "wrong": "(falsch) seit er komme",
+     "wrong2": "seit er gekommen ist"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  }
+ ]
+}

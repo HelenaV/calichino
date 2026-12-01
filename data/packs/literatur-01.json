@@ -1,0 +1,2598 @@
+{
+ "pack": "literatur-01",
+ "deck": "literatur",
+ "title": "Literatur 1 – Wörter aus dem Lesen (nur passiv)",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "literatur",
+   "term": "toser",
+   "meaning": "husten",
+   "id": "l-toser",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "El viejo [[tosió]] antes de hablar.",
+    "de": "Der Alte [[hustete]], bevor er sprach."
+   },
+   "alts": [
+    {
+     "es": "Oyó a alguien [[toser]] en el pasillo.",
+     "de": "Er hörte jemanden im Flur [[husten]]."
+    }
+   ],
+   "note": "toser = husten; la tos = Husten. tostar = rösten.",
+   "mc": {
+    "de_es": {
+     "correct": "tosió",
+     "near": "tocó",
+     "wrong": "tostó",
+     "wrong2": "tosieron"
+    },
+    "es_de": {
+     "correct": "hustete",
+     "near": "berührte",
+     "wrong": "röstete",
+     "wrong2": "husteten"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "tirar de",
+   "meaning": "ziehen an",
+   "id": "l-tirar-de",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Desde el carro [[tiraba del baúl]] con todas sus fuerzas.",
+    "de": "Vom Auto aus [[zog]] er mit aller Kraft [[an der Truhe]]."
+   },
+   "alts": [
+    {
+     "es": "El perro [[tiró de]] la correa.",
+     "de": "Der Hund [[zog an]] der Leine."
+    }
+   ],
+   "note": "tirar de algo = an etwas ziehen (Spanien/Literatur); in LatAm sagt man jalar. tirar algo = etwas werfen / wegwerfen.",
+   "mc": {
+    "de_es": {
+     "correct": "tiraba del baúl",
+     "near": "tiraba el baúl",
+     "wrong": "tiraba del bául",
+     "wrong2": "tiraban el baúl"
+    },
+    "es_de": {
+     "correct": "zog an der Truhe",
+     "near": "warf die Truhe weg",
+     "wrong": "(falsch geschrieben)",
+     "wrong2": "warfen die Truhe weg"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "asir",
+   "meaning": "packen, ergreifen",
+   "id": "l-asir",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[Lo asieron]] por los brazos y lo sacaron.",
+    "de": "[[Sie packten ihn]] an den Armen und zogen ihn heraus."
+   },
+   "alts": [
+    {
+     "es": "[[Asió]] la cuerda con ambas manos.",
+     "de": "Er [[ergriff]] das Seil mit beiden Händen."
+    }
+   ],
+   "note": "asir (gehoben, literarisch) = packen, ergreifen. Im Alltag: agarrar. asar = braten/grillen.",
+   "mc": {
+    "de_es": {
+     "correct": "lo asieron",
+     "near": "lo asaron",
+     "wrong": "lo asustaron",
+     "wrong2": "lo ascendieron"
+    },
+    "es_de": {
+     "correct": "sie packten ihn",
+     "near": "sie brieten ihn",
+     "wrong": "sie erschreckten ihn",
+     "wrong2": "sie beförderten ihn"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "el rellano",
+   "meaning": "der Treppenabsatz",
+   "id": "l-el-rellano",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Se detuvo en [[el rellano]] de la escalera.",
+    "de": "Er blieb auf [[dem Treppenabsatz]] stehen."
+   },
+   "alts": [
+    {
+     "es": "Una vez en [[el rellano]], miró hacia abajo.",
+     "de": "Auf [[dem Absatz]] angekommen, schaute er nach unten."
+    }
+   ],
+   "note": "el rellano = Treppenabsatz (re- + llano = flach). el relleno = Füllung (auch pupusas de relleno).",
+   "mc": {
+    "de_es": {
+     "correct": "el rellano",
+     "near": "el relleno",
+     "wrong": "el llano",
+     "wrong2": "los llanos"
+    },
+    "es_de": {
+     "correct": "der Treppenabsatz",
+     "near": "die Füllung",
+     "wrong": "die Ebene",
+     "wrong2": "die Ebenen"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "abalanzarse",
+   "meaning": "sich stürzen auf",
+   "id": "l-abalanzarse",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "El perro [[se abalanzó]] sobre la comida.",
+    "de": "Der Hund [[stürzte sich]] auf das Futter."
+   },
+   "alts": [
+    {
+     "es": "[[Abalanzándose]] sobre la puerta, la cerró de golpe.",
+     "de": "Er [[warf sich]] gegen die Tür und schlug sie zu."
+    }
+   ],
+   "note": "abalanzarse sobre = sich (plötzlich) auf etwas stürzen. Alltäglicher: tirarse encima, lanzarse sobre.",
+   "mc": {
+    "de_es": {
+     "correct": "se abalanzó",
+     "near": "se balanceó",
+     "wrong": "se alcanzó",
+     "wrong2": "se alcanzaron"
+    },
+    "es_de": {
+     "correct": "stürzte sich",
+     "near": "schaukelte",
+     "wrong": "holte sich ein",
+     "wrong2": "holten sich ein"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "asomarse",
+   "meaning": "sich hinauslehnen, hervorschauen",
+   "id": "l-asomarse",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "El niño estaba [[asomado]] a la ventana.",
+    "de": "Der Junge [[lehnte sich]] aus dem Fenster."
+   },
+   "alts": [
+    {
+     "es": "El sol [[se asomaba]] entre las nubes.",
+     "de": "Die Sonne [[lugte]] zwischen den Wolken [[hervor]]."
+    }
+   ],
+   "note": "asomarse = sich hinauslehnen, herausschauen; asomar la cabeza = den Kopf herausstrecken. asombrado = erstaunt.",
+   "mc": {
+    "de_es": {
+     "correct": "asomado",
+     "near": "asombrado",
+     "wrong": "asoleado",
+     "wrong2": "asoleados"
+    },
+    "es_de": {
+     "correct": "hinausgelehnt",
+     "near": "erstaunt",
+     "wrong": "sonnenverbrannt",
+     "wrong2": "sonnenverbrannte"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "alucinado",
+   "meaning": "völlig verblüfft",
+   "id": "l-alucinado",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Se quedó [[alucinado]] con el regalo.",
+    "de": "Er war [[völlig hin und weg]] von dem Geschenk."
+   },
+   "alts": [
+    {
+     "es": "Estaban [[alucinados]] con la noticia.",
+     "de": "Sie waren [[fassungslos]] über die Nachricht."
+    }
+   ],
+   "note": "alucinar = halluzinieren; ugs. (v. a. Spanien): staunen, ausflippen. alucinado = baff, platt.",
+   "mc": {
+    "de_es": {
+     "correct": "alucinado",
+     "near": "alumbrado",
+     "wrong": "aliñado",
+     "wrong2": "aliñados"
+    },
+    "es_de": {
+     "correct": "völlig verblüfft",
+     "near": "beleuchtet",
+     "wrong": "angemacht (Salat)",
+     "wrong2": "angemachte"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "irse de la lengua",
+   "meaning": "sich verplappern",
+   "id": "l-irse-de-la-lengua",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "No quería contarlo, pero [[se fue de la lengua]].",
+    "de": "Er wollte es nicht erzählen, aber [[er hat sich verplappert]]."
+   },
+   "alts": [
+    {
+     "es": "Cuidado con él, siempre [[se va de la lengua]].",
+     "de": "Vorsicht mit ihm, er [[plaudert]] immer alles [[aus]]."
+    }
+   ],
+   "note": "irse de la lengua = mehr verraten, als man wollte. Im Alltag in SV auch: ser chambroso (tratschhaft).",
+   "mc": {
+    "de_es": {
+     "correct": "se fue de la lengua",
+     "near": "se fue a la lengua",
+     "wrong": "se fue de la lenta",
+     "wrong2": "se fueron a la lenta"
+    },
+    "es_de": {
+     "correct": "er hat sich verplappert",
+     "near": "er ging zur Zunge",
+     "wrong": "(falsch)",
+     "wrong2": "(falsch, Plural)"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "la escarcha",
+   "meaning": "der Raureif",
+   "id": "l-la-escarcha",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[La escarcha]] brillaba sobre el césped.",
+    "de": "[[Der Raureif]] glitzerte auf dem Rasen."
+   },
+   "alts": [
+    {
+     "es": "El campo amaneció cubierto de [[escarcha]].",
+     "de": "Das Feld war am Morgen mit [[Raureif]] bedeckt."
+    }
+   ],
+   "note": "la escarcha = Raureif; auch Glitzer zum Basteln. In SV nur in den Bergen ein Thema. la escarola = Endivie.",
+   "mc": {
+    "de_es": {
+     "correct": "la escarcha",
+     "near": "la escarola",
+     "wrong": "la escalera",
+     "wrong2": "las escaleras"
+    },
+    "es_de": {
+     "correct": "der Raureif",
+     "near": "die Endivie",
+     "wrong": "die Treppe",
+     "wrong2": "die Treppen"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "sin aliento",
+   "meaning": "atemlos",
+   "id": "l-sin-aliento",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Llegó [[sin aliento]] después de subir la loma.",
+    "de": "Er kam [[atemlos]] oben auf dem Hügel an."
+   },
+   "alts": [
+    {
+     "es": "La carrera lo dejó [[sin aliento]].",
+     "de": "Das Rennen [[raubte]] ihm [[den Atem]]."
+    }
+   ],
+   "note": "el aliento = Atem, auch Ermutigung (dar aliento). Alltäglicher: sin aire, ahogado. el alimento = Nahrung.",
+   "mc": {
+    "de_es": {
+     "correct": "sin aliento",
+     "near": "sin alimento",
+     "wrong": "sin aliado",
+     "wrong2": "sin aliados"
+    },
+    "es_de": {
+     "correct": "atemlos",
+     "near": "ohne Nahrung",
+     "wrong": "ohne Verbündeten",
+     "wrong2": "ohne Verbündete"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "el escondite",
+   "meaning": "das Versteck",
+   "id": "l-el-escondite",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "El perro tiene [[un escondite]] debajo de la casa.",
+    "de": "Der Hund hat [[ein Versteck]] unter dem Haus."
+   },
+   "alts": [
+    {
+     "es": "Los niños juegan al [[escondite]].",
+     "de": "Die Kinder spielen [[Verstecken]]."
+    }
+   ],
+   "note": "esconder = verstecken → el escondite = Versteck; jugar al escondite = Verstecken spielen (in SV: jugar escondelero / a las escondidas).",
+   "mc": {
+    "de_es": {
+     "correct": "un escondite",
+     "near": "un escondido",
+     "wrong": "un escudito",
+     "wrong2": "unos escuditos"
+    },
+    "es_de": {
+     "correct": "das Versteck",
+     "near": "versteckt",
+     "wrong": "das Wappenschildchen",
+     "wrong2": "die Wappenschildchen"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "vigilar",
+   "meaning": "bewachen, beobachten",
+   "id": "l-vigilar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Alguien tiene que [[vigilar]] la puerta.",
+    "de": "Jemand muss die Tür [[bewachen]]."
+   },
+   "alts": [
+    {
+     "es": "El gato [[vigilaba]] el hoyo del ratón.",
+     "de": "Die Katze [[beobachtete]] das Mauseloch."
+    }
+   ],
+   "note": "vigilar = bewachen, im Auge behalten; el vigilante = Wachmann. In SV oft: cuidar, estar pendiente.",
+   "mc": {
+    "de_es": {
+     "correct": "vigilar",
+     "near": "vigilaba",
+     "wrong": "viajar",
+     "wrong2": "viajaba"
+    },
+    "es_de": {
+     "correct": "bewachen",
+     "near": "bewachte",
+     "wrong": "reisen",
+     "wrong2": "reiste"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "entre susurros",
+   "meaning": "flüsternd",
+   "id": "l-entre-susurros",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Hablaban [[entre susurros]] para no despertar a nadie.",
+    "de": "Sie sprachen [[flüsternd]], um niemanden zu wecken."
+   },
+   "alts": [
+    {
+     "es": "Me lo dijo [[en un susurro]].",
+     "de": "Er sagte es mir [[im Flüsterton]]."
+    }
+   ],
+   "note": "el susurro = Flüstern, Rauschen; susurrar = flüstern. el suspiro = Seufzer.",
+   "mc": {
+    "de_es": {
+     "correct": "entre susurros",
+     "near": "entre sustos",
+     "wrong": "entre surcos",
+     "wrong2": "entre suspiros"
+    },
+    "es_de": {
+     "correct": "flüsternd",
+     "near": "zwischen Schrecken",
+     "wrong": "zwischen Furchen",
+     "wrong2": "seufzend"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "inundado de",
+   "meaning": "erfüllt von (Duft, Licht)",
+   "id": "l-inundado-de",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "El cuarto estaba [[inundado]] por un aroma a pan.",
+    "de": "Das Zimmer war von Brotduft [[erfüllt]]."
+   },
+   "alts": [
+    {
+     "es": "La sala quedó [[inundada]] de luz.",
+     "de": "Der Saal war [[lichtdurchflutet]]."
+    }
+   ],
+   "note": "inundar = überschwemmen; übertragen: erfüllen, durchfluten. inmundo = schmutzig, ekelhaft.",
+   "mc": {
+    "de_es": {
+     "correct": "inundado",
+     "near": "inmundo",
+     "wrong": "iluminado",
+     "wrong2": "iluminados"
+    },
+    "es_de": {
+     "correct": "erfüllt, überflutet",
+     "near": "schmutzig",
+     "wrong": "beleuchtet",
+     "wrong2": "beleuchtete"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "el búho",
+   "meaning": "die Eule (Uhu)",
+   "id": "l-el-buho",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Por la noche se oye [[el búho]] en el palo de mango.",
+    "de": "Nachts hört man [[die Eule]] im Mangobaum."
+   },
+   "alts": [
+    {
+     "es": "Tiene ojos grandes como [[un búho]].",
+     "de": "Er hat große Augen wie [[eine Eule]]."
+    }
+   ],
+   "note": "el búho = Uhu, Ohreule; la lechuza = Schleiereule. In SV gilt die lechuza als Unglücksbote. el buzo = Taucher (ponerse buzo = aufpassen, SV).",
+   "mc": {
+    "de_es": {
+     "correct": "el búho",
+     "near": "el humo",
+     "wrong": "el buzo",
+     "wrong2": "los buzos"
+    },
+    "es_de": {
+     "correct": "die Eule",
+     "near": "der Rauch",
+     "wrong": "der Taucher",
+     "wrong2": "die Taucher"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "la lechuza",
+   "meaning": "die Schleiereule",
+   "id": "l-la-lechuza",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[La lechuza]] voló sobre el techo.",
+    "de": "[[Die Schleiereule]] flog über das Dach."
+   },
+   "alts": [
+    {
+     "es": "Dicen que cuando canta [[la lechuza]], algo malo pasa.",
+     "de": "Man sagt, wenn [[die Schleiereule]] ruft, passiert etwas Schlimmes."
+    }
+   ],
+   "note": "la lechuza = Schleiereule (Volksglaube: Unglücksbote). Verwechsler: la lechuga = Salat.",
+   "mc": {
+    "de_es": {
+     "correct": "la lechuza",
+     "near": "la lechuga",
+     "wrong": "la leche",
+     "wrong2": "las leches"
+    },
+    "es_de": {
+     "correct": "die Schleiereule",
+     "near": "der Salat",
+     "wrong": "die Milch",
+     "wrong2": "die Milchsorten"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "emborrachar",
+   "meaning": "betrunken machen",
+   "id": "l-emborrachar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Querían [[emborrachar]] al novio antes de la boda.",
+    "de": "Sie wollten den Bräutigam vor der Hochzeit [[betrunken machen]]."
+   },
+   "alts": [
+    {
+     "es": "Se [[emborrachó]] con dos cervezas.",
+     "de": "Er [[war]] nach zwei Bier [[betrunken]]."
+    }
+   ],
+   "note": "borracho = betrunken → emborrachar(se) = betrunken machen / werden. In SV: bolo, andar bolo.",
+   "mc": {
+    "de_es": {
+     "correct": "emborrachar",
+     "near": "emborronar",
+     "wrong": "empacharse",
+     "wrong2": "empacharon"
+    },
+    "es_de": {
+     "correct": "betrunken machen",
+     "near": "verschmieren",
+     "wrong": "sich den Magen verderben",
+     "wrong2": "verdarben sich den Magen"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "la valentía",
+   "meaning": "der Mut",
+   "id": "l-la-valentia",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[La valentía]] no es no tener miedo.",
+    "de": "[[Mut]] heißt nicht, keine Angst zu haben."
+   },
+   "alts": [
+    {
+     "es": "Habló [[con valentía]] delante de todos.",
+     "de": "Er sprach [[mutig]] vor allen."
+    }
+   ],
+   "note": "valiente = mutig → la valentía = Mut; ebenso el valor. arrojado = kühn, draufgängerisch (gehoben). Achtung: bravo heißt bei Hunden „bissig“.",
+   "mc": {
+    "de_es": {
+     "correct": "la valentía",
+     "near": "la valencia",
+     "wrong": "la valía",
+     "wrong2": "las valías"
+    },
+    "es_de": {
+     "correct": "der Mut",
+     "near": "die Wertigkeit",
+     "wrong": "der Wert",
+     "wrong2": "die Werte"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "torcido",
+   "meaning": "schief, verdreht",
+   "id": "l-torcido",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Tenía una sonrisa [[torcida]].",
+    "de": "Er hatte ein [[schiefes]] Lächeln."
+   },
+   "alts": [
+    {
+     "es": "El cuadro está [[torcido]].",
+     "de": "Das Bild hängt [[schief]]."
+    }
+   ],
+   "note": "torcer (o→ue) = verdrehen, biegen; abbiegen (tuerza a la derecha); torcerse = sich verstauchen. torcido = schief, krumm.",
+   "mc": {
+    "de_es": {
+     "correct": "torcida",
+     "near": "tostada",
+     "wrong": "torcidas",
+     "wrong2": "tostadas"
+    },
+    "es_de": {
+     "correct": "schief",
+     "near": "geröstet",
+     "wrong": "schiefe",
+     "wrong2": "geröstete"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "tras",
+   "meaning": "nach, hinter (gehoben)",
+   "id": "l-tras",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[Tras]] la cena, salieron al jardín.",
+    "de": "[[Nach]] dem Abendessen gingen sie in den Garten."
+   },
+   "alts": [
+    {
+     "es": "Día [[tras]] día esperaba la carta.",
+     "de": "Tag [[für]] Tag wartete sie auf den Brief."
+    }
+   ],
+   "note": "tras = nach (zeitlich), hinter (räumlich) – geschrieben, gehoben. Alltag: después de, detrás de. uno tras otro = einer nach dem anderen.",
+   "mc": {
+    "de_es": {
+     "correct": "tras",
+     "near": "tres",
+     "wrong": "trás",
+     "wrong2": "atrás"
+    },
+    "es_de": {
+     "correct": "nach",
+     "near": "drei",
+     "wrong": "(falsch geschrieben)",
+     "wrong2": "hinten"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "el roble",
+   "meaning": "die Eiche",
+   "id": "l-el-roble",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Se sentó bajo [[el roble]] grueso.",
+    "de": "Er setzte sich unter [[die]] dicke [[Eiche]]."
+   },
+   "alts": [
+    {
+     "es": "La mesa es de [[roble]].",
+     "de": "Der Tisch ist aus [[Eiche]]."
+    }
+   ],
+   "note": "el roble = Eiche; fuerte como un roble = stark wie ein Baum. In SV gibt es den roble sabanero, einen anderen Baum mit rosa Blüten.",
+   "mc": {
+    "de_es": {
+     "correct": "el roble",
+     "near": "el doble",
+     "wrong": "el noble",
+     "wrong2": "los nobles"
+    },
+    "es_de": {
+     "correct": "die Eiche",
+     "near": "das Doppelte",
+     "wrong": "der Adlige",
+     "wrong2": "die Adligen"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "la flecha",
+   "meaning": "der Pfeil",
+   "id": "l-la-flecha",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Siga [[la flecha]] hasta la salida.",
+    "de": "Folgen Sie [[dem Pfeil]] bis zum Ausgang."
+   },
+   "alts": [
+    {
+     "es": "Sacó [[una flecha]] y apuntó.",
+     "de": "Er zog [[einen Pfeil]] und zielte."
+    }
+   ],
+   "note": "la flecha = Pfeil (auch Wegweiser-Pfeil). el arco = Bogen. la fecha = Datum.",
+   "mc": {
+    "de_es": {
+     "correct": "la flecha",
+     "near": "la fecha",
+     "wrong": "la flema",
+     "wrong2": "las flemas"
+    },
+    "es_de": {
+     "correct": "der Pfeil",
+     "near": "das Datum",
+     "wrong": "der Schleim",
+     "wrong2": "die Schleime"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "disparar",
+   "meaning": "schießen",
+   "id": "l-disparar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Estaba listo para [[disparar]].",
+    "de": "Er war bereit zu [[schießen]]."
+   },
+   "alts": [
+    {
+     "es": "La cámara [[dispara]] sola cada diez segundos.",
+     "de": "Die Kamera [[löst]] alle zehn Sekunden von selbst [[aus]]."
+    }
+   ],
+   "note": "disparar = schießen, auslösen; el disparo = Schuss; el gatillo = Abzug. dispararse = in die Höhe schießen (Preise).",
+   "mc": {
+    "de_es": {
+     "correct": "disparar",
+     "near": "disparó",
+     "wrong": "dispersar",
+     "wrong2": "dispersó"
+    },
+    "es_de": {
+     "correct": "schießen",
+     "near": "schoss",
+     "wrong": "zerstreuen",
+     "wrong2": "zerstreute"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "con rabia",
+   "meaning": "wütend",
+   "id": "l-con-rabia",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Cerró la puerta [[con rabia]].",
+    "de": "Er schlug [[wütend]] die Tür zu."
+   },
+   "alts": [
+    {
+     "es": "Lo dijo [[con enfado]].",
+     "de": "Er sagte es [[verärgert]]."
+    }
+   ],
+   "note": "la rabia = Wut und Tollwut; me da rabia = es macht mich wütend. el enfado = Ärger (Spanien; LatAm: el enojo). el rabo = Schwanz.",
+   "mc": {
+    "de_es": {
+     "correct": "con rabia",
+     "near": "con rabo",
+     "wrong": "con rama",
+     "wrong2": "con ramas"
+    },
+    "es_de": {
+     "correct": "wütend",
+     "near": "mit Schwanz",
+     "wrong": "mit Ast",
+     "wrong2": "mit Ästen"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "mugir",
+   "meaning": "muhen, brüllen",
+   "id": "l-mugir",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "La vaca [[mugió]] en el corral.",
+    "de": "Die Kuh [[muhte]] im Stall."
+   },
+   "alts": [
+    {
+     "es": "El viento [[mugía]] entre los árboles.",
+     "de": "Der Wind [[heulte]] zwischen den Bäumen."
+    }
+   ],
+   "note": "mugir = muhen; übertragen: heulen, brüllen (Wind, Meer). el mugido = Muhen.",
+   "mc": {
+    "de_es": {
+     "correct": "mugió",
+     "near": "mudó",
+     "wrong": "mujió",
+     "wrong2": "mudaron"
+    },
+    "es_de": {
+     "correct": "muhte, brüllte",
+     "near": "zog um",
+     "wrong": "(falsch geschrieben)",
+     "wrong2": "zogen um"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "la ortiga",
+   "meaning": "die Brennnessel",
+   "id": "l-la-ortiga",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "No toque esa planta, es [[ortiga]].",
+    "de": "Fassen Sie die Pflanze nicht an, das ist [[Brennnessel]]."
+   },
+   "alts": [
+    {
+     "es": "Hacía té de [[ortiga]].",
+     "de": "Sie machte [[Brennnessel]]tee."
+    }
+   ],
+   "note": "la ortiga = Brennnessel (pica = brennt). Im Garten ein guter Dünger (purín de ortiga = Brennnesseljauche).",
+   "mc": {
+    "de_es": {
+     "correct": "ortiga",
+     "near": "hormiga",
+     "wrong": "hortaliza",
+     "wrong2": "hortalizas"
+    },
+    "es_de": {
+     "correct": "die Brennnessel",
+     "near": "die Ameise",
+     "wrong": "das Gemüse",
+     "wrong2": "die Gemüsesorten"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "entreabierto",
+   "meaning": "halb offen, angelehnt",
+   "id": "l-entreabierto",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "La puerta ya estaba [[entreabierta]].",
+    "de": "Die Tür war schon [[angelehnt]]."
+   },
+   "alts": [
+    {
+     "es": "Dejó la ventana [[entreabierta]] por el calor.",
+     "de": "Wegen der Hitze ließ er das Fenster [[einen Spalt offen]]."
+    }
+   ],
+   "note": "entre- (halb, zwischen) + abierto = halb offen. Ebenso: entrecerrar los ojos = die Augen zusammenkneifen.",
+   "mc": {
+    "de_es": {
+     "correct": "entreabierta",
+     "near": "entrevista",
+     "wrong": "entretenida",
+     "wrong2": "entretenidas"
+    },
+    "es_de": {
+     "correct": "angelehnt",
+     "near": "das Interview",
+     "wrong": "unterhaltsam",
+     "wrong2": "unterhaltsame"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "dar una palmada",
+   "meaning": "in die Hände klatschen / klopfen",
+   "id": "l-dar-una-palmada",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[Dio una palmada]] y todos se callaron.",
+    "de": "Er [[klatschte in die Hände]], und alle verstummten."
+   },
+   "alts": [
+    {
+     "es": "Me [[dio una palmada]] en la espalda.",
+     "de": "Er [[klopfte]] mir auf den Rücken."
+    }
+   ],
+   "note": "la palma = Handfläche → la palmada = Klaps, Klatschen. la palmera = Palme, la pomada = Salbe.",
+   "mc": {
+    "de_es": {
+     "correct": "dio una palmada",
+     "near": "dio una palmera",
+     "wrong": "dio una pomada",
+     "wrong2": "dieron una pomada"
+    },
+    "es_de": {
+     "correct": "klatschte in die Hände",
+     "near": "gab eine Palme",
+     "wrong": "gab eine Salbe",
+     "wrong2": "gaben eine Salbe"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "igualar",
+   "meaning": "gleichkommen, erreichen",
+   "id": "l-igualar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Nadie puede [[igualarlo]] en la cocina.",
+    "de": "Niemand kann [[ihm]] in der Küche [[das Wasser reichen]]."
+   },
+   "alts": [
+    {
+     "es": "Hay que [[igualar]] las dos tablas.",
+     "de": "Man muss die zwei Bretter [[angleichen]]."
+    }
+   ],
+   "note": "igual = gleich → igualar = gleichmachen, gleichkommen; ¡Igualmente! = Gleichfalls!",
+   "mc": {
+    "de_es": {
+     "correct": "igualarlo",
+     "near": "igualmente",
+     "wrong": "ignorarlo",
+     "wrong2": "ignorarlos"
+    },
+    "es_de": {
+     "correct": "ihm gleichkommen",
+     "near": "ebenfalls",
+     "wrong": "ihn ignorieren",
+     "wrong2": "sie ignorieren"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "de un trago",
+   "meaning": "in einem Zug",
+   "id": "l-de-un-trago",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Se tomó el refresco [[de un trago]].",
+    "de": "Er trank die Limo [[in einem Zug]] aus."
+   },
+   "alts": [
+    {
+     "es": "Tragó la pastilla [[de un trago]].",
+     "de": "Er schluckte die Tablette [[auf einmal]]."
+    }
+   ],
+   "note": "el trago = Schluck (und Drink); tragar = schlucken. de un tirón = in einem Rutsch (Arbeit, Schlaf).",
+   "mc": {
+    "de_es": {
+     "correct": "de un trago",
+     "near": "de un trazo",
+     "wrong": "de un tirón",
+     "wrong2": "de unos tragos"
+    },
+    "es_de": {
+     "correct": "in einem Zug",
+     "near": "mit einem Strich",
+     "wrong": "auf einen Ruck",
+     "wrong2": "in einigen Schlucken"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "estremecerse",
+   "meaning": "erzittern, zusammenzucken",
+   "id": "l-estremecerse",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[Se estremeció]] de frío.",
+    "de": "Er [[erzitterte]] vor Kälte."
+   },
+   "alts": [
+    {
+     "es": "La casa [[se estremeció]] con el temblor.",
+     "de": "Das Haus [[bebte]] beim Erdbeben."
+    }
+   ],
+   "note": "estremecerse = erschauern, zittern, beben. el temblor = (leichtes) Erdbeben – in SV häufig. estrenar = zum ersten Mal benutzen / uraufführen.",
+   "mc": {
+    "de_es": {
+     "correct": "se estremeció",
+     "near": "se entristeció",
+     "wrong": "se estrenó",
+     "wrong2": "se estrenaron"
+    },
+    "es_de": {
+     "correct": "erzitterte",
+     "near": "wurde traurig",
+     "wrong": "wurde uraufgeführt",
+     "wrong2": "wurden uraufgeführt"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "tragar",
+   "meaning": "schlucken",
+   "id": "l-tragar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Sintió frío, como si [[tragara]] hielo.",
+    "de": "Ihm wurde kalt, als [[schluckte]] er Eis."
+   },
+   "alts": [
+    {
+     "es": "El perro se [[tragó]] un hueso entero.",
+     "de": "Der Hund [[hat]] einen ganzen Knochen [[verschluckt]]."
+    }
+   ],
+   "note": "tragar = schlucken; tragarse = verschlucken, (ugs.) jemandem etwas abkaufen: No me lo trago = Das glaub ich nicht. como si + Subjuntivo Imperfekt.",
+   "mc": {
+    "de_es": {
+     "correct": "tragara",
+     "near": "tragedia",
+     "wrong": "trazara",
+     "wrong2": "trazaran"
+    },
+    "es_de": {
+     "correct": "schluckte (Subj.)",
+     "near": "Tragödie",
+     "wrong": "zeichnete (Subj.)",
+     "wrong2": "zeichneten (Subj.)"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "las llamas",
+   "meaning": "die Flammen",
+   "id": "l-las-llamas",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[Las llamas]] subían hasta el techo.",
+    "de": "[[Die Flammen]] schlugen bis zur Decke."
+   },
+   "alts": [
+    {
+     "es": "El monte seco ardía en [[llamas]].",
+     "de": "Das trockene Gestrüpp stand in [[Flammen]]."
+    }
+   ],
+   "note": "la llama = Flamme und Lama (Tier). llamas lamían = Flammen züngelten (lamer = lecken). quemar el monte = Gestrüpp abbrennen (verbreitet, aber gefährlich).",
+   "mc": {
+    "de_es": {
+     "correct": "las llamas",
+     "near": "las llamadas",
+     "wrong": "las lamas",
+     "wrong2": "las llaves"
+    },
+    "es_de": {
+     "correct": "die Flammen",
+     "near": "die Anrufe",
+     "wrong": "die Lamas (Mönche)",
+     "wrong2": "die Schlüssel"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "lanzarse",
+   "meaning": "sich stürzen, sich werfen",
+   "id": "l-lanzarse",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[Se lanzó]] al agua sin pensarlo.",
+    "de": "Er [[stürzte sich]] ohne nachzudenken ins Wasser."
+   },
+   "alts": [
+    {
+     "es": "El perro [[se lanzó]] sobre la pelota.",
+     "de": "Der Hund [[warf sich]] auf den Ball."
+    }
+   ],
+   "note": "lanzar = werfen, starten (ein Produkt); lanzarse = sich stürzen, sich trauen. el lanzamiento = Start, Wurf.",
+   "mc": {
+    "de_es": {
+     "correct": "se lanzó",
+     "near": "se lavó",
+     "wrong": "se lanzaron",
+     "wrong2": "se lavaron"
+    },
+    "es_de": {
+     "correct": "stürzte sich",
+     "near": "wusch sich",
+     "wrong": "stürzten sich",
+     "wrong2": "wuschen sich"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "girar en redondo",
+   "meaning": "sich umdrehen (auf der Stelle)",
+   "id": "l-girar-en-redondo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Oyó un ruido y [[giró en redondo]].",
+    "de": "Er hörte ein Geräusch und [[fuhr herum]]."
+   },
+   "alts": [
+    {
+     "es": "El carro [[dio la vuelta]] en la esquina.",
+     "de": "Das Auto [[wendete]] an der Ecke."
+    }
+   ],
+   "note": "girar = drehen, sich drehen; en redondo = im Kreis, komplett. Alltag: darse la vuelta (sich umdrehen), dar la vuelta (wenden).",
+   "mc": {
+    "de_es": {
+     "correct": "giró en redondo",
+     "near": "giró en rodaja",
+     "wrong": "giró en redonda",
+     "wrong2": "giraron en rodajas"
+    },
+    "es_de": {
+     "correct": "drehte sich auf der Stelle um",
+     "near": "(falsch) drehte sich in Scheiben",
+     "wrong": "(falsch)",
+     "wrong2": "(falsch, Plural)"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "anhelante",
+   "meaning": "sehnsüchtig, voller Erwartung",
+   "id": "l-anhelante",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Preguntó con voz [[anhelante]] si había carta.",
+    "de": "Er fragte mit [[sehnsüchtiger]] Stimme, ob ein Brief da sei."
+   },
+   "alts": [
+    {
+     "es": "Esperaba [[anhelante]] la respuesta.",
+     "de": "Sie wartete [[voller Ungeduld]] auf die Antwort."
+    }
+   ],
+   "note": "anhelar = sich sehnen nach; el anhelo = Sehnsucht. Gehoben. Alltag: con ganas, ansioso.",
+   "mc": {
+    "de_es": {
+     "correct": "anhelante",
+     "near": "adelante",
+     "wrong": "anhelado",
+     "wrong2": "adelantado"
+    },
+    "es_de": {
+     "correct": "sehnsüchtig",
+     "near": "vorwärts",
+     "wrong": "ersehnt",
+     "wrong2": "vorgerückt"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "el rostro",
+   "meaning": "das Gesicht (gehoben)",
+   "id": "l-el-rostro",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Tenía [[el rostro]] cansado.",
+    "de": "Ihr [[Gesicht]] war müde."
+   },
+   "alts": [
+    {
+     "es": "[[Su rostro]] no mostraba ningún miedo.",
+     "de": "[[Sein Gesicht]] zeigte keinerlei Angst."
+    }
+   ],
+   "note": "el rostro = Gesicht (gehoben, literarisch); Alltag: la cara. el rastro = Spur. en absoluto = überhaupt nicht.",
+   "mc": {
+    "de_es": {
+     "correct": "el rostro",
+     "near": "el rastro",
+     "wrong": "el rastrillo",
+     "wrong2": "los rastrillos"
+    },
+    "es_de": {
+     "correct": "das Gesicht",
+     "near": "die Spur",
+     "wrong": "der Rechen",
+     "wrong2": "die Rechen (Pl.)"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "tartamudear",
+   "meaning": "stottern",
+   "id": "l-tartamudear",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "De los nervios, [[tartamudeó]].",
+    "de": "Vor Nervosität [[stotterte]] er."
+   },
+   "alts": [
+    {
+     "es": "Es [[tartamudo]] desde niño.",
+     "de": "Er [[stottert]] seit seiner Kindheit."
+    }
+   ],
+   "note": "tartamudo = Stotterer; tartamudear = stottern. Lautmalerisch („tarta“ + mudo = stumm).",
+   "mc": {
+    "de_es": {
+     "correct": "tartamudeó",
+     "near": "tamborileó",
+     "wrong": "tartamudearon",
+     "wrong2": "tamborilearon"
+    },
+    "es_de": {
+     "correct": "stotterte",
+     "near": "trommelte",
+     "wrong": "stotterten",
+     "wrong2": "trommelten"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "enroscarse",
+   "meaning": "sich ringeln, sich winden",
+   "id": "l-enroscarse",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Las sogas [[se enroscaron]] en sus piernas.",
+    "de": "Die Seile [[wickelten sich]] um seine Beine."
+   },
+   "alts": [
+    {
+     "es": "La culebra [[se enroscó]] en la rama.",
+     "de": "Die Schlange [[ringelte sich]] um den Ast."
+    }
+   ],
+   "note": "la rosca = Gewinde, Kringel → enroscar = aufschrauben, einrollen; enroscarse = sich ringeln. la culebra = Schlange (harmlos, SV-Alltag).",
+   "mc": {
+    "de_es": {
+     "correct": "se enroscaron",
+     "near": "se enroscó",
+     "wrong": "se enrocaron",
+     "wrong2": "se enrolaron"
+    },
+    "es_de": {
+     "correct": "ringelten sich",
+     "near": "ringelte sich",
+     "wrong": "rochierten",
+     "wrong2": "heuerten an"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "sujetar",
+   "meaning": "festhalten",
+   "id": "l-sujetar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Lo tenía [[sujetándolo]] con fuerza.",
+    "de": "Er hielt ihn, [[indem er ihn]] fest [[packte]]."
+   },
+   "alts": [
+    {
+     "es": "[[Sujete]] al perro, que viene el cartero.",
+     "de": "[[Halten Sie]] den Hund [[fest]], der Briefträger kommt."
+    }
+   ],
+   "note": "sujetar = festhalten, befestigen; el sujeto = Subjekt, Typ. Alltag: agarrar, detener.",
+   "mc": {
+    "de_es": {
+     "correct": "sujetándolo",
+     "near": "sujetado",
+     "wrong": "sustentándolo",
+     "wrong2": "sustentado"
+    },
+    "es_de": {
+     "correct": "ihn festhaltend",
+     "near": "festgehalten",
+     "wrong": "ihn unterhaltend",
+     "wrong2": "unterhalten"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "tropezar",
+   "meaning": "stolpern",
+   "id": "l-tropezar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[Tropezó]] con una piedra y se cayó.",
+    "de": "Er [[stolperte]] über einen Stein und fiel hin."
+   },
+   "alts": [
+    {
+     "es": "Cuidado, no se vaya a [[tropezar]] con el cable.",
+     "de": "Vorsicht, [[stolpern]] Sie nicht über das Kabel."
+    }
+   ],
+   "note": "tropezar (e→ie, z→c) con = stolpern über, (übertragen) auf jemanden stoßen. el tropiezo = Stolpern, Ausrutscher. trepar = klettern.",
+   "mc": {
+    "de_es": {
+     "correct": "tropezó",
+     "near": "trepó",
+     "wrong": "tropezaron",
+     "wrong2": "treparon"
+    },
+    "es_de": {
+     "correct": "stolperte",
+     "near": "kletterte",
+     "wrong": "stolperten",
+     "wrong2": "kletterten"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "castigar",
+   "meaning": "bestrafen",
+   "id": "l-castigar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Mi papá [[me castigó]] sin televisión.",
+    "de": "Mein Papa [[hat mich]] mit Fernsehverbot [[bestraft]]."
+   },
+   "alts": [
+    {
+     "es": "El sol [[castiga]] fuerte al mediodía.",
+     "de": "Mittags [[brennt]] die Sonne erbarmungslos."
+    }
+   ],
+   "note": "castigar = bestrafen; el castigo = Strafe; estar castigado = Hausarrest haben. Übertragen: la sequía castigó la cosecha.",
+   "mc": {
+    "de_es": {
+     "correct": "me castigó",
+     "near": "me casó",
+     "wrong": "me cansó",
+     "wrong2": "me castigaron"
+    },
+    "es_de": {
+     "correct": "hat mich bestraft",
+     "near": "hat mich verheiratet",
+     "wrong": "hat mich ermüdet",
+     "wrong2": "haben mich bestraft"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "resplandecer",
+   "meaning": "strahlen, glänzen",
+   "id": "l-resplandecer",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Sus ojos [[resplandecían]] en la oscuridad.",
+    "de": "Seine Augen [[leuchteten]] im Dunkeln."
+   },
+   "alts": [
+    {
+     "es": "El río [[resplandecía]] con el sol.",
+     "de": "Der Fluss [[glitzerte]] in der Sonne."
+    }
+   ],
+   "note": "resplandecer = strahlen, funkeln; el resplandor = Schein, Glanz. Gehoben; Alltag: brillar.",
+   "mc": {
+    "de_es": {
+     "correct": "resplandecían",
+     "near": "respondían",
+     "wrong": "resplandecía",
+     "wrong2": "respondía"
+    },
+    "es_de": {
+     "correct": "leuchteten",
+     "near": "antworteten",
+     "wrong": "leuchtete",
+     "wrong2": "antwortete"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "el enano",
+   "meaning": "der Zwerg",
+   "id": "l-el-enano",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "En el cuento aparecen siete [[enanos]].",
+    "de": "Im Märchen kommen sieben [[Zwerge]] vor."
+   },
+   "alts": [
+    {
+     "es": "Hay [[un enano]] de yeso en el jardín del vecino.",
+     "de": "Im Garten des Nachbarn steht [[ein]] Gips[[zwerg]]."
+    }
+   ],
+   "note": "el enano = Zwerg; ugs. liebevoll für kleine Kinder (¡ven acá, enano!). In SV auch el cipitío – die Kobold-Figur aus der Sage.",
+   "mc": {
+    "de_es": {
+     "correct": "enanos",
+     "near": "eneros",
+     "wrong": "ancianos",
+     "wrong2": "anciano"
+    },
+    "es_de": {
+     "correct": "Zwerge",
+     "near": "Januare",
+     "wrong": "Greise",
+     "wrong2": "Greis"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "yacer",
+   "meaning": "liegen (gehoben)",
+   "id": "l-yacer",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "El perro [[yacía]] junto a la puerta.",
+    "de": "Der Hund [[lag]] neben der Tür."
+   },
+   "alts": [
+    {
+     "es": "Aquí [[yace]] … (en las tumbas)",
+     "de": "Hier [[ruht]] … (auf Grabsteinen)"
+    }
+   ],
+   "note": "yacer = liegen, ruhen (literarisch, Grabsteine). Alltag: estar acostado, estar tirado. el yacimiento = Fundstätte.",
+   "mc": {
+    "de_es": {
+     "correct": "yacía",
+     "near": "hacía",
+     "wrong": "yacían",
+     "wrong2": "hacían"
+    },
+    "es_de": {
+     "correct": "lag",
+     "near": "machte",
+     "wrong": "lagen",
+     "wrong2": "machten"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "el acertijo",
+   "meaning": "das Rätsel",
+   "id": "l-el-acertijo",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Los niños resolvieron [[el acertijo]].",
+    "de": "Die Kinder haben [[das Rätsel]] gelöst."
+   },
+   "alts": [
+    {
+     "es": "Me puso [[una adivinanza]] difícil.",
+     "de": "Er gab mir [[ein]] schweres [[Rätsel]] auf."
+    }
+   ],
+   "note": "acertar = treffen, richtig raten → el acertijo = Rätsel; la adivinanza = Rätsel (Kinderrätsel). el acierto = Treffer, gute Entscheidung.",
+   "mc": {
+    "de_es": {
+     "correct": "el acertijo",
+     "near": "el acierto",
+     "wrong": "el acero",
+     "wrong2": "los aceros"
+    },
+    "es_de": {
+     "correct": "das Rätsel",
+     "near": "der Treffer",
+     "wrong": "der Stahl",
+     "wrong2": "die Stähle"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "a salvo",
+   "meaning": "in Sicherheit",
+   "id": "l-a-salvo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Por fin estaban [[a salvo]].",
+    "de": "Endlich waren sie [[in Sicherheit]]."
+   },
+   "alts": [
+    {
+     "es": "Los perros están [[a salvo]] dentro de la casa.",
+     "de": "Die Hunde sind im Haus [[in Sicherheit]]."
+    }
+   ],
+   "note": "a salvo = in Sicherheit; salvar = retten. sano y salvo = gesund und munter. salvo = außer (todos, salvo él).",
+   "mc": {
+    "de_es": {
+     "correct": "a salvo",
+     "near": "a salto",
+     "wrong": "al salvo",
+     "wrong2": "a saltos"
+    },
+    "es_de": {
+     "correct": "in Sicherheit",
+     "near": "im Sprung",
+     "wrong": "(falsch)",
+     "wrong2": "sprunghaft"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "el pasadizo",
+   "meaning": "der Geheimgang",
+   "id": "l-el-pasadizo",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[El pasadizo]] llevaba al jardín.",
+    "de": "[[Der Gang]] führte in den Garten."
+   },
+   "alts": [
+    {
+     "es": "Encontraron [[un pasadizo]] detrás de la pared.",
+     "de": "Sie fanden [[einen Geheimgang]] hinter der Wand."
+    }
+   ],
+   "note": "pasar → el pasadizo = schmaler (oft geheimer) Gang. el pasillo = Flur. el pasador = Riegel, Haarspange.",
+   "mc": {
+    "de_es": {
+     "correct": "el pasadizo",
+     "near": "el paraíso",
+     "wrong": "el pasador",
+     "wrong2": "los pasadores"
+    },
+    "es_de": {
+     "correct": "der Geheimgang",
+     "near": "das Paradies",
+     "wrong": "der Riegel",
+     "wrong2": "die Riegel"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "el baúl",
+   "meaning": "die Truhe / der Kofferraum",
+   "id": "l-el-baul",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Meta las bolsas en [[el baúl]] del carro.",
+    "de": "Legen Sie die Taschen in [[den Kofferraum]]."
+   },
+   "alts": [
+    {
+     "es": "Guardó todo en [[un baúl]] bajo llave.",
+     "de": "Er bewahrte alles in [[einer Truhe]] unter Verschluss auf."
+    }
+   ],
+   "note": "el baúl = Truhe; in Mittelamerika auch Kofferraum (Spanien: maletero). bajo llave = unter Verschluss.",
+   "mc": {
+    "de_es": {
+     "correct": "el baúl",
+     "near": "el bául",
+     "wrong": "el abuelo",
+     "wrong2": "los abuelos"
+    },
+    "es_de": {
+     "correct": "die Truhe",
+     "near": "(falsch geschrieben)",
+     "wrong": "der Großvater",
+     "wrong2": "die Großeltern"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "el caldero",
+   "meaning": "der Kessel",
+   "id": "l-el-caldero",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "La bruja revolvía [[el caldero]].",
+    "de": "Die Hexe rührte im [[Kessel]]."
+   },
+   "alts": [
+    {
+     "es": "Cocinamos los tamales en [[un caldero]] grande.",
+     "de": "Wir kochen die Tamales in [[einem]] großen [[Kessel]]."
+    }
+   ],
+   "note": "el caldero = (Koch-)Kessel; el caldo = Brühe; la caldera = Heizkessel. In SV für Tamales eher la olla grande / el perol.",
+   "mc": {
+    "de_es": {
+     "correct": "el caldero",
+     "near": "el caldo",
+     "wrong": "el calderón",
+     "wrong2": "los caldos"
+    },
+    "es_de": {
+     "correct": "der Kessel",
+     "near": "die Brühe",
+     "wrong": "die Fermate",
+     "wrong2": "die Brühen"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "huesudo",
+   "meaning": "knochig",
+   "id": "l-huesudo",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Es un perro [[huesudo]], hay que darle más de comer.",
+    "de": "Das ist ein [[knochiger]] Hund, man muss ihm mehr zu fressen geben."
+   },
+   "alts": [
+    {
+     "es": "Tenía las manos [[huesudas]].",
+     "de": "Er hatte [[knochige]] Hände."
+    }
+   ],
+   "note": "el hueso = Knochen → huesudo = knochig (-udo = mit viel: peludo, barbudo, cabezudo).",
+   "mc": {
+    "de_es": {
+     "correct": "huesudo",
+     "near": "peludo",
+     "wrong": "huesos",
+     "wrong2": "pelos"
+    },
+    "es_de": {
+     "correct": "knochig",
+     "near": "haarig",
+     "wrong": "Knochen",
+     "wrong2": "Haare"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "sonrosado",
+   "meaning": "rosig",
+   "id": "l-sonrosado",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "El bebé tenía las mejillas [[sonrosadas]].",
+    "de": "Das Baby hatte [[rosige]] Bäckchen."
+   },
+   "alts": [
+    {
+     "es": "Se puso [[sonrojado]] cuando la vio.",
+     "de": "Er [[wurde rot]], als er sie sah."
+    }
+   ],
+   "note": "sonrosado = rosig (von rosa); sonrojarse = erröten, ponerse rojo / colorado.",
+   "mc": {
+    "de_es": {
+     "correct": "sonrosadas",
+     "near": "sonrientes",
+     "wrong": "sonrojadas",
+     "wrong2": "sonrojada"
+    },
+    "es_de": {
+     "correct": "rosige",
+     "near": "lächelnde",
+     "wrong": "errötete",
+     "wrong2": "errötet"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "tenebroso",
+   "meaning": "finster, düster",
+   "id": "l-tenebroso",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Era un bosque [[tenebroso]].",
+    "de": "Es war ein [[finsterer]] Wald."
+   },
+   "alts": [
+    {
+     "es": "Tenía un plan [[tenebroso]].",
+     "de": "Er hatte einen [[düsteren]] Plan."
+    }
+   ],
+   "note": "las tinieblas = Finsternis → tenebroso = finster, unheimlich. temeroso = ängstlich; temer = fürchten.",
+   "mc": {
+    "de_es": {
+     "correct": "tenebroso",
+     "near": "tenedor",
+     "wrong": "temeroso",
+     "wrong2": "temerosos"
+    },
+    "es_de": {
+     "correct": "finster",
+     "near": "Gabel",
+     "wrong": "ängstlich",
+     "wrong2": "ängstliche"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "abatido",
+   "meaning": "niedergeschlagen",
+   "id": "l-abatido",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Después de la noticia estaba [[abatido]].",
+    "de": "Nach der Nachricht war er [[niedergeschlagen]]."
+   },
+   "alts": [
+    {
+     "es": "La vi muy [[abatida]].",
+     "de": "Sie wirkte sehr [[bedrückt]]."
+    }
+   ],
+   "note": "abatir = niederschlagen, abschießen → abatido = niedergeschlagen. Alltag: estar bajoneado, triste. el batido = Milchshake (in SV licuado).",
+   "mc": {
+    "de_es": {
+     "correct": "abatido",
+     "near": "abierto",
+     "wrong": "batido",
+     "wrong2": "batidos"
+    },
+    "es_de": {
+     "correct": "niedergeschlagen",
+     "near": "offen",
+     "wrong": "Milchshake",
+     "wrong2": "Milchshakes"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "de puntillas",
+   "meaning": "auf Zehenspitzen",
+   "id": "l-de-puntillas",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Entró [[de puntillas]] para no despertar al bebé.",
+    "de": "Sie kam [[auf Zehenspitzen]] herein, um das Baby nicht zu wecken."
+   },
+   "alts": [
+    {
+     "es": "Se puso [[de puntillas]] para alcanzar el estante.",
+     "de": "Sie stellte sich [[auf die Zehenspitzen]], um ans Regal zu kommen."
+    }
+   ],
+   "note": "la punta = Spitze → de puntillas = auf Zehenspitzen. LatAm auch: en puntas de pie. las pantuflas = Hausschuhe.",
+   "mc": {
+    "de_es": {
+     "correct": "de puntillas",
+     "near": "de puntitos",
+     "wrong": "de pantuflas",
+     "wrong2": "en pantuflas"
+    },
+    "es_de": {
+     "correct": "auf Zehenspitzen",
+     "near": "gepunktet",
+     "wrong": "aus Hausschuhen",
+     "wrong2": "in Hausschuhen"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "la alacena",
+   "meaning": "der Vorratsschrank",
+   "id": "l-la-alacena",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "El azúcar está en [[la alacena]].",
+    "de": "Der Zucker ist im [[Vorratsschrank]]."
+   },
+   "alts": [
+    {
+     "es": "Dormía en [[la alacena]] debajo de la escalera.",
+     "de": "Er schlief im [[Schrank]] unter der Treppe."
+    }
+   ],
+   "note": "la alacena (arab.) = Speise-, Vorratsschrank. In SV hört man auch el trastero. la azucena = Lilie.",
+   "mc": {
+    "de_es": {
+     "correct": "la alacena",
+     "near": "la azucena",
+     "wrong": "la cena",
+     "wrong2": "las cenas"
+    },
+    "es_de": {
+     "correct": "der Vorratsschrank",
+     "near": "die Lilie",
+     "wrong": "das Abendessen",
+     "wrong2": "die Abendessen"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "dar un bufido",
+   "meaning": "schnauben",
+   "id": "l-dar-un-bufido",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "El caballo [[dio un bufido]].",
+    "de": "Das Pferd [[schnaubte]]."
+   },
+   "alts": [
+    {
+     "es": "Molesto, [[dio un bufido]] y se fue.",
+     "de": "Verärgert [[schnaubte]] er und ging."
+    }
+   ],
+   "note": "bufar = schnauben, fauchen (Katze); el bufido = Schnauben. el bufete = Anwaltskanzlei, el bufón = Narr.",
+   "mc": {
+    "de_es": {
+     "correct": "dio un bufido",
+     "near": "dio un bufete",
+     "wrong": "dio un bufón",
+     "wrong2": "dieron un bufete"
+    },
+    "es_de": {
+     "correct": "schnaubte",
+     "near": "gab eine Kanzlei",
+     "wrong": "gab einen Narren",
+     "wrong2": "gaben eine Kanzlei"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "ilusionar",
+   "meaning": "Hoffnung machen, freuen",
+   "id": "l-ilusionar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Es lo único que [[me ilusiona]].",
+    "de": "Das ist das Einzige, worauf [[ich mich freue]]."
+   },
+   "alts": [
+    {
+     "es": "[[Me ilusiona]] mucho el viaje.",
+     "de": "[[Ich freue mich]] riesig auf die Reise."
+    }
+   ],
+   "note": "ilusionar = Vorfreude / Hoffnung wecken; hacerse ilusiones = sich Hoffnungen machen. Falscher Freund: „Illusion“ (= Täuschung) heißt meist la fantasía / el espejismo.",
+   "mc": {
+    "de_es": {
+     "correct": "me ilusiona",
+     "near": "me ilumina",
+     "wrong": "me ilusionan",
+     "wrong2": "me iluminan"
+    },
+    "es_de": {
+     "correct": "freut mich (sehr)",
+     "near": "erleuchtet mich",
+     "wrong": "freuen mich",
+     "wrong2": "erleuchten mich"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "tramar",
+   "meaning": "aushecken",
+   "id": "l-tramar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "¿Qué están [[tramando]] esos dos?",
+    "de": "Was [[hecken]] die zwei [[aus]]?"
+   },
+   "alts": [
+    {
+     "es": "[[Traman]] algo, se nota.",
+     "de": "Sie [[haben]] etwas [[vor]], das merkt man."
+    }
+   ],
+   "note": "tramar = aushecken, im Schilde führen (la trama = Handlung eines Romans, Gewebe). tramitar = (Antrag) bearbeiten.",
+   "mc": {
+    "de_es": {
+     "correct": "tramando",
+     "near": "tranzando",
+     "wrong": "tramitando",
+     "wrong2": "tramitaron"
+    },
+    "es_de": {
+     "correct": "aushecken",
+     "near": "(falsch)",
+     "wrong": "bearbeiten (Antrag)",
+     "wrong2": "bearbeiteten"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "los alaridos",
+   "meaning": "das Geschrei, die Schreie",
+   "id": "l-los-alaridos",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Se oían [[los alaridos]] desde la calle.",
+    "de": "Man hörte [[die Schreie]] bis auf die Straße."
+   },
+   "alts": [
+    {
+     "es": "Dio [[un alarido]] cuando vio la culebra.",
+     "de": "Sie [[schrie laut auf]], als sie die Schlange sah."
+    }
+   ],
+   "note": "el alarido = gellender Schrei. Alltag: el grito, pegar un grito. el alarde = Prahlerei.",
+   "mc": {
+    "de_es": {
+     "correct": "los alaridos",
+     "near": "los alardes",
+     "wrong": "los aliados",
+     "wrong2": "el aliado"
+    },
+    "es_de": {
+     "correct": "die Schreie",
+     "near": "die Prahlereien",
+     "wrong": "die Verbündeten",
+     "wrong2": "der Verbündete"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "repentino",
+   "meaning": "plötzlich",
+   "id": "l-repentino",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Hubo un silencio [[repentino]].",
+    "de": "Es herrschte [[plötzlich]] Stille."
+   },
+   "alts": [
+    {
+     "es": "Un aguacero [[repentino]] nos mojó a todos.",
+     "de": "Ein [[plötzlicher]] Platzregen machte uns alle nass."
+    }
+   ],
+   "note": "repentino = plötzlich (Adjektiv); de repente = plötzlich (Adverb).",
+   "mc": {
+    "de_es": {
+     "correct": "repentino",
+     "near": "repetido",
+     "wrong": "repentina",
+     "wrong2": "repetida"
+    },
+    "es_de": {
+     "correct": "plötzlich",
+     "near": "wiederholt",
+     "wrong": "plötzliche",
+     "wrong2": "wiederholte"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "mocoso",
+   "meaning": "Rotznase",
+   "id": "l-mocoso",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "¡Ese [[mocoso]] me rayó el carro!",
+    "de": "Diese [[Rotznase]] hat mir das Auto zerkratzt!"
+   },
+   "alts": [
+    {
+     "es": "Tiene la nariz [[mocosa]] por la gripe.",
+     "de": "Seine Nase [[läuft]] wegen der Grippe."
+    }
+   ],
+   "note": "los mocos = Rotz → mocoso = rotznasig; abwertend: Rotzlöffel, Göre. mohoso = schimmelig.",
+   "mc": {
+    "de_es": {
+     "correct": "mocoso",
+     "near": "mohoso",
+     "wrong": "mocosos",
+     "wrong2": "mohosos"
+    },
+    "es_de": {
+     "correct": "Rotznase",
+     "near": "schimmelig",
+     "wrong": "Rotznasen",
+     "wrong2": "schimmelige"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "fruncir el entrecejo",
+   "meaning": "die Stirn runzeln",
+   "id": "l-fruncir-el-entrecejo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Me miró [[frunciendo el entrecejo]].",
+    "de": "Er sah mich [[stirnrunzelnd]] an."
+   },
+   "alts": [
+    {
+     "es": "[[Frunció el ceño]] y no dijo nada.",
+     "de": "Er [[runzelte die Stirn]] und sagte nichts."
+    }
+   ],
+   "note": "fruncir = kräuseln, runzeln; el entrecejo / el ceño = Raum zwischen den Augenbrauen. Alltag: poner mala cara.",
+   "mc": {
+    "de_es": {
+     "correct": "frunciendo el entrecejo",
+     "near": "frunciendo el entresuelo",
+     "wrong": "fundiendo el entrecejo",
+     "wrong2": "fundiendo los entresuelos"
+    },
+    "es_de": {
+     "correct": "die Stirn runzelnd",
+     "near": "das Zwischengeschoss runzelnd",
+     "wrong": "die Stirn schmelzend",
+     "wrong2": "die Zwischengeschosse schmelzend"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "hallar",
+   "meaning": "finden (gehoben)",
+   "id": "l-hallar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[Halló]] la llave debajo de la piedra.",
+    "de": "Er [[fand]] den Schlüssel unter dem Stein."
+   },
+   "alts": [
+    {
+     "es": "No [[hallaba]] qué decir.",
+     "de": "Er [[wusste]] nicht, was er sagen sollte."
+    }
+   ],
+   "note": "hallar = finden (gehoben); el hallazgo = Fund. Alltag: encontrar. hallarse = sich befinden.",
+   "mc": {
+    "de_es": {
+     "correct": "halló",
+     "near": "calló",
+     "wrong": "hallaron",
+     "wrong2": "callaron"
+    },
+    "es_de": {
+     "correct": "fand",
+     "near": "schwieg",
+     "wrong": "fanden",
+     "wrong2": "schwiegen"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "apiadarse de",
+   "meaning": "sich erbarmen",
+   "id": "l-apiadarse-de",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[Se apiadó]] del perro y lo llevó a casa.",
+    "de": "Sie [[erbarmte sich]] des Hundes und nahm ihn mit nach Hause."
+   },
+   "alts": [
+    {
+     "es": "Nadie [[se apiadaba]] de él.",
+     "de": "Niemand [[hatte Mitleid]] mit ihm."
+    }
+   ],
+   "note": "la piedad = Mitleid, Frömmigkeit → apiadarse de = sich erbarmen. Alltag: darle lástima a alguien.",
+   "mc": {
+    "de_es": {
+     "correct": "se apiadó",
+     "near": "se apoyó",
+     "wrong": "se apiló",
+     "wrong2": "se apilaron"
+    },
+    "es_de": {
+     "correct": "erbarmte sich",
+     "near": "stützte sich",
+     "wrong": "stapelte sich",
+     "wrong2": "stapelten sich"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "los sucesos",
+   "meaning": "die Ereignisse",
+   "id": "l-los-sucesos",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Contó los horribles [[sucesos]] de esa noche.",
+    "de": "Er erzählte von den schrecklichen [[Ereignissen]] jener Nacht."
+   },
+   "alts": [
+    {
+     "es": "La sección de [[sucesos]] del periódico.",
+     "de": "Die Rubrik [[Vermischtes / Polizeimeldungen]] in der Zeitung."
+    }
+   ],
+   "note": "el suceso = Ereignis, Vorfall (nicht Erfolg! = el éxito). suceder = geschehen. Falscher Freund!",
+   "mc": {
+    "de_es": {
+     "correct": "sucesos",
+     "near": "sucesores",
+     "wrong": "éxitos",
+     "wrong2": "éxito"
+    },
+    "es_de": {
+     "correct": "die Ereignisse",
+     "near": "die Nachfolger",
+     "wrong": "die Erfolge",
+     "wrong2": "der Erfolg"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "el cuenco",
+   "meaning": "die Schale",
+   "id": "l-el-cuenco",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Le sirvió la sopa en [[un cuenco]].",
+    "de": "Er servierte ihm die Suppe in [[einer Schale]]."
+   },
+   "alts": [
+    {
+     "es": "Puso agua en [[un guacal]] para el perro.",
+     "de": "Sie stellte dem Hund Wasser in [[einer Schüssel]] hin."
+    }
+   ],
+   "note": "el cuenco = Schale, Schüssel (Spanien). In SV: el guacal (oft aus Kalebasse), el tazón.",
+   "mc": {
+    "de_es": {
+     "correct": "un cuenco",
+     "near": "un cuento",
+     "wrong": "un cuello",
+     "wrong2": "unos cuellos"
+    },
+    "es_de": {
+     "correct": "die Schale",
+     "near": "die Geschichte",
+     "wrong": "der Hals",
+     "wrong2": "die Hälse"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "crujir",
+   "meaning": "knarren, knirschen",
+   "id": "l-crujir",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "El piso de madera [[cruje]].",
+    "de": "Der Holzboden [[knarrt]]."
+   },
+   "alts": [
+    {
+     "es": "Las hojas secas [[crujían]] bajo los pies.",
+     "de": "Das trockene Laub [[raschelte]] unter den Füßen."
+    }
+   ],
+   "note": "crujir = knarren, knirschen, rascheln; crujiente = knusprig. cruzar = überqueren.",
+   "mc": {
+    "de_es": {
+     "correct": "cruje",
+     "near": "cruza",
+     "wrong": "crujen",
+     "wrong2": "cruzan"
+    },
+    "es_de": {
+     "correct": "knarrt",
+     "near": "überquert",
+     "wrong": "knarren",
+     "wrong2": "überqueren"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "el seto",
+   "meaning": "die Hecke",
+   "id": "l-el-seto",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Hay que podar [[el seto]].",
+    "de": "Man muss [[die Hecke]] schneiden."
+   },
+   "alts": [
+    {
+     "es": "El perro se metió por un hueco del [[seto]].",
+     "de": "Der Hund schlüpfte durch ein Loch in [[der Hecke]]."
+    }
+   ],
+   "note": "el seto = Hecke; el cerco vivo (LatAm) = lebender Zaun. el cesto = Korb.",
+   "mc": {
+    "de_es": {
+     "correct": "el seto",
+     "near": "el sexto",
+     "wrong": "el cesto",
+     "wrong2": "los cestos"
+    },
+    "es_de": {
+     "correct": "die Hecke",
+     "near": "der Sechste",
+     "wrong": "der Korb",
+     "wrong2": "die Körbe"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "el césped",
+   "meaning": "der Rasen",
+   "id": "l-el-cesped",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Los niños jugaban en [[el césped]].",
+    "de": "Die Kinder spielten auf [[dem Rasen]]."
+   },
+   "alts": [
+    {
+     "es": "Hay que cortar [[la grama]].",
+     "de": "Man muss [[den Rasen]] mähen."
+    }
+   ],
+   "note": "el césped = Rasen (Buch, Spanien). In SV sagt man la grama. el huésped = Gast.",
+   "mc": {
+    "de_es": {
+     "correct": "el césped",
+     "near": "el cesped",
+     "wrong": "el huésped",
+     "wrong2": "los huéspedes"
+    },
+    "es_de": {
+     "correct": "der Rasen",
+     "near": "(falsch geschrieben)",
+     "wrong": "der Gast",
+     "wrong2": "die Gäste"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "las garras",
+   "meaning": "die Krallen",
+   "id": "l-las-garras",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "El gavilán tenía [[las garras]] afiladas.",
+    "de": "Der Habicht hatte scharfe [[Krallen]]."
+   },
+   "alts": [
+    {
+     "es": "Me arañó con [[las uñas]].",
+     "de": "Er hat mich mit [[den Krallen]] gekratzt."
+    }
+   ],
+   "note": "la garra = Kralle, Klaue (Raubvogel, Raubtier); bei Hund/Katze: las uñas. tener garra = Biss haben, Kampfgeist. la garza = Reiher.",
+   "mc": {
+    "de_es": {
+     "correct": "las garras",
+     "near": "las jarras",
+     "wrong": "las garzas",
+     "wrong2": "la garza"
+    },
+    "es_de": {
+     "correct": "die Krallen",
+     "near": "die Krüge",
+     "wrong": "die Reiher",
+     "wrong2": "der Reiher"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "la horquilla",
+   "meaning": "die Haarnadel",
+   "id": "l-la-horquilla",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Abrió la cerradura con [[una horquilla]].",
+    "de": "Sie öffnete das Schloss mit [[einer Haarnadel]]."
+   },
+   "alts": [
+    {
+     "es": "Se recogió el pelo con [[una horquilla]].",
+     "de": "Sie steckte das Haar mit [[einer Haarnadel]] hoch."
+    }
+   ],
+   "note": "la horca (Gabel, Galgen) → la horquilla = Haarnadel, Gabelung. In SV: el gancho (de pelo).",
+   "mc": {
+    "de_es": {
+     "correct": "una horquilla",
+     "near": "una orquídea",
+     "wrong": "una hormiga",
+     "wrong2": "unas hormigas"
+    },
+    "es_de": {
+     "correct": "die Haarnadel",
+     "near": "die Orchidee",
+     "wrong": "die Ameise",
+     "wrong2": "die Ameisen"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "el cabo de cuerda",
+   "meaning": "das Seilende",
+   "id": "l-el-cabo-de-cuerda",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Ató la caja con [[un cabo de cuerda]].",
+    "de": "Er band die Kiste mit [[einem Stück Seil]] zu."
+   },
+   "alts": [
+    {
+     "es": "Al fin y [[al cabo]], es lo mismo.",
+     "de": "[[Letzten Endes]] ist es dasselbe."
+    }
+   ],
+   "note": "el cabo = Ende, Stück (Seil), Kap, Gefreiter. Wendungen: al fin y al cabo = letztendlich; llevar a cabo = durchführen.",
+   "mc": {
+    "de_es": {
+     "correct": "un cabo de cuerda",
+     "near": "un cabo de cuero",
+     "wrong": "un cubo de cuerda",
+     "wrong2": "unos cubos de cuero"
+    },
+    "es_de": {
+     "correct": "ein Seilende",
+     "near": "ein Stück Leder",
+     "wrong": "ein Würfel aus Seil",
+     "wrong2": "Würfel aus Leder"
+    }
+   }
+  },
+  {
+   "deck": "literatur",
+   "term": "la inanición",
+   "meaning": "das Verhungern",
+   "id": "l-la-inanicion",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Los animales murieron de [[inanición]].",
+    "de": "Die Tiere starben an [[Entkräftung]]."
+   },
+   "alts": [
+    {
+     "es": "Encontraron al perro casi muerto de [[hambre]].",
+     "de": "Sie fanden den Hund fast [[verhungert]]."
+    }
+   ],
+   "note": "la inanición = Entkräftung, Verhungern (Fachwort, gehoben). Alltag: morirse de hambre.",
+   "mc": {
+    "de_es": {
+     "correct": "inanición",
+     "near": "iniciación",
+     "wrong": "animación",
+     "wrong2": "animaciones"
+    },
+    "es_de": {
+     "correct": "das Verhungern",
+     "near": "die Einweihung",
+     "wrong": "die Belebtheit",
+     "wrong2": "die Animationen"
+    }
+   }
+  }
+ ]
+}

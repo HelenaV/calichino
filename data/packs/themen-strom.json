@@ -1,0 +1,629 @@
+{
+ "pack": "themen-strom",
+ "deck": "themen",
+ "title": "Thema: Strom & Technik",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "el apagón",
+   "meaning": "der Stromausfall (großflächig)",
+   "id": "t-el-apagon",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Con [[el apagón]] se descongeló todo el congelador.",
+    "de": "Durch [[den Stromausfall]] ist der ganze Gefrierschrank aufgetaut."
+   },
+   "alts": [
+    {
+     "es": "Hubo [[un apagón]] en todo el país.",
+     "de": "Es gab [[einen Stromausfall]] im ganzen Land."
+    },
+    {
+     "es": "Durante [[el apagón]] usamos velas.",
+     "de": "Während [[des Stromausfalls]] haben wir Kerzen benutzt."
+    }
+   ],
+   "note": "el apagón (von apagar = ausschalten, -ón = groß) = großer Stromausfall, Blackout. Im Alltag einfach: se fue la luz. Wieder da: ya vino la luz.",
+   "mc": {
+    "de_es": {
+     "correct": "el apagón",
+     "near": "el apagado",
+     "wrong": "el pegamento",
+     "wrong2": "el pegado"
+    },
+    "es_de": {
+     "correct": "der Stromausfall",
+     "near": "ausgeschaltet",
+     "wrong": "der Kleber",
+     "wrong2": "geklebt"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el corte de luz",
+   "meaning": "die (geplante) Stromabschaltung",
+   "id": "t-el-corte-de-luz",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Avisaron que [[el corte de luz]] es mañana de ocho a doce.",
+    "de": "Sie haben angekündigt, dass [[die Stromabschaltung]] morgen von acht bis zwölf ist."
+   },
+   "alts": [
+    {
+     "es": "¿Es una falla eléctrica o [[un corte programado]]?",
+     "de": "Ist das eine Störung oder [[eine geplante Abschaltung]]?"
+    },
+    {
+     "es": "Avisaron del [[corte de agua]] por la radio.",
+     "de": "Sie haben die [[Wasserabschaltung]] im Radio angekündigt."
+    }
+   ],
+   "note": "el corte = der Schnitt, die Unterbrechung. corte programado = geplante Abschaltung (Wartung), corte de agua = Wasser abgestellt. la corte (weiblich) = Gericht, Hof: la Corte Suprema.",
+   "mc": {
+    "de_es": {
+     "correct": "el corte de luz",
+     "near": "el corte de pelo",
+     "wrong": "la corte",
+     "wrong2": "las cortes"
+    },
+    "es_de": {
+     "correct": "die Stromabschaltung",
+     "near": "der Haarschnitt",
+     "wrong": "der (Königs-)Hof / das Gericht",
+     "wrong2": "die Gerichte"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "una falla eléctrica",
+   "meaning": "eine Stromstörung",
+   "id": "t-una-falla-electrica",
+   "tags": [
+    "passiv"
+   ],
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "Por [[una falla eléctrica]] no hay servicio en la colonia.",
+    "de": "Wegen [[einer Stromstörung]] gibt es in der Siedlung keinen Strom."
+   },
+   "alts": [
+    {
+     "es": "La compañía de luz reporta [[fallas]] en la zona.",
+     "de": "Der Stromversorger meldet [[Störungen]] in der Gegend."
+    }
+   ],
+   "note": "la falla (LatAm) = Störung, Defekt; fallar = versagen, ausfallen. In Spanien eher: el fallo. Achtung: el fallo kann auch „Urteil“ heißen (Gericht).",
+   "mc": {
+    "de_es": {
+     "correct": "una falla eléctrica",
+     "near": "una falda eléctrica",
+     "wrong": "un fallo médico",
+     "wrong2": "unos fallos médicos"
+    },
+    "es_de": {
+     "correct": "eine Stromstörung",
+     "near": "ein elektrischer Rock",
+     "wrong": "ein ärztliches Urteil",
+     "wrong2": "ärztliche Urteile"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la corriente",
+   "meaning": "der Strom (elektrisch)",
+   "id": "t-la-corriente",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Antes de cambiar el foco, quite [[la corriente]].",
+    "de": "Bevor Sie die Glühbirne wechseln, schalten Sie [[den Strom]] ab."
+   },
+   "alts": [
+    {
+     "es": "Ese cable tiene [[corriente]], no lo toque.",
+     "de": "Das Kabel [[steht unter Strom]], fassen Sie es nicht an."
+    },
+    {
+     "es": "Me dio [[un toque de corriente]].",
+     "de": "Ich habe [[einen Stromschlag]] bekommen."
+    }
+   ],
+   "note": "la corriente = der (elektrische) Strom, auch Strömung im Fluss. Im Alltag sagt man aber meist la luz: „se fue la luz“, „el recibo de la luz“ (Stromrechnung). el 5 del corriente = am 5. dieses Monats (Amtssprache).",
+   "mc": {
+    "de_es": {
+     "correct": "la corriente",
+     "near": "la correa",
+     "wrong": "el corriente",
+     "wrong2": "los corrientes"
+    },
+    "es_de": {
+     "correct": "der Strom",
+     "near": "die Leine",
+     "wrong": "laufend (Monat)",
+     "wrong2": "die Laufenden"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la caja de breakers",
+   "meaning": "der Sicherungskasten",
+   "id": "t-la-caja-de-breakers",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Se fue la luz solo en la cocina, revise [[la caja de breakers]].",
+    "de": "Nur in der Küche ist der Strom weg, schauen Sie im [[Sicherungskasten]] nach."
+   },
+   "alts": [
+    {
+     "es": "[[Se botó el breaker]] cuando prendí la plancha.",
+     "de": "[[Die Sicherung ist rausgeflogen]], als ich das Bügeleisen eingeschaltet habe."
+    },
+    {
+     "es": "Hay que subir [[el breaker]] otra vez.",
+     "de": "Man muss [[die Sicherung]] wieder reinmachen."
+    }
+   ],
+   "note": "In Mittelamerika sagt man englisch el breaker (sprich: „brékar“) für die Sicherung; se botó / se disparó el breaker = die Sicherung ist rausgeflogen. Lehrbuchwort: el disyuntor / el interruptor automático.",
+   "mc": {
+    "de_es": {
+     "correct": "la caja de breakers",
+     "near": "la caja de cambios",
+     "wrong": "la caja fuerte",
+     "wrong2": "las cajas fuertes"
+    },
+    "es_de": {
+     "correct": "der Sicherungskasten",
+     "near": "das Getriebe",
+     "wrong": "der Tresor",
+     "wrong2": "die Tresore"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el voltaje",
+   "meaning": "die Spannung",
+   "id": "t-el-voltaje",
+   "tags": [
+    "passiv"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "En esta powerbank [[el voltaje]] baja poco a poco.",
+    "de": "Bei dieser Powerbank sinkt [[die Spannung]] nach und nach."
+   },
+   "alts": [
+    {
+     "es": "Los cambios de [[voltaje]] arruinan los aparatos.",
+     "de": "[[Spannungsschwankungen]] machen die Geräte kaputt."
+    }
+   ],
+   "note": "el voltaje = elektrische Spannung. Gegen Schwankungen nutzt man un regulador de voltaje. ¡Se apagó de golpe! = Es ging schlagartig aus.",
+   "mc": {
+    "de_es": {
+     "correct": "el voltaje",
+     "near": "el vendaje",
+     "wrong": "el viaje",
+     "wrong2": "los viajes"
+    },
+    "es_de": {
+     "correct": "die Spannung",
+     "near": "der Verband",
+     "wrong": "die Reise",
+     "wrong2": "die Reisen"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "de golpe",
+   "meaning": "schlagartig, auf einen Schlag",
+   "id": "t-de-golpe",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "La batería no se apaga [[de golpe]]; avisa antes.",
+    "de": "Der Akku geht nicht [[schlagartig]] aus; er warnt vorher."
+   },
+   "alts": [
+    {
+     "es": "Soltó la cuerda [[de golpe]].",
+     "de": "Er ließ das Seil [[auf einmal]] los."
+    },
+    {
+     "es": "No se lo tome todo [[de golpe]].",
+     "de": "Trinken Sie es nicht alles [[auf einmal]]."
+    }
+   ],
+   "note": "el golpe = Schlag, Stoß, Druckstelle. de golpe = plötzlich, auf einmal. de un golpe = mit einem Schlag. Ähnlich: de repente.",
+   "mc": {
+    "de_es": {
+     "correct": "de golpe",
+     "near": "de golpes",
+     "wrong": "a golpes",
+     "wrong2": "un golpe"
+    },
+    "es_de": {
+     "correct": "schlagartig",
+     "near": "aus Schlägen",
+     "wrong": "mit Schlägen",
+     "wrong2": "ein Schlag"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ahorrar energía",
+   "meaning": "Energie sparen",
+   "id": "t-ahorrar-energia",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Apague la luz para [[ahorrar energía]].",
+    "de": "Machen Sie das Licht aus, um [[Strom zu sparen]]."
+   },
+   "alts": [
+    {
+     "es": "El modo de [[ahorro de energía]] dura más.",
+     "de": "Der [[Energiesparmodus]] hält länger."
+    },
+    {
+     "es": "Desconecto el cargador para [[ahorrar]] un poco.",
+     "de": "Ich ziehe das Ladegerät aus der Steckdose, um ein bisschen [[zu sparen]]."
+    }
+   ],
+   "note": "ahorrar = sparen (Geld, Zeit, Strom); el ahorro = die Ersparnis. ahorcar = erhängen, ahogar = ertränken/ersticken.",
+   "mc": {
+    "de_es": {
+     "correct": "ahorrar energía",
+     "near": "ahorcar energía",
+     "wrong": "ahogar la energía",
+     "wrong2": "ahogaron la energía"
+    },
+    "es_de": {
+     "correct": "Energie sparen",
+     "near": "(falsch) Energie erhängen",
+     "wrong": "die Energie ersticken",
+     "wrong2": "erstickten die Energie"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "prender / apagar",
+   "meaning": "einschalten / ausschalten",
+   "id": "t-prender-apagar",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Prenda la luz]], por favor, no veo nada.",
+    "de": "[[Machen Sie]] bitte [[das Licht an]], ich sehe nichts."
+   },
+   "alts": [
+    {
+     "es": "¿Puede [[apagar]] el ventilador?",
+     "de": "Können Sie den Ventilator [[ausschalten]]?"
+    },
+    {
+     "es": "El celular no [[prende]].",
+     "de": "Das Handy [[geht nicht an]]."
+    }
+   ],
+   "note": "In Lateinamerika: prender = einschalten (auch Feuer anzünden), apagar = ausschalten. In Spanien: encender. la prenda = Kleidungsstück.",
+   "mc": {
+    "de_es": {
+     "correct": "prenda la luz",
+     "near": "prenda la ropa",
+     "wrong": "prende la luz",
+     "wrong2": "prenden la luz"
+    },
+    "es_de": {
+     "correct": "schalten Sie das Licht ein",
+     "near": "(falsch) Kleidungsstück das Licht",
+     "wrong": "schalte das Licht ein",
+     "wrong2": "sie schalten das Licht ein"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "por accidente",
+   "meaning": "aus Versehen",
+   "id": "t-por-accidente",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Presionó el botón [[por accidente]].",
+    "de": "Er hat den Knopf [[aus Versehen]] gedrückt."
+   },
+   "alts": [
+    {
+     "es": "Perdón, lo borré [[sin querer]].",
+     "de": "Entschuldigung, ich habe es [[aus Versehen]] gelöscht."
+    },
+    {
+     "es": "¡No lo hizo [[a propósito]]!",
+     "de": "Er hat es nicht [[absichtlich]] gemacht!"
+    }
+   ],
+   "note": "por accidente / sin querer = aus Versehen; a propósito = absichtlich (und: übrigens! – „A propósito, ¿vino el señor?“). Gegenteil-Paar merken: sin querer ⇔ a propósito.",
+   "mc": {
+    "de_es": {
+     "correct": "por accidente",
+     "near": "a propósito",
+     "wrong": "por ocasión",
+     "wrong2": "por ocasiones"
+    },
+    "es_de": {
+     "correct": "aus Versehen",
+     "near": "absichtlich",
+     "wrong": "(falsch) zur Gelegenheit",
+     "wrong2": "(falsch) zu Gelegenheiten"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la captura de pantalla",
+   "meaning": "der Screenshot",
+   "id": "t-la-captura-de-pantalla",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "En [[la captura]] que le acabo de mandar se ve justo esta pantalla.",
+    "de": "Auf [[dem Screenshot]], den ich Ihnen gerade geschickt habe, sieht man genau diese Seite."
+   },
+   "alts": [
+    {
+     "es": "Tómele [[captura]] al recibo.",
+     "de": "Machen Sie [[einen Screenshot]] von der Quittung."
+    },
+    {
+     "es": "Le mando [[un pantallazo]].",
+     "de": "Ich schicke Ihnen [[einen Screenshot]]."
+    }
+   ],
+   "note": "la captura (de pantalla) = Screenshot; tomar/hacer captura. Ebenso üblich: el pantallazo. capturar = fangen, festnehmen.",
+   "mc": {
+    "de_es": {
+     "correct": "la captura",
+     "near": "la captación",
+     "wrong": "la cápsula",
+     "wrong2": "las cápsulas"
+    },
+    "es_de": {
+     "correct": "der Screenshot",
+     "near": "die Erfassung",
+     "wrong": "die Kapsel",
+     "wrong2": "die Kapseln"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "deslizar",
+   "meaning": "wischen, schieben",
+   "id": "t-deslizar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Deslice]] a la izquierda para ver más fotos.",
+    "de": "[[Wischen Sie]] nach links, um mehr Fotos zu sehen."
+   },
+   "alts": [
+    {
+     "es": "Toque las tres rayitas y [[deslice]] hacia abajo.",
+     "de": "Tippen Sie auf die drei Striche und [[scrollen Sie]] nach unten."
+    },
+    {
+     "es": "La tapa [[se desliza]] hacia un lado.",
+     "de": "Der Deckel [[lässt sich]] zur Seite [[schieben]]."
+    }
+   ],
+   "note": "deslizar = gleiten lassen, wischen; deslizarse = rutschen, gleiten. las tres rayitas = das Menü-Symbol (☰). el botón, la pantalla, tocar (antippen).",
+   "mc": {
+    "de_es": {
+     "correct": "deslice",
+     "near": "desliza",
+     "wrong": "deslíe",
+     "wrong2": "deslía"
+    },
+    "es_de": {
+     "correct": "wischen Sie",
+     "near": "er wischt",
+     "wrong": "er löst auf",
+     "wrong2": "lösen Sie auf"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "no hay señal",
+   "meaning": "es gibt keinen Empfang",
+   "id": "t-no-hay-senal",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Aquí [[no hay señal]], salga a la calle.",
+    "de": "Hier [[gibt es keinen Empfang]], gehen Sie raus auf die Straße."
+   },
+   "alts": [
+    {
+     "es": "No consigo [[señal]] en el patio.",
+     "de": "Im Hof bekomme ich [[keinen Empfang]]."
+    },
+    {
+     "es": "Se me cortó la llamada, [[se fue la señal]].",
+     "de": "Das Gespräch ist abgebrochen, [[der Empfang war weg]]."
+    }
+   ],
+   "note": "la señal = Signal, Empfang, Zeichen; la seña = Handzeichen, (SV) Anzahlung. el internet / el wifi, los datos = mobile Daten. ¿Me escucha? – Se oye cortado.",
+   "mc": {
+    "de_es": {
+     "correct": "no hay señal",
+     "near": "no hay seña",
+     "wrong": "no hay sal",
+     "wrong2": "no hay sol"
+    },
+    "es_de": {
+     "correct": "es gibt keinen Empfang",
+     "near": "es gibt kein Zeichen",
+     "wrong": "es gibt kein Salz",
+     "wrong2": "es gibt keine Sonne"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "recargar saldo",
+   "meaning": "Guthaben aufladen",
+   "id": "t-recargar-saldo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Tengo que [[recargar saldo]] en la tienda.",
+    "de": "Ich muss im Laden [[Guthaben aufladen]]."
+   },
+   "alts": [
+    {
+     "es": "Se me acabó [[el saldo]] a media llamada.",
+     "de": "Mitten im Gespräch war mein [[Guthaben]] alle."
+    },
+    {
+     "es": "¿Me hace [[una recarga]] de cinco dólares?",
+     "de": "Machen Sie mir [[eine Aufladung]] über fünf Dollar?"
+    }
+   ],
+   "note": "el saldo = Guthaben, Kontostand (auch Bank). la recarga = Aufladung (Prepaid). In jeder tiendita möglich.",
+   "mc": {
+    "de_es": {
+     "correct": "recargar saldo",
+     "near": "recargar salsa",
+     "wrong": "recordar saldo",
+     "wrong2": "recordaron saldos"
+    },
+    "es_de": {
+     "correct": "Guthaben aufladen",
+     "near": "Soße nachfüllen",
+     "wrong": "Guthaben erinnern",
+     "wrong2": "erinnerten Salden"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el cargador",
+   "meaning": "das Ladegerät",
+   "id": "t-el-cargador",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "¿Me presta [[el cargador]]? Ya casi no tengo batería.",
+    "de": "Leihen Sie mir [[das Ladegerät]]? Ich habe fast keinen Akku mehr."
+   },
+   "alts": [
+    {
+     "es": "Pongo el celular [[a cargar]] en la noche.",
+     "de": "Ich lade das Handy nachts [[auf]]."
+    },
+    {
+     "es": "El enchufe no sirve, use [[la extensión]].",
+     "de": "Die Steckdose geht nicht, nehmen Sie [[das Verlängerungskabel]]."
+    }
+   ],
+   "note": "cargar = laden (Akku) und tragen. poner a cargar = aufladen. el enchufe / el tomacorriente = Steckdose (und Stecker), la extensión = Verlängerungskabel, la batería = Akku.",
+   "mc": {
+    "de_es": {
+     "correct": "el cargador",
+     "near": "el cargado",
+     "wrong": "la cargadora",
+     "wrong2": "los cargados"
+    },
+    "es_de": {
+     "correct": "das Ladegerät",
+     "near": "geladen",
+     "wrong": "der Radlader",
+     "wrong2": "die Geladenen"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  }
+ ]
+}

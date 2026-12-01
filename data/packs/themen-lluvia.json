@@ -11,6 +11,7 @@
    "id": "t-esta-nublado",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "[[Está nublado]], seguro va a llover en la tarde.",
     "de": "[[Es ist bewölkt]], am Nachmittag regnet es bestimmt."
@@ -51,6 +52,7 @@
    "id": "t-hace-un-calor",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "Uy, [[hace un calor]] tremendo hoy.",
     "de": "Puh, heute [[ist es]] wahnsinnig [[heiß]]."
@@ -91,6 +93,7 @@
    "id": "t-el-relampago-el-trueno",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Anoche hubo [[truenos]] y relámpagos toda la noche.",
     "de": "Letzte Nacht gab es die ganze Nacht [[Donner]] und Blitze."
@@ -131,6 +134,7 @@
    "id": "t-mojarse",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Salí sin sombrilla y [[me mojé]] toda.",
     "de": "Ich bin ohne Schirm raus und [[wurde]] ganz [[nass]]."
@@ -171,6 +175,7 @@
    "id": "t-la-tormenta",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Viene una [[tormenta]] fuerte, mejor recogemos el puesto.",
     "de": "Ein heftiges [[Gewitter]] kommt, wir bauen besser den Stand ab."
@@ -211,6 +216,7 @@
    "id": "t-el-temporal",
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "Con el [[temporal]] no hemos podido salir en tres días.",
     "de": "Wegen des [[Dauerregens]] konnten wir drei Tage lang nicht rausgehen."
@@ -251,6 +257,7 @@
    "id": "t-escampar",
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "Esperemos a que [[escampe]] para salir.",
     "de": "Warten wir, bis es [[aufhört zu regnen]], um rauszugehen."
@@ -291,6 +298,7 @@
    "id": "t-la-gotera",
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "Hay una [[gotera]] en la cocina, pon un balde.",
     "de": "In der Küche tropft es [[durchs Dach]], stell einen Eimer hin."
@@ -321,7 +329,8 @@
     }
    },
    "themes": [
-    "lluvia"
+    "lluvia",
+    "casa"
    ]
   },
   {
@@ -331,6 +340,7 @@
    "id": "t-se-inundo",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "Con la tormenta [[se inundó]] la calle.",
     "de": "Durch das Gewitter [[wurde]] die Straße [[überschwemmt]]."
@@ -371,6 +381,7 @@
    "id": "t-como-va-a-estar-el-tiempo",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "[[¿Cómo va a estar el tiempo]] el sábado?",
     "de": "[[Wie wird das Wetter]] am Samstag?"

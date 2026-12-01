@@ -11,6 +11,7 @@
    "id": "t-cuanto-vale",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "[[¿Cuánto vale]] la docena de huevos?",
     "de": "[[Was kostet]] das Dutzend Eier?"
@@ -51,6 +52,7 @@
    "id": "t-a-como-me-lo-deja",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "Me gusta este canasto. [[¿A cómo me lo deja]]?",
     "de": "Der Korb gefällt mir. [[Für wie viel lassen Sie ihn mir]]?"
@@ -91,6 +93,7 @@
    "id": "t-se-lo-dejo-en",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "[[Se lo dejo en]] cuatro dólares, porque es usted.",
     "de": "[[Ich lasse es Ihnen für]] vier Dollar, weil Sie es sind."
@@ -131,6 +134,7 @@
    "id": "t-me-hace-una-rebajita",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "Llevo cinco libras, [[¿me hace una rebajita]]?",
     "de": "Ich nehme fünf Pfund, [[geben Sie mir einen kleinen Rabatt]]?"
@@ -171,6 +175,7 @@
    "id": "t-que-le-doy",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "Buenos días, [[¿qué le doy]]?",
     "de": "Guten Morgen, [[was darf's sein]]?"
@@ -211,6 +216,7 @@
    "id": "t-algo-mas",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "Aquí están sus tomates. [[¿Algo más]]?",
     "de": "Hier sind Ihre Tomaten. [[Sonst noch etwas]]?"
@@ -251,6 +257,7 @@
    "id": "t-tiene-cambio",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "Solo traigo un billete de veinte, [[¿tiene cambio]]?",
     "de": "Ich habe nur einen Zwanziger, [[können Sie wechseln]]?"
@@ -291,6 +298,7 @@
    "id": "t-cuanto-le-debo",
    "type": "Wendung",
    "rank": 1,
+   "kind": "wendung",
    "anchor": {
     "es": "Son dos libras de frijoles y el queso. [[¿Cuánto le debo]]?",
     "de": "Zwei Pfund Bohnen und der Käse. [[Was macht das]]?"
@@ -331,6 +339,7 @@
    "id": "t-salir-a-preis",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "Si lleva una docena, [[le salen a]] veinticinco centavos cada uno.",
     "de": "Wenn Sie ein Dutzend nehmen, [[kosten]] sie Sie fünfundzwanzig Cent das Stück."
@@ -371,6 +380,7 @@
    "id": "t-tres-por-un-dolar",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "¡Lleve los aguacates, [[tres por un dólar]]!",
     "de": "Kaufen Sie Avocados, [[drei für einen Dollar]]!"
@@ -411,6 +421,7 @@
    "id": "t-lleve-lleve",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "[[¡Lleve, lleve]], mangos maduros a dólar!",
     "de": "[[Kaufen Sie, kaufen Sie]], reife Mangos für einen Dollar!"
@@ -451,6 +462,7 @@
    "id": "t-no-le-puedo-bajar-mas",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "Ya está bien barato, [[no le puedo bajar más]].",
     "de": "Es ist schon sehr billig, [[weiter runter kann ich nicht]]."
@@ -492,6 +504,7 @@
    "id": "t-esta-regalado",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "A ese precio, [[está regalado]].",
     "de": "Zu dem Preis [[ist es geschenkt]]."

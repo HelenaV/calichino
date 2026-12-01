@@ -1,0 +1,448 @@
+{
+ "pack": "themen-fruta2",
+ "deck": "themen",
+ "title": "Thema: Obst, Gemüse & Essen",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "pintón",
+   "meaning": "halbreif",
+   "id": "t-pinton",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El mango todavía está [[pintón]], déjelo un día más.",
+    "de": "Die Mango ist noch [[halbreif]], lassen Sie sie noch einen Tag liegen."
+   },
+   "alts": [
+    {
+     "es": "Me gustan los guineos [[pintones]], no muy maduros.",
+     "de": "Ich mag die Bananen [[halbreif]], nicht zu reif."
+    },
+    {
+     "es": "Los tomates están [[pintones]], ya mañana se pueden cortar.",
+     "de": "Die Tomaten [[färben sich schon]], morgen kann man sie pflücken."
+    }
+   ],
+   "note": "pintón = beginnt sich zu färben, halbreif (Obst, Tomaten) – weil die Frucht „anfängt, sich anzumalen“. Reihenfolge: verde → sazón → pintón → maduro → pasado.",
+   "mc": {
+    "de_es": {
+     "correct": "pintón",
+     "near": "pintado",
+     "wrong": "pinto",
+     "wrong2": "pintos"
+    },
+    "es_de": {
+     "correct": "halbreif",
+     "near": "angemalt",
+     "wrong": "gescheckt",
+     "wrong2": "gescheckte"
+    }
+   },
+   "themes": [
+    "fruta"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "sazón",
+   "meaning": "ausgewachsen, aber noch hart",
+   "id": "t-sazon",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "El arrayán todavía está [[sazón]], bien agrio.",
+    "de": "Die Arrayán ist noch [[nicht weich]], ganz sauer."
+   },
+   "alts": [
+    {
+     "es": "El mango [[sazón]] se come con sal y limón.",
+     "de": "Die [[noch harte]] Mango isst man mit Salz und Limette."
+    },
+    {
+     "es": "Corte los jocotes [[sazones]], maduran en la casa.",
+     "de": "Pflücken Sie die [[ausgewachsenen]] Jocotes, sie reifen im Haus nach."
+    }
+   ],
+   "note": "In Mittelamerika ist eine Frucht sazón, wenn sie ausgewachsen, aber noch fest und sauer ist – kurz vor dem Reifwerden (mango sazón = grüne Mango zum Snacken). Allgemein heißt la sazón Würze (sazonar = würzen) oder „richtiger Zeitpunkt“. el arrayán = kleine, saure Frucht aus SV.",
+   "mc": {
+    "de_es": {
+     "correct": "sazón",
+     "near": "sazonado",
+     "wrong": "razón",
+     "wrong2": "razones"
+    },
+    "es_de": {
+     "correct": "ausgewachsen, noch hart",
+     "near": "gewürzt",
+     "wrong": "Grund",
+     "wrong2": "Gründe"
+    }
+   },
+   "themes": [
+    "fruta"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "sancochar",
+   "meaning": "vorkochen, in Wasser garen",
+   "id": "t-sancochar",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Primero hay que [[sancochar]] el güisquil.",
+    "de": "Zuerst muss man die Chayote [[vorkochen]]."
+   },
+   "alts": [
+    {
+     "es": "Me gusta la yuca [[sancochada]] con chicharrón.",
+     "de": "Ich mag [[gekochten]] Maniok mit Schweinekrusten."
+    },
+    {
+     "es": "[[Sancoche]] las papas diez minutos.",
+     "de": "[[Kochen]] Sie die Kartoffeln zehn Minuten [[vor]]."
+    }
+   ],
+   "note": "sancochar = in Salzwasser kurz oder ganz garen, „vorkochen“. el sancocho = Eintopf (Karibik). In SV klassisch: yuca sancochada, güisquil sancochado. salpicar = spritzen.",
+   "mc": {
+    "de_es": {
+     "correct": "sancochar",
+     "near": "salchichar",
+     "wrong": "sancocharon",
+     "wrong2": "salpicaron"
+    },
+    "es_de": {
+     "correct": "vorkochen",
+     "near": "(falsch)",
+     "wrong": "sie kochten vor",
+     "wrong2": "sie spritzten"
+    }
+   },
+   "themes": [
+    "fruta"
+   ]
+  },
+  {
+   "deck": "themen",
+   "origin": "Nahuatl ayotli „Kürbis“, wie elote (elotl) und güisquil – viele Gemüsenamen in SV kommen aus dem Nahuatl.",
+   "term": "el ayote",
+   "meaning": "der Kürbis",
+   "id": "t-el-ayote",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "Para el Día de los Difuntos hacemos dulce de [[ayote]].",
+    "de": "Zu Allerseelen machen wir süßen [[Kürbis]]."
+   },
+   "alts": [
+    {
+     "es": "[[El ayote]] se da fácil en la milpa.",
+     "de": "[[Der Kürbis]] wächst leicht im Maisfeld."
+    },
+    {
+     "es": "Las flores de [[ayote]] también se comen.",
+     "de": "Die [[Kürbis]]blüten isst man auch."
+    }
+   ],
+   "note": "el ayote (aus dem Nahuatl ayotli) = Kürbis in Mittelamerika (Mexiko: calabaza). la milpa = traditionelles Maisfeld mit Bohnen und Kürbis. el elote = Maiskolben.",
+   "mc": {
+    "de_es": {
+     "correct": "ayote",
+     "near": "elote",
+     "wrong": "azote",
+     "wrong2": "azotes"
+    },
+    "es_de": {
+     "correct": "Kürbis",
+     "near": "Maiskolben",
+     "wrong": "Peitschenhieb",
+     "wrong2": "Peitschenhiebe"
+    }
+   },
+   "themes": [
+    "fruta"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la milpa",
+   "meaning": "das Maisfeld (mit Bohnen und Kürbis)",
+   "id": "t-la-milpa",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 4,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El vecino sembró [[la milpa]] en mayo, con las primeras lluvias.",
+    "de": "Der Nachbar hat [[das Maisfeld]] im Mai gesät, mit den ersten Regenfällen."
+   },
+   "alts": [
+    {
+     "es": "En [[la milpa]] crecen maíz, frijol y ayote juntos.",
+     "de": "Auf [[dem Maisfeld]] wachsen Mais, Bohnen und Kürbis zusammen."
+    },
+    {
+     "es": "Los zopes andan en [[la milpa]].",
+     "de": "Die Geier sind auf [[dem Maisfeld]]."
+    }
+   ],
+   "note": "la milpa (Nahuatl) = Maisfeld nach der alten Mischkultur: Mais, Bohnen und Kürbis zusammen – die „drei Schwestern“. Ein Paradebeispiel für policultivo.",
+   "mc": {
+    "de_es": {
+     "correct": "la milpa",
+     "near": "la mirla",
+     "wrong": "la mitad",
+     "wrong2": "las mitades"
+    },
+    "es_de": {
+     "correct": "das Maisfeld",
+     "near": "die Amsel",
+     "wrong": "die Hälfte",
+     "wrong2": "die Hälften"
+    }
+   },
+   "themes": [
+    "fruta"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el tocino",
+   "meaning": "der Speck",
+   "id": "t-el-tocino",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Deme una libra de [[tocino]], por favor.",
+    "de": "Geben Sie mir bitte ein Pfund [[Speck]]."
+   },
+   "alts": [
+    {
+     "es": "Los frijoles llevan un poco de [[tocino]].",
+     "de": "In die Bohnen kommt ein bisschen [[Speck]]."
+    },
+    {
+     "es": "[[El chicharrón]] es para las pupusas.",
+     "de": "[[Die Schweinekruste]] ist für die Pupusas."
+    }
+   ],
+   "note": "el tocino = Speck; el chicharrón = frittierte Schweinekruste/-fleisch (Pupusa de chicharrón); la tocineta (LatAm) = Bacon in Scheiben.",
+   "mc": {
+    "de_es": {
+     "correct": "tocino",
+     "near": "cocino",
+     "wrong": "tocado",
+     "wrong2": "tocados"
+    },
+    "es_de": {
+     "correct": "Speck",
+     "near": "ich koche",
+     "wrong": "Kopfputz",
+     "wrong2": "Kopfputze"
+    }
+   },
+   "themes": [
+    "preise",
+    "fruta"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el maní",
+   "meaning": "die Erdnuss",
+   "id": "t-el-mani",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Venden [[maní]] tostado en el bus.",
+    "de": "Im Bus verkaufen sie geröstete [[Erdnüsse]]."
+   },
+   "alts": [
+    {
+     "es": "Mi abuela hacía dulce de [[maní]] para Navidad.",
+     "de": "Meine Oma machte zu Weihnachten [[Erdnuss]]-Konfekt."
+    },
+    {
+     "es": "El perro es alérgico al [[maní]].",
+     "de": "Der Hund ist allergisch gegen [[Erdnüsse]]."
+    }
+   ],
+   "note": "el maní (Karibik-Wort, in Mittel- und Südamerika üblich) = Erdnuss; als Menge immer Singular: compré maní. Mexiko: cacahuate. la manía = Macke, Tick.",
+   "mc": {
+    "de_es": {
+     "correct": "maní",
+     "near": "manía",
+     "wrong": "maíz",
+     "wrong2": "maíces"
+    },
+    "es_de": {
+     "correct": "Erdnüsse",
+     "near": "Macke",
+     "wrong": "Mais",
+     "wrong2": "Maissorten"
+    }
+   },
+   "themes": [
+    "fruta"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el queque",
+   "meaning": "der Kuchen (Rührkuchen)",
+   "id": "t-el-queque",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Para la reunión llevo [[un queque]] de naranja.",
+    "de": "Zum Treffen bringe ich einen Orangen[[kuchen]] mit."
+   },
+   "alts": [
+    {
+     "es": "¿A cómo está [[el queque]] de banano?",
+     "de": "Was kostet [[der]] Bananen[[kuchen]]?"
+    },
+    {
+     "es": "Hice [[un pastel]] para el cumpleaños.",
+     "de": "Ich habe [[eine Torte]] zum Geburtstag gemacht."
+    }
+   ],
+   "note": "el queque (vom englischen cake) = Rührkuchen, Kastenkuchen (Mittelamerika, Peru, Chile). el pastel = Torte (mit Füllung/Glasur). los quehaceres = Hausarbeit.",
+   "mc": {
+    "de_es": {
+     "correct": "un queque",
+     "near": "un queso",
+     "wrong": "un quehacer",
+     "wrong2": "unos quehaceres"
+    },
+    "es_de": {
+     "correct": "einen Kuchen",
+     "near": "einen Käse",
+     "wrong": "eine Aufgabe",
+     "wrong2": "Hausarbeiten"
+    }
+   },
+   "themes": [
+    "fruta"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la gallina india",
+   "meaning": "das Landhuhn",
+   "id": "t-la-gallina-india",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "caliche": true,
+   "anchor": {
+    "es": "La sopa de [[gallina india]] es la mejor para los enfermos.",
+    "de": "Die Suppe vom [[Landhuhn]] ist die beste für Kranke."
+   },
+   "alts": [
+    {
+     "es": "[[Las gallinas indias]] andan sueltas por el patio.",
+     "de": "[[Die Landhühner]] laufen frei im Hof herum."
+    },
+    {
+     "es": "En Navidad comemos [[chompipe]], no gallina.",
+     "de": "An Weihnachten essen wir [[Truthahn]], kein Huhn."
+    }
+   ],
+   "note": "gallina india = einheimisches, freilaufendes Landhuhn (zäheres Fleisch, mehr Geschmack) – nicht Truthahn! Der Truthahn heißt in SV chompipe. Gegenteil: pollo de granja (Masthuhn).",
+   "mc": {
+    "de_es": {
+     "correct": "gallina india",
+     "near": "gallina de India",
+     "wrong": "gallina de granja",
+     "wrong2": "gallinas de granja"
+    },
+    "es_de": {
+     "correct": "Landhuhn",
+     "near": "Huhn aus Indien",
+     "wrong": "Masthuhn",
+     "wrong2": "Masthühner"
+    }
+   },
+   "themes": [
+    "fruta"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "agregar al pedido",
+   "meaning": "zur Bestellung hinzufügen",
+   "id": "t-agregar-al-pedido",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "¿Puedo [[agregar al pedido]] dos semitas más?",
+    "de": "Kann ich noch zwei Semitas [[zur Bestellung hinzufügen]]?"
+   },
+   "alts": [
+    {
+     "es": "Ya cerré el pedido, no se puede [[agregar]] nada.",
+     "de": "Ich habe die Bestellung schon abgeschlossen, man kann nichts mehr [[hinzufügen]]."
+    },
+    {
+     "es": "[[Agréguele]] un poco de sal.",
+     "de": "[[Geben Sie]] etwas Salz [[dazu]]."
+    }
+   ],
+   "note": "agregar (LatAm, = añadir) = hinzufügen, dazugeben. Beim Online-Bestellen: agregar al carrito = in den Warenkorb.",
+   "mc": {
+    "de_es": {
+     "correct": "agregar al pedido",
+     "near": "agregar al pedazo",
+     "wrong": "agradar al pedido",
+     "wrong2": "agradaron al pedido"
+    },
+    "es_de": {
+     "correct": "zur Bestellung hinzufügen",
+     "near": "zum Stück hinzufügen",
+     "wrong": "der Bestellung gefallen",
+     "wrong2": "gefielen der Bestellung"
+    }
+   },
+   "themes": [
+    "preise",
+    "fruta"
+   ]
+  }
+ ]
+}

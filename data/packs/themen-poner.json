@@ -1,0 +1,582 @@
+{
+ "pack": "themen-poner",
+ "deck": "themen",
+ "title": "Thema: Hinstellen, Reintun, Wegwerfen",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "dejar",
+   "meaning": "(da)lassen, abstellen, hinlegen",
+   "id": "t-dejar",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Su mamá [[dejó]] a los niños aquí toda la tarde.",
+    "de": "Ihre Mutter [[hat]] die Kinder den ganzen Nachmittag hier [[gelassen]]."
+   },
+   "alts": [
+    {
+     "es": "[[Deja]] las bolsas en la mesa.",
+     "de": "[[Stell]] die Tüten auf den Tisch."
+    },
+    {
+     "es": "¿Dónde [[dejaste]] las llaves?",
+     "de": "Wo [[hast]] du die Schlüssel [[hingelegt]]?"
+    }
+   ],
+   "note": "dejar = lassen, zurücklassen, irgendwo abstellen/hinlegen (ohne genaue Position). Gezielt hinstellen/hinlegen = poner. dejar de + Infinitiv = aufhören zu.",
+   "mc": {
+    "de_es": {
+     "correct": "dejó",
+     "near": "dijo",
+     "wrong": "bajó",
+     "wrong2": "bajaron"
+    },
+    "es_de": {
+     "correct": "hat dagelassen",
+     "near": "hat gesagt",
+     "wrong": "ist runtergegangen",
+     "wrong2": "sind runtergegangen"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "poner",
+   "meaning": "stellen, legen, setzen",
+   "id": "t-poner",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Pon]] la olla al fuego, ya viene la visita.",
+    "de": "[[Stell]] den Topf aufs Feuer, der Besuch kommt gleich."
+   },
+   "alts": [
+    {
+     "es": "¿Dónde [[pongo]] las sillas?",
+     "de": "Wohin [[stelle]] ich die Stühle?"
+    },
+    {
+     "es": "[[Puse]] el pan en el horno a las cinco.",
+     "de": "Ich [[habe]] das Brot um fünf in den Ofen [[geschoben]]."
+    }
+   ],
+   "note": "poner = stellen, legen, setzen (gezielt an einen Ort). Imperativ: pon; Präteritum: puse, puso. Etwas hineinstecken = meter, hinein-/darübergießen = echar.",
+   "mc": {
+    "de_es": {
+     "correct": "pon",
+     "near": "pan",
+     "wrong": "pin",
+     "wrong2": "pines"
+    },
+    "es_de": {
+     "correct": "stell",
+     "near": "Brot",
+     "wrong": "PIN",
+     "wrong2": "PINs"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "meter",
+   "meaning": "hineintun, hineinstecken",
+   "id": "t-meter",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Metí]] el pan en la bolsa para que no se seque.",
+    "de": "Ich [[habe]] das Brot in die Tüte [[getan]], damit es nicht austrocknet."
+   },
+   "alts": [
+    {
+     "es": "No [[metas]] la mano ahí, hay avispas.",
+     "de": "[[Steck]] die Hand nicht da [[rein]], da sind Wespen."
+    },
+    {
+     "es": "[[Mete]] la ropa a la lavadora.",
+     "de": "[[Tu]] die Wäsche in die Waschmaschine."
+    }
+   ],
+   "note": "meter = in etwas hineintun, hineinstecken (in eine Tasche, Kiste, ein Loch). Gegenteil: sacar. meterse = hineingehen, sich einmischen („no te metas“ = misch dich nicht ein).",
+   "mc": {
+    "de_es": {
+     "correct": "metí",
+     "near": "mentí",
+     "wrong": "medí",
+     "wrong2": "midió"
+    },
+    "es_de": {
+     "correct": "habe hineingetan",
+     "near": "habe gelogen",
+     "wrong": "habe gemessen",
+     "wrong2": "hat gemessen"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "echar",
+   "meaning": "(hinein)geben, gießen, werfen",
+   "id": "t-echar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Échale]] agua a las plantas, que están secas.",
+    "de": "[[Gib]] den Pflanzen Wasser, sie sind trocken."
+   },
+   "alts": [
+    {
+     "es": "¿Le [[echo]] azúcar al café?",
+     "de": "Soll ich Zucker in den Kaffee [[tun]]?"
+    },
+    {
+     "es": "Lo [[echaron]] del trabajo.",
+     "de": "Sie [[haben]] ihn bei der Arbeit [[rausgeworfen]]."
+    }
+   ],
+   "note": "echar = werfen, gießen, hineingeben (Zutaten, Wasser, Dünger), auch rauswerfen. Sehr vielseitig: echar la culpa, echar de menos, echar el chisme. Immer ohne h!",
+   "mc": {
+    "de_es": {
+     "correct": "échale",
+     "near": "ábrele",
+     "wrong": "échate",
+     "wrong2": "échense"
+    },
+    "es_de": {
+     "correct": "gib dazu",
+     "near": "mach ihm auf",
+     "wrong": "leg dich hin",
+     "wrong2": "legt euch hin"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "sacar",
+   "meaning": "herausnehmen, herausholen",
+   "id": "t-sacar",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Sacó]] la ropa de la lavadora y la tendió.",
+    "de": "Er [[hat]] die Wäsche aus der Waschmaschine [[geholt]] und aufgehängt."
+   },
+   "alts": [
+    {
+     "es": "La abuela [[sacó]] a los niños a jugar al parque.",
+     "de": "Die Oma [[ist]] mit den Kindern zum Spielen in den Park [[gegangen]]."
+    },
+    {
+     "es": "[[Saca]] la basura, porfa, ya pasa el camión.",
+     "de": "[[Bring]] bitte den Müll [[raus]], der Wagen kommt gleich."
+    }
+   ],
+   "note": "sacar = herausnehmen, herausholen, rausbringen (Müll, Hund: sacar al perro). Auch: Foto machen, Geld abheben, Note bekommen (sacar un diez).",
+   "mc": {
+    "de_es": {
+     "correct": "sacó",
+     "near": "secó",
+     "wrong": "sacudió",
+     "wrong2": "sacudieron"
+    },
+    "es_de": {
+     "correct": "hat herausgeholt",
+     "near": "hat getrocknet",
+     "wrong": "hat geschüttelt",
+     "wrong2": "haben geschüttelt"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "quitar",
+   "meaning": "wegnehmen, abnehmen, entfernen",
+   "id": "t-quitar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Le [[quitaron]] el celular en la escuela.",
+    "de": "Man [[hat]] ihm in der Schule das Handy [[abgenommen]]."
+   },
+   "alts": [
+    {
+     "es": "[[Quita]] tus cosas de la silla, por favor.",
+     "de": "[[Nimm]] bitte deine Sachen vom Stuhl."
+    },
+    {
+     "es": "[[Quítale]] el collar para bañarlo.",
+     "de": "[[Nimm]] ihm zum Baden das Halsband [[ab]]."
+    }
+   ],
+   "note": "quitar = wegnehmen, entfernen, abnehmen. quitarse = ausziehen (la ropa), abnehmen (los lentes). „Quítate de ahí“ = Geh da weg.",
+   "mc": {
+    "de_es": {
+     "correct": "quitaron",
+     "near": "quedaron",
+     "wrong": "citaron",
+     "wrong2": "citamos"
+    },
+    "es_de": {
+     "correct": "haben weggenommen",
+     "near": "sind geblieben",
+     "wrong": "haben vorgeladen",
+     "wrong2": "wir haben vorgeladen"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "tirar",
+   "meaning": "werfen, wegwerfen",
+   "id": "t-tirar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El niño [[tiró]] el papel al suelo.",
+    "de": "Das Kind [[hat]] das Papier auf den Boden [[geworfen]]."
+   },
+   "alts": [
+    {
+     "es": "No [[tires]] el pan viejo, se lo damos a las gallinas.",
+     "de": "[[Wirf]] das alte Brot nicht [[weg]], wir geben es den Hühnern."
+    },
+    {
+     "es": "[[Tírame]] la pelota.",
+     "de": "[[Wirf]] mir den Ball [[zu]]."
+    }
+   ],
+   "note": "tirar = werfen, wegwerfen; tirar de = ziehen (Spanien; in LatAm jalar). Wegwerfen sagt man in Lateinamerika aber meist botar.",
+   "mc": {
+    "de_es": {
+     "correct": "tiró",
+     "near": "tuvo",
+     "wrong": "giró",
+     "wrong2": "giraron"
+    },
+    "es_de": {
+     "correct": "hat geworfen",
+     "near": "hatte",
+     "wrong": "hat sich gedreht",
+     "wrong2": "haben sich gedreht"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "botar",
+   "meaning": "wegwerfen (LatAm), umwerfen",
+   "id": "t-botar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ya [[botaron]] la basura del mercado.",
+    "de": "Sie [[haben]] den Müll vom Markt schon [[weggeworfen]]."
+   },
+   "alts": [
+    {
+     "es": "Si no ordenas, te lo [[boto]] todo.",
+     "de": "Wenn du nicht aufräumst, [[werfe]] ich dir alles [[weg]]."
+    },
+    {
+     "es": "El perro [[botó]] el vaso de la mesa.",
+     "de": "Der Hund [[hat]] das Glas vom Tisch [[geworfen]]."
+    }
+   ],
+   "note": "botar = in Lateinamerika: wegwerfen, umwerfen, runterwerfen („botó el vaso“). In Spanien heißt botar „hüpfen (Ball)“. votar (mit v) = wählen – gleiche Aussprache!",
+   "mc": {
+    "de_es": {
+     "correct": "botaron",
+     "near": "borraron",
+     "wrong": "votaron",
+     "wrong2": "votamos"
+    },
+    "es_de": {
+     "correct": "haben weggeworfen",
+     "near": "haben gelöscht",
+     "wrong": "haben gewählt",
+     "wrong2": "wir haben gewählt"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "caerse",
+   "meaning": "(hin/herunter)fallen",
+   "id": "t-caerse",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Se me cayó]] el vaso y se quebró.",
+    "de": "[[Mir ist]] das Glas [[runtergefallen]], und es ist zerbrochen."
+   },
+   "alts": [
+    {
+     "es": "Cuidado, que [[te caes]].",
+     "de": "Pass auf, du [[fällst]] gleich."
+    },
+    {
+     "es": "Al abuelo [[se le cayó]] la plancha encima del pie.",
+     "de": "Dem Opa [[ist]] das Bügeleisen auf den Fuß [[gefallen]]."
+    }
+   ],
+   "note": "se me cayó = es ist mir (aus Versehen) runtergefallen – das „me“ macht mich zum Betroffenen, nicht zum Schuldigen. callarse (mit ll) = still werden: gleiche Aussprache!",
+   "mc": {
+    "de_es": {
+     "correct": "se me cayó",
+     "near": "se me calló",
+     "wrong": "se me acabó",
+     "wrong2": "se nos acabó"
+    },
+    "es_de": {
+     "correct": "ist mir runtergefallen",
+     "near": "ist mir verstummt",
+     "wrong": "ist mir ausgegangen",
+     "wrong2": "ist uns ausgegangen"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "guardar",
+   "meaning": "aufbewahren, wegräumen, speichern",
+   "id": "t-guardar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Guarda]] el queso en la refri.",
+    "de": "[[Pack]] den Käse in den Kühlschrank."
+   },
+   "alts": [
+    {
+     "es": "¿Dónde [[guardas]] las tijeras?",
+     "de": "Wo [[bewahrst]] du die Schere [[auf]]?"
+    },
+    {
+     "es": "No [[guardé]] el archivo y se perdió todo.",
+     "de": "Ich [[habe]] die Datei nicht [[gespeichert]], und alles ist weg."
+    }
+   ],
+   "note": "guardar = aufbewahren, wegräumen, (auf)heben, speichern. guardar un secreto = ein Geheimnis bewahren. Aufräumen allgemein = ordenar.",
+   "mc": {
+    "de_es": {
+     "correct": "guarda",
+     "near": "aguarda",
+     "wrong": "guardia",
+     "wrong2": "guardias"
+    },
+    "es_de": {
+     "correct": "räum weg",
+     "near": "warte",
+     "wrong": "Wache",
+     "wrong2": "Wachen"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "colgar",
+   "meaning": "aufhängen / auflegen (Telefon)",
+   "id": "t-colgar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Cuelga]] la ropa antes de que se arrugue.",
+    "de": "[[Häng]] die Wäsche [[auf]], bevor sie knittert."
+   },
+   "alts": [
+    {
+     "es": "Me [[colgó]] el teléfono sin despedirse.",
+     "de": "Er [[hat]] einfach [[aufgelegt]], ohne sich zu verabschieden."
+    },
+    {
+     "es": "[[Colgamos]] la hamaca en el corredor.",
+     "de": "Wir [[haben]] die Hängematte auf der Veranda [[aufgehängt]]."
+    }
+   ],
+   "note": "colgar (o→ue: cuelgo) = aufhängen; Telefon: auflegen. el gancho = Kleiderbügel (LatAm). „Dejar colgado a alguien“ = jemanden hängen lassen.",
+   "mc": {
+    "de_es": {
+     "correct": "cuelga",
+     "near": "cuela",
+     "wrong": "cuenta",
+     "wrong2": "cuentan"
+    },
+    "es_de": {
+     "correct": "häng auf",
+     "near": "seiht ab",
+     "wrong": "zählt",
+     "wrong2": "zählen"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ordenar",
+   "meaning": "aufräumen / bestellen / befehlen",
+   "id": "t-ordenar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Si no [[ordenas]] tu cuarto, no hay tele.",
+    "de": "Wenn du dein Zimmer nicht [[aufräumst]], gibt's kein Fernsehen."
+   },
+   "alts": [
+    {
+     "es": "Hoy voy a [[ordenar]] la bodega.",
+     "de": "Heute [[räume]] ich die Abstellkammer [[auf]]."
+    },
+    {
+     "es": "¿Ya [[ordenaron]]?",
+     "de": "[[Haben]] Sie schon [[bestellt]]?"
+    }
+   ],
+   "note": "ordenar = aufräumen, ordnen; im Restaurant: bestellen; auch befehlen. ordeñar (mit ñ) = melken.",
+   "mc": {
+    "de_es": {
+     "correct": "ordenas",
+     "near": "ordeñas",
+     "wrong": "adornas",
+     "wrong2": "adornan"
+    },
+    "es_de": {
+     "correct": "räumst auf",
+     "near": "melkst",
+     "wrong": "schmückst",
+     "wrong2": "schmücken"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "no caber",
+   "meaning": "nicht (hinein)passen",
+   "id": "t-no-caber",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "La bolsa está llena, [[no le cabe más]].",
+    "de": "Die Tüte ist voll, [[da passt nichts mehr rein]]."
+   },
+   "alts": [
+    {
+     "es": "El sillón no [[cabe]] por la puerta.",
+     "de": "Der Sessel [[passt]] nicht durch die Tür."
+    },
+    {
+     "es": "[[No quepo]] en ese pantalón.",
+     "de": "Ich [[passe]] nicht in diese Hose."
+    }
+   ],
+   "note": "caber = (hinein)passen; sehr unregelmäßig: quepo, cabe, cupo. „No le cabe más“ = es passt nichts mehr hinein. „No cabe duda“ = kein Zweifel.",
+   "mc": {
+    "de_es": {
+     "correct": "no le cabe más",
+     "near": "no le sabe más",
+     "wrong": "no le cae más",
+     "wrong2": "no les cae más"
+    },
+    "es_de": {
+     "correct": "es passt nichts mehr rein",
+     "near": "es schmeckt ihm nicht mehr",
+     "wrong": "es fällt ihm nicht mehr zu",
+     "wrong2": "es fällt ihnen nicht mehr zu"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "acostado",
+   "meaning": "hingelegt, liegend",
+   "id": "t-acostado",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El perro [[está acostado]] debajo de la mesa.",
+    "de": "Der Hund [[liegt]] unter dem Tisch."
+   },
+   "alts": [
+    {
+     "es": "Mi papá todavía [[está acostado]], no se siente bien.",
+     "de": "Mein Papa [[liegt]] noch im Bett, er fühlt sich nicht gut."
+    },
+    {
+     "es": "No me gusta leer [[acostada]].",
+     "de": "Ich lese nicht gern im [[Liegen]]."
+    }
+   ],
+   "note": "estar acostado = liegen (Zustand); acostarse = sich hinlegen, ins Bett gehen. Für Dinge sagt man eher: está en el suelo / tirado. acosado = belästigt, bedrängt.",
+   "mc": {
+    "de_es": {
+     "correct": "está acostado",
+     "near": "está acosado",
+     "wrong": "está costoso",
+     "wrong2": "están costosos"
+    },
+    "es_de": {
+     "correct": "liegt",
+     "near": "wird belästigt",
+     "wrong": "ist teuer",
+     "wrong2": "sind teuer"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  }
+ ]
+}

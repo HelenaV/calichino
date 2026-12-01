@@ -11,6 +11,7 @@
    "id": "t-la-correa",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Ponle la [[correa]] al perro, vamos a salir.",
     "de": "Leg dem Hund die [[Leine]] an, wir gehen raus."
@@ -51,6 +52,7 @@
    "id": "t-el-collar",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Le compré un [[collar]] nuevo con su nombre.",
     "de": "Ich habe ihm ein neues [[Halsband]] mit seinem Namen gekauft."
@@ -91,6 +93,7 @@
    "id": "t-el-concentrado",
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "Se me terminó el [[concentrado]] de los perros.",
     "de": "Mir ist das [[Hundefutter]] ausgegangen."
@@ -131,6 +134,7 @@
    "id": "t-el-plato-del-agua",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "Llena [[el plato del agua]], que hace calor.",
     "de": "Füll [[den Wassernapf]], es ist heiß."
@@ -171,6 +175,7 @@
    "id": "t-ser-bravo",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "Cuidado con ese perro, [[es bravo]].",
     "de": "Vorsicht mit dem Hund, er [[ist bissig]]."
@@ -211,6 +216,7 @@
    "id": "t-ser-jugueton",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "Mi perro es muy [[juguetón]], no se cansa nunca.",
     "de": "Mein Hund ist sehr [[verspielt]], er wird nie müde."
@@ -251,6 +257,7 @@
    "id": "t-ser-carinoso",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "Mi perra es súper [[cariñosa]], siempre quiere que la acaricien.",
     "de": "Meine Hündin ist super [[verschmust]], sie will immer gestreichelt werden."
@@ -291,6 +298,7 @@
    "id": "t-miedoso",
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "Mi perro es bien [[miedoso]], le tiene miedo a los cohetes.",
     "de": "Mein Hund ist total [[ängstlich]], er hat Angst vor Böllern."
@@ -331,6 +339,7 @@
    "id": "t-ladrar",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "El perro [[ladra]] cada vez que pasa la moto.",
     "de": "Der Hund [[bellt]] jedes Mal, wenn das Motorrad vorbeifährt."
@@ -371,6 +380,7 @@
    "id": "t-morder",
    "type": "Wort",
    "rank": 3,
+   "kind": "vokabel",
    "anchor": {
     "es": "El perro del vecino me [[mordió]] el pie.",
     "de": "Der Hund des Nachbarn [[hat]] mich in den Fuß [[gebissen]]."
@@ -411,6 +421,7 @@
    "id": "t-sacar-a-pasear",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "Tengo que [[sacar a pasear]] al perro antes de que llueva.",
     "de": "Ich muss mit dem Hund [[Gassi gehen]], bevor es regnet."
@@ -451,6 +462,7 @@
    "id": "t-el-cachorro",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Mi perra tuvo seis [[cachorros]].",
     "de": "Meine Hündin hat sechs [[Welpen]] bekommen."
@@ -491,6 +503,7 @@
    "id": "t-el-veterinario",
    "type": "Wort",
    "rank": 2,
+   "kind": "vokabel",
    "anchor": {
     "es": "Mañana llevo al perro al [[veterinario]] para la vacuna.",
     "de": "Morgen bringe ich den Hund zum [[Tierarzt]] zur Impfung."
@@ -531,6 +544,7 @@
    "id": "t-las-pulgas-y-garrapatas",
    "type": "Wendung",
    "rank": 3,
+   "kind": "wendung",
    "anchor": {
     "es": "En invierno los perros se llenan de [[pulgas y garrapatas]].",
     "de": "In der Regenzeit bekommen die Hunde jede Menge [[Flöhe und Zecken]]."
@@ -571,6 +585,7 @@
    "id": "t-ven-aca-quieto",
    "type": "Wendung",
    "rank": 2,
+   "kind": "wendung",
    "anchor": {
     "es": "[[¡Quieto!]] No te muevas hasta que te dé la comida.",
     "de": "[[Bleib!]] Beweg dich nicht, bis ich dir das Futter gebe."

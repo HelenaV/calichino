@@ -1,0 +1,706 @@
+{
+ "pack": "themen-refranes",
+ "deck": "themen",
+ "title": "Thema: Sprichwörter",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "mujer precavida vale por dos",
+   "meaning": "Vorsicht ist besser als Nachsicht",
+   "id": "t-mujer-precavida-vale-por-dos",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Llevo paraguas aunque haya sol: mujer precavida [[vale por dos]].",
+    "de": "Ich nehme einen Schirm mit, auch wenn die Sonne scheint: Eine vorsichtige Frau [[ist doppelt so viel wert]]."
+   },
+   "alts": [
+    {
+     "es": "Compré pan de más por si acaso. Mujer precavida [[vale por dos]].",
+     "de": "Ich habe vorsichtshalber mehr Brot gekauft. Vorsicht [[ist besser als Nachsicht]]."
+    },
+    {
+     "es": "Mi abuela siempre decía: mujer precavida [[vale por dos]].",
+     "de": "Meine Oma sagte immer: Eine vorsichtige Frau [[ist doppelt so viel wert]]."
+    }
+   ],
+   "note": "Wörtlich: Eine vorausschauende Frau zählt für zwei. Deutsch etwa: Vorsicht ist besser als Nachsicht. Die Männerform gibt's auch: Hombre precavido vale por dos. precavido = vorsichtig, vorausschauend.",
+   "mc": {
+    "de_es": {
+     "correct": "vale por dos",
+     "near": "vale para dos",
+     "wrong": "va por dos",
+     "wrong2": "van por dos"
+    },
+    "es_de": {
+     "correct": "ist doppelt so viel wert",
+     "near": "reicht für zwei",
+     "wrong": "geht für zwei",
+     "wrong2": "gehen für zwei"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "más vale tarde que nunca",
+   "meaning": "besser spät als nie",
+   "id": "t-mas-vale-tarde-que-nunca",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Por fin llegaste. Bueno, más vale tarde [[que nunca]].",
+    "de": "Endlich bist du da. Na ja, besser spät [[als nie]]."
+   },
+   "alts": [
+    {
+     "es": "Empecé a estudiar español a los cincuenta: más vale tarde [[que nunca]].",
+     "de": "Ich habe mit fünfzig angefangen, Spanisch zu lernen: besser spät [[als nie]]."
+    },
+    {
+     "es": "Me pidió perdón después de un año. Más vale tarde [[que nunca]].",
+     "de": "Er hat sich nach einem Jahr entschuldigt. Besser spät [[als nie]]."
+    }
+   ],
+   "note": "más vale … que … = … ist besser als … Dieselbe Bauform: Más vale prevenir que lamentar (Vorbeugen ist besser als bedauern).",
+   "mc": {
+    "de_es": {
+     "correct": "que nunca",
+     "near": "que siempre",
+     "wrong": "que nada",
+     "wrong2": "que nadie"
+    },
+    "es_de": {
+     "correct": "als nie",
+     "near": "als immer",
+     "wrong": "als nichts",
+     "wrong2": "als niemand"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "camarón que se duerme",
+   "meaning": "wer schläft, verpasst es",
+   "id": "t-camaron-que-se-duerme",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Camarón que se duerme, [[se lo lleva la corriente]]: mañana ya no hay.",
+    "de": "Die Garnele, die einschläft, [[reißt die Strömung mit]]: Morgen gibt's keins mehr."
+   },
+   "alts": [
+    {
+     "es": "Otro se quedó con el puesto. Camarón que se duerme, [[se lo lleva la corriente]].",
+     "de": "Ein anderer hat die Stelle bekommen. Wer schläft, [[verpasst den Anschluss]]."
+    },
+    {
+     "es": "Ya vendieron las entradas. Camarón que se duerme, [[se lo lleva la corriente]].",
+     "de": "Die Karten sind schon verkauft. Wer schläft, [[geht leer aus]]."
+    }
+   ],
+   "note": "Wer nicht aufpasst, verpasst die Gelegenheit. Deutsch etwa: Wer zu spät kommt, den bestraft das Leben.",
+   "mc": {
+    "de_es": {
+     "correct": "se lo lleva la corriente",
+     "near": "se lo lleva el corriente",
+     "wrong": "se lo trae la corriente",
+     "wrong2": "se los lleva el viento"
+    },
+    "es_de": {
+     "correct": "wird von der Strömung mitgerissen",
+     "near": "(falsch, Artikel)",
+     "wrong": "wird von der Strömung gebracht",
+     "wrong2": "nimmt der Wind mit"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "no hay mal que por bien no venga",
+   "meaning": "nichts ist so schlecht, dass es nicht für etwas gut wäre",
+   "id": "t-no-hay-mal-que-por-bien-no-venga",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Perdí el bus, pero vi a una amiga. No hay mal que [[por bien no venga]].",
+    "de": "Bus verpasst, aber eine Freundin getroffen. Kein Unglück, [[das nicht auch sein Gutes hat]]."
+   },
+   "alts": [
+    {
+     "es": "Se fue la luz y por fin platicamos en familia. No hay mal que [[por bien no venga]].",
+     "de": "Der Strom fiel aus, und endlich haben wir als Familie geredet. Alles [[hat auch sein Gutes]]."
+    },
+    {
+     "es": "Me despidieron y ahora tengo mi propio negocio. No hay mal que [[por bien no venga]].",
+     "de": "Ich wurde entlassen und habe jetzt mein eigenes Geschäft. Jedes Unglück [[hat auch sein Gutes]]."
+    }
+   ],
+   "note": "Wörtlich: Kein Übel, das nicht für etwas Gutes käme. Subjuntivo „venga“ (nur gedacht).",
+   "mc": {
+    "de_es": {
+     "correct": "por bien no venga",
+     "near": "por bien no viene",
+     "wrong": "para bien no venga",
+     "wrong2": "por mal no venga"
+    },
+    "es_de": {
+     "correct": "das nicht auch Gutes bringt",
+     "near": "(falsch, Indikativ)",
+     "wrong": "(falsch) für das Gute",
+     "wrong2": "das nicht durch Schlechtes kommt"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "al que madruga, Dios lo ayuda",
+   "meaning": "Morgenstund hat Gold im Mund",
+   "id": "t-al-que-madruga-dios-lo-ayuda",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Abro a las cinco. [[Al que madruga]], Dios lo ayuda.",
+    "de": "Ich mache um fünf auf. [[Wer früh aufsteht]], dem hilft Gott."
+   },
+   "alts": [
+    {
+     "es": "[[Al que madruga]], Dios lo ayuda: a las seis ya había vendido todo.",
+     "de": "[[Morgenstund]] hat Gold im Mund: Um sechs hatte ich schon alles verkauft."
+    },
+    {
+     "es": "[[Al que madruga]], Dios lo ayuda, dice mi vecino a las cuatro de la mañana.",
+     "de": "[[Wer früh aufsteht]], dem hilft Gott, sagt mein Nachbar um vier Uhr morgens."
+    }
+   ],
+   "note": "madrugar = sehr früh aufstehen (la madrugada = früher Morgen). Deutsch: Morgenstund hat Gold im Mund. Die Spötterversion: No por mucho madrugar amanece más temprano (vom Früher-Aufstehen wird es nicht früher hell).",
+   "mc": {
+    "de_es": {
+     "correct": "Al que madruga",
+     "near": "Al que madura",
+     "wrong": "Al que maneja",
+     "wrong2": "A los que manejan"
+    },
+    "es_de": {
+     "correct": "Wer früh aufsteht",
+     "near": "Wer reif wird",
+     "wrong": "Wer fährt",
+     "wrong2": "Die, die fahren"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "en boca cerrada no entran moscas",
+   "meaning": "Reden ist Silber, Schweigen ist Gold",
+   "id": "t-en-boca-cerrada-no-entran-moscas",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mejor no digas nada: en boca cerrada [[no entran moscas]].",
+    "de": "Sag lieber nichts: In einen geschlossenen Mund [[kommen keine Fliegen]]."
+   },
+   "alts": [
+    {
+     "es": "No opiné en la reunión. En boca cerrada [[no entran moscas]].",
+     "de": "Ich habe in der Versammlung nichts gesagt. Schweigen [[ist Gold]]."
+    },
+    {
+     "es": "Ni una palabra a nadie, ¿va? En boca cerrada [[no entran moscas]].",
+     "de": "Zu niemandem ein Wort, okay? In einen geschlossenen Mund [[fliegen keine Fliegen]]."
+    }
+   ],
+   "note": "Wörtlich: In einen geschlossenen Mund fliegen keine Fliegen. Bedeutung: Wer schweigt, bringt sich nicht in Schwierigkeiten.",
+   "mc": {
+    "de_es": {
+     "correct": "no entran moscas",
+     "near": "no entran mozos",
+     "wrong": "no salen moscas",
+     "wrong2": "no salen mozos"
+    },
+    "es_de": {
+     "correct": "kommen keine Fliegen rein",
+     "near": "kommen keine Kellner rein",
+     "wrong": "kommen keine Fliegen raus",
+     "wrong2": "kommen keine Kellner raus"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ojos que no ven, corazón que no siente",
+   "meaning": "was ich nicht weiß, macht mich nicht heiß",
+   "id": "t-ojos-que-no-ven-corazon-que-no-siente",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "No le cuentes lo del vaso roto. Ojos que no ven, [[corazón que no siente]].",
+    "de": "Erzähl ihr nichts von dem kaputten Glas. Was sie nicht weiß, [[macht sie nicht heiß]]."
+   },
+   "alts": [
+    {
+     "es": "Prefiero no saber cuánto costó. Ojos que no ven, [[corazón que no siente]].",
+     "de": "Ich will lieber nicht wissen, was es gekostet hat. Augen, die nicht sehen – [[ein Herz, das nicht leidet]]."
+    },
+    {
+     "es": "El perro rompió una maceta, pero la dueña no se dio cuenta. Ojos que no ven, [[corazón que no siente]].",
+     "de": "Der Hund hat einen Topf kaputt gemacht, aber die Besitzerin hat es nicht gemerkt. Was sie nicht weiß, [[macht sie nicht heiß]]."
+    }
+   ],
+   "note": "Wörtlich: Augen, die nicht sehen – Herz, das nicht fühlt. Deutsch: Was ich nicht weiß, macht mich nicht heiß.",
+   "mc": {
+    "de_es": {
+     "correct": "corazón que no siente",
+     "near": "corazón que no sienta",
+     "wrong": "razón que no siente",
+     "wrong2": "razones que no sienten"
+    },
+    "es_de": {
+     "correct": "Herz, das nicht fühlt",
+     "near": "(falsch, Subjuntivo)",
+     "wrong": "Vernunft, die nicht fühlt",
+     "wrong2": "Gründe, die nicht fühlen"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "poco a poco se anda lejos",
+   "meaning": "Steter Tropfen höhlt den Stein",
+   "id": "t-poco-a-poco-se-anda-lejos",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Cada día diez palabras nuevas. Poco a poco [[se anda lejos]].",
+    "de": "Jeden Tag zehn neue Wörter. Schritt für Schritt [[kommt man weit]]."
+   },
+   "alts": [
+    {
+     "es": "No se desanime: poco a poco [[se anda lejos]].",
+     "de": "Lassen Sie sich nicht entmutigen: Langsam, aber stetig [[kommt man ans Ziel]]."
+    },
+    {
+     "es": "El jardín va creciendo; poco a poco [[se anda lejos]].",
+     "de": "Der Garten wächst langsam; Schritt für Schritt [[kommt man weit]]."
+    }
+   ],
+   "note": "Wörtlich: Nach und nach geht man weit. Deutsch: Steter Tropfen höhlt den Stein / Kleinvieh macht auch Mist. Ähnlich: Paso a paso.",
+   "mc": {
+    "de_es": {
+     "correct": "se anda lejos",
+     "near": "se anda cerca",
+     "wrong": "se ando lejos",
+     "wrong2": "se andan cerca"
+    },
+    "es_de": {
+     "correct": "kommt man weit",
+     "near": "kommt man nah",
+     "wrong": "(falsch)",
+     "wrong2": "(falsch, Plural) kommt man nah"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "perro que ladra no muerde",
+   "meaning": "Hunde, die bellen, beißen nicht",
+   "id": "t-perro-que-ladra-no-muerde",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Tranquila, el vecino grita mucho, pero perro que ladra [[no muerde]].",
+    "de": "Keine Sorge, der Nachbar schreit viel, aber Hunde, die bellen, [[beißen nicht]]."
+   },
+   "alts": [
+    {
+     "es": "Ese chucho solo hace ruido: perro que ladra [[no muerde]].",
+     "de": "Der Köter macht nur Lärm: Ein Hund, der bellt, [[beißt nicht]]."
+    },
+    {
+     "es": "Amenaza con demandarnos, pero perro que ladra [[no muerde]].",
+     "de": "Er droht mit einer Klage, aber Hunde, die bellen, [[beißen nicht]]."
+    }
+   ],
+   "note": "Wie im Deutschen: Wer laut droht, macht meist nichts. morder (o→ue): muerde; morir (o→ue): muere.",
+   "mc": {
+    "de_es": {
+     "correct": "no muerde",
+     "near": "no muere",
+     "wrong": "no mueve",
+     "wrong2": "no mueven"
+    },
+    "es_de": {
+     "correct": "beißt nicht",
+     "near": "stirbt nicht",
+     "wrong": "bewegt nicht",
+     "wrong2": "bewegen nicht"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "a caballo regalado no se le mira el diente",
+   "meaning": "einem geschenkten Gaul schaut man nicht ins Maul",
+   "id": "t-a-caballo-regalado-no-se-le-mira-el-diente",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "La silla está algo vieja, pero a caballo regalado [[no se le mira el diente]].",
+    "de": "Der Stuhl ist etwas alt, aber einem geschenkten Gaul [[schaut man nicht ins Maul]]."
+   },
+   "alts": [
+    {
+     "es": "Me regalaron una mata medio seca; a caballo regalado [[no se le mira el diente]].",
+     "de": "Man hat mir eine halb vertrocknete Pflanze geschenkt; einem geschenkten Gaul [[schaut man nicht ins Maul]]."
+    },
+    {
+     "es": "El celular es viejito, pero a caballo regalado [[no se le mira el diente]].",
+     "de": "Das Handy ist ziemlich alt, aber einem geschenkten Gaul [[schaut man nicht ins Maul]]."
+    }
+   ],
+   "note": "Identisch mit dem deutschen Spruch – am Gebiss erkennt man das Alter des Pferdes. In Lateinamerika oft: no se le mira el colmillo.",
+   "mc": {
+    "de_es": {
+     "correct": "no se le mira el diente",
+     "near": "no se le mira el lente",
+     "wrong": "no se le da el diente",
+     "wrong2": "no se les da la gente"
+    },
+    "es_de": {
+     "correct": "schaut man nicht auf den Zahn",
+     "near": "schaut man nicht auf die Linse",
+     "wrong": "gibt man den Zahn nicht",
+     "wrong2": "gibt man die Leute nicht"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "cada loco con su tema",
+   "meaning": "jeder hat seinen Spleen",
+   "id": "t-cada-loco-con-su-tema",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Él colecciona tapitas, yo semillas: cada loco [[con su tema]].",
+    "de": "Er sammelt Kronkorken, ich Samen: Jeder Verrückte [[mit seinem Thema]]."
+   },
+   "alts": [
+    {
+     "es": "Mi vecina solo habla de sus gallinas. Bueno, cada loco [[con su tema]].",
+     "de": "Meine Nachbarin redet nur von ihren Hühnern. Na ja, jeder [[hat sein Steckenpferd]]."
+    },
+    {
+     "es": "A mí me gustan las lombrices, a ella las orquídeas: cada loco [[con su tema]].",
+     "de": "Ich mag Regenwürmer, sie Orchideen: Jeder [[hat seinen Spleen]]."
+    }
+   ],
+   "note": "Wörtlich: Jeder Verrückte mit seinem Thema. Freundlich-spöttisch: Jeder hat so seine Marotte. Ähnlich: Cada quien con su cada cual.",
+   "mc": {
+    "de_es": {
+     "correct": "con su tema",
+     "near": "con su tela",
+     "wrong": "con su teja",
+     "wrong2": "con sus tejas"
+    },
+    "es_de": {
+     "correct": "mit seinem Thema",
+     "near": "mit seinem Stoff",
+     "wrong": "mit seinem Ziegel",
+     "wrong2": "mit seinen Ziegeln"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "dime con quién andas",
+   "meaning": "sag mir, mit wem du umgehst",
+   "id": "t-dime-con-quien-andas",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Ese muchacho anda con malas compañías. Dime con quién andas [[y te diré quién eres]].",
+    "de": "Der Junge treibt sich mit schlechter Gesellschaft herum. Sag mir, mit wem du umgehst, [[und ich sage dir, wer du bist]]."
+   },
+   "alts": [
+    {
+     "es": "Como dice el dicho: dime con quién andas [[y te diré quién eres]].",
+     "de": "Wie das Sprichwort sagt: Sag mir, mit wem du gehst, [[und ich sage dir, wer du bist]]."
+    },
+    {
+     "es": "Mi mamá me lo repetía siempre: dime con quién andas [[y te diré quién eres]].",
+     "de": "Meine Mutter hat es mir immer wieder gesagt: Sag mir, mit wem du umgehst, [[und ich sage dir, wer du bist]]."
+    }
+   ],
+   "note": "andar con alguien = mit jemandem herumziehen, Umgang haben (auch: zusammen sein). el dicho / el refrán = Sprichwort.",
+   "mc": {
+    "de_es": {
+     "correct": "y te diré quién eres",
+     "near": "y te diré dónde estás",
+     "wrong": "y te dirá quién eres",
+     "wrong2": "y te dirán dónde están"
+    },
+    "es_de": {
+     "correct": "und ich sage dir, wer du bist",
+     "near": "und ich sage dir, wo du bist",
+     "wrong": "und er sagt dir, wer du bist",
+     "wrong2": "und sie sagen dir, wo sie sind"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el que no arriesga no gana",
+   "meaning": "wer nicht wagt, der nicht gewinnt",
+   "id": "t-el-que-no-arriesga-no-gana",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Voy a abrir un segundo puesto. El que no arriesga [[no gana]].",
+    "de": "Ich mache einen zweiten Stand auf. Wer nicht wagt, [[der nicht gewinnt]]."
+   },
+   "alts": [
+    {
+     "es": "Pregúntale tú primero; el que no arriesga [[no gana]].",
+     "de": "Frag du zuerst; wer nichts wagt, [[gewinnt nichts]]."
+    },
+    {
+     "es": "Le escribí al dueño del local. El que no arriesga [[no gana]].",
+     "de": "Ich habe dem Ladenbesitzer geschrieben. Wer nicht wagt, [[der nicht gewinnt]]."
+    }
+   ],
+   "note": "arriesgar = riskieren, el riesgo = Risiko. Deutsch: Wer nicht wagt, der nicht gewinnt. Variante: Quien no arriesga, no gana.",
+   "mc": {
+    "de_es": {
+     "correct": "no gana",
+     "near": "no gane",
+     "wrong": "no gusta",
+     "wrong2": "no gustan"
+    },
+    "es_de": {
+     "correct": "gewinnt nicht",
+     "near": "(falsch, Subjuntivo)",
+     "wrong": "gefällt nicht",
+     "wrong2": "gefallen nicht"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "del dicho al hecho hay mucho trecho",
+   "meaning": "leichter gesagt als getan",
+   "id": "t-del-dicho-al-hecho-hay-mucho-trecho",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Dijo que arreglaba el techo el lunes, pero del dicho al hecho [[hay mucho trecho]].",
+    "de": "Er hat gesagt, er repariert das Dach am Montag, aber vom Sagen zum Tun [[ist es ein weiter Weg]]."
+   },
+   "alts": [
+    {
+     "es": "Prometer es fácil; del dicho al hecho [[hay mucho trecho]].",
+     "de": "Versprechen ist leicht; zwischen Worten und Taten [[liegt ein weiter Weg]]."
+    },
+    {
+     "es": "Todos quieren ayudar, pero del dicho al hecho [[hay mucho trecho]].",
+     "de": "Alle wollen helfen, aber vom Reden zum Tun [[ist es ein weiter Weg]]."
+    }
+   ],
+   "note": "el trecho = Strecke, Wegstück. Wörtlich: Vom Gesagten zum Getanen ist eine lange Strecke. Deutsch: Leichter gesagt als getan.",
+   "mc": {
+    "de_es": {
+     "correct": "hay mucho trecho",
+     "near": "hay mucho techo",
+     "wrong": "hay mucho hecho",
+     "wrong2": "hay muchos hechos"
+    },
+    "es_de": {
+     "correct": "ist es ein weiter Weg",
+     "near": "gibt es viel Dach",
+     "wrong": "ist viel gemacht",
+     "wrong2": "gibt es viele Tatsachen"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "salir a pedir de boca",
+   "meaning": "wie gewünscht klappen",
+   "id": "t-salir-a-pedir-de-boca",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "La fiesta [[salió a pedir de boca]].",
+    "de": "Das Fest [[hat bestens geklappt]]."
+   },
+   "alts": [
+    {
+     "es": "Todo [[salió a pedir de boca]]: vendimos todo el pan.",
+     "de": "Alles [[lief wie am Schnürchen]]: Wir haben das ganze Brot verkauft."
+    },
+    {
+     "es": "El viaje [[salió a pedir de boca]], sin ningún problema.",
+     "de": "Die Reise [[lief perfekt]], ganz ohne Probleme."
+    }
+   ],
+   "note": "Wörtlich: herauskommen, wie man es mit dem Mund bestellen würde – also genau wie gewünscht. Etwas gehoben, aber verständlich. Alltäglicher: salió perfecto / salió chivo.",
+   "mc": {
+    "de_es": {
+     "correct": "salió a pedir de boca",
+     "near": "salió a pedir la boca",
+     "wrong": "salió a perder la boca",
+     "wrong2": "salieron a perder la boca"
+    },
+    "es_de": {
+     "correct": "hat bestens geklappt",
+     "near": "(falsch) ging den Mund verlangen",
+     "wrong": "(falsch) ging den Mund verlieren",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "tone": "ironisch",
+   "term": "lo que no mata, engorda",
+   "meaning": "was nicht tötet, macht dick 😉",
+   "id": "t-lo-que-no-mata-engorda",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "¿La pupusa se cayó al suelo? Lo que no mata, [[engorda]].",
+    "de": "Die Pupusa ist auf den Boden gefallen? Was nicht umbringt, [[macht dick]]."
+   },
+   "alts": [
+    {
+     "es": "Comí tamales de anteayer. Bueno, lo que no mata, [[engorda]].",
+     "de": "Ich habe Tamales von vorgestern gegessen. Na ja, was nicht tötet, [[macht dick]]."
+    },
+    {
+     "es": "¿Comer mango verde con sal y chile? Lo que no mata, [[engorda]].",
+     "de": "Grüne Mango mit Salz und Chili? Was nicht umbringt, [[macht dick]]."
+    }
+   ],
+   "note": "Scherzhaft, wenn man etwas Zweifelhaftes isst (heruntergefallen, nicht mehr ganz frisch). engordar = dick werden / dick machen; adelgazar = abnehmen.",
+   "mc": {
+    "de_es": {
+     "correct": "engorda",
+     "near": "engaña",
+     "wrong": "enfría",
+     "wrong2": "enfrían"
+    },
+    "es_de": {
+     "correct": "macht dick",
+     "near": "täuscht",
+     "wrong": "kühlt ab",
+     "wrong2": "kühlen ab"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "más vale pájaro en mano",
+   "meaning": "lieber den Spatz in der Hand",
+   "id": "t-mas-vale-pajaro-en-mano",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Acepte la oferta: más vale pájaro en mano [[que cien volando]].",
+    "de": "Nehmen Sie das Angebot an: Lieber ein Vogel in der Hand [[als hundert in der Luft]]."
+   },
+   "alts": [
+    {
+     "es": "Me quedo con este trabajo; más vale pájaro en mano [[que cien volando]].",
+     "de": "Ich behalte diese Stelle; lieber den Spatz in der Hand [[als die Taube auf dem Dach]]."
+    },
+    {
+     "es": "Vendí el carro al primer interesado: más vale pájaro en mano [[que cien volando]].",
+     "de": "Ich habe das Auto dem ersten Interessenten verkauft: Lieber den Spatz in der Hand [[als hundert in der Luft]]."
+    }
+   ],
+   "note": "Wie der deutsche Spruch: Lieber den Spatz in der Hand als die Taube auf dem Dach – nur mit hundert fliegenden Vögeln.",
+   "mc": {
+    "de_es": {
+     "correct": "que cien volando",
+     "near": "que sin volando",
+     "wrong": "que cien bailando",
+     "wrong2": "que cientos bailando"
+    },
+    "es_de": {
+     "correct": "als hundert fliegend",
+     "near": "(falsch) als ohne fliegend",
+     "wrong": "als hundert tanzend",
+     "wrong2": "als hunderte tanzend"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  }
+ ]
+}
