@@ -34,15 +34,15 @@
    "mc": {
     "de_es": {
      "correct": "el cuchumbo",
-     "near": "el guacal",
-     "wrong": "el pichel",
-     "wrong2": "hacer la cacha"
+     "near": "el cubo",
+     "wrong": "el balde",
+     "wrong2": "el pichel"
     },
     "es_de": {
      "correct": "der Eimer",
-     "near": "der Krug",
-     "wrong": "es versuchen",
-     "wrong2": "der Kram"
+     "near": "der Kübel",
+     "wrong": "der Hobbock",
+     "wrong2": "der Krug"
     }
    },
    "themes": [
@@ -79,15 +79,15 @@
    "mc": {
     "de_es": {
      "correct": "el guacal",
-     "near": "el cuchumbo",
-     "wrong": "el pichel",
-     "wrong2": "hacer la cacha"
+     "near": "el recipiente",
+     "wrong": "el cuchumbo",
+     "wrong2": "el platón"
     },
     "es_de": {
      "correct": "die Schüssel",
-     "near": "die (gebogene) Machete",
-     "wrong": "es versuchen",
-     "wrong2": "Was für ein Chaos!"
+     "near": "die Schale",
+     "wrong": "die Plastikschale",
+     "wrong2": "die Platte"
     }
    },
    "themes": [
@@ -124,15 +124,15 @@
    "mc": {
     "de_es": {
      "correct": "el pichel",
-     "near": "el cuchumbo",
-     "wrong": "el guacal",
-     "wrong2": "hacer la cacha"
+     "near": "el jarro",
+     "wrong": "el cuchumbo",
+     "wrong2": "el vaso"
     },
     "es_de": {
      "correct": "der Krug",
-     "near": "der Eimer",
-     "wrong": "es versuchen",
-     "wrong2": "der Kram"
+     "near": "der Becher",
+     "wrong": "der Eimer",
+     "wrong2": "der Humpen"
     }
    },
    "themes": [
@@ -169,15 +169,15 @@
    "mc": {
     "de_es": {
      "correct": "la cuma",
-     "near": "hacer la cacha",
-     "wrong": "la birria",
-     "wrong2": "¡Qué despelote!"
+     "near": "la hoz",
+     "wrong": "la guadaña",
+     "wrong2": "la hippe"
     },
     "es_de": {
-     "correct": "die (gebogene) Machete",
-     "near": "die Schüssel",
-     "wrong": "es versuchen",
-     "wrong2": "Was für ein Chaos!"
+     "correct": "die gebogene Machete",
+     "near": "die Sichel",
+     "wrong": "die Sense",
+     "wrong2": "die Hippe"
     }
    },
    "themes": [
@@ -214,15 +214,15 @@
    "mc": {
     "de_es": {
      "correct": "hacer la cacha",
-     "near": "el cuchumbo",
-     "wrong": "el guacal",
-     "wrong2": "el pichel"
+     "near": "echar la mano",
+     "wrong": "ponerse las pilas",
+     "wrong2": "hacer el intento"
     },
     "es_de": {
      "correct": "es versuchen",
-     "near": "der Eimer",
-     "wrong": "die Schüssel",
-     "wrong2": "der Krug"
+     "near": "sich Mühe geben",
+     "wrong": "sich anstrengen",
+     "wrong2": "einen Versuch wagen"
     }
    }
   },
@@ -256,15 +256,15 @@
    "mc": {
     "de_es": {
      "correct": "chambroso",
-     "near": "cerote",
-     "wrong": "el cuchumbo",
-     "wrong2": "el guacal"
+     "near": "chismoso",
+     "wrong": "hablador",
+     "wrong2": "cuentero"
     },
     "es_de": {
      "correct": "tratschhaft",
-     "near": "Mistkerl (vulgär)",
-     "wrong": "der Eimer",
-     "wrong2": "die Schüssel"
+     "near": "klatschsüchtig",
+     "wrong": "geschwätzig",
+     "wrong2": "prahlerisch"
     }
    },
    "themes": [
@@ -301,15 +301,15 @@
    "mc": {
     "de_es": {
      "correct": "la birria",
-     "near": "la biria",
-     "wrong": "la cuma",
-     "wrong2": "hacer la cacha"
+     "near": "la cerveza",
+     "wrong": "la chela",
+     "wrong2": "la fresca"
     },
     "es_de": {
-     "correct": "das Bier (SV)",
-     "near": "es versuchen",
-     "wrong": "Was für ein Chaos!",
-     "wrong2": "ich habe Pech"
+     "correct": "das Bier (ugs.)",
+     "near": "das Altbier",
+     "wrong": "das Helle",
+     "wrong2": "das Mischgetränk"
     }
    },
    "themes": [
@@ -346,15 +346,15 @@
    "mc": {
     "de_es": {
      "correct": "los tanates",
-     "near": "hacer la cacha",
-     "wrong": "¡Qué despelote!",
-     "wrong2": "estoy salada"
+     "near": "los trastes",
+     "wrong": "los bultos",
+     "wrong2": "los trebejos"
     },
     "es_de": {
      "correct": "der Kram",
-     "near": "der Eimer",
-     "wrong": "der Krug",
-     "wrong2": "es versuchen"
+     "near": "der Hausrat",
+     "wrong": "der Plunder",
+     "wrong2": "der Krempel"
     }
    }
   },
@@ -387,15 +387,15 @@
    "mc": {
     "de_es": {
      "correct": "¡Qué despelote!",
-     "near": "el cuchumbo",
-     "wrong": "el guacal",
-     "wrong2": "el pichel"
+     "near": "¡Qué desorden!",
+     "wrong": "¡Qué lío!",
+     "wrong2": "¡Qué relajo!"
     },
     "es_de": {
      "correct": "Was für ein Chaos!",
-     "near": "der Eimer",
-     "wrong": "die Schüssel",
-     "wrong2": "der Krug"
+     "near": "Was für eine Unordnung!",
+     "wrong": "Was für ein Durcheinander!",
+     "wrong2": "Was für ein Theater!"
     }
    },
    "themes": [
@@ -431,22 +431,22 @@
    "mc": {
     "de_es": {
      "correct": "estoy salada",
-     "near": "el cuchumbo",
-     "wrong": "el guacal",
-     "wrong2": "el pichel"
+     "near": "tengo mala suerte",
+     "wrong": "estoy de suerte",
+     "wrong2": "me fue mal"
     },
     "es_de": {
      "correct": "ich habe Pech",
-     "near": "der Eimer",
-     "wrong": "die Schüssel",
-     "wrong2": "der Krug"
+     "near": "ich habe Glück",
+     "wrong": "mir geht es schlecht",
+     "wrong2": "ich hatte kein Glück"
     }
    }
   },
   {
    "deck": "caliche",
    "term": "el cadejo",
-   "meaning": "der Cadejo (Geisterhund)",
+   "meaning": "der Geisterhund (Cadejo)",
    "id": "c-el-cadejo",
    "tags": [
     "caliche"
@@ -457,31 +457,31 @@
    "caliche": true,
    "anchor": {
     "es": "Dicen que [[el cadejo]] blanco cuida a los borrachos.",
-    "de": "Man sagt, [[der]] weiße [[Cadejo]] beschützt die Betrunkenen."
+    "de": "Man sagt, [[der Geisterhund]] in Weiß beschützt die Betrunkenen."
    },
    "alts": [
     {
      "es": "Mi abuela contaba historias del [[cadejo]] negro.",
-     "de": "Meine Oma erzählte Geschichten vom schwarzen [[Cadejo]]."
+     "de": "Meine Oma erzählte Geschichten vom schwarzen [[Geisterhund]]."
     },
     {
      "es": "De niña me daba miedo [[el cadejo]].",
-     "de": "Als Kind hatte ich Angst vor [[dem Cadejo]]."
+     "de": "Als Kind hatte ich Angst vor [[dem Geisterhund]]."
     }
    ],
-   "note": "Figur der salvadorianischen Sagenwelt: ein großer Hund mit glühenden Augen. Der weiße Cadejo beschützt nachts Wanderer, der schwarze bringt Unheil. Weitere Gestalten: la Siguanaba, el Cipitío.",
+   "note": "el cadejo ist eine Figur der salvadorianischen Sagenwelt: ein großer Hund mit glühenden Augen. Der weiße Cadejo beschützt nachts Wanderer, der schwarze bringt Unheil. Weitere Gestalten derselben Welt sind der Cipitío, der Duende und der Nahual.",
    "mc": {
     "de_es": {
      "correct": "el cadejo",
-     "near": "el cuchumbo",
-     "wrong": "el guacal",
-     "wrong2": "el pichel"
+     "near": "el cipitío",
+     "wrong": "el duende",
+     "wrong2": "el nahual"
     },
     "es_de": {
-     "correct": "der Cadejo",
-     "near": "der Eimer",
-     "wrong": "der Krug",
-     "wrong2": "es versuchen"
+     "correct": "der Geisterhund",
+     "near": "der Hutkobold",
+     "wrong": "der Waldgeist",
+     "wrong2": "der Schutzgeist"
     }
    },
    "themes": [
@@ -518,15 +518,15 @@
    "mc": {
     "de_es": {
      "correct": "el cusuco",
-     "near": "el cuchumbo",
-     "wrong": "el guacal",
-     "wrong2": "el pichel"
+     "near": "el armadillo",
+     "wrong": "el garrobo",
+     "wrong2": "el conejo"
     },
     "es_de": {
      "correct": "das Gürteltier",
-     "near": "es versuchen",
-     "wrong": "das Bier (SV)",
-     "wrong2": "Was für ein Chaos!"
+     "near": "das Stachelschwein",
+     "wrong": "das Faultier",
+     "wrong2": "das Schnabeltier"
     }
    },
    "themes": [
@@ -563,15 +563,15 @@
    "mc": {
     "de_es": {
      "correct": "el garrobo",
-     "near": "el garobo",
-     "wrong": "el cuchumbo",
-     "wrong2": "el guacal"
+     "near": "el geco",
+     "wrong": "el basilisco",
+     "wrong2": "el lagarto"
     },
     "es_de": {
      "correct": "der Schwarzleguan",
-     "near": "der Eimer",
-     "wrong": "der Krug",
-     "wrong2": "es versuchen"
+     "near": "der Gecko",
+     "wrong": "der Basilisk",
+     "wrong2": "der Waran"
     }
    },
    "themes": [
@@ -607,15 +607,15 @@
    "mc": {
     "de_es": {
      "correct": "un vergo de",
-     "near": "el cuchumbo",
-     "wrong": "el guacal",
-     "wrong2": "el pichel"
+     "near": "un montón de",
+     "wrong": "un cachimbo de",
+     "wrong2": "un poco de"
     },
     "es_de": {
      "correct": "eine Riesenmenge (vulgär)",
-     "near": "die Schüssel",
-     "wrong": "die (gebogene) Machete",
-     "wrong2": "es versuchen"
+     "near": "ein großer Haufen",
+     "wrong": "eine ganze Menge",
+     "wrong2": "ein kleines bisschen"
     }
    }
   },
@@ -648,15 +648,15 @@
    "mc": {
     "de_es": {
      "correct": "cerote",
-     "near": "chambroso",
-     "wrong": "el cuchumbo",
-     "wrong2": "el guacal"
+     "near": "maje",
+     "wrong": "baboso",
+     "wrong2": "canalla"
     },
     "es_de": {
      "correct": "Mistkerl (vulgär)",
-     "near": "tratschhaft",
-     "wrong": "der Eimer",
-     "wrong2": "die Schüssel"
+     "near": "Trottel",
+     "wrong": "Blödmann",
+     "wrong2": "Schurke"
     }
    }
   },
@@ -691,15 +691,15 @@
    "mc": {
     "de_es": {
      "correct": "los cuilios",
-     "near": "hacer la cacha",
-     "wrong": "los tanates",
-     "wrong2": "¡Qué despelote!"
+     "near": "los policías",
+     "wrong": "los agentes",
+     "wrong2": "los vigilantes"
     },
     "es_de": {
      "correct": "die Bullen",
-     "near": "die Schüssel",
-     "wrong": "die (gebogene) Machete",
-     "wrong2": "es versuchen"
+     "near": "die Polizisten",
+     "wrong": "die Wachleute",
+     "wrong2": "die Streife"
     }
    }
   }

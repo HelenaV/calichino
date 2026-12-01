@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "me da pena",
-     "near": "carpeta",
-     "wrong": "carpa",
-     "wrong2": "me di cuenta"
+     "near": "me da lástima",
+     "wrong": "me da gusto",
+     "wrong2": "me da igual"
     },
     "es_de": {
      "correct": "es ist mir peinlich",
-     "near": "Erfrischungsgetränk",
-     "wrong": "ich habe vergessen",
-     "wrong2": "wir haben vereinbart"
+     "near": "es tut mir leid",
+     "wrong": "es freut mich",
+     "wrong2": "es ist mir egal"
     }
    },
    "themes": [
@@ -2302,15 +2302,15 @@
    "mc": {
     "de_es": {
      "correct": "fresco",
-     "near": "me da pena",
-     "wrong": "carpeta",
-     "wrong2": "carpa"
+     "near": "café",
+     "wrong": "jugo",
+     "wrong2": "horchata"
     },
     "es_de": {
      "correct": "Erfrischungsgetränk",
-     "near": "es ist mir peinlich",
-     "wrong": "ich habe vergessen",
-     "wrong2": "wir haben vereinbart"
+     "near": "Heißgetränk",
+     "wrong": "Fruchtsaft",
+     "wrong2": "Reismilch"
     }
    },
    "themes": [
@@ -2833,15 +2833,15 @@
    "mc": {
     "de_es": {
      "correct": "quedamos en",
-     "near": "me da pena",
-     "wrong": "carpeta",
-     "wrong2": "carpa"
+     "near": "cancelamos",
+     "wrong": "lo pospusimos",
+     "wrong2": "nos encontramos"
     },
     "es_de": {
      "correct": "wir haben vereinbart",
-     "near": "es ist mir peinlich",
-     "wrong": "Erfrischungsgetränk",
-     "wrong2": "soll ich es einpacken"
+     "near": "wir haben abgesagt",
+     "wrong": "wir haben verschoben",
+     "wrong2": "wir haben uns getroffen"
     }
    },
    "themes": [

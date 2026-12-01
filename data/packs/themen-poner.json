@@ -563,15 +563,15 @@
    "mc": {
     "de_es": {
      "correct": "está acostado",
-     "near": "dejó",
-     "wrong": "pon",
-     "wrong2": "metí"
+     "near": "está sentado",
+     "wrong": "está de pie",
+     "wrong2": "está recostado"
     },
     "es_de": {
      "correct": "liegt",
-     "near": "hat dagelassen",
-     "wrong": "stell",
-     "wrong2": "habe hineingetan"
+     "near": "sitzt",
+     "wrong": "steht",
+     "wrong2": "lehnt"
     }
    },
    "themes": [

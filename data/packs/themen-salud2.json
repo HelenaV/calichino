@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "tengo sueño",
-     "near": "ronchas",
-     "wrong": "una ampolla",
-     "wrong2": "un dolor agudo"
+     "near": "estoy cansado",
+     "wrong": "estoy despierto",
+     "wrong2": "tengo hambre"
     },
     "es_de": {
      "correct": "ich bin müde",
-     "near": "ein stechender Schmerz",
-     "wrong": "die Allergie",
-     "wrong2": "die Apotheke"
+     "near": "ich bin erschöpft",
+     "wrong": "ich bin wach",
+     "wrong2": "ich habe Hunger"
     }
    },
    "themes": [

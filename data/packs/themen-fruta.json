@@ -31,15 +31,15 @@
    "mc": {
     "de_es": {
      "correct": "guineos",
-     "near": "maduros",
-     "wrong": "está pasada",
-     "wrong2": "jocotes"
+     "near": "plátanos",
+     "wrong": "nances",
+     "wrong2": "mangos"
     },
     "es_de": {
      "correct": "Bananen",
-     "near": "reif",
-     "wrong": "ist überreif",
-     "wrong2": "Jocotes"
+     "near": "Kochbanane",
+     "wrong": "Mangofrüchte",
+     "wrong2": "Papayas"
     }
    },
    "themes": [
@@ -72,15 +72,15 @@
    "mc": {
     "de_es": {
      "correct": "maduros",
-     "near": "guineos",
-     "wrong": "está pasada",
-     "wrong2": "jocotes"
+     "near": "verdes",
+     "wrong": "pasados",
+     "wrong2": "pintones"
     },
     "es_de": {
      "correct": "reif",
-     "near": "Bananen",
-     "wrong": "ist überreif",
-     "wrong2": "Jocotes"
+     "near": "unreif",
+     "wrong": "überreif",
+     "wrong2": "halb reif"
     }
    },
    "themes": [
@@ -113,15 +113,15 @@
    "mc": {
     "de_es": {
      "correct": "está pasada",
-     "near": "guineos",
-     "wrong": "maduros",
-     "wrong2": "jocotes"
+     "near": "está verde",
+     "wrong": "está pintona",
+     "wrong2": "está dura"
     },
     "es_de": {
      "correct": "ist überreif",
-     "near": "Bananen",
-     "wrong": "reif",
-     "wrong2": "Jocotes"
+     "near": "ist unreif",
+     "wrong": "ist halb reif",
+     "wrong2": "ist noch hart"
     }
    },
    "themes": [
@@ -131,7 +131,7 @@
   {
    "deck": "themen",
    "term": "el jocote",
-   "meaning": "die Jocote (kleine Steinfrucht)",
+   "meaning": "die kleine saure Steinfrucht",
    "id": "t-el-jocote",
    "type": "Wort",
    "rank": 2,
@@ -139,31 +139,31 @@
    "caliche": true,
    "anchor": {
     "es": "En marzo hay [[jocotes]] por todos lados.",
-    "de": "Im März gibt es überall [[Jocotes]]."
+    "de": "Im März gibt es überall [[kleine Steinfrüchte]]."
    },
    "alts": [
     {
      "es": "Los [[jocotes]] de corona son los más dulces.",
-     "de": "Die [[Jocotes]] „de corona“ sind die süßesten."
+     "de": "Die [[kleinen Steinfrüchte]] „de corona“ sind die süßesten."
     },
     {
      "es": "Me regalaron una bolsa de [[jocotes]] verdes con sal.",
-     "de": "Man hat mir eine Tüte grüne [[Jocotes]] mit Salz geschenkt."
+     "de": "Man hat mir eine Tüte grüne [[kleine Steinfrüchte]] mit Salz geschenkt."
     }
    ],
    "note": "jocote = kleine, säuerlich-süße Steinfrucht, Saison etwa Februar bis Mai. Grün mit Salz und Limette, reif pur oder in Sirup (jocotes en miel).",
    "mc": {
     "de_es": {
      "correct": "jocotes",
-     "near": "guineos",
-     "wrong": "maduros",
-     "wrong2": "está pasada"
+     "near": "mangos",
+     "wrong": "guayabas",
+     "wrong2": "nances"
     },
     "es_de": {
-     "correct": "Jocotes",
-     "near": "Bananen",
-     "wrong": "reif",
-     "wrong2": "ist überreif"
+     "correct": "kleine Steinfrüchte",
+     "near": "reife Mangos",
+     "wrong": "süße Guaven",
+     "wrong2": "reife Papayas"
     }
    },
    "themes": [
@@ -197,15 +197,15 @@
    "mc": {
     "de_es": {
      "correct": "marañón",
-     "near": "guineos",
-     "wrong": "maduros",
-     "wrong2": "está pasada"
+     "near": "mango",
+     "wrong": "nance",
+     "wrong2": "guayaba"
     },
     "es_de": {
      "correct": "Cashewfrucht",
-     "near": "Bananen",
-     "wrong": "reif",
-     "wrong2": "ist überreif"
+     "near": "Mango",
+     "wrong": "Nance-Frucht",
+     "wrong2": "Guave"
     }
    },
    "themes": [
@@ -239,15 +239,15 @@
    "mc": {
     "de_es": {
      "correct": "güisquil",
-     "near": "guineos",
-     "wrong": "maduros",
-     "wrong2": "está pasada"
+     "near": "ayote",
+     "wrong": "ejote",
+     "wrong2": "pepino"
     },
     "es_de": {
      "correct": "Chayote",
-     "near": "Bananen",
-     "wrong": "reif",
-     "wrong2": "ist überreif"
+     "near": "Kürbis",
+     "wrong": "grüne Bohne",
+     "wrong2": "Gurke"
     }
    },
    "themes": [
@@ -280,15 +280,15 @@
    "mc": {
     "de_es": {
      "correct": "ejotes",
-     "near": "guineos",
-     "wrong": "maduros",
-     "wrong2": "está pasada"
+     "near": "güisquiles",
+     "wrong": "ayotes",
+     "wrong2": "chiles"
     },
     "es_de": {
      "correct": "grüne Bohnen",
-     "near": "Bananen",
-     "wrong": "reif",
-     "wrong2": "ist überreif"
+     "near": "Chayoten",
+     "wrong": "Kürbisse",
+     "wrong2": "Paprika"
     }
    },
    "themes": [
@@ -322,15 +322,15 @@
    "mc": {
     "de_es": {
      "correct": "chile verde",
-     "near": "guineos",
-     "wrong": "maduros",
-     "wrong2": "está pasada"
+     "near": "chile rojo",
+     "wrong": "güisquil",
+     "wrong2": "ejote"
     },
     "es_de": {
      "correct": "grüne Paprika",
-     "near": "Bananen",
-     "wrong": "reif",
-     "wrong2": "ist überreif"
+     "near": "rote Paprika",
+     "wrong": "Chayote",
+     "wrong2": "grüne Bohne"
     }
    },
    "themes": [
@@ -364,15 +364,15 @@
    "mc": {
     "de_es": {
      "correct": "alguashte",
-     "near": "guineos",
-     "wrong": "maduros",
-     "wrong2": "está pasada"
+     "near": "ajonjolí",
+     "wrong": "harina de maíz",
+     "wrong2": "cacao"
     },
     "es_de": {
      "correct": "gemahlene Kürbiskerne",
-     "near": "grüne Paprika",
-     "wrong": "ist überreif",
-     "wrong2": "Cashewfrucht"
+     "near": "gerösteter Sesam",
+     "wrong": "feines Maismehl",
+     "wrong2": "dunkles Kakaopulver"
     }
    },
    "themes": [
@@ -405,15 +405,15 @@
    "mc": {
     "de_es": {
      "correct": "pelar",
-     "near": "guineos",
-     "wrong": "maduros",
-     "wrong2": "está pasada"
+     "near": "cortar",
+     "wrong": "rallar",
+     "wrong2": "picar"
     },
     "es_de": {
      "correct": "schälen",
-     "near": "Bananen",
-     "wrong": "reif",
-     "wrong2": "ist überreif"
+     "near": "schneiden",
+     "wrong": "reiben",
+     "wrong2": "hacken"
     }
    },
    "themes": [
@@ -446,15 +446,15 @@
    "mc": {
     "de_es": {
      "correct": "cáscara",
-     "near": "guineos",
-     "wrong": "maduros",
-     "wrong2": "está pasada"
+     "near": "semilla",
+     "wrong": "pulpa",
+     "wrong2": "pepita"
     },
     "es_de": {
      "correct": "Schale",
-     "near": "Bananen",
-     "wrong": "reif",
-     "wrong2": "ist überreif"
+     "near": "Kern",
+     "wrong": "Fruchtfleisch",
+     "wrong2": "Kernchen"
     }
    },
    "themes": [
@@ -487,15 +487,15 @@
    "mc": {
     "de_es": {
      "correct": "semilla",
-     "near": "semila",
-     "wrong": "semiya",
-     "wrong2": "guineos"
+     "near": "cáscara",
+     "wrong": "pulpa",
+     "wrong2": "pepita"
     },
     "es_de": {
      "correct": "Kern",
-     "near": "Bananen",
-     "wrong": "reif",
-     "wrong2": "ist überreif"
+     "near": "Schale",
+     "wrong": "Fruchtfleisch",
+     "wrong2": "Kernchen"
     }
    },
    "themes": [
@@ -528,15 +528,15 @@
    "mc": {
     "de_es": {
      "correct": "están en temporada",
-     "near": "guineos",
-     "wrong": "maduros",
-     "wrong2": "está pasada"
+     "near": "están verdes",
+     "wrong": "ya se acabaron",
+     "wrong2": "están pasados"
     },
     "es_de": {
      "correct": "haben Saison",
-     "near": "Bananen",
-     "wrong": "reif",
-     "wrong2": "ist überreif"
+     "near": "sind noch unreif",
+     "wrong": "sind schon vorbei",
+     "wrong2": "sind überreif"
     }
    },
    "themes": [
@@ -569,15 +569,15 @@
    "mc": {
     "de_es": {
      "correct": "un racimo de",
-     "near": "guineos",
-     "wrong": "maduros",
-     "wrong2": "está pasada"
+     "near": "un manojo de",
+     "wrong": "un montón de",
+     "wrong2": "un puñado de"
     },
     "es_de": {
      "correct": "eine Staude",
-     "near": "Bananen",
-     "wrong": "reif",
-     "wrong2": "ist überreif"
+     "near": "ein Bund",
+     "wrong": "ein Haufen",
+     "wrong2": "eine Handvoll"
     }
    },
    "themes": [

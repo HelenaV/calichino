@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "más grande que",
-     "near": "tan bravo como",
-     "wrong": "iguana",
-     "wrong2": "perico"
+     "near": "más chico que",
+     "wrong": "tan grande como",
+     "wrong2": "menos bravo que"
     },
     "es_de": {
      "correct": "größer als",
-     "near": "der beste",
-     "wrong": "so bissig wie",
-     "wrong2": "die Spinne"
+     "near": "kleiner als",
+     "wrong": "so groß wie",
+     "wrong2": "weniger bissig als"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "tan bravo como",
-     "near": "más grande que",
-     "wrong": "iguana",
-     "wrong2": "perico"
+     "near": "tan grande como",
+     "wrong": "más bravo que",
+     "wrong2": "tan manso como"
     },
     "es_de": {
      "correct": "so bissig wie",
-     "near": "größer als",
-     "wrong": "der beste",
-     "wrong2": "die Kakerlake"
+     "near": "so groß wie",
+     "wrong": "bissiger als",
+     "wrong2": "so zahm wie"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "iguana",
-     "near": "más grande que",
-     "wrong": "tan bravo como",
-     "wrong2": "perico"
+     "near": "el garrobo",
+     "wrong": "el geco",
+     "wrong2": "el basilisco"
     },
     "es_de": {
      "correct": "Leguan",
-     "near": "Sittich",
-     "wrong": "Opossum",
-     "wrong2": "Kolibri"
+     "near": "Gecko",
+     "wrong": "Basilisk",
+     "wrong2": "Waran"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "perico",
-     "near": "más grande que",
-     "wrong": "tan bravo como",
-     "wrong2": "iguana"
+     "near": "el colibrí",
+     "wrong": "el zopilote",
+     "wrong2": "el canario"
     },
     "es_de": {
      "correct": "Sittich",
-     "near": "Opossum",
-     "wrong": "Kolibri",
-     "wrong2": "die Kuh"
+     "near": "der Kolibri",
+     "wrong": "der Geier",
+     "wrong2": "der Kanarienvogel"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "zancudos",
-     "near": "más grande que",
-     "wrong": "tan bravo como",
-     "wrong2": "iguana"
+     "near": "el mosquito",
+     "wrong": "el tábano",
+     "wrong2": "el jején"
     },
     "es_de": {
      "correct": "Stechmücken",
-     "near": "die Schlange",
-     "wrong": "die Spinne",
-     "wrong2": "das Krokodil"
+     "near": "die Schnake",
+     "wrong": "die Bremse",
+     "wrong2": "die Kriebelmücke"
     }
    },
    "themes": [
@@ -236,15 +236,15 @@
    "mc": {
     "de_es": {
      "correct": "tacuacina",
-     "near": "más grande que",
-     "wrong": "tan bravo como",
-     "wrong2": "iguana"
+     "near": "la comadreja",
+     "wrong": "la ardilla",
+     "wrong2": "la rata"
     },
     "es_de": {
      "correct": "Opossum",
-     "near": "Sittich",
-     "wrong": "Kolibri",
-     "wrong2": "die Kuh"
+     "near": "das Wiesel",
+     "wrong": "das Eichhörnchen",
+     "wrong2": "das Murmeltier"
     }
    },
    "themes": [
@@ -277,15 +277,15 @@
    "mc": {
     "de_es": {
      "correct": "gallina",
-     "near": "galina",
-     "wrong": "gayina",
-     "wrong2": "más grande que"
+     "near": "el pollo",
+     "wrong": "el gallo",
+     "wrong2": "el pato"
     },
     "es_de": {
      "correct": "Huhn",
-     "near": "Leguan",
-     "wrong": "Sittich",
-     "wrong2": "Opossum"
+     "near": "das Küken",
+     "wrong": "das Hähnchen",
+     "wrong2": "das Entlein"
     }
    },
    "themes": [
@@ -318,15 +318,15 @@
    "mc": {
     "de_es": {
      "correct": "el mejor",
-     "near": "más grande que",
-     "wrong": "tan bravo como",
-     "wrong2": "iguana"
+     "near": "el peor",
+     "wrong": "el más bravo",
+     "wrong2": "el más manso"
     },
     "es_de": {
      "correct": "der beste",
-     "near": "größer als",
-     "wrong": "so bissig wie",
-     "wrong2": "Sägeracke"
+     "near": "der schlechteste",
+     "wrong": "der bissigste",
+     "wrong2": "der zahmste"
     }
    },
    "themes": [
@@ -359,15 +359,15 @@
    "mc": {
     "de_es": {
      "correct": "colibrí",
-     "near": "más grande que",
-     "wrong": "tan bravo como",
-     "wrong2": "iguana"
+     "near": "el perico",
+     "wrong": "el zopilote",
+     "wrong2": "el canario"
     },
     "es_de": {
      "correct": "Kolibri",
-     "near": "Sittich",
-     "wrong": "Opossum",
-     "wrong2": "die Kuh"
+     "near": "der Sittich",
+     "wrong": "der Geier",
+     "wrong2": "der Kanarienvogel"
     }
    },
    "themes": [
@@ -377,39 +377,39 @@
   {
    "deck": "themen",
    "term": "el torogoz",
-   "meaning": "der Nationalvogel (Sägeracke)",
+   "meaning": "die Sägeracke, der Nationalvogel",
    "id": "t-el-torogoz",
    "type": "Wort",
    "rank": 3,
    "kind": "vokabel",
    "caliche": true,
    "anchor": {
-    "es": "El [[torogoz]] es el pájaro nacional de El Salvador.",
-    "de": "Der [[Torogoz]] ist der Nationalvogel von El Salvador."
+    "es": "[[El torogoz]] es el pájaro nacional de El Salvador.",
+    "de": "In El Salvador ist [[die Sägeracke]] der Nationalvogel."
    },
    "alts": [
     {
      "es": "Vimos un [[torogoz]] con su cola larga en el cerco.",
-     "de": "Wir haben einen [[Torogoz]] mit seinem langen Schwanz am Zaun gesehen."
+     "de": "Wir haben eine [[Sägeracke]] mit ihrem langen Schwanz am Zaun gesehen."
     },
     {
      "es": "El [[torogoz]] hace su nido en la tierra.",
-     "de": "Der [[Torogoz]] baut sein Nest in der Erde."
+     "de": "[[Die Sägeracke]] baut ihr Nest in der Erde."
     }
    ],
-   "note": "torogoz = Blauscheitel-Sägeracke, Nationalvogel von SV, mit langem Pendelschwanz. Nistet in Erdhöhlen. Torrejas = Arme Ritter (Ostern).",
+   "note": "el torogoz ist die Blauscheitel-Sägeracke, Nationalvogel von El Salvador, mit langem Pendelschwanz. Nistet in Erdhöhlen.",
    "mc": {
     "de_es": {
-     "correct": "torogoz",
-     "near": "más grande que",
-     "wrong": "tan bravo como",
-     "wrong2": "iguana"
+     "correct": "el torogoz",
+     "near": "el colibrí",
+     "wrong": "el zopilote",
+     "wrong2": "el perico"
     },
     "es_de": {
-     "correct": "Sägeracke",
-     "near": "die Katze",
-     "wrong": "die Ratte",
-     "wrong2": "das Pferd"
+     "correct": "die Sägeracke",
+     "near": "die Taube",
+     "wrong": "die Krähe",
+     "wrong2": "die Schwalbe"
     }
    },
    "themes": [
@@ -442,15 +442,15 @@
    "mc": {
     "de_es": {
      "correct": "El gato",
-     "near": "más grande que",
-     "wrong": "tan bravo como",
-     "wrong2": "iguana"
+     "near": "el perro",
+     "wrong": "el ratón",
+     "wrong2": "el conejo"
     },
     "es_de": {
      "correct": "die Katze",
-     "near": "Sägeracke",
-     "wrong": "die Ratte",
-     "wrong2": "die Taube"
+     "near": "die Hündin",
+     "wrong": "die Maus",
+     "wrong2": "die Häsin"
     }
    },
    "themes": [
@@ -483,15 +483,15 @@
    "mc": {
     "de_es": {
      "correct": "El ratón",
-     "near": "más grande que",
-     "wrong": "tan bravo como",
-     "wrong2": "iguana"
+     "near": "el hamster",
+     "wrong": "el topillo",
+     "wrong2": "el lirón"
     },
     "es_de": {
      "correct": "die Maus",
-     "near": "Sittich",
-     "wrong": "Opossum",
-     "wrong2": "Kolibri"
+     "near": "die Wühlmaus",
+     "wrong": "die Spitzmaus",
+     "wrong2": "die Haselmaus"
     }
    },
    "themes": [
@@ -524,15 +524,15 @@
    "mc": {
     "de_es": {
      "correct": "la rata",
-     "near": "más grande que",
-     "wrong": "tan bravo como",
-     "wrong2": "iguana"
+     "near": "la musaraña",
+     "wrong": "la comadreja",
+     "wrong2": "la nutria"
     },
     "es_de": {
      "correct": "die Ratte",
-     "near": "Sägeracke",
-     "wrong": "die Katze",
-     "wrong2": "die Taube"
+     "near": "die Wühlmaus",
+     "wrong": "die Spitzmaus",
+     "wrong2": "die Haselmaus"
     }
    },
    "themes": [
@@ -565,15 +565,15 @@
    "mc": {
     "de_es": {
      "correct": "La vaca",
-     "near": "más grande que",
-     "wrong": "tan bravo como",
-     "wrong2": "iguana"
+     "near": "la yegua",
+     "wrong": "la cabra",
+     "wrong2": "la cerda"
     },
     "es_de": {
      "correct": "die Kuh",
-     "near": "Sittich",
-     "wrong": "Opossum",
-     "wrong2": "Kolibri"
+     "near": "die Stute",
+     "wrong": "die Ziege",
+     "wrong2": "die Sau"
     }
    },
    "themes": [
@@ -606,15 +606,15 @@
    "mc": {
     "de_es": {
      "correct": "El caballo",
-     "near": "El cabalo",
-     "wrong": "El cabayo",
-     "wrong2": "más grande que"
+     "near": "el burro",
+     "wrong": "el mulo",
+     "wrong2": "el potro"
     },
     "es_de": {
      "correct": "das Pferd",
-     "near": "Sägeracke",
-     "wrong": "das Vieh",
-     "wrong2": "Sittich"
+     "near": "das Maultier",
+     "wrong": "das Fohlen",
+     "wrong2": "das Rind"
     }
    },
    "themes": [
@@ -647,15 +647,15 @@
    "mc": {
     "de_es": {
      "correct": "El burro",
-     "near": "El buro",
-     "wrong": "más grande que",
-     "wrong2": "tan bravo como"
+     "near": "el caballo",
+     "wrong": "el mulo",
+     "wrong2": "el potro"
     },
     "es_de": {
      "correct": "der Esel",
-     "near": "Sittich",
-     "wrong": "Opossum",
-     "wrong2": "Kolibri"
+     "near": "der Hengst",
+     "wrong": "der Muli",
+     "wrong2": "der Ochse"
     }
    },
    "themes": [
@@ -688,15 +688,15 @@
    "mc": {
     "de_es": {
      "correct": "La paloma",
-     "near": "más grande que",
-     "wrong": "tan bravo como",
-     "wrong2": "iguana"
+     "near": "la gallina",
+     "wrong": "la golondrina",
+     "wrong2": "la corneja"
     },
     "es_de": {
      "correct": "die Taube",
-     "near": "Sägeracke",
-     "wrong": "die Katze",
-     "wrong2": "die Ratte"
+     "near": "die Henne",
+     "wrong": "die Schwalbe",
+     "wrong2": "die Krähe"
     }
    },
    "themes": [
@@ -729,15 +729,15 @@
    "mc": {
     "de_es": {
      "correct": "El pez",
-     "near": "más grande que",
-     "wrong": "tan bravo como",
-     "wrong2": "iguana"
+     "near": "el pescado",
+     "wrong": "el tiburón",
+     "wrong2": "el cangrejo"
     },
     "es_de": {
      "correct": "der Fisch (lebend)",
-     "near": "Stechmücken",
-     "wrong": "Sägeracke",
-     "wrong2": "der Vogel"
+     "near": "der Speisefisch",
+     "wrong": "der Hai",
+     "wrong2": "der Krebs"
     }
    },
    "themes": [
@@ -770,15 +770,15 @@
    "mc": {
     "de_es": {
      "correct": "El pájaro",
-     "near": "más grande que",
-     "wrong": "tan bravo como",
-     "wrong2": "iguana"
+     "near": "el águila",
+     "wrong": "el gorrión",
+     "wrong2": "el cuervo"
     },
     "es_de": {
      "correct": "der Vogel",
-     "near": "Sägeracke",
-     "wrong": "der Esel",
-     "wrong2": "Sittich"
+     "near": "der Adler",
+     "wrong": "der Spatz",
+     "wrong2": "der Rabe"
     }
    },
    "themes": [
@@ -811,15 +811,15 @@
    "mc": {
     "de_es": {
      "correct": "El sapo",
-     "near": "más grande que",
-     "wrong": "tan bravo como",
-     "wrong2": "iguana"
+     "near": "el escuerzo",
+     "wrong": "el tritón",
+     "wrong2": "el galápago"
     },
     "es_de": {
      "correct": "die Kröte",
-     "near": "Sägeracke",
-     "wrong": "die Katze",
-     "wrong2": "die Ratte"
+     "near": "die Unke",
+     "wrong": "die Eidechse",
+     "wrong2": "die Blindschleiche"
     }
    },
    "themes": [
@@ -852,15 +852,15 @@
    "mc": {
     "de_es": {
      "correct": "la culebra",
-     "near": "más grande que",
-     "wrong": "tan bravo como",
-     "wrong2": "iguana"
+     "near": "la víbora",
+     "wrong": "la lagartija",
+     "wrong2": "la culebrilla"
     },
     "es_de": {
      "correct": "die Schlange",
-     "near": "Stechmücken",
-     "wrong": "die Kakerlake",
-     "wrong2": "die Spinne"
+     "near": "die Viper",
+     "wrong": "die Eidechse",
+     "wrong2": "die Blindschleiche"
     }
    },
    "themes": [
@@ -893,15 +893,15 @@
    "mc": {
     "de_es": {
      "correct": "La araña",
-     "near": "más grande que",
-     "wrong": "tan bravo como",
-     "wrong2": "iguana"
+     "near": "la avispa",
+     "wrong": "la garrapata",
+     "wrong2": "la polilla"
     },
     "es_de": {
      "correct": "die Spinne",
-     "near": "Stechmücken",
-     "wrong": "Sägeracke",
-     "wrong2": "die Katze"
+     "near": "die Wespe",
+     "wrong": "die Zecke",
+     "wrong2": "die Motte"
     }
    },
    "themes": [
@@ -934,15 +934,15 @@
    "mc": {
     "de_es": {
      "correct": "La cucaracha",
-     "near": "más grande que",
-     "wrong": "tan bravo como",
-     "wrong2": "iguana"
+     "near": "la araña",
+     "wrong": "la avispa",
+     "wrong2": "la polilla"
     },
     "es_de": {
      "correct": "die Kakerlake",
-     "near": "die Schlange",
-     "wrong": "Stechmücken",
-     "wrong2": "die Spinne"
+     "near": "die Spinne",
+     "wrong": "die Wespe",
+     "wrong2": "die Stechmücke"
     }
    },
    "themes": [
@@ -975,15 +975,15 @@
    "mc": {
     "de_es": {
      "correct": "El ganado",
-     "near": "más grande que",
-     "wrong": "tan bravo como",
-     "wrong2": "iguana"
+     "near": "el rebaño",
+     "wrong": "el hato",
+     "wrong2": "el hatillo"
     },
     "es_de": {
      "correct": "das Vieh",
-     "near": "Sittich",
-     "wrong": "Opossum",
-     "wrong2": "Kolibri"
+     "near": "das Nutzvieh",
+     "wrong": "das Großvieh",
+     "wrong2": "das Kleinvieh"
     }
    },
    "themes": [

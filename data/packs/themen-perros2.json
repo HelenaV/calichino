@@ -34,15 +34,15 @@
    "mc": {
     "de_es": {
      "correct": "aguacatero",
-     "near": "está pendiente",
-     "wrong": "guardián",
-     "wrong2": "hocico"
+     "near": "callejero",
+     "wrong": "mestizo",
+     "wrong2": "de raza"
     },
     "es_de": {
      "correct": "Straßenhund",
-     "near": "passt auf",
-     "wrong": "Wachhund",
-     "wrong2": "Schnauze"
+     "near": "Laufhund",
+     "wrong": "Mischling",
+     "wrong2": "Rassehund"
     }
    },
    "themes": [
@@ -280,15 +280,15 @@
    "mc": {
     "de_es": {
      "correct": "está pendiente",
-     "near": "aguacatero",
-     "wrong": "guardián",
-     "wrong2": "hocico"
+     "near": "está alerta",
+     "wrong": "está distraído",
+     "wrong2": "está dormido"
     },
     "es_de": {
      "correct": "passt auf",
-     "near": "Straßenhund",
-     "wrong": "Wachhund",
-     "wrong2": "Schnauze"
+     "near": "ist wachsam",
+     "wrong": "ist unaufmerksam",
+     "wrong2": "ist abgelenkt"
     }
    },
    "themes": [
@@ -321,15 +321,15 @@
    "mc": {
     "de_es": {
      "correct": "guardián",
-     "near": "aguacatero",
-     "wrong": "está pendiente",
-     "wrong2": "hocico"
+     "near": "pastor",
+     "wrong": "cazador",
+     "wrong2": "de compañía"
     },
     "es_de": {
      "correct": "Wachhund",
-     "near": "Straßenhund",
-     "wrong": "passt auf",
-     "wrong2": "Schnauze"
+     "near": "Hirtenhund",
+     "wrong": "Jagdhund",
+     "wrong2": "Begleithund"
     }
    },
    "themes": [
@@ -736,15 +736,15 @@
    "mc": {
     "de_es": {
      "correct": "hocico",
-     "near": "aguacatero",
-     "wrong": "está pendiente",
-     "wrong2": "guardián"
+     "near": "nariz",
+     "wrong": "belfos",
+     "wrong2": "dentadura"
     },
     "es_de": {
      "correct": "Schnauze",
-     "near": "Straßenhund",
-     "wrong": "passt auf",
-     "wrong2": "Wachhund"
+     "near": "Nase",
+     "wrong": "Lefzen",
+     "wrong2": "Gebiss"
     }
    },
    "themes": [
@@ -777,15 +777,15 @@
    "mc": {
     "de_es": {
      "correct": "cola",
-     "near": "aguacatero",
-     "wrong": "está pendiente",
-     "wrong2": "guardián"
+     "near": "rabo",
+     "wrong": "orejas",
+     "wrong2": "pelaje"
     },
     "es_de": {
      "correct": "Schwanz",
-     "near": "Straßenhund",
-     "wrong": "passt auf",
-     "wrong2": "Wachhund"
+     "near": "Rute",
+     "wrong": "Ohren",
+     "wrong2": "Fell"
     }
    },
    "themes": [
@@ -818,15 +818,15 @@
    "mc": {
     "de_es": {
      "correct": "patas",
-     "near": "aguacatero",
-     "wrong": "está pendiente",
-     "wrong2": "guardián"
+     "near": "uñas",
+     "wrong": "almohadillas",
+     "wrong2": "garras"
     },
     "es_de": {
      "correct": "Pfoten",
-     "near": "Straßenhund",
-     "wrong": "passt auf",
-     "wrong2": "Wachhund"
+     "near": "Krallen",
+     "wrong": "Ballen",
+     "wrong2": "Tatzen"
     }
    },
    "themes": [
@@ -941,15 +941,15 @@
    "mc": {
     "de_es": {
      "correct": "está en celo",
-     "near": "aguacatero",
-     "wrong": "está pendiente",
-     "wrong2": "guardián"
+     "near": "está preñada",
+     "wrong": "está castrada",
+     "wrong2": "está cachorra"
     },
     "es_de": {
      "correct": "ist läufig",
-     "near": "Straßenhund",
-     "wrong": "passt auf",
-     "wrong2": "Wachhund"
+     "near": "ist trächtig",
+     "wrong": "ist kastriert",
+     "wrong2": "ist noch jung"
     }
    },
    "themes": [
@@ -982,15 +982,15 @@
    "mc": {
     "de_es": {
      "correct": "cruzar",
-     "near": "aguacatero",
-     "wrong": "está pendiente",
-     "wrong2": "guardián"
+     "near": "aparear",
+     "wrong": "separar",
+     "wrong2": "vacunar"
     },
     "es_de": {
      "correct": "verpaaren",
-     "near": "Straßenhund",
-     "wrong": "passt auf",
-     "wrong2": "Wachhund"
+     "near": "decken lassen",
+     "wrong": "trennen",
+     "wrong2": "impfen"
     }
    },
    "themes": [

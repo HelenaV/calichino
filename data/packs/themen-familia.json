@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "Mi suegra",
-     "near": "El yerno",
-     "wrong": "El nieto",
-     "wrong2": "el ahijado"
+     "near": "Mi cuñada",
+     "wrong": "Mi tía",
+     "wrong2": "Mi madrina"
     },
     "es_de": {
      "correct": "meine Schwiegermutter",
-     "near": "der Schwiegersohn",
-     "wrong": "der Enkel",
-     "wrong2": "der Patensohn"
+     "near": "meine Schwägerin",
+     "wrong": "meine Tante",
+     "wrong2": "meine Patin"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "Mi cuñado",
-     "near": "El compadre",
-     "wrong": "la piñata",
-     "wrong2": "de parte de"
+     "near": "Mi yerno",
+     "wrong": "Mi primo",
+     "wrong2": "Mi sobrino"
     },
     "es_de": {
      "correct": "mein Schwager",
-     "near": "der Compadre",
-     "wrong": "die Piñata",
-     "wrong2": "von / im Auftrag von"
+     "near": "mein Schwiegersohn",
+     "wrong": "mein Cousin",
+     "wrong2": "mein Neffe"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "El yerno",
-     "near": "Mi suegra",
-     "wrong": "El nieto",
-     "wrong2": "el ahijado"
+     "near": "El cuñado",
+     "wrong": "El suegro",
+     "wrong2": "El vecino"
     },
     "es_de": {
      "correct": "der Schwiegersohn",
-     "near": "meine Schwiegermutter",
-     "wrong": "der Enkel",
-     "wrong2": "der Patensohn"
+     "near": "der Schwager",
+     "wrong": "der Schwiegervater",
+     "wrong2": "der Nachbar"
     }
    },
    "themes": [
@@ -153,14 +153,14 @@
    "mc": {
     "de_es": {
      "correct": "El nieto",
-     "near": "Mi suegra",
-     "wrong": "El yerno",
-     "wrong2": "el ahijado"
+     "near": "El sobrino",
+     "wrong": "El primo",
+     "wrong2": "El ahijado"
     },
     "es_de": {
      "correct": "der Enkel",
-     "near": "meine Schwiegermutter",
-     "wrong": "der Schwiegersohn",
+     "near": "der Neffe",
+     "wrong": "der Cousin",
      "wrong2": "der Patensohn"
     }
    },
@@ -193,16 +193,16 @@
    "note": "el ahijado / la ahijada = Patenkind. el padrino / la madrina = Pate / Patin (siehe nächste Karte). In SV und Lateinamerika eine enge, oft lebenslange Bindung.",
    "mc": {
     "de_es": {
-     "correct": "el ahijado",
-     "near": "Mi suegra",
-     "wrong": "El yerno",
-     "wrong2": "El nieto"
+     "correct": "El ahijado",
+     "near": "El nieto",
+     "wrong": "El sobrino",
+     "wrong2": "El primo"
     },
     "es_de": {
      "correct": "der Patensohn",
-     "near": "meine Schwiegermutter",
-     "wrong": "der Schwiegersohn",
-     "wrong2": "der Enkel"
+     "near": "der Enkel",
+     "wrong": "der Neffe",
+     "wrong2": "der Cousin"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "El padrino",
-     "near": "Mi suegra",
-     "wrong": "El yerno",
-     "wrong2": "El nieto"
+     "near": "El tío",
+     "wrong": "El suegro",
+     "wrong2": "El vecino"
     },
     "es_de": {
      "correct": "der Pate",
-     "near": "meine Schwiegermutter",
-     "wrong": "der Schwiegersohn",
-     "wrong2": "der Enkel"
+     "near": "der Onkel",
+     "wrong": "der Schwiegervater",
+     "wrong2": "der Nachbar"
     }
    },
    "themes": [
@@ -253,7 +253,7 @@
   {
    "deck": "themen",
    "term": "el compadre",
-   "meaning": "der Compadre (comadre: die Comadre)",
+   "meaning": "der Taufpate meines Kindes / der Vater meines Patenkinds",
    "id": "t-el-compadre",
    "tags": [
     "latam"
@@ -263,31 +263,31 @@
    "kind": "vokabel",
    "anchor": {
     "es": "[[El compadre]] me avisó que ya está el maíz.",
-    "de": "[[Mein Compadre]] hat mir Bescheid gesagt, dass der Mais schon da ist."
+    "de": "[[Der Taufpate meines Kindes]] hat mir Bescheid gesagt, dass der Mais schon da ist."
    },
    "alts": [
     {
-     "es": "Voy a visitar a [[mi comadre]], está convaleciente.",
-     "de": "Ich besuche [[meine Comadre]], sie ist noch in der Genesung."
+     "es": "Voy a visitar a [[mi compadre]], está en casa hoy.",
+     "de": "Ich besuche [[den Taufpaten meines Kindes]], er ist heute zu Hause."
     },
     {
      "es": "Entre [[compadres]] se ayudan cuando hay un apuro.",
-     "de": "Unter [[Compadres]] hilft man sich, wenn es eng wird."
+     "de": "Unter [[Taufpaten der Familie]] hilft man sich, wenn es eng wird."
     }
    ],
-   "note": "compadre / comadre = Anrede und Beziehung zwischen den Eltern eines Kindes und dessen Paten (und oft auch unter engen Vertrauten). In ganz Lateinamerika sehr gebräuchlich, in SV fest im Alltag. convaleciente = in der Genesung. un apuro = eine Verlegenheit, eine Notlage.",
+   "note": "el compadre / la comadre ist die Anrede und Beziehung zwischen den Eltern eines Kindes und dessen Taufpaten: der Taufpate meines Kindes, bzw. der Vater meines Patenkinds. In ganz Lateinamerika gebräuchlich, in El Salvador fest im Alltag; umgangssprachlich auch für einen engen Kumpel.",
    "mc": {
     "de_es": {
      "correct": "El compadre",
-     "near": "Mi cuñado",
-     "wrong": "de parte de",
-     "wrong2": "Mi suegra"
+     "near": "El padrino",
+     "wrong": "El cuñado",
+     "wrong2": "El vecino"
     },
     "es_de": {
-     "correct": "der Compadre",
-     "near": "mein Schwager",
-     "wrong": "von / im Auftrag von",
-     "wrong2": "meine Schwiegermutter"
+     "correct": "der Taufpate meines Kindes",
+     "near": "der Pate des Kindes",
+     "wrong": "der Schwager der Familie",
+     "wrong2": "der Nachbar von nebenan"
     }
    },
    "themes": [
@@ -320,15 +320,15 @@
    "mc": {
     "de_es": {
      "correct": "el cumpleaños",
-     "near": "el palo encebado",
-     "wrong": "Festejamos en casa",
-     "wrong2": "El bautizo"
+     "near": "el bautizo",
+     "wrong": "el santo",
+     "wrong2": "el aniversario"
     },
     "es_de": {
      "correct": "der Geburtstag",
-     "near": "mein Schwager",
-     "wrong": "der Patensohn",
-     "wrong2": "der Compadre"
+     "near": "der Namenstag",
+     "wrong": "der Tauftag",
+     "wrong2": "der Jahrestag"
     }
    },
    "themes": [
@@ -361,15 +361,15 @@
    "mc": {
     "de_es": {
      "correct": "la Navidad",
-     "near": "la posada",
-     "wrong": "Festejamos en casa",
-     "wrong2": "La boda"
+     "near": "la Pascua",
+     "wrong": "la Nochebuena",
+     "wrong2": "la Cuaresma"
     },
     "es_de": {
      "correct": "Weihnachten",
-     "near": "der Geburtstag",
-     "wrong": "die Posada",
-     "wrong2": "das Patronatsfest"
+     "near": "Ostern",
+     "wrong": "Silvester",
+     "wrong2": "Allerheiligen"
     }
    },
    "themes": [
@@ -379,7 +379,7 @@
   {
    "deck": "themen",
    "term": "la posada",
-   "meaning": "die Posada (vorweihnachtliches Fest / Herbergsspiel)",
+   "meaning": "die Vorweihnachtsfeier, das Herbergsspiel",
    "id": "t-la-posada",
    "tags": [
     "latam"
@@ -389,31 +389,31 @@
    "kind": "vokabel",
    "anchor": {
     "es": "Esta noche es [[la posada]] en casa de la vecina.",
-    "de": "Heute Abend ist [[die Posada]] bei der Nachbarin."
+    "de": "Heute Abend ist [[die Vorweihnachtsfeier]] bei der Nachbarin."
    },
    "alts": [
     {
      "es": "En las [[posadas]] se parte la piñata y hay ponche.",
-     "de": "Bei den [[Posadas]] wird die Piñata zerschlagen, und es gibt Punsch."
+     "de": "Bei den [[Vorweihnachtsfeiern]] wird die Süßigkeitenfigur zerschlagen, und es gibt Punsch."
     },
     {
      "es": "¿Van a ir a [[la posada]] del barrio?",
-     "de": "Gehen Sie zur [[Posada]] im Viertel?"
+     "de": "Gehen Sie zur [[Vorweihnachtsfeier]] im Viertel?"
     }
    ],
-   "note": "Die Posadas sind vorweihnachtliche Zusammenkünfte (besonders Mexiko und Mittelamerika, auch SV): neun Abende, Lieder vom Anklopfen auf der Suche nach einer Herberge, oft mit Piñata und Punsch. posada heißt sonst auch „Unterkunft, Herberge“.",
+   "note": "la posada = vorweihnachtliches Nachbarschaftsfest in Lateinamerika (auch in El Salvador): oft neun Abende, Lieder vom Anklopfen auf der Suche nach einer Herberge, dazu eine Süßigkeitenfigur und Punsch. Das Wort heißt sonst auch „Unterkunft, Herberge“.",
    "mc": {
     "de_es": {
      "correct": "la posada",
-     "near": "la Navidad",
-     "wrong": "Festejamos en casa",
-     "wrong2": "La boda"
+     "near": "la novena",
+     "wrong": "la kermés",
+     "wrong2": "la fiesta del barrio"
     },
     "es_de": {
-     "correct": "die Posada",
-     "near": "Weihnachten",
-     "wrong": "Wir feiern zu Hause",
-     "wrong2": "die Hochzeit"
+     "correct": "die Vorweihnachtsfeier",
+     "near": "die Adventsfeier",
+     "wrong": "die Novene",
+     "wrong2": "die Nachbarschaftsfeier"
     }
    },
    "themes": [
@@ -423,7 +423,7 @@
   {
    "deck": "themen",
    "term": "la piñata",
-   "meaning": "die Piñata",
+   "meaning": "die Süßigkeitenfigur zum Zerschlagen",
    "id": "t-la-pinata",
    "tags": [
     "latam"
@@ -433,31 +433,31 @@
    "kind": "vokabel",
    "anchor": {
     "es": "Los cipotes le pegaron a [[la piñata]] hasta que reventó.",
-    "de": "Die Kinder haben auf [[die Piñata]] geschlagen, bis sie zerplatzte."
+    "de": "Die Kinder haben auf [[die Süßigkeitenfigur]] geschlagen, bis sie zerplatzte."
    },
    "alts": [
     {
      "es": "Llenamos [[la piñata]] de dulces y fruta.",
-     "de": "Wir haben [[die Piñata]] mit Süßigkeiten und Obst gefüllt."
+     "de": "Wir haben [[die Süßigkeitenfigur]] mit Süßigkeiten und Obst gefüllt."
     },
     {
      "es": "En el cumpleaños no puede faltar [[la piñata]].",
-     "de": "Beim Geburtstag darf [[die Piñata]] nicht fehlen."
+     "de": "Beim Geburtstag darf [[die Süßigkeitenfigur]] nicht fehlen."
     }
    ],
-   "note": "la piñata = mit Süßigkeiten gefüllte Figur aus Pappmaché oder Ton, die man blind zerschlägt (Kinderfeste, Posadas). cipote (Caliche) = Kind. reventar = zerplatzen.",
+   "note": "la piñata = mit Süßigkeiten gefüllte Figur aus Pappmaché oder Ton, die man blind zerschlägt (Kinderfeste, Vorweihnachtsfeiern). Im Deutschen sagt man oft ebenfalls „Piñata“. cipote (Caliche) = Kind. reventar = zerplatzen.",
    "mc": {
     "de_es": {
      "correct": "la piñata",
-     "near": "Mi cuñado",
-     "wrong": "de parte de",
-     "wrong2": "La cuñada"
+     "near": "la bolsa de dulces",
+     "wrong": "la figura de cartón",
+     "wrong2": "la sorpresa de papel"
     },
     "es_de": {
-     "correct": "die Piñata",
-     "near": "mein Schwager",
-     "wrong": "von / im Auftrag von",
-     "wrong2": "die Schwägerin"
+     "correct": "die Süßigkeitenfigur",
+     "near": "die Süßigkeitentüte",
+     "wrong": "die Festfigur",
+     "wrong2": "die Pappfigur"
     }
    },
    "themes": [
@@ -493,15 +493,15 @@
    "mc": {
     "de_es": {
      "correct": "las fiestas patronales",
-     "near": "Festejamos en casa",
-     "wrong": "Mi suegra",
-     "wrong2": "Mi cuñado"
+     "near": "las ferias del pueblo",
+     "wrong": "las fiestas del barrio",
+     "wrong2": "las kermeses"
     },
     "es_de": {
      "correct": "das Patronatsfest",
-     "near": "Weihnachten",
-     "wrong": "Wir feiern zu Hause",
-     "wrong2": "meine Schwiegermutter"
+     "near": "das Stadtfest",
+     "wrong": "das Erntedankfest",
+     "wrong2": "das Kirchweihfest"
     }
    },
    "themes": [
@@ -538,15 +538,15 @@
    "mc": {
     "de_es": {
      "correct": "el palo encebado",
-     "near": "el cumpleaños",
-     "wrong": "Festejamos en casa",
-     "wrong2": "El bautizo"
+     "near": "el palo volador",
+     "wrong": "el palo de mayo",
+     "wrong2": "el trapecio"
     },
     "es_de": {
      "correct": "der geschmierte Kletterbaum",
-     "near": "meine Schwiegermutter",
-     "wrong": "Wir feiern zu Hause",
-     "wrong2": "der Schwiegervater"
+     "near": "der geschmierte Maibaum",
+     "wrong": "der hohe Kletterstamm",
+     "wrong2": "der hohe Festbaum"
     }
    },
    "themes": [
@@ -582,15 +582,15 @@
    "mc": {
     "de_es": {
      "correct": "Festejamos en casa",
-     "near": "el cumpleaños",
-     "wrong": "la Navidad",
-     "wrong2": "la posada"
+     "near": "Festejamos en el salón",
+     "wrong": "Festejamos en el restaurante",
+     "wrong2": "Festejamos en el parque"
     },
     "es_de": {
      "correct": "Wir feiern zu Hause",
-     "near": "der Geburtstag",
-     "wrong": "Weihnachten",
-     "wrong2": "die Posada"
+     "near": "Wir feiern im Saal",
+     "wrong": "Wir feiern im Restaurant",
+     "wrong2": "Wir feiern im Hof"
     }
    },
    "themes": [
@@ -705,15 +705,15 @@
    "mc": {
     "de_es": {
      "correct": "La nuera",
-     "near": "Mi suegra",
-     "wrong": "La madrina",
-     "wrong2": "la comadre"
+     "near": "La cuñada",
+     "wrong": "La suegra",
+     "wrong2": "La vecina"
     },
     "es_de": {
      "correct": "die Schwiegertochter",
-     "near": "meine Schwiegermutter",
-     "wrong": "die Patin",
-     "wrong2": "die Comadre"
+     "near": "die Schwägerin",
+     "wrong": "die Schwiegermutter",
+     "wrong2": "die Nachbarin"
     }
    },
    "themes": [
@@ -746,15 +746,15 @@
    "mc": {
     "de_es": {
      "correct": "La cuñada",
-     "near": "Mi cuñado",
-     "wrong": "la piñata",
-     "wrong2": "de parte de"
+     "near": "La nuera",
+     "wrong": "La prima",
+     "wrong2": "La vecina"
     },
     "es_de": {
      "correct": "die Schwägerin",
-     "near": "mein Schwager",
-     "wrong": "die Piñata",
-     "wrong2": "von / im Auftrag von"
+     "near": "die Schwiegertochter",
+     "wrong": "die Cousine",
+     "wrong2": "die Nachbarin"
     }
    },
    "themes": [
@@ -787,15 +787,15 @@
    "mc": {
     "de_es": {
      "correct": "La madrina",
-     "near": "Mi suegra",
-     "wrong": "La nuera",
-     "wrong2": "la comadre"
+     "near": "La tía",
+     "wrong": "La abuela",
+     "wrong2": "La testigo"
     },
     "es_de": {
      "correct": "die Patin",
-     "near": "meine Schwiegermutter",
-     "wrong": "die Schwiegertochter",
-     "wrong2": "die Comadre"
+     "near": "die Tante",
+     "wrong": "die Großmutter",
+     "wrong2": "die Trauzeugin"
     }
    },
    "themes": [
@@ -805,7 +805,7 @@
   {
    "deck": "themen",
    "term": "la comadre",
-   "meaning": "die Mitsorgende, die Frau des Paten / die Patin aus Sicht der Eltern",
+   "meaning": "die Taufpatin meines Kindes / die Mutter meines Patenkinds",
    "id": "t-la-comadre",
    "tags": [
     "latam"
@@ -815,31 +815,31 @@
    "kind": "vokabel",
    "anchor": {
     "es": "Voy a visitar a [[la comadre]], hace días que no la veo.",
-    "de": "Ich besuche [[die Comadre]], ich habe sie seit Tagen nicht gesehen."
+    "de": "Ich besuche [[die Taufpatin meines Kindes]], ich habe sie seit Tagen nicht gesehen."
    },
    "alts": [
     {
      "es": "[[La comadre]] me avisó que la posada es el sábado.",
-     "de": "[[Die Comadre]] hat mir gesagt, dass die Posada am Samstag ist."
+     "de": "[[Die Taufpatin meines Kindes]] hat mir gesagt, dass die Vorweihnachtsfeier am Samstag ist."
     },
     {
      "es": "Entre [[comadres]] se ayudan con los niños.",
-     "de": "Unter [[Comadres]] hilft man sich mit den Kindern."
+     "de": "Unter [[Taufpatinnen der Familie]] hilft man sich mit den Kindern."
     }
    ],
-   "note": "la comadre = die Frau, mit der man durch eine Patenschaft verbunden ist (Patin bzw. Mutter des Patenkindes). el compadre ist das männliche Gegenstück. Im Alltag oft enge vertraute Anrede, nicht nur formell die Patin.",
+   "note": "la comadre / el compadre ist die Anrede und Beziehung zwischen den Eltern eines Kindes und dessen Taufpatin bzw. Taufpaten: die Taufpatin meines Kindes, bzw. die Mutter meines Patenkinds. Im Alltag oft auch eine enge vertraute Anrede.",
    "mc": {
     "de_es": {
      "correct": "la comadre",
-     "near": "Mi suegra",
-     "wrong": "La nuera",
-     "wrong2": "La madrina"
+     "near": "la madrina",
+     "wrong": "la cuñada",
+     "wrong2": "la vecina"
     },
     "es_de": {
-     "correct": "die Comadre",
-     "near": "meine Schwiegermutter",
-     "wrong": "die Schwiegertochter",
-     "wrong2": "die Patin"
+     "correct": "die Taufpatin meines Kindes",
+     "near": "die Patin des Kindes",
+     "wrong": "die Schwägerin der Familie",
+     "wrong2": "die Nachbarin von nebenan"
     }
    },
    "themes": [
@@ -872,15 +872,15 @@
    "mc": {
     "de_es": {
      "correct": "El sobrino",
-     "near": "Mi suegra",
-     "wrong": "El yerno",
-     "wrong2": "El nieto"
+     "near": "El nieto",
+     "wrong": "El primo",
+     "wrong2": "El ahijado"
     },
     "es_de": {
      "correct": "der Neffe",
-     "near": "meine Schwiegermutter",
-     "wrong": "der Schwiegersohn",
-     "wrong2": "der Enkel"
+     "near": "der Enkel",
+     "wrong": "der Cousin",
+     "wrong2": "der Patensohn"
     }
    },
    "themes": [
@@ -913,15 +913,15 @@
    "mc": {
     "de_es": {
      "correct": "El tío",
-     "near": "Mi suegra",
-     "wrong": "El yerno",
-     "wrong2": "El nieto"
+     "near": "El padrino",
+     "wrong": "El suegro",
+     "wrong2": "El abuelo"
     },
     "es_de": {
      "correct": "der Onkel",
-     "near": "meine Schwiegermutter",
-     "wrong": "der Schwiegersohn",
-     "wrong2": "der Enkel"
+     "near": "der Pate",
+     "wrong": "der Schwiegervater",
+     "wrong2": "der Großvater"
     }
    },
    "themes": [
@@ -954,15 +954,15 @@
    "mc": {
     "de_es": {
      "correct": "La tía",
-     "near": "Mi suegra",
-     "wrong": "La nuera",
-     "wrong2": "La madrina"
+     "near": "La madrina",
+     "wrong": "La abuela",
+     "wrong2": "La suegra"
     },
     "es_de": {
      "correct": "die Tante",
-     "near": "meine Schwiegermutter",
-     "wrong": "die Schwiegertochter",
-     "wrong2": "die Patin"
+     "near": "die Patin",
+     "wrong": "die Großmutter",
+     "wrong2": "die Schwiegermutter"
     }
    },
    "themes": [
@@ -995,14 +995,14 @@
    "mc": {
     "de_es": {
      "correct": "El primo",
-     "near": "Mi suegra",
-     "wrong": "El yerno",
+     "near": "El sobrino",
+     "wrong": "El cuñado",
      "wrong2": "El nieto"
     },
     "es_de": {
      "correct": "der Cousin",
-     "near": "meine Schwiegermutter",
-     "wrong": "der Schwiegersohn",
+     "near": "der Neffe",
+     "wrong": "der Schwager",
      "wrong2": "der Enkel"
     }
    },
@@ -1036,15 +1036,15 @@
    "mc": {
     "de_es": {
      "correct": "La prima",
-     "near": "Mi suegra",
-     "wrong": "La nuera",
-     "wrong2": "La madrina"
+     "near": "La sobrina",
+     "wrong": "La cuñada",
+     "wrong2": "La nieta"
     },
     "es_de": {
      "correct": "die Cousine",
-     "near": "meine Schwiegermutter",
-     "wrong": "die Schwiegertochter",
-     "wrong2": "die Patin"
+     "near": "die Nichte",
+     "wrong": "die Schwägerin",
+     "wrong2": "die Enkelin"
     }
    },
    "themes": [
@@ -1077,15 +1077,15 @@
    "mc": {
     "de_es": {
      "correct": "La boda",
-     "near": "la Navidad",
-     "wrong": "la posada",
-     "wrong2": "Festejamos en casa"
+     "near": "la confirmación",
+     "wrong": "la primera comunión",
+     "wrong2": "la velación"
     },
     "es_de": {
      "correct": "die Hochzeit",
-     "near": "Weihnachten",
-     "wrong": "die Posada",
-     "wrong2": "Wir feiern zu Hause"
+     "near": "die Taufe",
+     "wrong": "die Verlobung",
+     "wrong2": "die Firmung"
     }
    },
    "themes": [
@@ -1118,15 +1118,15 @@
    "mc": {
     "de_es": {
      "correct": "El bautizo",
-     "near": "el cumpleaños",
-     "wrong": "el palo encebado",
-     "wrong2": "Festejamos en casa"
+     "near": "el matrimonio",
+     "wrong": "el funeral",
+     "wrong2": "el velorio"
     },
     "es_de": {
      "correct": "die Taufe",
-     "near": "Weihnachten",
-     "wrong": "die Posada",
-     "wrong2": "Wir feiern zu Hause"
+     "near": "die Hochzeit",
+     "wrong": "die Erstkommunion",
+     "wrong2": "die Firmung"
     }
    },
    "themes": [

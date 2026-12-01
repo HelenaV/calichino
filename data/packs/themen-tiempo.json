@@ -154,15 +154,15 @@
    "mc": {
     "de_es": {
      "correct": "hace mucho que no nos vemos",
-     "near": "a la mañana siguiente",
-     "wrong": "¿Cuánto llevas aquí?",
-     "wrong2": "hacía tiempo que"
+     "near": "hace poco que nos vimos",
+     "wrong": "nos vemos seguido",
+     "wrong2": "nos perdimos la pista"
     },
     "es_de": {
      "correct": "wir haben uns lange nicht gesehen",
-     "near": "seit",
-     "wrong": "Seit wann",
-     "wrong2": "Wie lange bist du schon hier?"
+     "near": "wir haben uns gerade gesehen",
+     "wrong": "wir sehen uns oft",
+     "wrong2": "wir haben uns aus den Augen verloren"
     }
    },
    "themes": [

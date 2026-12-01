@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "está nublado",
-     "near": "hace un calor",
-     "wrong": "truenos",
-     "wrong2": "tormenta"
+     "near": "está despejado",
+     "wrong": "está lloviendo",
+     "wrong2": "está nublándose"
     },
     "es_de": {
      "correct": "es ist bewölkt",
-     "near": "es ist so heiß",
-     "wrong": "Donner",
-     "wrong2": "Gewitter"
+     "near": "es ist klar",
+     "wrong": "es regnet",
+     "wrong2": "es wird diesig"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "hace un calor",
-     "near": "está nublado",
-     "wrong": "truenos",
-     "wrong2": "tormenta"
+     "near": "hace frío",
+     "wrong": "hace viento",
+     "wrong2": "hace fresco"
     },
     "es_de": {
      "correct": "es ist so heiß",
-     "near": "es ist bewölkt",
-     "wrong": "Donner",
-     "wrong2": "Gewitter"
+     "near": "es ist kalt",
+     "wrong": "es ist windig",
+     "wrong2": "es ist kühl"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "truenos",
-     "near": "está nublado",
-     "wrong": "hace un calor",
-     "wrong2": "tormenta"
+     "near": "relámpagos",
+     "wrong": "granizo",
+     "wrong2": "trueno seco"
     },
     "es_de": {
      "correct": "Donner",
-     "near": "es ist bewölkt",
-     "wrong": "es ist so heiß",
-     "wrong2": "Gewitter"
+     "near": "Blitz",
+     "wrong": "Hagel",
+     "wrong2": "Knall"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "tormenta",
-     "near": "está nublado",
-     "wrong": "hace un calor",
-     "wrong2": "truenos"
+     "near": "temporal",
+     "wrong": "huracán",
+     "wrong2": "granizada"
     },
     "es_de": {
      "correct": "Gewitter",
-     "near": "es ist bewölkt",
-     "wrong": "es ist so heiß",
-     "wrong2": "Donner"
+     "near": "Unwetter",
+     "wrong": "Sturm",
+     "wrong2": "Hagel"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "temporal",
-     "near": "está nublado",
-     "wrong": "hace un calor",
-     "wrong2": "truenos"
+     "near": "aguacero",
+     "wrong": "llovizna",
+     "wrong2": "granizada"
     },
     "es_de": {
      "correct": "Dauerregen",
-     "near": "es ist bewölkt",
-     "wrong": "es ist so heiß",
-     "wrong2": "Donner"
+     "near": "Platzregen",
+     "wrong": "Nieselregen",
+     "wrong2": "Landregen"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "escampe",
-     "near": "me mojé",
-     "wrong": "Se empapó",
-     "wrong2": "está resbaloso"
+     "near": "dejó de llover",
+     "wrong": "sigue lloviendo",
+     "wrong2": "va a escampar"
     },
     "es_de": {
      "correct": "aufhört zu regnen",
-     "near": "ich wurde nass",
-     "wrong": "ist durchnässt worden",
-     "wrong2": "ist rutschig"
+     "near": "hat aufgehört zu regnen",
+     "wrong": "regnet weiter",
+     "wrong2": "hört gleich auf"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "gotera",
-     "near": "está nublado",
-     "wrong": "hace un calor",
-     "wrong2": "truenos"
+     "near": "filtración",
+     "wrong": "goterón",
+     "wrong2": "humedad"
     },
     "es_de": {
      "correct": "undichte Stelle",
-     "near": "es ist bewölkt",
-     "wrong": "es ist so heiß",
-     "wrong2": "Donner"
+     "near": "feuchte Stelle",
+     "wrong": "lecke Dachrinne",
+     "wrong2": "Tropfstelle"
     }
    },
    "themes": [
@@ -564,15 +564,15 @@
    "mc": {
     "de_es": {
      "correct": "hace viento",
-     "near": "está nublado",
+     "near": "hace frío",
      "wrong": "hace un calor",
-     "wrong2": "truenos"
+     "wrong2": "está nublado"
     },
     "es_de": {
      "correct": "es ist windig",
-     "near": "es ist bewölkt",
+     "near": "es ist kalt",
      "wrong": "es ist so heiß",
-     "wrong2": "Donner"
+     "wrong2": "es ist bewölkt"
     }
    },
    "themes": [
@@ -605,15 +605,15 @@
    "mc": {
     "de_es": {
      "correct": "hace frío",
-     "near": "está nublado",
-     "wrong": "hace un calor",
-     "wrong2": "truenos"
+     "near": "hace un calor",
+     "wrong": "hace viento",
+     "wrong2": "está nublado"
     },
     "es_de": {
      "correct": "es ist kalt",
-     "near": "es ist bewölkt",
-     "wrong": "es ist so heiß",
-     "wrong2": "Donner"
+     "near": "es ist so heiß",
+     "wrong": "es ist windig",
+     "wrong2": "es ist bewölkt"
     }
    },
    "themes": [
@@ -851,15 +851,15 @@
    "mc": {
     "de_es": {
      "correct": "está resbaloso",
-     "near": "me mojé",
-     "wrong": "escampe",
-     "wrong2": "Se empapó"
+     "near": "está mojado",
+     "wrong": "está seco",
+     "wrong2": "está lodoso"
     },
     "es_de": {
      "correct": "ist rutschig",
-     "near": "ich wurde nass",
-     "wrong": "aufhört zu regnen",
-     "wrong2": "ist durchnässt worden"
+     "near": "ist nass",
+     "wrong": "ist trocken",
+     "wrong2": "ist matschig"
     }
    },
    "themes": [

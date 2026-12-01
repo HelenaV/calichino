@@ -1,5 +1,6 @@
 // v1.9: session heading, no repeat of a correctly answered card, pull-in must not
 // bring back a Neu card whose new due date sits on the +3-day window, wording.
+// v1.10: isGenuineNear (Knapp daneben only for a real near miss).
 import puppeteer from 'puppeteer-core';
 import { spawn } from 'child_process';
 const PORT = 8769;
@@ -205,6 +206,30 @@ if (await page.$eval('#konjBtn', e => !e.hidden)) {
   ok(after.tag && after.tag.includes(before.inf) && after.tag.includes(before.tense), 'verb/tense/person appear after answering: ' + JSON.stringify(after));
   ok(after.why && after.why.includes(before.tense), 'explanation says why this tense fits: ' + JSON.stringify(after));
 }
+
+// ---- isGenuineNear: "Knapp daneben" only for a real near miss ----
+const nearCases = await C(() => {
+  const C = window.__calichino;
+  const fn = C.isGenuineNear;
+  const comp = C.cards.find(c => c.id === 't-el-compadre');
+  const mant = C.cards.find(c => c.id === 'w-la-mantequilla');
+  const konj = C.cards.find(c => c.kind === 'konjugation' || c.verb);
+  return {
+    schwager: fn('der Taufpate meines Kindes', 'der Schwager der Familie', comp),
+    pate: fn('der Taufpate meines Kindes', 'der Pate des Kindes', comp),
+    mantequila: fn('mantequilla', 'mantequila', mant),
+    margarine: fn('Butter', 'Margarine', mant),
+    nachher: fn('es fehlt', 'nachher', C.cards.find(c => c.id === 'e-hacer-falta')),
+    konjNear: konj ? fn(konj.mc.de_es.correct, konj.mc.de_es.near, konj) : null,
+    konjPair: konj && [konj.mc.de_es.correct, konj.mc.de_es.near]
+  };
+});
+ok(!nearCases.schwager, 'Schwager vs Taufpate is Falsch, not Knapp daneben');
+ok(nearCases.pate, 'Pate des Kindes is a genuine near of Taufpate');
+ok(nearCases.mantequila, 'mantequila is a genuine spelling near of mantequilla');
+ok(!nearCases.margarine, 'Margarine vs Butter is Falsch, not Knapp daneben');
+ok(!nearCases.nachher, 'nachher vs es fehlt is Falsch, not Knapp daneben');
+ok(nearCases.konjNear, 'Konjugation declared near (competing tense) is Knapp daneben: ' + JSON.stringify(nearCases.konjPair));
 
 ok(errors.length === 0, 'no console errors ' + JSON.stringify(errors));
 await browser.close(); srv.kill();

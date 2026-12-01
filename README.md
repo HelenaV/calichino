@@ -150,6 +150,14 @@ Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` i
 - Neue Wendung: „le está costando la vida“.
 - Tests: `tools/tests/v16.test.mjs` (Migration, Schritte, Themen-Gruppierung, Satzbausteine, Konjugation); `scan-builder.mjs` prüft alle Satzbaustein-Sätze auf 375×667.
 
+## v1.10.0 – echte Übersetzungen, bessere Fallen, ehrliches „Knapp daneben“
+
+- Keine Behauptungen mehr in den Notizen, was schon bekannt sei (die App kann das nicht wissen). 291 Notizen bereinigt; ein Test fängt solche Formulierungen ab.
+- Deutsche Antworten sind echtes Deutsch, kein spanisches Lehnwort als „Übersetzung“ (el compadre = der Taufpate meines Kindes / der Vater meines Patenkinds, umgangssprachlich auch „mein enger Kumpel“; ebenso comadre, posada, piñata, curtido, riguas, loroco, atol, cadejo, jocote, torogoz). Der spanische Name steht in der Notiz.
+- Ablenker: gleiche Wortart und Form, ähnlicher Schwierigkeitsgrad, passen in den Satz, auf der deutschen Seite nur deutsches Wortgut. Bei el bautizo am Samstag in der Kirche stehen jetzt die Hochzeit, die Erstkommunion und die Firmung.
+- Notizen erklären nur, was zur Karte gehört. Hineingerutschte Glossen anderer Karten (convaleciente, un apuro auf el compadre; Torrejas auf el torogoz) sind entfernt. Lint: Form (Satz vs. Wortgruppe), spanische Wörter in deutschen Optionen, „schon bekannt“.
+- „Knapp daneben“ gilt nur noch bei einer echten Nähe (Rechtschreibfalle oder sehr ähnliche Form), nicht allein weil die Option im Feld `near` steht. „mein Schwager“ zu „der Taufpate meines Kindes“ ist deshalb schlicht Falsch. In der Konjugation bleibt die konkurrierende Zeitform des gleichen Verbs eine knappe Antwort.
+
 ## v1.9.0 – bessere Ablenker, Sitzungskopf, keine Doppelkarten
 
 - Alle Multiple-Choice-Ablenker überarbeitet: drei echte Fallen auf derselben grammatischen Höhe (Genus, Numerus, Wortart), aus demselben Feld. Keine Platzhalter mehr wie „(falsch)“ oder „(falsch, Plural)“.

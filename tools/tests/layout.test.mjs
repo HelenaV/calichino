@@ -68,20 +68,26 @@ for (const [w, h] of [[390, 844], [375, 667]]) {
   await page.click('#quitBtn');
   // v1.4.1: answered states – sentence must not move, verdict above it, only kept tiles remain
   const sentTop = () => page.evaluate(() => { const r = document.querySelector('.card .hero .sentence').getBoundingClientRect(); return Math.round(r.top * 10) / 10; });
-  for (const [label, pick, id] of [['correct', 'correct', null], ['wrong', 'wrong', null], ['longest-wrong', 'near', 'e-hacer-falta']]) {
+  for (const [label, pick, id, side] of [['correct', 'correct', null, null], ['wrong', 'wrong', null, null], ['spelling-near', 'near', 'w-la-mantequilla', 'a']]) {
     await page.click('#startBtn'); await page.waitForSelector('.card.mc');
-    if (id) { await page.evaluate(id => { const s = window.__calichino.session; s.queue.splice(s.pos + 1, 0, { id, side: 'p', kind: 'new' }); }, id);
+    if (id) { await page.evaluate((id, side) => { const s = window.__calichino.session; s.queue.splice(s.pos + 1, 0, { id, side: side || 'p', kind: 'new' }); }, id, side);
       await page.evaluate(() => document.querySelector('[data-k="sure"]').click()); await page.waitForSelector('.card.mc'); }
     const before = await sentTop();
     await page.evaluate(pick => { const C = window.__calichino; const s = C.session; const it = s.queue[s.pos]; const card = C.cards.find(c => c.id === it.id);
       const want = card.mc[it.side === 'p' ? 'es_de' : 'de_es'][pick]; [...document.querySelectorAll('.opt')].find(b => b.textContent === want).click(); }, pick);
     await page.waitForSelector('.act-next', { visible: true }); await new Promise(r => setTimeout(r, 350));
     const after = await sentTop();
-    const info = await page.evaluate(() => ({ verdict: document.querySelector('.verdict .v')?.textContent, tiles: document.querySelectorAll('.opts .opt').length,
-      vh: document.querySelector('.verdict svg')?.getBoundingClientRect().height }));
+    const info = await page.evaluate(pick => {
+      const C = window.__calichino; const s = C.session; const it = s.queue[s.pos]; const card = C.cards.find(c => c.id === it.id);
+      const dir = it.side === 'p' ? 'es_de' : 'de_es'; const text = card.mc[dir][pick];
+      const genuine = pick !== 'correct' && C.isGenuineNear(card.mc[dir].correct, text, card);
+      return { verdict: document.querySelector('.verdict .v')?.textContent, tiles: document.querySelectorAll('.opts .opt').length,
+        vh: document.querySelector('.verdict svg')?.getBoundingClientRect().height,
+        expected: pick === 'correct' ? 'Richtig' : (genuine ? 'Knapp daneben' : 'Falsch') };
+    }, pick);
     f = await fits();
     ok(Math.abs(before - after) < 0.5, `${tag} MC ${label}: sentence stays (${before} → ${after})`);
-    ok(info.verdict === (pick === 'correct' ? 'Richtig' : pick === 'near' ? 'Knapp daneben' : 'Falsch') && info.vh >= 44, `${tag} MC ${label}: big verdict "${info.verdict}" ${info.vh}px`);
+    ok(info.verdict === info.expected && info.vh >= 44, `${tag} MC ${label}: big verdict "${info.verdict}" (expected ${info.expected}) ${info.vh}px`);
     ok(info.tiles === (pick === 'correct' ? 1 : 2), `${tag} MC ${label}: ${info.tiles} tile(s) kept`);
     ok(f.page && f.bottom, `${tag} MC ${label} fits page ${JSON.stringify(f)}`);
     console.log(`INFO ${tag} MC ${label} explanation inner overflow: ${f.answerOverflow}px`);

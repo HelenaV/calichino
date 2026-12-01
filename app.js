@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.9.0';
+const APP_VERSION = '1.10.0';
 const STORE_KEY = 'calichino.state.v1';
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
@@ -871,12 +871,13 @@ function renderMC(card, item, dir, stage, sentOverride) {
     if (answered) return; answered = true;
     const o = opts[+btn.dataset.i];
     const correct = o.k === 'correct';
-    onMCResult(card, item, correct, o.k);
+    const kind = correct ? 'correct' : (isGenuineNear(card.mc[dir].correct, o.t, card) ? 'near' : 'wrong');
+    onMCResult(card, item, correct, kind);
     noteAnswer({ item, pos: session.pos, dir, stage, isNew, sent, mode: 'mc',
-      verdict: correct ? 'correct' : (o.k === 'near' ? 'near' : 'wrong'),
+      verdict: correct ? 'correct' : (isGenuineNear(card.mc[dir].correct, o.t, card) ? 'near' : 'wrong'),
       pick: o.t, correctText: card.mc[dir].correct });
     // 1) the verdict: big, above the sentence, in its reserved row
-    root.querySelector('.verdict').innerHTML = verdictHTML(correct ? 'correct' : o.k);
+    root.querySelector('.verdict').innerHTML = verdictHTML(correct ? 'correct' : (isGenuineNear(card.mc[dir].correct, o.t, card) ? 'near' : 'wrong'));
     const kr = root.querySelector('.known-row'); if (kr) kr.remove();
     // 2) tiles: keep the right one (and her pick if it was wrong), the rest fade out
     const boxes = area.querySelectorAll('.opt');
@@ -950,6 +951,49 @@ function spellingVariants(w) {
   if (low.includes('qu')) add(low.replace('qu', 'k'));
   return out;
 }
+const NEAR_STOP = { der:1,die:1,das:1,den:1,dem:1,des:1,ein:1,eine:1,einen:1,einem:1,einer:1,
+  el:1,la:1,los:1,las:1,un:1,una:1,de:1,del:1,al:1,von:1,im:1,in:1,am:1,zu:1,zum:1,zur:1,
+  und:1,oder:1,mein:1,meine:1,meiner:1,meinem:1,meinen:1,meines:1,ihr:1,ihre:1,sein:1,seine:1,
+  the:1,and:1,mit:1,für:1,auf:1,aus:1,nach:1,bei:1,ist:1,sind:1 };
+function editDist(a, b) {
+  const m = a.length, n = b.length;
+  if (Math.abs(m - n) > 2) return 99;
+  const dp = Array.from({ length: m + 1 }, (_, i) => i);
+  for (let j = 1; j <= n; j++) {
+    let prev = dp[0]; dp[0] = j;
+    for (let i = 1; i <= m; i++) {
+      const tmp = dp[i];
+      dp[i] = a[i - 1] === b[j - 1] ? prev : 1 + Math.min(prev, dp[i], dp[i - 1]);
+      prev = tmp;
+    }
+  }
+  return dp[m];
+}
+// "Knapp daneben" only for a spelling trap or a very close form, never just because a pick is in mc.near
+function isGenuineNear(correct, pick, card) {
+  const a = norm(correct), b = norm(pick);
+  if (!a || !b || a === b) return false;
+  const compact = s => s.replace(/[^a-z0-9áéíóúüñäöüß]/g, '');
+  const ta = compact(a), tb = compact(b);
+  const toks = s => s.split(/\s+/).filter(Boolean);
+  for (const w of toks(a)) {
+    if (spellingVariants(w).some(v => toks(b).map(norm).includes(norm(v)) || norm(v) === b)) return true;
+  }
+  if (ta.length >= 4 && tb.length >= 4 && Math.abs(ta.length - tb.length) <= 2 && editDist(ta, tb) <= 2) return true;
+  const content = s => toks(s).map(norm).filter(t => t.length >= 4 && !NEAR_STOP[t]);
+  const A = content(a), B = content(b);
+  for (const x of A) for (const y of B) {
+    if (x === y && x.length >= 5) return true;
+    if (x.length >= 4 && y.length >= 4 && (x.includes(y) || y.includes(x))) return true;
+  }
+  // Konjugation: the declared near is a competing tense of the same verb
+  if (card && (card.kind === 'konjugation' || card.verb)) {
+    const n = card.mc && card.mc.de_es && card.mc.de_es.near;
+    if (n && norm(n) === b) return true;
+  }
+  return false;
+}
+
 function builderSentence(card, p) {
   const all = [card.anchor].concat(card.alts || []);
   const wc = x => plain(x.es).split(/\s+/).length;
@@ -1214,5 +1258,5 @@ loadData().then(() => { renderHome(); show('home'); })
 
 // test hook
 window.__calichino = { get state() { return state; }, get cards() { return cards; }, get session() { return session; }, today, marksText, migrate, newUnits, newSessionUnits, activeReady, introduce, rate, reviewedToday, streak, themeOfDay, get themes() { return themes; }, startNewSession, startReviewSession,
-  startKonjSession, reviewQueue, konjDue, konjNew, stageOf, setStage, builderTiles, spellingVariants, INTERVAL, STEPS, dedupeQueue, goBack, goForward };
+  startKonjSession, reviewQueue, konjDue, konjNew, stageOf, setStage, builderTiles, spellingVariants, INTERVAL, STEPS, dedupeQueue, goBack, goForward, isGenuineNear };
 })();

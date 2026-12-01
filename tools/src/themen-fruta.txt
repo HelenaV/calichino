@@ -2,8 +2,8 @@
 
 @ el guineo | die Banane
 R: 1
-ES: guineos ; maduros ; está pasada ; jocotes
-DE: Bananen ; reif ; ist überreif ; Jocotes
+ES: guineos ; plátanos ; nances ; mangos
+DE: Bananen ; Kochbanane ; Mangofrüchte ; Papayas
 S: Regáleme una docena de [[guineos]] maduros. || Geben Sie mir ein Dutzend reife [[Bananen]].
 S: El pan de [[guineo]] se vende rápido. || Das [[Bananen]]brot verkauft sich schnell.
 S: Estos [[guineos]] todavía están verdes. || Diese [[Bananen]] sind noch grün.
@@ -11,8 +11,8 @@ N: guineo = Banane (in SV üblich). „Plátano“ ist in SV meist die Kochbanan
 
 @ maduro / verde | reif / unreif
 R: 1
-ES: maduros ; guineos ; está pasada ; jocotes
-DE: reif ; Bananen ; ist überreif ; Jocotes
+ES: maduros ; verdes ; pasados ; pintones
+DE: reif ; unreif ; überreif ; halb reif
 S: ¿Tiene mangos [[maduros]]? Son para hoy. || Haben Sie [[reife]] Mangos? Sie sind für heute.
 S: Los aguacates están [[verdes]], aguántelos dos días. || Die Avocados sind [[unreif]], lassen Sie sie zwei Tage liegen.
 S: El mango [[verde]] con sal y limón es bien rico. || [[Grüne]] (unreife) Mango mit Salz und Limette ist richtig lecker.
@@ -20,26 +20,26 @@ N: maduro = reif, verde = unreif (auch wenn die Frucht gar nicht grün ist). Gr�
 
 @ estar pasado | überreif sein
 R: 3
-ES: está pasada ; guineos ; maduros ; jocotes
-DE: ist überreif ; Bananen ; reif ; Jocotes
+ES: está pasada ; está verde ; está pintona ; está dura
+DE: ist überreif ; ist unreif ; ist halb reif ; ist noch hart
 S: Esta papaya ya [[está pasada]], huele fuerte. || Diese Papaya [[ist]] schon [[überreif]], sie riecht streng.
 S: No compre esos tomates, [[están pasados]]. || Kaufen Sie die Tomaten nicht, die [[sind überreif]].
 S: Si el guineo [[está pasado]], sirve para pan. || Wenn die Banane [[überreif ist]], taugt sie für Brot.
 N: estar pasado/pasada = überreif, drüber. „Picado“ = angefressen (von Insekten) oder klein geschnitten.
 
-@ el jocote | die Jocote (kleine Steinfrucht)
+@ el jocote | die kleine saure Steinfrucht
 R: 2
-ES: jocotes ; guineos ; maduros ; está pasada
-DE: Jocotes ; Bananen ; reif ; ist überreif
-S: En marzo hay [[jocotes]] por todos lados. || Im März gibt es überall [[Jocotes]].
-S: Los [[jocotes]] de corona son los más dulces. || Die [[Jocotes]] „de corona“ sind die süßesten.
-S: Me regalaron una bolsa de [[jocotes]] verdes con sal. || Man hat mir eine Tüte grüne [[Jocotes]] mit Salz geschenkt.
+ES: jocotes ; mangos ; guayabas ; nances
+DE: kleine Steinfrüchte ; reife Mangos ; süße Guaven ; reife Papayas
+S: En marzo hay [[jocotes]] por todos lados. || Im März gibt es überall [[kleine Steinfrüchte]].
+S: Los [[jocotes]] de corona son los más dulces. || Die [[kleinen Steinfrüchte]] „de corona“ sind die süßesten.
+S: Me regalaron una bolsa de [[jocotes]] verdes con sal. || Man hat mir eine Tüte grüne [[kleine Steinfrüchte]] mit Salz geschenkt.
 N: jocote = kleine, säuerlich-süße Steinfrucht, Saison etwa Februar bis Mai. Grün mit Salz und Limette, reif pur oder in Sirup (jocotes en miel).
 
 @ el marañón | die Cashewfrucht
 R: 3
-ES: marañón ; guineos ; maduros ; está pasada
-DE: Cashewfrucht ; Bananen ; reif ; ist überreif
+ES: marañón ; mango ; nance ; guayaba
+DE: Cashewfrucht ; Mango ; Nance-Frucht ; Guave
 S: El fresco de [[marañón]] es mi favorito. || Der Saft aus [[Cashewfrucht]] ist mein Lieblingsgetränk.
 S: La semilla del [[marañón]] es la nuez que todos conocen. || Der Kern der [[Cashewfrucht]] ist die Nuss, die alle kennen.
 S: Cuidado, el [[marañón]] mancha la ropa. || Vorsicht, die [[Cashewfrucht]] macht Flecken in der Kleidung.
@@ -47,8 +47,8 @@ N: marañón = die fleischige Cashewfrucht; der Kern ist die Cashewnuss (semilla
 
 @ el güisquil | die Chayote
 R: 3
-ES: güisquil ; guineos ; maduros ; está pasada
-DE: Chayote ; Bananen ; reif ; ist überreif
+ES: güisquil ; ayote ; ejote ; pepino
+DE: Chayote ; Kürbis ; grüne Bohne ; Gurke
 S: Échele [[güisquil]] a la sopa de res. || Tun Sie [[Chayote]] in die Rindfleischsuppe.
 S: El [[güisquil]] cocido con mantequilla es sencillo y rico. || Gekochte [[Chayote]] mit Butter ist einfach und lecker.
 S: Hoy el [[güisquil]] está a tres por un dólar. || Heute gibt es die [[Chayoten]] drei für einen Dollar.
@@ -56,8 +56,8 @@ N: güisquil = Chayote, birnenförmiges grünes Gemüse, typisch in Suppen. In M
 
 @ el ejote | die grüne Bohne
 R: 3
-ES: ejotes ; guineos ; maduros ; está pasada
-DE: grüne Bohnen ; Bananen ; reif ; ist überreif
+ES: ejotes ; güisquiles ; ayotes ; chiles
+DE: grüne Bohnen ; Chayoten ; Kürbisse ; Paprika
 S: Los [[ejotes]] con huevo son un desayuno típico. || [[Grüne Bohnen]] mit Ei sind ein typisches Frühstück.
 S: Deme una libra de [[ejotes]], por favor. || Geben Sie mir bitte ein Pfund [[grüne Bohnen]].
 S: Corta los [[ejotes]] en trocitos. || Schneide die [[grünen Bohnen]] in Stückchen.
@@ -65,8 +65,8 @@ N: ejote = grüne Bohne (Mittelamerika/Mexiko). „Elote“ = frischer Maiskolbe
 
 @ el chile verde | die Paprika
 R: 2
-ES: chile verde ; guineos ; maduros ; está pasada
-DE: grüne Paprika ; Bananen ; reif ; ist überreif
+ES: chile verde ; chile rojo ; güisquil ; ejote
+DE: grüne Paprika ; rote Paprika ; Chayote ; grüne Bohne
 S: Para el curtido no le eche [[chile verde]]. || Für den Curtido tun Sie keine [[grüne Paprika]] rein.
 S: El [[chile verde]] no pica, es dulce. || Die [[Paprika]] ist nicht scharf, sie ist süß.
 S: Pique tomate, cebolla y [[chile verde]] para el arroz. || Schneiden Sie Tomate, Zwiebel und [[Paprika]] für den Reis.
@@ -74,8 +74,8 @@ N: chile verde = in SV die milde Gemüsepaprika. Scharfe Chilis heißen z. B. ch
 
 @ el alguashte | gemahlene Kürbiskerne
 R: 4
-ES: alguashte ; guineos ; maduros ; está pasada
-DE: gemahlene Kürbiskerne ; grüne Paprika ; ist überreif ; Cashewfrucht
+ES: alguashte ; ajonjolí ; harina de maíz ; cacao
+DE: gemahlene Kürbiskerne ; gerösteter Sesam ; feines Maismehl ; dunkles Kakaopulver
 S: Al mango verde le echo sal, limón y [[alguashte]]. || Auf die grüne Mango tue ich Salz, Limette und [[gemahlene Kürbiskerne]].
 S: El [[alguashte]] se hace con semillas de ayote. || [[Alguashte]] macht man aus Kürbiskernen.
 S: ¿Le pongo [[alguashte]] a sus jocotes? || Soll ich Ihnen [[Kürbiskernpulver]] auf die Jocotes tun?
@@ -83,8 +83,8 @@ N: alguashte = salziges Pulver aus gerösteten, gemahlenen Kürbiskernen (semill
 
 @ pelar | schälen
 R: 2
-ES: pelar ; guineos ; maduros ; está pasada
-DE: schälen ; Bananen ; reif ; ist überreif
+ES: pelar ; cortar ; rallar ; picar
+DE: schälen ; schneiden ; reiben ; hacken
 S: ¿Me ayudas a [[pelar]] las naranjas? || Hilfst du mir, die Orangen zu [[schälen]]?
 S: [[Pelé]] diez libras de papas para la fiesta. || Ich habe zehn Pfund Kartoffeln für das Fest [[geschält]].
 S: La señora del mercado le [[pela]] la piña si quiere. || Die Frau auf dem Markt [[schält]] Ihnen die Ananas, wenn Sie wollen.
@@ -92,8 +92,8 @@ N: pelar = schälen. Achtung: pelear = streiten. Umgangssprachlich: „andar pel
 
 @ la cáscara | die Schale
 R: 2
-ES: cáscara ; guineos ; maduros ; está pasada
-DE: Schale ; Bananen ; reif ; ist überreif
+ES: cáscara ; semilla ; pulpa ; pepita
+DE: Schale ; Kern ; Fruchtfleisch ; Kernchen
 S: No bote la [[cáscara]] de la piña, sirve para hacer chicha. || Werfen Sie die Ananas[[schale]] nicht weg, man macht Chicha daraus.
 S: La [[cáscara]] del huevo va a las plantas. || Die Eier[[schale]] kommt zu den Pflanzen.
 S: Esta naranja tiene la [[cáscara]] bien delgada. || Diese Orange hat eine ganz dünne [[Schale]].
@@ -101,8 +101,8 @@ N: cáscara = Schale (Obst, Ei, Nuss). Botar = wegwerfen (LatAm). Chicha = vergo
 
 @ la semilla | der Kern, der Samen
 R: 2
-ES: semilla ; semila ; semiya ; guineos
-DE: Kern ; Bananen ; reif ; ist überreif
+ES: semilla ; cáscara ; pulpa ; pepita
+DE: Kern ; Schale ; Fruchtfleisch ; Kernchen
 S: Saca la [[semilla]] del aguacate con una cuchara. || Hol den [[Kern]] der Avocado mit einem Löffel raus.
 S: Guardé las [[semillas]] del tomate para sembrarlas. || Ich habe die Tomaten[[samen]] aufgehoben, um sie zu säen.
 S: Las sandías sin [[semilla]] son más caras. || Wassermelonen ohne [[Kerne]] sind teurer.
@@ -111,8 +111,8 @@ N: semilla = Kern, Samen. „Hueso“ sagt man auch für große Steine (Mango, P
 @ estar en temporada | Saison haben
 Y: Wendung
 R: 3
-ES: están en temporada ; guineos ; maduros ; está pasada
-DE: haben Saison ; Bananen ; reif ; ist überreif
+ES: están en temporada ; están verdes ; ya se acabaron ; están pasados
+DE: haben Saison ; sind noch unreif ; sind schon vorbei ; sind überreif
 S: Ahorita los mangos [[están en temporada]] y salen baratos. || Gerade [[haben]] Mangos [[Saison]] und sind billig.
 S: Los jocotes no [[están en temporada]] todavía. || Jocotes [[haben]] noch keine [[Saison]].
 S: ¿Qué fruta [[está en temporada]] en diciembre? || Welches Obst [[hat]] im Dezember [[Saison]]?
@@ -121,8 +121,8 @@ N: estar en temporada = Saison haben. „Fuera de temporada“ = außerhalb der 
 @ un racimo de | eine Staude / ein Bund
 Y: Wendung
 R: 3
-ES: un racimo de ; guineos ; maduros ; está pasada
-DE: eine Staude ; Bananen ; reif ; ist überreif
+ES: un racimo de ; un manojo de ; un montón de ; un puñado de
+DE: eine Staude ; ein Bund ; ein Haufen ; eine Handvoll
 S: Compré [[un racimo de]] guineos para toda la semana. || Ich habe [[eine Staude]] Bananen für die ganze Woche gekauft.
 S: Hay [[un racimo de]] uvas en la refri. || Im Kühlschrank liegt [[eine]] Weintraube.
 S: El palo de coco tiene [[un racimo]] enorme. || Die Kokospalme hat [[einen]] riesigen [[Fruchtstand]].
