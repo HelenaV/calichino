@@ -1,0 +1,254 @@
+{
+ "pack": "themen-cheros",
+ "deck": "themen",
+ "title": "Thema: Mit Freunden",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "el amigo",
+   "meaning": "der Freund",
+   "id": "t-el-amigo",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El amigo]] de ella va a pasar a las seis.",
+    "de": "[[Der Freund]] von ihr kommt um sechs vorbei."
+   },
+   "alts": [
+    {
+     "es": "Es [[un amigo]] de la infancia, no solo un conocido.",
+     "de": "Er ist ein [[Freund]] aus der Kindheit, nicht nur ein Bekannter."
+    },
+    {
+     "es": "Cuide a [[sus amigos]], que no se encuentran fácil.",
+     "de": "Hüten Sie [[Ihre Freunde]], so leicht findet man sie nicht."
+    }
+   ],
+   "note": "el amigo / la amiga = Freund / Freundin (allgemeines Spanisch). el chero / la chera (schon bekannt, Caliche) ist die salvadorianische, vertrautere Form. First un amigo in s2 is fine.",
+   "mc": {
+    "de_es": {
+     "correct": "El amigo",
+     "near": "el chero formal",
+     "wrong": "el amigo de la casa",
+     "wrong2": "los cheros formales"
+    },
+    "es_de": {
+     "correct": "der Freund",
+     "near": "(zu förmlich für chero)",
+     "wrong": "der Freund vom Haus",
+     "wrong2": "(unüblich)"
+    }
+   },
+   "themes": [
+    "cheros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "invitar",
+   "meaning": "einladen",
+   "id": "t-invitar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Invitó]] a los cheros a comer pupusas el sábado.",
+    "de": "Er [[hat]] die Freunde am Samstag zum Pupusas-Essen [[eingeladen]]."
+   },
+   "alts": [
+    {
+     "es": "¿Me [[invita]] un fresco? Hoy no traigo efectivo.",
+     "de": "[[Laden Sie]] mich auf ein Fresco [[ein]]? Ich habe heute kein Bargeld dabei."
+    },
+    {
+     "es": "La voy a [[invitar]] a la posada, a ver si puede.",
+     "de": "Ich werde sie zur Posada [[einladen]], mal sehen, ob sie kann."
+    }
+   ],
+   "note": "invitar = einladen (zu einem Anlass) und auch: etwas spendieren („ich lade Sie auf ein Getränk ein“). pupusear und la posada sind schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "Invitó",
+     "near": "invitaron de más",
+     "wrong": "invita",
+     "wrong2": "invitaron"
+    },
+    "es_de": {
+     "correct": "hat eingeladen",
+     "near": "haben zusätzlich eingeladen",
+     "wrong": "lädt ein",
+     "wrong2": "haben eingeladen"
+    }
+   },
+   "themes": [
+    "cheros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "acompañar",
+   "meaning": "begleiten, mitgehen",
+   "id": "t-acompanar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Acompañe]] a la niña hasta la parada, que ya oscureció.",
+    "de": "[[Begleiten Sie]] das Mädchen zur Haltestelle, es ist schon dunkel geworden."
+   },
+   "alts": [
+    {
+     "es": "La [[acompañó]] al médico porque no quería ir sola.",
+     "de": "Er [[hat]] sie zum Arzt [[begleitet]], weil sie nicht allein gehen wollte."
+    },
+    {
+     "es": "¿Me [[acompaña]] al mercado? Así se hace más corto.",
+     "de": "[[Begleiten Sie]] mich auf den Markt? So wird der Weg kürzer."
+    }
+   ],
+   "note": "acompañar = jemanden begleiten. más corto hier: der Weg fühlt sich kürzer an, zu zweit.",
+   "mc": {
+    "de_es": {
+     "correct": "Acompañe",
+     "near": "acompañen",
+     "wrong": "acompaña",
+     "wrong2": "acompañaron"
+    },
+    "es_de": {
+     "correct": "begleiten Sie",
+     "near": "begleiten Sie (Plural)",
+     "wrong": "begleitet",
+     "wrong2": "haben begleitet"
+    }
+   },
+   "themes": [
+    "cheros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "despedirse",
+   "meaning": "sich verabschieden",
+   "id": "t-despedirse",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Se despidió]] temprano, porque al día siguiente trabaja.",
+    "de": "Sie [[hat sich]] früh [[verabschiedet]], weil sie am nächsten Tag arbeitet."
+   },
+   "alts": [
+    {
+     "es": "Antes de irse, [[despedirse]] de la dueña de la casa.",
+     "de": "Bevor man geht, sollte man sich von der Hausherrin [[verabschieden]]."
+    },
+    {
+     "es": "Nos [[despedimos]] en la puerta y ella se fue caminando.",
+     "de": "Wir [[haben uns]] an der Tür [[verabschiedet]], und sie ist zu Fuß gegangen."
+    }
+   ],
+   "note": "despedirse de = sich von jemandem verabschieden. Nicht verwechseln mit despedir (jemanden entlassen oder hinausbegleiten), das im Arbeitsthema vorkommt.",
+   "mc": {
+    "de_es": {
+     "correct": "Se despidió",
+     "near": "se despidieron tarde",
+     "wrong": "se despide",
+     "wrong2": "se despidieron"
+    },
+    "es_de": {
+     "correct": "hat sich verabschiedet",
+     "near": "haben sich spät verabschiedet",
+     "wrong": "verabschiedet sich",
+     "wrong2": "haben sich verabschiedet"
+    }
+   },
+   "themes": [
+    "cheros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "pasar por",
+   "meaning": "jemanden abholen, vorbeikommen und mitnehmen",
+   "id": "t-pasar-por",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Paso por]] usted a las cinco, esté lista.",
+    "de": "Ich [[hole]] Sie um fünf [[ab]], seien Sie fertig."
+   },
+   "alts": [
+    {
+     "es": "¿Me puede [[pasar por]] la terminal? Así no tomo bus.",
+     "de": "Können Sie mich am Busbahnhof [[abholen]]? Dann brauche ich keinen Bus."
+    },
+    {
+     "es": "Siempre [[pasa por]] los niños a la salida de la escuela.",
+     "de": "Sie [[holt]] die Kinder immer am Schulausgang [[ab]]."
+    }
+   ],
+   "note": "pasar por alguien = vorbeikommen und die Person mitnehmen, abholen. Anders als pasar por un lugar (irgendwo durchfahren). esté lista = seien Sie fertig (usted).",
+   "mc": {
+    "de_es": {
+     "correct": "Paso por",
+     "near": "paso por ya",
+     "wrong": "pasa por",
+     "wrong2": "pasaron por"
+    },
+    "es_de": {
+     "correct": "ich hole ab",
+     "near": "ich hole schon ab",
+     "wrong": "er holt ab",
+     "wrong2": "haben abgeholt"
+    }
+   },
+   "themes": [
+    "cheros"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "nos vemos",
+   "meaning": "wir sehen uns, bis dann",
+   "id": "t-nos-vemos",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Bueno, [[nos vemos]] mañana en la cherada.",
+    "de": "Gut, [[wir sehen uns]] morgen beim Zusammensein."
+   },
+   "alts": [
+    {
+     "es": "[[Nos vemos]] el domingo, si Dios quiere.",
+     "de": "[[Wir sehen uns]] am Sonntag, so Gott will."
+    },
+    {
+     "es": "Al salir solo dijo [[nos vemos]] y cerró la puerta.",
+     "de": "Beim Gehen sagte sie nur [[wir sehen uns]] und machte die Tür zu."
+    }
+   ],
+   "note": "nos vemos = lockerer Abschied unter Leuten, die sich wieder treffen. si Dios quiere / primero Dios (schon bekannt) oft als Zusatz. la cherada schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "nos vemos",
+     "near": "nos vimos ya",
+     "wrong": "nos veamos",
+     "wrong2": "nos vieron"
+    },
+    "es_de": {
+     "correct": "wir sehen uns",
+     "near": "wir haben uns schon gesehen",
+     "wrong": "sehen wir uns (Subjuntivo)",
+     "wrong2": "sie haben uns gesehen"
+    }
+   },
+   "themes": [
+    "cheros"
+   ]
+  }
+ ]
+}

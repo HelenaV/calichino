@@ -331,6 +331,375 @@
    "themes": [
     "salud"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "la tos",
+   "meaning": "der Husten",
+   "id": "t-la-tos",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La tos]] no lo deja dormir desde anoche.",
+    "de": "[[Der Husten]] lässt ihn seit letzter Nacht nicht schlafen."
+   },
+   "alts": [
+    {
+     "es": "Con [[esa tos]] mejor vaya a la consulta.",
+     "de": "Bei [[diesem Husten]] gehen Sie besser in die Sprechstunde."
+    },
+    {
+     "es": "El jarabe le calmó un poco [[la tos]].",
+     "de": "Der Saft hat [[den Husten]] etwas beruhigt."
+    }
+   ],
+   "note": "la tos = Husten. la gripe und la consulta sind schon bekannt. toser = husten.",
+   "mc": {
+    "de_es": {
+     "correct": "La tos",
+     "near": "la gripe",
+     "wrong": "la tos de la noche",
+     "wrong2": "las gripes"
+    },
+    "es_de": {
+     "correct": "der Husten",
+     "near": "die Grippe / Erkältung",
+     "wrong": "der Nachthusten",
+     "wrong2": "die Erkältungen"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el mareo",
+   "meaning": "der Schwindel",
+   "id": "t-el-mareo",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Le dio [[el mareo]] en el microbús.",
+    "de": "Im Kleinbus hat sie [[der Schwindel]] überkommen."
+   },
+   "alts": [
+    {
+     "es": "Si siente [[mareo]], siéntese y no se levante de golpe.",
+     "de": "Wenn Sie [[Schwindel]] spüren, setzen Sie sich und stehen Sie nicht abrupt auf."
+    },
+    {
+     "es": "[[El mareo]] le pasó cuando tomó un poco de aire.",
+     "de": "[[Der Schwindel]] ist vergangen, als sie etwas Luft bekommen hat."
+    }
+   ],
+   "note": "el mareo = Schwindel, auch Reiseübelkeit. marearse = schwindelig werden. de golpe schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "el mareo",
+     "near": "el dolor",
+     "wrong": "el mareo del viaje",
+     "wrong2": "los dolores"
+    },
+    "es_de": {
+     "correct": "der Schwindel",
+     "near": "der Schmerz",
+     "wrong": "der Reiseschwindel",
+     "wrong2": "die Schmerzen"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la herida",
+   "meaning": "die Wunde",
+   "id": "t-la-herida",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Limpie [[la herida]] con agua y no la deje sucia.",
+    "de": "Reinigen Sie [[die Wunde]] mit Wasser und lassen Sie sie nicht schmutzig."
+   },
+   "alts": [
+    {
+     "es": "[[La herida]] es pequeña, con una venda alcanza.",
+     "de": "[[Die Wunde]] ist klein, ein Verband reicht."
+    },
+    {
+     "es": "Si [[la herida]] se inflama, hay que ir a la clínica.",
+     "de": "Wenn [[die Wunde]] sich entzündet, muss man in die Klinik."
+    }
+   ],
+   "note": "la herida = Wunde. la roncha, la venda und el moretón sind schon bekannt. inflamarse = sich entzünden.",
+   "mc": {
+    "de_es": {
+     "correct": "la herida",
+     "near": "la roncha",
+     "wrong": "la herida de la rodilla",
+     "wrong2": "las ronchas"
+    },
+    "es_de": {
+     "correct": "die Wunde",
+     "near": "die Quaddel / der Ausschlag",
+     "wrong": "die Wunde am Knie",
+     "wrong2": "die Quaddeln"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la inyección",
+   "meaning": "die Spritze, die Injektion",
+   "id": "t-la-inyeccion",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La inyección]] le bajó la calentura.",
+    "de": "[[Die Spritze]] hat das Fieber gesenkt."
+   },
+   "alts": [
+    {
+     "es": "No le gusta [[la inyección]], pero es necesaria.",
+     "de": "Sie mag [[die Spritze]] nicht, aber sie ist nötig."
+    },
+    {
+     "es": "Pregunte si la medicina es en pastilla o en [[inyección]].",
+     "de": "Fragen Sie, ob die Medizin als Tablette oder als [[Spritze]] kommt."
+    }
+   ],
+   "note": "la inyección = Spritze / Injektion. poner una inyección = eine Spritze geben. la pastilla und tener calentura sind schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "La inyección",
+     "near": "la pastilla",
+     "wrong": "la inyección del médico",
+     "wrong2": "las pastillas"
+    },
+    "es_de": {
+     "correct": "die Spritze",
+     "near": "die Tablette",
+     "wrong": "die Spritze vom Arzt",
+     "wrong2": "die Tabletten"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el jarabe",
+   "meaning": "der (Husten-)Saft, der Sirup",
+   "id": "t-el-jarabe",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Tome [[el jarabe]] cada ocho horas, como dice la receta.",
+    "de": "Nehmen Sie [[den Saft]] alle acht Stunden, wie auf dem Rezept steht."
+   },
+   "alts": [
+    {
+     "es": "[[El jarabe]] es para la tos, no para el dolor de cabeza.",
+     "de": "[[Der Saft]] ist für den Husten, nicht für Kopfschmerzen."
+    },
+    {
+     "es": "A los niños les dan [[jarabe]] porque no tragan fácil las pastillas.",
+     "de": "Kindern gibt man [[Saft]], weil sie Tabletten nicht leicht schlucken."
+    }
+   ],
+   "note": "el jarabe = Saft, Sirup, oft Hustensaft. la receta hier: das ärztliche Rezept (schon bekannt).",
+   "mc": {
+    "de_es": {
+     "correct": "el jarabe",
+     "near": "la pastilla",
+     "wrong": "el jarabe para la tos",
+     "wrong2": "las pastillas"
+    },
+    "es_de": {
+     "correct": "der Saft / Sirup",
+     "near": "die Tablette",
+     "wrong": "der Hustensaft",
+     "wrong2": "die Tabletten"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la alergia",
+   "meaning": "die Allergie",
+   "id": "t-la-alergia",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La alergia]] al polvo le hace llorar los ojos.",
+    "de": "[[Die Allergie]] gegen Staub lässt ihm die Augen tränen."
+   },
+   "alts": [
+    {
+     "es": "[[La alergia]] le da más en esta época, con tanto zancudo y polvo.",
+     "de": "[[Die Allergie]] kommt in dieser Zeit stärker, bei so vielen Mücken und so viel Staub."
+    },
+    {
+     "es": "Dígale al médico si tiene [[alguna alergia]] a una medicina.",
+     "de": "Sagen Sie dem Arzt, wenn Sie eine [[Allergie]] gegen ein Medikament haben."
+    }
+   ],
+   "note": "la alergia = Allergie. alérgico / alérgica a = allergisch gegen. el zancudo schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "La alergia",
+     "near": "la gripe",
+     "wrong": "la alergia al polvo",
+     "wrong2": "las gripes"
+    },
+    "es_de": {
+     "correct": "die Allergie",
+     "near": "die Erkältung",
+     "wrong": "die Stauballergie",
+     "wrong2": "die Erkältungen"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la farmacia",
+   "meaning": "die Apotheke",
+   "id": "t-la-farmacia",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Lleve la receta a [[la farmacia]] de la esquina.",
+    "de": "Bringen Sie das Rezept in [[die Apotheke]] an der Ecke."
+   },
+   "alts": [
+    {
+     "es": "En [[la farmacia]] no había ese jarabe, solo en la otra.",
+     "de": "In [[der Apotheke]] gab es diesen Saft nicht, nur in der anderen."
+    },
+    {
+     "es": "[[La farmacia]] de turno abre de noche.",
+     "de": "[[Die]] Nacht-[[apotheke]] hat nachts geöffnet."
+    }
+   ],
+   "note": "la farmacia = Apotheke. la farmacia de turno = diensthabende / Nachtapotheke. la receta schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "la farmacia",
+     "near": "la consulta",
+     "wrong": "la farmacia del pueblo",
+     "wrong2": "las consultas"
+    },
+    "es_de": {
+     "correct": "die Apotheke",
+     "near": "die Sprechstunde",
+     "wrong": "die Dorfapotheke",
+     "wrong2": "die Sprechstunden"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el médico",
+   "meaning": "der Arzt",
+   "id": "t-el-medico",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El médico]] le dijo que tiene que reposar.",
+    "de": "[[Der Arzt]] hat gesagt, sie muss sich schonen."
+   },
+   "alts": [
+    {
+     "es": "Pida cita con [[el médico]] para la próxima semana.",
+     "de": "Bitten Sie um einen Termin bei [[dem Arzt]] für nächste Woche."
+    },
+    {
+     "es": "Si no mejora, vuelva a [[el médico]].",
+     "de": "Wenn es nicht besser wird, gehen Sie wieder zu [[dem Arzt]]."
+    }
+   ],
+   "note": "el médico / la médica = Arzt / Ärztin. Im Alltag oft auch el doctor / la doctora. la cita (Termin) ist schon bekannt, Thema Amt.",
+   "mc": {
+    "de_es": {
+     "correct": "El médico",
+     "near": "el paciente",
+     "wrong": "el médico de la clínica",
+     "wrong2": "los pacientes"
+    },
+    "es_de": {
+     "correct": "der Arzt",
+     "near": "der Patient",
+     "wrong": "der Klinikarzt",
+     "wrong2": "die Patienten"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "estornudar",
+   "meaning": "niesen",
+   "id": "t-estornudar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Estornudó]] tres veces seguidas, tal vez viene un resfriado.",
+    "de": "Er [[hat]] dreimal hintereinander [[geniest]], vielleicht kommt eine Erkältung."
+   },
+   "alts": [
+    {
+     "es": "Si [[estornuda]] así, cúbrase la boca.",
+     "de": "Wenn Sie so [[niesen]], halten Sie sich den Mund zu."
+    },
+    {
+     "es": "El polvo lo hace [[estornudar]].",
+     "de": "Der Staub lässt ihn [[niesen]]."
+    }
+   ],
+   "note": "estornudar = niesen. estar resfriado schon bekannt. tápesela is awkward — use \"cúbrase la boca\".",
+   "mc": {
+    "de_es": {
+     "correct": "Estornudó",
+     "near": "estornudaron fuerte",
+     "wrong": "estornuda",
+     "wrong2": "estornudaron"
+    },
+    "es_de": {
+     "correct": "hat geniest",
+     "near": "haben heftig geniest",
+     "wrong": "niest",
+     "wrong2": "haben geniest"
+    }
+   },
+   "themes": [
+    "salud"
+   ]
   }
  ]
 }

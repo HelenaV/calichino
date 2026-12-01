@@ -621,6 +621,548 @@
    "themes": [
     "lumbre"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "el fuego",
+   "meaning": "das Feuer",
+   "id": "t-el-fuego",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No deje [[el fuego]] solo, aunque esté bajito.",
+    "de": "Lassen Sie [[das Feuer]] nicht allein, auch wenn es klein ist."
+   },
+   "alts": [
+    {
+     "es": "[[El fuego]] se está apagando, échele un poco de leña.",
+     "de": "[[Das Feuer]] geht aus, legen Sie etwas Holz nach."
+    },
+    {
+     "es": "Aléjese de [[el fuego]] con esa ropa suelta.",
+     "de": "Bleiben Sie mit der weiten Kleidung weg von [[dem Feuer]]."
+    }
+   ],
+   "note": "el fuego = das Feuer insgesamt. la llama (schon bekannt) = die einzelne Flamme. Die Wendungen atizar el fuego, echar agua al fuego und tener cuidado con el fuego sind schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "el fuego",
+     "near": "la llama",
+     "wrong": "el fuego grande",
+     "wrong2": "las llamas"
+    },
+    "es_de": {
+     "correct": "das Feuer",
+     "near": "die Flamme",
+     "wrong": "das große Feuer",
+     "wrong2": "die Flammen"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el incendio",
+   "meaning": "der Brand, der Großbrand",
+   "id": "t-el-incendio",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El incendio]] del lote de al lado fue anoche.",
+    "de": "[[Der Brand]] auf dem Grundstück nebenan war heute Nacht."
+   },
+   "alts": [
+    {
+     "es": "Por [[el incendio]] se quemó todo el techo.",
+     "de": "Durch [[den Brand]] ist das ganze Dach verbrannt."
+    },
+    {
+     "es": "Si hay [[incendio]], salga y avise, no entre a sacar cosas.",
+     "de": "Wenn es [[einen Brand]] gibt, gehen Sie raus und alarmieren Sie, gehen Sie nicht rein, um Sachen zu holen."
+    }
+   ],
+   "note": "el incendio = größerer Brand, Feuerunglück. el fuego ist allgemeiner und meint auch das kontrollierte Feuer in der Küche oder im Hof.",
+   "mc": {
+    "de_es": {
+     "correct": "El incendio",
+     "near": "el fuego",
+     "wrong": "el incendio de la casa",
+     "wrong2": "los fuegos"
+    },
+    "es_de": {
+     "correct": "der Brand",
+     "near": "das Feuer",
+     "wrong": "der Hausbrand",
+     "wrong2": "die Feuer"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la chispa",
+   "meaning": "der Funke",
+   "id": "t-la-chispa",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La chispa]] casi quema la ropa, aléjese un poco.",
+    "de": "[[Der Funke]] hätte fast die Kleidung verbrannt, treten Sie etwas zurück."
+   },
+   "alts": [
+    {
+     "es": "No se acerque, están saltando [[chispas]].",
+     "de": "Kommen Sie nicht zu nah, es springen [[Funken]]."
+    },
+    {
+     "es": "Con esta leña húmeda no sale ni una [[chispa]].",
+     "de": "Mit diesem feuchten Holz kommt nicht einmal ein [[Funke]]."
+    }
+   ],
+   "note": "la chispa = Funke. echar chispas = Funken sprühen; übertragen auch: sehr wütend sein.",
+   "mc": {
+    "de_es": {
+     "correct": "La chispa",
+     "near": "la llama",
+     "wrong": "la chispa del fuego",
+     "wrong2": "las llamas"
+    },
+    "es_de": {
+     "correct": "der Funke",
+     "near": "die Flamme",
+     "wrong": "der Feuerfunke",
+     "wrong2": "die Flammen"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "arder",
+   "meaning": "brennen, in Flammen stehen",
+   "id": "t-arder",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "La leña mojada no [[arde]] bien.",
+    "de": "Das nasse Holz [[brennt]] nicht gut."
+   },
+   "alts": [
+    {
+     "es": "El palo todavía [[arde]] por un lado.",
+     "de": "Der Stock [[brennt]] auf einer Seite noch."
+    },
+    {
+     "es": "Si [[arde]] tan alto, bájelo un poco.",
+     "de": "Wenn es so hoch [[brennt]], drehen Sie es etwas herunter."
+    }
+   ],
+   "note": "arder = brennen (Feuer, Holz, eine Lampe). quemarse (schon als quemado / se quemó bekannt) betont eher das Verbrennen, das zu Schaden kommt.",
+   "mc": {
+    "de_es": {
+     "correct": "arde",
+     "near": "ardieron fuerte",
+     "wrong": "arda",
+     "wrong2": "ardieron"
+    },
+    "es_de": {
+     "correct": "brennt",
+     "near": "brannten heftig",
+     "wrong": "solle brennen",
+     "wrong2": "brannten"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la linterna",
+   "meaning": "die Taschenlampe",
+   "id": "t-la-linterna",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Lleve [[la linterna]], que en el patio no hay luz.",
+    "de": "Nehmen Sie [[die Taschenlampe]] mit, im Hof ist kein Licht."
+   },
+   "alts": [
+    {
+     "es": "Se le acabaron las pilas a [[la linterna]].",
+     "de": "Bei [[der Taschenlampe]] sind die Batterien leer."
+    },
+    {
+     "es": "Con [[la linterna]] se ve mejor debajo del carro.",
+     "de": "Mit [[der Taschenlampe]] sieht man unter dem Auto besser."
+    }
+   ],
+   "note": "la linterna = Taschenlampe. Nicht verwechseln mit el quinqué (schon bekannt, Petroleumlampe) oder la lámpara (Leuchte, Lampe). las pilas = Batterien (nicht die Waschbecken-pila).",
+   "mc": {
+    "de_es": {
+     "correct": "la linterna",
+     "near": "el foco",
+     "wrong": "la linterna de mano",
+     "wrong2": "los focos"
+    },
+    "es_de": {
+     "correct": "die Taschenlampe",
+     "near": "die Glühbirne / der Scheinwerfer",
+     "wrong": "die Handtaschenlampe",
+     "wrong2": "die Glühbirnen"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el foco",
+   "meaning": "die Glühbirne",
+   "id": "t-el-foco",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Se fundió [[el foco]] de la cocina, hay que cambiarlo.",
+    "de": "[[Die Glühbirne]] in der Küche ist durchgebrannt, man muss sie wechseln."
+   },
+   "alts": [
+    {
+     "es": "Compre [[un foco]] de más, siempre se quema uno.",
+     "de": "Kaufen Sie [[eine Glühbirne]] extra, es brennt immer eine durch."
+    },
+    {
+     "es": "[[El foco]] da poca luz, ponga uno más fuerte.",
+     "de": "[[Die Glühbirne]] gibt wenig Licht, setzen Sie eine stärkere ein."
+    }
+   ],
+   "note": "el foco = Glühbirne (weit verbreitet in Lateinamerika). se fundió / se quemó el foco = die Birne ist durchgebrannt. Nah: el bombillo (eigene Karte, besonders Mittelamerika und Karibik). First has el foco, sentence 2 has un foco — OK for later sents.",
+   "mc": {
+    "de_es": {
+     "correct": "el foco",
+     "near": "la linterna",
+     "wrong": "el foco del techo",
+     "wrong2": "las linternas"
+    },
+    "es_de": {
+     "correct": "die Glühbirne",
+     "near": "die Taschenlampe",
+     "wrong": "die Deckenbirne",
+     "wrong2": "die Taschenlampen"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el bombillo",
+   "meaning": "die Glühbirne (mittelamerikanisch / karibisch)",
+   "id": "t-el-bombillo",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Cámbiele [[el bombillo]] a esa lámpara, ya no enciende.",
+    "de": "Wechseln Sie [[die Glühbirne]] an dieser Lampe, sie geht nicht mehr an."
+   },
+   "alts": [
+    {
+     "es": "Se fundió [[el bombillo]] del pasillo.",
+     "de": "[[Die Glühbirne]] im Flur ist durchgebrannt."
+    },
+    {
+     "es": "¿Tiene un [[bombillo]] de repuesto?",
+     "de": "Haben Sie eine Ersatz-[[glühbirne]]?"
+    }
+   ],
+   "note": "el bombillo = Glühbirne, sehr üblich in Mittelamerika und der Karibik. el foco meint dasselbe in einem weiteren lateinamerikanischen Gebrauch. Beide Wörter hört man in El Salvador.",
+   "mc": {
+    "de_es": {
+     "correct": "el bombillo",
+     "near": "el foco de mano",
+     "wrong": "el bombillo del techo",
+     "wrong2": "los focos de mano"
+    },
+    "es_de": {
+     "correct": "die Glühbirne",
+     "near": "die Handlampe",
+     "wrong": "die Deckenbirne",
+     "wrong2": "die Handlampen"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la lámpara",
+   "meaning": "die Lampe, die Leuchte",
+   "id": "t-la-lampara",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La lámpara]] de la sala no enciende, tal vez es el bombillo.",
+    "de": "[[Die Lampe]] im Wohnzimmer geht nicht an, vielleicht liegt es an der Birne."
+   },
+   "alts": [
+    {
+     "es": "Acerque [[la lámpara]], que aquí no se ve para leer.",
+     "de": "Rücken Sie [[die Lampe]] näher, hier sieht man nicht genug zum Lesen."
+    },
+    {
+     "es": "Apague [[la lámpara]] al salir, para no gastar luz.",
+     "de": "Schalten Sie [[die Lampe]] aus, wenn Sie gehen, damit kein Strom verbraucht wird."
+    }
+   ],
+   "note": "la lámpara = Lampe, Leuchte (das Gerät). el foco / el bombillo = die Birne darin. la linterna = Taschenlampe. el quinqué = Petroleumlampe.",
+   "mc": {
+    "de_es": {
+     "correct": "La lámpara",
+     "near": "la linterna",
+     "wrong": "la lámpara de mesa",
+     "wrong2": "las linternas"
+    },
+    "es_de": {
+     "correct": "die Lampe",
+     "near": "die Taschenlampe",
+     "wrong": "die Tischlampe",
+     "wrong2": "die Taschenlampen"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "alumbrar",
+   "meaning": "beleuchten, hell machen",
+   "id": "t-alumbrar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Esa lámpara no [[alumbra]] lo suficiente para coser.",
+    "de": "Diese Lampe [[leuchtet]] nicht hell genug zum Nähen."
+   },
+   "alts": [
+    {
+     "es": "[[Alumbre]] aquí, que no veo la llave.",
+     "de": "[[Leuchten Sie]] hierher, ich sehe den Schlüssel nicht."
+    },
+    {
+     "es": "Con la luna se [[alumbra]] un poco el patio.",
+     "de": "Bei Mond [[wird]] der Hof ein wenig [[erleuchtet]]."
+    }
+   ],
+   "note": "alumbrar = beleuchten, hell machen, leuchten. dar luz (schon bekannt) meint im Alltag oft: der Strom ist wieder da, nicht das Leuchten selbst.",
+   "mc": {
+    "de_es": {
+     "correct": "alumbra",
+     "near": "alumbraron fuerte",
+     "wrong": "alumbre",
+     "wrong2": "alumbraron"
+    },
+    "es_de": {
+     "correct": "leuchtet / beleuchtet",
+     "near": "leuchteten stark",
+     "wrong": "leuchten Sie",
+     "wrong2": "leuchteten"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la ceniza",
+   "meaning": "die Asche",
+   "id": "t-la-ceniza",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Quite [[la ceniza]] antes de volver a encender.",
+    "de": "Entfernen Sie [[die Asche]], bevor Sie wieder anzünden."
+   },
+   "alts": [
+    {
+     "es": "Todavía está caliente [[la ceniza]], no la toque.",
+     "de": "[[Die Asche]] ist noch heiß, fassen Sie sie nicht an."
+    },
+    {
+     "es": "Eche [[la ceniza]] fría en el jardín, a algunas plantas les sirve.",
+     "de": "Geben Sie die kalte [[Asche]] in den Garten, manchen Pflanzen tut sie gut."
+    }
+   ],
+   "note": "la ceniza = Asche. las brasas (schon bekannt) = die noch glühende Glut, nicht die kalte Asche. las cenizas auch: sterbliche Überreste, in anderem Kontext.",
+   "mc": {
+    "de_es": {
+     "correct": "la ceniza",
+     "near": "la brasa",
+     "wrong": "la ceniza del fuego",
+     "wrong2": "las brasas"
+    },
+    "es_de": {
+     "correct": "die Asche",
+     "near": "die Glut",
+     "wrong": "die Feuerasche",
+     "wrong2": "die Glutstücke"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el carbón",
+   "meaning": "die Holzkohle",
+   "id": "t-el-carbon",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Falta [[el carbón]] para la parrillada.",
+    "de": "[[Die Holzkohle]] für das Grillen fehlt."
+   },
+   "alts": [
+    {
+     "es": "Prenda [[el carbón]] con cuidado, que no se le apague.",
+     "de": "Zünden Sie [[die Holzkohle]] vorsichtig an, damit sie nicht ausgeht."
+    },
+    {
+     "es": "Con [[carbón]] se asa más parejo que con leña.",
+     "de": "Mit [[Holzkohle]] grillt es gleichmäßiger als mit Holz."
+    }
+   ],
+   "note": "el carbón hier = Holzkohle zum Grillen oder Kochen. la leña (schon bekannt) = Brennholz. la parrillada = Grillessen. el carbón mineral (Steinkohle) kommt im Alltag kaum vor.",
+   "mc": {
+    "de_es": {
+     "correct": "el carbón",
+     "near": "la leña",
+     "wrong": "el carbón para asar",
+     "wrong2": "las leñas"
+    },
+    "es_de": {
+     "correct": "die Holzkohle",
+     "near": "das Brennholz",
+     "wrong": "die Grillkohle",
+     "wrong2": "die Brennhölzer"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el fogón",
+   "meaning": "die offene Feuerstelle, der Holzherd",
+   "id": "t-el-fogon",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El café se hizo en [[el fogón]], como siempre.",
+    "de": "Der Kaffee wurde wie immer auf [[der Feuerstelle]] gemacht."
+   },
+   "alts": [
+    {
+     "es": "Encienda [[el fogón]], que hay que hacer las tortillas.",
+     "de": "Machen Sie [[die Feuerstelle]] an, die Tortillas müssen gebacken werden."
+    },
+    {
+     "es": "[[El fogón]] está afuera, para que no se llene de humo la casa.",
+     "de": "[[Die Feuerstelle]] ist draußen, damit das Haus nicht voller Rauch wird."
+    }
+   ],
+   "note": "el fogón = offene Feuerstelle oder traditioneller Holzherd, oft im Hof oder in einer Küche mit Holzfeuer. la estufa (schon bekannt) ist der (meist moderne) Herd, typisch mit Gas.",
+   "mc": {
+    "de_es": {
+     "correct": "el fogón",
+     "near": "la estufa",
+     "wrong": "el fogón de leña",
+     "wrong2": "las estufas"
+    },
+    "es_de": {
+     "correct": "die Feuerstelle / der Holzherd",
+     "near": "der Herd (Gas, Elektro)",
+     "wrong": "der Holz-Fogón",
+     "wrong2": "die Herde"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la hornilla",
+   "meaning": "die Herdplatte, der Brenner",
+   "id": "t-la-hornilla",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No deje tapa sobre [[la hornilla]] caliente.",
+    "de": "Lassen Sie keinen Deckel auf [[der]] heißen [[Herdplatte]] liegen."
+   },
+   "alts": [
+    {
+     "es": "Se le apagó [[la hornilla]], huela si hay gas.",
+     "de": "[[Der Brenner]] ist ausgegangen, riechen Sie, ob Gas entweicht."
+    },
+    {
+     "es": "Encienda [[la hornilla]] de atrás, la de adelante está fallando.",
+     "de": "Machen Sie [[den]] hinteren [[Brenner]] an, der vordere streikt."
+    }
+   ],
+   "note": "la hornilla = einzelne Kochstelle, Brenner oder Platte auf dem Herd. la estufa = der ganze Herd. In manchen Gegenden auch: el quemador.",
+   "mc": {
+    "de_es": {
+     "correct": "la hornilla",
+     "near": "la estufa",
+     "wrong": "la hornilla de la estufa",
+     "wrong2": "las estufas"
+    },
+    "es_de": {
+     "correct": "die Herdplatte / der Brenner",
+     "near": "der Herd",
+     "wrong": "die Platte des Herds",
+     "wrong2": "die Herde"
+    }
+   },
+   "themes": [
+    "lumbre"
+   ]
   }
  ]
 }

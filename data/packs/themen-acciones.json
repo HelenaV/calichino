@@ -866,6 +866,375 @@
    "themes": [
     "acciones"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "terminar",
+   "meaning": "beenden, fertig werden",
+   "id": "t-terminar",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Hay que [[terminar]] esto hoy, no lo deje para mañana.",
+    "de": "Man muss das heute [[beenden]], lassen Sie es nicht bis morgen."
+   },
+   "alts": [
+    {
+     "es": "Cuando [[termine]], avíseme para revisar.",
+     "de": "Wenn Sie [[fertig sind]], sagen Sie Bescheid, dann schaue ich es durch."
+    },
+    {
+     "es": "Ya [[terminó]] la reunión, ya se pueden ir.",
+     "de": "Die Besprechung [[ist]] schon [[zu Ende]], Sie können gehen."
+    }
+   ],
+   "note": "terminar = beenden, zu Ende bringen, fertig werden. empezar (schon bekannt, Verben) ist der Anfang. De-Optionen müssen unique sein — \"als Option\" is ugly. Fine if distinct.",
+   "mc": {
+    "de_es": {
+     "correct": "terminar",
+     "near": "terminarse mal",
+     "wrong": "continuar",
+     "wrong2": "continuarse mal"
+    },
+    "es_de": {
+     "correct": "beenden",
+     "near": "sich beenden (unüblich hier)",
+     "wrong": "fortfahren",
+     "wrong2": "sich fortfahren (falsch)"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "intentar",
+   "meaning": "versuchen",
+   "id": "t-intentar",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Voy a [[intentar]] otra vez, a ver si enciende.",
+    "de": "Ich werde es noch einmal [[versuchen]], mal sehen, ob es angeht."
+   },
+   "alts": [
+    {
+     "es": "[[Intente]] con la otra llave, esta no entra.",
+     "de": "[[Versuchen Sie]] es mit dem anderen Schlüssel, dieser passt nicht."
+    },
+    {
+     "es": "Lo [[intentó]] varias veces y al fin pudo.",
+     "de": "Sie [[hat]] es mehrmals [[versucht]] und hat es schließlich geschafft."
+    }
+   ],
+   "note": "intentar = versuchen. lo logró wäre der Erfolg (lograr schon bekannt). no enciende und la llave schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "intentar",
+     "near": "intentarse mal",
+     "wrong": "lograr de entrada",
+     "wrong2": "lograrse de entrada"
+    },
+    "es_de": {
+     "correct": "versuchen",
+     "near": "sich versuchen (unüblich hier)",
+     "wrong": "sofort schaffen",
+     "wrong2": "sich sofort schaffen (falsch)"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "esperar",
+   "meaning": "warten; auch: hoffen / erwarten",
+   "id": "t-esperar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Hay que [[esperar]] un rato, el bus ya mero llega.",
+    "de": "Man muss eine Weile [[warten]], der Bus kommt gleich."
+   },
+   "alts": [
+    {
+     "es": "[[Espere]] aquí, ya vengo.",
+     "de": "[[Warten Sie]] hier, ich bin gleich zurück."
+    },
+    {
+     "es": "No [[esperaba]] esa respuesta, me sorprendió.",
+     "de": "Diese Antwort habe ich nicht [[erwartet]], sie hat mich überrascht."
+    }
+   ],
+   "note": "esperar = warten und auch: erwarten / hoffen. ya mero und el ratito / un rato sind schon bekannt. espero que (Wünsche) ist verwandt, oft mit Subjuntivo.",
+   "mc": {
+    "de_es": {
+     "correct": "esperar",
+     "near": "esperarse mal",
+     "wrong": "apresurarse",
+     "wrong2": "apresurarse mal form"
+    },
+    "es_de": {
+     "correct": "warten / erwarten",
+     "near": "sich warten (unüblich)",
+     "wrong": "sich beeilen",
+     "wrong2": "(falsch gebildet)"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "buscar",
+   "meaning": "suchen",
+   "id": "t-buscar",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ayúdeme a [[buscar]] las llaves, se me perdieron.",
+    "de": "Helfen Sie mir, die Schlüssel zu [[suchen]], sie sind mir verloren gegangen."
+   },
+   "alts": [
+    {
+     "es": "[[Busque]] en el bolsillo, a veces se quedan ahí.",
+     "de": "[[Suchen Sie]] in der Tasche, manchmal bleiben sie dort."
+    },
+    {
+     "es": "Está [[buscando]] trabajo desde el mes pasado.",
+     "de": "Sie [[sucht]] seit letztem Monat Arbeit."
+    }
+   ],
+   "note": "buscar = suchen. encontrar (schon bekannt, Verben) ist das Finden. el bolsillo und el trabajo schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "buscar",
+     "near": "buscarse mal",
+     "wrong": "encontrar de una",
+     "wrong2": "encontrarse de una"
+    },
+    "es_de": {
+     "correct": "suchen",
+     "near": "sich suchen (anderer Sinn)",
+     "wrong": "sofort finden",
+     "wrong2": "sich sofort finden (anderer Sinn)"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "perder",
+   "meaning": "verlieren; auch: verpassen",
+   "id": "t-perder",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No vaya a [[perder]] el comprobante, lo va a ocupar.",
+    "de": "[[Verlieren Sie]] den Beleg nicht, Sie werden ihn brauchen."
+   },
+   "alts": [
+    {
+     "es": "Se le [[perdió]] un calcetín en la lavada.",
+     "de": "Ihr [[ist]] beim Waschen eine Socke [[verloren gegangen]]."
+    },
+    {
+     "es": "Si se apura, no va a [[perder]] el bus.",
+     "de": "Wenn Sie sich beeilen, [[verpassen]] Sie den Bus nicht."
+    }
+   ],
+   "note": "perder = verlieren (eine Sache) und auch verpassen (el bus, schon als Wendung bekannt). ocupar hier: brauchen, verwenden (Lateinamerika). el comprobante und apurarse schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "perder",
+     "near": "perderse el objeto mal",
+     "wrong": "ganar de entrada",
+     "wrong2": "ganarse de entrada"
+    },
+    "es_de": {
+     "correct": "verlieren",
+     "near": "sich verlieren (Objekt unüblich)",
+     "wrong": "sofort gewinnen",
+     "wrong2": "sich sofort gewinnen (falsch)"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ganar",
+   "meaning": "gewinnen; auch: verdienen",
+   "id": "t-ganar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No se puede [[ganar]] siempre, a veces se pierde.",
+    "de": "Man kann nicht immer [[gewinnen]], manchmal verliert man."
+   },
+   "alts": [
+    {
+     "es": "¿Cuánto [[gana]] a la quincena en ese trabajo?",
+     "de": "Wie viel [[verdient]] sie in der Stelle alle zwei Wochen?"
+    },
+    {
+     "es": "[[Ganó]] el partido, pero el otro equipo jugó bien.",
+     "de": "Sie [[hat]] das Spiel [[gewonnen]], aber die andere Mannschaft hat gut gespielt."
+    }
+   ],
+   "note": "ganar = gewinnen und auch: verdienen (Geld). perder ist das Gegenstück beim Spiel oder Streit. la quincena = der zweiwöchentliche Lohnabschnitt. licitación = Ausschreibung, etwas förmlich; der Satz bleibt alltagstauglich (Marktstand, Auftrag). Maybe avoid licitación as advanced... Use: Ganó el partido.",
+   "mc": {
+    "de_es": {
+     "correct": "ganar",
+     "near": "ganarse mal aquí",
+     "wrong": "perder de entrada",
+     "wrong2": "perderse de entrada"
+    },
+    "es_de": {
+     "correct": "gewinnen / verdienen",
+     "near": "sich gewinnen (unüblich hier)",
+     "wrong": "sofort verlieren",
+     "wrong2": "sich sofort verlieren (falsch)"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ayudar",
+   "meaning": "helfen",
+   "id": "t-ayudar",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "¿Me puede [[ayudar]] con estas cajas?",
+    "de": "Können Sie mir bei diesen Kisten [[helfen]]?"
+   },
+   "alts": [
+    {
+     "es": "[[Ayude]] a la señora, que no alcanza el estante.",
+     "de": "[[Helfen Sie]] der Frau, sie kommt nicht an das Regal."
+    },
+    {
+     "es": "Siempre [[ayuda]] a los vecinos cuando hay desorden.",
+     "de": "Sie [[hilft]] den Nachbarn immer, wenn etwas durcheinandergeraten ist."
+    }
+   ],
+   "note": "ayudar = helfen. ¿me puede ayudar? und ¿en qué le puedo ayudar? sind schon bekannt; hier das Verb selbst zum Konjugieren und Einbauen. el estante schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "ayudar",
+     "near": "ayudarse solo mal",
+     "wrong": "estorbar",
+     "wrong2": "estorbándose mal"
+    },
+    "es_de": {
+     "correct": "helfen",
+     "near": "sich allein helfen (anderer Sinn)",
+     "wrong": "behindern",
+     "wrong2": "sich behindern (anderer Sinn)"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "decidir",
+   "meaning": "entscheiden",
+   "id": "t-decidir",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Hay que [[decidir]] hoy, si no se acaba la oferta.",
+    "de": "Man muss heute [[entscheiden]], sonst ist das Angebot weg."
+   },
+   "alts": [
+    {
+     "es": "[[Decida]] con calma, no en caliente.",
+     "de": "[[Entscheiden Sie]] in Ruhe, nicht im Affekt."
+    },
+    {
+     "es": "Ya [[decidió]] que no va a renunciar.",
+     "de": "Sie [[hat]] schon [[entschieden]], dass sie nicht kündigt."
+    }
+   ],
+   "note": "decidir = entscheiden. en caliente und renunciar sind schon bekannt. estar en oferta auch.",
+   "mc": {
+    "de_es": {
+     "correct": "decidir",
+     "near": "decidirse ya dicho mal",
+     "wrong": "dudar",
+     "wrong2": "dudarse mal"
+    },
+    "es_de": {
+     "correct": "entscheiden",
+     "near": "sich schon entscheiden (Form)",
+     "wrong": "zweifeln",
+     "wrong2": "sich zweifeln (falsch)"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "evitar",
+   "meaning": "vermeiden, umgehen",
+   "id": "t-evitar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Trate de [[evitar]] esa calle, hay mucho tráfico.",
+    "de": "Versuchen Sie, diese Straße zu [[vermeiden]], dort ist viel Verkehr."
+   },
+   "alts": [
+    {
+     "es": "[[Evite]] mojar el enchufe, es peligroso.",
+     "de": "[[Vermeiden Sie]] es, den Stecker nass zu machen, das ist gefährlich."
+    },
+    {
+     "es": "No se puede [[evitar]] la lluvia, pero sí empaparse: lleve sombrilla.",
+     "de": "Den Regen kann man nicht [[vermeiden]], das Durchnässtwerden schon: nehmen Sie einen Schirm mit."
+    }
+   ],
+   "note": "evitar = vermeiden. hay mucho tráfico, el enchufe, empaparse und la sombrilla sind schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "evitar",
+     "near": "evitarse mal",
+     "wrong": "provocar",
+     "wrong2": "provocarse mal"
+    },
+    "es_de": {
+     "correct": "vermeiden",
+     "near": "sich vermeiden (unüblich)",
+     "wrong": "verursachen / provozieren",
+     "wrong2": "sich provozieren (anderer Sinn)"
+    }
+   },
+   "themes": [
+    "acciones"
+   ]
   }
  ]
 }

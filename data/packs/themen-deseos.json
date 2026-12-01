@@ -461,6 +461,583 @@
    "themes": [
     "deseos"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "que descanse",
+   "meaning": "gute Ruhe, erholen Sie sich gut",
+   "id": "t-que-descanse",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Bueno, me retiro, [[que descanse]].",
+    "de": "Gut, ich gehe, [[erholen Sie sich gut]]."
+   },
+   "alts": [
+    {
+     "es": "Después de un día así, [[que descanse]].",
+     "de": "Nach so einem Tag: [[ruhen Sie sich gut aus]]."
+    },
+    {
+     "es": "Le dije [[que descanse]] y cerré la puerta con cuidado.",
+     "de": "Ich habe [[erholen Sie sich gut]] gesagt und die Tür vorsichtig geschlossen."
+    }
+   ],
+   "note": "que descanse = Wunsch im Subjuntivo, höflich mit usted, oft beim Abschied oder abends. Plural: que descansen.",
+   "mc": {
+    "de_es": {
+     "correct": "que descanse",
+     "near": "que descansa",
+     "wrong": "que descanse ya",
+     "wrong2": "que descansen mal"
+    },
+    "es_de": {
+     "correct": "erholen Sie sich gut",
+     "near": "(falsch, Indikativ)",
+     "wrong": "schon erholen Sie sich",
+     "wrong2": "(falsch, Form)"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "que tenga buen día",
+   "meaning": "ich wünsche Ihnen einen schönen Tag",
+   "id": "t-que-tenga-buen-dia",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Hasta luego, [[que tenga buen día]].",
+    "de": "Bis später, [[schönen Tag noch]]."
+   },
+   "alts": [
+    {
+     "es": "Al salir de la pulpería siempre le dicen [[que tenga buen día]].",
+     "de": "Beim Verlassen des kleinen Ladens sagt man immer [[schönen Tag noch]]."
+    },
+    {
+     "es": "[[Que tenga buen día]], nos vemos mañana.",
+     "de": "[[Schönen Tag noch]], wir sehen uns morgen."
+    }
+   ],
+   "note": "que tenga buen día = höflicher Abschiedswunsch im Subjuntivo (usted). Auch: que tenga una buena tarde / noche.",
+   "mc": {
+    "de_es": {
+     "correct": "que tenga buen día",
+     "near": "que tiene buen día",
+     "wrong": "que tenga buen día ya",
+     "wrong2": "que tengan buen días"
+    },
+    "es_de": {
+     "correct": "schönen Tag noch",
+     "near": "(falsch, Indikativ)",
+     "wrong": "schon einen schönen Tag",
+     "wrong2": "(falsch, Kongruenz)"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "cuídese",
+   "meaning": "passen Sie auf sich auf",
+   "id": "t-cuidese",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Adiós, [[cuídese]] mucho, que está feo el tiempo.",
+    "de": "Auf Wiedersehen, [[passen Sie gut auf sich auf]], das Wetter ist schlecht."
+   },
+   "alts": [
+    {
+     "es": "[[Cuídese]] con esa gripe, no salga si no es necesario.",
+     "de": "[[Passen Sie auf sich auf]] mit dieser Grippe, gehen Sie nur aus, wenn es nötig ist."
+    },
+    {
+     "es": "Siempre le dice [[cuídese]] cuando se despide.",
+     "de": "Beim Abschied sagt sie immer [[passen Sie auf sich auf]]."
+    }
+   ],
+   "note": "cuídese = usted-Imperativ von cuidarse. Sehr üblicher Abschied. Nicht: cuídate (tú), das hier nicht verwendet wird.",
+   "mc": {
+    "de_es": {
+     "correct": "cuídese",
+     "near": "cuídate usted",
+     "wrong": "cuídese ya",
+     "wrong2": "cuídense mal"
+    },
+    "es_de": {
+     "correct": "passen Sie auf sich auf",
+     "near": "(Mischung tú und usted)",
+     "wrong": "schon auf sich aufpassen",
+     "wrong2": "(andere Form)"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "felicitaciones",
+   "meaning": "Herzlichen Glückwunsch, Gratulation",
+   "id": "t-felicitaciones",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Felicitaciones]] por el nuevo trabajo.",
+    "de": "[[Herzlichen Glückwunsch]] zur neuen Stelle."
+   },
+   "alts": [
+    {
+     "es": "Le mandé [[felicitaciones]] por el cumpleaños.",
+     "de": "Ich habe [[Glückwünsche]] zum Geburtstag geschickt."
+    },
+    {
+     "es": "[[Felicitaciones]], le quedó muy bien el pastel.",
+     "de": "[[Glückwunsch]], der Kuchen ist Ihnen sehr gut gelungen."
+    }
+   ],
+   "note": "felicitaciones = Glückwunsch, Gratulation (zu einem Erfolg oder Anlass). felicidades oft zum Geburtstag oder festlichen Anlass. ¡que cumplas muchos más! ist schon bekannt (feste Form, deshalb tú).",
+   "mc": {
+    "de_es": {
+     "correct": "Felicitaciones",
+     "near": "felicidades de más",
+     "wrong": "felicitación unica",
+     "wrong2": "felicitacioneses"
+    },
+    "es_de": {
+     "correct": "Herzlichen Glückwunsch",
+     "near": "übermäßige Glückwünsche",
+     "wrong": "eine einzelne Gratulation",
+     "wrong2": "(falsch gebildet)"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "bienvenido",
+   "meaning": "willkommen",
+   "id": "t-bienvenido",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Bienvenido]], pase adelante.",
+    "de": "[[Willkommen]], kommen Sie herein."
+   },
+   "alts": [
+    {
+     "es": "Sea [[bienvenido]] a la casa, está en su casa.",
+     "de": "Seien Sie im Haus [[willkommen]], fühlen Sie sich wie zu Hause."
+    },
+    {
+     "es": "Les dijeron [[bienvenidos]] a todos al llegar.",
+     "de": "Ihnen wurde bei der Ankunft allen [[willkommen]] gesagt."
+    }
+   ],
+   "note": "bienvenido / bienvenida / bienvenidos richtet sich nach der Person. Oft zusammen mit pase adelante (schon bekannt).",
+   "mc": {
+    "de_es": {
+     "correct": "Bienvenido",
+     "near": "bienvenida el señor",
+     "wrong": "bienvenido ya",
+     "wrong2": "bienvenidos mal"
+    },
+    "es_de": {
+     "correct": "willkommen",
+     "near": "(falsch, Kongruenz)",
+     "wrong": "schon willkommen",
+     "wrong2": "(andere Form)"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "igualmente",
+   "meaning": "gleichfalls, ebenfalls",
+   "id": "t-igualmente",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Que tenga buen día. — [[Igualmente]].",
+    "de": "Schönen Tag noch. — [[Gleichfalls]]."
+   },
+   "alts": [
+    {
+     "es": "Felicitaciones. — Gracias, [[igualmente]] cuando le toque.",
+     "de": "Herzlichen Glückwunsch. — Danke, [[ebenfalls]], wenn Sie dran sind."
+    },
+    {
+     "es": "Le deseé lo mismo y me contestó [[igualmente]].",
+     "de": "Ich habe ihr dasselbe gewünscht, und sie antwortete [[gleichfalls]]."
+    }
+   ],
+   "note": "igualmente = gleichfalls, als Antwort auf einen Wunsch oder Gruß. Kurz und sehr häufig.",
+   "mc": {
+    "de_es": {
+     "correct": "Igualmente",
+     "near": "igualado",
+     "wrong": "igualmente ya",
+     "wrong2": "igualmentes"
+    },
+    "es_de": {
+     "correct": "gleichfalls",
+     "near": "ausgeglichen",
+     "wrong": "schon gleichfalls",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "de nada",
+   "meaning": "gern geschehen, keine Ursache",
+   "id": "t-de-nada",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Gracias. — [[De nada]], para eso estamos.",
+    "de": "Danke. — [[Gern geschehen]], dafür sind wir da."
+   },
+   "alts": [
+    {
+     "es": "Le di las gracias y me dijo [[de nada]].",
+     "de": "Ich habe gedankt, und sie sagte [[keine Ursache]]."
+    },
+    {
+     "es": "No tiene que agradecer, [[de nada]].",
+     "de": "Sie brauchen nicht zu danken, [[gern geschehen]]."
+    }
+   ],
+   "note": "de nada = Antwort auf gracias. Auch: no hay de qué, con mucho gusto (schon bekannt).",
+   "mc": {
+    "de_es": {
+     "correct": "De nada",
+     "near": "de nada ya",
+     "wrong": "de nadas",
+     "wrong2": "de nada más no"
+    },
+    "es_de": {
+     "correct": "gern geschehen",
+     "near": "schon gern geschehen",
+     "wrong": "(falsch, Plural)",
+     "wrong2": "(überladen)"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "no se preocupe",
+   "meaning": "machen Sie sich keine Sorgen",
+   "id": "t-no-se-preocupe",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[No se preocupe]], yo lo dejo en su casa.",
+    "de": "[[Machen Sie sich keine Sorgen]], ich bringe es zu Ihnen nach Hause."
+   },
+   "alts": [
+    {
+     "es": "[[No se preocupe]] por el pago, me puede dar después.",
+     "de": "[[Machen Sie sich keine Sorgen]] um die Zahlung, Sie können später geben."
+    },
+    {
+     "es": "Le dije que [[no se preocupe]], que sí se puede arreglar.",
+     "de": "Ich habe gesagt, [[machen Sie sich keine Sorgen]], das lässt sich richten."
+    }
+   ],
+   "note": "no se preocupe = höfliche Beruhigung im usted-Imperativ. preocuparse ist verwandt mit estar preocupado (schon bekannt).",
+   "mc": {
+    "de_es": {
+     "correct": "No se preocupe",
+     "near": "no se preocupa",
+     "wrong": "no se preocupe ya",
+     "wrong2": "no se preocupen mal"
+    },
+    "es_de": {
+     "correct": "machen Sie sich keine Sorgen",
+     "near": "(falsch, Indikativ)",
+     "wrong": "schon keine Sorgen",
+     "wrong2": "(andere Form)"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "que tenga un buen viaje",
+   "meaning": "gute Reise",
+   "id": "t-que-tenga-un-buen-viaje",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Que tenga un buen viaje]], avise cuando llegue.",
+    "de": "[[Gute Reise]], sagen Sie Bescheid, wenn Sie ankommen."
+   },
+   "alts": [
+    {
+     "es": "En la terminal le dijeron [[que tenga un buen viaje]].",
+     "de": "Am Busbahnhof hat man [[gute Reise]] gesagt."
+    },
+    {
+     "es": "Antes de que saliera le deseé [[que tenga un buen viaje]].",
+     "de": "Bevor sie fuhr, habe ich ihr [[gute Reise]] gewünscht."
+    }
+   ],
+   "note": "que tenga un buen viaje = Reisewunsch im Subjuntivo (usted). Kürzer oft: buen viaje.",
+   "mc": {
+    "de_es": {
+     "correct": "Que tenga un buen viaje",
+     "near": "que tiene un buen viaje",
+     "wrong": "que tenga un buen viaje ya",
+     "wrong2": "que tengan un buenos viajes"
+    },
+    "es_de": {
+     "correct": "gute Reise",
+     "near": "(falsch, Indikativ)",
+     "wrong": "schon gute Reise",
+     "wrong2": "(falsch, Kongruenz)"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "disculpe",
+   "meaning": "entschuldigen Sie, Verzeihung",
+   "id": "t-disculpe",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Disculpe]], ¿me podría decir la hora?",
+    "de": "[[Entschuldigen Sie]], könnten Sie mir sagen, wie spät es ist?"
+   },
+   "alts": [
+    {
+     "es": "[[Disculpe]] que lo interrumpa, es solo una pregunta.",
+     "de": "[[Entschuldigen Sie]], dass ich Sie unterbreche, es ist nur eine Frage."
+    },
+    {
+     "es": "Si llega tarde, diga [[disculpe]] y explique.",
+     "de": "Wenn Sie zu spät kommen, sagen Sie [[verzeihen Sie]] und erklären Sie es."
+    }
+   ],
+   "note": "disculpe = usted-Form von disculpar. Höflicher als ein knappes perdón, oft am Anfang einer Bitte. Nicht: disculpa (tú).",
+   "mc": {
+    "de_es": {
+     "correct": "Disculpe",
+     "near": "disculpa usted",
+     "wrong": "disculpe ya",
+     "wrong2": "disculpen mal"
+    },
+    "es_de": {
+     "correct": "entschuldigen Sie",
+     "near": "(Mischung tú und usted)",
+     "wrong": "schon Entschuldigung",
+     "wrong2": "(andere Form)"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "lo siento",
+   "meaning": "es tut mir leid",
+   "id": "t-lo-siento",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Lo siento]], no voy a poder llegar hoy.",
+    "de": "[[Es tut mir leid]], ich kann heute nicht kommen."
+   },
+   "alts": [
+    {
+     "es": "[[Lo siento]] mucho, no fue mi intención.",
+     "de": "[[Es tut]] mir sehr [[leid]], das war nicht meine Absicht."
+    },
+    {
+     "es": "Cuando se enteró, solo pudo decir [[lo siento]].",
+     "de": "Als sie es erfuhr, konnte sie nur [[es tut mir leid]] sagen."
+    }
+   ],
+   "note": "lo siento = Entschuldigung oder Mitgefühl, je nach Situation. Für ein Beileid oft stärker: lo siento mucho / mi más sentido pésame.",
+   "mc": {
+    "de_es": {
+     "correct": "Lo siento",
+     "near": "lo sienta",
+     "wrong": "lo siento ya",
+     "wrong2": "lo sentimos mal"
+    },
+    "es_de": {
+     "correct": "es tut mir leid",
+     "near": "(falsch, Form)",
+     "wrong": "schon es tut mir leid",
+     "wrong2": "(andere Form)"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "que lo pase bien",
+   "meaning": "viel Spaß, lassen Sie es sich gut gehen",
+   "id": "t-que-lo-pase-bien",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Me retiro, [[que lo pase bien]] en la fiesta.",
+    "de": "Ich gehe, [[lassen Sie es sich]] auf dem Fest [[gut gehen]]."
+   },
+   "alts": [
+    {
+     "es": "[[Que lo pase bien]] con la familia.",
+     "de": "[[Lassen Sie es sich]] mit der Familie [[gut gehen]]."
+    },
+    {
+     "es": "Al despedirse le dijo [[que lo pase bien]].",
+     "de": "Beim Abschied sagte sie [[viel Spaß noch]]."
+    }
+   ],
+   "note": "que lo pase bien = Wunsch, dass jemand eine schöne Zeit hat. lo richtet sich nach dem Neutralen („es“, die Zeit / die Feier). Für eine Frau in manchen Gegenden auch que la pase bien.",
+   "mc": {
+    "de_es": {
+     "correct": "que lo pase bien",
+     "near": "que lo pasa bien",
+     "wrong": "que lo pase bien ya",
+     "wrong2": "que lo pasen bien mal"
+    },
+    "es_de": {
+     "correct": "lassen Sie es sich gut gehen",
+     "near": "(falsch, Indikativ)",
+     "wrong": "schon viel Spaß",
+     "wrong2": "(andere Form)"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "está en su casa",
+   "meaning": "fühlen Sie sich wie zu Hause",
+   "id": "t-esta-en-su-casa",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Pase, [[está en su casa]].",
+    "de": "Kommen Sie herein, [[fühlen Sie sich wie zu Hause]]."
+   },
+   "alts": [
+    {
+     "es": "No se quede en la puerta, [[está en su casa]].",
+     "de": "Bleiben Sie nicht in der Tür stehen, [[Sie sind hier wie zu Hause]]."
+    },
+    {
+     "es": "Les dijo [[está en su casa]] y les sirvió café.",
+     "de": "Sie sagte [[fühlen Sie sich wie zu Hause]] und hat Kaffee gereicht."
+    }
+   ],
+   "note": "está en su casa = herzliche Einladung, typisch in Lateinamerika: der Gast soll sich nicht fremd fühlen. Oft zusammen mit pase adelante und bienvenido.",
+   "mc": {
+    "de_es": {
+     "correct": "está en su casa",
+     "near": "estás en su casa",
+     "wrong": "está en su casa ya",
+     "wrong2": "están en su casas"
+    },
+    "es_de": {
+     "correct": "fühlen Sie sich wie zu Hause",
+     "near": "(Mischung tú und usted)",
+     "wrong": "schon wie zu Hause",
+     "wrong2": "(falsch, Kongruenz)"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "que le salga bien",
+   "meaning": "ich wünsche, dass es gut gelingt / gut ausgeht",
+   "id": "t-que-le-salga-bien",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Que le salga bien]] el trámite, avíseme cómo le fue.",
+    "de": "[[Ich wünsche, dass]] der Amtsgang [[gut ausgeht]], sagen Sie mir, wie es war."
+   },
+   "alts": [
+    {
+     "es": "Mañana es la prueba, [[que le salga bien]].",
+     "de": "Morgen ist die Prüfung, [[ich wünsche Ihnen, dass sie gut läuft]]."
+    },
+    {
+     "es": "Le deseé [[que le salga bien]] el negocio nuevo.",
+     "de": "Ich habe ihr gewünscht, [[dass]] das neue Geschäft [[gut läuft]]."
+    }
+   ],
+   "note": "que le salga bien = Wunsch im Subjuntivo: dass etwas gut gelingt, gut ausgeht. salir bien = glücken, gut ausgehen. el trámite schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "Que le salga bien",
+     "near": "que le sale bien",
+     "wrong": "que le salga bien ya",
+     "wrong2": "que le salgan bien mal"
+    },
+    "es_de": {
+     "correct": "dass es gut gelingt",
+     "near": "(falsch, Indikativ)",
+     "wrong": "schon dass es gut gelingt",
+     "wrong2": "(andere Form)"
+    }
+   },
+   "themes": [
+    "deseos"
+   ]
   }
  ]
 }

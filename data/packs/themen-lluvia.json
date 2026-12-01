@@ -414,6 +414,621 @@
    "themes": [
     "lluvia"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "la lluvia",
+   "meaning": "der Regen",
+   "id": "t-la-lluvia",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La lluvia]] no para desde anoche.",
+    "de": "[[Der Regen]] hört seit letzter Nacht nicht auf."
+   },
+   "alts": [
+    {
+     "es": "Con [[esta lluvia]] mejor no salga.",
+     "de": "Bei [[diesem Regen]] gehen Sie besser nicht raus."
+    },
+    {
+     "es": "Después de [[la lluvia]] queda todo lleno de lodo.",
+     "de": "Nach [[dem Regen]] ist alles voller Schlamm."
+    }
+   ],
+   "note": "la lluvia = Regen allgemein. el aguacero (schon bekannt) = kräftiger Platzregen. el invierno in El Salvador ist die Regenzeit.",
+   "mc": {
+    "de_es": {
+     "correct": "La lluvia",
+     "near": "el aguacero",
+     "wrong": "la lluvia fina",
+     "wrong2": "los aguaceros"
+    },
+    "es_de": {
+     "correct": "der Regen",
+     "near": "der Platzregen",
+     "wrong": "der feine Regen",
+     "wrong2": "die Platzregen"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la llovizna",
+   "meaning": "der Nieselregen",
+   "id": "t-la-llovizna",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La llovizna]] no moja mucho, pero no para.",
+    "de": "[[Der Nieselregen]] macht nicht sehr nass, aber er hört nicht auf."
+   },
+   "alts": [
+    {
+     "es": "Solo es [[llovizna]], no hace falta chumpa.",
+     "de": "Es ist nur [[Nieselregen]], eine Jacke braucht man nicht unbedingt."
+    },
+    {
+     "es": "Con [[esta llovizna]] basta la sombrilla.",
+     "de": "Bei [[diesem Nieselregen]] reicht der Schirm."
+    }
+   ],
+   "note": "la llovizna = Nieselregen, feiner leichter Regen. Deutlich schwächer als el aguacero oder el temporal (schon bekannt). la sombrilla ist schon bekannt; la chumpa auch.",
+   "mc": {
+    "de_es": {
+     "correct": "La llovizna",
+     "near": "el aguacero",
+     "wrong": "la llovizna fina",
+     "wrong2": "los aguaceros"
+    },
+    "es_de": {
+     "correct": "der Nieselregen",
+     "near": "der Platzregen",
+     "wrong": "der feine Nieselregen",
+     "wrong2": "die Platzregen"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el lodo",
+   "meaning": "der Schlamm",
+   "id": "t-el-lodo",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El lodo]] quedó en toda la calle después del aguacero.",
+    "de": "[[Der Schlamm]] lag nach dem Platzregen auf der ganzen Straße."
+   },
+   "alts": [
+    {
+     "es": "Limpie [[el lodo]] de los zapatos antes de entrar.",
+     "de": "Machen Sie [[den Schlamm]] von den Schuhen, bevor Sie eintreten."
+    },
+    {
+     "es": "Con tanto [[lodo]] se resbala uno en la entrada.",
+     "de": "Bei so viel [[Schlamm]] rutscht man am Eingang aus."
+    }
+   ],
+   "note": "el lodo = Schlamm nach Regen. el barro oft derselbe Stoff, manchmal eher als Material zum Bauen.",
+   "mc": {
+    "de_es": {
+     "correct": "El lodo",
+     "near": "el polvo",
+     "wrong": "el lodo de la calle",
+     "wrong2": "los polvos"
+    },
+    "es_de": {
+     "correct": "der Schlamm",
+     "near": "der Staub",
+     "wrong": "der Straßenschlamm",
+     "wrong2": "die Stäube"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "hace viento",
+   "meaning": "es ist windig, es weht",
+   "id": "t-hace-viento",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Hoy [[hace viento]], quite la ropa del tendedero.",
+    "de": "Heute [[ist es windig]], holen Sie die Wäsche von der Leine."
+   },
+   "alts": [
+    {
+     "es": "[[Hace viento]] y se va a caer esa rama.",
+     "de": "[[Es weht]], und dieser Ast wird herunterfallen."
+    },
+    {
+     "es": "No [[hace viento]], pero sí bastante fresco.",
+     "de": "[[Es ist]] nicht [[windig]], aber ziemlich kühl."
+    }
+   ],
+   "note": "hace viento = es weht, es ist windig (wie hace calor / hace frío). la brisa ist schwächer, eine leichte Brise.",
+   "mc": {
+    "de_es": {
+     "correct": "hace viento",
+     "near": "hace vientos",
+     "wrong": "hace viento ya",
+     "wrong2": "hacen viento"
+    },
+    "es_de": {
+     "correct": "es ist windig",
+     "near": "(falsch, Plural)",
+     "wrong": "es ist schon windig",
+     "wrong2": "(falsch, Kongruenz)"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "hace frío",
+   "meaning": "es ist kalt",
+   "id": "t-hace-frio",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "En la madrugada [[hace frío]], lleve una chumpa.",
+    "de": "In den frühen Morgenstunden [[ist es kalt]], nehmen Sie eine Jacke mit."
+   },
+   "alts": [
+    {
+     "es": "[[Hace frío]] para ser esta época, ¿no?",
+     "de": "[[Es ist kalt]] für diese Jahreszeit, finden Sie nicht?"
+    },
+    {
+     "es": "Adentro no [[hace frío]], es solo al salir.",
+     "de": "Drinnen [[ist es]] nicht [[kalt]], nur wenn man rausgeht."
+    }
+   ],
+   "note": "hace frío = es ist kalt (Wetter). Contrast: hace un calor (schon bekannt). estar frío beschreibt eher einen Gegenstand, nicht das Wetter.",
+   "mc": {
+    "de_es": {
+     "correct": "hace frío",
+     "near": "hace fríos",
+     "wrong": "hace frío ya",
+     "wrong2": "hacen frío"
+    },
+    "es_de": {
+     "correct": "es ist kalt",
+     "near": "(falsch, Plural)",
+     "wrong": "es ist schon kalt",
+     "wrong2": "(falsch, Kongruenz)"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el arcoíris",
+   "meaning": "der Regenbogen",
+   "id": "t-el-arcoiris",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Salga a ver [[el arcoíris]], se ve entero.",
+    "de": "Kommen Sie raus, [[den Regenbogen]] sehen, er ist ganz zu sehen."
+   },
+   "alts": [
+    {
+     "es": "Después de escampar salió [[el arcoíris]].",
+     "de": "Nachdem es aufgeklart hatte, kam [[der Regenbogen]]."
+    },
+    {
+     "es": "Los niños corrieron a ver [[el arcoíris]].",
+     "de": "Die Kinder sind gerannt, um [[den Regenbogen]] zu sehen."
+    }
+   ],
+   "note": "el arcoíris (auch el arco iris) = Regenbogen. escampar schon bekannt: der Regen hört auf, es klart auf.",
+   "mc": {
+    "de_es": {
+     "correct": "el arcoíris",
+     "near": "el relámpago",
+     "wrong": "el arcoíris de la tarde",
+     "wrong2": "los relámpagos"
+    },
+    "es_de": {
+     "correct": "der Regenbogen",
+     "near": "der Blitz",
+     "wrong": "der Nachmittagsregenbogen",
+     "wrong2": "die Blitze"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la brisa",
+   "meaning": "die Brise, der leichte Wind",
+   "id": "t-la-brisa",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La brisa]] es agradable, no es viento fuerte.",
+    "de": "[[Die Brise]] ist angenehm, das ist kein starker Wind."
+   },
+   "alts": [
+    {
+     "es": "[[La brisa]] de la noche ya se siente fresca.",
+     "de": "[[Die Brise]] in der Nacht fühlt sich schon kühl an."
+    },
+    {
+     "es": "Con [[esta brisa]] se seca más rápido la ropa.",
+     "de": "Bei [[dieser Brise]] trocknet die Wäsche schneller."
+    }
+   ],
+   "note": "la brisa = leichte Brise, schwächer als hace viento.",
+   "mc": {
+    "de_es": {
+     "correct": "La brisa",
+     "near": "el temporal",
+     "wrong": "la brisa de la tarde",
+     "wrong2": "los temporales"
+    },
+    "es_de": {
+     "correct": "die Brise",
+     "near": "das Unwetter",
+     "wrong": "die Nachmittagsbrise",
+     "wrong2": "die Unwetter"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el rocío",
+   "meaning": "der Tau",
+   "id": "t-el-rocio",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El rocío]] deja el pasto mojado en la mañana.",
+    "de": "[[Der Tau]] macht das Gras morgens nass."
+   },
+   "alts": [
+    {
+     "es": "[[El rocío]] se ve en las hojas temprano.",
+     "de": "[[Den Tau]] sieht man früh auf den Blättern."
+    },
+    {
+     "es": "Cuidado al salir, con [[el rocío]] resbala el patio.",
+     "de": "Vorsicht beim Rausgehen, vom [[Tau]] ist der Hof rutschig."
+    }
+   ],
+   "note": "el rocío = Tau, die Feuchtigkeit am Morgen auf Gras und Blättern. Nicht dasselbe wie llovizna (Nieselregen von oben).",
+   "mc": {
+    "de_es": {
+     "correct": "El rocío",
+     "near": "la llovizna",
+     "wrong": "el rocío de la mañana",
+     "wrong2": "las lloviznas"
+    },
+    "es_de": {
+     "correct": "der Tau",
+     "near": "der Nieselregen",
+     "wrong": "der Morgentau",
+     "wrong2": "die Nieselregen"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el paraguas",
+   "meaning": "der Regenschirm",
+   "id": "t-el-paraguas",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Lleve [[el paraguas]], se ve que va a llover.",
+    "de": "Nehmen Sie [[den Regenschirm]] mit, es sieht nach Regen aus."
+   },
+   "alts": [
+    {
+     "es": "Se le voló [[el paraguas]] con el viento.",
+     "de": "[[Der Regenschirm]] ist ihm im Wind weggeflogen."
+    },
+    {
+     "es": "En esta pulpería venden [[paraguas]] baratos.",
+     "de": "In diesem kleinen Laden gibt es günstige [[Regenschirme]]."
+    }
+   ],
+   "note": "el paraguas = Regenschirm (wörtlich „für den Regen“). la sombrilla (schon bekannt) ist in Lateinamerika oft der Schirm allgemein, auch gegen Sonne.",
+   "mc": {
+    "de_es": {
+     "correct": "el paraguas",
+     "near": "la sombrilla",
+     "wrong": "el paraguas grande",
+     "wrong2": "las sombrillas"
+    },
+    "es_de": {
+     "correct": "der Regenschirm",
+     "near": "der (Sonnen-)Schirm",
+     "wrong": "der große Regenschirm",
+     "wrong2": "die Schirme"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "empaparse",
+   "meaning": "durchnässt werden",
+   "id": "t-empaparse",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Se empapó]] porque no llevó sombrilla.",
+    "de": "Er [[ist durchnässt worden]], weil er keinen Schirm mitgenommen hat."
+   },
+   "alts": [
+    {
+     "es": "La ropa se [[empapó]] en un minuto con ese aguacero.",
+     "de": "Die Kleidung [[wurde]] in einer Minute von diesem Platzregen [[durchnässt]]."
+    },
+    {
+     "es": "Si sale ahora, se va a [[empapar]].",
+     "de": "Wenn Sie jetzt rausgehen, [[werden Sie durchnässt]]."
+    }
+   ],
+   "note": "empaparse = durchnässt werden, bis auf die Haut nass. Stärker als mojarse (schon bekannt): mojado kann leicht nass heißen, empapado ist klitschnass.",
+   "mc": {
+    "de_es": {
+     "correct": "Se empapó",
+     "near": "se empaparon todo",
+     "wrong": "se empapa",
+     "wrong2": "se empaparon"
+    },
+    "es_de": {
+     "correct": "ist durchnässt worden",
+     "near": "sind ganz durchnässt worden",
+     "wrong": "wird durchnässt",
+     "wrong2": "sind durchnässt worden"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "resbaloso",
+   "meaning": "rutschig",
+   "id": "t-resbaloso",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El patio [[está resbaloso]] por el lodo.",
+    "de": "Der Hof [[ist]] vom Schlamm [[rutschig]]."
+   },
+   "alts": [
+    {
+     "es": "Cuidado, el piso [[está resbaloso]] después de trapear.",
+     "de": "Vorsicht, der Boden [[ist]] nach dem Wischen [[rutschig]]."
+    },
+    {
+     "es": "Con esta llovizna las gradas quedan [[resbalosas]].",
+     "de": "Bei diesem Nieselregen werden die Stufen [[rutschig]]."
+    }
+   ],
+   "note": "resbaloso / resbaladizo = rutschig. resbalar = ausrutschen. trapear schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "está resbaloso",
+     "near": "está resbalosa la cosa mal",
+     "wrong": "está resbaloso ya",
+     "wrong2": "están resbaloso"
+    },
+    "es_de": {
+     "correct": "ist rutschig",
+     "near": "(falsch, Kongruenz)",
+     "wrong": "ist schon rutschig",
+     "wrong2": "(falsch, Numerus)"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el chaparrón",
+   "meaning": "der kurze, heftige Schauer",
+   "id": "t-el-chaparron",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El chaparrón]] duró diez minutos y ya escampó.",
+    "de": "[[Der Schauer]] dauerte zehn Minuten, dann hatte es aufgeklart."
+   },
+   "alts": [
+    {
+     "es": "[[El chaparrón]] mojó toda la ropa del tendedero.",
+     "de": "[[Der Schauer]] hat die ganze Wäsche auf der Leine nass gemacht."
+    },
+    {
+     "es": "Espere que pase [[el chaparrón]], no dura.",
+     "de": "Warten Sie, bis [[der Schauer]] vorbei ist, er dauert nicht lange."
+    }
+   ],
+   "note": "el chaparrón = kurzer, heftiger Schauer. Noch kürzer und oft überraschend im Vergleich zum aguacero.",
+   "mc": {
+    "de_es": {
+     "correct": "El chaparrón",
+     "near": "la llovizna",
+     "wrong": "el chaparrón de la tarde",
+     "wrong2": "las lloviznas"
+    },
+    "es_de": {
+     "correct": "der Schauer",
+     "near": "der Nieselregen",
+     "wrong": "der Nachmittagsschauer",
+     "wrong2": "die Nieselregen"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el cielo",
+   "meaning": "der Himmel (Wetter / über uns)",
+   "id": "t-el-cielo",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El cielo]] está muy oscuro, va a llover.",
+    "de": "[[Der Himmel]] ist sehr dunkel, es wird regnen."
+   },
+   "alts": [
+    {
+     "es": "Mire [[el cielo]], ya se está despejando.",
+     "de": "Schauen Sie [[zum Himmel]], es klart schon auf."
+    },
+    {
+     "es": "Con [[este cielo]] no salgo sin sombrilla.",
+     "de": "Bei [[diesem Himmel]] gehe ich nicht ohne Schirm raus."
+    }
+   ],
+   "note": "el cielo = Himmel. despejado (schon bekannt, Garten/Wetter) = wolkenlos, aufgeklart. está nublado schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "El cielo",
+     "near": "la nube",
+     "wrong": "el cielo de la tarde",
+     "wrong2": "las nubes"
+    },
+    "es_de": {
+     "correct": "der Himmel",
+     "near": "die Wolke",
+     "wrong": "der Nachmittagshimmel",
+     "wrong2": "die Wolken"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "anublarse",
+   "meaning": "sich bewölken, zuziehen",
+   "id": "t-anublarse",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Se nubló]] de repente, mejor recoja la ropa.",
+    "de": "[[Es hat sich]] plötzlich [[bewölkt]], holen Sie lieber die Wäsche rein."
+   },
+   "alts": [
+    {
+     "es": "El cielo se está [[nublando]] otra vez.",
+     "de": "Der Himmel [[bewölkt sich]] schon wieder."
+    },
+    {
+     "es": "Si se [[nubla]] así, no tarda el aguacero.",
+     "de": "Wenn es sich so [[bewölkt]], dauert es nicht lang bis zum Platzregen."
+    }
+   ],
+   "note": "anublarse / nublarse = sich bewölken. está nublado beschreibt den Zustand; anublarse die Veränderung. de repente schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "Se nubló",
+     "near": "se nublaron feo",
+     "wrong": "se nubla",
+     "wrong2": "se nublaron"
+    },
+    "es_de": {
+     "correct": "hat sich bewölkt",
+     "near": "haben sich stark bewölkt",
+     "wrong": "bewölkt sich",
+     "wrong2": "haben sich bewölkt"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la creciente",
+   "meaning": "das Hochwasser, das Anschwellen des Flusses",
+   "id": "t-la-creciente",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Con tanta lluvia viene [[la creciente]] del río.",
+    "de": "Bei so viel Regen kommt [[das Hochwasser]] des Flusses."
+   },
+   "alts": [
+    {
+     "es": "Por [[la creciente]] no se puede pasar el puente.",
+     "de": "Wegen [[des Hochwassers]] kann man nicht über die Brücke."
+    },
+    {
+     "es": "[[La creciente]] se llevó palos y basura río abajo.",
+     "de": "[[Das Hochwasser]] hat Hölzer und Müll den Fluss hinunter mitgenommen."
+    }
+   ],
+   "note": "la creciente = das Anschwellen, das Hochwasser eines Flusses nach starkem Regen. se inundó (schon bekannt) beschreibt, dass etwas unter Wasser steht.",
+   "mc": {
+    "de_es": {
+     "correct": "la creciente",
+     "near": "la gotera",
+     "wrong": "la creciente del río",
+     "wrong2": "las goteras"
+    },
+    "es_de": {
+     "correct": "das Hochwasser",
+     "near": "das Dachleck",
+     "wrong": "das Hochwasser des Flusses",
+     "wrong2": "die Dachlecks"
+    }
+   },
+   "themes": [
+    "lluvia"
+   ]
   }
  ]
 }

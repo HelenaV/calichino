@@ -139,3 +139,103 @@ S: ¿Me lo puede pagar [[en efectivo, por favor]]? La terminal no está funciona
 S: En el mercado casi todo es [[en efectivo]]. || Auf dem Markt ist fast alles [[in bar]].
 S: Prefiero [[en efectivo]], así no pago comisión. || Ich zahle lieber [[bar]], dann zahle ich keine Gebühr.
 N: Typischer Satz an Stand, bei kleinen Läden und wenn das Kartengerät ausfällt. la comisión = Gebühr.
+
+@ la tarjeta de débito | die Debitkarte
+R: 2
+ES: la tarjeta de débito ; la tarjeta de débita ; la tarjeta del débito ; las tarjetas de débita
+DE: die Debitkarte ; (falsch: débita) ; die Karte des Debits ; (falsch, Plural)
+S: ¿Puedo pagar con [[la tarjeta de débito]]? || Kann ich mit [[der Debitkarte]] zahlen?
+S: En esta pulpería no aceptan [[la tarjeta de débito]], solo efectivo. || In diesem kleinen Laden nehmen sie [[die Debitkarte]] nicht, nur Bargeld.
+S: Saque [[la tarjeta de débito]] del monedero antes de la caja. || Holen Sie [[die Debitkarte]] vor der Kasse aus dem Portemonnaie.
+N: la tarjeta de débito = Debitkarte, das Geld geht direkt vom Konto ab. Unterschied zur Kreditkarte: la tarjeta de crédito.
+
+@ la tarjeta de crédito | die Kreditkarte
+R: 2
+ES: la tarjeta de crédito ; la tarjeta de credencia ; la tarjeta del crédito ; las tarjetas de credencia
+DE: die Kreditkarte ; (falsch: credencia) ; die Karte des Kredits ; (falsch, Plural)
+S: Pagué con [[la tarjeta de crédito]] y lo voy a pagar en cuotas. || Ich habe mit [[der Kreditkarte]] bezahlt und zahle es in Raten.
+S: No lleve tanta deuda en [[la tarjeta de crédito]]. || Machen Sie nicht so viele Schulden auf [[der Kreditkarte]].
+S: ¿Aceptan [[la tarjeta de crédito]] o solo débito? || Nehmen Sie [[die Kreditkarte]] oder nur Debit?
+N: la tarjeta de crédito = Kreditkarte. Oft in Raten (cuotas). débito geht sofort vom Konto ab.
+
+@ el banco | die Bank (Geldinstitut)
+R: 2
+ES: el banco ; la banca ; el banco de la esquina ; las bancas
+DE: die Bank ; das Bankwesen / die Sitzbank (je nach Kontext) ; die Bank an der Ecke ; die Sitzbänke
+S: Tengo que ir a [[el banco]] a recoger una tarjeta. || Ich muss zu [[der Bank]] gehen, um eine Karte abzuholen.
+S: [[El banco]] cierra a las cuatro, vaya más temprano. || [[Die Bank]] schließt um vier, gehen Sie früher.
+S: Hay mucha fila en [[el banco]] los viernes. || Freitags ist bei [[der Bank]] immer eine lange Schlange.
+N: el banco = Geldinstitut (und auch: Sitzbank). la banca = das Bankwesen, seltener die Sitzbank. recoger = abholen.
+
+@ el cajero automático | der Geldautomat
+R: 2
+ES: el cajero automático ; la cajera automática ; el cajero de automático ; las cajeras automáticas
+DE: der Geldautomat ; die automatische Kassiererin ; (falsch gebildet) ; die automatischen Kassiererinnen
+S: No hay efectivo, tengo que pasar a [[el cajero automático]]. || Ich habe kein Bargeld, ich muss am [[Geldautomaten]] Geld holen.
+S: [[El cajero automático]] de este banco no tiene billetes. || [[Der Geldautomat]] dieser Bank hat keine Scheine mehr.
+S: Cobre una comisión si usa [[el cajero automático]] de otro banco. || Es fällt eine Gebühr an, wenn Sie [[den Geldautomaten]] einer anderen Bank nutzen.
+N: el cajero automático (auch cajero) = Geldautomat. Nicht verwechseln mit el cajero / la cajera = Kassierer(in) im Laden.
+
+@ gastar | ausgeben (Geld)
+R: 2
+ES: Gastó ; gastaron mal ; gasta ; gastaron
+DE: hat ausgegeben ; haben schlecht ausgegeben ; gibt aus ; haben ausgegeben
+S: [[Gastó]] todo el sueldo en la primera semana. || Sie [[hat]] das ganze Gehalt in der ersten Woche [[ausgegeben]].
+S: No [[gaste]] tanto en cosas que no necesita. || [[Geben Sie]] nicht so viel für Dinge [[aus]], die Sie nicht brauchen.
+S: ¿En qué [[gastó]] usted tanto dinero? || Wofür [[haben]] Sie so viel Geld [[ausgegeben]]?
+N: gastar = Geld ausgeben. el gasto = die Ausgabe. Nicht verwechseln mit está gastado = ist abgenutzt (schon bekannt).
+
+@ el gasto | die Ausgabe, die Unkosten
+R: 2
+ES: el gasto ; la gasta ; el gasto de la casa ; las gastas
+DE: die Ausgabe ; (falsch, Femininum) ; die Haushaltsausgabe ; (falsch, Plural)
+S: El alquiler es [[el gasto]] más grande del mes. || Die Miete ist [[die]] größte [[Ausgabe]] im Monat.
+S: Hay que cuidar [[los gastos]], si no no alcanza. || Man muss auf [[die Ausgaben]] achten, sonst reicht es nicht.
+S: Ese [[gasto]] no estaba en el presupuesto. || Diese [[Ausgabe]] war nicht im Budget.
+N: el gasto = Ausgabe, Unkosten. los gastos = die laufenden Ausgaben. Dazu das Verb gastar.
+
+@ depositar | einzahlen, einzahlen aufs Konto
+R: 3
+ES: Deposite ; depositen ; deposita ; depositan
+DE: zahlen Sie ein ; zahlen Sie (Plural) ein ; zahlt ein ; zahlen ein
+S: [[Deposite]] el dinero hoy, que mañana no abre el banco. || [[Zahlen Sie]] das Geld heute [[ein]], morgen hat die Bank zu.
+S: Ya [[depositó]] la cuota del préstamo. || Sie [[hat]] die Kreditrate schon [[eingezahlt]].
+S: ¿Dónde se [[deposita]] el cheque, en ventanilla o en el cajero? || Wo [[zahlt]] man den Scheck [[ein]], am Schalter oder am Automaten?
+N: depositar = Geld einzahlen, aufs Konto legen. Gegenteil im Alltag oft: retirar / sacar dinero.
+
+@ el suelto | das Kleingeld
+R: 2
+ES: el suelto ; la suelta ; el suelto de monedas ; las sueltas
+DE: das Kleingeld ; (falsch, Femininum) ; das Münzgeld ; (falsch, Plural)
+S: ¿Tiene [[el suelto]]? No tengo monedas para el bus. || Haben Sie [[Kleingeld]]? Ich habe keine Münzen für den Bus.
+S: Pida [[el suelto]] en la pulpería antes de salir. || Holen Sie sich [[Kleingeld]] im kleinen Laden, bevor Sie losgehen.
+S: No cargo [[suelto]], solo billetes grandes. || Ich habe kein [[Kleingeld]] dabei, nur große Scheine.
+N: el suelto = Kleingeld (Münzen und kleine Scheine). Nicht verwechseln mit el vuelto = das herausgegebene Wechselgeld.
+
+@ el saldo | der Kontostand, das Guthaben
+R: 3
+ES: el saldo ; la saldo ; el saldo de la cuenta ; las saldos
+DE: der Kontostand ; (falsch, Femininum) ; der Kontostand des Kontos ; (falsch, Plural)
+S: Revise [[el saldo]] antes de pagar con la tarjeta. || Prüfen Sie [[den Kontostand]], bevor Sie mit der Karte zahlen.
+S: No le alcanza [[el saldo]] para esa compra. || [[Das Guthaben]] reicht für diesen Einkauf nicht.
+S: ¿Cuánto le queda de [[saldo]] este mes? || Wie viel [[Guthaben]] bleibt Ihnen diesen Monat?
+N: el saldo = Kontostand, Guthaben. recargar saldo (schon bekannt) meint oft das Guthaben auf dem Handy.
+
+@ el presupuesto | das Budget, der Kostenplan
+R: 3
+ES: el presupuesto ; la presupuesta ; el presupuesto del mes ; las presupuestas
+DE: das Budget ; (falsch, Femininum) ; das Monatsbudget ; (falsch, Plural)
+S: Ese gasto no entra en [[el presupuesto]] de la casa. || Diese Ausgabe fällt nicht unter [[das Budget]] des Haushalts.
+S: Hay que armar [[el presupuesto]] antes de la quincena. || Man muss [[das Budget]] vor der Monatsmitte aufstellen.
+S: Con este [[presupuesto]] no se puede ir de viaje. || Mit diesem [[Budget]] kann man nicht verreisen.
+N: el presupuesto = Budget, Kostenvoranschlag, Haushaltsplan. armar el presupuesto = den Plan aufstellen. la quincena = Lohn- / Zweiwöchenschaft.
+
+@ sacar dinero | Geld abheben
+Y: Wendung
+R: 2
+ES: sacar dinero ; sacar dineros ; sacar el dinero ya ; sacar de dineros
+DE: Geld abheben ; (falsch, Plural) ; das Geld schon abheben ; (falsch gebildet)
+S: Tengo que [[sacar dinero]] antes de ir al mercado. || Ich muss [[Geld abheben]], bevor ich auf den Markt gehe.
+S: ¿Dónde se puede [[sacar dinero]] cerca de aquí? || Wo kann man hier in der Nähe [[Geld abheben]]?
+S: No pude [[sacar dinero]], el cajero estaba fuera de servicio. || Ich konnte kein [[Geld abheben]], der Automat war außer Betrieb.
+N: sacar dinero = Geld abheben. Auch: retirar dinero. fuera de servicio = außer Betrieb.

@@ -851,6 +851,334 @@
    "themes": [
     "suelo"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "la tierra",
+   "meaning": "die Erde, der Boden (als Material)",
+   "id": "t-la-tierra",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Hay que mover [[la tierra]] antes de sembrar.",
+    "de": "Man muss [[die Erde]] lockern, bevor man sät."
+   },
+   "alts": [
+    {
+     "es": "[[La tierra]] está muy seca, no ha llovido.",
+     "de": "[[Die Erde]] ist sehr trocken, es hat nicht geregnet."
+    },
+    {
+     "es": "Trajo [[tierra]] nueva para las macetas.",
+     "de": "Sie hat neue [[Erde]] für die Blumentöpfe mitgebracht."
+    }
+   ],
+   "note": "la tierra = Erde als Material (zum Pflanzen, in der Hand). el suelo ist eher die Bodenfläche, der Boden als Schicht. Beide gehören zusammen, meinen aber nicht dasselbe.",
+   "mc": {
+    "de_es": {
+     "correct": "la tierra",
+     "near": "el suelo abstracto",
+     "wrong": "la tierra del jardín",
+     "wrong2": "los suelos abstractos"
+    },
+    "es_de": {
+     "correct": "die Erde",
+     "near": "der Boden als Fläche (zu abstrakt)",
+     "wrong": "die Gartenerde",
+     "wrong2": "(unüblich)"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el barro",
+   "meaning": "der Lehm, der Morast",
+   "id": "t-el-barro",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Con tanta lluvia se hizo [[el barro]] en toda la entrada.",
+    "de": "Bei so viel Regen ist am ganzen Eingang [[Morast]] entstanden."
+   },
+   "alts": [
+    {
+     "es": "[[El barro]] sirve para adobe, cuando se seca bien.",
+     "de": "[[Der Lehm]] eignet sich für Lehmziegel, wenn er gut trocknet."
+    },
+    {
+     "es": "Limpie [[el barro]] de las ruedas antes de entrar.",
+     "de": "Machen Sie [[den Lehm]] von den Reifen, bevor Sie reinfahren."
+    }
+   ],
+   "note": "el barro = Lehm oder zäher Morast, oft auch als Baumaterial. el lodo (schon bekannt, Regen) betont eher den Straßenschlamm nach dem Regen.",
+   "mc": {
+    "de_es": {
+     "correct": "el barro",
+     "near": "el polvo",
+     "wrong": "el barro de la entrada",
+     "wrong2": "los polvos"
+    },
+    "es_de": {
+     "correct": "der Lehm / Morast",
+     "near": "der Staub",
+     "wrong": "der Lehm am Eingang",
+     "wrong2": "die Stäube"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la arena",
+   "meaning": "der Sand",
+   "id": "t-la-arena",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Mezclaron cemento con [[la arena]] para el reparo.",
+    "de": "Sie haben Zement mit [[dem Sand]] für die Ausbesserung gemischt."
+   },
+   "alts": [
+    {
+     "es": "[[La arena]] del río queda más fina.",
+     "de": "[[Der Sand]] aus dem Fluss ist feiner."
+    },
+    {
+     "es": "Se le metió [[arena]] en los zapatos.",
+     "de": "Ihm ist [[Sand]] in die Schuhe gekommen."
+    }
+   ],
+   "note": "la arena = Sand. la tierra ist feiner oder gemischter Boden zum Pflanzen. el reparo = die Ausbesserung.",
+   "mc": {
+    "de_es": {
+     "correct": "la arena",
+     "near": "la tierra",
+     "wrong": "la arena del río",
+     "wrong2": "las tierras"
+    },
+    "es_de": {
+     "correct": "der Sand",
+     "near": "die Erde",
+     "wrong": "der Flusssand",
+     "wrong2": "die Erden"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la piedra",
+   "meaning": "der Stein",
+   "id": "t-la-piedra",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Quite [[la piedra]] del camino, que se tropieza uno.",
+    "de": "Räumen Sie [[den Stein]] vom Weg, man stolpert darüber."
+   },
+   "alts": [
+    {
+     "es": "[[La piedra]] estaba debajo de la tierra, por eso no brotaba nada.",
+     "de": "[[Der Stein]] lag unter der Erde, darum ist nichts aufgegangen."
+    },
+    {
+     "es": "Con esas [[piedras]] se puede hacer una orilla.",
+     "de": "Mit diesen [[Steinen]] kann man einen Rand machen."
+    }
+   ],
+   "note": "la piedra = Stein. el terrón (schon bekannt) ist ein Erdkumpen, kein Stein. tropezar = stolpern. brotar = aufgehen, keimen.",
+   "mc": {
+    "de_es": {
+     "correct": "la piedra",
+     "near": "el terrón",
+     "wrong": "la piedra del camino",
+     "wrong2": "los terrones"
+    },
+    "es_de": {
+     "correct": "der Stein",
+     "near": "der Erdkumpen",
+     "wrong": "der Stein vom Weg",
+     "wrong2": "die Erdkumpen"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el polvo",
+   "meaning": "der Staub",
+   "id": "t-el-polvo",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "En verano [[el polvo]] cubre toda la calle.",
+    "de": "In der Trockenzeit liegt [[der Staub]] auf der ganzen Straße."
+   },
+   "alts": [
+    {
+     "es": "[[El polvo]] se mete a la casa cuando hay viento.",
+     "de": "[[Der Staub]] weht ins Haus, wenn es windig ist."
+    },
+    {
+     "es": "Sacuda [[el polvo]] antes de sentarse.",
+     "de": "Klopfen Sie [[den Staub]] ab, bevor Sie sich setzen."
+    }
+   ],
+   "note": "el polvo = Staub. Im Gegensatz zu el lodo (nass) und el barro. el verano in El Salvador ist die Trockenzeit (schon bekannt). sacudir = abklopfen, entstauben.",
+   "mc": {
+    "de_es": {
+     "correct": "el polvo",
+     "near": "el lodo",
+     "wrong": "el polvo del patio",
+     "wrong2": "los lodos"
+    },
+    "es_de": {
+     "correct": "der Staub",
+     "near": "der Schlamm",
+     "wrong": "der Staub vom Hof",
+     "wrong2": "die Schlämme"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la hojarasca",
+   "meaning": "das Laub, die Fallblätter",
+   "id": "t-la-hojarasca",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Junte [[la hojarasca]] y póngala al compost.",
+    "de": "Harken Sie [[das Laub]] zusammen und geben Sie es auf den Kompost."
+   },
+   "alts": [
+    {
+     "es": "Con [[la hojarasca]] se tapa el suelo y guarda humedad.",
+     "de": "Mit [[dem Laub]] deckt man den Boden ab, und die Feuchtigkeit bleibt."
+    },
+    {
+     "es": "Debajo de [[la hojarasca]] viven muchas lombrices.",
+     "de": "Unter [[dem Laub]] leben viele Regenwürmer."
+    }
+   ],
+   "note": "la hojarasca = Falllaub, trockene Blätter auf dem Boden. los rastrojos (schon bekannt) sind eher Erntereste auf dem Feld. el compost und la lombriz schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "la hojarasca",
+     "near": "los rastrojos secos",
+     "wrong": "la hojarasca del patio",
+     "wrong2": "los rastrojo"
+    },
+    "es_de": {
+     "correct": "das Laub",
+     "near": "das trockene Schnittgut",
+     "wrong": "das Laub im Hof",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el surco",
+   "meaning": "die Furche, die Pflanzreihe",
+   "id": "t-el-surco",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Haga [[el surco]] derecho para sembrar el maíz.",
+    "de": "Ziehen Sie [[die Furche]] gerade, um den Mais zu säen."
+   },
+   "alts": [
+    {
+     "es": "El agua se va por [[los surcos]] cuando llueve mucho.",
+     "de": "Bei starkem Regen läuft das Wasser die [[Furchen]] entlang."
+    },
+    {
+     "es": "[[El surco]] quedó muy hondo, la semilla se pierde.",
+     "de": "[[Die Furche]] ist zu tief, der Samen kommt nicht gut hoch."
+    }
+   ],
+   "note": "el surco = Furche, Rille in der Erde zum Säen oder fürs Wasser. la capa (schon bekannt) ist eine Schicht, keine Reihe.",
+   "mc": {
+    "de_es": {
+     "correct": "el surco",
+     "near": "la capa suelta",
+     "wrong": "el surco de la siembra",
+     "wrong2": "las capas sueltas"
+    },
+    "es_de": {
+     "correct": "die Furche",
+     "near": "die einzelne Schicht",
+     "wrong": "die Pflanzfurche",
+     "wrong2": "die einzelnen Schichten"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la humedad",
+   "meaning": "die Feuchtigkeit",
+   "id": "t-la-humedad",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Al suelo le falta [[la humedad]], hay que regar.",
+    "de": "Dem Boden fehlt [[die Feuchtigkeit]], man muss gießen."
+   },
+   "alts": [
+    {
+     "es": "[[La humedad]] se aguanta mejor si hay hojarasca encima.",
+     "de": "[[Die Feuchtigkeit]] hält besser, wenn Laub obenauf liegt."
+    },
+    {
+     "es": "Con tanta [[humedad]] sale moho en las paredes.",
+     "de": "Bei so viel [[Feuchtigkeit]] entsteht Schimmel an den Wänden."
+    }
+   ],
+   "note": "la humedad = Feuchtigkeit. el moho (schon bekannt) entsteht oft durch zu viel davon. el suelo fértil und el abono sind schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "la humedad",
+     "near": "el abono seco",
+     "wrong": "la humedad del suelo",
+     "wrong2": "los abonos secos"
+    },
+    "es_de": {
+     "correct": "die Feuchtigkeit",
+     "near": "der trockene Dünger",
+     "wrong": "die Bodenfeuchtigkeit",
+     "wrong2": "die trockenen Dünger"
+    }
+   },
+   "themes": [
+    "suelo"
+   ]
   }
  ]
 }

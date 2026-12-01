@@ -1113,6 +1113,129 @@
    "themes": [
     "cuerdas"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "la cadena",
+   "meaning": "die Kette",
+   "id": "t-la-cadena",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Asegure el portón con [[la cadena]] y el candado.",
+    "de": "Sichern Sie das Tor mit [[der Kette]] und dem Schloss."
+   },
+   "alts": [
+    {
+     "es": "Se le salió [[la cadena]] a la bicicleta.",
+     "de": "[[Die Kette]] ist ihm am Fahrrad abgesprungen."
+    },
+    {
+     "es": "No use [[cadena]] para amarrar al perro, es peligrosa.",
+     "de": "Nehmen Sie keine [[Kette]] zum Anbinden des Hundes, das ist gefährlich."
+    }
+   ],
+   "note": "la cadena = Kette (Metallglieder). la cuerda / la soga (schon bekannt) sind Seil oder Strick, nicht Metall. el portón schon bekannt. el candado = Vorhängeschloss.",
+   "mc": {
+    "de_es": {
+     "correct": "la cadena",
+     "near": "la cuerda",
+     "wrong": "la cadena de la bici",
+     "wrong2": "las cuerdas"
+    },
+    "es_de": {
+     "correct": "die Kette",
+     "near": "das Seil",
+     "wrong": "die Fahrradkette",
+     "wrong2": "die Seile"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el gancho",
+   "meaning": "der Haken",
+   "id": "t-el-gancho",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Cuelgue la soga en [[el gancho]] de la pared.",
+    "de": "Hängen Sie das Seil an [[den Haken]] an der Wand."
+   },
+   "alts": [
+    {
+     "es": "Falta [[un gancho]] para amarrar la hamaca.",
+     "de": "Es fehlt [[ein Haken]] zum Befestigen der Hängematte."
+    },
+    {
+     "es": "[[El gancho]] se salió de la madera, hay que cambiarlo.",
+     "de": "[[Der Haken]] ist aus dem Holz gerutscht, man muss ihn wechseln."
+    }
+   ],
+   "note": "el gancho = Haken. colgar und amarrar sind schon bekannt. la hamaca = Hängematte.",
+   "mc": {
+    "de_es": {
+     "correct": "el gancho",
+     "near": "el nudo",
+     "wrong": "el gancho de la pared",
+     "wrong2": "los nudos"
+    },
+    "es_de": {
+     "correct": "der Haken",
+     "near": "der Knoten",
+     "wrong": "der Haken an der Wand",
+     "wrong2": "die Knoten"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "enrollar",
+   "meaning": "aufrollen, aufwickeln",
+   "id": "t-enrollar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Enrolle]] la manguera cuando termine de regar.",
+    "de": "[[Rollen Sie]] den Schlauch [[auf]], wenn Sie mit dem Gießen fertig sind."
+   },
+   "alts": [
+    {
+     "es": "La cuerda se [[enrolló]] sola y ahora está hecha un nudo.",
+     "de": "Das Seil hat sich von selbst [[aufgerollt]] und ist jetzt ein Knoten."
+    },
+    {
+     "es": "Así es más fácil [[enrollar]] el mecate y guardarlo.",
+     "de": "So lässt sich das Seil leichter [[aufrollen]] und wegräumen."
+    }
+   ],
+   "note": "enrollar = aufrollen, aufwickeln. el mecate, la cuerda und el nudo sind schon bekannt. la manguera = Gartenschlauch. regar = gießen (Garten).",
+   "mc": {
+    "de_es": {
+     "correct": "Enrolle",
+     "near": "enrollen",
+     "wrong": "enrolla",
+     "wrong2": "enrollaron"
+    },
+    "es_de": {
+     "correct": "rollen Sie auf",
+     "near": "rollen Sie (Plural) auf",
+     "wrong": "rollt auf",
+     "wrong2": "haben aufgerollt"
+    }
+   },
+   "themes": [
+    "cuerdas"
+   ]
   }
  ]
 }

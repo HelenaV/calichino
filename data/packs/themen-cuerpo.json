@@ -669,6 +669,580 @@
    "themes": [
     "cuerpo"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "la cabeza",
+   "meaning": "der Kopf",
+   "id": "t-la-cabeza",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Me duele [[la cabeza]] desde la mañana.",
+    "de": "Mir tut seit dem Morgen [[der Kopf]] weh."
+   },
+   "alts": [
+    {
+     "es": "Agache un poco [[la cabeza]], que no pasa por la puerta.",
+     "de": "Beugen Sie [[den Kopf]] etwas, sonst kommen Sie nicht durch die Tür."
+    },
+    {
+     "es": "Se dio en [[la cabeza]] con el estante.",
+     "de": "Er hat sich [[den Kopf]] am Regal gestoßen."
+    }
+   ],
+   "note": "la cabeza = Kopf. me duele schon bekannt. el estante schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "la cabeza",
+     "near": "la cara",
+     "wrong": "la cabeza del cuerpo",
+     "wrong2": "las caras"
+    },
+    "es_de": {
+     "correct": "der Kopf",
+     "near": "das Gesicht",
+     "wrong": "der Körperkopf",
+     "wrong2": "die Gesichter"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la cara",
+   "meaning": "das Gesicht",
+   "id": "t-la-cara",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Se le nota en [[la cara]] que está cansada.",
+    "de": "Man sieht es ihr im [[Gesicht]] an, dass sie müde ist."
+   },
+   "alts": [
+    {
+     "es": "Lávese [[la cara]] con agua fría, se va a sentir mejor.",
+     "de": "Waschen Sie sich [[das Gesicht]] mit kaltem Wasser, dann fühlen Sie sich besser."
+    },
+    {
+     "es": "Puso una [[cara]] seria y no dijo nada.",
+     "de": "Sie machte ein ernstes [[Gesicht]] und sagte nichts."
+    }
+   ],
+   "note": "la cara = Gesicht. el cachete (schon bekannt) ist die Backe, ein Teil davon.",
+   "mc": {
+    "de_es": {
+     "correct": "la cara",
+     "near": "la cabeza",
+     "wrong": "la cara de la persona",
+     "wrong2": "las cabezas"
+    },
+    "es_de": {
+     "correct": "das Gesicht",
+     "near": "der Kopf",
+     "wrong": "das Gesicht der Person",
+     "wrong2": "die Köpfe"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el ojo",
+   "meaning": "das Auge",
+   "id": "t-el-ojo",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Se metió polvo en [[el ojo]] y le está llorando.",
+    "de": "Staub ist ihm ins [[Auge]] gekommen, und es tränt."
+   },
+   "alts": [
+    {
+     "es": "Cierre [[los ojos]] un momento, que le voy a echar el gotero.",
+     "de": "Machen Sie [[die Augen]] einen Moment zu, ich tropfe Ihnen etwas ein."
+    },
+    {
+     "es": "Tiene un [[ojo]] más cansado que el otro.",
+     "de": "Das eine [[Auge]] ist müder als das andere."
+    }
+   ],
+   "note": "el ojo = Auge. costar un ojo de la cara (schon bekannt) ist die Wendung „ein Vermögen kosten“.",
+   "mc": {
+    "de_es": {
+     "correct": "el ojo",
+     "near": "la oreja",
+     "wrong": "el ojo de la cara",
+     "wrong2": "las orejas"
+    },
+    "es_de": {
+     "correct": "das Auge",
+     "near": "das Ohr",
+     "wrong": "das Auge im Gesicht",
+     "wrong2": "die Ohren"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la oreja",
+   "meaning": "das Ohr (äußeres Ohr)",
+   "id": "t-la-oreja",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Le pica [[la oreja]] izquierda.",
+    "de": "[[Das]] linke [[Ohr]] juckt sie."
+   },
+   "alts": [
+    {
+     "es": "El perro movió [[las orejas]] cuando oyó el portón.",
+     "de": "Der Hund hat [[die Ohren]] bewegt, als er das Tor hörte."
+    },
+    {
+     "es": "Háblele cerquita de [[la oreja]], que no oye bien.",
+     "de": "Sprechen Sie nah an [[das Ohr]], sie hört nicht gut."
+    }
+   ],
+   "note": "la oreja = die Ohrmuschel, das äußere Ohr. el oído ist eher das Gehör, das innere Hören (oír schon bekannt).",
+   "mc": {
+    "de_es": {
+     "correct": "la oreja",
+     "near": "el oído interno",
+     "wrong": "la oreja de la cabeza",
+     "wrong2": "los oídos internos"
+    },
+    "es_de": {
+     "correct": "das (äußere) Ohr",
+     "near": "das Innenohr / Gehör",
+     "wrong": "das Ohr am Kopf",
+     "wrong2": "die Innenohren"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la nariz",
+   "meaning": "die Nase",
+   "id": "t-la-nariz",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Se resfrió y no respira bien por [[la nariz]].",
+    "de": "Sie ist erkältet und kann durch [[die Nase]] nicht gut atmen."
+   },
+   "alts": [
+    {
+     "es": "Le sale sangre de [[la nariz]] con el calor.",
+     "de": "Bei der Hitze blutet ihr [[die Nase]]."
+    },
+    {
+     "es": "No meta el dedo en [[la nariz]], mejor use un pañuelo.",
+     "de": "Stecken Sie den Finger nicht in [[die Nase]], nehmen Sie lieber ein Tuch."
+    }
+   ],
+   "note": "la nariz = Nase. estar resfriado schon bekannt. el pañuelo = Taschentuch.",
+   "mc": {
+    "de_es": {
+     "correct": "la nariz",
+     "near": "la boca",
+     "wrong": "la nariz de la cara",
+     "wrong2": "las bocas"
+    },
+    "es_de": {
+     "correct": "die Nase",
+     "near": "der Mund",
+     "wrong": "die Nase im Gesicht",
+     "wrong2": "die Münder"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la boca",
+   "meaning": "der Mund",
+   "id": "t-la-boca",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Cúbrase [[la boca]] al estornudar.",
+    "de": "Halten Sie sich [[den Mund]] zu, wenn Sie niesen."
+   },
+   "alts": [
+    {
+     "es": "Le quedó un granito junto a [[la boca]].",
+     "de": "Sie hat ein Pickelchen neben [[dem Mund]]."
+    },
+    {
+     "es": "No hable con [[la boca]] llena.",
+     "de": "Sprechen Sie nicht mit vollem [[Mund]]."
+    }
+   ],
+   "note": "la boca = Mund. estornudar schon bekannt. en boca cerrada no entran moscas schon bekannt. el granito = Pickel.",
+   "mc": {
+    "de_es": {
+     "correct": "la boca",
+     "near": "la nariz",
+     "wrong": "la boca de la cara",
+     "wrong2": "las narices"
+    },
+    "es_de": {
+     "correct": "der Mund",
+     "near": "die Nase",
+     "wrong": "der Mund im Gesicht",
+     "wrong2": "die Nasen"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el diente",
+   "meaning": "der Zahn",
+   "id": "t-el-diente",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Le duele [[el diente]] y tiene que ir al dentista.",
+    "de": "Ihr tut [[der Zahn]] weh, und sie muss zum Zahnarzt."
+   },
+   "alts": [
+    {
+     "es": "Cepíllese [[los dientes]] después de comer.",
+     "de": "Putzen Sie sich [[die Zähne]] nach dem Essen."
+    },
+    {
+     "es": "Se le quebró [[el diente]] con una piedra en el frijol.",
+     "de": "Ihr [[ist]] an einem Stein in den Bohnen [[der Zahn]] abgebrochen."
+    }
+   ],
+   "note": "el diente = Zahn. los dientes = die Zähne. a caballo regalado no se le mira el diente ist schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "el diente",
+     "near": "la lengua",
+     "wrong": "el diente de adelante",
+     "wrong2": "las lenguas"
+    },
+    "es_de": {
+     "correct": "der Zahn",
+     "near": "die Zunge",
+     "wrong": "der vordere Zahn",
+     "wrong2": "die Zungen"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el cuello",
+   "meaning": "der Hals",
+   "id": "t-el-cuello",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Me duele [[el cuello]] de tanto mirar hacia abajo.",
+    "de": "Mir tut [[der Hals]] weh, weil ich so viel nach unten geschaut habe."
+   },
+   "alts": [
+    {
+     "es": "Póngase un pañuelo en [[el cuello]], que hace frío.",
+     "de": "Legen Sie sich ein Tuch um [[den Hals]], es ist kalt."
+    },
+    {
+     "es": "Tiene una cicatriz en [[el cuello]], de una operación.",
+     "de": "Sie hat eine Narbe am [[Hals]], von einer Operation."
+    }
+   ],
+   "note": "el cuello = Hals (Körper). Dieselbe Wortform meint auch den Kragen eines Hemds; hier der Körperteil. la cicatriz und hace frío sind schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "el cuello",
+     "near": "la espalda",
+     "wrong": "el cuello de la persona",
+     "wrong2": "las espaldas"
+    },
+    "es_de": {
+     "correct": "der Hals",
+     "near": "der Rücken",
+     "wrong": "der Hals der Person",
+     "wrong2": "die Rücken"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la mano",
+   "meaning": "die Hand",
+   "id": "t-la-mano",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Se lastimó [[la mano]] con el cuchillo.",
+    "de": "Sie hat sich [[die Hand]] am Messer verletzt."
+   },
+   "alts": [
+    {
+     "es": "Lávese [[las manos]] antes de comer.",
+     "de": "Waschen Sie sich [[die Hände]] vor dem Essen."
+    },
+    {
+     "es": "Déme [[la mano]], que el piso está resbaloso.",
+     "de": "Geben Sie mir [[die Hand]], der Boden ist rutschig."
+    }
+   ],
+   "note": "la mano = Hand. el pulgar und el puño (schon bekannt) sind Teile bzw. die Faust. el cuchillo und resbaloso schon bekannt. echar la mano auch (schon bekannt: helfen).",
+   "mc": {
+    "de_es": {
+     "correct": "la mano",
+     "near": "el pie",
+     "wrong": "la mano de la persona",
+     "wrong2": "los pies"
+    },
+    "es_de": {
+     "correct": "die Hand",
+     "near": "der Fuß",
+     "wrong": "die Hand der Person",
+     "wrong2": "die Füße"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el pie",
+   "meaning": "der Fuß",
+   "id": "t-el-pie",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Le duele [[el pie]] de tanto caminar.",
+    "de": "Ihr tut [[der Fuß]] weh vom vielen Laufen."
+   },
+   "alts": [
+    {
+     "es": "Quítese los zapatos y descanse [[los pies]].",
+     "de": "Ziehen Sie die Schuhe aus und gönnen Sie [[den Füßen]] Ruhe."
+    },
+    {
+     "es": "Se pisó con [[el pie]] derecho y se torció el tobillo.",
+     "de": "Sie ist mit [[dem]] rechten [[Fuß]] umgeknickt und hat sich den Knöchel verstaucht."
+    }
+   ],
+   "note": "el pie = Fuß. el tobillo (schon bekannt) ist der Knöchel. torcerse = sich verstauchen.",
+   "mc": {
+    "de_es": {
+     "correct": "el pie",
+     "near": "la mano",
+     "wrong": "el pie de la persona",
+     "wrong2": "las manos"
+    },
+    "es_de": {
+     "correct": "der Fuß",
+     "near": "die Hand",
+     "wrong": "der Fuß der Person",
+     "wrong2": "die Hände"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el brazo",
+   "meaning": "der Arm",
+   "id": "t-el-brazo",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No puede alzar la cubeta, le duele [[el brazo]].",
+    "de": "Sie kann den Eimer nicht heben, [[der Arm]] tut ihr weh."
+   },
+   "alts": [
+    {
+     "es": "Se quebró [[el brazo]] y trae yeso.",
+     "de": "Sie [[hat]] sich [[den Arm]] gebrochen und trägt Gips."
+    },
+    {
+     "es": "Tome al niño en [[los brazos]] un rato.",
+     "de": "Nehmen Sie das Kind eine Weile auf [[den Arm]]."
+    }
+   ],
+   "note": "el brazo = Arm. el codo y el hombro (schon bekannt) sind Teile davon. la cubeta schon bekannt. el yeso = Gips.",
+   "mc": {
+    "de_es": {
+     "correct": "el brazo",
+     "near": "la pierna",
+     "wrong": "el brazo de la persona",
+     "wrong2": "las piernas"
+    },
+    "es_de": {
+     "correct": "der Arm",
+     "near": "das Bein",
+     "wrong": "der Arm der Person",
+     "wrong2": "die Beine"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la pierna",
+   "meaning": "das Bein",
+   "id": "t-la-pierna",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Se le durmió [[la pierna]] de tanto estar sentada.",
+    "de": "[[Das Bein]] ist ihr eingeschlafen, weil sie so lange gesessen hat."
+   },
+   "alts": [
+    {
+     "es": "Le duele [[la pierna]] izquierda, sobre todo la rodilla.",
+     "de": "Ihr tut das linke [[Bein]] weh, vor allem das Knie."
+    },
+    {
+     "es": "Estire [[las piernas]] un rato, que el viaje es largo.",
+     "de": "Strecken Sie [[die Beine]] ein wenig, die Fahrt ist lang."
+    }
+   ],
+   "note": "la pierna = Bein. la rodilla (schon bekannt) ist das Knie. estirar = strecken.",
+   "mc": {
+    "de_es": {
+     "correct": "la pierna",
+     "near": "el brazo",
+     "wrong": "la pierna de la persona",
+     "wrong2": "los brazos"
+    },
+    "es_de": {
+     "correct": "das Bein",
+     "near": "der Arm",
+     "wrong": "das Bein der Person",
+     "wrong2": "die Arme"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el estómago",
+   "meaning": "der Magen",
+   "id": "t-el-estomago",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Le duele [[el estómago]] desde el mediodía.",
+    "de": "Ihr tut seit dem Mittag [[der Magen]] weh."
+   },
+   "alts": [
+    {
+     "es": "No le siente bien la comida, tiene [[el estómago]] sensible.",
+     "de": "Das Essen bekommt ihr nicht, sie hat einen empfindlichen [[Magen]]."
+    },
+    {
+     "es": "Tómese un té, se le va a asentar [[el estómago]].",
+     "de": "Trinken Sie einen Tee, dann beruhigt sich [[der Magen]]."
+    }
+   ],
+   "note": "el estómago = Magen. asentarse hier: sich beruhigen, sich setzen. el pecho (schon bekannt) ist die Brust, nicht der Bauch.",
+   "mc": {
+    "de_es": {
+     "correct": "el estómago",
+     "near": "el pecho",
+     "wrong": "el estómago de la persona",
+     "wrong2": "los pechos"
+    },
+    "es_de": {
+     "correct": "der Magen",
+     "near": "die Brust",
+     "wrong": "der Magen der Person",
+     "wrong2": "die Brüste"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el pelo",
+   "meaning": "das Haar, die Haare",
+   "id": "t-el-pelo",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Se le mojó [[el pelo]] con la llovizna.",
+    "de": "[[Die Haare]] sind ihr vom Nieselregen nass geworden."
+   },
+   "alts": [
+    {
+     "es": "Tiene [[el pelo]] muy corto, se lo cortó ayer.",
+     "de": "Sie hat sehr kurze [[Haare]], sie hat sie sich gestern schneiden lassen."
+    },
+    {
+     "es": "Quítese [[el pelo]] de la cara, que no ve.",
+     "de": "Streichen Sie sich [[die Haare]] aus dem Gesicht, sonst sehen Sie nichts."
+    }
+   ],
+   "note": "el pelo = Haar / die Haare insgesamt. la barba (schon bekannt) ist der Bart. la llovizna schon bekannt. Ein einzelnes Haar kann auch un pelo sein.",
+   "mc": {
+    "de_es": {
+     "correct": "el pelo",
+     "near": "la barba",
+     "wrong": "el pelo de la cabeza",
+     "wrong2": "las barbas"
+    },
+    "es_de": {
+     "correct": "das Haar",
+     "near": "der Bart",
+     "wrong": "das Kopfhaar",
+     "wrong2": "die Bärte"
+    }
+   },
+   "themes": [
+    "cuerpo"
+   ]
   }
  ]
 }

@@ -419,6 +419,668 @@
    "themes": [
     "infancia"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "la infancia",
+   "meaning": "die Kindheit",
+   "id": "t-la-infancia",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "En [[la infancia]] vivíamos cerca del río.",
+    "de": "In [[der Kindheit]] wohnten wir nahe am Fluss."
+   },
+   "alts": [
+    {
+     "es": "De [[la infancia]] le quedaron muchos recuerdos.",
+     "de": "Aus [[der Kindheit]] sind ihr viele Erinnerungen geblieben."
+    },
+    {
+     "es": "[[La infancia]] se le pasó en el campo, no en la ciudad.",
+     "de": "[[Die Kindheit]] hat er auf dem Land verbracht, nicht in der Stadt."
+    }
+   ],
+   "note": "la infancia = die Kindheit als Lebensabschnitt. de niña ist schon bekannt; hier das Substantiv selbst.",
+   "mc": {
+    "de_es": {
+     "correct": "la infancia",
+     "near": "la infanta",
+     "wrong": "la infancia de niño",
+     "wrong2": "las infantas"
+    },
+    "es_de": {
+     "correct": "die Kindheit",
+     "near": "die Infantin",
+     "wrong": "die Kindheit als Kind",
+     "wrong2": "die Infantinnen"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el juguete",
+   "meaning": "das Spielzeug",
+   "id": "t-el-juguete",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El juguete]] ya no sirve, está roto.",
+    "de": "[[Das Spielzeug]] geht nicht mehr, es ist kaputt."
+   },
+   "alts": [
+    {
+     "es": "Guarde [[los juguetes]] cuando termine de jugar.",
+     "de": "Räumen Sie [[das Spielzeug]] weg, wenn das Spielen zu Ende ist."
+    },
+    {
+     "es": "De niño no tenía muchos [[juguetes]], pero jugaba en el patio.",
+     "de": "Als Kind hatte er nicht viel [[Spielzeug]], aber er spielte im Hof."
+    }
+   ],
+   "note": "el juguete = das Spielzeug (der Gegenstand). el juego = das Spiel, die Partie.",
+   "mc": {
+    "de_es": {
+     "correct": "El juguete",
+     "near": "el juego",
+     "wrong": "el juguete del niño",
+     "wrong2": "los juegos"
+    },
+    "es_de": {
+     "correct": "das Spielzeug",
+     "near": "das Spiel",
+     "wrong": "das Kinderspielzeug",
+     "wrong2": "die Spiele"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el columpio",
+   "meaning": "die Schaukel",
+   "id": "t-el-columpio",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El niño está en [[el columpio]] y no quiere bajar.",
+    "de": "Das Kind sitzt auf [[der Schaukel]] und will nicht herunter."
+   },
+   "alts": [
+    {
+     "es": "Empuje un poco [[el columpio]], pero no tan fuerte.",
+     "de": "Geben Sie [[der Schaukel]] einen Schubs, aber nicht zu fest."
+    },
+    {
+     "es": "En la escuela había [[columpios]] y un resbaladero.",
+     "de": "In der Schule gab es [[Schaukeln]] und eine Rutsche."
+    }
+   ],
+   "note": "el columpio = Schaukel. el resbaladero (auch el tobogán) = Rutsche, besonders in Lateinamerika.",
+   "mc": {
+    "de_es": {
+     "correct": "el columpio",
+     "near": "el resbaladero",
+     "wrong": "el columpio del patio",
+     "wrong2": "los resbaladeros"
+    },
+    "es_de": {
+     "correct": "die Schaukel",
+     "near": "die Rutsche",
+     "wrong": "die Hofschaukel",
+     "wrong2": "die Rutschen"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el trompo",
+   "meaning": "der Kreisel",
+   "id": "t-el-trompo",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El trompo]] no pega, la punta ya está gasta.",
+    "de": "[[Der Kreisel]] trifft nicht, die Spitze ist schon abgenutzt."
+   },
+   "alts": [
+    {
+     "es": "En mi tiempo todos jugábamos al [[trompo]] en la calle.",
+     "de": "Zu meiner Zeit haben wir alle auf der Straße [[Kreisel]] gespielt."
+    },
+    {
+     "es": "Échele un lazo a [[el trompo]] y tírelo con fuerza.",
+     "de": "Wickeln Sie die Schnur um [[den Kreisel]] und werfen Sie ihn kräftig."
+    }
+   ],
+   "note": "el trompo = Kreisel, sehr typisches Kinderspiel in Mittelamerika. pega = er „fasst“, dreht sauber. la punta = die Spitze.",
+   "mc": {
+    "de_es": {
+     "correct": "El trompo",
+     "near": "la canica",
+     "wrong": "el trompo de madera",
+     "wrong2": "las canicas"
+    },
+    "es_de": {
+     "correct": "der Kreisel",
+     "near": "die Murmel",
+     "wrong": "der Holzkreisel",
+     "wrong2": "die Murmeln"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "las canicas",
+   "meaning": "die Murmeln",
+   "id": "t-las-canicas",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Perdió [[las canicas]] en un hoyo del patio.",
+    "de": "Er hat [[die Murmeln]] in einem Loch im Hof verloren."
+   },
+   "alts": [
+    {
+     "es": "Jugábamos a [[las canicas]] después de la escuela.",
+     "de": "Nach der Schule haben wir [[Murmeln]] gespielt."
+    },
+    {
+     "es": "Preste [[las canicas]] grandes, que las chiquitas se pierden.",
+     "de": "Leihen Sie [[die]] großen [[Murmeln]] aus, die kleinen gehen verloren."
+    }
+   ],
+   "note": "las canicas = Murmeln. In manchen Gegenden auch las bolitas. Typisches Straßenspiel.",
+   "mc": {
+    "de_es": {
+     "correct": "las canicas",
+     "near": "los trompos",
+     "wrong": "las canicas de vidrio",
+     "wrong2": "los trompo"
+    },
+    "es_de": {
+     "correct": "die Murmeln",
+     "near": "die Kreisel",
+     "wrong": "die Glasmurmeln",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "jugar a las escondidas",
+   "meaning": "Verstecken spielen",
+   "id": "t-jugar-a-las-escondidas",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Los niños van a [[jugar a las escondidas]] en el patio.",
+    "de": "Die Kinder werden im Hof [[Verstecken spielen]]."
+   },
+   "alts": [
+    {
+     "es": "De niña [[jugaba a las escondidas]] detrás de la pila.",
+     "de": "Als Kind [[habe]] ich hinter dem Waschbecken [[Verstecken gespielt]]."
+    },
+    {
+     "es": "No es bueno [[jugar a las escondidas]] cerca de la calle.",
+     "de": "Es ist nicht gut, in Straßennähe [[Verstecken zu spielen]]."
+    }
+   ],
+   "note": "jugar a las escondidas = Verstecken spielen. In manchen Ländern: al escondite. la pila hier = das Waschbecken im Hof (schon bekannt). \"jueguen\" is ustedes — use usted? For addressing several children maybe. Change s3 to usted singular or \"No es bueno jugar...\"",
+   "mc": {
+    "de_es": {
+     "correct": "jugar a las escondidas",
+     "near": "jugar a la escondida",
+     "wrong": "jugar a las escondidas ya",
+     "wrong2": "jugar a los escondidos"
+    },
+    "es_de": {
+     "correct": "Verstecken spielen",
+     "near": "(unüblicher Singular)",
+     "wrong": "schon Verstecken spielen",
+     "wrong2": "(falsch, Maskulinum)"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "criarse",
+   "meaning": "aufwachsen",
+   "id": "t-criarse",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Se crió]] en el campo, por eso sabe de animales.",
+    "de": "Er [[ist]] auf dem Land [[aufgewachsen]], darum kennt er sich mit Tieren aus."
+   },
+   "alts": [
+    {
+     "es": "Las dos primas [[se criaron]] juntas.",
+     "de": "Die beiden Cousinen [[sind]] zusammen [[aufgewachsen]]."
+    },
+    {
+     "es": "Me [[crié]] cerca de mi abuela.",
+     "de": "Ich [[bin]] nahe bei meiner Großmutter [[aufgewachsen]]."
+    }
+   ],
+   "note": "criarse = aufwachsen, groß werden (wo und mit wem). criar = aufziehen, erziehen (eine Person als Subjekt).",
+   "mc": {
+    "de_es": {
+     "correct": "Se crió",
+     "near": "se criaron juntos más",
+     "wrong": "se cría",
+     "wrong2": "se criaron"
+    },
+    "es_de": {
+     "correct": "ist aufgewachsen",
+     "near": "sind noch mehr zusammen aufgewachsen",
+     "wrong": "wächst auf",
+     "wrong2": "sind aufgewachsen"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el recreo",
+   "meaning": "die Pause (in der Schule)",
+   "id": "t-el-recreo",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "En [[el recreo]] salíamos todos al patio.",
+    "de": "In [[der Pause]] sind wir alle in den Hof gegangen."
+   },
+   "alts": [
+    {
+     "es": "[[El recreo]] dura solo quince minutos.",
+     "de": "[[Die Pause]] dauert nur fünfzehn Minuten."
+    },
+    {
+     "es": "Se le olvidó el refrigerio y en [[el recreo]] no comió.",
+     "de": "Er hat das Pausenbrot vergessen und in [[der Pause]] nichts gegessen."
+    }
+   ],
+   "note": "el recreo = Schulpause. el receso auch möglich, je nach Land. el refrigerio = kleine Stärkung, Pausenbrot.",
+   "mc": {
+    "de_es": {
+     "correct": "el recreo",
+     "near": "el receso largo",
+     "wrong": "el recreo de la escuela",
+     "wrong2": "los recesos largos"
+    },
+    "es_de": {
+     "correct": "die Pause",
+     "near": "die lange Unterbrechung",
+     "wrong": "die Schulpause",
+     "wrong2": "die langen Unterbrechungen"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la merienda",
+   "meaning": "die Zwischenmahlzeit, das Abendbrot (je nach Land)",
+   "id": "t-la-merienda",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "A las cuatro tomábamos [[la merienda]] en la cocina.",
+    "de": "Um vier haben wir in der Küche [[die Zwischenmahlzeit]] eingenommen."
+   },
+   "alts": [
+    {
+     "es": "Prepare [[la merienda]] para los niños, que ya vienen de la escuela.",
+     "de": "Machen Sie [[die Zwischenmahlzeit]] für die Kinder fertig, sie kommen gleich aus der Schule."
+    },
+    {
+     "es": "En [[la merienda]] había pan con frijoles y un fresco.",
+     "de": "Zu [[der Zwischenmahlzeit]] gab es Brot mit Bohnen und ein Erfrischungsgetränk (fresco)."
+    }
+   ],
+   "note": "la merienda = Zwischenmahlzeit, oft nachmittags nach der Schule; in manchen Ländern auch das Abendessen. un fresco schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "la merienda",
+     "near": "el almuerzo",
+     "wrong": "la merienda de la tarde",
+     "wrong2": "los almuerzos"
+    },
+    "es_de": {
+     "correct": "die Zwischenmahlzeit",
+     "near": "das Mittagessen",
+     "wrong": "die Nachmittagsmahlzeit",
+     "wrong2": "die Mittagessen"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "disfrazarse",
+   "meaning": "sich verkleiden, ein Kostüm anziehen",
+   "id": "t-disfrazarse",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Se disfrazó]] de brujo para la posada.",
+    "de": "Er [[hat sich]] für die Posada als Hexer [[verkleidet]]."
+   },
+   "alts": [
+    {
+     "es": "Los niños se quieren [[disfrazar]] de animales.",
+     "de": "Die Kinder wollen sich als Tiere [[verkleiden]]."
+    },
+    {
+     "es": "¿De qué se [[disfrazó]] usted de niña?",
+     "de": "Als was [[haben]] Sie sich als Kind [[verkleidet]]?"
+    }
+   ],
+   "note": "disfrazarse = sich verkleiden. el disfraz = das Kostüm. la posada schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "Se disfrazó",
+     "near": "se disfrazaron raro",
+     "wrong": "se disfraza",
+     "wrong2": "se disfrazaron"
+    },
+    "es_de": {
+     "correct": "hat sich verkleidet",
+     "near": "haben sich merkwürdig verkleidet",
+     "wrong": "verkleidet sich",
+     "wrong2": "haben sich verkleidet"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la rayuela",
+   "meaning": "das Himmel-und-Hölle-Spiel, das Hüpfspiel",
+   "id": "t-la-rayuela",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Dibuje [[la rayuela]] en el suelo con una tiza.",
+    "de": "Malen Sie [[das Hüpfspiel]] mit Kreide auf den Boden."
+   },
+   "alts": [
+    {
+     "es": "En [[la rayuela]] hay que tirar la piedra y saltar.",
+     "de": "Bei [[dem Hüpfspiel]] wirft man den Stein und hüpft."
+    },
+    {
+     "es": "De niña jugaba a [[la rayuela]] frente a la casa.",
+     "de": "Als Kind habe ich vor dem Haus [[Himmel und Hölle]] gespielt."
+    }
+   ],
+   "note": "la rayuela = Himmel-und-Hölle, auf den Boden gemaltes Hüpfspiel. la tiza = Kreide.",
+   "mc": {
+    "de_es": {
+     "correct": "la rayuela",
+     "near": "el trompo",
+     "wrong": "la rayuela de la calle",
+     "wrong2": "los trompos"
+    },
+    "es_de": {
+     "correct": "das Hüpfspiel",
+     "near": "der Kreisel",
+     "wrong": "das Hüpfspiel auf der Straße",
+     "wrong2": "die Kreisel"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "gatear",
+   "meaning": "krabbeln",
+   "id": "t-gatear",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El bebé ya [[gatea]] por toda la casa.",
+    "de": "Das Baby [[krabbelt]] schon durchs ganze Haus."
+   },
+   "alts": [
+    {
+     "es": "Antes de caminar, casi todos [[gatean]].",
+     "de": "Bevor sie laufen, [[krabbeln]] fast alle."
+    },
+    {
+     "es": "¡Cuidado, [[gatea]] hacia la cocina!",
+     "de": "Vorsicht, es [[krabbelt]] in Richtung Küche!"
+    }
+   ],
+   "note": "gatear = krabbeln (wie eine Katze, daher der Wortstamm gato). el bebé = der Säugling, das Kleinkind.",
+   "mc": {
+    "de_es": {
+     "correct": "gatea",
+     "near": "gatearon rápido",
+     "wrong": "gatee",
+     "wrong2": "gatearon"
+    },
+    "es_de": {
+     "correct": "krabbelt",
+     "near": "krabbelten schnell",
+     "wrong": "krabbeln Sie",
+     "wrong2": "krabbelten"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "en aquel entonces",
+   "meaning": "damals, zu jener Zeit",
+   "id": "t-en-aquel-entonces",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[En aquel entonces]] no había tanto tráfico.",
+    "de": "[[Damals]] gab es noch nicht so viel Verkehr."
+   },
+   "alts": [
+    {
+     "es": "[[En aquel entonces]] vivíamos todos en la misma casa.",
+     "de": "[[Damals]] haben wir alle im selben Haus gewohnt."
+    },
+    {
+     "es": "Era más barato [[en aquel entonces]], ahora no.",
+     "de": "Es war [[damals]] billiger, heute nicht mehr."
+    }
+   ],
+   "note": "en aquel entonces = damals, zu jener Zeit. Passt gut zum Imperfecto (Gewohnheiten von früher).",
+   "mc": {
+    "de_es": {
+     "correct": "En aquel entonces",
+     "near": "en aquella entonces",
+     "wrong": "en aquel entonces ya",
+     "wrong2": "en aquellos entonces"
+    },
+    "es_de": {
+     "correct": "damals",
+     "near": "(falsch, Kongruenz)",
+     "wrong": "schon damals",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el resbaladero",
+   "meaning": "die Rutsche",
+   "id": "t-el-resbaladero",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Los niños se van en [[el resbaladero]] una y otra vez.",
+    "de": "Die Kinder gehen immer wieder die [[Rutsche]] hinunter."
+   },
+   "alts": [
+    {
+     "es": "[[El resbaladero]] está mojado, no se suba ahora.",
+     "de": "[[Die Rutsche]] ist nass, steigen Sie jetzt nicht hinauf."
+    },
+    {
+     "es": "En el recreo había columpio y [[resbaladero]].",
+     "de": "In der Pause gab es eine Schaukel und eine [[Rutsche]]."
+    }
+   ],
+   "note": "el resbaladero = Rutsche, in Lateinamerika sehr üblich. Auch: el tobogán. el columpio (schon bekannt) ist die Schaukel. die beiden stehen oft nebeneinander im Hof oder in der Schule.",
+   "mc": {
+    "de_es": {
+     "correct": "el resbaladero",
+     "near": "el columpio",
+     "wrong": "el resbaladero del patio",
+     "wrong2": "los columpios"
+    },
+    "es_de": {
+     "correct": "die Rutsche",
+     "near": "die Schaukel",
+     "wrong": "die Hofrutsche",
+     "wrong2": "die Schaukeln"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la cuna",
+   "meaning": "die Wiege, das Babybett",
+   "id": "t-la-cuna",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El bebé ya se durmió en [[la cuna]].",
+    "de": "Das Baby ist schon in [[der Wiege]] eingeschlafen."
+   },
+   "alts": [
+    {
+     "es": "Acerque [[la cuna]] un poco, que se oye si llora.",
+     "de": "Rücken Sie [[die Wiege]] näher, dann hört man, wenn es weint."
+    },
+    {
+     "es": "De niña dormía yo en [[esa cuna]], ahora es de mi sobrina.",
+     "de": "Als Kind habe ich in [[dieser Wiege]] geschlafen, jetzt gehört sie meiner Nichte."
+    }
+   ],
+   "note": "la cuna = Wiege oder Babybett. la hamaca (Hängematte) ist etwas anderes, auch wenn Kleine dort ebenfalls schlafen können. la sobrina entspricht el sobrino (schon bekannt).",
+   "mc": {
+    "de_es": {
+     "correct": "la cuna",
+     "near": "la hamaca",
+     "wrong": "la cuna del bebé",
+     "wrong2": "las hamacas"
+    },
+    "es_de": {
+     "correct": "die Wiege / das Babybett",
+     "near": "die Hängematte",
+     "wrong": "das Babybett",
+     "wrong2": "die Hängematten"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la muñeca (de juguete)",
+   "meaning": "die Puppe",
+   "id": "t-la-muneca-de-juguete",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "La niña no suelta [[la muñeca (de juguete)]], hasta para comer la trae.",
+    "de": "Das Mädchen lässt [[die Puppe]] nicht los, sogar zum Essen nimmt sie sie mit."
+   },
+   "alts": [
+    {
+     "es": "Se le rompió un brazo a [[la muñeca (de juguete)]], hay que remendarlo.",
+     "de": "[[Der Puppe]] ist ein Arm abgebrochen, man muss ihn flicken."
+    },
+    {
+     "es": "De niña yo tenía una [[muñeca (de juguete)]] de trapo.",
+     "de": "Als Kind hatte ich eine Stoff-[[puppe]]."
+    }
+   ],
+   "note": "la muñeca (de juguete) = Puppe. Wichtig: la muñeca ohne Zusatz ist auch das Handgelenk (schon bekannt, Körper). Deshalb hier der Klammerzusatz. remendar schon bekannt. de trapo = aus Stoff.",
+   "mc": {
+    "de_es": {
+     "correct": "la muñeca (de juguete)",
+     "near": "la muñeca (de la mano)",
+     "wrong": "la muñeca de trapo",
+     "wrong2": "las muñecas (de la mano)"
+    },
+    "es_de": {
+     "correct": "die Puppe",
+     "near": "das Handgelenk",
+     "wrong": "die Stoffpuppe",
+     "wrong2": "die Handgelenke"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
   }
  ]
 }

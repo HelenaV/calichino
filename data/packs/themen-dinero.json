@@ -618,6 +618,457 @@
    "themes": [
     "dinero"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "la tarjeta de débito",
+   "meaning": "die Debitkarte",
+   "id": "t-la-tarjeta-de-debito",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "¿Puedo pagar con [[la tarjeta de débito]]?",
+    "de": "Kann ich mit [[der Debitkarte]] zahlen?"
+   },
+   "alts": [
+    {
+     "es": "En esta pulpería no aceptan [[la tarjeta de débito]], solo efectivo.",
+     "de": "In diesem kleinen Laden nehmen sie [[die Debitkarte]] nicht, nur Bargeld."
+    },
+    {
+     "es": "Saque [[la tarjeta de débito]] del monedero antes de la caja.",
+     "de": "Holen Sie [[die Debitkarte]] vor der Kasse aus dem Portemonnaie."
+    }
+   ],
+   "note": "la tarjeta de débito = Debitkarte, das Geld geht direkt vom Konto ab. Unterschied zur Kreditkarte: la tarjeta de crédito.",
+   "mc": {
+    "de_es": {
+     "correct": "la tarjeta de débito",
+     "near": "la tarjeta de débita",
+     "wrong": "la tarjeta del débito",
+     "wrong2": "las tarjetas de débita"
+    },
+    "es_de": {
+     "correct": "die Debitkarte",
+     "near": "(falsch: débita)",
+     "wrong": "die Karte des Debits",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la tarjeta de crédito",
+   "meaning": "die Kreditkarte",
+   "id": "t-la-tarjeta-de-credito",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Pagué con [[la tarjeta de crédito]] y lo voy a pagar en cuotas.",
+    "de": "Ich habe mit [[der Kreditkarte]] bezahlt und zahle es in Raten."
+   },
+   "alts": [
+    {
+     "es": "No lleve tanta deuda en [[la tarjeta de crédito]].",
+     "de": "Machen Sie nicht so viele Schulden auf [[der Kreditkarte]]."
+    },
+    {
+     "es": "¿Aceptan [[la tarjeta de crédito]] o solo débito?",
+     "de": "Nehmen Sie [[die Kreditkarte]] oder nur Debit?"
+    }
+   ],
+   "note": "la tarjeta de crédito = Kreditkarte. Oft in Raten (cuotas). débito geht sofort vom Konto ab.",
+   "mc": {
+    "de_es": {
+     "correct": "la tarjeta de crédito",
+     "near": "la tarjeta de credencia",
+     "wrong": "la tarjeta del crédito",
+     "wrong2": "las tarjetas de credencia"
+    },
+    "es_de": {
+     "correct": "die Kreditkarte",
+     "near": "(falsch: credencia)",
+     "wrong": "die Karte des Kredits",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el banco",
+   "meaning": "die Bank (Geldinstitut)",
+   "id": "t-el-banco",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Tengo que ir a [[el banco]] a recoger una tarjeta.",
+    "de": "Ich muss zu [[der Bank]] gehen, um eine Karte abzuholen."
+   },
+   "alts": [
+    {
+     "es": "[[El banco]] cierra a las cuatro, vaya más temprano.",
+     "de": "[[Die Bank]] schließt um vier, gehen Sie früher."
+    },
+    {
+     "es": "Hay mucha fila en [[el banco]] los viernes.",
+     "de": "Freitags ist bei [[der Bank]] immer eine lange Schlange."
+    }
+   ],
+   "note": "el banco = Geldinstitut (und auch: Sitzbank). la banca = das Bankwesen, seltener die Sitzbank. recoger = abholen.",
+   "mc": {
+    "de_es": {
+     "correct": "el banco",
+     "near": "la banca",
+     "wrong": "el banco de la esquina",
+     "wrong2": "las bancas"
+    },
+    "es_de": {
+     "correct": "die Bank",
+     "near": "das Bankwesen / die Sitzbank (je nach Kontext)",
+     "wrong": "die Bank an der Ecke",
+     "wrong2": "die Sitzbänke"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el cajero automático",
+   "meaning": "der Geldautomat",
+   "id": "t-el-cajero-automatico",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "No hay efectivo, tengo que pasar a [[el cajero automático]].",
+    "de": "Ich habe kein Bargeld, ich muss am [[Geldautomaten]] Geld holen."
+   },
+   "alts": [
+    {
+     "es": "[[El cajero automático]] de este banco no tiene billetes.",
+     "de": "[[Der Geldautomat]] dieser Bank hat keine Scheine mehr."
+    },
+    {
+     "es": "Cobre una comisión si usa [[el cajero automático]] de otro banco.",
+     "de": "Es fällt eine Gebühr an, wenn Sie [[den Geldautomaten]] einer anderen Bank nutzen."
+    }
+   ],
+   "note": "el cajero automático (auch cajero) = Geldautomat. Nicht verwechseln mit el cajero / la cajera = Kassierer(in) im Laden.",
+   "mc": {
+    "de_es": {
+     "correct": "el cajero automático",
+     "near": "la cajera automática",
+     "wrong": "el cajero de automático",
+     "wrong2": "las cajeras automáticas"
+    },
+    "es_de": {
+     "correct": "der Geldautomat",
+     "near": "die automatische Kassiererin",
+     "wrong": "(falsch gebildet)",
+     "wrong2": "die automatischen Kassiererinnen"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "gastar",
+   "meaning": "ausgeben (Geld)",
+   "id": "t-gastar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Gastó]] todo el sueldo en la primera semana.",
+    "de": "Sie [[hat]] das ganze Gehalt in der ersten Woche [[ausgegeben]]."
+   },
+   "alts": [
+    {
+     "es": "No [[gaste]] tanto en cosas que no necesita.",
+     "de": "[[Geben Sie]] nicht so viel für Dinge [[aus]], die Sie nicht brauchen."
+    },
+    {
+     "es": "¿En qué [[gastó]] usted tanto dinero?",
+     "de": "Wofür [[haben]] Sie so viel Geld [[ausgegeben]]?"
+    }
+   ],
+   "note": "gastar = Geld ausgeben. el gasto = die Ausgabe. Nicht verwechseln mit está gastado = ist abgenutzt (schon bekannt).",
+   "mc": {
+    "de_es": {
+     "correct": "Gastó",
+     "near": "gastaron mal",
+     "wrong": "gasta",
+     "wrong2": "gastaron"
+    },
+    "es_de": {
+     "correct": "hat ausgegeben",
+     "near": "haben schlecht ausgegeben",
+     "wrong": "gibt aus",
+     "wrong2": "haben ausgegeben"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el gasto",
+   "meaning": "die Ausgabe, die Unkosten",
+   "id": "t-el-gasto",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El alquiler es [[el gasto]] más grande del mes.",
+    "de": "Die Miete ist [[die]] größte [[Ausgabe]] im Monat."
+   },
+   "alts": [
+    {
+     "es": "Hay que cuidar [[los gastos]], si no no alcanza.",
+     "de": "Man muss auf [[die Ausgaben]] achten, sonst reicht es nicht."
+    },
+    {
+     "es": "Ese [[gasto]] no estaba en el presupuesto.",
+     "de": "Diese [[Ausgabe]] war nicht im Budget."
+    }
+   ],
+   "note": "el gasto = Ausgabe, Unkosten. los gastos = die laufenden Ausgaben. Dazu das Verb gastar.",
+   "mc": {
+    "de_es": {
+     "correct": "el gasto",
+     "near": "la gasta",
+     "wrong": "el gasto de la casa",
+     "wrong2": "las gastas"
+    },
+    "es_de": {
+     "correct": "die Ausgabe",
+     "near": "(falsch, Femininum)",
+     "wrong": "die Haushaltsausgabe",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "depositar",
+   "meaning": "einzahlen, einzahlen aufs Konto",
+   "id": "t-depositar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Deposite]] el dinero hoy, que mañana no abre el banco.",
+    "de": "[[Zahlen Sie]] das Geld heute [[ein]], morgen hat die Bank zu."
+   },
+   "alts": [
+    {
+     "es": "Ya [[depositó]] la cuota del préstamo.",
+     "de": "Sie [[hat]] die Kreditrate schon [[eingezahlt]]."
+    },
+    {
+     "es": "¿Dónde se [[deposita]] el cheque, en ventanilla o en el cajero?",
+     "de": "Wo [[zahlt]] man den Scheck [[ein]], am Schalter oder am Automaten?"
+    }
+   ],
+   "note": "depositar = Geld einzahlen, aufs Konto legen. Gegenteil im Alltag oft: retirar / sacar dinero.",
+   "mc": {
+    "de_es": {
+     "correct": "Deposite",
+     "near": "depositen",
+     "wrong": "deposita",
+     "wrong2": "depositan"
+    },
+    "es_de": {
+     "correct": "zahlen Sie ein",
+     "near": "zahlen Sie (Plural) ein",
+     "wrong": "zahlt ein",
+     "wrong2": "zahlen ein"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el suelto",
+   "meaning": "das Kleingeld",
+   "id": "t-el-suelto",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "¿Tiene [[el suelto]]? No tengo monedas para el bus.",
+    "de": "Haben Sie [[Kleingeld]]? Ich habe keine Münzen für den Bus."
+   },
+   "alts": [
+    {
+     "es": "Pida [[el suelto]] en la pulpería antes de salir.",
+     "de": "Holen Sie sich [[Kleingeld]] im kleinen Laden, bevor Sie losgehen."
+    },
+    {
+     "es": "No cargo [[suelto]], solo billetes grandes.",
+     "de": "Ich habe kein [[Kleingeld]] dabei, nur große Scheine."
+    }
+   ],
+   "note": "el suelto = Kleingeld (Münzen und kleine Scheine). Nicht verwechseln mit el vuelto = das herausgegebene Wechselgeld.",
+   "mc": {
+    "de_es": {
+     "correct": "el suelto",
+     "near": "la suelta",
+     "wrong": "el suelto de monedas",
+     "wrong2": "las sueltas"
+    },
+    "es_de": {
+     "correct": "das Kleingeld",
+     "near": "(falsch, Femininum)",
+     "wrong": "das Münzgeld",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el saldo",
+   "meaning": "der Kontostand, das Guthaben",
+   "id": "t-el-saldo",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Revise [[el saldo]] antes de pagar con la tarjeta.",
+    "de": "Prüfen Sie [[den Kontostand]], bevor Sie mit der Karte zahlen."
+   },
+   "alts": [
+    {
+     "es": "No le alcanza [[el saldo]] para esa compra.",
+     "de": "[[Das Guthaben]] reicht für diesen Einkauf nicht."
+    },
+    {
+     "es": "¿Cuánto le queda de [[saldo]] este mes?",
+     "de": "Wie viel [[Guthaben]] bleibt Ihnen diesen Monat?"
+    }
+   ],
+   "note": "el saldo = Kontostand, Guthaben. recargar saldo (schon bekannt) meint oft das Guthaben auf dem Handy.",
+   "mc": {
+    "de_es": {
+     "correct": "el saldo",
+     "near": "la saldo",
+     "wrong": "el saldo de la cuenta",
+     "wrong2": "las saldos"
+    },
+    "es_de": {
+     "correct": "der Kontostand",
+     "near": "(falsch, Femininum)",
+     "wrong": "der Kontostand des Kontos",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el presupuesto",
+   "meaning": "das Budget, der Kostenplan",
+   "id": "t-el-presupuesto",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ese gasto no entra en [[el presupuesto]] de la casa.",
+    "de": "Diese Ausgabe fällt nicht unter [[das Budget]] des Haushalts."
+   },
+   "alts": [
+    {
+     "es": "Hay que armar [[el presupuesto]] antes de la quincena.",
+     "de": "Man muss [[das Budget]] vor der Monatsmitte aufstellen."
+    },
+    {
+     "es": "Con este [[presupuesto]] no se puede ir de viaje.",
+     "de": "Mit diesem [[Budget]] kann man nicht verreisen."
+    }
+   ],
+   "note": "el presupuesto = Budget, Kostenvoranschlag, Haushaltsplan. armar el presupuesto = den Plan aufstellen. la quincena = Lohn- / Zweiwöchenschaft.",
+   "mc": {
+    "de_es": {
+     "correct": "el presupuesto",
+     "near": "la presupuesta",
+     "wrong": "el presupuesto del mes",
+     "wrong2": "las presupuestas"
+    },
+    "es_de": {
+     "correct": "das Budget",
+     "near": "(falsch, Femininum)",
+     "wrong": "das Monatsbudget",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "sacar dinero",
+   "meaning": "Geld abheben",
+   "id": "t-sacar-dinero",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Tengo que [[sacar dinero]] antes de ir al mercado.",
+    "de": "Ich muss [[Geld abheben]], bevor ich auf den Markt gehe."
+   },
+   "alts": [
+    {
+     "es": "¿Dónde se puede [[sacar dinero]] cerca de aquí?",
+     "de": "Wo kann man hier in der Nähe [[Geld abheben]]?"
+    },
+    {
+     "es": "No pude [[sacar dinero]], el cajero estaba fuera de servicio.",
+     "de": "Ich konnte kein [[Geld abheben]], der Automat war außer Betrieb."
+    }
+   ],
+   "note": "sacar dinero = Geld abheben. Auch: retirar dinero. fuera de servicio = außer Betrieb.",
+   "mc": {
+    "de_es": {
+     "correct": "sacar dinero",
+     "near": "sacar dineros",
+     "wrong": "sacar el dinero ya",
+     "wrong2": "sacar de dineros"
+    },
+    "es_de": {
+     "correct": "Geld abheben",
+     "near": "(falsch, Plural)",
+     "wrong": "das Geld schon abheben",
+     "wrong2": "(falsch gebildet)"
+    }
+   },
+   "themes": [
+    "dinero"
+   ]
   }
  ]
 }

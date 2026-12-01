@@ -331,6 +331,498 @@
    "themes": [
     "preguntar"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿cómo se escribe?",
+   "meaning": "wie schreibt man das?",
+   "id": "t-como-se-escribe",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Disculpe, [[¿cómo se escribe?]] No vi bien el letrero.",
+    "de": "Entschuldigung, [[wie schreibt man das?]] Ich habe das Schild nicht genau gesehen."
+   },
+   "alts": [
+    {
+     "es": "[[¿Cómo se escribe]] su apellido, con s o con z?",
+     "de": "[[Wie schreibt man]] Ihren Nachnamen, mit s oder mit z?"
+    },
+    {
+     "es": "Cuando no esté segura, pregunte [[¿cómo se escribe?]]",
+     "de": "Wenn Sie unsicher sind, fragen Sie [[wie schreibt man das?]]"
+    }
+   ],
+   "note": "¿cómo se escribe? = Frage nach der Schreibweise. se ist unpersönlich: „wie schreibt man…“. ¿cómo se dice? ist schon bekannt (Aussprache / Ausdruck).",
+   "mc": {
+    "de_es": {
+     "correct": "¿cómo se escribe?",
+     "near": "¿cómo se escriba?",
+     "wrong": "¿cómo se escribe ya?",
+     "wrong2": "¿cómo se escriben mal?"
+    },
+    "es_de": {
+     "correct": "wie schreibt man das?",
+     "near": "(falsch, Subjuntivo)",
+     "wrong": "wie schreibt man das schon?",
+     "wrong2": "(andere Form)"
+    }
+   },
+   "themes": [
+    "preguntar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿puede hablar más despacio?",
+   "meaning": "können Sie langsamer sprechen?",
+   "id": "t-puede-hablar-mas-despacio",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[¿Puede hablar más despacio?]], no le alcanzo.",
+    "de": "[[Können Sie langsamer sprechen?]], ich komme nicht mit."
+   },
+   "alts": [
+    {
+     "es": "Disculpe, [[¿puede hablar más despacio]] un poco?",
+     "de": "Entschuldigung, [[können Sie]] noch etwas [[langsamer sprechen]]?"
+    },
+    {
+     "es": "Cuando no entiende, diga [[¿puede hablar más despacio?]]",
+     "de": "Wenn Sie nicht mitkommen, sagen Sie [[können Sie langsamer sprechen?]]"
+    }
+   ],
+   "note": "más despacio = langsamer. alcanzar hier: mitkommen. Höfliche usted-Frage.",
+   "mc": {
+    "de_es": {
+     "correct": "¿Puede hablar más despacio?",
+     "near": "¿puede hablar más despacio usted ya?",
+     "wrong": "¿puedes hablar más despacio?",
+     "wrong2": "¿pueden hablar más despacios?"
+    },
+    "es_de": {
+     "correct": "können Sie langsamer sprechen?",
+     "near": "(überladen)",
+     "wrong": "kannst du langsamer sprechen?",
+     "wrong2": "(falsch, Kongruenz)"
+    }
+   },
+   "themes": [
+    "preguntar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "no entendí",
+   "meaning": "ich habe es nicht verstanden",
+   "id": "t-no-entendi",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[No entendí]], ¿me lo puede repetir?",
+    "de": "[[Ich habe es nicht verstanden]], können Sie es wiederholen?"
+   },
+   "alts": [
+    {
+     "es": "[[No entendí]] la última parte, ¿qué dijo después de la fecha?",
+     "de": "[[Ich habe]] den letzten Teil [[nicht verstanden]], was sagten Sie nach dem Datum?"
+    },
+    {
+     "es": "Si [[no entendió]], mejor pregunte de una vez.",
+     "de": "Wenn Sie es [[nicht verstanden haben]], fragen Sie lieber gleich."
+    }
+   ],
+   "note": "no entendí = klare, höfliche Rückmeldung. ¿me lo repite? ist schon bekannt und passt oft direkt dahinter.",
+   "mc": {
+    "de_es": {
+     "correct": "No entendí",
+     "near": "no entendí ya",
+     "wrong": "no entendía mal",
+     "wrong2": "no entendimos mal"
+    },
+    "es_de": {
+     "correct": "ich habe es nicht verstanden",
+     "near": "ich habe es schon nicht verstanden",
+     "wrong": "ich verstand es falsch",
+     "wrong2": "wir haben es falsch verstanden"
+    }
+   },
+   "themes": [
+    "preguntar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿qué quiere decir?",
+   "meaning": "was bedeutet das, was wollen Sie damit sagen?",
+   "id": "t-que-quiere-decir",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "No conozco esta palabra, [[¿qué quiere decir?]]",
+    "de": "Ich kenne dieses Wort nicht, [[was bedeutet das?]]"
+   },
+   "alts": [
+    {
+     "es": "No le seguí, [[¿qué quiere decir]] con eso?",
+     "de": "Ich bin nicht mitgekommen, [[was wollen Sie]] damit [[sagen]]?"
+    },
+    {
+     "es": "Cuando un letrero no esté claro, pregunte [[¿qué quiere decir?]]",
+     "de": "Wenn ein Schild unklar ist, fragen Sie [[was bedeutet das?]]"
+    }
+   ],
+   "note": "¿qué quiere decir? = was bedeutet das / was ist gemeint. Nah bei ¿qué significa? (schon bekannt), oft auch: „was wollen Sie damit sagen?“",
+   "mc": {
+    "de_es": {
+     "correct": "¿qué quiere decir?",
+     "near": "¿qué quiere dices?",
+     "wrong": "¿qué quiere decir ya?",
+     "wrong2": "¿qué quieren dices?"
+    },
+    "es_de": {
+     "correct": "was bedeutet das?",
+     "near": "(falsch, Form)",
+     "wrong": "was bedeutet das schon?",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "preguntar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿me puede mostrar?",
+   "meaning": "können Sie es mir zeigen?",
+   "id": "t-me-puede-mostrar",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[¿Me puede mostrar?]] No sé cómo se abre esta tapa.",
+    "de": "[[Können Sie es mir zeigen?]] Ich weiß nicht, wie man diesen Deckel öffnet."
+   },
+   "alts": [
+    {
+     "es": "Disculpe, [[¿me puede mostrar]] dónde queda la caja?",
+     "de": "Entschuldigung, [[können Sie mir zeigen]], wo die Kasse ist?"
+    },
+    {
+     "es": "Si no halla el producto, pregunte [[¿me puede mostrar?]]",
+     "de": "Wenn Sie die Ware nicht finden, fragen Sie [[können Sie es mir zeigen?]]"
+    }
+   ],
+   "note": "mostrar = zeigen. Höfliche Bitte mit usted. ¿dónde queda? ist schon bekannt; hier geht es um das Zeigen selbst.",
+   "mc": {
+    "de_es": {
+     "correct": "¿Me puede mostrar?",
+     "near": "¿me puede muestro?",
+     "wrong": "¿me puede mostrar ya?",
+     "wrong2": "¿me pueden muestro?"
+    },
+    "es_de": {
+     "correct": "können Sie es mir zeigen?",
+     "near": "(falsch, Form)",
+     "wrong": "können Sie es mir schon zeigen?",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "preguntar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "perdón, una pregunta",
+   "meaning": "Verzeihung, eine Frage",
+   "id": "t-perdon-una-pregunta",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Perdón, una pregunta]]: ¿este bus pasa por el centro?",
+    "de": "[[Verzeihung, eine Frage]]: fährt dieser Bus durchs Zentrum?"
+   },
+   "alts": [
+    {
+     "es": "Diga [[perdón, una pregunta]] antes de interrumpir.",
+     "de": "Sagen Sie [[Verzeihung, eine Frage]], bevor Sie unterbrechen."
+    },
+    {
+     "es": "[[Perdón, una pregunta]], ¿a qué hora cierran?",
+     "de": "[[Verzeihung, eine Frage]], um wie viel Uhr schließen Sie?"
+    }
+   ],
+   "note": "Höflicher Einstieg, bevor man fragt. Passt zu disculpe und zu ¿le puedo preguntar algo? (schon bekannt).",
+   "mc": {
+    "de_es": {
+     "correct": "Perdón, una pregunta",
+     "near": "perdón, unas pregunta",
+     "wrong": "perdón, una pregunta ya",
+     "wrong2": "perdón, unos preguntas"
+    },
+    "es_de": {
+     "correct": "Verzeihung, eine Frage",
+     "near": "(falsch: unas pregunta)",
+     "wrong": "Verzeihung, schon eine Frage",
+     "wrong2": "(falsch: unos preguntas)"
+    }
+   },
+   "themes": [
+    "preguntar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿me puede ayudar?",
+   "meaning": "können Sie mir helfen?",
+   "id": "t-me-puede-ayudar",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[¿Me puede ayudar?]] Estas bolsas se me caen.",
+    "de": "[[Können Sie mir helfen?]] Diese Tüten fallen mir herunter."
+   },
+   "alts": [
+    {
+     "es": "Señor, [[¿me puede ayudar]]? No hallo la parada.",
+     "de": "Entschuldigung, [[können Sie mir helfen]]? Ich finde die Haltestelle nicht."
+    },
+    {
+     "es": "Cuando no alcance, pregunte [[¿me puede ayudar?]]",
+     "de": "Wenn Sie nicht herankommen, fragen Sie [[können Sie mir helfen?]]"
+    }
+   ],
+   "note": "Direkte, höfliche Bitte um Hilfe (usted). Im Laden oft die Gegenrichtung: ¿en qué le puedo ayudar? (schon bekannt).",
+   "mc": {
+    "de_es": {
+     "correct": "¿Me puede ayudar?",
+     "near": "¿me puede ayudo?",
+     "wrong": "¿me puede ayudar ya?",
+     "wrong2": "¿me pueden ayudo?"
+    },
+    "es_de": {
+     "correct": "können Sie mir helfen?",
+     "near": "(falsch, Form)",
+     "wrong": "können Sie mir schon helfen?",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "preguntar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿qué le parece?",
+   "meaning": "was halten Sie davon, wie finden Sie das?",
+   "id": "t-que-le-parece",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[¿Qué le parece?]] ¿Lo dejamos para mañana?",
+    "de": "[[Was halten Sie davon?]] Verschieben wir es auf morgen?"
+   },
+   "alts": [
+    {
+     "es": "Probó la sopa y le pregunté: [[¿qué le parece?]]",
+     "de": "Sie hat die Suppe probiert, und ich fragte: [[wie finden Sie sie?]]"
+    },
+    {
+     "es": "Antes de decidir, pregunte [[¿qué le parece?]]",
+     "de": "Fragen Sie [[was halten Sie davon?]], bevor Sie entscheiden."
+    }
+   ],
+   "note": "¿qué le parece? = um die Meinung der anderen Person bitten, höflich mit le (usted). parecer = scheinen, finden.",
+   "mc": {
+    "de_es": {
+     "correct": "¿Qué le parece?",
+     "near": "¿qué le parezco?",
+     "wrong": "¿qué le parece ya?",
+     "wrong2": "¿qué les parezco?"
+    },
+    "es_de": {
+     "correct": "was halten Sie davon?",
+     "near": "(falsch: parezco)",
+     "wrong": "was halten Sie schon davon?",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "preguntar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "no oí bien",
+   "meaning": "ich habe nicht gut gehört",
+   "id": "t-no-oi-bien",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[No oí bien]], ¿me lo puede repetir?",
+    "de": "[[Ich habe nicht gut gehört]], können Sie das wiederholen?"
+   },
+   "alts": [
+    {
+     "es": "Con el ruido del bus [[no oí bien]] la parada.",
+     "de": "Beim Lärm des Busses [[habe ich]] die Haltestelle [[nicht gut gehört]]."
+    },
+    {
+     "es": "Si [[no oyó bien]], mejor pregunte otra vez.",
+     "de": "Wenn Sie [[nicht gut gehört haben]], fragen Sie lieber noch einmal."
+    }
+   ],
+   "note": "oír = hören (den Laut). entender = verstehen (den Sinn). Beides kann man hintereinander sagen: no oí bien, no entendí.",
+   "mc": {
+    "de_es": {
+     "correct": "No oí bien",
+     "near": "no oí bien ya",
+     "wrong": "no oía bien mal",
+     "wrong2": "no oímos bien mal"
+    },
+    "es_de": {
+     "correct": "ich habe nicht gut gehört",
+     "near": "ich habe schon nicht gut gehört",
+     "wrong": "ich hörte schlecht",
+     "wrong2": "wir haben schlecht gehört"
+    }
+   },
+   "themes": [
+    "preguntar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿me permite?",
+   "meaning": "erlauben Sie, darf ich?",
+   "id": "t-me-permite",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[¿Me permite?]] Esta fila es más rápida.",
+    "de": "[[Darf ich?]] Diese Schlange geht schneller."
+   },
+   "alts": [
+    {
+     "es": "[[¿Me permite]] una pregunta, solo un momento?",
+     "de": "[[Erlauben Sie]] eine Frage, nur einen Moment?"
+    },
+    {
+     "es": "Antes de tomar algo de la mesa, pregunte [[¿me permite?]]",
+     "de": "Bevor Sie etwas vom Tisch nehmen, fragen Sie [[darf ich?]]"
+    }
+   ],
+   "note": "¿me permite? = sehr höfliche Bitte um Erlaubnis (usted). Nützlich in einer Schlange, an einer Tür, am Tisch.",
+   "mc": {
+    "de_es": {
+     "correct": "¿Me permite?",
+     "near": "¿me permites usted?",
+     "wrong": "¿me permite ya?",
+     "wrong2": "¿me permiten mal?"
+    },
+    "es_de": {
+     "correct": "darf ich, erlauben Sie?",
+     "near": "(Mischung tú und usted)",
+     "wrong": "darf ich schon?",
+     "wrong2": "(andere Form)"
+    }
+   },
+   "themes": [
+    "preguntar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿le molesta si…?",
+   "meaning": "stört es Sie, wenn …?",
+   "id": "t-le-molesta-si",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[¿Le molesta si…?]] Quiero abrir la ventana.",
+    "de": "[[Stört es Sie, wenn …?]] Ich möchte das Fenster öffnen."
+   },
+   "alts": [
+    {
+     "es": "[[¿Le molesta si]] me siento aquí?",
+     "de": "[[Stört es Sie, wenn]] ich mich hier hinsetze?"
+    },
+    {
+     "es": "Antes de poner música, pregunte [[¿le molesta si]] la pongo un poco?",
+     "de": "Bevor Sie Musik anmachen, fragen Sie: [[stört es Sie, wenn]] ich sie leise anmache?"
+    }
+   ],
+   "note": "¿le molesta si …? = höfliche Nachfrage, bevor man etwas tut, das die andere Person betreffen könnte. si ohne Akzent = wenn; sí mit Akzent = ja.",
+   "mc": {
+    "de_es": {
+     "correct": "¿Le molesta si…?",
+     "near": "¿le molesta sí…?",
+     "wrong": "¿le molesta si ya…?",
+     "wrong2": "¿les molesta sí…?"
+    },
+    "es_de": {
+     "correct": "stört es Sie, wenn …?",
+     "near": "(falsch: sí statt si)",
+     "wrong": "stört es Sie, wenn schon …?",
+     "wrong2": "(falsch)"
+    }
+   },
+   "themes": [
+    "preguntar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¿cómo llego a…?",
+   "meaning": "wie komme ich zu … / nach …?",
+   "id": "t-como-llego-a",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Disculpe, [[¿cómo llego a…?]] Busco la terminal.",
+    "de": "Entschuldigung, [[wie komme ich zu …?]] Ich suche den Busbahnhof."
+   },
+   "alts": [
+    {
+     "es": "[[¿Cómo llego a]] la iglesia desde aquí?",
+     "de": "[[Wie komme ich]] von hier [[zur]] Kirche?"
+    },
+    {
+     "es": "Si se pierde, pregunte [[¿cómo llego a]] el mercado?",
+     "de": "Wenn Sie sich verlaufen, fragen Sie [[wie komme ich zum]] Markt?"
+    }
+   ],
+   "note": "¿cómo llego a …? = nach dem Weg fragen. ¿dónde queda? (schon bekannt) fragt, wo etwas liegt; cómo llego fragt, wie man dorthin kommt.",
+   "mc": {
+    "de_es": {
+     "correct": "¿cómo llego a…?",
+     "near": "¿cómo llego a ya…?",
+     "wrong": "¿cómo llegue a…?",
+     "wrong2": "¿cómo llegamos a mal?"
+    },
+    "es_de": {
+     "correct": "wie komme ich zu …?",
+     "near": "wie komme ich schon zu …?",
+     "wrong": "(falsch, Subjuntivo)",
+     "wrong2": "(andere Form)"
+    }
+   },
+   "themes": [
+    "preguntar"
+   ]
   }
  ]
 }

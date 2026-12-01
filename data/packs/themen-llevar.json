@@ -777,6 +777,457 @@
    "themes": [
     "llevar"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "pasar",
+   "meaning": "herüberreichen, geben (ein Ding)",
+   "id": "t-pasar",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Páseme]] la sal, por favor.",
+    "de": "[[Reichen Sie]] mir bitte [[das Salz]]."
+   },
+   "alts": [
+    {
+     "es": "¿Me [[pasa]] esa bolsa? No alcanzo.",
+     "de": "[[Reichen Sie]] mir diese Tüte? Ich komme nicht ran."
+    },
+    {
+     "es": "[[Páseme]] el destornillador, el de estrella.",
+     "de": "[[Reichen Sie]] mir den Schraubenzieher, den Kreuzschlitz."
+    }
+   ],
+   "note": "pasar hier = etwas herüberreichen. ¿me alcanza? (schon bekannt) fragt, ob etwas reicht oder ob man herankommt; páseme bittet um das Reichen selbst.",
+   "mc": {
+    "de_es": {
+     "correct": "Páseme",
+     "near": "pásenme",
+     "wrong": "pasa",
+     "wrong2": "pasaron"
+    },
+    "es_de": {
+     "correct": "reichen Sie mir",
+     "near": "reichen Sie mir (Plural)",
+     "wrong": "reicht",
+     "wrong2": "haben gereicht"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ofrecer",
+   "meaning": "anbieten",
+   "id": "t-ofrecer",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Ofreció]] café a todos los que llegaron.",
+    "de": "Sie [[hat]] allen, die gekommen sind, Kaffee [[angeboten]]."
+   },
+   "alts": [
+    {
+     "es": "Le [[ofrecí]] ayuda, pero no quiso.",
+     "de": "Ich [[habe]] ihr Hilfe [[angeboten]], aber sie wollte nicht."
+    },
+    {
+     "es": "Si le [[ofrecen]] un aventón, puede aceptarlo.",
+     "de": "Wenn man Ihnen eine Mitfahrgelegenheit [[anbietet]], können Sie annehmen."
+    }
+   ],
+   "note": "ofrecer = anbieten. aceptar ist das Gegenstück (eigene Karte). el aventón ≈ dar jalón, schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "Ofreció",
+     "near": "ofrecieron de más",
+     "wrong": "ofrece",
+     "wrong2": "ofrecieron"
+    },
+    "es_de": {
+     "correct": "hat angeboten",
+     "near": "haben zusätzlich angeboten",
+     "wrong": "bietet an",
+     "wrong2": "haben angeboten"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "aceptar",
+   "meaning": "annehmen, akzeptieren",
+   "id": "t-aceptar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Aceptó]] la ayuda, aunque al principio no quería.",
+    "de": "Sie [[hat]] die Hilfe [[angenommen]], obwohl sie am Anfang nicht wollte."
+   },
+   "alts": [
+    {
+     "es": "No [[acepte]] eso si no está de acuerdo.",
+     "de": "[[Nehmen Sie]] das nicht [[an]], wenn Sie nicht einverstanden sind."
+    },
+    {
+     "es": "¿[[Acepta]] tarjeta, o solo efectivo?",
+     "de": "[[Nehmen Sie]] Karte [[an]], oder nur Bargeld?"
+    }
+   ],
+   "note": "aceptar = annehmen (eine Hilfe, ein Angebot, auch eine Zahlungsart). ofrecer ist das Anbieten.",
+   "mc": {
+    "de_es": {
+     "correct": "Aceptó",
+     "near": "aceptaron de más",
+     "wrong": "acepta",
+     "wrong2": "aceptaron"
+    },
+    "es_de": {
+     "correct": "hat angenommen",
+     "near": "haben zusätzlich angenommen",
+     "wrong": "nimmt an",
+     "wrong2": "haben angenommen"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "recibir",
+   "meaning": "empfangen, erhalten",
+   "id": "t-recibir",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Recibió]] el paquete ayer por la tarde.",
+    "de": "Sie [[hat]] das Paket gestern Nachmittag [[erhalten]]."
+   },
+   "alts": [
+    {
+     "es": "¿Ya [[recibió]] el vuelto?",
+     "de": "Haben Sie das Rückgeld schon [[bekommen]]?"
+    },
+    {
+     "es": "Se [[recibe]] el pedido en la puerta, no hay que salir.",
+     "de": "Die Bestellung [[wird]] an der Tür [[angenommen]], man muss nicht rausgehen."
+    }
+   ],
+   "note": "recibir = etwas bekommen, in Empfang nehmen. el vuelto und el pedido sind schon bekannt. devolver ist das Zurückgeben (schon bekannt).",
+   "mc": {
+    "de_es": {
+     "correct": "Recibió",
+     "near": "recibieron de más",
+     "wrong": "recibe",
+     "wrong2": "recibieron"
+    },
+    "es_de": {
+     "correct": "hat erhalten",
+     "near": "haben zusätzlich erhalten",
+     "wrong": "erhält",
+     "wrong2": "haben erhalten"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "mandar",
+   "meaning": "schicken, senden (auch: auftragen)",
+   "id": "t-mandar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Mandó]] al niño a la pulpería por sal.",
+    "de": "Sie [[hat]] den Jungen in den kleinen Laden um Salz [[geschickt]]."
+   },
+   "alts": [
+    {
+     "es": "Le [[mandé]] un mensaje, a ver si lo ve.",
+     "de": "Ich [[habe]] ihr eine Nachricht [[geschickt]], mal sehen, ob sie sie sieht."
+    },
+    {
+     "es": "¿Me puede [[mandar]] esto con alguien que vaya para allá?",
+     "de": "Können Sie mir das mit jemandem [[schicken]], der dorthin fährt?"
+    }
+   ],
+   "note": "mandar = schicken (eine Person oder eine Sache) und auch: anweisen. enviar ist oft nur das Versenden einer Sache, etwas förmlicher.",
+   "mc": {
+    "de_es": {
+     "correct": "Mandó",
+     "near": "mandaron de más",
+     "wrong": "manda",
+     "wrong2": "mandaron"
+    },
+    "es_de": {
+     "correct": "hat geschickt",
+     "near": "haben zusätzlich geschickt",
+     "wrong": "schickt",
+     "wrong2": "haben geschickt"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "enviar",
+   "meaning": "versenden, schicken (eine Sache)",
+   "id": "t-enviar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Envió]] el paquete por la mañana.",
+    "de": "Sie [[hat]] das Paket am Morgen [[versandt]]."
+   },
+   "alts": [
+    {
+     "es": "¿Me puede [[enviar]] la receta por mensaje?",
+     "de": "Können Sie mir das Rezept per Nachricht [[schicken]]?"
+    },
+    {
+     "es": "Todavía no [[envían]] el pedido, dijo que mañana.",
+     "de": "Sie [[senden]] die Bestellung noch nicht, es hieß morgen."
+    }
+   ],
+   "note": "enviar = eine Sache versenden. mandar kann auch eine Person losschicken; enviar bleibt meist bei Dingen oder Nachrichten. se lo envuelvo ist schon bekannt, das ist einwickeln, nicht senden.",
+   "mc": {
+    "de_es": {
+     "correct": "Envió",
+     "near": "enviaron de más",
+     "wrong": "envía",
+     "wrong2": "enviaron"
+    },
+    "es_de": {
+     "correct": "hat versandt",
+     "near": "haben zusätzlich versandt",
+     "wrong": "versendet",
+     "wrong2": "haben versandt"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "regalar",
+   "meaning": "schenken",
+   "id": "t-regalar",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Le [[regaló]] unas plantas para el jardín.",
+    "de": "Sie [[hat]] ihr ein paar Pflanzen für den Garten [[geschenkt]]."
+   },
+   "alts": [
+    {
+     "es": "No hay que [[regalar]] algo caro, con que sea de corazón.",
+     "de": "Man muss nichts Teures [[schenken]], Hauptsache von Herzen."
+    },
+    {
+     "es": "¿Qué le va a [[regalar]] en el cumpleaños?",
+     "de": "Was werden Sie ihr zum Geburtstag [[schenken]]?"
+    }
+   ],
+   "note": "regalar = schenken. el cumpleaños schon bekannt. ¡regáleme! im Markt (schon bekannt) ist eher eine freundliche Bitte um einen besseren Preis, nicht dasselbe.",
+   "mc": {
+    "de_es": {
+     "correct": "regaló",
+     "near": "regalaron de más",
+     "wrong": "regala",
+     "wrong2": "regalaron"
+    },
+    "es_de": {
+     "correct": "hat geschenkt",
+     "near": "haben zusätzlich geschenkt",
+     "wrong": "schenkt",
+     "wrong2": "haben geschenkt"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "llevarse",
+   "meaning": "mitnehmen, (etwas) mit sich nehmen",
+   "id": "t-llevarse",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Se llevó]] las herramientas y no las devolvió.",
+    "de": "Er [[hat]] das Werkzeug [[mitgenommen]] und nicht zurückgebracht."
+   },
+   "alts": [
+    {
+     "es": "No se [[lleve]] eso, que no es suyo.",
+     "de": "[[Nehmen Sie]] das nicht [[mit]], es gehört Ihnen nicht."
+    },
+    {
+     "es": "¿Se [[llevó]] usted las llaves? Ya no están.",
+     "de": "[[Haben]] Sie die Schlüssel [[mitgenommen]]? Sie sind nicht mehr da."
+    }
+   ],
+   "note": "llevarse = etwas mitnehmen (oft weg von hier). llevar (schon bekannt) ist auch hinbringen; llevarse betont das Wegnehmen / Mit-sich-Nehmen. devolver schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "Se llevó",
+     "near": "se llevaron de más",
+     "wrong": "se lleva",
+     "wrong2": "se llevaron"
+    },
+    "es_de": {
+     "correct": "hat mitgenommen",
+     "near": "haben zusätzlich mitgenommen",
+     "wrong": "nimmt mit",
+     "wrong2": "haben mitgenommen"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ir por",
+   "meaning": "holen gehen, losgehen um etwas zu holen",
+   "id": "t-ir-por",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Fue por]] pan a la pulpería y ya vuelve.",
+    "de": "Sie [[ist]] Brot in den kleinen Laden [[holen gegangen]] und kommt gleich."
+   },
+   "alts": [
+    {
+     "es": "Voy [[por]] un vaso de agua, ahora vengo.",
+     "de": "Ich [[gehe]] ein Glas Wasser [[holen]] und bin gleich zurück."
+    },
+    {
+     "es": "¿Quién [[fue por]] el hielo? Todavía no llega.",
+     "de": "Wer [[ist]] das Eis [[holen gegangen]]? Es ist noch nicht da."
+    }
+   ],
+   "note": "ir por = losgehen, um etwas zu holen. Nah bei ir a traer und recoger (schon bekannt); ir por ist kurz und sehr alltagssprachlich. el hielo = Eis.",
+   "mc": {
+    "de_es": {
+     "correct": "Fue por",
+     "near": "fueron por más",
+     "wrong": "va por",
+     "wrong2": "fueron por"
+    },
+    "es_de": {
+     "correct": "ist holen gegangen",
+     "near": "sind noch mehr holen gegangen",
+     "wrong": "geht holen",
+     "wrong2": "sind holen gegangen"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el encargo",
+   "meaning": "der Auftrag, der Einkaufsauftrag",
+   "id": "t-el-encargo",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Le dejé [[el encargo]]: que traiga sal y fósforos.",
+    "de": "Ich habe ihr [[den Auftrag]] gegeben: Salz und Streichhölzer mitzubringen."
+   },
+   "alts": [
+    {
+     "es": "[[El encargo]] era pequeño, solo dos cosas.",
+     "de": "[[Der Auftrag]] war klein, nur zwei Dinge."
+    },
+    {
+     "es": "Se le olvidó [[el encargo]] y volvió sin el azúcar.",
+     "de": "Sie hat [[den Auftrag]] vergessen und kam ohne Zucker zurück."
+    }
+   ],
+   "note": "el encargo = Auftrag, oft: etwas für jemand anderen mitbringen. encargar (schon bekannt) ist das Verb. el pedido ist eher die Bestellung im Laden oder Geschäft.",
+   "mc": {
+    "de_es": {
+     "correct": "el encargo",
+     "near": "el pedido formal escrito",
+     "wrong": "el encargo de la vecina",
+     "wrong2": "los pedidos formales escritos"
+    },
+    "es_de": {
+     "correct": "der Auftrag",
+     "near": "die förmliche Bestellung",
+     "wrong": "der Auftrag der Nachbarin",
+     "wrong2": "die förmlichen Bestellungen"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "páseme eso",
+   "meaning": "reichen Sie mir das",
+   "id": "t-paseme-eso",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Páseme eso]], no alcanzo desde aquí.",
+    "de": "[[Reichen Sie mir das]], von hier komme ich nicht ran."
+   },
+   "alts": [
+    {
+     "es": "[[Páseme eso]] de ahí, el destornillador.",
+     "de": "[[Reichen Sie mir das]] dort, den Schraubenzieher."
+    },
+    {
+     "es": "Cuando no alcance, diga [[páseme eso]], no se estire tanto.",
+     "de": "Wenn Sie nicht herankommen, sagen Sie [[reichen Sie mir das]], strecken Sie sich nicht so sehr."
+    }
+   ],
+   "note": "páseme eso = kurze, höfliche Bitte (usted) um etwas, das in der Nähe des anderen liegt. Nicht: pásame (tú).",
+   "mc": {
+    "de_es": {
+     "correct": "Páseme eso",
+     "near": "pásame eso",
+     "wrong": "páseme eso ya",
+     "wrong2": "pásenme esos mal"
+    },
+    "es_de": {
+     "correct": "reichen Sie mir das",
+     "near": "(tú-Form, hier nicht)",
+     "wrong": "reichen Sie mir das schon",
+     "wrong2": "(falsch, Numerus)"
+    }
+   },
+   "themes": [
+    "llevar"
+   ]
   }
  ]
 }

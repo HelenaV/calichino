@@ -1,0 +1,298 @@
+{
+ "pack": "themen-chisme",
+ "deck": "themen",
+ "title": "Thema: Gefühle & Tratsch",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "el chisme",
+   "meaning": "der Klatsch, das Gerücht",
+   "id": "t-el-chisme",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No traiga [[el chisme]] a la casa, que luego se arma.",
+    "de": "Bringen Sie [[den Klatsch]] nicht ins Haus, sonst gibt es Ärger."
+   },
+   "alts": [
+    {
+     "es": "Eso es solo [[un chisme]], no está confirmado.",
+     "de": "Das ist nur [[ein Gerücht]], es ist nicht bestätigt."
+    },
+    {
+     "es": "[[El chisme]] ya llegó hasta la pulpería.",
+     "de": "[[Der Klatsch]] ist schon bis in den kleinen Laden gelangt."
+    }
+   ],
+   "note": "el chisme = Klatsch, Gerücht. el chambre (schon bekannt, Caliche) ist die salvadorianische Variante mit ähnlicher Bedeutung. armarse = es gibt Theater.",
+   "mc": {
+    "de_es": {
+     "correct": "el chisme",
+     "near": "el chismoso",
+     "wrong": "el chisme del barrio",
+     "wrong2": "los chismosos"
+    },
+    "es_de": {
+     "correct": "der Klatsch",
+     "near": "der Klatschtante / Schwätzer",
+     "wrong": "der Klatsch aus der Nachbarschaft",
+     "wrong2": "die Schwätzer"
+    }
+   },
+   "themes": [
+    "chisme"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "chismear",
+   "meaning": "tratschen, klatschen",
+   "id": "t-chismear",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "En la pulpería siempre se [[chismea]] un rato.",
+    "de": "Im kleinen Laden wird immer ein Weilchen [[getratscht]]."
+   },
+   "alts": [
+    {
+     "es": "No le cuente eso, después [[chismea]] con todo el mundo.",
+     "de": "Erzählen Sie ihr das nicht, danach [[tratscht]] sie mit allen."
+    },
+    {
+     "es": "Se pusieron a [[chismear]] y se les hizo tarde.",
+     "de": "Sie haben angefangen zu [[tratschen]] und sind zu spät gekommen."
+    }
+   ],
+   "note": "chismear / chismosear = tratschen. se pusieron a = sie fingen an zu (poner a ist als ponerse a schon im Thema Aktionen).",
+   "mc": {
+    "de_es": {
+     "correct": "chismea",
+     "near": "chismearon feo",
+     "wrong": "chismee",
+     "wrong2": "chismearon"
+    },
+    "es_de": {
+     "correct": "tratscht",
+     "near": "haben übel getratscht",
+     "wrong": "tratschen Sie",
+     "wrong2": "haben getratscht"
+    }
+   },
+   "themes": [
+    "chisme"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el chismoso",
+   "meaning": "der Schwätzer, jemand, der tratscht",
+   "id": "t-el-chismoso",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No le diga nada a [[el chismoso]], mañana lo sabe todo el mundo.",
+    "de": "Sagen Sie [[dem Schwätzer]] nichts, morgen weiß es die ganze Welt."
+   },
+   "alts": [
+    {
+     "es": "[[El chismoso]] siempre anda preguntando de la vida ajena.",
+     "de": "[[Der Schwätzer]] fragt immer nach dem Leben der anderen."
+    },
+    {
+     "es": "No sea [[chismosa]], eso no le importa.",
+     "de": "Seien Sie keine [[Tratschtante]], das geht Sie nichts an."
+    }
+   ],
+   "note": "el chismoso / la chismosa = jemand, der tratscht. vida ajena = das Leben anderer Leute.",
+   "mc": {
+    "de_es": {
+     "correct": "el chismoso",
+     "near": "el chisme",
+     "wrong": "el chismoso del barrio",
+     "wrong2": "los chismes"
+    },
+    "es_de": {
+     "correct": "der Schwätzer",
+     "near": "der Klatsch",
+     "wrong": "der Schwätzer aus der Nachbarschaft",
+     "wrong2": "die Gerüchte"
+    }
+   },
+   "themes": [
+    "chisme"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el rumor",
+   "meaning": "das Gerücht",
+   "id": "t-el-rumor",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El rumor]] es que van a cerrar la tienda.",
+    "de": "[[Das Gerücht]] lautet, dass der Laden schließen soll."
+   },
+   "alts": [
+    {
+     "es": "[[El rumor]] no era cierto, sigue abierta.",
+     "de": "[[Das Gerücht]] stimmte nicht, sie hat weiter geöffnet."
+    },
+    {
+     "es": "No corra [[el rumor]] si no está segura.",
+     "de": "Verbreiten Sie [[das Gerücht]] nicht, wenn Sie unsicher sind."
+    }
+   ],
+   "note": "el rumor = Gerücht, oft etwas förmlicher als el chisme. correr un rumor / se corre la voz = es spricht sich herum.",
+   "mc": {
+    "de_es": {
+     "correct": "El rumor",
+     "near": "el chisme alegre",
+     "wrong": "el rumor del pueblo",
+     "wrong2": "los chismes alegres"
+    },
+    "es_de": {
+     "correct": "das Gerücht",
+     "near": "der fröhliche Klatsch",
+     "wrong": "das Gerücht im Ort",
+     "wrong2": "die fröhlichen Klatschgeschichten"
+    }
+   },
+   "themes": [
+    "chisme"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "entre nos",
+   "meaning": "ganz unter uns, nur unter uns gesagt",
+   "id": "t-entre-nos",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Entre nos]], yo no le creo esa historia.",
+    "de": "[[Ganz unter uns]], ich glaube ihm diese Geschichte nicht."
+   },
+   "alts": [
+    {
+     "es": "Se lo digo [[entre nos]], no se lo vaya a contar a nadie.",
+     "de": "Ich sage es Ihnen [[ganz unter uns]], erzählen Sie es niemandem."
+    },
+    {
+     "es": "[[Entre nos]]: el negocio no está tan bien como dice.",
+     "de": "[[Nur unter uns]]: das Geschäft läuft nicht so gut, wie er sagt."
+    }
+   ],
+   "note": "entre nos = unter uns gesagt, typisch lateinamerikanisch verkürzt aus entre nosotros. Wendung des Vertrauens, oft vor einem chisme.",
+   "mc": {
+    "de_es": {
+     "correct": "Entre nos",
+     "near": "entre nosotros ya",
+     "wrong": "entre nos ya",
+     "wrong2": "entre nosa"
+    },
+    "es_de": {
+     "correct": "ganz unter uns",
+     "near": "schon unter uns (länger)",
+     "wrong": "schon unter uns gesagt",
+     "wrong2": "(falsch gebildet)"
+    }
+   },
+   "themes": [
+    "chisme"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "se corre la voz",
+   "meaning": "es spricht sich herum",
+   "id": "t-se-corre-la-voz",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Ya [[se corre la voz]] de que van a subir el pasaje.",
+    "de": "[[Es spricht sich]] schon [[herum]], dass der Fahrpreis steigen soll."
+   },
+   "alts": [
+    {
+     "es": "Si lo dice aquí, [[se corre la voz]] en todo el barrio.",
+     "de": "Wenn Sie es hier sagen, [[spricht es sich]] in der ganzen Nachbarschaft [[herum]]."
+    },
+    {
+     "es": "[[Se corrió la voz]] y al otro día todos lo sabían.",
+     "de": "[[Es hat sich herumgesprochen]], und am nächsten Tag wussten es alle."
+    }
+   ],
+   "note": "se corre la voz = es spricht sich herum. Nah: se corre el rumor. corrió is past of the same Wendung.",
+   "mc": {
+    "de_es": {
+     "correct": "se corre la voz",
+     "near": "se corren las voces",
+     "wrong": "se corre la voz ya",
+     "wrong2": "se corre los voz"
+    },
+    "es_de": {
+     "correct": "es spricht sich herum",
+     "near": "(falsch, Plural)",
+     "wrong": "es spricht sich schon herum",
+     "wrong2": "(falsch, Kongruenz)"
+    }
+   },
+   "themes": [
+    "chisme"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "hablar a espaldas",
+   "meaning": "hinter dem Rücken reden",
+   "id": "t-hablar-a-espaldas",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "No le gusta [[hablar a espaldas]], se lo dice en la cara.",
+    "de": "Sie mag es nicht, [[hinter dem Rücken zu reden]], sie sagt es einem ins Gesicht."
+   },
+   "alts": [
+    {
+     "es": "Se enteró de que [[hablaban a sus espaldas]] en el trabajo.",
+     "de": "Sie hat erfahren, dass man bei der Arbeit [[hinter ihrem Rücken geredet]] hat."
+    },
+    {
+     "es": "Si tiene algo que decir, dígalo, no [[hable a espaldas]].",
+     "de": "Wenn Sie etwas zu sagen haben, sagen Sie es, [[reden Sie]] nicht [[hinter dem Rücken]]."
+    }
+   ],
+   "note": "hablar a espaldas / hablar a las espaldas de alguien = hinter jemandes Rücken reden. en la cara = ins Gesicht, offen.",
+   "mc": {
+    "de_es": {
+     "correct": "hablar a espaldas",
+     "near": "hablar a la espalda",
+     "wrong": "hablar a espaldas ya",
+     "wrong2": "hablar a espaldos"
+    },
+    "es_de": {
+     "correct": "hinter dem Rücken reden",
+     "near": "(unüblicher Singular)",
+     "wrong": "schon hinter dem Rücken reden",
+     "wrong2": "(falsch gebildet)"
+    }
+   },
+   "themes": [
+    "chisme"
+   ]
+  }
+ ]
+}

@@ -578,6 +578,583 @@
    "themes": [
     "ropa"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "el pantalón",
+   "meaning": "die Hose",
+   "id": "t-el-pantalon",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El pantalón]] se le encogió en la lavada.",
+    "de": "[[Die Hose]] ist ihr beim Waschen eingegangen."
+   },
+   "alts": [
+    {
+     "es": "Este [[pantalón]] le queda flojo de la cintura.",
+     "de": "Diese [[Hose]] sitzt an der Taille zu weit."
+    },
+    {
+     "es": "Tienda [[el pantalón]] al revés, se seca mejor.",
+     "de": "Hängen Sie [[die Hose]] auf links auf, dann trocknet sie besser."
+    }
+   ],
+   "note": "el pantalón (auch los pantalones) = Hose. encoger und quedar flojo sind schon bekannt. la cintura = die Taille.",
+   "mc": {
+    "de_es": {
+     "correct": "El pantalón",
+     "near": "la falda",
+     "wrong": "el pantalón de tela",
+     "wrong2": "las faldas"
+    },
+    "es_de": {
+     "correct": "die Hose",
+     "near": "der Rock",
+     "wrong": "die Stoffhose",
+     "wrong2": "die Röcke"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la falda",
+   "meaning": "der Rock",
+   "id": "t-la-falda",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La falda]] le queda bien, no está ni corta ni larga.",
+    "de": "[[Der Rock]] sitzt gut, er ist weder zu kurz noch zu lang."
+   },
+   "alts": [
+    {
+     "es": "Planche [[la falda]] antes de salir.",
+     "de": "Bügeln Sie [[den Rock]], bevor Sie losgehen."
+    },
+    {
+     "es": "Se le enganchó [[la falda]] en la reja.",
+     "de": "[[Der Rock]] ist ihr am Gitter hängen geblieben."
+    }
+   ],
+   "note": "la falda = Rock. planchar und la reja sind schon bekannt. el vestido ist das ganzer Kleid (eigene Karte).",
+   "mc": {
+    "de_es": {
+     "correct": "La falda",
+     "near": "el pantalón",
+     "wrong": "la falda de tela",
+     "wrong2": "los pantalones"
+    },
+    "es_de": {
+     "correct": "der Rock",
+     "near": "die Hose",
+     "wrong": "der Stoffrock",
+     "wrong2": "die Hosen"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el vestido",
+   "meaning": "das Kleid",
+   "id": "t-el-vestido",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Se puso [[el vestido]] de la boda de su prima.",
+    "de": "Sie hat [[das Kleid]] von der Hochzeit ihrer Cousine angezogen."
+   },
+   "alts": [
+    {
+     "es": "[[El vestido]] se le destiñó en la lavadora.",
+     "de": "[[Das Kleid]] hat in der Waschmaschine abgefärbt."
+    },
+    {
+     "es": "Ese [[vestido]] le queda justo, mejor el otro.",
+     "de": "Dieses [[Kleid]] sitzt knapp, nehmen Sie lieber das andere."
+    }
+   ],
+   "note": "el vestido = Kleid (Ober- und Unterteil in einem). la falda ist nur der Rock. desteñirse, la lavadora und la boda / la prima sind schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "el vestido",
+     "near": "la falda",
+     "wrong": "el vestido de fiesta",
+     "wrong2": "las faldas"
+    },
+    "es_de": {
+     "correct": "das Kleid",
+     "near": "der Rock",
+     "wrong": "das Festkleid",
+     "wrong2": "die Röcke"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "los zapatos",
+   "meaning": "die Schuhe",
+   "id": "t-los-zapatos",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Limpie [[los zapatos]] antes de entrar, traen lodo.",
+    "de": "Putzen Sie [[die Schuhe]], bevor Sie eintreten, sie sind voller Schlamm."
+   },
+   "alts": [
+    {
+     "es": "Estos [[zapatos]] le aprietan, mejor pruebe otro número.",
+     "de": "Diese [[Schuhe]] drücken, versuchen Sie lieber eine andere Größe."
+    },
+    {
+     "es": "Se le mojaron [[los zapatos]] con el chaparrón.",
+     "de": "[[Die Schuhe]] sind ihr beim Schauer nass geworden."
+    }
+   ],
+   "note": "los zapatos = Schuhe (allgemein). los caites (schon bekannt, Caliche) sind typisch salvadorianische Riemchensandalen. el lodo, apretar und el chaparrón schon bekannt. la talla schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "los zapatos",
+     "near": "los calcetines",
+     "wrong": "los zapatos de calle",
+     "wrong2": "los calcetín"
+    },
+    "es_de": {
+     "correct": "die Schuhe",
+     "near": "die Socken",
+     "wrong": "die Straßenschuhe",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "los calcetines",
+   "meaning": "die Socken",
+   "id": "t-los-calcetines",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Se le perdió uno de [[los calcetines]] en la lavada.",
+    "de": "Beim Waschen ist ihr einer von [[den Socken]] verloren gegangen."
+   },
+   "alts": [
+    {
+     "es": "Estos [[calcetines]] se encogieron, ya no le quedan.",
+     "de": "Diese [[Socken]] sind eingegangen, sie passen nicht mehr."
+    },
+    {
+     "es": "Póngase [[los calcetines]] antes de los zapatos.",
+     "de": "Ziehen Sie [[die Socken]] an, bevor die Schuhe kommen."
+    }
+   ],
+   "note": "los calcetines = Socken. In Teilen Lateinamerikas auch las calcetas. el algodón und encoger schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "los calcetines",
+     "near": "los zapatos",
+     "wrong": "los calcetines de algodón",
+     "wrong2": "los zapato"
+    },
+    "es_de": {
+     "correct": "die Socken",
+     "near": "die Schuhe",
+     "wrong": "die Baumwollsocken",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la blusa",
+   "meaning": "die Bluse",
+   "id": "t-la-blusa",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La blusa]] blanca se le destiñó con la de color.",
+    "de": "[[Die]] weiße [[Bluse]] hat von der bunten abgefärbt."
+   },
+   "alts": [
+    {
+     "es": "Planche [[la blusa]] un poco, tiene arrugas.",
+     "de": "Bügeln Sie [[die Bluse]] etwas, sie hat Falten."
+    },
+    {
+     "es": "Esta [[blusa]] le queda bien con la falda.",
+     "de": "Diese [[Bluse]] passt gut zum Rock."
+    }
+   ],
+   "note": "la blusa = Bluse, typisch für Frauenkleidung. la camisa (schon bekannt) ist das Hemd, oft eher männlich oder allgemeiner. las arrugas = Falten (im Stoff).",
+   "mc": {
+    "de_es": {
+     "correct": "La blusa",
+     "near": "la camisa",
+     "wrong": "la blusa de manga corta",
+     "wrong2": "las camisas"
+    },
+    "es_de": {
+     "correct": "die Bluse",
+     "near": "das Hemd",
+     "wrong": "die kurzärmelige Bluse",
+     "wrong2": "die Hemden"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la manga",
+   "meaning": "der Ärmel",
+   "id": "t-la-manga",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Súbase [[la manga]], que se le va a mojar.",
+    "de": "Streifen Sie [[den Ärmel]] hoch, sonst wird er nass."
+   },
+   "alts": [
+    {
+     "es": "[[La manga]] de esta camisa le quedó corta.",
+     "de": "[[Der Ärmel]] an diesem Hemd ist ihr zu kurz."
+    },
+    {
+     "es": "Se le rompió [[la manga]] en la costura.",
+     "de": "[[Der Ärmel]] ist ihr an der Naht gerissen."
+    }
+   ],
+   "note": "la manga = Ärmel. la costura schon bekannt. manga corta / manga larga = kurz- / langärmelig. el bolsillo ist die Tasche im Kleidungsstück (eigene Karte).",
+   "mc": {
+    "de_es": {
+     "correct": "la manga",
+     "near": "el bolsillo",
+     "wrong": "la manga de la camisa",
+     "wrong2": "los bolsillos"
+    },
+    "es_de": {
+     "correct": "der Ärmel",
+     "near": "die Tasche",
+     "wrong": "der Hemdsärmel",
+     "wrong2": "die Taschen"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el bolsillo",
+   "meaning": "die Tasche (am Kleidungsstück)",
+   "id": "t-el-bolsillo",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Se le rompió [[el bolsillo]] y se le cayeron las llaves.",
+    "de": "[[Die Tasche]] ist gerissen, und die Schlüssel sind herausgefallen."
+   },
+   "alts": [
+    {
+     "es": "Meta el pañuelo en [[el bolsillo]] de adelante.",
+     "de": "Stecken Sie das Taschentuch in [[die]] vordere [[Tasche]]."
+    },
+    {
+     "es": "Ese pantalón no trae [[bolsillo]] atrás.",
+     "de": "Diese Hose hat hinten keine [[Tasche]]."
+    }
+   ],
+   "note": "el bolsillo = Tasche im Kleidungsstück, nicht die Einkaufstüte (la bolsa, schon bekannt). la llave (de la puerta) schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "el bolsillo",
+     "near": "la manga",
+     "wrong": "el bolsillo del pantalón",
+     "wrong2": "las mangas"
+    },
+    "es_de": {
+     "correct": "die Tasche",
+     "near": "der Ärmel",
+     "wrong": "die Hosentasche",
+     "wrong2": "die Ärmel"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el zíper",
+   "meaning": "der Reißverschluss",
+   "id": "t-el-ziper",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Se le atoró [[el zíper]] y no puede cerrar el pantalón.",
+    "de": "[[Der Reißverschluss]] hat sich verklemmt, und sie bekommt die Hose nicht zu."
+   },
+   "alts": [
+    {
+     "es": "[[El zíper]] de la chumpa está dañado.",
+     "de": "[[Der Reißverschluss]] an der Jacke ist kaputt."
+    },
+    {
+     "es": "Suba bien [[el zíper]], que si no se abre solo.",
+     "de": "Ziehen Sie [[den Reißverschluss]] richtig zu, sonst geht er von selbst auf."
+    }
+   ],
+   "note": "el zíper = Reißverschluss, sehr üblich in Lateinamerika (auch el zipper). In Spanien eher la cremallera. el botón und la chumpa sind schon bekannt. atorar = klemmen.",
+   "mc": {
+    "de_es": {
+     "correct": "el zíper",
+     "near": "el botón",
+     "wrong": "el zíper del pantalón",
+     "wrong2": "los botones"
+    },
+    "es_de": {
+     "correct": "der Reißverschluss",
+     "near": "der Knopf",
+     "wrong": "der Reißverschluss an der Hose",
+     "wrong2": "die Knöpfe"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el cinturón",
+   "meaning": "der Gürtel",
+   "id": "t-el-cinturon",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Apriete [[el cinturón]], que el pantalón se le baja.",
+    "de": "Ziehen Sie [[den Gürtel]] enger, sonst rutscht die Hose."
+   },
+   "alts": [
+    {
+     "es": "[[El cinturón]] de cuero le dura más que el de tela.",
+     "de": "[[Der]] Leder-[[gürtel]] hält länger als der aus Stoff."
+    },
+    {
+     "es": "Se le rompió [[el cinturón]] en la hebilla.",
+     "de": "[[Der Gürtel]] ist ihr an der Schnalle gerissen."
+    }
+   ],
+   "note": "el cinturón = Gürtel. la hebilla = Schnalle. la tela schon bekannt. apretar schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "el cinturón",
+     "near": "el zíper",
+     "wrong": "el cinturón de cuero",
+     "wrong2": "los zíperes"
+    },
+    "es_de": {
+     "correct": "der Gürtel",
+     "near": "der Reißverschluss",
+     "wrong": "der Ledergürtel",
+     "wrong2": "die Reißverschlüsse"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la percha",
+   "meaning": "der Kleiderbügel",
+   "id": "t-la-percha",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Cuelgue la camisa en [[la percha]], no la deje tirada.",
+    "de": "Hängen Sie das Hemd auf [[den Bügel]], lassen Sie es nicht liegen."
+   },
+   "alts": [
+    {
+     "es": "Faltan [[perchas]] en el clóset, por eso se arrugan.",
+     "de": "Im Schrank fehlen [[Bügel]], darum zerknittern die Sachen."
+    },
+    {
+     "es": "[[La percha]] se quebró, era de plástico barato.",
+     "de": "[[Der Bügel]] ist zerbrochen, er war aus billigem Plastik."
+    }
+   ],
+   "note": "la percha = Kleiderbügel. In manchen Gegenden auch el gancho (hier schon als Haken bekannt, anderer Sinn). la funda (schon bekannt) ist der Bezug. dejar tirado und el clóset = Schrank. colgar schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "la percha",
+     "near": "la funda",
+     "wrong": "la percha de palo",
+     "wrong2": "las fundas"
+    },
+    "es_de": {
+     "correct": "der Kleiderbügel",
+     "near": "der Bezug / die Kissenhülle",
+     "wrong": "der Holzbügel",
+     "wrong2": "die Bezüge"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la gorra",
+   "meaning": "die Kappe, die Schirmmütze",
+   "id": "t-la-gorra",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Póngase [[la gorra]], que pega fuerte el sol.",
+    "de": "Setzen Sie [[die Kappe]] auf, die Sonne brennt stark."
+   },
+   "alts": [
+    {
+     "es": "Se le voló [[la gorra]] con el viento.",
+     "de": "[[Die Kappe]] ist ihr im Wind weggeflogen."
+    },
+    {
+     "es": "Esta [[gorra]] le queda grande.",
+     "de": "Diese [[Kappe]] ist ihr zu groß."
+    }
+   ],
+   "note": "la gorra = Kappe, Schirmmütze. el sombrero hat typischerweise eine Krempe. dar el sol und hace viento sind schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "la gorra",
+     "near": "el sombrero",
+     "wrong": "la gorra de la calle",
+     "wrong2": "los sombreros"
+    },
+    "es_de": {
+     "correct": "die Kappe",
+     "near": "der (krempige) Hut",
+     "wrong": "die Alltagskappe",
+     "wrong2": "die Hüte"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el detergente",
+   "meaning": "das Waschmittel",
+   "id": "t-el-detergente",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No use tanto [[el detergente]], que si no no enjuaga bien.",
+    "de": "Verwenden Sie nicht so viel [[Waschmittel]], sonst spült es nicht gut aus."
+   },
+   "alts": [
+    {
+     "es": "Se acabó [[el detergente]], hay que comprar en la pulpería.",
+     "de": "[[Das Waschmittel]] ist alle, man muss im kleinen Laden welches kaufen."
+    },
+    {
+     "es": "Este [[detergente]] destiñe menos que el otro.",
+     "de": "Dieses [[Waschmittel]] färbt weniger ab als das andere."
+    }
+   ],
+   "note": "el detergente = Waschmittel. enjuagar, desteñirse und la pulpería sind schon bekannt. el suavizante = Weichspüler.",
+   "mc": {
+    "de_es": {
+     "correct": "el detergente",
+     "near": "el suavizante",
+     "wrong": "el detergente para ropa",
+     "wrong2": "los suavizantes"
+    },
+    "es_de": {
+     "correct": "das Waschmittel",
+     "near": "der Weichspüler",
+     "wrong": "das Mittel für Wäsche",
+     "wrong2": "die Weichspüler"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "lavar",
+   "meaning": "waschen (Wäsche, auch Hände)",
+   "id": "t-lavar",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Lave]] la ropa de color aparte, que no se destiña.",
+    "de": "[[Waschen Sie]] die bunte Wäsche getrennt, damit sie nicht abfärbt."
+   },
+   "alts": [
+    {
+     "es": "Hay que [[lavar]] esa camisa a mano, no va a la lavadora.",
+     "de": "Dieses Hemd muss man von Hand [[waschen]], es darf nicht in die Maschine."
+    },
+    {
+     "es": "Ya [[lavé]] los trapos, están en el tendedero.",
+     "de": "Ich [[habe]] die Lappen schon [[gewaschen]], sie hängen auf der Leine."
+    }
+   ],
+   "note": "lavar = waschen. tender la ropa, la lavadora und desteñirse sind schon bekannt. a mano = von Hand. el tendedero = die Wäscheleine / der Wäscheständer.",
+   "mc": {
+    "de_es": {
+     "correct": "Lave",
+     "near": "laven",
+     "wrong": "lava",
+     "wrong2": "lavaron"
+    },
+    "es_de": {
+     "correct": "waschen Sie",
+     "near": "waschen Sie (Plural)",
+     "wrong": "wäscht",
+     "wrong2": "haben gewaschen"
+    }
+   },
+   "themes": [
+    "ropa"
+   ]
   }
  ]
 }

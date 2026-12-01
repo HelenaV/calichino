@@ -701,6 +701,539 @@
    "themes": [
     "refranes"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "no por mucho madrugar amanece más temprano",
+   "meaning": "früher aufstehen macht den Morgen nicht früher",
+   "id": "t-no-por-mucho-madrugar-amanece-mas-temprano",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "No sirve salir a las cuatro: no por mucho madrugar [[amanece más temprano]].",
+    "de": "Es nützt nichts, um vier loszugehen: durch früheres Aufstehen [[kommt der Morgen nicht früher]]."
+   },
+   "alts": [
+    {
+     "es": "Quiere adelantar el trabajo madrugando, pero no por mucho madrugar [[amanece más temprano]].",
+     "de": "Sie will die Arbeit durch frühes Aufstehen vorziehen, aber [[der Morgen kommt dadurch nicht früher]]."
+    },
+    {
+     "es": "Se lo digo siempre: no por mucho madrugar [[amanece más temprano]].",
+     "de": "Ich sage es immer: [[der Morgen kommt nicht früher]], nur weil man früher aufsteht."
+    }
+   ],
+   "note": "Manches braucht seine Zeit, auch wenn man sehr früh beginnt. madrugar = früh aufstehen. Anders als al que madruga, Dios lo ayuda (schon bekannt).",
+   "mc": {
+    "de_es": {
+     "correct": "amanece más temprano",
+     "near": "amanece más tarde",
+     "wrong": "amanecen más temprano",
+     "wrong2": "amaneció más temprano"
+    },
+    "es_de": {
+     "correct": "kommt der Morgen nicht früher",
+     "near": "kommt der Morgen später",
+     "wrong": "kommen die Morgen früher",
+     "wrong2": "der Morgen kam früher"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "agua que no has de beber, déjala correr",
+   "meaning": "was dich nichts angeht, lass es laufen",
+   "id": "t-agua-que-no-has-de-beber-dejala-correr",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Eso no le toca: agua que no has de beber, [[déjala correr]].",
+    "de": "Das geht Sie nichts an: was Sie nicht brauchen, [[lassen Sie es laufen]]."
+   },
+   "alts": [
+    {
+     "es": "No se meta en ese chisme. Agua que no has de beber, [[déjala correr]].",
+     "de": "Mischen Sie sich nicht in den Klatsch. [[Lassen Sie]] das Wasser [[laufen]]."
+    },
+    {
+     "es": "Mi mamá decía: agua que no has de beber, [[déjala correr]].",
+     "de": "Meine Mutter sagte: Wasser, das du nicht trinken musst, [[lass es laufen]]."
+    }
+   ],
+   "note": "Bekanntes Sprichwort: Mischt euch nicht in Dinge, die euch nichts angehen. Die tú-Form (has, déjala) gehört fest zum Sprichwort, wie bei dime con quién andas (schon bekannt).",
+   "mc": {
+    "de_es": {
+     "correct": "déjala correr",
+     "near": "déjalo correr mal",
+     "wrong": "déjalas correr",
+     "wrong2": "déjela correr mal"
+    },
+    "es_de": {
+     "correct": "lass es laufen",
+     "near": "lass ihn laufen (falscher Bezug)",
+     "wrong": "lass sie (Plural) laufen",
+     "wrong2": "lassen Sie es laufen (Formwechsel)"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "a palabras necias, oídos sordos",
+   "meaning": "auf dumme Reden taube Ohren",
+   "id": "t-a-palabras-necias-oidos-sordos",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "No le conteste: a palabras necias, [[oídos sordos]].",
+    "de": "Antworten Sie nicht: auf dumme Reden [[taube Ohren]]."
+   },
+   "alts": [
+    {
+     "es": "Dejó que hablaran y no dijo nada: a palabras necias, [[oídos sordos]].",
+     "de": "Sie ließ sie reden und sagte nichts: auf dumme Reden [[taube Ohren]]."
+    },
+    {
+     "es": "En boca cerrada no entran moscas, y a palabras necias, [[oídos sordos]].",
+     "de": "In einen geschlossenen Mund fliegen keine Mücken, und auf dumme Reden [[taube Ohren]]."
+    }
+   ],
+   "note": "Bekanntes Sprichwort: Auf törichte oder gemeine Worte reagiert man am besten nicht. en boca cerrada no entran moscas ist schon bekannt und passt thematisch dazu. \"No le contestes\" is tú — change to usted: No le conteste.",
+   "mc": {
+    "de_es": {
+     "correct": "oídos sordos",
+     "near": "ojos sordos",
+     "wrong": "oído sordo",
+     "wrong2": "oídos ciegos"
+    },
+    "es_de": {
+     "correct": "taube Ohren",
+     "near": "taube Augen",
+     "wrong": "ein taubes Ohr",
+     "wrong2": "blinde Ohren"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "en casa de herrero, cuchillo de palo",
+   "meaning": "der Fachmann hat zu Hause oft das Schlechteste",
+   "id": "t-en-casa-de-herrero-cuchillo-de-palo",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El fontanero tiene la pila mala: en casa de herrero, [[cuchillo de palo]].",
+    "de": "Der Klempner hat selbst ein defektes Waschbecken: [[ein Messer aus Holz]]."
+   },
+   "alts": [
+    {
+     "es": "Se le rompió el destornillador al técnico. En casa de herrero, [[cuchillo de palo]].",
+     "de": "Dem Techniker ist der Schraubenzieher zerbrochen: [[ein Messer aus Holz]]."
+    },
+    {
+     "es": "Siempre se dice: en casa de herrero, [[cuchillo de palo]].",
+     "de": "Man sagt immer: im Haus des Schmieds [[ein hölzernes Messer]]."
+    }
+   ],
+   "note": "Wer ein Handwerk kann, hat zu Hause oft das schlechteste Werkzeug. el herrero = Schmied. palo = Holz.",
+   "mc": {
+    "de_es": {
+     "correct": "cuchillo de palo",
+     "near": "cuchillo de hierro",
+     "wrong": "cuchillos de palo",
+     "wrong2": "cuchillo del palo"
+    },
+    "es_de": {
+     "correct": "ein Messer aus Holz",
+     "near": "ein Messer aus Eisen",
+     "wrong": "Messer aus Holz",
+     "wrong2": "das Messer vom Stock"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "no hay peor ciego que el que no quiere ver",
+   "meaning": "es gibt keinen Blinderen als den, der nicht sehen will",
+   "id": "t-no-hay-peor-ciego-que-el-que-no-quiere-ver",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Le mostré las cuentas y no hizo caso: no hay peor ciego que [[el que no quiere ver]].",
+    "de": "Ich zeigte ihr die Rechnungen, sie hörte nicht hin: keinen Blinderen als [[den, der nicht sehen will]]."
+   },
+   "alts": [
+    {
+     "es": "Sabe que el techo gotea y no lo repara. No hay peor ciego que [[el que no quiere ver]].",
+     "de": "Er weiß, dass das Dach tropft, und repariert es nicht. Es gibt keinen Blinderen als [[den, der nicht sehen will]]."
+    },
+    {
+     "es": "Se usa mucho: no hay peor ciego que [[el que no quiere ver]].",
+     "de": "Man sagt oft: es gibt keinen Blinderen als [[den, der nicht sehen will]]."
+    }
+   ],
+   "note": "Am schlimmsten ist, wer die Wahrheit nicht wahrhaben will.",
+   "mc": {
+    "de_es": {
+     "correct": "el que no quiere ver",
+     "near": "el que no puede ver",
+     "wrong": "los que no quieren ver",
+     "wrong2": "el que no quería ver"
+    },
+    "es_de": {
+     "correct": "der nicht sehen will",
+     "near": "der nicht sehen kann",
+     "wrong": "die nicht sehen wollen",
+     "wrong2": "der nicht sehen wollte"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "quien mucho abarca poco aprieta",
+   "meaning": "wer zu viel auf einmal vornimmt, richtet wenig gründlich aus",
+   "id": "t-quien-mucho-abarca-poco-aprieta",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Tomó cinco encargos a la vez: quien mucho abarca [[poco aprieta]].",
+    "de": "Sie hat fünf Aufträge auf einmal angenommen: wer zu viel umarmt, [[drückt wenig fest]]."
+   },
+   "alts": [
+    {
+     "es": "No prometa de más. Quien mucho abarca [[poco aprieta]].",
+     "de": "Versprechen Sie nicht zu viel. Wer zu viel auf einmal will, [[richtet wenig gründlich aus]]."
+    },
+    {
+     "es": "Mi abuelo lo decía: quien mucho abarca [[poco aprieta]].",
+     "de": "Mein Großvater sagte es: wer zu viel umfasst, [[hält wenig fest]]."
+    }
+   ],
+   "note": "Bekanntes Sprichwort: Wer zu viele Dinge gleichzeitig anpackt (abarca = umfasst), macht keines richtig fest (aprieta). el encargo schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "poco aprieta",
+     "near": "poco aprietas",
+     "wrong": "poca aprieta",
+     "wrong2": "pocos aprieta"
+    },
+    "es_de": {
+     "correct": "drückt wenig fest / richtet wenig aus",
+     "near": "(tú-Form, nicht die Sprichwortform)",
+     "wrong": "(falsch, Kongruenz)",
+     "wrong2": "(falsch, Numerus)"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "a buen entendedor, pocas palabras",
+   "meaning": "dem Kenner genügen wenige Worte",
+   "id": "t-a-buen-entendedor-pocas-palabras",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "No hace falta explicarlo todo: a buen entendedor, [[pocas palabras]].",
+    "de": "Man muss nicht alles erklären: dem Kenner genügen [[wenige Worte]]."
+   },
+   "alts": [
+    {
+     "es": "Le hice una seña y entendió. A buen entendedor, [[pocas palabras]].",
+     "de": "Ich habe ein Zeichen gegeben, und sie hat verstanden. Dem Kenner genügen [[wenige Worte]]."
+    },
+    {
+     "es": "Así dice el refrán: a buen entendedor, [[pocas palabras]].",
+     "de": "So sagt das Sprichwort: einem guten Versteher [[wenige Worte]]."
+    }
+   ],
+   "note": "Bekanntes Sprichwort: Wer Bescheid weiß, braucht keine lange Erklärung. el entendedor = wer versteht, der Kenner.",
+   "mc": {
+    "de_es": {
+     "correct": "pocas palabras",
+     "near": "pocas palabras ya",
+     "wrong": "poca palabra",
+     "wrong2": "pocos palabras"
+    },
+    "es_de": {
+     "correct": "wenige Worte",
+     "near": "schon wenige Worte",
+     "wrong": "wenig Wort",
+     "wrong2": "(falsch, Kongruenz)"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "no dejes para mañana lo que puedes hacer hoy",
+   "meaning": "was du heute tun kannst, verschiebe nicht auf morgen",
+   "id": "t-no-dejes-para-manana-lo-que-puedes-hacer-hoy",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Haga el trámite hoy: no dejes para mañana [[lo que puedes hacer hoy]].",
+    "de": "Erledigen Sie den Amtsgang heute: verschieben Sie nicht auf morgen, [[was sich heute tun lässt]]."
+   },
+   "alts": [
+    {
+     "es": "La masa hay que hacerla ya, no dejes para mañana [[lo que puedes hacer hoy]].",
+     "de": "Der Teig muss jetzt gemacht werden, nicht auf morgen verschieben, [[was heute geht]]."
+    },
+    {
+     "es": "Es un refrán muy usado: no dejes para mañana [[lo que puedes hacer hoy]].",
+     "de": "Es ist ein sehr gebräuchliches Sprichwort: verschiebe nicht auf morgen, [[was du heute tun kannst]]."
+    }
+   ],
+   "note": "Sehr bekanntes Sprichwort gegen das Aufschieben. Die tú-Form (no dejes, puedes) gehört fest zum Sprichwort. posponer und el trámite sind schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "lo que puedes hacer hoy",
+     "near": "lo que puedes hacer ayer",
+     "wrong": "lo que puede hacer hoy",
+     "wrong2": "lo que podías hacer hoy"
+    },
+    "es_de": {
+     "correct": "was du heute tun kannst",
+     "near": "was du gestern tun kannst",
+     "wrong": "was Sie heute tun können (Formwechsel)",
+     "wrong2": "was du heute tun konntest"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "cuando el río suena, piedras lleva",
+   "meaning": "wenn der Fluss rauscht, führt er Steine mit sich (wo Rauch ist, ist auch Feuer)",
+   "id": "t-cuando-el-rio-suena-piedras-lleva",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Se oye el mismo rumor en todas partes: cuando el río suena, [[piedras lleva]].",
+    "de": "Man hört dasselbe Gerücht überall: wenn der Fluss rauscht, [[führt er Steine mit sich]]."
+   },
+   "alts": [
+    {
+     "es": "No digo que sea cierto, pero cuando el río suena, [[piedras lleva]].",
+     "de": "Ich sage nicht, dass es stimmt, aber wenn der Fluss rauscht, [[führt er Steine]]."
+    },
+    {
+     "es": "El refrán es: cuando el río suena, [[piedras lleva]].",
+     "de": "Das Sprichwort heißt: wenn der Fluss rauscht, [[führt er Steine mit sich]]."
+    }
+   ],
+   "note": "Bekanntes Sprichwort: Wo so viel Gerede ist, steckt meist irgendetwas Wahres dahinter. Vergleichbar mit „wo Rauch ist, ist auch Feuer“. el rumor schon bekannt. Auch gehört: cuando el río suena, agua lleva — dieselbe Idee.",
+   "mc": {
+    "de_es": {
+     "correct": "piedras lleva",
+     "near": "piedra lleva",
+     "wrong": "piedras llevan",
+     "wrong2": "piedras llevaba"
+    },
+    "es_de": {
+     "correct": "führt er Steine mit sich",
+     "near": "führt er einen Stein mit sich",
+     "wrong": "führen sie Steine mit sich",
+     "wrong2": "führte er Steine mit sich"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "de tal palo, tal astilla",
+   "meaning": "der Apfel fällt nicht weit vom Stamm",
+   "id": "t-de-tal-palo-tal-astilla",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "La hija trabaja igual que la mamá: de tal palo, [[tal astilla]].",
+    "de": "Die Tochter arbeitet wie die Mutter: von solchem Holz [[solch ein Splitter]]."
+   },
+   "alts": [
+    {
+     "es": "Se le parece en el genio, de tal palo, [[tal astilla]].",
+     "de": "Sie ähnelt ihm im Temperament, von solchem Holz [[solch ein Splitter]]."
+    },
+    {
+     "es": "Siempre se dice: de tal palo, [[tal astilla]].",
+     "de": "Man sagt immer: von solchem Holz [[solch ein Splitter]]."
+    }
+   ],
+   "note": "Sehr bekanntes Sprichwort: Kinder ähneln den Eltern (im Charakter oder im Können). Wörtlich: von solchem Stock / Holz ein solcher Splitter. la astilla ist schon bekannt (Thema Seile und Stöcke). el genio hier: das Temperament.",
+   "mc": {
+    "de_es": {
+     "correct": "tal astilla",
+     "near": "tal astillas",
+     "wrong": "teles astilla",
+     "wrong2": "tal astillo"
+    },
+    "es_de": {
+     "correct": "solch ein Splitter / so der Splitter",
+     "near": "solche Splitter",
+     "wrong": "(falsch gebildet)",
+     "wrong2": "(falsch, Maskulinum)"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el que calla otorga",
+   "meaning": "wer schweigt, stimmt zu",
+   "id": "t-el-que-calla-otorga",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Le pregunté y no dijo que no: el que calla [[otorga]].",
+    "de": "Ich habe gefragt, und sie hat nicht nein gesagt: wer schweigt, [[stimmt zu]]."
+   },
+   "alts": [
+    {
+     "es": "Si no reclama ahora, el que calla [[otorga]].",
+     "de": "Wenn Sie jetzt nicht widersprechen, [[stimmt]] wer schweigt [[zu]]."
+    },
+    {
+     "es": "Es un dicho clásico: el que calla [[otorga]].",
+     "de": "Es ist ein klassisches Sprichwort: wer schweigt, [[erklärt sich einverstanden]]."
+    }
+   ],
+   "note": "Bekanntes Sprichwort: Schweigen wird als Zustimmung gelesen. otorgar = gewähren, zustimmen. reclamar schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "otorga",
+     "near": "otorgan",
+     "wrong": "otorgó",
+     "wrong2": "otorgas"
+    },
+    "es_de": {
+     "correct": "stimmt zu",
+     "near": "stimmen zu",
+     "wrong": "stimmte zu",
+     "wrong2": "stimmst zu"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "no es oro todo lo que reluce",
+   "meaning": "es ist nicht alles Gold, was glänzt",
+   "id": "t-no-es-oro-todo-lo-que-reluce",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "La oferta se ve bonita, pero no es oro [[todo lo que reluce]].",
+    "de": "Das Angebot sieht schön aus, aber es ist nicht Gold, [[alles, was glänzt]]."
+   },
+   "alts": [
+    {
+     "es": "Desconfíe un poco: no es oro [[todo lo que reluce]].",
+     "de": "Seien Sie ein wenig misstrauisch: nicht alles, [[was glänzt]], ist Gold."
+    },
+    {
+     "es": "El refrán advierte: no es oro [[todo lo que reluce]].",
+     "de": "Das Sprichwort warnt: nicht alles, [[was glänzt]], ist Gold."
+    }
+   ],
+   "note": "Sehr bekanntes Sprichwort: Äußerer Glanz bedeutet nicht, dass etwas wirklich gut oder echt ist. relucir = glänzen, leuchten. advertir schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "todo lo que reluce",
+     "near": "todo lo que reluce ya",
+     "wrong": "toda lo que reluce",
+     "wrong2": "todos lo que reluce"
+    },
+    "es_de": {
+     "correct": "alles, was glänzt",
+     "near": "schon alles, was glänzt",
+     "wrong": "(falsch, Kongruenz)",
+     "wrong2": "(falsch, Numerus)"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "a lo hecho, pecho",
+   "meaning": "geschehene Dinge trägt man aufrecht; nicht nachtrauern",
+   "id": "t-a-lo-hecho-pecho",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Ya se rompió, no hay que llorar: a lo hecho, [[pecho]].",
+    "de": "Es ist schon zerbrochen, da hilft kein Jammern: zu dem Getanen [[die Brust]]."
+   },
+   "alts": [
+    {
+     "es": "Se equivocó y ahora hay que seguir. A lo hecho, [[pecho]].",
+     "de": "Sie hat einen Fehler gemacht, und jetzt muss es weitergehen. Zu dem Getanen [[die Brust]]."
+    },
+    {
+     "es": "Mi papá decía: a lo hecho, [[pecho]].",
+     "de": "Mein Vater sagte: zu dem Getanen [[die Brust]]."
+    }
+   ],
+   "note": "Bekanntes, kurzes Sprichwort: Was geschehen ist, ist geschehen; jetzt gilt es, es aufrecht zu tragen (pecho = Brust, hier: Haltung). Nicht nachtrauern, sondern weitermachen.",
+   "mc": {
+    "de_es": {
+     "correct": "pecho",
+     "near": "pechos",
+     "wrong": "el pecho",
+     "wrong2": "peché"
+    },
+    "es_de": {
+     "correct": "die Brust / aufrecht tragen",
+     "near": "die Brüste",
+     "wrong": "die Brust (mit Artikel)",
+     "wrong2": "(falsch gebildet)"
+    }
+   },
+   "themes": [
+    "refranes"
+   ]
   }
  ]
 }

@@ -585,6 +585,583 @@
    "themes": [
     "kaputt"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "se rompió",
+   "meaning": "es ist zerbrochen / kaputtgegangen (gebrochen)",
+   "id": "t-se-rompio",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El vaso [[se rompió]] cuando se cayó al piso.",
+    "de": "Das Glas [[ist zerbrochen]], als es auf den Boden fiel."
+   },
+   "alts": [
+    {
+     "es": "La silla [[se rompió]] en una pata, ya no se puede usar.",
+     "de": "Der Stuhl [[ist]] an einem Bein [[gebrochen]], man kann ihn nicht mehr benutzen."
+    },
+    {
+     "es": "Cuidado, si lo deja caer, [[se rompe]].",
+     "de": "Vorsicht, wenn Sie es fallen lassen, [[zerbricht]] es."
+    }
+   ],
+   "note": "romperse = zerbrechen, oft bei starren Dingen (Glas, Stuhlbein). está roto (schon bekannt) beschreibt den Zustand. se partió und se quebró liegen nah, eigene Karten.",
+   "mc": {
+    "de_es": {
+     "correct": "se rompió",
+     "near": "se rompieron mal",
+     "wrong": "se rompe",
+     "wrong2": "se rompieron"
+    },
+    "es_de": {
+     "correct": "ist zerbrochen",
+     "near": "(falsch, Plural ohne Bezug)",
+     "wrong": "zerbricht",
+     "wrong2": "sind zerbrochen"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "se partió",
+   "meaning": "es ist gesprungen / entzweigegangen",
+   "id": "t-se-partio",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "La tabla [[se partió]] por la mitad.",
+    "de": "Das Brett [[ist]] in der Mitte [[entzwei gegangen]]."
+   },
+   "alts": [
+    {
+     "es": "Se le [[partió]] la uña con la tapa.",
+     "de": "Ihr [[ist]] der Nagel an dem Deckel [[eingerissen]]."
+    },
+    {
+     "es": "Si aprieta de más, [[se parte]] el mango.",
+     "de": "Wenn Sie zu fest drücken, [[geht]] der Stiel [[entzwei]]."
+    }
+   ],
+   "note": "partirse = entzweigehen, durchbrechen, auch: einreißen (Nagel). Oft längs oder in der Mitte. se rompió ist allgemeiner „zerbrochen“.",
+   "mc": {
+    "de_es": {
+     "correct": "se partió",
+     "near": "se partieron mal",
+     "wrong": "se parte",
+     "wrong2": "se partieron"
+    },
+    "es_de": {
+     "correct": "ist entzweigegangen",
+     "near": "(falsch, Plural ohne Bezug)",
+     "wrong": "geht entzwei",
+     "wrong2": "sind entzweigegangen"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "se quebró",
+   "meaning": "es ist zerbrochen (häufig für Glas, Knochen)",
+   "id": "t-se-quebro",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El plato [[se quebró]] en mil pedazos.",
+    "de": "Der Teller [[ist]] in tausend Stücke [[zerbrochen]]."
+   },
+   "alts": [
+    {
+     "es": "Se [[quebró]] un vaso y hay que barrer bien.",
+     "de": "Ein Glas [[ist zerbrochen]], man muss gründlich kehren."
+    },
+    {
+     "es": "Cuidado con esa loza, [[se quiebra]] fácil.",
+     "de": "Vorsicht mit dem Geschirr, es [[zerbricht]] leicht."
+    }
+   ],
+   "note": "quebrarse = zerbrechen, sehr üblich bei Glas, Geschirr oder Knochen. hecho pedazos und barrer sind schon bekannt. la loza = Geschirr.",
+   "mc": {
+    "de_es": {
+     "correct": "se quebró",
+     "near": "se quebraron mal",
+     "wrong": "se quiebra",
+     "wrong2": "se quebraron"
+    },
+    "es_de": {
+     "correct": "ist zerbrochen",
+     "near": "(falsch, Plural ohne Bezug)",
+     "wrong": "zerbricht",
+     "wrong2": "sind zerbrochen"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "no enciende",
+   "meaning": "es geht nicht an, es schaltet sich nicht ein",
+   "id": "t-no-enciende",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "La lámpara [[no enciende]], tal vez se fundió el foco.",
+    "de": "Die Lampe [[geht nicht an]], vielleicht ist die Birne durchgebrannt."
+   },
+   "alts": [
+    {
+     "es": "El celular [[no enciende]] desde anoche.",
+     "de": "Das Handy [[geht]] seit letzter Nacht [[nicht an]]."
+    },
+    {
+     "es": "Si [[no enciende]], pruebe otro enchufe.",
+     "de": "Wenn es [[nicht angeht]], versuchen Sie eine andere Steckdose."
+    }
+   ],
+   "note": "no enciende = das Gerät schaltet sich nicht ein. encender und el foco / el bombillo sind schon bekannt. se fundió = durchgebrannt.",
+   "mc": {
+    "de_es": {
+     "correct": "no enciende",
+     "near": "no encienden mal",
+     "wrong": "no encienda",
+     "wrong2": "no encendieron mal"
+    },
+    "es_de": {
+     "correct": "geht nicht an",
+     "near": "(falsch, Plural ohne Bezug)",
+     "wrong": "(Subjuntivo)",
+     "wrong2": "sind nicht angegangen (ohne Bezug)"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "no funciona",
+   "meaning": "es funktioniert nicht",
+   "id": "t-no-funciona",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El ventilador [[no funciona]], hay que llevarlo a componer.",
+    "de": "Der Ventilator [[funktioniert nicht]], man muss ihn reparieren lassen."
+   },
+   "alts": [
+    {
+     "es": "Esta llave [[no funciona]], pruebe la otra.",
+     "de": "Dieser Schlüssel [[funktioniert nicht]], versuchen Sie den anderen."
+    },
+    {
+     "es": "[[No funciona]] el internet desde el apagón.",
+     "de": "Das Internet [[funktioniert]] seit dem Stromausfall [[nicht]]."
+    }
+   ],
+   "note": "no funciona = es funktioniert nicht (Gerät, Schlüssel, Verbindung). no sirve (schon bekannt) ist oft schärfer: es taugt nicht mehr. el apagón schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "no funciona",
+     "near": "no funcionan mal",
+     "wrong": "no funcione",
+     "wrong2": "no funcionaron mal"
+    },
+    "es_de": {
+     "correct": "funktioniert nicht",
+     "near": "(falsch, Plural ohne Bezug)",
+     "wrong": "(Subjuntivo)",
+     "wrong2": "haben nicht funktioniert (ohne Bezug)"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "está fallando",
+   "meaning": "es streikt, es geht nur noch schlecht",
+   "id": "t-esta-fallando",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "La lavadora [[está fallando]], a veces no centrifuga.",
+    "de": "Die Waschmaschine [[streikt]], manchmal schleudert sie nicht."
+   },
+   "alts": [
+    {
+     "es": "El carro [[está fallando]] desde ayer, hay que llevarlo.",
+     "de": "Das Auto [[streikt]] seit gestern, man muss es in die Werkstatt bringen."
+    },
+    {
+     "es": "Si [[está fallando]] así, mejor no lo use más.",
+     "de": "Wenn es so [[streikt]], benutzen Sie es lieber nicht mehr."
+    }
+   ],
+   "note": "estar fallando = es arbeitet nicht mehr zuverlässig, es streikt, ohne schon ganz tot zu sein. una falla eléctrica ist schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "está fallando",
+     "near": "está fallando ya",
+     "wrong": "está fallan",
+     "wrong2": "están fallando mal"
+    },
+    "es_de": {
+     "correct": "streikt / geht schlecht",
+     "near": "streikt schon",
+     "wrong": "(falsch gebildet)",
+     "wrong2": "(falsch, Numerus ohne Bezug)"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "no tiene arreglo",
+   "meaning": "es ist nicht mehr zu reparieren",
+   "id": "t-no-tiene-arreglo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Esta radio [[no tiene arreglo]], mejor compre otra.",
+    "de": "Dieses Radio [[ist nicht mehr zu reparieren]], kaufen Sie lieber ein anderes."
+   },
+   "alts": [
+    {
+     "es": "El técnico dijo que [[no tiene arreglo]].",
+     "de": "Der Techniker sagte, [[es sei nicht mehr zu retten]]."
+    },
+    {
+     "es": "Si [[no tiene arreglo]], hay que desecharlo.",
+     "de": "Wenn [[es nicht mehr zu reparieren ist]], muss man es wegwerfen."
+    }
+   ],
+   "note": "no tiene arreglo = es lässt sich nicht mehr richten. desechar schon bekannt. Stärker als no sirve: hier hat jemand (oft ein Techniker) den Stab gebrochen.",
+   "mc": {
+    "de_es": {
+     "correct": "no tiene arreglo",
+     "near": "no tiene arreglos",
+     "wrong": "no tiene arreglo ya",
+     "wrong2": "no tienen arreglo mal"
+    },
+    "es_de": {
+     "correct": "ist nicht mehr zu reparieren",
+     "near": "hat keine Reparaturen",
+     "wrong": "ist schon nicht mehr zu reparieren",
+     "wrong2": "(falsch, Numerus ohne Bezug)"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "arreglar",
+   "meaning": "richten, in Ordnung bringen",
+   "id": "t-arreglar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Arregle]] esta silla, se mueve mucho.",
+    "de": "[[Richten Sie]] diesen Stuhl, er wackelt stark."
+   },
+   "alts": [
+    {
+     "es": "Ya [[arreglé]] la llave, ahora cierra bien.",
+     "de": "Ich [[habe]] den Schlüssel schon [[gerichtet]], jetzt schließt er wieder."
+    },
+    {
+     "es": "[[Arregle]] eso antes de que se ponga peor.",
+     "de": "[[Richten Sie]] das, bevor es schlimmer wird."
+    }
+   ],
+   "note": "arreglar = richten, in Ordnung bringen, oft das alltagssprachliche Wort. reparar und componer liegen nah (eigene Karten), manchmal etwas fachlicher.",
+   "mc": {
+    "de_es": {
+     "correct": "Arregle",
+     "near": "arreglen",
+     "wrong": "arregla",
+     "wrong2": "arreglaron"
+    },
+    "es_de": {
+     "correct": "richten Sie",
+     "near": "richten Sie (Plural)",
+     "wrong": "richtet",
+     "wrong2": "haben gerichtet"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "reparar",
+   "meaning": "reparieren",
+   "id": "t-reparar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Repare]] el techo, si no entra más agua.",
+    "de": "[[Reparieren Sie]] das Dach, sonst kommt noch mehr Wasser rein."
+   },
+   "alts": [
+    {
+     "es": "¿Cuánto cuesta [[reparar]] esta lavadora?",
+     "de": "Was kostet es, diese Waschmaschine zu [[reparieren]]?"
+    },
+    {
+     "es": "Ya [[repararon]] la fuga, ya no gotea.",
+     "de": "Sie [[haben]] das Leck schon [[repariert]], es tropft nicht mehr."
+    }
+   ],
+   "note": "reparar = reparieren, oft bei technischen oder baulichen Dingen. la fuga, el techo und gotear (la gotera) sind schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "Repare",
+     "near": "reparen",
+     "wrong": "repara",
+     "wrong2": "repararon"
+    },
+    "es_de": {
+     "correct": "reparieren Sie",
+     "near": "reparieren Sie (Plural)",
+     "wrong": "repariert",
+     "wrong2": "haben repariert"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "componer",
+   "meaning": "reparieren (alltagssprachlich, Lateinamerika)",
+   "id": "t-componer",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Componga]] el radio, no lo bote todavía.",
+    "de": "[[Reparieren Sie]] das Radio, werfen Sie es noch nicht weg."
+   },
+   "alts": [
+    {
+     "es": "¿Quién le [[compone]] las llantas por aquí?",
+     "de": "Wer [[repariert]] hier in der Nähe die Reifen?"
+    },
+    {
+     "es": "Ya lo [[compuso]] el técnico, quedó bien.",
+     "de": "Der Techniker [[hat]] es schon [[repariert]], es ist in Ordnung."
+    }
+   ],
+   "note": "componer in Lateinamerika oft = reparieren lassen / reparieren. Daneben bedeutet es auch „zusammensetzen“ oder „ein Lied schreiben“; im Alltag um defekte Dinge ist der Reparatur-Sinn der übliche. botar und la llanta schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "Componga",
+     "near": "compongan",
+     "wrong": "compone",
+     "wrong2": "compusieron"
+    },
+    "es_de": {
+     "correct": "reparieren Sie",
+     "near": "reparieren Sie (Plural)",
+     "wrong": "repariert",
+     "wrong2": "haben repariert"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el repuesto",
+   "meaning": "das Ersatzteil",
+   "id": "t-el-repuesto",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Falta [[el repuesto]] para este modelo, por eso no tiene arreglo.",
+    "de": "[[Das Ersatzteil]] für dieses Modell fehlt, darum ist es nicht mehr zu reparieren."
+   },
+   "alts": [
+    {
+     "es": "Pidió [[el repuesto]] y tarda una semana en llegar.",
+     "de": "Er hat [[das Ersatzteil]] bestellt, es dauert eine Woche."
+    },
+    {
+     "es": "Guarde [[los repuestos]] viejos, a veces sirven.",
+     "de": "Heben Sie die alten [[Ersatzteile]] auf, manchmal kann man sie noch brauchen."
+    }
+   ],
+   "note": "el repuesto = Ersatzteil.",
+   "mc": {
+    "de_es": {
+     "correct": "el repuesto",
+     "near": "el desperdicio",
+     "wrong": "el repuesto del aparato",
+     "wrong2": "los desperdicios"
+    },
+    "es_de": {
+     "correct": "das Ersatzteil",
+     "near": "der Abfall",
+     "wrong": "das Ersatzteil des Geräts",
+     "wrong2": "die Abfälle"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "hay que cambiarlo",
+   "meaning": "man muss es austauschen / ersetzen",
+   "id": "t-hay-que-cambiarlo",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El foco se fundió, [[hay que cambiarlo]].",
+    "de": "Die Birne ist durchgebrannt, [[man muss sie ersetzen]]."
+   },
+   "alts": [
+    {
+     "es": "Si la pieza no se puede componer, [[hay que cambiarlo]].",
+     "de": "Wenn sich das Teil nicht reparieren lässt, [[muss man es austauschen]]."
+    },
+    {
+     "es": "[[Hay que cambiarlo]] antes de que dañe lo demás.",
+     "de": "[[Man muss es ersetzen]], bevor es den Rest beschädigt."
+    }
+   ],
+   "note": "hay que cambiarlo = es lohnt oder geht nur noch durch Austausch. cambiar im Laden (schon bekannt) ist umtauschen; hier: ein Teil ersetzen.",
+   "mc": {
+    "de_es": {
+     "correct": "hay que cambiarlo",
+     "near": "hay que cambiarlos ya",
+     "wrong": "hay que cambiarlo ya",
+     "wrong2": "hay que cambiarla mal"
+    },
+    "es_de": {
+     "correct": "man muss es ersetzen",
+     "near": "man muss sie schon ersetzen",
+     "wrong": "man muss es schon ersetzen",
+     "wrong2": "(falsch, Femininum ohne Bezug)"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "está hecho un desastre",
+   "meaning": "es ist ein einziges Desaster, völlig im Eimer",
+   "id": "t-esta-hecho-un-desastre",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El cuarto [[está hecho un desastre]] después de la fuga.",
+    "de": "Das Zimmer [[ist ein einziges Desaster]] nach dem Leck."
+   },
+   "alts": [
+    {
+     "es": "La cocina [[está hecha un desastre]], hay que fregar todo.",
+     "de": "Die Küche [[ist ein einziges Desaster]], alles muss gescheuert werden."
+    },
+    {
+     "es": "No deje [[hecho un desastre]] el patio cuando termine.",
+     "de": "Hinterlassen Sie den Hof nicht [[als einziges Desaster]], wenn Sie fertig sind."
+    }
+   ],
+   "note": "estar hecho un desastre = völlig unaufgeräumt oder stark beschädigt aussehen. Nah bei está hecho una lástima (schon bekannt), oft etwas weiter: Chaos, nicht nur Jammerbild. fregar schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "está hecho un desastre",
+     "near": "está hecha un desastre mal",
+     "wrong": "está hecho un desastre ya",
+     "wrong2": "están hecho un desastre"
+    },
+    "es_de": {
+     "correct": "ist ein einziges Desaster",
+     "near": "(falsch, Kongruenz)",
+     "wrong": "ist schon ein Desaster",
+     "wrong2": "(falsch, Numerus)"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "a duras penas funciona",
+   "meaning": "es funktioniert nur noch mit Mühe und Not",
+   "id": "t-a-duras-penas-funciona",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El carro [[a duras penas funciona]], hay que llevarlo.",
+    "de": "Das Auto [[funktioniert nur noch mit Mühe und Not]], man muss es in die Werkstatt bringen."
+   },
+   "alts": [
+    {
+     "es": "La impresora [[a duras penas funciona]], a veces sí, a veces no.",
+     "de": "Der Drucker [[läuft nur noch mit Mühe und Not]], manchmal ja, manchmal nein."
+    },
+    {
+     "es": "Si [[a duras penas funciona]], no cuente con eso mañana.",
+     "de": "Wenn es [[nur noch mit Mühe läuft]], verlassen Sie sich morgen nicht darauf."
+    }
+   ],
+   "note": "a duras penas = mit Mühe und Not. Zusammen mit funciona: das Ding läuft noch, aber kaum. Schwächer als no tiene arreglo, stärker als está fallando.",
+   "mc": {
+    "de_es": {
+     "correct": "a duras penas funciona",
+     "near": "a duras pena funciona",
+     "wrong": "a duras penas funciona ya",
+     "wrong2": "a duras penas funcionan mal"
+    },
+    "es_de": {
+     "correct": "funktioniert nur mit Mühe und Not",
+     "near": "(falsch, Singular pena)",
+     "wrong": "funktioniert schon nur noch mühsam",
+     "wrong2": "(falsch, Numerus ohne Bezug)"
+    }
+   },
+   "themes": [
+    "kaputt"
+   ]
   }
  ]
 }

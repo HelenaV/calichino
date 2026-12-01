@@ -415,6 +415,580 @@
    "themes": [
     "animales"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "el gato",
+   "meaning": "die Katze (Kater, allgemein)",
+   "id": "t-el-gato",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El gato]] se subió al techo y no quiere bajar.",
+    "de": "[[Die Katze]] ist aufs Dach gestiegen und will nicht herunter."
+   },
+   "alts": [
+    {
+     "es": "Déle de comer a [[el gato]], que ya está maullando.",
+     "de": "Füttern Sie [[die Katze]], sie miaut schon."
+    },
+    {
+     "es": "En esta casa hay un [[gato]] y dos perros.",
+     "de": "In diesem Haus gibt es eine [[Katze]] und zwei Hunde."
+    }
+   ],
+   "note": "el gato / la gata = Katze. el perro ist das andere Haustier, hier schon als Thema für sich. maullar = miauen.",
+   "mc": {
+    "de_es": {
+     "correct": "El gato",
+     "near": "el perro",
+     "wrong": "el gato de la casa",
+     "wrong2": "los perros"
+    },
+    "es_de": {
+     "correct": "die Katze",
+     "near": "der Hund",
+     "wrong": "die Hauskatze",
+     "wrong2": "die Hunde"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el ratón",
+   "meaning": "die (Haus-)Maus",
+   "id": "t-el-raton",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El ratón]] estaba detrás del refrigerador.",
+    "de": "[[Die Maus]] war hinter dem Kühlschrank."
+   },
+   "alts": [
+    {
+     "es": "[[El ratón]] se metió por un hueco en la pared.",
+     "de": "[[Die Maus]] ist durch ein Loch in der Wand geschlüpft."
+    },
+    {
+     "es": "Ponga una trampa, que [[el ratón]] se está comiendo el pan.",
+     "de": "Stellen Sie eine Falle, [[die Maus]] frisst das Brot."
+    }
+   ],
+   "note": "el ratón = Maus (kleiner als la rata). la trampa = Falle. el refrigerador schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "El ratón",
+     "near": "la rata",
+     "wrong": "el ratón de la cocina",
+     "wrong2": "las ratas"
+    },
+    "es_de": {
+     "correct": "die Maus",
+     "near": "die Ratte",
+     "wrong": "die Küchenmaus",
+     "wrong2": "die Ratten"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la rata",
+   "meaning": "die Ratte",
+   "id": "t-la-rata",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Vieron [[la rata]] en el lote baldío.",
+    "de": "Sie haben [[die Ratte]] auf dem leeren Grundstück gesehen."
+   },
+   "alts": [
+    {
+     "es": "[[La rata]] es más grande y más dañina que el ratón.",
+     "de": "[[Die Ratte]] ist größer und schädlicher als die Maus."
+    },
+    {
+     "es": "No deje comida afuera, atrae a [[las ratas]].",
+     "de": "Lassen Sie kein Essen draußen, das zieht [[die Ratten]] an."
+    }
+   ],
+   "note": "la rata = Ratte, größer und oft als schädlicher empfunden als el ratón. el lote baldío = unbebautes Grundstück.",
+   "mc": {
+    "de_es": {
+     "correct": "la rata",
+     "near": "el ratón",
+     "wrong": "la rata del lote",
+     "wrong2": "los ratones"
+    },
+    "es_de": {
+     "correct": "die Ratte",
+     "near": "die Maus",
+     "wrong": "die Ratte vom Grundstück",
+     "wrong2": "die Mäuse"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la vaca",
+   "meaning": "die Kuh",
+   "id": "t-la-vaca",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La vaca]] está en el potrero, no en la calle.",
+    "de": "[[Die Kuh]] ist auf der Weide, nicht auf der Straße."
+   },
+   "alts": [
+    {
+     "es": "Ordeñan [[la vaca]] temprano, todavía de noche.",
+     "de": "Sie melken [[die Kuh]] früh, wenn es noch dunkel ist."
+    },
+    {
+     "es": "Esa [[vaca]] da bastante leche.",
+     "de": "Diese [[Kuh]] gibt ziemlich viel Milch."
+    }
+   ],
+   "note": "la vaca = Kuh. el toro = Stier. el potrero = Weide, Koppel. ordeñar = melken. la finca = Hof, Landstück.",
+   "mc": {
+    "de_es": {
+     "correct": "La vaca",
+     "near": "el toro",
+     "wrong": "la vaca de la finca",
+     "wrong2": "los toros"
+    },
+    "es_de": {
+     "correct": "die Kuh",
+     "near": "der Stier",
+     "wrong": "die Kuh von der Finca",
+     "wrong2": "die Stiere"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el caballo",
+   "meaning": "das Pferd",
+   "id": "t-el-caballo",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El caballo]] está atado a la sombra.",
+    "de": "[[Das Pferd]] ist im Schatten angebunden."
+   },
+   "alts": [
+    {
+     "es": "No se le acerque mucho a [[el caballo]] por detrás.",
+     "de": "Kommen Sie [[dem Pferd]] von hinten nicht zu nahe."
+    },
+    {
+     "es": "En el campo todavía se usa [[el caballo]] para el trabajo.",
+     "de": "Auf dem Land braucht man [[das Pferd]] noch für die Arbeit."
+    }
+   ],
+   "note": "el caballo / la yegua = Pferd / Stute. atar schon als amarrar verwandt bekannt. a caballo regalado… ist als Sprichwort schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "El caballo",
+     "near": "el burro",
+     "wrong": "el caballo de la finca",
+     "wrong2": "los burros"
+    },
+    "es_de": {
+     "correct": "das Pferd",
+     "near": "der Esel",
+     "wrong": "das Pferd von der Finca",
+     "wrong2": "die Esel"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el burro",
+   "meaning": "der Esel",
+   "id": "t-el-burro",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El burro]] lleva la leña desde el cerro.",
+    "de": "[[Der Esel]] trägt das Holz vom Hügel herunter."
+   },
+   "alts": [
+    {
+     "es": "No sobrecargue a [[el burro]], que la cuesta es dura.",
+     "de": "Überladen Sie [[den Esel]] nicht, der Anstieg ist hart."
+    },
+    {
+     "es": "Aquel [[burro]] conoce solo el camino.",
+     "de": "Dieser [[Esel]] kennt den Weg von allein."
+    }
+   ],
+   "note": "el burro = Esel, oft als Lasttier. la leña schon bekannt. la cuesta = der Anstieg. Übertragen kann burro auch „Dickkopf“ heißen, hier zuerst das Tier.",
+   "mc": {
+    "de_es": {
+     "correct": "El burro",
+     "near": "el caballo",
+     "wrong": "el burro de carga",
+     "wrong2": "los caballos"
+    },
+    "es_de": {
+     "correct": "der Esel",
+     "near": "das Pferd",
+     "wrong": "der Lastesel",
+     "wrong2": "die Pferde"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la paloma",
+   "meaning": "die Taube",
+   "id": "t-la-paloma",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La paloma]] hizo nido en el techo.",
+    "de": "[[Die Taube]] hat auf dem Dach ein Nest gebaut."
+   },
+   "alts": [
+    {
+     "es": "Hay muchas [[palomas]] en la plaza.",
+     "de": "Auf dem Platz gibt es viele [[Tauben]]."
+    },
+    {
+     "es": "Se le acercó una [[paloma]] cuando sacó el pan.",
+     "de": "Eine [[Taube]] ist gekommen, als er das Brot herausholte."
+    }
+   ],
+   "note": "la paloma = Taube. el perico (schon bekannt) ist der Sittich. el nido = Nest.",
+   "mc": {
+    "de_es": {
+     "correct": "La paloma",
+     "near": "el perico",
+     "wrong": "la paloma del techo",
+     "wrong2": "los pericos"
+    },
+    "es_de": {
+     "correct": "die Taube",
+     "near": "der Sittich / Papagei",
+     "wrong": "die Taube vom Dach",
+     "wrong2": "die Sittiche"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el pez",
+   "meaning": "der Fisch (das Tier, lebend)",
+   "id": "t-el-pez",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El pez]] se veía debajo del agua clara.",
+    "de": "[[Den Fisch]] sah man unter dem klaren Wasser."
+   },
+   "alts": [
+    {
+     "es": "En este río todavía hay [[peces]].",
+     "de": "In diesem Fluss gibt es noch [[Fische]]."
+    },
+    {
+     "es": "El muchacho pescó un [[pez]] chiquito y lo devolvió.",
+     "de": "Der Junge hat einen kleinen [[Fisch]] gefangen und wieder zurückgesetzt."
+    }
+   ],
+   "note": "el pez = Fisch als Lebewesen (Plural: los peces). el pescado = Fisch als Essen, auf dem Markt oder Teller. Ein wichtiges Paar, das oft verwechselt wird.",
+   "mc": {
+    "de_es": {
+     "correct": "El pez",
+     "near": "el pescado",
+     "wrong": "el pez del río",
+     "wrong2": "los pescados"
+    },
+    "es_de": {
+     "correct": "der Fisch (lebend)",
+     "near": "der Fisch (als Speise)",
+     "wrong": "der Fisch aus dem Fluss",
+     "wrong2": "die Speisefische"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el pájaro",
+   "meaning": "der Vogel (allgemein)",
+   "id": "t-el-pajaro",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El pájaro]] está cantando en el mango.",
+    "de": "[[Der Vogel]] singt im Mango-Baum."
+   },
+   "alts": [
+    {
+     "es": "[[El pájaro]] se asustó y se fue volando.",
+     "de": "[[Der Vogel]] ist erschrocken und weggeflogen."
+    },
+    {
+     "es": "Deje el nido, que [[los pájaros]] vuelven.",
+     "de": "Lassen Sie das Nest, [[die Vögel]] kommen wieder."
+    }
+   ],
+   "note": "el pájaro = Vogel allgemein. Spezielle schon bekannte: el colibrí, el torogoz, el perico, el zope. más vale pájaro en mano ist als Sprichwort bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "El pájaro",
+     "near": "el perico",
+     "wrong": "el pájaro del árbol",
+     "wrong2": "los pericos"
+    },
+    "es_de": {
+     "correct": "der Vogel",
+     "near": "der Sittich",
+     "wrong": "der Vogel vom Baum",
+     "wrong2": "die Sittiche"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el sapo",
+   "meaning": "die Kröte",
+   "id": "t-el-sapo",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El sapo]] salió después de la lluvia.",
+    "de": "[[Die Kröte]] ist nach dem Regen gekommen."
+   },
+   "alts": [
+    {
+     "es": "[[El sapo]] se esconde debajo de las macetas.",
+     "de": "[[Die Kröte]] versteckt sich unter den Blumentöpfen."
+    },
+    {
+     "es": "No le haga daño a [[el sapo]], come zancudos.",
+     "de": "Tun Sie [[der Kröte]] nichts, sie frisst Mücken."
+    }
+   ],
+   "note": "el sapo = Kröte, oft größer und trockener als la rana (Frosch). Nach Regen sehr häufig im Hof.",
+   "mc": {
+    "de_es": {
+     "correct": "El sapo",
+     "near": "la rana",
+     "wrong": "el sapo del patio",
+     "wrong2": "las ranas"
+    },
+    "es_de": {
+     "correct": "die Kröte",
+     "near": "der Frosch",
+     "wrong": "die Kröte vom Hof",
+     "wrong2": "die Frösche"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la culebra",
+   "meaning": "die Schlange",
+   "id": "t-la-culebra",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Cuidado, [[la culebra]] está detrás de la leña.",
+    "de": "Vorsicht, [[die Schlange]] liegt hinter dem Holz."
+   },
+   "alts": [
+    {
+     "es": "[[La culebra]] se metió entre los rastrojos.",
+     "de": "[[Die Schlange]] ist in das Schnittgut gekrochen."
+    },
+    {
+     "es": "No todas [[las culebras]] son venenosas, pero no las toque.",
+     "de": "Nicht alle [[Schlangen]] sind giftig, aber fassen Sie sie nicht an."
+    }
+   ],
+   "note": "la culebra = Schlange, die alltagssprachliche Form. la serpiente etwas förmlicher oder für bestimmte Arten. los rastrojos schon bekannt. venenoso = giftig.",
+   "mc": {
+    "de_es": {
+     "correct": "la culebra",
+     "near": "el lagarto",
+     "wrong": "la culebra del solar",
+     "wrong2": "los lagartos"
+    },
+    "es_de": {
+     "correct": "die Schlange",
+     "near": "die Eidechse / das Krokodil (je nach Land)",
+     "wrong": "die Schlange vom Grundstück",
+     "wrong2": "die Eidechsen"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la araña",
+   "meaning": "die Spinne",
+   "id": "t-la-arana",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La araña]] está en el rincón del techo.",
+    "de": "[[Die Spinne]] sitzt in der Ecke an der Decke."
+   },
+   "alts": [
+    {
+     "es": "[[La araña]] tejió su telaraña en la ventana.",
+     "de": "[[Die Spinne]] hat ihr Netz am Fenster gesponnen."
+    },
+    {
+     "es": "No mate [[la araña]], se come los zancudos.",
+     "de": "Töten Sie [[die Spinne]] nicht, sie frisst die Mücken."
+    }
+   ],
+   "note": "la araña = Spinne. la telaraña = Spinnennetz. el zancudo schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "La araña",
+     "near": "el zancudo",
+     "wrong": "la araña del rincón",
+     "wrong2": "los zancudos"
+    },
+    "es_de": {
+     "correct": "die Spinne",
+     "near": "die Stechmücke",
+     "wrong": "die Spinne in der Ecke",
+     "wrong2": "die Stechmücken"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la cucaracha",
+   "meaning": "die Kakerlake, die Schabe",
+   "id": "t-la-cucaracha",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La cucaracha]] salió cuando movió la estufa.",
+    "de": "[[Die Kakerlake]] ist gekommen, als sie den Herd verrückt hat."
+   },
+   "alts": [
+    {
+     "es": "[[La cucaracha]] se metió detrás del refrigerador.",
+     "de": "[[Die Kakerlake]] ist hinter den Kühlschrank gekrochen."
+    },
+    {
+     "es": "Si deja comida tirada, aparecen [[cucarachas]].",
+     "de": "Wenn Sie Essen liegen lassen, kommen [[Kakerlaken]]."
+    }
+   ],
+   "note": "la cucaracha = Kakerlake, Schabe. Sehr alltäglich in warmen Küchen. la hormiga ist schon im Gartenthema (zusammen mit la abeja).",
+   "mc": {
+    "de_es": {
+     "correct": "La cucaracha",
+     "near": "la hormiga suelta",
+     "wrong": "la cucaracha de la cocina",
+     "wrong2": "las hormigas sueltas"
+    },
+    "es_de": {
+     "correct": "die Kakerlake",
+     "near": "die einzelne Ameise",
+     "wrong": "die Küchenschabe",
+     "wrong2": "die einzelnen Ameisen"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el ganado",
+   "meaning": "das Vieh, die Herde",
+   "id": "t-el-ganado",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El ganado]] está en el potrero de arriba.",
+    "de": "[[Das Vieh]] ist auf der oberen Weide."
+   },
+   "alts": [
+    {
+     "es": "Hay que vacunar [[el ganado]] este mes.",
+     "de": "[[Das Vieh]] muss diesen Monat geimpft werden."
+    },
+    {
+     "es": "Con tanta lluvia el [[ganado]] se atascó en el lodo.",
+     "de": "Bei so viel Regen ist [[das Vieh]] im Schlamm stecken geblieben."
+    }
+   ],
+   "note": "el ganado = Vieh, typisch Rinder, manchmal allgemein die Nutztiere. la vaca ist das einzelne Tier. vacunar = impfen. el potrero = Weide.",
+   "mc": {
+    "de_es": {
+     "correct": "El ganado",
+     "near": "la vaca suelta",
+     "wrong": "el ganado de la finca",
+     "wrong2": "las vacas sueltas"
+    },
+    "es_de": {
+     "correct": "das Vieh",
+     "near": "die einzelne Kuh",
+     "wrong": "das Vieh der Finca",
+     "wrong2": "die einzelnen Kühe"
+    }
+   },
+   "themes": [
+    "animales"
+   ]
   }
  ]
 }

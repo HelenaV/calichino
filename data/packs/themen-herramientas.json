@@ -659,6 +659,580 @@
    "themes": [
     "herramientas"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "la llave de tuercas",
+   "meaning": "der Schraubenschlüssel",
+   "id": "t-la-llave-de-tuercas",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Apriete la tuerca con [[la llave de tuercas]], no con el alicate.",
+    "de": "Ziehen Sie die Mutter mit [[dem Schraubenschlüssel]] fest, nicht mit der Zange."
+   },
+   "alts": [
+    {
+     "es": "¿Tiene [[una llave de tuercas]] de esta medida?",
+     "de": "Haben Sie [[einen Schraubenschlüssel]] in dieser Größe?"
+    },
+    {
+     "es": "[[La llave de tuercas]] inglesa sirve para varias medidas.",
+     "de": "[[Der]] verstellbare [[Schraubenschlüssel]] passt für mehrere Größen."
+    }
+   ],
+   "note": "la llave de tuercas = Schraubenschlüssel. la llave allein ist oft der Türschlüssel – deshalb hier der volle Ausdruck. inglesa = verstellbar (Maulschlüssel).",
+   "mc": {
+    "de_es": {
+     "correct": "la llave de tuercas",
+     "near": "la llave de tuerca",
+     "wrong": "la llave de puertas",
+     "wrong2": "las llaves de puerta"
+    },
+    "es_de": {
+     "correct": "der Schraubenschlüssel",
+     "near": "(falsch, Singular tuerca)",
+     "wrong": "der Türschlüssel",
+     "wrong2": "die Türschlüssel"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el nivel",
+   "meaning": "die Wasserwaage",
+   "id": "t-el-nivel",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Revise con [[el nivel]] si el estante quedó derecho.",
+    "de": "Prüfen Sie mit [[der Wasserwaage]], ob das Regal gerade sitzt."
+   },
+   "alts": [
+    {
+     "es": "Sin [[nivel]] el marco de la puerta queda chueco.",
+     "de": "Ohne [[Wasserwaage]] sitzt der Türrahmen schief."
+    },
+    {
+     "es": "Este [[nivel]] es corto, no alcanza para la pared.",
+     "de": "Diese [[Wasserwaage]] ist kurz, sie reicht nicht für die Wand."
+    }
+   ],
+   "note": "el nivel (de burbuja) = Wasserwaage. chueco (LatAm) = schief, krumm. derecho = gerade.",
+   "mc": {
+    "de_es": {
+     "correct": "el nivel",
+     "near": "la nivel",
+     "wrong": "el nivel de burbuja",
+     "wrong2": "las niveles"
+    },
+    "es_de": {
+     "correct": "die Wasserwaage",
+     "near": "(falsch, Artikel)",
+     "wrong": "die Libellen-Wasserwaage",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la cinta métrica",
+   "meaning": "das Maßband, der Rollmeter",
+   "id": "t-la-cinta-metrica",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mida la tabla con [[la cinta métrica]] antes de cortar.",
+    "de": "Messen Sie das Brett mit [[dem Maßband]], bevor Sie schneiden."
+   },
+   "alts": [
+    {
+     "es": "[[La cinta métrica]] se recogió sola, ya no se ve el número.",
+     "de": "[[Das Maßband]] ist von allein eingerollt, man sieht die Zahl nicht mehr."
+    },
+    {
+     "es": "En esta casa se mide en pulgadas, no en centímetros de [[la cinta métrica]].",
+     "de": "In diesem Haus misst man in Zoll, nicht in Zentimetern auf [[dem Maßband]]."
+    }
+   ],
+   "note": "la cinta métrica = Rollmaßband. In SV oft auch in pulgadas (Zoll). el metro can also mean a folding rule / one-metre stick.",
+   "mc": {
+    "de_es": {
+     "correct": "la cinta métrica",
+     "near": "la cinta metrica",
+     "wrong": "el cincho métrico",
+     "wrong2": "los cinchos métricos"
+    },
+    "es_de": {
+     "correct": "das Maßband",
+     "near": "(falsch, ohne Akzent)",
+     "wrong": "(falsch, cincho)",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la escalera",
+   "meaning": "die Leiter, die Treppe",
+   "id": "t-la-escalera",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Suba con [[la escalera]] para cambiar el foco.",
+    "de": "Steigen Sie mit [[der Leiter]] hinauf, um die Birne zu wechseln."
+   },
+   "alts": [
+    {
+     "es": "Asegure [[la escalera]] para que no resbale.",
+     "de": "Sichern Sie [[die Leiter]], damit sie nicht wegrutscht."
+    },
+    {
+     "es": "[[La escalera]] de la casa está empinada.",
+     "de": "[[Die Treppe]] des Hauses ist steil."
+    }
+   ],
+   "note": "la escalera = Leiter und Treppe (der Kontext entscheidet). la escalera de mano = Anlegeleiter. el escalón = Stufe. el foco = Glühbirne (LatAm).",
+   "mc": {
+    "de_es": {
+     "correct": "la escalera",
+     "near": "el escalón",
+     "wrong": "la escalera de mano",
+     "wrong2": "los escalones"
+    },
+    "es_de": {
+     "correct": "die Leiter / Treppe",
+     "near": "die Stufe",
+     "wrong": "die Anlegeleiter",
+     "wrong2": "die Stufen"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "afilar",
+   "meaning": "schärfen",
+   "id": "t-afilar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Afile el cuchillo]] en la piedra antes de picar.",
+    "de": "[[Schärfen Sie das Messer]] auf dem Stein, bevor Sie hacken."
+   },
+   "alts": [
+    {
+     "es": "Hay que [[afilar]] también el machete, ya no corta.",
+     "de": "Man muss auch die Machete [[schärfen]], sie schneidet nicht mehr."
+    },
+    {
+     "es": "Si no [[afila]], se va a lastimar, porque fuerza más.",
+     "de": "Wenn Sie nicht [[schärfen]], tun Sie sich weh, weil Sie mehr Kraft brauchen."
+    }
+   ],
+   "note": "afilar = schärfen (Messer, Machete, Säge). la piedra de afilar = Wetzstein.",
+   "mc": {
+    "de_es": {
+     "correct": "Afile el cuchillo",
+     "near": "afile el cuchillo ya",
+     "wrong": "afile los cuchillos",
+     "wrong2": "afilan el cuchillo"
+    },
+    "es_de": {
+     "correct": "schärfen Sie das Messer",
+     "near": "schärfen Sie das Messer schon",
+     "wrong": "schärfen Sie die Messer",
+     "wrong2": "sie schärfen das Messer"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "clavar",
+   "meaning": "nageln, festnageln",
+   "id": "t-clavar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Clave este listón]] en la pared con tres clavos.",
+    "de": "[[Nageln Sie diese Leiste]] mit drei Nägeln an die Wand."
+   },
+   "alts": [
+    {
+     "es": "No se puede [[clavar]] en concreto sin taco.",
+     "de": "In Beton kann man nicht ohne Dübel [[nageln]]."
+    },
+    {
+     "es": "Ya [[clavé]] la tabla, quedó firme.",
+     "de": "Ich [[habe]] das Brett schon fest[[genagelt]], es sitzt fest."
+    }
+   ],
+   "note": "clavar = nageln, einen Nagel einschlagen. el listón (schon bekannt, Schnüre/Stöcke). el taco (schon bekannt) = Dübel.",
+   "mc": {
+    "de_es": {
+     "correct": "Clave este listón",
+     "near": "clave este listón ya",
+     "wrong": "clave estos listones",
+     "wrong2": "clavan este listón"
+    },
+    "es_de": {
+     "correct": "nageln Sie diese Leiste fest",
+     "near": "nageln Sie diese Leiste schon fest",
+     "wrong": "nageln Sie diese Leisten fest",
+     "wrong2": "sie nageln diese Leiste fest"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "atornillar",
+   "meaning": "schrauben, festschrauben",
+   "id": "t-atornillar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Atornille aquí]], este hueco ya tiene taco.",
+    "de": "[[Schrauben Sie hier fest]], dieses Loch hat schon einen Dübel."
+   },
+   "alts": [
+    {
+     "es": "Hay que [[atornillar]] las patas de la mesa por debajo.",
+     "de": "Man muss die Tischbeine von unten [[festschrauben]]."
+    },
+    {
+     "es": "No [[atornille]] en seco, primero haga el hueco.",
+     "de": "[[Schrauben]] Sie nicht auf gut Glück, bohren Sie zuerst das Loch."
+    }
+   ],
+   "note": "atornillar = festschrauben (Gegenteil: desatornillar). en seco hier: ohne Vorbohren.",
+   "mc": {
+    "de_es": {
+     "correct": "Atornille aquí",
+     "near": "atornille acá",
+     "wrong": "atornille aquí ya",
+     "wrong2": "atornillen acá"
+    },
+    "es_de": {
+     "correct": "schrauben Sie hier fest",
+     "near": "schrauben Sie dort fest (acá)",
+     "wrong": "schrauben Sie hier schon fest",
+     "wrong2": "schrauben Sie dort fest (Plural)"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el aserrín",
+   "meaning": "das Sägemehl",
+   "id": "t-el-aserrin",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Junte [[el aserrín]] para echarlo en el compost.",
+    "de": "Kehren Sie [[das Sägemehl]] zusammen und geben Sie es auf den Kompost."
+   },
+   "alts": [
+    {
+     "es": "Con [[aserrín]] se seca un derrame de aceite en el piso.",
+     "de": "Mit [[Sägemehl]] trocknet man eine Öllache auf dem Boden."
+    },
+    {
+     "es": "No deje [[el aserrín]] junto al fuego, es muy inflamable.",
+     "de": "Lassen Sie [[das Sägemehl]] nicht neben dem Feuer liegen, es ist sehr leicht entzündlich."
+    }
+   ],
+   "note": "el aserrín (auch el serrín) = Sägemehl. inflamable = leicht entzündlich. derrame = ausgelaufene Flüssigkeit.",
+   "mc": {
+    "de_es": {
+     "correct": "el aserrín",
+     "near": "la aserrín",
+     "wrong": "el aserrín fino",
+     "wrong2": "las aserrines"
+    },
+    "es_de": {
+     "correct": "das Sägemehl",
+     "near": "(falsch, Artikel)",
+     "wrong": "das feine Sägemehl",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "los guantes",
+   "meaning": "die Handschuhe",
+   "id": "t-los-guantes",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Póngase [[los guantes]] antes de lijar, se lastima uno.",
+    "de": "Ziehen Sie [[die Handschuhe]] an, bevor Sie schleifen, sonst tut man sich weh."
+   },
+   "alts": [
+    {
+     "es": "Estos [[guantes]] de cuero aguantan más que los de tela.",
+     "de": "Diese Leder-[[handschuhe]] halten mehr aus als die aus Stoff."
+    },
+    {
+     "es": "Me falta [[un guante]], se me perdió en el taller.",
+     "de": "Mir fehlt [[ein Handschuh]], er ist mir in der Werkstatt abhandengekommen."
+    }
+   ],
+   "note": "los guantes = Handschuhe. de cuero = aus Leder. In der Werkstatt und im Garten üblich.",
+   "mc": {
+    "de_es": {
+     "correct": "los guantes",
+     "near": "las guantes",
+     "wrong": "el guante",
+     "wrong2": "la guante"
+    },
+    "es_de": {
+     "correct": "die Handschuhe",
+     "near": "(falsch, Artikel)",
+     "wrong": "der (einzelne) Handschuh",
+     "wrong2": "(falsch, Femininum)"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la caja de herramientas",
+   "meaning": "der Werkzeugkasten",
+   "id": "t-la-caja-de-herramientas",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Guarde todo en [[la caja de herramientas]] cuando termine.",
+    "de": "Räumen Sie alles in [[den Werkzeugkasten]], wenn Sie fertig sind."
+   },
+   "alts": [
+    {
+     "es": "[[La caja de herramientas]] está en el taller, bajo la mesa.",
+     "de": "[[Der Werkzeugkasten]] steht in der Werkstatt unter dem Tisch."
+    },
+    {
+     "es": "Esta [[caja de herramientas]] ya no cierra, está abollada.",
+     "de": "Dieser [[Werkzeugkasten]] geht nicht mehr zu, er ist verbeult."
+    }
+   ],
+   "note": "la caja de herramientas = Werkzeugkasten. abollada = verbeult. Nicht verwechseln mit la caja de breakers (Sicherungskasten).",
+   "mc": {
+    "de_es": {
+     "correct": "la caja de herramientas",
+     "near": "la caja de herramienta",
+     "wrong": "el cajón de herramientas",
+     "wrong2": "los cajones de herramienta"
+    },
+    "es_de": {
+     "correct": "der Werkzeugkasten",
+     "near": "(falsch, Singular)",
+     "wrong": "die Werkzeugschublade",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "medir",
+   "meaning": "messen",
+   "id": "t-medir",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Mida dos veces]] antes de cortar, para no echar a perder la tabla.",
+    "de": "[[Messen Sie zweimal]], bevor Sie schneiden, damit das Brett nicht verdorben ist."
+   },
+   "alts": [
+    {
+     "es": "Hay que [[medir]] el hueco antes de comprar el marco.",
+     "de": "Man muss das Loch [[messen]], bevor man den Rahmen kauft."
+    },
+    {
+     "es": "¿Ya [[midió]] el ancho de la ventana?",
+     "de": "Haben Sie die Breite des Fensters schon [[gemessen]]?"
+    }
+   ],
+   "note": "medir (e→i, usted: mida) = messen. Der Spruch „measure twice, cut once“ ist auch hier üblich: mida dos veces, corte una.",
+   "mc": {
+    "de_es": {
+     "correct": "Mida dos veces",
+     "near": "mida dos vez",
+     "wrong": "mida dos veces ya",
+     "wrong2": "midan dos vez"
+    },
+    "es_de": {
+     "correct": "messen Sie zweimal",
+     "near": "(falsch, vez)",
+     "wrong": "messen Sie schon zweimal",
+     "wrong2": "(falsch, Plural + vez)"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la escuadra",
+   "meaning": "der Winkel (Werkzeug)",
+   "id": "t-la-escuadra",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Use [[la escuadra]] para marcar un corte derecho.",
+    "de": "Benutzen Sie [[den Winkel]], um einen geraden Schnitt anzureißen."
+   },
+   "alts": [
+    {
+     "es": "Sin [[escuadra]] el marco no va a cerrar bien.",
+     "de": "Ohne [[Winkel]] wird der Rahmen nicht gut schließen."
+    },
+    {
+     "es": "Esta [[escuadra]] es de metal, no se tuerce.",
+     "de": "Dieser [[Winkel]] ist aus Metall, er verbiegt sich nicht."
+    }
+   ],
+   "note": "la escuadra = Anschlagwinkel, Zimmermannswinkel (90 Grad). marcar = anreißen, anzeichnen. tuerce von torcerse = sich verbiegen.",
+   "mc": {
+    "de_es": {
+     "correct": "la escuadra",
+     "near": "el escuadra",
+     "wrong": "la escuadra de carpintero",
+     "wrong2": "los escuadras"
+    },
+    "es_de": {
+     "correct": "der Winkel",
+     "near": "(falsch, Artikel)",
+     "wrong": "der Zimmermannswinkel",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "oxidarse",
+   "meaning": "rosten",
+   "id": "t-oxidarse",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El tornillo [[se oxidó]] y ya no se deja aflojar.",
+    "de": "Die Schraube [[ist gerostet]] und lässt sich nicht mehr lösen."
+   },
+   "alts": [
+    {
+     "es": "Si deja las herramientas en el patio, se [[oxidan]].",
+     "de": "Wenn Sie das Werkzeug im Hof liegen lassen, [[rostet]] es."
+    },
+    {
+     "es": "La sierra [[está oxidada]], hay que limpiarla con aceite.",
+     "de": "Die Säge [[ist verrostet]], man muss sie mit Öl reinigen."
+    }
+   ],
+   "note": "oxidarse = rosten. oxidado = verrostet. odiar = hassen (ähnliche Form, andere Bedeutung). aflojar schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "se oxidó",
+     "near": "se oxidó ya",
+     "wrong": "se oxidaron",
+     "wrong2": "se odió"
+    },
+    "es_de": {
+     "correct": "ist gerostet",
+     "near": "ist schon gerostet",
+     "wrong": "sind gerostet",
+     "wrong2": "wurde gehasst"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la lija",
+   "meaning": "das Schleifpapier",
+   "id": "t-la-lija",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Pase [[la lija]] antes de pintar, si no no pega la pintura.",
+    "de": "Gehen Sie mit [[dem Schleifpapier]] drüber, bevor Sie streichen, sonst hält die Farbe nicht."
+   },
+   "alts": [
+    {
+     "es": "Empiece con una [[lija]] gruesa y termine con una fina.",
+     "de": "Fangen Sie mit grobem [[Schleifpapier]] an und hören Sie mit feinem auf."
+    },
+    {
+     "es": "[[La lija]] se gastó, ya no raspa.",
+     "de": "[[Das Schleifpapier]] ist verbraucht, es schleift nicht mehr."
+    }
+   ],
+   "note": "la lija = Schleifpapier. lijar (schon bekannt, Haus) = schleifen. gruesa / fina = grob / fein. raspar = kratzen, angreifen.",
+   "mc": {
+    "de_es": {
+     "correct": "la lija",
+     "near": "el lijado",
+     "wrong": "la lija fina",
+     "wrong2": "los lijados"
+    },
+    "es_de": {
+     "correct": "das Schleifpapier",
+     "near": "das Schleifen",
+     "wrong": "das feine Schleifpapier",
+     "wrong2": "die Schleifvorgänge"
+    }
+   },
+   "themes": [
+    "herramientas"
+   ]
   }
  ]
 }

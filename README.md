@@ -150,6 +150,10 @@ Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` i
 - Neue Wendung: „le está costando la vida“.
 - Tests: `tools/tests/v16.test.mjs` (Migration, Schritte, Themen-Gruppierung, Satzbausteine, Konjugation); `scan-builder.mjs` prüft alle Satzbaustein-Sätze auf 375×667.
 
+## v1.8.0 – Themen auf rund 30 Karten
+
+Alle bisher kleineren Themenblöcke wurden auf rund 30 Karten aufgefüllt, damit sich ein Thema wirklich durchdringen lässt: eigene Karten plus die schon zugeordneten aus anderen Paketen. Vier Themen, die bisher nur aus solchen zugeordneten Karten bestanden (In der Backstube, Gefühle & Tratsch, Mit Freunden, Arbeit & Pläne), haben jetzt auch eine eigene Datei. Kein Thema blieb absichtlich unter 30.
+
 ## v1.7.0 – zehn neue enge Themen
 - Neue Themen: Küche; Werkzeug; Behälter; Löcher, Risse & Flecken; Verkehr & Auto; Einkaufen & Laden; Geld & Bezahlen; Gefühle genauer; Familie, Verwandtschaft & Feste; Licht & Feuer.
 - Lernlogik unverändert (drei Stufen, thematische Wiederholung, Satzbausteine, Konjugation getrennt).

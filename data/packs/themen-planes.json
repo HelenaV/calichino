@@ -1,0 +1,500 @@
+{
+ "pack": "themen-planes",
+ "deck": "themen",
+ "title": "Thema: Arbeit & Pläne",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "el trabajo",
+   "meaning": "die Arbeit, die Stelle",
+   "id": "t-el-trabajo",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Salió de [[el trabajo]] a las cinco y media.",
+    "de": "Sie ist um halb sechs aus [[der Arbeit]] gekommen."
+   },
+   "alts": [
+    {
+     "es": "[[El trabajo]] le queda lejos, pierde mucho en el bus.",
+     "de": "[[Die Arbeit]] ist weit weg, sie verliert viel Zeit im Bus."
+    },
+    {
+     "es": "Está buscando [[trabajo]] desde el mes pasado.",
+     "de": "Sie sucht seit letztem Monat [[Arbeit]]."
+    }
+   ],
+   "note": "el trabajo = Arbeit, Arbeitsstelle. la chamba / chambear (schon bekannt, Caliche) ist die alltagssprachliche salvadorianische Variante.",
+   "mc": {
+    "de_es": {
+     "correct": "el trabajo",
+     "near": "la chamba formal",
+     "wrong": "el trabajo del día",
+     "wrong2": "las chambas formales"
+    },
+    "es_de": {
+     "correct": "die Arbeit",
+     "near": "(zu förmlich für chamba)",
+     "wrong": "die Tagesarbeit",
+     "wrong2": "(unüblich)"
+    }
+   },
+   "themes": [
+    "planes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el jefe",
+   "meaning": "der Chef, die Chefin: la jefa",
+   "id": "t-el-jefe",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El jefe]] pidió que llegáramos más temprano.",
+    "de": "[[Der Chef]] hat gebeten, dass wir früher kommen."
+   },
+   "alts": [
+    {
+     "es": "Hable con [[la jefa]], ella decide los turnos.",
+     "de": "Sprechen Sie mit [[der Chefin]], sie entscheidet über die Schichten."
+    },
+    {
+     "es": "No está [[el jefe]] hoy, vuelva mañana.",
+     "de": "[[Der Chef]] ist heute nicht da, kommen Sie morgen wieder."
+    }
+   ],
+   "note": "el jefe / la jefa = Chef / Chefin. el compañero de trabajo ist eine eigene Karte.",
+   "mc": {
+    "de_es": {
+     "correct": "El jefe",
+     "near": "el compañero",
+     "wrong": "el jefe del taller",
+     "wrong2": "los compañeros"
+    },
+    "es_de": {
+     "correct": "der Chef",
+     "near": "der Kollege",
+     "wrong": "der Werkstattleiter",
+     "wrong2": "die Kollegen"
+    }
+   },
+   "themes": [
+    "planes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el turno",
+   "meaning": "die Schicht, die Lage",
+   "id": "t-el-turno",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Le toca [[el turno]] de la noche esta semana.",
+    "de": "Diese Woche hat sie [[die]] Nacht-[[schicht]]."
+   },
+   "alts": [
+    {
+     "es": "¿Se puede cambiar [[el turno]] con alguien?",
+     "de": "Kann man [[die Schicht]] mit jemandem tauschen?"
+    },
+    {
+     "es": "En [[el turno]] de la mañana hay menos tráfico.",
+     "de": "In [[der]] Früh-[[schicht]] ist weniger Verkehr."
+    }
+   ],
+   "note": "el turno = Schicht. el horario (schon im Thema Unterwegs, Fahrplan) ist der Zeitplan; el turno ist, wann man selbst dran ist.",
+   "mc": {
+    "de_es": {
+     "correct": "el turno",
+     "near": "el horario largo",
+     "wrong": "el turno de la mañana",
+     "wrong2": "los horarios largos"
+    },
+    "es_de": {
+     "correct": "die Schicht",
+     "near": "der lange Zeitplan",
+     "wrong": "die Frühschicht",
+     "wrong2": "die langen Zeitpläne"
+    }
+   },
+   "themes": [
+    "planes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "planear",
+   "meaning": "planen",
+   "id": "t-planear",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Planeó]] el viaje con tiempo, no a última hora.",
+    "de": "Sie [[hat]] die Reise rechtzeitig [[geplant]], nicht in letzter Minute."
+   },
+   "alts": [
+    {
+     "es": "Hay que [[planear]] bien los gastos del mes.",
+     "de": "Man muss die Ausgaben des Monats gut [[planen]]."
+    },
+    {
+     "es": "¿Qué [[planea]] para el fin de semana?",
+     "de": "Was [[planen Sie]] fürs Wochenende?"
+    }
+   ],
+   "note": "planear = planen. a última hora schon bekannt. el plan ist die eigene Karte für das Substantiv.",
+   "mc": {
+    "de_es": {
+     "correct": "Planeó",
+     "near": "planearon de más",
+     "wrong": "planea",
+     "wrong2": "planearon"
+    },
+    "es_de": {
+     "correct": "hat geplant",
+     "near": "haben zusätzlich geplant",
+     "wrong": "plant",
+     "wrong2": "haben geplant"
+    }
+   },
+   "themes": [
+    "planes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el plan",
+   "meaning": "der Plan",
+   "id": "t-el-plan",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El plan]] era salir temprano, pero se les hizo tarde.",
+    "de": "[[Der Plan]] war, früh loszugehen, aber sie sind zu spät dran gewesen."
+   },
+   "alts": [
+    {
+     "es": "Cambiaron [[el plan]] porque va a llover.",
+     "de": "Sie haben [[den Plan]] geändert, weil es regnen wird."
+    },
+    {
+     "es": "¿Tienen [[plan]] para el domingo o están libres?",
+     "de": "Haben Sie einen [[Plan]] für Sonntag, oder sind Sie frei?"
+    }
+   ],
+   "note": "el plan = Plan (für den Tag, ein Vorhaben). quedamos en (schon bekannt) oft, wenn man den Plan gemeinsam festlegt.",
+   "mc": {
+    "de_es": {
+     "correct": "El plan",
+     "near": "la meta suelta",
+     "wrong": "el plan del día",
+     "wrong2": "las metas sueltas"
+    },
+    "es_de": {
+     "correct": "der Plan",
+     "near": "das einzelne Ziel",
+     "wrong": "der Tagesplan",
+     "wrong2": "die einzelnen Ziele"
+    }
+   },
+   "themes": [
+    "planes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "cancelar",
+   "meaning": "absagen, stornieren",
+   "id": "t-cancelar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Canceló]] la cita porque se sintió mal.",
+    "de": "Sie [[hat]] den Termin [[abgesagt]], weil sie sich schlecht fühlte."
+   },
+   "alts": [
+    {
+     "es": "Hay que [[cancelar]] el pedido si no van a recogerlo.",
+     "de": "Man muss die Bestellung [[stornieren]], wenn sie nicht abgeholt wird."
+    },
+    {
+     "es": "¿Se puede [[cancelar]] todavía, o ya es tarde?",
+     "de": "Kann man noch [[absagen]], oder ist es schon zu spät?"
+    }
+   ],
+   "note": "cancelar = absagen oder stornieren (Termin, Bestellung, Fahrt). la cita und el pedido sind schon bekannt. Nah: posponer = verschieben, nicht absagen.",
+   "mc": {
+    "de_es": {
+     "correct": "Canceló",
+     "near": "cancelaron de más",
+     "wrong": "cancela",
+     "wrong2": "cancelaron"
+    },
+    "es_de": {
+     "correct": "hat abgesagt",
+     "near": "haben zusätzlich abgesagt",
+     "wrong": "sagt ab",
+     "wrong2": "haben abgesagt"
+    }
+   },
+   "themes": [
+    "planes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "posponer",
+   "meaning": "verschieben, auf später legen",
+   "id": "t-posponer",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Pospuso]] la reunión para el jueves.",
+    "de": "Sie [[hat]] die Besprechung auf Donnerstag [[verschoben]]."
+   },
+   "alts": [
+    {
+     "es": "Mejor [[posponemos]] el viaje si sigue lloviendo.",
+     "de": "Wir [[verschieben]] die Reise lieber, wenn es weiter regnet."
+    },
+    {
+     "es": "No [[posponga]] eso otra vez, que ya es urgente.",
+     "de": "[[Schieben Sie]] das nicht schon wieder [[auf]], es ist inzwischen dringend."
+    }
+   ],
+   "note": "posponer = verschieben. Nicht dasselbe wie cancelar (ganz absagen). la reunión = Besprechung, Treffen.",
+   "mc": {
+    "de_es": {
+     "correct": "Pospuso",
+     "near": "pospusieron de más",
+     "wrong": "pospone",
+     "wrong2": "pospusieron"
+    },
+    "es_de": {
+     "correct": "hat verschoben",
+     "near": "haben zusätzlich verschoben",
+     "wrong": "verschiebt",
+     "wrong2": "haben verschoben"
+    }
+   },
+   "themes": [
+    "planes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la oficina",
+   "meaning": "das Büro",
+   "id": "t-la-oficina",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Trabaja en [[la oficina]] del centro, no en el taller.",
+    "de": "Sie arbeitet im [[Büro]] in der Stadt, nicht in der Werkstatt."
+   },
+   "alts": [
+    {
+     "es": "[[La oficina]] cierra al mediodía los sábados.",
+     "de": "[[Das Büro]] schließt samstags mittags."
+    },
+    {
+     "es": "Deje los papeles en [[la oficina]], que ahí los firman.",
+     "de": "Geben Sie die Papiere im [[Büro]] ab, dort werden sie unterschrieben."
+    }
+   ],
+   "note": "la oficina = Büro. el taller (schon bekannt) ist die Werkstatt.",
+   "mc": {
+    "de_es": {
+     "correct": "la oficina",
+     "near": "el taller",
+     "wrong": "la oficina del centro",
+     "wrong2": "los talleres"
+    },
+    "es_de": {
+     "correct": "das Büro",
+     "near": "die Werkstatt",
+     "wrong": "das Büro in der Stadt",
+     "wrong2": "die Werkstätten"
+    }
+   },
+   "themes": [
+    "planes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el contrato",
+   "meaning": "der Vertrag",
+   "id": "t-el-contrato",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Todavía no le han dado [[el contrato]], solo un acuerdo verbal.",
+    "de": "Sie haben ihm [[den Vertrag]] noch nicht gegeben, nur eine mündliche Absprache."
+   },
+   "alts": [
+    {
+     "es": "Lea bien [[el contrato]] antes de firmar.",
+     "de": "Lesen Sie [[den Vertrag]] gründlich, bevor Sie unterschreiben."
+    },
+    {
+     "es": "Cuando termina [[el contrato]], hay que ver si lo renuevan.",
+     "de": "Wenn [[der Vertrag]] endet, muss man schauen, ob er verlängert wird."
+    }
+   ],
+   "note": "el contrato = Vertrag. firmar = unterschreiben. renovar = verlängern. el trato (schon bekannt) ist eher die Abmachung, nicht unbedingt das Papier.",
+   "mc": {
+    "de_es": {
+     "correct": "el contrato",
+     "near": "el turno suelto",
+     "wrong": "el contrato de trabajo",
+     "wrong2": "los turnos sueltos"
+    },
+    "es_de": {
+     "correct": "der Vertrag",
+     "near": "die einzelne Schicht",
+     "wrong": "der Arbeitsvertrag",
+     "wrong2": "die einzelnen Schichten"
+    }
+   },
+   "themes": [
+    "planes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "renunciar",
+   "meaning": "kündigen, zurücktreten",
+   "id": "t-renunciar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Renunció]] al trabajo porque el horario no le daba.",
+    "de": "Sie [[hat]] die Stelle [[gekündigt]], weil die Arbeitszeiten nicht passten."
+   },
+   "alts": [
+    {
+     "es": "Si va a [[renunciar]], hágalo por escrito y con tiempo.",
+     "de": "Wenn Sie [[kündigen]] wollen, tun Sie es schriftlich und rechtzeitig."
+    },
+    {
+     "es": "No [[renuncie]] en caliente, piénselo unos días.",
+     "de": "[[Kündigen Sie]] nicht im Affekt, denken Sie ein paar Tage nach."
+    }
+   ],
+   "note": "renunciar a un trabajo = selbst kündigen. Das Gegenstück vonseiten des Betriebs ist oft despedir (schon bekannt). en caliente = im Affekt, im ersten Ärger.",
+   "mc": {
+    "de_es": {
+     "correct": "Renunció",
+     "near": "renunciaron de más",
+     "wrong": "renuncia",
+     "wrong2": "renunciaron"
+    },
+    "es_de": {
+     "correct": "hat gekündigt",
+     "near": "haben zusätzlich gekündigt",
+     "wrong": "kündigt",
+     "wrong2": "haben gekündigt"
+    }
+   },
+   "themes": [
+    "planes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el compañero de trabajo",
+   "meaning": "der Arbeitskollege",
+   "id": "t-el-companero-de-trabajo",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[El compañero de trabajo]] le cubrió el turno ayer.",
+    "de": "[[Der Arbeitskollege]] hat gestern seine Schicht übernommen."
+   },
+   "alts": [
+    {
+     "es": "Se lleva bien con [[los compañeros de trabajo]].",
+     "de": "Sie versteht sich gut mit [[den Arbeitskollegen]]."
+    },
+    {
+     "es": "Un [[compañero de trabajo]] le dio el aventón.",
+     "de": "Ein [[Arbeitskollege]] hat sie mitgenommen."
+    }
+   ],
+   "note": "el compañero / la compañera de trabajo = Kollege / Kollegin. cubrir el turno = die Schicht übernehmen. el aventón ≈ dar jalón (schon bekannt), eine Mitfahrgelegenheit. First el, s3 un is fine later. \"le dio el aventón\" ok.",
+   "mc": {
+    "de_es": {
+     "correct": "El compañero de trabajo",
+     "near": "el jefe del trabajo",
+     "wrong": "el compañero del trabajo",
+     "wrong2": "los jefes del trabajo"
+    },
+    "es_de": {
+     "correct": "der Arbeitskollege",
+     "near": "der Chef der Arbeit",
+     "wrong": "(Artikelwechsel)",
+     "wrong2": "die Chefs der Arbeit"
+    }
+   },
+   "themes": [
+    "planes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "estar ocupado",
+   "meaning": "beschäftigt sein",
+   "id": "t-estar-ocupado",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Ahora [[está ocupado]], llame más tarde.",
+    "de": "Er [[ist]] jetzt [[beschäftigt]], rufen Sie später an."
+   },
+   "alts": [
+    {
+     "es": "[[Estoy ocupada]] esta tarde, ¿podemos dejarlo para mañana?",
+     "de": "Ich [[bin]] heute Nachmittag [[beschäftigt]], können wir es auf morgen legen?"
+    },
+    {
+     "es": "Si [[está ocupado]] el baño, espere un momento.",
+     "de": "Wenn das Bad [[besetzt ist]], warten Sie einen Moment."
+    }
+   ],
+   "note": "estar ocupado = beschäftigt (Person) oder besetzt (Raum, Leitung, Bad). Nicht verwechseln mit preocupado (besorgt, schon bekannt).",
+   "mc": {
+    "de_es": {
+     "correct": "está ocupado",
+     "near": "está ocupada el día mal",
+     "wrong": "está ocupado ya",
+     "wrong2": "están ocupado"
+    },
+    "es_de": {
+     "correct": "ist beschäftigt",
+     "near": "(falsch, Kongruenz)",
+     "wrong": "ist schon beschäftigt",
+     "wrong2": "(falsch, Numerus)"
+    }
+   },
+   "themes": [
+    "planes"
+   ]
+  }
+ ]
+}

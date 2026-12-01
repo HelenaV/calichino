@@ -13,6 +13,10 @@ Strom & Technik · Haus, Putzen & Reparaturen · Amt, Bank & Nachrichten · Satz
 Sprichwörter · Körper & Aussehen · Kleine Sätze für jeden Tag · Menschen & Charakter ·
 Verben für jeden Tag · Wäsche, Kleidung & Stoffe
 
+## Dazu in v1.8.0
+
+Alle bisher zu kleinen Themen (unter rund 28 Karten, eigene plus zugeordnete) wurden auf rund 30 aufgefüllt, mit neuen alltagsnahen Vokabeln und Wendungen im selben engen Rahmen. Neue eigene Dateien: `themen-horno`, `themen-chisme`, `themen-cheros`, `themen-planes` (die bisherigen zugeordneten Karten bleiben erhalten).
+
 ## Dazu in v1.7.0
 Küche: Geschirr & Zubereiten · Werkzeug · Behälter · Löcher, Risse & Flecken ·
 Verkehr & Auto · Einkaufen & Laden · Geld & Bezahlen · Gefühle genauer ·

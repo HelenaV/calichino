@@ -680,6 +680,586 @@
    "themes": [
     "gente"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "tacaño",
+   "meaning": "geizig",
+   "id": "t-tacano",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Es muy [[tacaño]], no invita ni un fresco.",
+    "de": "Er ist sehr [[geizig]], er spendiert nicht einmal ein Fresco."
+   },
+   "alts": [
+    {
+     "es": "No sea [[tacaña]] con la harina, si no la masa no rinde.",
+     "de": "Seien Sie nicht [[geizig]] mit dem Mehl, sonst reicht der Teig nicht."
+    },
+    {
+     "es": "Por [[tacaño]] compró lo más barato y se le dañó luego.",
+     "de": "Weil er [[geizig]] war, hat er das Billigste gekauft, und es ist bald kaputtgegangen."
+    }
+   ],
+   "note": "tacaño / tacaña = geizig. In Lateinamerika auch oft codo (wörtlich „Ellbogen“) in demselben Sinn. generoso ist das Gegenstück (eigene Karte).",
+   "mc": {
+    "de_es": {
+     "correct": "tacaño",
+     "near": "generoso",
+     "wrong": "tacaña el trato mal",
+     "wrong2": "tacaños mal"
+    },
+    "es_de": {
+     "correct": "geizig",
+     "near": "großzügig",
+     "wrong": "(falsch, Kongruenz)",
+     "wrong2": "(falsch, Numerus ohne Bezug)"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "generoso",
+   "meaning": "großzügig",
+   "id": "t-generoso",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Es [[generoso]] con los vecinos, siempre presta herramientas.",
+    "de": "Er ist [[großzügig]] zu den Nachbarn, er leiht immer Werkzeug."
+   },
+   "alts": [
+    {
+     "es": "Fue una propina [[generosa]], no era necesaria tanta.",
+     "de": "Das war ein [[großzügiges]] Trinkgeld, so viel war nicht nötig."
+    },
+    {
+     "es": "Sea [[generosa]] con el tiempo, no los apure tanto.",
+     "de": "Seien Sie [[großzügig]] mit der Zeit, hetzen Sie sie nicht so."
+    }
+   ],
+   "note": "generoso / generosa = großzügig. la propina und prestar / apurarse sind schon bekannt. Gegensatz: tacaño.",
+   "mc": {
+    "de_es": {
+     "correct": "generoso",
+     "near": "tacaño",
+     "wrong": "generosa el trato mal",
+     "wrong2": "generosos mal"
+    },
+    "es_de": {
+     "correct": "großzügig",
+     "near": "geizig",
+     "wrong": "(falsch, Kongruenz)",
+     "wrong2": "(falsch, Numerus ohne Bezug)"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "perezoso",
+   "meaning": "faul, träge",
+   "id": "t-perezoso",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No sea [[perezoso]], que la ropa no se tiende sola.",
+    "de": "Seien Sie nicht [[faul]], die Wäsche hängt sich nicht von selbst auf."
+   },
+   "alts": [
+    {
+     "es": "Está [[perezosa]] hoy, no quiere salir ni a la pulpería.",
+     "de": "Sie ist heute [[träge]], sie will nicht einmal in den kleinen Laden."
+    },
+    {
+     "es": "El calor lo vuelve a uno [[perezoso]].",
+     "de": "Die Hitze macht einen [[faul]]."
+    }
+   ],
+   "note": "perezoso / perezosa = faul, träge. haragán und ¡qué pereza! (schon bekannt, Caliche) liegen nah, sind aber markierter, salopper. tender la ropa schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "perezoso",
+     "near": "trabajador",
+     "wrong": "perezosa el día mal",
+     "wrong2": "perezosos mal"
+    },
+    "es_de": {
+     "correct": "faul",
+     "near": "fleißig",
+     "wrong": "(falsch, Kongruenz)",
+     "wrong2": "(falsch, Numerus ohne Bezug)"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "trabajador",
+   "meaning": "fleißig, arbeitsam",
+   "id": "t-trabajador",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Es muy [[trabajador]], sale antes del amanecer.",
+    "de": "Er ist sehr [[fleißig]], er geht vor Sonnenaufgang los."
+   },
+   "alts": [
+    {
+     "es": "Necesitan a alguien [[trabajador]], no a alguien que solo mire.",
+     "de": "Sie brauchen jemanden [[Fleißigen]], nicht jemanden, der nur zusieht."
+    },
+    {
+     "es": "Es [[trabajadora]] y puntual, por eso le renovaron el contrato.",
+     "de": "Sie ist [[fleißig]] und pünktlich, darum haben sie den Vertrag verlängert."
+    }
+   ],
+   "note": "trabajador / trabajadora als Eigenschaft = fleißig. Als Nomen ist el trabajador der Arbeitnehmer. el contrato schon bekannt. puntual = pünktlich.",
+   "mc": {
+    "de_es": {
+     "correct": "trabajador",
+     "near": "perezoso",
+     "wrong": "trabajadora el oficio mal",
+     "wrong2": "trabajadores mal"
+    },
+    "es_de": {
+     "correct": "fleißig",
+     "near": "faul",
+     "wrong": "(falsch, Kongruenz)",
+     "wrong2": "(falsch, Numerus ohne Bezug)"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "honrado",
+   "meaning": "ehrlich, anständig",
+   "id": "t-honrado",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Es [[honrado]], si le sobra vuelto se lo devuelve.",
+    "de": "Er ist [[ehrlich]], wenn Wechselgeld übrig ist, gibt er es zurück."
+   },
+   "alts": [
+    {
+     "es": "Busco a alguien [[honrado]] para dejarle la casa.",
+     "de": "Ich suche jemanden [[Anständigen]], dem ich das Haus überlassen kann."
+    },
+    {
+     "es": "Le dicen [[honrada]] porque nunca se queda con nada ajeno.",
+     "de": "Man nennt sie [[ehrlich]], weil sie nie etwas behält, das ihr nicht gehört."
+    }
+   ],
+   "note": "honrado / honrada = ehrlich, anständig im Umgang mit fremdem Gut und mit dem Wort. engañar (schon bekannt) ist das Gegenteil als Tat. el vuelto schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "honrado",
+     "near": "engañoso",
+     "wrong": "honrada el trato mal",
+     "wrong2": "honrados mal"
+    },
+    "es_de": {
+     "correct": "ehrlich / anständig",
+     "near": "betrügerisch",
+     "wrong": "(falsch, Kongruenz)",
+     "wrong2": "(falsch, Numerus ohne Bezug)"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "grosero",
+   "meaning": "unhöflich, grob",
+   "id": "t-grosero",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Fue [[grosero]] con la cajera y se armó el problema.",
+    "de": "Er war [[grob]] zur Kassiererin, und dann gab es Ärger."
+   },
+   "alts": [
+    {
+     "es": "No le hable [[grosero]] a la gente, aunque esté de malas.",
+     "de": "Sprechen Sie die Leute nicht [[grob]] an, auch wenn Sie einen schlechten Tag haben."
+    },
+    {
+     "es": "Ese trato [[grosero]] no se vale, aunque tenga razón.",
+     "de": "Dieser [[grobe]] Ton geht nicht, auch wenn er recht hat."
+    }
+   ],
+   "note": "grosero / grosera = unhöflich, grob im Ton. educado ist das Gegenstück. estar de malas schon bekannt. no se vale = das gilt nicht, das geht nicht.",
+   "mc": {
+    "de_es": {
+     "correct": "grosero",
+     "near": "educado",
+     "wrong": "grosera el trato mal",
+     "wrong2": "groseros mal"
+    },
+    "es_de": {
+     "correct": "unhöflich / grob",
+     "near": "höflich / benommen",
+     "wrong": "(falsch, Kongruenz)",
+     "wrong2": "(falsch, Numerus ohne Bezug)"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "educado",
+   "meaning": "höflich, gut erzogen",
+   "id": "t-educado",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Es [[educado]], siempre saluda al entrar.",
+    "de": "Er ist [[höflich]], er grüßt immer, wenn er eintritt."
+   },
+   "alts": [
+    {
+     "es": "La niña es muy [[educada]], pide las cosas por favor.",
+     "de": "Das Mädchen ist sehr [[gut erzogen]], sie bittet mit „bitte“."
+    },
+    {
+     "es": "Sea [[educado]], no se meta en la fila.",
+     "de": "Seien Sie [[höflich]], drängeln Sie sich nicht in die Schlange."
+    }
+   ],
+   "note": "educado / educada = höflich, gut erzogen. malcriado (schon bekannt) ist das Gegenteil. saludar = grüßen. hacer fila schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "educado",
+     "near": "malcriado",
+     "wrong": "educada el trato mal",
+     "wrong2": "educados mal"
+    },
+    "es_de": {
+     "correct": "höflich / gut erzogen",
+     "near": "unerzogen",
+     "wrong": "(falsch, Kongruenz)",
+     "wrong2": "(falsch, Numerus ohne Bezug)"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "egoísta",
+   "meaning": "egoistisch, selbstsüchtig",
+   "id": "t-egoista",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No sea [[egoísta]], alcance también a los demás.",
+    "de": "Seien Sie nicht [[egoistisch]], lassen Sie auch den anderen etwas übrig."
+   },
+   "alts": [
+    {
+     "es": "Es un poco [[egoísta]] con el tiempo, nunca puede ayudar.",
+     "de": "Sie ist ein wenig [[selbstsüchtig]] mit ihrer Zeit, sie kann nie helfen."
+    },
+    {
+     "es": "Ese trato [[egoísta]] cansa a la larga.",
+     "de": "Dieser [[egoistische]] Umgang wird auf Dauer anstrengend."
+    }
+   ],
+   "note": "egoísta gilt für alle Geschlechter gleich (mit Akzent). alcanzar hier: auch für die anderen reichen. a la larga = auf Dauer.",
+   "mc": {
+    "de_es": {
+     "correct": "egoísta",
+     "near": "generoso",
+     "wrong": "egoísta el trato mal",
+     "wrong2": "egoístas mal"
+    },
+    "es_de": {
+     "correct": "egoistisch",
+     "near": "großzügig",
+     "wrong": "(falsch, überladen)",
+     "wrong2": "(falsch, Numerus ohne Bezug)"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "humilde",
+   "meaning": "bescheiden, einfach / demütig",
+   "id": "t-humilde",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Es [[humilde]], nunca presume de lo que tiene.",
+    "de": "Sie ist [[bescheiden]], sie gibt nie mit dem an, was sie hat."
+   },
+   "alts": [
+    {
+     "es": "Vive de forma [[humilde]], pero no le falta nada importante.",
+     "de": "Sie lebt [[einfach]], aber an Wichtigem fehlt es ihr nicht."
+    },
+    {
+     "es": "Fue una disculpa [[humilde]], de verdad se notó.",
+     "de": "Das war eine [[bescheidene]] Entschuldigung, man hat gemerkt, dass sie ernst war."
+    }
+   ],
+   "note": "humilde = bescheiden, auch: aus einfachen Verhältnissen. orgulloso (schon bekannt) kann das Gegenstück sein, wenn Stolz zu Überheblichkeit wird. presumir = angeben.",
+   "mc": {
+    "de_es": {
+     "correct": "humilde",
+     "near": "orgulloso hueco",
+     "wrong": "humildes el trato mal",
+     "wrong2": "humilda"
+    },
+    "es_de": {
+     "correct": "bescheiden",
+     "near": "stolz (als Gegenteil)",
+     "wrong": "(falsch, überladen)",
+     "wrong2": "(falsch gebildet)"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "tímido",
+   "meaning": "schüchtern",
+   "id": "t-timido",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Es [[tímido]], le cuesta hablar con gente nueva.",
+    "de": "Er ist [[schüchtern]], es fällt ihm schwer, mit neuen Leuten zu sprechen."
+   },
+   "alts": [
+    {
+     "es": "La niña está [[tímida]] porque hay mucha gente.",
+     "de": "Das Mädchen ist [[schüchtern]], weil so viele Leute da sind."
+    },
+    {
+     "es": "No por ser [[tímida]] deja de saber lo que quiere.",
+     "de": "Nur weil sie [[schüchtern]] ist, weiß sie deshalb nicht weniger, was sie will."
+    }
+   ],
+   "note": "tímido / tímida = schüchtern. atrevido (schon bekannt) kann das Gegenstück sein (dreist oder mutig, je nach Ton).",
+   "mc": {
+    "de_es": {
+     "correct": "tímido",
+     "near": "atrevido",
+     "wrong": "tímida el trato mal",
+     "wrong2": "tímidos mal"
+    },
+    "es_de": {
+     "correct": "schüchtern",
+     "near": "dreist / wagemutig",
+     "wrong": "(falsch, Kongruenz)",
+     "wrong2": "(falsch, Numerus ohne Bezug)"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "responsable",
+   "meaning": "verantwortlich, zuverlässig",
+   "id": "t-responsable",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Es [[responsable]], si dice que llega, llega.",
+    "de": "Sie ist [[zuverlässig]], wenn sie sagt, dass sie kommt, kommt sie."
+   },
+   "alts": [
+    {
+     "es": "Hay que ser [[responsable]] con la plata de otros.",
+     "de": "Man muss mit dem Geld anderer [[verantwortlich]] umgehen."
+    },
+    {
+     "es": "Le dejaron el puesto porque es [[responsable]].",
+     "de": "Sie haben ihr den Stand überlassen, weil sie [[zuverlässig]] ist."
+    }
+   ],
+   "note": "responsable = verantwortungsbewusst, zuverlässig. el puesto schon bekannt. la plata = Geld (alltagssprachlich).",
+   "mc": {
+    "de_es": {
+     "correct": "responsable",
+     "near": "cumplidor falso aquí",
+     "wrong": "responsable el trato mal",
+     "wrong2": "responsables mal"
+    },
+    "es_de": {
+     "correct": "verantwortlich / zuverlässig",
+     "near": "(zu eng: nur pünktlich)",
+     "wrong": "(falsch, überladen)",
+     "wrong2": "(falsch, Numerus ohne Bezug)"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "metiche",
+   "meaning": "jemand, der sich in alles einmischt; naseweis",
+   "id": "t-metiche",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No sea [[metiche]], eso no le corresponde.",
+    "de": "Seien Sie nicht so [[naseweis]], das geht Sie nichts an."
+   },
+   "alts": [
+    {
+     "es": "En el barrio hay un vecino muy [[metiche]], pregunta de todo.",
+     "de": "In der Nachbarschaft gibt es einen sehr [[neugierigen]] Nachbarn, er fragt nach allem."
+    },
+    {
+     "es": "Por [[metiche]] se enteró de un chisme que no le tocaba.",
+     "de": "Weil sie so [[naseweis]] war, hat sie einen Klatsch erfahren, der sie nichts anging."
+    }
+   ],
+   "note": "metiche = jemand, der sich in fremde Angelegenheiten einmischt, naseweis. Sehr üblich in Lateinamerika. callado ist eher das Gegenstück. el chisme schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "metiche",
+     "near": "callado",
+     "wrong": "metiche el barrio mal",
+     "wrong2": "metiches mal"
+    },
+    "es_de": {
+     "correct": "naseweis / sich einmischend",
+     "near": "schweigsam",
+     "wrong": "(falsch, überladen)",
+     "wrong2": "(falsch, Numerus ohne Bezug)"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "callado",
+   "meaning": "schweigsam, still",
+   "id": "t-callado",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Es [[callado]], pero cuando habla, dice algo útil.",
+    "de": "Er ist [[schweigsam]], aber wenn er redet, sagt er etwas Nützliches."
+   },
+   "alts": [
+    {
+     "es": "Anda [[callada]] hoy, ¿le pasó algo?",
+     "de": "Sie ist heute so [[still]], ist etwas passiert?"
+    },
+    {
+     "es": "Mejor quédese [[callado]] si no está seguro.",
+     "de": "Bleiben Sie lieber [[still]], wenn Sie unsicher sind."
+    }
+   ],
+   "note": "callado / callada = schweigsam, still. el que calla otorga ist schon bekannt. metiche ist oft das lebendige Gegenstück.",
+   "mc": {
+    "de_es": {
+     "correct": "callado",
+     "near": "metiche",
+     "wrong": "callada el trato mal",
+     "wrong2": "callados mal"
+    },
+    "es_de": {
+     "correct": "schweigsam",
+     "near": "naseweis",
+     "wrong": "(falsch, Kongruenz)",
+     "wrong2": "(falsch, Numerus ohne Bezug)"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "buena gente",
+   "meaning": "ein guter Mensch, ein anständiger Kerl / eine anständige Person",
+   "id": "t-buena-gente",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Es [[buena gente]], siempre echa la mano.",
+    "de": "Er ist [[ein guter Mensch]], er packt immer mit an."
+   },
+   "alts": [
+    {
+     "es": "Los de esa casa son [[buena gente]], no hay que desconfiar.",
+     "de": "Die aus dem Haus sind [[anständige Leute]], man muss nicht misstrauisch sein."
+    },
+    {
+     "es": "Se nota que es [[buena gente]], no anda con rodeo.",
+     "de": "Man merkt, dass sie [[ein guter Mensch]] ist, sie macht keine Umstände."
+    }
+   ],
+   "note": "buena gente = anständige, gutherzige Person oder Leute (die Form ändert sich oft nicht im Plural). echar la mano schon bekannt. sin rodeo = ohne Umschweife, hier: no anda con rodeo.",
+   "mc": {
+    "de_es": {
+     "correct": "buena gente",
+     "near": "buena gentes",
+     "wrong": "buena gente ya",
+     "wrong2": "buenas gente"
+    },
+    "es_de": {
+     "correct": "ein guter Mensch",
+     "near": "(falsch, Plural)",
+     "wrong": "schon ein guter Mensch",
+     "wrong2": "(falsch, Kongruenz)"
+    }
+   },
+   "themes": [
+    "gente"
+   ]
   }
  ]
 }

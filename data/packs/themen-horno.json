@@ -1,0 +1,626 @@
+{
+ "pack": "themen-horno",
+ "deck": "themen",
+ "title": "Thema: In der Backstube",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "el horno",
+   "meaning": "der Backofen",
+   "id": "t-el-horno",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Encienda [[el horno]] diez minutos antes.",
+    "de": "Machen Sie [[den Backofen]] zehn Minuten vorher an."
+   },
+   "alts": [
+    {
+     "es": "El queque se quemó porque [[el horno]] estaba muy alto.",
+     "de": "Der Kuchen ist verbrannt, weil [[der Backofen]] zu heiß war."
+    },
+    {
+     "es": "Saque la bandeja de [[el horno]] con cuidado.",
+     "de": "Nehmen Sie das Blech vorsichtig aus [[dem Backofen]]."
+    }
+   ],
+   "note": "el horno = Backofen. la estufa (schon bekannt) = der Herd zum Kochen. hornear, la bandeja, quemado und crudo sind schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "el horno",
+     "near": "la estufa",
+     "wrong": "el horno de la cocina",
+     "wrong2": "las estufas"
+    },
+    "es_de": {
+     "correct": "der Backofen",
+     "near": "der Herd",
+     "wrong": "der Küchenbackofen",
+     "wrong2": "die Herde"
+    }
+   },
+   "themes": [
+    "horno"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el horno de leña",
+   "meaning": "der Holzbackofen",
+   "id": "t-el-horno-de-lena",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El pan del pueblo se hace en [[el horno de leña]].",
+    "de": "Das Dorfbrot wird im [[Holzbackofen]] gebacken."
+   },
+   "alts": [
+    {
+     "es": "[[El horno de leña]] tarda en calentar, pero el sabor queda otro.",
+     "de": "[[Der Holzbackofen]] braucht länger zum Heißwerden, aber der Geschmack ist ein anderer."
+    },
+    {
+     "es": "Hay que atizar [[el horno de leña]] con tiempo.",
+     "de": "Man muss [[den Holzbackofen]] rechtzeitig anfachen."
+    }
+   ],
+   "note": "el horno de leña = traditioneller Holzbackofen, in Dörfern und manchen Bäckereien noch üblich. atizar schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "el horno de leña",
+     "near": "el horno de gas",
+     "wrong": "el horno de la leña",
+     "wrong2": "los hornos de gas"
+    },
+    "es_de": {
+     "correct": "der Holzbackofen",
+     "near": "der Gasbackofen",
+     "wrong": "(falsch gebildet)",
+     "wrong2": "die Gasbacköfen"
+    }
+   },
+   "themes": [
+    "horno"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "precalentar",
+   "meaning": "vorheizen",
+   "id": "t-precalentar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Hay que [[precalentar]] el horno antes de meter el molde.",
+    "de": "Man muss den Ofen [[vorheizen]], bevor man die Form hineinschiebt."
+   },
+   "alts": [
+    {
+     "es": "[[Precaliente]] el horno a ciento ochenta grados.",
+     "de": "[[Heizen Sie]] den Ofen auf 180 Grad [[vor]]."
+    },
+    {
+     "es": "Si no [[precalienta]], el queque no sube igual.",
+     "de": "Wenn Sie nicht [[vorheizen]], geht der Kuchen nicht so gleichmäßig auf."
+    }
+   ],
+   "note": "precalentar = vorheizen. el molde schon bekannt. 180 grados = 180 Grad, übliche Temperatur für viele Kuchen.",
+   "mc": {
+    "de_es": {
+     "correct": "precalentar",
+     "near": "precalentar ya",
+     "wrong": "precalienta mal",
+     "wrong2": "precalentaron mal"
+    },
+    "es_de": {
+     "correct": "vorheizen",
+     "near": "schon vorheizen",
+     "wrong": "erhitzt falsch",
+     "wrong2": "haben falsch vorgeheizt"
+    }
+   },
+   "themes": [
+    "horno"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la masa",
+   "meaning": "der Teig",
+   "id": "t-la-masa",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Deje reposar [[la masa]] media hora.",
+    "de": "Lassen Sie [[den Teig]] eine halbe Stunde ruhen."
+   },
+   "alts": [
+    {
+     "es": "[[La masa]] quedó muy dura, échele un poco de agua.",
+     "de": "[[Der Teig]] ist zu fest geworden, geben Sie ein wenig Wasser dazu."
+    },
+    {
+     "es": "Amasse bien [[la masa]] para que no queden grumos.",
+     "de": "Kneten Sie [[den Teig]] gut, damit keine Klumpen bleiben."
+    }
+   ],
+   "note": "la masa = Teig. la harina = Mehl (eigene Karte). dejar reposar und amasar sind schon bekannt. el grumo = Klumpen.",
+   "mc": {
+    "de_es": {
+     "correct": "la masa",
+     "near": "la harina",
+     "wrong": "la masa del pan",
+     "wrong2": "las harinas"
+    },
+    "es_de": {
+     "correct": "der Teig",
+     "near": "das Mehl",
+     "wrong": "der Brotteig",
+     "wrong2": "die Mehle"
+    }
+   },
+   "themes": [
+    "horno"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la harina",
+   "meaning": "das Mehl",
+   "id": "t-la-harina",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Pase [[la harina]] por un colador antes de mezclarla.",
+    "de": "Geben Sie [[das Mehl]] durch ein Sieb, bevor Sie es untermischen."
+   },
+   "alts": [
+    {
+     "es": "Se le acabó [[la harina]], vaya a la pulpería.",
+     "de": "[[Das Mehl]] ist alle, gehen Sie in den kleinen Laden."
+    },
+    {
+     "es": "Espolvoree [[harina]] en la mesa para que no se pegue la masa.",
+     "de": "Stäuben Sie [[Mehl]] auf den Tisch, damit der Teig nicht klebt."
+    }
+   ],
+   "note": "la harina = Mehl. la harina de roca (schon bekannt) ist Gesteinsmehl für den Boden, nicht zum Backen. cernir = sieben.",
+   "mc": {
+    "de_es": {
+     "correct": "la harina",
+     "near": "la masa",
+     "wrong": "la harina de trigo",
+     "wrong2": "las masas"
+    },
+    "es_de": {
+     "correct": "das Mehl",
+     "near": "der Teig",
+     "wrong": "das Weizenmehl",
+     "wrong2": "die Teige"
+    }
+   },
+   "themes": [
+    "horno"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el azúcar",
+   "meaning": "der Zucker",
+   "id": "t-el-azucar",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Échele [[el azúcar]] poco a poco, no todo de una vez.",
+    "de": "Geben Sie [[den Zucker]] nach und nach dazu, nicht alles auf einmal."
+   },
+   "alts": [
+    {
+     "es": "[[El azúcar]] se quedó duro con la humedad.",
+     "de": "[[Der Zucker]] ist von der Feuchtigkeit hart geworden."
+    },
+    {
+     "es": "A esta masa le falta un poco de [[azúcar]].",
+     "de": "Diesem Teig fehlt ein wenig [[Zucker]]."
+    }
+   ],
+   "note": "el azúcar = Zucker (meist maskulin). de una vez schon bekannt. la humedad = Feuchtigkeit.",
+   "mc": {
+    "de_es": {
+     "correct": "el azúcar",
+     "near": "la sal",
+     "wrong": "el azúcar de la receta",
+     "wrong2": "las sales"
+    },
+    "es_de": {
+     "correct": "der Zucker",
+     "near": "das Salz",
+     "wrong": "der Zucker aus dem Rezept",
+     "wrong2": "die Salze"
+    }
+   },
+   "themes": [
+    "horno"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el huevo",
+   "meaning": "das Ei",
+   "id": "t-el-huevo",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Bata bien [[el huevo]] antes de echarlo a la masa.",
+    "de": "Schlagen Sie [[das Ei]] gut, bevor Sie es unter den Teig rühren."
+   },
+   "alts": [
+    {
+     "es": "¿Cuántos [[huevos]] lleva esta receta?",
+     "de": "Wie viele [[Eier]] kommen in dieses Rezept?"
+    },
+    {
+     "es": "Se le quebró [[el huevo]] en la bolsa.",
+     "de": "[[Das Ei]] ist ihm in der Tüte zerbrochen."
+    }
+   ],
+   "note": "el huevo = Ei. la yema = Eigelb, la clara = Eiweiß. batir schon bekannt. First should use el huevo.",
+   "mc": {
+    "de_es": {
+     "correct": "el huevo",
+     "near": "la yema sola",
+     "wrong": "el huevo de la receta",
+     "wrong2": "las yemas solas"
+    },
+    "es_de": {
+     "correct": "das Ei",
+     "near": "nur das Eigelb",
+     "wrong": "das Ei aus dem Rezept",
+     "wrong2": "nur die Eigelbe"
+    }
+   },
+   "themes": [
+    "horno"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "espolvorear",
+   "meaning": "bestäuben, darüberstreuen",
+   "id": "t-espolvorear",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Espolvoree]] un poco de harina sobre la mesa.",
+    "de": "[[Stäuben Sie]] ein wenig Mehl auf den Tisch."
+   },
+   "alts": [
+    {
+     "es": "Al final se [[espolvorea]] azúcar encima del queque.",
+     "de": "Zum Schluss [[wird]] Zucker über den Kuchen [[gestäubt]]."
+    },
+    {
+     "es": "No [[espolvoree]] tanta canela, queda fuerte.",
+     "de": "[[Stäuben Sie]] nicht so viel Zimt, sonst wird es zu kräftig."
+    }
+   ],
+   "note": "espolvorear = mit Pulver bestäuben (Mehl, Zucker, Zimt). Nicht dasselbe wie echar (hineingeben) oder batir (schlagen).",
+   "mc": {
+    "de_es": {
+     "correct": "Espolvoree",
+     "near": "espolvoreen",
+     "wrong": "espolvorea",
+     "wrong2": "espolvorearon"
+    },
+    "es_de": {
+     "correct": "bestäuben Sie",
+     "near": "bestäuben Sie (Plural)",
+     "wrong": "bestäubt",
+     "wrong2": "haben bestäubt"
+    }
+   },
+   "themes": [
+    "horno"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "engrasar",
+   "meaning": "einfetten, ausfetten (eine Form)",
+   "id": "t-engrasar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Engrase]] el molde para que no se pegue el queque.",
+    "de": "[[Fetten Sie]] die Form [[aus]], damit der Kuchen nicht klebt."
+   },
+   "alts": [
+    {
+     "es": "Ya [[engrasé]] la bandeja, ahora sí se puede hornear.",
+     "de": "Ich [[habe]] das Blech schon [[ausgefettet]], jetzt kann man backen."
+    },
+    {
+     "es": "Si no [[engrasa]] bien, se queda pegado al fondo.",
+     "de": "Wenn Sie nicht gut [[ausfetten]], bleibt er am Boden kleben."
+    }
+   ],
+   "note": "engrasar = eine Form oder ein Blech einfetten, oft mit mantequilla oder aceite (schon bekannt). el molde und la bandeja auch.",
+   "mc": {
+    "de_es": {
+     "correct": "Engrase",
+     "near": "engrasen",
+     "wrong": "engrasa",
+     "wrong2": "engrasaron"
+    },
+    "es_de": {
+     "correct": "fetten Sie aus",
+     "near": "fetten Sie (Plural) aus",
+     "wrong": "fettet aus",
+     "wrong2": "haben ausgefettet"
+    }
+   },
+   "themes": [
+    "horno"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "desmoldar",
+   "meaning": "stürzen, aus der Form nehmen",
+   "id": "t-desmoldar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Desmolde]] el queque solo cuando esté tibio, no caliente.",
+    "de": "[[Stürzen Sie]] den Kuchen erst, wenn er lauwarm ist, nicht heiß."
+   },
+   "alts": [
+    {
+     "es": "Si lo [[desmolda]] muy pronto, se rompe.",
+     "de": "Wenn Sie ihn zu früh [[stürzen]], bricht er."
+    },
+    {
+     "es": "Ese molde es bueno, [[desmolda]] fácil.",
+     "de": "Diese Form ist gut, sie [[lässt sich]] leicht [[stürzen]]."
+    }
+   ],
+   "note": "desmoldar = den Kuchen oder das Gebäck aus der Form lösen / stürzen. tibio = lauwarm. Gegenteil der Bewegung: meter al molde.",
+   "mc": {
+    "de_es": {
+     "correct": "Desmolde",
+     "near": "desmolden",
+     "wrong": "desmolda",
+     "wrong2": "desmoldaron"
+    },
+    "es_de": {
+     "correct": "stürzen Sie",
+     "near": "stürzen Sie (Plural)",
+     "wrong": "stürzt",
+     "wrong2": "haben gestürzt"
+    }
+   },
+   "themes": [
+    "horno"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la receta (de cocina)",
+   "meaning": "das Koch- oder Backrezept",
+   "id": "t-la-receta-de-cocina",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Siga [[la receta (de cocina)]], no le quite ingredientes.",
+    "de": "Halten Sie sich an [[das Kochrezept]], lassen Sie keine Zutaten weg."
+   },
+   "alts": [
+    {
+     "es": "En [[la receta (de cocina)]] dice que hay que dejar reposar la masa.",
+     "de": "In [[dem Kochrezept]] steht, dass der Teig ruhen muss."
+    },
+    {
+     "es": "¿Me pasa [[la receta (de cocina)]] de ese pan?",
+     "de": "Geben Sie mir [[das Rezept]] für dieses Brot?"
+    }
+   ],
+   "note": "la receta (de cocina) = Koch- oder Backrezept. Nicht verwechseln mit la receta beim Arzt (schon bekannt): das Rezept für Medizin.",
+   "mc": {
+    "de_es": {
+     "correct": "la receta (de cocina)",
+     "near": "la receta médica",
+     "wrong": "la receta de la cocina",
+     "wrong2": "las recetas médicas"
+    },
+    "es_de": {
+     "correct": "das Kochrezept",
+     "near": "das ärztliche Rezept",
+     "wrong": "das Rezept der Küche",
+     "wrong2": "die ärztlichen Rezepte"
+    }
+   },
+   "themes": [
+    "horno"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el rodillo",
+   "meaning": "das Nudelholz, die Teigrolle",
+   "id": "t-el-rodillo",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Estire la masa con [[el rodillo]], no tan delgada.",
+    "de": "Rollen Sie den Teig mit [[dem Nudelholz]] aus, nicht zu dünn."
+   },
+   "alts": [
+    {
+     "es": "Enharine [[el rodillo]] para que no se pegue.",
+     "de": "Mehlen Sie [[das Nudelholz]] ein, damit nichts kleben bleibt."
+    },
+    {
+     "es": "Sin [[rodillo]] se puede estirar con una botella limpia.",
+     "de": "Ohne [[Nudelholz]] kann man mit einer sauberen Flasche ausrollen."
+    }
+   ],
+   "note": "el rodillo = Nudelholz. estirar la masa = den Teig ausrollen. enharinar = mit Mehl bestäuben.",
+   "mc": {
+    "de_es": {
+     "correct": "el rodillo",
+     "near": "la espátula",
+     "wrong": "el rodillo de palo",
+     "wrong2": "las espátulas"
+    },
+    "es_de": {
+     "correct": "das Nudelholz",
+     "near": "der Teigschaber / die Palette",
+     "wrong": "das Holznudelholz",
+     "wrong2": "die Teigschaber"
+    }
+   },
+   "themes": [
+    "horno"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la espátula",
+   "meaning": "der Teigschaber, die Küchenpalette",
+   "id": "t-la-espatula",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Con [[la espátula]] se saca la masa del bol sin desperdiciar.",
+    "de": "Mit [[dem Teigschaber]] holt man den Teig ohne Verlust aus der Schüssel."
+   },
+   "alts": [
+    {
+     "es": "Pase [[la espátula]] por el borde del molde.",
+     "de": "Fahren Sie mit [[dem Teigschaber]] am Rand der Form entlang."
+    },
+    {
+     "es": "Una [[espátula]] de hule es más fácil de limpiar.",
+     "de": "Ein [[Teigschaber]] aus Gummi lässt sich leichter reinigen."
+    }
+   ],
+   "note": "la espátula = Teigschaber oder Palette in der Küche. el bol = Schüssel. de hule = aus Gummi (in Lateinamerika üblich für hule).",
+   "mc": {
+    "de_es": {
+     "correct": "la espátula",
+     "near": "el rodillo",
+     "wrong": "la espátula de cocina",
+     "wrong2": "los rodillos"
+    },
+    "es_de": {
+     "correct": "der Teigschaber",
+     "near": "das Nudelholz",
+     "wrong": "der Küchenschaber",
+     "wrong2": "die Nudelhölzer"
+    }
+   },
+   "themes": [
+    "horno"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el papel de hornear",
+   "meaning": "das Backpapier",
+   "id": "t-el-papel-de-hornear",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Ponga [[el papel de hornear]] en la bandeja antes de la masa.",
+    "de": "Legen Sie [[das Backpapier]] aufs Blech, bevor der Teig kommt."
+   },
+   "alts": [
+    {
+     "es": "Con [[el papel de hornear]] no hay que engrasar tanto.",
+     "de": "Mit [[dem Backpapier]] muss man nicht so stark ausfetten."
+    },
+    {
+     "es": "Se le acabó [[el papel de hornear]], use un poco de aceite.",
+     "de": "[[Das Backpapier]] ist alle, nehmen Sie etwas Öl."
+    }
+   ],
+   "note": "el papel de hornear = Backpapier. el papel de aluminio = Alufolie. la bandeja schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "el papel de hornear",
+     "near": "el papel de aluminio",
+     "wrong": "el papel del hornear",
+     "wrong2": "los papeles de aluminio"
+    },
+    "es_de": {
+     "correct": "das Backpapier",
+     "near": "die Alufolie",
+     "wrong": "(falsch gebildet)",
+     "wrong2": "die Alufolien"
+    }
+   },
+   "themes": [
+    "horno"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la canela",
+   "meaning": "der Zimt",
+   "id": "t-la-canela",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Espolvoree [[la canela]] encima, no demasiada.",
+    "de": "Stäuben Sie [[den Zimt]] darüber, nicht zu viel."
+   },
+   "alts": [
+    {
+     "es": "A este atol le va bien un poco de [[canela]].",
+     "de": "In dieses Atol passt ein wenig [[Zimt]]."
+    },
+    {
+     "es": "[[La canela]] entera se pone a hervir y luego se saca.",
+     "de": "[[Den]] ganzen [[Zimt]] lässt man mitkochen und nimmt ihn danach heraus."
+    }
+   ],
+   "note": "la canela = Zimt. Sehr üblich in Getränken und Gebäck (atol de elote ist schon bekannt). canela entera = die Stange, canela en polvo = gemahlen.",
+   "mc": {
+    "de_es": {
+     "correct": "la canela",
+     "near": "el azúcar",
+     "wrong": "la canela de olor",
+     "wrong2": "los azúcares"
+    },
+    "es_de": {
+     "correct": "der Zimt",
+     "near": "der Zucker",
+     "wrong": "der Wohlgeruchszimt",
+     "wrong2": "die Zuckerarten"
+    }
+   },
+   "themes": [
+    "horno"
+   ]
+  }
+ ]
+}

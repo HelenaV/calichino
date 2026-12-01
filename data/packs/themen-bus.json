@@ -374,6 +374,501 @@
    "themes": [
     "bus"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "el autobús",
+   "meaning": "der Bus",
+   "id": "t-el-autobus",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El autobús]] ya se fue, tome el siguiente.",
+    "de": "[[Der Bus]] ist schon weg, nehmen Sie den nächsten."
+   },
+   "alts": [
+    {
+     "es": "Este [[autobús]] va para la terminal.",
+     "de": "Dieser [[Bus]] fährt zum Busbahnhof."
+    },
+    {
+     "es": "En [[el autobús]] no había asiento.",
+     "de": "Im [[Bus]] war kein Sitzplatz frei."
+    }
+   ],
+   "note": "el autobús = Bus (formeller). Im Alltag oft el bus oder, in El Salvador, el microbús (schon bekannt) für den kleineren Stadtbus.",
+   "mc": {
+    "de_es": {
+     "correct": "El autobús",
+     "near": "el taxi",
+     "wrong": "el autobús del centro",
+     "wrong2": "los taxis"
+    },
+    "es_de": {
+     "correct": "der Bus",
+     "near": "das Taxi",
+     "wrong": "der Bus ins Zentrum",
+     "wrong2": "die Taxis"
+    }
+   },
+   "themes": [
+    "bus"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el asiento",
+   "meaning": "der Sitzplatz, der Sitz",
+   "id": "t-el-asiento",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "¿Está libre [[el asiento]] de la ventana?",
+    "de": "Ist [[der Sitzplatz]] am Fenster frei?"
+   },
+   "alts": [
+    {
+     "es": "Deje [[el asiento]] a la señora, ella va cansada.",
+     "de": "Überlassen Sie [[den Sitz]] der Frau, sie ist müde."
+    },
+    {
+     "es": "No había [[asiento]] y tuve que ir de pie.",
+     "de": "Es gab keinen [[Sitzplatz]], ich musste stehen."
+    }
+   ],
+   "note": "el asiento = Sitz, Sitzplatz. ir de pie = stehen (im Bus). la parada ist schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "el asiento",
+     "near": "la parada",
+     "wrong": "el asiento de adelante",
+     "wrong2": "las paradas"
+    },
+    "es_de": {
+     "correct": "der Sitzplatz",
+     "near": "die Haltestelle",
+     "wrong": "der Sitz vorne",
+     "wrong2": "die Haltestellen"
+    }
+   },
+   "themes": [
+    "bus"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "subirse",
+   "meaning": "einsteigen, hinaufsteigen",
+   "id": "t-subirse",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Súbase]] rápido, que el bus ya va a salir.",
+    "de": "[[Steigen Sie]] schnell [[ein]], der Bus fährt gleich ab."
+   },
+   "alts": [
+    {
+     "es": "Se [[subió]] en la esquina, no en la parada.",
+     "de": "Sie [[ist]] an der Ecke [[eingestiegen]], nicht an der Haltestelle."
+    },
+    {
+     "es": "Los niños se [[suben]] por la puerta de atrás.",
+     "de": "Die Kinder [[steigen]] durch die hintere Tür [[ein]]."
+    }
+   ],
+   "note": "subirse = einsteigen (Bus, Auto) oder hinaufsteigen. Gegenteil: bajarse (schon bekannt). In Lateinamerika oft subirse al bus, nicht nur subir.",
+   "mc": {
+    "de_es": {
+     "correct": "Súbase",
+     "near": "súbanse",
+     "wrong": "se sube",
+     "wrong2": "se subieron"
+    },
+    "es_de": {
+     "correct": "steigen Sie ein",
+     "near": "steigen Sie (Plural) ein",
+     "wrong": "steigt ein",
+     "wrong2": "sind eingestiegen"
+    }
+   },
+   "themes": [
+    "bus"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la ruta",
+   "meaning": "die Linie, die Strecke",
+   "id": "t-la-ruta",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Dígame [[la ruta]] que pasa por el mercado.",
+    "de": "Sagen Sie mir [[die Linie]], die über den Markt fährt."
+   },
+   "alts": [
+    {
+     "es": "[[La ruta]] 44 ya no pasa por aquí.",
+     "de": "[[Die Linie]] 44 fährt hier nicht mehr durch."
+    },
+    {
+     "es": "Esa [[ruta]] tarda más, pero llega más cerca.",
+     "de": "Diese [[Linie]] braucht länger, kommt aber näher an."
+    }
+   ],
+   "note": "la ruta = Buslinie oder Strecke. tardar schon bekannt. ¿este bus pasa por…? auch.",
+   "mc": {
+    "de_es": {
+     "correct": "la ruta",
+     "near": "la parada",
+     "wrong": "la ruta del microbús",
+     "wrong2": "las paradas"
+    },
+    "es_de": {
+     "correct": "die Linie / Strecke",
+     "near": "die Haltestelle",
+     "wrong": "die Kleinbuslinie",
+     "wrong2": "die Haltestellen"
+    }
+   },
+   "themes": [
+    "bus"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el taxi",
+   "meaning": "das Taxi",
+   "id": "t-el-taxi",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Tome [[el taxi]] si ya no hay bus a esta hora.",
+    "de": "Nehmen Sie [[das Taxi]], wenn um diese Uhrzeit kein Bus mehr fährt."
+   },
+   "alts": [
+    {
+     "es": "[[El taxi]] cobró más porque era de noche.",
+     "de": "[[Das Taxi]] hat mehr verlangt, weil es Nacht war."
+    },
+    {
+     "es": "¿Me puede llamar [[un taxi]], por favor?",
+     "de": "Können Sie mir bitte [[ein Taxi]] rufen?"
+    }
+   ],
+   "note": "el taxi = Taxi. cobró = hat berechnet.",
+   "mc": {
+    "de_es": {
+     "correct": "el taxi",
+     "near": "el microbús",
+     "wrong": "el taxi de la esquina",
+     "wrong2": "los microbuses"
+    },
+    "es_de": {
+     "correct": "das Taxi",
+     "near": "der Kleinbus",
+     "wrong": "das Taxi an der Ecke",
+     "wrong2": "die Kleinbusse"
+    }
+   },
+   "themes": [
+    "bus"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la camioneta",
+   "meaning": "der Pickup, der Kleintransporter",
+   "id": "t-la-camioneta",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Vamos en [[la camioneta]], hay más espacio para las bolsas.",
+    "de": "Wir fahren im [[Pickup]], da ist mehr Platz für die Tüten."
+   },
+   "alts": [
+    {
+     "es": "[[La camioneta]] está parada en la sombra.",
+     "de": "[[Der Pickup]] steht im Schatten."
+    },
+    {
+     "es": "Le prestaron [[una camioneta]] para la mudanza.",
+     "de": "Sie haben ihm [[einen Pickup]] für den Umzug geliehen."
+    }
+   ],
+   "note": "la camioneta = Pickup oder kleiner Transporter, sehr üblich in El Salvador. Nicht dasselbe wie el autobús oder el microbús.",
+   "mc": {
+    "de_es": {
+     "correct": "la camioneta",
+     "near": "el autobús",
+     "wrong": "la camioneta de la casa",
+     "wrong2": "los autobuses"
+    },
+    "es_de": {
+     "correct": "der Pickup / Kleintransporter",
+     "near": "der Bus",
+     "wrong": "der Pickup vom Haus",
+     "wrong2": "die Busse"
+    }
+   },
+   "themes": [
+    "bus"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la acera",
+   "meaning": "der Gehweg, der Bürgersteig",
+   "id": "t-la-acera",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Espere en [[la acera]], no en la calle.",
+    "de": "Warten Sie auf [[dem Gehweg]], nicht auf der Straße."
+   },
+   "alts": [
+    {
+     "es": "[[La acera]] está rota, mejor camine del otro lado.",
+     "de": "[[Der Gehweg]] ist kaputt, gehen Sie lieber auf der anderen Seite."
+    },
+    {
+     "es": "Los buses paran junto a [[la acera]].",
+     "de": "Die Busse halten direkt an [[dem Gehweg]]."
+    }
+   ],
+   "note": "la acera = Bürgersteig, Gehweg. In manchen Ländern auch la banqueta. la cuadra (schon bekannt) ist die Häuserblocklänge.",
+   "mc": {
+    "de_es": {
+     "correct": "la acera",
+     "near": "la calle",
+     "wrong": "la acera de la esquina",
+     "wrong2": "las calles"
+    },
+    "es_de": {
+     "correct": "der Gehweg",
+     "near": "die Straße",
+     "wrong": "der Gehweg an der Ecke",
+     "wrong2": "die Straßen"
+    }
+   },
+   "themes": [
+    "bus"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la terminal",
+   "meaning": "der Busbahnhof, die Endhaltestelle",
+   "id": "t-la-terminal",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Este bus termina en [[la terminal]] de occidente.",
+    "de": "Dieser Bus endet am [[Busbahnhof]] im Westen."
+   },
+   "alts": [
+    {
+     "es": "En [[la terminal]] hay que hacer fila para el pasaje.",
+     "de": "Am [[Busbahnhof]] muss man für die Fahrkarte Schlange stehen."
+    },
+    {
+     "es": "[[La terminal]] queda lejos, mejor tome un bus directo.",
+     "de": "[[Der Busbahnhof]] ist weit, nehmen Sie lieber einen direkten Bus."
+    }
+   ],
+   "note": "la terminal = Busbahnhof oder Endstation. la parada ist eine einzelne Haltestelle. el pasaje und hacer fila sind schon bekannt. occidente = Westen (hier als Name einer Endstation typisch).",
+   "mc": {
+    "de_es": {
+     "correct": "la terminal",
+     "near": "la parada",
+     "wrong": "la terminal de buses",
+     "wrong2": "las paradas"
+    },
+    "es_de": {
+     "correct": "der Busbahnhof",
+     "near": "die Haltestelle",
+     "wrong": "der Busbahnhof der Linie",
+     "wrong2": "die Haltestellen"
+    }
+   },
+   "themes": [
+    "bus"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el conductor",
+   "meaning": "der Fahrer, der Busfahrer",
+   "id": "t-el-conductor",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Dígale a [[el conductor]] que se baja en la esquina.",
+    "de": "Sagen Sie [[dem Fahrer]], dass Sie an der Ecke aussteigen."
+   },
+   "alts": [
+    {
+     "es": "[[El conductor]] no paró porque iba lleno.",
+     "de": "[[Der Fahrer]] hat nicht gehalten, weil der Bus voll war."
+    },
+    {
+     "es": "El [[conductor]] espera que le paguen el pasaje al subir.",
+     "de": "[[Der Fahrer]] erwartet, dass man beim Einsteigen den Fahrpreis zahlt."
+    }
+   ],
+   "note": "el conductor = Fahrer (Bus, Auto). el chofer ist ein häufiges Synonym. el pasajero ist das Gegenstück (eigene Karte).",
+   "mc": {
+    "de_es": {
+     "correct": "el conductor",
+     "near": "el pasajero",
+     "wrong": "el conductor del bus",
+     "wrong2": "los pasajeros"
+    },
+    "es_de": {
+     "correct": "der Fahrer",
+     "near": "der Fahrgast",
+     "wrong": "der Busfahrer",
+     "wrong2": "die Fahrgäste"
+    }
+   },
+   "themes": [
+    "bus"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el pasajero",
+   "meaning": "der Fahrgast, der Passagier",
+   "id": "t-el-pasajero",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El pasajero]] le avisó al conductor la parada.",
+    "de": "[[Der Fahrgast]] hat dem Fahrer die Haltestelle gesagt."
+   },
+   "alts": [
+    {
+     "es": "[[El pasajero]] de la ventana se quiere bajar.",
+     "de": "[[Der Fahrgast]] am Fenster will aussteigen."
+    },
+    {
+     "es": "Van muchos [[pasajeros]] de pie.",
+     "de": "Viele [[Fahrgäste]] fahren im Stehen."
+    }
+   ],
+   "note": "el pasajero / la pasajera = Fahrgast.",
+   "mc": {
+    "de_es": {
+     "correct": "El pasajero",
+     "near": "el conductor",
+     "wrong": "el pasajero de adelante",
+     "wrong2": "los conductores"
+    },
+    "es_de": {
+     "correct": "der Fahrgast",
+     "near": "der Fahrer",
+     "wrong": "der Fahrgast vorne",
+     "wrong2": "die Fahrer"
+    }
+   },
+   "themes": [
+    "bus"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "perder el bus",
+   "meaning": "den Bus verpassen",
+   "id": "t-perder-el-bus",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Perdió el bus]] por un minuto y ahora tiene que esperar.",
+    "de": "Er [[hat den Bus verpasst]], um eine Minute, und muss jetzt warten."
+   },
+   "alts": [
+    {
+     "es": "Si no se apura, va a [[perder el bus]].",
+     "de": "Wenn Sie sich nicht beeilen, [[verpassen Sie den Bus]]."
+    },
+    {
+     "es": "[[Perdí el bus]] y tuve que tomar un taxi.",
+     "de": "Ich [[habe den Bus verpasst]] und musste ein Taxi nehmen."
+    }
+   ],
+   "note": "perder el bus = den Bus verpassen. apurarse schon bekannt. ya mero (schon bekannt) oft: der Bus kommt gleich.",
+   "mc": {
+    "de_es": {
+     "correct": "Perdió el bus",
+     "near": "perdieron el bus ya",
+     "wrong": "pierde el bus",
+     "wrong2": "perdieron el bus"
+    },
+    "es_de": {
+     "correct": "hat den Bus verpasst",
+     "near": "haben den Bus schon verpasst",
+     "wrong": "verpasst den Bus",
+     "wrong2": "haben den Bus verpasst"
+    }
+   },
+   "themes": [
+    "bus"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "va lleno",
+   "meaning": "er ist voll (Bus, Auto)",
+   "id": "t-va-lleno",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El microbús [[va lleno]], tome el siguiente.",
+    "de": "Der Kleinbus [[ist voll]], nehmen Sie den nächsten."
+   },
+   "alts": [
+    {
+     "es": "No se suba si [[va lleno]], va incómodo.",
+     "de": "Steigen Sie nicht ein, wenn er [[voll ist]], es ist unbequem."
+    },
+    {
+     "es": "A esta hora casi siempre [[va lleno]].",
+     "de": "Um diese Zeit [[ist]] er fast immer [[voll]]."
+    }
+   ],
+   "note": "va lleno = der Bus / das Auto ist voll (wörtlich: er fährt voll). ir de pie, wenn man trotzdem einsteigt.",
+   "mc": {
+    "de_es": {
+     "correct": "va lleno",
+     "near": "va llena el bus mal",
+     "wrong": "va lleno ya",
+     "wrong2": "van lleno"
+    },
+    "es_de": {
+     "correct": "ist voll",
+     "near": "(falsch, Kongruenz)",
+     "wrong": "ist schon voll",
+     "wrong2": "(falsch, Numerus)"
+    }
+   },
+   "themes": [
+    "bus"
+   ]
   }
  ]
 }

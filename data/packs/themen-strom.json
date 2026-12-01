@@ -625,6 +625,586 @@
    "themes": [
     "strom"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "el enchufe",
+   "meaning": "der Stecker",
+   "id": "t-el-enchufe",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Saque [[el enchufe]] antes de limpiar el aparato.",
+    "de": "Ziehen Sie [[den Stecker]], bevor Sie das Gerät putzen."
+   },
+   "alts": [
+    {
+     "es": "[[El enchufe]] está flojo y se sale solo.",
+     "de": "[[Der Stecker]] sitzt locker und rutscht von selbst raus."
+    },
+    {
+     "es": "No jale el cable, tome [[el enchufe]].",
+     "de": "Ziehen Sie nicht am Kabel, fassen Sie [[den Stecker]] an."
+    }
+   ],
+   "note": "el enchufe = der Stecker (am Kabel). el tomacorriente ist die Dose in der Wand. In manchen Gegenden sagt man enchufe auch zur Dose; hier bewusst getrennt, weil man die beiden oft verwechselt.",
+   "mc": {
+    "de_es": {
+     "correct": "el enchufe",
+     "near": "el tomacorriente",
+     "wrong": "el enchufe del aparato",
+     "wrong2": "los tomacorrientes"
+    },
+    "es_de": {
+     "correct": "der Stecker",
+     "near": "die Steckdose",
+     "wrong": "der Gerätestecker",
+     "wrong2": "die Steckdosen"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el tomacorriente",
+   "meaning": "die Steckdose",
+   "id": "t-el-tomacorriente",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El tomacorriente]] no tiene corriente, pruebe el otro.",
+    "de": "[[Die Steckdose]] hat keinen Strom, versuchen Sie die andere."
+   },
+   "alts": [
+    {
+     "es": "No sobrecargue [[el tomacorriente]] con tantas extensiones.",
+     "de": "Überlasten Sie [[die Steckdose]] nicht mit so vielen Verlängerungen."
+    },
+    {
+     "es": "[[El tomacorriente]] de la cocina está detrás de la estufa.",
+     "de": "[[Die Steckdose]] in der Küche ist hinter dem Herd."
+    }
+   ],
+   "note": "el tomacorriente (auch: el tomacorriente, a veces el contacto) = Steckdose. sobrecargar = überlasten. la corriente schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "El tomacorriente",
+     "near": "el enchufe suelto",
+     "wrong": "el tomacorriente de la pared",
+     "wrong2": "los enchufes sueltos"
+    },
+    "es_de": {
+     "correct": "die Steckdose",
+     "near": "der einzelne Stecker",
+     "wrong": "die Wandsteckdose",
+     "wrong2": "die einzelnen Stecker"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el interruptor",
+   "meaning": "der (Licht-)Schalter",
+   "id": "t-el-interruptor",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El interruptor]] de la sala no prende la luz.",
+    "de": "[[Der Schalter]] im Wohnzimmer schaltet das Licht nicht ein."
+   },
+   "alts": [
+    {
+     "es": "Cambie [[el interruptor]], ya está flojo.",
+     "de": "Wechseln Sie [[den Schalter]], er sitzt schon locker."
+    },
+    {
+     "es": "[[El interruptor]] está junto a la puerta, no detrás.",
+     "de": "[[Der Schalter]] ist neben der Tür, nicht dahinter."
+    }
+   ],
+   "note": "el interruptor = Schalter, typisch fürs Licht. prender / apagar schon bekannt. está flojo schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "El interruptor",
+     "near": "el enchufe",
+     "wrong": "el interruptor de la luz",
+     "wrong2": "los enchufes"
+    },
+    "es_de": {
+     "correct": "der Schalter",
+     "near": "der Stecker",
+     "wrong": "der Lichtschalter",
+     "wrong2": "die Stecker"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la extensión",
+   "meaning": "das Verlängerungskabel",
+   "id": "t-la-extension",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Traiga [[la extensión]], que el cable no alcanza.",
+    "de": "Holen Sie [[das Verlängerungskabel]], das Kabel reicht nicht."
+   },
+   "alts": [
+    {
+     "es": "No deje [[la extensión]] en el patio si va a llover.",
+     "de": "Lassen Sie [[das Verlängerungskabel]] nicht im Hof, wenn es regnen wird."
+    },
+    {
+     "es": "[[La extensión]] está pelada, es peligroso usarla.",
+     "de": "[[Das Verlängerungskabel]] ist isolationsgeschädigt, es ist gefährlich, es zu benutzen."
+    }
+   ],
+   "note": "la extensión = Verlängerungskabel. el cargador (schon bekannt) lädt ein Gerät; la extensión verlängert nur die Dose. pelada hier: die Isolierung ist hin. alcanzar schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "la extensión",
+     "near": "el cargador",
+     "wrong": "la extensión eléctrica",
+     "wrong2": "los cargadores"
+    },
+    "es_de": {
+     "correct": "das Verlängerungskabel",
+     "near": "das Ladegerät",
+     "wrong": "die elektrische Verlängerung",
+     "wrong2": "die Ladegeräte"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el aparato",
+   "meaning": "das (elektrische) Gerät",
+   "id": "t-el-aparato",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Desenchufe [[el aparato]] si se va la luz seguido.",
+    "de": "Ziehen Sie [[das Gerät]] ab, wenn der Strom häufig ausfällt."
+   },
+   "alts": [
+    {
+     "es": "[[El aparato]] hace un ruido raro, no lo use.",
+     "de": "[[Das Gerät]] macht ein merkwürdiges Geräusch, benutzen Sie es nicht."
+    },
+    {
+     "es": "¿Qué [[aparato]] está gastando tanta corriente?",
+     "de": "Welches [[Gerät]] verbraucht so viel Strom?"
+    }
+   ],
+   "note": "el aparato = Gerät, oft elektrisch. desenchufar = den Stecker ziehen. se fue la luz und la corriente schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "el aparato",
+     "near": "el repuesto suelto",
+     "wrong": "el aparato eléctrico",
+     "wrong2": "los repuestos sueltos"
+    },
+    "es_de": {
+     "correct": "das Gerät",
+     "near": "das einzelne Ersatzteil",
+     "wrong": "das Elektrogerät",
+     "wrong2": "die einzelnen Ersatzteile"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la pila (batería)",
+   "meaning": "die Batterie, das Batteriezellchen",
+   "id": "t-la-pila-bateria",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Se le acabó [[la pila (batería)]] a la linterna.",
+    "de": "In der Taschenlampe ist [[die Batterie]] alle."
+   },
+   "alts": [
+    {
+     "es": "Compre [[la pila (batería)]] del tamaño correcto.",
+     "de": "Kaufen Sie [[die Batterie]] in der richtigen Größe."
+    },
+    {
+     "es": "[[La pila (batería)]] está descargada, por eso no enciende.",
+     "de": "[[Die Batterie]] ist leer, darum geht es nicht an."
+    }
+   ],
+   "note": "la pila (batería) = Batterie. Sehr wichtig: la pila ohne Zusatz ist in El Salvador oft das Waschbecken im Hof (schon bekannt). Deshalb hier der Klammerzusatz. la linterna schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "la pila (batería)",
+     "near": "la pila (de lavar)",
+     "wrong": "la pila de la linterna",
+     "wrong2": "las pilas (de lavar)"
+    },
+    "es_de": {
+     "correct": "die Batterie",
+     "near": "das Waschbecken",
+     "wrong": "die Taschenlampenbatterie",
+     "wrong2": "die Waschbecken"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "está descargado",
+   "meaning": "ist leer (Akku / Batterie)",
+   "id": "t-esta-descargado",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El celular [[está descargado]], no puedo llamar.",
+    "de": "Das Handy [[ist leer]], ich kann nicht anrufen."
+   },
+   "alts": [
+    {
+     "es": "Si [[está descargado]], déjelo en el cargador un rato.",
+     "de": "Wenn es [[leer ist]], lassen Sie es eine Weile am Ladegerät."
+    },
+    {
+     "es": "La linterna [[está descargada]], hay que ponerle pilas nuevas.",
+     "de": "Die Taschenlampe [[ist leer]], man muss neue Batterien einlegen."
+    }
+   ],
+   "note": "estar descargado / descargada = der Akku oder die Batterie ist leer. el cargador und recargar saldo (Handy-Guthaben, schon bekannt) nicht verwechseln: saldo ist das Guthaben, descargado die leere Batterie.",
+   "mc": {
+    "de_es": {
+     "correct": "está descargado",
+     "near": "está descargada el aparato mal",
+     "wrong": "está descargado ya",
+     "wrong2": "están descargado"
+    },
+    "es_de": {
+     "correct": "ist leer",
+     "near": "(falsch, Kongruenz)",
+     "wrong": "ist schon leer",
+     "wrong2": "(falsch, Numerus)"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "conectar",
+   "meaning": "anschließen, verbinden",
+   "id": "t-conectar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Conecte]] el cargador primero a la pared, luego al celular.",
+    "de": "[[Schließen Sie]] das Ladegerät zuerst an der Wand [[an]], dann am Handy."
+   },
+   "alts": [
+    {
+     "es": "No [[conecte]] tantas cosas en la misma extensión.",
+     "de": "[[Schließen Sie]] nicht so viele Dinge an dieselbe Verlängerung [[an]]."
+    },
+    {
+     "es": "Ya [[conecté]] la impresora, pero no funciona.",
+     "de": "Ich [[habe]] den Drucker schon [[angeschlossen]], aber er funktioniert nicht."
+    }
+   ],
+   "note": "conectar = anschließen, verbinden. desconectar ist das Gegenstück.",
+   "mc": {
+    "de_es": {
+     "correct": "Conecte",
+     "near": "conecten",
+     "wrong": "conecta",
+     "wrong2": "conectaron"
+    },
+    "es_de": {
+     "correct": "schließen Sie an",
+     "near": "schließen Sie (Plural) an",
+     "wrong": "schließt an",
+     "wrong2": "haben angeschlossen"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "desconectar",
+   "meaning": "abstecken, trennen",
+   "id": "t-desconectar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Desconecte]] todo antes de hacer el arreglo.",
+    "de": "[[Stecken Sie]] alles [[ab]], bevor Sie an die Reparatur gehen."
+   },
+   "alts": [
+    {
+     "es": "Se [[desconectó]] el internet con el apagón.",
+     "de": "Das Internet [[ist]] beim Stromausfall [[weggegangen]]."
+    },
+    {
+     "es": "[[Desconecte]] la extensión cuando no la use.",
+     "de": "[[Stecken Sie]] das Verlängerungskabel [[ab]], wenn Sie es nicht brauchen."
+    }
+   ],
+   "note": "desconectar = den Anschluss trennen, abstecken. el apagón schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "Desconecte",
+     "near": "desconecten",
+     "wrong": "desconecta",
+     "wrong2": "desconectaron"
+    },
+    "es_de": {
+     "correct": "stecken Sie ab",
+     "near": "stecken Sie (Plural) ab",
+     "wrong": "steckt ab",
+     "wrong2": "haben abgesteckt"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el medidor",
+   "meaning": "der (Strom-)Zähler",
+   "id": "t-el-medidor",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Vino a leer [[el medidor]] de la luz.",
+    "de": "Jemand war da, um [[den Stromzähler]] abzulesen."
+   },
+   "alts": [
+    {
+     "es": "[[El medidor]] está atrás, junto al portón.",
+     "de": "[[Der Zähler]] ist hinten, neben dem Tor."
+    },
+    {
+     "es": "Si [[el medidor]] gira rápido, algo está gastando mucho.",
+     "de": "Wenn [[der Zähler]] schnell läuft, verbraucht irgendetwas viel."
+    }
+   ],
+   "note": "el medidor = Zähler, hier typisch der Stromzähler. la caja de breakers (schon bekannt) ist der Sicherungskasten, nicht der Zähler.",
+   "mc": {
+    "de_es": {
+     "correct": "el medidor",
+     "near": "la caja de breakers",
+     "wrong": "el medidor de la luz",
+     "wrong2": "las cajas de breakers"
+    },
+    "es_de": {
+     "correct": "der Zähler",
+     "near": "der Sicherungskasten",
+     "wrong": "der Stromzähler",
+     "wrong2": "die Sicherungskästen"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la factura de luz",
+   "meaning": "die Stromrechnung",
+   "id": "t-la-factura-de-luz",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[La factura de luz]] vino más alta este mes.",
+    "de": "[[Die Stromrechnung]] war diesen Monat höher."
+   },
+   "alts": [
+    {
+     "es": "Hay que pagar [[la factura de luz]] antes de que la corten.",
+     "de": "Man muss [[die Stromrechnung]] bezahlen, bevor sie abstellen."
+    },
+    {
+     "es": "Revise [[la factura de luz]], a veces hay un error.",
+     "de": "Prüfen Sie [[die Stromrechnung]], manchmal ist ein Fehler drin."
+    }
+   ],
+   "note": "la factura de luz = Stromrechnung. la factura allgemein ist schon bekannt. cortar la luz = den Strom abstellen. ahorrar energía schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "La factura de luz",
+     "near": "la factura del agua sola",
+     "wrong": "la factura de la luz",
+     "wrong2": "las facturas del agua sola"
+    },
+    "es_de": {
+     "correct": "die Stromrechnung",
+     "near": "nur die Wasserrechnung",
+     "wrong": "die Rechnung fürs Licht",
+     "wrong2": "nur die Wasserrechnungen"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "le dio un toque",
+   "meaning": "er hat einen Stromschlag bekommen",
+   "id": "t-le-dio-un-toque",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Le dio un toque]] al tocar el enchufe mojado.",
+    "de": "Er [[hat einen Stromschlag bekommen]], als er den nassen Stecker anfasste."
+   },
+   "alts": [
+    {
+     "es": "Cuidado, a ella [[le dio un toque]] con esa extensión pelada.",
+     "de": "Vorsicht, sie [[hat]] an dieser beschädigten Verlängerung [[einen Schlag bekommen]]."
+    },
+    {
+     "es": "Si [[le da un toque]], suelte de una vez y no toque otra vez.",
+     "de": "Wenn Sie [[einen Stromschlag bekommen]], lassen Sie sofort los und fassen Sie nicht noch einmal an."
+    }
+   ],
+   "note": "darle un toque (eléctrico) = einen Stromschlag bekommen. de una vez schon bekannt. Sehr praxisnah bei nassen Kabeln und beschädigten Verlängerungen.",
+   "mc": {
+    "de_es": {
+     "correct": "Le dio un toque",
+     "near": "le dieron un toque ya",
+     "wrong": "le da un toque",
+     "wrong2": "le dieron un toque"
+    },
+    "es_de": {
+     "correct": "hat einen Stromschlag bekommen",
+     "near": "haben schon einen Stromschlag bekommen",
+     "wrong": "bekommt einen Stromschlag",
+     "wrong2": "haben einen Stromschlag bekommen"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el ventilador",
+   "meaning": "der Ventilator, der Lüfter",
+   "id": "t-el-ventilador",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Encienda [[el ventilador]], que está un calor.",
+    "de": "Machen Sie [[den Ventilator]] an, es ist sehr heiß."
+   },
+   "alts": [
+    {
+     "es": "[[El ventilador]] hace ruido, tal vez hay que aceitarlo.",
+     "de": "[[Der Ventilator]] macht ein Geräusch, vielleicht muss man ihn ölen."
+    },
+    {
+     "es": "Apague [[el ventilador]] al salir, para no gastar luz.",
+     "de": "Schalten Sie [[den Ventilator]] aus, wenn Sie gehen, damit kein Strom verbraucht wird."
+    }
+   ],
+   "note": "el ventilador = Ventilator. In manchen Gegenden auch el abanico (eigentlich der Fächer). el aire acondicionado = Klimaanlage. hace un calor schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "el ventilador",
+     "near": "el aire acondicionado",
+     "wrong": "el ventilador de techo",
+     "wrong2": "los aires acondicionados"
+    },
+    "es_de": {
+     "correct": "der Ventilator",
+     "near": "die Klimaanlage",
+     "wrong": "der Deckenventilator",
+     "wrong2": "die Klimaanlagen"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "reiniciar",
+   "meaning": "neu starten, neu booten",
+   "id": "t-reiniciar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Reinicie]] el router si no hay señal.",
+    "de": "[[Starten Sie]] den Router neu, wenn kein Empfang da ist."
+   },
+   "alts": [
+    {
+     "es": "El celular se trabó, hay que [[reiniciarlo]].",
+     "de": "Das Handy hat sich aufgehängt, man muss es [[neu starten]]."
+    },
+    {
+     "es": "Ya lo [[reinicié]] dos veces y sigue igual.",
+     "de": "Ich [[habe]] es schon zweimal [[neu gestartet]], und es bleibt gleich."
+    }
+   ],
+   "note": "reiniciar = neu starten (Gerät, Router, Handy). no hay señal und se trabó sind schon bekannt. el router = der Router, im Alltag oft so gesagt.",
+   "mc": {
+    "de_es": {
+     "correct": "Reinicie",
+     "near": "reinicien",
+     "wrong": "reinicia",
+     "wrong2": "reiniciaron"
+    },
+    "es_de": {
+     "correct": "starten Sie neu",
+     "near": "starten Sie (Plural) neu",
+     "wrong": "startet neu",
+     "wrong2": "haben neu gestartet"
+    }
+   },
+   "themes": [
+    "strom"
+   ]
   }
  ]
 }

@@ -702,6 +702,542 @@
    "themes": [
     "escape"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "huir",
+   "meaning": "fliehen, weglaufen",
+   "id": "t-huir",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El perro [[huyó]] cuando oyó los cohetes.",
+    "de": "Der Hund [[ist geflohen]], als er die Raketen hörte."
+   },
+   "alts": [
+    {
+     "es": "El pájaro [[huyó]] en cuanto se abrió la jaula.",
+     "de": "Der Vogel [[ist geflohen]], sobald der Käfig aufging."
+    },
+    {
+     "es": "No lo persiga si [[huye]], después vuelve solo.",
+     "de": "Jagen Sie ihn nicht, wenn er [[flieht]], er kommt danach von selbst zurück."
+    }
+   ],
+   "note": "huir = fliehen, weglaufen (oft aus Angst oder weit weg). escaparse betont mehr das Sich-Befreien, das Entwischen.",
+   "mc": {
+    "de_es": {
+     "correct": "huyó",
+     "near": "huyeron lejos más",
+     "wrong": "huye",
+     "wrong2": "huyeron"
+    },
+    "es_de": {
+     "correct": "ist geflohen",
+     "near": "sind noch weiter geflohen",
+     "wrong": "flieht",
+     "wrong2": "sind geflohen"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "escaparse",
+   "meaning": "entwischen, ausbrechen",
+   "id": "t-escaparse",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Se escapó]] por un hueco debajo del portón.",
+    "de": "Er [[ist]] durch ein Loch unter dem Tor [[entwischt]]."
+   },
+   "alts": [
+    {
+     "es": "La gallina se [[escapó]] cuando abrieron el corral.",
+     "de": "Das Huhn [[ist entwischt]], als sie den Stall öffneten."
+    },
+    {
+     "es": "Cierre bien, que si no se [[escapa]] otra vez.",
+     "de": "Schließen Sie gut, sonst [[entwischt]] er schon wieder."
+    }
+   ],
+   "note": "escaparse = entwischen, sich befreien und wegkommen. fugarse (schon bekannt) klingt oft nach geplanter Flucht; zafarse nach sich losmachen.",
+   "mc": {
+    "de_es": {
+     "correct": "Se escapó",
+     "near": "se escaparon otra vez más",
+     "wrong": "se escapa",
+     "wrong2": "se escaparon"
+    },
+    "es_de": {
+     "correct": "ist entwischt",
+     "near": "sind noch einmal entwischt",
+     "wrong": "entwischt",
+     "wrong2": "sind entwischt"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "esconderse",
+   "meaning": "sich verstecken",
+   "id": "t-esconderse",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Se escondió]] detrás de la pila y no lo hallaban.",
+    "de": "Er [[hat sich]] hinter dem Waschbecken [[versteckt]], und sie fanden ihn nicht."
+   },
+   "alts": [
+    {
+     "es": "El gato se [[esconde]] debajo de la cama cuando hay visitas.",
+     "de": "Die Katze [[versteckt sich]] unter dem Bett, wenn Besuch da ist."
+    },
+    {
+     "es": "No sirve [[esconderse]], igual lo van a encontrar.",
+     "de": "[[Sich verstecken]] nützt nichts, sie finden einen trotzdem."
+    }
+   ],
+   "note": "esconderse = sich verstecken. jugar a las escondidas (schon bekannt) ist das Kinderspiel dazu. hallar = finden.",
+   "mc": {
+    "de_es": {
+     "correct": "Se escondió",
+     "near": "se escondieron mejor",
+     "wrong": "se esconde",
+     "wrong2": "se escondieron"
+    },
+    "es_de": {
+     "correct": "hat sich versteckt",
+     "near": "haben sich besser versteckt",
+     "wrong": "versteckt sich",
+     "wrong2": "haben sich versteckt"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la jaula",
+   "meaning": "der Käfig",
+   "id": "t-la-jaula",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Deje abierta [[la jaula]] un momento, que tome aire.",
+    "de": "Lassen Sie [[den Käfig]] einen Moment offen, damit er Luft bekommt."
+   },
+   "alts": [
+    {
+     "es": "[[La jaula]] quedó mal cerrada y el pájaro se escapó.",
+     "de": "[[Der Käfig]] war schlecht geschlossen, und der Vogel ist entwischt."
+    },
+    {
+     "es": "No deje [[la jaula]] al sol, se calienta demasiado.",
+     "de": "Lassen Sie [[den Käfig]] nicht in der Sonne, er wird zu heiß."
+    }
+   ],
+   "note": "la jaula = Käfig. el corral ist eher ein (offener) Pferch oder Hühnerhof, kein Gitterkäfig. el perico schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "la jaula",
+     "near": "el corral",
+     "wrong": "la jaula del perico",
+     "wrong2": "los corrales"
+    },
+    "es_de": {
+     "correct": "der Käfig",
+     "near": "der (offene) Pferch / Stall",
+     "wrong": "der Sittichkäfig",
+     "wrong2": "die Pferche"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la cerca",
+   "meaning": "der Zaun",
+   "id": "t-la-cerca",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El perro saltó [[la cerca]] y se fue a la calle.",
+    "de": "Der Hund ist über [[den Zaun]] gesprungen und auf die Straße gelaufen."
+   },
+   "alts": [
+    {
+     "es": "Hay que reparar [[la cerca]], tiene un hueco.",
+     "de": "Man muss [[den Zaun]] reparieren, er hat ein Loch."
+    },
+    {
+     "es": "[[La cerca]] de alambre no va a aguantar a ese chucho.",
+     "de": "[[Der]] Draht-[[zaun]] hält diesem Hund nicht stand."
+    }
+   ],
+   "note": "la cerca = Zaun um ein Grundstück. la reja ist eher ein Gitter (Fenster, Tür). el alambre und el hueco sind schon bekannt. chucho schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "la cerca",
+     "near": "la reja",
+     "wrong": "la cerca del solar",
+     "wrong2": "las rejas"
+    },
+    "es_de": {
+     "correct": "der Zaun",
+     "near": "das Gitter",
+     "wrong": "der Zaun ums Grundstück",
+     "wrong2": "die Gitter"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la reja",
+   "meaning": "das Gitter (Fenster, Tür)",
+   "id": "t-la-reja",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Se metió por [[la reja]] de la ventana, casi no cabía.",
+    "de": "Er ist durch [[das Gitter]] am Fenster gekrochen, er passte kaum durch."
+   },
+   "alts": [
+    {
+     "es": "[[La reja]] de la puerta está oxidada.",
+     "de": "[[Das Gitter]] an der Tür ist verrostet."
+    },
+    {
+     "es": "Ponga [[una reja]], que por ahí se pueden meter.",
+     "de": "Setzen Sie [[ein Gitter]] ein, dort könnte jemand durchkommen."
+    }
+   ],
+   "note": "la reja = Gitter vor Fenster oder Tür. la cerca ist der Zaun draußen. oxidarse schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "la reja",
+     "near": "la cerca",
+     "wrong": "la reja de la ventana",
+     "wrong2": "las cercas"
+    },
+    "es_de": {
+     "correct": "das Gitter",
+     "near": "der Zaun",
+     "wrong": "das Fenstergitter",
+     "wrong2": "die Zäune"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el candado",
+   "meaning": "das Vorhängeschloss",
+   "id": "t-el-candado",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ponga [[el candado]] al portón cuando salga.",
+    "de": "Hängen Sie [[das Vorhängeschloss]] ans Tor, wenn Sie gehen."
+   },
+   "alts": [
+    {
+     "es": "Se le perdió la llave de [[el candado]].",
+     "de": "Er hat den Schlüssel für [[das Vorhängeschloss]] verloren."
+    },
+    {
+     "es": "[[El candado]] está oxidado y no abre.",
+     "de": "[[Das Vorhängeschloss]] ist verrostet und geht nicht auf."
+    }
+   ],
+   "note": "el candado = Vorhängeschloss. el cerrojo ist der fest eingebaute Riegel. la llave (de la puerta) schon bekannt, gilt auch für das Schloss.",
+   "mc": {
+    "de_es": {
+     "correct": "el candado",
+     "near": "el cerrojo",
+     "wrong": "el candado del portón",
+     "wrong2": "los cerrojos"
+    },
+    "es_de": {
+     "correct": "das Vorhängeschloss",
+     "near": "der Riegel",
+     "wrong": "das Schloss am Tor",
+     "wrong2": "die Riegel"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el cerrojo",
+   "meaning": "der Riegel",
+   "id": "t-el-cerrojo",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Eche [[el cerrojo]] por dentro, no solo cierre con llave.",
+    "de": "Schieben Sie innen [[den Riegel]] vor, schließen Sie nicht nur mit Schlüssel."
+   },
+   "alts": [
+    {
+     "es": "[[El cerrojo]] está duro, hay que aceitarlo.",
+     "de": "[[Der Riegel]] geht schwer, man muss ihn ölen."
+    },
+    {
+     "es": "Con [[el cerrojo]] echado no se abre desde afuera.",
+     "de": "Wenn [[der Riegel]] vorgeschoben ist, geht es von außen nicht auf."
+    }
+   ],
+   "note": "el cerrojo = Riegel an der Tür, meist von innen. echar el cerrojo = den Riegel vorschieben. aceitar = ölen.",
+   "mc": {
+    "de_es": {
+     "correct": "el cerrojo",
+     "near": "el candado",
+     "wrong": "el cerrojo de la puerta",
+     "wrong2": "los candados"
+    },
+    "es_de": {
+     "correct": "der Riegel",
+     "near": "das Vorhängeschloss",
+     "wrong": "der Türiegel",
+     "wrong2": "die Vorhängeschlösser"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "brincar",
+   "meaning": "hüpfen, springen (alltagssprachlich)",
+   "id": "t-brincar",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El cipote [[brincó]] la zanja y se fue corriendo.",
+    "de": "Der Junge [[ist]] über den Graben [[gesprungen]] und weggerannt."
+   },
+   "alts": [
+    {
+     "es": "El perro [[brinca]] la cerca cuando se asusta.",
+     "de": "Der Hund [[springt]] über den Zaun, wenn er erschrickt."
+    },
+    {
+     "es": "No [[brinque]] ahí, que está resbaloso.",
+     "de": "[[Springen Sie]] dort nicht, es ist rutschig."
+    }
+   ],
+   "note": "brincar = hüpfen oder springen, in Lateinamerika sehr üblich. saltar (schon bekannt) ist das allgemeinere, oft etwas sachlichere Wort. cipote schon bekannt. la zanja = Graben.",
+   "mc": {
+    "de_es": {
+     "correct": "brincó",
+     "near": "brincaron alto",
+     "wrong": "brinca",
+     "wrong2": "brincaron"
+    },
+    "es_de": {
+     "correct": "ist gehüpft / gesprungen",
+     "near": "sind höher gesprungen",
+     "wrong": "hüpft",
+     "wrong2": "sind gesprungen"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "quedarse atorado",
+   "meaning": "stecken bleiben, festkommen",
+   "id": "t-quedarse-atorado",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El chucho [[se quedó atorado]] en la reja y no podía salir.",
+    "de": "Der Hund [[ist]] im Gitter [[stecken geblieben]] und kam nicht raus."
+   },
+   "alts": [
+    {
+     "es": "La rama [[se quedó atorada]] en el hueco.",
+     "de": "Der Ast [[ist]] in dem Loch [[stecken geblieben]]."
+    },
+    {
+     "es": "Si [[se queda atorado]], no forcejee, que se lastima.",
+     "de": "Wenn er [[stecken bleibt]], nicht gewaltsam ziehen, sonst verletzt er sich."
+    }
+   ],
+   "note": "quedarse atorado / atascado = stecken bleiben. forcejear ist die eigene Karte dazu. lastimarse = sich verletzen. chucho schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "se quedó atorado",
+     "near": "se quedaron atorado",
+     "wrong": "se queda atorado",
+     "wrong2": "se quedaron atorados mal"
+    },
+    "es_de": {
+     "correct": "ist stecken geblieben",
+     "near": "(falsch, Kongruenz)",
+     "wrong": "bleibt stecken",
+     "wrong2": "(Numerus gemischt)"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "forcejear",
+   "meaning": "gewaltsam ziehen oder sich losreißen wollen",
+   "id": "t-forcejear",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Forcejeó]] para zafarse y se lastimó la pata.",
+    "de": "Er [[hat gezerrt]], um sich zu befreien, und hat sich die Pfote verletzt."
+   },
+   "alts": [
+    {
+     "es": "No [[forcejee]], que se rompe la correa.",
+     "de": "[[Zerren Sie]] nicht, sonst reißt die Leine."
+    },
+    {
+     "es": "El animal [[forcejeaba]] y cada vez se atoraba más.",
+     "de": "Das Tier [[zerrte]] und blieb jedes Mal noch fester stecken."
+    }
+   ],
+   "note": "forcejear = mit Kraft zerren, sich losreißen wollen. zafarse (schon bekannt) ist das Loskommen; forcejear ist die Anstrengung davor. la correa = Leine (Hunde-Thema).",
+   "mc": {
+    "de_es": {
+     "correct": "Forcejeó",
+     "near": "forcejearon bravo",
+     "wrong": "forcejea",
+     "wrong2": "forcejearon"
+    },
+    "es_de": {
+     "correct": "hat gerungen / gezerrt",
+     "near": "haben heftig gezerrt",
+     "wrong": "zerrt",
+     "wrong2": "haben gezerrt"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "atajar",
+   "meaning": "abfangen, den Weg abschneiden",
+   "id": "t-atajar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Atajó]] al perro antes de que saliera a la calle.",
+    "de": "Sie [[hat]] den Hund [[abgefangen]], bevor er auf die Straße kam."
+   },
+   "alts": [
+    {
+     "es": "Si se suelta, [[ataje]] por el portón, no por detrás.",
+     "de": "Wenn er sich löst, [[fangen Sie]] ihn am Tor [[ab]], nicht von hinten."
+    },
+    {
+     "es": "Dos vecinos [[atajaron]] al chucho entre las dos cercas.",
+     "de": "Zwei Nachbarn [[haben]] den Hund zwischen den beiden Zäunen [[abgefangen]]."
+    }
+   ],
+   "note": "atajar = jemandem oder einem Tier den Weg abschneiden, es abfangen. soltarse schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "Atajó",
+     "near": "atajaron justo",
+     "wrong": "ataja",
+     "wrong2": "atajaron"
+    },
+    "es_de": {
+     "correct": "hat abgefangen",
+     "near": "haben gerade noch abgefangen",
+     "wrong": "fängt ab",
+     "wrong2": "haben abgefangen"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el portillo",
+   "meaning": "das kleine Tor, die Zaunpforte",
+   "id": "t-el-portillo",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Salió por [[el portillo]], no por el portón grande.",
+    "de": "Er ist durch [[die kleine Pforte]] raus, nicht durch das große Tor."
+   },
+   "alts": [
+    {
+     "es": "Cierre [[el portillo]], que por ahí se meten las gallinas.",
+     "de": "Schließen Sie [[die Pforte]], dort kommen die Hühner durch."
+    },
+    {
+     "es": "[[El portillo]] quedó abierto y el perro se escapó.",
+     "de": "[[Die Pforte]] blieb offen, und der Hund ist entwischt."
+    }
+   ],
+   "note": "el portillo = kleine Pforte oder Tür in einem Zaun. el portón (schon bekannt) ist das große Tor. Ein typisches Paar zum Verwechseln.",
+   "mc": {
+    "de_es": {
+     "correct": "el portillo",
+     "near": "el portón",
+     "wrong": "el portillo de la cerca",
+     "wrong2": "los portones"
+    },
+    "es_de": {
+     "correct": "die kleine Pforte",
+     "near": "das große Tor",
+     "wrong": "die Pforte im Zaun",
+     "wrong2": "die großen Tore"
+    }
+   },
+   "themes": [
+    "escape"
+   ]
   }
  ]
 }

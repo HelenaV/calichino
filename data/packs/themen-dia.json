@@ -923,6 +923,211 @@
    "themes": [
     "dia"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "qué bueno",
+   "meaning": "wie schön, wie gut",
+   "id": "t-que-bueno",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Qué bueno]] que pudo venir.",
+    "de": "[[Wie schön]], dass Sie kommen konnten."
+   },
+   "alts": [
+    {
+     "es": "Le dieron el trabajo. — [[Qué bueno]], me alegra.",
+     "de": "Sie haben ihr die Stelle gegeben. — [[Wie schön]], das freut mich."
+    },
+    {
+     "es": "[[Qué bueno]] está este café.",
+     "de": "[[Wie gut]] dieser Kaffee ist."
+    }
+   ],
+   "note": "qué bueno = Freude oder Zustimmung, oft mit que + Verb. me alegra ist schon bekannt und passt oft als Fortsetzung. Auch: qué bueno está = wie gut das schmeckt / ist.",
+   "mc": {
+    "de_es": {
+     "correct": "Qué bueno",
+     "near": "qué buenos",
+     "wrong": "qué bueno ya",
+     "wrong2": "qué buena mal"
+    },
+    "es_de": {
+     "correct": "wie schön / wie gut",
+     "near": "(falsch, Plural)",
+     "wrong": "schon wie gut",
+     "wrong2": "(falsch, Kongruenz ohne Bezug)"
+    }
+   },
+   "themes": [
+    "dia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "menos mal",
+   "meaning": "zum Glück, immerhin gut",
+   "id": "t-menos-mal",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Menos mal]] que trajo paraguas, si no se empapa.",
+    "de": "[[Zum Glück]] haben Sie einen Schirm mitgebracht, sonst werden Sie durchnässt."
+   },
+   "alts": [
+    {
+     "es": "No ganó mucho, pero [[menos mal]] no perdió.",
+     "de": "Sie hat nicht viel gewonnen, aber [[immerhin]] hat sie nicht verloren."
+    },
+    {
+     "es": "[[Menos mal]], ya llegó el bus.",
+     "de": "[[Zum Glück]], der Bus ist da."
+    }
+   ],
+   "note": "menos mal = zum Glück / immerhin gut, oft als Aufatmen nach einer befürchteten schlechteren Lage. empaparse schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "Menos mal",
+     "near": "menos malo ya",
+     "wrong": "menos mal ya",
+     "wrong2": "menos males"
+    },
+    "es_de": {
+     "correct": "zum Glück",
+     "near": "schon weniger schlimm (wörtlich)",
+     "wrong": "schon zum Glück",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "dia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "no hay problema",
+   "meaning": "kein Problem, das ist in Ordnung",
+   "id": "t-no-hay-problema",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "¿Me puede ayudar? — Claro, [[no hay problema]].",
+    "de": "Können Sie mir helfen? — Klar, [[kein Problem]]."
+   },
+   "alts": [
+    {
+     "es": "Si llega un poco tarde, [[no hay problema]].",
+     "de": "Wenn Sie etwas später kommen, [[kein Problem]]."
+    },
+    {
+     "es": "Le dije que [[no hay problema]], que lo hacemos mañana.",
+     "de": "Ich habe gesagt, [[kein Problem]], wir machen es morgen."
+    }
+   ],
+   "note": "no hay problema = beruhigende Zusage, sehr häufig. Nah bei no se preocupe (schon bekannt), hier kürzer und alltagsnäher.",
+   "mc": {
+    "de_es": {
+     "correct": "no hay problema",
+     "near": "no hay problemas ya",
+     "wrong": "no hay problema ya",
+     "wrong2": "no hay problemos"
+    },
+    "es_de": {
+     "correct": "kein Problem",
+     "near": "es gibt schon keine Probleme",
+     "wrong": "schon kein Problem",
+     "wrong2": "(falsch gebildet)"
+    }
+   },
+   "themes": [
+    "dia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "está bien",
+   "meaning": "in Ordnung, gut (so)",
+   "id": "t-esta-bien",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Si quiere salir más temprano, [[está bien]].",
+    "de": "Wenn Sie früher gehen möchten, [[ist das in Ordnung]]."
+   },
+   "alts": [
+    {
+     "es": "[[Está bien]], entonces lo dejamos así.",
+     "de": "[[Gut]], dann lassen wir es so."
+    },
+    {
+     "es": "El arroz [[está bien]], no le falte sal.",
+     "de": "Der Reis [[ist gut]], an Salz fehlt es nicht."
+    }
+   ],
+   "note": "está bien = Zustimmung („in Ordnung“) oder Bewertung („es ist gut so“). Sehr häufiger kleiner Satz, deshalb in diesem Thema.",
+   "mc": {
+    "de_es": {
+     "correct": "está bien",
+     "near": "está buena mal",
+     "wrong": "está bien ya",
+     "wrong2": "están bien mal"
+    },
+    "es_de": {
+     "correct": "in Ordnung / gut so",
+     "near": "(falsch, Femininum ohne Bezug)",
+     "wrong": "schon in Ordnung",
+     "wrong2": "(falsch, Numerus ohne Bezug)"
+    }
+   },
+   "themes": [
+    "dia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "de verdad",
+   "meaning": "wirklich, im Ernst",
+   "id": "t-de-verdad",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "¿[[De verdad]] va a venir, o solo lo dijo?",
+    "de": "Kommt sie [[wirklich]], oder hat sie es nur gesagt?"
+   },
+   "alts": [
+    {
+     "es": "[[De verdad]] no lo sabía, se lo juro.",
+     "de": "[[Wirklich]], ich wusste es nicht, das schwöre ich."
+    },
+    {
+     "es": "El pastel quedó bueno [[de verdad]], no es broma.",
+     "de": "Der Kuchen ist [[wirklich]] gut geworden, das ist kein Scherz."
+    }
+   ],
+   "note": "de verdad = wirklich, im Ernst. Zum Nachfragen oder zum Bekräftigen. en serio ist ein nahes Synonym, oft etwas schärfer („im Ernst?“).",
+   "mc": {
+    "de_es": {
+     "correct": "De verdad",
+     "near": "de verdades",
+     "wrong": "de verdad ya",
+     "wrong2": "de verdadero mal"
+    },
+    "es_de": {
+     "correct": "wirklich",
+     "near": "(falsch, Plural)",
+     "wrong": "schon wirklich",
+     "wrong2": "(falsch gebildet)"
+    }
+   },
+   "themes": [
+    "dia"
+   ]
   }
  ]
 }

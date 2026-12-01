@@ -577,6 +577,665 @@
    "themes": [
     "poner"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "colocar",
+   "meaning": "platzieren, an einen bestimmten Platz stellen",
+   "id": "t-colocar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Coloque]] las sillas junto a la pared.",
+    "de": "[[Stellen Sie]] die Stühle an die Wand."
+   },
+   "alts": [
+    {
+     "es": "Hay que [[colocar]] bien la escalera antes de subirse.",
+     "de": "Man muss die Leiter richtig [[platzieren]], bevor man hinaufsteigt."
+    },
+    {
+     "es": "¿Dónde se [[coloca]] este cajón, aquí o adentro?",
+     "de": "Wohin [[wird]] diese Kiste [[gestellt]], hierher oder nach drinnen?"
+    }
+   ],
+   "note": "colocar = bewusst an einen Platz stellen. poner (schon bekannt) ist das allgemeinere Wort; colocar klingt etwas genauer, „an den richtigen Platz“.",
+   "mc": {
+    "de_es": {
+     "correct": "Coloque",
+     "near": "coloquen",
+     "wrong": "coloca",
+     "wrong2": "colocaron"
+    },
+    "es_de": {
+     "correct": "stellen Sie",
+     "near": "stellen Sie (Plural)",
+     "wrong": "stellt",
+     "wrong2": "haben gestellt"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "acomodar",
+   "meaning": "zurechtrücken, unterbringen",
+   "id": "t-acomodar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Acomode]] bien las bolsas, que no se caigan en el bus.",
+    "de": "[[Rücken Sie]] die Tüten gut [[zurecht]], damit sie im Bus nicht umfallen."
+   },
+   "alts": [
+    {
+     "es": "En el asiento de atrás se [[acomodan]] tres, no cuatro.",
+     "de": "Auf dem Rücksitz [[finden]] drei [[Platz]], nicht vier."
+    },
+    {
+     "es": "Déjeme [[acomodar]] esto y ya salimos.",
+     "de": "Lassen Sie mich das noch [[unterbringen]], dann gehen wir."
+    }
+   ],
+   "note": "acomodar = etwas so hinlegen oder -setzen, dass es passt und hält; auch: jemanden unterbringen. Nah bei colocar, aber mit dem Sinn „dass es bequem / sicher sitzt“.",
+   "mc": {
+    "de_es": {
+     "correct": "Acomode",
+     "near": "acomoden",
+     "wrong": "acomoda",
+     "wrong2": "acomodaron"
+    },
+    "es_de": {
+     "correct": "rücken Sie zurecht",
+     "near": "rücken Sie (Plural) zurecht",
+     "wrong": "rückt zurecht",
+     "wrong2": "haben zurechtgerückt"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "vaciar",
+   "meaning": "leeren, ausleeren",
+   "id": "t-vaciar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Vacíe]] el balde y enjuáguelo.",
+    "de": "[[Leeren Sie]] den Eimer und spülen Sie ihn aus."
+   },
+   "alts": [
+    {
+     "es": "Ya [[vacié]] la caja, se puede volver a usar.",
+     "de": "Ich [[habe]] die Kiste schon [[geleert]], man kann sie wieder benutzen."
+    },
+    {
+     "es": "Hay que [[vaciar]] el depósito para limpiarlo.",
+     "de": "Man muss den Behälter [[leeren]], um ihn zu reinigen."
+    }
+   ],
+   "note": "vaciar = leeren. llenar ist das Gegenstück. el balde, enjuagar und el depósito sind schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "Vacíe",
+     "near": "vacíen",
+     "wrong": "vacía",
+     "wrong2": "vaciaron"
+    },
+    "es_de": {
+     "correct": "leeren Sie",
+     "near": "leeren Sie (Plural)",
+     "wrong": "leert",
+     "wrong2": "haben geleert"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "llenar",
+   "meaning": "füllen, vollmachen",
+   "id": "t-llenar",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Llene]] la cubeta hasta la mitad, no más.",
+    "de": "[[Füllen Sie]] den Eimer nur bis zur Hälfte, nicht mehr."
+   },
+   "alts": [
+    {
+     "es": "Se [[llenó]] de agua el patio con el aguacero.",
+     "de": "Der Hof [[hat sich]] beim Platzregen mit Wasser [[gefüllt]]."
+    },
+    {
+     "es": "No [[llene]] tanto la bolsa, que se rompe.",
+     "de": "[[Füllen Sie]] die Tüte nicht so voll, sonst reißt sie."
+    }
+   ],
+   "note": "llenar = füllen. llenar el formulario (schon bekannt) ist dasselbe Verb in übertragenem Sinn: ein Formular ausfüllen. la cubeta schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "Llene",
+     "near": "llenen",
+     "wrong": "llena",
+     "wrong2": "llenaron"
+    },
+    "es_de": {
+     "correct": "füllen Sie",
+     "near": "füllen Sie (Plural)",
+     "wrong": "füllt",
+     "wrong2": "haben gefüllt"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "derramar",
+   "meaning": "verschütten, auslaufen lassen",
+   "id": "t-derramar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Derramó]] el aceite en el tablero.",
+    "de": "Sie [[hat]] das Öl auf dem Brett [[verschüttet]]."
+   },
+   "alts": [
+    {
+     "es": "Cuidado, no [[derrame]] el café.",
+     "de": "Vorsicht, [[verschütten Sie]] den Kaffee nicht."
+    },
+    {
+     "es": "Se [[derramó]] la leche y quedó todo pegajoso.",
+     "de": "Die Milch [[ist verschüttet worden]], und alles ist klebrig."
+    }
+   ],
+   "note": "derramar = eine Flüssigkeit verschütten (oft versehentlich). verter ist eher das gewollte Gießen oder Schütten. el tablero und el aceite schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "Derramó",
+     "near": "derramaron todo",
+     "wrong": "derrama",
+     "wrong2": "derramaron"
+    },
+    "es_de": {
+     "correct": "hat verschüttet",
+     "near": "haben alles verschüttet",
+     "wrong": "verschüttet",
+     "wrong2": "haben verschüttet"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "verter",
+   "meaning": "gießen, schütten (bewusst)",
+   "id": "t-verter",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Vierta]] la mezcla en el molde.",
+    "de": "[[Gießen Sie]] die Masse in die Form."
+   },
+   "alts": [
+    {
+     "es": "Hay que [[verter]] el agua poco a poco.",
+     "de": "Man muss das Wasser nach und nach [[gießen]]."
+    },
+    {
+     "es": "No [[vierta]] eso en el chorro, que se tapa.",
+     "de": "[[Schütten Sie]] das nicht in den Ausguss, sonst verstopft er."
+    }
+   ],
+   "note": "verter = bewusst gießen oder schütten. derramar ist meist das Versehen. el molde und el chorro sind schon bekannt. Imperativ usted: vierta.",
+   "mc": {
+    "de_es": {
+     "correct": "Vierta",
+     "near": "viertan",
+     "wrong": "vierte",
+     "wrong2": "vertieron"
+    },
+    "es_de": {
+     "correct": "gießen Sie",
+     "near": "gießen Sie (Plural)",
+     "wrong": "gießt",
+     "wrong2": "haben gegossen"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "apilar",
+   "meaning": "stapeln",
+   "id": "t-apilar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Apile]] las cajas junto a la pared, no en el paso.",
+    "de": "[[Stapeln Sie]] die Kisten an die Wand, nicht in den Durchgang."
+   },
+   "alts": [
+    {
+     "es": "Si [[apila]] demasiado alto, se caen.",
+     "de": "Wenn Sie zu hoch [[stapeln]], fallen sie um."
+    },
+    {
+     "es": "Ya [[apilé]] la leña, queda bajo techo.",
+     "de": "Ich [[habe]] das Holz schon [[gestapelt]], es liegt unter Dach."
+    }
+   ],
+   "note": "apilar = stapeln, einen Stoß machen. el paso hier = der Durchgang. la leña schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "Apile",
+     "near": "apilen",
+     "wrong": "apila",
+     "wrong2": "apilaron"
+    },
+    "es_de": {
+     "correct": "stapeln Sie",
+     "near": "stapeln Sie (Plural)",
+     "wrong": "stapelt",
+     "wrong2": "haben gestapelt"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "voltear",
+   "meaning": "umdrehen, umwenden",
+   "id": "t-voltear",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Voltee]] la tortilla cuando ya esté lista de un lado.",
+    "de": "[[Wenden Sie]] die Tortilla, wenn eine Seite fertig ist."
+   },
+   "alts": [
+    {
+     "es": "Hay que [[voltear]] el colchón de vez en cuando.",
+     "de": "Man sollte die Matratze ab und zu [[wenden]]."
+    },
+    {
+     "es": "Se [[volteó]] el balde y se derramó todo.",
+     "de": "Der Eimer [[ist umgekippt]], und alles ist verschüttet worden."
+    }
+   ],
+   "note": "voltear = umdrehen, wenden; auch: umkippen (voltearse). de vez en cuando schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "Voltee",
+     "near": "volteen",
+     "wrong": "voltea",
+     "wrong2": "voltearon"
+    },
+    "es_de": {
+     "correct": "drehen Sie um",
+     "near": "drehen Sie (Plural) um",
+     "wrong": "dreht um",
+     "wrong2": "haben umgedreht"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "de pie",
+   "meaning": "stehend, aufrecht",
+   "id": "t-de-pie",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Ponga la escalera [[de pie]] antes de usarla.",
+    "de": "Stellen Sie die Leiter [[aufrecht]], bevor Sie sie benutzen."
+   },
+   "alts": [
+    {
+     "es": "En el bus tuve que ir [[de pie]], iba lleno.",
+     "de": "Im Bus musste ich [[stehen]], er war voll."
+    },
+    {
+     "es": "La botella no se tiene [[de pie]], está abollada.",
+     "de": "Die Flasche bleibt nicht [[stehen]], sie ist verbeult."
+    }
+   ],
+   "note": "de pie = aufrecht, stehend. acostado (schon bekannt) ist das Gegenstück (liegend). va lleno und abollar sind schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "de pie",
+     "near": "de pies",
+     "wrong": "de pie ya",
+     "wrong2": "de píe"
+    },
+    "es_de": {
+     "correct": "stehend",
+     "near": "(falsch, Plural)",
+     "wrong": "schon stehend",
+     "wrong2": "(falsch, Akzent)"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "de lado",
+   "meaning": "seitlich, auf die Seite",
+   "id": "t-de-lado",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Ponga esa caja [[de lado]], si no no pasa por la puerta.",
+    "de": "Stellen Sie diese Kiste [[seitlich]], sonst geht sie nicht durch die Tür."
+   },
+   "alts": [
+    {
+     "es": "Se quedó [[de lado]] y ahora no cabe el otro cajón.",
+     "de": "Sie steht [[seitlich]], und jetzt passt die andere Kiste nicht."
+    },
+    {
+     "es": "Gire un poco [[de lado]] para que yo pase.",
+     "de": "Drehen Sie sich etwas [[zur Seite]], damit ich durchkomme."
+    }
+   ],
+   "note": "de lado = auf die Seite, seitlich. Zusammen mit de pie und de cabeza ein nützliches Lage-Trio.",
+   "mc": {
+    "de_es": {
+     "correct": "de lado",
+     "near": "de lados",
+     "wrong": "de lado ya",
+     "wrong2": "de ladó"
+    },
+    "es_de": {
+     "correct": "seitlich / auf die Seite",
+     "near": "(falsch, Plural)",
+     "wrong": "schon auf die Seite",
+     "wrong2": "(falsch, Akzent)"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "de cabeza",
+   "meaning": "kopfüber, auf den Kopf gestellt",
+   "id": "t-de-cabeza",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "La botella quedó [[de cabeza]] y se derramó el aceite.",
+    "de": "Die Flasche stand [[kopfüber]], und das Öl ist ausgelaufen."
+   },
+   "alts": [
+    {
+     "es": "No ponga la caja [[de cabeza]], que se rompe lo de adentro.",
+     "de": "Stellen Sie die Kiste nicht [[auf den Kopf]], sonst zerbricht der Inhalt."
+    },
+    {
+     "es": "El niño se asomó [[de cabeza]] por la reja.",
+     "de": "Das Kind hat sich [[kopfüber]] durch das Gitter gebeugt."
+    }
+   ],
+   "note": "de cabeza = kopfüber oder auf den Kopf gestellt. asomarse = sich hinauslehnen, hineinschauen.",
+   "mc": {
+    "de_es": {
+     "correct": "de cabeza",
+     "near": "de cabezas",
+     "wrong": "de cabeza ya",
+     "wrong2": "de cabezá"
+    },
+    "es_de": {
+     "correct": "kopfüber / auf den Kopf",
+     "near": "(falsch, Plural)",
+     "wrong": "schon kopfüber",
+     "wrong2": "(falsch, Akzent)"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "desechar",
+   "meaning": "wegwerfen, aussortieren (als unbrauchbar)",
+   "id": "t-desechar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Deseche]] esa comida, ya está vencida.",
+    "de": "[[Werfen Sie]] dieses Essen [[weg]], es ist schon abgelaufen."
+   },
+   "alts": [
+    {
+     "es": "No [[deseche]] el envase, se puede reusar.",
+     "de": "[[Werfen Sie]] die Verpackung nicht [[weg]], man kann sie wiederverwenden."
+    },
+    {
+     "es": "Hay que [[desechar]] lo que ya no sirve.",
+     "de": "Man muss das [[aussortieren]], was nicht mehr zu gebrauchen ist."
+    }
+   ],
+   "note": "desechar = als unbrauchbar wegwerfen oder aussortieren, etwas sachlicher als tirar / botar (schon bekannt). está vencido und el envase schon bekannt. reusar = wiederverwenden.",
+   "mc": {
+    "de_es": {
+     "correct": "Deseche",
+     "near": "desechen",
+     "wrong": "desecha",
+     "wrong2": "desecharon"
+    },
+    "es_de": {
+     "correct": "werfen Sie weg",
+     "near": "werfen Sie (Plural) weg",
+     "wrong": "wirft weg",
+     "wrong2": "haben weggeworfen"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "dejar tirado",
+   "meaning": "liegend / im Stich liegen lassen",
+   "id": "t-dejar-tirado",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Dejó tirado]] el trapo en medio del piso.",
+    "de": "Sie [[hat]] den Lappen mitten auf dem Fußboden [[liegen lassen]]."
+   },
+   "alts": [
+    {
+     "es": "No [[deje tirada]] la herramienta a la intemperie.",
+     "de": "[[Lassen Sie]] das Werkzeug nicht im Freien [[liegen]]."
+    },
+    {
+     "es": "Se sintió [[dejada tirada]] cuando no le avisaron.",
+     "de": "Sie fühlte sich [[im Stich gelassen]], als niemand Bescheid sagte."
+    }
+   ],
+   "note": "dejar tirado = etwas (achtlos) liegen lassen; übertragen auch: jemanden im Stich lassen. tirar und botar (schon bekannt) sind das Werfen selbst.",
+   "mc": {
+    "de_es": {
+     "correct": "Dejó tirado",
+     "near": "dejaron tirado mal",
+     "wrong": "deja tirado",
+     "wrong2": "dejaron tirados mal"
+    },
+    "es_de": {
+     "correct": "hat liegen lassen",
+     "near": "(falsch, Kongruenz)",
+     "wrong": "lässt liegen",
+     "wrong2": "(Numerus gemischt)"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "apoyar",
+   "meaning": "anlehnen, stützen",
+   "id": "t-apoyar",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Apoye]] la escalera contra la pared, bien firme.",
+    "de": "[[Lehnen Sie]] die Leiter fest an die Wand."
+   },
+   "alts": [
+    {
+     "es": "No [[apoye]] eso en la reja, que se raya.",
+     "de": "[[Lehnen Sie]] das nicht an das Gitter, sonst gibt es Kratzer."
+    },
+    {
+     "es": "La tabla se [[apoya]] en dos burros, así se puede cortar.",
+     "de": "Das Brett [[stützt sich]] auf zwei Böcke, so kann man es sägen."
+    }
+   ],
+   "note": "apoyar = anlehnen, stützen. burro hier: der Sägebock (nicht das Tier). rayarse und la escalera sind schon bekannt. Übertragen bedeutet apoyar auch „unterstützen“.",
+   "mc": {
+    "de_es": {
+     "correct": "Apoye",
+     "near": "apoyen",
+     "wrong": "apoya",
+     "wrong2": "apoyaron"
+    },
+    "es_de": {
+     "correct": "lehnen Sie an",
+     "near": "lehnen Sie (Plural) an",
+     "wrong": "lehnt an",
+     "wrong2": "haben angelehnt"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "cubrir",
+   "meaning": "abdecken, zudecken",
+   "id": "t-cubrir",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Cubra]] la masa para que no se seque.",
+    "de": "[[Decken Sie]] den Teig [[ab]], damit er nicht austrocknet."
+   },
+   "alts": [
+    {
+     "es": "Hay que [[cubrir]] la leña si va a llover.",
+     "de": "Man muss das Holz [[abdecken]], wenn es regnen wird."
+    },
+    {
+     "es": "[[Cubra]] la olla, si no se sale el vapor.",
+     "de": "[[Decken Sie]] den Topf [[zu]], sonst entweicht der Dampf."
+    }
+   ],
+   "note": "cubrir = abdecken, zudecken. destapar ist das Gegenstück. la masa, la leña und la olla sind schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "Cubra",
+     "near": "cubran",
+     "wrong": "cubre",
+     "wrong2": "cubrieron"
+    },
+    "es_de": {
+     "correct": "decken Sie ab",
+     "near": "decken Sie (Plural) ab",
+     "wrong": "deckt ab",
+     "wrong2": "haben abgedeckt"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "destapar",
+   "meaning": "abdecken, den Deckel / Verschluss öffnen",
+   "id": "t-destapar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Destape]] la olla con cuidado, que sale vapor.",
+    "de": "[[Nehmen Sie]] den Deckel vorsichtig vom Topf, es kommt Dampf."
+   },
+   "alts": [
+    {
+     "es": "No puedo [[destapar]] este frasco, está muy apretado.",
+     "de": "Ich kann dieses Glas nicht [[aufbekommen]], es sitzt zu fest."
+    },
+    {
+     "es": "Ya [[destapé]] la bandeja, se puede servir.",
+     "de": "Ich [[habe]] das Blech schon [[abgedeckt]], man kann auftragen."
+    }
+   ],
+   "note": "destapar = den Deckel oder Verschluss entfernen, aufmachen. tapar (schon bekannt, Löcher/Risse) ist zumachen / zudecken. el frasco und apretar sind schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "Destape",
+     "near": "destapen",
+     "wrong": "destapa",
+     "wrong2": "destaparon"
+    },
+    "es_de": {
+     "correct": "machen Sie auf / decken Sie ab",
+     "near": "machen Sie (Plural) auf",
+     "wrong": "macht auf",
+     "wrong2": "haben aufgemacht"
+    }
+   },
+   "themes": [
+    "poner"
+   ]
   }
  ]
 }

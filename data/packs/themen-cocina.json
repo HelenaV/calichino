@@ -663,6 +663,498 @@
    "themes": [
     "cocina"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "el cuchillo",
+   "meaning": "das Messer",
+   "id": "t-el-cuchillo",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Tenga cuidado con [[el cuchillo]], está bien filoso.",
+    "de": "Seien Sie vorsichtig mit [[dem Messer]], es ist sehr scharf."
+   },
+   "alts": [
+    {
+     "es": "Páseme [[el cuchillo]] de sierra, por favor.",
+     "de": "Reichen Sie mir bitte [[das]] Sägemesser."
+    },
+    {
+     "es": "Este [[cuchillo]] ya no corta, hay que afilarlo.",
+     "de": "Dieses [[Messer]] schneidet nicht mehr, man muss es schärfen."
+    }
+   ],
+   "note": "el cuchillo = Messer. la cuchilla oft große Klinge, Beil oder Maschinenschneider. filoso (LatAm) = scharf. afilar = schärfen.",
+   "mc": {
+    "de_es": {
+     "correct": "el cuchillo",
+     "near": "la cuchilla",
+     "wrong": "el cuchillero",
+     "wrong2": "las cuchillas"
+    },
+    "es_de": {
+     "correct": "das Messer",
+     "near": "die Klinge / das Beil",
+     "wrong": "der Messermacher",
+     "wrong2": "die Klingen"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la cuchara",
+   "meaning": "der Löffel",
+   "id": "t-la-cuchara",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Revuelva con [[la cuchara]] de palo, no con metal.",
+    "de": "Rühren Sie mit [[dem]] Holzlöffel um, nicht mit Metall."
+   },
+   "alts": [
+    {
+     "es": "Falta [[una cuchara]] en la mesa.",
+     "de": "An dem Tisch fehlt [[ein Löffel]]."
+    },
+    {
+     "es": "La [[cucharita]] es para el café, [[la cuchara]] para la sopa.",
+     "de": "[[Der Teelöffel]] ist für den Kaffee, [[der Löffel]] für die Suppe."
+    }
+   ],
+   "note": "la cuchara = Löffel. el cucharón (schon bekannt) = Schöpfkelle. la cucharita = Teelöffel. de palo = aus Holz.",
+   "mc": {
+    "de_es": {
+     "correct": "la cuchara",
+     "near": "el cucharón",
+     "wrong": "la cucharita",
+     "wrong2": "los cucharones"
+    },
+    "es_de": {
+     "correct": "der Löffel",
+     "near": "die Schöpfkelle",
+     "wrong": "der Teelöffel",
+     "wrong2": "die Schöpfkellen"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el plato",
+   "meaning": "der Teller",
+   "id": "t-el-plato",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ponga [[el plato]] en la mesa, ya casi está la comida.",
+    "de": "Stellen Sie [[den Teller]] auf den Tisch, das Essen ist fast fertig."
+   },
+   "alts": [
+    {
+     "es": "El caldo va en [[el plato]] hondo.",
+     "de": "Die Brühe kommt in [[den tiefen Teller]]."
+    },
+    {
+     "es": "Lave [[los platos]] antes de que se seque la salsa.",
+     "de": "Waschen Sie [[die Teller]], bevor die Soße antrocknet."
+    }
+   ],
+   "note": "el plato = Teller, auch „Gericht“. el plato hondo = tiefer Teller, Tellersuppe. el plato llano = flacher Teller.",
+   "mc": {
+    "de_es": {
+     "correct": "el plato",
+     "near": "el plato hondo",
+     "wrong": "la plato",
+     "wrong2": "los platos hondos"
+    },
+    "es_de": {
+     "correct": "der Teller",
+     "near": "der tiefe Teller / die Schüssel",
+     "wrong": "(falsch, Artikel)",
+     "wrong2": "die tiefen Teller"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el vaso",
+   "meaning": "das Trinkglas",
+   "id": "t-el-vaso",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Sírvale agua en [[el vaso]] grande.",
+    "de": "Schenken Sie ihm Wasser in [[das große Glas]]."
+   },
+   "alts": [
+    {
+     "es": "[[El vaso]] está rajado, no lo use.",
+     "de": "[[Das Glas]] hat einen Sprung, benutzen Sie es nicht."
+    },
+    {
+     "es": "Tráigame tres [[vasos]], por favor.",
+     "de": "Bringen Sie mir bitte drei [[Gläser]]."
+    }
+   ],
+   "note": "el vaso = Trinkglas. el frasco (schon bekannt) = Schraubglas, Fläschchen. la taza = Tasse.",
+   "mc": {
+    "de_es": {
+     "correct": "el vaso",
+     "near": "el frasco",
+     "wrong": "la vaso",
+     "wrong2": "los frascos"
+    },
+    "es_de": {
+     "correct": "das Trinkglas",
+     "near": "das Schraubglas / Fläschchen",
+     "wrong": "(falsch, Artikel)",
+     "wrong2": "die Schraubgläser"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la taza",
+   "meaning": "die Tasse",
+   "id": "t-la-taza",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "¿Me sirve un café en [[la taza]] chica?",
+    "de": "Schenken Sie mir einen Kaffee in [[die kleine Tasse]] ein?"
+   },
+   "alts": [
+    {
+     "es": "[[La taza]] está caliente, no la tome por el cuerpo.",
+     "de": "[[Die Tasse]] ist heiß, fassen Sie sie nicht am Bauch an."
+    },
+    {
+     "es": "El cereal va en [[el tazón]], no en [[la taza]].",
+     "de": "Das Müsli kommt in [[die Schale]], nicht in [[die Tasse]]."
+    }
+   ],
+   "note": "la taza = Tasse. el tazón = große Schale, Müslischale. el cuerpo de la taza = der Bauch der Tasse.",
+   "mc": {
+    "de_es": {
+     "correct": "la taza",
+     "near": "el tazón",
+     "wrong": "la taza de café",
+     "wrong2": "los tazones"
+    },
+    "es_de": {
+     "correct": "die Tasse",
+     "near": "die große Schale / der Becher",
+     "wrong": "die Kaffeetasse",
+     "wrong2": "die Schalen"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "freír",
+   "meaning": "braten, frittieren",
+   "id": "t-freir",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Fría el huevo]] en poco aceite, que no quede duro.",
+    "de": "[[Braten Sie das Ei]] in wenig Öl, damit es nicht hart wird."
+   },
+   "alts": [
+    {
+     "es": "Hoy vamos a [[freír]] plátanos para el desayuno.",
+     "de": "Heute [[braten]] wir Kochbananen zum Frühstück."
+    },
+    {
+     "es": "No deje [[freír]] la comida a fuego muy alto, se quema.",
+     "de": "[[Braten]] Sie das Essen nicht auf zu hoher Flamme, es verbrennt."
+    }
+   ],
+   "note": "freír (e→í, Imperativ usted: fría) = braten, in Fett ausbacken. freír plátanos ist in SV Alltag. sofreír (schon bekannt) = nur andünsten.",
+   "mc": {
+    "de_es": {
+     "correct": "Fría el huevo",
+     "near": "Fríe el huevo",
+     "wrong": "Fría los huevos crudos",
+     "wrong2": "Fríen el huevo"
+    },
+    "es_de": {
+     "correct": "braten Sie das Ei",
+     "near": "er brät das Ei (tú/él)",
+     "wrong": "braten Sie die rohen Eier",
+     "wrong2": "sie braten das Ei"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "asar",
+   "meaning": "grillen, braten (im Ofen / über Glut)",
+   "id": "t-asar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Ase el pollo]] sobre las brasas, no en la sartén.",
+    "de": "[[Grillen Sie das Huhn]] über der Glut, nicht in der Pfanne."
+   },
+   "alts": [
+    {
+     "es": "El domingo vamos a [[asar]] carne en el patio.",
+     "de": "Am Sonntag [[grillen]] wir Fleisch im Hof."
+    },
+    {
+     "es": "Si [[asa]] demasiado, se reseca la carne.",
+     "de": "Wenn Sie zu lange [[grillen]], wird das Fleisch trocken."
+    }
+   ],
+   "note": "asar = grillen oder im Ofen braten (trockene Hitze). freír = in Fett. las brasas (schon bekannt). resecarse = trocken werden.",
+   "mc": {
+    "de_es": {
+     "correct": "Ase el pollo",
+     "near": "Ase el pollo ya",
+     "wrong": "Ase los pollos",
+     "wrong2": "Asan el pollo"
+    },
+    "es_de": {
+     "correct": "grillen Sie das Huhn",
+     "near": "grillen Sie das Huhn schon",
+     "wrong": "grillen Sie die Hühner",
+     "wrong2": "sie grillen das Huhn"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el aceite",
+   "meaning": "das Öl",
+   "id": "t-el-aceite",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No reutilice [[el aceite]] que ya está oscuro.",
+    "de": "Verwenden Sie [[das Öl]] nicht wieder, das schon dunkel ist."
+   },
+   "alts": [
+    {
+     "es": "Este [[aceite]] ya está oscuro, no sirve para freír.",
+     "de": "Dieses [[Öl]] ist schon dunkel, es taugt nicht mehr zum Braten."
+    },
+    {
+     "es": "En esta casa se cocina con [[aceite]] de maíz.",
+     "de": "In diesem Haus wird mit Mais-[[öl]] gekocht."
+    }
+   ],
+   "note": "el aceite = Speiseöl (de maíz, de girasol, de oliva). la aceituna = Olive. aceite quemado nicht wieder verwenden.",
+   "mc": {
+    "de_es": {
+     "correct": "el aceite",
+     "near": "la aceituna",
+     "wrong": "el aceite quemado",
+     "wrong2": "las aceitunas"
+    },
+    "es_de": {
+     "correct": "das Öl",
+     "near": "die Olive",
+     "wrong": "das verbrannte Öl",
+     "wrong2": "die Oliven"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el ajo",
+   "meaning": "der Knoblauch",
+   "id": "t-el-ajo",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Pique [[el ajo]] bien finito para el recaudo.",
+    "de": "Hacken Sie [[den Knoblauch]] ganz fein für die Würzbasis."
+   },
+   "alts": [
+    {
+     "es": "A esta sopa le falta [[ajo]].",
+     "de": "Dieser Suppe fehlt [[Knoblauch]]."
+    },
+    {
+     "es": "No deje quemar [[el ajo]], se amarga.",
+     "de": "Lassen Sie [[den Knoblauch]] nicht verbrennen, er wird bitter."
+    }
+   ],
+   "note": "el ajo = Knoblauch. el ají in anderen Ländern = scharfe Chili (in SV eher el chile). finito = ganz fein.",
+   "mc": {
+    "de_es": {
+     "correct": "el ajo",
+     "near": "el ají",
+     "wrong": "el ajo picado",
+     "wrong2": "los ajíes"
+    },
+    "es_de": {
+     "correct": "der Knoblauch",
+     "near": "die scharfe Chili (Anden/Karibik)",
+     "wrong": "der gehackte Knoblauch",
+     "wrong2": "die Chilis"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la cebolla",
+   "meaning": "die Zwiebel",
+   "id": "t-la-cebolla",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Sofría [[la cebolla]] hasta que quede transparente.",
+    "de": "Dünsten Sie [[die Zwiebel]] an, bis sie glasig ist."
+   },
+   "alts": [
+    {
+     "es": "[[La cebolla]] morada es para la ensalada, la blanca para el guiso.",
+     "de": "[[Die rote Zwiebel]] ist für den Salat, die weiße für den Eintopf."
+    },
+    {
+     "es": "Pique [[la cebolla]] y el chile juntos.",
+     "de": "Hacken Sie [[die Zwiebel]] und die Paprika zusammen."
+    }
+   ],
+   "note": "la cebolla = Zwiebel. el cebollín = Frühlingszwiebel / Schnittlauch (je nach Land). transparente = glasig.",
+   "mc": {
+    "de_es": {
+     "correct": "la cebolla",
+     "near": "el cebollín",
+     "wrong": "la cebolla morada",
+     "wrong2": "los cebollines"
+    },
+    "es_de": {
+     "correct": "die Zwiebel",
+     "near": "die Frühlingszwiebel / der Schnittlauch",
+     "wrong": "die rote Zwiebel",
+     "wrong2": "die Frühlingszwiebeln"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el refrigerador",
+   "meaning": "der Kühlschrank",
+   "id": "t-el-refrigerador",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Guarde la carne en [[el refrigerador]], no afuera.",
+    "de": "Heben Sie das Fleisch im [[Kühlschrank]] auf, nicht draußen."
+   },
+   "alts": [
+    {
+     "es": "[[El refrigerador]] no está enfriando, hay que revisar el motor.",
+     "de": "[[Der Kühlschrank]] kühlt nicht, man muss den Motor prüfen."
+    },
+    {
+     "es": "Eche las sobras en [[el refrigerador]] antes de que se echen a perder.",
+     "de": "Geben Sie die Reste in [[den Kühlschrank]], bevor sie verderben."
+    }
+   ],
+   "note": "el refrigerador (auch el refri) ist in SV die übliche Form. el congelador = Gefrierfach oder -schrank. echarse a perder = verderben.",
+   "mc": {
+    "de_es": {
+     "correct": "el refrigerador",
+     "near": "el congelador",
+     "wrong": "la refrigeradora",
+     "wrong2": "los congeladores"
+    },
+    "es_de": {
+     "correct": "der Kühlschrank",
+     "near": "das Gefrierfach / der Gefrierschrank",
+     "wrong": "(seltenes Femininum)",
+     "wrong2": "die Gefrierschränke"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "calentar",
+   "meaning": "wärmen, erhitzen",
+   "id": "t-calentar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Caliente la sopa]] a fuego lento, que no hierva.",
+    "de": "[[Wärmen Sie die Suppe]] auf kleiner Flamme, sie soll nicht kochen."
+   },
+   "alts": [
+    {
+     "es": "¿Me puede [[calentar]] el café? Ya se enfrió.",
+     "de": "Können Sie mir den Kaffee [[wärmen]]? Er ist schon kalt."
+    },
+    {
+     "es": "No [[caliente]] la comida en la bolsa de plástico.",
+     "de": "[[Wärmen]] Sie das Essen nicht in der Plastiktüte."
+    }
+   ],
+   "note": "calentar = wärmen, heiß machen (Essen, Wasser, Milch). hervir (schon bekannt) = kochen, sprudelnd. a fuego lento = auf kleiner Flamme.",
+   "mc": {
+    "de_es": {
+     "correct": "Caliente la sopa",
+     "near": "Caliente la sopa ya",
+     "wrong": "Caliente las sopas",
+     "wrong2": "Calientan la sopa"
+    },
+    "es_de": {
+     "correct": "wärmen Sie die Suppe",
+     "near": "wärmen Sie die Suppe schon",
+     "wrong": "wärmen Sie die Suppen",
+     "wrong2": "sie wärmen die Suppe"
+    }
+   },
+   "themes": [
+    "cocina"
+   ]
   }
  ]
 }

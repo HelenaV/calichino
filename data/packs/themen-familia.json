@@ -637,6 +637,501 @@
    "themes": [
     "familia"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "el suegro",
+   "meaning": "der Schwiegervater",
+   "id": "t-el-suegro",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El suegro]] vive cerca y pasa casi todos los días.",
+    "de": "[[Der Schwiegervater]] wohnt in der Nähe und kommt fast jeden Tag vorbei."
+   },
+   "alts": [
+    {
+     "es": "Mi [[suegro]] me prestó la camioneta.",
+     "de": "Mein [[Schwiegervater]] hat mir den Pickup geliehen."
+    },
+    {
+     "es": "¿Se lleva bien con [[el suegro]]?",
+     "de": "Verstehen Sie sich gut mit [[dem Schwiegervater]]?"
+    }
+   ],
+   "note": "el suegro = Schwiegervater. la suegra (schon bekannt) = Schwiegermutter. los suegros = die Schwiegereltern.",
+   "mc": {
+    "de_es": {
+     "correct": "El suegro",
+     "near": "la suegra",
+     "wrong": "el suegro del esposo",
+     "wrong2": "las suegras"
+    },
+    "es_de": {
+     "correct": "der Schwiegervater",
+     "near": "die Schwiegermutter",
+     "wrong": "der Schwiegervater des Ehemanns",
+     "wrong2": "die Schwiegermütter"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la nuera",
+   "meaning": "die Schwiegertochter",
+   "id": "t-la-nuera",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La nuera]] llegó temprano a ayudar con la comida.",
+    "de": "[[Die Schwiegertochter]] kam früh, um bei dem Essen zu helfen."
+   },
+   "alts": [
+    {
+     "es": "Él habla muy bien de [[su nuera]].",
+     "de": "Er spricht sehr gut von [[seiner Schwiegertochter]]."
+    },
+    {
+     "es": "[[La nuera]] y el yerno se turnan para llevar a los suegros.",
+     "de": "[[Die Schwiegertochter]] und der Schwiegersohn wechseln sich ab, die Schwiegereltern zu fahren."
+    }
+   ],
+   "note": "la nuera = Schwiegertochter. el yerno (schon bekannt) = Schwiegersohn. Zusammen mit suegro / suegra das Schwiegersystem.",
+   "mc": {
+    "de_es": {
+     "correct": "La nuera",
+     "near": "el yerno",
+     "wrong": "la nuera de la casa",
+     "wrong2": "los yernos"
+    },
+    "es_de": {
+     "correct": "die Schwiegertochter",
+     "near": "der Schwiegersohn",
+     "wrong": "die Schwiegertochter im Haus",
+     "wrong2": "die Schwiegersöhne"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la cuñada",
+   "meaning": "die Schwägerin",
+   "id": "t-la-cunada",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La cuñada]] va a traer el pastel.",
+    "de": "[[Die Schwägerin]] bringt den Kuchen mit."
+   },
+   "alts": [
+    {
+     "es": "Me llevo mejor con [[la cuñada]] que con el cuñado.",
+     "de": "Mit [[der Schwägerin]] verstehe ich mich besser als mit dem Schwager."
+    },
+    {
+     "es": "¿Viene [[su cuñada]] a la posada?",
+     "de": "Kommt [[Ihre Schwägerin]] zur Posada?"
+    }
+   ],
+   "note": "la cuñada = Schwägerin. el cuñado (schon bekannt) = Schwager. los cuñados kann beide meinen.",
+   "mc": {
+    "de_es": {
+     "correct": "La cuñada",
+     "near": "el cuñado",
+     "wrong": "la cuñada de parte de",
+     "wrong2": "los cuñados"
+    },
+    "es_de": {
+     "correct": "die Schwägerin",
+     "near": "der Schwager",
+     "wrong": "die Schwägerin vonseiten",
+     "wrong2": "die Schwager"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la madrina",
+   "meaning": "die Patin, die Patentante",
+   "id": "t-la-madrina",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La madrina]] le trajo un regalo al ahijado.",
+    "de": "[[Die Patin]] hat dem Patenkind ein Geschenk mitgebracht."
+   },
+   "alts": [
+    {
+     "es": "En el bautizo tiene que estar [[la madrina]].",
+     "de": "Bei der Taufe muss [[die Patin]] dabei sein."
+    },
+    {
+     "es": "Le pedí a mi hermana que fuera [[madrina]] de la niña.",
+     "de": "Ich habe meine Schwester gebeten, [[Patin]] des Mädchens zu sein."
+    }
+   ],
+   "note": "la madrina = Patin. el padrino (schon bekannt) = Pate. los padrinos = beide. Dazu: el ahijado / la ahijada.",
+   "mc": {
+    "de_es": {
+     "correct": "La madrina",
+     "near": "el padrino",
+     "wrong": "la madrina del niño",
+     "wrong2": "los padrinos"
+    },
+    "es_de": {
+     "correct": "die Patin",
+     "near": "der Pate",
+     "wrong": "die Patin des Kindes",
+     "wrong2": "die Paten"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la comadre",
+   "meaning": "die Mitsorgende, die Frau des Paten / die Patin aus Sicht der Eltern",
+   "id": "t-la-comadre",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Voy a visitar a [[la comadre]], hace días que no la veo.",
+    "de": "Ich besuche [[die Comadre]], ich habe sie seit Tagen nicht gesehen."
+   },
+   "alts": [
+    {
+     "es": "[[La comadre]] me avisó que la posada es el sábado.",
+     "de": "[[Die Comadre]] hat mir gesagt, dass die Posada am Samstag ist."
+    },
+    {
+     "es": "Entre [[comadres]] se ayudan con los niños.",
+     "de": "Unter [[Comadres]] hilft man sich mit den Kindern."
+    }
+   ],
+   "note": "la comadre = die Frau, mit der man durch eine Patenschaft verbunden ist (Patin bzw. Mutter des Patenkindes). el compadre (schon bekannt) ist das männliche Gegenstück. Im Alltag oft enge vertraute Anrede, nicht nur formell die Patin.",
+   "mc": {
+    "de_es": {
+     "correct": "la comadre",
+     "near": "el compadre",
+     "wrong": "la comadre de la familia",
+     "wrong2": "los compadres"
+    },
+    "es_de": {
+     "correct": "die Comadre",
+     "near": "der Compadre",
+     "wrong": "die Comadre der Familie",
+     "wrong2": "die Compadres"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el sobrino",
+   "meaning": "der Neffe",
+   "id": "t-el-sobrino",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El sobrino]] se queda esta semana con nosotros.",
+    "de": "[[Der Neffe]] bleibt diese Woche bei uns."
+   },
+   "alts": [
+    {
+     "es": "Lleve esto a [[el sobrino]] de su hermana.",
+     "de": "Bringen Sie das [[dem Neffen]] Ihrer Schwester."
+    },
+    {
+     "es": "[[Mi sobrino]] ya tiene diez años.",
+     "de": "[[Mein Neffe]] ist schon zehn."
+    }
+   ],
+   "note": "el sobrino = Neffe. la sobrina = Nichte. los sobrinos kann beide meinen.",
+   "mc": {
+    "de_es": {
+     "correct": "El sobrino",
+     "near": "la sobrina",
+     "wrong": "el sobrino del tío",
+     "wrong2": "las sobrinas"
+    },
+    "es_de": {
+     "correct": "der Neffe",
+     "near": "die Nichte",
+     "wrong": "der Neffe des Onkels",
+     "wrong2": "die Nichten"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el tío",
+   "meaning": "der Onkel",
+   "id": "t-el-tio",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El tío]] va a prestar la camioneta para la mudanza.",
+    "de": "[[Der Onkel]] leiht den Pickup für den Umzug."
+   },
+   "alts": [
+    {
+     "es": "Pregúntele a [[el tío]] si viene el domingo.",
+     "de": "Fragen Sie [[den Onkel]], ob er am Sonntag kommt."
+    },
+    {
+     "es": "[[Mi tío]] vive en Santa Ana.",
+     "de": "[[Mein Onkel]] wohnt in Santa Ana."
+    }
+   ],
+   "note": "el tío = Onkel. la tía = Tante (eigene Karte). In Lateinamerika sagt man tío / tía oft auch zu engen älteren Bekannten, nicht nur zur Verwandtschaft.",
+   "mc": {
+    "de_es": {
+     "correct": "El tío",
+     "near": "la tía",
+     "wrong": "el tío de parte de",
+     "wrong2": "las tías"
+    },
+    "es_de": {
+     "correct": "der Onkel",
+     "near": "die Tante",
+     "wrong": "der Onkel vonseiten",
+     "wrong2": "die Tanten"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la tía",
+   "meaning": "die Tante",
+   "id": "t-la-tia",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La tía]] va a cuidar a los niños el sábado.",
+    "de": "[[Die Tante]] passt am Samstag auf die Kinder auf."
+   },
+   "alts": [
+    {
+     "es": "Eso se lo voy a pedir a [[la tía]], ella cose bien.",
+     "de": "Das bitte ich [[die Tante]], sie näht gut."
+    },
+    {
+     "es": "[[Mi tía]] siempre llega temprano a las fiestas.",
+     "de": "[[Meine Tante]] kommt zu Festen immer früh."
+    }
+   ],
+   "note": "la tía = Tante. el tío = Onkel. los tíos = Onkel und Tanten zusammen. Auch als vertraute Anrede für ältere Frauen üblich.",
+   "mc": {
+    "de_es": {
+     "correct": "La tía",
+     "near": "el tío",
+     "wrong": "la tía de parte de",
+     "wrong2": "los tíos"
+    },
+    "es_de": {
+     "correct": "die Tante",
+     "near": "der Onkel",
+     "wrong": "die Tante vonseiten",
+     "wrong2": "die Onkel und Tanten"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el primo",
+   "meaning": "der Cousin",
+   "id": "t-el-primo",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El primo]] me va a ayudar con la mudanza.",
+    "de": "[[Der Cousin]] hilft mir beim Umzug."
+   },
+   "alts": [
+    {
+     "es": "Ese es [[primo]] mío, hijo de mi tía.",
+     "de": "Das ist ein [[Cousin]] von mir, der Sohn meiner Tante."
+    },
+    {
+     "es": "¿Viene [[su primo]] a la parranda?",
+     "de": "Kommt [[Ihr Cousin]] zur Feier?"
+    }
+   ],
+   "note": "el primo = Cousin. la prima = Cousine. primos hermanos = Cousins ersten Grades. parranda schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "El primo",
+     "near": "la prima",
+     "wrong": "el primo de parte de",
+     "wrong2": "las primas"
+    },
+    "es_de": {
+     "correct": "der Cousin",
+     "near": "die Cousine",
+     "wrong": "der Cousin vonseiten",
+     "wrong2": "die Cousinen"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la prima",
+   "meaning": "die Cousine",
+   "id": "t-la-prima",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La prima]] vive cerca y pasa seguido.",
+    "de": "[[Die Cousine]] wohnt in der Nähe und kommt oft vorbei."
+   },
+   "alts": [
+    {
+     "es": "Me voy con [[la prima]] al mercado.",
+     "de": "Ich gehe mit [[der Cousine]] auf den Markt."
+    },
+    {
+     "es": "[[Mi prima]] y yo nos criamos juntas.",
+     "de": "[[Meine Cousine]] und ich sind zusammen aufgewachsen."
+    }
+   ],
+   "note": "la prima = Cousine. el primo = Cousin. criarse = aufwachsen.",
+   "mc": {
+    "de_es": {
+     "correct": "La prima",
+     "near": "el primo",
+     "wrong": "la prima de parte de",
+     "wrong2": "los primos"
+    },
+    "es_de": {
+     "correct": "die Cousine",
+     "near": "der Cousin",
+     "wrong": "die Cousine vonseiten",
+     "wrong2": "die Cousins"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la boda",
+   "meaning": "die Hochzeit",
+   "id": "t-la-boda",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La boda]] es en diciembre, todavía no hay fecha fija.",
+    "de": "[[Die Hochzeit]] ist im Dezember, ein festes Datum gibt es noch nicht."
+   },
+   "alts": [
+    {
+     "es": "Fueron muchos a [[la boda]], hasta los primos del interior.",
+     "de": "Viele sind zu [[der Hochzeit]] gekommen, sogar die Cousins aus dem Inland."
+    },
+    {
+     "es": "Después de [[la boda]] hay comida y baile.",
+     "de": "Nach [[der Hochzeit]] gibt es Essen und Tanz."
+    }
+   ],
+   "note": "la boda = Hochzeit, Feier der Eheschließung. el casamiento ähnlich. civil = standesamtlich, por iglesia = kirchlich. Nicht verwechseln mit velorio (Totenwache).",
+   "mc": {
+    "de_es": {
+     "correct": "La boda",
+     "near": "el velorio",
+     "wrong": "la boda civil",
+     "wrong2": "los velorios"
+    },
+    "es_de": {
+     "correct": "die Hochzeit",
+     "near": "die Totenwache",
+     "wrong": "die standesamtliche Trauung",
+     "wrong2": "die Totenwachen"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el bautizo",
+   "meaning": "die Taufe, das Tauffest",
+   "id": "t-el-bautizo",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El bautizo]] es el sábado, hay que llegar temprano a la iglesia.",
+    "de": "[[Die Taufe]] ist am Samstag, man muss früh in der Kirche sein."
+   },
+   "alts": [
+    {
+     "es": "En [[el bautizo]] se nombra a los padrinos.",
+     "de": "Bei [[der Taufe]] werden die Paten benannt."
+    },
+    {
+     "es": "Después de [[el bautizo]] hay almuerzo en la casa.",
+     "de": "Nach [[der Taufe]] gibt es zu Hause ein Mittagessen."
+    }
+   ],
+   "note": "el bautizo = Taufe und meist auch das Fest danach. el bautismo ist eher das Sakrament selbst. Dazu: padrino, madrina, ahijado.",
+   "mc": {
+    "de_es": {
+     "correct": "El bautizo",
+     "near": "la boda",
+     "wrong": "el bautizo del niño",
+     "wrong2": "las bodas"
+    },
+    "es_de": {
+     "correct": "die Taufe",
+     "near": "die Hochzeit",
+     "wrong": "die Taufe des Kindes",
+     "wrong2": "die Hochzeiten"
+    }
+   },
+   "themes": [
+    "familia"
+   ]
   }
  ]
 }

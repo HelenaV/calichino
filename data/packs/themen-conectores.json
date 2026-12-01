@@ -905,6 +905,252 @@
    "themes": [
     "conectores"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "además",
+   "meaning": "außerdem, darüber hinaus",
+   "id": "t-ademas",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Está cansada y, [[además]], le duele la espalda.",
+    "de": "Sie ist müde und hat [[außerdem]] Rückenschmerzen."
+   },
+   "alts": [
+    {
+     "es": "[[Además]] del alquiler hay que pagar la luz.",
+     "de": "[[Außerdem]] zur Miete muss man den Strom zahlen."
+    },
+    {
+     "es": "No quiero eso y, [[además]], está caro.",
+     "de": "Ich möchte das nicht, und [[außerdem]] ist es teuer."
+    }
+   ],
+   "note": "además / además de = außerdem, darüber hinaus. Nah bei aparte de eso (schon bekannt), oft etwas flüssiger im Satz.",
+   "mc": {
+    "de_es": {
+     "correct": "además",
+     "near": "aparte mal formado",
+     "wrong": "además de ya",
+     "wrong2": "ademases"
+    },
+    "es_de": {
+     "correct": "außerdem",
+     "near": "(schlecht gebildet)",
+     "wrong": "schon außerdem",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "por eso",
+   "meaning": "deshalb, darum",
+   "id": "t-por-eso",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Se fue la luz, [[por eso]] no pude terminar.",
+    "de": "Der Strom ist ausgefallen, [[deshalb]] konnte ich nicht fertig werden."
+   },
+   "alts": [
+    {
+     "es": "[[Por eso]] le dije que saliera más temprano.",
+     "de": "[[Deshalb]] habe ich gesagt, Sie sollen früher losgehen."
+    },
+    {
+     "es": "No había bus y [[por eso]] tomé un taxi.",
+     "de": "Es fuhr kein Bus, und [[deshalb]] habe ich ein Taxi genommen."
+    }
+   ],
+   "note": "por eso = deshalb, als Folge von dem, was gerade gesagt wurde. así que (schon bekannt) knüpft ähnlich an, oft etwas offener.",
+   "mc": {
+    "de_es": {
+     "correct": "por eso",
+     "near": "por eso ya",
+     "wrong": "por esos",
+     "wrong2": "por esa mal"
+    },
+    "es_de": {
+     "correct": "deshalb",
+     "near": "schon deshalb",
+     "wrong": "deshalb (falscher Plural)",
+     "wrong2": "deshalb (falsches Femininum)"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "a pesar de",
+   "meaning": "trotz",
+   "id": "t-a-pesar-de",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Salió [[a pesar de]] la lluvia.",
+    "de": "Sie ist [[trotz]] des Regens losgegangen."
+   },
+   "alts": [
+    {
+     "es": "[[A pesar de]] todo, el negocio sigue.",
+     "de": "[[Trotz]] allem läuft das Geschäft weiter."
+    },
+    {
+     "es": "Lo logró [[a pesar de]] no tener mucho tiempo.",
+     "de": "Sie hat es [[trotz]] wenig Zeit geschafft."
+    }
+   ],
+   "note": "a pesar de = trotz (+ Nomen oder Infinitiv). obwohl / aunque (schon bekannt) leitet einen ganzen Satz ein; a pesar de nimmt meist ein Nomen oder einen Infinitiv.",
+   "mc": {
+    "de_es": {
+     "correct": "a pesar de",
+     "near": "a pesar de ya",
+     "wrong": "a pesares de",
+     "wrong2": "a pesar del mal"
+    },
+    "es_de": {
+     "correct": "trotz",
+     "near": "schon trotz",
+     "wrong": "(falsch, Plural)",
+     "wrong2": "(überladen)"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "es decir",
+   "meaning": "das heißt, anders gesagt",
+   "id": "t-es-decir",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Sale a las cinco, [[es decir]], en una hora.",
+    "de": "Sie geht um fünf, [[das heißt]] in einer Stunde."
+   },
+   "alts": [
+    {
+     "es": "No es caro, [[es decir]], no tanto como el otro.",
+     "de": "Es ist nicht teuer, [[das heißt]] nicht so teuer wie das andere."
+    },
+    {
+     "es": "Va a faltar, [[es decir]], no viene esta semana.",
+     "de": "Sie wird fehlen, [[das heißt]], sie kommt diese Woche nicht."
+    }
+   ],
+   "note": "es decir = das heißt, eine Erklärung oder Präzisierung. o sea (schon bekannt) ist umgangssprachlicher und sehr häufig; es decir klingt etwas klarer, oft in Erklärungen.",
+   "mc": {
+    "de_es": {
+     "correct": "es decir",
+     "near": "o sea mal usado aquí",
+     "wrong": "es decir ya",
+     "wrong2": "son decir"
+    },
+    "es_de": {
+     "correct": "das heißt",
+     "near": "(o sea an falscher Stelle)",
+     "wrong": "schon das heißt",
+     "wrong2": "(falsch gebildet)"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "con tal de que",
+   "meaning": "sofern, wenn nur, unter der Bedingung dass",
+   "id": "t-con-tal-de-que",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Voy, [[con tal de que]] no llueva.",
+    "de": "Ich gehe, [[sofern]] es nicht regnet."
+   },
+   "alts": [
+    {
+     "es": "Le presto la camioneta, [[con tal de que]] la devuelva mañana.",
+     "de": "Ich leihe den Pickup, [[wenn]] sie ihn morgen [[zurückgibt]]."
+    },
+    {
+     "es": "[[Con tal de que]] esté usted de acuerdo, lo hacemos.",
+     "de": "[[Sofern]] Sie einverstanden sind, machen wir es."
+    }
+   ],
+   "note": "con tal de que + Subjuntivo = unter der Bedingung, dass. Nah bei a menos que (schon bekannt, „es sei denn“), aber hier positiv: es reicht, wenn diese Bedingung erfüllt ist.",
+   "mc": {
+    "de_es": {
+     "correct": "con tal de que",
+     "near": "con tal que ya",
+     "wrong": "con tal de que + indicativo mal",
+     "wrong2": "con tales de que"
+    },
+    "es_de": {
+     "correct": "sofern / wenn nur",
+     "near": "(verkürzt, oft auch gehört)",
+     "wrong": "(falsch, Indikativ-Zwang)",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "no solo… sino también",
+   "meaning": "nicht nur …, sondern auch",
+   "id": "t-no-solo-sino-tambien",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Se dice [[no solo… sino también]]: no solo es barato, sino también rinde.",
+    "de": "Man sagt [[nicht nur …, sondern auch]]: es ist nicht nur billig, sondern auch ergiebig."
+   },
+   "alts": [
+    {
+     "es": "[[No solo]] llegó ella, [[sino también]] sus hermanos.",
+     "de": "[[Nicht nur]] sie ist gekommen, [[sondern auch]] ihre Geschwister."
+    },
+    {
+     "es": "Hay que limpiar [[no solo]] la sala, [[sino también]] el patio.",
+     "de": "Man muss [[nicht nur]] das Wohnzimmer putzen, [[sondern auch]] den Hof."
+    }
+   ],
+   "note": "no solo … sino también = nicht nur …, sondern auch. sino (schon bekannt) allein ersetzt „sondern“ nach einer Verneinung; hier die volle doppelte Wendung. In der ersten Satzhälfte steht no solo, in der zweiten sino también.",
+   "mc": {
+    "de_es": {
+     "correct": "no solo… sino también",
+     "near": "no solo… pero también",
+     "wrong": "no solo… sino también ya",
+     "wrong2": "no solo… sino tambiéns"
+    },
+    "es_de": {
+     "correct": "nicht nur …, sondern auch",
+     "near": "(falsch: pero statt sino)",
+     "wrong": "schon nicht nur …, sondern auch",
+     "wrong2": "(falsch gebildet)"
+    }
+   },
+   "themes": [
+    "conectores"
+   ]
   }
  ]
 }

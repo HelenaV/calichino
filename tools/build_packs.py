@@ -50,7 +50,7 @@ THEMES = [
   'c-mande c-no-sea-malo w-donde-queda w-averiguar c-fijese-que t-desde-cuando t-cada-cuanto t-cuanto-dura t-y-eso t-como-te-fue'),
  ('lluvia', '🌧️', 'Regenzeit & Wetter', 'Wetter mit hacer / estar / haber', 'themen-lluvia',
   'w-el-invierno w-el-aguacero e-llover-a-cantaros w-se-fue-la-luz w-la-sombrilla '),
- ('horno', '🍞', 'In der Backstube', 'Imperativ tú & Küchenverben', None,
+ ('horno', '🍞', 'In der Backstube', 'Imperativ tú & Küchenverben', 'themen-horno',
   'w-la-levadura w-amasar w-hornear w-la-mantequilla w-batir w-derretir w-el-molde w-dejar-reposar w-quemado w-crudo w-la-bandeja '
   'w-la-olla w-hervir w-rendir w-casero '
   ''),
@@ -59,16 +59,16 @@ THEMES = [
  ('bus', '🚌', 'Unterwegs', 'Präpositionen & Wegbeschreibung', 'themen-bus',
   'w-el-pasaje w-la-cuadra w-donde-queda w-hacer-fila w-tardar c-dar-jalon '
   'c-ya-mero w-apurarse e-andar-con-prisa'),
- ('chisme', '💬', 'Gefühle & Tratsch', 'Gefühle wie gustar: me cae bien, me da …', None,
+ ('chisme', '💬', 'Gefühle & Tratsch', 'Gefühle wie gustar: me cae bien, me da …', 'themen-chisme',
   'c-el-chambre e-caer-bien e-dar-risa e-no-me-digas e-hacerse-el-loco e-echar-la-culpa e-sacar-de-quicio e-meter-la-pata '
   'w-se-me-olvido w-me-di-cuenta e-tomar-el-pelo e-estar-harto-de c-me-da-colera c-me-vale w-me-da-pena c-hablar-paja c-a-la-gran c-puchica c-una-babosada '
   'c-echar-los-perros e-llevarse-bien e-que-suerte-la-mia e-lo-que-faltaba'),
  ('animales', '🦎', 'Tiere', 'Vergleiche: más … que, tan … como', 'themen-animales',
   'c-el-zope c-el-tunco c-el-chompipe c-chucho c-el-cusuco c-el-garrobo '),
- ('cheros', '👯', 'Mit Freunden', 'Caliche-Grüße & Verabredungen', None,
+ ('cheros', '👯', 'Mit Freunden', 'Caliche-Grüße & Verabredungen', 'themen-cheros',
   'c-chero c-chera c-cherita c-que-onda c-quiubo c-va-pues c-dale c-va c-la-cherada c-maje c-chivo c-cachimbon c-simon c-cabal '
   'c-nombre e-que-tal-si e-dar-una-vuelta c-pupusear e-ponerse-de-acuerdo e-estar-de-acuerdo c-mi-jana c-la-birria e-hacer-bulla c-chambroso'),
- ('planes', '💼', 'Arbeit & Pläne', 'Futuro & ir a + Infinitiv', None,
+ ('planes', '💼', 'Arbeit & Pläne', 'Futuro & ir a + Infinitiv', 'themen-planes',
   'c-chamba c-chambear c-ponerse-las-pilas c-a-todo-mecate e-estar-a-punto-de e-iba-a-infinitiv '
   ''
   'w-lograr w-ahorrar w-el-exito w-realizar w-quedamos-en e-por-si-acaso e-a-lo-mejor t-despedir t-jubilarse t-llegar-a-ser t-el-trato t-convenir'),

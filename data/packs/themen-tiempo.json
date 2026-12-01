@@ -580,6 +580,293 @@
    "themes": [
     "tiempo"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "de vez en cuando",
+   "meaning": "ab und zu, hin und wieder",
+   "id": "t-de-vez-en-cuando",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[De vez en cuando]] pasa a saludar, no todos los días.",
+    "de": "[[Ab und zu]] kommt er vorbei, um zu grüßen, nicht jeden Tag."
+   },
+   "alts": [
+    {
+     "es": "Vamos al río [[de vez en cuando]], cuando hay tiempo.",
+     "de": "Wir gehen [[ab und zu]] an den Fluss, wenn Zeit ist."
+    },
+    {
+     "es": "[[De vez en cuando]] conviene revisar el saldo.",
+     "de": "[[Hin und wieder]] sollte man den Kontostand prüfen."
+    }
+   ],
+   "note": "de vez en cuando = ab und zu. Seltener als a menudo, häufiger als casi nunca. ¿Cada cuánto? ist schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "De vez en cuando",
+     "near": "de veces en cuando",
+     "wrong": "de vez en cuando ya",
+     "wrong2": "de vez en cuantos"
+    },
+    "es_de": {
+     "correct": "ab und zu",
+     "near": "(falsch gebildet)",
+     "wrong": "schon ab und zu",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "tiempo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "a última hora",
+   "meaning": "in letzter Minute, kurz vor Schluss",
+   "id": "t-a-ultima-hora",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Llegó [[a última hora]] y ya no había asiento.",
+    "de": "Er kam [[in letzter Minute]] an, und es war kein Platz mehr frei."
+   },
+   "alts": [
+    {
+     "es": "No deje eso [[a última hora]], después se apura.",
+     "de": "Lassen Sie das nicht [[bis zur letzten Minute]], sonst müssen Sie hetzen."
+    },
+    {
+     "es": "[[A última hora]] siempre sale un imprevisto.",
+     "de": "[[In letzter Minute]] kommt immer etwas Unvorhergesehenes."
+    }
+   ],
+   "note": "a última hora = in letzter Minute, kurz bevor es zu spät ist. Gegenteil im Alltag oft: de antemano, con tiempo.",
+   "mc": {
+    "de_es": {
+     "correct": "a última hora",
+     "near": "a último hora",
+     "wrong": "a última hora ya",
+     "wrong2": "a últimas horas"
+    },
+    "es_de": {
+     "correct": "in letzter Minute",
+     "near": "(falsch, Kongruenz)",
+     "wrong": "schon in letzter Minute",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "tiempo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "de antemano",
+   "meaning": "im Voraus, schon vorher",
+   "id": "t-de-antemano",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Gracias [[de antemano]] por la ayuda.",
+    "de": "Danke [[im Voraus]] für die Hilfe."
+   },
+   "alts": [
+    {
+     "es": "Avísele [[de antemano]] si no puede venir.",
+     "de": "Sagen Sie [[im Voraus]] Bescheid, wenn Sie nicht kommen können."
+    },
+    {
+     "es": "Hay que preparar la masa [[de antemano]], no el mismo día.",
+     "de": "Man muss den Teig [[im Voraus]] vorbereiten, nicht erst am selben Tag."
+    }
+   ],
+   "note": "de antemano = im Voraus, schon vorher. Nah: con anticipación, con tiempo. Gegenteil: a última hora.",
+   "mc": {
+    "de_es": {
+     "correct": "de antemano",
+     "near": "de antemanera",
+     "wrong": "de antemano ya",
+     "wrong2": "de antemanos"
+    },
+    "es_de": {
+     "correct": "im Voraus",
+     "near": "(falsch gebildet)",
+     "wrong": "schon im Voraus",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "tiempo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "a menudo",
+   "meaning": "häufig, oft",
+   "id": "t-a-menudo",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[A menudo]] se va la luz en esta época.",
+    "de": "In dieser Zeit fällt [[häufig]] der Strom aus."
+   },
+   "alts": [
+    {
+     "es": "Pasa [[a menudo]] por la pulpería, casi a diario.",
+     "de": "Er geht [[oft]] im kleinen Laden vorbei, fast täglich."
+    },
+    {
+     "es": "No vengo [[a menudo]], solo cuando hay mercado.",
+     "de": "Ich komme nicht [[oft]], nur wenn Markt ist."
+    }
+   ],
+   "note": "a menudo = häufig, oft. Stärker als de vez en cuando. a diario = täglich.",
+   "mc": {
+    "de_es": {
+     "correct": "A menudo",
+     "near": "a menuda",
+     "wrong": "a menudo ya",
+     "wrong2": "a menudos"
+    },
+    "es_de": {
+     "correct": "häufig",
+     "near": "(falsch, Femininum)",
+     "wrong": "schon häufig",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "tiempo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "todavía",
+   "meaning": "noch (immer / nicht)",
+   "id": "t-todavia",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Todavía]] está lloviendo, no salga todavía.",
+    "de": "Es [[regnet noch]], gehen Sie noch nicht raus."
+   },
+   "alts": [
+    {
+     "es": "¿[[Todavía]] vive aquí la señora de antes?",
+     "de": "Wohnt die Frau von früher [[noch]] hier?"
+    },
+    {
+     "es": "[[Todavía]] no llega el bus, ya van veinte minutos.",
+     "de": "Der Bus ist [[noch]] nicht da, es sind schon zwanzig Minuten."
+    }
+   ],
+   "note": "todavía = noch. todavía no = noch nicht. Nah: aún. Nicht verwechseln mit ya no (nicht mehr).",
+   "mc": {
+    "de_es": {
+     "correct": "Todavía",
+     "near": "todavía no más",
+     "wrong": "todavía ya",
+     "wrong2": "todavías"
+    },
+    "es_de": {
+     "correct": "noch",
+     "near": "(falsch: no más)",
+     "wrong": "schon noch",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "tiempo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ya no",
+   "meaning": "nicht mehr",
+   "id": "t-ya-no",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Ya no]] vive aquí, se mudó el año pasado.",
+    "de": "Er wohnt [[nicht mehr]] hier, er ist letztes Jahr umgezogen."
+   },
+   "alts": [
+    {
+     "es": "[[Ya no]] queda pan, hay que comprar.",
+     "de": "Es ist [[kein]] Brot [[mehr]] da, man muss welches kaufen."
+    },
+    {
+     "es": "Eso [[ya no]] se usa, ahora se hace de otra forma.",
+     "de": "Das ist [[nicht mehr]] üblich, heute macht man es anders."
+    }
+   ],
+   "note": "ya no = nicht mehr (etwas ist vorbei oder zu Ende). Gegensatz zu todavía (noch). ya se acabó / ya no queda sind im Thema „Kaputt“ verwandt.",
+   "mc": {
+    "de_es": {
+     "correct": "Ya no",
+     "near": "ya no más ahora",
+     "wrong": "ya no ya",
+     "wrong2": "ya nos"
+    },
+    "es_de": {
+     "correct": "nicht mehr",
+     "near": "(überladen)",
+     "wrong": "schon nicht mehr",
+     "wrong2": "(falsch: nos)"
+    }
+   },
+   "themes": [
+    "tiempo"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "dentro de poco",
+   "meaning": "in Kürze, bald",
+   "id": "t-dentro-de-poco",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Dentro de poco]] va a escampar, espere un rato.",
+    "de": "[[In Kürze]] hört der Regen auf, warten Sie einen Moment."
+   },
+   "alts": [
+    {
+     "es": "Llegan [[dentro de poco]], ya van en el bus.",
+     "de": "Sie kommen [[bald]], sie sitzen schon im Bus."
+    },
+    {
+     "es": "[[Dentro de poco]] se cumple un año desde que empezó.",
+     "de": "[[In Kürze]] ist es ein Jahr, seit es angefangen hat."
+    }
+   ],
+   "note": "dentro de poco = in kurzer Zeit, bald. escampar (schon bekannt) = aufklaren, der Regen hört auf. Nah: en un momento, ya mero (schon bekannt, typisch rascher).",
+   "mc": {
+    "de_es": {
+     "correct": "Dentro de poco",
+     "near": "dentro de pocos",
+     "wrong": "dentro de poco ya",
+     "wrong2": "dentro de poca"
+    },
+    "es_de": {
+     "correct": "in Kürze",
+     "near": "in wenigen (ohne Nomen)",
+     "wrong": "schon in Kürze",
+     "wrong2": "(falsch, Femininum)"
+    }
+   },
+   "themes": [
+    "tiempo"
+   ]
   }
  ]
 }

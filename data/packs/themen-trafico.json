@@ -669,6 +669,595 @@
    "themes": [
     "trafico"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "el volante",
+   "meaning": "das Lenkrad",
+   "id": "t-el-volante",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Suelte un poco [[el volante]], está muy tenso.",
+    "de": "Lassen Sie [[das Lenkrad]] ein wenig locker, Sie sind zu verkrampft."
+   },
+   "alts": [
+    {
+     "es": "Con una mano en [[el volante]] no se maneja bien.",
+     "de": "Mit einer Hand am [[Lenkrad]] fährt man nicht gut."
+    },
+    {
+     "es": "[[El volante]] se siente duro, hay que revisar la dirección.",
+     "de": "[[Das Lenkrad]] geht schwergängig, man muss die Lenkung prüfen."
+    }
+   ],
+   "note": "el volante = Lenkrad. la dirección hier = Lenkung. tenso = verkrampft, zu fest.",
+   "mc": {
+    "de_es": {
+     "correct": "el volante",
+     "near": "la volanta",
+     "wrong": "el volante del carro",
+     "wrong2": "las volantas"
+    },
+    "es_de": {
+     "correct": "das Lenkrad",
+     "near": "(falsch, Femininum)",
+     "wrong": "das Lenkrad des Autos",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el acelerador",
+   "meaning": "das Gaspedal",
+   "id": "t-el-acelerador",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "No pise tanto [[el acelerador]] antes de la curva.",
+    "de": "Treten Sie vor der Kurve nicht so stark auf [[das Gaspedal]]."
+   },
+   "alts": [
+    {
+     "es": "No pise tanto [[el acelerador]] en el túmulo.",
+     "de": "Treten Sie auf der Bodenschwelle nicht so stark aufs [[Gas]]."
+    },
+    {
+     "es": "Este carro tiene [[el acelerador]] muy sensible.",
+     "de": "Dieses Auto hat ein sehr empfindliches [[Gaspedal]]."
+    }
+   ],
+   "note": "el acelerador = Gaspedal. pisar = treten. el túmulo schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "el acelerador",
+     "near": "el aceleramiento",
+     "wrong": "la aceleradora",
+     "wrong2": "los aceleramientos"
+    },
+    "es_de": {
+     "correct": "das Gaspedal",
+     "near": "das Beschleunigen",
+     "wrong": "(falsch, Femininum)",
+     "wrong2": "die Beschleunigungsvorgänge"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la cajuela",
+   "meaning": "der Kofferraum",
+   "id": "t-la-cajuela",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ponga las bolsas en [[la cajuela]], no en los asientos.",
+    "de": "Legen Sie die Tüten in [[den Kofferraum]], nicht auf die Sitze."
+   },
+   "alts": [
+    {
+     "es": "[[La cajuela]] no cierra, hay que acomodar mejor la maleta.",
+     "de": "[[Der Kofferraum]] geht nicht zu, die Tasche muss besser liegen."
+    },
+    {
+     "es": "La llanta de refacción va debajo de [[la cajuela]].",
+     "de": "Der Ersatzreifen liegt unter [[dem Kofferraum]]."
+    }
+   ],
+   "note": "la cajuela (Mexiko und Mittelamerika) = Kofferraum. In anderen Ländern: el baúl / el maletero.",
+   "mc": {
+    "de_es": {
+     "correct": "la cajuela",
+     "near": "el cajuelón",
+     "wrong": "la cajuela del carro",
+     "wrong2": "los cajuelones"
+    },
+    "es_de": {
+     "correct": "der Kofferraum",
+     "near": "(falsch, Vergrößerung)",
+     "wrong": "der Kofferraum des Autos",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el parabrisas",
+   "meaning": "die Windschutzscheibe",
+   "id": "t-el-parabrisas",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Limpie [[el parabrisas]], no se ve nada con este polvo.",
+    "de": "Putzen Sie [[die Windschutzscheibe]], bei dem Staub sieht man nichts."
+   },
+   "alts": [
+    {
+     "es": "Le cayó una piedra y se rajó [[el parabrisas]].",
+     "de": "Ein Stein ist draufgefallen, und [[die Windschutzscheibe]] hat einen Sprung bekommen."
+    },
+    {
+     "es": "Los limpiadores de [[el parabrisas]] ya no barren bien.",
+     "de": "Die Wischer an [[der Windschutzscheibe]] wischen nicht mehr gut."
+    }
+   ],
+   "note": "el parabrisas = Windschutzscheibe. los limpiadores / las plumillas = Scheibenwischer. I should fix agreement: ya no barren.",
+   "mc": {
+    "de_es": {
+     "correct": "el parabrisas",
+     "near": "la parabrisa",
+     "wrong": "el parabrisas roto",
+     "wrong2": "las parabrisas"
+    },
+    "es_de": {
+     "correct": "die Windschutzscheibe",
+     "near": "(falsch, Form)",
+     "wrong": "die kaputte Windschutzscheibe",
+     "wrong2": "(falsch, Artikel)"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el mecánico",
+   "meaning": "der Automechaniker",
+   "id": "t-el-mecanico",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El mecánico]] dijo que el ruido viene del motor.",
+    "de": "[[Der Mechaniker]] sagte, das Geräusch komme vom Motor."
+   },
+   "alts": [
+    {
+     "es": "Hay que cambiar el aceite, dijo [[el mecánico]].",
+     "de": "Man muss das Öl wechseln, sagte [[der Mechaniker]]."
+    },
+    {
+     "es": "Pregúntele [[al mecánico]] cuánto se tarda el arreglo.",
+     "de": "Fragen Sie [[den Mechaniker]], wie lange die Reparatur dauert."
+    }
+   ],
+   "note": "el mecánico / la mecánica = Kfz-Mechaniker(in). el arreglo = die Reparatur. cambiar el aceite = Ölwechsel.",
+   "mc": {
+    "de_es": {
+     "correct": "El mecánico",
+     "near": "la mecánica",
+     "wrong": "el mecánico de autos",
+     "wrong2": "las mecánicas"
+    },
+    "es_de": {
+     "correct": "der Mechaniker",
+     "near": "die Mechanikerin / die Mechanik",
+     "wrong": "der Automechaniker",
+     "wrong2": "die Mechanikerinnen"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la licencia de conducir",
+   "meaning": "der Führerschein",
+   "id": "t-la-licencia-de-conducir",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Traiga [[la licencia de conducir]], por si lo paran.",
+    "de": "Nehmen Sie [[den Führerschein]] mit, falls Sie angehalten werden."
+   },
+   "alts": [
+    {
+     "es": "Se le venció [[la licencia de conducir]], hay que renovarla.",
+     "de": "[[Der Führerschein]] ist abgelaufen, man muss ihn verlängern."
+    },
+    {
+     "es": "Sin [[licencia de conducir]] no le rentan el carro.",
+     "de": "Ohne [[Führerschein]] leiht man Ihnen das Auto nicht."
+    }
+   ],
+   "note": "la licencia de conducir = Führerschein. vencerse = ablaufen. parar hier = anhalten (Kontrolle). rentar = vermieten (LatAm).",
+   "mc": {
+    "de_es": {
+     "correct": "la licencia de conducir",
+     "near": "la licencia de conducción",
+     "wrong": "la licencia de conductor",
+     "wrong2": "las licencias de conductor"
+    },
+    "es_de": {
+     "correct": "der Führerschein",
+     "near": "(fast, weniger üblich)",
+     "wrong": "der Ausweis des Fahrers",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el semáforo",
+   "meaning": "die Ampel",
+   "id": "t-el-semaforo",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Párese, [[el semáforo]] está en rojo.",
+    "de": "Halten Sie an, [[die Ampel]] ist rot."
+   },
+   "alts": [
+    {
+     "es": "Este [[semáforo]] tarda mucho en ponerse verde.",
+     "de": "Diese [[Ampel]] braucht lange, bis sie grün wird."
+    },
+    {
+     "es": "Se pasó [[el semáforo]] y le pusieron una multa.",
+     "de": "Er ist über [[die Ampel]] gefahren, und sie haben ihm ein Bußgeld gegeben."
+    }
+   ],
+   "note": "el semáforo = Ampel. en rojo / en verde / en amarillo. pasarse el semáforo = über rot fahren. la multa schon bekannt (Amt).",
+   "mc": {
+    "de_es": {
+     "correct": "el semáforo",
+     "near": "la semáfora",
+     "wrong": "el semáforo en rojo",
+     "wrong2": "las semáforas"
+    },
+    "es_de": {
+     "correct": "die Ampel",
+     "near": "(falsch, Femininum)",
+     "wrong": "die rote Ampel",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el carril",
+   "meaning": "die Fahrspur",
+   "id": "t-el-carril",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Manténgase en [[el carril]] de la derecha.",
+    "de": "Bleiben Sie auf [[der]] rechten [[Spur]]."
+   },
+   "alts": [
+    {
+     "es": "El [[carril]] de la izquierda es solo para adelantar.",
+     "de": "[[Die]] linke [[Spur]] ist nur zum Überholen."
+    },
+    {
+     "es": "Se cerró un [[carril]] por un choque.",
+     "de": "Eine [[Spur]] ist wegen eines Unfalls gesperrt."
+    }
+   ],
+   "note": "el carril = Fahrspur. adelantar = überholen. el choque schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "el carril",
+     "near": "la carrilera",
+     "wrong": "el carril de la izquierda",
+     "wrong2": "las carrileras"
+    },
+    "es_de": {
+     "correct": "die Fahrspur",
+     "near": "das Gleis / die Schiene (regional)",
+     "wrong": "die linke Spur",
+     "wrong2": "die Schienen"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el pito",
+   "meaning": "die Hupe",
+   "id": "t-el-pito",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Toque [[el pito]] tantito, que no lo ven.",
+    "de": "Betätigen Sie kurz [[die Hupe]], man sieht Sie nicht."
+   },
+   "alts": [
+    {
+     "es": "No ande con [[el pito]] a cada rato, es molesto.",
+     "de": "Gehen Sie nicht dauernd mit [[der Hupe]] um, das ist lästig."
+    },
+    {
+     "es": "[[El pito]] no suena, hay que revisarlo.",
+     "de": "[[Die Hupe]] geht nicht, man muss sie prüfen."
+    }
+   ],
+   "note": "el pito (LatAm, inkl. SV) = Hupe. tocar pito = hupen. la pita (schon bekannt) = Bindfaden – gleiches Wort, andere Bedeutung.",
+   "mc": {
+    "de_es": {
+     "correct": "el pito",
+     "near": "la pita",
+     "wrong": "el pito del carro",
+     "wrong2": "las pitas"
+    },
+    "es_de": {
+     "correct": "die Hupe",
+     "near": "die Schnur (schon als pita bekannt)",
+     "wrong": "die Autohupe",
+     "wrong2": "die Schnüre"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "tocar pito",
+   "meaning": "hupen",
+   "id": "t-tocar-pito",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Toque pito]] antes de la curva, no se ve quién viene.",
+    "de": "[[Hupen Sie]] vor der Kurve, man sieht nicht, wer kommt."
+   },
+   "alts": [
+    {
+     "es": "No [[toque pito]] a lo loco, asusta a la gente.",
+     "de": "[[Hupen]] Sie nicht wild darauf los, das erschreckt die Leute."
+    },
+    {
+     "es": "El bus [[tocó pito]] para que se apartara el perro.",
+     "de": "Der Bus [[hat gehupt]], damit der Hund zur Seite geht."
+    }
+   ],
+   "note": "tocar pito = hupen (Mittelamerika, Karibik, Anden). In Spanien: tocar / dar el claxon. a lo loco = unbesonnen, wild.",
+   "mc": {
+    "de_es": {
+     "correct": "Toque pito",
+     "near": "toque el pito ya",
+     "wrong": "toque pitos",
+     "wrong2": "toquen pito"
+    },
+    "es_de": {
+     "correct": "hupen Sie",
+     "near": "hupen Sie schon",
+     "wrong": "(falsch, Plural)",
+     "wrong2": "hupen Sie (Plural)"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la curva",
+   "meaning": "die Kurve",
+   "id": "t-la-curva",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Baje la velocidad en [[la curva]], está mojada.",
+    "de": "Langsamer in [[der Kurve]], sie ist nass."
+   },
+   "alts": [
+    {
+     "es": "[[La curva]] es cerrada, no se adelanta ahí.",
+     "de": "[[Die Kurve]] ist eng, dort überholt man nicht."
+    },
+    {
+     "es": "Se salió en [[la curva]] porque iba rápido.",
+     "de": "Er ist in [[der Kurve]] von der Straße abgekommen, weil er zu schnell war."
+    }
+   ],
+   "note": "la curva = Kurve. cerrada = eng, unübersichtlich. salirse = von der Fahrbahn abkommen.",
+   "mc": {
+    "de_es": {
+     "correct": "la curva",
+     "near": "el curvo",
+     "wrong": "la curva cerrada",
+     "wrong2": "los curvos"
+    },
+    "es_de": {
+     "correct": "die Kurve",
+     "near": "(falsch, Maskulinum)",
+     "wrong": "die enge Kurve",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el peatón",
+   "meaning": "der Fußgänger",
+   "id": "t-el-peaton",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ahí viene [[el peatón]], cédale el paso.",
+    "de": "Da kommt [[der Fußgänger]], geben Sie ihm Vorfahrt."
+   },
+   "alts": [
+    {
+     "es": "[[El peatón]] salió de entre los carros, no lo vi.",
+     "de": "[[Der Fußgänger]] kam zwischen den Autos hervor, ich habe ihn nicht gesehen."
+    },
+    {
+     "es": "En esta calle hay mucho [[peatón]] a la salida de la escuela.",
+     "de": "In dieser Straße sind zur Schulschlusszeit viele [[Fußgänger]]."
+    }
+   ],
+   "note": "el peatón = Fußgänger. cruzar = überqueren. ceder el paso schon bekannt. la acera = Bürgersteig.",
+   "mc": {
+    "de_es": {
+     "correct": "el peatón",
+     "near": "la peatona",
+     "wrong": "el peatón de la acera",
+     "wrong2": "las peatonas"
+    },
+    "es_de": {
+     "correct": "der Fußgänger",
+     "near": "die Fußgängerin (selten so gesagt)",
+     "wrong": "der Fußgänger auf dem Bürgersteig",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "pasarse el alto",
+   "meaning": "über die Stoppstraße / das Haltzeichen fahren",
+   "id": "t-pasarse-el-alto",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El camión [[se pasó el alto]] y casi choca.",
+    "de": "Der Lastwagen [[ist über das Haltzeichen gefahren]] und wäre fast zusammengestoßen."
+   },
+   "alts": [
+    {
+     "es": "Si se [[pasa el alto]], le cae multa.",
+     "de": "Wenn man [[über das Haltzeichen fährt]], gibt es ein Bußgeld."
+    },
+    {
+     "es": "No se [[pase el alto]], aunque no venga nadie.",
+     "de": "[[Fahren]] Sie nicht [[über das Haltzeichen]], auch wenn niemand kommt."
+    }
+   ],
+   "note": "el alto = Haltzeichen, Stoppschild (LatAm). pasarse el alto = nicht halten. In Spanien oft: saltarse el stop.",
+   "mc": {
+    "de_es": {
+     "correct": "se pasó el alto",
+     "near": "se pasó el alto ya",
+     "wrong": "se pasó los altos",
+     "wrong2": "se pasaron el alto"
+    },
+    "es_de": {
+     "correct": "ist über das Haltzeichen gefahren",
+     "near": "ist schon über das Haltzeichen gefahren",
+     "wrong": "(falsch, Plural)",
+     "wrong2": "sie sind über das Haltzeichen gefahren"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la reversa",
+   "meaning": "der Rückwärtsgang",
+   "id": "t-la-reversa",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ponga [[la reversa]] con cuidado, hay un cipote atrás.",
+    "de": "Legen Sie [[den Rückwärtsgang]] vorsichtig ein, hinter dem Auto ist ein Kind."
+   },
+   "alts": [
+    {
+     "es": "Este carro tiene cámara de [[reversa]], se ve mejor.",
+     "de": "Dieses Auto hat eine [[Rückfahr]]kamera, man sieht besser."
+    },
+    {
+     "es": "No deje el carro en [[reversa]] cuando lo estacione en una cuesta.",
+     "de": "Lassen Sie das Auto am Hang nicht im [[Rückwärtsgang]] stehen."
+    }
+   ],
+   "note": "la reversa (LatAm) = Rückwärtsgang. In Spanien: la marcha atrás. la cuesta = Steigung, Hang. estacionar / parquear schon bekannt.",
+   "mc": {
+    "de_es": {
+     "correct": "la reversa",
+     "near": "el reverso",
+     "wrong": "la reversa del carro",
+     "wrong2": "los reversos"
+    },
+    "es_de": {
+     "correct": "der Rückwärtsgang",
+     "near": "die Rückseite",
+     "wrong": "der Rückwärtsgang des Autos",
+     "wrong2": "die Rückseiten"
+    }
+   },
+   "themes": [
+    "trafico"
+   ]
   }
  ]
 }

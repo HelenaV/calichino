@@ -622,6 +622,510 @@
    "themes": [
     "recipientes"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "el garrafón",
+   "meaning": "die große Wasserflasche (meist 5 Galones)",
+   "id": "t-el-garrafon",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Mañana traen [[el garrafón]] de agua, ya se acabó.",
+    "de": "Morgen bringen sie [[die große Wasserflasche]], sie ist schon alle."
+   },
+   "alts": [
+    {
+     "es": "Cambie [[el garrafón]] antes de que entre aire.",
+     "de": "Wechseln Sie [[die große Flasche]], bevor Luft reinkommt."
+    },
+    {
+     "es": "Un [[garrafón]] de cinco galones nos dura tres días.",
+     "de": "Eine [[große Wasserflasche]] mit fünf Gallonen reicht uns drei Tage."
+    }
+   ],
+   "note": "el garrafón (Mexiko und Mittelamerika) = große Wasserflasche, in SV typisch fünf Galones für den Haushalt. la garrafa oft kleiner.",
+   "mc": {
+    "de_es": {
+     "correct": "el garrafón",
+     "near": "la garrafa",
+     "wrong": "el garrafón vacío",
+     "wrong2": "las garrafas"
+    },
+    "es_de": {
+     "correct": "die große Wasserflasche",
+     "near": "die Karaffe",
+     "wrong": "die leere große Wasserflasche",
+     "wrong2": "die Karaffen"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el pote",
+   "meaning": "der (Kunststoff-)Becher, der Pot",
+   "id": "t-el-pote",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Eche la manteca en [[el pote]] con tapa.",
+    "de": "Füllen Sie das Schmalz in [[den Becher]] mit Deckel."
+   },
+   "alts": [
+    {
+     "es": "En [[ese pote]] guardo los clavos sueltos.",
+     "de": "In [[diesem Becher]] hebe ich die losen Nägel auf."
+    },
+    {
+     "es": "Lave bien [[el pote]] antes de echarle comida.",
+     "de": "Waschen Sie [[den Becher]] gründlich, bevor Sie Essen hineingeben."
+    }
+   ],
+   "note": "el pote = fest schließender (meist Kunststoff-)Behälter, in SV sehr alltäglich für Speisereste, Schmalz, Schrauben. Kleiner als el balde / la cubeta.",
+   "mc": {
+    "de_es": {
+     "correct": "el pote",
+     "near": "la pota",
+     "wrong": "el pote de manteca",
+     "wrong2": "las potas"
+    },
+    "es_de": {
+     "correct": "der Plastikbecher",
+     "near": "(falsch, Femininum)",
+     "wrong": "der Schmalzbehälter",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el costal",
+   "meaning": "der (große Gewebe-)Sack",
+   "id": "t-el-costal",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[El costal]] de maíz no se carga solo, pida ayuda.",
+    "de": "[[Den Gewebesack]] Mais trägt man nicht allein, bitten Sie um Hilfe."
+   },
+   "alts": [
+    {
+     "es": "El arroz viene en [[costal]], no en caja.",
+     "de": "Der Reis kommt im [[Sack]], nicht im Karton."
+    },
+    {
+     "es": "Este [[costal]] está roto, se está saliendo el frijol.",
+     "de": "Dieser [[Sack]] ist kaputt, die Bohnen rieseln raus."
+    }
+   ],
+   "note": "el costal = großer Sack aus Gewebe (Mais, Bohnen, Zucker, Zement). el saco (schon bekannt) ist allgemeiner, oft auch aus Plastik oder Papier.",
+   "mc": {
+    "de_es": {
+     "correct": "El costal",
+     "near": "la costal",
+     "wrong": "el costal de maíz",
+     "wrong2": "las costales"
+    },
+    "es_de": {
+     "correct": "der Gewebesack",
+     "near": "(falsch, Artikel)",
+     "wrong": "der Maissack",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el termo",
+   "meaning": "die Thermoskanne, die Isolierflasche",
+   "id": "t-el-termo",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Llene [[el termo]] de café para el camino.",
+    "de": "Füllen Sie [[die Thermoskanne]] mit Kaffee für unterwegs."
+   },
+   "alts": [
+    {
+     "es": "[[El termo]] mantiene el agua caliente hasta la tarde.",
+     "de": "[[Die Thermoskanne]] hält das Wasser bis zum Nachmittag heiß."
+    },
+    {
+     "es": "Cierre bien [[el termo]], si no se sale todo.",
+     "de": "Schrauben Sie [[die Thermoskanne]] fest zu, sonst läuft alles aus."
+    }
+   ],
+   "note": "el termo = Thermoskanne, Isolierflasche. mantener caliente / frío = heiß / kalt halten.",
+   "mc": {
+    "de_es": {
+     "correct": "el termo",
+     "near": "la termera",
+     "wrong": "el termo de café",
+     "wrong2": "las termeras"
+    },
+    "es_de": {
+     "correct": "die Thermoskanne",
+     "near": "(falsch, Femininum)",
+     "wrong": "die Kaffee-Thermoskanne",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el cesto",
+   "meaning": "der (kleine) Korb, der Papierkorb",
+   "id": "t-el-cesto",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Eche el papel en [[el cesto]], no al piso.",
+    "de": "Werfen Sie das Papier in [[den Korb]], nicht auf den Boden."
+   },
+   "alts": [
+    {
+     "es": "[[El cesto]] de la ropa sucia ya está lleno.",
+     "de": "[[Der Korb]] für die schmutzige Wäsche ist schon voll."
+    },
+    {
+     "es": "Este [[cesto]] es más chico que el canasto.",
+     "de": "Dieser [[Korb]] ist kleiner als der große Korb."
+    }
+   ],
+   "note": "el cesto oft kleiner als el canasto (schon bekannt) und häufig für Papier oder Wäsche. la cesta ähnlich, regional verschieden.",
+   "mc": {
+    "de_es": {
+     "correct": "el cesto",
+     "near": "la cesta",
+     "wrong": "el cesto de basura",
+     "wrong2": "las cestas"
+    },
+    "es_de": {
+     "correct": "der Korb / Papierkorb",
+     "near": "der (oft geflochtene) Korb",
+     "wrong": "der Papierkorb",
+     "wrong2": "die Körbe"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el basurero",
+   "meaning": "der Mülleimer, die Mülltonne",
+   "id": "t-el-basurero",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Saque [[el basurero]] temprano, hoy pasa el camión.",
+    "de": "Stellen Sie [[die Tonne]] früh raus, heute kommt der Wagen."
+   },
+   "alts": [
+    {
+     "es": "[[El basurero]] de la cocina ya no le cabe más.",
+     "de": "In [[den Küchenmülleimer]] passt nichts mehr hinein."
+    },
+    {
+     "es": "No deje [[el basurero]] abierto, llegan las moscas.",
+     "de": "Lassen Sie [[den Mülleimer]] nicht offen, sonst kommen die Fliegen."
+    }
+   ],
+   "note": "el basurero = Mülleimer oder -tonne, auch Mülldeponie. la basura = der Müll selbst. el camión hier = Müllwagen.",
+   "mc": {
+    "de_es": {
+     "correct": "el basurero",
+     "near": "la basura",
+     "wrong": "el basurero de afuera",
+     "wrong2": "las basuras"
+    },
+    "es_de": {
+     "correct": "der Mülleimer",
+     "near": "der Müll",
+     "wrong": "der Mülleimer draußen",
+     "wrong2": "die Müllmengen"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la tina",
+   "meaning": "die Wanne, der große (Wasch-)Zuber",
+   "id": "t-la-tina",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Eche la ropa en [[la tina]] con agua y jabón.",
+    "de": "Geben Sie die Wäsche in [[den Zuber]] mit Wasser und Seife."
+   },
+   "alts": [
+    {
+     "es": "Los cipotes se bañan en [[la tina]] en el patio.",
+     "de": "Die Kinder baden im Hof in [[der Wanne]]."
+    },
+    {
+     "es": "[[La tina]] es más grande que la cubeta.",
+     "de": "[[Der Zuber]] ist größer als der Eimer."
+    }
+   ],
+   "note": "la tina = große Wanne oder Waschzuber (auch Badewanne). In SV oft zum Wäschewaschen oder Baden der Kinder im Hof. Die cubeta ist kleiner.",
+   "mc": {
+    "de_es": {
+     "correct": "la tina",
+     "near": "el tino",
+     "wrong": "la tina de baño",
+     "wrong2": "los tinos"
+    },
+    "es_de": {
+     "correct": "die Wanne / der Zuber",
+     "near": "(falsch, Maskulinum)",
+     "wrong": "die Badewanne",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la charola",
+   "meaning": "das Tablett, die Schale (zum Servieren / Backen)",
+   "id": "t-la-charola",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Lleve el café en [[la charola]], así no se le cae.",
+    "de": "Bringen Sie den Kaffee auf [[dem Tablett]], dann fällt er Ihnen nicht runter."
+   },
+   "alts": [
+    {
+     "es": "Ponga las galletas a enfriar en [[la charola]].",
+     "de": "Legen Sie die Kekse auf [[das Blech]] zum Abkühlen."
+    },
+    {
+     "es": "[[La charola]] está caliente, use un trapo.",
+     "de": "[[Das Blech]] ist heiß, nehmen Sie einen Lappen."
+    }
+   ],
+   "note": "la charola (LatAm) = Tablett oder flache Blechschale. In Spanien oft la bandeja (schon bekannt, Backstube). el charol = Lackleder.",
+   "mc": {
+    "de_es": {
+     "correct": "la charola",
+     "near": "el charol",
+     "wrong": "la charola de pan",
+     "wrong2": "los charoles"
+    },
+    "es_de": {
+     "correct": "das Tablett / die Blechschale",
+     "near": "der Lack / das Lackleder",
+     "wrong": "das Brotblech",
+     "wrong2": "die Lacke"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el recipiente",
+   "meaning": "der Behälter (allgemein)",
+   "id": "t-el-recipiente",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Pase la sopa a [[el recipiente]] cuando se enfríe.",
+    "de": "Füllen Sie die Suppe in [[den Behälter]], wenn sie abgekühlt ist."
+   },
+   "alts": [
+    {
+     "es": "Use un [[recipiente]] con tapa para llevar la comida.",
+     "de": "Nehmen Sie einen [[Behälter]] mit Deckel, um das Essen mitzunehmen."
+    },
+    {
+     "es": "Este [[recipiente]] no es para el fuego, es de plástico.",
+     "de": "Dieser [[Behälter]] gehört nicht auf Feuer, er ist aus Plastik."
+    }
+   ],
+   "note": "el recipiente = allgemeiner Behälter (Oberbegriff zu pote, frasco, tupper). hermético = fest / luftdicht schließend.",
+   "mc": {
+    "de_es": {
+     "correct": "el recipiente",
+     "near": "la recipiente",
+     "wrong": "el recipiente hermético",
+     "wrong2": "las recipientes"
+    },
+    "es_de": {
+     "correct": "der Behälter",
+     "near": "(falsch, Artikel)",
+     "wrong": "der luftdichte Behälter",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la fuente",
+   "meaning": "die Servierschüssel, die Platte",
+   "id": "t-la-fuente",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ponga el arroz en [[la fuente]] para llevarlo a la mesa.",
+    "de": "Geben Sie den Reis in [[die Schüssel]], um ihn an den Tisch zu bringen."
+   },
+   "alts": [
+    {
+     "es": "[[La fuente]] grande es para el pollo, la chica para la ensalada.",
+     "de": "[[Die große Platte]] ist für das Huhn, die kleine für den Salat."
+    },
+    {
+     "es": "Traiga [[la fuente]] con cuidado, está llena.",
+     "de": "Tragen Sie [[die Schüssel]] vorsichtig, sie ist voll."
+    }
+   ],
+   "note": "la fuente hier = Servierschüssel oder -platte (nicht die Wasserquelle, die der Kontext klar macht).",
+   "mc": {
+    "de_es": {
+     "correct": "la fuente",
+     "near": "el fuente",
+     "wrong": "la fuente de servido",
+     "wrong2": "los fuentes"
+    },
+    "es_de": {
+     "correct": "die Servierschüssel",
+     "near": "(falsch, Artikel)",
+     "wrong": "die Servierplatte",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el tupper",
+   "meaning": "die Frischhaltedose",
+   "id": "t-el-tupper",
+   "tags": [
+    "latam"
+   ],
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Eche las sobras en [[el tupper]] y mételo al refrigerador.",
+    "de": "Geben Sie die Reste in [[die Frischhaltedose]] und in den Kühlschrank."
+   },
+   "alts": [
+    {
+     "es": "¿Me devuelve [[el tupper]] la próxima semana?",
+     "de": "Geben Sie mir [[die Dose]] nächste Woche zurück?"
+    },
+    {
+     "es": "Este [[tupper]] no cierra bien, se va a derramar.",
+     "de": "Diese [[Dose]] schließt nicht gut, es wird auslaufen."
+    }
+   ],
+   "note": "el tupper (aus dem Markennamen, in ganz LatAm üblich) = Frischhaltedose. derramarse = auslaufen. devolver el tupper ist Alltag, wenn man Essen mitgibt.",
+   "mc": {
+    "de_es": {
+     "correct": "el tupper",
+     "near": "la tupper",
+     "wrong": "el tupper de la sopa",
+     "wrong2": "las tuppers"
+    },
+    "es_de": {
+     "correct": "die Frischhaltedose",
+     "near": "(falsch, Artikel)",
+     "wrong": "die Suppendose",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el barril",
+   "meaning": "das Fass, das Barrel",
+   "id": "t-el-barril",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Juntamos agua de lluvia en [[el barril]] del patio.",
+    "de": "Wir sammeln Regenwasser in [[dem Fass]] im Hof."
+   },
+   "alts": [
+    {
+     "es": "[[El barril]] está casi lleno, ya no le eche más.",
+     "de": "[[Das Fass]] ist fast voll, schütten Sie nichts mehr hinein."
+    },
+    {
+     "es": "Este [[barril]] de plástico aguanta más que el de metal, no se oxida.",
+     "de": "Dieses Plastik-[[fass]] hält mehr aus als das aus Metall, es rostet nicht."
+    }
+   ],
+   "note": "el barril = Fass (Regenwasser, Gärung, Lager). Größer und fester als el bidón (Kanister, schon bekannt).",
+   "mc": {
+    "de_es": {
+     "correct": "el barril",
+     "near": "la barrila",
+     "wrong": "el barril de agua",
+     "wrong2": "las barrilas"
+    },
+    "es_de": {
+     "correct": "das Fass",
+     "near": "(falsch, Femininum)",
+     "wrong": "das Wasserfass",
+     "wrong2": "(falsch, Plural)"
+    }
+   },
+   "themes": [
+    "recipientes"
+   ]
   }
  ]
 }
