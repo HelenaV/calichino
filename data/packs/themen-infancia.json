@@ -35,15 +35,15 @@
    "mc": {
     "de_es": {
      "correct": "jugábamos",
-     "near": "vivía",
-     "wrong": "tenía",
-     "wrong2": "crecí"
+     "near": "trabajábamos",
+     "wrong": "leíamos",
+     "wrong2": "discutíamos"
     },
     "es_de": {
      "correct": "spielten",
-     "near": "wohnte",
-     "wrong": "hatte",
-     "wrong2": "bin aufgewachsen"
+     "near": "arbeiteten",
+     "wrong": "lasen",
+     "wrong2": "stritten"
     }
    }
   },
@@ -78,15 +78,15 @@
    "mc": {
     "de_es": {
      "correct": "vivía",
-     "near": "jugábamos",
-     "wrong": "tenía",
-     "wrong2": "crecí"
+     "near": "visitaba",
+     "wrong": "dormía",
+     "wrong2": "comía"
     },
     "es_de": {
      "correct": "wohnte",
-     "near": "spielten",
-     "wrong": "hatte",
-     "wrong2": "bin aufgewachsen"
+     "near": "besuchte",
+     "wrong": "schlief",
+     "wrong2": "aß"
     }
    }
   },
@@ -121,15 +121,15 @@
    "mc": {
     "de_es": {
      "correct": "tenía",
-     "near": "jugábamos",
-     "wrong": "vivía",
-     "wrong2": "crecí"
+     "near": "poseía",
+     "wrong": "carecía",
+     "wrong2": "perdía"
     },
     "es_de": {
      "correct": "hatte",
-     "near": "spielten",
-     "wrong": "wohnte",
-     "wrong2": "bin aufgewachsen"
+     "near": "besaß",
+     "wrong": "entbehrte",
+     "wrong2": "verlor"
     }
    }
   },
@@ -159,15 +159,15 @@
    "mc": {
     "de_es": {
      "correct": "de niña",
-     "near": "la infancia",
-     "wrong": "jugábamos",
-     "wrong2": "vivía"
+     "near": "de adulta",
+     "wrong": "de bebé",
+     "wrong2": "de anciana"
     },
     "es_de": {
      "correct": "als Kind",
-     "near": "die Kindheit",
-     "wrong": "spielten",
-     "wrong2": "wohnte"
+     "near": "als Erwachsene",
+     "wrong": "als Baby",
+     "wrong2": "als alte Frau"
     }
    },
    "themes": [
@@ -200,15 +200,15 @@
    "mc": {
     "de_es": {
      "correct": "me encantaba",
-     "near": "todos los domingos",
-     "wrong": "me portaba mal",
-     "wrong2": "recuerdos"
+     "near": "me aburría",
+     "wrong": "me daba miedo",
+     "wrong2": "me daba igual"
     },
     "es_de": {
      "correct": "ich liebte es",
-     "near": "jeden Sonntag",
-     "wrong": "ich war unartig",
-     "wrong2": "Erinnerungen"
+     "near": "ich hasste es",
+     "wrong": "ich hatte Angst davor",
+     "wrong2": "es war mir egal"
     }
    },
    "themes": [
@@ -241,15 +241,15 @@
    "mc": {
     "de_es": {
      "correct": "todos los domingos",
-     "near": "me encantaba",
-     "wrong": "me portaba mal",
-     "wrong2": "recuerdos"
+     "near": "una sola vez",
+     "wrong": "nunca",
+     "wrong2": "de vez en cuando"
     },
     "es_de": {
      "correct": "jeden Sonntag",
-     "near": "ich liebte es",
-     "wrong": "ich war unartig",
-     "wrong2": "Erinnerungen"
+     "near": "nur einmal",
+     "wrong": "nie",
+     "wrong2": "ab und zu"
     }
    },
    "themes": [
@@ -282,15 +282,15 @@
    "mc": {
     "de_es": {
      "correct": "me portaba mal",
-     "near": "me encantaba",
-     "wrong": "todos los domingos",
-     "wrong2": "recuerdos"
+     "near": "me portaba bien",
+     "wrong": "me quedaba callada",
+     "wrong2": "me esforzaba"
     },
     "es_de": {
      "correct": "ich war unartig",
-     "near": "ich liebte es",
-     "wrong": "jeden Sonntag",
-     "wrong2": "Erinnerungen"
+     "near": "war ich brav",
+     "wrong": "blieb ich still",
+     "wrong2": "gab ich mir Mühe"
     }
    },
    "themes": [
@@ -323,15 +323,15 @@
    "mc": {
     "de_es": {
      "correct": "crecí",
-     "near": "jugábamos",
-     "wrong": "vivía",
-     "wrong2": "tenía"
+     "near": "nací",
+     "wrong": "me mudé",
+     "wrong2": "visitaba"
     },
     "es_de": {
      "correct": "bin aufgewachsen",
-     "near": "spielten",
-     "wrong": "wohnte",
-     "wrong2": "hatte"
+     "near": "bin geboren",
+     "wrong": "bin umgezogen",
+     "wrong2": "bin oft hingefahren"
     }
    },
    "themes": [
@@ -364,15 +364,15 @@
    "mc": {
     "de_es": {
      "correct": "recuerdos",
-     "near": "me encantaba",
-     "wrong": "todos los domingos",
-     "wrong2": "me portaba mal"
+     "near": "olvidos",
+     "wrong": "fotos",
+     "wrong2": "cuentos"
     },
     "es_de": {
      "correct": "Erinnerungen",
-     "near": "ich liebte es",
-     "wrong": "jeden Sonntag",
-     "wrong2": "ich war unartig"
+     "near": "Lücken",
+     "wrong": "Fotos",
+     "wrong2": "Geschichten"
     }
    },
    "themes": [
@@ -405,15 +405,15 @@
    "mc": {
     "de_es": {
      "correct": "travesura",
-     "near": "me encantaba",
-     "wrong": "todos los domingos",
-     "wrong2": "me portaba mal"
+     "near": "favor",
+     "wrong": "tarea",
+     "wrong2": "regalo"
     },
     "es_de": {
      "correct": "Streich",
-     "near": "ich liebte es",
-     "wrong": "jeden Sonntag",
-     "wrong2": "ich war unartig"
+     "near": "Gefallen",
+     "wrong": "Hausaufgabe",
+     "wrong2": "Geschenk"
     }
    },
    "themes": [
@@ -446,15 +446,15 @@
    "mc": {
     "de_es": {
      "correct": "la infancia",
-     "near": "de niña",
-     "wrong": "jugábamos",
-     "wrong2": "vivía"
+     "near": "la vejez",
+     "wrong": "la adolescencia",
+     "wrong2": "la adultez"
     },
     "es_de": {
      "correct": "die Kindheit",
-     "near": "als Kind",
-     "wrong": "spielten",
-     "wrong2": "wohnte"
+     "near": "die Jugend",
+     "wrong": "die Teenagerzeit",
+     "wrong2": "die Rentenzeit"
     }
    },
    "themes": [
@@ -487,15 +487,15 @@
    "mc": {
     "de_es": {
      "correct": "El juguete",
-     "near": "me encantaba",
-     "wrong": "todos los domingos",
-     "wrong2": "me portaba mal"
+     "near": "El aparato",
+     "wrong": "El adorno",
+     "wrong2": "El utensilio"
     },
     "es_de": {
      "correct": "das Spielzeug",
-     "near": "ich liebte es",
-     "wrong": "jeden Sonntag",
-     "wrong2": "ich war unartig"
+     "near": "das Gerät",
+     "wrong": "das Schmuckstück",
+     "wrong2": "das Werkzeug"
     }
    },
    "themes": [
@@ -528,15 +528,15 @@
    "mc": {
     "de_es": {
      "correct": "el columpio",
-     "near": "me encantaba",
-     "wrong": "todos los domingos",
-     "wrong2": "me portaba mal"
+     "near": "el resbaladero",
+     "wrong": "el sube y baja",
+     "wrong2": "el balancín"
     },
     "es_de": {
      "correct": "die Schaukel",
-     "near": "ich liebte es",
-     "wrong": "jeden Sonntag",
-     "wrong2": "ich war unartig"
+     "near": "die Rutsche",
+     "wrong": "die Wippe",
+     "wrong2": "die Hängematte"
     }
    },
    "themes": [
@@ -572,15 +572,15 @@
    "mc": {
     "de_es": {
      "correct": "El trompo",
-     "near": "me encantaba",
-     "wrong": "todos los domingos",
-     "wrong2": "me portaba mal"
+     "near": "El yo-yo",
+     "wrong": "El papalote",
+     "wrong2": "El balero"
     },
     "es_de": {
      "correct": "der Kreisel",
-     "near": "ich liebte es",
-     "wrong": "jeden Sonntag",
-     "wrong2": "ich war unartig"
+     "near": "der Jo-Jo",
+     "wrong": "der Ball",
+     "wrong2": "der Drachen"
     }
    },
    "themes": [
@@ -613,15 +613,15 @@
    "mc": {
     "de_es": {
      "correct": "las canicas",
-     "near": "me encantaba",
-     "wrong": "todos los domingos",
-     "wrong2": "me portaba mal"
+     "near": "las fichas",
+     "wrong": "las piedritas",
+     "wrong2": "las semillas"
     },
     "es_de": {
      "correct": "die Murmeln",
-     "near": "ich liebte es",
-     "wrong": "jeden Sonntag",
-     "wrong2": "ich war unartig"
+     "near": "die Spielsteine",
+     "wrong": "die Steinchen",
+     "wrong2": "die Samen"
     }
    },
    "themes": [
@@ -654,15 +654,15 @@
    "mc": {
     "de_es": {
      "correct": "jugar a las escondidas",
-     "near": "me encantaba",
-     "wrong": "todos los domingos",
-     "wrong2": "me portaba mal"
+     "near": "jugar a las atrapadas",
+     "wrong": "jugar a la rayuela",
+     "wrong2": "quedarse quietos"
     },
     "es_de": {
      "correct": "Verstecken spielen",
-     "near": "ich liebte es",
-     "wrong": "jeden Sonntag",
-     "wrong2": "ich war unartig"
+     "near": "Fangen spielen",
+     "wrong": "Hüpfspiele machen",
+     "wrong2": "still stehen bleiben"
     }
    },
    "themes": [
@@ -695,15 +695,15 @@
    "mc": {
     "de_es": {
      "correct": "Se crió",
-     "near": "jugábamos",
-     "wrong": "vivía",
-     "wrong2": "tenía"
+     "near": "Nació",
+     "wrong": "Se mudó",
+     "wrong2": "Visitaba"
     },
     "es_de": {
      "correct": "ist aufgewachsen",
-     "near": "spielten",
-     "wrong": "wohnte",
-     "wrong2": "hatte"
+     "near": "ist geboren",
+     "wrong": "ist umgezogen",
+     "wrong2": "ist oft zu Besuch"
     }
    },
    "themes": [
@@ -736,15 +736,15 @@
    "mc": {
     "de_es": {
      "correct": "el recreo",
-     "near": "me encantaba",
-     "wrong": "todos los domingos",
-     "wrong2": "me portaba mal"
+     "near": "el almuerzo",
+     "wrong": "el examen",
+     "wrong2": "el descanso"
     },
     "es_de": {
      "correct": "die Pause",
-     "near": "ich liebte es",
-     "wrong": "jeden Sonntag",
-     "wrong2": "ich war unartig"
+     "near": "die Unterrichtsstunde",
+     "wrong": "die Mittagspause",
+     "wrong2": "die Prüfung"
     }
    },
    "themes": [
@@ -777,15 +777,15 @@
    "mc": {
     "de_es": {
      "correct": "la merienda",
-     "near": "me encantaba",
-     "wrong": "todos los domingos",
-     "wrong2": "me portaba mal"
+     "near": "la cena",
+     "wrong": "la comida",
+     "wrong2": "la colación"
     },
     "es_de": {
      "correct": "die Zwischenmahlzeit",
-     "near": "ich liebte es",
-     "wrong": "jeden Sonntag",
-     "wrong2": "ich war unartig"
+     "near": "die Vesper",
+     "wrong": "die Brotzeit",
+     "wrong2": "die Abendmahlzeit"
     }
    },
    "themes": [
@@ -818,15 +818,15 @@
    "mc": {
     "de_es": {
      "correct": "Se disfrazó",
-     "near": "jugábamos",
-     "wrong": "vivía",
-     "wrong2": "tenía"
+     "near": "Se puso ropa normal",
+     "wrong": "Se lavó",
+     "wrong2": "Se escondió"
     },
     "es_de": {
      "correct": "hat sich verkleidet",
-     "near": "die Zwischenmahlzeit",
-     "wrong": "bin aufgewachsen",
-     "wrong2": "ist aufgewachsen"
+     "near": "hat normale Kleidung angezogen",
+     "wrong": "hat sich gewaschen",
+     "wrong2": "hat sich versteckt"
     }
    },
    "themes": [
@@ -859,15 +859,15 @@
    "mc": {
     "de_es": {
      "correct": "la rayuela",
-     "near": "me encantaba",
-     "wrong": "todos los domingos",
-     "wrong2": "me portaba mal"
+     "near": "la comba",
+     "wrong": "la pelota",
+     "wrong2": "la comba china"
     },
     "es_de": {
      "correct": "das Hüpfspiel",
-     "near": "ich liebte es",
-     "wrong": "jeden Sonntag",
-     "wrong2": "ich war unartig"
+     "near": "das Kreiselspiel",
+     "wrong": "das Versteckspiel",
+     "wrong2": "das Fußballspiel"
     }
    },
    "themes": [
@@ -900,15 +900,15 @@
    "mc": {
     "de_es": {
      "correct": "gatea",
-     "near": "jugábamos",
-     "wrong": "vivía",
-     "wrong2": "tenía"
+     "near": "camina",
+     "wrong": "se arrastra",
+     "wrong2": "se queda sentado"
     },
     "es_de": {
      "correct": "krabbelt",
-     "near": "spielten",
-     "wrong": "wohnte",
-     "wrong2": "hatte"
+     "near": "läuft schon",
+     "wrong": "robbt",
+     "wrong2": "bleibt sitzen"
     }
    },
    "themes": [
@@ -941,15 +941,15 @@
    "mc": {
     "de_es": {
      "correct": "En aquel entonces",
-     "near": "me encantaba",
-     "wrong": "todos los domingos",
-     "wrong2": "me portaba mal"
+     "near": "Hoy en día",
+     "wrong": "Más adelante",
+     "wrong2": "Nunca"
     },
     "es_de": {
      "correct": "damals",
-     "near": "ich liebte es",
-     "wrong": "jeden Sonntag",
-     "wrong2": "ich war unartig"
+     "near": "heute",
+     "wrong": "später einmal",
+     "wrong2": "niemals"
     }
    },
    "themes": [
@@ -985,15 +985,15 @@
    "mc": {
     "de_es": {
      "correct": "el resbaladero",
-     "near": "me encantaba",
-     "wrong": "todos los domingos",
-     "wrong2": "me portaba mal"
+     "near": "el columpio",
+     "wrong": "el sube y baja",
+     "wrong2": "el arenal"
     },
     "es_de": {
      "correct": "die Rutsche",
-     "near": "ich liebte es",
-     "wrong": "jeden Sonntag",
-     "wrong2": "ich war unartig"
+     "near": "die Schaukel",
+     "wrong": "die Wippe",
+     "wrong2": "die Hängematte"
     }
    },
    "themes": [
@@ -1026,15 +1026,15 @@
    "mc": {
     "de_es": {
      "correct": "la cuna",
-     "near": "me encantaba",
-     "wrong": "todos los domingos",
-     "wrong2": "me portaba mal"
+     "near": "la cama",
+     "wrong": "la hamaca",
+     "wrong2": "la capazo"
     },
     "es_de": {
      "correct": "die Wiege / das Babybett",
-     "near": "ich liebte es",
-     "wrong": "jeden Sonntag",
-     "wrong2": "ich war unartig"
+     "near": "die Matratze / das Bett",
+     "wrong": "die Trage / das Körbchen",
+     "wrong2": "die Hängematte / das Sofa"
     }
    },
    "themes": [
@@ -1067,15 +1067,15 @@
    "mc": {
     "de_es": {
      "correct": "la muñeca (de juguete)",
-     "near": "me encantaba",
-     "wrong": "todos los domingos",
-     "wrong2": "me portaba mal"
+     "near": "la osita de peluche",
+     "wrong": "la pelota de trapo",
+     "wrong2": "la revista ilustrada"
     },
     "es_de": {
      "correct": "die Puppe",
-     "near": "ich liebte es",
-     "wrong": "jeden Sonntag",
-     "wrong2": "ich war unartig"
+     "near": "die Stofffigur",
+     "wrong": "die Spielfigur",
+     "wrong2": "die Bildertafel"
     }
    },
    "themes": [

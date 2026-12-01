@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "el horno",
-     "near": "el azúcar",
-     "wrong": "el huevo",
-     "wrong2": "el rodillo"
+     "near": "el comal",
+     "wrong": "el fogón",
+     "wrong2": "el microondas"
     },
     "es_de": {
      "correct": "der Backofen",
-     "near": "der Holzbackofen",
-     "wrong": "der Teig",
-     "wrong2": "der Zucker"
+     "near": "der Herd",
+     "wrong": "der Grill",
+     "wrong2": "der Dämpfer"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "el horno de leña",
-     "near": "el horno",
-     "wrong": "el azúcar",
-     "wrong2": "el huevo"
+     "near": "el horno de gas",
+     "wrong": "el horno eléctrico",
+     "wrong2": "el comal de barro"
     },
     "es_de": {
      "correct": "der Holzbackofen",
-     "near": "der Backofen",
-     "wrong": "der Teig",
-     "wrong2": "der Zucker"
+     "near": "der Gasbackofen",
+     "wrong": "der Elektrobackofen",
+     "wrong2": "der Tonherd"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "precalentar",
-     "near": "Espolvoree",
-     "wrong": "Engrase",
-     "wrong2": "Desmolde"
+     "near": "apagar",
+     "wrong": "enfriar",
+     "wrong2": "dejar frío"
     },
     "es_de": {
      "correct": "vorheizen",
-     "near": "bestäuben Sie",
-     "wrong": "fetten Sie aus",
-     "wrong2": "stürzen Sie"
+     "near": "ausschalten",
+     "wrong": "abkühlen",
+     "wrong2": "kalt lassen"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "la masa",
-     "near": "Engrase",
-     "wrong": "Desmolde",
-     "wrong2": "la harina"
+     "near": "la pasta",
+     "wrong": "la crema",
+     "wrong2": "la mezcla"
     },
     "es_de": {
      "correct": "der Teig",
-     "near": "der Backofen",
-     "wrong": "der Holzbackofen",
-     "wrong2": "der Zucker"
+     "near": "der Belag",
+     "wrong": "der Guss",
+     "wrong2": "der Sud"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "la harina",
-     "near": "la canela",
-     "wrong": "Espolvoree",
-     "wrong2": "Desmolde"
+     "near": "la fécula",
+     "wrong": "la maicena",
+     "wrong2": "la semolina"
     },
     "es_de": {
      "correct": "das Mehl",
-     "near": "das Ei",
-     "wrong": "das Kochrezept",
-     "wrong2": "das Nudelholz"
+     "near": "das Stärkepulver",
+     "wrong": "das Kleiepulver",
+     "wrong2": "das Puder"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "el azúcar",
-     "near": "el horno",
-     "wrong": "el horno de leña",
-     "wrong2": "el huevo"
+     "near": "el endulzante",
+     "wrong": "el jarabe",
+     "wrong2": "el caramelo"
     },
     "es_de": {
      "correct": "der Zucker",
-     "near": "der Backofen",
-     "wrong": "der Holzbackofen",
-     "wrong2": "der Teig"
+     "near": "der Honig",
+     "wrong": "der Süßstoff",
+     "wrong2": "der Sirup"
     }
    },
    "themes": [
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "el huevo",
-     "near": "el horno",
-     "wrong": "el horno de leña",
-     "wrong2": "el azúcar"
+     "near": "el sucedáneo",
+     "wrong": "el ovoproducto",
+     "wrong2": "el preparado"
     },
     "es_de": {
      "correct": "das Ei",
-     "near": "das Mehl",
-     "wrong": "das Kochrezept",
-     "wrong2": "das Nudelholz"
+     "near": "das Dotter",
+     "wrong": "das Klar",
+     "wrong2": "das Pulver"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "Espolvoree",
-     "near": "precalentar",
-     "wrong": "Engrase",
-     "wrong2": "Desmolde"
+     "near": "Vierta",
+     "wrong": "Extienda",
+     "wrong2": "Guarde"
     },
     "es_de": {
      "correct": "bestäuben Sie",
-     "near": "vorheizen",
-     "wrong": "fetten Sie aus",
-     "wrong2": "stürzen Sie"
+     "near": "gießen Sie",
+     "wrong": "streichen Sie aus",
+     "wrong2": "räumen Sie weg"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "Engrase",
-     "near": "precalentar",
-     "wrong": "Espolvoree",
-     "wrong2": "Desmolde"
+     "near": "Enharine",
+     "wrong": "Enjuague",
+     "wrong2": "Deje seca"
     },
     "es_de": {
      "correct": "fetten Sie aus",
-     "near": "vorheizen",
-     "wrong": "bestäuben Sie",
-     "wrong2": "stürzen Sie"
+     "near": "mehlen Sie aus",
+     "wrong": "spülen Sie aus",
+     "wrong2": "lassen Sie trocken"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "Desmolde",
-     "near": "precalentar",
-     "wrong": "Espolvoree",
-     "wrong2": "Engrase"
+     "near": "Deje en el molde",
+     "wrong": "Corte caliente",
+     "wrong2": "Vuelva a hornear"
     },
     "es_de": {
      "correct": "stürzen Sie",
-     "near": "vorheizen",
-     "wrong": "bestäuben Sie",
-     "wrong2": "fetten Sie aus"
+     "near": "lassen Sie ihn in der Form",
+     "wrong": "schneiden Sie ihn heiß",
+     "wrong2": "backen Sie noch einmal"
     }
    },
    "themes": [
@@ -440,15 +440,15 @@
    "mc": {
     "de_es": {
      "correct": "la receta (de cocina)",
-     "near": "precalentar",
-     "wrong": "la espátula",
-     "wrong2": "la tarjeta de crédito"
+     "near": "la lista de compras",
+     "wrong": "la indicación",
+     "wrong2": "la nota"
     },
     "es_de": {
      "correct": "das Kochrezept",
-     "near": "das Mehl",
-     "wrong": "das Ei",
-     "wrong2": "das Nudelholz"
+     "near": "das Kochbuch",
+     "wrong": "das Zutatenblatt",
+     "wrong2": "das Merkblatt"
     }
    },
    "themes": [
@@ -481,15 +481,15 @@
    "mc": {
     "de_es": {
      "correct": "el rodillo",
-     "near": "el rodilo",
-     "wrong": "el rodiyo",
-     "wrong2": "el horno"
+     "near": "el vaso",
+     "wrong": "el palo",
+     "wrong2": "el tubo"
     },
     "es_de": {
      "correct": "das Nudelholz",
-     "near": "das Mehl",
-     "wrong": "das Ei",
-     "wrong2": "das Kochrezept"
+     "near": "das Glas",
+     "wrong": "das Brett",
+     "wrong2": "das Rohr"
     }
    },
    "themes": [
@@ -525,15 +525,15 @@
    "mc": {
     "de_es": {
      "correct": "la espátula",
-     "near": "precalentar",
-     "wrong": "Espolvoree",
-     "wrong2": "la harina"
+     "near": "la cuchara",
+     "wrong": "la paleta",
+     "wrong2": "la cuchilla"
     },
     "es_de": {
      "correct": "der Teigschaber",
-     "near": "der Backofen",
-     "wrong": "der Holzbackofen",
-     "wrong2": "der Teig"
+     "near": "der Löffel",
+     "wrong": "der Quirl",
+     "wrong2": "der Spaten"
     }
    },
    "themes": [
@@ -566,15 +566,15 @@
    "mc": {
     "de_es": {
      "correct": "el papel de hornear",
-     "near": "el horno",
-     "wrong": "el horno de leña",
-     "wrong2": "el azúcar"
+     "near": "el papel aluminio",
+     "wrong": "el paño",
+     "wrong2": "el platón"
     },
     "es_de": {
      "correct": "das Backpapier",
-     "near": "das Mehl",
-     "wrong": "das Ei",
-     "wrong2": "das Kochrezept"
+     "near": "das Alupapier",
+     "wrong": "das Tuch",
+     "wrong2": "das Deckblatt"
     }
    },
    "themes": [
@@ -607,15 +607,15 @@
    "mc": {
     "de_es": {
      "correct": "la canela",
-     "near": "la harina",
-     "wrong": "Espolvoree",
-     "wrong2": "Desmolde"
+     "near": "la vainilla",
+     "wrong": "la nuez moscada",
+     "wrong2": "la pimienta"
     },
     "es_de": {
      "correct": "der Zimt",
-     "near": "der Backofen",
-     "wrong": "der Holzbackofen",
-     "wrong2": "der Teig"
+     "near": "der Vanillezucker",
+     "wrong": "der Nelkenstaub",
+     "wrong2": "der Kakao"
     }
    },
    "themes": [
