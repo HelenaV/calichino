@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.3.0';
+const APP_VERSION = '1.4.0';
 const STORE_KEY = 'calichino.state.v1';
 const DECKS = {
   verben:    { label: 'Verben' },
@@ -130,7 +130,7 @@ function hl(s) { return esc(s).replace(/\[\[(.+?)\]\]/g, '<span class="hl">$1</s
 function gapped(s) { return esc(s).replace(/\[\[(.+?)\]\]/g, '<span class="gap">&nbsp;?&nbsp;</span>'); }
 function plain(s) { return String(s).replace(/\[\[|\]\]/g, ''); }
 function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
-function show(id) { document.querySelectorAll('.screen').forEach(s => s.classList.toggle('active', s.id === id)); window.scrollTo(0, 0); }
+function show(id) { const t = document.getElementById('toast'); if (t && id !== 'session') t.classList.remove('show'); document.querySelectorAll('.screen').forEach(s => s.classList.toggle('active', s.id === id)); window.scrollTo(0, 0); }
 let toastT;
 function toast(msg) { const t = $('toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2600); }
 function prog(id, side) { const e = state.cards[id]; return e ? e[side] : undefined; }
@@ -166,11 +166,14 @@ function speak(text, slow) {
 }
 async function askCalichino(sentence, term) {
   const text = 'Frage zu: ' + plain(sentence) + ' – ' + term;
-  try {
-    if (navigator.share) { await navigator.share({ text }); return; }
-  } catch (e) { if (e && e.name === 'AbortError') return; }
-  try { await navigator.clipboard.writeText(text); toast('Kopiert – füge es bei Calichino ein'); }
-  catch (e) { prompt('Kopieren:', text); }
+  try { await navigator.clipboard.writeText(text); toast('Kopiert'); return; } catch (e) {}
+  try {   // older iOS: copy via a hidden textarea
+    const ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select();
+    const ok = document.execCommand('copy'); ta.remove();
+    if (ok) { toast('Kopiert'); return; }
+  } catch (e) {}
+  prompt('Kopieren:', text);
 }
 
 // ---------- home ----------
@@ -212,12 +215,12 @@ function renderHome() {
   // streak
   const st = streak();
   $('streakNum').textContent = st;
-  $('streakLabel').textContent = (st === 1 ? 'Tag' : 'Tage') + ' in Folge' + (state.meta.best > st ? ' · Rekord ' + state.meta.best : '');
+  $('streakBox').title = st + (st === 1 ? ' Tag' : ' Tage') + ' in Folge' + (state.meta.best > st ? ' · Rekord ' + state.meta.best : '');
   $('streakBox').classList.toggle('lit', !!rec.n);
   let dots = '';
   for (let d = t - 6; d <= t; d++) {
     const r = state.meta.days[d] || {};
-    dots += `<span class="dot ${r.n ? 'n' : ''} ${d === t ? 'today' : ''}" title="${r.r ? 'Wiederholung ✓' : ''}">${r.n ? '🔥' : '·'}${r.r ? '<i>✓</i>' : ''}</span>`;
+    dots += `<span class="dot ${r.n ? 'n' : ''} ${d === t ? 'today' : ''}">${r.n ? '🔥' : ''}${r.r ? '<i>✓</i>' : ''}</span>`;
   }
   $('streakDots').innerHTML = dots;
   // theme of the day + new session
@@ -225,25 +228,21 @@ function renderHome() {
   const { units, fromTheme } = newSessionUnits();
   $('themeEmoji').textContent = th ? th.emoji : '✨';
   $('themeTitle').textContent = th ? th.title : 'Neue Karten';
-  $('themeFocus').textContent = th ? 'Grammatik: ' + th.focus : '';
+  $('themeFocus').textContent = th ? th.focus : '';
   const doneNew = !!rec.n;
-  $('newStatus').textContent = doneNew ? '✓ Heute geschafft – Streak gesichert' :
-    units.length ? units.length + ' neue Karten · ca. 20 Min.' + (fromTheme < units.length ? ` (${fromTheme} aus dem Thema, Rest gemischt)` : '') : 'Keine neuen Karten mehr übrig';
+  $('newStatus').textContent = doneNew ? '✓ Geschafft' :
+    units.length ? units.length + ' Karten · ~20 Min.' + (fromTheme < units.length ? ' · teils gemischt' : '') : '';
   $('startBtn').disabled = !units.length;
-  $('startBtn').textContent = units.length ? (doneNew ? 'Noch mehr Neues lernen' : 'Neue Karten starten') : 'Alles Neue gelernt ✓';
+  $('startBtn').textContent = units.length ? (doneNew ? 'Noch eine Runde' : 'Los geht’s') : 'Alles gelernt ✓';
   $('newBox').classList.toggle('done', doneNew);
-  renderThemeList(th);
   // review block
   const due = dueUnits();
   const dp = due.filter(u => u.side === 'p').length, da = due.length - dp;
   $('dueNum').textContent = due.length;
-  $('dueSub').textContent = due.length ? `${dp} Verstehen · ${da} Abrufen` : (rec.r ? '✓ Heute erledigt' : 'Heute nichts fällig ✓');
-  $('reviewBtn').disabled = !due.length;
-  $('reviewBtn').textContent = due.length ? 'Wiederholung starten' : 'Wiederholung erledigt ✓';
+  $('dueSub').textContent = due.length ? 'fällig' : (rec.r ? 'erledigt ✓' : 'nichts fällig');
+  $('reviewBtn').hidden = !due.length;
   $('reviewBox').classList.toggle('done', !due.length);
-  const newAvail = newUnits().length;
   $('newPerDay').textContent = state.settings.newPerDay;
-  $('newTodayInfo').textContent = 'pro Runde · heute schon ' + newCountToday() + ' neue · ' + newAvail + ' noch unbekannt';
   $('slowToggle').setAttribute('aria-pressed', state.settings.slow ? 'true' : 'false');
   // deck chips
   const chips = $('deckChips'); chips.innerHTML = '';
@@ -268,24 +267,22 @@ function renderHome() {
     return { side, counts };
   });
   const max = Math.max(1, ...rows.flatMap(r => Object.values(r.counts)));
-  $('stats').innerHTML = rows.map(r => `<div class="stats-row"><div class="stats-label">${SIDE_LABEL[r.side]} <small>${r.side === 'p' ? 'ES → DE' : 'DE → ES'}</small></div><div class="stats">` +
+  $('stats').innerHTML = rows.map(r => `<div class="stats-row"><div class="stats-label">${SIDE_LABEL[r.side]}</div><div class="stats">` +
     ['N', 1, 2, 3, 4, 5, 6].map(k =>
-      `<div class="stat"><div class="n">${r.counts[k]}</div><div class="bar s${k}" style="height:${Math.round(40 * r.counts[k] / max)}px"></div><div class="l">${k}</div></div>`).join('') + '</div></div>').join('');
-  $('retiredCount').textContent = '(' + retiredUnits().length + ')';
+      `<div class="stat"><div class="n">${r.counts[k]}</div><div class="bar s${k}" style="height:${Math.round(34 * r.counts[k] / max)}px"></div></div>`).join('') + '</div></div>').join('');
+  $('retiredCount').textContent = retiredUnits().length;
   renderMarks();
-  if (!$('retiredList').hidden) renderRetired();
-  $('footer').textContent = 'Calichino ' + APP_VERSION + ' · ' + cards.length + ' Karten in ' + packsInfo.length + ' Paketen · offline bereit';
+  $('footer').textContent = 'Calichino ' + APP_VERSION + ' · ' + cards.length + ' Karten · offline bereit';
 }
 function renderThemeList(cur) {
   const list = $('themeList');
-  if (list.hidden) return;
   list.innerHTML = '';
   themes.forEach(t => {
     const left = themeNewUnits(t.id).filter(u => u.side === 'p').length;
     const b = document.createElement('button');
     b.className = 'theme-item' + (cur && cur.id === t.id ? ' on' : '');
-    b.innerHTML = `<span class="te">${t.emoji}</span><span class="tt"><b>${esc(t.title)}</b><small>${esc(t.focus)}</small></span><span class="tc">${left ? left + ' neu' : '✓'}</span>`;
-    b.onclick = () => { state.meta.themePick = { day: today(), id: t.id }; saveState(); list.hidden = true; $('themeBtn').textContent = 'Anderes Thema wählen'; renderHome(); toast('Heutiges Thema: ' + t.title); };
+    b.innerHTML = `<span class="te">${t.emoji}</span><span class="tt"><b>${esc(t.title)}</b><small>${esc(t.focus)}</small></span><span class="tc">${left ? left : '✓'}</span>`;
+    b.onclick = () => { state.meta.themePick = { day: today(), id: t.id }; saveState(); renderHome(); show('home'); };
     list.appendChild(b);
   });
 }
@@ -297,13 +294,13 @@ function retiredUnits() {
 function renderRetired() {
   const list = $('retiredList');
   const retired = retiredUnits();
-  if (!retired.length) { list.innerHTML = '<div class="muted small">Noch nichts aussortiert.</div>'; return; }
+  if (!retired.length) { list.innerHTML = '<div class="empty">Noch nichts aussortiert.</div>'; return; }
   list.innerHTML = '';
   retired.forEach(({ c, side }) => {
-    const row = document.createElement('div'); row.className = 'retired-item';
-    row.innerHTML = `<span><b>${esc(c.term)}</b> – ${esc(c.meaning)} <small class="muted">· ${SIDE_LABEL[side]}</small></span>`;
+    const row = document.createElement('div'); row.className = 'item';
+    row.innerHTML = `<span><b>${esc(c.term)}</b> – ${esc(c.meaning)}<br><small>${SIDE_LABEL[side]}</small></span>`;
     const b = document.createElement('button'); b.textContent = 'Zurückholen';
-    b.onclick = () => { delete state.cards[c.id][side]; saveState(); renderHome(); toast('„' + c.term + '“ (' + SIDE_LABEL[side] + ') ist wieder neu'); };
+    b.onclick = () => { delete state.cards[c.id][side]; saveState(); renderHome(); renderRetired(); toast('Wieder neu'); };
     row.appendChild(b); list.appendChild(row);
   });
 }
@@ -371,7 +368,6 @@ function startReviewSession() {
 }
 function beginSession(queue, type) {
   session = { type, queue, pos: 0, total: queue.length, shows: {}, repeats: {}, stats: { right: 0, wrong: 0, near: 0, retired: 0, sure: 0 } };
-  $('sessTitle').textContent = type === 'new' ? 'Neu' : 'Wiederholung';
   show('session'); next();
 }
 // ---------- theme of the day + streak ----------
@@ -430,11 +426,11 @@ function finish() {
   if (type === 'new') markDay('n'); else if (type === 'review' && !dueUnits().length) markDay('r');
   const due = dueUnits().length;
   $('doneEmoji').textContent = type === 'new' ? '🔥' : '🎉';
-  $('doneTitle').textContent = type === 'new' ? '¡Chivo! Neue Runde geschafft' : '¡Chivo! Wiederholung geschafft';
-  $('doneText').textContent = `Richtig: ${s.right} · Daneben: ${s.wrong} (knapp: ${s.near})` +
-    (s.retired || s.sure ? `\nAussortiert: ${s.retired} · Ziemlich sicher: ${s.sure}` : '') +
-    (type === 'new' ? `\n🔥 Streak: ${streak()} ${streak() === 1 ? 'Tag' : 'Tage'}` : '') +
-    (type === 'new' && due ? `\n\nWenn du bereit bist: ${due} Wiederholungen warten.` : '\n¡Nos vemos mañana!');
+  $('doneTitle').textContent = '¡Chivo!';
+  $('doneText').textContent = `${s.right} richtig · ${s.wrong} daneben` +
+    (s.retired || s.sure ? `\n${s.retired} aussortiert · ${s.sure} ziemlich sicher` : '') +
+    (type === 'new' ? `\n🔥 ${streak()} ${streak() === 1 ? 'Tag' : 'Tage'} in Folge` : '');
+  $('doneReview').textContent = due + ' Wiederholungen starten';
   $('doneReview').hidden = !(type === 'new' && due);
   session = null; show('done');
 }
@@ -442,44 +438,67 @@ function sentenceFor(card, stage, p) {
   if (stage <= 2 || !card.alts || !card.alts.length) return card.anchor;
   return card.alts[((p && p.r) || 0) % card.alts.length];
 }
-function metaHTML(card, dir, stage, item) {
-  const dl = dir === 'es_de' ? 'Verstehen · ES → DE' : 'Abrufen · DE → ES';
-  const st = item.kind === 'new' ? '<span class="badge newtag">NEU</span>' : `<span class="badge">Stufe ${stage}</span>`;
-  const ty = card.type ? `<span class="badge type ${card.type === 'Wendung' ? 'wendung' : ''}">${esc(card.type)}</span>` : '';
-  return `<div class="meta"><span class="badge dir ${dir === 'de_es' ? 'active' : ''}">${dl}</span>${ty}<span class="badge">${esc(DECKS[card.deck] ? DECKS[card.deck].label : card.deck)}</span>${st}</div>${markBtnHTML()}`;
+// ---------- card chrome: stage pips + two quiet icons ----------
+const ICON_STAR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg>';
+const ICON_STAR_ON = ICON_STAR.replace('fill="none"', 'fill="currentColor"');
+const ICON_ASK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 5.5h16v10H9l-4 3.5v-3.5H4z"/><path d="M10 9.2a2 2 0 113 1.7c-.6.4-1 .8-1 1.5" stroke-linecap="round"/><circle cx="12" cy="13.6" r=".4" fill="currentColor"/></svg>';
+function pipsHTML(stage, isNew) {
+  let h = '<div class="pips" aria-label="Stufe ' + (isNew ? 0 : stage) + ' von 6">';
+  for (let i = 1; i <= 6; i++) h += `<i class="${!isNew && i <= stage ? 'on' : ''}"></i>`;
+  return h + '</div>';
+}
+function topHTML(stage, isNew) {
+  return `<div class="card-top">${stage == null ? '<span></span>' : pipsHTML(stage, isNew)}<div class="icons">` +
+    `<button class="ic" data-mark aria-label="Wendung merken">${ICON_STAR}</button>` +
+    `<button class="ic" data-ask aria-label="Calichino fragen">${ICON_ASK}</button></div></div>`;
+}
+// Spanish sentence: tap = read aloud. A small speaker glyph shows only for the first few uses.
+function esHTML(sentEs, cls) {
+  const spk = (state.meta.spoke || 0) < 3 ? '<span class="spk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path d="M15.5 9.5a3.5 3.5 0 010 5"/></svg></span>' : '';
+  return `<div class="sentence speak ${cls || ''}" data-speak>${hl(sentEs)}${spk}</div>`;
+}
+function bindCard(root, card, sent) {
+  root.querySelectorAll('[data-speak]').forEach(el => el.onclick = ev => {
+    ev.stopPropagation();
+    speak(sent.es, false);
+    state.meta.spoke = (state.meta.spoke || 0) + 1; saveState();
+  });
+  const ask = root.querySelector('[data-ask]');
+  if (ask) ask.onclick = ev => { ev.stopPropagation(); askCalichino(sent.es, card.term); };
+  bindMark(root, card, sent);
 }
 function verbHint(card) {
   if (!card.verb) return '';
   const v = card.verb;
   return `<div class="hint">${esc(v.inf)} · ${esc(v.tense)} · ${esc(v.person)}</div>`;
 }
-// on ES→DE verb cards: show only the person (not infinitive/tense), because yo / él / usted often share one form
+// on ES→DE verb cards: show only the person, because yo / él / usted often share one form
 function personHint(card) {
   if (!card.verb || !card.verb.person || card.verb.person.includes('unpersönlich')) return '';
-  return `<div class="hint">Person: ${esc(card.verb.person)}</div>`;
+  return `<div class="hint">${esc(card.verb.person)}</div>`;
 }
 function explainHTML(card, sent) {
   let h = `<div class="term-line"><b>${esc(card.term)}</b> = ${esc(card.meaning)}</div>`;
   if (card.verb) h += `<div class="verbtag">${esc(card.verb.inf)} · ${esc(card.verb.tense)} · ${esc(card.verb.person)}</div>`;
+  if (card.tone === 'ironisch') h += `<div class="tone">😉 ironisch gemeint</div>`;
   if (card.note) h += `<div class="note">${esc(card.note)}</div>`;
-  if (card.origin) h += `<div class="origin"><b>💡 Herleitung</b> ${esc(card.origin)}</div>`;
+  if (card.origin) h += `<div class="origin"><b>💡 Herleitung</b>${esc(card.origin)}</div>`;
   return h;
 }
 // ---------- "Wendung merken" ----------
 function markKey(card, sent) { return card.id + '|' + plain(sent.es); }
 function isMarked(card, sent) { return state.marks.some(m => m.k === markKey(card, sent)); }
-function markBtnHTML() { return `<button class="mark-btn" data-mark="1">☆ Wendung merken</button>`; }
 function bindMark(root, card, sent) {
   const b = root.querySelector('[data-mark]');
   if (!b) return;
-  const paint = () => { const on = isMarked(card, sent); b.classList.toggle('on', on); b.textContent = on ? '★ Gemerkt' : '☆ Wendung merken'; };
+  const paint = () => { const on = isMarked(card, sent); b.classList.toggle('on', on); b.innerHTML = on ? ICON_STAR_ON : ICON_STAR; };
   paint();
   b.onclick = ev => {
     ev.stopPropagation();
     const k = markKey(card, sent);
     const i = state.marks.findIndex(m => m.k === k);
     if (i >= 0) { state.marks.splice(i, 1); toast('Nicht mehr gemerkt'); }
-    else { state.marks.push({ k, id: card.id, es: plain(sent.es), de: plain(sent.de), term: card.term, t: Date.now() }); toast('Gemerkt – Liste auf der Startseite'); }
+    else { state.marks.push({ k, id: card.id, es: plain(sent.es), de: plain(sent.de), term: card.term, t: Date.now() }); toast('Gemerkt ★'); }
     saveState(); paint();
   };
 }
@@ -492,47 +511,33 @@ async function sendMarks() {
   const text = marksText();
   try { if (navigator.share) { await navigator.share({ text }); return; } }
   catch (e) { if (e && e.name === 'AbortError') return; }
-  try { await navigator.clipboard.writeText(text); toast('Kopiert – füge es bei Calichino ein'); }
+  try { await navigator.clipboard.writeText(text); toast('Kopiert'); }
   catch (e) { prompt('Kopieren:', text); }
 }
 function renderMarks() {
-  $('marksCount').textContent = '(' + state.marks.length + ')';
+  $('marksCount').textContent = state.marks.length ? state.marks.length : '';
   const list = $('marksList');
-  if (list.hidden) return;
-  if (!state.marks.length) { list.innerHTML = '<div class="muted small">Noch nichts gemerkt. Tippe auf einer Karte auf „☆ Wendung merken“.</div>'; return; }
+  $('marksSend').hidden = !state.marks.length;
+  if (!state.marks.length) { list.innerHTML = '<div class="empty">Noch nichts gemerkt.<br>Tippe auf einer Karte auf ☆.</div>'; return; }
   list.innerHTML = '';
   state.marks.forEach(m => {
-    const row = document.createElement('div'); row.className = 'retired-item';
-    row.innerHTML = `<span><b>${esc(m.es)}</b><br><small class="muted">${esc(m.de)}</small></span>`;
+    const row = document.createElement('div'); row.className = 'item';
+    row.innerHTML = `<span><b>${esc(m.es)}</b><br><small>${esc(m.de)}</small></span>`;
     const b = document.createElement('button'); b.textContent = '✕'; b.setAttribute('aria-label', 'entfernen');
     b.onclick = () => { state.marks = state.marks.filter(x => x.k !== m.k); saveState(); renderMarks(); };
     row.appendChild(b); list.appendChild(row);
   });
 }
-function toolsHTML() {
-  return `<div class="tools"><button class="tool" data-t="speak">🔊 Vorlesen</button><button class="tool" data-t="slow">🐢 Langsam</button><button class="tool" data-t="ask">💬 Calichino fragen</button></div>`;
-}
-function bindTools(root, card, sent) {
-  root.querySelectorAll('.tool').forEach(b => b.onclick = ev => {
-    ev.stopPropagation();
-    const t = b.dataset.t;
-    if (t === 'speak') speak(sent.es, false);
-    else if (t === 'slow') speak(sent.es, true);
-    else if (t === 'ask') askCalichino(sent.es, card.term);
-  });
-}
-function knownRowHTML(side) {
-  const hint = side === 'p' ? 'gilt nur fürs Verstehen' : 'gilt nur fürs Abrufen';
-  return `<div class="known-row"><button class="k-retire" data-k="retire">Kenn ich sowieso</button><button class="k-sure" data-k="sure">Ziemlich sicher</button></div><div class="known-hint muted small">${hint}</div>`;
+function knownRowHTML() {
+  return `<div class="known-row"><button data-k="retire">Kenn ich sowieso</button><button data-k="sure">Ziemlich sicher</button></div>`;
 }
 function bindKnown(root, card, item) {
   root.querySelectorAll('[data-k]').forEach(b => b.onclick = ev => {
     ev.stopPropagation();
     newCountToday();
     const side = item.side;
-    if (b.dataset.k === 'retire') { retire(card.id, side); session.stats.retired++; toast(SIDE_LABEL[side] + ': aussortiert – kommt nie wieder'); }
-    else { setStage(card.id, side, 6); saveState(); session.stats.sure++; toast(SIDE_LABEL[side] + ': Stufe 6 – Wiedervorlage in ~3 Monaten'); }
-    // drop pending repeats of this unit
+    if (b.dataset.k === 'retire') { retire(card.id, side); session.stats.retired++; toast('Aussortiert'); }
+    else { setStage(card.id, side, 6); saveState(); session.stats.sure++; toast('Stufe 6 – in ~3 Monaten wieder'); }
     const key = unitKey(item);
     session.queue = session.queue.filter((q, i) => i <= session.pos || unitKey(q) !== key);
     session.total = session.queue.length;
@@ -540,7 +545,7 @@ function bindKnown(root, card, item) {
   });
 }
 
-// --- multiple choice ---
+// --- multiple choice: hero sentence + 2×2 tiles, no scrolling ---
 function renderMC(card, item, dir, stage) {
   const sent = card.anchor;
   const mc = card.mc[dir];
@@ -548,45 +553,41 @@ function renderMC(card, item, dir, stage) {
     { t: mc.correct, k: 'correct' }, { t: mc.near, k: 'near' },
     { t: mc.wrong, k: 'wrong' }, { t: mc.wrong2, k: 'wrong' }]);
   const area = $('cardArea');
-  let body;
-  if (dir === 'es_de') {
-    body = `<div class="prompt">Was bedeutet das Markierte?</div>
-      <div class="sentence">${hl(sent.es)}</div>${personHint(card)}`;
-  } else {
-    body = `<div class="prompt">Wie heißt das auf Spanisch?</div>
-      <div class="sentence">${hl(sent.de)}</div>
-      <div class="sentence sec">${gapped(sent.es)}</div>${verbHint(card)}`;
-  }
-  area.innerHTML = `<div class="card mc">${metaHTML(card, dir, stage, item)}${body}
-    ${item.kind === 'new' ? knownRowHTML(item.side) : ''}
-    ${dir === 'es_de' ? toolsHTML() : ''}
-    <div class="answer" hidden></div>
-    <div class="opts">${opts.map((o, i) => `<button class="opt" data-i="${i}">${esc(o.t)}</button>`).join('')}</div></div>
+  const isNew = item.kind === 'new';
+  const hero = dir === 'es_de'
+    ? esHTML(sent.es) + personHint(card)
+    : `<div class="sentence">${hl(sent.de)}</div><div class="sentence sec">${gapped(sent.es)}</div>${verbHint(card)}`;
+  area.innerHTML = `<div class="card mc">${topHTML(stage, isNew)}<div class="hero">${hero}</div>
+    ${isNew ? knownRowHTML() : ''}<div class="answer" hidden></div></div>
+    <div class="opts">${opts.map((o, i) => `<button class="opt" data-i="${i}">${esc(o.t)}</button>`).join('')}</div>
     <div class="actions" hidden><button class="act-next">Weiter</button></div>`;
   const root = area.querySelector('.card');
-  bindMark(root, card, sent);
-  if (dir === 'es_de') bindTools(root, card, sent);
-  if (item.kind === 'new') bindKnown(root, card, item);
+  bindCard(root, card, sent);
+  if (isNew) bindKnown(root, card, item);
   let answered = false;
-  root.querySelectorAll('.opt').forEach(btn => btn.onclick = () => {
+  area.querySelectorAll('.opt').forEach(btn => btn.onclick = () => {
     if (answered) return; answered = true;
     const o = opts[+btn.dataset.i];
     const correct = o.k === 'correct';
-    root.querySelectorAll('.opt').forEach((b, i) => {
+    area.querySelectorAll('.opt').forEach((b, i) => {
       if (opts[i].k === 'correct') b.classList.add('correct');
       else if (b === btn) b.classList.add('wrong'); else b.classList.add('dim');
     });
     const kr = root.querySelector('.known-row'); if (kr) kr.remove();
     onMCResult(card, item, correct, o.k);
+    const fb = correct ? '<div class="feedback good">✓ Richtig</div>' :
+      `<div class="feedback ${o.k === 'near' ? 'near' : 'bad'}">${o.k === 'near' ? 'Knapp daneben' : 'Leider falsch'} – richtig: ${esc(mc.correct)}</div>`;
     const ans = root.querySelector('.answer');
-    const fb = correct ? '<div class="feedback good">¡Correcto! ✓</div>' :
-      (o.k === 'near' ? '<div class="feedback near">Knapp daneben</div>' : '<div class="feedback bad">Leider falsch</div>');
-    ans.innerHTML = fb + `<div class="sentence">${hl(dir === 'es_de' ? sent.de : sent.es)}</div>` + explainHTML(card, sent) + (dir === 'de_es' ? toolsHTML() : '');
+    ans.innerHTML = fb + (dir === 'es_de' ? `<div class="sentence">${hl(sent.de)}</div>` : esHTML(sent.es)) + explainHTML(card, sent);
     ans.hidden = false;
-    if (dir === 'de_es') bindTools(ans, card, sent);
-    const act = area.querySelector('.actions'); act.hidden = false;
-    act.querySelector('.act-next').onclick = advance;
-    ans.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    root.querySelector('.hero').style.flex = 'none';
+    bindCard(ans, card, sent);
+    // after a short look at the coloured tiles, the tiles make room for the explanation
+    setTimeout(() => {
+      area.querySelector('.opts').hidden = true;
+      const act = area.querySelector('.actions'); act.hidden = false;
+      act.querySelector('.act-next').onclick = advance;
+    }, correct ? 350 : 900);
   });
 }
 function onMCResult(card, item, correct, kind) {
@@ -597,12 +598,11 @@ function onMCResult(card, item, correct, kind) {
     introduce(card.id, item.side);
     const p = prog(card.id, item.side);
     if (!correct) { p.l = (p.l || 0) + 1; if (err === 'near') p.nm = (p.nm || 0) + 1; else p.cl = (p.cl || 0) + 1; saveState(); }
-    // stage 1: always repeat later in this session
     requeue(item, correct ? 6 : (err === 'near' ? 2 : 4), 'practice');
   } else if (item.kind === 'review') {
     rate(card.id, item.side, correct, err);
     if (!correct) requeue(item, err === 'near' ? 2 : 4, 'practice');
-  } else { // practice repeat: no stage change, repeat again if wrong
+  } else {
     if (!correct) {
       const p = prog(card.id, item.side); if (p) { if (err === 'near') p.nm = (p.nm || 0) + 1; else p.cl = (p.cl || 0) + 1; saveState(); }
       requeue(item, err === 'near' ? 2 : 4, 'practice');
@@ -615,26 +615,27 @@ function renderFlip(card, item, dir, stage) {
   const p = prog(card.id, item.side);
   const sent = sentenceFor(card, stage, p);
   const area = $('cardArea');
-  const front = dir === 'es_de'
-    ? `<div class="prompt">Was bedeutet das? Sag es dir im Kopf.</div><div class="sentence">${hl(sent.es)}</div>${personHint(card)}`
-    : `<div class="prompt">Wie sagst du das auf Spanisch?</div><div class="sentence">${hl(sent.de)}</div>${verbHint(card)}`;
-  area.innerHTML = `<div class="card flip">${metaHTML(card, dir, stage, item)}
+  const front = dir === 'es_de' ? esHTML(sent.es) + personHint(card)
+    : `<div class="sentence">${hl(sent.de)}</div>${verbHint(card)}`;
+  const showHint = (state.meta.flips || 0) < 5;
+  area.innerHTML = `<div class="card flip">${topHTML(stage, false)}
     <div class="swipe-label yes">GEWUSST</div><div class="swipe-label no">NOCHMAL</div>
-    ${front}${dir === 'es_de' ? toolsHTML() : ''}
+    <div class="hero">${front}</div>
     <div class="answer" hidden></div>
-    <div class="tap-hint">Tippen zum Umdrehen · wischen ← nochmal / gewusst →</div></div>
-    <div class="actions"><button class="act-no">← Nochmal</button><button class="act-yes">Gewusst →</button></div>`;
+    ${showHint ? '<div class="flip-hint">Tippen zum Umdrehen</div>' : ''}</div>
+    <div class="actions"><button class="act-no">Nochmal</button><button class="act-yes">Gewusst</button></div>`;
   const root = area.querySelector('.card');
-  bindMark(root, card, sent);
-  if (dir === 'es_de') bindTools(root, card, sent);
+  bindCard(root, card, sent);
   let flipped = false;
   const flip = () => {
     if (flipped) return; flipped = true;
+    state.meta.flips = (state.meta.flips || 0) + 1; saveState();
     const ans = root.querySelector('.answer');
-    ans.innerHTML = `<div class="sentence">${hl(dir === 'es_de' ? sent.de : sent.es)}</div>` + explainHTML(card, sent) + (dir === 'de_es' ? toolsHTML() : '');
+    ans.innerHTML = (dir === 'es_de' ? `<div class="sentence">${hl(sent.de)}</div>` : esHTML(sent.es)) + explainHTML(card, sent);
     ans.hidden = false;
-    if (dir === 'de_es') bindTools(ans, card, sent);
-    root.querySelector('.tap-hint').textContent = 'wischen ← nochmal / gewusst →';
+    root.querySelector('.hero').style.flex = 'none';
+    bindCard(ans, card, sent);
+    const h = root.querySelector('.flip-hint'); if (h) h.remove();
   };
   let done = false;
   const decide = knew => {
@@ -690,31 +691,26 @@ function startPlacement() {
   if (!list.length) { toast('Keine unbekannten Karten mehr zum Einstufen'); return; }
   session = { placement: true, queue: list.map(u => ({ id: u.id, side: 'p', kind: 'place' })), pos: 0, total: list.length, shows: {}, repeats: {},
     stats: { right: 0, wrong: 0, near: 0, retired: 0, sure: 0, learn: 0 } };
-  $('sessTitle').textContent = 'Einstufen';
   show('session'); nextPlace();
 }
 function nextPlace() {
   if (session.pos >= session.queue.length) {
     const s = session.stats;
-    $('doneEmoji').textContent = '🎉'; $('doneTitle').textContent = '¡Chivo!'; $('doneReview').hidden = true;
-    $('doneText').textContent = `Verstehen – aussortiert: ${s.retired}\nZiemlich sicher (Stufe 6): ${s.sure}\nZum Lernen vorgemerkt: ${s.learn}\nDie Abrufen-Seite (DE → ES) kommt bei allen später als neue Karte.`;
+    $('doneEmoji').textContent = '⚡'; $('doneTitle').textContent = 'Eingestuft'; $('doneReview').hidden = true;
+    $('doneText').textContent = `${s.retired} aussortiert · ${s.sure} ziemlich sicher · ${s.learn} zum Lernen`;
     session = null; show('done'); return;
   }
   updateProgress();
   const card = byId[session.queue[session.pos].id];
   const area = $('cardArea');
-  area.innerHTML = `<div class="card place"><div class="meta"><span class="badge dir">Einstufen · Verstehen</span><span class="badge type ${card.type === 'Wendung' ? 'wendung' : ''}">${esc(card.type || '')}</span><span class="badge">${esc(DECKS[card.deck].label)}</span></div>${markBtnHTML()}
+  area.innerHTML = `<div class="card place">${topHTML(null)}
     <div class="swipe-label yes">KENN ICH</div><div class="swipe-label no">LERNEN</div>
-    <div class="prompt">Verstehst du das Markierte?</div>
-    <div class="sentence">${hl(card.anchor.es)}</div>
-    <div class="place-de">${hl(card.anchor.de)}</div>
-    <div class="term-line"><b>${esc(card.term)}</b> = ${esc(card.meaning)}</div>
-    ${toolsHTML()}
-    <div class="tap-hint">Gilt nur fürs Verstehen – Abrufen (DE → ES) lernst du trotzdem.<br>Wischen: ← lernen / kenn ich sowieso →</div></div>
-    <div class="actions"><button class="act-no" data-p="learn">Lernen</button><button class="act-known" data-p="sure">Ziemlich sicher</button><button class="act-yes" data-p="retire">Kenn ich sowieso</button></div>`;
+    <div class="hero">${esHTML(card.anchor.es)}
+    <div class="place-de">${hl(card.anchor.de)}</div></div>
+    <div class="flip-hint">← lernen · kenn ich →</div></div>
+    <div class="actions place"><button class="act-no" data-p="learn">Lernen</button><button class="act-known" data-p="sure">Ziemlich sicher</button><button class="act-yes" data-p="retire">Kenn ich</button></div>`;
   const root = area.querySelector('.card');
-  bindTools(root, card, card.anchor);
-  bindMark(root, card, card.anchor);
+  bindCard(root, card, card.anchor);
   const decide = what => {
     const s = session.stats;
     if (what === 'retire') { retire(card.id, 'p'); s.retired++; }
@@ -760,31 +756,21 @@ function wire() {
   $('startBtn').onclick = startNewSession;
   $('reviewBtn').onclick = startReviewSession;
   $('doneReview').onclick = startReviewSession;
-  $('themeBtn').onclick = () => {
-    const l = $('themeList'); l.hidden = !l.hidden;
-    $('themeBtn').textContent = l.hidden ? 'Anderes Thema wählen' : 'Themenliste ausblenden';
-    renderHome();
-  };
   $('placeBtn').onclick = startPlacement;
+  $('themeBtn').onclick = () => { renderThemeList(themeOfDay()); show('themes'); };
+  $('marksBtn').onclick = () => { renderMarks(); show('marks'); };
+  $('moreBtn').onclick = () => { renderHome(); show('more'); };
+  $('retiredBtn').onclick = () => { renderRetired(); show('retired'); };
+  document.querySelectorAll('[data-back]').forEach(b => b.onclick = () => { renderHome(); show(b.dataset.back || 'home'); });
   $('quitBtn').onclick = () => { session = null; renderHome(); show('home'); };
   $('doneBtn').onclick = () => { renderHome(); show('home'); };
-  $('newMinus').onclick = () => { state.settings.newPerDay = Math.max(0, state.settings.newPerDay - 5); saveState(); renderHome(); };
+  $('newMinus').onclick = () => { state.settings.newPerDay = Math.max(5, state.settings.newPerDay - 5); saveState(); renderHome(); };
   $('newPlus').onclick = () => { state.settings.newPerDay = Math.min(100, state.settings.newPerDay + 5); saveState(); renderHome(); };
   $('slowToggle').onclick = () => { state.settings.slow = !state.settings.slow; saveState(); renderHome(); };
   $('exportBtn').onclick = exportProgress;
   $('importBtn').onclick = () => $('importFile').click();
   $('importFile').onchange = e => { if (e.target.files[0]) importProgress(e.target.files[0]); e.target.value = ''; };
-  $('marksBtn').onclick = () => {
-    const l = $('marksList'); l.hidden = !l.hidden;
-    $('marksBtn').textContent = l.hidden ? 'Liste anzeigen' : 'Liste ausblenden';
-    renderMarks();
-  };
   $('marksSend').onclick = sendMarks;
-  $('retiredBtn').onclick = () => {
-    const l = $('retiredList'); l.hidden = !l.hidden;
-    $('retiredBtn').textContent = l.hidden ? 'Liste anzeigen' : 'Liste ausblenden';
-    if (!l.hidden) renderRetired();
-  };
 }
 
 if ('serviceWorker' in navigator) {

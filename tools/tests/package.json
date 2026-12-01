@@ -1,0 +1,11 @@
+{
+  "name": "calichino-tests",
+  "private": true,
+  "description": "Browser tests for Calichino (puppeteer-core + local Chrome). Run: npm install && npm test",
+  "scripts": {
+    "test": "node app.test.mjs && node layout.test.mjs"
+  },
+  "dependencies": {
+    "puppeteer-core": "^23.11.1"
+  }
+}

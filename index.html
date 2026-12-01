@@ -21,99 +21,87 @@
 
   <!-- HOME -->
   <section id="home" class="screen active">
-    <header class="home-head">
+    <header class="top">
       <div class="logo">Calichino</div>
-      <div class="tagline">Caliche &amp; Spanisch – ¡va pues!</div>
+      <div class="streak" id="streakBox" aria-label="Streak"><span class="flame">🔥</span><b id="streakNum">0</b></div>
     </header>
-
-    <div class="streak" id="streakBox">
-      <div class="flame">🔥</div>
-      <div class="streak-main"><div class="streak-num" id="streakNum">0</div><div class="streak-label" id="streakLabel">Tage in Folge</div></div>
-      <div class="streak-dots" id="streakDots"></div>
-    </div>
+    <div class="week" id="streakDots"></div>
 
     <div class="block" id="newBox">
-      <div class="block-kicker">1 · Neues lernen · Thema des Tages</div>
-      <div class="theme-head"><span class="theme-emoji" id="themeEmoji">✨</span><div><div class="theme-title" id="themeTitle"></div><div class="muted small" id="themeFocus"></div></div></div>
-      <div class="block-status" id="newStatus"></div>
-      <button class="btn-primary big" id="startBtn">Neue Karten starten</button>
-      <button class="btn-link" id="themeBtn">Anderes Thema wählen</button>
-      <div id="themeList" class="theme-list" hidden></div>
+      <div class="kicker">Heute neu</div>
+      <button class="theme-head" id="themeBtn" aria-label="Thema wechseln">
+        <span class="theme-emoji" id="themeEmoji">✨</span>
+        <span class="theme-txt"><span class="theme-title" id="themeTitle"></span><span class="theme-focus" id="themeFocus"></span></span>
+        <span class="chev">›</span>
+      </button>
+      <button class="btn-primary big" id="startBtn">Los geht’s</button>
+      <div class="status" id="newStatus"></div>
     </div>
 
-    <div class="block review" id="reviewBox">
-      <div class="block-kicker">2 · Wiederholung · extra, wenn du bereit bist</div>
-      <div class="due-row"><div class="due-num" id="dueNum">0</div><div><div class="due-label">fällig</div><div class="due-sub" id="dueSub"></div></div></div>
-      <button class="btn-secondary big" id="reviewBtn">Wiederholung starten</button>
+    <div class="block" id="reviewBox">
+      <div class="kicker">Wiederholung</div>
+      <div class="review-row">
+        <div class="due-num" id="dueNum">0</div>
+        <div class="due-sub" id="dueSub"></div>
+        <button class="btn-secondary" id="reviewBtn">Starten</button>
+      </div>
     </div>
 
-    <button class="btn-secondary wide" id="placeBtn">Schnell einstufen – Bekanntes aussortieren</button>
+    <nav class="dock">
+      <button id="placeBtn"><span>⚡</span>Einstufen</button>
+      <button id="marksBtn"><span>★</span>Gemerkt <small id="marksCount"></small></button>
+      <button id="moreBtn"><span>⚙︎</span>Mehr</button>
+    </nav>
+  </section>
 
-    <div class="panel">
-      <div class="panel-title">Stapel</div>
+  <!-- THEMES -->
+  <section id="themes" class="screen">
+    <header class="sub"><button class="back" data-back>‹</button><h2>Thema wählen</h2><span></span></header>
+    <div class="scroll theme-list" id="themeList"></div>
+  </section>
+
+  <!-- MARKS -->
+  <section id="marks" class="screen">
+    <header class="sub"><button class="back" data-back>‹</button><h2>Gemerkt</h2><span></span></header>
+    <div class="scroll list" id="marksList"></div>
+    <button class="btn-primary" id="marksSend">An Calichino schicken</button>
+  </section>
+
+  <!-- MORE / SETTINGS -->
+  <section id="more" class="screen">
+    <header class="sub"><button class="back" data-back>‹</button><h2>Mehr</h2><span></span></header>
+    <div class="group">
+      <div class="row"><span>Neue Karten pro Runde</span>
+        <div class="stepper"><button class="step" id="newMinus" aria-label="weniger">−</button><span id="newPerDay">15</span><button class="step" id="newPlus" aria-label="mehr">+</button></div></div>
+      <div class="row"><span>Langsam vorlesen</span><button class="toggle" id="slowToggle" aria-pressed="false"><span></span></button></div>
+      <button class="row link" id="retiredBtn"><span>Aussortiert</span><span class="muted"><span id="retiredCount"></span> ›</span></button>
+    </div>
+    <div class="group">
+      <div class="glabel">Stapel</div>
       <div class="chips" id="deckChips"></div>
     </div>
-
-    <div class="panel row">
-      <div>
-        <div class="panel-title">Neue Karten pro Runde</div>
-        <div class="muted small" id="newTodayInfo"></div>
-      </div>
-      <div class="stepper">
-        <button class="step" id="newMinus" aria-label="weniger">−</button>
-        <span id="newPerDay">15</span>
-        <button class="step" id="newPlus" aria-label="mehr">+</button>
-      </div>
-    </div>
-
-    <div class="panel">
-      <div class="panel-title">Fortschritt</div>
+    <div class="group">
+      <div class="glabel">Fortschritt <span class="muted">N · 1–6</span></div>
       <div class="stats-wrap" id="stats"></div>
-      <div class="muted small legend">N = neu · 1–2 Multiple Choice · 3–5 Umdrehkarte · 6 gemeistert</div>
     </div>
-
-    <div class="panel row">
-      <div>
-        <div class="panel-title">Langsam vorlesen</div>
-        <div class="muted small">Stimme spricht gemächlicher</div>
-      </div>
-      <button class="toggle" id="slowToggle" aria-pressed="false"><span></span></button>
-    </div>
-
-    <div class="panel">
-      <div class="panel-title">Gemerkte Wendungen <span class="muted small" id="marksCount"></span></div>
-      <div class="muted small">Mit „☆ Wendung merken“ auf einer Karte gesammelt – unabhängig davon, wie du das Wort bewertest. Schick sie mir, dann mache ich Wendungskarten daraus.</div>
-      <div class="row2" style="margin-top:8px">
-        <button class="btn-secondary" id="marksBtn">Liste anzeigen</button>
-        <button class="btn-secondary" id="marksSend">An Calichino schicken</button>
-      </div>
-      <div id="marksList" class="retired-list" hidden></div>
-    </div>
-
-    <div class="panel">
-      <div class="panel-title">Aussortiert <span class="muted small" id="retiredCount"></span></div>
-      <div class="muted small">Karten mit „Kenn ich sowieso“ kommen nie wieder. Hier kannst du sie zurückholen.</div>
-      <button class="btn-secondary wide" id="retiredBtn" style="margin-top:8px">Liste anzeigen</button>
-      <div id="retiredList" class="retired-list" hidden></div>
-    </div>
-
-    <div class="panel">
-      <div class="panel-title">Sicherung</div>
-      <div class="btn-row">
-        <button class="btn-secondary" id="exportBtn">Fortschritt sichern</button>
-        <button class="btn-secondary" id="importBtn">Sicherung laden</button>
-      </div>
+    <div class="group two">
+      <button class="btn-secondary" id="exportBtn">Sichern</button>
+      <button class="btn-secondary" id="importBtn">Laden</button>
       <input type="file" id="importFile" accept="application/json,.json" hidden>
     </div>
+    <div class="footer" id="footer"></div>
+  </section>
 
-    <div class="footer muted small" id="footer"></div>
+  <!-- RETIRED -->
+  <section id="retired" class="screen">
+    <header class="sub"><button class="back" data-back="more">‹</button><h2>Aussortiert</h2><span></span></header>
+    <div class="scroll list" id="retiredList"></div>
   </section>
 
   <!-- SESSION -->
   <section id="session" class="screen">
     <div class="topbar">
       <button class="icon-btn" id="quitBtn" aria-label="Beenden">✕</button>
-      <div class="sess-title" id="sessTitle"></div>
       <div class="progress"><div class="progress-fill" id="progFill"></div></div>
       <div class="counter" id="counter">0/0</div>
     </div>
@@ -126,8 +114,8 @@
       <div class="done-emoji" id="doneEmoji">🎉</div>
       <h1 id="doneTitle">¡Chivo!</h1>
       <p id="doneText"></p>
-      <button class="btn-secondary big" id="doneReview" hidden>Jetzt Wiederholung starten</button>
-      <button class="btn-primary big" id="doneBtn">Zurück</button>
+      <button class="btn-secondary big" id="doneReview" hidden>Wiederholung starten</button>
+      <button class="btn-primary big" id="doneBtn">Fertig</button>
     </div>
   </section>
 

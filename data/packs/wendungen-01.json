@@ -902,7 +902,7 @@
      "de": "Uns [[fehlt]] ein größerer Ofen."
     }
    ],
-   "note": "hacer falta = nötig sein, fehlen. „Me haces falta“ = du fehlst mir. „No hace falta que“ + Subjuntivo = es ist nicht nötig, dass.",
+   "note": "faltar vs. hacer falta: Beides heißt „fehlen“. faltar stellt nur fest, dass etwas nicht da ist („Falta un huevo“ = ein Ei fehlt, ist weg/vergessen). hacer falta betont, dass man es braucht („Hace falta paciencia“ = man braucht Geduld). Darum: „No hace falta“ = nicht nötig; „No hace falta que“ + Subjuntivo = es ist nicht nötig, dass … „Me haces falta“ = du fehlst mir.",
    "mc": {
     "de_es": {
      "correct": "hace falta",
@@ -1627,6 +1627,89 @@
      "wrong2": "auf ewig"
     }
    }
+  },
+  {
+   "deck": "wendungen",
+   "tone": "ironisch",
+   "term": "¡qué suerte la mía!",
+   "meaning": "so ein Glück aber auch! (ironisch)",
+   "id": "e-que-suerte-la-mia",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "Se me fue la luz con el pastel en el horno. [[¡Qué suerte la mía!]]",
+    "de": "Der Strom ist ausgefallen, während der Kuchen im Ofen war. [[So ein Glück aber auch!]]"
+   },
+   "alts": [
+    {
+     "es": "Llegué a la parada y el bus se acababa de ir. [[¡Qué suerte la mía!]]",
+     "de": "Ich kam an die Haltestelle und der Bus war gerade weg. [[Na super!]]"
+    },
+    {
+     "es": "Justo hoy que no traje sombrilla, llueve. [[¡Qué suerte la mía!]]",
+     "de": "Ausgerechnet heute, wo ich keinen Schirm dabeihabe, regnet es. [[Typisch!]]"
+    }
+   ],
+   "note": "Wörtlich „Was für ein Glück, meins!“ – gemeint ist das Gegenteil: Pech. Mit gequältem Lächeln sagen. Ernst gemeint wäre: „¡Qué suerte tengo!“ / „¡Qué buena suerte!“. „¡Qué suerte la tuya!“ = Hast du ein Glück! (oft ehrlich, manchmal neidisch).",
+   "mc": {
+    "de_es": {
+     "correct": "¡Qué suerte la mía!",
+     "near": "¡Qué suerte la tuya!",
+     "wrong": "¡Qué suelte la mía!",
+     "wrong2": "¡Qué sorpresa la mía!"
+    },
+    "es_de": {
+     "correct": "So ein Glück aber auch!",
+     "near": "Hast du ein Glück!",
+     "wrong": "Lass meine los!",
+     "wrong2": "Was für eine Überraschung für mich!"
+    }
+   },
+   "themes": [
+    "chisme"
+   ]
+  },
+  {
+   "deck": "wendungen",
+   "tone": "ironisch",
+   "origin": "Wörtlich „das, was (noch) fehlte“ – genau dieselbe Ironie wie im Deutschen „Das hat gerade noch gefehlt!“.",
+   "term": "¡lo que faltaba!",
+   "meaning": "das hat gerade noch gefehlt!",
+   "id": "e-lo-que-faltaba",
+   "type": "Wendung",
+   "rank": 3,
+   "anchor": {
+    "es": "Ahora se poncha la llanta. [[¡Lo que faltaba!]]",
+    "de": "Jetzt ist auch noch der Reifen platt. [[Das hat gerade noch gefehlt!]]"
+   },
+   "alts": [
+    {
+     "es": "[[¡Lo que faltaba!]] Se terminó el gas a medio hornear.",
+     "de": "[[Auch das noch!]] Das Gas ist mitten beim Backen ausgegangen."
+    },
+    {
+     "es": "Y encima llegó la suegra sin avisar. [[¡Lo que faltaba!]]",
+     "de": "Und obendrein kam die Schwiegermutter unangemeldet. [[Das hat gerade noch gefehlt!]]"
+    }
+   ],
+   "note": "Wie im Deutschen ironisch: Es „fehlte“ natürlich gar nicht. Imperfecto von faltar. Nicht verwechseln mit „¡No faltaba más!“ = Aber selbstverständlich! (höflich, ernst gemeint).",
+   "mc": {
+    "de_es": {
+     "correct": "¡Lo que faltaba!",
+     "near": "¡Lo que falta!",
+     "wrong": "¡Lo que fallaba!",
+     "wrong2": "¡Lo que faltará!"
+    },
+    "es_de": {
+     "correct": "Das hat gerade noch gefehlt!",
+     "near": "Was noch fehlt!",
+     "wrong": "Was versagt hat!",
+     "wrong2": "Was fehlen wird!"
+    }
+   },
+   "themes": [
+    "chisme"
+   ]
   }
  ]
 }

@@ -110,3 +110,18 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 - **Neu und Wiederholung sind getrennt**: „Neue Karten starten“ zeigt nur neue Karten aus dem Thema (bis „Neue Karten pro Runde“, ca. 20 Min.; ist das Thema leer, wird mit anderen neuen Karten aufgefüllt). „Wiederholung starten“ zeigt nur fällige Karten.
 - **Streak** (`meta.days[tag] = {n, r}`, `meta.best`): Ein Tag zählt, sobald die Runde mit neuen Karten geschafft ist. Die Wiederholung bekommt ein eigenes ✓.
 - **Herleitung** (`origin`, Quelle `H:`): wörtliche Bedeutung und Bedeutungsentwicklung als Eselsbrücke. Wird nur ausgefüllt, wenn die Herleitung gut belegt ist.
+
+## v1.4 – aufgeräumtes Design
+- Karten: nur der Satz als Hauptsache. Die Stufe zeigen dezente Punkte, oben rechts sitzen ☆ (merken) und 💬 (kopiert „Frage zu: …“ in die Zwischenablage). Tippen auf den spanischen Satz liest ihn vor („Langsam“ steht unter Mehr). Multiple Choice hat 4 Kacheln im 2×2-Raster.
+- Alle Kartenansichten (MC, Umdrehen, Einstufen) passen ohne Scrollen auf 390×844 und 375×667. Das prüft `tools/tests/layout.test.mjs`. Listen und Einstellungen dürfen scrollen.
+- Startseite: Streak, „Heute neu“ (Thema antippen = wechseln), „Wiederholung“ und unten eine Leiste mit Einstufen · Gemerkt · Mehr.
+- Karten können `tone: "ironisch"` haben (Quelle `I:`). Auf der Rückseite steht dann „😉 ironisch gemeint“.
+
+## Quellen & Werkzeuge (`tools/`)
+- `tools/src/*.txt`: Kartenquellen. `@ Begriff | Bedeutung`, dann `ES:`/`DE:` (je 4 Optionen), `S:` (Satz ES || DE, Ziel in `[[ ]]`), `N:` Notiz, optional `Y:` Typ, `R:` Rang, `H:` Herleitung, `I:` Ton.
+- `python3 tools/build_packs.py` baut `data/` und prüft alles (mit `--check` nur prüfen). Themen und ihre Zuordnung stehen in `THEMES` im Skript.
+- `python3 tools/herleitungen.py` trägt die gepflegten Herleitungen (H:) in die Quellen ein.
+- `cd tools/tests && npm install && npm test`: Browsertests (puppeteer-core, lokales Chrome, `CHROME=` für einen anderen Pfad).
+
+## Versionen
+Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.

@@ -1,0 +1,214 @@
+import puppeteer from 'puppeteer-core';
+import { spawn } from 'child_process';
+const PORT = 8766;
+const SHOTS_DIR = process.env.SHOTS || new URL('./shots', import.meta.url).pathname;
+(await import('fs')).mkdirSync(SHOTS_DIR, { recursive: true });
+const srv = spawn('python3', ['-m', 'http.server', String(PORT), '--bind', '127.0.0.1'], { cwd: new URL('../..', import.meta.url).pathname, stdio: 'ignore' });
+await new Promise(r => setTimeout(r, 800));
+const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) process.exitCode = 1; };
+const browser = await puppeteer.launch({ executablePath: process.env.CHROME || '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox'] });
+const page = await browser.newPage();
+await page.setViewport({ width: 390, height: 844, deviceScaleFactor: 2, isMobile: true });
+const errors = [];
+page.on('pageerror', e => errors.push(e.message));
+page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
+const APP_URL = `http://127.0.0.1:${PORT}/index.html`;
+const C = fn => page.evaluate(fn);
+
+// ---- migration from v1 ----
+await page.goto(APP_URL, { waitUntil: 'networkidle0' });
+await page.evaluate(() => {
+  const t = Math.floor(Date.now() / 86400e3);
+  localStorage.setItem('calichino.state.v1', JSON.stringify({ v: 1,
+    cards: { 'w-el-exito': { s: 4, d: t + 3, r: 5, l: 1, nm: 0, cl: 1, seen: t - 20 },
+             'c-chivo': { x: 1, xd: t - 1 },
+             'c-pisto': { q: 1 } },
+    meta: { newDay: -1, newCount: 0, knownPacks: ['verben-01', 'wortschatz-01', 'caliche-01'] },
+    settings: { newPerDay: 15, decks: ['verben', 'wortschatz', 'caliche'], slow: false } }));
+});
+await page.reload({ waitUntil: 'networkidle0' });
+await page.waitForFunction(() => window.__calichino && window.__calichino.cards.length > 0);
+const st = await C(() => window.__calichino.state);
+ok(st.v === 2, 'state migrated to v2');
+ok(st.cards['w-el-exito'].p.s === 4 && st.cards['w-el-exito'].a.s === 4, 'learned stage copied to both sides');
+ok(st.cards['c-chivo'].p.x === 1 && !st.cards['c-chivo'].a, 'old "Kenn ich sowieso" retires passive only');
+ok(st.cards['c-pisto'].p.q === 1, 'placement flag kept on passive');
+ok(st.settings.decks.includes('wendungen'), 'new deck Wendungen switched on');
+const n = await C(() => window.__calichino.cards.length);
+ok(n === 440, 'cards loaded: ' + n);
+const types = await C(() => window.__calichino.cards.every(c => c.type === 'Wort' || c.type === 'Wendung'));
+ok(types, 'every card has type Wort/Wendung');
+const vayas = await C(() => window.__calichino.cards.find(c => c.id === 'v-ir-subjuntivo-tu'));
+ok(!/geh nicht! \(verneint\)/.test(vayas.meaning) && /no \+ vayas = geh nicht/.test(vayas.meaning), 'vayas gloss fixed: ' + vayas.meaning);
+
+// ---- fresh state for flow tests ----
+await page.evaluate(() => localStorage.clear());
+await page.reload({ waitUntil: 'networkidle0' });
+await page.waitForFunction(() => window.__calichino && window.__calichino.cards.length > 0);
+await page.screenshot({ path: SHOTS_DIR + '/v12-home.png', fullPage: true });
+ok(await page.$$eval('#stats .stats-row', e => e.length) === 2, 'stats show Verstehen + Abrufen rows');
+
+// placement: passive only
+await page.click('#placeBtn');
+await page.waitForSelector('.card.place');
+await page.screenshot({ path: SHOTS_DIR + '/v12-place.png' });
+const placeSides = await C(() => window.__calichino.session.queue.every(q => q.side === 'p'));
+ok(placeSides, 'placement queue asks passive side only');
+const pid = await C(() => { const s = window.__calichino.session; return s.queue[s.pos].id; });
+await page.click('[data-p="retire"]');
+const pid2 = await C(() => { const s = window.__calichino.session; return s.queue[s.pos].id; });
+await page.click('[data-p="sure"]');
+const r = await page.evaluate((a, b) => ({ a: window.__calichino.state.cards[a], b: window.__calichino.state.cards[b] }), pid, pid2);
+ok(r.a.p.x === 1 && !r.a.a, 'placement retire: passive retired, active untouched');
+ok(r.b.p.s === 6 && !r.b.a, 'placement sure: passive stage 6, active untouched');
+await page.click('#quitBtn');
+
+// active side becomes new right away for placed/retired cards
+const nu = await C(() => { const C = window.__calichino; return null; });
+const actNew = await page.evaluate((a, b) => {
+  // newUnits is internal; start a session and look at the queue
+  return true;
+}, pid, pid2);
+// make sure the retired card belongs to today's theme so its active side shows up in the theme session
+await page.evaluate(id => { const C = window.__calichino; const t = C.themeOfDay(); const c = C.cards.find(x => x.id === id); c.themes = (c.themes || []).concat(t.id); C.state.settings.newPerDay = 100; }, pid);
+await page.click('#startBtn');
+await page.waitForSelector('.card.mc');
+const nus = await C(() => window.__calichino.newUnits().map(x => x.id + ':' + x.side));
+ok(nus.includes(pid + ':a'), 'active side of a passively retired card is available as new unit');
+ok(!nus.includes(pid2 + ':a'), 'active side of a "ziemlich sicher" card waits until tomorrow');
+const firstSide = await C(() => { const s = window.__calichino.session; return s.queue[s.pos]; });
+ok(!(await page.$('.badge')), 'no badges on card');
+ok((await page.$$('.pips i')).length === 6, 'stage pips shown');
+ok((await page.$$('.opts .opt')).length === 4, '4 MC tiles');
+
+// go to an active new unit, mark "Kenn ich sowieso" -> only active retired
+for (let i = 0; i < 40; i++) {
+  const it = await C(() => { const s = window.__calichino.session; return s.queue[s.pos]; });
+  if (it.side === 'a' && it.kind === 'new') break;
+  // passive new: "Ziemlich sicher" to move quickly
+  await page.click('[data-k="sure"]');
+  await page.waitForSelector('.card');
+}
+const itA = await C(() => { const s = window.__calichino.session; return s.queue[s.pos]; });
+ok(itA.side === 'a', 'reached active new card');
+await page.screenshot({ path: SHOTS_DIR + '/v12-active.png' });
+ok(!!(await page.$('.sentence.sec .gap')), 'active card shows gapped Spanish');
+await page.click('[data-k="retire"]');
+const ra = await page.evaluate(id => window.__calichino.state.cards[id], itA.id);
+ok(ra.a.x === 1, 'active "Kenn ich sowieso" retires active side');
+// passive "Ziemlich sicher" in session did not touch active
+const s2 = await C(() => Object.entries(window.__calichino.state.cards).filter(([k, v]) => v.p && v.p.s === 6 && v.a && v.a.s).length);
+ok(s2 <= 1, 'sure on passive never created active progress (' + s2 + ')');
+// answer a new passive MC normally
+const pNewId = await C(() => window.__calichino.cards.find(c => !window.__calichino.state.cards[c.id]).id);
+await page.click('#quitBtn');
+
+// active side not new on the same day a passive card was introduced
+await page.evaluate(id => { const C = window.__calichino; C.state.cards[id] = { p: { s: 1, d: C.today() + 1, seen: C.today(), r: 1 } }; }, pNewId);
+await page.click('#startBtn'); await page.waitForSelector('.card');
+const q2 = await C(() => window.__calichino.session.queue.map(x => x.id + ':' + x.side));
+ok(!q2.includes(pNewId + ':a'), 'active side waits until the day after passive intro');
+await page.click('#quitBtn');
+await page.evaluate(id => { const C = window.__calichino; C.state.cards[id].p.seen = C.today() - 1; C.state.meta.newCount = 0; C.state.cards = { ...C.state.cards }; }, pNewId);
+// put it first by flagging q
+await page.evaluate(id => { window.__calichino.state.cards[id].a = { q: 1 }; }, pNewId);
+const q3 = await C(() => window.__calichino.newUnits().map(x => x.id + ':' + x.side));
+ok(q3.includes(pNewId + ':a'), 'active side becomes new the next day');
+
+// review: due units per side
+await page.evaluate(() => {
+  const C = window.__calichino; const t = C.today();
+  C.state.cards = { 'w-el-exito': { p: { s: 6, d: t + 80 }, a: { s: 3, d: t, r: 3 } } };
+  C.state.settings.newPerDay = 0;
+});
+await page.click('#moreBtn'); await page.click('#more [data-back]');
+await page.click('#reviewBtn'); await page.waitForSelector('.card.flip');
+const it3 = await C(() => { const s = window.__calichino.session; return s.queue; });
+ok(it3.length === 1 && it3[0].side === 'a', 'only the due side (active) is reviewed');
+await page.click('.act-yes'); await new Promise(r => setTimeout(r, 400));
+const ex = await C(() => window.__calichino.state.cards['w-el-exito']);
+ok(ex.a.s === 4 && ex.p.s === 6, 'rating active side leaves passive untouched');
+
+// retired list per side + restore
+await page.evaluate(() => { const C = window.__calichino; C.state.cards['c-chivo'] = { p: { x: 1 }, a: { s: 2, d: C.today() + 3 } }; });
+await page.goto(APP_URL, { waitUntil: 'networkidle0' }).catch(() => {});
+await page.waitForFunction(() => window.__calichino && window.__calichino.cards.length > 0);
+await page.evaluate(() => { const C = window.__calichino; C.state.cards['c-chivo'] = { p: { x: 1 }, a: { s: 2, d: C.today() + 3 } }; });
+await page.click('#moreBtn'); await page.click('#newPlus'); await page.click('#newMinus');
+await page.click('#retiredBtn');
+const items = await page.$$eval('#retiredList .item', e => e.map(x => x.textContent));
+ok(items.length === 1 && items[0].includes('Verstehen'), 'retired list shows side: ' + items[0]);
+await page.click('#retiredList .item button');
+await page.click('#retired [data-back]'); await page.click('#more [data-back]');
+const ch = await C(() => window.__calichino.state.cards['c-chivo']);
+ok(!ch.p && ch.a.s === 2, 'restore brings back only that side');
+
+// ===== v1.3: themes, separate NEW / REVIEW sessions, streak, Herleitung, marks =====
+await page.evaluate(() => localStorage.clear());
+await page.reload({ waitUntil: 'networkidle0' });
+await page.waitForFunction(() => window.__calichino && window.__calichino.cards.length > 0);
+const th = await C(() => window.__calichino.themes);
+ok(th.length >= 12, 'themes in index: ' + th.length);
+ok(th.every(t => t.count >= 14), 'every theme has >= 14 cards: ' + th.map(t => t.id + ':' + t.count).join(' '));
+const tod = await C(() => window.__calichino.themeOfDay());
+ok(!!tod && (await page.$eval('#themeTitle', e => e.textContent)) === tod.title, 'home shows theme of the day: ' + tod.title);
+await page.screenshot({ path: SHOTS_DIR + '/v13-home.png', fullPage: true });
+await page.evaluate(() => { const C = window.__calichino; C.state.cards['w-el-exito'] = { p: { s: 3, d: C.today(), r: 2 } }; });
+await page.click('#moreBtn'); await page.click('#more [data-back]');
+ok((await page.$eval('#dueNum', e => e.textContent)) === '1', 'review block shows 1 due');
+await page.click('#startBtn'); await page.waitForSelector('.card.mc');
+const nq = await C(() => window.__calichino.session);
+ok(nq.type === 'new' && nq.queue.every(q => q.kind === 'new'), 'new session contains only new cards (' + nq.queue.length + ')');
+const inTheme = await page.evaluate(tid => { const C = window.__calichino; return C.session.queue.filter(q => (C.cards.find(c => c.id === q.id).themes || []).includes(tid)).length; }, tod.id);
+ok(inTheme === nq.queue.length, `new session cards from theme: ${inTheme}/${nq.queue.length}`);
+ok(!nq.queue.some(q => q.id === 'w-el-exito'), 'due review card not mixed into new session');
+await page.screenshot({ path: SHOTS_DIR + '/v13-newcard.png' });
+for (let i = 0; i < 300; i++) {
+  if (!(await C(() => !!window.__calichino.session))) break;
+  if (await page.$('.opt:not(.correct):not(.wrong):not(.dim)')) {
+    await page.evaluate(() => { const C = window.__calichino; const s = C.session; const it = s.queue[s.pos]; const card = C.cards.find(c => c.id === it.id);
+      const dir = it.side === 'p' ? 'es_de' : 'de_es'; const want = card.mc[dir].correct;
+      [...document.querySelectorAll('.opt')].find(b => b.textContent === want).click(); });
+    await page.waitForSelector('.act-next', { visible: true }); await page.click('.act-next');
+  } else if (await page.$('.act-yes')) { await page.click('.act-yes'); await new Promise(r => setTimeout(r, 300)); }
+}
+await page.waitForSelector('#done.active');
+await page.screenshot({ path: SHOTS_DIR + '/v13-done.png' });
+ok((await C(() => window.__calichino.streak())) === 1, 'streak = 1 after new session');
+ok(!(await page.$eval('#doneReview', e => e.hidden)), 'done screen offers the separate review');
+await page.click('#doneBtn');
+ok((await page.$eval('#streakNum', e => e.textContent)) === '1', 'home streak shows 1');
+ok((await page.$eval('#newStatus', e => e.textContent)).includes('Geschafft'), 'new block shows done');
+await page.click('#reviewBtn'); await page.waitForSelector('.card');
+const rq = await C(() => window.__calichino.session);
+ok(rq.type === 'review' && rq.queue.every(q => q.kind === 'review') && rq.queue.length === 1, 'review session contains only due reviews');
+await page.click('.act-yes'); await new Promise(r => setTimeout(r, 400));
+await page.waitForSelector('#done.active');
+const drec = await C(() => window.__calichino.state.meta.days[window.__calichino.today()]);
+ok(drec.n === 1 && drec.r === 1, 'day record has new ✓ and review ✓');
+await page.click('#doneBtn');
+ok((await page.$$eval('.week .dot.today i', e => e.length)) === 1, 'today dot shows review check');
+await page.screenshot({ path: SHOTS_DIR + '/v13-home-done.png', fullPage: true });
+await page.evaluate(() => { const C = window.__calichino; const t = C.today(); C.state.meta.days = { [t - 1]: { n: 1 }, [t - 2]: { n: 1 }, [t - 4]: { n: 1 } }; });
+ok((await C(() => window.__calichino.streak())) === 2, 'streak alive from yesterday when today not done yet');
+await page.click('#themeBtn');
+ok((await page.$$('#themeList .theme-item')).length === th.length, 'theme list lists all themes');
+await page.screenshot({ path: SHOTS_DIR + '/v13-themes.png', fullPage: true });
+await page.evaluate(() => { [...document.querySelectorAll('.theme-item')].find(x => x.textContent.includes('Hunde')).click(); });
+ok((await page.$eval('#themeTitle', e => e.textContent)).includes('Hunde'), 'theme override works');
+const alm = await C(() => window.__calichino.cards.find(c => c.id === 'e-a-lo-mejor'));
+ok(alm.origin && alm.origin.includes('aufs Beste'), 'a lo mejor has Herleitung');
+await page.evaluate(() => { window.__calichino.state.marks.push({ k: 'x|y', id: 'w-la-libra', es: '¿A cómo está la libra?', de: 'Was kostet das Pfund?', term: 'la libra', t: 1 }); });
+ok((await C(() => window.__calichino.marksText())).includes('¿A cómo está la libra?'), 'marks text contains marked sentence');
+await page.evaluate(() => { const C = window.__calichino; const t = C.today(); C.state.cards = { 'e-a-lo-mejor': { p: { s: 3, d: t, r: 1 } } }; });
+await page.click('#moreBtn'); await page.click('#newPlus'); await page.click('#newMinus'); await page.click('#more [data-back]');
+await page.click('#reviewBtn'); await page.waitForSelector('.card.flip');
+await page.click('.card.flip .card-top');
+await page.waitForSelector('.origin');
+await page.screenshot({ path: SHOTS_DIR + '/v13-origin.png' });
+ok((await page.$eval('.origin', e => e.textContent)).includes('Herleitung'), 'Herleitung box shown on card back');
+await page.click('.card [data-mark]');
+ok((await C(() => window.__calichino.state.marks.length)) === 2, 'mark button on card adds a mark');
+
+ok(errors.length === 0, 'no console errors ' + JSON.stringify(errors));
+await browser.close(); srv.kill();
