@@ -13,7 +13,8 @@ Checks, on every existing MC side (es_de / de_es) of every card in data/packs:
 
 Konjugation is allowed to use other persons, tenses or a similar verb as traps,
 so agreement / inflection / substring checks are skipped there. Placeholders,
-empties and duplicates still fail.
+empties, duplicates and sound-identical accent traps (dio/dió, vi/ví) still fail
+on every card type, including Konjugation.
 
 Usage:  python3 tools/tests/lint_distractors.py
 Exit 1 if any issue is found.
@@ -24,6 +25,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 PACKS = ROOT / 'data' / 'packs'
+TOOLS = ROOT / 'tools'
+if str(TOOLS) not in sys.path:
+    sys.path.insert(0, str(TOOLS))
+from es_stress import same_pronunciation  # noqa: E402
 
 ES_AGR = {
     'el': 'sg.m', 'un': 'sg.m',
@@ -189,9 +194,12 @@ def issues_for_side(card, side, opts, kind):
     lows = [v.lower() for v in vals]
     if any(vals) and len(set(lows)) < 4:
         found.append(f'duplicate options: {vals}')
+    corr = vals[0]
+    for r, v in zip(roles[1:], vals[1:]):
+        if v and corr and same_pronunciation(corr, v) and lows[0] != v.lower():
+            found.append(f'sound-identical accent {r}={v!r} vs correct {corr!r}')
     if kind == 'konjugation':
         return found  # other-person / other-tense traps are wanted
-    corr = vals[0]
     ca = es_agr(corr) if lang == 'es' else de_agr(corr)
     cn = es_num(corr) if lang == 'es' else None
     for r, v in zip(roles[1:], vals[1:]):
@@ -424,6 +432,26 @@ def main():
     # convaleciente/apuro on el compadre) are still caught when the lemma
     # has no overlap with the target and is unused in the sentences — those
     # should be removed in the source. Helper: note_unrelated_lemmas().
+
+    # tomar also means "to order" (especially drinks). It must never be a wrong option for pedir.
+    TOMAR = {'tomar', 'tomo', 'tomas', 'toma', 'tomamos', 'toman', 'tomé', 'tomó', 'tomaste',
+             'tomaron', 'tomaré', 'tomarás', 'tomará', 'tomaría', 'tome', 'tomes', 'tomen', 'tomando'}
+    PEDIR = {'pedir', 'pido', 'pides', 'pide', 'pedimos', 'piden', 'pedí', 'pediste', 'pidió',
+             'pidieron', 'pediré', 'pidas', 'pida', 'pidan', 'pidamos', 'pedido', 'pidiendo'}
+    for c in cards:
+        mc = (c.get('mc') or {}).get('de_es')
+        if not isinstance(mc, dict):
+            continue
+        inf = ((c.get('verb') or {}).get('inf') or '').lower()
+        corr = fold(mc.get('correct') or '').lower().strip()
+        head = corr.split()[0] if corr else ''
+        if inf != 'pedir' and head not in PEDIR:
+            continue
+        for r in ('near', 'wrong', 'wrong2'):
+            v = fold(mc.get(r) or '').lower().strip()
+            vhead = v.split()[0] if v else ''
+            if vhead in TOMAR:
+                problems.append(f"{c.get('id')} de_es: tomar-form {r}={mc.get(r)!r} is not a valid trap for pedir (tomar also means to order)")
 
     if problems:
         print(f'FAIL lint_distractors: {len(problems)} issue(s) on {len({p.split()[0] for p in problems})} cards')

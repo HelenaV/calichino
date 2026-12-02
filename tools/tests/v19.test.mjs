@@ -2,6 +2,7 @@
 // bring back a Neu card whose new due date sits on the +3-day window, wording.
 // v1.10: isGenuineNear (Knapp daneben only for a real near miss).
 import puppeteer from 'puppeteer-core';
+import { reveal } from './reveal.mjs';
 import { spawn } from 'child_process';
 const PORT = 8769;
 const srv = spawn('python3', ['-m', 'http.server', String(PORT), '--bind', '127.0.0.1'], { cwd: new URL('../..', import.meta.url).pathname, stdio: 'ignore' });
@@ -192,11 +193,17 @@ await page.click('#moreBtn'); await page.click('#more [data-back]');
 if (await page.$eval('#konjBtn', e => !e.hidden)) {
   await page.click('#konjBtn');
   await page.waitForSelector('.card.mc');
+  ok(!!(await page.$('.card-area.covered')), 'Konjugation starts covered (only German visible)');
+  ok(!!(await page.$('.reveal-hint')), 'Tippen zum Aufdecken is shown');
+  const hintCol = await page.$eval('.reveal-hint', e => getComputedStyle(e).color);
+  ok(!/blue|#00|#0[0-9a-f]f/i.test(hintCol), 'reveal hint is not blue: ' + hintCol);
+  await reveal(page);
   const before = await C(() => {
     const hint = document.querySelector('.hero .hint, .card > .hint');
     const tag = document.querySelector('.verbtag');
     const it = window.__calichino.session.queue[0];
     const card = window.__calichino.cards.find(c => c.id === it.id);
+    /* revealed by test */
     return { hint: hint && hint.textContent, tag: tag && tag.textContent, opts: [...document.querySelectorAll('.opt')].map(b => b.textContent.trim()), correct: card.mc.de_es.correct, tense: card.verb && card.verb.tense, inf: card.verb && card.verb.inf };
   });
   ok(!before.hint && !before.tag, 'Konjugation question has no verb/tense/person hint: ' + JSON.stringify(before));

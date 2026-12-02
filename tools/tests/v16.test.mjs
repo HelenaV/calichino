@@ -1,5 +1,6 @@
 // v1.6: three stages + migration, theme-grouped reviews, sentence builder, Konjugation mode
 import puppeteer from 'puppeteer-core';
+import { reveal } from './reveal.mjs';
 import { spawn } from 'child_process';
 const PORT = 8768;
 const srv = spawn('python3', ['-m', 'http.server', String(PORT), '--bind', '127.0.0.1'], { cwd: new URL('../..', import.meta.url).pathname, stdio: 'ignore' });
@@ -119,6 +120,7 @@ ok(allW.length === 0, 'every Wendung sentence gets >= 2 distractors' + (allW.len
 await page.evaluate(id => { const C = window.__calichino; const t = C.today(); C.state.cards = { [id]: { p: { s: 5, d: t + 20 }, a: { s: 2, d: t, r: 0 } } }; }, bid);
 await page.click('#moreBtn'); await page.click('#more [data-back]');
 await page.click('#reviewBtn'); await page.waitForSelector('.card.build');
+await reveal(page);
 let f = await fits(); ok(f.page && f.bottom && f.cardOverflow <= 0, 'builder fits at 375x667 ' + JSON.stringify(f));
 // tap the right words in order
 await page.evaluate(() => {
@@ -146,6 +148,7 @@ await page.click('#doneBtn');
 await page.evaluate(id => { const C = window.__calichino; const t = C.today(); C.state.cards[id].a = { s: 3, d: t, r: 1 }; }, bid);
 await page.click('#moreBtn'); await page.click('#more [data-back]');
 await page.click('#reviewBtn'); await page.waitForSelector('.card.build');
+await reveal(page);
 await page.evaluate(() => { const ts = [...document.querySelectorAll('.bank .tile')]; ts.slice(0, 3).forEach(t => t.click()); });
 await page.click('.act-check'); await page.waitForSelector('.verdict .v');
 const wrongV = await page.$eval('.verdict .v', e => e.textContent);
@@ -173,6 +176,7 @@ ok(await C(() => !window.__calichino.newUnits().some(u => window.__calichino.car
 ok(await C(() => window.__calichino.themes.every(t => !window.__calichino.cards.some(c => c.kind === 'konjugation' && (c.themes || []).includes(t.id)))), 'no Konjugation card in any theme');
 const nc0 = await C(() => window.__calichino.state.meta.newCount);
 await page.click('#konjBtn'); await page.waitForSelector('.card.mc');
+await reveal(page);
 const kq = await C(() => window.__calichino.session);
 ok(kq.type === 'konj' && kq.queue.every(q => q.side === 'a') && kq.queue.length <= 12, 'Konjugation round: verb forms only, Abrufen side (' + kq.queue.length + ')');
 ok(!!(await page.$('.sentence.sec .gap')) && (await page.$$('.opts .opt')).length === 4, 'gap sentence with 4 verb forms');
@@ -189,6 +193,7 @@ await page.evaluate(id => { const C = window.__calichino; C.state.cards[id].a.d 
 await page.click('#moreBtn'); await page.click('#more [data-back]');
 ok((await page.$eval('#konjSub', e => e.textContent)).includes('1 fällig'), 'due verb forms shown in the Konjugation block');
 await page.click('#konjBtn'); await page.waitForSelector('.card.mc');
+await reveal(page);
 ok(await C(() => { const s = window.__calichino.session; return s.queue.length === 1 && s.queue[0].kind === 'review'; }), 'due verb forms are reviewed separately from new forms');
 await page.evaluate(() => { const C = window.__calichino; const s = C.session; const it = s.queue[s.pos]; const c = C.cards.find(x => x.id === it.id);
   [...document.querySelectorAll('.opt')].find(b => b.textContent === c.mc.de_es.correct).click(); });

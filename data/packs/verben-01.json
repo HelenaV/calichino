@@ -166,7 +166,7 @@
      "correct": "sé",
      "near": "eres",
      "wrong": "seas",
-     "wrong2": "se"
+     "wrong2": "era"
     },
     "es_de": {
      "correct": "sei",
@@ -553,7 +553,7 @@
      "correct": "ve",
      "near": "vas",
      "wrong": "vayas",
-     "wrong2": "vé"
+     "wrong2": "iba"
     },
     "es_de": {
      "correct": "geh",
@@ -2144,7 +2144,7 @@
      "correct": "salió",
      "near": "salía",
      "wrong": "ha salido",
-     "wrong2": "salíó"
+     "wrong2": "salío"
     },
     "es_de": {
      "correct": "wurde",
@@ -2316,7 +2316,7 @@
      "correct": "dio",
      "near": "daba",
      "wrong": "ha dado",
-     "wrong2": "dió"
+     "wrong2": "dío"
     },
     "es_de": {
      "correct": "gab",
@@ -2359,7 +2359,7 @@
      "correct": "dé",
      "near": "da",
      "wrong": "dio",
-     "wrong2": "de"
+     "wrong2": "diera"
     },
     "es_de": {
      "correct": "geben",
@@ -2445,7 +2445,7 @@
      "correct": "vi",
      "near": "veía",
      "wrong": "he visto",
-     "wrong2": "ví"
+     "wrong2": "vide"
     },
     "es_de": {
      "correct": "sah",
@@ -2888,7 +2888,7 @@
   {
    "deck": "verben",
    "term": "pido",
-   "meaning": "ich bitte um / bestelle",
+   "meaning": "ich bitte um",
    "verb": {
     "inf": "pedir",
     "tense": "Presente",
@@ -2899,20 +2899,20 @@
    "rank": 2,
    "kind": "konjugation",
    "anchor": {
-    "es": "Siempre [[pido]] un licuado de mango.",
-    "de": "Ich [[bestelle]] immer einen Mango-Smoothie."
+    "es": "Te [[pido]] un favor: cuídame el puesto.",
+    "de": "Ich [[bitte]] dich um einen Gefallen: pass auf meinen Stand auf."
    },
    "alts": [
     {
-     "es": "Te [[pido]] un favor: cuídame el puesto.",
-     "de": "Ich [[bitte]] dich um einen Gefallen: pass auf meinen Stand auf."
-    },
-    {
      "es": "[[Pido]] disculpas por el retraso.",
      "de": "Ich [[bitte]] um Entschuldigung für die Verspätung."
+    },
+    {
+     "es": "Le [[pido]] permiso para salir un poco más temprano.",
+     "de": "Ich [[bitte]] um Erlaubnis, etwas früher zu gehen."
     }
    ],
-   "note": "e → i: pido, pides, pide, pedimos, piden. Achtung: „pedo“ ist vulgär (Furz / Problem / betrunken) – das falsche e ist hier wirklich peinlich!",
+   "note": "e → i: pido, pides, pide, pedimos, piden. „pedo“ klingt fast gleich, ist aber ein anderes Wort (Furz; in SV/MX auch betrunken / Ärger). Im Restaurant ein Getränk nehmen heißt tomar, nicht pedir: „Siempre tomo un licuado de mango.“",
    "mc": {
     "de_es": {
      "correct": "pido",
@@ -2921,7 +2921,7 @@
      "wrong2": "pedo"
     },
     "es_de": {
-     "correct": "bestelle",
+     "correct": "bitte um",
      "near": "einmal, abgeschlossen",
      "wrong": "wird",
      "wrong2": "würde"
@@ -2951,8 +2951,8 @@
      "de": "Mein Schwager [[bat]] mich, ihm das Auto zu leihen."
     },
     {
-     "es": "¿Qué [[pidió]] tu hermana?",
-     "de": "Was [[hat]] deine Schwester [[bestellt]]?"
+     "es": "¿Qué [[pidió]] tu hermana en la panadería?",
+     "de": "Was [[hat]] deine Schwester in der Bäckerei [[bestellt]]?"
     }
    ],
    "note": "e → i in der 3. Person Indefinido: pidió, pidieron (aber pedí, pediste). Ebenso seguir, servir, repetir.",
@@ -3037,8 +3037,8 @@
      "de": "[[Bitte]] deinen Onkel nicht um Geld."
     },
     {
-     "es": "Cuando [[pidas]] la comida, pide sin cebolla para mí.",
-     "de": "Wenn du das Essen [[bestellst]], bestell für mich ohne Zwiebeln."
+     "es": "Cuando [[pidas]] la receta, anótala bien.",
+     "de": "Wenn du um das Rezept [[bittest]], schreib es gut auf."
     }
    ],
    "note": "Subjuntivo mit i im ganzen Paradigma: pida, pidas, pidamos, pidan. „No le pidas …“ = verneinter Imperativ (no + Subjuntivo; bejaht: ¡pide!).",

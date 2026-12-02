@@ -1,5 +1,6 @@
 // Scans EVERY card (both sides) in the answered MC state (knapp daneben) at 375x667 and lists any whose explanation would need scrolling. Slow (~8 min): node scan-all.mjs  (builder: scan-builder.mjs)
 import puppeteer from 'puppeteer-core';
+import { reveal } from './reveal.mjs';
 const ONLY = process.env.ONLY ? process.env.ONLY.split(',') : null; // e.g. ONLY=id1,id2 node scan-all.mjs
 import { spawn } from 'child_process';
 const srv = spawn('python3', ['-m','http.server','8771','--bind','127.0.0.1'], { cwd: new URL('../..', import.meta.url).pathname, stdio: 'ignore' });
@@ -17,6 +18,7 @@ for (const side of ['p','a']) { const ids = await page.evaluate((side, only) => 
   await page.evaluate(() => document.querySelector('[data-k="sure"]').click());
   for (let i = 0; i < ids.length; i++) {
     await page.waitForSelector('.card');
+    await reveal(page);
     const isMC = await page.$('.card.mc');
     if (!isMC) { // flip (stage>2 not expected for fresh) – skip
       await page.evaluate(() => document.querySelector('.act-yes').click()); await new Promise(r => setTimeout(r, 260)); continue; }

@@ -1,6 +1,7 @@
 // Scans EVERY Wendung (Abrufen) in the sentence builder at 375x667, for every sentence it can show:
 // all tiles tapped into the line (tallest state) and the answered state. node scan-builder.mjs
 import puppeteer from 'puppeteer-core';
+import { reveal } from './reveal.mjs';
 import { spawn } from 'child_process';
 const srv = spawn('python3', ['-m', 'http.server', '8772', '--bind', '127.0.0.1'], { cwd: new URL('../..', import.meta.url).pathname, stdio: 'ignore' });
 await new Promise(r => setTimeout(r, 800));
@@ -13,6 +14,7 @@ const res = [];
 for (const [id, r] of jobs) {
   await page.evaluate((id, r) => { const C = window.__calichino; const t = C.today(); C.state.cards = { [id]: { a: { s: 2, d: t, r } } }; C.startReviewSession(); }, id, r);
   await page.waitForSelector('.card.build');
+  await reveal(page);
   const m = await page.evaluate(() => {
     document.querySelectorAll('.bank .tile').forEach(t => t.click());
     const H = innerHeight, card = document.querySelector('.card');

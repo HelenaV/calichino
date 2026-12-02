@@ -1,4 +1,5 @@
 import puppeteer from 'puppeteer-core';
+import { reveal } from './reveal.mjs';
 import { spawn } from 'child_process';
 const PORT = 8766;
 const SHOTS_DIR = process.env.SHOTS || new URL('./shots', import.meta.url).pathname;
@@ -91,8 +92,11 @@ for (let i = 0; i < 40; i++) {
 }
 const itA = await C(() => { const s = window.__calichino.session; return s.queue[s.pos]; });
 ok(itA.side === 'a', 'reached active new card');
+ok(!!(await page.$('.card-area.covered')), 'DE→ES starts covered');
+await reveal(page);
 await page.screenshot({ path: SHOTS_DIR + '/v12-active.png' });
 ok(!!(await page.$('.sentence.sec .gap')), 'active card shows gapped Spanish');
+ok(!(await page.$('.card-area.covered')), 'tap uncovers cloze and options');
 await page.click('[data-k="retire"]');
 const ra = await page.evaluate(id => window.__calichino.state.cards[id], itA.id);
 ok(ra.a.x === 1, 'active "Kenn ich sowieso" retires active side');

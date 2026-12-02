@@ -1,5 +1,6 @@
 // v1.11: local usage log (IndexedDB), export payload, events around a session.
 import puppeteer from 'puppeteer-core';
+import { reveal } from './reveal.mjs';
 import { spawn } from 'child_process';
 const PORT = 8771;
 const srv = spawn('python3', ['-m', 'http.server', String(PORT), '--bind', '127.0.0.1'], { cwd: new URL('../..', import.meta.url).pathname, stdio: 'ignore' });
@@ -25,7 +26,7 @@ const iso = await C(() => window.__calichino.log.localISO());
 ok(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}[+-]\d{2}:\d{2}$/.test(iso), 'localISO has offset, not Z: ' + iso);
 
 await C(() => window.__calichino.log.clear());
-await C(() => window.__calichino.log.event('app_open', { version: '1.11.0', cards: 1 }));
+await C(() => window.__calichino.log.event('app_open', { version: 'test', cards: 1 }));
 await C(() => window.__calichino.log.ready());
 // restart a clean log for the real flow: reload after clear so app_open is from this run
 await C(() => window.__calichino.log.clear());
@@ -38,7 +39,7 @@ const opened = await C(async () => {
   return ev.filter(e => e.type === 'app_open');
 });
 ok(opened.length >= 1, 'app_open is recorded');
-ok(opened[0] && opened[0].version === '1.11.0' && typeof opened[0].cards === 'number' && opened[0].cards > 0, 'app_open has version and card count');
+ok(opened[0] && /^\d+\.\d+\.\d+$/.test(opened[0].version) && typeof opened[0].cards === 'number' && opened[0].cards > 0, 'app_open has version and card count: ' + (opened[0] && opened[0].version));
 ok(opened.every(e => !('name' in e) && !e.email), 'app_open has no personal name');
 
 // Mehr UI
@@ -84,6 +85,7 @@ const kind = await C(() => {
 ok(kind.type === 'new' && kind.sid, 'session has type and sid');
 
 if (kind.hasOpt) {
+  await reveal(page);
   await page.click('.opts .opt');
   await page.waitForFunction(() => document.querySelector('.verdict .v'));
 }
@@ -117,7 +119,7 @@ const payload = await C(async () => {
   return { name, payload };
 });
 ok(/^calichino-log-\d{4}-\d{2}-\d{2}\.json$/.test(payload.name), 'export filename: ' + payload.name);
-ok(payload.payload.app === 'calichino' && payload.payload.version === '1.11.0' && typeof payload.payload.cards === 'number', 'export header has app, version, cards');
+ok(payload.payload.app === 'calichino' && /^\d+\.\d+\.\d+$/.test(payload.payload.version) && typeof payload.payload.cards === 'number', 'export header has app, version, cards: ' + payload.payload.version);
 ok(payload.payload.summary && typeof payload.payload.summary.events === 'number', 'export has summary header');
 ok(Array.isArray(payload.payload.events) && payload.payload.events.length >= 3, 'export contains events');
 ok(!JSON.stringify(payload.payload).includes('Evelyn') && !('name' in payload.payload && payload.payload.name && /Evelyn/.test(payload.payload.name)), 'export has no personal name');
@@ -152,7 +154,58 @@ const confirmed = await C(() => window._c);
 ok(confirmed && confirmed[0] && /löschen/.test(confirmed[0]), 'Log löschen asks for confirm');
 ok(left === 0, 'log is empty after confirm, got ' + left);
 
+// DE→ES / Konjugation: covered until tap, reveal event, timer starts at reveal
+await page.evaluate(() => {
+  try { document.querySelector('#quitBtn') && document.querySelector('#quitBtn').click(); } catch (e) {}
+  const back = document.querySelector('#more [data-back]');
+  if (back) back.click();
+});
+await page.waitForSelector('#home.screen.active, #done.screen.active');
+const homeReady = await C(() => !document.querySelector('#konjBtn')?.hidden);
+if (homeReady || true) {
+  await page.evaluate(() => {
+    const C = window.__calichino;
+    const t = C.today();
+    C.state.cards = {};
+    C.state.meta = { newDay: t, newCount: 0, knownPacks: [], days: {}, best: 0, themePick: C.state.meta.themePick };
+  });
+  await page.click('#moreBtn');
+  await page.click('#more [data-back]');
+  if (await page.$eval('#konjBtn', e => !e.hidden)) {
+    await C(() => window.__calichino.log.clear());
+    await page.click('#konjBtn');
+    await page.waitForSelector('#session.screen.active .card');
+    const cov = await C(() => {
+      const area = document.querySelector('.card-area');
+      const sec = document.querySelector('.sentence.sec');
+      const opts = document.querySelector('.opts');
+      const hint = document.querySelector('.reveal-hint');
+      return {
+        covered: area.classList.contains('covered'),
+        hint: hint && hint.textContent,
+        secDisplay: sec ? getComputedStyle(sec).display : 'missing',
+        optsDisplay: opts ? getComputedStyle(opts).display : 'missing'
+      };
+    });
+    ok(cov.covered && /Aufdecken/.test(cov.hint || ''), 'Konjugation shows only German plus hint: ' + JSON.stringify(cov));
+    ok(cov.secDisplay === 'none' && cov.optsDisplay === 'none', 'cloze and options are hidden until tap: ' + JSON.stringify(cov));
+    await new Promise(r => setTimeout(r, 40));
+    await reveal(page);
+    await C(() => window.__calichino.log.ready());
+    const evs = await C(async () => await window.__calichino.log.all());
+    const rev = evs.filter(e => e.type === 'reveal');
+    ok(rev.length >= 1 && typeof rev[0].thinkMs === 'number' && rev[0].thinkMs >= 0 && rev[0].dir === 'DE→ES', 'reveal is logged with thinkMs: ' + JSON.stringify(rev[0] || null));
+    const after = await C(() => ({
+      covered: document.querySelector('#cardArea').classList.contains('covered'),
+      opts: document.querySelectorAll('.opts .opt').length,
+      secDisplay: getComputedStyle(document.querySelector('.sentence.sec')).display
+    }));
+    ok(!after.covered && after.opts === 4 && after.secDisplay !== 'none', 'after tap, cloze and 4 options are visible: ' + JSON.stringify(after));
+  }
+}
+
 ok(errors.length === 0, 'no page errors: ' + errors.slice(0, 3).join(' | '));
+
 
 await browser.close();
 srv.kill();

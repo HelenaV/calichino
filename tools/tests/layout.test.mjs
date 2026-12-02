@@ -1,4 +1,5 @@
 import puppeteer from 'puppeteer-core';
+import { reveal } from './reveal.mjs';
 import { spawn } from 'child_process';
 const PORT = 8767;
 const srv = spawn('python3', ['-m', 'http.server', String(PORT), '--bind', '127.0.0.1'], { cwd: new URL('../..', import.meta.url).pathname, stdio: 'ignore' });
@@ -40,14 +41,17 @@ for (const [w, h] of [[390, 844], [375, 667]]) {
     return best; });
   for (const side of ['p', 'a']) {
     await page.click('#startBtn'); await page.waitForSelector('.card.mc');
+  await reveal(page);
     // swap first queue item for the worst-case card on this side
     await page.evaluate((id, side) => { const s = window.__calichino.session; s.queue[s.pos] = { id, side, kind: 'new' }; }, worst.id, side);
     await page.click('#quitBtn'); // re-render via restart with patched queue
     await page.click('#startBtn'); await page.waitForSelector('.card.mc');
+  await reveal(page);
     await page.evaluate((id, side) => { const s = window.__calichino.session; s.queue.splice(s.pos + 1, 0, { id, side, kind: 'new' }); }, worst.id, side);
     // advance to it: retire current then re-render through known button
     await page.evaluate(() => document.querySelector('[data-k="sure"]').click());
     await page.waitForSelector('.card.mc');
+  await reveal(page);
     const cur = await page.evaluate(() => { const s = window.__calichino.session; return s.queue[s.pos].id; });
     const f = await fits();
     ok(cur === worst.id && f.page && f.bottom && f.cardOverflow <= 0, `${tag} worst-case MC (${side}) fits [${worst.id}]: ${JSON.stringify(f)}`);
@@ -56,6 +60,7 @@ for (const [w, h] of [[390, 844], [375, 667]]) {
   }
   // normal MC new card + answered state
   await page.click('#startBtn'); await page.waitForSelector('.card.mc');
+  await reveal(page);
   let f = await fits(); ok(f.page && f.bottom && f.cardOverflow <= 0, `${tag} MC fits ${JSON.stringify(f)}`);
   await page.screenshot({ path: `${OUT}/mc-${tag}.png` });
   await page.evaluate(() => { const C = window.__calichino; const s = C.session; const it = s.queue[s.pos]; const card = C.cards.find(c => c.id === it.id);
@@ -70,8 +75,9 @@ for (const [w, h] of [[390, 844], [375, 667]]) {
   const sentTop = () => page.evaluate(() => { const r = document.querySelector('.card .hero .sentence').getBoundingClientRect(); return Math.round(r.top * 10) / 10; });
   for (const [label, pick, id, side] of [['correct', 'correct', null, null], ['wrong', 'wrong', null, null], ['spelling-near', 'near', 'w-la-mantequilla', 'a']]) {
     await page.click('#startBtn'); await page.waitForSelector('.card.mc');
+  await reveal(page);
     if (id) { await page.evaluate((id, side) => { const s = window.__calichino.session; s.queue.splice(s.pos + 1, 0, { id, side: side || 'p', kind: 'new' }); }, id, side);
-      await page.evaluate(() => document.querySelector('[data-k="sure"]').click()); await page.waitForSelector('.card.mc'); }
+      await page.evaluate(() => document.querySelector('[data-k="sure"]').click()); await page.waitForSelector('.card.mc'); await reveal(page); }
     const before = await sentTop();
     await page.evaluate(pick => { const C = window.__calichino; const s = C.session; const it = s.queue[s.pos]; const card = C.cards.find(c => c.id === it.id);
       const want = card.mc[it.side === 'p' ? 'es_de' : 'de_es'][pick]; [...document.querySelectorAll('.opt')].find(b => b.textContent === want).click(); }, pick);

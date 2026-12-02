@@ -139,9 +139,17 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 - `python3 tools/herleitungen.py` trägt die gepflegten Herleitungen (H:) in die Quellen ein.
 - `cd tools/tests && npm install && npm test`: Browsertests (puppeteer-core, lokales Chrome, `CHROME=` für einen anderen Pfad). `log.test.mjs` prüft das Nutzungs-Log.
 - `python3 tools/analyze_log.py calichino-log-YYYY-MM-DD.json`: wertet ein exportiertes Nutzungs-Log aus (Trefferquote je Thema, langsamste und häufig falsche Karten, typische Fehler wie Zeitform oder ll/y/l, Nutzung nach Tag und Uhrzeit, Abbrüche). Das Log bleibt auf dem iPhone und wird nie von selbst verschickt; der Export liegt unter Mehr → Log exportieren.
+- `python3 tools/es_stress.py`: Silben und Betonung im Spanischen; prüft, ob zwei Schreibweisen gleich klingen (dio/dió ja, dío/dio nein). Der Lint in `lint_distractors.py` verbietet gleich klingende Akzent-Varianten als falsche Option.
 
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
+
+## v1.12.0 – Aufdecken bei DE→ES, faire Akzente, pedir/tomar
+
+- Bei Karten vom Deutschen ins Spanische (auch Konjugation und Satzbausteine) erscheint zuerst nur der deutsche Satz. Der spanische Lückentext und die Optionen kommen nach einem Tippen auf die Karte, mit dem Hinweis „Tippen zum Aufdecken“. So kannst du dir den ganzen Satz überlegen. Die Denkzeit bis zum Aufdecken und die Zeit bis zur Antwort werden getrennt im Nutzungs-Log festgehalten (`reveal`, Antwortzeit ab dem Aufdecken).
+- Falsche Optionen, die sich von der Lösung nur durch einen geschriebenen Akzent unterscheiden, aber gleich klingen, sind verboten (dio/dió, vi/ví, fui/fuí, fue/fué, tú/tu, sé/se). Sie prüfen nicht das Gehör. Erlaubt und erwünscht bleibt ein Akzent auf der falschen Silbe, den man hört (dío vs dio, café vs cáfe, estábamos vs estabamos). Lint: `tools/es_stress.py`.
+- Ähnlich klingende echte Wörter bleiben als Fallen erwünscht (etwa „pedo“ neben „pido“). „tomar“ heißt im Restaurant auch bestellen, vor allem bei Getränken; es ist deshalb keine falsche Option zu „pedir“. Die Karte zu „pido“ fragt nach „bitten um“, nicht nach einem Getränk an der Theke.
+- Die Animation, die nach einer Antwort die Kacheln zusammenzieht, gilt nur noch für genau diese Karte. Wenn du schnell weitergehst oder die Sitzung verlässt, bleibt die nächste Karte unberührt.
 
 ## v1.11.0 – lokales Nutzungs-Log
 

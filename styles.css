@@ -192,6 +192,20 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .origin{margin-top:8px;padding:8px 10px;border-left:3px solid var(--amber);background:rgba(255,179,71,.08);border-radius:6px;font-size:14px;line-height:1.45}
 .origin b{color:var(--amber);display:block;font-size:12px;margin-bottom:2px}
 .flip-hint{text-align:center;color:var(--muted);font-size:13px;opacity:.6;margin-top:auto;padding-top:8px}
+.reveal-hint{text-align:center;color:var(--muted);font-size:14px;opacity:.7;margin-top:14px;padding:10px 8px}
+.card-area.covered .sentence.sec,
+.card-area.covered .opts,
+.card-area.covered .bank,
+.card-area.covered .build-line,
+.card-area.covered .known-row,
+.card-area.covered .actions:not([hidden]),
+.card-area.covered .card.build .flip-hint{display:none!important;pointer-events:none}
+.card-area.just-revealed .opts,
+.card-area.just-revealed .bank,
+.card-area.just-revealed .build-line,
+.card-area.just-revealed .act-check,
+.card-area.just-revealed .tile{pointer-events:none}
+
 .actions{display:flex;gap:10px;flex:none}
 .actions button{flex:1;border-radius:16px;padding:15px 8px;font-size:17px;font-weight:700}
 .act-no{background:#2e1d18;color:var(--bad)}

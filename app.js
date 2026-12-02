@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.11.0';
+const APP_VERSION = '1.12.0';
 const STORE_KEY = 'calichino.state.v1';
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
@@ -653,6 +653,7 @@ function sessionTheme(type, queue) {
 }
 function answerMs() { return Math.max(0, Date.now() - ((session && session.shownAt) || Date.now())); }
 function endSession(reason) {
+  bumpRender();
   try {
     if (!session || session.loggedEnd) return;
     session.loggedEnd = true;
@@ -843,7 +844,7 @@ function dedupeQueue(queue) {
 function beginSession(queue, type) {
   // freeze the queue at session start (no later pull-in) and drop duplicate id+side entries
   const frozen = dedupeQueue(queue);
-  session = { type, sid: newSid(), t0: Date.now(), loggedEnd: false, queue: frozen, pos: 0, total: frozen.length, shows: {}, repeats: {}, doneOk: {}, log: [], look: null, currentAnswer: null, stats: { right: 0, wrong: 0, near: 0, retired: 0, sure: 0 } };
+  session = { type, sid: newSid(), t0: Date.now(), loggedEnd: false, revealed: {}, queue: frozen, pos: 0, total: frozen.length, shows: {}, repeats: {}, doneOk: {}, log: [], look: null, currentAnswer: null, stats: { right: 0, wrong: 0, near: 0, retired: 0, sure: 0 } };
   logEvent('session_start', { mode: type, theme: sessionTheme(type, frozen), queue: frozen.length, mix: mixOf(frozen) });
   show('session'); next();
 }
@@ -912,7 +913,11 @@ function updateSessionHead(item) {
   el.textContent = title && title !== mode ? (title + ' · ' + mode) : (title || mode);
 }
 
+let renderSeq = 0;
+function bumpRender() { renderSeq++; return renderSeq; }
+
 function next() {
+  bumpRender();
   if (session.pos >= session.queue.length) return finish();
   const item = session.queue[session.pos];
   const card = byId[item.id];
@@ -958,6 +963,7 @@ function updateBackBtn() {
   b.disabled = !can;
 }
 function goBack() {
+  bumpRender();
   if (!session || !session.log || !session.log.length) return;
   if (session.look == null) session.look = session.log.length - 1;
   else if (session.look > 0) session.look--;
@@ -967,6 +973,7 @@ function goBack() {
   renderReview(entry, false);
 }
 function goForward() {
+  bumpRender();
   if (!session || session.look == null) return;
   if (session.look < session.log.length - 1) {
     session.look++;
@@ -1202,6 +1209,54 @@ function verdictHTML(kind) {
 // so answering or flipping only changes what is BELOW the sentence.
 const VERDICT_SLOT = '<div class="verdict" aria-live="polite"></div>';
 
+// DE→ES (and Konjugation): first show only the German sentence, so she can think of the
+// whole Spanish sentence. A tap on the card area reveals the cloze and the options.
+function armReveal(area, card, item) {
+  try {
+    if (!area || !session) return;
+    const key = session.pos;
+    if (session.revealed && session.revealed[key]) return;
+    const t0 = Date.now();
+    area.classList.add('covered');
+    const root = area.querySelector('.card');
+    if (root && !root.querySelector('.reveal-hint')) {
+      const hint = document.createElement('div');
+      hint.className = 'reveal-hint';
+      hint.textContent = 'Tippen zum Aufdecken';
+      const hero = root.querySelector('.hero');
+      if (hero) hero.insertAdjacentElement('afterend', hint);
+      else root.appendChild(hint);
+    }
+    if (area._onReveal) area.removeEventListener('click', area._onReveal);
+    const uncover = () => {
+      if (!area.classList.contains('covered')) return;
+      area.classList.remove('covered');
+      area.classList.add('just-revealed');
+      const h = area.querySelector('.reveal-hint');
+      if (h) h.remove();
+      session.revealed = session.revealed || {};
+      session.revealed[key] = 1;
+      session.shownAt = Date.now();
+      logEvent('reveal', {
+        id: card && card.id, dir: 'DE→ES', cardType: card ? typeLabel(card) : '',
+        kind: (item && item.kind) || '', thinkMs: Math.max(0, Date.now() - t0)
+      });
+      if (area._onReveal) { area.removeEventListener('click', area._onReveal); area._onReveal = null; }
+      const clear = () => area.classList.remove('just-revealed');
+      if (typeof requestAnimationFrame === 'function') requestAnimationFrame(() => requestAnimationFrame(clear));
+      else setTimeout(clear, 50);
+    };
+    const onReveal = ev => {
+      if (ev && ev.target && ev.target.closest('.ic, [data-ask], [data-mark], .opt, .tile, .act-check, .act-next, .act-yes, .act-no')) return;
+      ev && ev.preventDefault && ev.preventDefault();
+      uncover();
+    };
+    area._onReveal = onReveal;
+    area._uncover = uncover;
+    area.addEventListener('click', onReveal);
+  } catch (e) { /* never break the app */ }
+}
+
 // --- multiple choice: sentence + 2×2 tiles; after answering only the relevant tile(s) stay ---
 function renderMC(card, item, dir, stage, sentOverride) {
   curCard = card;
@@ -1211,6 +1266,7 @@ function renderMC(card, item, dir, stage, sentOverride) {
     { t: mc.correct, k: 'correct' }, { t: mc.near, k: 'near' },
     { t: mc.wrong, k: 'wrong' }, { t: mc.wrong2, k: 'wrong' }]);
   const area = $('cardArea');
+  if (area._tileTimer) { clearTimeout(area._tileTimer); area._tileTimer = null; }
   const isNew = item.kind === 'new';
   // verb / tense / person are shown only after the answer (explainHTML), never as a hint
   const hero = dir === 'es_de'
@@ -1258,17 +1314,28 @@ function renderMC(card, item, dir, stage, sentOverride) {
     ans.innerHTML = (dir === 'es_de' ? `<div class="sentence tr">${hl(sent.de)}</div>` : '') + explainHTML(card, sent);
     ans.hidden = false;
     bindCard(root, card, sent);
-    setTimeout(() => {
-      const keep = [...boxes].filter(b => !b.classList.contains('gone'));
+    const seq = renderSeq;
+    if (area._tileTimer) clearTimeout(area._tileTimer);
+    area._tileTimer = setTimeout(() => {
+      area._tileTimer = null;
+      // A later card or a quit must not inherit this shrink; the nodes belong to the answered card.
+      if (seq !== renderSeq || !session) return;
+      const keep = [...boxes].filter(b => b.isConnected && !b.classList.contains('gone'));
+      if (!keep.length) return;
       const optsEl = area.querySelector('.opts');
+      if (!optsEl || !keep.every(b => optsEl.contains(b) || area.contains(b))) return;
       // her wrong pick first, then the right one, so the row reads "you said X · right is Y"
       keep.sort((x, y) => (x.classList.contains('wrong') ? -1 : 0) - (y.classList.contains('wrong') ? -1 : 0));
       optsEl.innerHTML = ''; keep.forEach(b => optsEl.appendChild(b));
       optsEl.classList.add('kept', keep.length === 1 ? 'one' : 'two');
-      const act = area.querySelector('.actions'); act.hidden = false;
-      act.querySelector('.act-next').onclick = advance;
+      const act = area.querySelector('.actions');
+      if (!act) return;
+      act.hidden = false;
+      const nxt = act.querySelector('.act-next');
+      if (nxt) nxt.onclick = advance;
     }, 220);
   });
+  if (dir === 'de_es') armReveal(area, card, item);
 }
 function onMCResult(card, item, correct, kind) {
   const st = session.stats;
@@ -1399,6 +1466,7 @@ function renderBuilder(card, item, stage) {
     <div class="actions"><button class="act-check" disabled>Prüfen</button></div>`;
   const root = area.querySelector('.card');
   bindCard(root, card, sent);
+  armReveal(area, card, item);
   const line = root.querySelector('.build-line'), bank = area.querySelector('.bank');
   const check = area.querySelector('.act-check');
   const picked = [];   // tile indices in order
@@ -1487,7 +1555,13 @@ function renderFlip(card, item, dir, stage) {
     root.style.transition = 'transform .25s ease-out, opacity .25s';
     root.style.transform = `translateX(${knew ? 120 : -120}%) rotate(${knew ? 12 : -12}deg)`;
     root.style.opacity = '0';
-    setTimeout(advance, 230);
+    const seq = renderSeq;
+    const sid = session && session.sid;
+    const pos = session && session.pos;
+    setTimeout(() => {
+      if (seq !== renderSeq || !session || session.sid !== sid || session.pos !== pos) return;
+      advance();
+    }, 230);
   };
   area.querySelector('.act-yes').onclick = () => decide(true);
   area.querySelector('.act-no').onclick = () => decide(false);
@@ -1655,5 +1729,6 @@ loadData().then(() => {
 // test hook
 window.__calichino = { get state() { return state; }, get cards() { return cards; }, get session() { return session; }, today, marksText, migrate, newUnits, newSessionUnits, activeReady, introduce, rate, reviewedToday, streak, themeOfDay, get themes() { return themes; }, startNewSession, startReviewSession,
   startKonjSession, reviewQueue, konjDue, konjNew, stageOf, setStage, builderTiles, spellingVariants, INTERVAL, STEPS, dedupeQueue, goBack, goForward, isGenuineNear,
-  log: { event: logEvent, all: logAll, clear: logClearAll, exportPayload: exportLogPayload, localISO, ready: () => _logReady.then(logWaitIdle) } };
+  log: { event: logEvent, all: logAll, clear: logClearAll, exportPayload: exportLogPayload, localISO, ready: () => _logReady.then(logWaitIdle) },
+  uncover: () => { const a = $("cardArea"); if (a && a._uncover) a._uncover(); } };
 })();
