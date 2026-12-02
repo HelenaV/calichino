@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.10.1';
+const APP_VERSION = '1.11.0';
 const STORE_KEY = 'calichino.state.v1';
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
@@ -323,6 +323,7 @@ function renderHome() {
   $('retiredCount').textContent = retiredUnits().length;
   renderMarks();
   $('footer').textContent = 'Calichino ' + APP_VERSION + ' · ' + cards.length + ' Karten · offline bereit';
+  updateLogStats();
 }
 function renderThemeList(cur) {
   const list = $('themeList');
@@ -355,6 +356,344 @@ function renderRetired() {
   });
 }
 
+
+// ---------- usage log (local only, never sent automatically) ----------
+const LOG_DB_NAME = 'calichino-log';
+const LOG_STORE = 'events';
+const LOG_MAX_EVENTS = 50000;
+const LOG_MAX_DAYS = 90;
+const LOG_LS_KEY = 'calichino.log.v1';
+const LOG_VER_KEY = 'calichino.lastVersion';
+
+function localISO(d) {
+  d = d instanceof Date ? d : new Date();
+  const pad = (n, w) => String(n).padStart(w || 2, '0');
+  const off = -d.getTimezoneOffset();
+  const sign = off >= 0 ? '+' : '-';
+  return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()) +
+    'T' + pad(d.getHours()) + ':' + pad(d.getMinutes()) + ':' + pad(d.getSeconds()) +
+    '.' + pad(d.getMilliseconds(), 3) + sign + pad(Math.floor(Math.abs(off) / 60)) + ':' + pad(Math.abs(off) % 60);
+}
+function newSid() {
+  try { return crypto.randomUUID(); } catch (e) { return Date.now().toString(36) + Math.random().toString(36).slice(2, 8); }
+}
+
+let _logDb = null, _logMode = 'idb', _logQueue = [], _logWriting = false, _logPruned = false, _logLeft = false;
+let _logReadyRes;
+const _logReady = new Promise(r => { _logReadyRes = r; });
+
+function logOpen() {
+  try {
+    if (!window.indexedDB) return logOpenLs();
+    const req = indexedDB.open(LOG_DB_NAME, 1);
+    req.onupgradeneeded = () => {
+      const db = req.result;
+      if (!db.objectStoreNames.contains(LOG_STORE)) {
+        const st = db.createObjectStore(LOG_STORE, { keyPath: 'k', autoIncrement: true });
+        st.createIndex('t', 't', { unique: false });
+      }
+    };
+    req.onsuccess = () => { _logDb = req.result; _logMode = 'idb'; _logReadyRes(); logFlush(); };
+    req.onerror = () => logOpenLs();
+  } catch (e) { logOpenLs(); }
+}
+function logOpenLs() { _logMode = 'ls'; _logDb = null; _logReadyRes(); }
+
+function logEvent(type, data) {
+  try {
+    if (!type) return;
+    const ev = { t: localISO(), type };
+    if (data && typeof data === 'object') {
+      Object.keys(data).forEach(k => { if (data[k] !== undefined) ev[k] = data[k]; });
+    }
+    if (session && session.sid && ev.sid == null) ev.sid = session.sid;
+    _logQueue.push(ev);
+    logFlush();
+  } catch (e) { /* never break the app */ }
+}
+function logFlush() {
+  if (_logWriting) return;
+  if (_logMode === 'idb' && !_logDb) return;
+  _logWriting = true;
+  Promise.resolve().then(async () => {
+    try {
+      while (_logQueue.length) {
+        const batch = _logQueue.splice(0, 80);
+        if (_logMode === 'idb' && _logDb) {
+          await new Promise((res, rej) => {
+            try {
+              const tx = _logDb.transaction(LOG_STORE, 'readwrite');
+              const st = tx.objectStore(LOG_STORE);
+              batch.forEach(ev => st.add(ev));
+              tx.oncomplete = res;
+              tx.onerror = () => { _logQueue.unshift(...batch); rej(tx.error); };
+              tx.onabort = () => { _logQueue.unshift(...batch); rej(tx.error); };
+            } catch (e) { _logQueue.unshift(...batch); rej(e); }
+          });
+        } else {
+          const arr = logLsRead();
+          arr.push(...batch);
+          logLsWrite(arr);
+        }
+      }
+      if (!_logPruned) { _logPruned = true; await logPrune(); }
+    } catch (e) {
+      if (_logMode === 'idb') { _logMode = 'ls'; }
+    } finally {
+      _logWriting = false;
+      if (_logQueue.length) logFlush();
+    }
+  }).catch(() => { _logWriting = false; });
+}
+function logLsRead() {
+  try {
+    const arr = JSON.parse(localStorage.getItem(LOG_LS_KEY) || '[]');
+    return Array.isArray(arr) ? arr : [];
+  } catch (e) { return []; }
+}
+function logLsWrite(arr) {
+  try {
+    let out = arr, raw = JSON.stringify(out);
+    while (raw.length > 3500000 && out.length > 200) {
+      out = out.slice(Math.floor(out.length * 0.2));
+      raw = JSON.stringify(out);
+    }
+    localStorage.setItem(LOG_LS_KEY, raw);
+  } catch (e) {
+    try { localStorage.setItem(LOG_LS_KEY, JSON.stringify(arr.slice(-Math.max(50, Math.floor(arr.length / 2))))); } catch (e2) {}
+  }
+}
+function logDayCut() {
+  const d = new Date();
+  d.setDate(d.getDate() - LOG_MAX_DAYS);
+  return localISO(d).slice(0, 10);
+}
+async function logPrune() {
+  try {
+    const cut = logDayCut();
+    if (_logMode === 'idb' && _logDb) {
+      await new Promise((res, rej) => {
+        const tx = _logDb.transaction(LOG_STORE, 'readwrite');
+        const st = tx.objectStore(LOG_STORE);
+        const req = st.openCursor();
+        req.onsuccess = () => {
+          const c = req.result;
+          if (!c) return;
+          const day = String(c.value && c.value.t || '').slice(0, 10);
+          if (day && day < cut) { c.delete(); c.continue(); }
+          else { /* later rows may still be older if mixed; keep scanning */ c.continue(); }
+        };
+        tx.oncomplete = res; tx.onerror = rej;
+      });
+      const n = await logCountRaw();
+      if (n > LOG_MAX_EVENTS) {
+        let left = n - LOG_MAX_EVENTS;
+        await new Promise((res, rej) => {
+          const tx = _logDb.transaction(LOG_STORE, 'readwrite');
+          const req = tx.objectStore(LOG_STORE).openCursor();
+          req.onsuccess = () => {
+            const c = req.result;
+            if (c && left > 0) { c.delete(); left--; c.continue(); }
+          };
+          tx.oncomplete = res; tx.onerror = rej;
+        });
+      }
+    } else {
+      let arr = logLsRead().filter(e => e && String(e.t || '').slice(0, 10) >= cut);
+      if (arr.length > LOG_MAX_EVENTS) arr = arr.slice(arr.length - LOG_MAX_EVENTS);
+      logLsWrite(arr);
+    }
+  } catch (e) {}
+}
+function logWaitIdle() {
+  return new Promise(res => {
+    const tick = () => { if (!_logWriting && !_logQueue.length) res(); else setTimeout(tick, 20); };
+    tick();
+  });
+}
+async function logAll() {
+  await _logReady; await logWaitIdle();
+  try {
+    if (_logMode === 'idb' && _logDb) {
+      return await new Promise((res, rej) => {
+        const r = _logDb.transaction(LOG_STORE, 'readonly').objectStore(LOG_STORE).getAll();
+        r.onsuccess = () => res(r.result || []);
+        r.onerror = () => rej(r.error);
+      });
+    }
+  } catch (e) {}
+  return logLsRead();
+}
+async function logCountRaw() {
+  try {
+    if (_logMode === 'idb' && _logDb) {
+      return await new Promise((res, rej) => {
+        const r = _logDb.transaction(LOG_STORE, 'readonly').objectStore(LOG_STORE).count();
+        r.onsuccess = () => res(r.result || 0);
+        r.onerror = () => rej(r.error);
+      });
+    }
+  } catch (e) {}
+  return logLsRead().length;
+}
+async function logClearAll() {
+  await _logReady;
+  _logQueue = [];
+  try {
+    if (_logDb) {
+      await new Promise((res, rej) => {
+        const tx = _logDb.transaction(LOG_STORE, 'readwrite');
+        tx.objectStore(LOG_STORE).clear();
+        tx.oncomplete = res; tx.onerror = rej;
+      });
+    }
+  } catch (e) {}
+  try { localStorage.removeItem(LOG_LS_KEY); } catch (e) {}
+}
+function logSummary(events) {
+  const answers = events.filter(e => e.type === 'answer' && e.mode !== 'place');
+  const ok = answers.filter(e => e.ok).length;
+  const days = new Set(events.map(e => String(e.t || '').slice(0, 10)).filter(Boolean));
+  return {
+    events: events.length,
+    sessions: events.filter(e => e.type === 'session_start').length,
+    answers: answers.length,
+    correct: ok,
+    accuracy: answers.length ? Math.round(1000 * ok / answers.length) / 10 : null,
+    days: days.size,
+    abandoned: events.filter(e => e.type === 'session_end' && e.reason && e.reason !== 'finished').length
+  };
+}
+async function exportLogPayload() {
+  const events = await logAll();
+  const now = new Date();
+  const day = localISO(now).slice(0, 10);
+  const clean = events.map(e => { const o = Object.assign({}, e); delete o.k; return o; });
+  return {
+    name: 'calichino-log-' + day + '.json',
+    payload: {
+      app: 'calichino',
+      version: APP_VERSION,
+      exported: localISO(now),
+      cards: cards.length,
+      summary: logSummary(clean),
+      events: clean
+    }
+  };
+}
+async function exportLog() {
+  try {
+    const { name, payload } = await exportLogPayload();
+    const data = JSON.stringify(payload);
+    try {
+      const file = new File([data], name, { type: 'application/json' });
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        await navigator.share({ files: [file], title: 'Calichino Log' });
+        return;
+      }
+    } catch (e) { if (e && e.name === 'AbortError') return; }
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([data], { type: 'application/json' }));
+    a.download = name; document.body.appendChild(a); a.click(); a.remove();
+    toast('Log gespeichert');
+  } catch (e) { toast('Export hat nicht geklappt'); }
+}
+function formatLogSize(n, bytes) {
+  const size = bytes < 1024 ? bytes + ' B'
+    : bytes < 1048576 ? (Math.round(bytes / 102.4) / 10) + ' KB'
+    : (Math.round(bytes / 104857.6) / 10) + ' MB';
+  const num = String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+  return num + ' ' + (n === 1 ? 'Eintrag' : 'Einträge') + ' · ' + size;
+}
+async function updateLogStats() {
+  try {
+    const el = $('logStats');
+    if (!el) return;
+    const events = await logAll();
+    const bytes = new Blob([JSON.stringify(events)]).size;
+    el.textContent = events.length ? formatLogSize(events.length, bytes) : 'leer';
+  } catch (e) { const el = $('logStats'); if (el) el.textContent = '–'; }
+}
+function typeLabel(c) {
+  const k = kindOf(c);
+  if (k === 'konjugation') return 'Konjugation';
+  if (k === 'literatur') return 'Literatur';
+  if (k === 'wendung') return 'Wendung';
+  return 'Wort';
+}
+function dirLabel(side) { return side === 'p' ? 'ES→DE' : 'DE→ES'; }
+function themeLabel(c) {
+  const ids = (c && c.themes) || [];
+  if (!ids.length) return '';
+  const t = themes.find(x => x.id === ids[0]);
+  return t ? t.title : ids[0];
+}
+function mixOf(queue) {
+  const mix = { Neu: 0, Festigen: 0, Sitzt: 0 };
+  (queue || []).forEach(u => {
+    if (u.kind === 'new' || u.kind === 'place') { mix.Neu++; return; }
+    const p = prog(u.id, u.side);
+    const n = STAGE_NAMES[p && p.s ? stageOf(p.s) : 1] || 'Neu';
+    mix[n] = (mix[n] || 0) + 1;
+  });
+  return mix;
+}
+function sessionTheme(type, queue) {
+  if (type === 'konj') return 'Konjugation';
+  if (type === 'place') return 'Einstufen';
+  const th = themeOfDay();
+  if (type === 'new' && th) return th.title;
+  const cnt = {};
+  (queue || []).forEach(u => {
+    const lab = themeLabel(byId[u.id]) || 'Sonstiges';
+    cnt[lab] = (cnt[lab] || 0) + 1;
+  });
+  const keys = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a]);
+  return keys[0] || (th ? th.title : '');
+}
+function answerMs() { return Math.max(0, Date.now() - ((session && session.shownAt) || Date.now())); }
+function endSession(reason) {
+  try {
+    if (!session || session.loggedEnd) return;
+    session.loggedEnd = true;
+    const s = session.stats || {};
+    logEvent('session_end', {
+      mode: session.type, reason: reason || 'finished',
+      done: session.pos || 0, total: session.total || 0,
+      right: s.right || 0, wrong: s.wrong || 0, near: s.near || 0,
+      durationMs: session.t0 ? Date.now() - session.t0 : 0
+    });
+  } catch (e) {}
+}
+function bootLog() {
+  try {
+    logOpen();
+    let prev = null;
+    try { prev = localStorage.getItem(LOG_VER_KEY); } catch (e) {}
+    if (prev && prev !== APP_VERSION) logEvent('app_update', { from: prev, to: APP_VERSION });
+    try { localStorage.setItem(LOG_VER_KEY, APP_VERSION); } catch (e) {}
+    const onHide = () => {
+      if (!session || session.loggedEnd || _logLeft) return;
+      _logLeft = true;
+      const s = session.stats || {};
+      logEvent('session_leave', {
+        mode: session.type, pos: session.pos || 0, done: session.pos || 0,
+        total: session.total || 0, right: s.right || 0, wrong: s.wrong || 0,
+        durationMs: session.t0 ? Date.now() - session.t0 : 0
+      });
+    };
+    const onShow = () => {
+      if (!session || session.loggedEnd) { _logLeft = false; return; }
+      if (_logLeft) { _logLeft = false; logEvent('session_resume', { mode: session.type, pos: session.pos || 0 }); }
+    };
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'hidden') onHide(); else onShow();
+    });
+    window.addEventListener('pagehide', onHide);
+    window.addEventListener('pageshow', onShow);
+  } catch (e) {}
+}
+
 // ---------- scheduling ----------
 function setStage(id, side, stage, opts = {}) {
   const p = ensure(id, side);
@@ -367,6 +706,9 @@ function setStage(id, side, stage, opts = {}) {
   if (p.seen == null) p.seen = today();
   p.lr = today();   // last reviewed: never pull this unit back in today
   delete p.q;
+  if (!opts.silent && prev !== stage) {
+    logEvent('stage', { id, side, from: prev, to: stage, why: opts.why || (opts.failed ? 'wrong' : (prev ? 'correct' : 'new')) });
+  }
   return p;
 }
 function rate(id, side, correct, errType) {
@@ -374,7 +716,7 @@ function rate(id, side, correct, errType) {
   p.r = (p.r || 0) + 1;
   if (!correct) { p.l = (p.l || 0) + 1; if (errType === 'near') p.nm = (p.nm || 0) + 1; else p.cl = (p.cl || 0) + 1; }
   const s = p.s || 1;
-  if (correct) setStage(id, side, s + 1); else setStage(id, side, s - 1, { failed: true });
+  if (correct) setStage(id, side, s + 1, { why: 'correct' }); else setStage(id, side, s - 1, { failed: true, why: 'wrong' });
   saveState();
 }
 function introduce(id, side, noCount) {      // first sight of a new unit
@@ -383,7 +725,12 @@ function introduce(id, side, noCount) {      // first sight of a new unit
   p.s = 1; p.d = today() + 1; p.seen = today(); p.lr = today(); delete p.q;
   saveState();
 }
-function retire(id, side) { const p = ensure(id, side); p.x = 1; p.xd = today(); delete p.q; saveState(); }
+function retire(id, side) {
+  const p = ensure(id, side);
+  const prev = p.s || 0;
+  p.x = 1; p.xd = today(); delete p.q; saveState();
+  logEvent('stage', { id, side, from: prev, to: 0, retired: true, why: 'retire' });
+}
 
 // ---------- session ----------
 // NEW and REVIEW are strictly separate sessions.
@@ -496,7 +843,8 @@ function dedupeQueue(queue) {
 function beginSession(queue, type) {
   // freeze the queue at session start (no later pull-in) and drop duplicate id+side entries
   const frozen = dedupeQueue(queue);
-  session = { type, queue: frozen, pos: 0, total: frozen.length, shows: {}, repeats: {}, doneOk: {}, log: [], look: null, currentAnswer: null, stats: { right: 0, wrong: 0, near: 0, retired: 0, sure: 0 } };
+  session = { type, sid: newSid(), t0: Date.now(), loggedEnd: false, queue: frozen, pos: 0, total: frozen.length, shows: {}, repeats: {}, doneOk: {}, log: [], look: null, currentAnswer: null, stats: { right: 0, wrong: 0, near: 0, retired: 0, sure: 0 } };
+  logEvent('session_start', { mode: type, theme: sessionTheme(type, frozen), queue: frozen.length, mix: mixOf(frozen) });
   show('session'); next();
 }
 // ---------- theme of the day + streak ----------
@@ -574,6 +922,12 @@ function next() {
   const stage = item.kind === 'new' ? 1 : (p && p.s) || 1;
   const dir = SIDE_DIR[item.side];
   const k = kindOf(card);
+  session.shownAt = Date.now();
+  logEvent('card_shown', {
+    id: card.id, dir: dirLabel(item.side), cardType: typeLabel(card),
+    stage: item.kind === 'new' ? 'Neu' : (STAGE_NAMES[stageOf(stage)] || 'Neu'),
+    theme: themeLabel(card), kind: item.kind || ''
+  });
   // Konjugation: always a gap sentence with 4 verb forms to tap
   if (k === 'konjugation') return renderMC(card, item, 'de_es', stage, konjSentence(card, p, item));
   // Wendungen, Abrufen side, Neu + Festigen reviews: build the Spanish sentence from tiles
@@ -608,7 +962,9 @@ function goBack() {
   if (session.look == null) session.look = session.log.length - 1;
   else if (session.look > 0) session.look--;
   else return;
-  renderReview(session.log[session.look], false);
+  const entry = session.log[session.look];
+  logEvent('back_arrow', { id: entry && entry.item && entry.item.id, pos: entry && entry.pos });
+  renderReview(entry, false);
 }
 function goForward() {
   if (!session || session.look == null) return;
@@ -682,6 +1038,7 @@ function updateProgress() {
 }
 function finish() {
   const s = session.stats, type = session.type;
+  endSession('finished');
   if (type === 'konj') {
     $('doneEmoji').textContent = '🔁'; $('doneTitle').textContent = '¡Chivo!';
     $('doneText').textContent = `${s.right} richtig · ${s.wrong} daneben`;
@@ -732,7 +1089,7 @@ function bindCard(root, card, sent) {
     state.meta.spoke = (state.meta.spoke || 0) + 1; saveState();
   });
   const ask = root.querySelector('[data-ask]');
-  if (ask) ask.onclick = ev => { ev.stopPropagation(); askCalichino(sent.es, card.term); };
+  if (ask) ask.onclick = ev => { ev.stopPropagation(); logEvent('ask_calichino', { id: card.id }); askCalichino(sent.es, card.term); };
   bindMark(root, card, sent);
 }
 function verbHint(card) {
@@ -826,7 +1183,7 @@ function bindKnown(root, card, item) {
     newCountToday();
     const side = item.side;
     if (b.dataset.k === 'retire') { retire(card.id, side); session.stats.retired++; toast('Aussortiert'); }
-    else { setStage(card.id, side, SURE_STEP); saveState(); session.stats.sure++; toast('Sitzt – in ~1 Monat wieder'); }
+    else { setStage(card.id, side, SURE_STEP, { why: 'sure' }); saveState(); session.stats.sure++; toast('Sitzt – in ~1 Monat wieder'); }
     const key = unitKey(item);
     session.queue = session.queue.filter((q, i) => i <= session.pos || unitKey(q) !== key);
     session.total = session.queue.length;
@@ -876,6 +1233,13 @@ function renderMC(card, item, dir, stage, sentOverride) {
     noteAnswer({ item, pos: session.pos, dir, stage, isNew, sent, mode: 'mc',
       verdict: correct ? 'correct' : (isGenuineNear(card.mc[dir].correct, o.t, card) ? 'near' : 'wrong'),
       pick: o.t, correctText: card.mc[dir].correct });
+    logEvent('answer', {
+      id: card.id, dir: dirLabel(item.side), cardType: typeLabel(card),
+      stage: isNew ? 'Neu' : (STAGE_NAMES[stageOf(stage)] || 'Neu'),
+      theme: themeLabel(card), kind: item.kind || '',
+      chosen: o.t, correct: card.mc[dir].correct, ok: correct, near: kind === 'near',
+      ms: answerMs(), order: opts.map(x => x.t), mode: 'mc'
+    });
     // 1) the verdict: big, above the sentence, in its reserved row
     root.querySelector('.verdict').innerHTML = verdictHTML(correct ? 'correct' : (isGenuineNear(card.mc[dir].correct, o.t, card) ? 'near' : 'wrong'));
     const kr = root.querySelector('.known-row'); if (kr) kr.remove();
@@ -1043,9 +1407,9 @@ function renderBuilder(card, item, stage) {
     bank.querySelectorAll('.tile').forEach(b => b.classList.toggle('used', picked.includes(+b.dataset.i)));
     check.disabled = !picked.length;
   };
-  let done = false;
-  bank.onclick = ev => { const b = ev.target.closest('.tile'); if (done || !b || b.classList.contains('used')) return; picked.push(+b.dataset.i); paint(); };
-  line.onclick = ev => { const b = ev.target.closest('.tile'); if (done || !b) return; picked.splice(picked.indexOf(+b.dataset.j), 1); paint(); };
+  let done = false, adds = 0, removes = 0;
+  bank.onclick = ev => { const b = ev.target.closest('.tile'); if (done || !b || b.classList.contains('used')) return; picked.push(+b.dataset.i); adds++; paint(); };
+  line.onclick = ev => { const b = ev.target.closest('.tile'); if (done || !b) return; picked.splice(picked.indexOf(+b.dataset.j), 1); removes++; paint(); };
   check.onclick = () => {
     if (done) return; done = true;
     state.meta.builds = (state.meta.builds || 0) + 1;
@@ -1058,6 +1422,13 @@ function renderBuilder(card, item, stage) {
     else if (!correct) requeue(item, 0, 'practice');
     noteAnswer({ item, pos: session.pos, dir: 'de_es', stage, isNew: false, sent, mode: 'builder',
       verdict: correct ? 'correct' : 'wrong', pick: built, correctText: plain(sent.es) });
+    logEvent('answer', {
+      id: card.id, dir: 'DE→ES', cardType: 'Wendung',
+      stage: STAGE_NAMES[stageOf(stage)] || 'Festigen',
+      theme: themeLabel(card), kind: item.kind || '',
+      chosen: built, correct: plain(sent.es), ok: correct, near: false,
+      ms: answerMs(), mode: 'builder', attempts: 1, adds, removes
+    });
     root.querySelector('.verdict').innerHTML = verdictHTML(correct ? 'correct' : 'wrong');
     line.classList.add(correct ? 'good' : 'bad');
     bank.remove();
@@ -1106,6 +1477,13 @@ function renderFlip(card, item, dir, stage) {
     else { rate(card.id, item.side, knew, 'clueless'); if (!knew) requeue(item, 0, 'practice'); }
     noteAnswer({ item, pos: session.pos, dir, stage, isNew: false, sent, mode: 'flip',
       verdict: knew ? 'correct' : 'wrong', pick: knew ? 'Gewusst' : 'Nochmal', correctText: dir === 'es_de' ? plain(sent.de) : plain(sent.es) });
+    logEvent('answer', {
+      id: card.id, dir: dirLabel(item.side), cardType: typeLabel(card),
+      stage: STAGE_NAMES[stageOf(stage)] || 'Sitzt',
+      theme: themeLabel(card), kind: item.kind || '',
+      chosen: knew ? 'Gewusst' : 'Nochmal', correct: 'Gewusst', ok: knew, near: false,
+      ms: answerMs(), mode: 'flip'
+    });
     root.style.transition = 'transform .25s ease-out, opacity .25s';
     root.style.transform = `translateX(${knew ? 120 : -120}%) rotate(${knew ? 12 : -12}deg)`;
     root.style.opacity = '0';
@@ -1151,13 +1529,15 @@ function startPlacement() {
   // placement asks the passive side (Verstehen) only; the active side stays in learning
   const list = newUnits().filter(u => u.side === 'p' && !prog(u.id, 'p')?.q).slice(0, 40);
   if (!list.length) { toast('Keine unbekannten Karten mehr zum Einstufen'); return; }
-  session = { type: 'place', placement: true, queue: list.map(u => ({ id: u.id, side: 'p', kind: 'place' })), pos: 0, total: list.length, shows: {}, repeats: {}, doneOk: {},
+  session = { type: 'place', sid: newSid(), t0: Date.now(), loggedEnd: false, placement: true, queue: list.map(u => ({ id: u.id, side: 'p', kind: 'place' })), pos: 0, total: list.length, shows: {}, repeats: {}, doneOk: {},
     stats: { right: 0, wrong: 0, near: 0, retired: 0, sure: 0, learn: 0 } };
+  logEvent('session_start', { mode: 'place', theme: 'Einstufen', queue: list.length, mix: { Neu: list.length, Festigen: 0, Sitzt: 0 } });
   show('session'); nextPlace();
 }
 function nextPlace() {
   if (session.pos >= session.queue.length) {
     const s = session.stats;
+    endSession('finished');
     $('doneEmoji').textContent = '⚡'; $('doneTitle').textContent = 'Eingestuft'; $('doneReview').hidden = true;
     $('doneText').textContent = `${s.retired} aussortiert · ${s.sure} ziemlich sicher · ${s.learn} zum Lernen`;
     session = null; show('done'); return;
@@ -1165,6 +1545,8 @@ function nextPlace() {
   updateProgress();
   const card = byId[session.queue[session.pos].id];
   curCard = card;
+  session.shownAt = Date.now();
+  logEvent('card_shown', { id: card.id, dir: 'ES→DE', cardType: typeLabel(card), stage: 'Neu', theme: themeLabel(card), kind: 'place' });
   const area = $('cardArea');
   area.innerHTML = `<div class="card place">${topHTML(null)}${VERDICT_SLOT}
     <div class="swipe-label yes">KENN ICH</div><div class="swipe-label no">LERNEN</div>
@@ -1175,6 +1557,11 @@ function nextPlace() {
   const root = area.querySelector('.card');
   bindCard(root, card, card.anchor);
   const decide = what => {
+    logEvent('answer', {
+      id: card.id, dir: 'ES→DE', cardType: typeLabel(card), stage: 'Neu', theme: themeLabel(card), kind: 'place',
+      chosen: what === 'retire' ? 'Kenn ich' : what === 'sure' ? 'Ziemlich sicher' : 'Lernen',
+      ok: null, near: false, ms: answerMs(), mode: 'place'
+    });
     const s = session.stats;
     if (what === 'retire') { retire(card.id, 'p'); s.retired++; }
     else if (what === 'sure') { setStage(card.id, 'p', SURE_STEP); saveState(); s.sure++; }
@@ -1226,7 +1613,7 @@ function wire() {
   $('moreBtn').onclick = () => { renderHome(); show('more'); };
   $('retiredBtn').onclick = () => { renderRetired(); show('retired'); };
   document.querySelectorAll('[data-back]').forEach(b => b.onclick = () => { renderHome(); show(b.dataset.back || 'home'); });
-  $('quitBtn').onclick = () => { session = null; renderHome(); show('home'); };
+  $('quitBtn').onclick = () => { endSession('quit'); session = null; renderHome(); show('home'); };
   $('backBtn').onclick = goBack;
   $('doneBtn').onclick = () => { renderHome(); show('home'); };
   $('newMinus').onclick = () => { state.settings.newPerDay = Math.max(5, state.settings.newPerDay - 5); saveState(); renderHome(); };
@@ -1235,6 +1622,11 @@ function wire() {
   $('exportBtn').onclick = exportProgress;
   $('importBtn').onclick = () => $('importFile').click();
   $('importFile').onchange = e => { if (e.target.files[0]) importProgress(e.target.files[0]); e.target.value = ''; };
+  $('logExportBtn').onclick = () => { exportLog(); };
+  $('logClearBtn').onclick = () => {
+    if (!confirm('Nutzungslog auf diesem Gerät löschen? Das lässt sich nicht rückgängig machen.')) return;
+    logClearAll().then(() => { updateLogStats(); toast('Log gelöscht'); });
+  };
   $('marksSend').onclick = sendMarks;
 }
 
@@ -1252,11 +1644,16 @@ if ('serviceWorker' in navigator) {
   });
 }
 
+bootLog();
 wire();
-loadData().then(() => { renderHome(); show('home'); })
+loadData().then(() => {
+  renderHome(); show('home');
+  logEvent('app_open', { version: APP_VERSION, cards: cards.length });
+})
   .catch(e => { console.error(e); $('footer').textContent = 'Daten konnten nicht geladen werden.'; });
 
 // test hook
 window.__calichino = { get state() { return state; }, get cards() { return cards; }, get session() { return session; }, today, marksText, migrate, newUnits, newSessionUnits, activeReady, introduce, rate, reviewedToday, streak, themeOfDay, get themes() { return themes; }, startNewSession, startReviewSession,
-  startKonjSession, reviewQueue, konjDue, konjNew, stageOf, setStage, builderTiles, spellingVariants, INTERVAL, STEPS, dedupeQueue, goBack, goForward, isGenuineNear };
+  startKonjSession, reviewQueue, konjDue, konjNew, stageOf, setStage, builderTiles, spellingVariants, INTERVAL, STEPS, dedupeQueue, goBack, goForward, isGenuineNear,
+  log: { event: logEvent, all: logAll, clear: logClearAll, exportPayload: exportLogPayload, localISO, ready: () => _logReady.then(logWaitIdle) } };
 })();

@@ -137,10 +137,18 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 - `tools/src/*.txt`: Kartenquellen. `@ Begriff | Bedeutung`, dann `ES:`/`DE:` (je 4 Optionen), `S:` (Satz ES || DE, Ziel in `[[ ]]`), `N:` Notiz, optional `Y:` Typ, `R:` Rang, `H:` Herleitung, `I:` Ton, `T:` Tags (`caliche`, `latam`, `derb`, `vulgär`, `passiv`). Dateien `literatur-*.txt` sind automatisch nur passiv.
 - `python3 tools/build_packs.py` baut `data/` und prüft alles (mit `--check` nur prüfen). Themen und ihre Zuordnung stehen in `THEMES` im Skript.
 - `python3 tools/herleitungen.py` trägt die gepflegten Herleitungen (H:) in die Quellen ein.
-- `cd tools/tests && npm install && npm test`: Browsertests (puppeteer-core, lokales Chrome, `CHROME=` für einen anderen Pfad).
+- `cd tools/tests && npm install && npm test`: Browsertests (puppeteer-core, lokales Chrome, `CHROME=` für einen anderen Pfad). `log.test.mjs` prüft das Nutzungs-Log.
+- `python3 tools/analyze_log.py calichino-log-YYYY-MM-DD.json`: wertet ein exportiertes Nutzungs-Log aus (Trefferquote je Thema, langsamste und häufig falsche Karten, typische Fehler wie Zeitform oder ll/y/l, Nutzung nach Tag und Uhrzeit, Abbrüche). Das Log bleibt auf dem iPhone und wird nie von selbst verschickt; der Export liegt unter Mehr → Log exportieren.
 
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
+
+## v1.11.0 – lokales Nutzungs-Log
+
+- Die App schreibt ein Nutzungs-Log nur auf diesem Gerät (IndexedDB, mit Auffangen in localStorage). Es geht nie von selbst irgendwohin, es gibt keine Analytics und keine Netzwerkanfragen dafür.
+- Pro Ereignis stehen ein Zeitstempel in Ortszeit und eine kurze Beschreibung: App-Start und Update, Beginn und Ende einer Sitzung (oder Abbruch, auch wenn die App in den Hintergrund geht), gezeigte Karte, Antwort (gewählte Option, richtig/falsch, knapp daneben, Reaktionszeit, Reihenfolge der Kacheln), Satzbaustein-Versuche, Zurück-Pfeil, „Calichino fragen“ und Stufenwechsel.
+- Unter Mehr: „Log exportieren“ (teilt die Datei `calichino-log-YYYY-MM-DD.json` über das iPhone-Teilen-Menü, sonst Download) und „Log löschen“ (mit Nachfrage). Angezeigt werden Anzahl der Einträge und ungefähre Größe. In der Datei stehen App-Version, Kartenanzahl und eine kurze Zusammenfassung, aber kein Name.
+- Auswertung einer exportierten Datei: `python3 tools/analyze_log.py calichino-log-YYYY-MM-DD.json`. Tests: `tools/tests/log.test.mjs`.
 
 ## v1.10.1 – Ablenker in allen übrigen Themen, jeweils passend zum Satz
 
