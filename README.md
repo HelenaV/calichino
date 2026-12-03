@@ -144,6 +144,12 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
 
+## v1.12.5 – Ablenker-Runde 3: alle Karten durchgesehen
+
+- Jede Karte (außer den Konjugationen in verben-01) wurde einzeln mit der Ratemethode geprüft: Kontext, Klang, Wörtlichkeit. 383 Karten haben neue Fallen, vor allem in Wortschatz, Literatur, Caliche, Behörden, Seile, Stimmungen, Gesundheit, Hunde und Wünsche.
+- Viele Karten teilten sich bisher dieselben Platzhalter-Fallen (zum Beispiel „gefleckt, flauschig, zahm“ bei Verben, „Quaddeln“ bei der Apotheke). Diese sind durch passende Fallen ersetzt, damit nie zwei Antworten stimmen (zum Beispiel Glühbirne/foco/bombillo, jagen/Wachhund, Notstand/Ausnahmezustand).
+- Beispiele: `la factura` → „die Fraktur“, `los alaridos` → „die Alarmanlagen“, `echar los perros` → „geht mit ihr Gassi“, `el tambo` und `¡qué clavo!` → „so ein Nagel“, `arañar` → „spinnen“.
+
 ## v1.12.4 – Ablenker-Runde 2: Fallen aus Kontext, Klang und Wörtlichkeit
 
 - 62 weitere Karten in Caliche, Wendungen, Kaputt, Risse, Ausbüxen, Stimmungen, Früchte und Handlungen haben neue Fallen. Wo eine falsche Option in Wahrheit auch richtig war (Gürteltier/armadillo, Bier/cerveza, Vielleicht/quizá, Eimer/cubo und viele mehr), ist sie ersetzt.

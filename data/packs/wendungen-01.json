@@ -1302,15 +1302,15 @@
    "mc": {
     "de_es": {
      "correct": "metí la pata",
-     "near": "la pifió",
-     "wrong": "dijo una metida de pata",
-     "wrong2": "lo hizo bien"
+     "near": "metí la mano",
+     "wrong": "me equivoqué de cuenta",
+     "wrong2": "lo hice bien"
     },
     "es_de": {
      "correct": "ich bin ins Fettnäpfchen getreten",
-     "near": "ist ins Fettnäpfchen getreten",
-     "wrong": "hat sich verkalkuliert",
-     "wrong2": "hat es richtig gemacht"
+     "near": "ich habe ihr auf den Fuß getreten",
+     "wrong": "ich habe mich verrechnet",
+     "wrong2": "ich habe es richtig gemacht"
     }
    },
    "themes": [
@@ -1344,15 +1344,15 @@
    "mc": {
     "de_es": {
      "correct": "me estás tomando el pelo",
-     "near": "le está tomando el pelo",
-     "wrong": "va en serio",
-     "wrong2": "le está mintiendo"
+     "near": "me estás cortando el pelo",
+     "wrong": "hablas en serio",
+     "wrong2": "me estás mintiendo"
     },
     "es_de": {
      "correct": "du nimmst mich auf den Arm",
-     "near": "nimmt ihn auf den Arm",
-     "wrong": "meint es ernst",
-     "wrong2": "macht ihn an"
+     "near": "du schneidest mir die Haare",
+     "wrong": "du meinst es ernst",
+     "wrong2": "du lügst mich an"
     }
    },
    "themes": [
@@ -1386,15 +1386,15 @@
    "mc": {
     "de_es": {
      "correct": "está lloviendo a cántaros",
-     "near": "llueve a mares",
+     "near": "está lloviendo perros y gatos",
      "wrong": "está lloviznando",
      "wrong2": "ya escampó"
     },
     "es_de": {
      "correct": "es regnet in Strömen",
-     "near": "nieselt stark",
-     "wrong": "hat aufgehört zu regnen",
-     "wrong2": "träufelt nur"
+     "near": "es regnet Katzen und Hunde",
+     "wrong": "es nieselt",
+     "wrong2": "es hat aufgehört zu regnen"
     }
    },
    "themes": [
@@ -1427,15 +1427,15 @@
    "mc": {
     "de_es": {
      "correct": "estoy de acuerdo",
-     "near": "estamos de acuerdo",
-     "wrong": "no estamos de acuerdo",
-     "wrong2": "da igual"
+     "near": "estoy en desacuerdo",
+     "wrong": "me acuerdo",
+     "wrong2": "estoy de vacaciones"
     },
     "es_de": {
      "correct": "ich bin einverstanden",
-     "near": "bin ganz anderer Meinung",
-     "wrong": "muss es mir überlegen",
-     "wrong2": "lehne das ab"
+     "near": "ich bin anderer Meinung",
+     "wrong": "ich erinnere mich",
+     "wrong2": "ich bin im Urlaub"
     }
    },
    "themes": [
@@ -1507,15 +1507,15 @@
    "mc": {
     "de_es": {
      "correct": "en cuanto",
-     "near": "tan pronto como",
-     "wrong": "cuando",
-     "wrong2": "hasta que"
+     "near": "aunque",
+     "wrong": "hasta que",
+     "wrong2": "mientras"
     },
     "es_de": {
      "correct": "sobald",
-     "near": "wenn",
+     "near": "obwohl",
      "wrong": "bis",
-     "wrong2": "kaum dass"
+     "wrong2": "während"
     }
    },
    "themes": [
@@ -1550,15 +1550,15 @@
    "mc": {
     "de_es": {
      "correct": "tienes razón",
-     "near": "tiene razón",
-     "wrong": "no tiene razón",
-     "wrong2": "está equivocado"
+     "near": "te equivocas",
+     "wrong": "tienes derechos",
+     "wrong2": "tienes hambre"
     },
     "es_de": {
      "correct": "du hast recht",
      "near": "du irrst dich",
-     "wrong": "von wegen",
-     "wrong2": "zahl erst mal"
+     "wrong": "du hast Rechte",
+     "wrong2": "du hast Hunger"
     }
    }
   },
@@ -1589,15 +1589,15 @@
    "mc": {
     "de_es": {
      "correct": "hace dos años",
-     "near": "hace rato",
-     "wrong": "hace poco",
-     "wrong2": "dentro de"
+     "near": "dentro de dos años",
+     "wrong": "hace un rato",
+     "wrong2": "durante dos años"
     },
     "es_de": {
      "correct": "vor zwei Jahren",
-     "near": "vor einer Weile",
-     "wrong": "vor kurzem",
-     "wrong2": "in"
+     "near": "in zwei Jahren",
+     "wrong": "vor einer Weile",
+     "wrong2": "seit zwei Jahren"
     }
    },
    "themes": [
@@ -1630,15 +1630,15 @@
    "mc": {
     "de_es": {
      "correct": "llevo tres años",
-     "near": "lleva años",
-     "wrong": "hace años que",
-     "wrong2": "desde hace"
+     "near": "estuve tres años",
+     "wrong": "me quedo tres años",
+     "wrong2": "llevo tres días"
     },
     "es_de": {
      "correct": "ich bin seit drei Jahren",
-     "near": "ich bin seit Jahren hier",
-     "wrong": "ich bin schon lange da",
-     "wrong2": "ich bin erst seit kurzem da"
+     "near": "ich war drei Jahre lang",
+     "wrong": "ich bleibe noch drei Jahre",
+     "wrong2": "ich bin erst seit drei Tagen"
     }
    },
    "themes": [
@@ -1674,13 +1674,13 @@
      "correct": "por fin",
      "near": "todavía no",
      "wrong": "al principio",
-     "wrong2": "por primero"
+     "wrong2": "por favor"
     },
     "es_de": {
      "correct": "endlich",
      "near": "zuletzt",
      "wrong": "immer noch nicht",
-     "wrong2": "ganz am Anfang"
+     "wrong2": "bitte"
     }
    },
    "themes": [
@@ -1757,15 +1757,15 @@
    "mc": {
     "de_es": {
      "correct": "¡Lo que faltaba!",
-     "near": "¡faltaba más!",
-     "wrong": "¡justo ahora esto!",
-     "wrong2": "¡qué bien!"
+     "near": "¡Faltaba más!",
+     "wrong": "¡Ya no falta nada!",
+     "wrong2": "¡Qué bien!"
     },
     "es_de": {
      "correct": "Das hat gerade noch gefehlt!",
-     "near": "das fehlte gerade noch!",
-     "wrong": "genau das noch!",
-     "wrong2": "wie schön!"
+     "near": "Aber selbstverständlich!",
+     "wrong": "Jetzt fehlt nichts mehr!",
+     "wrong2": "Wie schön!"
     }
    },
    "themes": [

@@ -107,15 +107,15 @@
    "mc": {
     "de_es": {
      "correct": "hongo",
-     "near": "moho",
-     "wrong": "bacteria",
-     "wrong2": "virus"
+     "near": "virus",
+     "wrong": "hombro",
+     "wrong2": "gusano"
     },
     "es_de": {
      "correct": "Pilz",
-     "near": "Schimmel",
-     "wrong": "Bakterie",
-     "wrong2": "Virus"
+     "near": "Virus",
+     "wrong": "Honig",
+     "wrong2": "Wurm"
     }
    },
    "themes": [
@@ -346,13 +346,13 @@
      "correct": "abono",
      "near": "veneno",
      "wrong": "riego",
-     "wrong2": "pesticida"
+     "wrong2": "abogado"
     },
     "es_de": {
      "correct": "Dünger",
      "near": "Gift",
      "wrong": "Gießwasser",
-     "wrong2": "Pestizid"
+     "wrong2": "Anwalt"
     }
    },
    "themes": [
@@ -1044,13 +1044,13 @@
      "correct": "el polvo",
      "near": "el barro",
      "wrong": "el lodo",
-     "wrong2": "el tamo"
+     "wrong2": "el polo"
     },
     "es_de": {
      "correct": "der Staub",
      "near": "der Schlamm",
      "wrong": "der Laubhaufen",
-     "wrong2": "der Dreck"
+     "wrong2": "der Pulverschnee"
     }
    },
    "themes": [

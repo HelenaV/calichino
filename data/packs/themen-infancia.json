@@ -366,11 +366,11 @@
      "correct": "recuerdos",
      "near": "olvidos",
      "wrong": "fotos",
-     "wrong2": "cuentos"
+     "wrong2": "récords"
     },
     "es_de": {
      "correct": "Erinnerungen",
-     "near": "Lücken",
+     "near": "Rekorde",
      "wrong": "Fotos",
      "wrong2": "Geschichten"
     }
@@ -447,13 +447,13 @@
     "de_es": {
      "correct": "la infancia",
      "near": "la vejez",
-     "wrong": "la adolescencia",
+     "wrong": "la infantería",
      "wrong2": "la adultez"
     },
     "es_de": {
      "correct": "die Kindheit",
      "near": "die Jugend",
-     "wrong": "die Teenagerzeit",
+     "wrong": "die Infanterie",
      "wrong2": "die Rentenzeit"
     }
    },
@@ -574,12 +574,12 @@
      "correct": "El trompo",
      "near": "El yo-yo",
      "wrong": "El papalote",
-     "wrong2": "El balero"
+     "wrong2": "El trompetista"
     },
     "es_de": {
      "correct": "der Kreisel",
      "near": "der Jo-Jo",
-     "wrong": "der Ball",
+     "wrong": "der Trompeter",
      "wrong2": "der Drachen"
     }
    },
@@ -738,13 +738,13 @@
      "correct": "el recreo",
      "near": "el almuerzo",
      "wrong": "el examen",
-     "wrong2": "el descanso"
+     "wrong2": "el recibo"
     },
     "es_de": {
      "correct": "die Pause",
      "near": "die Unterrichtsstunde",
-     "wrong": "die Mittagspause",
-     "wrong2": "die Prüfung"
+     "wrong": "die Prüfung",
+     "wrong2": "die Rezeption"
     }
    },
    "themes": [
@@ -779,13 +779,13 @@
      "correct": "la merienda",
      "near": "la cena",
      "wrong": "la comida",
-     "wrong2": "la colación"
+     "wrong2": "la mermelada"
     },
     "es_de": {
      "correct": "die Zwischenmahlzeit",
-     "near": "die Vesper",
-     "wrong": "die Brotzeit",
-     "wrong2": "die Abendmahlzeit"
+     "near": "die Abendmahlzeit",
+     "wrong": "die Marmelade",
+     "wrong2": "die Meerjungfrau"
     }
    },
    "themes": [
@@ -1028,13 +1028,13 @@
      "correct": "la cuna",
      "near": "la cama",
      "wrong": "la hamaca",
-     "wrong2": "la capazo"
+     "wrong2": "la cuota"
     },
     "es_de": {
      "correct": "die Wiege / das Babybett",
      "near": "die Matratze / das Bett",
      "wrong": "die Trage / das Körbchen",
-     "wrong2": "die Hängematte / das Sofa"
+     "wrong2": "die Wiese / das Gras"
     }
    },
    "themes": [
@@ -1073,7 +1073,7 @@
     },
     "es_de": {
      "correct": "die Puppe",
-     "near": "die Stofffigur",
+     "near": "die Handwurzel",
      "wrong": "die Spielfigur",
      "wrong2": "die Bildertafel"
     }

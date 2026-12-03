@@ -32,13 +32,13 @@
      "correct": "plantar",
      "near": "sembrar",
      "wrong": "arrancar",
-     "wrong2": "regamos"
+     "wrong2": "plantear"
     },
     "es_de": {
      "correct": "pflanzen",
      "near": "säen",
      "wrong": "herausreißen",
-     "wrong2": "gießen"
+     "wrong2": "planen"
     }
    },
    "themes": [
@@ -155,13 +155,13 @@
      "correct": "mantillo",
      "near": "abono",
      "wrong": "tierra desnuda",
-     "wrong2": "piedras"
+     "wrong2": "mantel"
     },
     "es_de": {
      "correct": "Mulch",
      "near": "Kompost",
      "wrong": "nackte Erde",
-     "wrong2": "Steine"
+     "wrong2": "Mantel"
     }
    },
    "themes": [
@@ -693,13 +693,13 @@
      "correct": "brote",
      "near": "yema",
      "wrong": "fruto",
-     "wrong2": "tallo seco"
+     "wrong2": "pan"
     },
     "es_de": {
      "correct": "Trieb",
-     "near": "Knospe",
-     "wrong": "Frucht",
-     "wrong2": "dürer Stängel"
+     "near": "Ast",
+     "wrong": "Brotlaib",
+     "wrong2": "dürrer Stängel"
     }
    },
    "themes": [
@@ -1106,15 +1106,15 @@
    "mc": {
     "de_es": {
      "correct": "balde",
-     "near": "cumbo",
-     "wrong": "regadera",
-     "wrong2": "tazón"
+     "near": "regadera",
+     "wrong": "tazón",
+     "wrong2": "baldosa"
     },
     "es_de": {
      "correct": "Eimer",
      "near": "Gießkanne",
      "wrong": "Schüssel",
-     "wrong2": "Kanne"
+     "wrong2": "Baldrian"
     }
    },
    "themes": [
@@ -1152,9 +1152,9 @@
    "mc": {
     "de_es": {
      "correct": "cumbo",
-     "near": "balde",
-     "wrong": "regadera",
-     "wrong2": "tazón"
+     "near": "regadera",
+     "wrong": "tazón",
+     "wrong2": "cumbia"
     },
     "es_de": {
      "correct": "Eimer",

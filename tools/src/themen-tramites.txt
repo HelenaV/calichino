@@ -2,8 +2,8 @@
 
 @ la sucursal | die Filiale
 R: 3
-ES: la sucursal ; despidieron ; la denuncia ; al cuartel
-DE: die Filiale ; nach Hause (Lieferung) ; die Voraussetzungen ; eine Überweisung machen
+ES: la sucursal ; la subasta ; la sala ; la sede
+DE: die Filiale ; die Auktion ; die Halle ; die Zentrale
 S: Puede pasar a recogerlo a [[la sucursal]] del centro. || Sie können es in [[der Filiale]] im Zentrum abholen.
 S: ¿A qué hora cierra [[la sucursal]]? || Wann schließt [[die Filiale]]?
 S: En esa [[agencia]] del banco siempre hay fila. || In dieser [[Filiale]] der Bank gibt es immer eine Schlange.
@@ -12,8 +12,8 @@ N: Bei Banken in SV auch: la agencia.
 @ a domicilio | nach Hause (geliefert)
 Y: Wendung
 R: 2
-ES: a domicilio ; la sucursal ; el trámite ; los requisitos
-DE: nach Hause (Lieferung) ; das Formular ausfüllen ; eine Überweisung machen ; ist in den roten Zahlen
+ES: a domicilio ; a la oficina ; a plazos ; a prueba
+DE: nach Hause (Lieferung) ; ins Büro (Abholung) ; in Raten (Zahlung) ; auf Probe (Lieferung)
 S: ¿Tienen servicio [[a domicilio]]? || Liefern Sie [[nach Hause]]?
 S: El mecánico no viene [[a domicilio]]. || Der Mechaniker kommt nicht [[ins Haus]].
 S: Hacemos entregas [[a domicilio]] los sábados. || Samstags liefern wir [[nach Hause]].
@@ -21,8 +21,8 @@ S: Hacemos entregas [[a domicilio]] los sábados. || Samstags liefern wir [[nach
 @ lastimosamente | leider
 R: 3
 T: latam
-ES: lastimosamente ; se jubiló ; despidieron ; vence
-DE: leider ; haben entlassen ; läuft ab ; wird abgeschlossen
+ES: lastimosamente ; afortunadamente ; seguramente ; naturalmente
+DE: leider ; zum Glück ; sicherlich ; natürlich
 S: [[Lastimosamente]] no le pueden entregar hoy, ya que no están en la zona. || [[Leider]] kann heute nicht geliefert werden, da sie nicht in der Gegend sind.
 S: [[Lastimosamente]] ya no hay cupo. || [[Leider]] ist kein Platz mehr frei.
 S: [[Desgraciadamente]] perdimos la cosecha. || [[Leider]] haben wir die Ernte verloren.
@@ -40,15 +40,15 @@ N: Das „que“ fällt oft weg; der Subjuntivo bleibt.
 
 @ el trámite | der Behördengang, das Verfahren
 R: 3
-ES: el trámite ; a domicilio ; el DUI ; cita
-DE: der Behördengang ; der Ausweis (SV) ; haben entlassen ; einem Schlepper
+ES: el trámite ; el trampolín ; el DUI ; el feriado
+DE: der Behördengang ; der Trampelpfad ; der Ausweis ; der Feiertag
 S: [[El trámite]] del permiso tarda dos semanas. || [[Das Verfahren]] für die Genehmigung dauert zwei Wochen.
 S: Hoy tengo que hacer unos [[trámites]] en la alcaldía. || Heute muss ich ein paar [[Behördengänge]] im Rathaus erledigen.
 S: ¿Qué [[trámites]] necesito para abrir una cuenta? || Welche [[Formalitäten]] brauche ich, um ein Konto zu eröffnen?
 
 @ el requisito | die Voraussetzung, Unterlage
 R: 4
-ES: los requisitos ; los documentos ; los comprobantes ; los recaudos
+ES: los requisitos ; los horarios ; los impuestos ; los resultados
 DE: die Voraussetzungen ; die Gebühren ; die Öffnungszeiten ; die Strafen
 S: ¿Cuáles son [[los requisitos]] para el permiso? || Was sind [[die Voraussetzungen]] für die Genehmigung?
 S: Le falta un [[requisito]]: la copia del DUI. || Es fehlt Ihnen eine [[Unterlage]]: die Kopie des DUI.
@@ -58,16 +58,16 @@ N: el DUI = Documento Único de Identidad, der salvadorianische Personalausweis.
 @ el DUI | der salvadorianische Ausweis
 R: 3
 T: caliche
-ES: el DUI ; a domicilio ; el trámite ; cita
-DE: der Ausweis (SV) ; der Behördengang ; haben entlassen ; einem Schlepper
+ES: el DUI ; el currículum ; el bolígrafo ; el recibo
+DE: der Ausweis (SV) ; der Lebenslauf ; der Kugelschreiber ; der Lieferschein
 S: Traiga [[el DUI]] y una copia. || Bringen Sie [[den Ausweis]] und eine Kopie mit.
 S: ¿Me presta [[su DUI]], por favor? || Darf ich [[Ihren Ausweis]] sehen, bitte?
 S: Para extranjeros piden [[el carné de residente]]. || Für Ausländer verlangen sie [[die Aufenthaltskarte]].
 
 @ la cita | der Termin
 R: 2
-ES: cita ; la sucursal ; a domicilio ; el trámite
-DE: einen Termin ; nach Hause (Lieferung) ; der Behördengang ; der Ausweis (SV)
+ES: cita ; crédito ; extracto ; ventanilla
+DE: einen Termin ; einen Kredit ; einen Kontoauszug ; einen Schalter
 S: Tengo [[cita]] en el banco a las nueve. || Ich habe um neun [[einen Termin]] bei der Bank.
 S: Hay que sacar [[cita]] por internet. || Man muss [[einen Termin]] online machen.
 S: Quiero cambiar [[la cita]] para el jueves. || Ich möchte [[den Termin]] auf Donnerstag verschieben.
@@ -84,16 +84,16 @@ S: Mándeme el comprobante de [[la transferencia]]. || Schicken Sie mir den Bele
 @ retirar dinero | Geld abheben
 Y: Wendung
 R: 3
-ES: retirar dinero ; la sucursal ; a domicilio ; el trámite
-DE: Geld abheben ; die Filiale ; nach Hause (Lieferung) ; der Behördengang
+ES: retirar dinero ; quemar dinero ; regalar dinero ; imprimir dinero
+DE: Geld abheben ; Geld verbrennen ; Geld verschenken ; Geld drucken
 S: Voy al cajero a [[retirar dinero]]. || Ich gehe zum Automaten, [[Geld abheben]].
 S: Puede [[retirar]] el paquete en la sucursal. || Sie können das Paket in der Filiale [[abholen]].
 S: [[Se retiró]] del trabajo el año pasado. || Er [[ist]] letztes Jahr [[in Rente gegangen]].
 
 @ jubilarse | in Rente gehen
 R: 4
-ES: se jubiló ; lastimosamente ; despidieron ; vence
-DE: ist in Rente gegangen ; die Anzeige (Polizei) ; die Voraussetzungen ; angehen (ein Thema)
+ES: se jubiló ; se mudó ; se casó ; se jugó
+DE: ist in Rente gegangen ; ist umgezogen ; hat geheiratet ; hat gejubelt
 S: Mi vecino [[se jubiló]] y ahora siembra todo el día. || Mein Nachbar [[ist in Rente gegangen]] und pflanzt jetzt den ganzen Tag.
 S: ¿A qué edad [[se jubila]] uno aquí? || Mit wie viel Jahren [[geht]] man hier [[in Rente]]?
 S: Vive de su [[jubilación]]. || Er lebt von seiner [[Rente]].
@@ -101,24 +101,24 @@ H: lat. iubilare „jubeln, jauchzen“ – laut RAE dieselbe Wurzel wie júbilo
 
 @ despedir | entlassen / verabschieden
 R: 3
-ES: despidieron ; lastimosamente ; se jubiló ; vence
-DE: haben entlassen ; einem Schlepper ; der Behördengang ; der Ausweis (SV)
+ES: despidieron ; contrataron ; ascendieron ; trasladaron
+DE: haben entlassen ; haben eingestellt ; haben befördert ; haben verlegt
 S: A mi primo lo [[despidieron]] de la fábrica. || Meinen Cousin [[haben sie]] in der Fabrik [[entlassen]].
 S: Bueno, [[me despido]], que tenga buen día. || Gut, [[ich verabschiede mich]], schönen Tag noch.
 S: Hicimos [[una despedida]] para la vecina. || Wir haben [[eine Abschiedsfeier]] für die Nachbarin gemacht.
 
 @ vencer | ablaufen (Frist) / besiegen
 R: 3
-ES: vence ; lastimosamente ; se jubiló ; despidieron
-DE: läuft ab ; der Beleg ; leider ; die Steuer
+ES: vence ; vende ; viene ; se renueva
+DE: läuft ab ; wird verkauft ; kommt an ; wird verlängert
 S: El permiso [[vence]] a fin de mes. || Die Genehmigung [[läuft]] Ende des Monats [[ab]].
 S: Esta leche ya [[venció]]. || Diese Milch [[ist]] schon [[abgelaufen]].
 S: ¿Cuál es la fecha de [[vencimiento]]? || Was ist das [[Ablaufdatum]]?
 
 @ el comprobante | der Beleg
 R: 3
-ES: el comprobante ; a domicilio ; el trámite ; el DUI
-DE: der Beleg ; nach Hause (Lieferung) ; der Behördengang ; der Ausweis (SV)
+ES: el comprobante ; el contrato ; el compás ; el llavero
+DE: der Beleg ; der Vertrag ; der Kompass ; der Schlüssel
 S: Guarde [[el comprobante]] de pago. || Bewahren Sie [[den Zahlungsbeleg]] auf.
 S: ¿Me manda [[el comprobante]] por WhatsApp? || Schicken Sie mir [[den Beleg]] per WhatsApp?
 S: Sin [[comprobante]] no le pueden devolver el dinero. || Ohne [[Beleg]] kann man Ihnen das Geld nicht zurückgeben.
@@ -126,16 +126,16 @@ S: Sin [[comprobante]] no le pueden devolver el dinero. || Ohne [[Beleg]] kann m
 @ llenar el formulario | das Formular ausfüllen
 Y: Wendung
 R: 2
-ES: llenar el formulario ; llenar la solicitud ; firmar el formulario ; entregar el formulario
-DE: das Formular ausfüllen ; den Antrag ausfüllen ; das Formular unterschreiben ; das Formular abgeben
+ES: llenar el formulario ; llenar el vaso ; firmar el formulario ; entregar el formulario
+DE: das Formular ausfüllen ; das Glas füllen ; das Formular unterschreiben ; das Formular abgeben
 S: Primero tiene que [[llenar el formulario]]. || Zuerst müssen Sie [[das Formular ausfüllen]].
 S: [[Llene]] este papel y fírmelo aquí. || [[Füllen Sie]] dieses Blatt [[aus]] und unterschreiben Sie hier.
 S: [[Firme]] abajo, por favor. || [[Unterschreiben Sie]] bitte unten.
 
 @ el terreno | das Grundstück
 R: 3
-ES: un terreno ; un tereno ; a domicilio ; el trámite
-DE: ein Grundstück ; die Filiale ; nach Hause (Lieferung) ; der Behördengang
+ES: un terreno ; un tereno ; un terror ; un tren
+DE: ein Grundstück ; ein Terrarium ; ein Haus ; ein Boot
 S: Estoy interesada en [[un terreno]] cerca de la playa. || Ich interessiere mich für [[ein Grundstück]] in der Nähe vom Strand.
 S: [[El terreno]] tiene agua y luz. || [[Das Grundstück]] hat Wasser- und Stromanschluss.
 S: Venden [[un lote]] de quinientas varas. || Sie verkaufen [[eine Parzelle]] von fünfhundert Quadrat-varas.
@@ -145,48 +145,48 @@ N: In SV misst man Grundstücke oft in varas cuadradas.
 Y: Wendung
 R: 4
 T: passiv
-ES: está en números rojos ; está en números negros ; está endeudado ; está al día
-DE: ist in den roten Zahlen ; ist in den schwarzen Zahlen ; ist verschuldet ; ist auf dem Laufenden
+ES: está en números rojos ; está en números negros ; se puso rojo ; está al día
+DE: ist in den roten Zahlen ; ist in den schwarzen Zahlen ; ist rot angelaufen ; ist auf dem Laufenden
 S: La empresa [[está en números rojos]]. || Die Firma [[ist in den roten Zahlen]].
 S: Este año la cooperativa [[está perdiendo]] dinero. || Dieses Jahr [[macht]] die Kooperative [[Verlust]].
 
 @ culminar | abschließen, gipfeln
 R: 5
 T: passiv
-ES: culminará ; lastimosamente ; se jubiló ; despidieron
-DE: wird abgeschlossen ; leider ; ist in Rente gegangen ; haben entlassen
+ES: culminará ; empezará ; cancelará ; calmará
+DE: wird abgeschlossen ; wird begonnen ; wird abgesagt ; wird beruhigt
 S: El proyecto [[culminará]] en diciembre. || Das Projekt [[wird]] im Dezember [[abgeschlossen]].
 S: Con esa obra [[culminó]] su carrera. || Mit diesem Werk [[krönte]] er seine Laufbahn.
 
 @ abordar | angehen (Thema) / an Bord gehen
 R: 4
 T: passiv
-ES: abordar ; lastimosamente ; se jubiló ; despidieron
-DE: angehen (ein Thema) ; leider ; ist in Rente gegangen ; haben entlassen
+ES: abordar ; ignorar ; esconder ; zarpar
+DE: angehen (ein Thema) ; ignorieren (ein Thema) ; verschweigen (ein Thema) ; an Bord gehen (Schiff)
 S: El gobierno quiere [[abordar]] el problema del agua. || Die Regierung will das Wasserproblem [[angehen]].
 S: Los pasajeros ya pueden [[abordar]]. || Die Passagiere können jetzt [[an Bord gehen]].
 
 @ destacar | hervorheben
 R: 4
 T: passiv
-ES: destaca ; lastimosamente ; se jubiló ; despidieron
-DE: hebt hervor ; leider ; ist in Rente gegangen ; haben entlassen
+ES: destaca ; ignora ; oculta ; destroza
+DE: hebt hervor ; übergeht ; verschweigt ; zerstört
 S: El informe [[destaca]] la falta de lluvia. || Der Bericht [[hebt]] den Regenmangel [[hervor]].
 S: [[Se destacó]] como la mejor alumna. || Sie [[tat sich]] als beste Schülerin [[hervor]].
 
 @ el rechazo | die Ablehnung
 R: 4
 T: passiv
-ES: el rechazo ; a domicilio ; el trámite ; el DUI
-DE: die Ablehnung ; die Filiale ; nach Hause (Lieferung) ; die Voraussetzungen
+ES: el rechazo ; el apoyo ; el aplauso ; el rencor
+DE: die Ablehnung ; die Zustimmung ; die Begeisterung ; die Rache
 S: La propuesta recibió [[el rechazo]] de los vecinos. || Der Vorschlag stieß auf [[die Ablehnung]] der Anwohner.
 S: Le [[rechazaron]] la solicitud. || Sein Antrag [[wurde abgelehnt]].
 
 @ el coyote | der Schlepper
 R: 4
 T: passiv, latam
-ES: un coyote ; a domicilio ; el trámite ; el DUI
-DE: einem Schlepper ; haben entlassen ; der Behördengang ; der Ausweis (SV)
+ES: un coyote ; un abogado ; un aduanero ; un banquero
+DE: einem Schlepper ; einem Kojoten ; einem Anwalt ; einem Zöllner
 S: Pagaron miles de dólares a [[un coyote]]. || Sie haben einem [[Schlepper]] Tausende Dollar bezahlt.
 S: Detuvieron a [[un coyote]] en la frontera. || An der Grenze wurde [[ein Schlepper]] festgenommen.
 N: Auch: Schlepper über die Grenze in die USA.
@@ -194,31 +194,31 @@ N: Auch: Schlepper über die Grenze in die USA.
 @ el cuartel | die Kaserne
 R: 4
 T: passiv
-ES: al cuartel ; la sucursal ; a domicilio ; el trámite
-DE: in die Kaserne ; die Filiale ; nach Hause (Lieferung) ; der Behördengang
+ES: al cuartel ; a la patria ; a la cantina ; a la cuarentena
+DE: in die Kaserne ; in die Heimat ; in die Kantine ; in die Quarantäne
 S: Los soldados volvieron [[al cuartel]]. || Die Soldaten kehrten [[in die Kaserne]] zurück.
 S: Cerca del parque está [[el cuartel]] de la policía. || Beim Park ist [[das Revier]] der Polizei.
 
 @ el régimen de excepción | der Ausnahmezustand
 R: 4
 T: passiv
-ES: el régimen de excepción ; el toque de queda ; el estado de emergencia ; el estado de sitio
-DE: der Ausnahmezustand ; der Notstand ; der Belagerungszustand ; der Kriegszustand
+ES: el régimen de excepción ; el toque de queda ; el estado de sitio ; el cambio de régimen
+DE: der Ausnahmezustand ; der Belagerungszustand ; der Kriegszustand ; der Regimewechsel
 S: Prorrogaron otra vez [[el régimen de excepción]]. || [[Der Ausnahmezustand]] wurde erneut verlängert.
 S: Lo detuvieron durante [[el régimen de excepción]]. || Er wurde während [[des Ausnahmezustands]] festgenommen.
 
 @ la multa | die Geldstrafe, das Bußgeld
 R: 3
-ES: una multa ; la sucursal ; a domicilio ; cita
-DE: ein Bußgeld ; die Filiale ; nach Hause (Lieferung) ; der Behördengang
+ES: una multa ; una alabanza ; una cochera ; una mula
+DE: ein Bußgeld ; ein Lob ; ein Parkhaus ; ein Maultier
 S: Le pusieron [[una multa]] por mal parqueo. || Er hat [[ein Bußgeld]] fürs Falschparken bekommen.
 S: Si paga tarde, hay [[multa]]. || Wenn Sie zu spät zahlen, gibt es [[eine Strafgebühr]].
 S: [[La multa]] es de cincuenta dólares. || [[Die Strafe]] beträgt fünfzig Dollar.
 
 @ el impuesto | die Steuer
 R: 3
-ES: el impuesto ; a domicilio ; el trámite ; el DUI
-DE: die Steuer ; die Filiale ; nach Hause (Lieferung) ; die Voraussetzungen
+ES: el impuesto ; el embalaje ; el envío ; el impulso
+DE: die Steuer ; die Verpackung ; die Lieferung ; die Impfung
 S: El precio ya incluye [[el impuesto]]. || Im Preis ist [[die Steuer]] schon enthalten.
 S: ¿Hay que pagar [[impuestos]] por eso? || Muss man dafür [[Steuern]] zahlen?
 S: El IVA es [[un impuesto]] del trece por ciento. || Die Mehrwertsteuer ist [[eine Steuer]] von dreizehn Prozent.
@@ -226,7 +226,7 @@ S: El IVA es [[un impuesto]] del trece por ciento. || Die Mehrwertsteuer ist [[e
 @ la denuncia | die Anzeige
 R: 4
 T: passiv
-ES: la denuncia ; la queja ; la demanda ; la querella
-DE: die Anzeige (Polizei) ; die Beschwerde ; die Klage ; die Anklage
+ES: la denuncia ; la queja ; la demanda ; la dinamita
+DE: die Anzeige (Polizei) ; die Beschwerde ; die Klage ; die Dynamik
 S: Fue a poner [[la denuncia]] a la policía. || Er ist zur Polizei gegangen, um [[Anzeige]] zu erstatten.
 S: La vecina [[denunció]] el robo. || Die Nachbarin [[hat]] den Diebstahl [[angezeigt]].

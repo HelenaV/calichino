@@ -31,14 +31,14 @@
     "de_es": {
      "correct": "está de mal humor",
      "near": "está de buen humor",
-     "wrong": "está de un humor de perros",
-     "wrong2": "está tranquilo"
+     "wrong": "está tranquilo",
+     "wrong2": "está de vacaciones"
     },
     "es_de": {
      "correct": "ist schlecht gelaunt",
      "near": "ist gut gelaunt",
-     "wrong": "ist gereizt",
-     "wrong2": "ist ruhig"
+     "wrong": "ist ruhig",
+     "wrong2": "ist im Urlaub"
     }
    },
    "themes": [
@@ -72,14 +72,14 @@
     "de_es": {
      "correct": "está de buen humor",
      "near": "está de mal humor",
-     "wrong": "está de un humor excelente",
-     "wrong2": "está serio"
+     "wrong": "está serio",
+     "wrong2": "está de viaje"
     },
     "es_de": {
      "correct": "ist gut gelaunt",
      "near": "ist schlecht gelaunt",
-     "wrong": "ist aufgekratzt",
-     "wrong2": "ist ernst"
+     "wrong": "ist ernst",
+     "wrong2": "ist verreist"
     }
    },
    "themes": [
@@ -112,14 +112,14 @@
    "mc": {
     "de_es": {
      "correct": "Ya estoy harto",
-     "near": "Ya estoy cansado",
-     "wrong": "Ya estoy conforme",
+     "near": "Ya estoy lleno",
+     "wrong": "Ya voy adelante",
      "wrong2": "Todavía aguanto"
     },
     "es_de": {
      "correct": "ich habe die Nase voll",
-     "near": "ich bin es leid",
-     "wrong": "ich habe genug davon",
+     "near": "ich habe den Magen voll",
+     "wrong": "ich habe die Nase vorn",
      "wrong2": "ich halte noch durch"
     }
    },
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "me siento aliviado",
-     "near": "me siento tranquilo",
-     "wrong": "me siento inquieto",
-     "wrong2": "me siento agobiado"
+     "near": "me siento inquieto",
+     "wrong": "me siento agobiado",
+     "wrong2": "me siento aburrido"
     },
     "es_de": {
      "correct": "ich bin erleichtert",
-     "near": "ich bin beruhigt",
-     "wrong": "ich bin beunruhigt",
-     "wrong2": "ich bin bedrückt"
+     "near": "ich bin beunruhigt",
+     "wrong": "ich bin bedrückt",
+     "wrong2": "ich bin gelangweilt"
     }
    },
    "themes": [
@@ -200,7 +200,7 @@
     },
     "es_de": {
      "correct": "ich bin enttäuscht",
-     "near": "ich bin entmutigt",
+     "near": "ich bin begeistert",
      "wrong": "ich bin unberührt",
      "wrong2": "ich bin zufrieden"
     }
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "Me da vergüenza",
-     "near": "Me da pena",
-     "wrong": "Me da orgullo",
-     "wrong2": "Me da igual"
+     "near": "Me da orgullo",
+     "wrong": "Me da igual",
+     "wrong2": "Me da hambre"
     },
     "es_de": {
      "correct": "es ist mir peinlich",
-     "near": "es ist mir unangenehm",
-     "wrong": "es macht mich stolz",
-     "wrong2": "es ist mir egal"
+     "near": "es macht mich stolz",
+     "wrong": "es ist mir egal",
+     "wrong2": "es macht mich hungrig"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "está nervioso",
-     "near": "está inquieto",
-     "wrong": "está tranquilo",
-     "wrong2": "está aburrido"
+     "near": "está tranquilo",
+     "wrong": "está aburrido",
+     "wrong2": "está hambriento"
     },
     "es_de": {
      "correct": "ist nervös",
-     "near": "ist aufgeregt",
-     "wrong": "ist ruhig",
-     "wrong2": "ist gelangweilt"
+     "near": "ist ruhig",
+     "wrong": "ist gelangweilt",
+     "wrong2": "ist hungrig"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "Está orgulloso de",
-     "near": "Está ufano de",
-     "wrong": "Está avergonzado de",
-     "wrong2": "Está orguyoso de"
+     "near": "Está avergonzado de",
+     "wrong": "Está orguyoso de",
+     "wrong2": "Está harto de"
     },
     "es_de": {
      "correct": "ist stolz auf",
-     "near": "ist eitel auf",
-     "wrong": "ist neidisch auf",
-     "wrong2": "ist kalt gegenüber"
+     "near": "ist neidisch auf",
+     "wrong": "ist wütend auf",
+     "wrong2": "ist beschämt über"
     }
    },
    "themes": [
@@ -481,14 +481,14 @@
    "mc": {
     "de_es": {
      "correct": "se quitó un peso de encima",
-     "near": "se le alivió la carga",
-     "wrong": "se le acumuló la carga",
+     "near": "se le acumuló la carga",
+     "wrong": "se ganó un peso",
      "wrong2": "se quedó igual"
     },
     "es_de": {
      "correct": "ist eine Last losgeworden",
-     "near": "hat eine Bürde abgeworfen",
-     "wrong": "trägt die Last weiter",
+     "near": "trägt die Last weiter",
+     "wrong": "hat einen Peso gewonnen",
      "wrong2": "bleibt unberührt"
     }
    },
@@ -522,15 +522,15 @@
    "mc": {
     "de_es": {
      "correct": "Se tragó el enojo",
-     "near": "Se aguantó el enojo",
-     "wrong": "Desató el enojo",
-     "wrong2": "Ignoró el asunto"
+     "near": "Desató el enojo",
+     "wrong": "Ignoró el enojo",
+     "wrong2": "Compró el enojo"
     },
     "es_de": {
      "correct": "hat den Ärger hinuntergeschluckt",
-     "near": "hat den Zorn heruntergeschluckt",
-     "wrong": "hat den Zorn rausgelassen",
-     "wrong2": "hat so getan als nichts"
+     "near": "hat den Ärger rausgelassen",
+     "wrong": "hat den Ärger ignoriert",
+     "wrong2": "hat den Ärger gekauft"
     }
    },
    "themes": [
@@ -564,15 +564,15 @@
    "mc": {
     "de_es": {
      "correct": "está hecho una furia",
-     "near": "está hecho un volcán",
-     "wrong": "está hecho una seda",
-     "wrong2": "está sereno"
+     "near": "está hecho una seda",
+     "wrong": "está sereno",
+     "wrong2": "está hecho un tomate"
     },
     "es_de": {
      "correct": "ist außer sich vor Wut",
-     "near": "ist außer sich vor Zorn",
-     "wrong": "ist sanft wie ein Lamm",
-     "wrong2": "ist gelassen"
+     "near": "ist sanft wie ein Lamm",
+     "wrong": "ist gelassen",
+     "wrong2": "ist rot wie eine Tomate"
     }
    },
    "themes": [
@@ -933,15 +933,15 @@
    "mc": {
     "de_es": {
      "correct": "está agobiado",
-     "near": "está abrumado",
-     "wrong": "está desocupado",
-     "wrong2": "está relajado"
+     "near": "está desocupado",
+     "wrong": "está relajado",
+     "wrong2": "está aburrido"
     },
     "es_de": {
      "correct": "ist überlastet",
-     "near": "ist überfordert",
-     "wrong": "ist unbeschäftigt",
-     "wrong2": "ist entspannt"
+     "near": "ist unbeschäftigt",
+     "wrong": "ist entspannt",
+     "wrong2": "ist gelangweilt"
     }
    },
    "themes": [
@@ -974,15 +974,15 @@
    "mc": {
     "de_es": {
      "correct": "está relajado",
-     "near": "está tranquilo",
-     "wrong": "está tenso",
-     "wrong2": "está agobiado"
+     "near": "está tenso",
+     "wrong": "está agobiado",
+     "wrong2": "está relegado"
     },
     "es_de": {
      "correct": "ist entspannt",
-     "near": "ist locker",
-     "wrong": "ist angespannt",
-     "wrong2": "ist überlastet"
+     "near": "ist angespannt",
+     "wrong": "ist überlastet",
+     "wrong2": "ist verbannt"
     }
    },
    "themes": [
@@ -1018,15 +1018,15 @@
    "mc": {
     "de_es": {
      "correct": "está de malas",
-     "near": "está de mal humor",
-     "wrong": "está de buenas",
-     "wrong2": "está de suerte"
+     "near": "está de buenas",
+     "wrong": "está de suerte",
+     "wrong2": "está de mudanza"
     },
     "es_de": {
      "correct": "ist schlecht gelaunt / hat Pech",
-     "near": "ist übellaunig und hat Pech",
-     "wrong": "ist gut gelaunt und hat Glück",
-     "wrong2": "ist ruhig und ohne Sorge"
+     "near": "ist gut gelaunt und hat Glück",
+     "wrong": "ist ruhig und ohne Sorge",
+     "wrong2": "ist gerade beim Umzug"
     }
    },
    "themes": [
@@ -1059,15 +1059,15 @@
    "mc": {
     "de_es": {
      "correct": "Se alegró",
-     "near": "Se entusiasmó",
-     "wrong": "Se entristeció",
-     "wrong2": "Se enojó"
+     "near": "Se entristeció",
+     "wrong": "Se enojó",
+     "wrong2": "Se alejó"
     },
     "es_de": {
      "correct": "hat sich gefreut",
-     "near": "war ganz froh",
-     "wrong": "hat sich gegrämt",
-     "wrong2": "wurde böse"
+     "near": "hat sich gegrämt",
+     "wrong": "wurde böse",
+     "wrong2": "ist weggegangen"
     }
    },
    "themes": [
@@ -1100,15 +1100,15 @@
    "mc": {
     "de_es": {
      "correct": "da lástima",
-     "near": "da pena",
-     "wrong": "da asco",
-     "wrong2": "da alegría"
+     "near": "da asco",
+     "wrong": "da alegría",
+     "wrong2": "da lastre"
     },
     "es_de": {
      "correct": "erregt Mitleid",
-     "near": "erweckt Erbarmen",
-     "wrong": "erregt Abscheu",
-     "wrong2": "erweckt Freude"
+     "near": "erregt Abscheu",
+     "wrong": "erweckt Freude",
+     "wrong2": "erregt Gelächter"
     }
    },
    "themes": [

@@ -78,8 +78,8 @@
     "es_de": {
      "correct": "das Streichholz",
      "near": "das Feuerzeug",
-     "wrong": "das Zündhölzchen",
-     "wrong2": "das Stäbchen"
+     "wrong": "das Stäbchen",
+     "wrong2": "das Phosphat"
     }
    },
    "themes": [
@@ -609,13 +609,13 @@
      "correct": "La leña",
      "near": "La viruta",
      "wrong": "La astilla",
-     "wrong2": "La rama seca"
+     "wrong2": "La leyenda"
     },
     "es_de": {
      "correct": "das Brennholz",
-     "near": "das Kohleholz",
-     "wrong": "das Spanholz",
-     "wrong2": "das Restholz"
+     "near": "das Spanholz",
+     "wrong": "das Restholz",
+     "wrong2": "das Märchen"
     }
    },
    "themes": [
@@ -856,14 +856,14 @@
    "mc": {
     "de_es": {
      "correct": "el foco",
-     "near": "el bombillo",
-     "wrong": "el tubo",
-     "wrong2": "el casquillo"
+     "near": "el tubo",
+     "wrong": "el casquillo",
+     "wrong2": "el fuego"
     },
     "es_de": {
      "correct": "die Glühbirne",
      "near": "die Röhre",
-     "wrong": "die Lampe",
+     "wrong": "die Bombe",
      "wrong2": "die Fassung"
     }
    },
@@ -900,14 +900,14 @@
    "mc": {
     "de_es": {
      "correct": "el bombillo",
-     "near": "el foco",
-     "wrong": "el tubo",
-     "wrong2": "el casquillo"
+     "near": "el tubo",
+     "wrong": "el casquillo",
+     "wrong2": "el bombón"
     },
     "es_de": {
      "correct": "die Glühbirne",
      "near": "die Röhre",
-     "wrong": "die Lampe",
+     "wrong": "die Praline",
      "wrong2": "die Fassung"
     }
    },
@@ -943,13 +943,13 @@
      "correct": "La lámpara",
      "near": "La linterna",
      "wrong": "La vela",
-     "wrong2": "La bombilla"
+     "wrong2": "La lápida"
     },
     "es_de": {
      "correct": "die Lampe",
      "near": "die Taschenlampe",
      "wrong": "die Kerze",
-     "wrong2": "die Deckenleuchte"
+     "wrong2": "die Lava"
     }
    },
    "themes": [
@@ -1070,7 +1070,7 @@
     },
     "es_de": {
      "correct": "die Holzkohle",
-     "near": "die Kohle",
+     "near": "die Karbonade",
      "wrong": "die Brikettware",
      "wrong2": "die Anzündhilfe"
     }

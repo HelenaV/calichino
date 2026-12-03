@@ -76,14 +76,14 @@
     "de_es": {
      "correct": "el canasto",
      "near": "el saco",
-     "wrong": "el cesto chico",
-     "wrong2": "el balde"
+     "wrong": "el cántaro",
+     "wrong2": "el canapé"
     },
     "es_de": {
      "correct": "der große Korb",
-     "near": "der kleine Korb",
-     "wrong": "der Sack",
-     "wrong2": "der Eimer"
+     "near": "der Sack",
+     "wrong": "der Eimer",
+     "wrong2": "der Kanister"
     }
    },
    "themes": [
@@ -198,7 +198,7 @@
    "mc": {
     "de_es": {
      "correct": "el saco",
-     "near": "el costal",
+     "near": "el sapo",
      "wrong": "el canasto",
      "wrong2": "el balde"
     },
@@ -206,7 +206,7 @@
      "correct": "der Sack",
      "near": "der Beutel",
      "wrong": "der Korb",
-     "wrong2": "der Eimer"
+     "wrong2": "der Sakko"
     }
    },
    "themes": [
@@ -239,15 +239,15 @@
    "mc": {
     "de_es": {
      "correct": "el frasco",
-     "near": "el pote",
-     "wrong": "el tarro",
-     "wrong2": "el frasquito"
+     "near": "el fresco",
+     "wrong": "el flaco",
+     "wrong2": "el tazón"
     },
     "es_de": {
      "correct": "das Glas / Fläschchen",
-     "near": "das Gefäß",
-     "wrong": "das Döschen",
-     "wrong2": "das Töpfchen"
+     "near": "das Döschen",
+     "wrong": "das Fresko",
+     "wrong2": "das Fröschlein"
     }
    },
    "themes": [
@@ -282,11 +282,11 @@
      "correct": "la lata",
      "near": "la cajita",
      "wrong": "la tuba",
-     "wrong2": "la caja"
+     "wrong2": "la lana"
     },
     "es_de": {
      "correct": "die Dose",
-     "near": "die Büchse",
+     "near": "die Latte",
      "wrong": "die Schachtel",
      "wrong2": "die Tube"
     }
@@ -485,7 +485,7 @@
    "mc": {
     "de_es": {
      "correct": "el depósito",
-     "near": "el tanque",
+     "near": "el deporte",
      "wrong": "el bidón",
      "wrong2": "el cubo"
     },
@@ -493,7 +493,7 @@
      "correct": "den Wassertank",
      "near": "den Eimer",
      "wrong": "den Krug",
-     "wrong2": "den Topf"
+     "wrong2": "den Wassersport"
     }
    },
    "themes": [
@@ -697,14 +697,14 @@
     "de_es": {
      "correct": "el pote",
      "near": "el tarro",
-     "wrong": "el vaso",
+     "wrong": "el poste",
      "wrong2": "el tazón"
     },
     "es_de": {
      "correct": "der Plastikbecher",
-     "near": "der Becher",
-     "wrong": "der Topf",
-     "wrong2": "der Napf"
+     "near": "der Potentat",
+     "wrong": "der Napf",
+     "wrong2": "der Karton"
     }
    },
    "themes": [
@@ -779,14 +779,14 @@
     "de_es": {
      "correct": "el termo",
      "near": "el cafetero",
-     "wrong": "el frasco térmico",
-     "wrong2": "el vaso térmico"
+     "wrong": "el termómetro",
+     "wrong2": "el vaso"
     },
     "es_de": {
      "correct": "die Thermoskanne",
      "near": "die Kaffeekanne",
      "wrong": "die Flasche",
-     "wrong2": "die Tasse"
+     "wrong2": "die Thermalquelle"
     }
    },
    "themes": [
@@ -819,13 +819,13 @@
    "mc": {
     "de_es": {
      "correct": "el cesto",
-     "near": "el basurero",
+     "near": "el cerro",
      "wrong": "el saco",
      "wrong2": "el cajón"
     },
     "es_de": {
      "correct": "der Korb / Papierkorb",
-     "near": "der Eimer / Mülleimer",
+     "near": "der Berg / Hügel",
      "wrong": "der Sack / Beutel",
      "wrong2": "der Kasten / Behälter"
     }
@@ -945,7 +945,7 @@
    "mc": {
     "de_es": {
      "correct": "la charola",
-     "near": "la bandeja de madera",
+     "near": "la charla",
      "wrong": "la fuente",
      "wrong2": "la tabla"
     },
@@ -1029,13 +1029,13 @@
      "correct": "la fuente",
      "near": "la sartén",
      "wrong": "la taza",
-     "wrong2": "la bandeja"
+     "wrong2": "la fuerza"
     },
     "es_de": {
      "correct": "die Schüssel",
      "near": "die Pfanne",
      "wrong": "die Tasse",
-     "wrong2": "den Deckel"
+     "wrong2": "die Quelle"
     }
    },
    "themes": [

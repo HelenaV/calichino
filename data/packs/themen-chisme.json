@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "el chisme",
-     "near": "el rumor",
-     "wrong": "el secreto",
-     "wrong2": "el recado"
+     "near": "el secreto",
+     "wrong": "el recado",
+     "wrong2": "el chiste"
     },
     "es_de": {
      "correct": "der Klatsch",
-     "near": "der Tratsch",
-     "wrong": "der Bericht",
-     "wrong2": "der Tuschel"
+     "near": "der Bericht",
+     "wrong": "der Witz",
+     "wrong2": "der Beifall"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "chismea",
-     "near": "cotillear",
-     "wrong": "callar",
-     "wrong2": "informar"
+     "near": "calla",
+     "wrong": "informa",
+     "wrong2": "chilla"
     },
     "es_de": {
      "correct": "tratscht",
-     "near": "klatscht",
-     "wrong": "schweigt",
-     "wrong2": "berichtet"
+     "near": "schweigt",
+     "wrong": "berichtet",
+     "wrong2": "kreischt"
     }
    },
    "themes": [
@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "el chismoso",
-     "near": "el cotilla",
-     "wrong": "el discreto",
-     "wrong2": "el testigo"
+     "near": "el discreto",
+     "wrong": "el testigo",
+     "wrong2": "el chistoso"
     },
     "es_de": {
      "correct": "der Schwätzer",
-     "near": "der Tratschmaul",
-     "wrong": "der Verschwiegene",
-     "wrong2": "der Zeuge"
+     "near": "der Verschwiegene",
+     "wrong": "der Zeuge",
+     "wrong2": "der Spaßvogel"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "El rumor",
-     "near": "El chisme",
-     "wrong": "El recado",
-     "wrong2": "El aviso"
+     "near": "El recado",
+     "wrong": "El aviso",
+     "wrong2": "El humor"
     },
     "es_de": {
      "correct": "das Gerücht",
-     "near": "das Hörensagen",
-     "wrong": "das Geschwätz",
-     "wrong2": "das Gerede"
+     "near": "das Motto",
+     "wrong": "das Gewitter",
+     "wrong2": "das Gepolter"
     }
    },
    "themes": [
@@ -197,15 +197,15 @@
    "mc": {
     "de_es": {
      "correct": "Entre nos",
-     "near": "En confianza",
-     "wrong": "En voz alta",
-     "wrong2": "En público"
+     "near": "En voz alta",
+     "wrong": "En público",
+     "wrong2": "Entre ellos"
     },
     "es_de": {
      "correct": "ganz unter uns",
-     "near": "vertraulich gesagt",
-     "wrong": "laut gesagt",
-     "wrong2": "öffentlich gesagt"
+     "near": "laut gesagt",
+     "wrong": "öffentlich gesagt",
+     "wrong2": "ganz unter ihnen"
     }
    },
    "themes": [
@@ -240,13 +240,13 @@
      "correct": "se corre la voz",
      "near": "se guarda en secreto",
      "wrong": "se niega en redondo",
-     "wrong2": "se publica oficialmente"
+     "wrong2": "se pierde la voz"
     },
     "es_de": {
      "correct": "es spricht sich herum",
      "near": "bleibt unter Verschluss",
      "wrong": "wird rundweg bestritten",
-     "wrong2": "wird amtlich gemeldet"
+     "wrong2": "verliert die Stimme"
     }
    },
    "themes": [

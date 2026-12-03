@@ -34,15 +34,15 @@
    "mc": {
     "de_es": {
      "correct": "aguacatero",
-     "near": "callejero",
-     "wrong": "mestizo",
-     "wrong2": "de raza"
+     "near": "de raza",
+     "wrong": "aguacate",
+     "wrong2": "de lujo"
     },
     "es_de": {
      "correct": "Straßenhund",
-     "near": "Laufhund",
-     "wrong": "Mischling",
-     "wrong2": "Rassehund"
+     "near": "Avocadoverkäufer",
+     "wrong": "Rassehund",
+     "wrong2": "Hofhund"
     }
    },
    "themes": [
@@ -370,7 +370,7 @@
      "correct": "tapsig",
      "near": "gefleckt",
      "wrong": "flauschig",
-     "wrong2": "zahm"
+     "wrong2": "torpedoförmig"
     }
    },
    "themes": [
@@ -403,15 +403,15 @@
    "mc": {
     "de_es": {
      "correct": "aventado",
-     "near": "manchado",
-     "wrong": "peludo",
-     "wrong2": "manso"
+     "near": "miedoso",
+     "wrong": "cuidadoso",
+     "wrong2": "lento"
     },
     "es_de": {
      "correct": "draufgängerisch",
-     "near": "gefleckt",
-     "wrong": "flauschig",
-     "wrong2": "zahm"
+     "near": "ängstlich",
+     "wrong": "vorsichtig",
+     "wrong2": "langsam"
     }
    },
    "themes": [
@@ -444,15 +444,15 @@
    "mc": {
     "de_es": {
      "correct": "arañar",
-     "near": "manchado",
-     "wrong": "peludo",
-     "wrong2": "manso"
+     "near": "arrancar",
+     "wrong": "arrastrar",
+     "wrong2": "arreglar"
     },
     "es_de": {
      "correct": "kratzen",
-     "near": "gefleckt",
-     "wrong": "flauschig",
-     "wrong2": "zahm"
+     "near": "knabbern",
+     "wrong": "schnarchen",
+     "wrong2": "spinnen"
     }
    },
    "themes": [
@@ -485,15 +485,15 @@
    "mc": {
     "de_es": {
      "correct": "aullar",
-     "near": "aular",
-     "wrong": "auyar",
-     "wrong2": "manchado"
+     "near": "ladrar",
+     "wrong": "maullar",
+     "wrong2": "ahuyentar"
     },
     "es_de": {
      "correct": "heulen",
-     "near": "gefleckt",
-     "wrong": "flauschig",
-     "wrong2": "zahm"
+     "near": "bellen",
+     "wrong": "miauen",
+     "wrong2": "verjagen"
     }
    },
    "themes": [
@@ -526,15 +526,15 @@
    "mc": {
     "de_es": {
      "correct": "gime",
-     "near": "manchado",
-     "wrong": "peludo",
-     "wrong2": "manso"
+     "near": "ladra",
+     "wrong": "ronca",
+     "wrong2": "gira"
     },
     "es_de": {
      "correct": "winselt",
-     "near": "gefleckt",
-     "wrong": "flauschig",
-     "wrong2": "zahm"
+     "near": "bellt",
+     "wrong": "schnarcht",
+     "wrong2": "beißt"
     }
    },
    "themes": [
@@ -567,15 +567,15 @@
    "mc": {
     "de_es": {
      "correct": "gruñe",
-     "near": "manchado",
-     "wrong": "peludo",
-     "wrong2": "manso"
+     "near": "ladra",
+     "wrong": "muerde",
+     "wrong2": "ruge"
     },
     "es_de": {
      "correct": "knurrt",
-     "near": "gefleckt",
-     "wrong": "flauschig",
-     "wrong2": "zahm"
+     "near": "bellt",
+     "wrong": "grunzt",
+     "wrong2": "beißt"
     }
    },
    "themes": [
@@ -608,15 +608,15 @@
    "mc": {
     "de_es": {
      "correct": "roer",
-     "near": "manchado",
-     "wrong": "peludo",
-     "wrong2": "manso"
+     "near": "oler",
+     "wrong": "correr",
+     "wrong2": "rodar"
     },
     "es_de": {
      "correct": "nagen",
-     "near": "gefleckt",
-     "wrong": "flauschig",
-     "wrong2": "zahm"
+     "near": "riechen",
+     "wrong": "rennen",
+     "wrong2": "rollen"
     }
    },
    "themes": [
@@ -649,15 +649,15 @@
    "mc": {
     "de_es": {
      "correct": "persigue",
-     "near": "manchado",
-     "wrong": "peludo",
-     "wrong2": "manso"
+     "near": "consigue",
+     "wrong": "pierde",
+     "wrong2": "asusta"
     },
     "es_de": {
      "correct": "jagt",
-     "near": "gefleckt",
-     "wrong": "flauschig",
-     "wrong2": "zahm"
+     "near": "bellt",
+     "wrong": "verliert",
+     "wrong2": "erschreckt"
     }
    },
    "themes": [
@@ -695,15 +695,15 @@
    "mc": {
     "de_es": {
      "correct": "montañear",
-     "near": "manchado",
-     "wrong": "peludo",
-     "wrong2": "manso"
+     "near": "montar",
+     "wrong": "pescar",
+     "wrong2": "bucear"
     },
     "es_de": {
      "correct": "jagen gehen",
-     "near": "gefleckt",
-     "wrong": "flauschig",
-     "wrong2": "zahm"
+     "near": "reiten gehen",
+     "wrong": "fischen gehen",
+     "wrong2": "tauchen gehen"
     }
    },
    "themes": [
@@ -1023,15 +1023,15 @@
    "mc": {
     "de_es": {
      "correct": "flaco",
-     "near": "manchado",
-     "wrong": "peludo",
-     "wrong2": "manso"
+     "near": "gordo",
+     "wrong": "flojo",
+     "wrong2": "plano"
     },
     "es_de": {
      "correct": "dünn",
-     "near": "gefleckt",
-     "wrong": "flauschig",
-     "wrong2": "zahm"
+     "near": "dick",
+     "wrong": "flach",
+     "wrong2": "schlapp"
     }
    },
    "themes": [
@@ -1068,15 +1068,15 @@
    "mc": {
     "de_es": {
      "correct": "cholo",
-     "near": "manchado",
-     "wrong": "peludo",
-     "wrong2": "manso"
+     "near": "flaco",
+     "wrong": "manso",
+     "wrong2": "chato"
     },
     "es_de": {
      "correct": "kräftig, muskulös",
-     "near": "gefleckt",
-     "wrong": "flauschig",
-     "wrong2": "zahm"
+     "near": "dünn und knochig",
+     "wrong": "zahm und brav",
+     "wrong2": "krank und schwach"
     }
    },
    "themes": [

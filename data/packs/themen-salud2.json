@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "ronchas",
-     "near": "una ampolla",
-     "wrong": "un dolor agudo",
-     "wrong2": "una venda"
+     "near": "ampollas",
+     "wrong": "alas",
+     "wrong2": "calambres"
     },
     "es_de": {
      "correct": "Quaddeln",
-     "near": "der Arzt",
-     "wrong": "schnarcht",
-     "wrong2": "die Wunde"
+     "near": "Blasen",
+     "wrong": "Flügel",
+     "wrong2": "Krämpfe"
     }
    },
    "themes": [
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "una ampolla",
-     "near": "una ampola",
-     "wrong": "una ampoya",
-     "wrong2": "ronchas"
+     "near": "una ampoya",
+     "wrong": "una ampliación",
+     "wrong2": "una amapola"
     },
     "es_de": {
      "correct": "eine Blase",
-     "near": "schnarcht",
-     "wrong": "hat geniest",
-     "wrong2": "Quaddeln"
+     "near": "eine Ampel",
+     "wrong": "eine Beule",
+     "wrong2": "eine Zerrung"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "ronca",
-     "near": "Estornudó",
-     "wrong": "ronchas",
-     "wrong2": "una ampolla"
+     "near": "tose",
+     "wrong": "grita",
+     "wrong2": "ronda"
     },
     "es_de": {
      "correct": "schnarcht",
-     "near": "hat geniest",
-     "wrong": "Quaddeln",
-     "wrong2": "eine Blase"
+     "near": "hustet",
+     "wrong": "schreit",
+     "wrong2": "rennt"
     }
    },
    "themes": [
@@ -276,13 +276,13 @@
    "mc": {
     "de_es": {
      "correct": "tengo sueño",
-     "near": "estoy cansado",
+     "near": "tengo un sueño",
      "wrong": "estoy despierto",
      "wrong2": "tengo hambre"
     },
     "es_de": {
      "correct": "ich bin müde",
-     "near": "ich bin erschöpft",
+     "near": "ich habe einen Traum",
      "wrong": "ich bin wach",
      "wrong2": "ich habe Hunger"
     }
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "estoy rendida",
-     "near": "ronchas",
-     "wrong": "una ampolla",
-     "wrong2": "un dolor agudo"
+     "near": "me rindo",
+     "wrong": "estoy llena",
+     "wrong2": "estoy descansada"
     },
     "es_de": {
      "correct": "ich bin völlig erschöpft",
-     "near": "Quaddeln",
-     "wrong": "eine Blase",
-     "wrong2": "ein stechender Schmerz"
+     "near": "ich gebe völlig auf",
+     "wrong": "ich bin völlig satt",
+     "wrong2": "ich bin völlig ausgeruht"
     }
    },
    "themes": [
@@ -358,15 +358,15 @@
    "mc": {
     "de_es": {
      "correct": "La tos",
-     "near": "ronchas",
-     "wrong": "una ampolla",
-     "wrong2": "una venda"
+     "near": "La gripe",
+     "wrong": "La torta",
+     "wrong2": "La fiebre"
     },
     "es_de": {
      "correct": "der Husten",
-     "near": "schnarcht",
-     "wrong": "hat geniest",
-     "wrong2": "Quaddeln"
+     "near": "der Schnupfen",
+     "wrong": "der Toast",
+     "wrong2": "der Lärm"
     }
    },
    "themes": [
@@ -399,15 +399,15 @@
    "mc": {
     "de_es": {
      "correct": "el mareo",
-     "near": "ronchas",
-     "wrong": "un dolor agudo",
-     "wrong2": "un moretón"
+     "near": "el oleaje",
+     "wrong": "el cólico",
+     "wrong2": "el estornudo"
     },
     "es_de": {
      "correct": "der Schwindel",
-     "near": "Quaddeln",
-     "wrong": "ein stechender Schmerz",
-     "wrong2": "einen Verband"
+     "near": "der Seegang",
+     "wrong": "der Durchfall",
+     "wrong2": "der Hustenreiz"
     }
    },
    "themes": [
@@ -440,14 +440,14 @@
    "mc": {
     "de_es": {
      "correct": "la herida",
-     "near": "ronchas",
-     "wrong": "una ampolla",
-     "wrong2": "una venda"
+     "near": "la hierba",
+     "wrong": "la cicatriz",
+     "wrong2": "la venda"
     },
     "es_de": {
      "correct": "die Wunde",
-     "near": "schnarcht",
-     "wrong": "Quaddeln",
+     "near": "die Narbe",
+     "wrong": "die Wiese",
      "wrong2": "die Spritze"
     }
    },
@@ -481,15 +481,15 @@
    "mc": {
     "de_es": {
      "correct": "La inyección",
-     "near": "ronchas",
-     "wrong": "una ampolla",
-     "wrong2": "una venda"
+     "near": "La infección",
+     "wrong": "La enfermedad",
+     "wrong2": "La inundación"
     },
     "es_de": {
      "correct": "die Spritze",
-     "near": "hat geniest",
-     "wrong": "die Allergie",
-     "wrong2": "die Apotheke"
+     "near": "die Infektion",
+     "wrong": "die Erkältung",
+     "wrong2": "die Flut"
     }
    },
    "themes": [
@@ -522,15 +522,15 @@
    "mc": {
     "de_es": {
      "correct": "el jarabe",
-     "near": "ronchas",
-     "wrong": "un dolor agudo",
-     "wrong2": "un moretón"
+     "near": "el jabón",
+     "wrong": "el jarro",
+     "wrong2": "el vendaje"
     },
     "es_de": {
      "correct": "der Saft / Sirup",
-     "near": "Quaddeln",
-     "wrong": "ein stechender Schmerz",
-     "wrong2": "einen Verband"
+     "near": "der Zahnschutz",
+     "wrong": "der Kakaotee",
+     "wrong2": "der Verband"
     }
    },
    "themes": [
@@ -563,15 +563,15 @@
    "mc": {
     "de_es": {
      "correct": "La alergia",
-     "near": "ronchas",
-     "wrong": "una ampolla",
-     "wrong2": "una venda"
+     "near": "La elegía",
+     "wrong": "La migraña",
+     "wrong2": "La angustia"
     },
     "es_de": {
      "correct": "die Allergie",
-     "near": "die Apotheke",
-     "wrong": "die Spritze",
-     "wrong2": "hat geniest"
+     "near": "die Elegie",
+     "wrong": "die Migräne",
+     "wrong2": "die Angst"
     }
    },
    "themes": [
@@ -604,15 +604,15 @@
    "mc": {
     "de_es": {
      "correct": "la farmacia",
-     "near": "ronchas",
-     "wrong": "una ampolla",
-     "wrong2": "una venda"
+     "near": "la fábrica",
+     "wrong": "la clínica",
+     "wrong2": "la panadería"
     },
     "es_de": {
      "correct": "die Apotheke",
-     "near": "die Allergie",
-     "wrong": "die Spritze",
-     "wrong2": "hat geniest"
+     "near": "die Farm",
+     "wrong": "die Arztpraxis",
+     "wrong2": "die Bäckerei"
     }
    },
    "themes": [
@@ -645,15 +645,15 @@
    "mc": {
     "de_es": {
      "correct": "El médico",
-     "near": "ronchas",
-     "wrong": "un dolor agudo",
-     "wrong2": "un moretón"
+     "near": "El mecánico",
+     "wrong": "El maestro",
+     "wrong2": "El medidor"
     },
     "es_de": {
      "correct": "der Arzt",
-     "near": "Quaddeln",
-     "wrong": "schnarcht",
-     "wrong2": "der Husten"
+     "near": "der Mechaniker",
+     "wrong": "der Metzger",
+     "wrong2": "der Lehrer"
     }
    },
    "themes": [
@@ -686,15 +686,15 @@
    "mc": {
     "de_es": {
      "correct": "Estornudó",
-     "near": "ronca",
-     "wrong": "ronchas",
-     "wrong2": "una ampolla"
+     "near": "Tosió",
+     "wrong": "Bostezó",
+     "wrong2": "Estudió"
     },
     "es_de": {
      "correct": "hat geniest",
-     "near": "schnarcht",
-     "wrong": "Quaddeln",
-     "wrong2": "eine Blase"
+     "near": "hat gehustet",
+     "wrong": "hat gegähnt",
+     "wrong2": "hat studiert"
     }
    },
    "themes": [

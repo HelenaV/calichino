@@ -852,15 +852,15 @@
    "mc": {
     "de_es": {
      "correct": "destrozó",
-     "near": "rompió",
-     "wrong": "arregló",
-     "wrong2": "guardó"
+     "near": "arregló",
+     "wrong": "guardó",
+     "wrong2": "destapó"
     },
     "es_de": {
      "correct": "hat zerfetzt",
-     "near": "hat zerrissen",
-     "wrong": "hat geflickt",
-     "wrong2": "hat weggeräumt"
+     "near": "hat geflickt",
+     "wrong": "hat weggeräumt",
+     "wrong2": "hat aufgedeckt"
     }
    },
    "themes": [
@@ -893,15 +893,15 @@
    "mc": {
     "de_es": {
      "correct": "terminar",
-     "near": "acabar",
-     "wrong": "empezar",
-     "wrong2": "posponer"
+     "near": "empezar",
+     "wrong": "posponer",
+     "wrong2": "enterrar"
     },
     "es_de": {
      "correct": "beenden",
-     "near": "abschließen",
-     "wrong": "anfangen",
-     "wrong2": "aufschieben"
+     "near": "anfangen",
+     "wrong": "aufschieben",
+     "wrong2": "beerdigen"
     }
    },
    "themes": [
@@ -934,15 +934,15 @@
    "mc": {
     "de_es": {
      "correct": "intentar",
-     "near": "probar",
-     "wrong": "abandonar",
-     "wrong2": "lograr"
+     "near": "abandonar",
+     "wrong": "lograr",
+     "wrong2": "inventar"
     },
     "es_de": {
      "correct": "versuchen",
-     "near": "probieren",
-     "wrong": "aufgeben",
-     "wrong2": "schaffen"
+     "near": "aufgeben",
+     "wrong": "schaffen",
+     "wrong2": "erfinden"
     }
    },
    "themes": [
@@ -975,15 +975,15 @@
    "mc": {
     "de_es": {
      "correct": "esperar",
-     "near": "aguardar",
-     "wrong": "partir",
-     "wrong2": "dudar"
+     "near": "partir",
+     "wrong": "dudar",
+     "wrong2": "despedir"
     },
     "es_de": {
      "correct": "warten / erwarten",
-     "near": "abwarten",
-     "wrong": "losfahren",
-     "wrong2": "zweifeln"
+     "near": "losfahren",
+     "wrong": "zweifeln",
+     "wrong2": "verabschieden"
     }
    },
    "themes": [
@@ -1016,15 +1016,15 @@
    "mc": {
     "de_es": {
      "correct": "buscar",
-     "near": "localizar",
-     "wrong": "esconder",
-     "wrong2": "encontrar"
+     "near": "esconder",
+     "wrong": "cambiar",
+     "wrong2": "abusar"
     },
     "es_de": {
      "correct": "suchen",
-     "near": "finden wollen",
-     "wrong": "verstecken",
-     "wrong2": "schon haben"
+     "near": "verstecken",
+     "wrong": "wechseln",
+     "wrong2": "missbrauchen"
     }
    },
    "themes": [
@@ -1057,15 +1057,15 @@
    "mc": {
     "de_es": {
      "correct": "perder",
-     "near": "extraviar",
-     "wrong": "guardar",
-     "wrong2": "encontrar"
+     "near": "guardar",
+     "wrong": "pegar",
+     "wrong2": "perdonar"
     },
     "es_de": {
      "correct": "verlieren",
-     "near": "verlegen",
-     "wrong": "aufbewahren",
-     "wrong2": "wiederfinden"
+     "near": "aufbewahren",
+     "wrong": "wiederfinden",
+     "wrong2": "verzeihen"
     }
    },
    "themes": [
@@ -1098,15 +1098,15 @@
    "mc": {
     "de_es": {
      "correct": "ganar",
-     "near": "vencer",
-     "wrong": "perder",
-     "wrong2": "empatar"
+     "near": "perder",
+     "wrong": "empatar",
+     "wrong2": "gastar"
     },
     "es_de": {
      "correct": "gewinnen / verdienen",
-     "near": "siegen",
-     "wrong": "verlieren",
-     "wrong2": "unentschieden spielen"
+     "near": "verlieren",
+     "wrong": "unentschieden spielen",
+     "wrong2": "ausgeben"
     }
    },
    "themes": [
@@ -1139,15 +1139,15 @@
    "mc": {
     "de_es": {
      "correct": "ayudar",
-     "near": "echar una mano",
-     "wrong": "estorbar",
-     "wrong2": "mirar"
+     "near": "estorbar",
+     "wrong": "mirar",
+     "wrong2": "ayunar"
     },
     "es_de": {
      "correct": "helfen",
-     "near": "unterstützen",
-     "wrong": "im Weg stehen",
-     "wrong2": "nur zusehen"
+     "near": "im Weg stehen",
+     "wrong": "nur zusehen",
+     "wrong2": "fasten"
     }
    },
    "themes": [
@@ -1180,15 +1180,15 @@
    "mc": {
     "de_es": {
      "correct": "decidir",
-     "near": "resolver",
-     "wrong": "dudarlo",
-     "wrong2": "posponerlo"
+     "near": "dudarlo",
+     "wrong": "posponerlo",
+     "wrong2": "descifrarlo"
     },
     "es_de": {
      "correct": "entscheiden",
-     "near": "festlegen",
-     "wrong": "es offenlassen",
-     "wrong2": "es aufschieben"
+     "near": "es offenlassen",
+     "wrong": "es aufschieben",
+     "wrong2": "es entziffern"
     }
    },
    "themes": [
@@ -1221,15 +1221,15 @@
    "mc": {
     "de_es": {
      "correct": "evitar",
-     "near": "eludir",
-     "wrong": "tomar",
-     "wrong2": "cruzar"
+     "near": "tomar",
+     "wrong": "cruzar",
+     "wrong2": "invitar"
     },
     "es_de": {
      "correct": "vermeiden",
      "near": "nehmen",
      "wrong": "überqueren",
-     "wrong2": "suchen"
+     "wrong2": "einladen"
     }
    },
    "themes": [

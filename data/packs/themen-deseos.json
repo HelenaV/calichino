@@ -37,9 +37,9 @@
     },
     "es_de": {
      "correct": "Alles Gute!",
-     "near": "Kommen Sie gut heim!",
-     "wrong": "Bis bald!",
-     "wrong2": "Wie schade!"
+     "near": "Bis bald!",
+     "wrong": "Wie schade!",
+     "wrong2": "Nehmen Sie eine Tüte!"
     }
    },
    "themes": [
@@ -78,9 +78,9 @@
     },
     "es_de": {
      "correct": "Gute Besserung!",
-     "near": "Bald wieder fit!",
+     "near": "Gute Nacht!",
      "wrong": "Alles Gute!",
-     "wrong2": "Herzlichen Glückwunsch!"
+     "wrong2": "Viel Glück!"
     }
    },
    "themes": [
@@ -113,15 +113,15 @@
    "mc": {
     "de_es": {
      "correct": "¡Que lo disfrute!",
-     "near": "¡Buen provecho!",
-     "wrong": "¡Que le aproveche!",
-     "wrong2": "¡Qué desperdicio!"
+     "near": "¡Qué desperdicio!",
+     "wrong": "¡Que lo pague!",
+     "wrong2": "¡Que lo disfrace!"
     },
     "es_de": {
      "correct": "Lassen Sie es sich schmecken!",
-     "near": "Guten Appetit!",
-     "wrong": "Wohl bekomm's!",
-     "wrong2": "Was für eine Verschwendung!"
+     "near": "Was für eine Verschwendung!",
+     "wrong": "Bitte zahlen Sie!",
+     "wrong2": "Verkleiden Sie es!"
     }
    },
    "themes": [
@@ -155,15 +155,15 @@
    "mc": {
     "de_es": {
      "correct": "¡Buen provecho!",
-     "near": "¡Que lo disfrute!",
-     "wrong": "¡Salud!",
-     "wrong2": "¡Qué asco!"
+     "near": "¡Salud!",
+     "wrong": "¡Qué asco!",
+     "wrong2": "¡Buen negocio!"
     },
     "es_de": {
      "correct": "Guten Appetit!",
-     "near": "Wohl bekomm's!",
-     "wrong": "Zum Wohl!",
-     "wrong2": "Wie unappetitlich!"
+     "near": "Zum Wohl!",
+     "wrong": "Wie unappetitlich!",
+     "wrong2": "Guten Profit!"
     }
    },
    "themes": [
@@ -197,15 +197,15 @@
    "mc": {
     "de_es": {
      "correct": "¡Que Dios la bendiga!",
-     "near": "¡Que le vaya bien!",
-     "wrong": "¡Hasta nunca!",
-     "wrong2": "¡Qué milagro!"
+     "near": "¡Hasta nunca!",
+     "wrong": "¡Qué milagro!",
+     "wrong2": "¡Dios me libre!"
     },
     "es_de": {
      "correct": "Gott segne Sie!",
-     "near": "Gott behüte Sie!",
-     "wrong": "Auf Nimmerwiedersehen!",
-     "wrong2": "Was für ein Wunder!"
+     "near": "Auf Nimmerwiedersehen!",
+     "wrong": "Was für ein Wunder!",
+     "wrong2": "Gott bewahre!"
     }
    },
    "themes": [
@@ -280,13 +280,13 @@
    "mc": {
     "de_es": {
      "correct": "Ojalá",
-     "near": "Tal vez",
+     "near": "Lástima",
      "wrong": "Seguro que",
-     "wrong2": "Ojalála"
+     "wrong2": "Ojo"
     },
     "es_de": {
      "correct": "Hoffentlich",
-     "near": "Vielleicht",
+     "near": "Leider",
      "wrong": "Ganz sicher",
      "wrong2": "Keineswegs"
     }
@@ -364,15 +364,15 @@
    "mc": {
     "de_es": {
      "correct": "Con permiso",
-     "near": "Permiso, voy a pasar",
-     "wrong": "Discúlpeme la molestia",
-     "wrong2": "Quédese donde está"
+     "near": "Discúlpeme la molestia",
+     "wrong": "Quédese donde está",
+     "wrong2": "Con pepino"
     },
     "es_de": {
      "correct": "Darf ich mal",
-     "near": "Darf ich durch",
-     "wrong": "Verzeihung für die Störung",
-     "wrong2": "Bleiben Sie einfach stehen"
+     "near": "Verzeihung für die Störung",
+     "wrong": "Bleiben Sie einfach stehen",
+     "wrong2": "Mit Gurke"
     }
    },
    "themes": [
@@ -447,15 +447,15 @@
    "mc": {
     "de_es": {
      "correct": "muy amable",
-     "near": "muy atento",
-     "wrong": "muy grosero",
-     "wrong2": "igual da"
+     "near": "muy grosero",
+     "wrong": "igual da",
+     "wrong2": "muy amarrado"
     },
     "es_de": {
      "correct": "sehr freundlich",
-     "near": "sehr zuvorkommend",
-     "wrong": "sehr unhöflich",
-     "wrong2": "ganz egal"
+     "near": "sehr unhöflich",
+     "wrong": "ganz egal",
+     "wrong2": "sehr geizig"
     }
    },
    "themes": [
@@ -490,13 +490,13 @@
      "correct": "que descanse",
      "near": "que trabaje bien",
      "wrong": "que no duerma",
-     "wrong2": "que siga en pie"
+     "wrong2": "que se levante"
     },
     "es_de": {
      "correct": "erholen Sie sich gut",
-     "near": "schlafen Sie gut",
-     "wrong": "arbeiten Sie weiter",
-     "wrong2": "bleiben Sie wach"
+     "near": "arbeiten Sie weiter",
+     "wrong": "bleiben Sie wach",
+     "wrong2": "stehen Sie auf"
     }
    },
    "themes": [
@@ -652,15 +652,15 @@
    "mc": {
     "de_es": {
      "correct": "Bienvenido",
-     "near": "bienhallado",
+     "near": "bien herido",
      "wrong": "no moleste",
      "wrong2": "adiós"
     },
     "es_de": {
      "correct": "willkommen",
-     "near": "hereinspaziert",
-     "wrong": "stören Sie nicht",
-     "wrong2": "auf Wiedersehen"
+     "near": "stören Sie nicht",
+     "wrong": "auf Wiedersehen",
+     "wrong2": "schön verwundet"
     }
    },
    "themes": [
@@ -693,9 +693,9 @@
    "mc": {
     "de_es": {
      "correct": "Igualmente",
-     "near": "a usted también",
-     "wrong": "en absoluto",
-     "wrong2": "tampoco"
+     "near": "en absoluto",
+     "wrong": "tampoco",
+     "wrong2": "nunca"
     },
     "es_de": {
      "correct": "Gleichfalls",
@@ -734,15 +734,15 @@
    "mc": {
     "de_es": {
      "correct": "De nada",
-     "near": "con mucho gusto",
-     "wrong": "usted lo debe",
-     "wrong2": "fue un gran favor"
+     "near": "usted lo debe",
+     "wrong": "fue un gran favor",
+     "wrong2": "de nadie"
     },
     "es_de": {
      "correct": "gern geschehen",
-     "near": "bitte sehr",
-     "wrong": "das schulden Sie mir",
-     "wrong2": "das war die Welt"
+     "near": "das schulden Sie mir",
+     "wrong": "das war ein Gefallen",
+     "wrong2": "von niemandem"
     }
    },
    "themes": [

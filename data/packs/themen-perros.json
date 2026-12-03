@@ -114,13 +114,13 @@
      "correct": "concentrado",
      "near": "croquetas húmedas",
      "wrong": "sobras",
-     "wrong2": "huesos"
+     "wrong2": "concentración"
     },
     "es_de": {
      "correct": "Trockenfutter",
      "near": "Nassfutter",
      "wrong": "Essensreste",
-     "wrong2": "Knochen"
+     "wrong2": "Konzentrat"
     }
    },
    "themes": [
@@ -360,13 +360,13 @@
      "correct": "ladra",
      "near": "gruñe",
      "wrong": "aúlla",
-     "wrong2": "se calla"
+     "wrong2": "ladea"
     },
     "es_de": {
      "correct": "bellt",
      "near": "knurrt",
      "wrong": "heult",
-     "wrong2": "schweigt"
+     "wrong2": "lädt aus"
     }
    },
    "themes": [
@@ -399,13 +399,13 @@
    "mc": {
     "de_es": {
      "correct": "mordió",
-     "near": "ladró",
-     "wrong": "oliò",
-     "wrong2": "lamó"
+     "near": "murió",
+     "wrong": "olió",
+     "wrong2": "lamió"
     },
     "es_de": {
      "correct": "hat gebissen",
-     "near": "hat angebellt",
+     "near": "hat gemordet",
      "wrong": "hat beschnüffelt",
      "wrong2": "hat geleckt"
     }
@@ -482,14 +482,14 @@
     "de_es": {
      "correct": "cachorros",
      "near": "adultos",
-     "wrong": "viejos",
-     "wrong2": "mestizos"
+     "wrong": "mestizos",
+     "wrong2": "cacharros"
     },
     "es_de": {
      "correct": "Welpen",
      "near": "erwachsene Hunde",
-     "wrong": "alte Hunde",
-     "wrong2": "Mischlinge"
+     "wrong": "Mischlinge",
+     "wrong2": "Kacheln"
     }
    },
    "themes": [
@@ -522,14 +522,14 @@
    "mc": {
     "de_es": {
      "correct": "veterinario",
-     "near": "adiestrador",
-     "wrong": "estilista canino",
+     "near": "estilista canino",
+     "wrong": "veterano",
      "wrong2": "criador"
     },
     "es_de": {
      "correct": "Tierarzt",
      "near": "Hundefriseur",
-     "wrong": "Trainer",
+     "wrong": "Veteran",
      "wrong2": "Züchter"
     }
    },

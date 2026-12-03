@@ -30,9 +30,9 @@
    "mc": {
     "de_es": {
      "correct": "cuerda",
-     "near": "soga",
-     "wrong": "pita",
-     "wrong2": "cadena"
+     "near": "cuerdo",
+     "wrong": "cadena",
+     "wrong2": "cuerno"
     },
     "es_de": {
      "correct": "Schnur",
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "soga",
-     "near": "mecate",
-     "wrong": "hilo",
-     "wrong2": "tabla"
+     "near": "hilo",
+     "wrong": "tabla",
+     "wrong2": "sopa"
     },
     "es_de": {
      "correct": "dickes Seil",
-     "near": "dickes Tau",
-     "wrong": "dünner Faden",
-     "wrong2": "Brett"
+     "near": "dünner Faden",
+     "wrong": "Brett",
+     "wrong2": "dicke Suppe"
     }
    },
    "themes": [
@@ -117,15 +117,15 @@
    "mc": {
     "de_es": {
      "correct": "mecate",
-     "near": "lazo",
-     "wrong": "alambre",
-     "wrong2": "caucho"
+     "near": "alambre",
+     "wrong": "caucho",
+     "wrong2": "mecha"
     },
     "es_de": {
      "correct": "Strick",
      "near": "Draht",
      "wrong": "Gummiband",
-     "wrong2": "Klebeband"
+     "wrong2": "Docht"
     }
    },
    "themes": [
@@ -158,15 +158,15 @@
    "mc": {
     "de_es": {
      "correct": "lazo",
-     "near": "cuerda",
-     "wrong": "barra",
-     "wrong2": "cadena"
+     "near": "barra",
+     "wrong": "cadena",
+     "wrong2": "laso"
     },
     "es_de": {
      "correct": "Seil",
-     "near": "Wäscheleine",
-     "wrong": "Stange",
-     "wrong2": "Kette"
+     "near": "Stange",
+     "wrong": "Kette",
+     "wrong2": "Schleife"
     }
    },
    "themes": [
@@ -281,15 +281,15 @@
    "mc": {
     "de_es": {
      "correct": "pita",
-     "near": "cuerda",
-     "wrong": "cinta",
-     "wrong2": "alambre"
+     "near": "cinta",
+     "wrong": "alambre",
+     "wrong2": "pitillo"
     },
     "es_de": {
      "correct": "Bindfaden",
      "near": "Klebeband",
      "wrong": "Draht",
-     "wrong2": "ein Reißverschluss"
+     "wrong2": "Pita-Brot"
     }
    },
    "themes": [
@@ -322,15 +322,15 @@
    "mc": {
     "de_es": {
      "correct": "cable",
-     "near": "alambre",
-     "wrong": "tubo",
-     "wrong2": "hilo"
+     "near": "tubo",
+     "wrong": "hilo",
+     "wrong2": "cabello"
     },
     "es_de": {
      "correct": "Kabel",
-     "near": "Leitung",
-     "wrong": "Schlauch",
-     "wrong2": "Faden"
+     "near": "Schlauch",
+     "wrong": "Faden",
+     "wrong2": "Kabinett"
     }
    },
    "themes": [
@@ -447,13 +447,13 @@
      "correct": "nudo",
      "near": "lazo corredizo",
      "wrong": "lazada",
-     "wrong2": "rizo"
+     "wrong2": "desnudo"
     },
     "es_de": {
      "correct": "Knoten",
      "near": "Schlinge",
      "wrong": "Schleife",
-     "wrong2": "Locke"
+     "wrong2": "Nackte"
     }
    },
    "themes": [
@@ -486,15 +486,15 @@
    "mc": {
     "de_es": {
      "correct": "amarrar",
-     "near": "atar",
-     "wrong": "desatar",
-     "wrong2": "cortar"
+     "near": "desatar",
+     "wrong": "cortar",
+     "wrong2": "amar"
     },
     "es_de": {
      "correct": "zuzubinden",
      "near": "aufzumachen",
      "wrong": "zuzuschneiden",
-     "wrong2": "wegzuwerfen"
+     "wrong2": "zu lieben"
     }
    },
    "themes": [
@@ -527,15 +527,15 @@
    "mc": {
     "de_es": {
      "correct": "desatar",
-     "near": "desanudar",
-     "wrong": "amarrar",
-     "wrong2": "cortar"
+     "near": "amarrar",
+     "wrong": "cortar",
+     "wrong2": "desayunar"
     },
     "es_de": {
      "correct": "auf",
      "near": "festzurren",
      "wrong": "durchtrennen",
-     "wrong2": "neu knüpfen"
+     "wrong2": "frühstücken"
     }
    },
    "themes": [
@@ -568,15 +568,15 @@
    "mc": {
     "de_es": {
      "correct": "se enredó",
-     "near": "se enmarañó",
-     "wrong": "se soltó",
-     "wrong2": "quedó libre"
+     "near": "se soltó",
+     "wrong": "quedó libre",
+     "wrong2": "se enrojeció"
     },
     "es_de": {
      "correct": "hat sich verheddert",
-     "near": "hat sich verknotet",
-     "wrong": "hat sich gelöst",
-     "wrong2": "blieb frei"
+     "near": "hat sich gelöst",
+     "wrong": "blieb frei",
+     "wrong2": "wurde rot"
     }
    },
    "themes": [
@@ -650,13 +650,13 @@
    "mc": {
     "de_es": {
      "correct": "vara",
-     "near": "barra",
+     "near": "vaca",
      "wrong": "escalera",
      "wrong2": "canasta"
     },
     "es_de": {
      "correct": "Rute",
-     "near": "Gerte",
+     "near": "Kuh",
      "wrong": "Leiter",
      "wrong2": "Korb"
     }
@@ -693,13 +693,13 @@
      "correct": "barra",
      "near": "varilla",
      "wrong": "asiento",
-     "wrong2": "puerta"
+     "wrong2": "bar"
     },
     "es_de": {
      "correct": "Stange",
-     "near": "Haltegriff",
-     "wrong": "Lehne",
-     "wrong2": "Geländer"
+     "near": "Lehne",
+     "wrong": "Tür",
+     "wrong2": "Bar"
     }
    },
    "themes": [
@@ -733,9 +733,9 @@
     "de_es": null,
     "es_de": {
      "correct": "Metallstab",
-     "near": "Bewehrungsstahl",
-     "wrong": "Bretter",
-     "wrong2": "Seile"
+     "near": "Bretter",
+     "wrong": "Seile",
+     "wrong2": "Vanillestangen"
     }
    },
    "themes": [
@@ -770,13 +770,13 @@
      "correct": "listón",
      "near": "tablilla",
      "wrong": "tabla",
-     "wrong2": "clavo"
+     "wrong2": "lista"
     },
     "es_de": {
      "correct": "Latte",
-     "near": "Nagel",
-     "wrong": "Scharnier",
-     "wrong2": "Schloss"
+     "near": "Schraube",
+     "wrong": "Liste",
+     "wrong2": "Zange"
     }
    },
    "themes": [
@@ -809,15 +809,15 @@
    "mc": {
     "de_es": {
      "correct": "tabla",
-     "near": "plancha",
-     "wrong": "losa",
-     "wrong2": "tela"
+     "near": "tela",
+     "wrong": "plancha",
+     "wrong2": "tableta"
     },
     "es_de": {
      "correct": "Brett",
-     "near": "Holzplatte",
-     "wrong": "Steinplatte",
-     "wrong2": "Tuch"
+     "near": "Tuch",
+     "wrong": "Blech",
+     "wrong2": "Tablett"
     }
    },
    "themes": [
@@ -850,15 +850,15 @@
    "mc": {
     "de_es": {
      "correct": "rama",
-     "near": "ramita",
-     "wrong": "tronco",
-     "wrong2": "hoja"
+     "near": "tronco",
+     "wrong": "hoja",
+     "wrong2": "ramo"
     },
     "es_de": {
      "correct": "Ast",
-     "near": "Zweig",
-     "wrong": "Stamm",
-     "wrong2": "Blatt"
+     "near": "Stamm",
+     "wrong": "Blatt",
+     "wrong2": "Rahmen"
     }
    },
    "themes": [
@@ -891,15 +891,15 @@
    "mc": {
     "de_es": {
      "correct": "ramita",
-     "near": "brote",
-     "wrong": "hoja",
-     "wrong2": "raíz"
+     "near": "hielo",
+     "wrong": "azúcar",
+     "wrong2": "arbusto"
     },
     "es_de": {
      "correct": "Zweig",
-     "near": "Trieb",
-     "wrong": "Blatt",
-     "wrong2": "Wurzel"
+     "near": "Strohhalm",
+     "wrong": "Eiswürfel",
+     "wrong2": "Strauch"
     }
    },
    "themes": [
@@ -932,15 +932,15 @@
    "mc": {
     "de_es": {
      "correct": "tronco",
-     "near": "tallo",
-     "wrong": "rama",
-     "wrong2": "raíz"
+     "near": "rama",
+     "wrong": "sombra",
+     "wrong2": "trompa"
     },
     "es_de": {
      "correct": "Stamm",
-     "near": "Baumstumpf",
-     "wrong": "Ast",
-     "wrong2": "Wurzelstock"
+     "near": "Ast",
+     "wrong": "Schatten",
+     "wrong2": "Rüssel"
     }
    },
    "themes": [
@@ -975,7 +975,7 @@
      "correct": "poste",
      "near": "pilar",
      "wrong": "árbol",
-     "wrong2": "cerco"
+     "wrong2": "postre"
     },
     "es_de": {
      "correct": "Strommast",
@@ -1017,14 +1017,14 @@
    "mc": {
     "de_es": {
      "correct": "estaca",
-     "near": "poste",
-     "wrong": "piedra",
-     "wrong2": "cuerda"
+     "near": "piedra",
+     "wrong": "cuerda",
+     "wrong2": "estatua"
     },
     "es_de": {
      "correct": "Pflock",
      "near": "Stein",
-     "wrong": "Schnur",
+     "wrong": "Strick",
      "wrong2": "Blumentopf"
     }
    },
@@ -1058,15 +1058,15 @@
    "mc": {
     "de_es": {
      "correct": "mango",
-     "near": "empuñadura",
-     "wrong": "hoja",
-     "wrong2": "vaina"
+     "near": "hoja",
+     "wrong": "vaina",
+     "wrong2": "diente"
     },
     "es_de": {
      "correct": "Stiel",
-     "near": "Griffstück",
-     "wrong": "Klinge",
-     "wrong2": "Scheide"
+     "near": "Gurt",
+     "wrong": "Schnabel",
+     "wrong2": "Zahn"
     }
    },
    "themes": [
@@ -1105,9 +1105,9 @@
     },
     "es_de": {
      "correct": "Splitter",
-     "near": "Holzspan",
-     "wrong": "Nagel",
-     "wrong2": "Dorn"
+     "near": "Nagel",
+     "wrong": "Dorn",
+     "wrong2": "Hobel"
     }
    },
    "themes": [
@@ -1222,15 +1222,15 @@
    "mc": {
     "de_es": {
      "correct": "Enrolle",
-     "near": "Devane",
-     "wrong": "Cuelgue",
-     "wrong2": "Corte"
+     "near": "Cuelgue",
+     "wrong": "Corte",
+     "wrong2": "Enrede"
     },
     "es_de": {
      "correct": "rollen Sie auf",
-     "near": "wickeln Sie auf",
-     "wrong": "hängen Sie auf",
-     "wrong2": "schneiden Sie ab"
+     "near": "hängen Sie auf",
+     "wrong": "schneiden Sie ab",
+     "wrong2": "verheddern Sie"
     }
    },
    "themes": [

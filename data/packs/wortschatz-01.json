@@ -30,9 +30,9 @@
    "mc": {
     "de_es": {
      "correct": "embarazada",
-     "near": "encinta",
-     "wrong": "embarazado",
-     "wrong2": "recién parida"
+     "near": "recién parida",
+     "wrong": "embarazosa",
+     "wrong2": "emparedada"
     },
     "es_de": {
      "correct": "schwanger",
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "me da pena",
-     "near": "me da lástima",
-     "wrong": "me da gusto",
-     "wrong2": "me da igual"
+     "near": "me da gusto",
+     "wrong": "me da igual",
+     "wrong2": "me da pelea"
     },
     "es_de": {
      "correct": "es ist mir peinlich",
-     "near": "es tut mir leid",
-     "wrong": "es freut mich",
-     "wrong2": "es ist mir egal"
+     "near": "es freut mich",
+     "wrong": "es ist mir egal",
+     "wrong2": "es ist mir eine Strafe"
     }
    },
    "themes": [
@@ -115,13 +115,13 @@
      "correct": "carpeta",
      "near": "el archivo",
      "wrong": "el expediente",
-     "wrong2": "el cuaderno"
+     "wrong2": "la carpa"
     },
     "es_de": {
      "correct": "Mappe",
-     "near": "der Schnellhefter",
-     "wrong": "die Akte",
-     "wrong2": "das Heft"
+     "near": "die Akte",
+     "wrong": "die Schublade",
+     "wrong2": "die Schultasche"
     }
    }
   },
@@ -151,15 +151,15 @@
    "mc": {
     "de_es": {
      "correct": "carpa",
-     "near": "el toldo",
-     "wrong": "la lona",
-     "wrong2": "el techo de lona"
+     "near": "la carpeta",
+     "wrong": "el candado",
+     "wrong2": "la carretilla"
     },
     "es_de": {
      "correct": "Zeltdach",
-     "near": "die Plane",
-     "wrong": "der Pavillon",
-     "wrong2": "das Fenster"
+     "near": "das Fenster",
+     "wrong": "das Karpfenbecken",
+     "wrong2": "das Vorhängeschloss"
     }
    }
   },
@@ -189,15 +189,15 @@
    "mc": {
     "de_es": {
      "correct": "me di cuenta",
-     "near": "me noté",
+     "near": "se me olvidó",
      "wrong": "me acordé",
-     "wrong2": "se me olvidó"
+     "wrong2": "me di la vuelta"
     },
     "es_de": {
      "correct": "merkte ich",
-     "near": "mir fiel es auf",
-     "wrong": "ich habe es bemerkt",
-     "wrong2": "ich habe es übersehen"
+     "near": "ich habe es übersehen",
+     "wrong": "ich erinnerte mich",
+     "wrong2": "ich habe mich umgedreht"
     }
    },
    "themes": [
@@ -230,9 +230,9 @@
    "mc": {
     "de_es": {
      "correct": "realizar",
-     "near": "llevar a cabo",
-     "wrong": "organizar",
-     "wrong2": "cancelar"
+     "near": "cancelar",
+     "wrong": "posponer",
+     "wrong2": "prohibir"
     },
     "es_de": {
      "correct": "veranstalten",
@@ -271,9 +271,9 @@
    "mc": {
     "de_es": {
      "correct": "actualmente",
-     "near": "en este momento",
-     "wrong": "antes",
-     "wrong2": "próximamente"
+     "near": "antes",
+     "wrong": "próximamente",
+     "wrong2": "en realidad"
     },
     "es_de": {
      "correct": "derzeit",
@@ -350,15 +350,15 @@
    "mc": {
     "de_es": {
      "correct": "molestar",
-     "near": "interrumpir",
-     "wrong": "saludar",
-     "wrong2": "dejar en paz"
+     "near": "saludar",
+     "wrong": "dejar en paz",
+     "wrong2": "moler"
     },
     "es_de": {
      "correct": "stören",
      "near": "zuhören",
-     "wrong": "unterbrechen",
-     "wrong2": "in Ruhe lassen"
+     "wrong": "in Ruhe lassen",
+     "wrong2": "mahlen"
     }
    }
   },
@@ -388,15 +388,15 @@
    "mc": {
     "de_es": {
      "correct": "puesto",
-     "near": "el kiosco",
-     "wrong": "el local",
-     "wrong2": "el sitio"
+     "near": "el puente",
+     "wrong": "el pasto",
+     "wrong2": "el pueblo"
     },
     "es_de": {
      "correct": "Stand",
-     "near": "der Kiosk",
+     "near": "der Pfosten",
      "wrong": "der Laden",
-     "wrong2": "der Platz"
+     "wrong2": "der Hocker"
     }
    },
    "themes": [
@@ -429,15 +429,15 @@
    "mc": {
     "de_es": {
      "correct": "vuelto",
-     "near": "el cambio",
-     "wrong": "la propina",
-     "wrong2": "el saldo"
+     "near": "la propina",
+     "wrong": "el saldo",
+     "wrong2": "la vuelta"
     },
     "es_de": {
      "correct": "Wechselgeld",
-     "near": "das Kleingeld",
-     "wrong": "das Trinkgeld",
-     "wrong2": "der Restbetrag"
+     "near": "das Trinkgeld",
+     "wrong": "das Volt",
+     "wrong2": "das Wechselbad"
     }
    },
    "themes": [
@@ -512,15 +512,15 @@
    "mc": {
     "de_es": {
      "correct": "rebajita",
-     "near": "el descuento",
-     "wrong": "la oferta",
-     "wrong2": "la promoción"
+     "near": "la oferta",
+     "wrong": "la promoción",
+     "wrong2": "la rebanada"
     },
     "es_de": {
      "correct": "kleiner Rabatt",
-     "near": "der Preisnachlass",
-     "wrong": "das Sonderangebot",
-     "wrong2": "die Rabattaktion"
+     "near": "kleiner Aufpreis",
+     "wrong": "kleiner Schluck",
+     "wrong2": "kleiner Kuchen"
     }
    },
    "themes": [
@@ -554,14 +554,14 @@
     "de_es": {
      "correct": "fiado",
      "near": "al contado",
-     "wrong": "a crédito",
-     "wrong2": "de contado"
+     "wrong": "fiambre",
+     "wrong2": "flaco"
     },
     "es_de": {
      "correct": "auf Pump",
      "near": "bar",
-     "wrong": "auf Rechnung",
-     "wrong2": "auf Kredit"
+     "wrong": "als Aufschnitt",
+     "wrong2": "im Voraus"
     }
    },
    "themes": [
@@ -601,7 +601,7 @@
     "es_de": {
      "correct": "bestellen",
      "near": "abholen",
-     "wrong": "reservieren",
+     "wrong": "absagen",
      "wrong2": "zurückgeben"
     }
    }
@@ -632,15 +632,15 @@
    "mc": {
     "de_es": {
      "correct": "pedido",
-     "near": "el encargo",
-     "wrong": "la orden",
-     "wrong2": "la entrega"
+     "near": "la entrega",
+     "wrong": "el pecado",
+     "wrong2": "el peatón"
     },
     "es_de": {
      "correct": "Bestellung",
-     "near": "der Auftrag",
-     "wrong": "die Lieferung",
-     "wrong2": "der Bestellzettel"
+     "near": "die Lieferung",
+     "wrong": "die Rechnung",
+     "wrong2": "die Pediküre"
     }
    },
    "themes": [
@@ -680,8 +680,8 @@
     "es_de": {
      "correct": "Pfund",
      "near": "das Kilo",
-     "wrong": "die Unze",
-     "wrong2": "das Gramm"
+     "wrong": "das Gramm",
+     "wrong2": "das Fass"
     }
    },
    "themes": [
@@ -714,15 +714,15 @@
    "mc": {
     "de_es": {
      "correct": "a cómo está",
-     "near": "¿cuánto cuesta?",
-     "wrong": "¿a cómo lo da?",
-     "wrong2": "¿cuánto vale?"
+     "near": "¿quién está?",
+     "wrong": "¿dónde está?",
+     "wrong2": "¿cuándo llega?"
     },
     "es_de": {
      "correct": "was kostet",
-     "near": "was verlangen Sie?",
-     "wrong": "was macht das?",
-     "wrong2": "welcher Preis gilt?"
+     "near": "wer ist es",
+     "wrong": "wo ist sie",
+     "wrong2": "wann kommt sie"
     }
    },
    "themes": [
@@ -755,15 +755,15 @@
    "mc": {
     "de_es": {
      "correct": "factura",
-     "near": "el recibo",
-     "wrong": "el ticket",
-     "wrong2": "la nota"
+     "near": "fractura",
+     "wrong": "la fábrica",
+     "wrong2": "la fecha"
     },
     "es_de": {
      "correct": "Rechnung",
-     "near": "die Quittung",
-     "wrong": "der Kassenbon",
-     "wrong2": "der Beleg"
+     "near": "die Fabrik",
+     "wrong": "die Fraktur",
+     "wrong2": "die Brotdose"
     }
    },
    "themes": [
@@ -796,15 +796,15 @@
    "mc": {
     "de_es": {
      "correct": "agotado",
-     "near": "ya no hay",
-     "wrong": "disponible",
-     "wrong2": "en existencia"
+     "near": "disponible",
+     "wrong": "en existencia",
+     "wrong2": "fresco"
     },
     "es_de": {
      "correct": "ausverkauft",
-     "near": "nicht mehr vorrätig",
-     "wrong": "lieferbar",
-     "wrong2": "nicht lieferbar"
+     "near": "lieferbar",
+     "wrong": "erschöpft",
+     "wrong2": "frisch"
     }
    },
    "themes": [
@@ -838,15 +838,15 @@
    "mc": {
     "de_es": {
      "correct": "sobró",
-     "near": "quedó de más",
-     "wrong": "faltó",
-     "wrong2": "alcanzó"
+     "near": "faltó",
+     "wrong": "alcanzó",
+     "wrong2": "se sobó"
     },
     "es_de": {
      "correct": "blieb übrig",
-     "near": "ist übrig geblieben",
-     "wrong": "hat gefehlt",
-     "wrong2": "hat gereicht"
+     "near": "hat gefehlt",
+     "wrong": "hat gereicht",
+     "wrong2": "wurde gestohlen"
     }
    },
    "themes": [
@@ -917,15 +917,15 @@
    "mc": {
     "de_es": {
      "correct": "alcanza",
-     "near": "basta",
-     "wrong": "falta",
-     "wrong2": "sobra"
+     "near": "falta",
+     "wrong": "sobra",
+     "wrong2": "asciende"
     },
     "es_de": {
      "correct": "reicht",
-     "near": "genügt",
-     "wrong": "fehlt noch",
-     "wrong2": "ist zu viel"
+     "near": "fehlt noch",
+     "wrong": "ist zu viel",
+     "wrong2": "erreicht"
     }
    }
   },
@@ -955,15 +955,15 @@
    "mc": {
     "de_es": {
      "correct": "ahorrar",
-     "near": "guardar dinero",
-     "wrong": "gastar",
-     "wrong2": "derrochar"
+     "near": "gastar",
+     "wrong": "derrochar",
+     "wrong2": "ahogar"
     },
     "es_de": {
      "correct": "sparen",
-     "near": "zurücklegen",
-     "wrong": "ausgeben",
-     "wrong2": "verschwenden"
+     "near": "ausgeben",
+     "wrong": "verschwenden",
+     "wrong2": "ertränken"
     }
    },
    "themes": [
@@ -996,15 +996,15 @@
    "mc": {
     "de_es": {
      "correct": "prestar",
-     "near": "dejar prestado",
-     "wrong": "pedir prestado",
-     "wrong2": "devolver"
+     "near": "pedir prestado",
+     "wrong": "devolver",
+     "wrong2": "regalar"
     },
     "es_de": {
      "correct": "leihen",
-     "near": "ausborgen",
-     "wrong": "sich ausborgen",
-     "wrong2": "zurückgeben"
+     "near": "sich ausborgen",
+     "wrong": "zurückgeben",
+     "wrong2": "verschenken"
     }
    },
    "themes": [
@@ -1037,9 +1037,9 @@
    "mc": {
     "de_es": {
      "correct": "cobrar",
-     "near": "pedir el pago",
-     "wrong": "pagar",
-     "wrong2": "regatear"
+     "near": "pagar",
+     "wrong": "regatear",
+     "wrong2": "cobijar"
     },
     "es_de": {
      "correct": "verlangen",
@@ -1119,15 +1119,15 @@
    "mc": {
     "de_es": {
      "correct": "amasar",
-     "near": "sobar la masa",
-     "wrong": "hornear",
-     "wrong2": "batir"
+     "near": "hornear",
+     "wrong": "batir",
+     "wrong2": "masticar"
     },
     "es_de": {
      "correct": "kneten",
-     "near": "den Teig wirken",
-     "wrong": "backen",
-     "wrong2": "rühren"
+     "near": "backen",
+     "wrong": "rühren",
+     "wrong2": "kauen"
     }
    },
    "themes": [
@@ -1160,15 +1160,15 @@
    "mc": {
     "de_es": {
      "correct": "hornear",
-     "near": "asar",
-     "wrong": "freír",
-     "wrong2": "cocer"
+     "near": "freír",
+     "wrong": "hervir",
+     "wrong2": "hornero"
     },
     "es_de": {
      "correct": "backen",
-     "near": "im Ofen garen",
-     "wrong": "braten",
-     "wrong2": "kochen"
+     "near": "braten",
+     "wrong": "kochen",
+     "wrong2": "blasen"
     }
    },
    "themes": [
@@ -1283,15 +1283,15 @@
    "mc": {
     "de_es": {
      "correct": "derretir",
-     "near": "fundir",
-     "wrong": "congelar",
-     "wrong2": "cuajar"
+     "near": "congelar",
+     "wrong": "cuajar",
+     "wrong2": "derrotar"
     },
     "es_de": {
      "correct": "schmelzen",
-     "near": "zergehen lassen",
-     "wrong": "einfrieren",
-     "wrong2": "gerinnen lassen"
+     "near": "einfrieren",
+     "wrong": "gerinnen lassen",
+     "wrong2": "besiegen"
     }
    },
    "themes": [
@@ -1330,9 +1330,9 @@
     },
     "es_de": {
      "correct": "Backform",
-     "near": "das Blech",
-     "wrong": "der Topf",
-     "wrong2": "die Pfanne"
+     "near": "Pfanne",
+     "wrong": "Moldau",
+     "wrong2": "Schüssel"
     }
    },
    "themes": [
@@ -1408,13 +1408,13 @@
      "correct": "quemado",
      "near": "crudo",
      "wrong": "dorado",
-     "wrong2": "pasado de fuego"
+     "wrong2": "enfriado"
     },
     "es_de": {
      "correct": "verbrannt",
      "near": "roh",
      "wrong": "goldbraun",
-     "wrong2": "angebrannt"
+     "wrong2": "abgekühlt"
     }
    },
    "themes": [
@@ -1447,15 +1447,15 @@
    "mc": {
     "de_es": {
      "correct": "crudo",
-     "near": "cruda",
-     "wrong": "cocido",
-     "wrong2": "al punto"
+     "near": "cocido",
+     "wrong": "al punto",
+     "wrong2": "cruel"
     },
     "es_de": {
      "correct": "roh",
      "near": "gar",
      "wrong": "angebrannt",
-     "wrong2": "punktgenau"
+     "wrong2": "grausam"
     }
    },
    "themes": [
@@ -1491,13 +1491,13 @@
      "correct": "bandeja",
      "near": "el plato",
      "wrong": "la fuente",
-     "wrong2": "la charola"
+     "wrong2": "la bandera"
     },
     "es_de": {
      "correct": "Blech",
-     "near": "die Platte",
-     "wrong": "die Schale",
-     "wrong2": "das Tablett"
+     "near": "das Brett",
+     "wrong": "das Sieb",
+     "wrong2": "das Glas"
     }
    },
    "themes": [
@@ -1572,15 +1572,15 @@
    "mc": {
     "de_es": {
      "correct": "hervir",
-     "near": "cocer",
-     "wrong": "freír",
-     "wrong2": "hornear"
+     "near": "freír",
+     "wrong": "hornear",
+     "wrong2": "herir"
     },
     "es_de": {
      "correct": "kochen",
-     "near": "köcheln",
-     "wrong": "braten",
-     "wrong2": "backen"
+     "near": "braten",
+     "wrong": "backen",
+     "wrong2": "verletzen"
     }
    },
    "themes": [
@@ -1614,15 +1614,15 @@
    "mc": {
     "de_es": {
      "correct": "pica",
-     "near": "cortar",
-     "wrong": "rallar",
-     "wrong2": "moler"
+     "near": "ralla",
+     "wrong": "muele",
+     "wrong2": "pinta"
     },
     "es_de": {
      "correct": "schneide",
-     "near": "hacken",
-     "wrong": "reiben",
-     "wrong2": "mahlen"
+     "near": "reiben",
+     "wrong": "mahlen",
+     "wrong2": "stich"
     }
    },
    "themes": [
@@ -1655,15 +1655,15 @@
    "mc": {
     "de_es": {
      "correct": "aprovechar",
-     "near": "utilizar",
-     "wrong": "desperdiciar",
-     "wrong2": "sacar provecho"
+     "near": "desperdiciar",
+     "wrong": "aprobar",
+     "wrong2": "aprender"
     },
     "es_de": {
      "correct": "nutzen",
-     "near": "verwerten",
-     "wrong": "verschwenden",
-     "wrong2": "gebrauchen"
+     "near": "verschwenden",
+     "wrong": "bestehen",
+     "wrong2": "lernen"
     }
    }
   },
@@ -1693,15 +1693,15 @@
    "mc": {
     "de_es": {
      "correct": "suelo",
-     "near": "acostumbrar a",
+     "near": "suela",
      "wrong": "solía",
-     "wrong2": "nunca suele"
+     "wrong2": "sudo"
     },
     "es_de": {
      "correct": "normalerweise",
-     "near": "gewöhnlich tun",
-     "wrong": "sonst tun",
-     "wrong2": "selten tun"
+     "near": "selten",
+     "wrong": "neuerdings",
+     "wrong2": "barfuß"
     }
    }
   },
@@ -1731,15 +1731,15 @@
    "mc": {
     "de_es": {
      "correct": "dónde queda",
-     "near": "¿dónde está?",
-     "wrong": "¿cómo se llega?",
-     "wrong2": "¿queda lejos?"
+     "near": "¿cómo se llega?",
+     "wrong": "¿queda lejos?",
+     "wrong2": "¿dónde se queda?"
     },
     "es_de": {
      "correct": "wo liegt",
-     "near": "wo ist das?",
-     "wrong": "wo befindet sich…?",
-     "wrong2": "wie kommt man dahin?"
+     "near": "wie kommt man dahin?",
+     "wrong": "ist das weit?",
+     "wrong2": "wo bleibt er?"
     }
    },
    "themes": [
@@ -1773,15 +1773,15 @@
    "mc": {
     "de_es": {
      "correct": "tarda",
-     "near": "durar",
-     "wrong": "demorarse",
-     "wrong2": "llegar pronto"
+     "near": "llegar pronto",
+     "wrong": "salir temprano",
+     "wrong2": "tartamudea"
     },
     "es_de": {
      "correct": "dauert",
-     "near": "braucht Zeit",
-     "wrong": "zieht sich hin",
-     "wrong2": "geht schnell"
+     "near": "geht schnell",
+     "wrong": "fährt früh ab",
+     "wrong2": "stottert"
     }
    },
    "themes": [
@@ -1814,15 +1814,15 @@
    "mc": {
     "de_es": {
      "correct": "averiguar",
-     "near": "enterarse",
-     "wrong": "investigar",
-     "wrong2": "ignorar"
+     "near": "ignorar",
+     "wrong": "asegurar",
+     "wrong2": "averiar"
     },
     "es_de": {
      "correct": "herausfinden",
-     "near": "in Erfahrung bringen",
-     "wrong": "nachforschen",
-     "wrong2": "nicht wissen"
+     "near": "nicht wissen",
+     "wrong": "versichern",
+     "wrong2": "beschädigen"
     }
    },
    "themes": [
@@ -1855,9 +1855,9 @@
    "mc": {
     "de_es": {
      "correct": "logré",
-     "near": "conseguir",
-     "wrong": "alcanzar",
-     "wrong2": "fracasar"
+     "near": "fracasé",
+     "wrong": "renuncié",
+     "wrong2": "esperé"
     },
     "es_de": {
      "correct": "habe geschafft",
@@ -1896,15 +1896,15 @@
    "mc": {
     "de_es": {
      "correct": "rinde",
-     "near": "alcanzar",
-     "wrong": "durar",
-     "wrong2": "rendir poco"
+     "near": "me rindo",
+     "wrong": "falta",
+     "wrong2": "dura poco"
     },
     "es_de": {
      "correct": "ist ergiebig",
-     "near": "lange reichen",
-     "wrong": "auskommen",
-     "wrong2": "knapp sein"
+     "near": "reicht kaum",
+     "wrong": "ergibt sich",
+     "wrong2": "ist zu salzig"
     }
    },
    "themes": [
@@ -1937,15 +1937,15 @@
    "mc": {
     "de_es": {
      "correct": "aguanto",
-     "near": "soportar",
-     "wrong": "resistir",
-     "wrong2": "rendirse"
+     "near": "me rindo",
+     "wrong": "me quejo",
+     "wrong2": "me abanico"
     },
     "es_de": {
      "correct": "halte aus",
-     "near": "ertragen",
-     "wrong": "standhalten",
-     "wrong2": "aufgeben"
+     "near": "gebe auf",
+     "wrong": "beklage mich",
+     "wrong2": "fächere mich"
     }
    },
    "themes": [
@@ -1979,14 +1979,14 @@
     "de_es": {
      "correct": "invierno",
      "near": "el verano",
-     "wrong": "la estación lluviosa",
-     "wrong2": "el estiaje"
+     "wrong": "el otoño",
+     "wrong2": "la primavera"
     },
     "es_de": {
      "correct": "Regenzeit",
      "near": "die Trockenzeit",
-     "wrong": "die Regenmonate",
-     "wrong2": "der Sommer"
+     "wrong": "die Winterzeit",
+     "wrong2": "die Ferienzeit"
     }
    },
    "themes": [
@@ -2019,15 +2019,15 @@
    "mc": {
     "de_es": {
      "correct": "verano",
-     "near": "el invierno",
-     "wrong": "la estación seca",
-     "wrong2": "la canícula"
+     "near": "invierno",
+     "wrong": "el otoño",
+     "wrong2": "la cuaresma"
     },
     "es_de": {
      "correct": "Trockenzeit",
      "near": "die Regenzeit",
-     "wrong": "die Trockenmonate",
-     "wrong2": "der Winter"
+     "wrong": "die Sommerzeit",
+     "wrong2": "die Fastenzeit"
     }
    },
    "themes": [
@@ -2062,13 +2062,13 @@
      "correct": "cuadras",
      "near": "la calle",
      "wrong": "la esquina",
-     "wrong2": "la manzana"
+     "wrong2": "la cuadrilla"
     },
     "es_de": {
      "correct": "Blocks",
-     "near": "die Straße",
-     "wrong": "die Ecke",
-     "wrong2": "der Straßenzug"
+     "near": "Straßen",
+     "wrong": "Ecken",
+     "wrong2": "Quadrate"
     }
    },
    "themes": [
@@ -2101,15 +2101,15 @@
    "mc": {
     "de_es": {
      "correct": "pasaje",
-     "near": "el boleto",
-     "wrong": "la tarifa",
-     "wrong2": "el boleto urbano"
+     "near": "el pasajero",
+     "wrong": "el paisaje",
+     "wrong2": "el pasillo"
     },
     "es_de": {
      "correct": "Fahrpreis",
-     "near": "das Ticket",
-     "wrong": "die Fahrkarte",
-     "wrong2": "der Tarif"
+     "near": "der Passagier",
+     "wrong": "der Ausblick",
+     "wrong2": "der Fahrer"
     }
    },
    "themes": [
@@ -2142,15 +2142,15 @@
    "mc": {
     "de_es": {
      "correct": "mandados",
-     "near": "el encargo",
-     "wrong": "la compra",
-     "wrong2": "el recado"
+     "near": "los mandamientos",
+     "wrong": "las almendras",
+     "wrong2": "los paseos"
     },
     "es_de": {
      "correct": "Besorgungen",
-     "near": "der Einkauf",
-     "wrong": "der Auftrag",
-     "wrong2": "die Erledigung"
+     "near": "Gebote",
+     "wrong": "Mandeln",
+     "wrong2": "Spaziergänge"
     }
    }
   },
@@ -2264,9 +2264,9 @@
    "mc": {
     "de_es": {
      "correct": "atiendo",
-     "near": "despachar",
-     "wrong": "ignorar",
-     "wrong2": "servir"
+     "near": "ignoro",
+     "wrong": "atiborro",
+     "wrong2": "atrapo"
     },
     "es_de": {
      "correct": "bediene",
@@ -2303,14 +2303,14 @@
     "de_es": {
      "correct": "fresco",
      "near": "café",
-     "wrong": "jugo",
-     "wrong2": "horchata"
+     "wrong": "frasco",
+     "wrong2": "fresa"
     },
     "es_de": {
      "correct": "Erfrischungsgetränk",
      "near": "Heißgetränk",
-     "wrong": "Fruchtsaft",
-     "wrong2": "Reismilch"
+     "wrong": "Reismilch",
+     "wrong2": "Frischkäse"
     }
    },
    "themes": [
@@ -2384,15 +2384,15 @@
    "mc": {
     "de_es": {
      "correct": "apúrate",
-     "near": "darse prisa",
-     "wrong": "apurarse un poco",
-     "wrong2": "tomárselo con calma"
+     "near": "tómatelo con calma",
+     "wrong": "apágate",
+     "wrong2": "abúrrete"
     },
     "es_de": {
      "correct": "beeil dich",
-     "near": "Tempo machen",
-     "wrong": "schnell machen",
-     "wrong2": "sich Zeit lassen"
+     "near": "lass dir Zeit",
+     "wrong": "schalt dich aus",
+     "wrong2": "langweil dich"
     }
    },
    "themes": [
@@ -2467,15 +2467,15 @@
    "mc": {
     "de_es": {
      "correct": "se me olvidó",
-     "near": "se me fue",
-     "wrong": "me acordé",
-     "wrong2": "se me quedó"
+     "near": "me acordé",
+     "wrong": "se me perdió",
+     "wrong2": "se me cayó"
     },
     "es_de": {
      "correct": "ich habe vergessen",
-     "near": "mir ist es entfallen",
-     "wrong": "ich habe mich erinnert",
-     "wrong2": "es ist mir entgangen"
+     "near": "ich habe mich erinnert",
+     "wrong": "ich habe ihn verloren",
+     "wrong2": "ich habe ihn fallen lassen"
     }
    },
    "themes": [
@@ -2508,15 +2508,15 @@
    "mc": {
     "de_es": {
      "correct": "descompuesto",
-     "near": "descompuesta",
-     "wrong": "funcionando",
-     "wrong2": "descalibrado"
+     "near": "funcionando",
+     "wrong": "descalibrado",
+     "wrong2": "descomprimido"
     },
     "es_de": {
      "correct": "kaputt",
-     "near": "defekt",
-     "wrong": "außer Betrieb",
-     "wrong2": "in Ordnung"
+     "near": "in Ordnung",
+     "wrong": "verstimmt",
+     "wrong2": "komprimiert"
     }
    },
    "themes": [
@@ -2549,15 +2549,15 @@
    "mc": {
     "de_es": {
      "correct": "aguacero",
-     "near": "el chaparrón",
-     "wrong": "la llovizna",
-     "wrong2": "el temporal"
+     "near": "la llovizna",
+     "wrong": "el temporal",
+     "wrong2": "el agujero"
     },
     "es_de": {
      "correct": "Regenguss",
-     "near": "der Platzregen",
-     "wrong": "der Nieselregen",
-     "wrong2": "der Dauerregen"
+     "near": "Nieselregen",
+     "wrong": "Dauerregen",
+     "wrong2": "Wasserhahn"
     }
    },
    "themes": [
@@ -2590,15 +2590,15 @@
    "mc": {
     "de_es": {
      "correct": "clientela",
-     "near": "los clientes",
+     "near": "los vecinos",
      "wrong": "la gente de paso",
-     "wrong2": "el público"
+     "wrong2": "la clínica"
     },
     "es_de": {
      "correct": "Kundschaft",
-     "near": "die Kundinnen",
-     "wrong": "die Stammgäste",
-     "wrong2": "die Laufgäste"
+     "near": "Nachbarschaft",
+     "wrong": "Konkurrenz",
+     "wrong2": "Verwandtschaft"
     }
    },
    "themes": [
@@ -2631,14 +2631,14 @@
    "mc": {
     "de_es": {
      "correct": "casera",
-     "near": "la clienta habitual",
+     "near": "la cajera",
      "wrong": "la vendedora",
      "wrong2": "la vecina"
     },
     "es_de": {
      "correct": "Stammkundin",
-     "near": "die Stammverkäuferin",
-     "wrong": "die Kundin",
+     "near": "die Vermieterin",
+     "wrong": "die Verkäuferin",
      "wrong2": "die Nachbarin"
     }
    },
@@ -2672,15 +2672,15 @@
    "mc": {
     "de_es": {
      "correct": "casero",
-     "near": "hecho en casa",
-     "wrong": "casera",
-     "wrong2": "industrial"
+     "near": "industrial",
+     "wrong": "caserío",
+     "wrong2": "cascarudo"
     },
     "es_de": {
      "correct": "hausgemacht",
-     "near": "selbst gemacht",
-     "wrong": "aus dem Haus",
-     "wrong2": "aus der Fabrik"
+     "near": "aus der Fabrik",
+     "wrong": "aus dem Supermarkt",
+     "wrong2": "hausmeisterlich"
     }
    },
    "themes": [
@@ -2713,15 +2713,15 @@
    "mc": {
     "de_es": {
      "correct": "ratito",
-     "near": "un rato",
-     "wrong": "un momento",
-     "wrong2": "un buen rato"
+     "near": "un ratón",
+     "wrong": "un buen rato",
+     "wrong2": "un retrato"
     },
     "es_de": {
      "correct": "Weilchen",
-     "near": "ein Moment",
-     "wrong": "eine Weile",
-     "wrong2": "eine ganze Zeit"
+     "near": "Mäuschen",
+     "wrong": "Porträt",
+     "wrong2": "Jahr"
     }
    },
    "themes": [
@@ -2754,15 +2754,15 @@
    "mc": {
     "de_es": {
      "correct": "nos mudamos",
-     "near": "cambiarse de casa",
-     "wrong": "quedarse",
-     "wrong2": "irse a otra casa"
+     "near": "nos quedamos",
+     "wrong": "nos moríamos",
+     "wrong2": "nos mojamos"
     },
     "es_de": {
      "correct": "wir zogen um",
-     "near": "die Wohnung wechseln",
-     "wrong": "bleiben",
-     "wrong2": "den Ort wechseln"
+     "near": "wir blieben",
+     "wrong": "wir wurden stumm",
+     "wrong2": "wir wurden nass"
     }
    }
   },
@@ -2792,15 +2792,15 @@
    "mc": {
     "de_es": {
      "correct": "me acuerdo",
-     "near": "recordar",
-     "wrong": "olvidarse",
-     "wrong2": "tener presente"
+     "near": "me olvido",
+     "wrong": "me acuesto",
+     "wrong2": "me acorto"
     },
     "es_de": {
      "correct": "ich erinnere mich",
-     "near": "im Gedächtnis haben",
-     "wrong": "vergessen",
-     "wrong2": "sich entsinnen"
+     "near": "ich vergesse",
+     "wrong": "ich lege mich hin",
+     "wrong2": "ich einige mich"
     }
    },
    "themes": [
@@ -2834,13 +2834,13 @@
     "de_es": {
      "correct": "quedamos en",
      "near": "cancelamos",
-     "wrong": "lo pospusimos",
+     "wrong": "nos quedamos",
      "wrong2": "nos encontramos"
     },
     "es_de": {
      "correct": "wir haben vereinbart",
      "near": "wir haben abgesagt",
-     "wrong": "wir haben verschoben",
+     "wrong": "wir sind geblieben",
      "wrong2": "wir haben uns getroffen"
     }
    },
@@ -2874,15 +2874,15 @@
    "mc": {
     "de_es": {
      "correct": "propina",
-     "near": "el recargo",
-     "wrong": "el extra",
-     "wrong2": "la comisión"
+     "near": "el vuelto",
+     "wrong": "la mesada",
+     "wrong2": "el soborno"
     },
     "es_de": {
      "correct": "Trinkgeld",
-     "near": "der Zuschlag",
-     "wrong": "die Servicegebühr",
-     "wrong2": "der Aufschlag"
+     "near": "das Wechselgeld",
+     "wrong": "das Taschengeld",
+     "wrong2": "das Schweigegeld"
     }
    }
   },
@@ -2912,15 +2912,15 @@
    "mc": {
     "de_es": {
      "correct": "ganancia",
-     "near": "la utilidad",
-     "wrong": "la pérdida",
-     "wrong2": "el ingreso"
+     "near": "la pérdida",
+     "wrong": "el ingreso",
+     "wrong2": "la ganadería"
     },
     "es_de": {
      "correct": "Gewinn",
-     "near": "der Ertrag",
-     "wrong": "der Verlust",
-     "wrong2": "der Umsatz"
+     "near": "der Verlust",
+     "wrong": "der Umsatz",
+     "wrong2": "der Genuss"
     }
    },
    "themes": [
@@ -2953,15 +2953,15 @@
    "mc": {
     "de_es": {
      "correct": "huele a",
-     "near": "huele rico",
-     "wrong": "apesta",
-     "wrong2": "no huele"
+     "near": "apesta",
+     "wrong": "no huele",
+     "wrong2": "hiela"
     },
     "es_de": {
      "correct": "riecht nach",
      "near": "es stinkt nach",
-     "wrong": "es duftet nach",
-     "wrong2": "es räuchert nach"
+     "wrong": "es schmeckt nach",
+     "wrong2": "es klingt nach"
     }
    },
    "themes": [
@@ -2994,15 +2994,15 @@
    "mc": {
     "de_es": {
      "correct": "colonia",
-     "near": "el barrio",
-     "wrong": "la residencial",
-     "wrong2": "el cantón"
+     "near": "la residencial",
+     "wrong": "el cantón",
+     "wrong2": "el colón"
     },
     "es_de": {
      "correct": "Wohnviertel",
-     "near": "das Stadtviertel",
-     "wrong": "die Siedlung",
-     "wrong2": "die Gemeinde"
+     "near": "das Dorf",
+     "wrong": "das Kloster",
+     "wrong2": "das Hotel"
     }
    }
   },
@@ -3033,14 +3033,14 @@
     "de_es": {
      "correct": "recibo",
      "near": "la factura",
-     "wrong": "el comprobante",
-     "wrong2": "el ticket"
+     "wrong": "el recibimiento",
+     "wrong2": "el reloj"
     },
     "es_de": {
      "correct": "Quittung",
      "near": "die Rechnung",
-     "wrong": "der Beleg",
-     "wrong2": "der Kassenbon"
+     "wrong": "die Quitte",
+     "wrong2": "die Gutschrift"
     }
    },
    "themes": [
@@ -3075,9 +3075,9 @@
    "mc": {
     "de_es": {
      "correct": "reclamar",
-     "near": "quejarse",
-     "wrong": "poner una queja",
-     "wrong2": "conformarse"
+     "near": "conformarse",
+     "wrong": "reclinar",
+     "wrong2": "reclutar"
     },
     "es_de": {
      "correct": "reklamieren",
@@ -3116,15 +3116,15 @@
    "mc": {
     "de_es": {
      "correct": "permiso",
-     "near": "la autorización",
-     "wrong": "la licencia",
-     "wrong2": "la prohibición"
+     "near": "la prohibición",
+     "wrong": "la peluca",
+     "wrong2": "la parcela"
     },
     "es_de": {
      "correct": "Genehmigung",
-     "near": "die Lizenz",
-     "wrong": "das Verbot",
-     "wrong2": "die Freigabe"
+     "near": "die Verwarnung",
+     "wrong": "die Perücke",
+     "wrong2": "die Parzelle"
     }
    },
    "themes": [
@@ -3157,15 +3157,15 @@
    "mc": {
     "de_es": {
      "correct": "sacar la cuenta",
-     "near": "calcular",
-     "wrong": "hacer las cuentas",
-     "wrong2": "equivocarse en la cuenta"
+     "near": "equivocarse en la cuenta",
+     "wrong": "abrir una cuenta",
+     "wrong2": "sacar el cajón"
     },
     "es_de": {
      "correct": "ausrechnen",
-     "near": "zusammenrechnen",
-     "wrong": "die Rechnung machen",
-     "wrong2": "sich verrechnen"
+     "near": "sich verrechnen",
+     "wrong": "ein Konto eröffnen",
+     "wrong2": "die Schublade herausziehen"
     }
    }
   },
@@ -3195,15 +3195,15 @@
    "mc": {
     "de_es": {
      "correct": "sombrilla",
-     "near": "el paraguas",
-     "wrong": "el quitasol",
-     "wrong2": "la gorra"
+     "near": "la gorra",
+     "wrong": "la sombra",
+     "wrong2": "el sombrero"
     },
     "es_de": {
      "correct": "Regenschirm",
-     "near": "der Sonnenschirm",
-     "wrong": "der Schirm",
-     "wrong2": "die Mütze"
+     "near": "Sonnenschirm",
+     "wrong": "Mütze",
+     "wrong2": "Schatten"
     }
    },
    "themes": [
@@ -3236,15 +3236,15 @@
    "mc": {
     "de_es": {
      "correct": "tambo",
-     "near": "el cilindro de gas",
-     "wrong": "la bombona",
-     "wrong2": "el tanque de gas"
+     "near": "el tambor",
+     "wrong": "el barril",
+     "wrong2": "la lata"
     },
     "es_de": {
      "correct": "Gasflasche",
-     "near": "der Kanister",
-     "wrong": "die Stahlflasche",
-     "wrong2": "der Gastank"
+     "near": "die Trommel",
+     "wrong": "die Konservendose",
+     "wrong2": "die Streichholzdose"
     }
    },
    "themes": [

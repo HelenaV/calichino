@@ -235,9 +235,9 @@
    "mc": {
     "de_es": {
      "correct": "apenas",
-     "near": "cuando",
-     "wrong": "hasta que",
-     "wrong2": "mientras"
+     "near": "hasta que",
+     "wrong": "mientras",
+     "wrong2": "apenado"
     },
     "es_de": {
      "correct": "sobald / kaum",
@@ -401,13 +401,13 @@
      "correct": "sin embargo",
      "near": "por lo tanto",
      "wrong": "además",
-     "wrong2": "porque"
+     "wrong2": "sin embarazo"
     },
     "es_de": {
      "correct": "trotzdem",
      "near": "deshalb",
      "wrong": "außerdem",
-     "wrong2": "zuvor"
+     "wrong2": "ohne Embargo"
     }
    },
    "themes": [
@@ -440,15 +440,15 @@
    "mc": {
     "de_es": {
      "correct": "o sea",
-     "near": "es decir",
-     "wrong": "o sino",
-     "wrong2": "por eso"
+     "near": "o sino",
+     "wrong": "por eso",
+     "wrong2": "un oso"
     },
     "es_de": {
      "correct": "also, das heißt",
-     "near": "nämlich, das bedeutet",
-     "wrong": "oder vielmehr",
-     "wrong2": "trotzdem"
+     "near": "oder vielmehr",
+     "wrong": "trotzdem",
+     "wrong2": "ein Bär"
     }
    },
    "themes": [
@@ -604,13 +604,13 @@
    "mc": {
     "de_es": {
      "correct": "se ve que",
-     "near": "parece que",
-     "wrong": "se oye que",
-     "wrong2": "no se nota que"
+     "near": "se oye que",
+     "wrong": "no se nota que",
+     "wrong2": "se vende que"
     },
     "es_de": {
      "correct": "anscheinend",
-     "near": "offenbar",
+     "near": "versehentlich",
      "wrong": "nachweislich",
      "wrong2": "keineswegs"
     }
@@ -645,9 +645,9 @@
    "mc": {
     "de_es": {
      "correct": "tal como",
-     "near": "tal cual",
-     "wrong": "al contrario de",
-     "wrong2": "aparte de"
+     "near": "al contrario de",
+     "wrong": "aparte de",
+     "wrong2": "tal vez"
     },
     "es_de": {
      "correct": "genau so wie",
@@ -727,9 +727,9 @@
    "mc": {
     "de_es": {
      "correct": "de todos modos",
-     "near": "de cualquier forma",
-     "wrong": "de ningún modo",
-     "wrong2": "por eso"
+     "near": "de ningún modo",
+     "wrong": "por eso",
+     "wrong2": "de toda moda"
     },
     "es_de": {
      "correct": "jedenfalls",
@@ -768,9 +768,9 @@
    "mc": {
     "de_es": {
      "correct": "en cambio",
-     "near": "por el contrario",
-     "wrong": "además",
-     "wrong2": "por eso"
+     "near": "además",
+     "wrong": "por eso",
+     "wrong2": "en campo"
     },
     "es_de": {
      "correct": "dagegen",
@@ -817,7 +817,7 @@
      "correct": "sondern",
      "near": "aber",
      "wrong": "oder",
-     "wrong2": "und"
+     "wrong2": "Schicksal"
     }
    },
    "themes": [
@@ -973,7 +973,7 @@
    "mc": {
     "de_es": {
      "correct": "por eso",
-     "near": "por lo tanto",
+     "near": "por queso",
      "wrong": "sin embargo",
      "wrong2": "aunque"
     },
@@ -981,7 +981,7 @@
      "correct": "deshalb",
      "near": "trotzdem",
      "wrong": "obwohl",
-     "wrong2": "vorher"
+     "wrong2": "Käse"
     }
    },
    "themes": [
@@ -1055,15 +1055,15 @@
    "mc": {
     "de_es": {
      "correct": "es decir",
-     "near": "o sea",
-     "wrong": "por eso",
-     "wrong2": "sin embargo"
+     "near": "por eso",
+     "wrong": "sin embargo",
+     "wrong2": "es débil"
     },
     "es_de": {
      "correct": "das heißt",
      "near": "deshalb",
      "wrong": "trotzdem",
-     "wrong2": "zum Beispiel nicht"
+     "wrong2": "das ist schwach"
     }
    },
    "themes": [

@@ -31,14 +31,14 @@
     "de_es": {
      "correct": "mata",
      "near": "tallo",
-     "wrong": "maceta",
-     "wrong2": "maleza"
+     "wrong": "maleza",
+     "wrong2": "matón"
     },
     "es_de": {
      "correct": "Pflanze",
      "near": "Stängel",
-     "wrong": "Blumentopf",
-     "wrong2": "Unkraut"
+     "wrong": "Unkraut",
+     "wrong2": "Matte"
     }
    },
    "themes": [
@@ -73,13 +73,13 @@
      "correct": "regar",
      "near": "podar",
      "wrong": "cavar",
-     "wrong2": "cosechar"
+     "wrong2": "regalar"
     },
     "es_de": {
      "correct": "gießen",
      "near": "schneiden",
      "wrong": "graben",
-     "wrong2": "ernten"
+     "wrong2": "verschenken"
     }
    },
    "themes": [
@@ -118,9 +118,9 @@
     },
     "es_de": {
      "correct": "Stängel",
-     "near": "Blatt",
-     "wrong": "Wurzel",
-     "wrong2": "Blüte"
+     "near": "Samen",
+     "wrong": "Stachel",
+     "wrong2": "Nektar"
     }
    },
    "themes": [
@@ -155,13 +155,13 @@
      "correct": "hojas",
      "near": "tallos",
      "wrong": "flores",
-     "wrong2": "raíces"
+     "wrong2": "hogueras"
     },
     "es_de": {
      "correct": "Blätter",
      "near": "Stängel",
      "wrong": "Blüten",
-     "wrong2": "Wurzeln"
+     "wrong2": "Hosen"
     }
    },
    "themes": [
@@ -236,13 +236,13 @@
     "de_es": {
      "correct": "sembrar",
      "near": "cosechar",
-     "wrong": "regar",
+     "wrong": "sombrear",
      "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "säen",
      "near": "ernten",
-     "wrong": "gießen",
+     "wrong": "beschatten",
      "wrong2": "herausreißen"
     }
    },
@@ -276,15 +276,15 @@
    "mc": {
     "de_es": {
      "correct": "se marchitaron",
-     "near": "se secaron",
-     "wrong": "florecieron",
-     "wrong2": "crecieron"
+     "near": "florecieron",
+     "wrong": "crecieron",
+     "wrong2": "marcharon"
     },
     "es_de": {
      "correct": "sind verwelkt",
-     "near": "sind vertrocknet",
-     "wrong": "sind aufgeblüht",
-     "wrong2": "sind gewachsen"
+     "near": "sind aufgeblüht",
+     "wrong": "sind gewachsen",
+     "wrong2": "sind marschiert"
     }
    },
    "themes": [
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "se secó",
-     "near": "se marchitó",
-     "wrong": "brotó",
-     "wrong2": "se hidrató"
+     "near": "brotó",
+     "wrong": "se hidrató",
+     "wrong2": "se sacó"
     },
     "es_de": {
      "correct": "ist vertrocknet",
-     "near": "ist verwelkt",
-     "wrong": "ist ausgetrieben",
-     "wrong2": "ist feucht geblieben"
+     "near": "ist ausgetrieben",
+     "wrong": "ist feucht geblieben",
+     "wrong2": "wurde herausgenommen"
     }
    },
    "themes": [
@@ -524,13 +524,13 @@
      "correct": "hormigas",
      "near": "abejas",
      "wrong": "orugas",
-     "wrong2": "pájaros"
+     "wrong2": "hormonas"
     },
     "es_de": {
      "correct": "Ameisen",
      "near": "Bienen",
      "wrong": "Raupen",
-     "wrong2": "Vögel"
+     "wrong2": "Hormone"
     }
    },
    "themes": [

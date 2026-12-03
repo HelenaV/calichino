@@ -32,13 +32,13 @@
      "correct": "El amigo",
      "near": "El vecino",
      "wrong": "El primo",
-     "wrong2": "El jefe"
+     "wrong2": "El abrigo"
     },
     "es_de": {
      "correct": "der Freund",
      "near": "der Nachbar",
      "wrong": "der Cousin",
-     "wrong2": "der Chef"
+     "wrong2": "der Mantel"
     }
    },
    "themes": [
@@ -72,14 +72,14 @@
     "de_es": {
      "correct": "Invitó",
      "near": "Convocó",
-     "wrong": "Dispensó",
+     "wrong": "Invirtió",
      "wrong2": "Ignoró"
     },
     "es_de": {
      "correct": "hat eingeladen",
      "near": "hat zusammengerufen",
      "wrong": "hat abgesagt",
-     "wrong2": "hat übergangen"
+     "wrong2": "hat investiert"
     }
    },
    "themes": [
@@ -155,13 +155,13 @@
      "correct": "Se despidió",
      "near": "Se quedó",
      "wrong": "Llegó",
-     "wrong2": "Saludó"
+     "wrong2": "La despidieron"
     },
     "es_de": {
      "correct": "hat sich verabschiedet",
      "near": "ist geblieben",
      "wrong": "ist angekommen",
-     "wrong2": "hat nur gegrüßt"
+     "wrong2": "wurde entlassen"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "Paso por",
-     "near": "La recojo",
-     "wrong": "La espero allá",
-     "wrong2": "La dejo ir"
+     "near": "La espero allá",
+     "wrong": "La dejo ir",
+     "wrong2": "La paso de largo"
     },
     "es_de": {
      "correct": "ich hole ab",
-     "near": "ich bringe Sie hin",
-     "wrong": "ich warte dort auf Sie",
-     "wrong2": "ich lasse Sie gehen"
+     "near": "ich warte dort auf Sie",
+     "wrong": "ich lasse Sie gehen",
+     "wrong2": "ich gehe an Ihnen vorbei"
     }
    },
    "themes": [
@@ -235,15 +235,15 @@
    "mc": {
     "de_es": {
      "correct": "nos vemos",
-     "near": "quedamos",
-     "wrong": "nos escribimos",
-     "wrong2": "nos despedimos"
+     "near": "nos escribimos",
+     "wrong": "nos despedimos",
+     "wrong2": "nos vendemos"
     },
     "es_de": {
      "correct": "wir sehen uns",
-     "near": "wir treffen uns",
-     "wrong": "wir schreiben uns",
-     "wrong2": "wir verabschieden uns"
+     "near": "wir schreiben uns",
+     "wrong": "wir verabschieden uns",
+     "wrong2": "wir verkaufen uns"
     }
    },
    "themes": [

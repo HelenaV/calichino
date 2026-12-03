@@ -35,7 +35,7 @@
      "correct": "hustete",
      "near": "nieste",
      "wrong": "räusperte sich",
-     "wrong2": "röchelte"
+     "wrong2": "toastete"
     }
    }
   },
@@ -69,7 +69,7 @@
     "es_de": {
      "correct": "zog an der Truhe",
      "near": "zog am Seil",
-     "wrong": "zog an der Kiste",
+     "wrong": "warf die Truhe weg",
      "wrong2": "ließ die Truhe los"
     }
    }
@@ -103,9 +103,9 @@
     },
     "es_de": {
      "correct": "sie packten ihn",
-     "near": "sie ergriffen ihn",
-     "wrong": "sie hielten ihn fest",
-     "wrong2": "sie ließen ihn los"
+     "near": "sie ließen ihn los",
+     "wrong": "sie schoben ihn hinein",
+     "wrong2": "sie küssten ihn"
     }
    }
   },
@@ -138,7 +138,7 @@
     },
     "es_de": {
      "correct": "der Treppenabsatz",
-     "near": "der Absatz der Treppe",
+     "near": "der Rollladen",
      "wrong": "der Treppenlauf",
      "wrong2": "der Flur"
     }
@@ -173,9 +173,9 @@
     },
     "es_de": {
      "correct": "stürzte sich",
-     "near": "schoss vor",
-     "wrong": "warf sich",
-     "wrong2": "blieb stehen"
+     "near": "blieb stehen",
+     "wrong": "schnupperte nur",
+     "wrong2": "wandte sich ab"
     }
    }
   },
@@ -208,9 +208,9 @@
     },
     "es_de": {
      "correct": "hinausgelehnt",
-     "near": "hervorgeschaut",
-     "wrong": "gebeugt",
-     "wrong2": "versteckt"
+     "near": "hinausgesprungen",
+     "wrong": "versteckt",
+     "wrong2": "eingeschlafen"
     }
    }
   },
@@ -243,9 +243,9 @@
     },
     "es_de": {
      "correct": "völlig verblüfft",
-     "near": "fassungslos",
-     "wrong": "sprachlos",
-     "wrong2": "gleichgültig"
+     "near": "gleichgültig",
+     "wrong": "enttäuscht",
+     "wrong2": "halluzinierend"
     }
    }
   },
@@ -278,9 +278,9 @@
     },
     "es_de": {
      "correct": "er hat sich verplappert",
-     "near": "hat zu viel gesagt",
-     "wrong": "hat sich verplappert wirklich",
-     "wrong2": "hat den Mund gehalten"
+     "near": "hat den Mund gehalten",
+     "wrong": "hat sich auf die Zunge gebissen",
+     "wrong2": "hat die Zunge verloren"
     }
    }
   },
@@ -314,8 +314,8 @@
     "es_de": {
      "correct": "der Raureif",
      "near": "der Tau",
-     "wrong": "der Frost",
-     "wrong2": "der Nebel"
+     "wrong": "der Nebel",
+     "wrong2": "der Scharlach"
     }
    }
   },
@@ -348,9 +348,9 @@
     },
     "es_de": {
      "correct": "atemlos",
-     "near": "außer Atem",
-     "wrong": "keuchend",
-     "wrong2": "ganz ruhig"
+     "near": "ganz ruhig",
+     "wrong": "gutgelaunt",
+     "wrong2": "ausgeruht"
     }
    }
   },
@@ -383,9 +383,9 @@
     },
     "es_de": {
      "correct": "das Versteck",
-     "near": "das Schlupfloch",
-     "wrong": "das Verlies",
-     "wrong2": "das Winkelchen"
+     "near": "das Verlies",
+     "wrong": "das Hundeklo",
+     "wrong2": "das Gehege"
     }
    }
   },
@@ -418,9 +418,9 @@
     },
     "es_de": {
      "correct": "bewachen",
-     "near": "im Auge behalten",
-     "wrong": "beaufsichtigen",
-     "wrong2": "unbeaufsichtigt lassen"
+     "near": "vergessen",
+     "wrong": "abschließen",
+     "wrong2": "streichen"
     }
    }
   },
@@ -453,9 +453,9 @@
     },
     "es_de": {
      "correct": "flüsternd",
-     "near": "im Flüsterton",
-     "wrong": "laut",
-     "wrong2": "murmelnd"
+     "near": "laut",
+     "wrong": "singend",
+     "wrong2": "schreiend"
     }
    }
   },
@@ -523,9 +523,9 @@
     },
     "es_de": {
      "correct": "die Eule",
-     "near": "die Schleiereule",
-     "wrong": "die Krähe",
-     "wrong2": "die Elster"
+     "near": "die Krähe",
+     "wrong": "die Elster",
+     "wrong2": "die Bühne"
     }
    }
   },
@@ -558,9 +558,9 @@
     },
     "es_de": {
      "correct": "die Schleiereule",
-     "near": "die Krähe",
-     "wrong": "die Elster",
-     "wrong2": "die Schwalbe"
+     "near": "die Lachmöwe",
+     "wrong": "die Schwalbe",
+     "wrong2": "die Fledermaus"
     }
    }
   },
@@ -593,9 +593,9 @@
     },
     "es_de": {
      "correct": "betrunken machen",
-     "near": "berauschen",
-     "wrong": "benebeln",
-     "wrong2": "nüchtern lassen"
+     "near": "nüchtern lassen",
+     "wrong": "verheiraten",
+     "wrong2": "einsperren"
     }
    }
   },
@@ -628,9 +628,9 @@
     },
     "es_de": {
      "correct": "der Mut",
-     "near": "der Schneid",
-     "wrong": "der Wagemut",
-     "wrong2": "der Kleinmut"
+     "near": "der Kleinmut",
+     "wrong": "der Valentinstag",
+     "wrong2": "der Hochmut"
     }
    }
   },
@@ -768,9 +768,9 @@
     },
     "es_de": {
      "correct": "der Pfeil",
-     "near": "der Bolzen",
-     "wrong": "der Speer",
-     "wrong2": "der Wurfspieß"
+     "near": "der Flecken",
+     "wrong": "der Fluss",
+     "wrong2": "der Besen"
     }
    }
   },
@@ -803,9 +803,9 @@
     },
     "es_de": {
      "correct": "schießen",
-     "near": "abfeuern",
-     "wrong": "zielen",
-     "wrong2": "nachladen"
+     "near": "zielen",
+     "wrong": "nachladen",
+     "wrong2": "davonlaufen"
     }
    }
   },
@@ -838,9 +838,9 @@
     },
     "es_de": {
      "correct": "wütend",
-     "near": "voller Wut",
-     "wrong": "voller Zorn",
-     "wrong2": "ganz ruhig"
+     "near": "ganz ruhig",
+     "wrong": "leise",
+     "wrong2": "tollwütig"
     }
    }
   },
@@ -873,9 +873,9 @@
     },
     "es_de": {
      "correct": "muhte, brüllte",
-     "near": "brüllte",
-     "wrong": "blökte",
-     "wrong2": "bellte"
+     "near": "blökte",
+     "wrong": "bellte",
+     "wrong2": "miaute"
     }
    }
   },
@@ -943,9 +943,9 @@
     },
     "es_de": {
      "correct": "angelehnt",
-     "near": "halb geöffnet",
-     "wrong": "geschlossen",
-     "wrong2": "weit offen"
+     "near": "geschlossen",
+     "wrong": "weit offen",
+     "wrong2": "abgeschlossen"
     }
    }
   },
@@ -978,7 +978,7 @@
     },
     "es_de": {
      "correct": "klatschte in die Hände",
-     "near": "klatschte einmal",
+     "near": "pflanzte eine Palme",
      "wrong": "klopfte leicht",
      "wrong2": "rührte sich nicht"
     }
@@ -1015,7 +1015,7 @@
      "correct": "ihm das Wasser reichen",
      "near": "ihn übertreffen",
      "wrong": "hinter ihm zurückbleiben",
-     "wrong2": "ihn ersetzen"
+     "wrong2": "ihm Wasser einschenken"
     }
    }
   },
@@ -1048,7 +1048,7 @@
     },
     "es_de": {
      "correct": "in einem Zug",
-     "near": "in einem Schluck",
+     "near": "mit einem Strohhalm",
      "wrong": "in kleinen Schlucken",
      "wrong2": "ganz langsam"
     }
@@ -1083,9 +1083,9 @@
     },
     "es_de": {
      "correct": "erzitterte",
-     "near": "zitterte",
-     "wrong": "zuckte zusammen",
-     "wrong2": "blieb starr"
+     "near": "blieb starr",
+     "wrong": "schwitzte",
+     "wrong2": "gähnte"
     }
    }
   },
@@ -1155,7 +1155,7 @@
      "correct": "die Flammen",
      "near": "die Glut",
      "wrong": "die Funken",
-     "wrong2": "die Feuerzungen"
+     "wrong2": "die Lamas"
     }
    }
   },
@@ -1188,9 +1188,9 @@
     },
     "es_de": {
      "correct": "stürzte sich",
-     "near": "warf sich",
-     "wrong": "ließ sich fallen",
-     "wrong2": "zog sich zurück"
+     "near": "zog sich zurück",
+     "wrong": "zögerte lange",
+     "wrong2": "lancierte sich"
     }
    }
   },
@@ -1223,9 +1223,9 @@
     },
     "es_de": {
      "correct": "drehte sich auf der Stelle um",
-     "near": "drehte sich rasch um",
-     "wrong": "machte kehrt auf der Stelle",
-     "wrong2": "ging geradeaus weiter"
+     "near": "ging geradeaus weiter",
+     "wrong": "blieb wie angewurzelt stehen",
+     "wrong2": "legte sich schlafen"
     }
    }
   },
@@ -1258,9 +1258,9 @@
     },
     "es_de": {
      "correct": "sehnsüchtig",
-     "near": "voller Sehnsucht",
-     "wrong": "ungeduldig",
-     "wrong2": "gleichgültig"
+     "near": "ungeduldig",
+     "wrong": "gleichgültig",
+     "wrong2": "heiser"
     }
    }
   },
@@ -1293,9 +1293,9 @@
     },
     "es_de": {
      "correct": "das Gesicht",
-     "near": "das Antlitz",
-     "wrong": "das Profil",
-     "wrong2": "das Angesicht"
+     "near": "das Profil",
+     "wrong": "das Röstbrot",
+     "wrong2": "das Haar"
     }
    }
   },
@@ -1330,7 +1330,7 @@
      "correct": "stotterte",
      "near": "sprach klar",
      "wrong": "schwieg",
-     "wrong2": "stammelte"
+     "wrong2": "schmatzte"
     }
    }
   },
@@ -1363,9 +1363,9 @@
     },
     "es_de": {
      "correct": "ringelten sich",
-     "near": "wanden sich",
-     "wrong": "streckten sich",
-     "wrong2": "lockerten sich"
+     "near": "streckten sich",
+     "wrong": "lockerten sich",
+     "wrong2": "rissen ab"
     }
    }
   },
@@ -1398,9 +1398,9 @@
     },
     "es_de": {
      "correct": "ihn festhaltend",
-     "near": "ihn haltend",
-     "wrong": "ihn loslassend",
-     "wrong2": "ihn stoßend"
+     "near": "ihn loslassend",
+     "wrong": "ihn stoßend",
+     "wrong2": "ihn kitzelnd"
     }
    }
   },
@@ -1433,9 +1433,9 @@
     },
     "es_de": {
      "correct": "stolperte",
-     "near": "rutschte aus",
-     "wrong": "blieb stehen",
-     "wrong2": "fiel hin"
+     "near": "blieb stehen",
+     "wrong": "sprang",
+     "wrong2": "tanzte"
     }
    }
   },
@@ -1468,7 +1468,7 @@
     },
     "es_de": {
      "correct": "hat mich bestraft",
-     "near": "hat mich getadelt",
+     "near": "hat mich kastriert",
      "wrong": "hat mir verziehen",
      "wrong2": "hat mich belohnt"
     }
@@ -1503,7 +1503,7 @@
     },
     "es_de": {
      "correct": "leuchteten",
-     "near": "glänzten",
+     "near": "splitterten",
      "wrong": "erloschen",
      "wrong2": "verblassten"
     }
@@ -1540,7 +1540,7 @@
      "correct": "Zwerge",
      "near": "Kobolde",
      "wrong": "Riesen",
-     "wrong2": "Oger"
+     "wrong2": "Ananas"
     }
    }
   },
@@ -1573,9 +1573,9 @@
     },
     "es_de": {
      "correct": "lag",
-     "near": "lag ausgestreckt",
-     "wrong": "richtete sich auf",
-     "wrong2": "setzte sich"
+     "near": "stand",
+     "wrong": "saß",
+     "wrong2": "jagte"
     }
    }
   },
@@ -1608,9 +1608,9 @@
     },
     "es_de": {
      "correct": "das Rätsel",
-     "near": "das Geheimnis",
+     "near": "das Experiment",
      "wrong": "das Orakel",
-     "wrong2": "das Sinnbild"
+     "wrong2": "das Zertifikat"
     }
    }
   },
@@ -1644,8 +1644,8 @@
     "es_de": {
      "correct": "in Sicherheit",
      "near": "in Gefahr",
-     "wrong": "außer Gefahr",
-     "wrong2": "in Geborgenheit"
+     "wrong": "in Schwierigkeiten",
+     "wrong2": "in einer Salve"
     }
    }
   },
@@ -1679,8 +1679,8 @@
     "es_de": {
      "correct": "der Geheimgang",
      "near": "der Tunnel",
-     "wrong": "der Gang",
-     "wrong2": "der Stollen"
+     "wrong": "der Passagier",
+     "wrong2": "der Zaun"
     }
    }
   },
@@ -1713,9 +1713,9 @@
     },
     "es_de": {
      "correct": "die Truhe",
-     "near": "die Kiste",
-     "wrong": "die Lade",
-     "wrong2": "die Kommode"
+     "near": "die Kommode",
+     "wrong": "die Badewanne",
+     "wrong2": "die Handtasche"
     }
    }
   },
@@ -1748,9 +1748,9 @@
     },
     "es_de": {
      "correct": "der Kessel",
-     "near": "der Kochtopf",
-     "wrong": "der große Topf",
-     "wrong2": "der Grapen"
+     "near": "der Besen",
+     "wrong": "der Briefkasten",
+     "wrong2": "der Kamin"
     }
    }
   },
@@ -1784,8 +1784,8 @@
     "es_de": {
      "correct": "knochig",
      "near": "rundlich",
-     "wrong": "skelettartig",
-     "wrong2": "dürr"
+     "wrong": "wohlgenährt",
+     "wrong2": "flauschig"
     }
    }
   },
@@ -1818,9 +1818,9 @@
     },
     "es_de": {
      "correct": "rosige",
-     "near": "rosig vor Wärme",
-     "wrong": "blass",
-     "wrong2": "bläulich"
+     "near": "blasse",
+     "wrong": "bläuliche",
+     "wrong2": "sonnige"
     }
    }
   },
@@ -1890,7 +1890,7 @@
      "correct": "niedergeschlagen",
      "near": "ermutigt",
      "wrong": "gefasst",
-     "wrong2": "mutlos"
+     "wrong2": "abgetaucht"
     }
    }
   },
@@ -1958,9 +1958,9 @@
     },
     "es_de": {
      "correct": "der Vorratsschrank",
-     "near": "der Speiseschrank",
-     "wrong": "der Schrank",
-     "wrong2": "der Vorratsraum"
+     "near": "der Kühlschrank",
+     "wrong": "Alaska",
+     "wrong2": "der Keller"
     }
    }
   },
@@ -1994,7 +1994,7 @@
     "es_de": {
      "correct": "schnaubte",
      "near": "knurrte",
-     "wrong": "seufzte",
+     "wrong": "wieherte",
      "wrong2": "fauchte"
     }
    }
@@ -2063,9 +2063,9 @@
     },
     "es_de": {
      "correct": "aushecken",
-     "near": "im Schilde führen",
-     "wrong": "einen Plan schmieden",
-     "wrong2": "offen handeln"
+     "near": "offen handeln",
+     "wrong": "austragen",
+     "wrong2": "ausruhen"
     }
    }
   },
@@ -2098,9 +2098,9 @@
     },
     "es_de": {
      "correct": "die Schreie",
-     "near": "die Wehrufe",
-     "wrong": "die Klagerufe",
-     "wrong2": "die Hilferufe"
+     "near": "die Alarmanlagen",
+     "wrong": "die Radiosender",
+     "wrong2": "die Glocken"
     }
    }
   },
@@ -2133,9 +2133,9 @@
     },
     "es_de": {
      "correct": "plötzlich",
-     "near": "jäh",
-     "wrong": "allmählich",
-     "wrong2": "unerwartet"
+     "near": "allmählich",
+     "wrong": "behutsam",
+     "wrong2": "reuig"
     }
    }
   },
@@ -2168,9 +2168,9 @@
     },
     "es_de": {
      "correct": "Rotznase",
-     "near": "verzogenes Kind",
-     "wrong": "braves Kind",
-     "wrong2": "Heulsuse"
+     "near": "Heulsuse",
+     "wrong": "Mokkatasse",
+     "wrong2": "Petze"
     }
    }
   },
@@ -2238,9 +2238,9 @@
     },
     "es_de": {
      "correct": "fand",
-     "near": "fand endlich",
-     "wrong": "suchte",
-     "wrong2": "verlor"
+     "near": "suchte",
+     "wrong": "verlor",
+     "wrong2": "hallte"
     }
    }
   },
@@ -2273,9 +2273,9 @@
     },
     "es_de": {
      "correct": "erbarmte sich",
-     "near": "hatte Mitleid",
-     "wrong": "blieb unerbittlich",
-     "wrong2": "wurde weich"
+     "near": "blieb unerbittlich",
+     "wrong": "ignorierte ihn",
+     "wrong2": "erschrak"
     }
    }
   },
@@ -2308,9 +2308,9 @@
     },
     "es_de": {
      "correct": "die Ereignisse",
-     "near": "die Begebenheiten",
-     "wrong": "die Zwischenfälle",
-     "wrong2": "die Episoden"
+     "near": "die Erfolge",
+     "wrong": "die Träume",
+     "wrong2": "die Rechnungen"
     }
    }
   },
@@ -2343,9 +2343,9 @@
     },
     "es_de": {
      "correct": "die Schale",
-     "near": "die Schüssel",
-     "wrong": "die Terrine",
-     "wrong2": "die Kumme"
+     "near": "die Tasse",
+     "wrong": "die Pfanne",
+     "wrong2": "die Gabel"
     }
    }
   },
@@ -2378,9 +2378,9 @@
     },
     "es_de": {
      "correct": "knarrt",
-     "near": "knirscht",
-     "wrong": "quietscht",
-     "wrong2": "bleibt still"
+     "near": "bleibt still",
+     "wrong": "schläft",
+     "wrong2": "kreuzigt"
     }
    }
   },
@@ -2413,9 +2413,9 @@
     },
     "es_de": {
      "correct": "die Hecke",
-     "near": "die Umfriedung",
-     "wrong": "die Einfriedung",
-     "wrong2": "die Buschreihe"
+     "near": "die Seide",
+     "wrong": "die Mauer",
+     "wrong2": "die Haare"
     }
    }
   },
@@ -2448,9 +2448,9 @@
     },
     "es_de": {
      "correct": "der Rasen",
-     "near": "der Anger",
-     "wrong": "der Garten",
-     "wrong2": "der Wiesengrund"
+     "near": "der Sandkasten",
+     "wrong": "der Spielplatz",
+     "wrong2": "der Zeltplatz"
     }
    }
   },
@@ -2483,9 +2483,9 @@
     },
     "es_de": {
      "correct": "die Krallen",
-     "near": "die Klauen",
-     "wrong": "die Reißzähne",
-     "wrong2": "die Pranken"
+     "near": "die Reißzähne",
+     "wrong": "die Garagen",
+     "wrong2": "die Federn"
     }
    }
   },
@@ -2518,9 +2518,9 @@
     },
     "es_de": {
      "correct": "die Haarnadel",
-     "near": "die Haarspange",
+     "near": "die Heugabel",
      "wrong": "die Klammer",
-     "wrong2": "die Nadel"
+     "wrong2": "die Zahnbürste"
     }
    }
   },
@@ -2553,9 +2553,9 @@
     },
     "es_de": {
      "correct": "ein Seilende",
-     "near": "ein Seilstück",
-     "wrong": "ein Knoten",
-     "wrong2": "eine Schnur"
+     "near": "ein Knoten",
+     "wrong": "ein Kabel",
+     "wrong2": "eine Kette"
     }
    }
   },
@@ -2589,8 +2589,8 @@
     "es_de": {
      "correct": "das Verhungern",
      "near": "das Siechtum",
-     "wrong": "das Dahinsiechen",
-     "wrong2": "das Verzehren"
+     "wrong": "das Einatmen",
+     "wrong2": "das Erfrieren"
     }
    }
   }

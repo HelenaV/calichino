@@ -3,8 +3,8 @@
 @ el aguacatero | der Straßenhund (SV)
 T: caliche
 R: 4
-ES: aguacatero ; callejero ; mestizo ; de raza
-DE: Straßenhund ; Laufhund ; Mischling ; Rassehund
+ES: aguacatero ; de raza ; aguacate ; de lujo
+DE: Straßenhund ; Avocadoverkäufer ; Rassehund ; Hofhund
 S: Ese chucho es [[aguacatero]], pero es bien noble. || Der Hund ist ein [[Straßenhund]], aber er ist richtig gutmütig.
 S: Adoptamos un [[aguacatero]] que vivía en el mercado. || Wir haben einen [[Straßenhund]] adoptiert, der auf dem Markt gelebt hat.
 S: Los [[aguacateros]] son los más inteligentes. || Die [[Straßenmischlinge]] sind die schlauesten.
@@ -72,15 +72,15 @@ N: Am Parkplatz in SV auch: el cuidador de carros.
 @ torpe | ungeschickt, tapsig
 R: 3
 ES: torpe ; manchado ; peludo ; manso
-DE: tapsig ; gefleckt ; flauschig ; zahm
+DE: tapsig ; gefleckt ; flauschig ; torpedoförmig
 S: El cachorro todavía es [[torpe]], se tropieza con sus patas. || Der Welpe ist noch [[tapsig]], er stolpert über seine Pfoten.
 S: ¡Qué [[torpe]] soy! Se me cayó otra vez el vaso. || Wie [[ungeschickt]] ich bin! Mir ist schon wieder das Glas runtergefallen.
 S: Es un poco [[torpe]] con las manos. || Er ist etwas [[ungeschickt]] mit den Händen.
 
 @ aventado | draufgängerisch, wagemutig
 R: 4
-ES: aventado ; manchado ; peludo ; manso
-DE: draufgängerisch ; gefleckt ; flauschig ; zahm
+ES: aventado ; miedoso ; cuidadoso ; lento
+DE: draufgängerisch ; ängstlich ; vorsichtig ; langsam
 S: No seas tan [[aventado]] con la moto. || Sei nicht so [[waghalsig]] mit dem Motorrad.
 S: Esa perra es bien [[aventada]], se tira al río sin pensarlo. || Die Hündin ist echt [[draufgängerisch]], sie springt ohne Zögern in den Fluss.
 S: Mi hermano siempre fue el más [[aventado]] de la familia. || Mein Bruder war immer der [[Wagemutigste]] der Familie.
@@ -88,40 +88,40 @@ N: Von aventarse (sich stürzen, wagen).
 
 @ arañar | kratzen
 R: 3
-ES: arañar ; manchado ; peludo ; manso
-DE: kratzen ; gefleckt ; flauschig ; zahm
+ES: arañar ; arrancar ; arrastrar ; arreglar
+DE: kratzen ; knabbern ; schnarchen ; spinnen
 S: No dejes que el cachorro empiece a [[arañar]] el sillón. || Lass den Welpen nicht anfangen, am Sessel zu [[kratzen]].
 S: El perro [[araña]] la puerta cuando quiere entrar. || Der Hund [[kratzt]] an der Tür, wenn er rein will.
 S: El gato me [[arañó]] el brazo. || Die Katze hat mich am Arm [[gekratzt]].
 
 @ aullar | heulen (Hund, Wolf)
 R: 4
-ES: aullar ; aular ; auyar ; manchado
-DE: heulen ; gefleckt ; flauschig ; zahm
+ES: aullar ; ladrar ; maullar ; ahuyentar
+DE: heulen ; bellen ; miauen ; verjagen
 S: Los perros empiezan a [[aullar]] cuando pasa la ambulancia. || Die Hunde fangen an zu [[heulen]], wenn der Krankenwagen vorbeifährt.
 S: Anoche un chucho [[aulló]] toda la noche. || Letzte Nacht hat ein Hund die ganze Nacht [[geheult]].
 S: Cuando la dejo sola, [[aúlla]]. || Wenn ich sie allein lasse, [[heult]] sie.
 
 @ gemir | winseln, wimmern, stöhnen
 R: 4
-ES: gime ; manchado ; peludo ; manso
-DE: winselt ; gefleckt ; flauschig ; zahm
+ES: gime ; ladra ; ronca ; gira
+DE: winselt ; bellt ; schnarcht ; beißt
 S: El cachorro [[gime]] en la noche porque extraña a su mamá. || Der Welpe [[winselt]] nachts, weil er seine Mama vermisst.
 S: La perra [[gimió]] cuando la vacunaron. || Die Hündin hat [[gewimmert]], als sie geimpft wurde.
 S: Lo escuché [[gemir]] detrás de la puerta. || Ich habe ihn hinter der Tür [[winseln]] hören.
 
 @ gruñir | knurren
 R: 4
-ES: gruñe ; manchado ; peludo ; manso
-DE: knurrt ; gefleckt ; flauschig ; zahm
+ES: gruñe ; ladra ; muerde ; ruge
+DE: knurrt ; bellt ; grunzt ; beißt
 S: Si le tocas la comida, [[gruñe]]. || Wenn du sein Futter anfasst, [[knurrt]] er.
 S: La perra le [[gruñó]] al cartero. || Die Hündin hat den Briefträger [[angeknurrt]].
 S: Mi estómago [[gruñe]] de hambre. || Mein Magen [[knurrt]] vor Hunger.
 
 @ roer | nagen, abnagen
 R: 4
-ES: roer ; manchado ; peludo ; manso
-DE: nagen ; gefleckt ; flauschig ; zahm
+ES: roer ; oler ; correr ; rodar
+DE: nagen ; riechen ; rennen ; rollen
 S: Al perro le encanta [[roer]] huesos. || Der Hund [[nagt]] wahnsinnig gern an Knochen.
 S: El cachorro está mudando dientes y quiere [[roer]] todo. || Der Welpe zahnt und will an allem [[nagen]].
 S: Los ratones [[royeron]] la bolsa del maíz. || Die Mäuse haben den Maissack [[angenagt]].
@@ -129,8 +129,8 @@ N: Präteritum: royó, royeron.
 
 @ perseguir | verfolgen, jagen
 R: 3
-ES: persigue ; manchado ; peludo ; manso
-DE: jagt ; gefleckt ; flauschig ; zahm
+ES: persigue ; consigue ; pierde ; asusta
+DE: jagt ; bellt ; verliert ; erschreckt
 S: Mi perro [[persigue]] a todas las motos. || Mein Hund [[jagt]] jedem Motorrad hinterher.
 S: La perra [[persiguió]] a un garrobo hasta el monte. || Die Hündin hat einen Leguan bis ins Gestrüpp [[verfolgt]].
 S: No dejes que [[persiga]] a las gallinas. || Lass ihn nicht die Hühner [[jagen]].
@@ -139,8 +139,8 @@ N: Garrobo = Leguan-Art in SV.
 @ montañear | (mit Hunden) im Wald jagen gehen
 T: caliche
 R: 5
-ES: montañear ; manchado ; peludo ; manso
-DE: jagen gehen ; gefleckt ; flauschig ; zahm
+ES: montañear ; montar ; pescar ; bucear
+DE: jagen gehen ; reiten gehen ; fischen gehen ; tauchen gehen
 S: Los domingos el vecino se va a [[montañear]] con sus chuchos. || Sonntags geht der Nachbar mit seinen Hunden [[jagen]].
 S: Antes la gente [[montañeaba]] para conseguir carne. || Früher sind die Leute [[jagen gegangen]], um an Fleisch zu kommen.
 S: Ese perro es bueno para [[montañear]]. || Der Hund taugt gut zum [[Jagen]].
@@ -212,8 +212,8 @@ S: El veterinario dice que no es bueno [[cruzarla]] tan joven. || Der Tierarzt s
 
 @ flaco | dünn, mager
 R: 1
-ES: flaco ; manchado ; peludo ; manso
-DE: dünn ; gefleckt ; flauschig ; zahm
+ES: flaco ; gordo ; flojo ; plano
+DE: dünn ; dick ; flach ; schlapp
 S: Ese chucho está muy [[flaco]], se le ven las costillas. || Der Hund ist sehr [[mager]], man sieht seine Rippen.
 S: Mi hermano siempre fue [[flaco]]. || Mein Bruder war schon immer [[dünn]].
 S: Estás más [[flaca]], ¿estás comiendo bien? || Du bist [[dünner]] geworden, isst du gut?
@@ -221,8 +221,8 @@ S: Estás más [[flaca]], ¿estás comiendo bien? || Du bist [[dünner]] geworde
 @ cholo | kräftig, muskulös
 T: caliche
 R: 4
-ES: cholo ; manchado ; peludo ; manso
-DE: kräftig, muskulös ; gefleckt ; flauschig ; zahm
+ES: cholo ; flaco ; manso ; chato
+DE: kräftig, muskulös ; dünn und knochig ; zahm und brav ; krank und schwach
 S: Ese perro está bien [[cholo]], mire qué patas. || Der Hund ist richtig [[kräftig]], schauen Sie mal die Pfoten an.
 S: Desde que hace ejercicio, su hermano anda bien [[cholo]]. || Seit er trainiert, ist sein Bruder richtig [[muskulös]].
 S: El cachorro creció y ya está [[cholo]]. || Der Welpe ist gewachsen und schon richtig [[stämmig]].
