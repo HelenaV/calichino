@@ -33,13 +33,13 @@
    "mc": {
     "de_es": {
      "correct": "se arruinó",
-     "near": "se dañó un poco",
+     "near": "se arrulló",
      "wrong": "sigue intacto",
      "wrong2": "se reparó solo"
     },
     "es_de": {
      "correct": "ist kaputtgegangen",
-     "near": "ist leicht beschädigt",
+     "near": "ist eingeschlafen",
      "wrong": "ist unversehrt geblieben",
      "wrong2": "hat sich von selbst repariert"
     }
@@ -121,13 +121,13 @@
      "correct": "se fregó",
      "near": "se mojó nada más",
      "wrong": "sigue andando",
-     "wrong2": "se secó a tiempo"
+     "wrong2": "se lavó solo"
     },
     "es_de": {
      "correct": "ist hinüber",
      "near": "ist nur nass geworden",
      "wrong": "läuft noch",
-     "wrong2": "ist rechtzeitig getrocknet"
+     "wrong2": "wurde gründlich gespült"
     }
    },
    "themes": [
@@ -327,13 +327,13 @@
      "correct": "cayó un rayo",
      "near": "hubo un apagón",
      "wrong": "llovió fuerte",
-     "wrong2": "tembló un poco"
+     "wrong2": "cayó un rayito de sol"
     },
     "es_de": {
      "correct": "ein Blitz hat eingeschlagen",
      "near": "gab es einen Stromausfall",
      "wrong": "hat es stark geregnet",
-     "wrong2": "hat es leicht gebebt"
+     "wrong2": "ist ein Sonnenstrahl gefallen"
     }
    },
    "themes": [
@@ -491,13 +491,13 @@
      "correct": "está gastado",
      "near": "está como nuevo",
      "wrong": "está recién afilado",
-     "wrong2": "está sin uso"
+     "wrong2": "está ahorrado"
     },
     "es_de": {
      "correct": "ist abgenutzt",
      "near": "ist wie neu",
      "wrong": "ist frisch geschärft",
-     "wrong2": "ist unbenutzt"
+     "wrong2": "ist angespart"
     }
    },
    "themes": [
@@ -538,7 +538,7 @@
      "correct": "funktioniert nicht",
      "near": "geht einwandfrei",
      "wrong": "geht nur manchmal",
-     "wrong2": "ist brandneu"
+     "wrong2": "serviert nicht"
     }
    },
    "themes": [
@@ -655,13 +655,13 @@
      "correct": "se partió",
      "near": "se dobló",
      "wrong": "quedó firme",
-     "wrong2": "solo crujió"
+     "wrong2": "se marchó"
     },
     "es_de": {
      "correct": "ist entzweigegangen",
      "near": "hat sich nur verbogen",
      "wrong": "ist fest geblieben",
-     "wrong2": "hat nur geknarcht"
+     "wrong2": "ist abgereist"
     }
    },
    "themes": [
@@ -819,13 +819,13 @@
      "correct": "está fallando",
      "near": "anda de maravilla",
      "wrong": "ya se descompuso",
-     "wrong2": "está apagada"
+     "wrong2": "se está cayendo"
     },
     "es_de": {
      "correct": "streikt / geht schlecht",
      "near": "läuft hervorragend",
      "wrong": "ist völlig hinüber",
-     "wrong2": "ist ausgeschaltet"
+     "wrong2": "fällt gerade herunter"
     }
    },
    "themes": [

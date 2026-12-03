@@ -34,15 +34,15 @@
    "mc": {
     "de_es": {
      "correct": "el cuchumbo",
-     "near": "el cubo",
-     "wrong": "el balde",
-     "wrong2": "el pichel"
+     "near": "el cuchillo",
+     "wrong": "el pichel",
+     "wrong2": "el cucurucho"
     },
     "es_de": {
      "correct": "der Eimer",
-     "near": "der Kübel",
-     "wrong": "der Hobbock",
-     "wrong2": "der Krug"
+     "near": "der Kochlöffel",
+     "wrong": "der Trichter",
+     "wrong2": "der Besen"
     }
    },
    "themes": [
@@ -79,14 +79,14 @@
    "mc": {
     "de_es": {
      "correct": "el guacal",
-     "near": "el recipiente",
+     "near": "el guacamole",
      "wrong": "el cuchumbo",
      "wrong2": "el platón"
     },
     "es_de": {
      "correct": "die Schüssel",
-     "near": "die Schale",
-     "wrong": "die Plastikschale",
+     "near": "die Gießkanne",
+     "wrong": "die Badewanne",
      "wrong2": "die Platte"
     }
    },
@@ -124,7 +124,7 @@
    "mc": {
     "de_es": {
      "correct": "el pichel",
-     "near": "el jarro",
+     "near": "el pinche",
      "wrong": "el cuchumbo",
      "wrong2": "el vaso"
     },
@@ -132,7 +132,7 @@
      "correct": "der Krug",
      "near": "der Becher",
      "wrong": "der Eimer",
-     "wrong2": "der Humpen"
+     "wrong2": "der Pinguin"
     }
    },
    "themes": [
@@ -216,7 +216,7 @@
      "correct": "hacer la cacha",
      "near": "echar la mano",
      "wrong": "ponerse las pilas",
-     "wrong2": "hacer el intento"
+     "wrong2": "hacer la cama"
     },
     "es_de": {
      "correct": "versuche es",
@@ -256,15 +256,15 @@
    "mc": {
     "de_es": {
      "correct": "chambroso",
-     "near": "chismoso",
-     "wrong": "hablador",
-     "wrong2": "cuentero"
+     "near": "chambón",
+     "wrong": "callado",
+     "wrong2": "tacaño"
     },
     "es_de": {
      "correct": "tratschhaft",
-     "near": "klatschsüchtig",
-     "wrong": "geschwätzig",
-     "wrong2": "prahlerisch"
+     "near": "schweigsam",
+     "wrong": "prahlerisch",
+     "wrong2": "ungeschickt"
     }
    },
    "themes": [
@@ -301,14 +301,14 @@
    "mc": {
     "de_es": {
      "correct": "la birria",
-     "near": "la cerveza",
-     "wrong": "la chela",
-     "wrong2": "la fresca"
+     "near": "la brisa",
+     "wrong": "la barrita",
+     "wrong2": "la bruja"
     },
     "es_de": {
      "correct": "das Bier (ugs.)",
-     "near": "das Altbier",
-     "wrong": "das Helle",
+     "near": "das Birnenkompott",
+     "wrong": "das Eis",
      "wrong2": "das Mischgetränk"
     }
    },
@@ -346,15 +346,15 @@
    "mc": {
     "de_es": {
      "correct": "los tanates",
-     "near": "los trastes",
+     "near": "los tomates",
      "wrong": "los bultos",
-     "wrong2": "los trebejos"
+     "wrong2": "los tamales"
     },
     "es_de": {
      "correct": "der Kram",
-     "near": "der Hausrat",
-     "wrong": "der Plunder",
-     "wrong2": "der Krempel"
+     "near": "der Tomatensalat",
+     "wrong": "der Einkauf",
+     "wrong2": "der Eintopf"
     }
    }
   },
@@ -518,7 +518,7 @@
    "mc": {
     "de_es": {
      "correct": "el cusuco",
-     "near": "el armadillo",
+     "near": "el cuscús",
      "wrong": "el garrobo",
      "wrong2": "el conejo"
     },
@@ -691,13 +691,13 @@
    "mc": {
     "de_es": {
      "correct": "los cuilios",
-     "near": "los policías",
-     "wrong": "los agentes",
+     "near": "los cuyes",
+     "wrong": "los cuervos",
      "wrong2": "los vigilantes"
     },
     "es_de": {
      "correct": "die Bullen",
-     "near": "die Polizisten",
+     "near": "die Kühe",
      "wrong": "die Wachleute",
      "wrong2": "die Streife"
     }

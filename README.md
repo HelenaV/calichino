@@ -144,6 +144,11 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
 
+## v1.12.4 – Ablenker-Runde 2: Fallen aus Kontext, Klang und Wörtlichkeit
+
+- 62 weitere Karten in Caliche, Wendungen, Kaputt, Risse, Ausbüxen, Stimmungen, Früchte und Handlungen haben neue Fallen. Wo eine falsche Option in Wahrheit auch richtig war (Gürteltier/armadillo, Bier/cerveza, Vielleicht/quizá, Eimer/cubo und viele mehr), ist sie ersetzt.
+- Neue Fallen entstehen aus dem Raten ohne Wortkenntnis: Klang (`la birria` → „das Birnenkompott“), wörtlich (`costar un ojo de la cara` → „kostet ein blaues Auge“), Kontext (`estar emocionado` → „ist schwanger“, falscher Freund).
+
 ## v1.12.3 – Notizen nur noch bei Bedarf, witzigere Fallen
 
 - **Notizen:** Eine Notiz steht nur noch da, wenn sie wirklich etwas erklärt: Salvadorianisches, eine überraschende Zweitbedeutung, eine Grammatikfalle oder eine echte Herkunft. Sonst bleibt das Feld leer. Von 1510 Karten haben 1088 keine Notiz mehr, 412 wurden gekürzt oder umgeschrieben, 10 blieben unverändert. Die Notiztexte sind von 186.000 auf 19.000 Zeichen geschrumpft.

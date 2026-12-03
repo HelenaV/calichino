@@ -34,13 +34,13 @@
    "mc": {
     "de_es": {
      "correct": "chambre",
-     "near": "chisme",
-     "wrong": "rumor",
-     "wrong2": "cuento"
+     "near": "chamba",
+     "wrong": "champán",
+     "wrong2": "chamarra"
     },
     "es_de": {
      "correct": "Klatsch",
-     "near": "die Wahrheit",
+     "near": "Champagner",
      "wrong": "ein Kompliment",
      "wrong2": "eine Meldung"
     }
@@ -215,15 +215,15 @@
    "mc": {
     "de_es": {
      "correct": "pisto",
-     "near": "plata",
-     "wrong": "billete",
-     "wrong2": "feria"
+     "near": "pistola",
+     "wrong": "pista",
+     "wrong2": "piso"
     },
     "es_de": {
      "correct": "Kohle (Geld)",
-     "near": "Knete",
-     "wrong": "Bargeld",
-     "wrong2": "Kleingeld"
+     "near": "Briketts",
+     "wrong": "Schulden",
+     "wrong2": "Mist"
     }
    }
   },
@@ -258,13 +258,13 @@
     "de_es": {
      "correct": "chero",
      "near": "cipote",
-     "wrong": "maje",
+     "wrong": "cheque",
      "wrong2": "bicho"
     },
     "es_de": {
      "correct": "Kumpel",
      "near": "Junge",
-     "wrong": "Typ",
+     "wrong": "Klassenlehrer",
      "wrong2": "Kind"
     }
    },
@@ -529,13 +529,13 @@
      "correct": "chucho",
      "near": "tunco",
      "wrong": "zope",
-     "wrong2": "perro"
+     "wrong2": "chuchería"
     },
     "es_de": {
      "correct": "Köter",
-     "near": "die Katze",
-     "wrong": "das Schwein",
-     "wrong2": "der Hahn"
+     "near": "Kater",
+     "wrong": "Eber",
+     "wrong2": "Hahn"
     }
    },
    "themes": [
@@ -791,9 +791,9 @@
    "mc": {
     "de_es": {
      "correct": "cachimbón",
-     "near": "chivo",
-     "wrong": "pijudo",
-     "wrong2": "chulo"
+     "near": "cachorro",
+     "wrong": "cachimba",
+     "wrong2": "cacharro"
     },
     "es_de": {
      "correct": "spitze",

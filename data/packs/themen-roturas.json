@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "la grieta",
-     "near": "la raja",
-     "wrong": "la mancha",
-     "wrong2": "la hendidura"
+     "near": "la mancha",
+     "wrong": "la grúa",
+     "wrong2": "la gripe"
     },
     "es_de": {
      "correct": "der Riss",
-     "near": "der Sprung",
-     "wrong": "der Spalt",
-     "wrong2": "der Fleck"
+     "near": "der Fleck",
+     "wrong": "der Schimmel",
+     "wrong2": "der Anstrich"
     }
    },
    "themes": [
@@ -113,14 +113,14 @@
     "de_es": {
      "correct": "la rendija",
      "near": "la raja",
-     "wrong": "la grieta",
-     "wrong2": "la abertura"
+     "wrong": "la rendición",
+     "wrong2": "la reja"
     },
     "es_de": {
      "correct": "der schmale Spalt",
      "near": "der Riss",
-     "wrong": "der Spalt",
-     "wrong2": "der Schlitz"
+     "wrong": "der Schlüssel",
+     "wrong2": "der Rahmen"
     }
    },
    "themes": [
@@ -154,8 +154,8 @@
     "de_es": {
      "correct": "el agujero",
      "near": "el tajo",
-     "wrong": "el hueco",
-     "wrong2": "el orificio"
+     "wrong": "el aguacero",
+     "wrong2": "el tornillo"
     },
     "es_de": {
      "correct": "das Loch",
@@ -944,7 +944,7 @@
     },
     "es_de": {
      "correct": "der Kratzer",
-     "near": "der Dellenstreifen",
+     "near": "der Strahl",
      "wrong": "der Riss",
      "wrong2": "der Absplitter"
     }

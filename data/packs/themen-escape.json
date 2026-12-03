@@ -30,15 +30,15 @@
    "mc": {
     "de_es": {
      "correct": "se soltó",
-     "near": "se zafó",
-     "wrong": "se quedó atado",
-     "wrong2": "se sentó"
+     "near": "se quedó atado",
+     "wrong": "se sentó",
+     "wrong2": "se casó"
     },
     "es_de": {
      "correct": "hat sich losgerissen",
-     "near": "hat sich herausgewunden",
-     "wrong": "ist an der Leine geblieben",
-     "wrong2": "hat sich hingelegt"
+     "near": "ist an der Leine geblieben",
+     "wrong": "hat sich hingelegt",
+     "wrong2": "hat sich verheiratet"
     }
    },
    "themes": [
@@ -153,13 +153,13 @@
    "mc": {
     "de_es": {
      "correct": "se zafó",
-     "near": "se soltó",
+     "near": "se zampó",
      "wrong": "se quedó quieto",
      "wrong2": "se acercó"
     },
     "es_de": {
      "correct": "hat sich herausgewunden",
-     "near": "hat sich losgerissen",
+     "near": "hat sich verschluckt",
      "wrong": "ist ruhig geblieben",
      "wrong2": "ist näher gekommen"
     }
@@ -359,7 +359,7 @@
    "mc": {
     "de_es": {
      "correct": "hoyo",
-     "near": "hueco",
+     "near": "hollín",
      "wrong": "túnel",
      "wrong2": "montículo"
     },
@@ -401,13 +401,13 @@
    "mc": {
     "de_es": {
      "correct": "escarbar",
-     "near": "cavar",
+     "near": "escasear",
      "wrong": "rellenar",
      "wrong2": "oler"
     },
     "es_de": {
      "correct": "buddeln",
-     "near": "graben",
+     "near": "begraben",
      "wrong": "zuschütten",
      "wrong2": "beschnüffeln"
     }
@@ -442,7 +442,7 @@
    "mc": {
     "de_es": {
      "correct": "estrecho",
-     "near": "angosto",
+     "near": "estreñido",
      "wrong": "ancho",
      "wrong2": "holgado"
     },
@@ -483,13 +483,13 @@
    "mc": {
     "de_es": {
      "correct": "mañoso",
-     "near": "astuto",
+     "near": "mañanero",
      "wrong": "torpe",
      "wrong2": "dócil"
     },
     "es_de": {
      "correct": "gerissen",
-     "near": "schlau",
+     "near": "morgendlich",
      "wrong": "ungeschickt",
      "wrong2": "fügsam"
     }
@@ -524,13 +524,13 @@
    "mc": {
     "de_es": {
      "correct": "travieso",
-     "near": "revoltoso",
+     "near": "trabajador",
      "wrong": "tranquilo",
      "wrong2": "obediente"
     },
     "es_de": {
      "correct": "frech",
-     "near": "ungezogen",
+     "near": "fleißig",
      "wrong": "ruhig",
      "wrong2": "folgsam"
     }

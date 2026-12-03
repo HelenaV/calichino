@@ -114,14 +114,14 @@
     "de_es": {
      "correct": "al rato",
      "near": "ahorita",
-     "wrong": "luego",
-     "wrong2": "enseguida"
+     "wrong": "enseguida",
+     "wrong2": "al ratón"
     },
     "es_de": {
      "correct": "nachher",
      "near": "gleich",
      "wrong": "sofort",
-     "wrong2": "später am Tag"
+     "wrong2": "gestern"
     }
    },
    "themes": [
@@ -239,13 +239,13 @@
    "mc": {
     "de_es": {
      "correct": "se hizo el loco",
-     "near": "hacerse el desentendido",
+     "near": "se volvió loco",
      "wrong": "hacerse el ocupado",
      "wrong2": "prestar atención"
     },
     "es_de": {
      "correct": "tat so, als merke er nichts",
-     "near": "tut so, als merke er nichts",
+     "near": "wurde verrückt",
      "wrong": "stellt sich beschäftigt",
      "wrong2": "passt genau auf"
     }
@@ -484,15 +484,15 @@
    "mc": {
     "de_es": {
      "correct": "de repente",
-     "near": "de pronto",
-     "wrong": "de improviso",
-     "wrong2": "poco a poco"
+     "near": "de reposo",
+     "wrong": "poco a poco",
+     "wrong2": "de repuesto"
     },
     "es_de": {
      "correct": "plötzlich",
-     "near": "auf einmal",
-     "wrong": "unvermutet",
-     "wrong2": "nach und nach"
+     "near": "nach und nach",
+     "wrong": "allmählich",
+     "wrong2": "ausnahmsweise"
     }
    },
    "themes": [
@@ -526,14 +526,14 @@
     "de_es": {
      "correct": "no me hace caso",
      "near": "hacerle caso",
-     "wrong": "hacer oídos sordos",
-     "wrong2": "ignorar"
+     "wrong": "no me hace casa",
+     "wrong2": "no me hace falta"
     },
     "es_de": {
      "correct": "er hört nicht auf mich",
      "near": "hört auf jemanden",
-     "wrong": "stellt sich taub",
-     "wrong2": "beachtet es nicht"
+     "wrong": "er baut mir ein Haus",
+     "wrong2": "er braucht mich nicht"
     }
    },
    "themes": [
@@ -605,15 +605,15 @@
    "mc": {
     "de_es": {
      "correct": "me da igual",
-     "near": "me da lo mismo",
-     "wrong": "me importa",
-     "wrong2": "me da rabia"
+     "near": "me importa",
+     "wrong": "me da rabia",
+     "wrong2": "me da vergüenza"
     },
     "es_de": {
      "correct": "das ist mir egal",
-     "near": "ist mir einerlei",
-     "wrong": "ist mir wichtig",
-     "wrong2": "ist mir nicht egal"
+     "near": "ist mir wichtig",
+     "wrong": "ist mir peinlich",
+     "wrong2": "macht mich wütend"
     }
    }
   },
@@ -644,15 +644,15 @@
    "mc": {
     "de_es": {
      "correct": "nos pusimos de acuerdo",
-     "near": "llegamos a un acuerdo",
-     "wrong": "discutimos",
-     "wrong2": "quedamos en nada"
+     "near": "discutimos",
+     "wrong": "quedamos en nada",
+     "wrong2": "nos pusimos de pie"
     },
     "es_de": {
      "correct": "wir haben uns geeinigt",
      "near": "sind uneins geblieben",
      "wrong": "haben gestritten",
-     "wrong2": "haben nachgegeben"
+     "wrong2": "wir haben uns hingestellt"
     }
    },
    "themes": [
@@ -809,15 +809,15 @@
    "mc": {
     "de_es": {
      "correct": "a lo mejor",
-     "near": "quizá",
-     "wrong": "tal vez",
-     "wrong2": "de seguro"
+     "near": "de lo mejor",
+     "wrong": "de seguro",
+     "wrong2": "a lo peor"
     },
     "es_de": {
      "correct": "vielleicht",
-     "near": "möglicherweise",
-     "wrong": "unter Umständen",
-     "wrong2": "ganz sicher"
+     "near": "am besten",
+     "wrong": "ganz sicher",
+     "wrong2": "sicher nicht"
     }
    },
    "themes": [
@@ -851,15 +851,15 @@
    "mc": {
     "de_es": {
      "correct": "por si acaso",
-     "near": "por si las dudas",
+     "near": "por casualidad",
      "wrong": "por si sirve",
      "wrong2": "sin necesidad"
     },
     "es_de": {
      "correct": "für alle Fälle",
-     "near": "sicherheitshalber",
-     "wrong": "falls doch",
-     "wrong2": "ohne Anlass"
+     "near": "zufällig",
+     "wrong": "ohne Anlass",
+     "wrong2": "zum Spaß"
     }
    },
    "themes": [
@@ -895,14 +895,14 @@
     "de_es": {
      "correct": "vale la pena",
      "near": "no compensa",
-     "wrong": "merece la pena",
-     "wrong2": "no tiene caso"
+     "wrong": "no tiene caso",
+     "wrong2": "es una pena"
     },
     "es_de": {
      "correct": "es lohnt sich",
      "near": "lohnt sich nicht",
-     "wrong": "ist es wert",
-     "wrong2": "bringt nichts ein"
+     "wrong": "bringt nichts ein",
+     "wrong2": "ist eine Strafe"
     }
    }
   },
@@ -933,15 +933,15 @@
    "mc": {
     "de_es": {
      "correct": "hace falta",
-     "near": "es necesario",
+     "near": "sobra",
      "wrong": "no es necesario",
-     "wrong2": "se necesita"
+     "wrong2": "hace calor"
     },
     "es_de": {
      "correct": "es fehlt",
-     "near": "ist nötig",
+     "near": "ist zu viel",
      "wrong": "ist unnötig",
-     "wrong2": "wird gebraucht"
+     "wrong2": "ist heiß"
     }
    }
   },
@@ -1054,7 +1054,7 @@
    "mc": {
     "de_es": {
      "correct": "echo de menos",
-     "near": "extraño",
+     "near": "echo de más",
      "wrong": "ya no extraño",
      "wrong2": "me acuerdo de"
     },
@@ -1095,15 +1095,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Qué tal si",
-     "near": "¿y si lo hacemos así?",
-     "wrong": "¿le parece bien si...?",
-     "wrong2": "¿mejor lo dejamos?"
+     "near": "¿qué tal estás?",
+     "wrong": "¿mejor lo dejamos?",
+     "wrong2": "¿qué tanto si?"
     },
     "es_de": {
      "correct": "Wie wär's, wenn",
-     "near": "wie wäre es, wenn...?",
-     "wrong": "was halten Sie davon?",
-     "wrong2": "lieber nicht so"
+     "near": "wie geht es dir, wenn",
+     "wrong": "lieber nicht so",
+     "wrong2": "wie lange, wenn"
     }
    },
    "themes": [
@@ -1179,15 +1179,15 @@
    "mc": {
     "de_es": {
      "correct": "vamos al grano",
-     "near": "ir al punto",
-     "wrong": "andarse por las ramas",
-     "wrong2": "entrar en materia"
+     "near": "andarse por las ramas",
+     "wrong": "vamos al granero",
+     "wrong2": "vamos al gramo"
     },
     "es_de": {
      "correct": "kommen wir zur Sache",
-     "near": "kommt zur Sache",
-     "wrong": "redet um den heißen Brei",
-     "wrong2": "steigt ein"
+     "near": "redet um den heißen Brei",
+     "wrong": "gehen wir in die Scheune",
+     "wrong2": "fangen wir von vorn an"
     }
    }
   },
@@ -1218,15 +1218,15 @@
    "mc": {
     "de_es": {
      "correct": "cuesta un ojo de la cara",
-     "near": "cuesta un dineral",
-     "wrong": "cuesta poco",
-     "wrong2": "está regalado"
+     "near": "cuesta poco",
+     "wrong": "está regalado",
+     "wrong2": "cuesta un ojo morado"
     },
     "es_de": {
      "correct": "das kostet ein Vermögen",
-     "near": "kostet eine Stange Geld",
-     "wrong": "kostet wenig",
-     "wrong2": "ist fast geschenkt"
+     "near": "kostet wenig",
+     "wrong": "ist fast geschenkt",
+     "wrong2": "kostet ein blaues Auge"
     }
    },
    "themes": [
