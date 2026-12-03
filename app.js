@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.12.1';
+const APP_VERSION = '1.12.2';
 const STORE_KEY = 'calichino.state.v1';
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
@@ -1212,6 +1212,7 @@ const VERDICT_SLOT = '<div class="verdict" aria-live="polite"></div>';
 
 // DE→ES (and Konjugation): first show only the German sentence, so she can think of the
 // whole Spanish sentence. A tap on the card area reveals the cloze and the options.
+// No on-screen hint — once you know to tap, the text is just noise.
 function armReveal(area, card, item) {
   try {
     if (!area || !session) return;
@@ -1219,22 +1220,11 @@ function armReveal(area, card, item) {
     if (session.revealed && session.revealed[key]) return;
     const t0 = Date.now();
     area.classList.add('covered');
-    const root = area.querySelector('.card');
-    if (root && !root.querySelector('.reveal-hint')) {
-      const hint = document.createElement('div');
-      hint.className = 'reveal-hint';
-      hint.textContent = 'Tippen zum Aufdecken';
-      const hero = root.querySelector('.hero');
-      if (hero) hero.insertAdjacentElement('afterend', hint);
-      else root.appendChild(hint);
-    }
     if (area._onReveal) area.removeEventListener('click', area._onReveal);
     const uncover = () => {
       if (!area.classList.contains('covered')) return;
       area.classList.remove('covered');
       area.classList.add('just-revealed');
-      const h = area.querySelector('.reveal-hint');
-      if (h) h.remove();
       session.revealed = session.revealed || {};
       session.revealed[key] = 1;
       session.shownAt = Date.now();

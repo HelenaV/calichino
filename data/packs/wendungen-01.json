@@ -155,14 +155,14 @@
    "mc": {
     "de_es": {
      "correct": "iba a",
-     "near": "estaba por",
-     "wrong": "debí",
-     "wrong2": "pensaba"
+     "near": "acababa de",
+     "wrong": "voy a",
+     "wrong2": "debí"
     },
     "es_de": {
      "correct": "ich wollte gerade",
-     "near": "ich wollte schon",
-     "wrong": "ich war im Begriff",
+     "near": "ich habe schon angerufen",
+     "wrong": "ich rufe später an",
      "wrong2": "ich hätte sollen"
     }
    },
@@ -403,15 +403,15 @@
    "mc": {
     "de_es": {
      "correct": "seguimos en las mismas",
-     "near": "seguimos igual",
-     "wrong": "ya avanzamos",
-     "wrong2": "estamos peor"
+     "near": "ya avanzamos",
+     "wrong": "estamos peor",
+     "wrong2": "ya quedó resuelto"
     },
     "es_de": {
      "correct": "wir sind keinen Schritt weiter",
-     "near": "sind keinen Schritt weiter",
-     "wrong": "sind schon weiter",
-     "wrong2": "sind schlechter dran"
+     "near": "sind schon weiter",
+     "wrong": "sind schlechter dran",
+     "wrong2": "haben uns geeinigt"
     }
    }
   },
@@ -568,13 +568,13 @@
      "correct": "tengo ganas de",
      "near": "no tengo ganas",
      "wrong": "me da flojera",
-     "wrong2": "tengo deseo de"
+     "wrong2": "ya comí"
     },
     "es_de": {
      "correct": "ich habe Lust auf",
-     "near": "habe Lust auf",
-     "wrong": "habe keine Lust",
-     "wrong2": "habe überhaupt keine Lust"
+     "near": "habe keine Lust",
+     "wrong": "bin schon satt",
+     "wrong2": "mir ist schlecht"
     }
    }
   },
@@ -686,15 +686,15 @@
    "mc": {
     "de_es": {
      "correct": "estaba a punto de",
-     "near": "estaba por",
-     "wrong": "estuvo a punto de",
-     "wrong2": "le faltaba poco para"
+     "near": "acababa de",
+     "wrong": "ya había cerrado",
+     "wrong2": "le faltaba mucho para"
     },
     "es_de": {
      "correct": "ich war kurz davor",
-     "near": "war kurz davor",
-     "wrong": "hat es beinahe getan",
-     "wrong2": "hat noch lange hin"
+     "near": "ich hatte gerade geschlossen",
+     "wrong": "ich war längst fertig",
+     "wrong2": "ich habe noch lange hin"
     }
    },
    "themes": [
@@ -728,15 +728,15 @@
    "mc": {
     "de_es": {
      "correct": "no tiene nada que ver",
-     "near": "tiene que ver",
-     "wrong": "no tiene que ver",
-     "wrong2": "guarda relación"
+     "near": "le echa la culpa al precio",
+     "wrong": "es el precio mismo",
+     "wrong2": "no sé del precio"
     },
     "es_de": {
      "correct": "das hat nichts damit zu tun",
      "near": "hängt damit zusammen",
-     "wrong": "hat damit nichts zu tun",
-     "wrong2": "steht damit in Verbindung"
+     "wrong": "steht damit in Verbindung",
+     "wrong2": "ist der Preis selbst"
     }
    }
   },
@@ -972,15 +972,15 @@
    "mc": {
     "de_es": {
      "correct": "me quedo con",
-     "near": "me lo quedo",
-     "wrong": "se lo devuelvo",
-     "wrong2": "se lo dejo"
+     "near": "se lo devuelvo",
+     "wrong": "se lo dejo",
+     "wrong2": "solo lo miro"
     },
     "es_de": {
      "correct": "ich nehme",
-     "near": "behalte es",
-     "wrong": "gebe es zurück",
-     "wrong2": "lasse es da"
+     "near": "gebe es zurück",
+     "wrong": "lasse es da",
+     "wrong2": "schau es mir nur an"
     }
    }
   },
@@ -1011,15 +1011,15 @@
    "mc": {
     "de_es": {
      "correct": "estoy harta de",
-     "near": "estoy hasta la coronilla",
-     "wrong": "estoy harto",
-     "wrong2": "todavía aguanto"
+     "near": "todavía aguanto",
+     "wrong": "me encanta",
+     "wrong2": "estoy resfriada"
     },
     "es_de": {
      "correct": "ich habe die Nase voll von",
-     "near": "habe die Nase voll",
-     "wrong": "kann nicht mehr",
-     "wrong2": "halte es noch aus"
+     "near": "halte es noch aus",
+     "wrong": "habe die Nase vollgestopft",
+     "wrong2": "freue mich über den Regen"
     }
    },
    "themes": [
@@ -1137,15 +1137,15 @@
    "mc": {
     "de_es": {
      "correct": "dar una vuelta",
-     "near": "salir a caminar",
-     "wrong": "quedarse en casa",
-     "wrong2": "pasear un rato"
+     "near": "quedarse en casa",
+     "wrong": "dar la vuelta",
+     "wrong2": "volver atrás"
     },
     "es_de": {
      "correct": "eine Runde drehen",
-     "near": "spazieren gehen",
-     "wrong": "zu Hause bleiben",
-     "wrong2": "herumfahren"
+     "near": "zu Hause bleiben",
+     "wrong": "uns im Kreis drehen",
+     "wrong2": "den Park umgraben"
     }
    },
    "themes": [
@@ -1260,15 +1260,15 @@
    "mc": {
     "de_es": {
      "correct": "me saca de quicio",
-     "near": "me saca de onda",
-     "wrong": "me deja tranquilo",
-     "wrong2": "me pone nervioso"
+     "near": "me deja tranquilo",
+     "wrong": "me hace reír",
+     "wrong2": "me da igual"
     },
     "es_de": {
      "correct": "er bringt mich auf die Palme",
-     "near": "bringt mich auf die Palme",
-     "wrong": "regt mich auf",
-     "wrong2": "lässt mich in Ruhe"
+     "near": "lässt mich in Ruhe",
+     "wrong": "bringt mich zum Lachen",
+     "wrong2": "hebt die Tür aus den Angeln"
     }
    },
    "themes": [
@@ -1433,9 +1433,9 @@
     },
     "es_de": {
      "correct": "ich bin einverstanden",
-     "near": "sind einverstanden",
-     "wrong": "sind anderer Meinung",
-     "wrong2": "ist uns egal"
+     "near": "bin ganz anderer Meinung",
+     "wrong": "muss es mir überlegen",
+     "wrong2": "lehne das ab"
     }
    },
    "themes": [
@@ -1469,15 +1469,15 @@
    "mc": {
     "de_es": {
      "correct": "¡Ni hablar!",
-     "near": "¡ni loca!",
-     "wrong": "¡de ninguna manera!",
-     "wrong2": "¡claro que sí!"
+     "near": "¡Ni modo!",
+     "wrong": "¡claro que sí!",
+     "wrong2": "¡por supuesto!"
     },
     "es_de": {
      "correct": "Kommt nicht in Frage!",
-     "near": "auf keinen Fall!",
-     "wrong": "kommt gar nicht in Frage!",
-     "wrong2": "aber natürlich!"
+     "near": "aber natürlich!",
+     "wrong": "da kann man nichts machen",
+     "wrong2": "warum denn nicht?"
     }
    }
   },
@@ -1556,9 +1556,9 @@
     },
     "es_de": {
      "correct": "du hast recht",
-     "near": "hat recht",
-     "wrong": "hat nicht recht",
-     "wrong2": "irrt sich"
+     "near": "du irrst dich",
+     "wrong": "von wegen",
+     "wrong2": "zahl erst mal"
     }
    }
   },
@@ -1672,15 +1672,15 @@
    "mc": {
     "de_es": {
      "correct": "por fin",
-     "near": "al fin",
-     "wrong": "finalmente",
-     "wrong2": "todavía no"
+     "near": "todavía no",
+     "wrong": "al principio",
+     "wrong2": "por primero"
     },
     "es_de": {
      "correct": "endlich",
      "near": "zuletzt",
      "wrong": "immer noch nicht",
-     "wrong2": "nach langem Warten"
+     "wrong2": "ganz am Anfang"
     }
    },
    "themes": [
@@ -1721,7 +1721,7 @@
     "es_de": {
      "correct": "So ein Glück aber auch!",
      "near": "so ein Pech aber auch!",
-     "wrong": "so ein Glück!",
+     "wrong": "Endlich habe ich Glück!",
      "wrong2": "wie schön für mich!"
     }
    },

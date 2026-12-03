@@ -36,9 +36,9 @@
     },
     "es_de": {
      "correct": "Schnur",
-     "near": "Bindfaden",
-     "wrong": "Seil",
-     "wrong2": "Kette"
+     "near": "Kette",
+     "wrong": "Reißverschluss",
+     "wrong2": "Gürtel"
     }
    },
    "themes": [
@@ -122,10 +122,10 @@
      "wrong2": "caucho"
     },
     "es_de": {
-     "correct": "Seil",
-     "near": "Strick",
-     "wrong": "Draht",
-     "wrong2": "Gummiband"
+     "correct": "Strick",
+     "near": "Draht",
+     "wrong": "Gummiband",
+     "wrong2": "Klebeband"
     }
    },
    "themes": [
@@ -205,9 +205,9 @@
     },
     "es_de": {
      "correct": "Faden",
-     "near": "Garn",
-     "wrong": "Schnur",
-     "wrong2": "Draht"
+     "near": "Schnur",
+     "wrong": "Draht",
+     "wrong2": "Knopf"
     }
    },
    "themes": [
@@ -286,10 +286,10 @@
      "wrong2": "alambre"
     },
     "es_de": {
-     "correct": "Schnur",
-     "near": "Bindfaden",
-     "wrong": "Klebeband",
-     "wrong2": "Draht"
+     "correct": "Bindfaden",
+     "near": "Klebeband",
+     "wrong": "Draht",
+     "wrong2": "ein Reißverschluss"
     }
    },
    "themes": [
@@ -491,10 +491,10 @@
      "wrong2": "cortar"
     },
     "es_de": {
-     "correct": "festbinden",
-     "near": "zubinden",
-     "wrong": "aufmachen",
-     "wrong2": "zuschneiden"
+     "correct": "zuzubinden",
+     "near": "aufzumachen",
+     "wrong": "zuzuschneiden",
+     "wrong2": "wegzuwerfen"
     }
    },
    "themes": [
@@ -532,10 +532,10 @@
      "wrong2": "cortar"
     },
     "es_de": {
-     "correct": "losbinden",
-     "near": "aufknoten",
-     "wrong": "festzurren",
-     "wrong2": "durchtrennen"
+     "correct": "auf",
+     "near": "festzurren",
+     "wrong": "durchtrennen",
+     "wrong2": "neu knüpfen"
     }
    },
    "themes": [
@@ -773,10 +773,10 @@
      "wrong2": "clavo"
     },
     "es_de": {
-     "correct": "Holzlatte",
-     "near": "Leiste",
-     "wrong": "Brett",
-     "wrong2": "Nagel"
+     "correct": "Latte",
+     "near": "Nagel",
+     "wrong": "Scharnier",
+     "wrong2": "Schloss"
     }
    },
    "themes": [
@@ -978,8 +978,8 @@
      "wrong2": "cerco"
     },
     "es_de": {
-     "correct": "Mast",
-     "near": "Pfosten",
+     "correct": "Strommast",
+     "near": "Schornstein",
      "wrong": "Baum",
      "wrong2": "Zaun"
     }
@@ -1023,9 +1023,9 @@
     },
     "es_de": {
      "correct": "Pflock",
-     "near": "Pfahl",
-     "wrong": "Stein",
-     "wrong2": "Schnur"
+     "near": "Stein",
+     "wrong": "Schnur",
+     "wrong2": "Blumentopf"
     }
    },
    "themes": [

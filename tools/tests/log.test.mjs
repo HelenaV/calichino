@@ -187,7 +187,7 @@ if (homeReady || true) {
         optsDisplay: opts ? getComputedStyle(opts).display : 'missing'
       };
     });
-    ok(cov.covered && /Aufdecken/.test(cov.hint || ''), 'Konjugation shows only German plus hint: ' + JSON.stringify(cov));
+    ok(cov.covered && !cov.hint, 'Konjugation shows only German, no hint text: ' + JSON.stringify(cov));
     ok(cov.secDisplay === 'none' && cov.optsDisplay === 'none', 'cloze and options are hidden until tap: ' + JSON.stringify(cov));
     await new Promise(r => setTimeout(r, 40));
     await reveal(page);

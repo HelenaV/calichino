@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "un dolor agudo",
-     "near": "ronchas",
+     "near": "un dolor sordo",
      "wrong": "un moretón",
-     "wrong2": "tengo sueño"
+     "wrong2": "un hormigueo"
     },
     "es_de": {
      "correct": "ein stechender Schmerz",
-     "near": "ich bin völlig erschöpft",
-     "wrong": "ich bin müde",
-     "wrong2": "einen blauen Fleck"
+     "near": "ein dumpfer Schmerz",
+     "wrong": "ein blauer Fleck",
+     "wrong2": "ein Kribbeln"
     }
    },
    "themes": [
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "una venda",
-     "near": "ronchas",
+     "near": "una gasa",
      "wrong": "una ampolla",
-     "wrong2": "tengo sueño"
+     "wrong2": "una compresa"
     },
     "es_de": {
      "correct": "einen Verband",
-     "near": "Quaddeln",
-     "wrong": "ein stechender Schmerz",
-     "wrong2": "einen blauen Fleck"
+     "near": "ein Pflaster",
+     "wrong": "einen Gips",
+     "wrong2": "einen Tupfer"
     }
    },
    "themes": [
@@ -194,15 +194,15 @@
    "mc": {
     "de_es": {
      "correct": "un moretón",
-     "near": "ronchas",
+     "near": "un rasguño",
      "wrong": "un dolor agudo",
-     "wrong2": "tengo sueño"
+     "wrong2": "un corte"
     },
     "es_de": {
      "correct": "einen blauen Fleck",
-     "near": "Quaddeln",
-     "wrong": "ein stechender Schmerz",
-     "wrong2": "einen Verband"
+     "near": "einen Kratzer",
+     "wrong": "einen Schnitt",
+     "wrong2": "einen Ausschlag"
     }
    },
    "themes": [

@@ -192,7 +192,6 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .origin{margin-top:8px;padding:8px 10px;border-left:3px solid var(--amber);background:rgba(255,179,71,.08);border-radius:6px;font-size:14px;line-height:1.45}
 .origin b{color:var(--amber);display:block;font-size:12px;margin-bottom:2px}
 .flip-hint{text-align:center;color:var(--muted);font-size:13px;opacity:.6;margin-top:auto;padding-top:8px}
-.reveal-hint{text-align:center;color:var(--muted);font-size:14px;opacity:.7;margin-top:14px;padding:10px 8px}
 .card-area.covered .sentence.sec,
 .card-area.covered .opts,
 .card-area.covered .bank,

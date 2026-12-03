@@ -194,9 +194,7 @@ if (await page.$eval('#konjBtn', e => !e.hidden)) {
   await page.click('#konjBtn');
   await page.waitForSelector('.card.mc');
   ok(!!(await page.$('.card-area.covered')), 'Konjugation starts covered (only German visible)');
-  ok(!!(await page.$('.reveal-hint')), 'Tippen zum Aufdecken is shown');
-  const hintCol = await page.$eval('.reveal-hint', e => getComputedStyle(e).color);
-  ok(!/blue|#00|#0[0-9a-f]f/i.test(hintCol), 'reveal hint is not blue: ' + hintCol);
+  ok(!(await page.$('.reveal-hint')), 'no Tippen-zum-Aufdecken hint');
   await reveal(page);
   const before = await C(() => {
     const hint = document.querySelector('.hero .hint, .card > .hint');

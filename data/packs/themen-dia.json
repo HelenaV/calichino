@@ -112,15 +112,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Cómo te fue?",
-     "near": "¿Cómo le fue?",
-     "wrong": "¿Cómo te ha ido?",
-     "wrong2": "¿Qué tal te fue?"
+     "near": "¿Cómo te sientes?",
+     "wrong": "¿Qué te recetó?",
+     "wrong2": "¿Cuándo era el turno?"
     },
     "es_de": {
-     "correct": "Wie ist es (dir) gelaufen?",
-     "near": "Wie war es bei Ihnen?",
-     "wrong": "Wie ist es gelaufen?",
-     "wrong2": "Wie ist es ausgegangen?"
+     "correct": "Wie war's",
+     "near": "Wie fühlst du dich",
+     "wrong": "Was hat der Arzt gesagt",
+     "wrong2": "Wann war der Termin"
     }
    },
    "themes": [
@@ -154,15 +154,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Nos perdemos algo?",
-     "near": "¿Se nos escapa algo?",
-     "wrong": "¿Pasa algo?",
-     "wrong2": "¿Todo bien?"
+     "near": "¿Pasa algo?",
+     "wrong": "¿Todo bien?",
+     "wrong2": "¿Ya se acabó?"
     },
     "es_de": {
-     "correct": "Verpassen wir (gerade) etwas?",
-     "near": "Verpassen wir etwas?",
-     "wrong": "Ist etwas los?",
-     "wrong2": "Ist alles in Ordnung?"
+     "correct": "Verpassen wir etwas?",
+     "near": "Ist etwas los?",
+     "wrong": "Ist alles in Ordnung?",
+     "wrong2": "Ist das Fest schon vorbei?"
     }
    },
    "themes": [
@@ -195,15 +195,15 @@
    "mc": {
     "de_es": {
      "correct": "No es culpa de ella",
-     "near": "No tiene la culpa",
-     "wrong": "Es culpa de ella",
-     "wrong2": "Ella no tiene nada que ver"
+     "near": "Lo hizo adrede",
+     "wrong": "El pedido se retrasó por gusto",
+     "wrong2": "Se lo llevó el viento"
     },
     "es_de": {
      "correct": "Sie kann nichts dafür",
-     "near": "Sie hat keine Schuld",
-     "wrong": "Sie ist schuld",
-     "wrong2": "Sie hat nichts damit zu tun"
+     "near": "Sie hat es darauf angelegt",
+     "wrong": "Die Bestellung kam aus Jux zu spät",
+     "wrong2": "Den hat der Wind verweht"
     }
    },
    "themes": [
@@ -241,10 +241,10 @@
      "wrong2": "¡Qué fácil!"
     },
     "es_de": {
-     "correct": "Das ist mühsam!",
-     "near": "Das ist schwer!",
-     "wrong": "Das ist anstrengend!",
-     "wrong2": "Das ist leicht!"
+     "correct": "das ist echt schwer!",
+     "near": "das ist kinderleicht!",
+     "wrong": "das macht Spaß!",
+     "wrong2": "das geht von allein!"
     }
    },
    "themes": [
@@ -404,14 +404,14 @@
    "mc": {
     "de_es": {
      "correct": "¡Órale!",
-     "near": "¡Ándale!",
-     "wrong": "¡Vamos!",
-     "wrong2": "¡Ya Basta!"
+     "near": "¡Ya basta!",
+     "wrong": "¡Espérenme!",
+     "wrong2": "¡Qué milagro!"
     },
     "es_de": {
-     "correct": "Los! / Na gut!",
-     "near": "Los, weiter!",
-     "wrong": "Na dann gut!",
+     "correct": "Los!",
+     "near": "Na gut!",
+     "wrong": "Wow!",
      "wrong2": "Hört auf!"
     }
    },
@@ -535,15 +535,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Cómo quedó?",
-     "near": "¿Cómo le quedó?",
-     "wrong": "¿Cómo quedó al final?",
-     "wrong2": "¿Salió bien?"
+     "near": "¿Cuánto costó?",
+     "wrong": "¿De qué color era antes?",
+     "wrong2": "¿Quién lo pintó?"
     },
     "es_de": {
-     "correct": "Wie ist es geworden?",
-     "near": "Wie ist es geworden am Ende?",
-     "wrong": "Wie sieht es aus?",
-     "wrong2": "Ist es gut geworden?"
+     "correct": "Wie ist sie geworden?",
+     "near": "Was hat es gekostet?",
+     "wrong": "Welche Farbe hatte sie vorher?",
+     "wrong2": "Wer hat sie gestrichen?"
     }
    },
    "themes": [
@@ -576,15 +576,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Cómo salió?",
-     "near": "¿Cómo resultó?",
-     "wrong": "¿Cómo acabó?",
-     "wrong2": "¿Salió mal?"
+     "near": "¿Cuándo era?",
+     "wrong": "¿Lo ha suspendido?",
+     "wrong2": "¿Quién preguntó?"
     },
     "es_de": {
-     "correct": "Wie ist es ausgegangen?",
-     "near": "Wie ist es ausgegangen am Ende?",
-     "wrong": "Wie ist es geworden?",
-     "wrong2": "Ist es schiefgegangen?"
+     "correct": "Wie ist es gelaufen?",
+     "near": "Wann war sie?",
+     "wrong": "Hat er sie geschmissen?",
+     "wrong2": "Wer hat gefragt?"
     }
    },
    "themes": [
@@ -658,15 +658,15 @@
    "mc": {
     "de_es": {
      "correct": "¡Con razón!",
-     "near": "¡Por eso!",
-     "wrong": "¡Claro!",
-     "wrong2": "¡No me extraña!"
+     "near": "¡Qué raro!",
+     "wrong": "¡No lo creo!",
+     "wrong2": "¡Qué casualidad!"
     },
     "es_de": {
      "correct": "Kein Wunder!",
-     "near": "Ach, deshalb!",
-     "wrong": "Kein Wunder also!",
-     "wrong2": "Das wundert mich nicht!"
+     "near": "Das kann ich mir nicht erklären!",
+     "wrong": "Was für ein Zufall!",
+     "wrong2": "Das hätte ich nie gedacht!"
     }
    },
    "themes": [
@@ -699,15 +699,15 @@
    "mc": {
     "de_es": {
      "correct": "¡Qué casualidad!",
-     "near": "¡Qué coincidencia!",
-     "wrong": "¡Qué sorpresa!",
-     "wrong2": "¡Qué raro!"
+     "near": "¡Qué mala suerte!",
+     "wrong": "¡Te estaba esperando!",
+     "wrong2": "¡Qué plan!"
     },
     "es_de": {
      "correct": "Was für ein Zufall!",
-     "near": "Was für ein Zufall aber auch!",
-     "wrong": "Was für eine Überraschung!",
-     "wrong2": "Was für ein seltsamer Fall!"
+     "near": "Was für ein Pech!",
+     "wrong": "Das war abgesprochen!",
+     "wrong2": "Ich habe Sie erwartet!"
     }
    },
    "themes": [
@@ -740,15 +740,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Y eso?",
-     "near": "¿Y eso por qué?",
-     "wrong": "¿Cómo así?",
-     "wrong2": "¿Y ahora?"
+     "near": "¿Y ahora?",
+     "wrong": "¿Y eso qué?",
+     "wrong2": "¿Ah sí?"
     },
     "es_de": {
      "correct": "Wieso das denn?",
-     "near": "Wieso denn das?",
-     "wrong": "Wie kommt das?",
-     "wrong2": "Und jetzt?"
+     "near": "Und jetzt?",
+     "wrong": "Na und?",
+     "wrong2": "Ach so, klar"
     }
    },
    "themes": [
@@ -950,15 +950,15 @@
    "mc": {
     "de_es": {
      "correct": "Qué bueno",
-     "near": "qué bien",
-     "wrong": "qué lástima",
-     "wrong2": "qué horrible"
+     "near": "qué lástima",
+     "wrong": "qué horrible",
+     "wrong2": "qué tarde"
     },
     "es_de": {
-     "correct": "wie schön / wie gut",
-     "near": "wie gut",
-     "wrong": "wie schade",
-     "wrong2": "wie schrecklich"
+     "correct": "wie schön",
+     "near": "wie schade",
+     "wrong": "wie schrecklich",
+     "wrong2": "wie spät"
     }
    },
    "themes": [

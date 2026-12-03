@@ -144,6 +144,17 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
 
+## v1.12.2 – eindeutig falsche, kreative Ablenker
+
+- Alle 1510 Karten sind darauf geprüft, dass nur eine Option eine gültige Übersetzung des Satzes ist. 123 Karten hatten synonyme oder umschriebene Zweitantworten (zum Beispiel bei „se fue la luz“ gleichzeitig „der Strom ist weg“, „der Strom ist ausgefallen“ und „es gibt einen Stromausfall“). Die sind ersetzt.
+- Die neuen Fallen bleiben im selben Feld und in derselben Form, nutzen aber wörtliche Übersetzungen, falsche Freunde, Nachbarsituationen und Humor. Bei „se fue la luz“ stehen jetzt „die Lampe ist kaputt gegangen“, „Christus, das Licht hat uns verlassen“ und „es hat nur geblitzt“.
+- Auf Karten vom Deutschen ins Spanische bleibt das Tippen zum Aufdecken, aber der Hinweis „Tippen zum Aufdecken“ ist weg: einmal verstanden, nur noch störend.
+- Der Lint (`tools/tests/lint_distractors.py`) erkennt fast gleiche Formulierungen und bekannte Synonympaare sowie bloße Verneinungen der richtigen Antwort. Der Geschlechtsabgleich gilt nur noch für kurze Nominalphrasen, damit ganze Sätze wie „die Lampe ist kaputt gegangen“ neben „der Strom ist ausgefallen“ stehen dürfen.
+
+## v1.12.1 – Streak zählt jede fertige Runde
+
+- Eine abgeschlossene Runde hält den Streak, egal ob neue Karten, Wiederholung oder Konjugation.
+
 ## v1.12.0 – Aufdecken bei DE→ES, faire Akzente, pedir/tomar
 
 - Bei Karten vom Deutschen ins Spanische (auch Konjugation und Satzbausteine) erscheint zuerst nur der deutsche Satz. Der spanische Lückentext und die Optionen kommen nach einem Tippen auf die Karte, mit dem Hinweis „Tippen zum Aufdecken“. So kannst du dir den ganzen Satz überlegen. Die Denkzeit bis zum Aufdecken und die Zeit bis zur Antwort werden getrennt im Nutzungs-Log festgehalten (`reveal`, Antwortzeit ab dem Aufdecken).

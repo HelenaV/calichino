@@ -10,6 +10,15 @@ Checks, on every existing MC side (es_de / de_es) of every card in data/packs:
   - a distractor that contains the correct answer as a longer phrase
   - one option much longer than the others
   - mechanical inflection of the same lemma (el suegro / la suegra / las suegras)
+  - a distractor that is only a paraphrase of the correct answer (same wording
+    with fillers, or a known synonym pair such as anstehen / Schlange stehen)
+  - a distractor that is only the correct answer with nicht/kein/nie/no added
+    or removed (a mere polarity flip). One neighbouring antonym may stay if the
+    wording is not a straight negation; all three wrongs must not be polarity flips.
+  Future cards: exactly one option may be a valid translation of THIS sentence.
+  Prefer traps that play on a literal translation, a false friend, a neighbouring
+  situation, or a short joke — not only bland opposites. Humour should be clearly
+  wrong, same form, and never crude for its own sake.
 
 Konjugation is allowed to use other persons, tenses or a similar verb as traps,
 so agreement / inflection / substring checks are skipped there. Placeholders,
@@ -183,6 +192,88 @@ def german_die_mismatch(corr: str, dist: str) -> bool:
         return True
     return False
 
+
+# --- synonym / paraphrase traps (more than one option would be a valid answer) ---
+# Only downtoners/intensifiers are ignored when comparing wording.
+# Pronouns, prepositions and articles stay: they often change the meaning
+# (mir vs Ihnen, de qué vs por qué, dar la vuelta vs dar una vuelta).
+_FILL = {
+    'also','gerade','aber','doch','gar','ganz','eben','wohl','etwas','sehr','schon',
+    'noch','denn','nun','mal','auch','und','oder',
+}
+_CONTRAST = {
+    'aus','ein','auf','zu','ab','an','weg','wieder','nicht','kein','keine','keinen','nie',
+    'no','nunca','si','sí','mal','buen','bueno','buena','bien','mejor','peor','poco','mucho',
+    'más','menos','nada','todo','antes','despues','después','siempre','dentro','fuera',
+    'ja','wie','mir','uns','mich','dir','ihnen',
+}
+# known same-meaning pairs (folded, no accents)
+_SYN_PAIRS = {
+    frozenset({'der strom ist weg', 'der strom ist ausgefallen'}),
+    frozenset({'der strom ist weg', 'es gibt einen stromausfall'}),
+    frozenset({'der strom ist ausgefallen', 'es gibt einen stromausfall'}),
+    frozenset({'se fue la luz', 'se corto la luz'}),
+    frozenset({'se fue la luz', 'hay apagon'}),
+    frozenset({'schlange stehen', 'anstehen'}),
+    frozenset({'hacer fila', 'hacer cola'}),
+    frozenset({'derzeit', 'augenblicklich'}),
+    frozenset({'derzeit', 'zurzeit'}),
+    frozenset({'storen', 'belastigen'}),
+    frozenset({'eine runde drehen', 'spazieren gehen'}),
+    frozenset({'so gott will', 'so gott es will'}),
+}
+
+def _fold_syn(s: str) -> str:
+    s = unicodedata.normalize('NFC', (s or '').strip().lower()).replace('ß', 'ss')
+    s = unicodedata.normalize('NFD', s)
+    s = ''.join(ch for ch in s if unicodedata.category(ch) != 'Mn')
+    s = re.sub(r'[¿?¡!,.;:«»"“”„()/+\-\[\]]+', ' ', s)
+    return re.sub(r'\s+', ' ', s).strip()
+
+def _syn_tokens(s: str) -> list[str]:
+    return [w for w in _fold_syn(s).split() if w not in _FILL and len(w) > 1]
+
+def _has_contrast(a: str, b: str) -> bool:
+    sa, sb = set(_fold_syn(a).split()), set(_fold_syn(b).split())
+    return bool((sa ^ sb) & _CONTRAST)
+
+def almost_same_wording(a: str, b: str) -> bool:
+    """True if a and b are the same answer with only fillers or word order changed."""
+    if not a or not b or _has_contrast(a, b):
+        return False
+    ta, tb = _syn_tokens(a), _syn_tokens(b)
+    if not ta or not tb:
+        return False
+    if ta == tb:
+        return True
+    sa, sb = set(ta), set(tb)
+    if sa <= sb or sb <= sa:
+        extra = sa.symmetric_difference(sb)
+        soften = {'gerade','also','aber','auch','doch','mal','ganz','gar','eben','wohl','etwas','sehr','schon','noch','denn','nun','es'}
+        if extra <= soften:
+            return True
+    return False
+
+def known_synonym_pair(a: str, b: str) -> bool:
+    if _has_contrast(a, b):
+        return False
+    fa, fb = _fold_syn(a), _fold_syn(b)
+    return frozenset({fa, fb}) in _SYN_PAIRS
+
+_NEG = {'nicht', 'kein', 'keine', 'keinen', 'keinem', 'keiner', 'nie', 'niemals',
+        'no', 'nunca', 'nada', 'nein'}
+
+def mere_negation(a: str, b: str) -> bool:
+    """True if one option is the other with only a negation word added or removed."""
+    ta = [t for t in _fold_syn(a).split() if t]
+    tb = [t for t in _fold_syn(b).split() if t]
+    if not ta or not tb or ta == tb:
+        return False
+    sa, sb = set(ta), set(tb)
+    extra = sa.symmetric_difference(sb)
+    shared = sa & sb
+    return bool(extra) and extra <= _NEG and shared == (sa - _NEG) and shared == (sb - _NEG)
+
 def issues_for_side(card, side, opts, kind):
     found = []
     roles = ('correct', 'near', 'wrong', 'wrong2')
@@ -216,7 +307,7 @@ def issues_for_side(card, side, opts, kind):
             a = de_agr(v)
             if ca and a and a != ca:
                 found.append(f'agreement {r}={v!r} vs correct {corr!r} ({a} vs {ca})')
-            if german_die_mismatch(corr, v):
+            if is_short_np(corr) and is_short_np(v) and german_die_mismatch(corr, v):
                 found.append(f'agreement {r}={v!r} vs correct {corr!r} (der/die/das)')
         if contains_correct(corr, v):
             found.append(f'substring {r}={v!r} contains correct {corr!r}')
@@ -225,6 +316,15 @@ def issues_for_side(card, side, opts, kind):
     lo = length_outlier(vals)
     if lo:
         found.append(f'length outlier {lo!r} in {vals}')
+    for r, v in zip(roles[1:], vals[1:]):
+        if not v or not corr:
+            continue
+        if almost_same_wording(corr, v):
+            found.append(f'synonym/paraphrase {r}={v!r} of correct {corr!r}')
+        elif known_synonym_pair(corr, v):
+            found.append(f'synonym pair {r}={v!r} of correct {corr!r}')
+        elif mere_negation(corr, v):
+            found.append(f'mere negation {r}={v!r} of correct {corr!r}')
     return found
 
 def load_cards():
@@ -271,7 +371,12 @@ def is_short_np(s: str) -> bool:
     if is_clause(t):
         return False
     words = t.split()
-    if re.match(r'^(el|la|los|las|un|una|der|die|das|den|dem|des|ein|eine|einen|mein|meine|mi)', t) and len(words) <= 4:
+    # a finite verb means this is a clause, not a noun phrase (der Strom ist weg)
+    if any(w.lower() in {'ist','sind','war','waren','hat','haben','wird','werden','geht','gehen','kam','kommt','liegt','steht'} for w in words):
+        return False
+    # Only article + noun (the suegro case). Longer phrases and verb phrases
+    # may freely mix der/die/das ("die Lampe ist kaputt gegangen").
+    if re.match(r'^(el|la|los|las|un|una|der|die|das|den|dem|des|ein|eine|einen|mein|meine|mi)\b', t) and len(words) <= 2:
         return True
     return len(words) == 1
 

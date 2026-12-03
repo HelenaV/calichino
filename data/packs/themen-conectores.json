@@ -199,10 +199,10 @@
      "wrong2": "hasta que"
     },
     "es_de": {
-     "correct": "da (ja)",
-     "near": "weil",
-     "wrong": "obwohl",
-     "wrong2": "damit"
+     "correct": "da",
+     "near": "obwohl",
+     "wrong": "damit",
+     "wrong2": "bevor"
     }
    },
    "themes": [
@@ -323,9 +323,9 @@
     },
     "es_de": {
      "correct": "statt",
-     "near": "anstatt",
-     "wrong": "wegen",
-     "wrong2": "zusammen mit"
+     "near": "wegen",
+     "wrong": "zusammen mit",
+     "wrong2": "trotz"
     }
    },
    "themes": [
@@ -404,10 +404,10 @@
      "wrong2": "porque"
     },
     "es_de": {
-     "correct": "jedoch",
-     "near": "trotzdem",
-     "wrong": "deshalb",
-     "wrong2": "außerdem"
+     "correct": "trotzdem",
+     "near": "deshalb",
+     "wrong": "außerdem",
+     "wrong2": "zuvor"
     }
    },
    "themes": [
@@ -481,15 +481,15 @@
    "mc": {
     "de_es": {
      "correct": "así que",
-     "near": "por eso",
-     "wrong": "aunque",
-     "wrong2": "a menos que"
+     "near": "aunque",
+     "wrong": "a menos que",
+     "wrong2": "antes de que"
     },
     "es_de": {
-     "correct": "also, deshalb",
-     "near": "deshalb",
-     "wrong": "trotzdem",
-     "wrong2": "vorher"
+     "correct": "also",
+     "near": "trotzdem",
+     "wrong": "vorher",
+     "wrong2": "außerdem"
     }
    },
    "themes": [
@@ -686,7 +686,7 @@
    "mc": {
     "de_es": {
      "correct": "no hay por qué",
-     "near": "no hay que",
+     "near": "no hay de qué",
      "wrong": "hay que",
      "wrong2": "no se debe"
     },
@@ -733,9 +733,9 @@
     },
     "es_de": {
      "correct": "jedenfalls",
-     "near": "sowieso",
-     "wrong": "keinesfalls",
-     "wrong2": "deswegen"
+     "near": "keinesfalls",
+     "wrong": "deswegen",
+     "wrong2": "vielleicht später"
     }
    },
    "themes": [
@@ -773,10 +773,10 @@
      "wrong2": "por eso"
     },
     "es_de": {
-     "correct": "hingegen",
-     "near": "dagegen",
-     "wrong": "außerdem",
-     "wrong2": "deshalb"
+     "correct": "dagegen",
+     "near": "außerdem",
+     "wrong": "deshalb",
+     "wrong2": "gleichzeitig"
     }
    },
    "themes": [
@@ -938,9 +938,9 @@
     },
     "es_de": {
      "correct": "außerdem",
-     "near": "darüber hinaus",
-     "wrong": "trotzdem",
-     "wrong2": "deshalb"
+     "near": "trotzdem",
+     "wrong": "deshalb",
+     "wrong2": "stattdessen"
     }
    },
    "themes": [
@@ -979,9 +979,9 @@
     },
     "es_de": {
      "correct": "deshalb",
-     "near": "darum",
-     "wrong": "trotzdem",
-     "wrong2": "obwohl"
+     "near": "trotzdem",
+     "wrong": "obwohl",
+     "wrong2": "vorher"
     }
    },
    "themes": [
@@ -1061,9 +1061,9 @@
     },
     "es_de": {
      "correct": "das heißt",
-     "near": "anders gesagt",
-     "wrong": "deshalb",
-     "wrong2": "trotzdem"
+     "near": "deshalb",
+     "wrong": "trotzdem",
+     "wrong2": "zum Beispiel nicht"
     }
    },
    "themes": [

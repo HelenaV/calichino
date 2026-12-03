@@ -156,10 +156,10 @@
      "wrong2": "el techo de lona"
     },
     "es_de": {
-     "correct": "Zelt",
-     "near": "das Marktdach",
-     "wrong": "die Plane",
-     "wrong2": "der Pavillon"
+     "correct": "Zeltdach",
+     "near": "die Plane",
+     "wrong": "der Pavillon",
+     "wrong2": "das Fenster"
     }
    }
   },
@@ -236,9 +236,9 @@
     },
     "es_de": {
      "correct": "veranstalten",
-     "near": "durchführen",
-     "wrong": "organisieren",
-     "wrong2": "absagen"
+     "near": "absagen",
+     "wrong": "verschieben",
+     "wrong2": "verbieten"
     }
    },
    "themes": [
@@ -277,7 +277,7 @@
     },
     "es_de": {
      "correct": "derzeit",
-     "near": "augenblicklich",
+     "near": "eigentlich",
      "wrong": "früher",
      "wrong2": "demnächst"
     }
@@ -309,14 +309,14 @@
    "mc": {
     "de_es": {
      "correct": "éxito",
-     "near": "el logro",
+     "near": "la salida",
      "wrong": "el fracaso",
-     "wrong2": "el resultado"
+     "wrong2": "el evento"
     },
     "es_de": {
      "correct": "Erfolg",
      "near": "das Scheitern",
-     "wrong": "das Gelingen",
+     "wrong": "der Ausgang",
      "wrong2": "das Ergebnis"
     }
    },
@@ -351,12 +351,12 @@
     "de_es": {
      "correct": "molestar",
      "near": "interrumpir",
-     "wrong": "fastidiar",
+     "wrong": "saludar",
      "wrong2": "dejar en paz"
     },
     "es_de": {
      "correct": "stören",
-     "near": "belästigen",
+     "near": "zuhören",
      "wrong": "unterbrechen",
      "wrong2": "in Ruhe lassen"
     }
@@ -477,9 +477,9 @@
     },
     "es_de": {
      "correct": "Kleingeld",
-     "near": "Wechselgeld",
-     "wrong": "Münzgeld",
-     "wrong2": "Scheine"
+     "near": "Geldscheine",
+     "wrong": "eine Rechnung",
+     "wrong2": "eine Kreditkarte"
     }
    },
    "themes": [
@@ -594,14 +594,14 @@
    "mc": {
     "de_es": {
      "correct": "encargar",
-     "near": "pedir",
-     "wrong": "ordenar",
+     "near": "recoger",
+     "wrong": "cancelar",
      "wrong2": "devolver"
     },
     "es_de": {
      "correct": "bestellen",
-     "near": "in Auftrag geben",
-     "wrong": "anfordern",
+     "near": "abholen",
+     "wrong": "reservieren",
      "wrong2": "zurückgeben"
     }
    }
@@ -1043,9 +1043,9 @@
     },
     "es_de": {
      "correct": "verlangen",
-     "near": "kassieren",
-     "wrong": "bezahlen",
-     "wrong2": "handeln"
+     "near": "bezahlen",
+     "wrong": "handeln",
+     "wrong2": "schenken"
     }
    },
    "themes": [
@@ -1248,9 +1248,9 @@
     },
     "es_de": {
      "correct": "schlagen",
-     "near": "verrühren",
-     "wrong": "vermengen",
-     "wrong2": "kneten"
+     "near": "kneten",
+     "wrong": "backen",
+     "wrong2": "schälen"
     }
    },
    "themes": [
@@ -1453,8 +1453,8 @@
     },
     "es_de": {
      "correct": "roh",
-     "near": "nicht durch",
-     "wrong": "gar",
+     "near": "gar",
+     "wrong": "angebrannt",
      "wrong2": "punktgenau"
     }
    },
@@ -1861,9 +1861,9 @@
     },
     "es_de": {
      "correct": "habe geschafft",
-     "near": "hinbekommen",
-     "wrong": "erreichen",
-     "wrong2": "scheitern"
+     "near": "bin gescheitert",
+     "wrong": "habe aufgegeben",
+     "wrong2": "habe gewartet"
     }
    },
    "themes": [
@@ -2180,15 +2180,15 @@
    "mc": {
     "de_es": {
      "correct": "hacer fila",
-     "near": "hacer cola",
-     "wrong": "esperar turno",
-     "wrong2": "pasar de largo"
+     "near": "salirse de la fila",
+     "wrong": "colarse",
+     "wrong2": "sacar ficha"
     },
     "es_de": {
      "correct": "Schlange stehen",
-     "near": "anstehen",
-     "wrong": "warten bis man dran ist",
-     "wrong2": "sich vordrängeln"
+     "near": "die Reihe verlassen",
+     "wrong": "sich vordrängeln",
+     "wrong2": "einen Nummerzettel ziehen"
     }
    },
    "themes": [
@@ -2221,15 +2221,15 @@
    "mc": {
     "de_es": {
      "correct": "se fue la luz",
-     "near": "se cortó la luz",
-     "wrong": "volvió la luz",
-     "wrong2": "hay apagón"
+     "near": "se fue el agua",
+     "wrong": "se fundió el bombillo",
+     "wrong2": "se apagó la vela"
     },
     "es_de": {
-     "correct": "der Strom ist weg",
-     "near": "der Strom ist ausgefallen",
-     "wrong": "der Strom ist wieder da",
-     "wrong2": "es gibt einen Stromausfall"
+     "correct": "der Strom ist ausgefallen",
+     "near": "die Lampe ist kaputt gegangen",
+     "wrong": "Christus, das Licht hat uns verlassen",
+     "wrong2": "es hat nur geblitzt"
     }
    },
    "themes": [
@@ -2270,9 +2270,9 @@
     },
     "es_de": {
      "correct": "bediene",
-     "near": "sich kümmern um",
-     "wrong": "links liegen lassen",
-     "wrong2": "bedient werden"
+     "near": "lasse warten",
+     "wrong": "bedient werden",
+     "wrong2": "rufe auf"
     }
    }
   },
@@ -2425,15 +2425,15 @@
    "mc": {
     "de_es": {
      "correct": "extraño",
-     "near": "echar de menos",
-     "wrong": "olvidar",
-     "wrong2": "recordar"
+     "near": "rechazo",
+     "wrong": "olvido",
+     "wrong2": "recuerdo"
     },
     "es_de": {
      "correct": "vermisse",
-     "near": "vermissen",
-     "wrong": "vergessen",
-     "wrong2": "sich erinnern"
+     "near": "vergesse",
+     "wrong": "bewundere",
+     "wrong2": "erinnere mich an"
     }
    },
    "themes": [
@@ -3081,9 +3081,9 @@
     },
     "es_de": {
      "correct": "reklamieren",
-     "near": "sich beschweren",
-     "wrong": "beanstanden",
-     "wrong2": "hinnehmen"
+     "near": "hinnehmen",
+     "wrong": "loben",
+     "wrong2": "nachbestellen"
     }
    },
    "themes": [

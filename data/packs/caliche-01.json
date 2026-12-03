@@ -40,9 +40,9 @@
     },
     "es_de": {
      "correct": "Klatsch",
-     "near": "Gerede",
-     "wrong": "Tratsch",
-     "wrong2": "ein Gerücht"
+     "near": "die Wahrheit",
+     "wrong": "ein Kompliment",
+     "wrong2": "eine Meldung"
     }
    },
    "themes": [
@@ -85,9 +85,9 @@
     },
     "es_de": {
      "correct": "super",
-     "near": "spitze",
-     "wrong": "toll",
-     "wrong2": "krass"
+     "near": "schrecklich",
+     "wrong": "langweilig",
+     "wrong2": "gewöhnlich"
     }
    },
    "themes": [
@@ -130,9 +130,9 @@
     },
     "es_de": {
      "correct": "Junge",
-     "near": "Kind",
-     "wrong": "Knirps",
-     "wrong2": "Kumpel"
+     "near": "Polizist",
+     "wrong": "Chef",
+     "wrong2": "alte Frau"
     }
    },
    "themes": [
@@ -308,9 +308,9 @@
     },
     "es_de": {
      "correct": "was geht",
-     "near": "wie geht's",
-     "wrong": "na, wie läuft's",
-     "wrong2": "wie geht es"
+     "near": "was kostet das",
+     "wrong": "wo gehst du hin",
+     "wrong2": "wie spät ist es"
     }
    },
    "themes": [
@@ -444,9 +444,9 @@
     },
     "es_de": {
      "correct": "Mensch!",
-     "near": "Mist!",
-     "wrong": "Wahnsinn",
-     "wrong2": "so ein Problem"
+     "near": "Super!",
+     "wrong": "Endlich!",
+     "wrong2": "Wie schön!"
     }
    },
    "themes": [
@@ -532,10 +532,10 @@
      "wrong2": "perro"
     },
     "es_de": {
-     "correct": "Hund",
-     "near": "Schwein",
-     "wrong": "Geier",
-     "wrong2": "Köter"
+     "correct": "Köter",
+     "near": "die Katze",
+     "wrong": "das Schwein",
+     "wrong2": "der Hahn"
     }
    },
    "themes": [
@@ -666,10 +666,10 @@
      "wrong2": "perdón"
     },
     "es_de": {
-     "correct": "wie bitte",
-     "near": "was sagten Sie",
-     "wrong": "ja, bitte",
-     "wrong2": "Entschuldigung?"
+     "correct": "ja, bitte",
+     "near": "wie bitte",
+     "wrong": "gleich komme ich",
+     "wrong2": "wer ist am Apparat"
     }
    },
    "themes": [
@@ -797,9 +797,9 @@
     },
     "es_de": {
      "correct": "spitze",
-     "near": "super",
-     "wrong": "krass",
-     "wrong2": "toll"
+     "near": "schwach",
+     "wrong": "peinlich",
+     "wrong2": "jämmerlich"
     }
    },
    "themes": [
@@ -842,9 +842,9 @@
     },
     "es_de": {
      "correct": "Dingsbums",
-     "near": "Sache",
-     "wrong": "Ding",
-     "wrong2": "Apparat"
+     "near": "die Rechnung",
+     "wrong": "die Idee",
+     "wrong2": "das Gerücht"
     }
    }
   },
@@ -1051,9 +1051,9 @@
     },
     "es_de": {
      "correct": "Typ",
-     "near": "Trottel",
-     "wrong": "Junge",
-     "wrong2": "Kumpel"
+     "near": "Polizist",
+     "wrong": "Kundin",
+     "wrong2": "Nachbarin"
     }
    },
    "themes": [
@@ -1132,15 +1132,15 @@
    "mc": {
     "de_es": {
      "correct": "chamba",
-     "near": "trabajo",
-     "wrong": "empleo",
-     "wrong2": "pega"
+     "near": "una casa",
+     "wrong": "vacaciones",
+     "wrong2": "un boleto"
     },
     "es_de": {
-     "correct": "Job",
-     "near": "Arbeit",
-     "wrong": "Stelle",
-     "wrong2": "Broterwerb"
+     "correct": "Arbeit",
+     "near": "eine Wohnung",
+     "wrong": "Urlaub",
+     "wrong2": "eine Fahrkarte"
     }
    },
    "themes": [
@@ -1182,9 +1182,9 @@
     },
     "es_de": {
      "correct": "arbeiten",
-     "near": "malochen",
-     "wrong": "schuften",
-     "wrong2": "jobben"
+     "near": "schlafen",
+     "wrong": "feiern",
+     "wrong2": "faulenzen"
     }
    },
    "themes": [
@@ -1503,9 +1503,9 @@
     },
     "es_de": {
      "correct": "dreckig",
-     "near": "schmutzig",
-     "wrong": "dunkel",
-     "wrong2": "hell"
+     "near": "dunkel",
+     "wrong": "hell",
+     "wrong2": "klebrig"
     }
    }
   },
@@ -1856,9 +1856,9 @@
     },
     "es_de": {
      "correct": "gratis",
-     "near": "umsonst",
-     "wrong": "als Geschenk",
-     "wrong2": "gegen Bezahlung"
+     "near": "gegen Bezahlung",
+     "wrong": "auf Rechnung",
+     "wrong2": "zum halben Preis"
     }
    },
    "themes": [
@@ -2068,10 +2068,10 @@
      "wrong2": "yuca"
     },
     "es_de": {
-     "correct": "einfach",
-     "near": "leicht",
-     "wrong": "simpel",
-     "wrong2": "schwierig"
+     "correct": "leicht",
+     "near": "schwierig",
+     "wrong": "unmöglich",
+     "wrong2": "unfair"
     }
    }
   },
@@ -2153,9 +2153,9 @@
     },
     "es_de": {
      "correct": "Knirps",
-     "near": "Junge",
-     "wrong": "Kind",
-     "wrong2": "Kumpel"
+     "near": "Opa",
+     "wrong": "Verkäufer",
+     "wrong2": "Hund"
     }
    },
    "themes": [
@@ -2461,10 +2461,10 @@
      "wrong2": "mire que"
     },
     "es_de": {
-     "correct": "stellen Sie sich vor",
-     "near": "wissen Sie",
-     "wrong": "es ist so, dass",
-     "wrong2": "schauen Sie, dass"
+     "correct": "Wissen Sie",
+     "near": "unterschreiben Sie",
+     "wrong": "passen Sie auf",
+     "wrong2": "denken Sie nicht"
     }
    },
    "themes": [
@@ -2501,15 +2501,15 @@
    "mc": {
     "de_es": {
      "correct": "primero Dios",
-     "near": "si Dios quiere",
+     "near": "si me da la gana",
      "wrong": "ojalá",
-     "wrong2": "con el favor de Dios"
+     "wrong2": "cuando pueda"
     },
     "es_de": {
      "correct": "so Gott will",
-     "near": "so Gott es will",
+     "near": "wenn ich Lust habe",
      "wrong": "hoffentlich",
-     "wrong2": "mit Gottes Hilfe"
+     "wrong2": "wenn das Wetter passt"
     }
    },
    "themes": [
@@ -2595,9 +2595,9 @@
     },
     "es_de": {
      "correct": "gleich",
-     "near": "fast",
-     "wrong": "so gut wie",
-     "wrong2": "sofort"
+     "near": "erst morgen",
+     "wrong": "schon lange",
+     "wrong2": "noch roh"
     }
    },
    "themes": [
@@ -2634,15 +2634,15 @@
    "mc": {
     "de_es": {
      "correct": "ni modo",
-     "near": "qué le vamos a hacer",
-     "wrong": "no hay de otra",
-     "wrong2": "así es la vida"
+     "near": "no puede ser",
+     "wrong": "qué injusto",
+     "wrong2": "hay que reclamar"
     },
     "es_de": {
      "correct": "da kann man nichts machen",
-     "near": "da ist nichts zu machen",
-     "wrong": "so ist das Leben",
-     "wrong2": "anders geht's nicht"
+     "near": "das darf nicht wahr sein",
+     "wrong": "das war Absicht",
+     "wrong2": "dann müssen wir reklamieren"
     }
    },
    "themes": [
@@ -2950,9 +2950,9 @@
     },
     "es_de": {
      "correct": "Quatsch",
-     "near": "Blödsinn reden",
-     "wrong": "lügen",
-     "wrong2": "ernst reden"
+     "near": "die Wahrheit",
+     "wrong": "ernst reden",
+     "wrong2": "Tatsachen"
     }
    },
    "themes": [
@@ -2994,10 +2994,10 @@
      "wrong2": "despacito"
     },
     "es_de": {
-     "correct": "volle Pulle",
-     "near": "auf Hochtouren",
-     "wrong": "mit halber Kraft",
-     "wrong2": "ganz langsam"
+     "correct": "voll aufgedreht",
+     "near": "mit halber Kraft",
+     "wrong": "ganz langsam",
+     "wrong2": "kaum hörbar"
     }
    },
    "themes": [
@@ -3087,9 +3087,9 @@
     },
     "es_de": {
      "correct": "Leute",
-     "near": "Clique",
-     "wrong": "Bande",
-     "wrong2": "Gesellschaft"
+     "near": "Schiedsrichter",
+     "wrong": "leere Ränge",
+     "wrong2": "nur die Mannschaft"
     }
    }
   },
@@ -3124,15 +3124,15 @@
    "mc": {
     "de_es": {
      "correct": "me vale",
-     "near": "me da igual",
-     "wrong": "no me importa",
-     "wrong2": "me preocupa"
+     "near": "me preocupa",
+     "wrong": "me duele",
+     "wrong2": "lo tomo en serio"
     },
     "es_de": {
      "correct": "ist mir wurscht",
-     "near": "ist mir egal",
-     "wrong": "kümmert mich nicht",
-     "wrong2": "macht mir Sorgen"
+     "near": "macht mir Sorgen",
+     "wrong": "geht mir sehr nah",
+     "wrong2": "merke ich mir"
     }
    },
    "themes": [
@@ -3220,9 +3220,9 @@
     },
     "es_de": {
      "correct": "Schluss jetzt",
-     "near": "es reicht",
-     "wrong": "fertig",
-     "wrong2": "nur weiter so"
+     "near": "nur weiter so",
+     "wrong": "das darf so bleiben",
+     "wrong2": "bitte lauter"
     }
    },
    "themes": [
@@ -3265,9 +3265,9 @@
     },
     "es_de": {
      "correct": "baggert an",
-     "near": "flirten",
-     "wrong": "schäkern",
-     "wrong2": "tut uninteressiert"
+     "near": "tut uninteressiert",
+     "wrong": "geht aus dem Weg",
+     "wrong2": "ignoriert sie"
     }
    },
    "themes": [
@@ -3479,9 +3479,9 @@
     },
     "es_de": {
      "correct": "okay",
-     "near": "einverstanden",
-     "wrong": "in Ordnung",
-     "wrong2": "oder nicht"
+     "near": "niemals",
+     "wrong": "erst übermorgen",
+     "wrong2": "nur bar"
     }
    },
    "themes": [
@@ -3522,10 +3522,10 @@
      "wrong2": "cómo le va"
     },
     "es_de": {
-     "correct": "guten Morgen, wie geht's",
-     "near": "guten Morgen, alles gut",
-     "wrong": "guten Tag, wie geht's",
-     "wrong2": "na, wie geht es Ihnen"
+     "correct": "wie geht es Ihnen heute",
+     "near": "schlafen Sie gut",
+     "wrong": "auf Wiedersehen",
+     "wrong2": "wie spät ist es"
     }
    },
    "themes": [
@@ -3741,10 +3741,10 @@
      "wrong2": "cosa"
     },
     "es_de": {
-     "correct": "Sache",
-     "near": "Ding",
-     "wrong": "Angelegenheit",
-     "wrong2": "Gegenstand"
+     "correct": "Ding",
+     "near": "der Preis",
+     "wrong": "die Regel",
+     "wrong2": "die Adresse"
     }
    }
   },
@@ -3784,10 +3784,10 @@
      "wrong2": "ir a merendar"
     },
     "es_de": {
-     "correct": "Pupusas essen gehen",
-     "near": "essen gehen",
-     "wrong": "auf den Markt gehen",
-     "wrong2": "snacken gehen"
+     "correct": "Pupusas essen",
+     "near": "auf den Markt gehen",
+     "wrong": "nur zuschauen",
+     "wrong2": "den Teig kneten"
     }
    },
    "themes": [
@@ -4010,8 +4010,8 @@
     "es_de": {
      "correct": "Ich habe kein Geld dabei",
      "near": "Ich bin pleite",
-     "wrong": "Ich habe Geld dabei",
-     "wrong2": "Ich habe nichts dabei"
+     "wrong": "Mein Portemonnaie macht Urlaub",
+     "wrong2": "Ich zahle in Komplimenten"
     }
    },
    "themes": [

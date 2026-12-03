@@ -3,7 +3,7 @@
 @ la cuerda | die Schnur, das Seil
 R: 2
 ES: cuerda ; soga ; pita ; cadena
-DE: Schnur ; Bindfaden ; Seil ; Kette
+DE: Schnur ; Kette ; Reißverschluss ; Gürtel
 S: Pásame la [[cuerda]] para amarrar las cajas. || Gib mir die [[Schnur]], um die Kisten festzubinden.
 S: Colgamos la ropa en una [[cuerda]] entre dos palos. || Wir hängen die Wäsche an eine [[Leine]] zwischen zwei Pfosten.
 S: A la guitarra se le reventó una [[cuerda]]. || An der Gitarre ist eine [[Saite]] gerissen.
@@ -22,7 +22,7 @@ N: soga = dickes, starkes Seil (zum Ziehen, Anbinden, am Brunnen). Faustregel: c
 T: caliche
 R: 2
 ES: mecate ; lazo ; alambre ; caucho
-DE: Seil ; Strick ; Draht ; Gummiband
+DE: Strick ; Draht ; Gummiband ; Klebeband
 S: Amarra la leña con un [[mecate]]. || Bind das Brennholz mit einem [[Strick]] zusammen.
 S: El perro mordió el [[mecate]] y se soltó. || Der Hund hat den [[Strick]] durchgebissen und sich losgemacht.
 S: Compré diez varas de [[mecate]] en la ferretería. || Ich habe zehn Meter [[Seil]] im Eisenwarenladen gekauft.
@@ -41,7 +41,7 @@ N: lazo = in Mittelamerika oft einfach „Seil“, z. B. die Wäscheleine im Hof
 @ el hilo | der Faden, das Garn
 R: 2
 ES: hilo ; cordón ; cuerda ; alambre
-DE: Faden ; Garn ; Schnur ; Draht
+DE: Faden ; Schnur ; Draht ; Knopf
 S: Necesito [[hilo]] blanco para coser este botón. || Ich brauche weißen [[Faden]], um diesen Knopf anzunähen.
 S: Se me enredó el [[hilo]] de la máquina. || Mir hat sich der [[Faden]] der Nähmaschine verheddert.
 S: Perdí el [[hilo]] de la conversación. || Ich habe den [[Faden]] des Gesprächs verloren.
@@ -59,7 +59,7 @@ N: cordón = Schnürsenkel, Kordel, dünne gedrehte Schnur. Auch Absperrung (cor
 @ la pita | die Bindfaden-Schnur (aus Agave)
 R: 4
 ES: pita ; cuerda ; cinta ; alambre
-DE: Schnur ; Bindfaden ; Klebeband ; Draht
+DE: Bindfaden ; Klebeband ; Draht ; ein Reißverschluss
 S: Amarra las bolsas con [[pita]]. || Bind die Tüten mit [[Bindfaden]] zu.
 S: En el mercado venden rollos de [[pita]] para las piñatas. || Auf dem Markt verkaufen sie Rollen [[Schnur]] für die Piñatas.
 S: La [[pita]] de la piscucha se reventó. || Die [[Schnur]] vom Drachen ist gerissen.
@@ -105,7 +105,7 @@ N: el nudo = Knoten. Knoten machen = hacer un nudo, aufmachen = deshacer / desat
 @ amarrar | festbinden, zubinden
 R: 2
 ES: amarrar ; atar ; desatar ; cortar
-DE: festbinden ; zubinden ; aufmachen ; zuschneiden
+DE: zuzubinden ; aufzumachen ; zuzuschneiden ; wegzuwerfen
 S: ¿Me ayudas a [[amarrar]] las bolsas? || Hilfst du mir, die Tüten [[zuzubinden]]?
 S: [[Amarra]] bien al perro antes de que llegue la visita. || [[Bind]] den Hund gut [[an]], bevor der Besuch kommt.
 S: El caballo estaba [[amarrado]] a un palo. || Das Pferd war an einem Pfosten [[angebunden]].
@@ -114,7 +114,7 @@ N: amarrar = in Lateinamerika das übliche Wort für (fest)binden, anbinden, zub
 @ desatar | losbinden, aufknoten
 R: 3
 ES: desatar ; desanudar ; amarrar ; cortar
-DE: losbinden ; aufknoten ; festzurren ; durchtrennen
+DE: auf ; festzurren ; durchtrennen ; neu knüpfen
 S: No logro [[desatar]] el nudo del mecate. || Ich kriege den Knoten im Seil nicht [[auf]].
 S: [[Desata]] al perro, ya se fueron. || [[Bind]] den Hund [[los]], sie sind schon weg.
 S: Se le [[desataron]] los zapatos. || Ihm sind die Schuhe [[aufgegangen]].
@@ -167,7 +167,7 @@ N: varilla = dünner Stab, meist Metall: Bewehrungseisen auf dem Bau, Schirmstre
 @ el listón | die (Holz-)Latte, die Leiste
 R: 4
 ES: listón ; tablilla ; tabla ; clavo
-DE: Holzlatte ; Leiste ; Brett ; Nagel
+DE: Latte ; Nagel ; Scharnier ; Schloss
 S: Clava un [[listón]] para reforzar la puerta. || Nagel eine [[Latte]] an, um die Tür zu verstärken.
 S: El techo de lámina va sobre [[listones]] de madera. || Das Wellblechdach liegt auf Holz[[latten]].
 S: Le puse un [[listón]] rojo al pelo de la niña. || Ich habe dem Mädchen ein rotes [[Band]] ins Haar gemacht.
@@ -212,7 +212,7 @@ N: tronco = Baumstamm (auch Rumpf beim Menschen). Ordnung: tronco (Stamm) → ra
 @ el poste | der Mast, der Pfosten
 R: 3
 ES: poste ; pilar ; árbol ; cerco
-DE: Mast ; Pfosten ; Baum ; Zaun
+DE: Strommast ; Schornstein ; Baum ; Zaun
 S: Se cayó un [[poste]] de luz en la esquina. || An der Ecke ist ein Strom[[mast]] umgefallen.
 S: Amarramos la hamaca a un [[poste]]. || Wir haben die Hängematte an einen [[Pfosten]] gebunden.
 S: El perro se orina en cada [[poste]]. || Der Hund pinkelt an jeden [[Pfahl]].
@@ -221,7 +221,7 @@ N: poste = Mast, Pfosten (Strom, Telefon, Zaun). Achtung: el postre = Nachtisch.
 @ la estaca | der Pflock, der Pfahl
 R: 4
 ES: estaca ; poste ; piedra ; cuerda
-DE: Pflock ; Pfahl ; Stein ; Schnur
+DE: Pflock ; Stein ; Schnur ; Blumentopf
 S: Clava una [[estaca]] al lado del tomate para que no se caiga. || Schlag einen [[Pflock]] neben der Tomate ein, damit sie nicht umfällt.
 S: Marcaron el terreno con [[estacas]]. || Sie haben das Grundstück mit [[Pflöcken]] abgesteckt.
 S: Amarra la cabra a la [[estaca]]. || Bind die Ziege an den [[Pflock]].

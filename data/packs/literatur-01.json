@@ -487,10 +487,10 @@
      "wrong2": "vacío de"
     },
     "es_de": {
-     "correct": "erfüllt, überflutet",
-     "near": "erfüllt von",
-     "wrong": "voll von",
-     "wrong2": "leer von"
+     "correct": "erfüllt",
+     "near": "leer von",
+     "wrong": "abgedichtet gegen",
+     "wrong2": "versteckt vor"
     }
    }
   },
@@ -662,10 +662,10 @@
      "wrong2": "doblado"
     },
     "es_de": {
-     "correct": "schief",
-     "near": "verdreht",
-     "wrong": "gerade",
-     "wrong2": "verbogen"
+     "correct": "schiefes",
+     "near": "gerades",
+     "wrong": "offenes",
+     "wrong2": "verlegenes"
     }
    }
   },
@@ -1012,10 +1012,10 @@
      "wrong2": "quedarse atrás"
     },
     "es_de": {
-     "correct": "ihm gleichkommen",
-     "near": "ihn erreichen",
-     "wrong": "ihn übertreffen",
-     "wrong2": "hinter ihm zurückbleiben"
+     "correct": "ihm das Wasser reichen",
+     "near": "ihn übertreffen",
+     "wrong": "hinter ihm zurückbleiben",
+     "wrong2": "ihn ersetzen"
     }
    }
   },
@@ -1852,10 +1852,10 @@
      "wrong2": "sombreado"
     },
     "es_de": {
-     "correct": "finster",
-     "near": "düster",
-     "wrong": "hell",
-     "wrong2": "schattig"
+     "correct": "finsterer",
+     "near": "heller",
+     "wrong": "bunter",
+     "wrong2": "einladender"
     }
    }
   },
@@ -1917,14 +1917,14 @@
    "mc": {
     "de_es": {
      "correct": "de puntillas",
-     "near": "en puntas de pie",
-     "wrong": "a grandes pasos",
+     "near": "de rodillas",
+     "wrong": "con botas pesadas",
      "wrong2": "arrastrando los pies"
     },
     "es_de": {
      "correct": "auf Zehenspitzen",
-     "near": "auf den Zehenspitzen",
-     "wrong": "mit großen Schritten",
+     "near": "auf den Knien",
+     "wrong": "mit schweren Stiefeln",
      "wrong2": "schlurfend"
     }
    }
