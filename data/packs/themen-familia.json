@@ -26,7 +26,7 @@
      "de": "[[Mein Schwiegervater]] geht mit den Hunden jagen."
     }
    ],
-   "note": "el suegro / la suegra = Schwiegervater / Schwiegermutter. los suegros = die Schwiegereltern. echar la mano = zur Hand gehen, helfen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Mi suegra",
@@ -67,7 +67,7 @@
      "de": "Alle [[Schwäger]] sind zum Fest gekommen."
     }
    ],
-   "note": "el cuñado / la cuñada = Schwager / Schwägerin (Partner eines Geschwisters, oder Geschwister des Partners).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Mi cuñado",
@@ -108,7 +108,7 @@
      "de": "Sie ist zufrieden mit [[ihrer Schwiegertochter]], sie sagt, sie sei sehr aufmerksam."
     }
    ],
-   "note": "el yerno = Schwiegersohn. la nuera = Schwiegertochter. atento / atenta = aufmerksam, zuvorkommend.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El yerno",
@@ -149,7 +149,7 @@
      "de": "Sie vermisst [[ihre Enkel]] sehr, die weit weg wohnen."
     }
    ],
-   "note": "el nieto / la nieta = Enkel / Enkelin. los nietos oft gemischt. primer grado = erste Klasse.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El nieto",
@@ -190,7 +190,7 @@
      "de": "Die Paten müssen dasein, nicht nur [[der Patensohn]]."
     }
    ],
-   "note": "el ahijado / la ahijada = Patenkind. el padrino / la madrina = Pate / Patin (siehe nächste Karte). In SV und Lateinamerika eine enge, oft lebenslange Bindung.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El ahijado",
@@ -231,7 +231,7 @@
      "de": "[[Die Paten]] des Kindes kommen am Samstag zu Besuch."
     }
    ],
-   "note": "el padrino / la madrina = Pate / Patin (Taufe, auch Firmung, Hochzeit). los padrinos = das Patenpaar. In der Region oft mit konkreten Pflichten (Schule, Feste) verbunden.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El padrino",
@@ -275,7 +275,7 @@
      "de": "Unter [[Taufpaten der Familie]] hilft man sich, wenn es eng wird."
     }
    ],
-   "note": "el compadre / la comadre ist die Anrede und Beziehung zwischen den Eltern eines Kindes und dessen Taufpaten: der Taufpate meines Kindes, bzw. der Vater meines Patenkinds. In ganz Lateinamerika gebräuchlich, in El Salvador fest im Alltag; umgangssprachlich auch für einen engen Kumpel.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El compadre",
@@ -316,7 +316,7 @@
      "de": "Herzlichen Glückwunsch zum [[Geburtstag]], möge er schön werden."
     }
    ],
-   "note": "el cumpleaños ist immer Singular (auch als Fest). que los cumpla feliz = typischer Wunsch („mögen Sie sie glücklich vollenden“, nämlich die Jahre).",
+   "note": "Immer Singular, auch als Fest.",
    "mc": {
     "de_es": {
      "correct": "el cumpleaños",
@@ -357,7 +357,7 @@
      "de": "Die [[Weihnachts]]beleuchtung ist auf dem Platz schon angebracht."
     }
    ],
-   "note": "la Navidad = Weihnachten (oft ohne Artikel: en Navidad). las Navidades = die Weihnachtstage / Feiertage. el pueblo hier = Heimatort, Dorf.",
+   "note": "Oft ohne Artikel: en Navidad.",
    "mc": {
     "de_es": {
      "correct": "la Navidad",
@@ -401,19 +401,19 @@
      "de": "Gehen Sie zur [[Vorweihnachtsfeier]] im Viertel?"
     }
    ],
-   "note": "la posada = vorweihnachtliches Nachbarschaftsfest in Lateinamerika (auch in El Salvador): oft neun Abende, Lieder vom Anklopfen auf der Suche nach einer Herberge, dazu eine Süßigkeitenfigur und Punsch. Das Wort heißt sonst auch „Unterkunft, Herberge“.",
+   "note": "Neun Abende vor Weihnachten, mit Liedern vom Anklopfen bei der Herbergssuche.",
    "mc": {
     "de_es": {
      "correct": "la posada",
      "near": "la novena",
      "wrong": "la kermés",
-     "wrong2": "la fiesta del barrio"
+     "wrong2": "la piñata"
     },
     "es_de": {
      "correct": "die Vorweihnachtsfeier",
-     "near": "die Adventsfeier",
+     "near": "die Weihnachtsgans",
      "wrong": "die Novene",
-     "wrong2": "die Nachbarschaftsfeier"
+     "wrong2": "die Christmette"
     }
    },
    "themes": [
@@ -445,19 +445,19 @@
      "de": "Beim Geburtstag darf [[die Süßigkeitenfigur]] nicht fehlen."
     }
    ],
-   "note": "la piñata = mit Süßigkeiten gefüllte Figur aus Pappmaché oder Ton, die man blind zerschlägt (Kinderfeste, Vorweihnachtsfeiern). Im Deutschen sagt man oft ebenfalls „Piñata“. cipote (Caliche) = Kind. reventar = zerplatzen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la piñata",
      "near": "la bolsa de dulces",
-     "wrong": "la figura de cartón",
+     "wrong": "la torta de cumpleaños",
      "wrong2": "la sorpresa de papel"
     },
     "es_de": {
      "correct": "die Süßigkeitenfigur",
      "near": "die Süßigkeitentüte",
-     "wrong": "die Festfigur",
-     "wrong2": "die Pappfigur"
+     "wrong": "die Geburtstagstorte",
+     "wrong2": "die Schultüte"
     }
    },
    "themes": [
@@ -489,7 +489,7 @@
      "de": "Beim [[Patronatsfest]] stellt man einen geschmierten Kletterbaum auf."
     }
    ],
-   "note": "las fiestas patronales = mehrtägiges Ortsfest zu Ehren des Schutzheiligen (Messe, Prozession, Musik, Essen, oft Spielstände). typisch für ganz Mittelamerika. el palo encebado = geschmierter Kletterbaum (preisgekrönt, wer oben ankommt).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "las fiestas patronales",
@@ -534,7 +534,7 @@
      "de": "Der Preis hängt oben an [[dem geschmierten Kletterbaum]]."
     }
    ],
-   "note": "In El Salvador (und der Region) ein typisches Festspiel: ein hoher, mit Fett oder Seife glatt gemachter Stamm, oben ein Preis. encebado = mit Unschlitt / Fett eingerieben.",
+   "note": "Hoher, mit Fett oder Seife glatt gemachter Stamm, oben ein Preis.",
    "mc": {
     "de_es": {
      "correct": "el palo encebado",
@@ -578,19 +578,19 @@
      "de": "Der Abschluss [[wurde]] mit einem Umtrunk [[gefeiert]]."
     }
    ],
-   "note": "festear = feiern, begehen (Fest, Geburtstag, Abschluss). una parranda = Umtrunk, ausgelassenes Beisammensein. el Año Nuevo = Silvester / Neujahr.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Festejamos en casa",
      "near": "Festejamos en el salón",
      "wrong": "Festejamos en el restaurante",
-     "wrong2": "Festejamos en el parque"
+     "wrong2": "Festejamos en el volcán"
     },
     "es_de": {
      "correct": "Wir feiern zu Hause",
      "near": "Wir feiern im Saal",
      "wrong": "Wir feiern im Restaurant",
-     "wrong2": "Wir feiern im Hof"
+     "wrong2": "Wir feiern im Vulkan"
     }
    },
    "themes": [
@@ -619,7 +619,7 @@
      "de": "[[Von wem]] fragen Sie / in wessen Auftrag?"
     }
    ],
-   "note": "de parte de = von, im Namen von, als Gruß oder Beigabe. typisch beim Überbringen von Geschenken, Nachrichten und Anrufen. ¿De parte de quién? = Wer ist am Apparat / in wessen Auftrag?",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "de parte de",
@@ -660,7 +660,7 @@
      "de": "Verstehen Sie sich gut mit [[dem Schwiegervater]]?"
     }
    ],
-   "note": "el suegro = Schwiegervater. la suegra = Schwiegermutter. los suegros = die Schwiegereltern.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El suegro",
@@ -701,7 +701,7 @@
      "de": "[[Die Schwiegertochter]] und der Schwiegersohn wechseln sich ab, die Schwiegereltern zu fahren."
     }
    ],
-   "note": "la nuera = Schwiegertochter. el yerno = Schwiegersohn. Zusammen mit suegro / suegra das Schwiegersystem.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "La nuera",
@@ -742,7 +742,7 @@
      "de": "Kommt [[Ihre Schwägerin]] zur Posada?"
     }
    ],
-   "note": "la cuñada = Schwägerin. el cuñado = Schwager. los cuñados kann beide meinen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "La cuñada",
@@ -783,7 +783,7 @@
      "de": "Ich habe meine Schwester gebeten, [[Patin]] des Mädchens zu sein."
     }
    ],
-   "note": "la madrina = Patin. el padrino = Pate. los padrinos = beide. Dazu: el ahijado / la ahijada.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "La madrina",
@@ -827,7 +827,7 @@
      "de": "Unter [[Taufpatinnen der Familie]] hilft man sich mit den Kindern."
     }
    ],
-   "note": "la comadre / el compadre ist die Anrede und Beziehung zwischen den Eltern eines Kindes und dessen Taufpatin bzw. Taufpaten: die Taufpatin meines Kindes, bzw. die Mutter meines Patenkinds. Im Alltag oft auch eine enge vertraute Anrede.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la comadre",
@@ -868,7 +868,7 @@
      "de": "[[Mein Neffe]] ist schon zehn."
     }
    ],
-   "note": "el sobrino = Neffe. la sobrina = Nichte. los sobrinos kann beide meinen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El sobrino",
@@ -909,7 +909,7 @@
      "de": "[[Mein Onkel]] wohnt in Santa Ana."
     }
    ],
-   "note": "el tío = Onkel. la tía = Tante (eigene Karte). In Lateinamerika sagt man tío / tía oft auch zu engen älteren Bekannten, nicht nur zur Verwandtschaft.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El tío",
@@ -950,7 +950,7 @@
      "de": "[[Meine Tante]] kommt zu Festen immer früh."
     }
    ],
-   "note": "la tía = Tante. el tío = Onkel. los tíos = Onkel und Tanten zusammen. Auch als vertraute Anrede für ältere Frauen üblich.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "La tía",
@@ -991,7 +991,7 @@
      "de": "Kommt [[Ihr Cousin]] zur Feier?"
     }
    ],
-   "note": "el primo = Cousin. la prima = Cousine. primos hermanos = Cousins ersten Grades. parranda = eine Feier, Sauftour.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El primo",
@@ -1032,7 +1032,7 @@
      "de": "[[Meine Cousine]] und ich sind zusammen aufgewachsen."
     }
    ],
-   "note": "la prima = Cousine. el primo = Cousin. criarse = aufwachsen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "La prima",
@@ -1073,7 +1073,7 @@
      "de": "Nach [[der Hochzeit]] gibt es Essen und Tanz."
     }
    ],
-   "note": "la boda = Hochzeit, Feier der Eheschließung. el casamiento ähnlich. civil = standesamtlich, por iglesia = kirchlich. Nicht verwechseln mit velorio (Totenwache).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "La boda",
@@ -1114,7 +1114,7 @@
      "de": "Nach [[der Taufe]] gibt es zu Hause ein Mittagessen."
     }
    ],
-   "note": "el bautizo = Taufe und meist auch das Fest danach. el bautismo ist eher das Sakrament selbst. Dazu: padrino, madrina, ahijado.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El bautizo",

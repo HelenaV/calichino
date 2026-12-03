@@ -26,19 +26,19 @@
      "de": "Dieser [[Reifen]] ist schon glatt, er hat kein Profil mehr."
     }
    ],
-   "note": "In Lateinamerika (inkl. SV) la llanta = Reifen. In Spanien: el neumático; la llanta dort = Felge. lisa = glatt (abgefahren). el labrado = Profil.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "La llanta",
      "near": "La lanta",
      "wrong": "La yanta",
-     "wrong2": "hay mucho tráfico"
+     "wrong2": "La llama"
     },
     "es_de": {
      "correct": "der Reifen",
      "near": "der Ersatzreifen",
-     "wrong": "hat eine Reifenpanne",
-     "wrong2": "der Stau"
+     "wrong": "der Luftballon",
+     "wrong2": "der Kühler"
     }
    },
    "themes": [
@@ -67,19 +67,19 @@
      "de": "Man muss auch [[den Ersatzreifen]] aufpumpen."
     }
    ],
-   "note": "In SV und Mexiko: llanta de refacción. In anderen Ländern oft llanta de repuesto / rueda de repuesto. inflar = aufpumpen. pincharse = eine Panne haben.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la llanta de refacción",
      "near": "la lanta de refacción",
      "wrong": "la yanta de refacción",
-     "wrong2": "La llanta"
+     "wrong2": "la lancha de refacción"
     },
     "es_de": {
      "correct": "der Ersatzreifen",
      "near": "der Reifen",
-     "wrong": "hat eine Reifenpanne",
-     "wrong2": "der Stau"
+     "wrong": "der Ersatzschlüssel",
+     "wrong2": "der Ersatzspieler"
     }
    },
    "themes": [
@@ -108,19 +108,19 @@
      "de": "Wenn Sie [[eine Reifenpanne haben]], nehmen Sie den Ersatzreifen."
     }
    ],
-   "note": "pincharse la llanta (LatAm) = eine Reifenpanne haben. In Spanien: pinchar una rueda. gustar-Konstruktion: se le pinchó.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "se le pinchó la llanta",
      "near": "se le pinchó la lanta",
      "wrong": "se le pinchó la yanta",
-     "wrong2": "La llanta"
+     "wrong2": "se le pinchó el globo"
     },
     "es_de": {
      "correct": "hat eine Reifenpanne",
-     "near": "der Reifen",
-     "wrong": "der Ersatzreifen",
-     "wrong2": "die Bremse"
+     "near": "hat die Hupe verloren",
+     "wrong": "hat einen Fahrgast verloren",
+     "wrong2": "hat einen Luftballon platzen lassen"
     }
    },
    "themes": [
@@ -149,18 +149,18 @@
      "de": "Treten Sie sofort [[auf die Bremse]], da kommt ein Hund."
     }
    ],
-   "note": "el freno = Bremse. el freno de mano = Handbremse. pisar el freno = auf die Bremse treten. el cerro = Hügel, Anhöhe.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el freno",
      "near": "el acelerador",
      "wrong": "el embrague",
-     "wrong2": "el pedal"
+     "wrong2": "el limpiaparabrisas"
     },
     "es_de": {
      "correct": "die Bremse",
      "near": "die Kupplung",
-     "wrong": "die Pedalerie",
+     "wrong": "die Scheibenwischer",
      "wrong2": "die Gangschaltung"
     }
    },
@@ -190,19 +190,19 @@
      "de": "Um diese Zeit ist auf dem Boulevard immer [[Stau]]."
     }
    ],
-   "note": "el atasco = Stau (auch Verstopfung einer Leitung). Auch: hay mucho tráfico / está tramado (SV, umgangssprachlich). el desvío = Abfahrt, Umleitung.",
+   "note": "Umgangssprachlich in SV auch: está tramado.",
    "mc": {
     "de_es": {
      "correct": "el atasco",
-     "near": "se le pinchó la llanta",
-     "wrong": "el freno",
-     "wrong2": "hay mucho tráfico"
+     "near": "el atajo",
+     "wrong": "el atún",
+     "wrong2": "el atraso"
     },
     "es_de": {
      "correct": "der Stau",
-     "near": "der Reifen",
-     "wrong": "der Ersatzreifen",
-     "wrong2": "hat eine Reifenpanne"
+     "near": "der Blitzer",
+     "wrong": "der Kreisverkehr",
+     "wrong2": "der Tunnel"
     }
    },
    "themes": [
@@ -231,17 +231,17 @@
      "de": "Heute [[ist nicht viel Verkehr]], wir sind schnell da."
     }
    ],
-   "note": "el tráfico = Verkehr (Straßen). Nicht „el tráfico de drogas“ verwechseln, das ist der Handel. Alternativen: hay bastante movimiento, está congestionado.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "hay mucho tráfico",
-     "near": "hay un atasco",
+     "near": "hay tráfico de influencias",
      "wrong": "hay poco tráfico",
      "wrong2": "está despejado el tráfico"
     },
     "es_de": {
      "correct": "es ist viel Verkehr",
-     "near": "es ist Stau",
+     "near": "es gibt Vetternwirtschaft",
      "wrong": "es ist wenig Verkehr",
      "wrong2": "die Straße ist frei"
     }
@@ -275,19 +275,19 @@
      "de": "Wo kann man hier [[parken]]?"
     }
    ],
-   "note": "parquear ist in Mittelamerika und der Karibik die übliche Form (auch México: estacionar / parquear). In Spanien: aparcar. la portería = Einfahrt, Tor, auch Fußballtor.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Parqueé aquí",
-     "near": "La llanta",
-     "wrong": "la llanta de refacción",
-     "wrong2": "se le pinchó la llanta"
+     "near": "Parkeé aquí",
+     "wrong": "Parqueo aquí",
+     "wrong2": "Me bañé aquí"
     },
     "es_de": {
      "correct": "ich habe hier geparkt",
-     "near": "der Reifen",
-     "wrong": "der Ersatzreifen",
-     "wrong2": "hat eine Reifenpanne"
+     "near": "ich habe hier gewohnt",
+     "wrong": "ich habe hier gewendet",
+     "wrong2": "ich habe hier gebadet"
     }
    },
    "themes": [
@@ -319,19 +319,19 @@
      "de": "Stellen Sie das Auto auf den hinteren [[Parkplatz]]."
     }
    ],
-   "note": "el parqueo (CA, Karibik) = Parkplatz und das Parken selbst. In anderen Ländern: el estacionamiento / el aparcamiento. techado = überdacht.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el parqueo",
      "near": "el volante",
-     "wrong": "el atasco",
+     "wrong": "el parque",
      "wrong2": "el túmulo"
     },
     "es_de": {
      "correct": "der Parkplatz",
-     "near": "der Reifen",
-     "wrong": "der Ersatzreifen",
-     "wrong2": "hat eine Reifenpanne"
+     "near": "der Parkwächter",
+     "wrong": "der Spielplatz",
+     "wrong2": "der Hinterhof"
     }
    },
    "themes": [
@@ -364,19 +364,19 @@
      "de": "Sie haben [[die Bodenschwellen]] gelb gestrichen, damit man sie sieht."
     }
    ],
-   "note": "In El Salvador (und Teilen Mittelamerikas) el túmulo = künstliche Bodenschwelle zum Langsamfahren. In anderen Ländern: el reductor / tope / policía acostado / badén. der Túmulo heißt sonst auch Grabhügel.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el túmulo",
-     "near": "el tope",
-     "wrong": "el bache",
-     "wrong2": "el resalto"
+     "near": "el tumulto",
+     "wrong": "el túnel",
+     "wrong2": "el bache"
     },
     "es_de": {
      "correct": "die Bodenschwelle",
-     "near": "die Schwelle",
-     "wrong": "die Bodenwelle",
-     "wrong2": "die Fahrbahnrippe"
+     "near": "die Baustelle",
+     "wrong": "die Mautstelle",
+     "wrong2": "die Schlucht"
     }
    },
    "themes": [
@@ -405,7 +405,7 @@
      "de": "Wie viel haben sie in [[den Tank]] gefüllt?"
     }
    ],
-   "note": "el tanque = Tank (Auto, auch Wassertank). cargar gasolina = tanken. en reserva = auf der Reserve.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el tanque",
@@ -415,9 +415,9 @@
     },
     "es_de": {
      "correct": "der Tank",
-     "near": "der Reifen",
-     "wrong": "der Ersatzreifen",
-     "wrong2": "hat eine Reifenpanne"
+     "near": "der Panzer",
+     "wrong": "der Kühler",
+     "wrong2": "der Kanister"
     }
    },
    "themes": [
@@ -446,19 +446,19 @@
      "de": "Heute [[ist das Benzin teuer]], ich [[tanke]] lieber nur für zehn Dollar."
     }
    ],
-   "note": "In SV und weiten Teilen Lateinamerikas: cargar gasolina / cargar combustible. In Spanien: poner gasolina / repostar. la gasolinera = Tankstelle.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "cargar gasolina",
-     "near": "La llanta",
-     "wrong": "la llanta de refacción",
-     "wrong2": "se le pinchó la llanta"
+     "near": "cargar el celular",
+     "wrong": "cargar la cuenta",
+     "wrong2": "cargar con la suegra"
     },
     "es_de": {
      "correct": "tanken",
-     "near": "der Reifen",
-     "wrong": "der Ersatzreifen",
-     "wrong2": "hat eine Reifenpanne"
+     "near": "tanzen",
+     "wrong": "tauchen",
+     "wrong2": "tauschen"
     }
    },
    "themes": [
@@ -487,19 +487,19 @@
      "de": "Er hat [[die Abfahrt]] verpasst und musste wenden."
     }
    ],
-   "note": "el desvío = Abfahrt, Abzweig, Umleitung. dar la vuelta = wenden, umkehren. Se pasó = er/sie ist drüber hinaus / hat es verpasst.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el desvío",
-     "near": "el rodeo",
+     "near": "el desayuno",
      "wrong": "el atajo",
-     "wrong2": "el recorte"
+     "wrong2": "el desfile"
     },
     "es_de": {
      "correct": "die Abfahrt",
-     "near": "die direkte Strecke",
+     "near": "die Abkürzung",
      "wrong": "die Brücke selbst",
-     "wrong2": "den Parkplatz"
+     "wrong2": "die Raststätte"
     }
    },
    "themes": [
@@ -528,19 +528,19 @@
      "de": "Der Lastwagen kann in dieser Straße nicht [[wenden]]."
     }
    ],
-   "note": "dar la vuelta = wenden, umkehren, auch „eine Runde drehen“. la cuadra = Straßenblock. Nicht verwechseln mit dar una vuelta = einen Spaziergang / eine Spritztour machen.",
+   "note": "Nicht mit dar una vuelta (Spritztour) verwechseln.",
    "mc": {
     "de_es": {
      "correct": "dé la vuelta",
-     "near": "La llanta",
-     "wrong": "la llanta de refacción",
-     "wrong2": "se le pinchó la llanta"
+     "near": "dé una vuelta",
+     "wrong": "dé la espalda",
+     "wrong2": "dé las gracias"
     },
     "es_de": {
      "correct": "wenden Sie",
-     "near": "der Reifen",
-     "wrong": "der Ersatzreifen",
-     "wrong2": "hat eine Reifenpanne"
+     "near": "drehen Sie eine Runde",
+     "wrong": "geben Sie Gas",
+     "wrong2": "fegen Sie die Kreuzung"
     }
    },
    "themes": [
@@ -569,19 +569,19 @@
      "de": "Er hat dem Bus nicht [[Vorfahrt gewährt]], und sie wären fast zusammengestoßen."
     }
    ],
-   "note": "ceder el paso = Vorfahrt gewähren (Verkehrsschild international). la intersección = Kreuzung. chocar = zusammenstoßen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "ceda el paso",
-     "near": "La llanta",
-     "wrong": "la llanta de refacción",
-     "wrong2": "se le pinchó la llanta"
+     "near": "cierre el paso",
+     "wrong": "ceda el pastel",
+     "wrong2": "pase de largo"
     },
     "es_de": {
      "correct": "gewähren Sie Vorfahrt",
-     "near": "der Reifen",
-     "wrong": "der Ersatzreifen",
-     "wrong2": "hat eine Reifenpanne"
+     "near": "versperren Sie den Weg",
+     "wrong": "reichen Sie den Kuchen",
+     "wrong2": "fahren Sie einfach durch"
     }
    },
    "themes": [
@@ -610,19 +610,19 @@
      "de": "Zum Glück war es ein leichter [[Zusammenstoß]], niemand wurde verletzt."
     }
    ],
-   "note": "el choque = Zusammenstoß, (meist leichterer) Unfall. el accidente ist allgemeiner / oft schwerer. el guardafango (SV/CA) = Kotflügel, Spanien: el guardabarros. abollado = verbeult.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el choque",
      "near": "el atasco",
-     "wrong": "el túmulo",
-     "wrong2": "el tanque"
+     "wrong": "el chorro",
+     "wrong2": "el chocolate"
     },
     "es_de": {
      "correct": "der Zusammenstoß",
-     "near": "der Reifen",
-     "wrong": "der Ersatzreifen",
-     "wrong2": "hat eine Reifenpanne"
+     "near": "der Stau",
+     "wrong": "der Streik",
+     "wrong2": "der Schokoriegel"
     }
    },
    "themes": [
@@ -651,19 +651,19 @@
      "de": "Wer [[vorsichtig fährt]], kommt auch an, nur etwas später."
     }
    ],
-   "note": "manejar = fahren (LatAm; Spanien: conducir). resbalosa = rutschig. la curva = Kurve.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "maneje con cuidado",
-     "near": "La llanta",
-     "wrong": "la llanta de refacción",
-     "wrong2": "se le pinchó la llanta"
+     "near": "mande con cuidado",
+     "wrong": "maneje con candado",
+     "wrong2": "maneje con cariño"
     },
     "es_de": {
      "correct": "fahren Sie vorsichtig",
-     "near": "der Reifen",
-     "wrong": "der Ersatzreifen",
-     "wrong2": "hat eine Reifenpanne"
+     "near": "schicken Sie vorsichtig",
+     "wrong": "fahren Sie mit Vorhängeschloss",
+     "wrong2": "fahren Sie liebevoll"
     }
    },
    "themes": [
@@ -692,7 +692,7 @@
      "de": "[[Das Lenkrad]] geht schwergängig, man muss die Lenkung prüfen."
     }
    ],
-   "note": "el volante = Lenkrad. la dirección hier = Lenkung. tenso = verkrampft, zu fest.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el volante",
@@ -702,9 +702,9 @@
     },
     "es_de": {
      "correct": "das Lenkrad",
-     "near": "das Hornknopf",
-     "wrong": "das Armaturenbrett",
-     "wrong2": "das Lenkgestänge"
+     "near": "das Armaturenbrett",
+     "wrong": "das Handschuhfach",
+     "wrong2": "das Steuerbord"
     }
    },
    "themes": [
@@ -733,19 +733,19 @@
      "de": "Dieses Auto hat ein sehr empfindliches [[Gaspedal]]."
     }
    ],
-   "note": "el acelerador = Gaspedal. pisar = treten. el túmulo = die Bodenschwelle, das Bremsschwell.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el acelerador",
      "near": "el freno",
      "wrong": "el embrague",
-     "wrong2": "el pedal"
+     "wrong2": "el radio"
     },
     "es_de": {
      "correct": "das Gaspedal",
      "near": "das Bremspedal",
      "wrong": "das Kupplungspedal",
-     "wrong2": "das Pedal"
+     "wrong2": "das Radio"
     }
    },
    "themes": [
@@ -777,19 +777,19 @@
      "de": "Der Ersatzreifen liegt unter [[dem Kofferraum]]."
     }
    ],
-   "note": "la cajuela (Mexiko und Mittelamerika) = Kofferraum. In anderen Ländern: el baúl / el maletero.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la cajuela",
-     "near": "La llanta",
-     "wrong": "la llanta de refacción",
-     "wrong2": "se le pinchó la llanta"
+     "near": "la cajera",
+     "wrong": "la caja de cambios",
+     "wrong2": "la guantera"
     },
     "es_de": {
      "correct": "der Kofferraum",
-     "near": "der Reifen",
-     "wrong": "der Ersatzreifen",
-     "wrong2": "hat eine Reifenpanne"
+     "near": "der Kassierer",
+     "wrong": "der Kühlschrank",
+     "wrong2": "der Aschenbecher"
     }
    },
    "themes": [
@@ -818,7 +818,7 @@
      "de": "Die Wischer an [[der Windschutzscheibe]] wischen nicht mehr gut."
     }
    ],
-   "note": "el parabrisas = Windschutzscheibe. los limpiadores / las plumillas = Scheibenwischer. I should fix agreement: ya no barren.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el parabrisas",
@@ -830,7 +830,7 @@
      "correct": "die Windschutzscheibe",
      "near": "die Seitenscheibe",
      "wrong": "die Heckscheibe",
-     "wrong2": "die Frontscheibe"
+     "wrong2": "die Sonnenbrille"
     }
    },
    "themes": [
@@ -859,19 +859,19 @@
      "de": "Fragen Sie [[den Mechaniker]], wie lange die Reparatur dauert."
     }
    ],
-   "note": "el mecánico / la mecánica = Kfz-Mechaniker(in). el arreglo = die Reparatur. cambiar el aceite = Ölwechsel.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El mecánico",
-     "near": "el semáforo",
-     "wrong": "Parqueé aquí",
-     "wrong2": "el parqueo"
+     "near": "El electricista",
+     "wrong": "El mesero",
+     "wrong2": "El vendedor"
     },
     "es_de": {
      "correct": "der Mechaniker",
-     "near": "der Reifen",
-     "wrong": "der Ersatzreifen",
-     "wrong2": "hat eine Reifenpanne"
+     "near": "der Elektriker",
+     "wrong": "der Kellner",
+     "wrong2": "der Verkäufer"
     }
    },
    "themes": [
@@ -900,19 +900,19 @@
      "de": "Ohne [[Führerschein]] leiht man Ihnen das Auto nicht."
     }
    ],
-   "note": "la licencia de conducir = Führerschein. vencerse = ablaufen. parar hier = anhalten (Kontrolle). rentar = vermieten (LatAm).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la licencia de conducir",
-     "near": "La llanta",
-     "wrong": "la llanta de refacción",
-     "wrong2": "se le pinchó la llanta"
+     "near": "la tarjeta de circulación",
+     "wrong": "la licencia de pesca",
+     "wrong2": "la tarjeta de crédito"
     },
     "es_de": {
      "correct": "der Führerschein",
-     "near": "der Reifen",
-     "wrong": "der Ersatzreifen",
-     "wrong2": "hat eine Reifenpanne"
+     "near": "der Fahrzeugschein",
+     "wrong": "der Angelschein",
+     "wrong2": "der Impfschein"
     }
    },
    "themes": [
@@ -941,7 +941,7 @@
      "de": "Er ist über [[die Ampel]] gefahren, und sie haben ihm ein Bußgeld gegeben."
     }
    ],
-   "note": "el semáforo = Ampel. en rojo / en verde / en amarillo. pasarse el semáforo = über rot fahren. la multa = das Bußgeld (Amt).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el semáforo",
@@ -982,7 +982,7 @@
      "de": "Eine [[Spur]] ist wegen eines Unfalls gesperrt."
     }
    ],
-   "note": "el carril = Fahrspur. adelantar = überholen. el choque = Zusammenstoß, (meist leichterer) Unfall.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el carril",
@@ -1026,13 +1026,13 @@
      "de": "[[Die Hupe]] geht nicht, man muss sie prüfen."
     }
    ],
-   "note": "el pito (LatAm, inkl. SV) = Hupe. tocar pito = hupen. la pita = Bindfaden – gleiches Wort, andere Bedeutung.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el pito",
-     "near": "el claxon",
+     "near": "el pico",
      "wrong": "el timbre",
-     "wrong2": "el avisador"
+     "wrong2": "el pistón"
     },
     "es_de": {
      "correct": "die Hupe",
@@ -1070,19 +1070,19 @@
      "de": "Der Bus [[hat gehupt]], damit der Hund zur Seite geht."
     }
    ],
-   "note": "tocar pito = hupen (Mittelamerika, Karibik, Anden). In Spanien: tocar / dar el claxon. a lo loco = unbesonnen, wild.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Toque pito",
-     "near": "La llanta",
-     "wrong": "la llanta de refacción",
-     "wrong2": "se le pinchó la llanta"
+     "near": "Toque piso",
+     "wrong": "Toque la puerta",
+     "wrong2": "Toque la guitarra"
     },
     "es_de": {
      "correct": "hupen Sie",
-     "near": "der Reifen",
-     "wrong": "der Ersatzreifen",
-     "wrong2": "hat eine Reifenpanne"
+     "near": "klopfen Sie",
+     "wrong": "spielen Sie Gitarre",
+     "wrong2": "drücken Sie die Daumen"
     }
    },
    "themes": [
@@ -1111,7 +1111,7 @@
      "de": "Er ist in [[der Kurve]] von der Straße abgekommen, weil er zu schnell war."
     }
    ],
-   "note": "la curva = Kurve. cerrada = eng, unübersichtlich. salirse = von der Fahrbahn abkommen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la curva",
@@ -1152,19 +1152,19 @@
      "de": "In dieser Straße sind zur Schulschlusszeit viele [[Fußgänger]]."
     }
    ],
-   "note": "el peatón = Fußgänger. cruzar = überqueren. ceder el paso = Vorfahrt gewähren. la acera = Bürgersteig.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el peatón",
-     "near": "el atasco",
-     "wrong": "el túmulo",
-     "wrong2": "el tanque"
+     "near": "el patrón",
+     "wrong": "el ciclista",
+     "wrong2": "el policía"
     },
     "es_de": {
      "correct": "der Fußgänger",
-     "near": "der Reifen",
-     "wrong": "der Ersatzreifen",
-     "wrong2": "hat eine Reifenpanne"
+     "near": "der Chef",
+     "wrong": "der Radfahrer",
+     "wrong2": "der Polizist"
     }
    },
    "themes": [
@@ -1196,19 +1196,19 @@
      "de": "[[Fahren]] Sie nicht [[über das Haltzeichen]], auch wenn niemand kommt."
     }
    ],
-   "note": "el alto = Haltzeichen, Stoppschild (LatAm). pasarse el alto = nicht halten. In Spanien oft: saltarse el stop.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "se pasó el alto",
-     "near": "La llanta",
-     "wrong": "la llanta de refacción",
-     "wrong2": "se le pinchó la llanta"
+     "near": "se pasó el asfalto",
+     "wrong": "se pasó de largo",
+     "wrong2": "se pasó de velocidad"
     },
     "es_de": {
      "correct": "ist über das Haltzeichen gefahren",
-     "near": "gewähren Sie Vorfahrt",
-     "wrong": "fahren Sie vorsichtig",
-     "wrong2": "hat eine Reifenpanne"
+     "near": "ist über den Asphalt gefahren",
+     "wrong": "ist ohne Licht gefahren",
+     "wrong2": "ist zu schnell gefahren"
     }
    },
    "themes": [
@@ -1240,19 +1240,19 @@
      "de": "Lassen Sie das Auto am Hang nicht im [[Rückwärtsgang]] stehen."
     }
    ],
-   "note": "la reversa (LatAm) = Rückwärtsgang. In Spanien: la marcha atrás. la cuesta = Steigung, Hang. estacionar / parquear.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la reversa",
-     "near": "La llanta",
-     "wrong": "la llanta de refacción",
-     "wrong2": "se le pinchó la llanta"
+     "near": "la primera",
+     "wrong": "la rebanada",
+     "wrong2": "la bocina"
     },
     "es_de": {
      "correct": "der Rückwärtsgang",
-     "near": "der Reifen",
-     "wrong": "der Ersatzreifen",
-     "wrong2": "hat eine Reifenpanne"
+     "near": "der erste Gang",
+     "wrong": "der Rückspiegel",
+     "wrong2": "der Rückenwind"
     }
    },
    "themes": [

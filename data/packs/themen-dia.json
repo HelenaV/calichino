@@ -26,19 +26,19 @@
      "de": "[[Oh nein!]] Was für ein Schreck!"
     }
    ],
-   "note": "¡Ay, no! = Oh nein! – Salvadorianisch gern gefolgt von ¡Puchica! oder ¡Qué clavo! el susto = der Schreck.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "¡Ay, no!",
      "near": "¡Qué día más aburrido!",
      "wrong": "¿Cómo te fue?",
-     "wrong2": "¿Nos perdemos algo?"
+     "wrong2": "¡Qué rico, aire fresco!"
     },
     "es_de": {
      "correct": "Oh nein!",
      "near": "Sie kann nichts dafür",
      "wrong": "Das ist mühsam!",
-     "wrong2": "das ist die Höhe"
+     "wrong2": "Endlich frische Luft!"
     }
    },
    "themes": [
@@ -67,19 +67,19 @@
      "de": "[[Was für ein langweiliger Film!]]"
     }
    ],
-   "note": "¡Qué + Nomen + más/tan + Adjektiv! = Was für ein …! ¡Qué día más bonito! ¡Qué perro tan lindo! aburrido = langweilig (ser) oder gelangweilt (estar): Estoy aburrida = Mir ist langweilig.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "¡Qué día más aburrido!",
      "near": "¡Qué día más pesado!",
      "wrong": "¡Qué día más largo!",
-     "wrong2": "¡Qué día más bueno!"
+     "wrong2": "¡Qué día más seco!"
     },
     "es_de": {
      "correct": "Was für ein langweiliger Tag!",
      "near": "Was für ein anstrengender Tag!",
      "wrong": "Was für ein langer Tag!",
-     "wrong2": "Was für ein schöner Tag!"
+     "wrong2": "Was für ein trockener Tag!"
     }
    },
    "themes": [
@@ -108,19 +108,19 @@
      "de": "[[Es ist]] gut [[gelaufen]], Gott sei Dank."
     }
    ],
-   "note": "irle bien/mal a alguien = gut/schlecht laufen für jemanden. ¿Cómo te fue? (tú), ¿Cómo le fue? (usted). Antwort: Me fue bien / Me fue de maravilla / Me fue fatal.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "¿Cómo te fue?",
      "near": "¿Cómo te sientes?",
      "wrong": "¿Qué te recetó?",
-     "wrong2": "¿Cuándo era el turno?"
+     "wrong2": "¿Te dieron paleta?"
     },
     "es_de": {
      "correct": "Wie war's",
      "near": "Wie fühlst du dich",
      "wrong": "Was hat der Arzt gesagt",
-     "wrong2": "Wann war der Termin"
+     "wrong2": "Gab's einen Lutscher?"
     }
    },
    "themes": [
@@ -150,19 +150,19 @@
      "de": "Du [[verpasst]] nichts, es war langweilig."
     }
    ],
-   "note": "perderse algo = etwas verpassen (Fest, Film, Gelegenheit). perderse allein = sich verlaufen: Me perdí en el centro. pedir = bestellen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "¿Nos perdemos algo?",
      "near": "¿Pasa algo?",
      "wrong": "¿Todo bien?",
-     "wrong2": "¿Ya se acabó?"
+     "wrong2": "¿Quedan pupusas?"
     },
     "es_de": {
      "correct": "Verpassen wir etwas?",
      "near": "Ist etwas los?",
      "wrong": "Ist alles in Ordnung?",
-     "wrong2": "Ist das Fest schon vorbei?"
+     "wrong2": "Gibt es noch Kuchen?"
     }
    },
    "themes": [
@@ -191,7 +191,7 @@
      "de": "[[Wessen Schuld]] ist es?"
     }
    ],
-   "note": "la culpa = Schuld; tener la culpa = schuld sein: „Yo tengo la culpa.“ echar la culpa a alguien = jemandem die Schuld geben. rajado = mit Sprung.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "No es culpa de ella",
@@ -232,7 +232,7 @@
      "de": "Es ist [[ziemlich mühsam]], dieses Glas aufzumachen."
     }
    ],
-   "note": "costar = kosten und schwerfallen: me cuesta + Infinitiv = es fällt mir schwer. „¡Cuesta!“ allein = Es ist schwer / zäh. Gleichbedeutend: está pesado.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "¡Cuesta!",
@@ -244,7 +244,7 @@
      "correct": "das ist echt schwer!",
      "near": "das ist kinderleicht!",
      "wrong": "das macht Spaß!",
-     "wrong2": "das geht von allein!"
+     "wrong2": "das kostet fünf Dollar!"
     }
    },
    "themes": [
@@ -274,18 +274,18 @@
      "de": "[[Das ist doch die Höhe!]] Sie haben mir zweimal berechnet."
     }
    ],
-   "note": "el colmo = das Übermaß, die Spitze (ursprünglich das, was über den Rand eines vollen Gefäßes ragt). para colmo = zu allem Überfluss. el colmillo = Eckzahn, el columpio = Schaukel.",
+   "note": "Ursprünglich: was über den Rand eines vollen Gefäßes ragt.",
    "mc": {
     "de_es": {
      "correct": "es el colmo",
-     "near": "es demasiado",
+     "near": "es el colmillo",
      "wrong": "no es para tanto",
      "wrong2": "ya basta"
     },
     "es_de": {
      "correct": "das ist die Höhe",
      "near": "jetzt reicht es",
-     "wrong": "das ist zu viel",
+     "wrong": "wir duschen eben im Regen",
      "wrong2": "das ist nicht so schlimm"
     }
    },
@@ -315,11 +315,11 @@
      "de": "[[Es freut mich]], dass Sie gekommen sind."
     }
    ],
-   "note": "me alegra + Infinitiv / que + Subjuntivo (das Erfreuliche ist Subjekt) – me alegro de / por (ich freue mich). In SV sehr üblich: me da gusto = es freut mich.",
+   "note": "Das Erfreuliche ist das Subjekt. Ich freue mich: me alegro de.",
    "mc": {
     "de_es": {
      "correct": "me alegra",
-     "near": "me da gusto",
+     "near": "me da risa",
      "wrong": "me da pena",
      "wrong2": "me da igual"
     },
@@ -356,19 +356,19 @@
      "de": "Deine Tochter [[ist ein Schatz]]."
     }
    ],
-   "note": "ser un sol / ser un amor / ser un encanto = ein Schatz sein, total lieb.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "eres un sol",
-     "near": "eres un encanto",
-     "wrong": "eres un amor",
+     "near": "eres un nublado",
+     "wrong": "eres un volcán",
      "wrong2": "eres insoportable"
     },
     "es_de": {
      "correct": "du bist ein Schatz",
-     "near": "du bist ein Engel",
+     "near": "du bist ein Sonnenbrand",
      "wrong": "du bist unerträglich",
-     "wrong2": "du bist ein Goldstück"
+     "wrong2": "du bist der Mond"
     }
    },
    "themes": [
@@ -400,7 +400,7 @@
      "de": "[[Wow!]], wie schön dein Garten geworden ist."
     }
    ],
-   "note": "Mexikanisch, aber durch Fernsehen und Musik auch in SV gut verstanden und oft gehört: Zustimmung (okay!), Ermunterung (los!) oder Staunen (wow!). Salvadorianisch eher: ¡Va pues! / ¡Dale!",
+   "note": "Mexikanisch, in SV aber gut verstanden; salvadorianisch eher „¡Dale!“.",
    "mc": {
     "de_es": {
      "correct": "¡Órale!",
@@ -445,11 +445,11 @@
      "de": "Wie war das Fest? – [[Alles bestens]]."
     }
    ],
-   "note": "galán (SV) = schick, schön, super. „Todo galán“ = alles bestens. Allgemeinspanisch: el galán = der Verehrer, Frauenschwarm.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "todo galán",
-     "near": "todo chivo",
+     "near": "todo galón",
      "wrong": "es el colmo",
      "wrong2": "me alegra"
     },
@@ -490,11 +490,11 @@
      "de": "Ich habe den Strom bezahlt, [[alles erledigt]]."
     }
    ],
-   "note": "chivo (SV) = super, toll; todo chivo = alles prima. „todo chivo“ ist die feste Antwort auf „¿Cómo estás?“. el chivato = Petze.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "todo chivo",
-     "near": "todo galán",
+     "near": "todo chivato",
      "wrong": "es el colmo",
      "wrong2": "me alegra"
     },
@@ -502,7 +502,7 @@
      "correct": "alles gut",
      "near": "zum Glück",
      "wrong": "Oh nein!",
-     "wrong2": "wirklich"
+     "wrong2": "alles voller Ziegen"
     }
    },
    "themes": [
@@ -531,7 +531,7 @@
      "de": "Der Kuchen [[ist]] etwas trocken [[geworden]]."
     }
    ],
-   "note": "quedar = (am Ende) werden, aussehen – Ergebnis einer Arbeit: ¿Cómo quedó el corte? quedó bien/mal. Im Unterschied zu ¿Cómo salió?, das eher nach dem Ablauf fragt.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "¿Cómo quedó?",
@@ -572,19 +572,19 @@
      "de": "An dem Tag [[ging]] alles schief."
     }
    ],
-   "note": "salir bien/mal = gut/schlecht ausgehen (Prüfung, Plan, Operation). ¿Cómo quedó? = Wie sieht das Ergebnis aus (Arbeit, Essen, Haarschnitt).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "¿Cómo salió?",
      "near": "¿Cuándo era?",
      "wrong": "¿Lo ha suspendido?",
-     "wrong2": "¿Quién preguntó?"
+     "wrong2": "¿Copió del vecino?"
     },
     "es_de": {
      "correct": "Wie ist es gelaufen?",
      "near": "Wann war sie?",
      "wrong": "Hat er sie geschmissen?",
-     "wrong2": "Wer hat gefragt?"
+     "wrong2": "Hat er abgeschrieben?"
     }
    },
    "themes": [
@@ -613,19 +613,19 @@
      "de": "Es wäre [[schade]], das Essen wegzuwerfen."
     }
    ],
-   "note": "¡Qué lástima! / ¡Qué pena! = Wie schade! Es una lástima que + Subjuntivo. la lámina = Blech, Wellblech (techo de lámina).",
+   "note": "Danach folgt der Subjuntivo.",
    "mc": {
     "de_es": {
      "correct": "una lástima",
-     "near": "¡Ay, no!",
-     "wrong": "¡Qué día más aburrido!",
-     "wrong2": "¿Cómo te fue?"
+     "near": "una vergüenza",
+     "wrong": "¡Qué rico!",
+     "wrong2": "¡Gracias a Dios!"
     },
     "es_de": {
      "correct": "schade",
-     "near": "Oh nein!",
-     "wrong": "Das ist mühsam!",
-     "wrong2": "das ist die Höhe"
+     "near": "eine Schande",
+     "wrong": "Das ist mir Wurst!",
+     "wrong2": "Gott sei Dank!"
     }
    },
    "themes": [
@@ -654,7 +654,7 @@
      "de": "Ach, es war Feiertag. [[Deshalb]] war alles zu!"
     }
    ],
-   "note": "¡Con razón! = Kein Wunder! Ach so, deshalb! Sehr häufig in SV, oft mit Nachsatz: ¡Con razón no contestaba! la razón = Grund, Vernunft; tener razón = recht haben.",
+   "note": "In SV sehr häufig, oft mit Nachsatz.",
    "mc": {
     "de_es": {
      "correct": "¡Con razón!",
@@ -695,7 +695,7 @@
      "de": "Haben Sie [[zufällig]] Wechselgeld für zwanzig?"
     }
    ],
-   "note": "la casualidad = Zufall; por casualidad = zufällig. ¡Qué cantidad de …! = Was für eine Menge …!",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "¡Qué casualidad!",
@@ -736,7 +736,7 @@
      "de": "[[Wieso ist]] er denn nicht gekommen?"
     }
    ],
-   "note": "¿Y eso? = Wieso? Was ist los? – kurze, freundliche Nachfrage nach dem Grund. ¿Y eso qué? = Na und?",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "¿Y eso?",
@@ -782,18 +782,18 @@
      "de": "Tschüss, [[bis bald]]!"
     }
    ],
-   "note": "Wortspiel: nos vemos (bis bald) → nos vidrios (wir Gläser). Locker unter Freunden in Mexiko und Mittelamerika. Normal: nos vemos, ahí nos vemos.",
+   "note": "Wortspiel: nos vemos (bis bald) → nos vidrios (wir Gläser).",
    "mc": {
     "de_es": {
      "correct": "¡Nos vidrios!",
-     "near": "¡Nos vemos!",
-     "wrong": "¡Hasta luego!",
+     "near": "¡Nos vimos!",
+     "wrong": "¡Adiós, ventanas!",
      "wrong2": "¡Quédese!"
     },
     "es_de": {
      "correct": "Man sieht sich!",
-     "near": "Man sieht sich bald!",
-     "wrong": "Bis später!",
+     "near": "Wir haben uns gesehen!",
+     "wrong": "Tschüss, Fensterscheiben!",
      "wrong2": "Bleiben Sie noch!"
     }
    },
@@ -823,17 +823,17 @@
      "de": "Er hat [[etwas Ungeheuerliches]] gesagt."
     }
    ],
-   "note": "la barbaridad = Ungeheuerlichkeit, Riesenmenge (von bárbaro). ¡Qué barbaridad! = Unglaublich! (empört oder staunend). una barbaridad de gente = Unmengen Leute.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "¡Qué barbaridad!",
-     "near": "¡No puede ser!",
+     "near": "¡Qué ganga!",
      "wrong": "¡Qué lástima!",
      "wrong2": "¡Qué aburrido!"
     },
     "es_de": {
      "correct": "Unglaublich!",
-     "near": "Unfassbar!",
+     "near": "Wie billig!",
      "wrong": "Wie schade!",
      "wrong2": "Wie öde!"
     }
@@ -864,18 +864,18 @@
      "de": "Putzen Sie das Haus, es [[kommt Besuch]]."
     }
    ],
-   "note": "llegarle visita a alguien = Besuch bekommen – sehr salvadorianische Wendung (wörtlich: mir kommt Besuch an). la visita = Besuch (auch die Person), la vista = Sicht, Aussicht.",
+   "note": "Wörtlich: mir kommt Besuch an – sehr salvadorianisch.",
    "mc": {
     "de_es": {
      "correct": "Me llega visita",
-     "near": "Me van a visitar",
-     "wrong": "Tengo visita",
+     "near": "Voy a visitar a alguien",
+     "wrong": "Se fue la visita",
      "wrong2": "Estoy solo"
     },
     "es_de": {
      "correct": "Ich bekomme Besuch",
-     "near": "Ich erwarte Besuch",
-     "wrong": "Ich habe Besuch",
+     "near": "Ich gehe jemanden besuchen",
+     "wrong": "Der Besuch ist gerade gegangen",
      "wrong2": "Ich bin allein"
     }
    },
@@ -905,18 +905,18 @@
      "de": "Dieser Dosenöffner ist [[nutzlos]]."
     }
    ],
-   "note": "inútil = nutzlos, zwecklos (über Menschen auch: unfähig). Mit chance (LatAm, maskulin): no hay chance = keine Chance; tener chance = Gelegenheit haben.",
+   "note": "Auch: no hay chance = keine Chance (chance maskulin).",
    "mc": {
     "de_es": {
      "correct": "es inútil",
-     "near": "no tiene caso",
+     "near": "no tiene casa",
      "wrong": "vale la pena",
-     "wrong2": "no sirve de nada"
+     "wrong2": "sirve de adorno"
     },
     "es_de": {
      "correct": "es ist zwecklos",
-     "near": "es hat keinen Zweck",
-     "wrong": "es hat keinen Sinn",
+     "near": "es ist ein Nutzfahrzeug",
+     "wrong": "es ist ein Wunder",
      "wrong2": "es lohnt sich"
     }
    },
@@ -946,7 +946,7 @@
      "de": "[[Wie gut]] dieser Kaffee ist."
     }
    ],
-   "note": "qué bueno = Freude oder Zustimmung, oft mit que + Verb. Und passt oft als Fortsetzung. Auch: qué bueno está = wie gut das schmeckt / ist.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Qué bueno",
@@ -987,7 +987,7 @@
      "de": "[[Zum Glück]], der Bus ist da."
     }
    ],
-   "note": "menos mal = zum Glück / immerhin gut, oft als Aufatmen nach einer befürchteten schlechteren Lage. empaparse = durchnässt werden.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Menos mal",
@@ -1028,19 +1028,19 @@
      "de": "Ich habe gesagt, [[kein Problem]], wir machen es morgen."
     }
    ],
-   "note": "no hay problema = beruhigende Zusage, sehr häufig. Nah bei no se preocupe, hier kürzer und alltagsnäher.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "no hay problema",
      "near": "no hay de qué",
-     "wrong": "con mucho gusto",
+     "wrong": "no hay poema",
      "wrong2": "hay un problema"
     },
     "es_de": {
      "correct": "kein Problem",
-     "near": "selbstverständlich",
+     "near": "das ist nicht mein Problem",
      "wrong": "es gibt ein Problem",
-     "wrong2": "gerne geschehen"
+     "wrong2": "mein Problem ist gelöst"
     }
    },
    "themes": [
@@ -1069,19 +1069,19 @@
      "de": "Der Reis [[ist gut]], an Salz fehlt es nicht."
     }
    ],
-   "note": "está bien = Zustimmung („in Ordnung“) oder Bewertung („es ist gut so“). Sehr häufiger kleiner Satz, deshalb in diesem Thema.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "está bien",
      "near": "está mal",
-     "wrong": "está perfecto",
-     "wrong2": "queda bien"
+     "wrong": "está listo",
+     "wrong2": "está bravo"
     },
     "es_de": {
      "correct": "in Ordnung / gut so",
-     "near": "ist gut so",
+     "near": "ist gut gelaunt",
      "wrong": "ist falsch so",
-     "wrong2": "ist perfekt so"
+     "wrong2": "ist für den Hund"
     }
    },
    "themes": [
@@ -1110,19 +1110,19 @@
      "de": "Der Kuchen ist [[wirklich]] gut geworden, das ist kein Scherz."
     }
    ],
-   "note": "de verdad = wirklich, im Ernst. Zum Nachfragen oder zum Bekräftigen. en serio ist ein nahes Synonym, oft etwas schärfer („im Ernst?“).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "De verdad",
      "near": "me alegra",
      "wrong": "es inútil",
-     "wrong2": "Qué bueno"
+     "wrong2": "de verdura"
     },
     "es_de": {
      "correct": "wirklich",
      "near": "Oh nein!",
      "wrong": "alles gut",
-     "wrong2": "zum Glück"
+     "wrong2": "aus Gemüse"
     }
    },
    "themes": [

@@ -26,7 +26,7 @@
      "de": "Dieser Leguan ist [[länger als]] mein Arm."
     }
    ],
-   "note": "Vergleich: más + Adjektiv + que (größer als). „Tan … que“ = so …, dass. „El más grande“ = der größte (Superlativ).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "más grande que",
@@ -67,7 +67,7 @@
      "de": "Der Papagei redet [[so viel wie]] meine Schwiegermutter."
     }
    ],
-   "note": "tan + Adjektiv + como = so … wie. Tanto como = so viel wie. Nie „más … como“!",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "tan bravo como",
@@ -108,7 +108,7 @@
      "de": "Der grüne [[Leguan]] ist kleiner als der Schwarzleguan."
     }
    ],
-   "note": "iguana = Leguan, garrobo = Schwarzleguan (dunkler, sehr häufig in SV). Huevos de garrobo / iguana werden auf Märkten verkauft (eigentlich geschützt).",
+   "note": "In SV häufiger: der garrobo, ein dunkler Schwarzleguan.",
    "mc": {
     "de_es": {
      "correct": "iguana",
@@ -149,7 +149,7 @@
      "de": "Ein Schwarm [[Sittiche]] hat die Mangos gefressen."
     }
    ],
-   "note": "perico = Sittich / kleiner Papagei, loro = Papagei. Bulla = Lärm (in SV sehr üblich). „Hablar como perico“ = viel reden.",
+   "note": "Bulla = Lärm, in SV sehr üblich.",
    "mc": {
     "de_es": {
      "correct": "perico",
@@ -190,19 +190,19 @@
      "de": "Mach das [[Mücken]]spray drauf."
     }
    ],
-   "note": "zancudo = Stechmücke (in SV, statt mosquito). Mosca = Fliege. Wegen Dengue wichtig: „eliminar criaderos de zancudos“.",
+   "note": "In SV statt mosquito.",
    "mc": {
     "de_es": {
      "correct": "zancudos",
-     "near": "el mosquito",
-     "wrong": "el tábano",
-     "wrong2": "el jején"
+     "near": "tábanos",
+     "wrong": "libélulas",
+     "wrong2": "jejenes"
     },
     "es_de": {
      "correct": "Stechmücken",
-     "near": "die Schnake",
-     "wrong": "die Bremse",
-     "wrong2": "die Kriebelmücke"
+     "near": "Libellen",
+     "wrong": "Bremsen",
+     "wrong2": "Kriebelmücken"
     }
    },
    "themes": [
@@ -232,7 +232,7 @@
      "de": "Das [[Opossum]] trägt seine Jungen auf dem Rücken."
     }
    ],
-   "note": "tacuacín / tacuacina = Opossum (Salvador/Mittelamerika). Klaut gern Hühnereier und Obst.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "tacuacina",
@@ -273,7 +273,7 @@
      "de": "Der Hahn kräht, bevor die [[Hühner]] aufwachen."
     }
    ],
-   "note": "la gallina = Huhn, el gallo = Hahn, el pollito = Küken, poner huevos = Eier legen. Gallina india = freilaufendes Landhuhn.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "gallina",
@@ -314,7 +314,7 @@
      "de": "Dein Brot ist [[besser als]] das aus dem Laden."
     }
    ],
-   "note": "Unregelmäßige Steigerung: bueno → mejor → el mejor; malo → peor → el peor. „El más bueno“ = der Gutmütigste (vom Charakter), nicht „der beste“. Mayor = älter/älteste.",
+   "note": "Unregelmäßige Steigerung: bueno → mejor.",
    "mc": {
     "de_es": {
      "correct": "el mejor",
@@ -355,7 +355,7 @@
      "de": "Ich habe Zuckerwasser für die [[Kolibris]] hingestellt."
     }
    ],
-   "note": "colibrí (Plural colibríes) = Kolibri, in SV auch „gorrión“ genannt. El torogoz ist der Nationalvogel.",
+   "note": "Plural: colibríes.",
    "mc": {
     "de_es": {
      "correct": "colibrí",
@@ -397,7 +397,7 @@
      "de": "[[Die Sägeracke]] baut ihr Nest in der Erde."
     }
    ],
-   "note": "el torogoz ist die Blauscheitel-Sägeracke, Nationalvogel von El Salvador, mit langem Pendelschwanz. Nistet in Erdhöhlen.",
+   "note": "Nationalvogel von El Salvador, mit langem Pendelschwanz.",
    "mc": {
     "de_es": {
      "correct": "el torogoz",
@@ -438,7 +438,7 @@
      "de": "In diesem Haus gibt es eine [[Katze]] und zwei Hunde."
     }
    ],
-   "note": "el gato / la gata = Katze. el perro ist das andere Haustier, hier schon als Thema für sich. maullar = miauen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El gato",
@@ -479,7 +479,7 @@
      "de": "Stellen Sie eine Falle, [[die Maus]] frisst das Brot."
     }
    ],
-   "note": "el ratón = Maus (kleiner als la rata). la trampa = Falle. el refrigerador = der Kühlschrank.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El ratón",
@@ -520,7 +520,7 @@
      "de": "Lassen Sie kein Essen draußen, das zieht [[die Ratten]] an."
     }
    ],
-   "note": "la rata = Ratte, größer und oft als schädlicher empfunden als el ratón. el lote baldío = unbebautes Grundstück.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la rata",
@@ -561,7 +561,7 @@
      "de": "Diese [[Kuh]] gibt ziemlich viel Milch."
     }
    ],
-   "note": "la vaca = Kuh. el toro = Stier. el potrero = Weide, Koppel. ordeñar = melken. la finca = Hof, Landstück.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "La vaca",
@@ -602,7 +602,7 @@
      "de": "Auf dem Land braucht man [[das Pferd]] noch für die Arbeit."
     }
    ],
-   "note": "el caballo / la yegua = Pferd / Stute. atar, verwandt mit amarrar. a caballo regalado… ist ein Sprichwort.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El caballo",
@@ -643,7 +643,7 @@
      "de": "Dieser [[Esel]] kennt den Weg von allein."
     }
    ],
-   "note": "el burro = Esel, oft als Lasttier. la leña = das Brennholz. la cuesta = der Anstieg. Übertragen kann burro auch „Dickkopf“ heißen, hier zuerst das Tier.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El burro",
@@ -684,7 +684,7 @@
      "de": "Eine [[Taube]] ist gekommen, als er das Brot herausholte."
     }
    ],
-   "note": "la paloma = Taube. el perico ist der Sittich. el nido = Nest.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "La paloma",
@@ -725,7 +725,7 @@
      "de": "Der Junge hat einen kleinen [[Fisch]] gefangen und wieder zurückgesetzt."
     }
    ],
-   "note": "el pez = Fisch als Lebewesen (Plural: los peces). el pescado = Fisch als Essen, auf dem Markt oder Teller. Ein wichtiges Paar, das oft verwechselt wird.",
+   "note": "Plural: los peces. Als Speise: pescado.",
    "mc": {
     "de_es": {
      "correct": "El pez",
@@ -766,7 +766,7 @@
      "de": "Lassen Sie das Nest, [[die Vögel]] kommen wieder."
     }
    ],
-   "note": "el pájaro = Vogel allgemein. Speziell etwa: el colibrí, el torogoz, el perico, el zope. más vale pájaro en mano ist ein Sprichwort.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El pájaro",
@@ -807,7 +807,7 @@
      "de": "Tun Sie [[der Kröte]] nichts, sie frisst Mücken."
     }
    ],
-   "note": "el sapo = Kröte, oft größer und trockener als la rana (Frosch). Nach Regen sehr häufig im Hof.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El sapo",
@@ -848,7 +848,7 @@
      "de": "Nicht alle [[Schlangen]] sind giftig, aber fassen Sie sie nicht an."
     }
    ],
-   "note": "la culebra = Schlange, die alltagssprachliche Form. la serpiente etwas förmlicher oder für bestimmte Arten. los rastrojos = die Ernterückstände, die Stoppeln. venenoso = giftig.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la culebra",
@@ -889,7 +889,7 @@
      "de": "Töten Sie [[die Spinne]] nicht, sie frisst die Mücken."
     }
    ],
-   "note": "la araña = Spinne. la telaraña = Spinnennetz. el zancudo = die Stechmücke.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "La araña",
@@ -930,7 +930,7 @@
      "de": "Wenn Sie Essen liegen lassen, kommen [[Kakerlaken]]."
     }
    ],
-   "note": "la cucaracha = Kakerlake, Schabe. Sehr alltäglich in warmen Küchen. la hormiga ist schon im Gartenthema (zusammen mit la abeja).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "La cucaracha",
@@ -971,19 +971,19 @@
      "de": "Bei so viel Regen ist [[das Vieh]] im Schlamm stecken geblieben."
     }
    ],
-   "note": "el ganado = Vieh, typisch Rinder, manchmal allgemein die Nutztiere. la vaca ist das einzelne Tier. vacunar = impfen. el potrero = Weide.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El ganado",
      "near": "el rebaño",
-     "wrong": "el hato",
+     "wrong": "el gallinero",
      "wrong2": "el hatillo"
     },
     "es_de": {
      "correct": "das Vieh",
-     "near": "das Nutzvieh",
-     "wrong": "das Großvieh",
-     "wrong2": "das Kleinvieh"
+     "near": "das Rudel",
+     "wrong": "das Federvieh",
+     "wrong2": "das Wild"
     }
    },
    "themes": [
@@ -1013,7 +1013,7 @@
      "de": "[[Das Gürteltier]] hat sich zusammengerollt, als es erschrak."
     }
    ],
-   "note": "In El Salvador sagt man meist el cusuco; armadillo ist die Lehrbuchform.",
+   "note": "In SV sagt man meist el cusuco.",
    "mc": {
     "de_es": {
      "correct": "El armadillo",
@@ -1055,7 +1055,7 @@
      "de": "Im Zoo gibt es ein junges [[Krokodil]]."
     }
    ],
-   "note": "In Mittelamerika lebt eher der Kaiman (el caimán); cocodrilo ist das größere Krokodil. Die deutsche Wortform verführt zu „crocodilo“.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El cocodrilo",

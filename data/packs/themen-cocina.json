@@ -26,7 +26,7 @@
      "de": "Waschen Sie [[die Pfanne]], wenn sie abgekühlt ist."
     }
    ],
-   "note": "In El Salvador (und weiten Teilen Lateinamerikas) ist „la sartén“ üblich (feminin). In Spanien oft „el sartén“.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la sartén",
@@ -37,7 +37,7 @@
     "es_de": {
      "correct": "die Pfanne",
      "near": "die Auflaufform",
-     "wrong": "die Schüssel",
+     "wrong": "die Badewanne",
      "wrong2": "die Platte"
     }
    },
@@ -67,7 +67,7 @@
      "de": "Decken Sie [[den Kochtopf]] zu, damit es schneller gar wird."
     }
    ],
-   "note": "la cacerola = Kochtopf mit zwei Henkeln. la cazuela = eher Auflaufform / flacher Tonschüssel. la olla = allgemeiner Topf, oft mit Deckel.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la cacerola",
@@ -108,7 +108,7 @@
      "de": "Dieser Topf hat keinen [[Deckel]]."
     }
    ],
-   "note": "la tapa = Deckel (Topf, Pfanne, Behälter). el tapón = Stöpsel, Flaschenkorken. la taza = Tasse.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la tapa",
@@ -120,7 +120,7 @@
      "correct": "der Deckel",
      "near": "der Boden",
      "wrong": "der Henkel",
-     "wrong2": "der Rand"
+     "wrong2": "der Tapir"
     }
    },
    "themes": [
@@ -149,7 +149,7 @@
      "de": "Waschen Sie [[das Sieb]] gründlich, nachdem Sie den Kaffee abgeseiht haben."
     }
    ],
-   "note": "el colador = Küchensieb. colar = abseihen, durchsieben. la coladera = Abfluss, Gully (nicht Küche).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el colador",
@@ -190,19 +190,19 @@
      "de": "Er rührte den Eintopf mit [[der holzernen Kelle]] um."
     }
    ],
-   "note": "el cucharón = große Schöpfkelle. la cuchara = Löffel. el cuchillo = Messer. el tenedor = Gabel.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el cucharón",
      "near": "el tenedor",
-     "wrong": "el cazo",
+     "wrong": "el cucurucho",
      "wrong2": "el pincho"
     },
     "es_de": {
      "correct": "die Schöpfkelle",
      "near": "die Gabel",
      "wrong": "die Zange",
-     "wrong2": "die Kelle"
+     "wrong2": "die Kellnerin"
     }
    },
    "themes": [
@@ -231,7 +231,7 @@
      "de": "Diese [[Gabel]] ist verbogen."
     }
    ],
-   "note": "el tenedor = Gabel. cuchara / tenedor / cuchillo = Löffel / Gabel / Messer.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el tenedor",
@@ -272,7 +272,7 @@
      "de": "Ich [[habe]] den Käse schon [[gerieben]], was kommt als Nächstes?"
     }
    ],
-   "note": "rallar = reiben (Käse, Gemüse). el rallador = die Reibe. Nicht verwechseln mit rayar = zerkratzen, unterstreichen.",
+   "note": "Nicht mit rayar (zerkratzen) verwechseln.",
    "mc": {
     "de_es": {
      "correct": "Ralle el queso",
@@ -313,7 +313,7 @@
      "de": "Ich [[hacke]] den Knoblauch lieber selbst, dann bleibt er nicht grob."
     }
    ],
-   "note": "picar = klein schneiden, hacken (in der Küche). picar heißt auch „beißen / pieksen“ (Insekten, Essen); hier die Küchenbedeutung. menudito = ganz klein.",
+   "note": "Auch „stechen“ (Insekten).",
    "mc": {
     "de_es": {
      "correct": "Pique la cebolla",
@@ -354,7 +354,7 @@
      "de": "[[Soll ich es in Scheiben]] oder in Würfel [[schneiden]]?"
     }
    ],
-   "note": "la rodaja = Scheibe (Brot, Gurke, Wurst). el cubito = Würfel. pedazos = Stücke (unregelmäßig).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Córtelo en rodajas",
@@ -395,7 +395,7 @@
      "de": "Dieses [[Brett]] ist schon sehr zerkratzt."
     }
    ],
-   "note": "In El Salvador oft el tablero (de picar / de cortar). In Spanien und Mexiko eher la tabla de cortar. la mesada = Arbeitsplatte (Küche, LatAm).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el tablero",
@@ -436,7 +436,7 @@
      "de": "Während sie [[rührte]], spritzte ihr ein Tropfen Öl entgegen."
     }
    ],
-   "note": "revolver (o→ue) = umrühren, umdrehen. devolver = zurückgeben.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "revuelva la sopa",
@@ -477,7 +477,7 @@
      "de": "Nach dem Waschen muss man den Reis [[abtropfen lassen]]."
     }
    ],
-   "note": "escurrir = abtropfen lassen, ausdrücken. aguado = wässrig, verdünnt.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "escurra el frijol",
@@ -518,7 +518,7 @@
      "de": "Lassen Sie den Knoblauch nicht zu lange [[anbraten]], er wird bitter."
     }
    ],
-   "note": "sofreír = in wenig Fett andünsten / anbraten (Recaudo, Zwiebel, Knoblauch). el recaudo = typische Würzbasis (Zwiebel, Paprika, Tomate). sofría trägt Akzent (sí, í).",
+   "note": "Imperfecto: sofría (Akzent auf í).",
    "mc": {
     "de_es": {
      "correct": "sofría la cebolla",
@@ -563,7 +563,7 @@
      "de": "Ist [[die Würzbasis]] schon fertig?"
     }
    ],
-   "note": "In El Salvador: Zwiebel, Paprika, Tomate (manchmal Knoblauch, Lorbeer), kurz angebraten – Grundlage vieler Gerichte. recado = Auftrag, Besorgung, oder in Mexiko/Guatemala eine Gewürzpaste (anders).",
+   "note": "In SV: Zwiebel, Paprika, Tomate, kurz angebraten – Basis vieler Gerichte.",
    "mc": {
     "de_es": {
      "correct": "el recaudo",
@@ -604,7 +604,7 @@
      "de": "Sie gibt den Bohnen viel [[Würze]]."
     }
    ],
-   "note": "el sazón (maskulin, Kochen) = Würze, richtige Abstimmung von Salz und Gewürzen. la sazón (feminin, Obst) = essreife Frucht. Gleich geschrieben, anderes Genus, andere Bedeutung.",
+   "note": "Maskulin: Würze. Feminin (la sazón): Reife einer Frucht.",
    "mc": {
     "de_es": {
      "correct": "el sazón",
@@ -645,7 +645,7 @@
      "de": "Die Soße [[war genau richtig]], weder fade noch salzig."
     }
    ],
-   "note": "en su punto = genau richtig (Garstufe oder Würze). soso = fade, ungesalzen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "está en su punto",
@@ -686,7 +686,7 @@
      "de": "Dieses [[Messer]] schneidet nicht mehr, man muss es schärfen."
     }
    ],
-   "note": "el cuchillo = Messer. la cuchilla oft große Klinge, Beil oder Maschinenschneider. filoso (LatAm) = scharf. afilar = schärfen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el cuchillo",
@@ -727,7 +727,7 @@
      "de": "[[Der Teelöffel]] ist für den Kaffee, [[der Löffel]] für die Suppe."
     }
    ],
-   "note": "la cuchara = Löffel. el cucharón = Schöpfkelle. la cucharita = Teelöffel. de palo = aus Holz.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la cuchara",
@@ -768,7 +768,7 @@
      "de": "Waschen Sie [[die Teller]], bevor die Soße antrocknet."
     }
    ],
-   "note": "el plato = Teller, auch „Gericht“. el plato hondo = tiefer Teller, Tellersuppe. el plato llano = flacher Teller.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el plato",
@@ -809,7 +809,7 @@
      "de": "Bringen Sie mir bitte drei [[Gläser]]."
     }
    ],
-   "note": "el vaso = Trinkglas. el frasco = Schraubglas, Fläschchen. la taza = Tasse.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el vaso",
@@ -850,7 +850,7 @@
      "de": "Das Müsli kommt in [[die Schale]], nicht in [[die Tasse]]."
     }
    ],
-   "note": "la taza = Tasse. el tazón = große Schale, Müslischale. el cuerpo de la taza = der Bauch der Tasse.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la taza",
@@ -891,7 +891,7 @@
      "de": "[[Braten]] Sie das Essen nicht auf zu hoher Flamme, es verbrennt."
     }
    ],
-   "note": "freír (e→í, Imperativ usted: fría) = braten, in Fett ausbacken. freír plátanos ist in SV Alltag. sofreír = nur andünsten.",
+   "note": "e→í: Imperativ usted: fría.",
    "mc": {
     "de_es": {
      "correct": "Fría el huevo",
@@ -932,7 +932,7 @@
      "de": "Wenn Sie zu lange [[grillen]], wird das Fleisch trocken."
     }
    ],
-   "note": "asar = grillen oder im Ofen braten (trockene Hitze). freír = in Fett. las brasas. resecarse = trocken werden.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Ase el pollo",
@@ -973,7 +973,7 @@
      "de": "In diesem Haus wird mit Mais-[[öl]] gekocht."
     }
    ],
-   "note": "el aceite = Speiseöl (de maíz, de girasol, de oliva). la aceituna = Olive. aceite quemado nicht wieder verwenden.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el aceite",
@@ -1014,7 +1014,7 @@
      "de": "Lassen Sie [[den Knoblauch]] nicht verbrennen, er wird bitter."
     }
    ],
-   "note": "el ajo = Knoblauch. el ají in anderen Ländern = scharfe Chili (in SV eher el chile). finito = ganz fein.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el ajo",
@@ -1055,7 +1055,7 @@
      "de": "Hacken Sie [[die Zwiebel]] und die Paprika zusammen."
     }
    ],
-   "note": "la cebolla = Zwiebel. el cebollín = Frühlingszwiebel / Schnittlauch (je nach Land). transparente = glasig.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la cebolla",
@@ -1096,17 +1096,17 @@
      "de": "Geben Sie die Reste in [[den Kühlschrank]], bevor sie verderben."
     }
    ],
-   "note": "el refrigerador (auch el refri) ist in SV die übliche Form. el congelador = Gefrierfach oder -schrank. echarse a perder = verderben.",
+   "note": "In SV meist kurz: la refri.",
    "mc": {
     "de_es": {
      "correct": "el refrigerador",
-     "near": "el congelador",
+     "near": "el ventilador",
      "wrong": "el horno",
      "wrong2": "el armario"
     },
     "es_de": {
      "correct": "der Kühlschrank",
-     "near": "der Gefrierschrank",
+     "near": "der Brotkasten",
      "wrong": "der Ofen",
      "wrong2": "der Schrank"
     }
@@ -1137,7 +1137,7 @@
      "de": "[[Wärmen]] Sie das Essen nicht in der Plastiktüte."
     }
    ],
-   "note": "calentar = wärmen, heiß machen (Essen, Wasser, Milch). hervir = kochen, sprudelnd. a fuego lento = auf kleiner Flamme.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Caliente la sopa",

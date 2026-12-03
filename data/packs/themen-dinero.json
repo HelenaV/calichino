@@ -26,7 +26,7 @@
      "de": "Ich habe nicht viel [[Bargeld]] dabei, ich kann Ihnen eine Überweisung machen."
     }
    ],
-   "note": "(en) efectivo = (in) bar, Bargeld. hacer una transferencia = eine Überweisung machen (Amt/Bank).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el efectivo",
@@ -67,7 +67,7 @@
      "de": "Prüfen Sie, dass [[der Schein]] nicht zerrissen ist."
     }
    ],
-   "note": "el billete = Geldschein (in SV oft Dollar). la moneda = Münze (auch „Währung“). la billetera / la cartera = Portemonnaie.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el billete",
@@ -79,7 +79,7 @@
      "correct": "der Geldschein",
      "near": "der Scheck",
      "wrong": "der Gutschein",
-     "wrong2": "der Coupon"
+     "wrong2": "der Fahrschein"
     }
    },
    "themes": [
@@ -108,18 +108,18 @@
      "de": "Haben Sie ein 25-Cent-[[Stück]]?"
     }
    ],
-   "note": "la moneda = Münze, auch Währung. In SV: 1, 5, 10, 25 Cent und 1 Dollar. el parquímetro = Parkuhr.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la moneda",
      "near": "la ficha",
-     "wrong": "la plaquita",
+     "wrong": "la moda",
      "wrong2": "la medalla"
     },
     "es_de": {
      "correct": "die Münze",
      "near": "die Marke",
-     "wrong": "die Plakette",
+     "wrong": "die Währung",
      "wrong2": "die Medaille"
     }
    },
@@ -149,7 +149,7 @@
      "de": "Wann wird in dieser Firma [[das Gehalt]] gezahlt?"
     }
    ],
-   "note": "el sueldo = Lohn/Gehalt (typisch monatlich). el salario oft förmlicher oder gesetzlich (salario mínimo). alcanzar = reichen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el sueldo",
@@ -190,7 +190,7 @@
      "de": "Unter Nachbarn lässt man besser keine [[Schulden]] offen."
     }
    ],
-   "note": "la deuda = finanzielle Schuld. estar en números rojos = im Minus sein. a cuotas = in Raten. de una vez = gleich, ein für alle Mal.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la deuda",
@@ -231,7 +231,7 @@
      "de": "Er [[schuldet]] Ihnen nichts, er hat schon bezahlt."
     }
    ],
-   "note": "deberle (dinero) a alguien = jemandem Geld schulden. ¿Cuánto le debo? kennt man vom Markt als „Was bin ich Ihnen schuldig?“ (Bezahlen). cancelar = (eine Schuld) begleichen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Le debo diez",
@@ -272,7 +272,7 @@
      "de": "[[Der Beitrag]] für die Schule wird am Monatsanfang gezahlt."
     }
    ],
-   "note": "la cuota = Rate (Kredit, Kauf) oder wiederkehrender Beitrag (Schule, Verein). atrasarse con = in Rückstand geraten. el préstamo = Kredit, Darlehen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la cuota",
@@ -313,7 +313,7 @@
      "de": "Geben Sie ihr nicht [[noch einen Kredit]], wenn sie den vorherigen noch schuldet."
     }
    ],
-   "note": "el préstamo = Kredit, Darlehen (Bank, oder unter Privatleuten förmlicher). prestar = leihen, ausleihen (Alltagsgegenstand oder Geld).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el préstamo",
@@ -354,7 +354,7 @@
      "de": "Mit [[der Anzahlung]] reicht es für das Material, der Rest bei der Lieferung."
     }
    ],
-   "note": "el adelanto = Anzahlung oder Vorschuss. el resto al entregar = der Rest bei Lieferung. anticipo ist ein Synonym, etwas förmlicher.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el adelanto",
@@ -395,7 +395,7 @@
      "de": "Wenn Sie [[Bargeld zur Hand]] haben, zahlen wir besser jetzt."
     }
    ],
-   "note": "tener (dinero) a mano = Geld gerade dabei / flüssig haben. näher am Alltag als no andar pisto (Caliche: kein Geld dabeihaben).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "no tengo a mano",
@@ -436,7 +436,7 @@
      "de": "Können Sie mir tausend [[leihen]], ich gebe es Ihnen am Freitag zurück?"
     }
    ],
-   "note": "pedir prestado = sich etwas leihen (vom anderen aus gesehen: prestar). Wichtig: prestar / pedir prestado, nicht „borrow“ wortwörtlich übersetzen (*borrar, *prestarme als Verbschöpfung).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Le pedí prestado",
@@ -477,7 +477,7 @@
      "de": "Ich möchte nicht schon wieder [[in Rückstand geraten]]."
     }
    ],
-   "note": "atrasarse (con) = in Verzug / Rückstand geraten. la mora = Verzug, Verzugszinsen (Bank/Vertragssprache, hier nur in der Erklärung).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "está atrasado con los pagos",
@@ -518,7 +518,7 @@
      "de": "Am Monatsende [[reicht]] es ihm nicht einmal mehr für das Fahrgeld."
     }
    ],
-   "note": "alcanzar(le) a alguien = für jemanden reichen (gustar-ähnlich). el alquiler = die Miete. el pasaje = der Fahrpreis.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "no me alcanza",
@@ -559,7 +559,7 @@
      "de": "Im [[Mietzins]] ist das Wasser schon enthalten, der Strom nicht."
     }
    ],
-   "note": "el alquiler = Miete (auch „das Mieten“). Oft wird festgehalten, was in der Miete schon drin ist und was extra zählt.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El alquiler",
@@ -600,7 +600,7 @@
      "de": "Ich zahle lieber [[bar]], dann zahle ich keine Gebühr."
     }
    ],
-   "note": "Typischer Satz an Stand, bei kleinen Läden und wenn das Kartengerät ausfällt. la comisión = Gebühr.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "en efectivo, por favor",
@@ -641,7 +641,7 @@
      "de": "Holen Sie [[die Debitkarte]] vor der Kasse aus dem Portemonnaie."
     }
    ],
-   "note": "la tarjeta de débito = Debitkarte, das Geld geht direkt vom Konto ab. Unterschied zur Kreditkarte: la tarjeta de crédito.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la tarjeta de débito",
@@ -682,7 +682,7 @@
      "de": "Nehmen Sie [[die Kreditkarte]] oder nur Debit?"
     }
    ],
-   "note": "la tarjeta de crédito = Kreditkarte. Oft in Raten (cuotas). débito geht sofort vom Konto ab.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la tarjeta de crédito",
@@ -723,7 +723,7 @@
      "de": "Freitags ist bei [[der Bank]] immer eine lange Schlange."
     }
    ],
-   "note": "el banco = Geldinstitut (und auch: Sitzbank). la banca = das Bankwesen, seltener die Sitzbank. recoger = abholen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el banco",
@@ -733,7 +733,7 @@
     },
     "es_de": {
      "correct": "die Bank",
-     "near": "die Sparkasse",
+     "near": "die Sitzbank",
      "wrong": "die Genossenschaft",
      "wrong2": "die Wechselstube"
     }
@@ -764,7 +764,7 @@
      "de": "Es fällt eine Gebühr an, wenn Sie [[den Geldautomaten]] einer anderen Bank nutzen."
     }
    ],
-   "note": "el cajero automático (auch cajero) = Geldautomat. Nicht verwechseln mit el cajero / la cajera = Kassierer(in) im Laden.",
+   "note": "Ohne „automático“ ist el cajero der Kassierer.",
    "mc": {
     "de_es": {
      "correct": "el cajero automático",
@@ -805,7 +805,7 @@
      "de": "Wofür [[haben]] Sie so viel Geld [[ausgegeben]]?"
     }
    ],
-   "note": "gastar = Geld ausgeben. el gasto = die Ausgabe. Nicht verwechseln mit está gastado = ist abgenutzt.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Gastó",
@@ -816,7 +816,7 @@
     "es_de": {
      "correct": "hat ausgegeben",
      "near": "hat gespart",
-     "wrong": "hat angelegt",
+     "wrong": "hat bewirtet",
      "wrong2": "hat verloren"
     }
    },
@@ -846,7 +846,7 @@
      "de": "Diese [[Ausgabe]] war nicht im Budget."
     }
    ],
-   "note": "el gasto = Ausgabe, Unkosten. los gastos = die laufenden Ausgaben. Dazu das Verb gastar.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el gasto",
@@ -887,7 +887,7 @@
      "de": "Wo [[zahlt]] man den Scheck [[ein]], am Schalter oder am Automaten?"
     }
    ],
-   "note": "depositar = Geld einzahlen, aufs Konto legen. Gegenteil im Alltag oft: retirar / sacar dinero.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Deposite",
@@ -928,7 +928,7 @@
      "de": "Ich habe kein [[Kleingeld]] dabei, nur große Scheine."
     }
    ],
-   "note": "el suelto = Kleingeld (Münzen und kleine Scheine). Nicht verwechseln mit el vuelto = das herausgegebene Wechselgeld.",
+   "note": "Nicht mit vuelto (herausgegebenes Wechselgeld) verwechseln.",
    "mc": {
     "de_es": {
      "correct": "el suelto",
@@ -938,9 +938,9 @@
     },
     "es_de": {
      "correct": "das Kleingeld",
-     "near": "das Grobgeld",
+     "near": "das Falschgeld",
      "wrong": "das Guthaben",
-     "wrong2": "das Gutscheinrest"
+     "wrong2": "das Taschengeld"
     }
    },
    "themes": [
@@ -969,7 +969,7 @@
      "de": "Wie viel [[Guthaben]] bleibt Ihnen diesen Monat?"
     }
    ],
-   "note": "el saldo = Kontostand, Guthaben. recargar saldo meint oft das Guthaben auf dem Handy.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el saldo",
@@ -1010,7 +1010,7 @@
      "de": "Mit diesem [[Budget]] kann man nicht verreisen."
     }
    ],
-   "note": "el presupuesto = Budget, Kostenvoranschlag, Haushaltsplan. armar el presupuesto = den Plan aufstellen. la quincena = Lohn- / Zweiwöchenschaft.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el presupuesto",
@@ -1020,7 +1020,7 @@
     },
     "es_de": {
      "correct": "das Budget",
-     "near": "das Ist-Konto",
+     "near": "das Haushaltsloch",
      "wrong": "das Defizit",
      "wrong2": "das Restgeld"
     }
@@ -1051,7 +1051,7 @@
      "de": "Ich konnte kein [[Geld abheben]], der Automat war außer Betrieb."
     }
    ],
-   "note": "sacar dinero = Geld abheben. Auch: retirar dinero. fuera de servicio = außer Betrieb.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "sacar dinero",

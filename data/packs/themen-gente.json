@@ -26,7 +26,7 @@
      "de": "Ich [[traue mich]] nicht, es ihm zu sagen."
     }
    ],
-   "note": "atrevido = kühn, wagemutig – oder frech, dreist (je nach Ton). atreverse a = sich trauen. Steigerung frech: atrevido → descarado (unverschämt) → malcriado (respektlos, schlecht erzogen).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "atrevido",
@@ -67,7 +67,7 @@
      "de": "Was für eine [[Unverschämtheit]]!"
     }
    ],
-   "note": "des- + cara = ohne Gesicht/Scham → unverschämt; el descaro = Unverschämtheit. Gleich: sinvergüenza (der Schamlose). descalzo = barfuß.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "descarado",
@@ -108,7 +108,7 @@
      "de": "Der Hund ist [[verzogen]], er springt aufs Bett."
     }
    ],
-   "note": "mal + criado (criar = aufziehen) = schlecht erzogen, frech, respektlos. bien criado / bien educado = wohlerzogen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "malcriado",
@@ -152,17 +152,17 @@
      "de": "[[Leider]] gibt es nicht mehr."
     }
    ],
-   "note": "desgraciado = unglücklich, aber als Schimpfwort: Mistkerl, Schuft – kräftig, aber nicht vulgär. desgraciadamente = leider. desgranar = entkörnen (Mais).",
+   "note": "Auch Schimpfwort (Mistkerl): kräftig, aber nicht vulgär.",
    "mc": {
     "de_es": {
      "correct": "desgraciado",
-     "near": "granuja",
+     "near": "desafortunado",
      "wrong": "buen tipo",
      "wrong2": "inocente"
     },
     "es_de": {
      "correct": "Mistkerl",
-     "near": "Halunke",
+     "near": "Unglücksrabe",
      "wrong": "Ehrenmann",
      "wrong2": "Tropf"
     }
@@ -193,7 +193,7 @@
      "de": "Der Schein [[trügt]]."
     }
    ],
-   "note": "engañar = täuschen, betrügen (auch fremdgehen); el engaño = Täuschung. enseñar = zeigen/lehren.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "engañar",
@@ -234,19 +234,19 @@
      "de": "Der Herr hat einen sehr guten [[Umgang]] mit den Kunden."
     }
    ],
-   "note": "el trato = Abmachung, Deal und Umgang (buen trato). ¡Trato hecho! = Abgemacht! el trago = Schluck, Drink.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el trato",
-     "near": "el acuerdo",
-     "wrong": "el pacto",
-     "wrong2": "el rechazo"
+     "near": "el turno",
+     "wrong": "el parto",
+     "wrong2": "el queso crema"
     },
     "es_de": {
      "correct": "der Deal",
-     "near": "der Pakt",
+     "near": "der Termin",
      "wrong": "der Streit",
-     "wrong2": "der Widerruf"
+     "wrong2": "der Frischkäse"
     }
    },
    "themes": [
@@ -276,17 +276,17 @@
      "de": "Er [[hat]] eine Krankheit [[vorgetäuscht]], um nicht hinzugehen."
     }
    ],
-   "note": "fingir (g→j vor a/o: finjo, finja) = vortäuschen, so tun als ob. hacerse el dormido = sich schlafend stellen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "finge",
-     "near": "aparenta",
+     "near": "da la pata",
      "wrong": "admite",
      "wrong2": "ignora"
     },
     "es_de": {
      "correct": "tut so",
-     "near": "gibt vor",
+     "near": "gibt Pfötchen",
      "wrong": "gibt zu",
      "wrong2": "übersieht es"
     }
@@ -317,7 +317,7 @@
      "de": "Ich habe großes [[Vertrauen]] zu ihr."
     }
    ],
-   "note": "confiar en alguien = jemandem vertrauen (Akzent: confío, confías, confía). la confianza = Vertrauen; de confianza = vertrauenswürdig. confesar = gestehen.",
+   "note": "Mit Akzent: confío, confías, confía.",
    "mc": {
     "de_es": {
      "correct": "confío en ti",
@@ -362,17 +362,17 @@
      "de": "Er hat seine Oma [[fest umarmt]]."
     }
    ],
-   "note": "apapachar (Mexiko/Mittelamerika, aus dem Nahuatl) = liebevoll drücken, knuddeln, verwöhnen; el apapacho = Kuscheln, Trost. apachar (SV) = quetschen, drücken.",
+   "note": "Aus dem Nahuatl.",
    "mc": {
     "de_es": {
      "correct": "apapachar",
-     "near": "acariciar",
+     "near": "apalear",
      "wrong": "rechazar",
      "wrong2": "ignorar"
     },
     "es_de": {
      "correct": "knuddeln",
-     "near": "streicheln",
+     "near": "verprügeln",
      "wrong": "wegstoßen",
      "wrong2": "meiden"
     }
@@ -407,17 +407,17 @@
      "de": "Die Nachbarinnen [[tratschen]]."
     }
    ],
-   "note": "platicar (LatAm) = sich unterhalten, plaudern (Spanien: charlar); la plática = Gespräch. echar el chisme = tratschen; chatear = chatten.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "platicar",
-     "near": "conversar",
+     "near": "planchar",
      "wrong": "callar",
      "wrong2": "discutir"
     },
     "es_de": {
      "correct": "plaudern",
-     "near": "schwatzen",
+     "near": "plätten",
      "wrong": "schweigen",
      "wrong2": "streiten"
     }
@@ -448,17 +448,17 @@
      "de": "Mein Nachbar ist ein richtiger [[Partylöwe]]."
     }
    ],
-   "note": "la parranda = ausgelassene Feier, Zug durch die Gemeinde; irse de parranda = feiern gehen; parrandero = Partylöwe. andar de goma (SV) = verkatert sein.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "parranda",
-     "near": "una juerga",
+     "near": "una romería",
      "wrong": "una velada",
      "wrong2": "una vigilia"
     },
     "es_de": {
      "correct": "Sauftour",
-     "near": "Zechtour",
+     "near": "Wallfahrt",
      "wrong": "Nachtschicht",
      "wrong2": "Ruheabend"
     }
@@ -490,7 +490,7 @@
      "de": "Er sagte es mit [[Stolz]]."
     }
    ],
-   "note": "orgulloso de = stolz auf; el orgullo = Stolz. Auch negativ: hochmütig. ojeroso = mit Augenringen (las ojeras).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "orgulloso",
@@ -535,17 +535,17 @@
      "de": "Ich bin heute ganz [[benommen]], ich habe nicht geschlafen."
     }
    ],
-   "note": "pasmado = verblüfft, baff (quedarse pasmado); umgangssprachlich in Mittelamerika auch: träge, begriffsstutzig, benommen. el pasmo = Verblüffung.",
+   "note": "Umgangssprachlich in Mittelamerika auch: träge, begriffsstutzig.",
    "mc": {
     "de_es": {
      "correct": "pasmado",
-     "near": "atónito",
+     "near": "empanado",
      "wrong": "indiferente",
      "wrong2": "atento"
     },
     "es_de": {
      "correct": "baff, schwerfällig",
-     "near": "verdutzt, träge",
+     "near": "paniert, zäh",
      "wrong": "ungerührt, wach",
      "wrong2": "aufmerksam, flink"
     }
@@ -579,17 +579,17 @@
      "de": "Mein Nachbar [[pfeift]] den ganzen Tag."
     }
    ],
-   "note": "chiflar (LatAm) = pfeifen (Spanien: silbar); el chiflido = Pfiff. chillar = kreischen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "chiflar",
-     "near": "silbar",
+     "near": "roncar",
      "wrong": "cantar",
      "wrong2": "tararear"
     },
     "es_de": {
      "correct": "pfeifen",
-     "near": "flöten",
+     "near": "schnarchen",
      "wrong": "singen",
      "wrong2": "summen"
     }
@@ -620,17 +620,17 @@
      "de": "Das ist [[gelogen]]."
     }
    ],
-   "note": "mentir (e→ie): miento, mientes, miente; la mentira = Lüge; mentiroso = Lügner. ¡Mentira! = Quatsch, das stimmt nicht!",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "miente",
-     "near": "inventa",
+     "near": "regatea",
      "wrong": "dice la verdad",
      "wrong2": "se calla"
     },
     "es_de": {
      "correct": "lügt",
-     "near": "flunkert",
+     "near": "feilscht",
      "wrong": "sagt die Wahrheit",
      "wrong2": "schweigt"
     }
@@ -662,17 +662,17 @@
      "de": "Dieser [[Idiot]] hat mein Auto angefahren."
     }
    ],
-   "note": "VULGÄR, aber in SV/Mexiko ständig zu hören: pendejo = Idiot, Trottel; pendejada = Blödsinn. Selbst lieber: baboso, bayunco, tonto. pendiente = aufmerksam (estar pendiente).",
+   "note": "Vulgär, aber in SV und Mexiko ständig zu hören.",
    "mc": {
     "de_es": {
      "correct": "pendejo",
-     "near": "idiota",
+     "near": "pendiente",
      "wrong": "listo",
      "wrong2": "prudente"
     },
     "es_de": {
      "correct": "Idiot (vulgär)",
-     "near": "Trottel (derb)",
+     "near": "Pendler",
      "wrong": "Schlaukopf",
      "wrong2": "Kluger"
     }
@@ -703,17 +703,17 @@
      "de": "Weil er [[geizig]] war, hat er das Billigste gekauft, und es ist bald kaputtgegangen."
     }
    ],
-   "note": "tacaño / tacaña = geizig. In Lateinamerika auch oft codo (wörtlich „Ellbogen“) in demselben Sinn. generoso ist das Gegenstück (eigene Karte).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "tacaño",
-     "near": "roñoso",
+     "near": "tuerto",
      "wrong": "generoso",
      "wrong2": "derrochador"
     },
     "es_de": {
      "correct": "geizig",
-     "near": "knauserig",
+     "near": "einäugig",
      "wrong": "großzügig",
      "wrong2": "verschwenderisch"
     }
@@ -744,17 +744,17 @@
      "de": "Seien Sie [[großzügig]] mit der Zeit, hetzen Sie sie nicht so."
     }
    ],
-   "note": "generoso / generosa = großzügig. la propina = das Trinkgeld; prestar = leihen; apurarse = sich beeilen. Gegensatz: tacaño.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "generoso",
-     "near": "dadivoso",
+     "near": "nervioso",
      "wrong": "tacaño",
      "wrong2": "egoísta"
     },
     "es_de": {
      "correct": "großzügig",
-     "near": "freigiebig",
+     "near": "nervös",
      "wrong": "geizig",
      "wrong2": "selbstsüchtig"
     }
@@ -785,18 +785,18 @@
      "de": "Die Hitze macht einen [[faul]]."
     }
    ],
-   "note": "perezoso / perezosa = faul, träge. haragán und ¡qué pereza! (Caliche) liegen nah, sind aber markierter, salopper. tender la ropa = Wäsche aufhängen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "perezoso",
-     "near": "flojo",
+     "near": "peligroso",
      "wrong": "trabajador",
      "wrong2": "diligente"
     },
     "es_de": {
      "correct": "faul",
      "near": "fleißig",
-     "wrong": "emsig",
+     "wrong": "gefährlich",
      "wrong2": "unermüdlich"
     }
    },
@@ -826,17 +826,17 @@
      "de": "Sie ist [[fleißig]] und pünktlich, darum haben sie den Vertrag verlängert."
     }
    ],
-   "note": "trabajador / trabajadora als Eigenschaft = fleißig. Als Nomen ist el trabajador der Arbeitnehmer. el contrato = Vertrag. puntual = pünktlich.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "trabajador",
-     "near": "diligente",
+     "near": "tragón",
      "wrong": "perezoso",
      "wrong2": "vago"
     },
     "es_de": {
      "correct": "fleißig",
-     "near": "emsig",
+     "near": "verfressen",
      "wrong": "faul",
      "wrong2": "nachlässig"
     }
@@ -867,17 +867,17 @@
      "de": "Man nennt sie [[ehrlich]], weil sie nie etwas behält, das ihr nicht gehört."
     }
    ],
-   "note": "honrado / honrada = ehrlich, anständig im Umgang mit fremdem Gut und mit dem Wort. engañar ist das Gegenteil als Tat. el vuelto = das Wechselgeld.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "honrado",
-     "near": "honesto",
+     "near": "hornado",
      "wrong": "tramposo",
      "wrong2": "corrupto"
     },
     "es_de": {
      "correct": "ehrlich / anständig",
-     "near": "aufrichtig / redlich",
+     "near": "geehrt / ausgezeichnet",
      "wrong": "verlogen / unredlich",
      "wrong2": "korrupt / zwielichtig"
     }
@@ -908,17 +908,17 @@
      "de": "Dieser [[grobe]] Ton geht nicht, auch wenn er recht hat."
     }
    ],
-   "note": "grosero / grosera = unhöflich, grob im Ton. educado ist das Gegenstück. estar de malas = schlecht gelaunt / ein Pechtag haben. no se vale = das gilt nicht, das geht nicht.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "grosero",
-     "near": "maleducado",
+     "near": "grueso",
      "wrong": "educado",
      "wrong2": "amable"
     },
     "es_de": {
      "correct": "unhöflich / grob",
-     "near": "barsch / schroff",
+     "near": "dick / dickleibig",
      "wrong": "höflich / freundlich",
      "wrong2": "sanft / liebenswürdig"
     }
@@ -949,17 +949,17 @@
      "de": "Seien Sie [[höflich]], drängeln Sie sich nicht in die Schlange."
     }
    ],
-   "note": "educado / educada = höflich, gut erzogen. malcriado ist das Gegenteil. saludar = grüßen. hacer fila = Schlange stehen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "educado",
-     "near": "cortés",
+     "near": "educativo",
      "wrong": "grosero",
      "wrong2": "descortés"
     },
     "es_de": {
      "correct": "höflich / gut erzogen",
-     "near": "artig / zuvorkommend",
+     "near": "lehrreich / bildend",
      "wrong": "unhöflich / grob",
      "wrong2": "barsch / schroff"
     }
@@ -990,7 +990,7 @@
      "de": "Dieser [[egoistische]] Umgang wird auf Dauer anstrengend."
     }
    ],
-   "note": "egoísta gilt für alle Geschlechter gleich (mit Akzent). alcanzar hier: auch für die anderen reichen. a la larga = auf Dauer.",
+   "note": "Gleiche Form für alle Geschlechter.",
    "mc": {
     "de_es": {
      "correct": "egoísta",
@@ -1031,17 +1031,17 @@
      "de": "Das war eine [[bescheidene]] Entschuldigung, man hat gemerkt, dass sie ernst war."
     }
    ],
-   "note": "humilde = bescheiden, auch: aus einfachen Verhältnissen. orgulloso kann das Gegenstück sein, wenn Stolz zu Überheblichkeit wird. presumir = angeben.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "humilde",
-     "near": "sencillo",
+     "near": "húmedo",
      "wrong": "presumido",
      "wrong2": "arrogante"
     },
     "es_de": {
      "correct": "bescheiden",
-     "near": "schlicht",
+     "near": "feucht / nass",
      "wrong": "angeberisch",
      "wrong2": "arrogant"
     }
@@ -1072,17 +1072,17 @@
      "de": "Nur weil sie [[schüchtern]] ist, weiß sie deshalb nicht weniger, was sie will."
     }
    ],
-   "note": "tímido / tímida = schüchtern. atrevido kann das Gegenstück sein (dreist oder mutig, je nach Ton).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "tímido",
-     "near": "vergonzoso",
+     "near": "íntimo",
      "wrong": "atrevido",
      "wrong2": "sociable"
     },
     "es_de": {
      "correct": "schüchtern",
-     "near": "scheu",
+     "near": "intim / vertraut",
      "wrong": "dreist",
      "wrong2": "gesprächig"
     }
@@ -1113,17 +1113,17 @@
      "de": "Sie haben ihr den Stand überlassen, weil sie [[zuverlässig]] ist."
     }
    ],
-   "note": "responsable = verantwortungsbewusst, zuverlässig. el puesto = der Stand / der Platz. la plata = Geld (alltagssprachlich).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "responsable",
-     "near": "cumplido",
+     "near": "respondón",
      "wrong": "incumplido",
      "wrong2": "informal"
     },
     "es_de": {
      "correct": "verantwortlich / zuverlässig",
-     "near": "pflichtbewusst / verlässlich",
+     "near": "widerspenstig / frech",
      "wrong": "unzuverlässig / nachlässig",
      "wrong2": "leichtsinnig / unbeständig"
     }
@@ -1157,17 +1157,17 @@
      "de": "Weil sie so [[naseweis]] war, hat sie einen Klatsch erfahren, der sie nichts anging."
     }
    ],
-   "note": "metiche = jemand, der sich in fremde Angelegenheiten einmischt, naseweis. Sehr üblich in Lateinamerika. callado ist eher das Gegenstück. el chisme = Klatsch, Gerücht.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "metiche",
-     "near": "entrometido",
+     "near": "meticuloso",
      "wrong": "discreto",
      "wrong2": "indiferente"
     },
     "es_de": {
      "correct": "naseweis / sich einmischend",
-     "near": "vorwitzig / aufdringlich",
+     "near": "pedantisch / gründlich",
      "wrong": "diskret / zurückhaltend",
      "wrong2": "unbeteiligt / distanziert"
     }
@@ -1198,11 +1198,11 @@
      "de": "Bleiben Sie lieber [[still]], wenn Sie unsicher sind."
     }
    ],
-   "note": "callado / callada = schweigsam, still. el que calla otorga = wer schweigt, stimmt zu. metiche ist oft das lebendige Gegenstück.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "callado",
-     "near": "silencioso",
+     "near": "callejero",
      "wrong": "hablador",
      "wrong2": "gritón"
     },
@@ -1242,11 +1242,11 @@
      "de": "Man merkt, dass sie [[ein guter Mensch]] ist, sie macht keine Umstände."
     }
    ],
-   "note": "buena gente = anständige, gutherzige Person oder Leute (die Form ändert sich oft nicht im Plural). echar la mano = helfen, mit anpacken. sin rodeo = ohne Umschweife, hier: no anda con rodeo.",
+   "note": "Bleibt im Plural oft unverändert.",
    "mc": {
     "de_es": {
      "correct": "buena gente",
-     "near": "una buena persona",
+     "near": "un buen agente",
      "wrong": "mala gente",
      "wrong2": "un vividor"
     },

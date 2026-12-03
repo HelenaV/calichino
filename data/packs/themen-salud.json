@@ -26,7 +26,7 @@
      "de": "[[Tut]] es Ihnen hier [[weh]]?"
     }
    ],
-   "note": "doler funktioniert wie gustar: me duele la cabeza (Singular), me duelen los pies (Plural). Körperteil mit Artikel, nicht mit „mi“!",
+   "note": "Funktioniert wie gustar; Körperteil mit Artikel, nicht mit „mi“.",
    "mc": {
     "de_es": {
      "correct": "me duele",
@@ -67,7 +67,7 @@
      "de": "Haben Sie [[Fieber]] bekommen?"
     }
    ],
-   "note": "calentura = Fieber (in SV üblicher als „fiebre“, beides verstanden). „Me dio calentura“ = ich habe Fieber bekommen.",
+   "note": "In SV üblicher als „fiebre“.",
    "mc": {
     "de_es": {
      "correct": "tiene calentura",
@@ -108,7 +108,7 @@
      "de": "Trinken Sie einen Ingwertee gegen die [[Erkältung]]."
     }
    ],
-   "note": "In SV sagt man „la gripe“ (oder „gripa“) auch für eine normale Erkältung. „Estoy con gripe / tengo gripe“. Resfriado = Erkältung (formeller).",
+   "note": "In SV auch für eine normale Erkältung.",
    "mc": {
     "de_es": {
      "correct": "gripe",
@@ -149,7 +149,7 @@
      "de": "Die [[Praxis]] ist im zweiten Stock."
     }
    ],
-   "note": "la consulta = Arzttermin / Praxis / Behandlung. „Pasar consulta“ = Sprechstunde halten. Die Arztpraxis heißt auch „la clínica“.",
+   "note": "In SV auch „la clínica“.",
    "mc": {
     "de_es": {
      "correct": "consulta",
@@ -190,7 +190,7 @@
      "de": "Gibst du mir das [[Rezept]] für deine Quesadilla?"
     }
    ],
-   "note": "receta = Rezept (Arzt UND Kochen). Quesadilla in SV = süßer Käsekuchen, nicht die mexikanische Tortilla!",
+   "note": "Quesadilla in SV = süßer Käsekuchen, nicht die mexikanische Tortilla!",
    "mc": {
     "de_es": {
      "correct": "receta",
@@ -231,7 +231,7 @@
      "de": "Ich habe vergessen, die [[Tablette]] zu nehmen."
     }
    ],
-   "note": "pastilla = Tablette. „Tomar“ = einnehmen. Pastelitos = salvadorianische frittierte Teigtaschen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "pastillas",
@@ -272,17 +272,17 @@
      "de": "Wie [[fühlen Sie sich]] heute, Doña Ana?"
     }
    ],
-   "note": "sentirse (e → ie) = sich fühlen: me siento. Achtung: sentarse = sich setzen hat auch „me siento“ (ich setze mich)! Der Kontext entscheidet. Mareado/a = schwindlig.",
+   "note": "me siento kann auch „ich setze mich“ heißen (sentarse).",
    "mc": {
     "de_es": {
      "correct": "me siento",
-     "near": "me encuentro",
+     "near": "me quedo",
      "wrong": "estoy",
      "wrong2": "ando"
     },
     "es_de": {
      "correct": "ich fühle mich",
-     "near": "mir ist",
+     "near": "ich setze mich",
      "wrong": "ich bin",
      "wrong2": "ich bleibe"
     }
@@ -313,18 +313,18 @@
      "de": "Komm nicht, wenn du [[erkältet bist]]."
     }
    ],
-   "note": "estar resfriado/a = erkältet sein (estar, weil vorübergehender Zustand). „Nariz tapada“ = verstopfte Nase.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "estoy resfriada",
      "near": "estoy afiebrada",
-     "wrong": "estoy sana",
+     "wrong": "estoy refrigerada",
      "wrong2": "estoy lesionada"
     },
     "es_de": {
      "correct": "ich bin erkältet",
      "near": "ich habe Fieber",
-     "wrong": "ich bin gesund",
+     "wrong": "ich bin gekühlt",
      "wrong2": "ich bin verletzt"
     }
    },
@@ -354,7 +354,7 @@
      "de": "Ich habe niedrigen [[Blutdruck]], deshalb wird mir schwindlig."
     }
    ],
-   "note": "la presión = (Blut-)Druck. „Tomar la presión“ = Blutdruck messen. „Se le subió/bajó la presión“ (sehr häufig gesagt).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "presión",
@@ -395,7 +395,7 @@
      "de": "Das Wichtigste ist die [[Gesundheit]]."
     }
    ],
-   "note": "¡Salud! = Gesundheit (beim Niesen) und Prost (beim Anstoßen). Estornudar = niesen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "¡Salud!",

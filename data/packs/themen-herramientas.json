@@ -26,7 +26,7 @@
      "de": "Schlagen Sie die Fliese nicht mit [[dem Hammer]], sie bricht."
     }
    ],
-   "note": "el martillo = Hammer. clavar = festnageln. el azulejo = Fliese.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el martillo",
@@ -67,7 +67,7 @@
      "de": "Heben Sie [[die Nägel]] in einer Dose auf, sonst gehen sie verloren."
     }
    ],
-   "note": "el clavo = Nagel (auch Gewürznelke: clavo de olor). ¡Qué clavo! = Was für ein Mist! – hier die wörtliche Bedeutung.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el clavo",
@@ -78,7 +78,7 @@
     "es_de": {
      "correct": "der Nagel",
      "near": "der Bolzen",
-     "wrong": "der Stift",
+     "wrong": "der Fingernagel",
      "wrong2": "der Dübel"
     }
    },
@@ -108,7 +108,7 @@
      "de": "Diese [[Schraube]] geht nicht rein, das Loch ist kleiner."
     }
    ],
-   "note": "el tornillo = Schraube (mit Gewinde). la tuerca = Mutter. el clavo = Nagel (ohne Gewinde).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el tornillo",
@@ -149,7 +149,7 @@
      "de": "Haben Sie [[eine Mutter]] in dieser Größe?"
     }
    ],
-   "note": "la tuerca = Mutter, die auf die Schraube kommt. medida = Größe, Maß.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la tuerca",
@@ -190,7 +190,7 @@
      "de": "Leihen Sie mir [[den Schraubenzieher]], es ist nur einen Moment."
     }
    ],
-   "note": "de pala / de paleta = Schlitz. de estrella / de cruz = Kreuzschlitz. In Spanien oft el destornillador de estrella / plano.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el destornillador",
@@ -231,7 +231,7 @@
      "de": "Wo habe ich die kleine [[Zange]] hingelegt?"
     }
    ],
-   "note": "el alicate (oft auch los alicates) = Kombizange. In Teilen Lateinamerikas auch las pinzas, das ist aber mehr die (kleine) Zange / Pinzette.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el alicate",
@@ -272,7 +272,7 @@
      "de": "Diese Küchen-[[Zange]] eignet sich zum Wenden des Fleisches."
     }
    ],
-   "note": "las pinzas = kleine Zange, Pinzette, auch Grillzange. el alicate = größere Kombizange. In SV: Wäscheklammern heißen oft los ganchos de ropa.",
+   "note": "Wäscheklammern heißen in SV oft: los ganchos de ropa.",
    "mc": {
     "de_es": {
      "correct": "las pinzas",
@@ -313,7 +313,7 @@
      "de": "Seien Sie vorsichtig mit [[der Säge]], sie ist sehr scharf."
     }
    ],
-   "note": "la sierra = Säge (auch „Gebirge“). el serrucho = kurze Handsäge / Fuchsschwanz. afilar = schärfen. filoso (LatAm) = scharf, Spanien: afilado.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la sierra",
@@ -325,7 +325,7 @@
      "correct": "die Säge",
      "near": "die Axt",
      "wrong": "die Feile",
-     "wrong2": "die Sense"
+     "wrong2": "die Bergkette"
     }
    },
    "themes": [
@@ -354,7 +354,7 @@
      "de": "Leihen Sie [[die Handsäge]] nicht aus, sie wird sofort stumpf."
     }
    ],
-   "note": "el serrucho = kurze Handsäge. la sierra = allgemein / größere Säge, auch Maschinensäge. el serrín / el aserrín = Sägemehl.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el serrucho",
@@ -395,7 +395,7 @@
      "de": "Leihen Sie [[die Bohrmaschine]] und einen 6-Millimeter-Bohrer."
     }
    ],
-   "note": "el taladro = Bohrmaschine (auch der Bohrvorgang). la broca = der Bohrer (Einsatz). un cuarto (de pulgada) = 1/4 Zoll, in SV übliches Maß.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el taladro",
@@ -436,7 +436,7 @@
      "de": "Haben Sie [[einen Bohrer]] für Holz?"
     }
    ],
-   "note": "la broca = austauschbarer Bohreinsatz. el taladro = die Maschine. la brocha = Pinsel (Farbe). el broche = Brosche, Verschluss.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la broca",
@@ -477,7 +477,7 @@
      "de": "Diese [[Dübel]] sind zu dünn für dieses Loch."
     }
    ],
-   "note": "el taco = Dübel (auch Essens-Taco, oder Queue). In Spanien oft el taco / el taco de pared; auch el taco Fischer umgangssprachlich.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el taco",
@@ -518,7 +518,7 @@
      "de": "Der Schraubenschlüssel dient dazu, die Mutter [[festzuziehen]]."
     }
    ],
-   "note": "apretar (e→ie) = festziehen, zusammendrücken. la rosca = Gewinde. flojo = locker. la llave (de tuercas) = Schraubenschlüssel.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Apriete el tornillo",
@@ -559,7 +559,7 @@
      "de": "Wenn Sie zu weit [[lockern]], fällt das Regal herunter."
     }
    ],
-   "note": "aflojar = lockern, lösen (Gegenteil von apretar). oxidado = verrostet.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Afloje un poco",
@@ -600,7 +600,7 @@
      "de": "Schauen Sie die Muttern nach, mehrere [[sind locker]]."
     }
    ],
-   "note": "flojo = locker, lose (auch „schlaff, faul“ bei Personen). flaco = dünn, mager. quedar flojo bei Kleidung.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "está flojo",
@@ -641,7 +641,7 @@
      "de": "Dieser Deckel schließt nicht mehr, [[das Gewinde]] ist hin."
     }
    ],
-   "note": "la rosca = Gewinde (Schraube, Deckel). pelar la rosca = das Gewinde abreißen / „abfressen“. Auch Hefekranz (rosca de reyes).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la rosca",
@@ -682,19 +682,19 @@
      "de": "[[Der]] verstellbare [[Schraubenschlüssel]] passt für mehrere Größen."
     }
    ],
-   "note": "la llave de tuercas = Schraubenschlüssel. la llave allein ist oft der Türschlüssel – deshalb hier der volle Ausdruck. inglesa = verstellbar (Maulschlüssel).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la llave de tuercas",
      "near": "la llave allen",
-     "wrong": "la llave inglesa",
+     "wrong": "la llave de la puerta",
      "wrong2": "la palanca"
     },
     "es_de": {
      "correct": "der Schraubenschlüssel",
-     "near": "der Ringschlüssel",
-     "wrong": "der Steckschlüssel",
-     "wrong2": "der Maulschlüssel"
+     "near": "der Hausschlüssel",
+     "wrong": "der Notenschlüssel",
+     "wrong2": "der Schlüsselbund"
     }
    },
    "themes": [
@@ -723,7 +723,7 @@
      "de": "Diese [[Wasserwaage]] ist kurz, sie reicht nicht für die Wand."
     }
    ],
-   "note": "el nivel (de burbuja) = Wasserwaage. chueco (LatAm) = schief, krumm. derecho = gerade.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el nivel",
@@ -733,7 +733,7 @@
     },
     "es_de": {
      "correct": "die Wasserwaage",
-     "near": "die Lotwaage",
+     "near": "die Etage",
      "wrong": "die Richtlatte",
      "wrong2": "die Schnur"
     }
@@ -764,7 +764,7 @@
      "de": "In diesem Haus misst man in Zoll, nicht in Zentimetern auf [[dem Maßband]]."
     }
    ],
-   "note": "la cinta métrica = Rollmaßband. In SV oft auch in pulgadas (Zoll). el metro can also mean a folding rule / one-metre stick.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la cinta métrica",
@@ -775,7 +775,7 @@
     "es_de": {
      "correct": "das Maßband",
      "near": "das Lineal",
-     "wrong": "das Zollstockstück",
+     "wrong": "das Klebeband",
      "wrong2": "das Seilmaß"
     }
    },
@@ -805,7 +805,7 @@
      "de": "[[Die Treppe]] des Hauses ist steil."
     }
    ],
-   "note": "la escalera = Leiter und Treppe (der Kontext entscheidet). la escalera de mano = Anlegeleiter. el escalón = Stufe. el foco = Glühbirne (LatAm).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la escalera",
@@ -846,7 +846,7 @@
      "de": "Wenn Sie nicht [[schärfen]], tun Sie sich weh, weil Sie mehr Kraft brauchen."
     }
    ],
-   "note": "afilar = schärfen (Messer, Machete, Säge). la piedra de afilar = Wetzstein.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Afile el cuchillo",
@@ -887,7 +887,7 @@
      "de": "Ich [[habe]] das Brett schon fest[[genagelt]], es sitzt fest."
     }
    ],
-   "note": "clavar = nageln, einen Nagel einschlagen. el listón (Schnüre/Stöcke). el taco = Dübel.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Clave este listón",
@@ -928,7 +928,7 @@
      "de": "[[Schrauben]] Sie nicht auf gut Glück, bohren Sie zuerst das Loch."
     }
    ],
-   "note": "atornillar = festschrauben (Gegenteil: desatornillar). en seco hier: ohne Vorbohren.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Atornille aquí",
@@ -969,7 +969,7 @@
      "de": "Lassen Sie [[das Sägemehl]] nicht neben dem Feuer liegen, es ist sehr leicht entzündlich."
     }
    ],
-   "note": "el aserrín (auch el serrín) = Sägemehl. inflamable = leicht entzündlich. derrame = ausgelaufene Flüssigkeit.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el aserrín",
@@ -980,8 +980,8 @@
     "es_de": {
      "correct": "das Sägemehl",
      "near": "das Hobelgut",
-     "wrong": "das Feilicht",
-     "wrong2": "das Staubpulver"
+     "wrong": "das Sägewerk",
+     "wrong2": "das Streugut"
     }
    },
    "themes": [
@@ -1010,7 +1010,7 @@
      "de": "Mir fehlt [[ein Handschuh]], er ist mir in der Werkstatt abhandengekommen."
     }
    ],
-   "note": "los guantes = Handschuhe. de cuero = aus Leder. In der Werkstatt und im Garten üblich.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "los guantes",
@@ -1051,7 +1051,7 @@
      "de": "Dieser [[Werkzeugkasten]] geht nicht mehr zu, er ist verbeult."
     }
    ],
-   "note": "la caja de herramientas = Werkzeugkasten. abollada = verbeult. Nicht verwechseln mit la caja de breakers (Sicherungskasten).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la caja de herramientas",
@@ -1063,7 +1063,7 @@
      "correct": "der Werkzeugkasten",
      "near": "der Nagelkasten",
      "wrong": "der Vorratskasten",
-     "wrong2": "der Müllkasten"
+     "wrong2": "der Briefkasten"
     }
    },
    "themes": [
@@ -1092,7 +1092,7 @@
      "de": "Haben Sie die Breite des Fensters schon [[gemessen]]?"
     }
    ],
-   "note": "medir (e→i, usted: mida) = messen. Der Spruch „measure twice, cut once“ ist auch hier üblich: mida dos veces, corte una.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Mida dos veces",
@@ -1133,7 +1133,7 @@
      "de": "Dieser [[Winkel]] ist aus Metall, er verbiegt sich nicht."
     }
    ],
-   "note": "la escuadra = Anschlagwinkel, Zimmermannswinkel (90 Grad). marcar = anreißen, anzeichnen. tuerce von torcerse = sich verbiegen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la escuadra",
@@ -1174,7 +1174,7 @@
      "de": "Die Säge [[ist verrostet]], man muss sie mit Öl reinigen."
     }
    ],
-   "note": "oxidarse = rosten. oxidado = verrostet. odiar = hassen (ähnliche Form, andere Bedeutung). aflojar = lösen, lockern.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "se oxidó",
@@ -1215,13 +1215,13 @@
      "de": "[[Das Schleifpapier]] ist verbraucht, es schleift nicht mehr."
     }
    ],
-   "note": "la lija = Schleifpapier. lijar (Haus) = schleifen. gruesa / fina = grob / fein. raspar = kratzen, angreifen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la lija",
      "near": "la esponja",
      "wrong": "la piedra",
-     "wrong2": "la tela esmeril"
+     "wrong2": "la lejía"
     },
     "es_de": {
      "correct": "das Schleifpapier",

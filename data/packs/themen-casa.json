@@ -30,7 +30,7 @@
      "de": "Aus dem [[Hahn]] kommt kein Wasser mehr."
     }
    ],
-   "note": "In El Salvador heißt der Wasserhahn el chorro (eigentlich: Strahl). Lehrbuch: el grifo, in Mexiko la llave. Ein Strahl Wasser = un chorro de agua.",
+   "note": "Eigentlich „Strahl“.",
    "mc": {
     "de_es": {
      "correct": "el chorro",
@@ -75,7 +75,7 @@
      "de": "Schöpfen Sie mit der Schüssel Wasser aus [[dem Becken]]."
     }
    ],
-   "note": "In SV ist la pila das gemauerte Wasserbecken mit Waschbrett im Hof – Wasservorrat und Waschstelle zugleich. Sonst: la pila = Batterie (ponerse las pilas!). el guacal = Schüssel (SV, aus Nahuatl).",
+   "note": "Gemauertes Becken mit Waschbrett im Hof – Wasservorrat und Waschstelle zugleich.",
    "mc": {
     "de_es": {
      "correct": "la pila",
@@ -86,7 +86,7 @@
     "es_de": {
      "correct": "das Wasserbecken",
      "near": "das Spülbecken",
-     "wrong": "das Waschgefäß",
+     "wrong": "das Akkupack",
      "wrong2": "das Badebecken"
     }
    },
@@ -117,7 +117,7 @@
      "de": "[[Das Abflussrohr]] vom Waschbecken ist verstopft."
     }
    ],
-   "note": "el caño = Rohr, Abfluss; la tubería = Rohrleitung, el tubo = Rohr allgemein. tapado = verstopft. la caña = Zuckerrohr (la caña de azúcar).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el caño",
@@ -158,7 +158,7 @@
      "de": "Die Hündin hat schon wieder [[einen Fluchtversuch]] gemacht."
     }
    ],
-   "note": "la fuga = Flucht (fugarse = ausbüxen) und Leck – das Wasser „flieht“. Undicht sein: tener una fuga / estar goteando.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "una fuga",
@@ -199,7 +199,7 @@
      "de": "Die Schuhe [[sind]] im Schrank [[verschimmelt]]."
     }
    ],
-   "note": "el moho (h stumm: „mo-o“) = Schimmel; enmohecerse = verschimmeln, mohoso = schimmelig. In der Regenzeit ein Dauerthema.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "moho",
@@ -240,17 +240,17 @@
      "de": "Das Etikett [[klebt]] fest."
     }
    ],
-   "note": "pegar = kleben, auch schlagen (¡No le pegue al perro!) und anstecken (me pegó la gripe). el pegamento = Kleber. despegar = ablösen / abheben (Flugzeug): „El avión ya despegó.“",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "pegar",
-     "near": "encolar",
+     "near": "pelar",
      "wrong": "desprender",
      "wrong2": "cortar"
     },
     "es_de": {
      "correct": "kleben",
-     "near": "heften",
+     "near": "schlagen",
      "wrong": "ablösen",
      "wrong2": "zuschneiden"
     }
@@ -281,19 +281,19 @@
      "de": "Ich kriege das Etikett nicht [[ab]]."
     }
    ],
-   "note": "des- + pegar = ent-kleben: ablösen, (Flugzeug) abheben. desplegar = ausbreiten, aufklappen (plegable = klappbar). despedir = verabschieden / entlassen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "despegar",
-     "near": "desprender",
+     "near": "despejar",
      "wrong": "pegar",
      "wrong2": "romper"
     },
     "es_de": {
-     "correct": "ablösen / abheben",
-     "near": "abmachen",
-     "wrong": "ankleben",
-     "wrong2": "zerreißen"
+     "correct": "ablösen",
+     "near": "ankleben",
+     "wrong": "zerreißen",
+     "wrong2": "abschicken"
     }
    },
    "themes": [
@@ -322,7 +322,7 @@
      "de": "Helfen Sie mir, den Tisch [[zusammenzuklappen]]."
     }
    ],
-   "note": "plegar = falten, zusammenklappen; plegable = klappbar. desplegar = aufklappen, ausbreiten.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la mesa plegable",
@@ -363,19 +363,19 @@
      "de": "Man muss den Topf [[einweichen]], um das Angebrannte loszukriegen."
     }
    ],
-   "note": "re- + mojar (nass machen) = einweichen; en remojo = eingeweicht. Dann: enjuagar = (aus)spülen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "remojar",
-     "near": "poner en remojo",
+     "near": "rehogar",
      "wrong": "escurrir",
      "wrong2": "freír"
     },
     "es_de": {
      "correct": "einweichen",
-     "near": "wässern",
-     "wrong": "abtropfen",
-     "wrong2": "anbraten"
+     "near": "abtropfen",
+     "wrong": "anbraten",
+     "wrong2": "würzen"
     }
    },
    "themes": [
@@ -404,19 +404,19 @@
      "de": "[[Spülen Sie]] sich den Mund mit Wasser [[aus]]."
     }
    ],
-   "note": "enjuagar = mit klarem Wasser nachspülen. el enjuague bucal = Mundspülung. enjugar = Tränen trocknen (literarisch), enjaular = in den Käfig sperren.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "enjuagar",
-     "near": "aclarar",
-     "wrong": "enjabonar",
-     "wrong2": "exprimir"
+     "near": "enjabonar",
+     "wrong": "exprimir",
+     "wrong2": "enjaular"
     },
     "es_de": {
      "correct": "ausspülen",
-     "near": "nachspülen",
-     "wrong": "einseifen",
-     "wrong2": "auswringen"
+     "near": "einseifen",
+     "wrong": "auswringen",
+     "wrong2": "einsperren"
     }
    },
    "themes": [
@@ -445,19 +445,19 @@
      "de": "[[Schrubben Sie]] den Boden mit der Bürste."
     }
    ],
-   "note": "fregar (e→ie: friego, friegue) = scheuern, abwaschen. los trastes (LatAm) = schmutziges Geschirr. Umgangssprachlich auch: nerven, kaputtmachen (¡no friegues!, se fregó) – deshalb lieber „lavar los platos“, wenn's eindeutig sein soll.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "fregar",
-     "near": "restregar",
-     "wrong": "enjuagar",
-     "wrong2": "secar"
+     "near": "enjuagar",
+     "wrong": "secar",
+     "wrong2": "freír"
     },
     "es_de": {
      "correct": "scheuern",
-     "near": "abschrubben",
-     "wrong": "ausspülen",
-     "wrong2": "abtrocknen"
+     "near": "ausspülen",
+     "wrong": "abtrocknen",
+     "wrong2": "frittieren"
     }
    },
    "themes": [
@@ -486,7 +486,7 @@
      "de": "Ich brauche [[einen]] neuen [[Besen]]."
     }
    ],
-   "note": "barrer = fegen; la escoba = Besen, el palo de la escoba = Besenstiel. trapear (LatAm) = wischen (mit dem Wischmopp), el trapeador = Mopp. borrar = löschen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "barrer",
@@ -496,9 +496,9 @@
     },
     "es_de": {
      "correct": "fegen",
-     "near": "kehren",
-     "wrong": "wischen",
-     "wrong2": "gießen"
+     "near": "wischen",
+     "wrong": "gießen",
+     "wrong2": "bohnern"
     }
    },
    "themes": [
@@ -530,7 +530,7 @@
      "de": "Der [[Wischmopp]] ist am Wasserbecken."
     }
    ],
-   "note": "trapear (von el trapo = Lappen) = nass wischen (LatAm). Spanien: fregar el suelo. el cloro = Chlorreiniger, sehr verbreitet.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "trapear",
@@ -571,7 +571,7 @@
      "de": "[[Schleifen Sie]] die Kanten der Leiste gut [[ab]]."
     }
    ],
-   "note": "la lija = Schleifpapier, lijar = schleifen. pulir = polieren, glätten: „Está bien pulido“ = schön gemacht.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "lijar",
@@ -581,9 +581,9 @@
     },
     "es_de": {
      "correct": "schleifen",
-     "near": "abschmirgeln",
-     "wrong": "streichen",
-     "wrong2": "nageln"
+     "near": "streichen",
+     "wrong": "nageln",
+     "wrong2": "leimen"
     }
    },
    "themes": [
@@ -612,17 +612,17 @@
      "de": "Das Auto parkt vor dem [[Tor]]."
     }
    ],
-   "note": "la puerta (Tür) + -ón (groß) = el portón: großes Tor, Hoftor. el parqueo / parquear (LatAm) = Parkplatz / parken.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el portón",
-     "near": "el portillo",
-     "wrong": "el cancel",
-     "wrong2": "el postigo"
+     "near": "el portal",
+     "wrong": "el postigo",
+     "wrong2": "el porrón"
     },
     "es_de": {
      "correct": "das Tor",
-     "near": "das Gatter",
+     "near": "das Törtchen",
      "wrong": "das Fenster",
      "wrong2": "das Gitter"
     }
@@ -653,7 +653,7 @@
      "de": "Mein Nachbar hat [[eine]] Schreinerei-[[Werkstatt]]."
     }
    ],
-   "note": "el taller = Werkstatt, auch Workshop / Kurs (un taller de cerámica). el mecánico = Mechaniker. ¿Cuánto me sale la reparación?",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el taller",
@@ -694,7 +694,7 @@
      "de": "Decken Sie die Sämlinge mit [[einem Tuch]] ab."
     }
    ],
-   "note": "la tela = Stoff, Tuch (auch Spinnennetz: la telaraña). la teja = Dachziegel. Kleiner Stoffhund = un perro de peluche.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "tela",
@@ -736,7 +736,7 @@
      "de": "[[Die Wasserflasche]] (Gallone) ist schon leer."
     }
    ],
-   "note": "el bidón = Kanister (Plastik/Metall). Trinkwasser kommt in SV im garrafón (großer Wasserspender-Ballon) oder in bolsitas.",
+   "note": "Trinkwasser gibt es in SV im garrafón (großer Ballon) oder in bolsitas.",
    "mc": {
     "de_es": {
      "correct": "el bidón",
@@ -778,11 +778,11 @@
      "de": "Bei diesem Wind hat man Angst, dass [[das Dach]] wegfliegt."
     }
    ],
-   "note": "el techo = Dach. la gotera ist das Leck darin. la azotea wäre eine begehbare Dachfläche, hier das Dach selbst.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El techo",
-     "near": "El tejado",
+     "near": "El pecho",
      "wrong": "El cielo raso",
      "wrong2": "El alero"
     },
@@ -819,17 +819,17 @@
      "de": "An [[der]] hinteren [[Wand]] ist Schimmel von der Feuchtigkeit."
     }
    ],
-   "note": "la pared = Wand. el moho = der Schimmel; la humedad = Feuchtigkeit; la mancha / mancharse. pintar = streichen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la pared",
-     "near": "la mampara",
+     "near": "la parada",
      "wrong": "la fachada",
-     "wrong2": "la tabiquería"
+     "wrong2": "la mampara"
     },
     "es_de": {
      "correct": "die Wand",
-     "near": "die Mauer",
+     "near": "die Parade",
      "wrong": "die Decke",
      "wrong2": "die Fassade"
     }
@@ -860,19 +860,19 @@
      "de": "Das Glas ist ihm heruntergefallen und auf [[dem Fußboden]] zerbrochen."
     }
    ],
-   "note": "el piso = Fußboden im Haus (und auch: Stockwerk). el suelo ist eher der Boden draußen oder der Erdboden. trapear = (nass) wischen; el polvo = Staub.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el piso",
-     "near": "el suelo",
+     "near": "el pino",
      "wrong": "el enlosado",
      "wrong2": "el alfombrado"
     },
     "es_de": {
      "correct": "der Fußboden",
-     "near": "der Bodenbelag",
+     "near": "der Teppich",
      "wrong": "der Fliesenboden",
-     "wrong2": "der Teppich"
+     "wrong2": "der Stock"
     }
    },
    "themes": [
@@ -901,7 +901,7 @@
      "de": "[[Das Fenster]] in der Küche schließt nicht richtig."
     }
    ],
-   "note": "la ventana = Fenster. la puerta ist das Gegenstück (eigene Karte).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la ventana",
@@ -942,7 +942,7 @@
      "de": "Klopfen Sie an [[die Tür]], bevor Sie eintreten."
     }
    ],
-   "note": "la puerta = Tür. el portón ist das große Tor, oft zur Straße oder zum Hof. atorar = klemmen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la puerta",
@@ -952,7 +952,7 @@
     },
     "es_de": {
      "correct": "die Tür",
-     "near": "die Pforte",
+     "near": "die Torte",
      "wrong": "die Luke",
      "wrong2": "die Klappe"
     }
@@ -983,7 +983,7 @@
      "de": "Nach dem Kehren mit [[dem Besen]] wird gewischt."
     }
    ],
-   "note": "la escoba = Besen. barrer ist das Verb dazu. trapear auch; el trapeador wäre der Wischmopp, hier bewusst der Besen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la escoba",
@@ -994,7 +994,7 @@
     "es_de": {
      "correct": "der Besen",
      "near": "der Wischer",
-     "wrong": "der Handfeger",
+     "wrong": "der Rechen",
      "wrong2": "der Stiel"
     }
    },
@@ -1024,7 +1024,7 @@
      "de": "Legen Sie [[den Türschlüssel]] unter den Blumentopf."
     }
    ],
-   "note": "la llave (de la puerta) = Schlüssel. Nicht verwechseln mit la llave de tuercas (Werkzeug). Eine llave kann beides meinen, deshalb hier der Zusatz.",
+   "note": "Schraubenschlüssel: llave de tuercas.",
    "mc": {
     "de_es": {
      "correct": "la llave (de la puerta)",

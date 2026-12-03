@@ -26,19 +26,19 @@
      "de": "Wo [[hast]] du die Schlüssel [[hingelegt]]?"
     }
    ],
-   "note": "dejar = lassen, zurücklassen, irgendwo abstellen/hinlegen (ohne genaue Position). Gezielt hinstellen/hinlegen = poner. dejar de + Infinitiv = aufhören zu.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "dejó",
-     "near": "pon",
-     "wrong": "metí",
-     "wrong2": "échale"
+     "near": "llevó",
+     "wrong": "cambió",
+     "wrong2": "regaló"
     },
     "es_de": {
      "correct": "hat dagelassen",
-     "near": "stell",
-     "wrong": "habe hineingetan",
-     "wrong2": "gib dazu"
+     "near": "hat mitgenommen",
+     "wrong": "hat getauscht",
+     "wrong2": "hat verschenkt"
     }
    },
    "themes": [
@@ -67,19 +67,19 @@
      "de": "Ich [[habe]] das Brot um fünf in den Ofen [[geschoben]]."
     }
    ],
-   "note": "poner = stellen, legen, setzen (gezielt an einen Ort). Imperativ: pon; Präteritum: puse, puso. Etwas hineinstecken = meter, hinein-/darübergießen = echar.",
+   "note": "Unregelmäßig: Imperativ pon, Präteritum puse.",
    "mc": {
     "de_es": {
      "correct": "pon",
-     "near": "dejó",
-     "wrong": "metí",
-     "wrong2": "échale"
+     "near": "quita",
+     "wrong": "tira",
+     "wrong2": "pinta"
     },
     "es_de": {
      "correct": "stell",
-     "near": "hat dagelassen",
-     "wrong": "habe hineingetan",
-     "wrong2": "gib dazu"
+     "near": "nimm ab",
+     "wrong": "wirf",
+     "wrong2": "mal an"
     }
    },
    "themes": [
@@ -108,19 +108,19 @@
      "de": "[[Tu]] die Wäsche in die Waschmaschine."
     }
    ],
-   "note": "meter = in etwas hineintun, hineinstecken (in eine Tasche, Kiste, ein Loch). Gegenteil: sacar. meterse = hineingehen, sich einmischen („no te metas“ = misch dich nicht ein).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "metí",
-     "near": "dejó",
-     "wrong": "pon",
-     "wrong2": "échale"
+     "near": "mentí",
+     "wrong": "mezclé",
+     "wrong2": "mojé"
     },
     "es_de": {
      "correct": "habe hineingetan",
-     "near": "hat dagelassen",
-     "wrong": "stell",
-     "wrong2": "gib dazu"
+     "near": "habe gelogen",
+     "wrong": "habe gemischt",
+     "wrong2": "habe getunkt"
     }
    },
    "themes": [
@@ -149,19 +149,19 @@
      "de": "Sie [[haben]] ihn bei der Arbeit [[rausgeworfen]]."
     }
    ],
-   "note": "echar = werfen, gießen, hineingeben (Zutaten, Wasser, Dünger), auch rauswerfen. Sehr vielseitig: echar la culpa, echar de menos, echar el chisme. Immer ohne h!",
+   "note": "Schreibt man ohne h!",
    "mc": {
     "de_es": {
      "correct": "échale",
-     "near": "dejó",
-     "wrong": "pon",
-     "wrong2": "metí"
+     "near": "échate",
+     "wrong": "arráncale",
+     "wrong2": "quítale"
     },
     "es_de": {
      "correct": "gib dazu",
-     "near": "hat dagelassen",
-     "wrong": "stell",
-     "wrong2": "habe hineingetan"
+     "near": "leg dich hin",
+     "wrong": "reiß aus",
+     "wrong2": "nimm weg"
     }
    },
    "themes": [
@@ -190,19 +190,19 @@
      "de": "[[Bring]] bitte den Müll [[raus]], der Wagen kommt gleich."
     }
    ],
-   "note": "sacar = herausnehmen, herausholen, rausbringen (Müll, Hund: sacar al perro). Auch: Foto machen, Geld abheben, Note bekommen (sacar un diez).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "sacó",
-     "near": "dejó",
-     "wrong": "pon",
-     "wrong2": "metí"
+     "near": "sacudió",
+     "wrong": "secó",
+     "wrong2": "sacrificó"
     },
     "es_de": {
      "correct": "hat herausgeholt",
-     "near": "hat dagelassen",
-     "wrong": "stell",
-     "wrong2": "habe hineingetan"
+     "near": "hat geschüttelt",
+     "wrong": "hat getrocknet",
+     "wrong2": "hat geopfert"
     }
    },
    "themes": [
@@ -231,19 +231,19 @@
      "de": "[[Nimm]] ihm zum Baden das Halsband [[ab]]."
     }
    ],
-   "note": "quitar = wegnehmen, entfernen, abnehmen. quitarse = ausziehen (la ropa), abnehmen (los lentes). „Quítate de ahí“ = Geh da weg.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "quitaron",
-     "near": "dejó",
-     "wrong": "pon",
-     "wrong2": "metí"
+     "near": "prestaron",
+     "wrong": "regalaron",
+     "wrong2": "cobraron"
     },
     "es_de": {
      "correct": "haben weggenommen",
-     "near": "hat dagelassen",
-     "wrong": "stell",
-     "wrong2": "habe hineingetan"
+     "near": "haben geliehen",
+     "wrong": "haben geschenkt",
+     "wrong2": "haben aufgeladen"
     }
    },
    "themes": [
@@ -272,19 +272,19 @@
      "de": "[[Wirf]] mir den Ball [[zu]]."
     }
    ],
-   "note": "tirar = werfen, wegwerfen; tirar de = ziehen (Spanien; in LatAm jalar). Wegwerfen sagt man in Lateinamerika aber meist botar.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "tiró",
-     "near": "dejó",
-     "wrong": "pon",
-     "wrong2": "metí"
+     "near": "tejió",
+     "wrong": "tiñó",
+     "wrong2": "tocó"
     },
     "es_de": {
      "correct": "hat geworfen",
-     "near": "hat dagelassen",
-     "wrong": "stell",
-     "wrong2": "habe hineingetan"
+     "near": "hat gestrickt",
+     "wrong": "hat gefärbt",
+     "wrong2": "hat angefasst"
     }
    },
    "themes": [
@@ -313,19 +313,19 @@
      "de": "Der Hund [[hat]] das Glas vom Tisch [[geworfen]]."
     }
    ],
-   "note": "botar = in Lateinamerika: wegwerfen, umwerfen, runterwerfen („botó el vaso“). In Spanien heißt botar „hüpfen (Ball)“. votar (mit v) = wählen – gleiche Aussprache!",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "botaron",
-     "near": "dejó",
-     "wrong": "pon",
-     "wrong2": "metí"
+     "near": "votaron",
+     "wrong": "bailaron",
+     "wrong2": "bañaron"
     },
     "es_de": {
      "correct": "haben weggeworfen",
-     "near": "hat dagelassen",
-     "wrong": "stell",
-     "wrong2": "habe hineingetan"
+     "near": "haben abgestimmt",
+     "wrong": "haben getanzt",
+     "wrong2": "haben gebadet"
     }
    },
    "themes": [
@@ -354,19 +354,19 @@
      "de": "Dem Opa [[ist]] das Bügeleisen auf den Fuß [[gefallen]]."
     }
    ],
-   "note": "se me cayó = es ist mir (aus Versehen) runtergefallen – das „me“ macht mich zum Betroffenen, nicht zum Schuldigen. callarse (mit ll) = still werden: gleiche Aussprache!",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "se me cayó",
-     "near": "dejó",
-     "wrong": "pon",
-     "wrong2": "metí"
+     "near": "se me calló",
+     "wrong": "se me casó",
+     "wrong2": "se me cocinó"
     },
     "es_de": {
      "correct": "ist mir runtergefallen",
-     "near": "hat dagelassen",
-     "wrong": "stell",
-     "wrong2": "habe hineingetan"
+     "near": "ist mir verstummt",
+     "wrong": "hat mich geheiratet",
+     "wrong2": "hat sich selbst gekocht"
     }
    },
    "themes": [
@@ -395,19 +395,19 @@
      "de": "Ich [[habe]] die Datei nicht [[gespeichert]], und alles ist weg."
     }
    ],
-   "note": "guardar = aufbewahren, wegräumen, (auf)heben, speichern. guardar un secreto = ein Geheimnis bewahren. Aufräumen allgemein = ordenar.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "guarda",
-     "near": "dejó",
-     "wrong": "pon",
-     "wrong2": "metí"
+     "near": "regala",
+     "wrong": "baña",
+     "wrong2": "adopta"
     },
     "es_de": {
      "correct": "räum weg",
-     "near": "hat dagelassen",
-     "wrong": "stell",
-     "wrong2": "habe hineingetan"
+     "near": "verschenk",
+     "wrong": "bade",
+     "wrong2": "adoptier"
     }
    },
    "themes": [
@@ -436,19 +436,19 @@
      "de": "Wir [[haben]] die Hängematte auf der Veranda [[aufgehängt]]."
     }
    ],
-   "note": "colgar (o→ue: cuelgo) = aufhängen; Telefon: auflegen. el gancho = Kleiderbügel (LatAm). „Dejar colgado a alguien“ = jemanden hängen lassen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "cuelga",
-     "near": "dejó",
-     "wrong": "pon",
-     "wrong2": "metí"
+     "near": "cuela",
+     "wrong": "cuenta",
+     "wrong2": "cuida"
     },
     "es_de": {
      "correct": "häng auf",
-     "near": "hat dagelassen",
-     "wrong": "stell",
-     "wrong2": "habe hineingetan"
+     "near": "seih durch",
+     "wrong": "zähl nach",
+     "wrong2": "pass auf"
     }
    },
    "themes": [
@@ -477,19 +477,19 @@
      "de": "[[Haben]] Sie schon [[bestellt]]?"
     }
    ],
-   "note": "ordenar = aufräumen, ordnen; im Restaurant: bestellen; auch befehlen. ordeñar (mit ñ) = melken.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "ordenas",
-     "near": "dejó",
-     "wrong": "pon",
-     "wrong2": "metí"
+     "near": "adornas",
+     "wrong": "pintas",
+     "wrong2": "odias"
     },
     "es_de": {
      "correct": "räumst auf",
-     "near": "hat dagelassen",
-     "wrong": "stell",
-     "wrong2": "habe hineingetan"
+     "near": "melkst",
+     "wrong": "hasst",
+     "wrong2": "schmückst"
     }
    },
    "themes": [
@@ -518,19 +518,19 @@
      "de": "Ich [[passe]] nicht in diese Hose."
     }
    ],
-   "note": "caber = (hinein)passen; sehr unregelmäßig: quepo, cabe, cupo. „No le cabe más“ = es passt nichts mehr hinein. „No cabe duda“ = kein Zweifel.",
+   "note": "Sehr unregelmäßig: quepo, cabe, cupo.",
    "mc": {
     "de_es": {
      "correct": "no le cabe más",
-     "near": "de pie",
-     "wrong": "de lado",
-     "wrong2": "de cabeza"
+     "near": "le caben dos más",
+     "wrong": "le cabe un volcán entero",
+     "wrong2": "se le cae todo"
     },
     "es_de": {
      "correct": "es passt nichts mehr rein",
-     "near": "stehend",
-     "wrong": "seitlich / auf die Seite",
-     "wrong2": "kopfüber / auf den Kopf"
+     "near": "da passen noch zwei rein",
+     "wrong": "da passt noch ein Vulkan rein",
+     "wrong2": "da fällt alles raus"
     }
    },
    "themes": [
@@ -559,19 +559,19 @@
      "de": "Ich lese nicht gern im [[Liegen]]."
     }
    ],
-   "note": "estar acostado = liegen (Zustand); acostarse = sich hinlegen, ins Bett gehen. Für Dinge sagt man eher: está en el suelo / tirado. acosado = belästigt, bedrängt.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "está acostado",
      "near": "está sentado",
      "wrong": "está de pie",
-     "wrong2": "está recostado"
+     "wrong2": "está volando"
     },
     "es_de": {
      "correct": "liegt",
      "near": "sitzt",
      "wrong": "steht",
-     "wrong2": "lehnt"
+     "wrong2": "schwebt"
     }
    },
    "themes": [
@@ -600,19 +600,19 @@
      "de": "Wohin [[wird]] diese Kiste [[gestellt]], hierher oder nach drinnen?"
     }
    ],
-   "note": "colocar = bewusst an einen Platz stellen. poner ist das allgemeinere Wort; colocar klingt etwas genauer, „an den richtigen Platz“.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Coloque",
-     "near": "dejó",
-     "wrong": "pon",
-     "wrong2": "metí"
+     "near": "Coloree",
+     "wrong": "Cuelgue",
+     "wrong2": "Cocine"
     },
     "es_de": {
      "correct": "stellen Sie",
-     "near": "hat dagelassen",
-     "wrong": "stell",
-     "wrong2": "habe hineingetan"
+     "near": "färben Sie",
+     "wrong": "hängen Sie",
+     "wrong2": "kochen Sie"
     }
    },
    "themes": [
@@ -641,19 +641,19 @@
      "de": "Lassen Sie mich das noch [[unterbringen]], dann gehen wir."
     }
    ],
-   "note": "acomodar = etwas so hinlegen oder -setzen, dass es passt und hält; auch: jemanden unterbringen. Nah bei colocar, aber mit dem Sinn „dass es bequem / sicher sitzt“.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Acomode",
-     "near": "dejó",
-     "wrong": "pon",
-     "wrong2": "metí"
+     "near": "Acompañe",
+     "wrong": "Acaricie",
+     "wrong2": "Aplauda"
     },
     "es_de": {
      "correct": "rücken Sie zurecht",
-     "near": "hat dagelassen",
-     "wrong": "stell",
-     "wrong2": "habe hineingetan"
+     "near": "begleiten Sie",
+     "wrong": "streicheln Sie",
+     "wrong2": "klatschen Sie"
     }
    },
    "themes": [
@@ -682,19 +682,19 @@
      "de": "Man muss den Behälter [[leeren]], um ihn zu reinigen."
     }
    ],
-   "note": "vaciar = leeren. llenar ist das Gegenstück. el balde = der Eimer; enjuagar = (aus)spülen; el depósito = der (Vorrats-)Behälter, der Tank.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Vacíe",
-     "near": "dejó",
-     "wrong": "pon",
-     "wrong2": "metí"
+     "near": "Vacune",
+     "wrong": "Vigile",
+     "wrong2": "Vista"
     },
     "es_de": {
      "correct": "leeren Sie",
-     "near": "hat dagelassen",
-     "wrong": "stell",
-     "wrong2": "habe hineingetan"
+     "near": "impfen Sie",
+     "wrong": "bewachen Sie",
+     "wrong2": "kleiden Sie"
     }
    },
    "themes": [
@@ -723,19 +723,19 @@
      "de": "[[Füllen Sie]] die Tüte nicht so voll, sonst reißt sie."
     }
    ],
-   "note": "llenar = füllen. llenar el formulario ist dasselbe Verb in übertragenem Sinn: ein Formular ausfüllen. la cubeta = der (Kunststoff-)Eimer.",
+   "note": "Auch: ein Formular ausfüllen.",
    "mc": {
     "de_es": {
      "correct": "Llene",
      "near": "Lene",
      "wrong": "Yene",
-     "wrong2": "dejó"
+     "wrong2": "Llame"
     },
     "es_de": {
      "correct": "füllen Sie",
-     "near": "hat dagelassen",
-     "wrong": "stell",
-     "wrong2": "habe hineingetan"
+     "near": "leeren Sie",
+     "wrong": "rufen Sie",
+     "wrong2": "schleppen Sie"
     }
    },
    "themes": [
@@ -764,19 +764,19 @@
      "de": "Die Milch [[ist verschüttet worden]], und alles ist klebrig."
     }
    ],
-   "note": "derramar = eine Flüssigkeit verschütten (oft versehentlich). verter ist eher das gewollte Gießen oder Schütten. el tablero = das Schneidebrett; el aceite = das Öl.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Derramó",
      "near": "Deramó",
-     "wrong": "dejó",
-     "wrong2": "pon"
+     "wrong": "Derrotó",
+     "wrong2": "Derritió"
     },
     "es_de": {
      "correct": "hat verschüttet",
-     "near": "hat dagelassen",
-     "wrong": "stell",
-     "wrong2": "habe hineingetan"
+     "near": "hat besiegt",
+     "wrong": "hat geschmolzen",
+     "wrong2": "hat getrunken"
     }
    },
    "themes": [
@@ -805,19 +805,19 @@
      "de": "[[Schütten Sie]] das nicht in den Ausguss, sonst verstopft er."
     }
    ],
-   "note": "verter = bewusst gießen oder schütten. derramar ist meist das Versehen. el molde = die Backform; el chorro = der Wasserhahn. Imperativ usted: vierta.",
+   "note": "Imperativ usted: vierta.",
    "mc": {
     "de_es": {
      "correct": "Vierta",
-     "near": "dejó",
-     "wrong": "pon",
-     "wrong2": "metí"
+     "near": "Venda",
+     "wrong": "Vea",
+     "wrong2": "Vote"
     },
     "es_de": {
      "correct": "gießen Sie",
-     "near": "hat dagelassen",
-     "wrong": "stell",
-     "wrong2": "habe hineingetan"
+     "near": "verkaufen Sie",
+     "wrong": "sehen Sie",
+     "wrong2": "wählen Sie"
     }
    },
    "themes": [
@@ -846,19 +846,19 @@
      "de": "Ich [[habe]] das Holz schon [[gestapelt]], es liegt unter Dach."
     }
    ],
-   "note": "apilar = stapeln, einen Stoß machen. el paso hier = der Durchgang. la leña = das Brennholz.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Apile",
-     "near": "dejó",
-     "wrong": "pon",
-     "wrong2": "metí"
+     "near": "Apague",
+     "wrong": "Apunte",
+     "wrong2": "Pele"
     },
     "es_de": {
      "correct": "stapeln Sie",
-     "near": "hat dagelassen",
-     "wrong": "stell",
-     "wrong2": "habe hineingetan"
+     "near": "löschen Sie",
+     "wrong": "zielen Sie",
+     "wrong2": "schälen Sie"
     }
    },
    "themes": [
@@ -890,19 +890,19 @@
      "de": "Der Eimer [[ist umgekippt]], und alles ist verschüttet worden."
     }
    ],
-   "note": "voltear = umdrehen, wenden; auch: umkippen (voltearse). de vez en cuando = ab und zu.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Voltee",
-     "near": "dejó",
-     "wrong": "pon",
-     "wrong2": "metí"
+     "near": "Vuele",
+     "wrong": "Vuelva",
+     "wrong2": "Queme"
     },
     "es_de": {
      "correct": "drehen Sie um",
-     "near": "hat dagelassen",
-     "wrong": "stell",
-     "wrong2": "habe hineingetan"
+     "near": "lassen Sie fliegen",
+     "wrong": "kehren Sie zurück",
+     "wrong2": "verbrennen Sie"
     }
    },
    "themes": [
@@ -931,19 +931,19 @@
      "de": "Die Flasche bleibt nicht [[stehen]], sie ist verbeult."
     }
    ],
-   "note": "de pie = aufrecht, stehend. acostado ist das Gegenstück (liegend). va lleno = er ist voll (Bus, Auto); abollar = verbeulen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "de pie",
-     "near": "no le cabe más",
-     "wrong": "de lado",
-     "wrong2": "de cabeza"
+     "near": "de lado",
+     "wrong": "de rodillas",
+     "wrong2": "de puntillas"
     },
     "es_de": {
      "correct": "stehend",
-     "near": "hat liegen lassen",
-     "wrong": "hat dagelassen",
-     "wrong2": "stell"
+     "near": "seitlich",
+     "wrong": "kniend",
+     "wrong2": "auf Zehenspitzen"
     }
    },
    "themes": [
@@ -972,19 +972,19 @@
      "de": "Drehen Sie sich etwas [[zur Seite]], damit ich durchkomme."
     }
    ],
-   "note": "de lado = auf die Seite, seitlich. Zusammen mit de pie und de cabeza ein nützliches Lage-Trio.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "de lado",
-     "near": "no le cabe más",
-     "wrong": "de pie",
-     "wrong2": "de cabeza"
+     "near": "de pie",
+     "wrong": "de frente",
+     "wrong2": "de espaldas"
     },
     "es_de": {
-     "correct": "seitlich / auf die Seite",
-     "near": "es passt nichts mehr rein",
-     "wrong": "stehend",
-     "wrong2": "kopfüber / auf den Kopf"
+     "correct": "seitlich",
+     "near": "stehend",
+     "wrong": "von vorn",
+     "wrong2": "mit dem Rücken"
     }
    },
    "themes": [
@@ -1013,19 +1013,19 @@
      "de": "Das Kind hat sich [[kopfüber]] durch das Gitter gebeugt."
     }
    ],
-   "note": "de cabeza = kopfüber oder auf den Kopf gestellt. asomarse = sich hinauslehnen, hineinschauen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "de cabeza",
-     "near": "no le cabe más",
-     "wrong": "de pie",
-     "wrong2": "de lado"
+     "near": "de pie",
+     "wrong": "de lado",
+     "wrong2": "de panza"
     },
     "es_de": {
-     "correct": "kopfüber / auf den Kopf",
-     "near": "es passt nichts mehr rein",
-     "wrong": "stehend",
-     "wrong2": "seitlich / auf die Seite"
+     "correct": "kopfüber",
+     "near": "stehend",
+     "wrong": "seitlich",
+     "wrong2": "auf dem Bauch"
     }
    },
    "themes": [
@@ -1054,19 +1054,19 @@
      "de": "Man muss das [[aussortieren]], was nicht mehr zu gebrauchen ist."
     }
    ],
-   "note": "desechar = als unbrauchbar wegwerfen oder aussortieren, etwas sachlicher als tirar / botar. está vencido = ist abgelaufen; el envase = die Verpackung, der Behälter (vom Produkt). reusar = wiederverwenden.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Deseche",
-     "near": "dejó",
-     "wrong": "pon",
-     "wrong2": "metí"
+     "near": "Desee",
+     "wrong": "Desayune",
+     "wrong2": "Guarde"
     },
     "es_de": {
      "correct": "werfen Sie weg",
-     "near": "hat dagelassen",
-     "wrong": "stell",
-     "wrong2": "habe hineingetan"
+     "near": "wünschen Sie",
+     "wrong": "frühstücken Sie",
+     "wrong2": "heben Sie auf"
     }
    },
    "themes": [
@@ -1095,19 +1095,19 @@
      "de": "Sie fühlte sich [[im Stich gelassen]], als niemand Bescheid sagte."
     }
    ],
-   "note": "dejar tirado = etwas (achtlos) liegen lassen; übertragen auch: jemanden im Stich lassen. tirar und botar sind das Werfen selbst.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Dejó tirado",
-     "near": "no le cabe más",
-     "wrong": "de pie",
-     "wrong2": "de lado"
+     "near": "Dejó guardado",
+     "wrong": "Dejó colgado",
+     "wrong2": "Dejó planchado"
     },
     "es_de": {
      "correct": "hat liegen lassen",
-     "near": "es passt nichts mehr rein",
-     "wrong": "stehend",
-     "wrong2": "seitlich / auf die Seite"
+     "near": "hat weggeräumt",
+     "wrong": "hat aufgehängt",
+     "wrong2": "hat gebügelt"
     }
    },
    "themes": [
@@ -1136,19 +1136,19 @@
      "de": "Das Brett [[stützt sich]] auf zwei Böcke, so kann man es sägen."
     }
    ],
-   "note": "apoyar = anlehnen, stützen. burro hier: der Sägebock (nicht das Tier). rayarse = zerkratzt werden; la escalera = die Leiter, die Treppe. Übertragen bedeutet apoyar auch „unterstützen“.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Apoye",
-     "near": "dejó",
-     "wrong": "pon",
-     "wrong2": "metí"
+     "near": "Apure",
+     "wrong": "Apueste",
+     "wrong2": "Aplique"
     },
     "es_de": {
      "correct": "lehnen Sie an",
-     "near": "hat dagelassen",
-     "wrong": "stell",
-     "wrong2": "habe hineingetan"
+     "near": "beeilen Sie",
+     "wrong": "wetten Sie",
+     "wrong2": "tragen Sie auf"
     }
    },
    "themes": [
@@ -1177,19 +1177,19 @@
      "de": "[[Decken Sie]] den Topf [[zu]], sonst entweicht der Dampf."
     }
    ],
-   "note": "cubrir = abdecken, zudecken. destapar ist das Gegenstück. la masa = Teig; la leña = das Brennholz; la olla = der Topf.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Cubra",
-     "near": "dejó",
-     "wrong": "pon",
-     "wrong2": "metí"
+     "near": "Cobre",
+     "wrong": "Corte",
+     "wrong2": "Cuele"
     },
     "es_de": {
      "correct": "decken Sie ab",
-     "near": "hat dagelassen",
-     "wrong": "stell",
-     "wrong2": "habe hineingetan"
+     "near": "kassieren Sie",
+     "wrong": "schneiden Sie ab",
+     "wrong2": "seihen Sie durch"
     }
    },
    "themes": [
@@ -1218,19 +1218,19 @@
      "de": "Ich [[habe]] das Blech schon [[abgedeckt]], man kann auftragen."
     }
    ],
-   "note": "destapar = den Deckel oder Verschluss entfernen, aufmachen. tapar (Löcher/Risse) ist zumachen / zudecken. el frasco = das (Schraub-)Glas, das Fläschchen; apretar = festziehen, andrücken.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Destape",
-     "near": "dejó",
-     "wrong": "pon",
-     "wrong2": "metí"
+     "near": "Desate",
+     "wrong": "Destruya",
+     "wrong2": "Destaque"
     },
     "es_de": {
      "correct": "machen Sie auf / decken Sie ab",
-     "near": "ist mir runtergefallen",
-     "wrong": "rücken Sie zurecht",
-     "wrong2": "haben weggenommen"
+     "near": "binden Sie los / schnüren Sie auf",
+     "wrong": "zerstören Sie / schlagen Sie kaputt",
+     "wrong2": "heben Sie hervor / betonen Sie"
     }
    },
    "themes": [

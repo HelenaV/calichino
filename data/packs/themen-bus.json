@@ -26,7 +26,7 @@
      "de": "Ich warte um fünf an der [[Haltestelle]] auf Sie."
     }
    ],
-   "note": "la parada = Haltestelle. „Bajarse“ = aussteigen, „subirse“ = einsteigen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "parada",
@@ -67,7 +67,7 @@
      "de": "[[Aussteigen!]]"
     }
    ],
-   "note": "Im Bus in SV ruft man laut, wo man aussteigen will: „¡En la esquina!“, „¡Bajan!“ (= da steigt jemand aus). Motorista = Busfahrer (in SV).",
+   "note": "Im Bus in SV ruft man laut, wo man aussteigen will. Busfahrer = motorista.",
    "mc": {
     "de_es": {
      "correct": "¡En la esquina",
@@ -108,7 +108,7 @@
      "de": "Ich [[bin]] eine Haltestelle früher [[ausgestiegen]]."
     }
    ],
-   "note": "bajarse = aussteigen, subirse = einsteigen (reflexiv). Bajar sin se = runtergehen / etwas runterholen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "me bajo",
@@ -149,7 +149,7 @@
      "de": "[[Welcher Bus bringt mich]] nach La Libertad?"
     }
    ],
-   "note": "pasar por = vorbeifahren an / durchfahren. In SV haben Busse Nummern („la ruta 101“). ¿Qué bus me sirve? = Welcher Bus ist der richtige für mich?",
+   "note": "In SV haben Busse Nummern: „la ruta 101“.",
    "mc": {
     "de_es": {
      "correct": "¿Este bus pasa por",
@@ -191,7 +191,7 @@
      "de": "Es gibt einen Laden [[gleich um die Ecke]]."
     }
    ],
-   "note": "a la vuelta (de) = um die Ecke. „A la venta“ = zu verkaufen. „A la vista“ = in Sicht.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "a la vuelta",
@@ -232,7 +232,7 @@
      "de": "Ganz einfach: [[geradeaus]], und schon sind Sie da."
     }
    ],
-   "note": "todo recto / derecho = geradeaus (in SV ist „derecho“ sehr üblich). A la derecha = rechts, a la izquierda = links. Siga (usted) = Imperativ von seguir.",
+   "note": "In SV sagt man meist „derecho“.",
    "mc": {
     "de_es": {
      "correct": "todo recto",
@@ -273,7 +273,7 @@
      "de": "[[Ist]] es [[weit]] von hier?"
     }
    ],
-   "note": "quedar = liegen, sich befinden (Orte). Queda lejos/cerca. Siehe auch „¿Dónde queda …?“",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "queda lejos",
@@ -314,19 +314,19 @@
      "de": "Die [[Kleinbusse]] kommen alle zehn Minuten."
     }
    ],
-   "note": "el microbús (o „el micro“) = Kleinbus, neben den großen Bussen. „Ir en bus/microbús“ = mit dem Bus fahren (Präposition en!).",
+   "note": "Mit dem Bus fahren: ir en bus (Präposition „en“).",
    "mc": {
     "de_es": {
      "correct": "microbús",
      "near": "el autobús",
      "wrong": "el taxi",
-     "wrong2": "la camioneta"
+     "wrong2": "la carreta"
     },
     "es_de": {
      "correct": "Kleinbus",
      "near": "Linienbus",
      "wrong": "Taxi",
-     "wrong2": "Pickup"
+     "wrong2": "Ochsenkarren"
     }
    },
    "themes": [
@@ -356,7 +356,7 @@
      "de": "Mit Verkehr [[braucht man]] länger."
     }
    ],
-   "note": "¿Cuánto se hace? = typisch mittelamerikanisch für Fahrzeit („wie lange dauert es“). Allgemein: ¿Cuánto se tarda? / ¿Cuánto tiempo es?",
+   "note": "Typisch mittelamerikanisch, wenn es um die Fahrzeit geht.",
    "mc": {
     "de_es": {
      "correct": "¿Cuánto se hace",
@@ -397,19 +397,19 @@
      "de": "Im [[Bus]] war kein Sitzplatz frei."
     }
    ],
-   "note": "el autobús = Bus (formeller). Im Alltag oft el bus oder, in El Salvador, el microbús für den kleineren Stadtbus.",
+   "note": "In SV heißt der kleinere Stadtbus el microbús.",
    "mc": {
     "de_es": {
      "correct": "El autobús",
      "near": "El microbús",
      "wrong": "El taxi",
-     "wrong2": "El colectivo"
+     "wrong2": "El tren"
     },
     "es_de": {
      "correct": "der Bus",
      "near": "der Kleinbus",
      "wrong": "der Pickup",
-     "wrong2": "der Linienwagen"
+     "wrong2": "der Zug"
     }
    },
    "themes": [
@@ -438,7 +438,7 @@
      "de": "Es gab keinen [[Sitzplatz]], ich musste stehen."
     }
    ],
-   "note": "el asiento = Sitz, Sitzplatz. ir de pie = stehen (im Bus). la parada = Haltestelle.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el asiento",
@@ -479,7 +479,7 @@
      "de": "Die Kinder [[steigen]] durch die hintere Tür [[ein]]."
     }
    ],
-   "note": "subirse = einsteigen (Bus, Auto) oder hinaufsteigen. Gegenteil: bajarse. In Lateinamerika oft subirse al bus, nicht nur subir.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Súbase",
@@ -520,7 +520,7 @@
      "de": "Diese [[Linie]] braucht länger, kommt aber näher an."
     }
    ],
-   "note": "la ruta = Buslinie oder Strecke. tardar = dauern / brauchen. ¿este bus pasa por…? = fährt dieser Bus über …?",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la ruta",
@@ -561,19 +561,19 @@
      "de": "Können Sie mir bitte [[ein Taxi]] rufen?"
     }
    ],
-   "note": "el taxi = Taxi. cobró = hat berechnet.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el taxi",
      "near": "el microbús",
      "wrong": "el autobús",
-     "wrong2": "el colectivo"
+     "wrong2": "el carruaje"
     },
     "es_de": {
      "correct": "das Taxi",
      "near": "das Mietauto",
-     "wrong": "das Privatfahrzeug",
-     "wrong2": "das Sammeltaxi"
+     "wrong": "das Fahrrad",
+     "wrong2": "das Dreirad"
     }
    },
    "themes": [
@@ -605,7 +605,7 @@
      "de": "Sie haben ihm [[einen Pickup]] für den Umzug geliehen."
     }
    ],
-   "note": "la camioneta = Pickup oder kleiner Transporter, sehr üblich in El Salvador. Nicht dasselbe wie el autobús oder el microbús.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la camioneta",
@@ -646,7 +646,7 @@
      "de": "Die Busse halten direkt an [[dem Gehweg]]."
     }
    ],
-   "note": "la acera = Bürgersteig, Gehweg. In manchen Ländern auch la banqueta. la cuadra ist die Häuserblocklänge.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la acera",
@@ -687,7 +687,7 @@
      "de": "[[Der Busbahnhof]] ist weit, nehmen Sie lieber einen direkten Bus."
     }
    ],
-   "note": "la terminal = Busbahnhof oder Endstation. la parada ist eine einzelne Haltestelle. el pasaje = der Fahrpreis; hacer fila = Schlange stehen. occidente = Westen (hier als Name einer Endstation typisch).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la terminal",
@@ -728,7 +728,7 @@
      "de": "[[Der Fahrer]] erwartet, dass man beim Einsteigen den Fahrpreis zahlt."
     }
    ],
-   "note": "el conductor = Fahrer (Bus, Auto). el chofer ist ein häufiges Synonym. el pasajero ist das Gegenstück (eigene Karte).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el conductor",
@@ -769,7 +769,7 @@
      "de": "Viele [[Fahrgäste]] fahren im Stehen."
     }
    ],
-   "note": "el pasajero / la pasajera = Fahrgast.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El pasajero",
@@ -810,7 +810,7 @@
      "de": "Ich [[habe den Bus verpasst]] und musste ein Taxi nehmen."
     }
    ],
-   "note": "perder el bus = den Bus verpassen. apurarse = sich beeilen. ya mero oft: der Bus kommt gleich.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Perdió el bus",
@@ -851,7 +851,7 @@
      "de": "Um diese Zeit [[ist]] er fast immer [[voll]]."
     }
    ],
-   "note": "va lleno = der Bus / das Auto ist voll (wörtlich: er fährt voll). ir de pie, wenn man trotzdem einsteigt.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "va lleno",

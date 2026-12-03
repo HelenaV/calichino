@@ -31,7 +31,7 @@
      "de": "Im Winter [[spielten]] wir im Schnee."
     }
    ],
-   "note": "Imperfecto = Gewohnheit in der Vergangenheit („früher immer“). Jugar a + Spiel: jugar a las escondidas (Verstecken), jugar al fútbol.",
+   "note": "Mit Spiel: jugar a + Artikel (jugar al fútbol).",
    "mc": {
     "de_es": {
      "correct": "jugábamos",
@@ -74,7 +74,7 @@
      "de": "Damals [[wohnte]] ich bei meinen Eltern."
     }
    ],
-   "note": "vivía = Imperfecto (Zustand, Hintergrund). Achtung: gleiche Form für yo und él/ella/usted – deshalb „yo“ im Satz.",
+   "note": "Gleiche Form für yo und él/ella – darum steht „yo“ im Satz.",
    "mc": {
     "de_es": {
      "correct": "vivía",
@@ -117,7 +117,7 @@
      "de": "Als Kind [[hatte]] ich vor nichts Angst."
     }
    ],
-   "note": "Alter in der Vergangenheit immer mit Imperfecto: „cuando tenía ocho años“ (als ich acht war). Tuve = ich bekam (ein Ereignis).",
+   "note": "Tuve (Indefinido) = ich bekam – ein Ereignis.",
    "mc": {
     "de_es": {
      "correct": "tenía",
@@ -155,7 +155,7 @@
      "de": "Meine Mama hat [[als junge Frau]] in einer Bäckerei gearbeitet."
     }
    ],
-   "note": "de niña / de niño / de pequeña / de joven = als Kind / als ich klein war / in jungen Jahren. Danach meist Imperfecto.",
+   "note": "Danach steht meist Imperfecto.",
    "mc": {
     "de_es": {
      "correct": "de niña",
@@ -196,7 +196,7 @@
      "de": "Mein Bruder [[liebte]] Schokolade."
     }
    ],
-   "note": "encantar funktioniert wie gustar: me encantaba (eine Sache), me encantaban (mehrere). Imperfecto = es war immer so.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "me encantaba",
@@ -237,7 +237,7 @@
      "de": "[[Jeden Sommer]] verbrachten wir zwei Wochen am Meer."
     }
    ],
-   "note": "Zeitangaben für Wiederholung (todos los domingos, cada verano, siempre, a menudo) verlangen in der Vergangenheit das Imperfecto. „Donde la abuela“ = bei der Oma (LatAm umgangssprachlich).",
+   "note": "Wiederholung in der Vergangenheit → Imperfecto.",
    "mc": {
     "de_es": {
      "correct": "todos los domingos",
@@ -278,7 +278,7 @@
      "de": "[[Sei brav]] bei deiner Tante, okay?"
     }
    ],
-   "note": "portarse bien / mal = sich gut / schlecht benehmen, brav / unartig sein. Reflexiv: me porto, te portas …",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "me portaba mal",
@@ -319,7 +319,7 @@
      "de": "Wo [[bist]] du [[aufgewachsen]]?"
     }
    ],
-   "note": "crecer = wachsen, aufwachsen. Für die ganze abgeschlossene Kindheit sagt man meist Indefinido: „crecí en …“.",
+   "note": "Für die ganze Kindheit steht meist Indefinido: crecí en …",
    "mc": {
     "de_es": {
      "correct": "crecí",
@@ -360,7 +360,7 @@
      "de": "[[Grüße]] an deine Familie!"
     }
    ],
-   "note": "el recuerdo = die Erinnerung; „recuerdos a …“ = Grüße an … „Recordar“ (o → ue) = sich erinnern: ¿recuerdas?",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "recuerdos",
@@ -401,7 +401,7 @@
      "de": "Mein Opa lachte über unsere [[Streiche]]."
     }
    ],
-   "note": "travesura = Streich, Unfug (von Kindern). „Travieso/a“ = frech, unartig: „un niño travieso“.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "travesura",
@@ -442,7 +442,7 @@
      "de": "[[Die Kindheit]] hat er auf dem Land verbracht, nicht in der Stadt."
     }
    ],
-   "note": "la infancia = die Kindheit als Lebensabschnitt. de niña = als Kind (Mädchen); hier das Substantiv selbst.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la infancia",
@@ -483,7 +483,7 @@
      "de": "Als Kind hatte er nicht viel [[Spielzeug]], aber er spielte im Hof."
     }
    ],
-   "note": "el juguete = das Spielzeug (der Gegenstand). el juego = das Spiel, die Partie.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El juguete",
@@ -524,7 +524,7 @@
      "de": "In der Schule gab es [[Schaukeln]] und eine Rutsche."
     }
    ],
-   "note": "el columpio = Schaukel. el resbaladero (auch el tobogán) = Rutsche, besonders in Lateinamerika.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el columpio",
@@ -568,7 +568,7 @@
      "de": "Wickeln Sie die Schnur um [[den Kreisel]] und werfen Sie ihn kräftig."
     }
    ],
-   "note": "el trompo = Kreisel, sehr typisches Kinderspiel in Mittelamerika. pega = er „fasst“, dreht sauber. la punta = die Spitze.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El trompo",
@@ -609,7 +609,7 @@
      "de": "Leihen Sie [[die]] großen [[Murmeln]] aus, die kleinen gehen verloren."
     }
    ],
-   "note": "las canicas = Murmeln. In manchen Gegenden auch las bolitas. Typisches Straßenspiel.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "las canicas",
@@ -650,7 +650,7 @@
      "de": "Es ist nicht gut, in Straßennähe [[Verstecken zu spielen]]."
     }
    ],
-   "note": "jugar a las escondidas = Verstecken spielen. In manchen Ländern: al escondite. la pila hier = das Waschbecken im Hof. \"jueguen\" is ustedes — use usted? For addressing several children maybe. Change s3 to usted singular or \"No es bueno jugar. \".",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "jugar a las escondidas",
@@ -691,7 +691,7 @@
      "de": "Ich [[bin]] nahe bei meiner Großmutter [[aufgewachsen]]."
     }
    ],
-   "note": "criarse = aufwachsen, groß werden (wo und mit wem). criar = aufziehen, erziehen (eine Person als Subjekt).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Se crió",
@@ -732,7 +732,7 @@
      "de": "Er hat das Pausenbrot vergessen und in [[der Pause]] nichts gegessen."
     }
    ],
-   "note": "el recreo = Schulpause. el receso auch möglich, je nach Land. el refrigerio = kleine Stärkung, Pausenbrot.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el recreo",
@@ -773,7 +773,7 @@
      "de": "Zu [[der Zwischenmahlzeit]] gab es Brot mit Bohnen und ein Erfrischungsgetränk (fresco)."
     }
    ],
-   "note": "la merienda = Zwischenmahlzeit, oft nachmittags nach der Schule; in manchen Ländern auch das Abendessen. un fresco = ein Erfrischungsgetränk.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la merienda",
@@ -814,7 +814,7 @@
      "de": "Als was [[haben]] Sie sich als Kind [[verkleidet]]?"
     }
    ],
-   "note": "disfrazarse = sich verkleiden. el disfraz = das Kostüm. la posada = die Posada (vorweihnachtliches Fest / Herbergsspiel).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Se disfrazó",
@@ -855,7 +855,7 @@
      "de": "Als Kind habe ich vor dem Haus [[Himmel und Hölle]] gespielt."
     }
    ],
-   "note": "la rayuela = Himmel-und-Hölle, auf den Boden gemaltes Hüpfspiel. la tiza = Kreide.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la rayuela",
@@ -896,7 +896,7 @@
      "de": "Vorsicht, es [[krabbelt]] in Richtung Küche!"
     }
    ],
-   "note": "gatear = krabbeln (wie eine Katze, daher der Wortstamm gato). el bebé = der Säugling, das Kleinkind.",
+   "note": "Von gato (Katze).",
    "mc": {
     "de_es": {
      "correct": "gatea",
@@ -937,7 +937,7 @@
      "de": "Es war [[damals]] billiger, heute nicht mehr."
     }
    ],
-   "note": "en aquel entonces = damals, zu jener Zeit. Passt gut zum Imperfecto (Gewohnheiten von früher).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "En aquel entonces",
@@ -981,7 +981,7 @@
      "de": "In der Pause gab es eine Schaukel und eine [[Rutsche]]."
     }
    ],
-   "note": "el resbaladero = Rutsche, in Lateinamerika sehr üblich. Auch: el tobogán. el columpio ist die Schaukel. die beiden stehen oft nebeneinander im Hof oder in der Schule.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el resbaladero",
@@ -1022,7 +1022,7 @@
      "de": "Als Kind habe ich in [[dieser Wiege]] geschlafen, jetzt gehört sie meiner Nichte."
     }
    ],
-   "note": "la cuna = Wiege oder Babybett. la hamaca (Hängematte) ist etwas anderes, auch wenn Kleine dort ebenfalls schlafen können. la sobrina entspricht el sobrino.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la cuna",
@@ -1063,7 +1063,7 @@
      "de": "Als Kind hatte ich eine Stoff-[[puppe]]."
     }
    ],
-   "note": "la muñeca (de juguete) = Puppe. Wichtig: la muñeca ohne Zusatz ist auch das Handgelenk (Körper). Deshalb hier der Klammerzusatz. remendar = flicken. de trapo = aus Stoff.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la muñeca (de juguete)",

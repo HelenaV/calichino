@@ -7,25 +7,22 @@ DE: das Bargeld ; das Guthaben ; das Giralgeld ; das Tauschmittel
 S: ¿Paga con tarjeta o en [[el efectivo]]? || Zahlen Sie mit Karte oder in [[bar]]?
 S: En este puesto solo aceptan [[efectivo]]. || An diesem Stand nehmen sie nur [[Bargeld]].
 S: No traigo mucho [[efectivo]], le puedo hacer una transferencia. || Ich habe nicht viel [[Bargeld]] dabei, ich kann Ihnen eine Überweisung machen.
-N: (en) efectivo = (in) bar, Bargeld. hacer una transferencia = eine Überweisung machen (Amt/Bank).
 
 @ el billete | der Geldschein
 R: 2
 ES: el billete ; el cheque ; el vale ; el cupón
-DE: der Geldschein ; der Scheck ; der Gutschein ; der Coupon
+DE: der Geldschein ; der Scheck ; der Gutschein ; der Fahrschein
 S: ¿Me cambia [[el billete]] de veinte? || Können Sie mir [[diesen Zwanzig-Schein]] wechseln?
 S: No tengo más que [[billetes]] grandes. || Ich habe nur große [[Scheine]].
 S: Revise que [[el billete]] no esté roto. || Prüfen Sie, dass [[der Schein]] nicht zerrissen ist.
-N: el billete = Geldschein (in SV oft Dollar). la moneda = Münze (auch „Währung“). la billetera / la cartera = Portemonnaie.
 
 @ la moneda | die Münze
 R: 1
-ES: la moneda ; la ficha ; la plaquita ; la medalla
-DE: die Münze ; die Marke ; die Plakette ; die Medaille
+ES: la moneda ; la ficha ; la moda ; la medalla
+DE: die Münze ; die Marke ; die Währung ; die Medaille
 S: Necesito [[la moneda]] para el parquímetro. || Ich brauche [[Münzen]] für die Parkuhr.
 S: Me dieron todo en [[moneda]], es un montón. || Sie haben mir alles in [[Münzen]] gegeben, das ist ein Haufen.
 S: ¿Tiene [[una moneda]] de veinticinco? || Haben Sie ein 25-Cent-[[Stück]]?
-N: la moneda = Münze, auch Währung. In SV: 1, 5, 10, 25 Cent und 1 Dollar. el parquímetro = Parkuhr.
 
 @ el sueldo | der Lohn, das Gehalt
 R: 2
@@ -34,7 +31,6 @@ DE: der Lohn / das Gehalt ; der Zuschlag / das Extra ; der Bonus / das Trinkgeld
 S: [[El sueldo]] le alcanza justo para el mes. || Das [[Gehalt]] reicht gerade so für den Monat.
 S: Le subieron [[el sueldo]] después de un año. || Nach einem Jahr haben sie ihm [[das Gehalt]] erhöht.
 S: ¿Cuándo pagan [[el sueldo]] en esa empresa? || Wann wird in dieser Firma [[das Gehalt]] gezahlt?
-N: el sueldo = Lohn/Gehalt (typisch monatlich). el salario oft förmlicher oder gesetzlich (salario mínimo). alcanzar = reichen.
 
 @ la deuda | die Schuld, die Schulden
 R: 2
@@ -43,7 +39,6 @@ DE: die Schuld ; die Rechnung ; die Ersparnis ; die Gutschrift
 S: Todavía tiene [[la deuda]] con la tienda de la esquina. || Er hat beim Laden an der Ecke noch [[Schulden]].
 S: Quiero pagar [[la deuda]] de una vez, no a cuotas. || Ich möchte [[die Schulden]] auf einmal zahlen, nicht in Raten.
 S: Entre vecinos mejor no dejar [[deudas]]. || Unter Nachbarn lässt man besser keine [[Schulden]] offen.
-N: la deuda = finanzielle Schuld. estar en números rojos = im Minus sein. a cuotas = in Raten. de una vez = gleich, ein für alle Mal.
 
 @ deber | schulden, (jemandem etwas) schuldig sein
 R: 2
@@ -52,7 +47,6 @@ DE: ich schulde Ihnen zehn ; ich zahle Ihnen zehn ; ich schenke Ihnen zehn ; ich
 S: [[Le debo diez]], se lo traigo mañana. || Ich [[schulde Ihnen zehn]], ich bringe es morgen.
 S: ¿Cuánto [[le debo]]? || Wie viel [[schulde ich Ihnen]]?
 S: No le [[debe]] nada, ya canceló. || Er [[schuldet]] Ihnen nichts, er hat schon bezahlt.
-N: deberle (dinero) a alguien = jemandem Geld schulden. ¿Cuánto le debo? kennt man vom Markt als „Was bin ich Ihnen schuldig?“ (Bezahlen). cancelar = (eine Schuld) begleichen.
 
 @ la cuota | die Rate, der Beitrag
 R: 3
@@ -61,7 +55,6 @@ DE: die Rate / der Beitrag ; die Einmalzahlung / das Pauschale ; die Strafe / da
 S: Paga [[la cuota]] cada quince días. || Er zahlt alle vierzehn Tage [[eine Rate]].
 S: Se atrasó con [[dos cuotas]] del préstamo. || Sie ist mit [[zwei Raten]] des Kredits in Rückstand.
 S: [[La cuota]] de la escuela se paga a principios de mes. || [[Der Beitrag]] für die Schule wird am Monatsanfang gezahlt.
-N: la cuota = Rate (Kredit, Kauf) oder wiederkehrender Beitrag (Schule, Verein). atrasarse con = in Rückstand geraten. el préstamo = Kredit, Darlehen.
 
 @ el préstamo | der Kredit, das Darlehen
 R: 3
@@ -70,7 +63,6 @@ DE: der Kredit ; der Vorschuss ; der Zuschuss ; der Fond
 S: Pidió [[el préstamo]] para reparar el techo. || Er hat [[einen Kredit]] aufgenommen, um das Dach zu reparieren.
 S: [[El préstamo]] se paga en doce cuotas. || [[Der Kredit]] wird in zwölf Raten zurückgezahlt.
 S: No le den [[otro préstamo]] si todavía debe el anterior. || Geben Sie ihr nicht [[noch einen Kredit]], wenn sie den vorherigen noch schuldet.
-N: el préstamo = Kredit, Darlehen (Bank, oder unter Privatleuten förmlicher). prestar = leihen, ausleihen (Alltagsgegenstand oder Geld).
 
 @ el adelanto | die Anzahlung, der Vorschuss
 R: 3
@@ -79,7 +71,6 @@ DE: die Anzahlung / der Vorschuss ; die Restzahlung / der Ausgleich ; die Rücke
 S: Le dejé [[el adelanto]] para que me reserve el mueble. || Ich habe [[eine Anzahlung]] dagelassen, damit er mir das Möbelstück zurücklegt.
 S: Pidió [[un adelanto]] de sueldo porque se le enfermó el niño. || Sie hat einen Gehalts-[[vorschuss]] erbeten, weil ihr Kind krank geworden ist.
 S: Con [[el adelanto]] alcanza para el material, el resto al entregar. || Mit [[der Anzahlung]] reicht es für das Material, der Rest bei der Lieferung.
-N: el adelanto = Anzahlung oder Vorschuss. el resto al entregar = der Rest bei Lieferung. anticipo ist ein Synonym, etwas förmlicher.
 
 @ estar a mano | (Geld) zur Hand / flüssig haben
 Y: Wendung
@@ -89,7 +80,6 @@ DE: ich habe gerade nichts zur Hand ; ich habe Bargeld dabei ; ich zahle Ihnen a
 S: Hoy [[no tengo a mano]], le pago el viernes. || Heute [[habe ich nichts zur Hand]], ich zahle Ihnen am Freitag.
 S: ¿Trae algo [[a mano]]? Yo invito la próxima. || Haben Sie etwas [[zur Hand]]? Das nächste Mal lade ich ein.
 S: Si tiene [[efectivo a mano]], mejor pagamos ahora. || Wenn Sie [[Bargeld zur Hand]] haben, zahlen wir besser jetzt.
-N: tener (dinero) a mano = Geld gerade dabei / flüssig haben. näher am Alltag als no andar pisto (Caliche: kein Geld dabeihaben).
 
 @ pedir prestado | sich etwas leihen
 Y: Wendung
@@ -99,7 +89,6 @@ DE: ich habe mir von Ihnen geliehen ; ich habe Ihnen geliehen ; ich habe es zur�
 S: [[Le pedí prestado]] un veinticinco para el bus. || Ich [[habe mir]] von ihr ein 25-Cent-Stück für den Bus [[geliehen]].
 S: No me gusta [[pedir prestado]], pero este mes no me alcanzó. || Ich [[leihe]] mir ungern etwas, aber diesen Monat hat es nicht gereicht.
 S: ¿Me [[puede prestar]] mil, se lo devuelvo el viernes? || Können Sie mir tausend [[leihen]], ich gebe es Ihnen am Freitag zurück?
-N: pedir prestado = sich etwas leihen (vom anderen aus gesehen: prestar). Wichtig: prestar / pedir prestado, nicht „borrow“ wortwörtlich übersetzen (*borrar, *prestarme als Verbschöpfung).
 
 @ estar atrasado (con los pagos) | mit den Zahlungen im Rückstand sein
 Y: Wendung
@@ -109,7 +98,6 @@ DE: ist mit den Zahlungen im Rückstand ; ist mit den Zahlungen auf dem Laufende
 S: Este mes [[está atrasado con los pagos]] del agua y la luz. || Diesen Monat [[ist er]] mit Wasser und Strom [[im Rückstand]].
 S: Si se [[atrasa con las cuotas]], le cobran mora. || Wenn Sie [[mit den Raten in Rückstand geraten]], berechnen sie Verzugszinsen.
 S: No quiero [[atrasarme]] otra vez. || Ich möchte nicht schon wieder [[in Rückstand geraten]].
-N: atrasarse (con) = in Verzug / Rückstand geraten. la mora = Verzug, Verzugszinsen (Bank/Vertragssprache, hier nur in der Erklärung).
 
 @ no me alcanza | es reicht mir nicht (mit dem Geld)
 Y: Wendung
@@ -119,7 +107,6 @@ DE: es reicht mir nicht ; es bleibt mir übrig ; es reicht mir gerade ; ich brau
 S: Con este sueldo [[no me alcanza]] para el alquiler. || Mit diesem Gehalt [[reicht es mir nicht]] für die Miete.
 S: ¿Le [[alcanza]] o le doy diez más? || [[Reicht]] es Ihnen, oder soll ich Ihnen zehn drauflegen?
 S: A fin de mes ya [[no le alcanza]] ni para el pasaje. || Am Monatsende [[reicht]] es ihm nicht einmal mehr für das Fahrgeld.
-N: alcanzar(le) a alguien = für jemanden reichen (gustar-ähnlich). el alquiler = die Miete. el pasaje = der Fahrpreis.
 
 @ el alquiler | die Miete
 R: 2
@@ -128,7 +115,6 @@ DE: die Miete ; die Hypothek ; die Kaution ; die Stromrechnung
 S: [[El alquiler]] se paga los primeros cinco días del mes. || [[Die Miete]] wird in den ersten fünf Tagen des Monats gezahlt.
 S: Le subieron [[el alquiler]] y está buscando otro cuarto. || Man hat ihr [[die Miete]] erhöht, und sie sucht ein anderes Zimmer.
 S: En [[el alquiler]] ya va incluida el agua, la luz no. || Im [[Mietzins]] ist das Wasser schon enthalten, der Strom nicht.
-N: el alquiler = Miete (auch „das Mieten“). Oft wird festgehalten, was in der Miete schon drin ist und was extra zählt.
 
 @ en efectivo, por favor | bitte in bar
 Y: Wendung
@@ -138,7 +124,6 @@ DE: bitte in bar ; bitte mit Karte ; bitte per Überweisung ; bitte später
 S: ¿Me lo puede pagar [[en efectivo, por favor]]? La terminal no está funcionando. || Können Sie [[bitte in bar]] zahlen? Das Kartengerät geht nicht.
 S: En el mercado casi todo es [[en efectivo]]. || Auf dem Markt ist fast alles [[in bar]].
 S: Prefiero [[en efectivo]], así no pago comisión. || Ich zahle lieber [[bar]], dann zahle ich keine Gebühr.
-N: Typischer Satz an Stand, bei kleinen Läden und wenn das Kartengerät ausfällt. la comisión = Gebühr.
 
 @ la tarjeta de débito | die Debitkarte
 R: 2
@@ -147,7 +132,6 @@ DE: die Debitkarte ; die Kreditkarte ; die Guthabenkarte ; die Kundenkarte
 S: ¿Puedo pagar con [[la tarjeta de débito]]? || Kann ich mit [[der Debitkarte]] zahlen?
 S: En esta pulpería no aceptan [[la tarjeta de débito]], solo efectivo. || In diesem kleinen Laden nehmen sie [[die Debitkarte]] nicht, nur Bargeld.
 S: Saque [[la tarjeta de débito]] del monedero antes de la caja. || Holen Sie [[die Debitkarte]] vor der Kasse aus dem Portemonnaie.
-N: la tarjeta de débito = Debitkarte, das Geld geht direkt vom Konto ab. Unterschied zur Kreditkarte: la tarjeta de crédito.
 
 @ la tarjeta de crédito | die Kreditkarte
 R: 2
@@ -156,16 +140,14 @@ DE: die Kreditkarte ; die Debitkarte ; die Guthabenkarte ; die Kundenkarte
 S: Pagué con [[la tarjeta de crédito]] y lo voy a pagar en cuotas. || Ich habe mit [[der Kreditkarte]] bezahlt und zahle es in Raten.
 S: No lleve tanta deuda en [[la tarjeta de crédito]]. || Machen Sie nicht so viele Schulden auf [[der Kreditkarte]].
 S: ¿Aceptan [[la tarjeta de crédito]] o solo débito? || Nehmen Sie [[die Kreditkarte]] oder nur Debit?
-N: la tarjeta de crédito = Kreditkarte. Oft in Raten (cuotas). débito geht sofort vom Konto ab.
 
 @ el banco | die Bank (Geldinstitut)
 R: 2
 ES: el banco ; el cajero ; el fondo ; el prestamista
-DE: die Bank ; die Sparkasse ; die Genossenschaft ; die Wechselstube
+DE: die Bank ; die Sitzbank ; die Genossenschaft ; die Wechselstube
 S: Tengo que ir a [[el banco]] a recoger una tarjeta. || Ich muss zu [[der Bank]] gehen, um eine Karte abzuholen.
 S: [[El banco]] cierra a las cuatro, vaya más temprano. || [[Die Bank]] schließt um vier, gehen Sie früher.
 S: Hay mucha fila en [[el banco]] los viernes. || Freitags ist bei [[der Bank]] immer eine lange Schlange.
-N: el banco = Geldinstitut (und auch: Sitzbank). la banca = das Bankwesen, seltener die Sitzbank. recoger = abholen.
 
 @ el cajero automático | der Geldautomat
 R: 2
@@ -174,16 +156,15 @@ DE: der Geldautomat ; der Schalter ; der Bankwagen ; der Counter
 S: No hay efectivo, tengo que pasar a [[el cajero automático]]. || Ich habe kein Bargeld, ich muss am [[Geldautomaten]] Geld holen.
 S: [[El cajero automático]] de este banco no tiene billetes. || [[Der Geldautomat]] dieser Bank hat keine Scheine mehr.
 S: Cobre una comisión si usa [[el cajero automático]] de otro banco. || Es fällt eine Gebühr an, wenn Sie [[den Geldautomaten]] einer anderen Bank nutzen.
-N: el cajero automático (auch cajero) = Geldautomat. Nicht verwechseln mit el cajero / la cajera = Kassierer(in) im Laden.
+N: Ohne „automático“ ist el cajero der Kassierer.
 
 @ gastar | ausgeben (Geld)
 R: 2
 ES: Gastó ; Ahorró ; Invirtió ; Perdió
-DE: hat ausgegeben ; hat gespart ; hat angelegt ; hat verloren
+DE: hat ausgegeben ; hat gespart ; hat bewirtet ; hat verloren
 S: [[Gastó]] todo el sueldo en la primera semana. || Sie [[hat]] das ganze Gehalt in der ersten Woche [[ausgegeben]].
 S: No [[gaste]] tanto en cosas que no necesita. || [[Geben Sie]] nicht so viel für Dinge [[aus]], die Sie nicht brauchen.
 S: ¿En qué [[gastó]] usted tanto dinero? || Wofür [[haben]] Sie so viel Geld [[ausgegeben]]?
-N: gastar = Geld ausgeben. el gasto = die Ausgabe. Nicht verwechseln mit está gastado = ist abgenutzt.
 
 @ el gasto | die Ausgabe, die Unkosten
 R: 2
@@ -192,7 +173,6 @@ DE: die Ausgabe ; die Einnahme ; die Ersparnis ; die Rücklage
 S: El alquiler es [[el gasto]] más grande del mes. || Die Miete ist [[die]] größte [[Ausgabe]] im Monat.
 S: Hay que cuidar [[los gastos]], si no no alcanza. || Man muss auf [[die Ausgaben]] achten, sonst reicht es nicht.
 S: Ese [[gasto]] no estaba en el presupuesto. || Diese [[Ausgabe]] war nicht im Budget.
-N: el gasto = Ausgabe, Unkosten. los gastos = die laufenden Ausgaben. Dazu das Verb gastar.
 
 @ depositar | einzahlen, einzahlen aufs Konto
 R: 3
@@ -201,16 +181,15 @@ DE: zahlen Sie ein ; heben Sie ab ; überweisen Sie ; geben Sie aus
 S: [[Deposite]] el dinero hoy, que mañana no abre el banco. || [[Zahlen Sie]] das Geld heute [[ein]], morgen hat die Bank zu.
 S: Ya [[depositó]] la cuota del préstamo. || Sie [[hat]] die Kreditrate schon [[eingezahlt]].
 S: ¿Dónde se [[deposita]] el cheque, en ventanilla o en el cajero? || Wo [[zahlt]] man den Scheck [[ein]], am Schalter oder am Automaten?
-N: depositar = Geld einzahlen, aufs Konto legen. Gegenteil im Alltag oft: retirar / sacar dinero.
 
 @ el suelto | das Kleingeld
 R: 2
 ES: el suelto ; el billete grande ; el crédito ; el vale
-DE: das Kleingeld ; das Grobgeld ; das Guthaben ; das Gutscheinrest
+DE: das Kleingeld ; das Falschgeld ; das Guthaben ; das Taschengeld
 S: ¿Tiene [[el suelto]]? No tengo monedas para el bus. || Haben Sie [[Kleingeld]]? Ich habe keine Münzen für den Bus.
 S: Pida [[el suelto]] en la pulpería antes de salir. || Holen Sie sich [[Kleingeld]] im kleinen Laden, bevor Sie losgehen.
 S: No cargo [[suelto]], solo billetes grandes. || Ich habe kein [[Kleingeld]] dabei, nur große Scheine.
-N: el suelto = Kleingeld (Münzen und kleine Scheine). Nicht verwechseln mit el vuelto = das herausgegebene Wechselgeld.
+N: Nicht mit vuelto (herausgegebenes Wechselgeld) verwechseln.
 
 @ el saldo | der Kontostand, das Guthaben
 R: 3
@@ -219,16 +198,14 @@ DE: der Kontostand ; der Kreditrahmen ; der Schuldsaldo ; der Verfügungsrahmen
 S: Revise [[el saldo]] antes de pagar con la tarjeta. || Prüfen Sie [[den Kontostand]], bevor Sie mit der Karte zahlen.
 S: No le alcanza [[el saldo]] para esa compra. || [[Das Guthaben]] reicht für diesen Einkauf nicht.
 S: ¿Cuánto le queda de [[saldo]] este mes? || Wie viel [[Guthaben]] bleibt Ihnen diesen Monat?
-N: el saldo = Kontostand, Guthaben. recargar saldo meint oft das Guthaben auf dem Handy.
 
 @ el presupuesto | das Budget, der Kostenplan
 R: 3
 ES: el presupuesto ; el gasto real ; el deficit ; el sobrante
-DE: das Budget ; das Ist-Konto ; das Defizit ; das Restgeld
+DE: das Budget ; das Haushaltsloch ; das Defizit ; das Restgeld
 S: Ese gasto no entra en [[el presupuesto]] de la casa. || Diese Ausgabe fällt nicht unter [[das Budget]] des Haushalts.
 S: Hay que armar [[el presupuesto]] antes de la quincena. || Man muss [[das Budget]] vor der Monatsmitte aufstellen.
 S: Con este [[presupuesto]] no se puede ir de viaje. || Mit diesem [[Budget]] kann man nicht verreisen.
-N: el presupuesto = Budget, Kostenvoranschlag, Haushaltsplan. armar el presupuesto = den Plan aufstellen. la quincena = Lohn- / Zweiwöchenschaft.
 
 @ sacar dinero | Geld abheben
 Y: Wendung
@@ -238,4 +215,3 @@ DE: Geld abheben ; Geld einzahlen ; Geld überweisen ; Geld ausgeben
 S: Tengo que [[sacar dinero]] antes de ir al mercado. || Ich muss [[Geld abheben]], bevor ich auf den Markt gehe.
 S: ¿Dónde se puede [[sacar dinero]] cerca de aquí? || Wo kann man hier in der Nähe [[Geld abheben]]?
 S: No pude [[sacar dinero]], el cajero estaba fuera de servicio. || Ich konnte kein [[Geld abheben]], der Automat war außer Betrieb.
-N: sacar dinero = Geld abheben. Auch: retirar dinero. fuera de servicio = außer Betrieb.

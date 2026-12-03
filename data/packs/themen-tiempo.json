@@ -26,19 +26,19 @@
      "de": "Ich kenne sie [[seit]] Kurzem."
     }
    ],
-   "note": "desde hace + Zeitraum = seit (bis heute): desde hace dos años. desde + Zeitpunkt = seit: desde el lunes, desde esta mañana. hace + Zeitraum allein = vor: hace dos años = vor zwei Jahren.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "desde hace",
-     "near": "¿Desde cuándo",
-     "wrong": "¿Cuánto llevas aquí?",
-     "wrong2": "hacía tiempo que"
+     "near": "dentro de",
+     "wrong": "hace",
+     "wrong2": "hasta hace"
     },
     "es_de": {
      "correct": "seit",
-     "near": "Seit wann",
-     "wrong": "seit Kurzem",
-     "wrong2": "Wie oft"
+     "near": "in",
+     "wrong": "vor",
+     "wrong2": "bis vor"
     }
    },
    "themes": [
@@ -67,19 +67,19 @@
      "de": "[[Seit wann]] verkaufen Sie Brot auf dem Markt?"
     }
    ],
-   "note": "¿Desde cuándo…? = Seit wann …? (Antwort: desde + Zeitpunkt / desde hace + Dauer). ¿Cuánto tiempo hace que…? = Wie lange ist es her, dass …?",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "¿Desde cuándo",
-     "near": "¿Cuánto dura?",
-     "wrong": "me dio tiempo",
-     "wrong2": "cuando llueve"
+     "near": "¿Desde dónde",
+     "wrong": "¿Hasta cuándo",
+     "wrong2": "¿Cuándo es"
     },
     "es_de": {
      "correct": "Seit wann",
-     "near": "seit",
-     "wrong": "seit Kurzem",
-     "wrong2": "Wie oft"
+     "near": "Seit wo",
+     "wrong": "Bis wann",
+     "wrong2": "Wann ist"
     }
    },
    "themes": [
@@ -109,19 +109,19 @@
      "de": "[[Wir sind]] seit heute Morgen [[hier]]."
     }
    ],
-   "note": "llevar + Zeit (+ aquí / + Gerundio) = schon seit … (hier sein / etwas tun). Sehr typisch: „¿Cuánto llevas aquí?“ – „Llevo tres años.“",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "¿Cuánto llevas aquí?",
      "near": "¿cuánto levas aquí?",
      "wrong": "¿cuánto yevas aquí?",
-     "wrong2": "desde hace"
+     "wrong2": "¿Cuánto lloras aquí?"
     },
     "es_de": {
      "correct": "Wie lange bist du schon hier?",
-     "near": "seit",
-     "wrong": "Seit wann",
-     "wrong2": "wir haben uns lange nicht gesehen"
+     "near": "Wie lange weinst du schon hier?",
+     "wrong": "Wie weit bist du schon hier?",
+     "wrong2": "Wie viel verdienst du schon hier?"
     }
    },
    "themes": [
@@ -150,19 +150,19 @@
      "de": "Ich habe [[schon lange keine]] Loroco-Pupusas [[mehr]] gegessen."
     }
    ],
-   "note": "hace mucho / tiempo / rato que no + Präsens = schon lange nicht mehr (bis heute). Mit Präsens, weil der Zustand bis jetzt andauert: „Hace mucho que no nos vemos“, nicht „vimos“. „Ya hace rato que…“ ist sehr salvadorianisch-locker.",
+   "note": "„Ya hace rato que…“ ist sehr salvadorianisch-locker.",
    "mc": {
     "de_es": {
      "correct": "hace mucho que no nos vemos",
      "near": "hace poco que nos vimos",
      "wrong": "nos vemos seguido",
-     "wrong2": "nos perdimos la pista"
+     "wrong2": "nos vemos en misa"
     },
     "es_de": {
      "correct": "wir haben uns lange nicht gesehen",
      "near": "wir haben uns gerade gesehen",
      "wrong": "wir sehen uns oft",
-     "wrong2": "wir haben uns aus den Augen verloren"
+     "wrong2": "wir sehen uns in der Messe"
     }
    },
    "themes": [
@@ -191,19 +191,19 @@
      "de": "[[Ich war seit Jahren nicht mehr]] in die Hauptstadt gekommen."
     }
    ],
-   "note": "hacía + Zeitraum + que = Vergangenheitsform von „hace … que“: der Zustand hatte damals schon lange gedauert. Immer Singular: hacía (unpersönlich), nie „hacían“.",
+   "note": "Immer Singular (unpersönlich), nie „hacían“.",
    "mc": {
     "de_es": {
      "correct": "hacía tiempo que",
-     "near": "desde hace",
-     "wrong": "¿Desde cuándo",
-     "wrong2": "¿Cuánto llevas aquí?"
+     "near": "hace tiempo que",
+     "wrong": "hará tiempo que",
+     "wrong2": "hacía tiempo de"
     },
     "es_de": {
      "correct": "es war schon lange her, dass",
-     "near": "seit",
-     "wrong": "Seit wann",
-     "wrong2": "Wie lange bist du schon hier?"
+     "near": "es ist schon lange her, dass",
+     "wrong": "es wird bald lange her sein, dass",
+     "wrong2": "es war zur Zeit, dass"
     }
    },
    "themes": [
@@ -232,19 +232,19 @@
      "de": "Der Stand hat [[vor Kurzem]] aufgemacht."
     }
    ],
-   "note": "desde hace poco = seit Kurzem (dauert an); hace poco = vor Kurzem (abgeschlossen). Gegenteil: desde hace mucho = seit Langem.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "desde hace poco",
-     "near": "desde hace",
-     "wrong": "¿Desde cuándo",
-     "wrong2": "¿Cuánto llevas aquí?"
+     "near": "desde hace mucho",
+     "wrong": "hasta hace poco",
+     "wrong2": "dentro de poco"
     },
     "es_de": {
      "correct": "seit Kurzem",
-     "near": "seit",
-     "wrong": "Seit wann",
-     "wrong2": "Wie oft"
+     "near": "seit Langem",
+     "wrong": "bis vor Kurzem",
+     "wrong2": "in Kürze"
     }
    },
    "themes": [
@@ -273,19 +273,19 @@
      "de": "[[Wie oft]] muss der Hund geimpft werden?"
     }
    ],
-   "note": "¿Cada cuánto (tiempo)? = In welchem Abstand? Antwort: cada dos días, cada semana, cada quince días. ¿Cuántas veces? = Wie oft (Anzahl)? – „¿Cuántas veces al día?“",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "¿Cada cuánto",
-     "near": "desde hace",
-     "wrong": "¿Desde cuándo",
-     "wrong2": "¿Cuánto llevas aquí?"
+     "near": "¿Cuánto cuesta",
+     "wrong": "¿Cuánto pesa",
+     "wrong2": "¿Cuánto crece"
     },
     "es_de": {
      "correct": "Wie oft",
-     "near": "seit",
-     "wrong": "Seit wann",
-     "wrong2": "seit Kurzem"
+     "near": "Wie viel kostet",
+     "wrong": "Wie schwer ist",
+     "wrong2": "Wie groß wird"
     }
    },
    "themes": [
@@ -315,19 +315,19 @@
      "de": "Dieses Brot [[bleibt]] drei Tage frisch."
     }
    ],
-   "note": "durar = dauern, halten (Haltbarkeit): „Esta batería dura poco“ = hält nicht lange. ¿Cuánto tarda? = Wie lange braucht es (bis es ankommt)?",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "¿Cuánto dura?",
-     "near": "desde hace",
-     "wrong": "¿Desde cuándo",
-     "wrong2": "¿Cuánto llevas aquí?"
+     "near": "¿Cuánto cura?",
+     "wrong": "¿Cuánto duele?",
+     "wrong2": "¿Cuánto cuesta?"
     },
     "es_de": {
      "correct": "Wie lange dauert es?",
-     "near": "(immer) wenn es regnet",
-     "wrong": "am nächsten Morgen",
-     "wrong2": "in letzter Minute"
+     "near": "Wie lange heilt es?",
+     "wrong": "Wie sehr tut es weh?",
+     "wrong2": "Wie viel kostet es?"
     }
    },
    "themes": [
@@ -357,19 +357,19 @@
      "de": "Ich habe dort zehn Jahre [[lang]] gearbeitet."
     }
    ],
-   "note": "durante + Nomen/Zeitraum = während, … lang (abgeschlossene Dauer). Mit Verb: mientras (während): „mientras cocino“.",
+   "note": "Vor einem Verb heißt es „mientras“ (mientras cocino).",
    "mc": {
     "de_es": {
      "correct": "durante",
-     "near": "Todavía",
-     "wrong": "desde hace",
-     "wrong2": "¿Desde cuándo"
+     "near": "después de",
+     "wrong": "antes de",
+     "wrong2": "sin"
     },
     "es_de": {
      "correct": "während",
-     "near": "noch",
-     "wrong": "seit",
-     "wrong2": "Seit wann"
+     "near": "nach",
+     "wrong": "vor",
+     "wrong2": "ohne"
     }
    },
    "themes": [
@@ -398,19 +398,19 @@
      "de": "[[Wurde auch Zeit, dass]] du kommst."
     }
    ],
-   "note": "¡Ya era hora! = Wurde auch Zeit! Mit Infinitiv: ya era hora de + Infinitiv; mit Person: ya era hora de que + Subjuntivo (llegaras).",
+   "note": "Mit Person: …de que + Subjuntivo (llegaras).",
    "mc": {
     "de_es": {
      "correct": "ya era hora",
-     "near": "desde hace",
-     "wrong": "¿Desde cuándo",
-     "wrong2": "¿Cuánto llevas aquí?"
+     "near": "ya es hora",
+     "wrong": "ya era horror",
+     "wrong2": "ya no es hora"
     },
     "es_de": {
      "correct": "wurde auch Zeit",
-     "near": "in letzter Minute",
-     "wrong": "am nächsten Morgen",
-     "wrong2": "seit Kurzem"
+     "near": "es ist an der Zeit",
+     "wrong": "das war ein Graus",
+     "wrong2": "es ist nicht mehr Zeit"
     }
    },
    "themes": [
@@ -439,19 +439,19 @@
      "de": "[[Hast]] du es [[geschafft]], die Bestellung fertig zu machen?"
     }
    ],
-   "note": "dar tiempo (a alguien) a / de + Infinitiv = die Zeit reicht für etwas. Die Person steht als Dativ: me / te / le dio tiempo. In Lateinamerika meist mit „de“: no me dio tiempo de…",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "me dio tiempo",
-     "near": "desde hace",
-     "wrong": "¿Desde cuándo",
-     "wrong2": "¿Cuánto llevas aquí?"
+     "near": "me dio hambre",
+     "wrong": "me dio sueño",
+     "wrong2": "me dio miedo"
     },
     "es_de": {
      "correct": "ich habe es zeitlich geschafft",
-     "near": "seit",
-     "wrong": "Seit wann",
-     "wrong2": "Wie lange bist du schon hier?"
+     "near": "ich habe Hunger bekommen",
+     "wrong": "ich bin müde geworden",
+     "wrong2": "ich habe Angst bekommen"
     }
    },
    "themes": [
@@ -480,19 +480,19 @@
      "de": "Ich sag dir Bescheid, [[sobald ich ankomme]]."
     }
    ],
-   "note": "cuando = wenn (zeitlich, immer dann, sobald), si = falls/ob (Bedingung). Zukunft nach cuando → Subjuntivo: cuando llegue, cuando tenga tiempo. Nach si nie Subjuntivo Präsens: si llueve.",
+   "note": "Zukunft nach cuando → Subjuntivo; nach si nie Subjuntivo Präsens.",
    "mc": {
     "de_es": {
      "correct": "cuando llueve",
      "near": "cuando lueve",
      "wrong": "cuando yueve",
-     "wrong2": "desde hace"
+     "wrong2": "si llueve"
     },
     "es_de": {
      "correct": "(immer) wenn es regnet",
-     "near": "Wie lange dauert es?",
-     "wrong": "am nächsten Morgen",
-     "wrong2": "in letzter Minute"
+     "near": "falls es regnet",
+     "wrong": "wenn es nicht regnet",
+     "wrong2": "als es regnete"
     }
    },
    "themes": [
@@ -521,19 +521,19 @@
      "de": "[[In der Woche darauf]] fuhren wir wieder an den Strand."
     }
    ],
-   "note": "siguiente = folgend: al día siguiente, a la mañana siguiente, la semana siguiente. Im Alltag auch: al otro día (am Tag darauf).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "a la mañana siguiente",
-     "near": "desde hace",
-     "wrong": "¿Desde cuándo",
-     "wrong2": "¿Cuánto llevas aquí?"
+     "near": "a la noche siguiente",
+     "wrong": "a la mañana anterior",
+     "wrong2": "a la semana siguiente"
     },
     "es_de": {
      "correct": "am nächsten Morgen",
-     "near": "in letzter Minute",
-     "wrong": "Wie lange dauert es?",
-     "wrong2": "wurde auch Zeit"
+     "near": "am nächsten Abend",
+     "wrong": "am Morgen davor",
+     "wrong2": "in der nächsten Woche"
     }
    },
    "themes": [
@@ -562,19 +562,19 @@
      "de": "Gott sei Dank sind wir [[rechtzeitig]] angekommen."
     }
    ],
-   "note": "a tiempo = rechtzeitig, pünktlich. a la vez = gleichzeitig, a veces = manchmal. Zu spät: tarde – „llegué tarde“.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "a tiempo",
-     "near": "desde hace",
-     "wrong": "¿Desde cuándo",
-     "wrong2": "¿Cuánto llevas aquí?"
+     "near": "a destiempo",
+     "wrong": "a tientas",
+     "wrong2": "a medias"
     },
     "es_de": {
      "correct": "rechtzeitig",
-     "near": "seit",
-     "wrong": "Seit wann",
-     "wrong2": "seit Kurzem"
+     "near": "zu spät",
+     "wrong": "blindlings",
+     "wrong2": "halbherzig"
     }
    },
    "themes": [
@@ -603,19 +603,19 @@
      "de": "[[Hin und wieder]] sollte man den Kontostand prüfen."
     }
    ],
-   "note": "de vez en cuando = ab und zu. Seltener als a menudo, häufiger als casi nunca. ¿Cada cuánto?.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "De vez en cuando",
-     "near": "desde hace",
-     "wrong": "¿Desde cuándo",
-     "wrong2": "¿Cuánto llevas aquí?"
+     "near": "De una vez por todas",
+     "wrong": "Todos los días",
+     "wrong2": "Dos veces al año"
     },
     "es_de": {
      "correct": "ab und zu",
-     "near": "seit",
-     "wrong": "Seit wann",
-     "wrong2": "seit Kurzem"
+     "near": "ein für alle Mal",
+     "wrong": "jeden Tag",
+     "wrong2": "zweimal im Jahr"
     }
    },
    "themes": [
@@ -644,19 +644,19 @@
      "de": "[[In letzter Minute]] kommt immer etwas Unvorhergesehenes."
     }
    ],
-   "note": "a última hora = in letzter Minute, kurz bevor es zu spät ist. Gegenteil im Alltag oft: de antemano, con tiempo.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "a última hora",
-     "near": "desde hace",
-     "wrong": "¿Desde cuándo",
-     "wrong2": "¿Cuánto llevas aquí?"
+     "near": "a primera hora",
+     "wrong": "a ultranza",
+     "wrong2": "a su hora"
     },
     "es_de": {
      "correct": "in letzter Minute",
-     "near": "am nächsten Morgen",
-     "wrong": "wurde auch Zeit",
-     "wrong2": "Wie lange dauert es?"
+     "near": "in aller Frühe",
+     "wrong": "um jeden Preis",
+     "wrong2": "pünktlich"
     }
    },
    "themes": [
@@ -685,19 +685,19 @@
      "de": "Man muss den Teig [[im Voraus]] vorbereiten, nicht erst am selben Tag."
     }
    ],
-   "note": "de antemano = im Voraus, schon vorher. Nah: con anticipación, con tiempo. Gegenteil: a última hora.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "de antemano",
-     "near": "desde hace",
-     "wrong": "¿Desde cuándo",
-     "wrong2": "¿Cuánto llevas aquí?"
+     "near": "de antaño",
+     "wrong": "de antojo",
+     "wrong2": "de anteojos"
     },
     "es_de": {
      "correct": "im Voraus",
-     "near": "seit",
-     "wrong": "Seit wann",
-     "wrong2": "seit Kurzem"
+     "near": "aus alter Zeit",
+     "wrong": "aus Heißhunger",
+     "wrong2": "mit Brille"
     }
    },
    "themes": [
@@ -726,19 +726,19 @@
      "de": "Ich komme nicht [[oft]], nur wenn Markt ist."
     }
    ],
-   "note": "a menudo = häufig, oft. Stärker als de vez en cuando. a diario = täglich.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "A menudo",
-     "near": "desde hace",
-     "wrong": "¿Desde cuándo",
-     "wrong2": "¿Cuánto llevas aquí?"
+     "near": "Al menos",
+     "wrong": "Al menudeo",
+     "wrong2": "A mano"
     },
     "es_de": {
      "correct": "häufig",
-     "near": "seit",
-     "wrong": "Seit wann",
-     "wrong2": "seit Kurzem"
+     "near": "wenigstens",
+     "wrong": "im Einzelhandel",
+     "wrong2": "von Hand"
     }
    },
    "themes": [
@@ -767,19 +767,19 @@
      "de": "Der Bus ist [[noch]] nicht da, es sind schon zwanzig Minuten."
     }
    ],
-   "note": "todavía = noch. todavía no = noch nicht. Nah: aún. Nicht verwechseln mit ya no (nicht mehr).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Todavía",
-     "near": "durante",
-     "wrong": "desde hace",
-     "wrong2": "¿Desde cuándo"
+     "near": "Todo el día",
+     "wrong": "Tampoco",
+     "wrong2": "Ya no"
     },
     "es_de": {
      "correct": "noch",
-     "near": "während",
-     "wrong": "seit",
-     "wrong2": "Seit wann"
+     "near": "den ganzen Tag",
+     "wrong": "auch nicht",
+     "wrong2": "nicht mehr"
     }
    },
    "themes": [
@@ -808,19 +808,19 @@
      "de": "Das ist [[nicht mehr]] üblich, heute macht man es anders."
     }
    ],
-   "note": "ya no = nicht mehr (etwas ist vorbei oder zu Ende). Gegensatz zu todavía (noch). ya se acabó / ya no queda sind im Thema „Kaputt“ verwandt.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Ya no",
-     "near": "desde hace",
-     "wrong": "¿Desde cuándo",
-     "wrong2": "hacía tiempo que"
+     "near": "Aún no",
+     "wrong": "Ya mismo",
+     "wrong2": "Siempre"
     },
     "es_de": {
      "correct": "nicht mehr",
-     "near": "seit",
-     "wrong": "Seit wann",
-     "wrong2": "seit Kurzem"
+     "near": "noch nicht",
+     "wrong": "sofort",
+     "wrong2": "immer"
     }
    },
    "themes": [
@@ -849,19 +849,19 @@
      "de": "[[In Kürze]] ist es ein Jahr, seit es angefangen hat."
     }
    ],
-   "note": "dentro de poco = in kurzer Zeit, bald. escampar = aufklaren, der Regen hört auf. Nah: en un momento, ya mero (typisch rascher).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Dentro de poco",
-     "near": "desde hace",
-     "wrong": "¿Desde cuándo",
-     "wrong2": "¿Cuánto llevas aquí?"
+     "near": "Dentro de mucho",
+     "wrong": "Hace poco",
+     "wrong2": "Dentro de la poza"
     },
     "es_de": {
      "correct": "in Kürze",
-     "near": "seit",
-     "wrong": "Seit wann",
-     "wrong2": "seit Kurzem"
+     "near": "in ferner Zukunft",
+     "wrong": "vor Kurzem",
+     "wrong2": "in der Pfütze"
     }
    },
    "themes": [

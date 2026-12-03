@@ -26,19 +26,19 @@
      "de": "In [[diese Regale]] passt nichts mehr."
     }
    ],
-   "note": "el estante = einzelnes Regal / Regalboden. la estantería = das ganze Gestell, die Regalwand.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el estante",
      "near": "el mostrador",
      "wrong": "el depósito",
-     "wrong2": "el anaquel"
+     "wrong2": "el estanque"
     },
     "es_de": {
      "correct": "das Regal",
-     "near": "das Ladengestell",
-     "wrong": "das Kassentableau",
-     "wrong2": "das Lagerfach"
+     "near": "das Regenfass",
+     "wrong": "das Kühlfach",
+     "wrong2": "das Schaufenster"
     }
    },
    "themes": [
@@ -67,7 +67,7 @@
      "de": "Nimmt [[diese Kasse]] Karte?"
     }
    ],
-   "note": "la caja hier = Kasse im Laden (auch „Kiste“, schon als Behälter). el cajero = Kassierer; cajero automático = Geldautomat. pagar en caja = an der Kasse zahlen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la caja",
@@ -108,7 +108,7 @@
      "de": "Es gab nur einen [[Kassierer]] und eine riesige Schlange."
     }
    ],
-   "note": "el cajero / la cajera = Kassierer(in). el cajero automático = Geldautomat. el DUI = der salvadorianische Ausweis.",
+   "note": "el DUI = der salvadorianische Ausweis.",
    "mc": {
     "de_es": {
      "correct": "el cajero",
@@ -149,19 +149,19 @@
      "de": "Können Sie mir bitte [[den Beleg]] geben?"
     }
    ],
-   "note": "el comprobante de pago = Zahlungsbeleg, Kassenbon. el recibo / la factura (Markt, Amt). Hier der typische Laden-Beleg zum Umtausch.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el comprobante de pago",
-     "near": "el recibo de caja",
+     "near": "el recibimiento",
      "wrong": "el presupuesto escrito",
      "wrong2": "el vale de compra"
     },
     "es_de": {
      "correct": "der Zahlungsbeleg",
-     "near": "der Rechnungsbeleg",
-     "wrong": "der Kostenvoranschlag",
-     "wrong2": "der Garantieschein"
+     "near": "der Kostenvoranschlag",
+     "wrong": "der Garantieschein",
+     "wrong2": "der Steckbrief"
     }
    },
    "themes": [
@@ -190,7 +190,7 @@
      "de": "Alles auf diesem Tisch [[ist]] nur heute [[im Angebot]]."
     }
    ],
-   "note": "en oferta = im Angebot, reduziert. Auch: hay oferta de / está rebajado. de oferta hört man, gilt aber als weniger sauber.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "está en oferta",
@@ -231,7 +231,7 @@
      "de": "Der [[Nachlass]] gilt nicht für bereits reduzierte Ware."
     }
    ],
-   "note": "el descuento = Rabatt, Abzug. aplicar = gelten, zur Anwendung kommen. la rebajita ist eher das Feilschen auf dem Markt.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el descuento",
@@ -272,7 +272,7 @@
      "de": "Kommen Sie früh, dieses Modell [[ist]] am ersten Tag [[weg]]."
     }
    ],
-   "note": "agotarse = ausgehen, ausverkauft sein (Vorrat). agotado als Adjektiv (Preise). ahogarse = ertrinken – ähnliche Form.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "ya se agotó",
@@ -313,7 +313,7 @@
      "de": "Sie [[hat]] drei Paar [[anprobiert]] und die schwarzen behalten."
     }
    ],
-   "note": "probarse (una prenda) = ein Kleidungsstück anprobieren. quedar: me queda flojo / me queda bien.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Pruébeselo",
@@ -354,7 +354,7 @@
      "de": "Lassen Sie die Kleidung, die Sie nicht mitnehmen, in [[der Umkleide]]."
     }
    ],
-   "note": "el probador = Umkleidekabine. la prenda = Kleidungsstück. tantito = ein ganz kleines Weilchen (Mittelamerika).",
+   "note": "tantito = ein kleines Weilchen.",
    "mc": {
     "de_es": {
      "correct": "el probador",
@@ -395,7 +395,7 @@
      "de": "Ich [[habe]] die weiße Bluse gegen eine blaue [[umgetauscht]]."
     }
    ],
-   "note": "cambiar hier = Ware umtauschen. devolver = zurückgeben (oft gegen Geld). cambio / el vuelto (Preise) = Wechselgeld – gleiche Wortfamilie, andere Bedeutung.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "lo puedo cambiar",
@@ -436,7 +436,7 @@
      "de": "Sie [[haben]] mir nach einer Woche [[das Geld erstattet]]."
     }
    ],
-   "note": "devolver el dinero = Geld zurückerstatten. defectuoso = fehlerhaft, Ausschuss. devolver allein = etwas zurückgeben.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "le devuelven el dinero",
@@ -477,7 +477,7 @@
      "de": "Hinter [[die Theke]] darf man nicht gehen."
     }
    ],
-   "note": "el mostrador = Theke, Ladentisch (Bedienungstheke, nicht Selbstbedienung). la carnicería = Fleischerei.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el mostrador",
@@ -518,7 +518,7 @@
      "de": "Gibt es einen [[Großhandelspreis]] ab einem Dutzend?"
     }
    ],
-   "note": "por mayor = im Großen, Großhandel. al detalle / al por menor = einzeln, Einzelhandel. docena = Dutzend.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "por mayor",
@@ -559,7 +559,7 @@
      "de": "Können Sie mir auch [[einzeln]] verkaufen? Ich brauche nur zwei."
     }
    ],
-   "note": "al detalle (CA, Karibik, Anden) = im Einzelhandel. In Spanien oft al por menor.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "al detalle",
@@ -600,7 +600,7 @@
      "de": "Am Wochenende [[ist]] das Angebot [[besser]]."
     }
    ],
-   "note": "surtido = sortiert, vorrätig. la pulpería = kleiner Nachbarschaftsladen (Mittelamerika, Karibik). azúcar morena = brauner Zucker.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "está bien surtido",
@@ -644,7 +644,7 @@
      "de": "[[Der kleine Laden]] öffnet früh, der Supermarkt nicht."
     }
    ],
-   "note": "la pulpería = kleiner Nachbarschaftsladen (Mittelamerika, Karibik). fiar (fiado) = auf Pump geben.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la pulpería",
@@ -655,7 +655,7 @@
     "es_de": {
      "correct": "der kleine Laden",
      "near": "der Supermarkt",
-     "wrong": "der Markt",
+     "wrong": "der Tintenfischladen",
      "wrong2": "der Eisenwarenladen"
     }
    },
@@ -685,7 +685,7 @@
      "de": "Stellen Sie [[den Einkaufswagen]] wieder an seinen Platz, wenn Sie gehen."
     }
    ],
-   "note": "el carrito hier = Einkaufswagen. la carreta = Karren, Leiterwagen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el carrito",
@@ -726,7 +726,7 @@
      "de": "[[Das Etikett]] ist abgefallen, fragen Sie an der Kasse."
     }
    ],
-   "note": "la etiqueta = Etikett, Anhänger, Preisschild. el rótulo = Schild, Aufschrift (Laden, Straße).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la etiqueta",
@@ -736,7 +736,7 @@
     },
     "es_de": {
      "correct": "das Etikett",
-     "near": "das Schild",
+     "near": "das Benehmen",
      "wrong": "das Strichcodefeld",
      "wrong2": "das Rechnungsblatt"
     }
@@ -767,7 +767,7 @@
      "de": "Wo steht [[das Ablaufdatum]] auf dieser Packung?"
     }
    ],
-   "note": "la fecha de vencimiento = Ablauf- / Haltbarkeitsdatum. vencerse = ablaufen. Gilt auch für Ausweise und Medizin.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la fecha de vencimiento",
@@ -808,7 +808,7 @@
      "de": "Ist der Akku in [[der Garantie]] enthalten oder nicht?"
     }
    ],
-   "note": "la garantía = Garantie, Gewährleistung. cubrir = abdecken, gelten für. el comprobante = der Beleg.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la garantía",
@@ -849,7 +849,7 @@
      "de": "Diese [[Aktion]] gilt nicht zusammen mit einem anderen Angebot."
     }
    ],
-   "note": "la promoción = Werbeaktion, Sonderangebot. aplicar = gelten. estar en oferta = im Angebot sein.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la promoción",
@@ -890,7 +890,7 @@
      "de": "Fragen Sie, ob es bei dieser Marke [[zwei zum Preis von einem]] gibt."
     }
    ],
-   "note": "el dos por uno (2x1) = zwei zum Preis von einem, sehr übliche Ladenaktion.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el dos por uno",
@@ -931,7 +931,7 @@
      "de": "Es ist nicht billig, aber auch nicht [[teuer]]."
     }
    ],
-   "note": "caro / cara = teuer. barato / barata = billig. estar spricht vom aktuellen Preis; ser caro eher von der allgemeinen Eigenschaft.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "está caro",
@@ -972,7 +972,7 @@
      "de": "Wenn Sie etwas nicht finden, sagt man Ihnen [[womit kann ich Ihnen helfen?]]"
     }
    ],
-   "note": "Übliche Anrede im Laden, höflich mit usted. Auch: ¿en qué lo / la puedo atender?",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "¿en qué le puedo ayudar?",
@@ -1013,7 +1013,7 @@
      "de": "Im [[Supermarkt]] zahlt man an der Kasse, man feilscht nicht."
     }
    ],
-   "note": "el supermercado = Supermarkt. Im Alltag oft kurz el súper. Gegenteil: la pulpería, el mercado. regatear = feilschen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El supermercado",
@@ -1054,7 +1054,7 @@
      "de": "Der Gutschein [[ist]] schon [[abgelaufen]], sie nehmen ihn nicht an."
     }
    ],
-   "note": "vencido / vencida richtet sich nach dem Nomen. vencerse = ablaufen. Dazu: la fecha de vencimiento.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "está vencido",
@@ -1095,7 +1095,7 @@
      "de": "Diese [[Marke]] reicht länger als die billige."
     }
    ],
-   "note": "la marca = Marke, Markenname. el marco = Rahmen (Fenster, Bild). rendir = ergiebiger sein, länger reichen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la marca",
@@ -1107,7 +1107,7 @@
      "correct": "die Marke",
      "near": "die No-Name-Ware",
      "wrong": "die Nachahmung",
-     "wrong2": "die Hausmarke"
+     "wrong2": "die Briefmarke"
     }
    },
    "themes": [
@@ -1136,7 +1136,7 @@
      "de": "[[Zahlen Sie auf einmal]], die Raten kommen Sie teurer."
     }
    ],
-   "note": "al contado = in einer Summe, ohne Raten (bar oder Karte). Gegenteil: a cuotas.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "pagar al contado",

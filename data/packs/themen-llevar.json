@@ -26,7 +26,7 @@
      "de": "Ich will es mit nach Hause [[nehmen]]."
     }
    ],
-   "note": "Die Richtung entscheidet: llevar = von hier weg dorthin (hinbringen, mitnehmen), traer = von dort hierher (herbringen). „Te llevo“ = ich bringe dich hin; „Tráemelo“ = bring es mir her.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "llevo",
@@ -67,19 +67,19 @@
      "de": "Was [[hast]] du da in der Tüte [[dabei]]?"
     }
    ],
-   "note": "traer = herbringen, mitbringen (zum Sprecher hin). Präteritum unregelmäßig: traje, trajo, trajeron. Ich habe Spielsachen mitgebracht = traje juguetes.",
+   "note": "Präteritum unregelmäßig: traje, trajo, trajeron.",
    "mc": {
     "de_es": {
      "correct": "trajo",
      "near": "llevó",
      "wrong": "mandó",
-     "wrong2": "dejó"
+     "wrong2": "comió"
     },
     "es_de": {
      "correct": "hat mitgebracht",
      "near": "hat hingebracht",
      "wrong": "hat geschickt",
-     "wrong2": "hat dagelassen"
+     "wrong2": "hat gegessen"
     }
    },
    "themes": [
@@ -108,7 +108,7 @@
      "de": "Der Hund [[trug]] ein rotes Halsband."
     }
    ],
-   "note": "llevar (puesto) = Kleidung, Schmuck, Brille tragen/anhaben. Auch: tener puesto. Ein Kleid anprobieren = probarse.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "lleva puesta",
@@ -149,7 +149,7 @@
      "de": "[[Ist]] in diesem Brot Ei [[drin]]? Meine Tochter ist allergisch."
     }
    ],
-   "note": "llevar = enthalten (bei Speisen, Rezepten). Sehr nützlich am Stand: „¿Qué lleva?“ – „Lleva harina, mantequilla y azúcar.“",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "¿Qué lleva?",
@@ -190,7 +190,7 @@
      "de": "Packen Sie es mir [[zum Mitnehmen]] ein?"
     }
    ],
-   "note": "para llevar = zum Mitnehmen (Essen, Getränke). In SV hört man auch: „¿Es para aquí o para llevar?“",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "para llevar",
@@ -231,7 +231,7 @@
      "de": "Was [[trinkst]] du? Einen Kaffee?"
     }
    ],
-   "note": "tomar = nehmen (Verkehrsmittel, Medizin, Foto: tomar una foto) und trinken. Etwas greifen, packen = agarrar. Achtung: In Spanien „coger el bus“ – in Lateinamerika vermeiden, dort ist coger vulgär!",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "tomo",
@@ -272,18 +272,18 @@
      "de": "Der Hund hat den Ball in der Luft [[geschnappt]]."
     }
    ],
-   "note": "agarrar = packen, greifen, festhalten, schnappen – in Lateinamerika das Alltagswort für „nehmen, greifen“ (statt coger). Auch: „agarrar el bus“, „agarrar una gripe“ (sich eine Grippe holen).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "agarra",
      "near": "suelta",
-     "wrong": "deja",
+     "wrong": "agradece",
      "wrong2": "esconde"
     },
     "es_de": {
      "correct": "schnapp dir",
      "near": "lass liegen",
-     "wrong": "lass da",
+     "wrong": "bedank dich für",
      "wrong2": "versteck"
     }
    },
@@ -313,7 +313,7 @@
      "de": "Wo [[hast]] du so große Mangos [[aufgetrieben]]?"
     }
    ],
-   "note": "conseguir (e→i: consigo) = bekommen, auftreiben, erreichen; conseguir + Infinitiv = es schaffen, etwas zu tun. Gehobener: obtener, lograr.",
+   "note": "Mit Infinitiv: es schaffen, etwas zu tun.",
    "mc": {
     "de_es": {
      "correct": "conseguí",
@@ -354,7 +354,7 @@
      "de": "[[Nimm]] die Wäsche [[rein]], es wird regnen."
     }
    ],
-   "note": "recoger = abholen (Personen, Pakete), aufheben (vom Boden), einsammeln, aufräumen. In Mittelamerika sagt man für „abholen“ auch: ir a traer (a los niños).",
+   "note": "Abholen sagt man in Mittelamerika oft: ir a traer.",
    "mc": {
     "de_es": {
      "correct": "recogí",
@@ -395,7 +395,7 @@
      "de": "[[Ich wollte]] die Gasflasche [[holen]], aber es gab keine mehr."
     }
    ],
-   "note": "ir a traer = holen gehen, abholen – typisch mittelamerikanisch (wörtlich: „hingehen, um herzubringen“). In Spanien: ir a buscar / ir a por.",
+   "note": "Wörtlich: hingehen, um herzubringen.",
    "mc": {
     "de_es": {
      "correct": "voy a ir a traer",
@@ -436,7 +436,7 @@
      "de": "Um den Ausweis zu [[bekommen]], muss man einen Termin machen."
     }
    ],
-   "note": "obtener (wie tener: obtuve, obtuvo) = erhalten, erlangen – eher formell (Amt, Ergebnisse). Im Alltag: conseguir, sacar („saqué el permiso“).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "obtuvo",
@@ -477,7 +477,7 @@
      "de": "Ich [[habe]] ihr das Buch noch nicht [[zurückgegeben]]."
     }
    ],
-   "note": "devolver (o→ue: devuelvo) = zurückgeben, zurückbringen (auch Ware umtauschen; im Alltag: sich übergeben). Wechselgeld = el vuelto.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "devolver",
@@ -518,7 +518,7 @@
      "de": "Sie [[haben]] mir schon die Hausschlüssel [[übergeben]]."
     }
    ],
-   "note": "entregar = abgeben, übergeben, liefern; la entrega = Lieferung, Übergabe. „Entrega a domicilio“ = Lieferung nach Hause.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "entregar",
@@ -559,7 +559,7 @@
      "de": "Häng das Handy zum [[Laden]] an."
     }
    ],
-   "note": "cargar = tragen, schleppen (auch ein Kind auf dem Arm), beladen; Akku laden. el cargador = Ladegerät. Vorsicht bei der Aussprache: cagar ist vulgär.",
+   "note": "Aussprache beachten: cagar ist vulgär.",
    "mc": {
     "de_es": {
      "correct": "cargar",
@@ -600,7 +600,7 @@
      "de": "[[Zieh]] die Tür, drück sie nicht."
     }
    ],
-   "note": "jalar = ziehen (Lateinamerika); in Spanien tirar (de). Daher die Türschilder: Hale / Empuje. In SV auch: „jalar“ = miteinander gehen (ein Paar sein).",
+   "note": "In SV auch: miteinander gehen (ein Paar sein).",
    "mc": {
     "de_es": {
      "correct": "jala",
@@ -641,19 +641,19 @@
      "de": "Die Leute [[drängelten]], um in den Bus zu steigen."
     }
    ],
-   "note": "empujar = schieben, drücken, schubsen; el empujón = Schubs. Gegenteil: jalar (LatAm) / tirar (Spanien).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "empujar",
      "near": "jalar",
      "wrong": "levantar",
-     "wrong2": "dejar"
+     "wrong2": "bendecir"
     },
     "es_de": {
      "correct": "schieben",
      "near": "ziehen",
      "wrong": "anheben",
-     "wrong2": "stehen lassen"
+     "wrong2": "segnen"
     }
    },
    "themes": [
@@ -682,7 +682,7 @@
      "de": "Der Regen [[hat]] uns auf dem Markt [[erwischt]]."
     }
    ],
-   "note": "atrapar = fangen, erwischen (auch übertragen: Regen, Stau). Ball fangen sagt man oft agarrar la pelota. la trampa = Falle.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "atrapar",
@@ -723,7 +723,7 @@
      "de": "Der Vulkan hat die ganze Nacht Asche [[ausgestoßen]]."
     }
    ],
-   "note": "arrojar = werfen, schleudern – gehoben, typisch auf Schildern und in Nachrichten. Im Alltag: tirar, botar, aventar (LatAm). arrojado = mutig, kühn (gehoben).",
+   "note": "",
    "mc": {
     "de_es": null,
     "es_de": {
@@ -759,7 +759,7 @@
      "de": "Früher [[schmuggelten]] sie Kleidung aus Guatemala [[ein]]."
     }
    ],
-   "note": "de contrabando = als Schmuggelware; traer de contrabando = einschmuggeln. Locker: traer escondido. el contrabandista = Schmuggler.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "las traje de contrabando",
@@ -800,7 +800,7 @@
      "de": "[[Reichen Sie]] mir den Schraubenzieher, den Kreuzschlitz."
     }
    ],
-   "note": "pasar hier = etwas herüberreichen. ¿me alcanza? fragt, ob etwas reicht oder ob man herankommt; páseme bittet um das Reichen selbst.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Páseme",
@@ -841,7 +841,7 @@
      "de": "Wenn man Ihnen eine Mitfahrgelegenheit [[anbietet]], können Sie annehmen."
     }
    ],
-   "note": "ofrecer = anbieten. aceptar ist das Gegenstück (eigene Karte). el aventón ≈ dar jalón.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Ofreció",
@@ -882,7 +882,7 @@
      "de": "[[Nehmen Sie]] Karte [[an]], oder nur Bargeld?"
     }
    ],
-   "note": "aceptar = annehmen (eine Hilfe, ein Angebot, auch eine Zahlungsart). ofrecer ist das Anbieten.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Aceptó",
@@ -923,7 +923,7 @@
      "de": "Die Bestellung [[wird]] an der Tür [[angenommen]], man muss nicht rausgehen."
     }
    ],
-   "note": "recibir = etwas bekommen, in Empfang nehmen. el vuelto = das Wechselgeld; el pedido = die Bestellung. devolver ist das Zurückgeben.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Recibió",
@@ -964,7 +964,7 @@
      "de": "Können Sie mir das mit jemandem [[schicken]], der dorthin fährt?"
     }
    ],
-   "note": "mandar = schicken (eine Person oder eine Sache) und auch: anweisen. enviar ist oft nur das Versenden einer Sache, etwas förmlicher.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Mandó",
@@ -1005,7 +1005,7 @@
      "de": "Sie [[senden]] die Bestellung noch nicht, es hieß morgen."
     }
    ],
-   "note": "enviar = eine Sache versenden. mandar kann auch eine Person losschicken; enviar bleibt meist bei Dingen oder Nachrichten. Das ist einwickeln, nicht senden.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Envió",
@@ -1046,7 +1046,7 @@
      "de": "Was werden Sie ihr zum Geburtstag [[schenken]]?"
     }
    ],
-   "note": "regalar = schenken. el cumpleaños = der Geburtstag. ¡regáleme! im Markt ist eher eine freundliche Bitte um einen besseren Preis, nicht dasselbe.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "regaló",
@@ -1087,7 +1087,7 @@
      "de": "[[Haben]] Sie die Schlüssel [[mitgenommen]]? Sie sind nicht mehr da."
     }
    ],
-   "note": "llevarse = etwas mitnehmen (oft weg von hier). llevar ist auch hinbringen; llevarse betont das Wegnehmen / Mit-sich-Nehmen. devolver = zurückgeben.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Se llevó",
@@ -1128,7 +1128,7 @@
      "de": "Wer [[ist]] das Eis [[holen gegangen]]? Es ist noch nicht da."
     }
    ],
-   "note": "ir por = losgehen, um etwas zu holen. Nah bei ir a traer und recoger; ir por ist kurz und sehr alltagssprachlich. el hielo = Eis.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Fue por",
@@ -1169,19 +1169,19 @@
      "de": "Sie hat [[den Auftrag]] vergessen und kam ohne Zucker zurück."
     }
    ],
-   "note": "el encargo = Auftrag, oft: etwas für jemand anderen mitbringen. encargar ist das Verb. el pedido ist eher die Bestellung im Laden oder Geschäft.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el encargo",
-     "near": "el recado",
+     "near": "el encaje",
      "wrong": "el favor",
-     "wrong2": "el ruego"
+     "wrong2": "el ruedo"
     },
     "es_de": {
      "correct": "der Auftrag",
-     "near": "der Bescheid",
+     "near": "der Spitzenstoff",
      "wrong": "der Gefallen",
-     "wrong2": "der Wunsch"
+     "wrong2": "der Saum"
     }
    },
    "themes": [
@@ -1210,7 +1210,7 @@
      "de": "Wenn Sie nicht herankommen, sagen Sie [[reichen Sie mir das]], strecken Sie sich nicht so sehr."
     }
    ],
-   "note": "páseme eso = kurze, höfliche Bitte (usted) um etwas, das in der Nähe des anderen liegt. Nicht: pásame (tú).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Páseme eso",

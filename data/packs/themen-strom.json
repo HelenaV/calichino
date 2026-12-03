@@ -26,7 +26,7 @@
      "de": "Während [[des Stromausfalls]] haben wir Kerzen benutzt."
     }
    ],
-   "note": "el apagón (von apagar = ausschalten, -ón = groß) = großer Stromausfall, Blackout. Im Alltag einfach: se fue la luz. Wieder da: ya vino la luz.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el apagón",
@@ -67,7 +67,7 @@
      "de": "Sie haben die [[Wasserabschaltung]] im Radio angekündigt."
     }
    ],
-   "note": "el corte = der Schnitt, die Unterbrechung. corte programado = geplante Abschaltung (Wartung), corte de agua = Wasser abgestellt. la corte (weiblich) = Gericht, Hof: la Corte Suprema.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el corte de luz",
@@ -108,7 +108,7 @@
      "de": "Der Stromversorger meldet [[Störungen]] in der Gegend."
     }
    ],
-   "note": "la falla (LatAm) = Störung, Defekt; fallar = versagen, ausfallen. In Spanien eher: el fallo. Achtung: el fallo kann auch „Urteil“ heißen (Gericht).",
+   "note": "„El fallo“ heißt auch „Urteil“ (Gericht).",
    "mc": {
     "de_es": {
      "correct": "una falla eléctrica",
@@ -149,7 +149,7 @@
      "de": "Ich habe [[einen Stromschlag]] bekommen."
     }
    ],
-   "note": "la corriente = der (elektrische) Strom, auch Strömung im Fluss. Im Alltag sagt man aber meist la luz: „se fue la luz“, „el recibo de la luz“ (Stromrechnung). el 5 del corriente = am 5. dieses Monats (Amtssprache).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la corriente",
@@ -159,9 +159,9 @@
     },
     "es_de": {
      "correct": "der Strom",
-     "near": "der Generator",
+     "near": "der Fluss",
      "wrong": "der Zähler",
-     "wrong2": "der Sicherungsautomat"
+     "wrong2": "der Schalter"
     }
    },
    "themes": [
@@ -193,7 +193,7 @@
      "de": "Man muss [[die Sicherung]] wieder reinmachen."
     }
    ],
-   "note": "In Mittelamerika sagt man englisch el breaker (sprich: „brékar“) für die Sicherung; se botó / se disparó el breaker = die Sicherung ist rausgeflogen. Lehrbuchwort: el disyuntor / el interruptor automático.",
+   "note": "Aus dem Englischen: el breaker, gesprochen „brékar“.",
    "mc": {
     "de_es": {
      "correct": "la caja de breakers",
@@ -234,7 +234,7 @@
      "de": "[[Spannungsschwankungen]] machen die Geräte kaputt."
     }
    ],
-   "note": "el voltaje = elektrische Spannung. Gegen Schwankungen nutzt man un regulador de voltaje. ¡Se apagó de golpe! = Es ging schlagartig aus.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el voltaje",
@@ -275,7 +275,7 @@
      "de": "Trinken Sie es nicht alles [[auf einmal]]."
     }
    ],
-   "note": "el golpe = Schlag, Stoß, Druckstelle. de golpe = plötzlich, auf einmal. de un golpe = mit einem Schlag. Ähnlich: de repente.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "de golpe",
@@ -316,7 +316,7 @@
      "de": "Ich ziehe das Ladegerät aus der Steckdose, um ein bisschen [[zu sparen]]."
     }
    ],
-   "note": "ahorrar = sparen (Geld, Zeit, Strom); el ahorro = die Ersparnis. ahorcar = erhängen, ahogar = ertränken/ersticken.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "ahorrar energía",
@@ -360,7 +360,7 @@
      "de": "Das Handy [[geht nicht an]]."
     }
    ],
-   "note": "In Lateinamerika: prender = einschalten (auch Feuer anzünden), apagar = ausschalten. In Spanien: encender. la prenda = Kleidungsstück.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "prenda la luz",
@@ -402,7 +402,7 @@
      "de": "Er hat es nicht [[absichtlich]] gemacht!"
     }
    ],
-   "note": "por accidente / sin querer = aus Versehen; a propósito = absichtlich (und: übrigens! – „A propósito, ¿vino el señor?“). Gegenteil-Paar merken: sin querer ⇔ a propósito.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "por accidente",
@@ -443,7 +443,7 @@
      "de": "Ich schicke Ihnen [[einen Screenshot]]."
     }
    ],
-   "note": "la captura (de pantalla) = Screenshot; tomar/hacer captura. Ebenso üblich: el pantallazo. capturar = fangen, festnehmen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la captura",
@@ -455,7 +455,7 @@
      "correct": "der Screenshot",
      "near": "der Mitschnitt",
      "wrong": "der Link",
-     "wrong2": "der Dateiabzug"
+     "wrong2": "der Fischfang"
     }
    },
    "themes": [
@@ -484,7 +484,7 @@
      "de": "Der Deckel [[lässt sich]] zur Seite [[schieben]]."
     }
    ],
-   "note": "deslizar = gleiten lassen, wischen; deslizarse = rutschen, gleiten. las tres rayitas = das Menü-Symbol (☰). el botón, la pantalla, tocar (antippen).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "deslice",
@@ -495,7 +495,7 @@
     "es_de": {
      "correct": "wischen Sie",
      "near": "tippen Sie",
-     "wrong": "halten Sie",
+     "wrong": "rutschen Sie",
      "wrong2": "drücken Sie"
     }
    },
@@ -525,7 +525,7 @@
      "de": "Das Gespräch ist abgebrochen, [[der Empfang war weg]]."
     }
    ],
-   "note": "la señal = Signal, Empfang, Zeichen; la seña = Handzeichen, (SV) Anzahlung. el internet / el wifi, los datos = mobile Daten. ¿Me escucha? – Se oye cortado.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "no hay señal",
@@ -535,7 +535,7 @@
     },
     "es_de": {
      "correct": "es gibt keinen Empfang",
-     "near": "es gibt guten Empfang",
+     "near": "es gibt kein Zeichen",
      "wrong": "das Netz ist überlastet",
      "wrong2": "es gibt WLAN"
     }
@@ -566,7 +566,7 @@
      "de": "Machen Sie mir [[eine Aufladung]] über fünf Dollar?"
     }
    ],
-   "note": "el saldo = Guthaben, Kontostand (auch Bank). la recarga = Aufladung (Prepaid). In jeder tiendita möglich.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "recargar saldo",
@@ -607,7 +607,7 @@
      "de": "Die Steckdose geht nicht, nehmen Sie [[das Verlängerungskabel]]."
     }
    ],
-   "note": "cargar = laden (Akku) und tragen. poner a cargar = aufladen. el enchufe / el tomacorriente = Steckdose (und Stecker), la extensión = Verlängerungskabel, la batería = Akku.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el cargador",
@@ -619,7 +619,7 @@
      "correct": "das Ladegerät",
      "near": "das Kabel",
      "wrong": "das Netzteil",
-     "wrong2": "das Akkupack"
+     "wrong2": "das Lasttier"
     }
    },
    "themes": [
@@ -648,7 +648,7 @@
      "de": "Ziehen Sie nicht am Kabel, fassen Sie [[den Stecker]] an."
     }
    ],
-   "note": "el enchufe = der Stecker (am Kabel). el tomacorriente ist die Dose in der Wand. In manchen Gegenden sagt man enchufe auch zur Dose; hier bewusst getrennt, weil man die beiden oft verwechselt.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el enchufe",
@@ -658,7 +658,7 @@
     },
     "es_de": {
      "correct": "der Stecker",
-     "near": "der Steckdosenkopf",
+     "near": "der Schlüssel",
      "wrong": "der Schalter",
      "wrong2": "der Kontakt"
     }
@@ -692,7 +692,7 @@
      "de": "[[Die Steckdose]] in der Küche ist hinter dem Herd."
     }
    ],
-   "note": "el tomacorriente (auch: el tomacorriente, a veces el contacto) = Steckdose. sobrecargar = überlasten. la corriente = am 5.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El tomacorriente",
@@ -733,7 +733,7 @@
      "de": "[[Der Schalter]] ist neben der Tür, nicht dahinter."
     }
    ],
-   "note": "el interruptor = Schalter, typisch fürs Licht. prender / apagar = einschalten / ausschalten. está flojo = es ist locker.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El interruptor",
@@ -774,7 +774,7 @@
      "de": "[[Das Verlängerungskabel]] ist isolationsgeschädigt, es ist gefährlich, es zu benutzen."
     }
    ],
-   "note": "la extensión = Verlängerungskabel. el cargador lädt ein Gerät; la extensión verlängert nur die Dose. pelada hier: die Isolierung ist hin. alcanzar = reichen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la extensión",
@@ -815,7 +815,7 @@
      "de": "Welches [[Gerät]] verbraucht so viel Strom?"
     }
    ],
-   "note": "el aparato = Gerät, oft elektrisch. desenchufar = den Stecker ziehen. se fue la luz = der Strom ist ausgefallen; la corriente = am 5.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el aparato",
@@ -856,7 +856,7 @@
      "de": "[[Die Batterie]] ist leer, darum geht es nicht an."
     }
    ],
-   "note": "la pila (batería) = Batterie. Sehr wichtig: la pila ohne Zusatz ist in El Salvador oft das Waschbecken im Hof. Deshalb hier der Klammerzusatz. la linterna = Taschenlampe.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la pila (batería)",
@@ -897,7 +897,7 @@
      "de": "Die Taschenlampe [[ist leer]], man muss neue Batterien einlegen."
     }
    ],
-   "note": "estar descargado / descargada = der Akku oder die Batterie ist leer. el cargador und recargar saldo (Handy-Guthaben) nicht verwechseln: saldo ist das Guthaben, descargado die leere Batterie.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "está descargado",
@@ -907,7 +907,7 @@
     },
     "es_de": {
      "correct": "ist leer",
-     "near": "ist voll",
+     "near": "ist abgeladen",
      "wrong": "ist ausgeschaltet",
      "wrong2": "ist defekt"
     }
@@ -938,7 +938,7 @@
      "de": "Ich [[habe]] den Drucker schon [[angeschlossen]], aber er funktioniert nicht."
     }
    ],
-   "note": "conectar = anschließen, verbinden. desconectar ist das Gegenstück.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Conecte",
@@ -979,7 +979,7 @@
      "de": "[[Stecken Sie]] das Verlängerungskabel [[ab]], wenn Sie es nicht brauchen."
     }
    ],
-   "note": "desconectar = den Anschluss trennen, abstecken. el apagón = der Stromausfall (großflächig).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Desconecte",
@@ -1020,7 +1020,7 @@
      "de": "Wenn [[der Zähler]] schnell läuft, verbraucht irgendetwas viel."
     }
    ],
-   "note": "el medidor = Zähler, hier typisch der Stromzähler. la caja de breakers ist der Sicherungskasten, nicht der Zähler.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el medidor",
@@ -1061,7 +1061,7 @@
      "de": "Prüfen Sie [[die Stromrechnung]], manchmal ist ein Fehler drin."
     }
    ],
-   "note": "la factura de luz = Stromrechnung. la factura allgemein. cortar la luz = den Strom abstellen. ahorrar energía = Energie sparen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "La factura de luz",
@@ -1105,7 +1105,7 @@
      "de": "Wenn Sie [[einen Stromschlag bekommen]], lassen Sie sofort los und fassen Sie nicht noch einmal an."
     }
    ],
-   "note": "darle un toque (eléctrico) = einen Stromschlag bekommen. de una vez = gleich, ein für alle Mal. Sehr praxisnah bei nassen Kabeln und beschädigten Verlängerungen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Le dio un toque",
@@ -1115,7 +1115,7 @@
     },
     "es_de": {
      "correct": "hat einen Stromschlag bekommen",
-     "near": "ist ausgerutscht",
+     "near": "hat einen Kuss bekommen",
      "wrong": "hat sich verbrannt",
      "wrong2": "hat sich geschnitten"
     }
@@ -1146,7 +1146,7 @@
      "de": "Schalten Sie [[den Ventilator]] aus, wenn Sie gehen, damit kein Strom verbraucht wird."
     }
    ],
-   "note": "el ventilador = Ventilator. In manchen Gegenden auch el abanico (eigentlich der Fächer). el aire acondicionado = Klimaanlage. hace un calor = es ist so heiß.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el ventilador",
@@ -1187,7 +1187,7 @@
      "de": "Ich [[habe]] es schon zweimal [[neu gestartet]], und es bleibt gleich."
     }
    ],
-   "note": "reiniciar = neu starten (Gerät, Router, Handy). no hay señal = es gibt keinen Empfang; se trabó = hat sich verklemmt / ist steckengeblieben. el router = der Router, im Alltag oft so gesagt.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Reinicie",

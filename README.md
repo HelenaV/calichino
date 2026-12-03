@@ -144,6 +144,13 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
 
+## v1.12.3 – Notizen nur noch bei Bedarf, witzigere Fallen
+
+- **Notizen:** Eine Notiz steht nur noch da, wenn sie wirklich etwas erklärt: Salvadorianisches, eine überraschende Zweitbedeutung, eine Grammatikfalle oder eine echte Herkunft. Sonst bleibt das Feld leer. Von 1510 Karten haben 1088 keine Notiz mehr, 412 wurden gekürzt oder umgeschrieben, 10 blieben unverändert. Die Notiztexte sind von 186.000 auf 19.000 Zeichen geschrumpft.
+- Raus sind: Wiederholung des Hauptworts, Hinweise auf Spanien, Lebensratschläge („Wichtig: nie Wasser in brennendes Öl“) und Wörter aus anderen Karten.
+- Neuer Lint `tools/tests/lint_notes.py` (läuft in `npm test`): meldet Spanien-Bezüge, Ratschläge und Füllsätze, Notizen, die mit dem Hauptwort beginnen oder es definieren, fremde Glossen („X = Y“ für ein Wort, das nicht auf der Karte steht) und Notizen über einer Zeile. Eine leere Notiz ist erlaubt.
+- **Ablenker:** 200 Karten haben neue, kreativere Fallen nach dem Dreiklang Kontext, Klang, wörtliche Übersetzung (Beispiele: `tapa` → „der Tapir“, `la llave` → „der Notenschlüssel“, `le dio un toque` → „hat einen Kuss bekommen“). Dabei sind weitere zweite richtige Antworten (Synonyme wie Kelle/Schöpfkelle, Dach/tejado, Hose/saya) verschwunden.
+
 ## v1.12.2 – eindeutig falsche, kreative Ablenker
 
 - Alle 1510 Karten sind darauf geprüft, dass nur eine Option eine gültige Übersetzung des Satzes ist. 123 Karten hatten synonyme oder umschriebene Zweitantworten (zum Beispiel bei „se fue la luz“ gleichzeitig „der Strom ist weg“, „der Strom ist ausgefallen“ und „es gibt einen Stromausfall“). Die sind ersetzt.

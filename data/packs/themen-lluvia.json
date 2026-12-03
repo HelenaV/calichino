@@ -26,7 +26,7 @@
      "de": "Wenn [[es bewölkt ist]], verkaufe ich nicht so viele Erfrischungsgetränke."
     }
    ],
-   "note": "Wetterzustand mit estar: está nublado, está despejado (klar). Mit hacer: hace calor, hace frío, hace viento. Mit haber: hay neblina (Nebel).",
+   "note": "Wetter: hace + calor/frío/viento, aber hay + neblina.",
    "mc": {
     "de_es": {
      "correct": "está nublado",
@@ -67,7 +67,7 @@
      "de": "Was für eine [[Hitze]]! Geben Sie mir einen Tamarindensaft."
     }
    ],
-   "note": "hacer calor/frío = heiß/kalt sein. „Hace un calor …“ verstärkt. In SV ist März/April die heißeste Zeit, vor dem „invierno“ (Regenzeit).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "hace un calor",
@@ -108,7 +108,7 @@
      "de": "Man sah einen riesigen [[Blitz]] über dem Vulkan."
     }
    ],
-   "note": "el trueno = Donner, el relámpago = Blitz (Leuchten), el rayo = Blitzschlag. „Tronar“ = donnern: „está tronando“.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "truenos",
@@ -149,19 +149,19 @@
      "de": "Deck das Brot ab, damit es nicht [[nass wird]]."
     }
    ],
-   "note": "mojarse = nass werden (reflexiv). Mojado = nass. „Empaparse“ = klatschnass werden.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "me mojé",
-     "near": "escampe",
-     "wrong": "Se empapó",
-     "wrong2": "está resbaloso"
+     "near": "me enfermé",
+     "wrong": "me moví",
+     "wrong2": "me enojé"
     },
     "es_de": {
      "correct": "ich wurde nass",
-     "near": "aufhört zu regnen",
-     "wrong": "ist durchnässt worden",
-     "wrong2": "ist rutschig"
+     "near": "ich wurde krank",
+     "wrong": "ich wurde schlauer",
+     "wrong2": "ich wurde böse"
     }
    },
    "themes": [
@@ -190,7 +190,7 @@
      "de": "Der tropische [[Sturm]] brachte viel Regen."
     }
    ],
-   "note": "tormenta = Gewitter, Sturm. Tormenta tropical = Tropensturm. „Palo“ = in SV auch Baum (palo de mango).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "tormenta",
@@ -201,7 +201,7 @@
     "es_de": {
      "correct": "Gewitter",
      "near": "Hagel",
-     "wrong": "Sonnenschein",
+     "wrong": "Sonnenbrand",
      "wrong2": "Windstille"
     }
    },
@@ -231,7 +231,7 @@
      "de": "Im Oktober gibt es manchmal [[Dauerregen]]."
     }
    ],
-   "note": "el temporal = in SV mehrere Tage ununterbrochener Regen. Temporada = Saison.",
+   "note": "In SV: mehrere Tage ununterbrochener Regen.",
    "mc": {
     "de_es": {
      "correct": "temporal",
@@ -272,7 +272,7 @@
      "de": "Sieht so aus, als würde es heute nicht [[aufhören zu regnen]]."
     }
    ],
-   "note": "escampar = aufhören zu regnen. Nach „esperar a que“ steht Subjuntivo: escampe. Escapar = entkommen.",
+   "note": "Nach „esperar a que“ steht Subjuntivo: escampe.",
    "mc": {
     "de_es": {
      "correct": "escampe",
@@ -313,7 +313,7 @@
      "de": "Bei jedem Platzregen kommt eine neue [[undichte Stelle]] dazu."
     }
    ],
-   "note": "gotera = undichte Stelle im Dach (von gota = Tropfen). Balde = Eimer.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "gotera",
@@ -355,19 +355,19 @@
      "de": "Die Häuser am Fluss [[wurden überschwemmt]]."
     }
    ],
-   "note": "inundarse = überschwemmt werden (reflexiv). La inundación = Überschwemmung. Hundirse = sinken, einstürzen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "se inundó",
-     "near": "se anegó",
-     "wrong": "se desbordó",
-     "wrong2": "se secó"
+     "near": "se cerró",
+     "wrong": "se secó",
+     "wrong2": "se asfaltó"
     },
     "es_de": {
      "correct": "wurde überschwemmt",
-     "near": "ist über die Ufer getreten",
+     "near": "wurde gesperrt",
      "wrong": "ist ausgetrocknet",
-     "wrong2": "stand unter Wasser"
+     "wrong2": "wurde asphaltiert"
     }
    },
    "themes": [
@@ -396,7 +396,7 @@
      "de": "[[Wie ist das Wetter]] dort in Deutschland?"
     }
    ],
-   "note": "el tiempo = Zeit und Wetter. In SV sagt man oft auch „el clima“ für das Wetter. Ir a + Infinitiv = Zukunft.",
+   "note": "In SV sagt man oft „el clima“ für das Wetter.",
    "mc": {
     "de_es": {
      "correct": "¿Cómo va a estar el tiempo",
@@ -437,7 +437,7 @@
      "de": "Nach [[dem Regen]] ist alles voller Schlamm."
     }
    ],
-   "note": "la lluvia = Regen allgemein. el aguacero = kräftiger Platzregen. el invierno in El Salvador ist die Regenzeit.",
+   "note": "In SV ist „el invierno“ die Regenzeit.",
    "mc": {
     "de_es": {
      "correct": "La lluvia",
@@ -478,7 +478,7 @@
      "de": "Bei [[diesem Nieselregen]] reicht der Schirm."
     }
    ],
-   "note": "la llovizna = Nieselregen, feiner leichter Regen. Deutlich schwächer als el aguacero oder el temporal. la sombrilla = der Regenschirm; la chumpa = die Jacke.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "La llovizna",
@@ -519,7 +519,7 @@
      "de": "Bei so viel [[Schlamm]] rutscht man am Eingang aus."
     }
    ],
-   "note": "el lodo = Schlamm nach Regen. el barro oft derselbe Stoff, manchmal eher als Material zum Bauen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El lodo",
@@ -560,7 +560,7 @@
      "de": "[[Es ist]] nicht [[windig]], aber ziemlich kühl."
     }
    ],
-   "note": "hace viento = es weht, es ist windig (wie hace calor / hace frío). la brisa ist schwächer, eine leichte Brise.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "hace viento",
@@ -601,7 +601,7 @@
      "de": "Drinnen [[ist es]] nicht [[kalt]], nur wenn man rausgeht."
     }
    ],
-   "note": "hace frío = es ist kalt (Wetter). Contrast: hace un calor. estar frío beschreibt eher einen Gegenstand, nicht das Wetter.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "hace frío",
@@ -642,7 +642,7 @@
      "de": "Die Kinder sind gerannt, um [[den Regenbogen]] zu sehen."
     }
    ],
-   "note": "el arcoíris (auch el arco iris) = Regenbogen. escampar = aufklaren: der Regen hört auf, es klart auf.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "el arcoíris",
@@ -683,7 +683,7 @@
      "de": "Bei [[dieser Brise]] trocknet die Wäsche schneller."
     }
    ],
-   "note": "la brisa = leichte Brise, schwächer als hace viento.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "La brisa",
@@ -724,7 +724,7 @@
      "de": "Vorsicht beim Rausgehen, vom [[Tau]] ist der Hof rutschig."
     }
    ],
-   "note": "el rocío = Tau, die Feuchtigkeit am Morgen auf Gras und Blättern. Nicht dasselbe wie llovizna (Nieselregen von oben).",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El rocío",
@@ -765,7 +765,7 @@
      "de": "In diesem kleinen Laden gibt es günstige [[Regenschirme]]."
     }
    ],
-   "note": "el paraguas = Regenschirm (wörtlich „für den Regen“). la sombrilla ist in Lateinamerika oft der Schirm allgemein, auch gegen Sonne.",
+   "note": "Wörtlich: „für Wasser“ (para + aguas).",
    "mc": {
     "de_es": {
      "correct": "el paraguas",
@@ -806,19 +806,19 @@
      "de": "Wenn Sie jetzt rausgehen, [[werden Sie durchnässt]]."
     }
    ],
-   "note": "empaparse = durchnässt werden, bis auf die Haut nass. Stärker als mojarse: mojado kann leicht nass heißen, empapado ist klitschnass.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Se empapó",
-     "near": "me mojé",
-     "wrong": "escampe",
-     "wrong2": "está resbaloso"
+     "near": "se empacó",
+     "wrong": "se empachó",
+     "wrong2": "se empeñó"
     },
     "es_de": {
      "correct": "ist durchnässt worden",
-     "near": "ich wurde nass",
-     "wrong": "aufhört zu regnen",
-     "wrong2": "ist rutschig"
+     "near": "wurde eingepackt",
+     "wrong": "hat sich den Magen verdorben",
+     "wrong2": "ist verloren gegangen"
     }
    },
    "themes": [
@@ -847,7 +847,7 @@
      "de": "Bei diesem Nieselregen werden die Stufen [[rutschig]]."
     }
    ],
-   "note": "resbaloso / resbaladizo = rutschig. resbalar = ausrutschen. trapear = (nass) wischen.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "está resbaloso",
@@ -888,17 +888,17 @@
      "de": "Warten Sie, bis [[der Schauer]] vorbei ist, er dauert nicht lange."
     }
    ],
-   "note": "el chaparrón = kurzer, heftiger Schauer. Noch kürzer und oft überraschend im Vergleich zum aguacero.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El chaparrón",
-     "near": "el aguacero",
+     "near": "el chaparral",
      "wrong": "el temporal",
-     "wrong2": "el chubasco"
+     "wrong2": "el chupete"
     },
     "es_de": {
      "correct": "der Schauer",
-     "near": "der Platzregen",
+     "near": "der Schauder",
      "wrong": "der Nieselregen",
      "wrong2": "der Dauerregen"
     }
@@ -929,12 +929,12 @@
      "de": "Bei [[diesem Himmel]] gehe ich nicht ohne Schirm raus."
     }
    ],
-   "note": "el cielo = Himmel. despejado (Garten/Wetter) = wolkenlos, aufgeklart. está nublado = es ist bewölkt.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "El cielo",
      "near": "el horizonte",
-     "wrong": "el firmamento",
+     "wrong": "el celo",
      "wrong2": "el celaje"
     },
     "es_de": {
@@ -970,19 +970,19 @@
      "de": "Wenn es sich so [[bewölkt]], dauert es nicht lang bis zum Platzregen."
     }
    ],
-   "note": "anublarse / nublarse = sich bewölken. está nublado beschreibt den Zustand; anublarse die Veränderung. de repente = plötzlich.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "Se nubló",
-     "near": "me mojé",
-     "wrong": "escampe",
-     "wrong2": "Se empapó"
+     "near": "se nudó",
+     "wrong": "se anunció",
+     "wrong2": "se anuló"
     },
     "es_de": {
      "correct": "hat sich bewölkt",
-     "near": "ich wurde nass",
-     "wrong": "aufhört zu regnen",
-     "wrong2": "ist durchnässt worden"
+     "near": "hat sich verknotet",
+     "wrong": "hat sich angekündigt",
+     "wrong2": "hat sich aufgelöst"
     }
    },
    "themes": [
@@ -1011,7 +1011,7 @@
      "de": "[[Das Hochwasser]] hat Hölzer und Müll den Fluss hinunter mitgenommen."
     }
    ],
-   "note": "la creciente = das Anschwellen, das Hochwasser eines Flusses nach starkem Regen. se inundó beschreibt, dass etwas unter Wasser steht.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "la creciente",
@@ -1022,7 +1022,7 @@
     "es_de": {
      "correct": "das Hochwasser",
      "near": "das Niedrigwasser",
-     "wrong": "das Flutwasser",
+     "wrong": "das Frischwasser",
      "wrong2": "das Stauwasser"
     }
    },

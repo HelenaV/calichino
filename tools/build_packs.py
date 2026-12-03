@@ -223,7 +223,7 @@ def validate(all_cards):
         if cid in ids: e('duplicate id')
         ids.add(cid)
         if c.get('rank') not in (1, 2, 3, 4, 5): e('rank must be 1-5')
-        for f in ('term', 'meaning', 'note'):
+        for f in ('term', 'meaning'):
             if not c.get(f): e(f'missing {f}')
         if not c['anchor']: e('no anchor'); continue
         if norm(c['anchor']['es']) in anchors: e('duplicate anchor sentence')
