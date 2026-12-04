@@ -144,6 +144,15 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
 
+## v1.12.6 – Lösungen passen in die Lücke: gleiche Form, ganze Sätze, klare Perspektive
+
+- **Gleiche Form bei allen Optionen:** Steht der Artikel oder das Possessivpronomen schon im Satz, haben die Optionen keinen (zum Beispiel `Su pedido` → „pedido ; entrega ; pecado ; peatón“). Auch Großschreibung, Satzzeichen, Klammer-Zusätze, `se`/`sich` und Singular/Plural verraten die Lösung nicht mehr. Klammer-Hinweise wie „Mistkerl (vulgär)“ standen nur bei der richtigen Option und sind weg.
+- **Die Lösung ergibt einen ganzen Satz:** Nichts ist doppelt (`a el` → `al`, `un/este/tanto` + Artikel, Präposition + Präposition) und nichts fehlt. Die Fallen passen grammatisch genauso in die Lücke, nur die Bedeutung stimmt nicht: richtiges Geschlecht und Zahl (`una sonrisa torcida`, nicht „chueco“), richtige Person, kein Infinitiv in einer Lücke für eine konjugierte Form, kein `¿?` mitten in der Lücke.
+- **Zweite richtige Antworten raus:** Wo eine Falle ein Synonym war (zum Beispiel `ponte trucha`/`ponte buzo`, `la olla`/`la cacerola`, `cabal`/`simón`, `vigilar`/`custodiar`), ist sie durch eine echte Falle ersetzt, oft mit Klang oder wörtlicher Lesart.
+- **Wer spricht, und über wen?** Verwandtschaftswörter stehen jetzt mit Possessiv, damit die Perspektive klar ist: `Su padrino le pagó los estudios un tiempo.` / „Ihr Pate hat ihr eine Zeit lang die Ausbildung bezahlt.“ Dazu `Mi suegra`, `Mi cuñado`, `Mi compadre`. `compadre`/`comadre` ist das Verhältnis zwischen Eltern und Pate; in El Salvador ist es auch der lockere „Kumpel“.
+- **Neue Prüfungen in `lint_distractors.py`:** Artikel-/Formgleichheit, Auffälligkeit bei Großschreibung/Satzzeichen/Klammern/Reflexiv, Dopplung an den Lückenrändern, Geschlecht und Zahl gegenüber Artikel, Nomen und Adjektiv, Adjektiv-Kongruenz, Satzgrenzen. Dazu `es_gender.json` als kleines Nomenlexikon.
+- **Umfang:** 686 Karten haben neue oder angepasste Optionen, 61 Karten einen geänderten Beispielsatz. 257 Karten hätten die neuen Prüfungen in v1.12.5 nicht bestanden, jetzt sind es 0. Grenzen: Die Prüfung erkennt keine Synonyme von selbst; die Synonyme habe ich beim Durchlesen der de_es-Karten gefunden. Bei es_de wird nur die Formgleichheit geprüft.
+
 ## v1.12.5 – Ablenker-Runde 3: alle Karten durchgesehen
 
 - Jede Karte (außer den Konjugationen in verben-01) wurde einzeln mit der Ratemethode geprüft: Kontext, Klang, Wörtlichkeit. 383 Karten haben neue Fallen, vor allem in Wortschatz, Literatur, Caliche, Behörden, Seile, Stimmungen, Gesundheit, Hunde und Wünsche.

@@ -31,8 +31,8 @@
     "de_es": {
      "correct": "llevo",
      "near": "traigo",
-     "wrong": "mando",
-     "wrong2": "dejo"
+     "wrong": "como",
+     "wrong2": "lavo"
     },
     "es_de": {
      "correct": "bringe hin",
@@ -71,9 +71,9 @@
    "mc": {
     "de_es": {
      "correct": "trajo",
-     "near": "llevó",
-     "wrong": "mandó",
-     "wrong2": "comió"
+     "near": "tiró",
+     "wrong": "comió",
+     "wrong2": "cocinó"
     },
     "es_de": {
      "correct": "hat mitgebracht",
@@ -399,9 +399,9 @@
    "mc": {
     "de_es": {
      "correct": "voy a ir a traer",
-     "near": "voy a dejar",
-     "wrong": "voy a mandar",
-     "wrong2": "me quedo aquí"
+     "near": "voy a ir a lavar",
+     "wrong": "voy a ir a bailar",
+     "wrong2": "voy a ir a tirar"
     },
     "es_de": {
      "correct": "ich gehe holen",
@@ -804,9 +804,9 @@
    "mc": {
     "de_es": {
      "correct": "Páseme",
-     "near": "Alcánceme",
-     "wrong": "Guárdeme",
-     "wrong2": "Sírvame"
+     "near": "Pésame",
+     "wrong": "Péinteme",
+     "wrong2": "Pélame"
     },
     "es_de": {
      "correct": "reichen Sie mir",
@@ -969,8 +969,8 @@
     "de_es": {
      "correct": "Mandó",
      "near": "Acompañó",
-     "wrong": "Fue ella misma",
-     "wrong2": "Detuvo"
+     "wrong": "Detuvo",
+     "wrong2": "Mordió"
     },
     "es_de": {
      "correct": "hat geschickt",
@@ -1050,9 +1050,9 @@
    "mc": {
     "de_es": {
      "correct": "regaló",
-     "near": "Vendió",
-     "wrong": "Prestó",
-     "wrong2": "Guardó"
+     "near": "vendió",
+     "wrong": "prestó",
+     "wrong2": "guardó"
     },
     "es_de": {
      "correct": "hat geschenkt",
@@ -1091,9 +1091,9 @@
    "mc": {
     "de_es": {
      "correct": "Se llevó",
-     "near": "Dejó",
-     "wrong": "Devolvió",
-     "wrong2": "Prestó"
+     "near": "Se olvidó de",
+     "wrong": "Se acordó de",
+     "wrong2": "Se quejó de"
     },
     "es_de": {
      "correct": "hat mitgenommen",
@@ -1174,7 +1174,7 @@
     "de_es": {
      "correct": "el encargo",
      "near": "el encaje",
-     "wrong": "el favor",
+     "wrong": "el encanto",
      "wrong2": "el ruedo"
     },
     "es_de": {
@@ -1215,8 +1215,8 @@
     "de_es": {
      "correct": "Páseme eso",
      "near": "Guárdeme eso",
-     "wrong": "Alcance eso allá",
-     "wrong2": "Deje eso ahí"
+     "wrong": "Pésame eso",
+     "wrong2": "Péinteme eso"
     },
     "es_de": {
      "correct": "reichen Sie mir das",

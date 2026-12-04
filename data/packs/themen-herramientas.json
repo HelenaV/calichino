@@ -30,8 +30,8 @@
    "mc": {
     "de_es": {
      "correct": "el martillo",
-     "near": "el mazo",
-     "wrong": "el machote",
+     "near": "el martirio",
+     "wrong": "el machete",
      "wrong2": "el canto"
     },
     "es_de": {
@@ -54,13 +54,13 @@
    "rank": 2,
    "kind": "vokabel",
    "anchor": {
-    "es": "Este [[el clavo]] es demasiado corto para la tabla.",
-    "de": "Dieser [[Nagel]] ist zu kurz für das Brett."
+    "es": "Doblé [[el clavo]] de tanto golpear.",
+    "de": "Ich [[habe den Nagel]] vom vielen Schlagen [[verbogen]]."
    },
    "alts": [
     {
-     "es": "Doblé [[el clavo]] de tanto golpear.",
-     "de": "Ich [[habe den Nagel]] vom vielen Schlagen [[verbogen]]."
+     "es": "Este [[clavo]] es demasiado corto para la tabla.",
+     "de": "Dieser [[Nagel]] ist zu kurz für das Brett."
     },
     {
      "es": "Guarde [[los clavos]] en una lata, si no se pierden.",
@@ -113,7 +113,7 @@
     "de_es": {
      "correct": "el tornillo",
      "near": "el clavo",
-     "wrong": "el perno",
+     "wrong": "el tomillo",
      "wrong2": "el remache"
     },
     "es_de": {
@@ -358,9 +358,9 @@
    "mc": {
     "de_es": {
      "correct": "el serrucho",
-     "near": "el arco de sierra",
-     "wrong": "el cepillo",
-     "wrong2": "el formón"
+     "near": "el cepillo",
+     "wrong": "el formón",
+     "wrong2": "el serrano"
     },
     "es_de": {
      "correct": "die Handsäge",
@@ -441,7 +441,7 @@
     "de_es": {
      "correct": "la broca",
      "near": "la fresa",
-     "wrong": "la mecha",
+     "wrong": "la brocha",
      "wrong2": "la punta"
     },
     "es_de": {
@@ -564,8 +564,8 @@
     "de_es": {
      "correct": "Afloje un poco",
      "near": "Apriete un poco",
-     "wrong": "Quítela del todo",
-     "wrong2": "Déjela como está"
+     "wrong": "Pinte un poco",
+     "wrong2": "Lave un poco"
     },
     "es_de": {
      "correct": "lockern Sie ein wenig",
@@ -768,9 +768,9 @@
    "mc": {
     "de_es": {
      "correct": "la cinta métrica",
-     "near": "la regla",
-     "wrong": "la cinta de tela",
-     "wrong2": "la vara"
+     "near": "la cinta adhesiva",
+     "wrong": "la cinta de regalo",
+     "wrong2": "la cinta de video"
     },
     "es_de": {
      "correct": "das Maßband",
@@ -973,9 +973,9 @@
    "mc": {
     "de_es": {
      "correct": "el aserrín",
-     "near": "el virutero",
-     "wrong": "el polvillo",
-     "wrong2": "el serrín fino"
+     "near": "el aserradero",
+     "wrong": "el asador",
+     "wrong2": "el asesino"
     },
     "es_de": {
      "correct": "das Sägemehl",
@@ -1096,7 +1096,7 @@
    "mc": {
     "de_es": {
      "correct": "Mida dos veces",
-     "near": "Calcule dos veces",
+     "near": "Lave dos veces",
      "wrong": "Corte de una vez",
      "wrong2": "Mida una sola vez"
     },
@@ -1137,9 +1137,9 @@
    "mc": {
     "de_es": {
      "correct": "la escuadra",
-     "near": "la regla T",
-     "wrong": "la plantilla",
-     "wrong2": "la guía"
+     "near": "la escuadrilla",
+     "wrong": "la escalera",
+     "wrong2": "la esquina"
     },
     "es_de": {
      "correct": "der Winkel",

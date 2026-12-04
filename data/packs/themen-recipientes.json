@@ -34,9 +34,9 @@
    "mc": {
     "de_es": {
      "correct": "la cubeta",
-     "near": "la palangana",
-     "wrong": "la tina",
-     "wrong2": "la jofaina"
+     "near": "la cubierta",
+     "wrong": "la cuneta",
+     "wrong2": "la cuota"
     },
     "es_de": {
      "correct": "der Eimer",
@@ -157,9 +157,9 @@
    "mc": {
     "de_es": {
      "correct": "la bolsa",
-     "near": "la funda",
+     "near": "la balsa",
      "wrong": "la caja",
-     "wrong2": "la caja chica"
+     "wrong2": "la bola"
     },
     "es_de": {
      "correct": "eine Tüte",
@@ -181,7 +181,7 @@
    "rank": 2,
    "kind": "vokabel",
    "anchor": {
-    "es": "Un [[el saco]] de maíz pesa como cien libras.",
+    "es": "Un [[saco]] de maíz pesa como cien libras.",
     "de": "Ein [[Sack]] Mais wiegt etwa hundert Pfund."
    },
    "alts": [
@@ -197,10 +197,10 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "el saco",
-     "near": "el sapo",
-     "wrong": "el canasto",
-     "wrong2": "el balde"
+     "correct": "saco",
+     "near": "sapo",
+     "wrong": "canasto",
+     "wrong2": "balde"
     },
     "es_de": {
      "correct": "der Sack",
@@ -321,9 +321,9 @@
    "mc": {
     "de_es": {
      "correct": "la caja",
-     "near": "la cajita",
+     "near": "la cajera",
      "wrong": "la urna",
-     "wrong2": "la bolsa rígida"
+     "wrong2": "la cabaña"
     },
     "es_de": {
      "correct": "die Kiste / der Karton",
@@ -486,8 +486,8 @@
     "de_es": {
      "correct": "el depósito",
      "near": "el deporte",
-     "wrong": "el bidón",
-     "wrong2": "el cubo"
+     "wrong": "el desierto",
+     "wrong2": "el delantal"
     },
     "es_de": {
      "correct": "den Wassertank",
@@ -526,9 +526,9 @@
    "mc": {
     "de_es": {
      "correct": "échelo en la cubeta",
-     "near": "tírelo al desagüe",
-     "wrong": "déjelo en la olla",
-     "wrong2": "échelo en la botella"
+     "near": "échelo en la luna",
+     "wrong": "échelo en la nube",
+     "wrong2": "échelo en el techo"
     },
     "es_de": {
      "correct": "schütten Sie es in den Eimer",
@@ -567,9 +567,9 @@
    "mc": {
     "de_es": {
      "correct": "El canasto está repleto",
-     "near": "está medio vacío",
-     "wrong": "está justo lleno",
-     "wrong2": "está todavía vacío"
+     "near": "El canasto está medio vacío",
+     "wrong": "El canasto está recién lavado",
+     "wrong2": "El canasto está todavía vacío"
     },
     "es_de": {
      "correct": "Der Korb ist randvoll",
@@ -609,8 +609,8 @@
     "de_es": {
      "correct": "no le cabe más",
      "near": "le cabe todavía",
-     "wrong": "está medio vacío",
-     "wrong2": "está del todo vacío"
+     "wrong": "no le cae más",
+     "wrong2": "no le cuece más"
     },
     "es_de": {
      "correct": "es passt nichts mehr hinein",
@@ -652,9 +652,9 @@
    "mc": {
     "de_es": {
      "correct": "el garrafón",
-     "near": "el bidón",
-     "wrong": "el cántaro",
-     "wrong2": "el frasco grande"
+     "near": "el garrote",
+     "wrong": "el garbanzo",
+     "wrong2": "el garaje"
     },
     "es_de": {
      "correct": "die große Wasserflasche",
@@ -696,7 +696,7 @@
    "mc": {
     "de_es": {
      "correct": "el pote",
-     "near": "el tarro",
+     "near": "el potro",
      "wrong": "el poste",
      "wrong2": "el tazón"
     },
@@ -737,9 +737,9 @@
    "mc": {
     "de_es": {
      "correct": "El costal",
-     "near": "El saco de papel",
-     "wrong": "El canasto",
-     "wrong2": "El balde"
+     "near": "El costo",
+     "wrong": "El costado",
+     "wrong2": "El cohete"
     },
     "es_de": {
      "correct": "der Gewebesack",
@@ -901,9 +901,9 @@
    "mc": {
     "de_es": {
      "correct": "la tina",
-     "near": "la palangana",
-     "wrong": "la cubeta",
-     "wrong2": "la batea"
+     "near": "la tinta",
+     "wrong": "la tía",
+     "wrong2": "la tarima"
     },
     "es_de": {
      "correct": "die Wanne / der Zuber",
@@ -946,7 +946,7 @@
     "de_es": {
      "correct": "la charola",
      "near": "la charla",
-     "wrong": "la fuente",
+     "wrong": "la chancla",
      "wrong2": "la tabla"
     },
     "es_de": {
@@ -969,13 +969,13 @@
    "rank": 3,
    "kind": "vokabel",
    "anchor": {
-    "es": "Pase la sopa a [[el recipiente]] cuando se enfríe.",
-    "de": "Füllen Sie die Suppe in [[den Behälter]], wenn sie abgekühlt ist."
+    "es": "Use un [[recipiente]] con tapa para llevar la comida.",
+    "de": "Nehmen Sie einen [[Behälter]] mit Deckel, um das Essen mitzunehmen."
    },
    "alts": [
     {
-     "es": "Use un [[recipiente]] con tapa para llevar la comida.",
-     "de": "Nehmen Sie einen [[Behälter]] mit Deckel, um das Essen mitzunehmen."
+     "es": "Pase la sopa [[al recipiente]] cuando se enfríe.",
+     "de": "Füllen Sie die Suppe in [[den Behälter]], wenn sie abgekühlt ist."
     },
     {
      "es": "Este [[recipiente]] no es para el fuego, es de plástico.",
@@ -985,10 +985,10 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "el recipiente",
-     "near": "el pote",
-     "wrong": "el cubo",
-     "wrong2": "el jarro"
+     "correct": "recipiente",
+     "near": "recibo",
+     "wrong": "reciente",
+     "wrong2": "repuesto"
     },
     "es_de": {
      "correct": "der Behälter",
@@ -1112,9 +1112,9 @@
    "mc": {
     "de_es": {
      "correct": "el barril",
-     "near": "el tanque",
-     "wrong": "el bidón",
-     "wrong2": "el cántaro"
+     "near": "el barrio",
+     "wrong": "el barro",
+     "wrong2": "el barniz"
     },
     "es_de": {
      "correct": "das Fass",

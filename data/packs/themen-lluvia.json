@@ -32,7 +32,7 @@
      "correct": "está nublado",
      "near": "está despejado",
      "wrong": "está lloviendo",
-     "wrong2": "está nublándose"
+     "wrong2": "está soleado"
     },
     "es_de": {
      "correct": "es ist bewölkt",
@@ -71,9 +71,9 @@
    "mc": {
     "de_es": {
      "correct": "hace un calor",
-     "near": "hace frío",
-     "wrong": "hace viento",
-     "wrong2": "hace fresco"
+     "near": "hace un frío",
+     "wrong": "hace un viento",
+     "wrong2": "hace un fresco"
     },
     "es_de": {
      "correct": "es ist so heiß",
@@ -112,9 +112,9 @@
    "mc": {
     "de_es": {
      "correct": "truenos",
-     "near": "relámpagos",
-     "wrong": "granizo",
-     "wrong2": "trueno seco"
+     "near": "temblores",
+     "wrong": "tambores",
+     "wrong2": "tigres"
     },
     "es_de": {
      "correct": "Donner",
@@ -194,9 +194,9 @@
    "mc": {
     "de_es": {
      "correct": "tormenta",
-     "near": "temporal",
-     "wrong": "huracán",
-     "wrong2": "granizada"
+     "near": "granizada",
+     "wrong": "sequía",
+     "wrong2": "tortuga"
     },
     "es_de": {
      "correct": "Gewitter",
@@ -235,9 +235,9 @@
    "mc": {
     "de_es": {
      "correct": "temporal",
-     "near": "aguacero",
-     "wrong": "llovizna",
-     "wrong2": "granizada"
+     "near": "templo",
+     "wrong": "temblor",
+     "wrong2": "tambor"
     },
     "es_de": {
      "correct": "Dauerregen",
@@ -276,9 +276,9 @@
    "mc": {
     "de_es": {
      "correct": "escampe",
-     "near": "dejó de llover",
-     "wrong": "sigue lloviendo",
-     "wrong2": "va a escampar"
+     "near": "llueva",
+     "wrong": "truene",
+     "wrong2": "anochezca"
     },
     "es_de": {
      "correct": "aufhört zu regnen",
@@ -317,15 +317,15 @@
    "mc": {
     "de_es": {
      "correct": "gotera",
-     "near": "filtración",
-     "wrong": "goterón",
-     "wrong2": "humedad"
+     "near": "goleta",
+     "wrong": "gorra",
+     "wrong2": "gaveta"
     },
     "es_de": {
      "correct": "undichte Stelle",
      "near": "feuchte Stelle",
      "wrong": "lecke Dachrinne",
-     "wrong2": "Tropfstelle"
+     "wrong2": "kaputte Lampe"
     }
    },
    "themes": [
@@ -400,15 +400,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Cómo va a estar el tiempo",
-     "near": "¿Va a llover?",
-     "wrong": "¿Va a escampiar?",
-     "wrong2": "¿Va a hacer calor?"
+     "near": "¿Va a llover fuerte",
+     "wrong": "¿Va a escampar temprano",
+     "wrong2": "¿Va a hacer mucho calor"
     },
     "es_de": {
      "correct": "Wie wird das Wetter",
-     "near": "Wird es Regen geben?",
-     "wrong": "Wird es aufklaren?",
-     "wrong2": "Wird es heiß werden?"
+     "near": "Wird es stark regnen",
+     "wrong": "Wird es früh aufklaren",
+     "wrong2": "Wird es sehr heiß werden"
     }
    },
    "themes": [
@@ -441,9 +441,9 @@
    "mc": {
     "de_es": {
      "correct": "La lluvia",
-     "near": "la llovizna",
-     "wrong": "la tormenta",
-     "wrong2": "la granizada"
+     "near": "La luna",
+     "wrong": "La llama",
+     "wrong2": "La lavandería"
     },
     "es_de": {
      "correct": "der Regen",
@@ -482,9 +482,9 @@
    "mc": {
     "de_es": {
      "correct": "La llovizna",
-     "near": "la lluvia",
-     "wrong": "la neblina",
-     "wrong2": "la bruma"
+     "near": "La lluvia",
+     "wrong": "La neblina",
+     "wrong2": "La lavadora"
     },
     "es_de": {
      "correct": "der Nieselregen",
@@ -523,9 +523,9 @@
    "mc": {
     "de_es": {
      "correct": "El lodo",
-     "near": "el fango",
-     "wrong": "el charco",
-     "wrong2": "el polvo"
+     "near": "El charco",
+     "wrong": "El polvo",
+     "wrong2": "El lobo"
     },
     "es_de": {
      "correct": "der Schlamm",
@@ -687,9 +687,9 @@
    "mc": {
     "de_es": {
      "correct": "La brisa",
-     "near": "la calma",
-     "wrong": "la ráfaga",
-     "wrong2": "la ventisca"
+     "near": "La calma",
+     "wrong": "La ráfaga",
+     "wrong2": "La ventisca"
     },
     "es_de": {
      "correct": "die Brise",
@@ -728,9 +728,9 @@
    "mc": {
     "de_es": {
      "correct": "El rocío",
-     "near": "el sereno",
-     "wrong": "el vaho",
-     "wrong2": "el relente"
+     "near": "El rosario",
+     "wrong": "El rodeo",
+     "wrong2": "El rencor"
     },
     "es_de": {
      "correct": "der Tau",
@@ -769,9 +769,9 @@
    "mc": {
     "de_es": {
      "correct": "el paraguas",
-     "near": "el impermeable",
-     "wrong": "el capote",
-     "wrong2": "el toldo"
+     "near": "el paraje",
+     "wrong": "el parque",
+     "wrong2": "el pararrayos"
     },
     "es_de": {
      "correct": "der Regenschirm",
@@ -810,9 +810,9 @@
    "mc": {
     "de_es": {
      "correct": "Se empapó",
-     "near": "se empacó",
-     "wrong": "se empachó",
-     "wrong2": "se empeñó"
+     "near": "Se empacó",
+     "wrong": "Se empachó",
+     "wrong2": "Se empeñó"
     },
     "es_de": {
      "correct": "ist durchnässt worden",
@@ -892,9 +892,9 @@
    "mc": {
     "de_es": {
      "correct": "El chaparrón",
-     "near": "el chaparral",
-     "wrong": "el temporal",
-     "wrong2": "el chupete"
+     "near": "El chaparral",
+     "wrong": "El temporal",
+     "wrong2": "El chupete"
     },
     "es_de": {
      "correct": "der Schauer",
@@ -933,9 +933,9 @@
    "mc": {
     "de_es": {
      "correct": "El cielo",
-     "near": "el horizonte",
-     "wrong": "el celo",
-     "wrong2": "el celaje"
+     "near": "El horizonte",
+     "wrong": "El celo",
+     "wrong2": "El cerro"
     },
     "es_de": {
      "correct": "der Himmel",
@@ -974,9 +974,9 @@
    "mc": {
     "de_es": {
      "correct": "Se nubló",
-     "near": "se nudó",
-     "wrong": "se anunció",
-     "wrong2": "se anuló"
+     "near": "Se nudó",
+     "wrong": "Se anunció",
+     "wrong2": "Se anuló"
     },
     "es_de": {
      "correct": "hat sich bewölkt",
@@ -1015,7 +1015,7 @@
    "mc": {
     "de_es": {
      "correct": "la creciente",
-     "near": "la inundación",
+     "near": "la crema",
      "wrong": "la bajante",
      "wrong2": "la sequía"
     },

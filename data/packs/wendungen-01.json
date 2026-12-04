@@ -113,9 +113,9 @@
    "mc": {
     "de_es": {
      "correct": "al rato",
-     "near": "ahorita",
-     "wrong": "enseguida",
-     "wrong2": "al ratón"
+     "near": "al ratón",
+     "wrong": "al retrato",
+     "wrong2": "al reloj"
     },
     "es_de": {
      "correct": "nachher",
@@ -156,8 +156,8 @@
     "de_es": {
      "correct": "iba a",
      "near": "acababa de",
-     "wrong": "voy a",
-     "wrong2": "debí"
+     "wrong": "debí",
+     "wrong2": "me puse a"
     },
     "es_de": {
      "correct": "ich wollte gerade",
@@ -197,15 +197,15 @@
    "mc": {
     "de_es": {
      "correct": "¡No me digas!",
-     "near": "¡en serio!",
-     "wrong": "¡no puede ser!",
-     "wrong2": "¡ya lo sé!"
+     "near": "¡No me mires!",
+     "wrong": "¡No me dejes!",
+     "wrong2": "¡Ya lo sé!"
     },
     "es_de": {
      "correct": "Was du nicht sagst!",
-     "near": "im Ernst?",
-     "wrong": "das darf nicht wahr sein!",
-     "wrong2": "das weiß ich schon!"
+     "near": "Im Ernst!",
+     "wrong": "Das darf nicht wahr sein!",
+     "wrong2": "Das weiß ich schon!"
     }
    },
    "themes": [
@@ -240,8 +240,8 @@
     "de_es": {
      "correct": "se hizo el loco",
      "near": "se volvió loco",
-     "wrong": "hacerse el ocupado",
-     "wrong2": "prestar atención"
+     "wrong": "se hizo rico",
+     "wrong2": "se puso a bailar"
     },
     "es_de": {
      "correct": "tat so, als merke er nichts",
@@ -264,8 +264,8 @@
    "rank": 1,
    "kind": "wendung",
    "anchor": {
-    "es": "Esta mañana [[volvió a]] llover.",
-    "de": "Heute Morgen hat es [[wieder]] geregnet."
+    "es": "Esta mañana [[volvió a]] llover, como ayer.",
+    "de": "Heute Morgen hat es, wie gestern, [[wieder]] geregnet."
    },
    "alts": [
     {
@@ -281,9 +281,9 @@
    "mc": {
     "de_es": {
      "correct": "volvió a",
-     "near": "otra vez lo hizo",
-     "wrong": "dejó de hacerlo",
-     "wrong2": "sigue haciéndolo"
+     "near": "dejó de",
+     "wrong": "empezó a",
+     "wrong2": "acabó de"
     },
     "es_de": {
      "correct": "wieder",
@@ -320,9 +320,9 @@
    "mc": {
     "de_es": {
      "correct": "me echó la culpa",
-     "near": "asumió la culpa",
-     "wrong": "se quitó la culpa",
-     "wrong2": "se disculpó"
+     "near": "me dio la culpa",
+     "wrong": "me quitó la culpa",
+     "wrong2": "me pidió disculpas"
     },
     "es_de": {
      "correct": "gab mir die Schuld",
@@ -361,9 +361,9 @@
    "mc": {
     "de_es": {
      "correct": "ando con prisa",
-     "near": "anda apurado",
-     "wrong": "va con calma",
-     "wrong2": "no tiene prisa"
+     "near": "ando con calma",
+     "wrong": "voy con calma",
+     "wrong2": "ando con hambre"
     },
     "es_de": {
      "correct": "ich bin in Eile",
@@ -442,9 +442,9 @@
    "mc": {
     "de_es": {
      "correct": "¡Qué pena!",
-     "near": "¡qué lástima!",
-     "wrong": "¡qué vergüenza!",
-     "wrong2": "¡qué alegría!"
+     "near": "¡Qué cena!",
+     "wrong": "¡Qué vergüenza!",
+     "wrong2": "¡Qué alegría!"
     },
     "es_de": {
      "correct": "Wie schade!",
@@ -525,9 +525,9 @@
    "mc": {
     "de_es": {
      "correct": "no me hace caso",
-     "near": "hacerle caso",
-     "wrong": "no me hace casa",
-     "wrong2": "no me hace falta"
+     "near": "no me hace casa",
+     "wrong": "no me hace falta",
+     "wrong2": "no me hace cosquillas"
     },
     "es_de": {
      "correct": "er hört nicht auf mich",
@@ -566,9 +566,9 @@
    "mc": {
     "de_es": {
      "correct": "tengo ganas de",
-     "near": "no tengo ganas",
-     "wrong": "me da flojera",
-     "wrong2": "ya comí"
+     "near": "tengo miedo de",
+     "wrong": "tengo envidia de",
+     "wrong2": "tengo pena de"
     },
     "es_de": {
      "correct": "ich habe Lust auf",
@@ -644,7 +644,7 @@
    "mc": {
     "de_es": {
      "correct": "nos pusimos de acuerdo",
-     "near": "discutimos",
+     "near": "nos peleamos",
      "wrong": "quedamos en nada",
      "wrong2": "nos pusimos de pie"
     },
@@ -687,8 +687,8 @@
     "de_es": {
      "correct": "estaba a punto de",
      "near": "acababa de",
-     "wrong": "ya había cerrado",
-     "wrong2": "le faltaba mucho para"
+     "wrong": "tenía ganas de",
+     "wrong2": "no quería"
     },
     "es_de": {
      "correct": "ich war kurz davor",
@@ -728,9 +728,9 @@
    "mc": {
     "de_es": {
      "correct": "no tiene nada que ver",
-     "near": "le echa la culpa al precio",
-     "wrong": "es el precio mismo",
-     "wrong2": "no sé del precio"
+     "near": "no tiene nada que hacer",
+     "wrong": "no tiene nada que dar",
+     "wrong2": "no tiene nada que comer"
     },
     "es_de": {
      "correct": "das hat nichts damit zu tun",
@@ -767,9 +767,9 @@
    "mc": {
     "de_es": {
      "correct": "nos llevamos bien",
-     "near": "se llevan mal",
-     "wrong": "se llevan regular",
-     "wrong2": "no se hablan"
+     "near": "nos llevamos mal",
+     "wrong": "nos llevamos regular",
+     "wrong2": "no nos hablamos"
     },
     "es_de": {
      "correct": "wir verstehen uns gut",
@@ -852,7 +852,7 @@
     "de_es": {
      "correct": "por si acaso",
      "near": "por casualidad",
-     "wrong": "por si sirve",
+     "wrong": "por si ocaso",
      "wrong2": "sin necesidad"
     },
     "es_de": {
@@ -934,8 +934,8 @@
     "de_es": {
      "correct": "hace falta",
      "near": "sobra",
-     "wrong": "no es necesario",
-     "wrong2": "hace calor"
+     "wrong": "cuesta",
+     "wrong2": "ahorra"
     },
     "es_de": {
      "correct": "es fehlt",
@@ -1013,7 +1013,7 @@
      "correct": "estoy harta de",
      "near": "todavía aguanto",
      "wrong": "me encanta",
-     "wrong2": "estoy resfriada"
+     "wrong2": "estoy mojada de"
     },
     "es_de": {
      "correct": "ich habe die Nase voll von",
@@ -1055,8 +1055,8 @@
     "de_es": {
      "correct": "echo de menos",
      "near": "echo de más",
-     "wrong": "ya no extraño",
-     "wrong2": "me acuerdo de"
+     "wrong": "echo de lado",
+     "wrong2": "echo a perder"
     },
     "es_de": {
      "correct": "ich vermisse",
@@ -1095,15 +1095,15 @@
    "mc": {
     "de_es": {
      "correct": "¿Qué tal si",
-     "near": "¿qué tal estás?",
-     "wrong": "¿mejor lo dejamos?",
-     "wrong2": "¿qué tanto si?"
+     "near": "¿Cuándo",
+     "wrong": "¿Adónde",
+     "wrong2": "¿Quién"
     },
     "es_de": {
      "correct": "Wie wär's, wenn",
-     "near": "wie geht es dir, wenn",
-     "wrong": "lieber nicht so",
-     "wrong2": "wie lange, wenn"
+     "near": "Wie lange, wenn",
+     "wrong": "Wer weiß, wenn",
+     "wrong2": "Wann, wenn"
     }
    },
    "themes": [
@@ -1137,9 +1137,9 @@
    "mc": {
     "de_es": {
      "correct": "dar una vuelta",
-     "near": "quedarse en casa",
-     "wrong": "dar la vuelta",
-     "wrong2": "volver atrás"
+     "near": "dar una cuenta",
+     "wrong": "dar una lección",
+     "wrong2": "dar la lata"
     },
     "es_de": {
      "correct": "eine Runde drehen",
@@ -1179,7 +1179,7 @@
    "mc": {
     "de_es": {
      "correct": "vamos al grano",
-     "near": "andarse por las ramas",
+     "near": "vamos por las ramas",
      "wrong": "vamos al granero",
      "wrong2": "vamos al gramo"
     },
@@ -1345,8 +1345,8 @@
     "de_es": {
      "correct": "me estás tomando el pelo",
      "near": "me estás cortando el pelo",
-     "wrong": "hablas en serio",
-     "wrong2": "me estás mintiendo"
+     "wrong": "me estás tomando el té",
+     "wrong2": "me estás lavando el pelo"
     },
     "es_de": {
      "correct": "du nimmst mich auf den Arm",
@@ -1428,7 +1428,7 @@
     "de_es": {
      "correct": "estoy de acuerdo",
      "near": "estoy en desacuerdo",
-     "wrong": "me acuerdo",
+     "wrong": "me enojo",
      "wrong2": "estoy de vacaciones"
     },
     "es_de": {
@@ -1470,14 +1470,14 @@
     "de_es": {
      "correct": "¡Ni hablar!",
      "near": "¡Ni modo!",
-     "wrong": "¡claro que sí!",
-     "wrong2": "¡por supuesto!"
+     "wrong": "¡Claro que sí!",
+     "wrong2": "¡Por supuesto!"
     },
     "es_de": {
      "correct": "Kommt nicht in Frage!",
-     "near": "aber natürlich!",
-     "wrong": "da kann man nichts machen",
-     "wrong2": "warum denn nicht?"
+     "near": "Aber natürlich!",
+     "wrong": "Da kann man nichts machen!",
+     "wrong2": "Warum denn nicht!"
     }
    }
   },
@@ -1632,7 +1632,7 @@
      "correct": "llevo tres años",
      "near": "estuve tres años",
      "wrong": "me quedo tres años",
-     "wrong2": "llevo tres días"
+     "wrong2": "llego tres años"
     },
     "es_de": {
      "correct": "ich bin seit drei Jahren",
@@ -1671,10 +1671,10 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "por fin",
-     "near": "todavía no",
-     "wrong": "al principio",
-     "wrong2": "por favor"
+     "correct": "¡Por fin",
+     "near": "¡Todavía no",
+     "wrong": "¡Al principio",
+     "wrong2": "¡Por favor"
     },
     "es_de": {
      "correct": "endlich",
@@ -1714,9 +1714,9 @@
    "mc": {
     "de_es": {
      "correct": "¡Qué suerte la mía!",
-     "near": "¡qué diluvio el mío!",
-     "wrong": "¡qué bueno!",
-     "wrong2": "¡qué mala suerte!"
+     "near": "¡Qué diluvio el mío!",
+     "wrong": "¡Qué bueno!",
+     "wrong2": "¡Qué suerte la tuya!"
     },
     "es_de": {
      "correct": "So ein Glück aber auch!",

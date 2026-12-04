@@ -34,9 +34,9 @@
    "mc": {
     "de_es": {
      "correct": "el chorro",
-     "near": "el caño",
-     "wrong": "el desagüe",
-     "wrong2": "el tapón"
+     "near": "el chorizo",
+     "wrong": "el choque",
+     "wrong2": "el chofer"
     },
     "es_de": {
      "correct": "der Wasserhahn",
@@ -79,9 +79,9 @@
    "mc": {
     "de_es": {
      "correct": "la pila",
-     "near": "la pileta",
-     "wrong": "la tina",
-     "wrong2": "la fregadera"
+     "near": "la pista",
+     "wrong": "la pipa",
+     "wrong2": "la pinta"
     },
     "es_de": {
      "correct": "das Wasserbecken",
@@ -121,9 +121,9 @@
    "mc": {
     "de_es": {
      "correct": "el caño",
-     "near": "el chorro",
-     "wrong": "el desagüe",
-     "wrong2": "el tanque"
+     "near": "el cuño",
+     "wrong": "el cañón",
+     "wrong2": "el canto"
     },
     "es_de": {
      "correct": "das Rohr",
@@ -162,9 +162,9 @@
    "mc": {
     "de_es": {
      "correct": "una fuga",
-     "near": "una grieta",
-     "wrong": "una mancha",
-     "wrong2": "una rotura"
+     "near": "una fuente",
+     "wrong": "una fiebre",
+     "wrong2": "una funda"
     },
     "es_de": {
      "correct": "ein Leck",
@@ -203,7 +203,7 @@
    "mc": {
     "de_es": {
      "correct": "moho",
-     "near": "humedad",
+     "near": "sol",
      "wrong": "polvo",
      "wrong2": "pintura"
     },
@@ -490,7 +490,7 @@
    "mc": {
     "de_es": {
      "correct": "barrer",
-     "near": "escobar",
+     "near": "barnizar",
      "wrong": "trapear",
      "wrong2": "regar"
     },
@@ -575,7 +575,7 @@
    "mc": {
     "de_es": {
      "correct": "lijar",
-     "near": "pulir",
+     "near": "lidiar",
      "wrong": "pintar",
      "wrong2": "clavar"
     },
@@ -698,9 +698,9 @@
    "mc": {
     "de_es": {
      "correct": "tela",
-     "near": "lona",
-     "wrong": "cuero",
-     "wrong2": "plástico"
+     "near": "lana",
+     "wrong": "lona",
+     "wrong2": "mesa"
     },
     "es_de": {
      "correct": "Stoff",
@@ -740,9 +740,9 @@
    "mc": {
     "de_es": {
      "correct": "el bidón",
-     "near": "el tanque",
-     "wrong": "el cubo",
-     "wrong2": "el garrafón"
+     "near": "el bidé",
+     "wrong": "el bigote",
+     "wrong2": "el billete"
     },
     "es_de": {
      "correct": "der Kanister",
@@ -770,7 +770,7 @@
    },
    "alts": [
     {
-     "es": "Se subió a [[el techo]] a quitar las hojas.",
+     "es": "Se subió [[al techo]] a quitar las hojas.",
      "de": "Er ist auf [[das Dach]] gestiegen, um die Blätter wegzumachen."
     },
     {
@@ -865,7 +865,7 @@
     "de_es": {
      "correct": "el piso",
      "near": "el pino",
-     "wrong": "el enlosado",
+     "wrong": "el enlace",
      "wrong2": "el alfombrado"
     },
     "es_de": {
@@ -905,9 +905,9 @@
    "mc": {
     "de_es": {
      "correct": "la ventana",
-     "near": "la persiana",
-     "wrong": "la claraboya",
-     "wrong2": "la reja"
+     "near": "la ventosa",
+     "wrong": "la vendimia",
+     "wrong2": "la venta"
     },
     "es_de": {
      "correct": "das Fenster",
@@ -946,7 +946,7 @@
    "mc": {
     "de_es": {
      "correct": "la puerta",
-     "near": "la cancela",
+     "near": "la puesta",
      "wrong": "la ventana",
      "wrong2": "la portada"
     },
@@ -987,9 +987,9 @@
    "mc": {
     "de_es": {
      "correct": "la escoba",
-     "near": "la barredora",
-     "wrong": "la pala",
-     "wrong2": "la mopa"
+     "near": "la escopeta",
+     "wrong": "la escala",
+     "wrong2": "la pala"
     },
     "es_de": {
      "correct": "der Besen",
@@ -1011,26 +1011,26 @@
    "rank": 2,
    "kind": "wendung",
    "anchor": {
-    "es": "No se le olvide [[la llave (de la puerta)]] al salir.",
+    "es": "No se le olvide [[la llave]] al salir.",
     "de": "Vergessen Sie [[den Türschlüssel]] nicht, wenn Sie gehen."
    },
    "alts": [
     {
-     "es": "[[La llave (de la puerta)]] no entra, tal vez no es esa.",
+     "es": "[[La llave]] no entra, tal vez no es esa.",
      "de": "[[Der Türschlüssel]] passt nicht, vielleicht ist es der falsche."
     },
     {
-     "es": "Deje [[la llave (de la puerta)]] debajo de la maceta.",
+     "es": "Deje [[la llave]] debajo de la maceta.",
      "de": "Legen Sie [[den Türschlüssel]] unter den Blumentopf."
     }
    ],
    "note": "Schraubenschlüssel: llave de tuercas.",
    "mc": {
     "de_es": {
-     "correct": "la llave (de la puerta)",
-     "near": "la llave del portón",
-     "wrong": "la cerradura",
-     "wrong2": "la aldaba"
+     "correct": "la llave",
+     "near": "la cerradura",
+     "wrong": "la aldaba",
+     "wrong2": "la llama"
     },
     "es_de": {
      "correct": "der Türschlüssel",

@@ -280,7 +280,7 @@
     "de_es": {
      "correct": "Parqueé aquí",
      "near": "Parkeé aquí",
-     "wrong": "Parqueo aquí",
+     "wrong": "Parquié aquí",
      "wrong2": "Me bañé aquí"
     },
     "es_de": {
@@ -401,7 +401,7 @@
      "de": "[[Der Tank]] ist auf Reserve, wir müssen tanken."
     },
     {
-     "es": "¿Cuánto le echaron a [[el tanque]]?",
+     "es": "¿Cuánto le echaron [[al tanque]]?",
      "de": "Wie viel haben sie in [[den Tank]] gefüllt?"
     }
    ],
@@ -597,8 +597,8 @@
    "rank": 3,
    "kind": "vokabel",
    "anchor": {
-    "es": "¿Ya se enteró de [[el choque]] en la carretera de Comalapa?",
-    "de": "Haben Sie schon von [[dem Unfall]] auf der Straße nach Comalapa gehört?"
+    "es": "Menos mal que fue un [[choque]] leve, nadie quedó herido.",
+    "de": "Zum Glück war es ein leichter [[Zusammenstoß]], niemand wurde verletzt."
    },
    "alts": [
     {
@@ -606,17 +606,17 @@
      "de": "Von [[diesem Zusammenstoß]] ist der Kotflügel verbeult."
     },
     {
-     "es": "Menos mal que fue un [[choque]] leve, nadie quedó herido.",
-     "de": "Zum Glück war es ein leichter [[Zusammenstoß]], niemand wurde verletzt."
+     "es": "¿Ya se enteró [[del choque]] en la carretera de Comalapa?",
+     "de": "Haben Sie schon von [[dem Unfall]] auf der Straße nach Comalapa gehört?"
     }
    ],
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "el choque",
-     "near": "el atasco",
-     "wrong": "el chorro",
-     "wrong2": "el chocolate"
+     "correct": "choque",
+     "near": "atasco",
+     "wrong": "chorro",
+     "wrong2": "chocolate"
     },
     "es_de": {
      "correct": "der Zusammenstoß",
@@ -720,12 +720,12 @@
    "rank": 2,
    "kind": "vokabel",
    "anchor": {
-    "es": "No pise tanto [[el acelerador]] antes de la curva.",
+    "es": "No pise tanto [[acelerador]] antes de la curva.",
     "de": "Treten Sie vor der Kurve nicht so stark auf [[das Gaspedal]]."
    },
    "alts": [
     {
-     "es": "No pise tanto [[el acelerador]] en el túmulo.",
+     "es": "No pise tanto [[acelerador]] en el túmulo.",
      "de": "Treten Sie auf der Bodenschwelle nicht so stark aufs [[Gas]]."
     },
     {
@@ -736,10 +736,10 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "el acelerador",
-     "near": "el freno",
-     "wrong": "el embrague",
-     "wrong2": "el radio"
+     "correct": "acelerador",
+     "near": "freno",
+     "wrong": "embrague",
+     "wrong2": "radio"
     },
     "es_de": {
      "correct": "das Gaspedal",
@@ -814,7 +814,7 @@
      "de": "Ein Stein ist draufgefallen, und [[die Windschutzscheibe]] hat einen Sprung bekommen."
     },
     {
-     "es": "Los limpiadores de [[el parabrisas]] ya no barren bien.",
+     "es": "Los limpiadores [[del parabrisas]] ya no barren bien.",
      "de": "Die Wischer an [[der Windschutzscheibe]] wischen nicht mehr gut."
     }
    ],
@@ -904,9 +904,9 @@
    "mc": {
     "de_es": {
      "correct": "la licencia de conducir",
-     "near": "la tarjeta de circulación",
-     "wrong": "la licencia de pesca",
-     "wrong2": "la tarjeta de crédito"
+     "near": "la licencia de pesca",
+     "wrong": "la tarjeta de crédito",
+     "wrong2": "la tarjeta de cumpleaños"
     },
     "es_de": {
      "correct": "der Führerschein",
@@ -1201,8 +1201,8 @@
     "de_es": {
      "correct": "se pasó el alto",
      "near": "se pasó el asfalto",
-     "wrong": "se pasó de largo",
-     "wrong2": "se pasó de velocidad"
+     "wrong": "se pasó el altar",
+     "wrong2": "se pasó el ancho"
     },
     "es_de": {
      "correct": "ist über das Haltzeichen gefahren",

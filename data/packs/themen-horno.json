@@ -22,7 +22,7 @@
      "de": "Der Kuchen ist verbrannt, weil [[der Backofen]] zu heiß war."
     },
     {
-     "es": "Saque la bandeja de [[el horno]] con cuidado.",
+     "es": "Saque la bandeja [[del horno]] con cuidado.",
      "de": "Nehmen Sie das Blech vorsichtig aus [[dem Backofen]]."
     }
    ],
@@ -153,9 +153,9 @@
    "mc": {
     "de_es": {
      "correct": "la masa",
-     "near": "la pasta",
-     "wrong": "la crema",
-     "wrong2": "la mezcla"
+     "near": "la mesa",
+     "wrong": "la misa",
+     "wrong2": "la lana"
     },
     "es_de": {
      "correct": "der Teig",
@@ -194,9 +194,9 @@
    "mc": {
     "de_es": {
      "correct": "la harina",
-     "near": "la fécula",
-     "wrong": "la maicena",
-     "wrong2": "la semolina"
+     "near": "la hamaca",
+     "wrong": "la hormiga",
+     "wrong2": "la hartura"
     },
     "es_de": {
      "correct": "das Mehl",
@@ -235,9 +235,9 @@
    "mc": {
     "de_es": {
      "correct": "el azúcar",
-     "near": "el endulzante",
-     "wrong": "el jarabe",
-     "wrong2": "el caramelo"
+     "near": "el azufre",
+     "wrong": "el azulejo",
+     "wrong2": "el azahar"
     },
     "es_de": {
      "correct": "der Zucker",
@@ -276,9 +276,9 @@
    "mc": {
     "de_es": {
      "correct": "el huevo",
-     "near": "el sucedáneo",
-     "wrong": "el ovoproducto",
-     "wrong2": "el preparado"
+     "near": "el hueso",
+     "wrong": "el hielo",
+     "wrong2": "el hueco"
     },
     "es_de": {
      "correct": "das Ei",
@@ -317,9 +317,9 @@
    "mc": {
     "de_es": {
      "correct": "Espolvoree",
-     "near": "Vierta",
-     "wrong": "Extienda",
-     "wrong2": "Guarde"
+     "near": "Espere",
+     "wrong": "Espume",
+     "wrong2": "Esconda"
     },
     "es_de": {
      "correct": "bestäuben Sie",
@@ -358,9 +358,9 @@
    "mc": {
     "de_es": {
      "correct": "Engrase",
-     "near": "Enharine",
-     "wrong": "Enjuague",
-     "wrong2": "Deje seca"
+     "near": "Enjuague",
+     "wrong": "Entierre",
+     "wrong2": "Enfríe"
     },
     "es_de": {
      "correct": "fetten Sie aus",
@@ -423,23 +423,23 @@
    "rank": 2,
    "kind": "wendung",
    "anchor": {
-    "es": "Siga [[la receta (de cocina)]], no le quite ingredientes.",
+    "es": "Siga [[la receta]], no le quite ingredientes.",
     "de": "Halten Sie sich an [[das Kochrezept]], lassen Sie keine Zutaten weg."
    },
    "alts": [
     {
-     "es": "En [[la receta (de cocina)]] dice que hay que dejar reposar la masa.",
+     "es": "En [[la receta]] dice que hay que dejar reposar la masa.",
      "de": "In [[dem Kochrezept]] steht, dass der Teig ruhen muss."
     },
     {
-     "es": "¿Me pasa [[la receta (de cocina)]] de ese pan?",
+     "es": "¿Me pasa [[la receta]] de ese pan?",
      "de": "Geben Sie mir [[das Rezept]] für dieses Brot?"
     }
    ],
    "note": "Beim Arzt ist receta das Rezept für Medikamente.",
    "mc": {
     "de_es": {
-     "correct": "la receta (de cocina)",
+     "correct": "la receta",
      "near": "la lista de compras",
      "wrong": "la indicación",
      "wrong2": "la nota"
@@ -525,9 +525,9 @@
    "mc": {
     "de_es": {
      "correct": "la espátula",
-     "near": "la cuchara",
-     "wrong": "la paleta",
-     "wrong2": "la cuchilla"
+     "near": "la espada",
+     "wrong": "la espalda",
+     "wrong2": "la estufa"
     },
     "es_de": {
      "correct": "der Teigschaber",
@@ -566,7 +566,7 @@
    "mc": {
     "de_es": {
      "correct": "el papel de hornear",
-     "near": "el papel aluminio",
+     "near": "el papel higiénico",
      "wrong": "el paño",
      "wrong2": "el platón"
     },

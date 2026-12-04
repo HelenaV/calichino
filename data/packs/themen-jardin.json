@@ -30,9 +30,9 @@
    "mc": {
     "de_es": {
      "correct": "mata",
-     "near": "tallo",
-     "wrong": "maleza",
-     "wrong2": "matón"
+     "near": "salsa",
+     "wrong": "pasta",
+     "wrong2": "mesa"
     },
     "es_de": {
      "correct": "Pflanze",
@@ -112,9 +112,9 @@
    "mc": {
     "de_es": {
      "correct": "tallo",
-     "near": "la hoja",
-     "wrong": "la raíz",
-     "wrong2": "la flor"
+     "near": "pétalo",
+     "wrong": "talle",
+     "wrong2": "taco"
     },
     "es_de": {
      "correct": "Stängel",
@@ -153,9 +153,9 @@
    "mc": {
     "de_es": {
      "correct": "hojas",
-     "near": "tallos",
-     "wrong": "flores",
-     "wrong2": "hogueras"
+     "near": "hormigas",
+     "wrong": "hogueras",
+     "wrong2": "horas"
     },
     "es_de": {
      "correct": "Blätter",
@@ -194,9 +194,9 @@
    "mc": {
     "de_es": {
      "correct": "polen",
-     "near": "néctar",
-     "wrong": "semilla",
-     "wrong2": "resina"
+     "near": "veneno",
+     "wrong": "pollo",
+     "wrong2": "polvo"
     },
     "es_de": {
      "correct": "Pollen",
@@ -276,9 +276,9 @@
    "mc": {
     "de_es": {
      "correct": "se marchitaron",
-     "near": "florecieron",
-     "wrong": "crecieron",
-     "wrong2": "marcharon"
+     "near": "se abrieron",
+     "wrong": "se marcharon",
+     "wrong2": "florecieron"
     },
     "es_de": {
      "correct": "sind verwelkt",
@@ -358,9 +358,9 @@
    "mc": {
     "de_es": {
      "correct": "maceta",
-     "near": "jardinera",
-     "wrong": "cantero",
-     "wrong2": "suelo"
+     "near": "mesa",
+     "wrong": "manta",
+     "wrong2": "maleta"
     },
     "es_de": {
      "correct": "Blumentopf",
@@ -447,8 +447,8 @@
     "es_de": {
      "correct": "Unkraut jäten",
      "near": "Mais säen",
-     "wrong": "die Pflanzen gießen",
-     "wrong2": "die Frucht ernten"
+     "wrong": "Pflanzen gießen",
+     "wrong2": "Frucht ernten"
     }
    },
    "themes": [

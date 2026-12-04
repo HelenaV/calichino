@@ -156,7 +156,7 @@
    "mc": {
     "de_es": {
      "correct": "Esperamos se encuentre muy bien",
-     "near": "Esperamos que se encuentre mejor",
+     "near": "Esperamos se encuentre muy mal",
      "wrong": "Quedamos atentos a su respuesta",
      "wrong2": "Reciba un cordial saludo"
     },
@@ -288,7 +288,7 @@
      "wrong2": "el recibo"
     },
     "es_de": {
-     "correct": "der Ausweis (SV)",
+     "correct": "der Ausweis",
      "near": "der Lebenslauf",
      "wrong": "der Kugelschreiber",
      "wrong2": "der Lieferschein"
@@ -372,8 +372,8 @@
     "es_de": {
      "correct": "eine Überweisung machen",
      "near": "eine Einzahlung machen",
-     "wrong": "Geld abheben",
-     "wrong2": "bar bezahlen"
+     "wrong": "eine Abhebung machen",
+     "wrong2": "eine Barzahlung leisten"
     }
    },
    "themes": [
@@ -535,7 +535,7 @@
      "correct": "vence",
      "near": "vende",
      "wrong": "viene",
-     "wrong2": "se renueva"
+     "wrong2": "vuela"
     },
     "es_de": {
      "correct": "läuft ab",
@@ -985,9 +985,9 @@
    "mc": {
     "de_es": {
      "correct": "el régimen de excepción",
-     "near": "el toque de queda",
-     "wrong": "el estado de sitio",
-     "wrong2": "el cambio de régimen"
+     "near": "el régimen alimenticio",
+     "wrong": "el cambio de régimen",
+     "wrong2": "el recreo de excepción"
     },
     "es_de": {
      "correct": "der Ausnahmezustand",
@@ -1108,12 +1108,12 @@
    "mc": {
     "de_es": {
      "correct": "la denuncia",
-     "near": "la queja",
-     "wrong": "la demanda",
-     "wrong2": "la dinamita"
+     "near": "la denominación",
+     "wrong": "la dinamita",
+     "wrong2": "la demencia"
     },
     "es_de": {
-     "correct": "die Anzeige (Polizei)",
+     "correct": "die Anzeige",
      "near": "die Beschwerde",
      "wrong": "die Klage",
      "wrong2": "die Dynamik"

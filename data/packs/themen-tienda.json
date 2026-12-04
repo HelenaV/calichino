@@ -18,7 +18,7 @@
    },
    "alts": [
     {
-     "es": "¿Me alcanza eso de [[el estante]] de arriba?",
+     "es": "¿Me alcanza eso [[del estante]] de arriba?",
      "de": "Reichen Sie mir das vom oberen [[Regal]]?"
     },
     {
@@ -71,9 +71,9 @@
    "mc": {
     "de_es": {
      "correct": "la caja",
-     "near": "la ventanilla",
-     "wrong": "la entrada",
-     "wrong2": "la reja"
+     "near": "la casa",
+     "wrong": "la cabaña",
+     "wrong2": "la entrada"
     },
     "es_de": {
      "correct": "die Kasse",
@@ -95,8 +95,8 @@
    "rank": 2,
    "kind": "vokabel",
    "anchor": {
-    "es": "Pregúntele [[el cajero]] si tienen cambio de veinte.",
-    "de": "Fragen Sie [[den Kassierer]], ob sie auf zwanzig wechseln können."
+    "es": "Ahí está [[el cajero]]: pregúntele si tienen cambio de veinte.",
+    "de": "Dort ist [[der Kassierer]]: Fragen Sie, ob sie auf zwanzig wechseln können."
    },
    "alts": [
     {
@@ -358,7 +358,7 @@
    "mc": {
     "de_es": {
      "correct": "el probador",
-     "near": "el cubículo",
+     "near": "el protector",
      "wrong": "el pasillo",
      "wrong2": "el almacén"
     },
@@ -382,7 +382,7 @@
    "rank": 2,
    "kind": "vokabel",
    "anchor": {
-    "es": "¿[[lo puedo cambiar]] si no le queda a ella?",
+    "es": "¿[[Lo puedo cambiar]] si no le queda a ella?",
     "de": "Kann ich es [[umtauschen]], wenn es ihr nicht passt?"
    },
    "alts": [
@@ -398,10 +398,10 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "lo puedo cambiar",
-     "near": "lo tengo que dejar",
-     "wrong": "lo puedo devolver sin cambio",
-     "wrong2": "lo puedo reservar"
+     "correct": "Lo puedo cambiar",
+     "near": "Lo tengo que dejar",
+     "wrong": "Lo puedo devolver sin cambio",
+     "wrong2": "Lo puedo reservar"
     },
     "es_de": {
      "correct": "ich kann es umtauschen",
@@ -440,9 +440,9 @@
    "mc": {
     "de_es": {
      "correct": "le devuelven el dinero",
-     "near": "se lo cambian",
-     "wrong": "se lo reparan",
-     "wrong2": "se lo reservan"
+     "near": "le regalan flores",
+     "wrong": "le dejan el recibo",
+     "wrong2": "se lo reparan"
     },
     "es_de": {
      "correct": "sie erstatten Ihnen das Geld",
@@ -565,7 +565,7 @@
      "correct": "al detalle",
      "near": "por mayor",
      "wrong": "por caja",
-     "wrong2": "a granel"
+     "wrong2": "al desastre"
     },
     "es_de": {
      "correct": "im Einzelhandel / einzeln",
@@ -771,7 +771,7 @@
    "mc": {
     "de_es": {
      "correct": "la fecha de vencimiento",
-     "near": "la fecha de empaque",
+     "near": "la fecha de nacimiento",
      "wrong": "la tanda",
      "wrong2": "la procedencia"
     },
@@ -1005,7 +1005,7 @@
    },
    "alts": [
     {
-     "es": "Voy el sábado a [[el supermercado]], que hay más oferta.",
+     "es": "Voy el sábado [[al supermercado]], que hay más oferta.",
      "de": "Am Samstag gehe ich in [[den Supermarkt]], da gibt es mehr Angebote."
     },
     {
@@ -1060,7 +1060,7 @@
      "correct": "está vencido",
      "near": "está fresco",
      "wrong": "está en oferta",
-     "wrong2": "está por vencer"
+     "wrong2": "está por venir"
     },
     "es_de": {
      "correct": "ist abgelaufen",
@@ -1148,7 +1148,7 @@
      "correct": "auf einmal zahlen",
      "near": "in Raten zahlen",
      "wrong": "mit Karte zahlen",
-     "wrong2": "eine Anzahlung lassen"
+     "wrong2": "mit Gutschein zahlen"
     }
    },
    "themes": [

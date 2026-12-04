@@ -30,9 +30,9 @@
    "mc": {
     "de_es": {
      "correct": "cuerda",
-     "near": "cuerdo",
-     "wrong": "cadena",
-     "wrong2": "cuerno"
+     "near": "cadena",
+     "wrong": "cuenta",
+     "wrong2": "cuna"
     },
     "es_de": {
      "correct": "Schnur",
@@ -71,14 +71,14 @@
    "mc": {
     "de_es": {
      "correct": "soga",
-     "near": "hilo",
-     "wrong": "tabla",
-     "wrong2": "sopa"
+     "near": "tabla",
+     "wrong": "sopa",
+     "wrong2": "sábana"
     },
     "es_de": {
      "correct": "dickes Seil",
      "near": "dünner Faden",
-     "wrong": "Brett",
+     "wrong": "hartes Brett",
      "wrong2": "dicke Suppe"
     }
    },
@@ -119,7 +119,7 @@
      "correct": "mecate",
      "near": "alambre",
      "wrong": "caucho",
-     "wrong2": "mecha"
+     "wrong2": "metate"
     },
     "es_de": {
      "correct": "Strick",
@@ -158,9 +158,9 @@
    "mc": {
     "de_es": {
      "correct": "lazo",
-     "near": "barra",
-     "wrong": "cadena",
-     "wrong2": "laso"
+     "near": "poste",
+     "wrong": "techo",
+     "wrong2": "lago"
     },
     "es_de": {
      "correct": "Seil",
@@ -200,7 +200,7 @@
     "de_es": {
      "correct": "hilo",
      "near": "cordón",
-     "wrong": "cuerda",
+     "wrong": "cable",
      "wrong2": "alambre"
     },
     "es_de": {
@@ -240,9 +240,9 @@
    "mc": {
     "de_es": {
      "correct": "cordón",
-     "near": "hilo",
-     "wrong": "correa",
-     "wrong2": "cadena"
+     "near": "cinturón",
+     "wrong": "calcetín",
+     "wrong2": "cordero"
     },
     "es_de": {
      "correct": "Schnürsenkel",
@@ -281,8 +281,8 @@
    "mc": {
     "de_es": {
      "correct": "pita",
-     "near": "cinta",
-     "wrong": "alambre",
+     "near": "pila",
+     "wrong": "pizca",
      "wrong2": "pitillo"
     },
     "es_de": {
@@ -445,8 +445,8 @@
    "mc": {
     "de_es": {
      "correct": "nudo",
-     "near": "lazo corredizo",
-     "wrong": "lazada",
+     "near": "nido",
+     "wrong": "nudillo",
      "wrong2": "desnudo"
     },
     "es_de": {
@@ -609,9 +609,9 @@
    "mc": {
     "de_es": {
      "correct": "palo",
-     "near": "rama",
-     "wrong": "piedra",
-     "wrong2": "hueso"
+     "near": "hueso",
+     "wrong": "plato",
+     "wrong2": "pato"
     },
     "es_de": {
      "correct": "Stock",
@@ -691,9 +691,9 @@
    "mc": {
     "de_es": {
      "correct": "barra",
-     "near": "varilla",
-     "wrong": "asiento",
-     "wrong2": "bar"
+     "near": "banca",
+     "wrong": "bandera",
+     "wrong2": "barba"
     },
     "es_de": {
      "correct": "Stange",
@@ -768,9 +768,9 @@
    "mc": {
     "de_es": {
      "correct": "listón",
-     "near": "tablilla",
-     "wrong": "tabla",
-     "wrong2": "lista"
+     "near": "tornillo",
+     "wrong": "limón",
+     "wrong2": "bastón"
     },
     "es_de": {
      "correct": "Latte",
@@ -810,7 +810,7 @@
     "de_es": {
      "correct": "tabla",
      "near": "tela",
-     "wrong": "plancha",
+     "wrong": "tarta",
      "wrong2": "tableta"
     },
     "es_de": {
@@ -850,9 +850,9 @@
    "mc": {
     "de_es": {
      "correct": "rama",
-     "near": "tronco",
-     "wrong": "hoja",
-     "wrong2": "ramo"
+     "near": "hoja",
+     "wrong": "ventana",
+     "wrong2": "rana"
     },
     "es_de": {
      "correct": "Ast",
@@ -891,9 +891,9 @@
    "mc": {
     "de_es": {
      "correct": "ramita",
-     "near": "hielo",
-     "wrong": "azúcar",
-     "wrong2": "arbusto"
+     "near": "cucharada",
+     "wrong": "pizca",
+     "wrong2": "rampa"
     },
     "es_de": {
      "correct": "Zweig",
@@ -932,9 +932,9 @@
    "mc": {
     "de_es": {
      "correct": "tronco",
-     "near": "rama",
-     "wrong": "sombra",
-     "wrong2": "trompa"
+     "near": "trono",
+     "wrong": "trompo",
+     "wrong2": "tamaño"
     },
     "es_de": {
      "correct": "Stamm",
@@ -1058,9 +1058,9 @@
    "mc": {
     "de_es": {
      "correct": "mango",
-     "near": "hoja",
-     "wrong": "vaina",
-     "wrong2": "diente"
+     "near": "filo",
+     "wrong": "dueño",
+     "wrong2": "mando"
     },
     "es_de": {
      "correct": "Stiel",
@@ -1100,8 +1100,8 @@
     "de_es": {
      "correct": "astilla",
      "near": "viruta",
-     "wrong": "clavo",
-     "wrong2": "espina"
+     "wrong": "hormiga",
+     "wrong2": "pastilla"
     },
     "es_de": {
      "correct": "Splitter",

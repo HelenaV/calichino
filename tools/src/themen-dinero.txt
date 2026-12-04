@@ -2,9 +2,9 @@
 
 @ el efectivo | das Bargeld
 R: 2
-ES: el efectivo ; el crédito ; el vale ; el giro
+ES: efectivo ; crédito ; vale ; giro
 DE: das Bargeld ; das Guthaben ; das Giralgeld ; das Tauschmittel
-S: ¿Paga con tarjeta o en [[el efectivo]]? || Zahlen Sie mit Karte oder in [[bar]]?
+S: ¿Paga con tarjeta o en [[efectivo]]? || Zahlen Sie mit Karte oder in [[bar]]?
 S: En este puesto solo aceptan [[efectivo]]. || An diesem Stand nehmen sie nur [[Bargeld]].
 S: No traigo mucho [[efectivo]], le puedo hacer una transferencia. || Ich habe nicht viel [[Bargeld]] dabei, ich kann Ihnen eine Überweisung machen.
 
@@ -34,7 +34,7 @@ S: ¿Cuándo pagan [[el sueldo]] en esa empresa? || Wann wird in dieser Firma [[
 
 @ la deuda | die Schuld, die Schulden
 R: 2
-ES: la deuda ; la factura ; la cuenta ; la mora
+ES: la deuda ; la duda ; la dueña ; la factura
 DE: die Schuld ; die Rechnung ; die Ersparnis ; die Gutschrift
 S: Todavía tiene [[la deuda]] con la tienda de la esquina. || Er hat beim Laden an der Ecke noch [[Schulden]].
 S: Quiero pagar [[la deuda]] de una vez, no a cuotas. || Ich möchte [[die Schulden]] auf einmal zahlen, nicht in Raten.
@@ -58,7 +58,7 @@ S: [[La cuota]] de la escuela se paga a principios de mes. || [[Der Beitrag]] f�
 
 @ el préstamo | der Kredit, das Darlehen
 R: 3
-ES: el préstamo ; el ahorro ; el anticipo ; el donativo
+ES: el préstamo ; el ahorro ; el antojo ; el donativo
 DE: der Kredit ; der Vorschuss ; der Zuschuss ; der Fond
 S: Pidió [[el préstamo]] para reparar el techo. || Er hat [[einen Kredit]] aufgenommen, um das Dach zu reparieren.
 S: [[El préstamo]] se paga en doce cuotas. || [[Der Kredit]] wird in zwölf Raten zurückgezahlt.
@@ -93,7 +93,7 @@ S: ¿Me [[puede prestar]] mil, se lo devuelvo el viernes? || Können Sie mir tau
 @ estar atrasado (con los pagos) | mit den Zahlungen im Rückstand sein
 Y: Wendung
 R: 3
-ES: está atrasado con los pagos ; está al día con los pagos ; está adelantado con los pagos ; ya liquidó todo
+ES: está atrasado con los pagos ; está al día con los pagos ; está adelantado con los pagos ; está contento con los pagos
 DE: ist mit den Zahlungen im Rückstand ; ist mit den Zahlungen auf dem Laufenden ; ist mit den Zahlungen im Voraus ; hat schon alles beglichen
 S: Este mes [[está atrasado con los pagos]] del agua y la luz. || Diesen Monat [[ist er]] mit Wasser und Strom [[im Rückstand]].
 S: Si se [[atrasa con las cuotas]], le cobran mora. || Wenn Sie [[mit den Raten in Rückstand geraten]], berechnen sie Verzugszinsen.
@@ -119,7 +119,7 @@ S: En [[el alquiler]] ya va incluida el agua, la luz no. || Im [[Mietzins]] ist 
 @ en efectivo, por favor | bitte in bar
 Y: Wendung
 R: 2
-ES: en efectivo, por favor ; con tarjeta, por favor ; por transferencia, por favor ; más tarde, por favor
+ES: en efectivo, por favor ; con tarjeta, por favor ; con cariño, por favor ; más tarde, por favor
 DE: bitte in bar ; bitte mit Karte ; bitte per Überweisung ; bitte später
 S: ¿Me lo puede pagar [[en efectivo, por favor]]? La terminal no está funcionando. || Können Sie [[bitte in bar]] zahlen? Das Kartengerät geht nicht.
 S: En el mercado casi todo es [[en efectivo]]. || Auf dem Markt ist fast alles [[in bar]].
@@ -145,17 +145,17 @@ S: ¿Aceptan [[la tarjeta de crédito]] o solo débito? || Nehmen Sie [[die Kred
 R: 2
 ES: el banco ; el cajero ; el fondo ; el prestamista
 DE: die Bank ; die Sitzbank ; die Genossenschaft ; die Wechselstube
-S: Tengo que ir a [[el banco]] a recoger una tarjeta. || Ich muss zu [[der Bank]] gehen, um eine Karte abzuholen.
-S: [[El banco]] cierra a las cuatro, vaya más temprano. || [[Die Bank]] schließt um vier, gehen Sie früher.
 S: Hay mucha fila en [[el banco]] los viernes. || Freitags ist bei [[der Bank]] immer eine lange Schlange.
+S: [[El banco]] cierra a las cuatro, vaya más temprano. || [[Die Bank]] schließt um vier, gehen Sie früher.
+S: Tengo que ir [[al banco]] a recoger una tarjeta. || Ich muss zu [[der Bank]] gehen, um eine Karte abzuholen.
 
 @ el cajero automático | der Geldautomat
 R: 2
 ES: el cajero automático ; el módulo ; el kiosco ; el mostrador
 DE: der Geldautomat ; der Schalter ; der Bankwagen ; der Counter
-S: No hay efectivo, tengo que pasar a [[el cajero automático]]. || Ich habe kein Bargeld, ich muss am [[Geldautomaten]] Geld holen.
-S: [[El cajero automático]] de este banco no tiene billetes. || [[Der Geldautomat]] dieser Bank hat keine Scheine mehr.
 S: Cobre una comisión si usa [[el cajero automático]] de otro banco. || Es fällt eine Gebühr an, wenn Sie [[den Geldautomaten]] einer anderen Bank nutzen.
+S: [[El cajero automático]] de este banco no tiene billetes. || [[Der Geldautomat]] dieser Bank hat keine Scheine mehr.
+S: No hay efectivo, tengo que pasar [[al cajero automático]]. || Ich habe kein Bargeld, ich muss am [[Geldautomaten]] Geld holen.
 N: Ohne „automático“ ist el cajero der Kassierer.
 
 @ gastar | ausgeben (Geld)
@@ -184,10 +184,10 @@ S: ¿Dónde se [[deposita]] el cheque, en ventanilla o en el cajero? || Wo [[zah
 
 @ el suelto | das Kleingeld
 R: 2
-ES: el suelto ; el billete grande ; el crédito ; el vale
+ES: suelto ; billete grande ; crédito ; vale
 DE: das Kleingeld ; das Falschgeld ; das Guthaben ; das Taschengeld
-S: ¿Tiene [[el suelto]]? No tengo monedas para el bus. || Haben Sie [[Kleingeld]]? Ich habe keine Münzen für den Bus.
-S: Pida [[el suelto]] en la pulpería antes de salir. || Holen Sie sich [[Kleingeld]] im kleinen Laden, bevor Sie losgehen.
+S: ¿Tiene [[suelto]]? No tengo monedas para el bus. || Haben Sie [[Kleingeld]]? Ich habe keine Münzen für den Bus.
+S: Pida [[suelto]] en la pulpería antes de salir. || Holen Sie sich [[Kleingeld]] im kleinen Laden, bevor Sie losgehen.
 S: No cargo [[suelto]], solo billetes grandes. || Ich habe kein [[Kleingeld]] dabei, nur große Scheine.
 N: Nicht mit vuelto (herausgegebenes Wechselgeld) verwechseln.
 

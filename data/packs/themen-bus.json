@@ -71,9 +71,9 @@
    "mc": {
     "de_es": {
      "correct": "¡En la esquina",
-     "near": "¡En la parada",
-     "wrong": "¡En la terminal",
-     "wrong2": "¡En el centro"
+     "near": "¡En la cocina",
+     "wrong": "¡En la espina",
+     "wrong2": "¡En la colina"
     },
     "es_de": {
      "correct": "An der Ecke",
@@ -318,9 +318,9 @@
    "mc": {
     "de_es": {
      "correct": "microbús",
-     "near": "el autobús",
-     "wrong": "el taxi",
-     "wrong2": "la carreta"
+     "near": "autobús",
+     "wrong": "taxi",
+     "wrong2": "carro"
     },
     "es_de": {
      "correct": "Kleinbus",
@@ -609,9 +609,9 @@
    "mc": {
     "de_es": {
      "correct": "la camioneta",
-     "near": "la rancherita",
-     "wrong": "la van",
-     "wrong2": "la furgoneta"
+     "near": "la camiseta",
+     "wrong": "la camilla",
+     "wrong2": "la canoa"
     },
     "es_de": {
      "correct": "der Pickup / Kleintransporter",
@@ -715,13 +715,13 @@
    "rank": 1,
    "kind": "vokabel",
    "anchor": {
-    "es": "Dígale a [[el conductor]] que se baja en la esquina.",
-    "de": "Sagen Sie [[dem Fahrer]], dass Sie an der Ecke aussteigen."
+    "es": "[[El conductor]] no paró porque iba lleno.",
+    "de": "[[Der Fahrer]] hat nicht gehalten, weil der Bus voll war."
    },
    "alts": [
     {
-     "es": "[[El conductor]] no paró porque iba lleno.",
-     "de": "[[Der Fahrer]] hat nicht gehalten, weil der Bus voll war."
+     "es": "Dígale [[al conductor]] que se baja en la esquina.",
+     "de": "Sagen Sie [[dem Fahrer]], dass Sie an der Ecke aussteigen."
     },
     {
      "es": "El [[conductor]] espera que le paguen el pasaje al subir.",
@@ -738,9 +738,9 @@
     },
     "es_de": {
      "correct": "der Fahrer",
-     "near": "dem Fahrgast",
-     "wrong": "dem Schaffner",
-     "wrong2": "dem Aufseher"
+     "near": "der Fahrgast",
+     "wrong": "der Schaffner",
+     "wrong2": "der Aufseher"
     }
    },
    "themes": [

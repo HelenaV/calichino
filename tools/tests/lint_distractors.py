@@ -338,6 +338,321 @@ def load_cards():
 
 
 
+# ---------------------------------------------------------------------------
+# v1.12.6: every option must fit the SAME gap and share the SAME form.
+#  - de_es: the Spanish option is inserted into the Spanish gap sentence. The correct
+#    option is exactly the marked text, so the slot form (article or none, case, ...)
+#    is defined by the correct option; all traps must match it AND fit the words
+#    around the gap (no doubled article/preposition/pronoun, gender and number agree).
+#  - es_de: the German options are shown as one set, so they share article state,
+#    capitalisation class, final punctuation and reflexive 'sich'.
+# ---------------------------------------------------------------------------
+_ES_ART = re.compile(r'^(el|la|los|las|un|una|unos|unas)\s+\S', re.I)
+_DE_ART_W = {'der', 'die', 'das', 'den', 'dem', 'des', 'ein', 'eine', 'einen', 'einem', 'einer', 'eines', 'mein', 'meine', 'meinen',
+             'meinem', 'meiner', 'dein', 'deine', 'deinen', 'deinem', 'deiner', 'sein', 'seine', 'seinen', 'seinem', 'seiner',
+             'ihr', 'ihre', 'ihren', 'ihrem', 'ihrer', 'unser', 'unsere'}   # 'kein*' = negation, not counted
+
+class _DeArt:
+    """Article/possessive + (adjective) + capitalised noun; 'das heisst', 'ein bisschen' do not count."""
+    @staticmethod
+    def match(o):
+        w = re.findall(r"[^\s]+", o or '')
+        if len(w) >= 2 and w[0].lower() in _DE_ART_W and (w[1][:1].isupper() or (len(w) >= 3 and w[2][:1].isupper())):
+            return True
+        return None
+_DE_ART = _DeArt
+_ES_ARTW = {'el': 'm', 'un': 'm', 'la': 'f', 'una': 'f', 'los': 'pm', 'unos': 'pm', 'las': 'pf', 'unas': 'pf'}
+_ES_LEFT = {
+    'm': {'el', 'un', 'este', 'ese', 'aquel', 'otro', 'ningún', 'algún', 'todo', 'mucho', 'poco', 'tanto', 'cada'},
+    'f': {'la', 'una', 'esta', 'esa', 'aquella', 'otra', 'ninguna', 'alguna', 'toda', 'mucha', 'poca', 'tanta'},
+    'pm': {'los', 'unos', 'estos', 'esos', 'aquellos', 'otros', 'varios', 'muchos', 'pocos', 'todos', 'tantos', 'nuestros'},
+    'pf': {'las', 'unas', 'estas', 'esas', 'aquellas', 'otras', 'varias', 'muchas', 'pocas', 'todas', 'tantas', 'nuestras'},
+    'p': {'dos', 'tres', 'cuatro', 'cinco', 'seis', 'siete', 'ocho', 'nueve', 'diez', 'mis', 'tus', 'sus'},
+    's': {'mi', 'tu', 'su', 'nuestro', 'nuestra'},
+}
+_ES_DET_ANY = set().union(*_ES_LEFT.values()) | {'cada'}
+_ES_PREP = {'a', 'de', 'en', 'con', 'por', 'para', 'sin', 'sobre', 'hasta', 'desde', 'entre', 'hacia', 'según', 'ante', 'bajo', 'tras'}
+_ES_SING_S = {'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'tos', 'mes', 'crisis', 'análisis', 'gas', 'país', 'compás',
+              'dios', 'virus', 'paraguas', 'cumpleaños', 'sacacorchos', 'abrelatas', 'lavaplatos', 'parabrisas', 'autobús',
+              'microbús', 'bus', 'pasadizo', 'jamás', 'más', 'menos', 'ciempiés', 'tos', 'atlas', 'brindis', 'paréntesis',
+              'colibrís', 'rascacielos', 'dosis', 'tesis', 'síntesis', 'oasis', 'pus', 'rapidez'}
+_ES_FEM_EXC = {'mano', 'foto', 'moto', 'radio', 'tribu', 'miel', 'sal', 'flor', 'leche', 'noche', 'sed', 'luz', 'cruz',
+               'raíz', 'nariz', 'voz', 'paz', 'vez', 'piel', 'sangre', 'carne', 'gente', 'ley', 'fe', 'clase', 'llave',
+               'calle', 'parte', 'torre', 'fuente', 'cumbre', 'serpiente', 'frente_f', 'tarde', 'nube', 'muerte',
+               'suerte', 'fiebre', 'lumbre', 'masa', 'mente', 'cárcel', 'sartén', 'pared', 'red', 'sal', 'tos',
+               'imagen', 'orden_f', 'razón', 'canción', 'lección', 'oración', 'nación', 'habitación', 'estación',
+               'sesión', 'misión', 'visión', 'estufa', 'mesa', 'gripe', 'libra', 'ala', 'agua', 'águila', 'hambre',
+               'hacha', 'arma', 'alma', 'área', 'aula', 'ave', 'azúcar_m'}
+_ES_MASC_EXC = {'día', 'mapa', 'problema', 'sistema', 'tema', 'idioma', 'programa', 'clima', 'drama', 'poema', 'planeta',
+                'cometa', 'colega', 'dilema', 'diploma', 'fantasma', 'pijama', 'esquema', 'trauma', 'lema', 'síntoma',
+                'aroma', 'estigma', 'panorama', 'ayote', 'tomate', 'cacahuate', 'aguacate', 'chile', 'café', 'pie',
+                'lápiz', 'maíz', 'avión', 'camión', 'sillón', 'jabón', 'balcón', 'colchón', 'cajón', 'pulmón', 'corazón',
+                'azúcar', 'pulso', 'garrobo', 'colibrí', 'análisis', 'cantón', 'colón', 'tambor', 'tambo', 'pasaje',
+                'paisaje', 'pasillo', 'puente', 'pasto', 'pueblo', 'mantel', 'papel', 'árbol', 'hotel', 'cartel',
+                'cuchillo', 'sol', 'sofá', 'maní', 'alcohol', 'tapón', 'ladrón', 'ratón', 'mes', 'lunes', 'martes',
+                'viernes', 'jueves', 'miércoles', 'paraguas', 'aguacero', 'vuelto', 'cinturón', 'cordón', 'botón',
+                'rincón', 'cerrojo', 'ojo', 'foco', 'bombillo', 'candado', 'boleto', 'tiquete', 'ticket'}
+
+def _toks(s: str):
+    return re.findall(r"[A-Za-zÁÉÍÓÚÜÑáéíóúüñ]+", s or '')
+
+def es_noun_gender(word: str, lex: dict):
+    w = (word or '').lower()
+    if w in lex:
+        return lex[w]
+    if w in _ES_FEM_EXC:
+        return 'f'
+    if w in _ES_MASC_EXC:
+        return 'm'
+    if re.search(r'(ción|sión|dad|tad|tud|umbre|itis|ez|eza|ie)$', w):
+        return 'f'
+    if re.search(r'(aje|án|or|ambre|ma)$', w) and not w.endswith('ora'):
+        return 'm'
+    if w.endswith('a'):
+        return 'f'
+    if w.endswith('o'):
+        return 'm'
+    return None
+
+def es_noun_number(word: str):
+    w = (word or '').lower()
+    if w in _ES_SING_S:
+        return 's'
+    return 'p' if w.endswith('s') and len(w) > 3 else 's'
+
+def build_es_lexicon(cards):
+    """Noun -> 'm'/'f' learned from every ES option or term that carries an article."""
+    lex = {}
+    try:
+        lex.update(json.loads((ROOT / 'tools' / 'tests' / 'es_gender.json').read_text()))
+    except Exception:
+        pass
+    def see(x):
+        x = fold(x or '')
+        m = re.match(r'^(el|la|un|una)\s+([a-záéíóúüñ]+)$', x, re.I)
+        if m:
+            lex.setdefault(m.group(2).lower(), 'm' if m.group(1).lower() in ('el', 'un') else 'f')
+    for c in cards:
+        see(c.get('term'))
+        o = (c.get('mc') or {}).get('de_es')
+        if isinstance(o, dict):
+            for r in ('correct', 'near', 'wrong', 'wrong2'):
+                see(o.get(r))
+    return lex
+
+def _is_np(opt: str) -> bool:
+    """Short bare noun phrase (1-3 words, no finite verb markers, no punctuation)."""
+    t = fold(opt)
+    if re.search(r'[¿?¡!,;:]', t):
+        return False
+    ws = _toks(t)
+    if not ws or len(ws) > 3:
+        return False
+    if len(ws) > 1 and ws[1].lower() in {'de', 'a', 'en', 'con', 'por', 'para', 'sin', 'se'}:
+        return len(ws) <= 3
+    return True
+
+def gap_context(sent: str):
+    """(left_text, right_text, n_spans) around the first marked span."""
+    m = re.search(r'\[\[(.+?)\]\]', sent or '')
+    if not m:
+        return '', '', 0
+    return sent[:m.start()], sent[m.end():], len(re.findall(r'\[\[(.+?)\]\]', sent))
+
+def _case_class(opt: str) -> str:
+    t = fold(opt).lstrip('¿¡„“"(')
+    return 'U' if t[:1].isupper() else 'l'
+
+def _end_punct(opt: str) -> str:
+    t = fold(opt)
+    m = re.search(r'([.!?…]+)$', t)
+    return m.group(1)[-1] if m else ''
+
+_VERB_END = ('ó', 'aron', 'ieron', 'ió', 'amos', 'ando', 'iendo')
+_VERB_W = {'es', 'está', 'hay', 'va', 'fue', 'era', 'tiene', 'tengo', 'soy', 'estoy', 'voy', 'dijo', 'dice', 'son', 'están',
+           'no', 'ya', 'se', 'me', 'te', 'lo', 'le', 'nos', 'sale', 'pasa', 'viene', 'quedó'}
+_ES_ADJ = {'gruesa', 'grueso', 'nueva', 'nuevo', 'tranquila', 'tranquilo', 'mediana', 'mediano', 'grande', 'azul', 'honda',
+           'hondo', 'larga', 'largo', 'corta', 'corto', 'fuerte', 'leve', 'fresca', 'fresco', 'viejo', 'vieja', 'rojo', 'roja',
+           'pesado', 'pesada', 'caliente', 'frío', 'fría', 'enorme', 'pequeño', 'pequeña', 'delgada', 'delgado', 'fina', 'fino'}
+
+def _np_like(opt: str) -> bool:
+    """A bare (or articled) noun phrase, not a verb phrase or a clause."""
+    t = fold(opt)
+    if re.search(r'[¿?¡!,;:]', t):
+        return False
+    w = _toks(t)
+    if not w or len(w) > 3:
+        return False
+    if any(x.lower().endswith(_VERB_END) for x in w):
+        return False
+    if any(x.lower() in _VERB_W for x in w[1:]):
+        return False
+    if w[0].lower() in ('se', 'me', 'te', 'nos', 'no', 'ya', 'hay', 'es', 'está'):
+        return False
+    return True
+
+def _odd_one_out(feats, names):
+    """Names of options whose feature value no other option shares (feats: list of 4 hashables)."""
+    out = []
+    for i, f in enumerate(feats):
+        if f is None:
+            continue
+        others = [g for j, g in enumerate(feats) if j != i and g is not None]
+        if len(others) >= 2 and all(g != f for g in others):
+            out.append(names[i])
+    return out
+
+_NAMES = ('correct', 'near', 'wrong', 'wrong2')
+
+_ES_COPULA = {'muy','bien','súper','super','tan','está','es','estaba','estás','eres','son','están','sea','ser','estuvo','estar','demasiado'}
+def adj_agreement_es(card, opts, lex):
+    """v1.12.6: a single-word adjectival option next to a noun / copula must agree in gender and number
+    with that noun and with its sibling options (no 'una sonrisa chueco')."""
+    found = []
+    sent = (card.get('anchor') or {}).get('es', '')
+    left, right, nsp = gap_context(sent)
+    if not nsp:
+        return found
+    def ge(w):
+        w = fold(w).lower().strip('¿?¡!.,… ')
+        if ' ' in w or not w:
+            return None
+        m = re.search(r'([oa])(s?)$', w)
+        return (m.group(1), m.group(2)) if m else None
+    gs = [ge(o) for o in opts]
+    if gs[0] is None:
+        return found
+    lt = _toks(left)
+    l1 = lt[-1].lower() if lt else ''
+    if re.search(r'[.!?…:,;]\s*[\"”»–—-]*\s*$', left.strip()):
+        l1 = ''
+    if l1 in lex:
+        want = 'o' if lex[l1] == 'm' else 'a'
+        if gs[0][0] == want:
+            for o, g in zip(opts[1:], gs[1:]):
+                if g is not None and g != gs[0] and ge(o)[0] != want and fold(o).lower() not in lex:
+                    found.append(f"adjective agreement: '{o}' vs noun '{l1}' ({lex[l1]})")
+    elif l1 in _ES_COPULA and not re.search(r'(i\u0301?sta|ísta|e)$', fold(opts[0]).lower()):
+        for o, g in zip(opts[1:], gs[1:]):
+            w = fold(o).lower()
+            if g is not None and g != gs[0] and w not in lex and not re.search(r'(ista|ísta|ma)$', w):
+                found.append(f"adjective agreement: '{o}' differs in gender/number from correct '{opts[0]}' after '{l1}'")
+    return found
+
+def gap_issues_es(card, opts, lex):
+    """Spanish gap fit for de_es. opts = [correct, near, wrong, wrong2]."""
+    found = []
+    sent = (card.get('anchor') or {}).get('es', '')
+    left, right, nsp = gap_context(sent)
+    if not nsp:
+        return found
+    opts = [fold(o) for o in opts]
+    lt, rt = _toks(left), _toks(right)
+    l1 = lt[-1].lower() if lt else ''
+    if re.search(r'[.!?…:,;]\s*[\"”»–—-]*\s*$', left.strip()):
+        l1 = ''   # the gap opens a new sentence/turn
+    r1 = rt[0].lower() if rt else ''
+    # 1) same form: article state must be identical for all noun phrases
+    nps = [_np_like(o) for o in opts]
+    if all(nps):
+        arts = [bool(_ES_ART.match(o)) for o in opts]
+        if len(set(arts)) > 1:
+            found.append(f'article form: options mix article and no article {opts}')
+    # 2) odd-one-out surface giveaways (capital, final punctuation, reflexive/clitic start)
+    for label, feats in (
+        ('capitalisation', [(_case_class(o) if not o.lower().startswith('dios') else None) for o in opts]),
+        ('final punctuation', [_end_punct(o) for o in opts]),
+        ('parenthetical', ['(' in o for o in opts]),
+        ('reflexive/clitic start', [fold(o).split()[0].lower() in ('se', 'me', 'te', 'nos') if not _np_like(o) else None for o in opts]),
+    ):
+        for who in _odd_one_out(feats, _NAMES):
+            if label.startswith('reflexive') and who != 'correct':
+                continue   # a lone reflexive trap only removes itself; a lone reflexive ANSWER gives it away
+            found.append(f'{label}: {who}={opts[_NAMES.index(who)]!r} stands out in {opts}')
+    # 3) boundary and agreement, for every option (the correct one included)
+    for role, o in zip(_NAMES, opts):
+        ow = _toks(o)
+        if not ow:
+            continue
+        f0, fl = ow[0].lower(), ow[-1].lower()
+        who = f'{role}={o!r}'
+        if l1 and f0 == l1 and f0 not in {'no', 'que', 'ya', 'muy', 'más'}:
+            found.append(f'doubled word at left gap edge: {l1!r} + {who}')
+        if r1 and fl == r1 and fl not in {'no', 'que', 'ya', 'muy', 'más'}:
+            found.append(f'doubled word at right gap edge: {who} + {r1!r}')
+        if l1 in _ES_DET_ANY and _ES_ART.match(o) and l1 not in {'todo', 'toda', 'todos', 'todas', 'poco', 'mucho', 'mucha', 'otro', 'otra', 'otros', 'otras', 'tanto', 'tanta', 'cada'}:
+            found.append(f'article after determiner {l1!r}: {who}')
+        if l1 in {'tanto', 'tanta', 'tantos', 'tantas'} and _ES_ART.match(o):
+            found.append(f'article after {l1!r}: {who}')
+        if l1 in {'a', 'de'} and f0 == 'el':
+            found.append(f'a el / de el (needs al/del): {who}')
+        if l1 in _ES_PREP and f0 in _ES_PREP:
+            found.append(f'preposition after preposition {l1!r}: {who}')
+        if not _np_like(o):
+            continue
+        # number and gender of the head noun against the determiner before the gap
+        art = _ES_ART.match(o)
+        body = o[art.end():] if art else o
+        bw = _toks(body)
+        if not bw:
+            continue
+        if len(bw) >= 3 and bw[1].lower() in {'de', 'a', 'en', 'con', 'por', 'para', 'sin'}:
+            head = bw[0].lower()
+        elif len(bw) == 2:
+            head = bw[0].lower()           # noun + adjective
+        else:
+            head = bw[-1].lower()
+        g = es_noun_gender(head, lex) if (head in lex or head in _ES_FEM_EXC or head in _ES_MASC_EXC or re.search(r'(ción|sión|dad|tad|tud|umbre|aje|ambre)$', head)) else None
+        n = es_noun_number(head)
+        if art:
+            g = {'el': 'm', 'un': 'm', 'la': 'f', 'una': 'f', 'los': 'm', 'unos': 'm', 'las': 'f', 'unas': 'f'}[art.group(1).lower()]
+            n = 'p' if art.group(1).lower() in ('los', 'las', 'unos', 'unas') else 's'
+        need_g = need_n = None
+        for k, ws in _ES_LEFT.items():
+            if l1 in ws:
+                if k in ('m', 'f'):
+                    need_g, need_n = k, 's'
+                elif k in ('pm', 'pf'):
+                    need_g, need_n = k[1], 'p'
+                elif k == 'p':
+                    need_n = 'p'
+                elif k == 's':
+                    need_n = 's'
+        if need_n and n and n != need_n and head not in {'chirís'}:
+            found.append(f'number vs {l1!r}: {who}')
+        if need_g and g and g != need_g:
+            found.append(f'gender vs {l1!r}: {who}')
+        if r1 in _ES_ADJ and g:
+            if (r1.endswith(('a', 'as')) and g == 'm') or (r1.endswith(('o', 'os')) and g == 'f'):
+                found.append(f'gender vs following {r1!r}: {who}')
+    return found
+
+def gap_issues_de(card, opts):
+    """Form consistency of the German option set (es_de)."""
+    found = []
+    opts = [fold(o) for o in opts]
+    short = all(len(o.split()) <= 3 and not re.search(r'[!?,]', o) for o in opts)
+    if short:
+        arts = [bool(_DE_ART.match(o)) for o in opts]
+        if len(set(arts)) > 1:
+            found.append(f'article form: options mix article and no article {opts}')
+        firsts = [o.split()[0].lower() for o in opts]
+        obl = {'den', 'dem', 'einen', 'einem'}
+        nom = {'der'}
+        if any(f in obl for f in firsts) and any(f in nom for f in firsts) and all(arts):
+            found.append(f'case form: options mix nominative and oblique articles {opts}')
+    for label, feats in (
+        ('capitalisation', [None if _DE_ART.match(o) else _case_class(o) for o in opts]),
+        ('final punctuation', [_end_punct(o) for o in opts]),
+        ('parenthetical', ['(' in o for o in opts]),
+        ('reflexive sich', [bool(re.search(r'\bsich\b', o)) for o in opts]),
+    ):
+        for who in _odd_one_out(feats, _NAMES):
+            if label.startswith('reflexive') and who != 'correct':
+                continue
+            found.append(f'{label}: {who}={opts[_NAMES.index(who)]!r} stands out in {opts}')
+    return found
+
 # --- v1.10: form match, no Spanish loans as German distractors, no unrelated lemmas in notes ---
 SENT_RE = re.compile(
     r'^(Wir|Ich|Er|Sie|Es|Man)\b.*(ist|sind|hat|haben|wird|feiern|feiert|machen|kommt|gehen|muss|kann)\b'
@@ -507,6 +822,43 @@ def main():
                 continue
             for msg in issues_for_side(c, side, o, kind):
                 problems.append(f"{c.get('id')} {side}: {msg}")
+    # v1.12.6: every option must FIT the gap sentence and share one form (see gap_issues_es / gap_issues_de)
+    lex = build_es_lexicon(cards)
+    for c in cards:
+        mc = c.get('mc') or {}
+        kon = (c.get('kind') == 'konjugation') or bool(c.get('verb'))
+        o = mc.get('de_es')
+        if isinstance(o, dict):
+            opts = [o.get(k) or '' for k in ('correct', 'near', 'wrong', 'wrong2')]
+            for msg in (gap_issues_es(c, opts, lex) + ([] if kon else adj_agreement_es(c, opts, lex))):
+                if kon and not msg.startswith(('doubled word', 'preposition after')):
+                    continue
+                problems.append(f"{c.get('id')} de_es: gap fit: {msg}")
+        o = mc.get('es_de')
+        if isinstance(o, dict) and not kon:
+            opts = [o.get(k) or '' for k in ('correct', 'near', 'wrong', 'wrong2')]
+            for msg in gap_issues_de(c, opts):
+                problems.append(f"{c.get('id')} es_de: form: {msg}")
+        # every sentence of the card (anchor + alts) must stay grammatical with the marked text in place
+        for s_ in [c.get('anchor') or {}] + list(c.get('alts') or []):
+            es = s_.get('es') or ''
+            if re.search(r'\b(a|de) \[\[(el)\b', es, re.I):
+                problems.append(f"{c.get('id')} sentence: 'a el / de el' needs al / del: {es!r}")
+            if re.search(r'\b(un|una|este|esta|ese|esa|aquel|aquella|mi|mis|tu|tus|su|sus|nuestro|nuestra|tanto|tanta)\s+\[\[(el|la|los|las|un|una)\s', es, re.I):
+                problems.append(f"{c.get('id')} sentence: determiner doubled with an article inside the gap: {es!r}")
+            flat = re.sub(r'\[\[|\]\]', '', es)
+            m = re.search(r'\b([A-Za-záéíóúñÁÉÍÓÚÑ]{3,})\s+\1\b', flat, re.I)
+            if m and m.group(1).lower() not in {'que', 'bien', 'muy', 'poco', 'nada'}:
+                problems.append(f"{c.get('id')} sentence: doubled word {m.group(0)!r}: {es!r}")
+            mm = re.search(r'\[\[', es)
+            if mm:
+                lft = es[:mm.start()].rstrip('¿¡„“"–—- ')
+                first = es[mm.end():mm.end() + 1]
+                if (lft == '' or lft[-1] in '.!?…') and first.isalpha() and first.islower():
+                    problems.append(f"{c.get('id')} sentence: marked span starts a sentence but is lower-case: {es!r}")
+            if re.search(r'\[\[[^\]]*\(', es):
+                problems.append(f"{c.get('id')} sentence: parenthetical inside a marked Spanish span: {es!r}")
+
     # notes must not claim what the learner already knows (the app cannot know that)
     for c in cards:
         txt = ' '.join(str(c.get(k) or '') for k in ('note', 'meaning'))

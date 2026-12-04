@@ -71,9 +71,9 @@
    "mc": {
     "de_es": {
      "correct": "Invitó",
-     "near": "Convocó",
-     "wrong": "Invirtió",
-     "wrong2": "Ignoró"
+     "near": "Invirtió",
+     "wrong": "Ignoró",
+     "wrong2": "Invadió"
     },
     "es_de": {
      "correct": "hat eingeladen",
@@ -153,13 +153,13 @@
    "mc": {
     "de_es": {
      "correct": "Se despidió",
-     "near": "Se quedó",
+     "near": "Se levantó",
      "wrong": "Llegó",
-     "wrong2": "La despidieron"
+     "wrong2": "Se acostó"
     },
     "es_de": {
      "correct": "hat sich verabschiedet",
-     "near": "ist geblieben",
+     "near": "hat sich verspätet",
      "wrong": "ist angekommen",
      "wrong2": "wurde entlassen"
     }
@@ -194,9 +194,9 @@
    "mc": {
     "de_es": {
      "correct": "Paso por",
-     "near": "La espero allá",
-     "wrong": "La dejo ir",
-     "wrong2": "La paso de largo"
+     "near": "Paso de",
+     "wrong": "Paso sin",
+     "wrong2": "Pienso en"
     },
     "es_de": {
      "correct": "ich hole ab",

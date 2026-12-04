@@ -31,12 +31,12 @@
     "de_es": {
      "correct": "¡Ay, no!",
      "near": "¡Qué día más aburrido!",
-     "wrong": "¿Cómo te fue?",
+     "wrong": "¡Qué bueno!",
      "wrong2": "¡Qué rico, aire fresco!"
     },
     "es_de": {
      "correct": "Oh nein!",
-     "near": "Sie kann nichts dafür",
+     "near": "Sie kann nichts dafür!",
      "wrong": "Das ist mühsam!",
      "wrong2": "Endlich frische Luft!"
     }
@@ -71,9 +71,9 @@
    "mc": {
     "de_es": {
      "correct": "¡Qué día más aburrido!",
-     "near": "¡Qué día más pesado!",
-     "wrong": "¡Qué día más largo!",
-     "wrong2": "¡Qué día más seco!"
+     "near": "¡Qué día más movido!",
+     "wrong": "¡Qué día más seco!",
+     "wrong2": "¡Qué día más soleado!"
     },
     "es_de": {
      "correct": "Was für ein langweiliger Tag!",
@@ -111,16 +111,16 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "¿Cómo te fue?",
-     "near": "¿Cómo te sientes?",
-     "wrong": "¿Qué te recetó?",
-     "wrong2": "¿Te dieron paleta?"
+     "correct": "¿Cómo te fue",
+     "near": "¿Cómo te sientes",
+     "wrong": "¿Qué te recetó",
+     "wrong2": "¿Te dieron paleta"
     },
     "es_de": {
      "correct": "Wie war's",
      "near": "Wie fühlst du dich",
      "wrong": "Was hat der Arzt gesagt",
-     "wrong2": "Gab's einen Lutscher?"
+     "wrong2": "Gab's einen Lutscher"
     }
    },
    "themes": [
@@ -196,7 +196,7 @@
     "de_es": {
      "correct": "No es culpa de ella",
      "near": "Lo hizo adrede",
-     "wrong": "El pedido se retrasó por gusto",
+     "wrong": "Fue por el tráfico",
      "wrong2": "Se lo llevó el viento"
     },
     "es_de": {
@@ -236,9 +236,9 @@
    "mc": {
     "de_es": {
      "correct": "¡Cuesta!",
-     "near": "¡Está difícil!",
-     "wrong": "¡Qué pesado!",
-     "wrong2": "¡Qué fácil!"
+     "near": "¡Cuenta!",
+     "wrong": "¡Qué fácil!",
+     "wrong2": "¡Qué bonito!"
     },
     "es_de": {
      "correct": "das ist echt schwer!",
@@ -277,10 +277,10 @@
    "note": "Ursprünglich: was über den Rand eines vollen Gefäßes ragt.",
    "mc": {
     "de_es": {
-     "correct": "es el colmo",
-     "near": "es el colmillo",
-     "wrong": "no es para tanto",
-     "wrong2": "ya basta"
+     "correct": "¡es el colmo!",
+     "near": "¡es el colmillo!",
+     "wrong": "¡no es para tanto!",
+     "wrong2": "¡es la colmena!"
     },
     "es_de": {
      "correct": "das ist die Höhe",
@@ -455,9 +455,9 @@
     },
     "es_de": {
      "correct": "alles super",
-     "near": "Oh nein!",
-     "wrong": "Sie kann nichts dafür",
-     "wrong2": "Das ist mühsam!"
+     "near": "alles schlecht",
+     "wrong": "alles still",
+     "wrong2": "alles Gala"
     }
    },
    "themes": [
@@ -501,7 +501,7 @@
     "es_de": {
      "correct": "alles gut",
      "near": "zum Glück",
-     "wrong": "Oh nein!",
+     "wrong": "schlecht gelaufen",
      "wrong2": "alles voller Ziegen"
     }
    },
@@ -618,14 +618,14 @@
     "de_es": {
      "correct": "una lástima",
      "near": "una vergüenza",
-     "wrong": "¡Qué rico!",
-     "wrong2": "¡Gracias a Dios!"
+     "wrong": "una alegría",
+     "wrong2": "una maravilla"
     },
     "es_de": {
      "correct": "schade",
-     "near": "eine Schande",
-     "wrong": "Das ist mir Wurst!",
-     "wrong2": "Gott sei Dank!"
+     "near": "schön",
+     "wrong": "egal",
+     "wrong2": "wunderbar"
     }
    },
    "themes": [
@@ -748,7 +748,7 @@
      "correct": "Wieso das denn?",
      "near": "Und jetzt?",
      "wrong": "Na und?",
-     "wrong2": "Ach so, klar"
+     "wrong2": "Echt jetzt?"
     }
    },
    "themes": [
@@ -794,7 +794,7 @@
      "correct": "Man sieht sich!",
      "near": "Wir haben uns gesehen!",
      "wrong": "Tschüss, Fensterscheiben!",
-     "wrong2": "Bleiben Sie noch!"
+     "wrong2": "Beeilen Sie sich!"
     }
    },
    "themes": [
@@ -868,7 +868,7 @@
    "mc": {
     "de_es": {
      "correct": "Me llega visita",
-     "near": "Voy a visitar a alguien",
+     "near": "Me llega la cuenta",
      "wrong": "Se fue la visita",
      "wrong2": "Estoy solo"
     },
@@ -950,9 +950,9 @@
    "mc": {
     "de_es": {
      "correct": "Qué bueno",
-     "near": "qué lástima",
-     "wrong": "qué horrible",
-     "wrong2": "qué tarde"
+     "near": "Qué lástima",
+     "wrong": "Qué horrible",
+     "wrong2": "Qué tarde"
     },
     "es_de": {
      "correct": "wie schön",
@@ -991,14 +991,14 @@
    "mc": {
     "de_es": {
      "correct": "Menos mal",
-     "near": "me alegra",
-     "wrong": "es inútil",
-     "wrong2": "Qué bueno"
+     "near": "Qué lástima",
+     "wrong": "Mala suerte",
+     "wrong2": "Menos mil"
     },
     "es_de": {
      "correct": "zum Glück",
      "near": "alles gut",
-     "wrong": "Oh nein!",
+     "wrong": "schade nur",
      "wrong2": "wirklich"
     }
    },
@@ -1114,13 +1114,13 @@
    "mc": {
     "de_es": {
      "correct": "De verdad",
-     "near": "me alegra",
-     "wrong": "es inútil",
-     "wrong2": "de verdura"
+     "near": "De mentira",
+     "wrong": "De pronto",
+     "wrong2": "De verdura"
     },
     "es_de": {
      "correct": "wirklich",
-     "near": "Oh nein!",
+     "near": "zum Glück",
      "wrong": "alles gut",
      "wrong2": "aus Gemüse"
     }

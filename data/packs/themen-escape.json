@@ -237,13 +237,13 @@
      "correct": "se coló",
      "near": "entró de frente",
      "wrong": "se quedó fuera",
-     "wrong2": "fue empujado adentro"
+     "wrong2": "fue empujado"
     },
     "es_de": {
      "correct": "hat sich hineingeschlichen",
-     "near": "ist offen hineingegangen",
-     "wrong": "ist draußen geblieben",
-     "wrong2": "wurde hineingestoßen"
+     "near": "hat sich verlaufen",
+     "wrong": "hat sich beschwert",
+     "wrong2": "ist draußen geblieben"
     }
    },
    "themes": [
@@ -276,13 +276,13 @@
    "mc": {
     "de_es": {
      "correct": "se metió por un huequito",
-     "near": "saltó la cerca",
+     "near": "saltó por encima",
      "wrong": "salió por la puerta",
      "wrong2": "se quedó dentro"
     },
     "es_de": {
      "correct": "hat sich durch eine Lücke gezwängt",
-     "near": "ist über den Zaun gesprungen",
+     "near": "hat sich über den Zaun geschwungen",
      "wrong": "ist durch die Tür raus",
      "wrong2": "ist drinnen geblieben"
     }
@@ -317,9 +317,9 @@
    "mc": {
     "de_es": {
      "correct": "hueco",
-     "near": "hoyo",
-     "wrong": "rajadura",
-     "wrong2": "puerta"
+     "near": "hocico",
+     "wrong": "huevo",
+     "wrong2": "poste"
     },
     "es_de": {
      "correct": "Lücke",
@@ -360,7 +360,7 @@
     "de_es": {
      "correct": "hoyo",
      "near": "hollín",
-     "wrong": "túnel",
+     "wrong": "hongo",
      "wrong2": "montículo"
     },
     "es_de": {
@@ -571,9 +571,9 @@
     },
     "es_de": {
      "correct": "ist echt gewitzt",
-     "near": "Sie ist echt begriffsstutzig",
-     "wrong": "Sie ist echt brav",
-     "wrong2": "Sie ist echt langsam"
+     "near": "sie ist echt begriffsstutzig",
+     "wrong": "sie ist echt brav",
+     "wrong2": "sie ist echt langsam"
     }
    },
    "themes": [
@@ -606,9 +606,9 @@
    "mc": {
     "de_es": {
      "correct": "trepar",
-     "near": "saltar",
-     "wrong": "gatear",
-     "wrong2": "quedarse abajo"
+     "near": "tropezar",
+     "wrong": "trabar",
+     "wrong2": "tragar"
     },
     "es_de": {
      "correct": "klettern",
@@ -729,9 +729,9 @@
    "mc": {
     "de_es": {
      "correct": "huyó",
-     "near": "se acercó",
-     "wrong": "se quedó",
-     "wrong2": "se durmió"
+     "near": "ladró",
+     "wrong": "gruñó",
+     "wrong2": "tembló"
     },
     "es_de": {
      "correct": "ist geflohen",
@@ -770,9 +770,9 @@
    "mc": {
     "de_es": {
      "correct": "Se escapó",
-     "near": "Se quedó adentro",
-     "wrong": "Salió por la puerta",
-     "wrong2": "Fue sacado"
+     "near": "Se asomó",
+     "wrong": "Se ahogó",
+     "wrong2": "Se enojó"
     },
     "es_de": {
      "correct": "ist entwischt",
@@ -811,9 +811,9 @@
    "mc": {
     "de_es": {
      "correct": "Se escondió",
-     "near": "Salió a la vista",
-     "wrong": "Se quedó en medio",
-     "wrong2": "Fue encontrado enseguida"
+     "near": "Se secó",
+     "wrong": "Se sentó",
+     "wrong2": "Se mojó"
     },
     "es_de": {
      "correct": "hat sich versteckt",
@@ -893,9 +893,9 @@
    "mc": {
     "de_es": {
      "correct": "la cerca",
-     "near": "la reja",
+     "near": "la cera",
      "wrong": "la pared",
-     "wrong2": "la barrera"
+     "wrong2": "la cereza"
     },
     "es_de": {
      "correct": "der Zaun",
@@ -934,9 +934,9 @@
    "mc": {
     "de_es": {
      "correct": "la reja",
-     "near": "la ventana",
-     "wrong": "la cerca",
-     "wrong2": "la mosquitera"
+     "near": "la ceja",
+     "wrong": "la teja",
+     "wrong2": "la oreja"
     },
     "es_de": {
      "correct": "das Gitter",
@@ -963,7 +963,7 @@
    },
    "alts": [
     {
-     "es": "Se le perdió la llave de [[el candado]].",
+     "es": "Se le perdió la llave [[del candado]].",
      "de": "Er hat den Schlüssel für [[das Vorhängeschloss]] verloren."
     },
     {
@@ -975,9 +975,9 @@
    "mc": {
     "de_es": {
      "correct": "el candado",
-     "near": "el cerrojo",
-     "wrong": "el pasador",
-     "wrong2": "el pestillo"
+     "near": "el candil",
+     "wrong": "el canal",
+     "wrong2": "el cañón"
     },
     "es_de": {
      "correct": "das Vorhängeschloss",
@@ -1016,9 +1016,9 @@
    "mc": {
     "de_es": {
      "correct": "el cerrojo",
-     "near": "el candado",
-     "wrong": "el gancho",
-     "wrong2": "el cerro"
+     "near": "el cerro",
+     "wrong": "el cerdo",
+     "wrong2": "el cerezo"
     },
     "es_de": {
      "correct": "der Riegel",
@@ -1183,9 +1183,9 @@
    "mc": {
     "de_es": {
      "correct": "Atajó",
-     "near": "Lo dejó pasar",
-     "wrong": "Lo llamó",
-     "wrong2": "Lo persiguió"
+     "near": "Llamó",
+     "wrong": "Persiguió",
+     "wrong2": "Soltó"
     },
     "es_de": {
      "correct": "hat abgefangen",
@@ -1224,9 +1224,9 @@
    "mc": {
     "de_es": {
      "correct": "el portillo",
-     "near": "el portón",
-     "wrong": "el ventanuco",
-     "wrong2": "el cancel"
+     "near": "el portero",
+     "wrong": "el postigo",
+     "wrong2": "el pasillo"
     },
     "es_de": {
      "correct": "die kleine Pforte",

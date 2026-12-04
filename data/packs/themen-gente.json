@@ -30,9 +30,9 @@
    "mc": {
     "de_es": {
      "correct": "atrevido",
-     "near": "descarado",
-     "wrong": "tímido",
-     "wrong2": "prudente"
+     "near": "atrasado",
+     "wrong": "atento",
+     "wrong2": "tímido"
     },
     "es_de": {
      "correct": "dreist",
@@ -71,9 +71,9 @@
    "mc": {
     "de_es": {
      "correct": "descarado",
-     "near": "atrevido",
-     "wrong": "respetuoso",
-     "wrong2": "educado"
+     "near": "descalzo",
+     "wrong": "descuidado",
+     "wrong2": "respetuoso"
     },
     "es_de": {
      "correct": "unverschämt",
@@ -112,9 +112,9 @@
    "mc": {
     "de_es": {
      "correct": "malcriado",
-     "near": "grosero",
-     "wrong": "bien portado",
-     "wrong2": "educado"
+     "near": "educado",
+     "wrong": "obediente",
+     "wrong2": "amable"
     },
     "es_de": {
      "correct": "ungezogen",
@@ -197,9 +197,9 @@
    "mc": {
     "de_es": {
      "correct": "engañar",
-     "near": "estafar",
-     "wrong": "ser honesto",
-     "wrong2": "aclarar"
+     "near": "engordar",
+     "wrong": "enojar",
+     "wrong2": "enganchar"
     },
     "es_de": {
      "correct": "täuschen",
@@ -280,9 +280,9 @@
    "mc": {
     "de_es": {
      "correct": "finge",
-     "near": "da la pata",
-     "wrong": "admite",
-     "wrong2": "ignora"
+     "near": "admite",
+     "wrong": "ignora",
+     "wrong2": "confirma"
     },
     "es_de": {
      "correct": "tut so",
@@ -452,9 +452,9 @@
    "mc": {
     "de_es": {
      "correct": "parranda",
-     "near": "una romería",
-     "wrong": "una velada",
-     "wrong2": "una vigilia"
+     "near": "romería",
+     "wrong": "velada",
+     "wrong2": "vigilia"
     },
     "es_de": {
      "correct": "Sauftour",
@@ -494,7 +494,7 @@
    "mc": {
     "de_es": {
      "correct": "orgulloso",
-     "near": "altivo",
+     "near": "ocioso",
      "wrong": "humilde",
      "wrong2": "avergonzado"
     },
@@ -671,7 +671,7 @@
      "wrong2": "prudente"
     },
     "es_de": {
-     "correct": "Idiot (vulgär)",
+     "correct": "Idiot",
      "near": "Pendler",
      "wrong": "Schlaukopf",
      "wrong2": "Kluger"
@@ -994,7 +994,7 @@
    "mc": {
     "de_es": {
      "correct": "egoísta",
-     "near": "ególatra",
+     "near": "egipcio",
      "wrong": "solidario",
      "wrong2": "generoso"
     },
@@ -1166,7 +1166,7 @@
      "wrong2": "indiferente"
     },
     "es_de": {
-     "correct": "naseweis / sich einmischend",
+     "correct": "naseweis / aufdringlich",
      "near": "pedantisch / gründlich",
      "wrong": "diskret / zurückhaltend",
      "wrong2": "unbeteiligt / distanziert"
@@ -1246,9 +1246,9 @@
    "mc": {
     "de_es": {
      "correct": "buena gente",
-     "near": "un buen agente",
+     "near": "buen agente",
      "wrong": "mala gente",
-     "wrong2": "un vividor"
+     "wrong2": "vividor"
     },
     "es_de": {
      "correct": "ein guter Mensch",

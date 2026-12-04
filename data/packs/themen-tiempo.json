@@ -73,7 +73,7 @@
      "correct": "¿Desde cuándo",
      "near": "¿Desde dónde",
      "wrong": "¿Hasta cuándo",
-     "wrong2": "¿Cuándo es"
+     "wrong2": "¿Con quién"
     },
     "es_de": {
      "correct": "Seit wann",
@@ -113,8 +113,8 @@
    "mc": {
     "de_es": {
      "correct": "¿Cuánto llevas aquí?",
-     "near": "¿cuánto levas aquí?",
-     "wrong": "¿cuánto yevas aquí?",
+     "near": "¿Cuánto levas aquí?",
+     "wrong": "¿Cuánto yevas aquí?",
      "wrong2": "¿Cuánto lloras aquí?"
     },
     "es_de": {
@@ -195,9 +195,9 @@
    "mc": {
     "de_es": {
      "correct": "hacía tiempo que",
-     "near": "hace tiempo que",
-     "wrong": "hará tiempo que",
-     "wrong2": "hacía tiempo de"
+     "near": "hará tiempo que",
+     "wrong": "hacía techo que",
+     "wrong2": "hacía frío que"
     },
     "es_de": {
      "correct": "es war schon lange her, dass",
@@ -277,9 +277,9 @@
    "mc": {
     "de_es": {
      "correct": "¿Cada cuánto",
-     "near": "¿Cuánto cuesta",
-     "wrong": "¿Cuánto pesa",
-     "wrong2": "¿Cuánto crece"
+     "near": "¿Cuánto",
+     "wrong": "¿Cada cuento",
+     "wrong2": "¿Para cuánto"
     },
     "es_de": {
      "correct": "Wie oft",
@@ -318,10 +318,10 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "¿Cuánto dura?",
-     "near": "¿Cuánto cura?",
-     "wrong": "¿Cuánto duele?",
-     "wrong2": "¿Cuánto cuesta?"
+     "correct": "¿Cuánto dura",
+     "near": "¿Cuánto cura",
+     "wrong": "¿Cuánto duele",
+     "wrong2": "¿Cuánto cuesta"
     },
     "es_de": {
      "correct": "Wie lange dauert es?",
@@ -443,9 +443,9 @@
    "mc": {
     "de_es": {
      "correct": "me dio tiempo",
-     "near": "me dio hambre",
-     "wrong": "me dio sueño",
-     "wrong2": "me dio miedo"
+     "near": "me dio permiso",
+     "wrong": "me dio paso",
+     "wrong2": "me dio ánimo"
     },
     "es_de": {
      "correct": "ich habe es zeitlich geschafft",
@@ -489,9 +489,9 @@
      "wrong2": "si llueve"
     },
     "es_de": {
-     "correct": "(immer) wenn es regnet",
+     "correct": "wenn es regnet",
      "near": "falls es regnet",
-     "wrong": "wenn es nicht regnet",
+     "wrong": "weil es regnet",
      "wrong2": "als es regnete"
     }
    },
@@ -527,7 +527,7 @@
      "correct": "a la mañana siguiente",
      "near": "a la noche siguiente",
      "wrong": "a la mañana anterior",
-     "wrong2": "a la semana siguiente"
+     "wrong2": "a la noche anterior"
     },
     "es_de": {
      "correct": "am nächsten Morgen",
@@ -609,7 +609,7 @@
      "correct": "De vez en cuando",
      "near": "De una vez por todas",
      "wrong": "Todos los días",
-     "wrong2": "Dos veces al año"
+     "wrong2": "De vez en cuento"
     },
     "es_de": {
      "correct": "ab und zu",
@@ -771,13 +771,13 @@
    "mc": {
     "de_es": {
      "correct": "Todavía",
-     "near": "Todo el día",
+     "near": "Tantas veces",
      "wrong": "Tampoco",
      "wrong2": "Ya no"
     },
     "es_de": {
      "correct": "noch",
-     "near": "den ganzen Tag",
+     "near": "ganztägig",
      "wrong": "auch nicht",
      "wrong2": "nicht mehr"
     }
@@ -853,7 +853,7 @@
    "mc": {
     "de_es": {
      "correct": "Dentro de poco",
-     "near": "Dentro de mucho",
+     "near": "Dentro de mucho tiempo",
      "wrong": "Hace poco",
      "wrong2": "Dentro de la poza"
     },

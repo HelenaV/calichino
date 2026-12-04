@@ -30,9 +30,9 @@
    "mc": {
     "de_es": {
      "correct": "¿me podría decir",
-     "near": "¿me podría mostrar",
-     "wrong": "¿me podría vender",
-     "wrong2": "¿me podría dejar"
+     "near": "¿me podría adivinar",
+     "wrong": "¿me podría olvidar",
+     "wrong2": "¿me podría ignorar"
     },
     "es_de": {
      "correct": "könnten Sie mir sagen",
@@ -71,9 +71,9 @@
    "mc": {
     "de_es": {
      "correct": "¿Qué significa",
-     "near": "¿Cómo se pronuncia",
-     "wrong": "¿Cómo se escribe",
-     "wrong2": "¿De dónde viene"
+     "near": "¿Qué justifica",
+     "wrong": "¿Qué simplifica",
+     "wrong2": "¿Qué clasifica"
     },
     "es_de": {
      "correct": "Was bedeutet",
@@ -112,9 +112,9 @@
    "mc": {
     "de_es": {
      "correct": "¿Cómo se dice",
-     "near": "¿Cómo se escribe",
-     "wrong": "¿Qué significa",
-     "wrong2": "¿Cómo se pronuncia"
+     "near": "¿Cómo se cose",
+     "wrong": "¿Cómo se come",
+     "wrong2": "¿Cómo se debe"
     },
     "es_de": {
      "correct": "Wie sagt man",
@@ -194,9 +194,9 @@
    "mc": {
     "de_es": {
      "correct": "¿Usted sabe si",
-     "near": "¿Usted cree que",
-     "wrong": "¿Usted recuerda si",
-     "wrong2": "¿Usted niega que"
+     "near": "¿Usted niega que",
+     "wrong": "¿Usted dijo que",
+     "wrong2": "¿Usted vio que"
     },
     "es_de": {
      "correct": "Wissen Sie, ob",
@@ -236,11 +236,11 @@
     "de_es": {
      "correct": "¿Le puedo preguntar algo",
      "near": "¿Le puedo contar algo",
-     "wrong": "¿Le puedo pedir un favor",
-     "wrong2": "¿Le puedo interrumpir"
+     "wrong": "¿Le puedo prestar algo",
+     "wrong2": "¿Le puedo preparar algo"
     },
     "es_de": {
-     "correct": "Darf ich Sie etwas fragen",
+     "correct": "darf ich Sie etwas fragen",
      "near": "darf ich Ihnen etwas erzählen",
      "wrong": "darf ich Sie um einen Gefallen bitten",
      "wrong2": "darf ich Sie unterbrechen"
@@ -276,9 +276,9 @@
    "mc": {
     "de_es": {
      "correct": "¿Me haría el favor de",
-     "near": "¿Me haría el encargo de",
-     "wrong": "¿Me dejaría",
-     "wrong2": "¿Me vendería"
+     "near": "¿Me haría el cuento de",
+     "wrong": "¿Me haría el daño de",
+     "wrong2": "¿Me haría el flete de"
     },
     "es_de": {
      "correct": "Würden Sie mir den Gefallen tun",
@@ -399,9 +399,9 @@
    "mc": {
     "de_es": {
      "correct": "¿Puede hablar más despacio?",
-     "near": "¿Puede hablar más alto?",
-     "wrong": "¿Puede escribirlo?",
-     "wrong2": "¿Puede repetirlo?"
+     "near": "¿Puede hablar más rápido?",
+     "wrong": "¿Puede hablar más lejos?",
+     "wrong2": "¿Puede hablar más dormido?"
     },
     "es_de": {
      "correct": "können Sie langsamer sprechen?",
@@ -440,7 +440,7 @@
    "mc": {
     "de_es": {
      "correct": "No entendí",
-     "near": "No oí bien",
+     "near": "No entendió",
      "wrong": "No estaba atento",
      "wrong2": "Ya lo entendí"
     },
@@ -481,9 +481,9 @@
    "mc": {
     "de_es": {
      "correct": "¿qué quiere decir?",
-     "near": "¿cómo se escribe?",
-     "wrong": "¿cómo se pronuncia?",
-     "wrong2": "¿de dónde viene?"
+     "near": "¿qué quiere beber?",
+     "wrong": "¿qué quiere comer?",
+     "wrong2": "¿quién quiere decir?"
     },
     "es_de": {
      "correct": "was bedeutet das?",
@@ -522,7 +522,7 @@
    "mc": {
     "de_es": {
      "correct": "¿Me puede mostrar?",
-     "near": "¿Me puede explicar?",
+     "near": "¿Me puede montar?",
      "wrong": "¿Me puede vender?",
      "wrong2": "¿Me puede dejar?"
     },
@@ -645,9 +645,9 @@
    "mc": {
     "de_es": {
      "correct": "¿Qué le parece?",
-     "near": "¿qué prefiere usted?",
-     "wrong": "¿qué le molesta?",
-     "wrong2": "¿qué rechaza?"
+     "near": "¿Qué le molesta?",
+     "wrong": "¿Qué le pasa?",
+     "wrong2": "¿Qué le aparece?"
     },
     "es_de": {
      "correct": "was halten Sie davon?",
@@ -686,7 +686,7 @@
    "mc": {
     "de_es": {
      "correct": "No oí bien",
-     "near": "No entendí el sentido",
+     "near": "No oyó bien",
      "wrong": "No estaba aquí",
      "wrong2": "Ya lo oí claro"
     },
@@ -768,9 +768,9 @@
    "mc": {
     "de_es": {
      "correct": "¿Le molesta si…?",
-     "near": "¿Le parece bien si…?",
-     "wrong": "¿Le ayuda si…?",
-     "wrong2": "¿Le da igual si…?"
+     "near": "¿Le moja si…?",
+     "wrong": "¿Le muerde si…?",
+     "wrong2": "¿Le sobra si…?"
     },
     "es_de": {
      "correct": "stört es Sie, wenn …?",

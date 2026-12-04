@@ -13,7 +13,7 @@
    "rank": 2,
    "kind": "vokabel",
    "anchor": {
-    "es": "¿Paga con tarjeta o en [[el efectivo]]?",
+    "es": "¿Paga con tarjeta o en [[efectivo]]?",
     "de": "Zahlen Sie mit Karte oder in [[bar]]?"
    },
    "alts": [
@@ -29,10 +29,10 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "el efectivo",
-     "near": "el crédito",
-     "wrong": "el vale",
-     "wrong2": "el giro"
+     "correct": "efectivo",
+     "near": "crédito",
+     "wrong": "vale",
+     "wrong2": "giro"
     },
     "es_de": {
      "correct": "das Bargeld",
@@ -194,9 +194,9 @@
    "mc": {
     "de_es": {
      "correct": "la deuda",
-     "near": "la factura",
-     "wrong": "la cuenta",
-     "wrong2": "la mora"
+     "near": "la duda",
+     "wrong": "la dueña",
+     "wrong2": "la factura"
     },
     "es_de": {
      "correct": "die Schuld",
@@ -318,7 +318,7 @@
     "de_es": {
      "correct": "el préstamo",
      "near": "el ahorro",
-     "wrong": "el anticipo",
+     "wrong": "el antojo",
      "wrong2": "el donativo"
     },
     "es_de": {
@@ -483,7 +483,7 @@
      "correct": "está atrasado con los pagos",
      "near": "está al día con los pagos",
      "wrong": "está adelantado con los pagos",
-     "wrong2": "ya liquidó todo"
+     "wrong2": "está contento con los pagos"
     },
     "es_de": {
      "correct": "ist mit den Zahlungen im Rückstand",
@@ -605,7 +605,7 @@
     "de_es": {
      "correct": "en efectivo, por favor",
      "near": "con tarjeta, por favor",
-     "wrong": "por transferencia, por favor",
+     "wrong": "con cariño, por favor",
      "wrong2": "más tarde, por favor"
     },
     "es_de": {
@@ -710,8 +710,8 @@
    "rank": 2,
    "kind": "vokabel",
    "anchor": {
-    "es": "Tengo que ir a [[el banco]] a recoger una tarjeta.",
-    "de": "Ich muss zu [[der Bank]] gehen, um eine Karte abzuholen."
+    "es": "Hay mucha fila en [[el banco]] los viernes.",
+    "de": "Freitags ist bei [[der Bank]] immer eine lange Schlange."
    },
    "alts": [
     {
@@ -719,8 +719,8 @@
      "de": "[[Die Bank]] schließt um vier, gehen Sie früher."
     },
     {
-     "es": "Hay mucha fila en [[el banco]] los viernes.",
-     "de": "Freitags ist bei [[der Bank]] immer eine lange Schlange."
+     "es": "Tengo que ir [[al banco]] a recoger una tarjeta.",
+     "de": "Ich muss zu [[der Bank]] gehen, um eine Karte abzuholen."
     }
    ],
    "note": "",
@@ -751,8 +751,8 @@
    "rank": 2,
    "kind": "wendung",
    "anchor": {
-    "es": "No hay efectivo, tengo que pasar a [[el cajero automático]].",
-    "de": "Ich habe kein Bargeld, ich muss am [[Geldautomaten]] Geld holen."
+    "es": "Cobre una comisión si usa [[el cajero automático]] de otro banco.",
+    "de": "Es fällt eine Gebühr an, wenn Sie [[den Geldautomaten]] einer anderen Bank nutzen."
    },
    "alts": [
     {
@@ -760,8 +760,8 @@
      "de": "[[Der Geldautomat]] dieser Bank hat keine Scheine mehr."
     },
     {
-     "es": "Cobre una comisión si usa [[el cajero automático]] de otro banco.",
-     "de": "Es fällt eine Gebühr an, wenn Sie [[den Geldautomaten]] einer anderen Bank nutzen."
+     "es": "No hay efectivo, tengo que pasar [[al cajero automático]].",
+     "de": "Ich habe kein Bargeld, ich muss am [[Geldautomaten]] Geld holen."
     }
    ],
    "note": "Ohne „automático“ ist el cajero der Kassierer.",
@@ -915,12 +915,12 @@
    "rank": 2,
    "kind": "vokabel",
    "anchor": {
-    "es": "¿Tiene [[el suelto]]? No tengo monedas para el bus.",
+    "es": "¿Tiene [[suelto]]? No tengo monedas para el bus.",
     "de": "Haben Sie [[Kleingeld]]? Ich habe keine Münzen für den Bus."
    },
    "alts": [
     {
-     "es": "Pida [[el suelto]] en la pulpería antes de salir.",
+     "es": "Pida [[suelto]] en la pulpería antes de salir.",
      "de": "Holen Sie sich [[Kleingeld]] im kleinen Laden, bevor Sie losgehen."
     },
     {
@@ -931,10 +931,10 @@
    "note": "Nicht mit vuelto (herausgegebenes Wechselgeld) verwechseln.",
    "mc": {
     "de_es": {
-     "correct": "el suelto",
-     "near": "el billete grande",
-     "wrong": "el crédito",
-     "wrong2": "el vale"
+     "correct": "suelto",
+     "near": "billete grande",
+     "wrong": "crédito",
+     "wrong2": "vale"
     },
     "es_de": {
      "correct": "das Kleingeld",

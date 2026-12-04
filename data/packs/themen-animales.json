@@ -112,9 +112,9 @@
    "mc": {
     "de_es": {
      "correct": "iguana",
-     "near": "el garrobo",
-     "wrong": "el geco",
-     "wrong2": "el basilisco"
+     "near": "lagartija",
+     "wrong": "tortuga",
+     "wrong2": "culebra"
     },
     "es_de": {
      "correct": "Leguan",
@@ -153,15 +153,15 @@
    "mc": {
     "de_es": {
      "correct": "perico",
-     "near": "el colibrí",
-     "wrong": "el zopilote",
-     "wrong2": "el canario"
+     "near": "colibrí",
+     "wrong": "zopilote",
+     "wrong2": "canario"
     },
     "es_de": {
      "correct": "Sittich",
-     "near": "der Kolibri",
-     "wrong": "der Geier",
-     "wrong2": "der Kanarienvogel"
+     "near": "Kolibri",
+     "wrong": "Geier",
+     "wrong2": "Kanarienvogel"
     }
    },
    "themes": [
@@ -194,9 +194,9 @@
    "mc": {
     "de_es": {
      "correct": "zancudos",
-     "near": "tábanos",
-     "wrong": "libélulas",
-     "wrong2": "jejenes"
+     "near": "zanjas",
+     "wrong": "zopilotes",
+     "wrong2": "zorros"
     },
     "es_de": {
      "correct": "Stechmücken",
@@ -236,15 +236,15 @@
    "mc": {
     "de_es": {
      "correct": "tacuacina",
-     "near": "la comadreja",
-     "wrong": "la ardilla",
-     "wrong2": "la rata"
+     "near": "comadreja",
+     "wrong": "ardilla",
+     "wrong2": "rata"
     },
     "es_de": {
      "correct": "Opossum",
-     "near": "das Wiesel",
-     "wrong": "das Eichhörnchen",
-     "wrong2": "das Murmeltier"
+     "near": "Wiesel",
+     "wrong": "Eichhörnchen",
+     "wrong2": "Murmeltier"
     }
    },
    "themes": [
@@ -277,15 +277,15 @@
    "mc": {
     "de_es": {
      "correct": "gallina",
-     "near": "el pollo",
-     "wrong": "el gallo",
-     "wrong2": "el pato"
+     "near": "pollo",
+     "wrong": "gallo",
+     "wrong2": "perro"
     },
     "es_de": {
      "correct": "Huhn",
-     "near": "das Küken",
-     "wrong": "das Hähnchen",
-     "wrong2": "das Entlein"
+     "near": "Küken",
+     "wrong": "Hähnchen",
+     "wrong2": "Entlein"
     }
    },
    "themes": [
@@ -359,15 +359,15 @@
    "mc": {
     "de_es": {
      "correct": "colibrí",
-     "near": "el perico",
-     "wrong": "el zopilote",
-     "wrong2": "el canario"
+     "near": "perico",
+     "wrong": "zopilote",
+     "wrong2": "canario"
     },
     "es_de": {
      "correct": "Kolibri",
-     "near": "der Sittich",
-     "wrong": "der Geier",
-     "wrong2": "der Kanarienvogel"
+     "near": "Sittich",
+     "wrong": "Geier",
+     "wrong2": "Kanarienvogel"
     }
    },
    "themes": [
@@ -430,7 +430,7 @@
    },
    "alts": [
     {
-     "es": "Déle de comer a [[el gato]], que ya está maullando.",
+     "es": "Déle de comer [[al gato]], que ya está maullando.",
      "de": "Füttern Sie [[die Katze]], sie miaut schon."
     },
     {
@@ -442,9 +442,9 @@
    "mc": {
     "de_es": {
      "correct": "El gato",
-     "near": "el perro",
-     "wrong": "el ratón",
-     "wrong2": "el conejo"
+     "near": "El perro",
+     "wrong": "El ratón",
+     "wrong2": "El conejo"
     },
     "es_de": {
      "correct": "die Katze",
@@ -483,9 +483,9 @@
    "mc": {
     "de_es": {
      "correct": "El ratón",
-     "near": "el hamster",
-     "wrong": "el topillo",
-     "wrong2": "el lirón"
+     "near": "El hamster",
+     "wrong": "El topillo",
+     "wrong2": "El lirón"
     },
     "es_de": {
      "correct": "die Maus",
@@ -565,9 +565,9 @@
    "mc": {
     "de_es": {
      "correct": "La vaca",
-     "near": "la yegua",
-     "wrong": "la cabra",
-     "wrong2": "la cerda"
+     "near": "La yegua",
+     "wrong": "La cabra",
+     "wrong2": "La cerda"
     },
     "es_de": {
      "correct": "die Kuh",
@@ -594,7 +594,7 @@
    },
    "alts": [
     {
-     "es": "No se le acerque mucho a [[el caballo]] por detrás.",
+     "es": "No se le acerque mucho [[al caballo]] por detrás.",
      "de": "Kommen Sie [[dem Pferd]] von hinten nicht zu nahe."
     },
     {
@@ -606,9 +606,9 @@
    "mc": {
     "de_es": {
      "correct": "El caballo",
-     "near": "el burro",
-     "wrong": "el mulo",
-     "wrong2": "el potro"
+     "near": "El burro",
+     "wrong": "El mulo",
+     "wrong2": "El potro"
     },
     "es_de": {
      "correct": "das Pferd",
@@ -635,7 +635,7 @@
    },
    "alts": [
     {
-     "es": "No sobrecargue a [[el burro]], que la cuesta es dura.",
+     "es": "No sobrecargue [[al burro]], que la cuesta es dura.",
      "de": "Überladen Sie [[den Esel]] nicht, der Anstieg ist hart."
     },
     {
@@ -647,9 +647,9 @@
    "mc": {
     "de_es": {
      "correct": "El burro",
-     "near": "el caballo",
-     "wrong": "el mulo",
-     "wrong2": "el potro"
+     "near": "El caballo",
+     "wrong": "El mulo",
+     "wrong2": "El potro"
     },
     "es_de": {
      "correct": "der Esel",
@@ -688,9 +688,9 @@
    "mc": {
     "de_es": {
      "correct": "La paloma",
-     "near": "la gallina",
-     "wrong": "la golondrina",
-     "wrong2": "la corneja"
+     "near": "La gallina",
+     "wrong": "La golondrina",
+     "wrong2": "La corneja"
     },
     "es_de": {
      "correct": "die Taube",
@@ -729,12 +729,12 @@
    "mc": {
     "de_es": {
      "correct": "El pez",
-     "near": "el pescado",
-     "wrong": "el tiburón",
-     "wrong2": "el cangrejo"
+     "near": "El pescado",
+     "wrong": "El tiburón",
+     "wrong2": "El cangrejo"
     },
     "es_de": {
-     "correct": "der Fisch (lebend)",
+     "correct": "der Fisch",
      "near": "der Speisefisch",
      "wrong": "der Hai",
      "wrong2": "der Krebs"
@@ -770,9 +770,9 @@
    "mc": {
     "de_es": {
      "correct": "El pájaro",
-     "near": "el águila",
-     "wrong": "el gorrión",
-     "wrong2": "el cuervo"
+     "near": "El águila",
+     "wrong": "El gorrión",
+     "wrong2": "El cuervo"
     },
     "es_de": {
      "correct": "der Vogel",
@@ -803,7 +803,7 @@
      "de": "[[Die Kröte]] versteckt sich unter den Blumentöpfen."
     },
     {
-     "es": "No le haga daño a [[el sapo]], come zancudos.",
+     "es": "No le haga daño [[al sapo]], come zancudos.",
      "de": "Tun Sie [[der Kröte]] nichts, sie frisst Mücken."
     }
    ],
@@ -811,9 +811,9 @@
    "mc": {
     "de_es": {
      "correct": "El sapo",
-     "near": "el escuerzo",
-     "wrong": "el tritón",
-     "wrong2": "el galápago"
+     "near": "El escuerzo",
+     "wrong": "El tritón",
+     "wrong2": "El galápago"
     },
     "es_de": {
      "correct": "die Kröte",
@@ -852,9 +852,9 @@
    "mc": {
     "de_es": {
      "correct": "la culebra",
-     "near": "la víbora",
-     "wrong": "la lagartija",
-     "wrong2": "la culebrilla"
+     "near": "la cuchara",
+     "wrong": "la cubeta",
+     "wrong2": "la culpa"
     },
     "es_de": {
      "correct": "die Schlange",
@@ -893,9 +893,9 @@
    "mc": {
     "de_es": {
      "correct": "La araña",
-     "near": "la avispa",
-     "wrong": "la garrapata",
-     "wrong2": "la polilla"
+     "near": "La avispa",
+     "wrong": "La garrapata",
+     "wrong2": "La polilla"
     },
     "es_de": {
      "correct": "die Spinne",
@@ -934,9 +934,9 @@
    "mc": {
     "de_es": {
      "correct": "La cucaracha",
-     "near": "la araña",
-     "wrong": "la avispa",
-     "wrong2": "la polilla"
+     "near": "La araña",
+     "wrong": "La avispa",
+     "wrong2": "La polilla"
     },
     "es_de": {
      "correct": "die Kakerlake",
@@ -975,9 +975,9 @@
    "mc": {
     "de_es": {
      "correct": "El ganado",
-     "near": "el rebaño",
-     "wrong": "el gallinero",
-     "wrong2": "el hatillo"
+     "near": "El ganso",
+     "wrong": "El gancho",
+     "wrong2": "El granado"
     },
     "es_de": {
      "correct": "das Vieh",
@@ -1061,7 +1061,7 @@
      "correct": "El cocodrilo",
      "near": "El crocodilo",
      "wrong": "El cocodirlo",
-     "wrong2": "El caimán"
+     "wrong2": "El cocotero"
     },
     "es_de": {
      "correct": "das Krokodil",

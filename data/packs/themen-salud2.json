@@ -153,9 +153,9 @@
    "mc": {
     "de_es": {
      "correct": "una venda",
-     "near": "una gasa",
-     "wrong": "una ampolla",
-     "wrong2": "una compresa"
+     "near": "una vena",
+     "wrong": "una vela",
+     "wrong2": "una ampolla"
     },
     "es_de": {
      "correct": "einen Verband",
@@ -637,7 +637,7 @@
      "de": "Bitten Sie um einen Termin bei [[dem Arzt]] für nächste Woche."
     },
     {
-     "es": "Si no mejora, vuelva a [[el médico]].",
+     "es": "Si no mejora, vuelva [[al médico]].",
      "de": "Wenn es nicht besser wird, gehen Sie wieder zu [[dem Arzt]]."
     }
    ],

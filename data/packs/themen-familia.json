@@ -95,32 +95,32 @@
    "rank": 3,
    "kind": "vokabel",
    "anchor": {
-    "es": "[[El yerno]] le ayuda con las reparaciones de la casa.",
-    "de": "[[Der Schwiegersohn]] hilft ihm bei den Reparaturen am Haus."
+    "es": "[[Mi yerno]] me ayuda con las reparaciones de la casa.",
+    "de": "[[Mein Schwiegersohn]] hilft mir bei den Reparaturen am Haus."
    },
    "alts": [
     {
-     "es": "[[La nuera]] cocinó toda la comida de la fiesta.",
-     "de": "[[Die Schwiegertochter]] hat das ganze Essen für das Fest gekocht."
+     "es": "[[Mi yerno]] cocinó toda la comida de la fiesta.",
+     "de": "[[Mein Schwiegersohn]] hat das ganze Essen für das Fest gekocht."
     },
     {
-     "es": "Quedó contenta con [[su nuera]], dice que es muy atenta.",
-     "de": "Sie ist zufrieden mit [[ihrer Schwiegertochter]], sie sagt, sie sei sehr aufmerksam."
+     "es": "Quedó contento con [[su yerno]], dice que es muy trabajador.",
+     "de": "Er ist zufrieden mit [[seinem Schwiegersohn]], er sagt, er sei sehr fleißig."
     }
    ],
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "El yerno",
-     "near": "El cuñado",
-     "wrong": "El suegro",
-     "wrong2": "El vecino"
+     "correct": "Mi yerno",
+     "near": "Mi cuñado",
+     "wrong": "Mi suegro",
+     "wrong2": "Mi vecino"
     },
     "es_de": {
-     "correct": "der Schwiegersohn",
-     "near": "der Schwager",
-     "wrong": "der Schwiegervater",
-     "wrong2": "der Nachbar"
+     "correct": "mein Schwiegersohn",
+     "near": "mein Schwager",
+     "wrong": "mein Schwiegervater",
+     "wrong2": "mein Nachbar"
     }
    },
    "themes": [
@@ -136,8 +136,8 @@
    "rank": 2,
    "kind": "vokabel",
    "anchor": {
-    "es": "[[El nieto]] se queda aquí los fines de semana.",
-    "de": "[[Der Enkel]] bleibt am Wochenende hier."
+    "es": "[[Mi nieto]] se queda aquí los fines de semana.",
+    "de": "[[Mein Enkel]] bleibt am Wochenende hier."
    },
    "alts": [
     {
@@ -152,16 +152,16 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "El nieto",
-     "near": "El sobrino",
-     "wrong": "El primo",
-     "wrong2": "El ahijado"
+     "correct": "Mi nieto",
+     "near": "Mi sobrino",
+     "wrong": "Mi primo",
+     "wrong2": "Mi ahijado"
     },
     "es_de": {
-     "correct": "der Enkel",
-     "near": "der Neffe",
-     "wrong": "der Cousin",
-     "wrong2": "der Patensohn"
+     "correct": "mein Enkel",
+     "near": "mein Neffe",
+     "wrong": "mein Cousin",
+     "wrong2": "mein Patensohn"
     }
    },
    "themes": [
@@ -177,8 +177,8 @@
    "rank": 3,
    "kind": "vokabel",
    "anchor": {
-    "es": "Le trajo un regalito a [[el ahijado]] para el cumpleaños.",
-    "de": "Sie hat [[ihrem Patensohn]] ein kleines Geschenk zum Geburtstag mitgebracht."
+    "es": "Los padrinos tienen que estar presentes, no solo [[el ahijado]].",
+    "de": "Die Paten müssen dasein, nicht nur [[der Patensohn]]."
    },
    "alts": [
     {
@@ -186,8 +186,8 @@
      "de": "Ich bin die Patin [[dieser Patentochter]], seit sie getauft wurde."
     },
     {
-     "es": "Los padrinos tienen que estar presentes, no solo [[el ahijado]].",
-     "de": "Die Paten müssen dasein, nicht nur [[der Patensohn]]."
+     "es": "Le trajo un regalito [[al ahijado]] para el cumpleaños.",
+     "de": "Sie hat [[ihrem Patensohn]] ein kleines Geschenk zum Geburtstag mitgebracht."
     }
    ],
    "note": "",
@@ -218,8 +218,8 @@
    "rank": 2,
    "kind": "vokabel",
    "anchor": {
-    "es": "[[El padrino]] le pagó los estudios un tiempo.",
-    "de": "[[Der Pate]] hat ihr eine Zeit lang die Schule bezahlt."
+    "es": "Su [[padrino]] le pagó los estudios un tiempo.",
+    "de": "Ihr [[Pate]] hat ihr eine Zeit lang die Ausbildung bezahlt."
    },
    "alts": [
     {
@@ -234,16 +234,16 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "El padrino",
-     "near": "El tío",
-     "wrong": "El suegro",
-     "wrong2": "El vecino"
+     "correct": "padrino",
+     "near": "tío",
+     "wrong": "suegro",
+     "wrong2": "vecino"
     },
     "es_de": {
-     "correct": "der Pate",
-     "near": "der Onkel",
-     "wrong": "der Schwiegervater",
-     "wrong2": "der Nachbar"
+     "correct": "Pate",
+     "near": "Onkel",
+     "wrong": "Schwiegervater",
+     "wrong2": "Nachbar"
     }
    },
    "themes": [
@@ -262,7 +262,7 @@
    "rank": 3,
    "kind": "vokabel",
    "anchor": {
-    "es": "[[El compadre]] me avisó que ya está el maíz.",
+    "es": "[[Mi compadre]] me avisó que ya está el maíz.",
     "de": "[[Der Taufpate meines Kindes]] hat mir Bescheid gesagt, dass der Mais schon da ist."
    },
    "alts": [
@@ -272,22 +272,22 @@
     },
     {
      "es": "Entre [[compadres]] se ayudan cuando hay un apuro.",
-     "de": "Unter [[Taufpaten der Familie]] hilft man sich, wenn es eng wird."
+     "de": "Unter [[Eltern und Paten]] hilft man sich, wenn es eng wird."
     }
    ],
-   "note": "",
+   "note": "Eltern und Pate nennen sich gegenseitig so. In SV auch locker: Kumpel.",
    "mc": {
     "de_es": {
-     "correct": "El compadre",
-     "near": "El padrino",
-     "wrong": "El cuñado",
-     "wrong2": "El vecino"
+     "correct": "Mi compadre",
+     "near": "Mi padrino",
+     "wrong": "Mi cuñado",
+     "wrong2": "Mi vecino"
     },
     "es_de": {
      "correct": "der Taufpate meines Kindes",
-     "near": "der Pate des Kindes",
-     "wrong": "der Schwager der Familie",
-     "wrong2": "der Nachbar von nebenan"
+     "near": "der Trauzeuge meines Bruders",
+     "wrong": "der Schwager meiner Frau",
+     "wrong2": "der Nachbar meiner Eltern"
     }
    },
    "themes": [
@@ -362,8 +362,8 @@
     "de_es": {
      "correct": "la Navidad",
      "near": "la Pascua",
-     "wrong": "la Nochebuena",
-     "wrong2": "la Cuaresma"
+     "wrong": "la Cuaresma",
+     "wrong2": "la Natación"
     },
     "es_de": {
      "correct": "Weihnachten",
@@ -493,9 +493,9 @@
    "mc": {
     "de_es": {
      "correct": "las fiestas patronales",
-     "near": "las ferias del pueblo",
-     "wrong": "las fiestas del barrio",
-     "wrong2": "las kermeses"
+     "near": "las posadas",
+     "wrong": "las kermeses",
+     "wrong2": "las fiestas de cumpleaños"
     },
     "es_de": {
      "correct": "das Patronatsfest",
@@ -530,7 +530,7 @@
      "de": "Beim Fest stellen sie [[den geschmierten Kletterbaum]] auf den Platz."
     },
     {
-     "es": "El premio está arriba de [[el palo encebado]].",
+     "es": "El premio está arriba [[del palo encebado]].",
      "de": "Der Preis hängt oben an [[dem geschmierten Kletterbaum]]."
     }
    ],
@@ -582,9 +582,9 @@
    "mc": {
     "de_es": {
      "correct": "Festejamos en casa",
-     "near": "Festejamos en el salón",
-     "wrong": "Festejamos en el restaurante",
-     "wrong2": "Festejamos en el volcán"
+     "near": "Fregamos en casa",
+     "wrong": "Dormimos en casa",
+     "wrong2": "Pagamos en casa"
     },
     "es_de": {
      "correct": "Wir feiern zu Hause",
@@ -647,8 +647,8 @@
    "rank": 1,
    "kind": "vokabel",
    "anchor": {
-    "es": "[[El suegro]] vive cerca y pasa casi todos los días.",
-    "de": "[[Der Schwiegervater]] wohnt in der Nähe und kommt fast jeden Tag vorbei."
+    "es": "[[Mi suegro]] vive cerca y pasa casi todos los días.",
+    "de": "[[Mein Schwiegervater]] wohnt in der Nähe und kommt fast jeden Tag vorbei."
    },
    "alts": [
     {
@@ -656,23 +656,23 @@
      "de": "Mein [[Schwiegervater]] hat mir den Pickup geliehen."
     },
     {
-     "es": "¿Se lleva bien con [[el suegro]]?",
-     "de": "Verstehen Sie sich gut mit [[dem Schwiegervater]]?"
+     "es": "¿Se lleva bien con [[su suegro]]?",
+     "de": "Verstehen Sie sich gut mit [[Ihrem Schwiegervater]]?"
     }
    ],
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "El suegro",
-     "near": "el cuñado",
-     "wrong": "el yerno",
-     "wrong2": "el vecino"
+     "correct": "Mi suegro",
+     "near": "Mi cuñado",
+     "wrong": "Mi yerno",
+     "wrong2": "Mi vecino"
     },
     "es_de": {
-     "correct": "der Schwiegervater",
-     "near": "der Schwager",
-     "wrong": "der Schwiegersohn",
-     "wrong2": "der Nachbar"
+     "correct": "mein Schwiegervater",
+     "near": "mein Schwager",
+     "wrong": "mein Schwiegersohn",
+     "wrong2": "mein Nachbar"
     }
    },
    "themes": [
@@ -688,8 +688,8 @@
    "rank": 2,
    "kind": "vokabel",
    "anchor": {
-    "es": "[[La nuera]] llegó temprano a ayudar con la comida.",
-    "de": "[[Die Schwiegertochter]] kam früh, um bei dem Essen zu helfen."
+    "es": "[[Mi nuera]] llegó temprano a ayudar con la comida.",
+    "de": "[[Meine Schwiegertochter]] kam früh, um beim Essen zu helfen."
    },
    "alts": [
     {
@@ -697,23 +697,23 @@
      "de": "Er spricht sehr gut von [[seiner Schwiegertochter]]."
     },
     {
-     "es": "[[La nuera]] y el yerno se turnan para llevar a los suegros.",
-     "de": "[[Die Schwiegertochter]] und der Schwiegersohn wechseln sich ab, die Schwiegereltern zu fahren."
+     "es": "[[Mi nuera]] y mi yerno se turnan para llevarme al médico.",
+     "de": "[[Meine Schwiegertochter]] und mein Schwiegersohn wechseln sich ab, mich zum Arzt zu fahren."
     }
    ],
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "La nuera",
-     "near": "La cuñada",
-     "wrong": "La suegra",
-     "wrong2": "La vecina"
+     "correct": "Mi nuera",
+     "near": "Mi cuñada",
+     "wrong": "Mi suegra",
+     "wrong2": "Mi vecina"
     },
     "es_de": {
-     "correct": "die Schwiegertochter",
-     "near": "die Schwägerin",
-     "wrong": "die Schwiegermutter",
-     "wrong2": "die Nachbarin"
+     "correct": "meine Schwiegertochter",
+     "near": "meine Schwägerin",
+     "wrong": "meine Schwiegermutter",
+     "wrong2": "meine Nachbarin"
     }
    },
    "themes": [
@@ -729,13 +729,13 @@
    "rank": 1,
    "kind": "vokabel",
    "anchor": {
-    "es": "[[La cuñada]] va a traer el pastel.",
-    "de": "[[Die Schwägerin]] bringt den Kuchen mit."
+    "es": "[[Mi cuñada]] va a traer el pastel.",
+    "de": "[[Meine Schwägerin]] bringt den Kuchen mit."
    },
    "alts": [
     {
-     "es": "Me llevo mejor con [[la cuñada]] que con el cuñado.",
-     "de": "Mit [[der Schwägerin]] verstehe ich mich besser als mit dem Schwager."
+     "es": "Me llevo mejor con [[mi cuñada]] que con mi cuñado.",
+     "de": "Mit [[meiner Schwägerin]] verstehe ich mich besser als mit meinem Schwager."
     },
     {
      "es": "¿Viene [[su cuñada]] a la posada?",
@@ -745,16 +745,16 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "La cuñada",
-     "near": "La nuera",
-     "wrong": "La prima",
-     "wrong2": "La vecina"
+     "correct": "Mi cuñada",
+     "near": "Mi nuera",
+     "wrong": "Mi prima",
+     "wrong2": "Mi vecina"
     },
     "es_de": {
-     "correct": "die Schwägerin",
-     "near": "die Schwiegertochter",
-     "wrong": "die Cousine",
-     "wrong2": "die Nachbarin"
+     "correct": "meine Schwägerin",
+     "near": "meine Schwiegertochter",
+     "wrong": "meine Cousine",
+     "wrong2": "meine Nachbarin"
     }
    },
    "themes": [
@@ -770,8 +770,8 @@
    "rank": 2,
    "kind": "vokabel",
    "anchor": {
-    "es": "[[La madrina]] le trajo un regalo al ahijado.",
-    "de": "[[Die Patin]] hat dem Patenkind ein Geschenk mitgebracht."
+    "es": "[[Mi madrina]] me trajo un regalo para mi cumpleaños.",
+    "de": "[[Meine Patin]] hat mir zu meinem Geburtstag ein Geschenk mitgebracht."
    },
    "alts": [
     {
@@ -786,16 +786,16 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "La madrina",
-     "near": "La tía",
-     "wrong": "La abuela",
-     "wrong2": "La testigo"
+     "correct": "Mi madrina",
+     "near": "Mi tía",
+     "wrong": "Mi abuela",
+     "wrong2": "Mi vecina"
     },
     "es_de": {
-     "correct": "die Patin",
-     "near": "die Tante",
-     "wrong": "die Großmutter",
-     "wrong2": "die Trauzeugin"
+     "correct": "meine Patin",
+     "near": "meine Tante",
+     "wrong": "meine Großmutter",
+     "wrong2": "meine Nachbarin"
     }
    },
    "themes": [
@@ -814,32 +814,32 @@
    "rank": 3,
    "kind": "vokabel",
    "anchor": {
-    "es": "Voy a visitar a [[la comadre]], hace días que no la veo.",
+    "es": "Voy a visitar a [[mi comadre]], hace días que no la veo.",
     "de": "Ich besuche [[die Taufpatin meines Kindes]], ich habe sie seit Tagen nicht gesehen."
    },
    "alts": [
     {
-     "es": "[[La comadre]] me avisó que la posada es el sábado.",
+     "es": "[[Mi comadre]] me avisó que la posada es el sábado.",
      "de": "[[Die Taufpatin meines Kindes]] hat mir gesagt, dass die Vorweihnachtsfeier am Samstag ist."
     },
     {
      "es": "Entre [[comadres]] se ayudan con los niños.",
-     "de": "Unter [[Taufpatinnen der Familie]] hilft man sich mit den Kindern."
+     "de": "Unter [[Müttern und Patinnen]] hilft man sich mit den Kindern."
     }
    ],
-   "note": "",
+   "note": "Mutter und Patin nennen sich gegenseitig so. In SV auch locker: gute Freundin.",
    "mc": {
     "de_es": {
-     "correct": "la comadre",
-     "near": "la madrina",
-     "wrong": "la cuñada",
-     "wrong2": "la vecina"
+     "correct": "mi comadre",
+     "near": "mi madrina",
+     "wrong": "mi cuñada",
+     "wrong2": "mi vecina"
     },
     "es_de": {
      "correct": "die Taufpatin meines Kindes",
-     "near": "die Patin des Kindes",
-     "wrong": "die Schwägerin der Familie",
-     "wrong2": "die Nachbarin von nebenan"
+     "near": "die Trauzeugin meiner Schwester",
+     "wrong": "die Schwägerin meines Mannes",
+     "wrong2": "die Nachbarin meiner Eltern"
     }
    },
    "themes": [
@@ -855,12 +855,12 @@
    "rank": 1,
    "kind": "vokabel",
    "anchor": {
-    "es": "[[El sobrino]] se queda esta semana con nosotros.",
-    "de": "[[Der Neffe]] bleibt diese Woche bei uns."
+    "es": "[[Mi sobrino]] se queda esta semana con nosotros.",
+    "de": "[[Mein Neffe]] bleibt diese Woche bei uns."
    },
    "alts": [
     {
-     "es": "Lleve esto a [[el sobrino]] de su hermana.",
+     "es": "Lleve esto [[al sobrino]] de su hermana.",
      "de": "Bringen Sie das [[dem Neffen]] Ihrer Schwester."
     },
     {
@@ -871,16 +871,16 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "El sobrino",
-     "near": "El nieto",
-     "wrong": "El primo",
-     "wrong2": "El ahijado"
+     "correct": "Mi sobrino",
+     "near": "Mi nieto",
+     "wrong": "Mi primo",
+     "wrong2": "Mi ahijado"
     },
     "es_de": {
-     "correct": "der Neffe",
-     "near": "der Enkel",
-     "wrong": "der Cousin",
-     "wrong2": "der Patensohn"
+     "correct": "mein Neffe",
+     "near": "mein Enkel",
+     "wrong": "mein Cousin",
+     "wrong2": "mein Patensohn"
     }
    },
    "themes": [
@@ -896,13 +896,13 @@
    "rank": 1,
    "kind": "vokabel",
    "anchor": {
-    "es": "[[El tío]] va a prestar la camioneta para la mudanza.",
-    "de": "[[Der Onkel]] leiht den Pickup für den Umzug."
+    "es": "[[Mi tío]] va a prestar la camioneta para la mudanza.",
+    "de": "[[Mein Onkel]] leiht den Pickup für den Umzug."
    },
    "alts": [
     {
-     "es": "Pregúntele a [[el tío]] si viene el domingo.",
-     "de": "Fragen Sie [[den Onkel]], ob er am Sonntag kommt."
+     "es": "Pregúntele [[a su tío]] si viene el domingo.",
+     "de": "Fragen Sie [[Ihren Onkel]], ob er am Sonntag kommt."
     },
     {
      "es": "[[Mi tío]] vive en Santa Ana.",
@@ -912,16 +912,16 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "El tío",
-     "near": "El padrino",
-     "wrong": "El suegro",
-     "wrong2": "El abuelo"
+     "correct": "Mi tío",
+     "near": "Mi padrino",
+     "wrong": "Mi suegro",
+     "wrong2": "Mi abuelo"
     },
     "es_de": {
-     "correct": "der Onkel",
-     "near": "der Pate",
-     "wrong": "der Schwiegervater",
-     "wrong2": "der Großvater"
+     "correct": "mein Onkel",
+     "near": "mein Pate",
+     "wrong": "mein Schwiegervater",
+     "wrong2": "mein Großvater"
     }
    },
    "themes": [
@@ -937,13 +937,13 @@
    "rank": 1,
    "kind": "vokabel",
    "anchor": {
-    "es": "[[La tía]] va a cuidar a los niños el sábado.",
-    "de": "[[Die Tante]] passt am Samstag auf die Kinder auf."
+    "es": "[[Mi tía]] va a cuidar a los niños el sábado.",
+    "de": "[[Meine Tante]] passt am Samstag auf die Kinder auf."
    },
    "alts": [
     {
-     "es": "Eso se lo voy a pedir a [[la tía]], ella cose bien.",
-     "de": "Das bitte ich [[die Tante]], sie näht gut."
+     "es": "Eso se lo voy a pedir a [[mi tía]], ella cose bien.",
+     "de": "Das bitte ich [[meine Tante]], sie näht gut."
     },
     {
      "es": "[[Mi tía]] siempre llega temprano a las fiestas.",
@@ -953,16 +953,16 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "La tía",
-     "near": "La madrina",
-     "wrong": "La abuela",
-     "wrong2": "La suegra"
+     "correct": "Mi tía",
+     "near": "Mi madrina",
+     "wrong": "Mi abuela",
+     "wrong2": "Mi suegra"
     },
     "es_de": {
-     "correct": "die Tante",
-     "near": "die Patin",
-     "wrong": "die Großmutter",
-     "wrong2": "die Schwiegermutter"
+     "correct": "meine Tante",
+     "near": "meine Patin",
+     "wrong": "meine Großmutter",
+     "wrong2": "meine Schwiegermutter"
     }
    },
    "themes": [
@@ -978,8 +978,8 @@
    "rank": 1,
    "kind": "vokabel",
    "anchor": {
-    "es": "[[El primo]] me va a ayudar con la mudanza.",
-    "de": "[[Der Cousin]] hilft mir beim Umzug."
+    "es": "[[Mi primo]] me va a ayudar con la mudanza.",
+    "de": "[[Mein Cousin]] hilft mir beim Umzug."
    },
    "alts": [
     {
@@ -994,16 +994,16 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "El primo",
-     "near": "El sobrino",
-     "wrong": "El cuñado",
-     "wrong2": "El nieto"
+     "correct": "Mi primo",
+     "near": "Mi sobrino",
+     "wrong": "Mi cuñado",
+     "wrong2": "Mi nieto"
     },
     "es_de": {
-     "correct": "der Cousin",
-     "near": "der Neffe",
-     "wrong": "der Schwager",
-     "wrong2": "der Enkel"
+     "correct": "mein Cousin",
+     "near": "mein Neffe",
+     "wrong": "mein Schwager",
+     "wrong2": "mein Enkel"
     }
    },
    "themes": [
@@ -1019,13 +1019,13 @@
    "rank": 1,
    "kind": "vokabel",
    "anchor": {
-    "es": "[[La prima]] vive cerca y pasa seguido.",
-    "de": "[[Die Cousine]] wohnt in der Nähe und kommt oft vorbei."
+    "es": "[[Mi prima]] vive cerca y pasa seguido.",
+    "de": "[[Meine Cousine]] wohnt in der Nähe und kommt oft vorbei."
    },
    "alts": [
     {
-     "es": "Me voy con [[la prima]] al mercado.",
-     "de": "Ich gehe mit [[der Cousine]] auf den Markt."
+     "es": "Me voy con [[mi prima]] al mercado.",
+     "de": "Ich gehe mit [[meiner Cousine]] auf den Markt."
     },
     {
      "es": "[[Mi prima]] y yo nos criamos juntas.",
@@ -1035,16 +1035,16 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "La prima",
-     "near": "La sobrina",
-     "wrong": "La cuñada",
-     "wrong2": "La nieta"
+     "correct": "Mi prima",
+     "near": "Mi sobrina",
+     "wrong": "Mi cuñada",
+     "wrong2": "Mi nieta"
     },
     "es_de": {
-     "correct": "die Cousine",
-     "near": "die Nichte",
-     "wrong": "die Schwägerin",
-     "wrong2": "die Enkelin"
+     "correct": "meine Cousine",
+     "near": "meine Nichte",
+     "wrong": "meine Schwägerin",
+     "wrong2": "meine Enkelin"
     }
    },
    "themes": [
@@ -1077,9 +1077,9 @@
    "mc": {
     "de_es": {
      "correct": "La boda",
-     "near": "la confirmación",
-     "wrong": "la primera comunión",
-     "wrong2": "la velación"
+     "near": "La confirmación",
+     "wrong": "La primera comunión",
+     "wrong2": "La velación"
     },
     "es_de": {
      "correct": "die Hochzeit",
@@ -1110,7 +1110,7 @@
      "de": "Bei [[der Taufe]] werden die Paten benannt."
     },
     {
-     "es": "Después de [[el bautizo]] hay almuerzo en la casa.",
+     "es": "Después [[del bautizo]] hay almuerzo en la casa.",
      "de": "Nach [[der Taufe]] gibt es zu Hause ein Mittagessen."
     }
    ],
@@ -1118,9 +1118,9 @@
    "mc": {
     "de_es": {
      "correct": "El bautizo",
-     "near": "el matrimonio",
-     "wrong": "el funeral",
-     "wrong2": "el velorio"
+     "near": "El matrimonio",
+     "wrong": "El funeral",
+     "wrong2": "El velorio"
     },
     "es_de": {
      "correct": "die Taufe",

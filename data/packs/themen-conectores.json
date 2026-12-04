@@ -73,7 +73,7 @@
      "correct": "tanto él como ella",
      "near": "ni él ni ella",
      "wrong": "o él o ella",
-     "wrong2": "solo él"
+     "wrong2": "solo ellos"
     },
     "es_de": {
      "correct": "sowohl er als auch sie",
@@ -195,8 +195,8 @@
     "de_es": {
      "correct": "ya que",
      "near": "aunque",
-     "wrong": "para que",
-     "wrong2": "hasta que"
+     "wrong": "mientras",
+     "wrong2": "pero"
     },
     "es_de": {
      "correct": "da",
@@ -442,7 +442,7 @@
      "correct": "o sea",
      "near": "o sino",
      "wrong": "por eso",
-     "wrong2": "un oso"
+     "wrong2": "oso"
     },
     "es_de": {
      "correct": "also, das heißt",
@@ -563,9 +563,9 @@
    "mc": {
     "de_es": {
      "correct": "ni siquiera",
-     "near": "siquiera",
-     "wrong": "incluso",
-     "wrong2": "apenas"
+     "near": "ni siempre",
+     "wrong": "ni sirena",
+     "wrong2": "incluso"
     },
     "es_de": {
      "correct": "nicht einmal",
@@ -817,7 +817,7 @@
      "correct": "sondern",
      "near": "aber",
      "wrong": "oder",
-     "wrong2": "Schicksal"
+     "wrong2": "sonst"
     }
    },
    "themes": [
@@ -932,7 +932,7 @@
    "mc": {
     "de_es": {
      "correct": "además",
-     "near": "también",
+     "near": "después",
      "wrong": "sin embargo",
      "wrong2": "por eso"
     },
@@ -981,7 +981,7 @@
      "correct": "deshalb",
      "near": "trotzdem",
      "wrong": "obwohl",
-     "wrong2": "Käse"
+     "wrong2": "porös"
     }
    },
    "themes": [
@@ -1063,7 +1063,7 @@
      "correct": "das heißt",
      "near": "deshalb",
      "wrong": "trotzdem",
-     "wrong2": "das ist schwach"
+     "wrong2": "immerhin"
     }
    },
    "themes": [

@@ -236,7 +236,7 @@
     "de_es": {
      "correct": "la funda",
      "near": "la sábana",
-     "wrong": "la almohada",
+     "wrong": "la fuente",
      "wrong2": "la colcha"
     },
     "es_de": {
@@ -564,9 +564,9 @@
    "mc": {
     "de_es": {
      "correct": "talla",
-     "near": "el modelo",
-     "wrong": "el color",
-     "wrong2": "la tela"
+     "near": "tela",
+     "wrong": "taza",
+     "wrong2": "tarjeta"
     },
     "es_de": {
      "correct": "die Größe",
@@ -728,9 +728,9 @@
    "mc": {
     "de_es": {
      "correct": "los zapatos",
-     "near": "los botines",
-     "wrong": "los tenis",
-     "wrong2": "los zuecos"
+     "near": "los zapotes",
+     "wrong": "los zancos",
+     "wrong2": "los zarcillos"
     },
     "es_de": {
      "correct": "die Schuhe",
@@ -770,7 +770,7 @@
     "de_es": {
      "correct": "los calcetines",
      "near": "los calzones",
-     "wrong": "los escarpines",
+     "wrong": "los calamares",
      "wrong2": "los cacharros"
     },
     "es_de": {
@@ -1018,7 +1018,7 @@
    "mc": {
     "de_es": {
      "correct": "la percha",
-     "near": "la colgadera",
+     "near": "la perrera",
      "wrong": "la varilla",
      "wrong2": "la clavija"
     },
@@ -1059,9 +1059,9 @@
    "mc": {
     "de_es": {
      "correct": "la gorra",
-     "near": "la visera",
-     "wrong": "la gorrina",
-     "wrong2": "la montera"
+     "near": "la gorrina",
+     "wrong": "la gorgona",
+     "wrong2": "la goma"
     },
     "es_de": {
      "correct": "die Kappe",
@@ -1083,7 +1083,7 @@
    "rank": 2,
    "kind": "vokabel",
    "anchor": {
-    "es": "No use tanto [[el detergente]], que si no no enjuaga bien.",
+    "es": "No use tanto [[detergente]], que si no no enjuaga bien.",
     "de": "Verwenden Sie nicht so viel [[Waschmittel]], sonst spült es nicht gut aus."
    },
    "alts": [
@@ -1099,10 +1099,10 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "el detergente",
-     "near": "el suavizante",
-     "wrong": "el jabón",
-     "wrong2": "el blanqueador"
+     "correct": "detergente",
+     "near": "suavizante",
+     "wrong": "deterioro",
+     "wrong2": "blanqueador"
     },
     "es_de": {
      "correct": "das Waschmittel",

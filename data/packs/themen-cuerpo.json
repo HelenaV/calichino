@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "pechuga",
-     "near": "el muslo",
-     "wrong": "el ala",
-     "wrong2": "el contramuslo"
+     "near": "pechera",
+     "wrong": "pimienta",
+     "wrong2": "pecera"
     },
     "es_de": {
      "correct": "Hähnchenbrust",
-     "near": "die Keule",
-     "wrong": "die Haut",
-     "wrong2": "die Füllung"
+     "near": "Keule",
+     "wrong": "Haut",
+     "wrong2": "Füllung"
     }
    },
    "themes": [
@@ -198,8 +198,8 @@
     "de_es": {
      "correct": "un puño",
      "near": "un puñetazo",
-     "wrong": "el manojo",
-     "wrong2": "el montón"
+     "wrong": "un puñal",
+     "wrong2": "un pulpo"
     },
     "es_de": {
      "correct": "eine Handvoll",
@@ -527,7 +527,7 @@
      "correct": "una cicatriz",
      "near": "una herida",
      "wrong": "una rozadura",
-     "wrong2": "una marca"
+     "wrong2": "una cicuta"
     },
     "es_de": {
      "correct": "eine Narbe",
@@ -566,7 +566,7 @@
    "mc": {
     "de_es": {
      "correct": "flacucho",
-     "near": "flaco",
+     "near": "flojo",
      "wrong": "gordo",
      "wrong2": "mamado"
     },
@@ -613,7 +613,7 @@
      "correct": "está mamado",
      "near": "está flaco",
      "wrong": "está gordo",
-     "wrong2": "está fuerte"
+     "wrong2": "está mojado"
     },
     "es_de": {
      "correct": "ist muskulös",
@@ -661,7 +661,7 @@
     },
     "es_de": {
      "correct": "Titten",
-     "near": "das Wetter",
+     "near": "Wetter",
      "wrong": "Fußball",
      "wrong2": "Politik"
     }
@@ -780,7 +780,7 @@
      "correct": "el ojo",
      "near": "el párpado",
      "wrong": "el iris",
-     "wrong2": "el globo ocular"
+     "wrong2": "el oído"
     },
     "es_de": {
      "correct": "das Auge",
@@ -824,10 +824,10 @@
      "wrong2": "la nuca"
     },
     "es_de": {
-     "correct": "das (äußere) Ohr",
+     "correct": "das Ohr",
      "near": "das Innenohr",
-     "wrong": "das Ohrläppchen",
-     "wrong2": "das Trommelfell"
+     "wrong": "das Trommelfell",
+     "wrong2": "das Auge"
     }
    },
    "themes": [
@@ -860,7 +860,7 @@
    "mc": {
     "de_es": {
      "correct": "la nariz",
-     "near": "la fosa nasal",
+     "near": "la nuca",
      "wrong": "la mejilla",
      "wrong2": "la boca"
     },
@@ -942,9 +942,9 @@
    "mc": {
     "de_es": {
      "correct": "el diente",
-     "near": "el colmillo",
-     "wrong": "el incisivo",
-     "wrong2": "el molar"
+     "near": "el dedo",
+     "wrong": "el diezmo",
+     "wrong2": "el delantal"
     },
     "es_de": {
      "correct": "der Zahn",
@@ -983,8 +983,8 @@
    "mc": {
     "de_es": {
      "correct": "el cuello",
-     "near": "el cogote",
-     "wrong": "el gaznate",
+     "near": "el cuero",
+     "wrong": "el cuenco",
      "wrong2": "el cuerno"
     },
     "es_de": {

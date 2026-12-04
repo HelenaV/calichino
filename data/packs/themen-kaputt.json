@@ -34,8 +34,8 @@
     "de_es": {
      "correct": "se arruinó",
      "near": "se arrulló",
-     "wrong": "sigue intacto",
-     "wrong2": "se reparó solo"
+     "wrong": "sigue intacta",
+     "wrong2": "se reparó sola"
     },
     "es_de": {
      "correct": "ist kaputtgegangen",
@@ -74,7 +74,7 @@
    "mc": {
     "de_es": {
      "correct": "se dañó",
-     "near": "se arruinó del todo",
+     "near": "se despertó",
      "wrong": "sigue funcionando",
      "wrong2": "se renovó"
     },
@@ -166,8 +166,8 @@
      "wrong2": "se recalentó nada más"
     },
     "es_de": {
-     "correct": "ist im Arsch (vulgär)",
-     "near": "läuft noch (vulgär: nicht)",
+     "correct": "ist im Arsch",
+     "near": "läuft noch",
      "wrong": "ist kurz ausgegangen",
      "wrong2": "ist nur heiß geworden"
     }
@@ -207,7 +207,7 @@
      "wrong2": "está sucio"
     },
     "es_de": {
-     "correct": "ist kaputt (m)",
+     "correct": "ist kaputt",
      "near": "ist noch ganz",
      "wrong": "ist nur zerkratzt",
      "wrong2": "ist nur schmutzig"
@@ -248,7 +248,7 @@
      "wrong2": "todavía servible"
     },
     "es_de": {
-     "correct": "in Stücke (zerbrochen)",
+     "correct": "in Stücke",
      "near": "nur zur Seite gekippt",
      "wrong": "kaum angerissen",
      "wrong2": "noch brauchbar"
@@ -325,9 +325,9 @@
    "mc": {
     "de_es": {
      "correct": "cayó un rayo",
-     "near": "hubo un apagón",
-     "wrong": "llovió fuerte",
-     "wrong2": "cayó un rayito de sol"
+     "near": "cayó un rayito de sol",
+     "wrong": "cayó un avión",
+     "wrong2": "cayó un árbol"
     },
     "es_de": {
      "correct": "ein Blitz hat eingeschlagen",
@@ -577,9 +577,9 @@
     },
     "es_de": {
      "correct": "hat sich verklemmt",
-     "near": "ist leicht aufgegangen",
-     "wrong": "wurde geölt",
-     "wrong2": "ist locker geblieben"
+     "near": "hat sich geöffnet",
+     "wrong": "hat sich gedreht",
+     "wrong2": "wurde geölt"
     }
    },
    "themes": [
@@ -612,8 +612,8 @@
    "mc": {
     "de_es": {
      "correct": "se rompió",
-     "near": "rebotó entero",
-     "wrong": "solo se rayó",
+     "near": "se rayó",
+     "wrong": "se secó",
      "wrong2": "quedó intacto"
     },
     "es_de": {
@@ -653,7 +653,7 @@
    "mc": {
     "de_es": {
      "correct": "se partió",
-     "near": "se dobló",
+     "near": "se pintó",
      "wrong": "quedó firme",
      "wrong2": "se marchó"
     },
@@ -694,9 +694,9 @@
    "mc": {
     "de_es": {
      "correct": "se quebró",
-     "near": "solo se astilló",
-     "wrong": "quedó entero",
-     "wrong2": "se rayó"
+     "near": "se pintó",
+     "wrong": "se secó",
+     "wrong2": "se mojó"
     },
     "es_de": {
      "correct": "ist zerbrochen",

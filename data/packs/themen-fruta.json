@@ -14,8 +14,8 @@
    "kind": "vokabel",
    "caliche": true,
    "anchor": {
-    "es": "Regáleme una docena de [[guineos]] maduros.",
-    "de": "Geben Sie mir ein Dutzend reife [[Bananen]]."
+    "es": "Regáleme una docena de [[guineos]] maduros para el pan de guineo.",
+    "de": "Geben Sie mir ein Dutzend reife [[Bananen]] für das Bananenbrot."
    },
    "alts": [
     {
@@ -246,7 +246,7 @@
     "es_de": {
      "correct": "Chayote",
      "near": "Kürbis",
-     "wrong": "grüne Bohne",
+     "wrong": "Zucchini",
      "wrong2": "Gurke"
     }
    },
@@ -286,9 +286,9 @@
     },
     "es_de": {
      "correct": "grüne Bohnen",
-     "near": "Chayoten",
-     "wrong": "Kürbisse",
-     "wrong2": "Paprika"
+     "near": "grüne Erbsen",
+     "wrong": "junge Kürbisse",
+     "wrong2": "rote Paprika"
     }
    },
    "themes": [
@@ -329,7 +329,7 @@
     "es_de": {
      "correct": "grüne Paprika",
      "near": "rote Paprika",
-     "wrong": "Chayote",
+     "wrong": "grüne Gurke",
      "wrong2": "grüne Bohne"
     }
    },
@@ -489,7 +489,7 @@
      "correct": "semilla",
      "near": "cáscara",
      "wrong": "pulpa",
-     "wrong2": "pepita"
+     "wrong2": "semana"
     },
     "es_de": {
      "correct": "Kern",
@@ -569,9 +569,9 @@
    "mc": {
     "de_es": {
      "correct": "un racimo de",
-     "near": "un manojo de",
-     "wrong": "un montón de",
-     "wrong2": "un puñado de"
+     "near": "un rasgo de",
+     "wrong": "un rincón de",
+     "wrong2": "un reloj de"
     },
     "es_de": {
      "correct": "eine Staude",

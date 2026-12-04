@@ -112,9 +112,9 @@
    "mc": {
     "de_es": {
      "correct": "gripe",
-     "near": "una alergia",
-     "wrong": "una jaqueca",
-     "wrong2": "una herida"
+     "near": "alergia",
+     "wrong": "jaqueca",
+     "wrong2": "herida"
     },
     "es_de": {
      "correct": "Erkältung",
@@ -153,9 +153,9 @@
    "mc": {
     "de_es": {
      "correct": "consulta",
-     "near": "una receta",
-     "wrong": "una cirugía",
-     "wrong2": "un análisis"
+     "near": "receta",
+     "wrong": "cirugía",
+     "wrong2": "análisis"
     },
     "es_de": {
      "correct": "Sprechstunde",
@@ -194,9 +194,9 @@
    "mc": {
     "de_es": {
      "correct": "receta",
-     "near": "la consulta",
-     "wrong": "el análisis",
-     "wrong2": "el diagnóstico"
+     "near": "consulta",
+     "wrong": "cuenta",
+     "wrong2": "recta"
     },
     "es_de": {
      "correct": "Rezept",
@@ -235,9 +235,9 @@
    "mc": {
     "de_es": {
      "correct": "pastillas",
-     "near": "jarabe",
-     "wrong": "inyecciones",
-     "wrong2": "gotas"
+     "near": "inyecciones",
+     "wrong": "gotas",
+     "wrong2": "pasteles"
     },
     "es_de": {
      "correct": "Tabletten",
@@ -277,8 +277,8 @@
     "de_es": {
      "correct": "me siento",
      "near": "me quedo",
-     "wrong": "estoy",
-     "wrong2": "ando"
+     "wrong": "me caigo",
+     "wrong2": "me sirvo"
     },
     "es_de": {
      "correct": "ich fühle mich",
@@ -358,9 +358,9 @@
    "mc": {
     "de_es": {
      "correct": "presión",
-     "near": "el pulso",
-     "wrong": "el azúcar",
-     "wrong2": "la fiebre"
+     "near": "fiebre",
+     "wrong": "tos",
+     "wrong2": "presunción"
     },
     "es_de": {
      "correct": "Blutdruck",

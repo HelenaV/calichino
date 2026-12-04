@@ -30,9 +30,9 @@
    "mc": {
     "de_es": {
      "correct": "la vela",
-     "near": "la linterna",
-     "wrong": "la lámpara",
-     "wrong2": "la antorcha"
+     "near": "la vena",
+     "wrong": "la valla",
+     "wrong2": "la ventana"
     },
     "es_de": {
      "correct": "die Kerze",
@@ -71,9 +71,9 @@
    "mc": {
     "de_es": {
      "correct": "el fósforo",
-     "near": "el encendedor",
-     "wrong": "el tizón",
-     "wrong2": "el yesquero"
+     "near": "el fósil",
+     "wrong": "el forro",
+     "wrong2": "el foro"
     },
     "es_de": {
      "correct": "das Streichholz",
@@ -259,7 +259,7 @@
    "rank": 2,
    "kind": "vokabel",
    "anchor": {
-    "es": "Si sale tanto [[el humo]], está mal la leña o el tiro.",
+    "es": "Si sale tanto [[humo]], está mal la leña o el tiro.",
     "de": "Wenn so viel [[Rauch]] rauskommt, stimmt das Holz oder der Zug nicht."
    },
    "alts": [
@@ -275,10 +275,10 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "el humo",
-     "near": "el vapor",
-     "wrong": "el hollín",
-     "wrong2": "el olor"
+     "correct": "humo",
+     "near": "vapor",
+     "wrong": "hollín",
+     "wrong2": "olor"
     },
     "es_de": {
      "correct": "der Rauch",
@@ -317,9 +317,9 @@
    "mc": {
     "de_es": {
      "correct": "el tizón",
-     "near": "el leño",
-     "wrong": "el trozo",
-     "wrong2": "el carbón"
+     "near": "el tiburón",
+     "wrong": "el timón",
+     "wrong2": "el tinaco"
     },
     "es_de": {
      "correct": "der Glutbrand",
@@ -361,9 +361,9 @@
    "mc": {
     "de_es": {
      "correct": "el quinqué",
-     "near": "el farol",
-     "wrong": "el candil",
-     "wrong2": "el mechero"
+     "near": "el quiosco",
+     "wrong": "el quincho",
+     "wrong2": "el quetzal"
     },
     "es_de": {
      "correct": "die Petroleumlampe",
@@ -443,9 +443,9 @@
    "mc": {
     "de_es": {
      "correct": "échele agua",
-     "near": "déjela arder",
-     "wrong": "cúbrala",
-     "wrong2": "sóplela"
+     "near": "échele aceite",
+     "wrong": "échele sal",
+     "wrong2": "échele flores"
     },
     "es_de": {
      "correct": "gießen Sie Wasser darauf",
@@ -566,9 +566,9 @@
    "mc": {
     "de_es": {
      "correct": "la estufa",
-     "near": "la hornilla",
-     "wrong": "la cocina",
-     "wrong2": "la plancha"
+     "near": "la estampa",
+     "wrong": "la estatua",
+     "wrong2": "la escoba"
     },
     "es_de": {
      "correct": "der Herd / Ofen",
@@ -640,7 +640,7 @@
      "de": "[[Das Feuer]] geht aus, legen Sie etwas Holz nach."
     },
     {
-     "es": "Aléjese de [[el fuego]] con esa ropa suelta.",
+     "es": "Aléjese [[del fuego]] con esa ropa suelta.",
      "de": "Bleiben Sie mit der weiten Kleidung weg von [[dem Feuer]]."
     }
    ],
@@ -732,7 +732,7 @@
      "correct": "La chispa",
      "near": "La llama",
      "wrong": "La brasa",
-     "wrong2": "La pavesa"
+     "wrong2": "La chapa"
     },
     "es_de": {
      "correct": "der Funke",
@@ -771,9 +771,9 @@
    "mc": {
     "de_es": {
      "correct": "arde",
-     "near": "humear",
-     "wrong": "apagarse",
-     "wrong2": "chispear"
+     "near": "apaga",
+     "wrong": "hierve",
+     "wrong2": "avanza"
     },
     "es_de": {
      "correct": "brennt",
@@ -812,9 +812,9 @@
    "mc": {
     "de_es": {
      "correct": "la linterna",
-     "near": "la vela",
-     "wrong": "la lámpara",
-     "wrong2": "la antorcha"
+     "near": "la lenteja",
+     "wrong": "la lancha",
+     "wrong2": "la lavadora"
     },
     "es_de": {
      "correct": "die Taschenlampe",
@@ -1108,7 +1108,7 @@
    "mc": {
     "de_es": {
      "correct": "el fogón",
-     "near": "el anafre",
+     "near": "el foco",
      "wrong": "el horno",
      "wrong2": "el asador"
     },
@@ -1149,7 +1149,7 @@
    "mc": {
     "de_es": {
      "correct": "la hornilla",
-     "near": "la estufa",
+     "near": "la hornada",
      "wrong": "la plancha",
      "wrong2": "la parrilla"
     },

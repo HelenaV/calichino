@@ -30,9 +30,9 @@
    "mc": {
     "de_es": {
      "correct": "el apagón",
-     "near": "el corte programado",
+     "near": "el apego",
      "wrong": "el bajón",
-     "wrong2": "el cortocircuito"
+     "wrong2": "el pagaré"
     },
     "es_de": {
      "correct": "der Stromausfall",
@@ -112,9 +112,9 @@
    "mc": {
     "de_es": {
      "correct": "una falla eléctrica",
-     "near": "una interrupción total",
-     "wrong": "una baja de voltaje",
-     "wrong2": "una fuga de agua"
+     "near": "una fuga de agua",
+     "wrong": "una fiesta de barrio",
+     "wrong2": "una falla de memoria"
     },
     "es_de": {
      "correct": "eine Stromstörung",
@@ -153,9 +153,9 @@
    "mc": {
     "de_es": {
      "correct": "la corriente",
-     "near": "la tensión",
-     "wrong": "la energía",
-     "wrong2": "la carga"
+     "near": "la corrida",
+     "wrong": "la corbata",
+     "wrong2": "la cortina"
     },
     "es_de": {
      "correct": "der Strom",
@@ -197,9 +197,9 @@
    "mc": {
     "de_es": {
      "correct": "la caja de breakers",
-     "near": "la centralita",
-     "wrong": "la canaleta",
-     "wrong2": "la tapa del tablero"
+     "near": "la caja de cambios",
+     "wrong": "la caja de pan",
+     "wrong2": "la caja de zapatos"
     },
     "es_de": {
      "correct": "der Sicherungskasten",
@@ -238,9 +238,9 @@
    "mc": {
     "de_es": {
      "correct": "el voltaje",
-     "near": "el amperaje",
-     "wrong": "el wattaje",
-     "wrong2": "el ciclo"
+     "near": "el vuelo",
+     "wrong": "el volante",
+     "wrong2": "el voleibol"
     },
     "es_de": {
      "correct": "die Spannung",
@@ -279,9 +279,9 @@
    "mc": {
     "de_es": {
      "correct": "de golpe",
-     "near": "poco a poco",
-     "wrong": "de antemano",
-     "wrong2": "sin aviso previo"
+     "near": "de gorra",
+     "wrong": "de gusto",
+     "wrong2": "de gala"
     },
     "es_de": {
      "correct": "schlagartig",
@@ -366,7 +366,7 @@
      "correct": "prenda la luz",
      "near": "apague la luz",
      "wrong": "deje la luz",
-     "wrong2": "cambie el foco"
+     "wrong2": "pinte la luz"
     },
     "es_de": {
      "correct": "schalten Sie das Licht ein",
@@ -530,7 +530,7 @@
     "de_es": {
      "correct": "no hay señal",
      "near": "hay buena señal",
-     "wrong": "la red está saturada",
+     "wrong": "no hay semáforo",
      "wrong2": "hay wifi"
     },
     "es_de": {
@@ -578,7 +578,7 @@
      "correct": "Guthaben aufladen",
      "near": "Guthaben prüfen",
      "wrong": "Guthaben überweisen",
-     "wrong2": "die Nummer kündigen"
+     "wrong2": "Nummer kündigen"
     }
    },
    "themes": [
@@ -652,7 +652,7 @@
    "mc": {
     "de_es": {
      "correct": "el enchufe",
-     "near": "el tomacorriente",
+     "near": "el enchilado",
      "wrong": "el interruptor",
      "wrong2": "el cable"
     },
@@ -696,7 +696,7 @@
    "mc": {
     "de_es": {
      "correct": "El tomacorriente",
-     "near": "El enchufe",
+     "near": "El tomate",
      "wrong": "El interruptor",
      "wrong2": "El alargador"
     },
@@ -736,10 +736,10 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "El interruptor",
-     "near": "El enchufe",
-     "wrong": "El tomacorriente",
-     "wrong2": "El regulador"
+     "correct": "el interruptor",
+     "near": "el enchufe",
+     "wrong": "el regulador",
+     "wrong2": "el intérprete"
     },
     "es_de": {
      "correct": "der Schalter",
@@ -843,23 +843,23 @@
    "rank": 2,
    "kind": "wendung",
    "anchor": {
-    "es": "Se le acabó [[la pila (batería)]] a la linterna.",
+    "es": "Se le acabó [[la pila]] a la linterna.",
     "de": "In der Taschenlampe ist [[die Batterie]] alle."
    },
    "alts": [
     {
-     "es": "Compre [[la pila (batería)]] del tamaño correcto.",
+     "es": "Compre [[la pila]] del tamaño correcto.",
      "de": "Kaufen Sie [[die Batterie]] in der richtigen Größe."
     },
     {
-     "es": "[[La pila (batería)]] está descargada, por eso no enciende.",
+     "es": "[[La pila]] está descargada, por eso no enciende.",
      "de": "[[Die Batterie]] ist leer, darum geht es nicht an."
     }
    ],
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "la pila (batería)",
+     "correct": "la pila",
      "near": "la celda",
      "wrong": "la recarga",
      "wrong2": "la reserva"
@@ -902,8 +902,8 @@
     "de_es": {
      "correct": "está descargado",
      "near": "está cargado",
-     "wrong": "está apagado",
-     "wrong2": "está dañado"
+     "wrong": "está pintado",
+     "wrong2": "está guardado"
     },
     "es_de": {
      "correct": "ist leer",
@@ -1048,8 +1048,8 @@
    "rank": 2,
    "kind": "wendung",
    "anchor": {
-    "es": "[[La factura de luz]] vino más alta este mes.",
-    "de": "[[Die Stromrechnung]] war diesen Monat höher."
+    "es": "Por el aire acondicionado, [[la factura de luz]] vino más alta este mes.",
+    "de": "Wegen der Klimaanlage war [[die Stromrechnung]] diesen Monat höher."
    },
    "alts": [
     {
@@ -1109,9 +1109,9 @@
    "mc": {
     "de_es": {
      "correct": "Le dio un toque",
-     "near": "Se resbaló",
-     "wrong": "Se quemó",
-     "wrong2": "Se cortó"
+     "near": "Le dio hipo",
+     "wrong": "Le dio sueño",
+     "wrong2": "Se quemó"
     },
     "es_de": {
      "correct": "hat einen Stromschlag bekommen",

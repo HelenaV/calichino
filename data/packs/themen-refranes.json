@@ -154,8 +154,8 @@
     "de_es": {
      "correct": "por bien no venga",
      "near": "por mal no acabe",
-     "wrong": "que dure para siempre",
-     "wrong2": "que no se supere"
+     "wrong": "por miedo no venga",
+     "wrong2": "por bien no tenga"
     },
     "es_de": {
      "correct": "das nicht auch Gutes bringt",
@@ -317,7 +317,7 @@
    "mc": {
     "de_es": {
      "correct": "se anda lejos",
-     "near": "se llega lejos",
+     "near": "se anda lento",
      "wrong": "se queda uno",
      "wrong2": "se pierde uno"
     },
@@ -358,9 +358,9 @@
    "mc": {
     "de_es": {
      "correct": "no muerde",
-     "near": "no ataca",
-     "wrong": "sí muerde",
-     "wrong2": "no ladra"
+     "near": "no baila",
+     "wrong": "no vuela",
+     "wrong2": "no corre"
     },
     "es_de": {
      "correct": "beißt nicht",
@@ -440,9 +440,9 @@
    "mc": {
     "de_es": {
      "correct": "con su tema",
-     "near": "con su manía",
-     "wrong": "sin su tema",
-     "wrong2": "con el de otro"
+     "near": "con su tren",
+     "wrong": "con su teja",
+     "wrong2": "con su temblor"
     },
     "es_de": {
      "correct": "mit seinem Thema",
@@ -523,7 +523,7 @@
     "de_es": {
      "correct": "no gana",
      "near": "no pierde",
-     "wrong": "sí gana",
+     "wrong": "no juega",
      "wrong2": "queda empatado"
     },
     "es_de": {
@@ -565,7 +565,7 @@
      "correct": "hay mucho trecho",
      "near": "hay poco trecho",
      "wrong": "es lo mismo",
-     "wrong2": "se queda en palabras"
+     "wrong2": "hay mucho techo"
     },
     "es_de": {
      "correct": "ist es ein weiter Weg",
@@ -910,7 +910,7 @@
   {
    "deck": "themen",
    "term": "quien mucho abarca poco aprieta",
-   "meaning": "wer zu viel auf einmal vornimmt, richtet wenig gründlich aus",
+   "meaning": "wer zu viel auf einmal will, richtet wenig aus",
    "id": "t-quien-mucho-abarca-poco-aprieta",
    "type": "Wendung",
    "rank": 4,
@@ -938,10 +938,10 @@
      "wrong2": "todo suelta"
     },
     "es_de": {
-     "correct": "drückt wenig fest / richtet wenig aus",
-     "near": "drückt ganz fest zu / richtet viel aus",
-     "wrong": "fasst kaum etwas an / lässt liegen",
-     "wrong2": "lässt alles fallen / gibt alles auf"
+     "correct": "drückt wenig fest",
+     "near": "drückt ganz fest zu",
+     "wrong": "fasst kaum etwas an",
+     "wrong2": "lässt alles fallen"
     }
    },
    "themes": [
@@ -976,13 +976,13 @@
      "correct": "pocas palabras",
      "near": "muchas palabras",
      "wrong": "ninguna explicación",
-     "wrong2": "un discurso largo"
+     "wrong2": "discurso largo"
     },
     "es_de": {
      "correct": "wenige Worte",
      "near": "viele Worte",
      "wrong": "keine Erklärung",
-     "wrong2": "ein langes Buch"
+     "wrong2": "langes Gerede"
     }
    },
    "themes": [
@@ -1102,10 +1102,10 @@
      "wrong2": "tal rama"
     },
     "es_de": {
-     "correct": "solch ein Splitter / so der Splitter",
-     "near": "solch ein ganzer Stamm / so der Stamm",
-     "wrong": "so ein völlig fremder Zweig",
-     "wrong2": "davon bleibt keine Spur"
+     "correct": "solch ein Splitter",
+     "near": "solch ein Stamm",
+     "wrong": "so ein Zweig",
+     "wrong2": "so eine Spur"
     }
    },
    "themes": [
@@ -1197,14 +1197,14 @@
   {
    "deck": "themen",
    "term": "a lo hecho, pecho",
-   "meaning": "geschehene Dinge trägt man aufrecht; nicht nachtrauern",
+   "meaning": "geschehen ist geschehen",
    "id": "t-a-lo-hecho-pecho",
    "type": "Wendung",
    "rank": 3,
    "kind": "wendung",
    "anchor": {
     "es": "Ya se rompió, no hay que llorar: a lo hecho, [[pecho]].",
-    "de": "Es ist schon zerbrochen, da hilft kein Jammern: zu dem Getanen [[die Brust]]."
+    "de": "Schon zerbrochen, nicht jammern: zu dem Getanen [[die Brust]]."
    },
    "alts": [
     {
@@ -1225,10 +1225,10 @@
      "wrong2": "huida"
     },
     "es_de": {
-     "correct": "die Brust / aufrecht tragen",
-     "near": "die Schulter / sich ducken",
-     "wrong": "die Klage / nachtrauern",
-     "wrong2": "die Flucht / weglaufen"
+     "correct": "die Brust",
+     "near": "die Schulter",
+     "wrong": "die Klage",
+     "wrong2": "die Flucht"
     }
    },
    "themes": [

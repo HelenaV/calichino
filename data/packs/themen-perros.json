@@ -30,9 +30,9 @@
    "mc": {
     "de_es": {
      "correct": "correa",
-     "near": "collar",
-     "wrong": "bozal",
-     "wrong2": "arnés"
+     "near": "jaula",
+     "wrong": "placa",
+     "wrong2": "corbata"
     },
     "es_de": {
      "correct": "Leine",
@@ -71,9 +71,9 @@
    "mc": {
     "de_es": {
      "correct": "collar",
-     "near": "correa",
-     "wrong": "placa",
-     "wrong2": "bozal"
+     "near": "bozal",
+     "wrong": "plato",
+     "wrong2": "cuello"
     },
     "es_de": {
      "correct": "Halsband",
@@ -112,9 +112,9 @@
    "mc": {
     "de_es": {
      "correct": "concentrado",
-     "near": "croquetas húmedas",
-     "wrong": "sobras",
-     "wrong2": "concentración"
+     "near": "hueso",
+     "wrong": "juguete",
+     "wrong2": "consentido"
     },
     "es_de": {
      "correct": "Trockenfutter",
@@ -154,8 +154,8 @@
     "de_es": {
      "correct": "el plato del agua",
      "near": "el plato de la comida",
-     "wrong": "el bebedero automático",
-     "wrong2": "el cubo"
+     "wrong": "el plato del almuerzo",
+     "wrong2": "el plato de la luz"
     },
     "es_de": {
      "correct": "der Wassernapf",
@@ -276,7 +276,7 @@
    "mc": {
     "de_es": {
      "correct": "cariñosa",
-     "near": "arisco",
+     "near": "arisca",
      "wrong": "independiente",
      "wrong2": "agresiva"
     },
@@ -446,9 +446,9 @@
     },
     "es_de": {
      "correct": "Gassi gehen",
-     "near": "drinnen lassen",
-     "wrong": "füttern",
-     "wrong2": "baden"
+     "near": "Futter holen",
+     "wrong": "Baden gehen",
+     "wrong2": "Zähne putzen"
     }
    },
    "themes": [
@@ -487,7 +487,7 @@
     },
     "es_de": {
      "correct": "Welpen",
-     "near": "erwachsene Hunde",
+     "near": "Rüden",
      "wrong": "Mischlinge",
      "wrong2": "Kacheln"
     }
@@ -564,7 +564,7 @@
     "de_es": {
      "correct": "pulgas y garrapatas",
      "near": "lombrices y ácaros",
-     "wrong": "pulgas nada más",
+     "wrong": "pulpos y garzas",
      "wrong2": "solo caspa"
     },
     "es_de": {
@@ -603,10 +603,10 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "¡Quieto",
-     "near": "¡Corre",
-     "wrong": "¡Ven acá ya",
-     "wrong2": "¡Salta"
+     "correct": "¡Quieto!",
+     "near": "¡Corre!",
+     "wrong": "¡Ven acá ya!",
+     "wrong2": "¡Salta!"
     },
     "es_de": {
      "correct": "Bleib",

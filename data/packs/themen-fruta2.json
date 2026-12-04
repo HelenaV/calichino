@@ -168,9 +168,9 @@
    "mc": {
     "de_es": {
      "correct": "ayote",
-     "near": "el güisquil",
-     "wrong": "el ajo",
-     "wrong2": "el plátano"
+     "near": "güisquil",
+     "wrong": "ajo",
+     "wrong2": "plátano"
     },
     "es_de": {
      "correct": "Kürbis",
@@ -212,9 +212,9 @@
    "mc": {
     "de_es": {
      "correct": "la milpa",
-     "near": "la parcela",
-     "wrong": "la siembra",
-     "wrong2": "la era"
+     "near": "la lluvia",
+     "wrong": "la milla",
+     "wrong2": "la montaña"
     },
     "es_de": {
      "correct": "das Maisfeld",
@@ -253,9 +253,9 @@
    "mc": {
     "de_es": {
      "correct": "tocino",
-     "near": "el jamón",
-     "wrong": "la carne molida",
-     "wrong2": "el queso"
+     "near": "jamón",
+     "wrong": "carne molida",
+     "wrong2": "queso"
     },
     "es_de": {
      "correct": "Speck",
@@ -298,14 +298,14 @@
    "mc": {
     "de_es": {
      "correct": "maní",
-     "near": "el pipián",
-     "wrong": "el pepitoria",
-     "wrong2": "el maíz tostado"
+     "near": "pipián",
+     "wrong": "pepitoria",
+     "wrong2": "maíz"
     },
     "es_de": {
      "correct": "Erdnüsse",
      "near": "Kürbiskerne",
-     "wrong": "gerösteter Mais",
+     "wrong": "Mais",
      "wrong2": "Sonnenblumenkerne"
     }
    },
@@ -430,7 +430,7 @@
      "correct": "agregar al pedido",
      "near": "quitar del pedido",
      "wrong": "anotar aparte",
-     "wrong2": "cancelar el pedido"
+     "wrong2": "pagar aparte"
     },
     "es_de": {
      "correct": "zur Bestellung hinzufügen",

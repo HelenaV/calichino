@@ -30,8 +30,8 @@
    "mc": {
     "de_es": {
      "correct": "advertir",
-     "near": "anunciar",
-     "wrong": "amenazar",
+     "near": "adivinar",
+     "wrong": "aplaudir",
      "wrong2": "felicitar"
     },
     "es_de": {
@@ -71,13 +71,13 @@
    "mc": {
     "de_es": {
      "correct": "arrastre",
-     "near": "empuje",
-     "wrong": "levante",
-     "wrong2": "deje"
+     "near": "arrebate",
+     "wrong": "arregle",
+     "wrong2": "abrace"
     },
     "es_de": {
-     "correct": "ziehen Sie (über den Boden)",
-     "near": "schieben Sie (über den Boden)",
+     "correct": "ziehen Sie",
+     "near": "schieben Sie",
      "wrong": "heben Sie vom Boden an",
      "wrong2": "lassen Sie einfach stehen"
     }
@@ -112,9 +112,9 @@
    "mc": {
     "de_es": {
      "correct": "arrancar",
-     "near": "extraer",
-     "wrong": "plantar",
-     "wrong2": "cortar"
+     "near": "plantar",
+     "wrong": "arrullar",
+     "wrong2": "arrear"
     },
     "es_de": {
      "correct": "ausreißen / anspringen",
@@ -194,9 +194,9 @@
    "mc": {
     "de_es": {
      "correct": "acercarse",
-     "near": "alejarse",
-     "wrong": "quedarse",
-     "wrong2": "huir"
+     "near": "acostarse",
+     "wrong": "acabarse",
+     "wrong2": "acordarse"
     },
     "es_de": {
      "correct": "sich nähern",
@@ -235,9 +235,9 @@
    "mc": {
     "de_es": {
      "correct": "alejarse",
-     "near": "acercarse",
-     "wrong": "quedarse",
-     "wrong2": "acercársele"
+     "near": "alegrarse",
+     "wrong": "acordarse",
+     "wrong2": "apiadarse"
     },
     "es_de": {
      "correct": "sich entfernen",
@@ -401,7 +401,7 @@
      "correct": "dejó de llover",
      "near": "siguió lloviendo",
      "wrong": "empezó a llover",
-     "wrong2": "escampó un momento"
+     "wrong2": "dejó de llorar"
     },
     "es_de": {
      "correct": "es hat aufgehört zu regnen",
@@ -527,7 +527,7 @@
      "wrong2": "casi fue"
     },
     "es_de": {
-     "correct": "wurde (schließlich)",
+     "correct": "wurde",
      "near": "wollte werden",
      "wrong": "hörte auf zu sein",
      "wrong2": "wäre beinahe geworden"
@@ -646,9 +646,9 @@
    "mc": {
     "de_es": {
      "correct": "pertenece",
-     "near": "corresponde",
-     "wrong": "sobra",
-     "wrong2": "falta"
+     "near": "se parece",
+     "wrong": "se acerca",
+     "wrong2": "se acuesta"
     },
     "es_de": {
      "correct": "gehört",
@@ -687,13 +687,13 @@
    "mc": {
     "de_es": {
      "correct": "le conviene",
-     "near": "le sirve",
+     "near": "le cuesta",
      "wrong": "le perjudica",
      "wrong2": "le da igual"
     },
     "es_de": {
      "correct": "es lohnt sich für Sie",
-     "near": "es nützt Ihnen",
+     "near": "es hält sich in Grenzen",
      "wrong": "es schadet Ihnen",
      "wrong2": "es ist Ihnen egal"
     }
@@ -770,9 +770,9 @@
    "mc": {
     "de_es": {
      "correct": "se enteró",
-     "near": "se dio cuenta",
-     "wrong": "lo ignoró",
-     "wrong2": "lo sospechó"
+     "near": "lo ignoró",
+     "wrong": "lo sospechó",
+     "wrong2": "se casó"
     },
     "es_de": {
      "correct": "haben erfahren",
@@ -811,9 +811,9 @@
    "mc": {
     "de_es": {
      "correct": "animar",
-     "near": "alentar",
-     "wrong": "desalentar",
-     "wrong2": "regañar"
+     "near": "anotar",
+     "wrong": "amarrar",
+     "wrong2": "ahogar"
     },
     "es_de": {
      "correct": "ermutigen",
@@ -1180,9 +1180,9 @@
    "mc": {
     "de_es": {
      "correct": "decidir",
-     "near": "dudarlo",
-     "wrong": "posponerlo",
-     "wrong2": "descifrarlo"
+     "near": "dudar",
+     "wrong": "posponer",
+     "wrong2": "descifrar"
     },
     "es_de": {
      "correct": "entscheiden",

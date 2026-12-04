@@ -13,8 +13,8 @@
    "rank": 1,
    "kind": "vokabel",
    "anchor": {
-    "es": "Salió de [[el trabajo]] a las cinco y media.",
-    "de": "Sie ist um halb sechs aus [[der Arbeit]] gekommen."
+    "es": "Está buscando [[trabajo]] desde el mes pasado.",
+    "de": "Sie sucht seit letztem Monat [[Arbeit]]."
    },
    "alts": [
     {
@@ -22,17 +22,17 @@
      "de": "[[Die Arbeit]] ist weit weg, sie verliert viel Zeit im Bus."
     },
     {
-     "es": "Está buscando [[trabajo]] desde el mes pasado.",
-     "de": "Sie sucht seit letztem Monat [[Arbeit]]."
+     "es": "Salió [[del trabajo]] a las cinco y media.",
+     "de": "Sie ist um halb sechs aus [[der Arbeit]] gekommen."
     }
    ],
    "note": "Salvadorianisch: la chamba.",
    "mc": {
     "de_es": {
-     "correct": "el trabajo",
-     "near": "el descanso",
-     "wrong": "el hogar",
-     "wrong2": "el mercado"
+     "correct": "trabajo",
+     "near": "descanso",
+     "wrong": "hogar",
+     "wrong2": "mercado"
     },
     "es_de": {
      "correct": "die Arbeit",
@@ -236,8 +236,8 @@
     "de_es": {
      "correct": "Canceló",
      "near": "Confirmó",
-     "wrong": "Pospuso",
-     "wrong2": "Anticipó"
+     "wrong": "Anticipó",
+     "wrong2": "Cantó"
     },
     "es_de": {
      "correct": "hat abgesagt",
@@ -358,9 +358,9 @@
    "mc": {
     "de_es": {
      "correct": "el contrato",
-     "near": "el acuerdo verbal",
-     "wrong": "el borrador",
-     "wrong2": "el convenio"
+     "near": "el contacto",
+     "wrong": "el contador",
+     "wrong2": "el contrapeso"
     },
     "es_de": {
      "correct": "der Vertrag",
@@ -399,9 +399,9 @@
    "mc": {
     "de_es": {
      "correct": "Renunció",
-     "near": "Pidió aumento",
-     "wrong": "Se quedó",
-     "wrong2": "Fue despedida"
+     "near": "Llegó",
+     "wrong": "Faltó",
+     "wrong2": "Volvió"
     },
     "es_de": {
      "correct": "hat gekündigt",

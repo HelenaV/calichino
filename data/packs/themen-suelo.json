@@ -154,9 +154,9 @@
     },
     "es_de": {
      "correct": "zersetzt sich",
-     "near": "bleibt frisch",
-     "wrong": "trocknet aus",
-     "wrong2": "wird hart"
+     "near": "verhärtet sich",
+     "wrong": "bleibt frisch",
+     "wrong2": "trocknet aus"
     }
    },
    "themes": [
@@ -230,9 +230,9 @@
    "mc": {
     "de_es": {
      "correct": "raíz",
-     "near": "tallo",
-     "wrong": "hoja",
-     "wrong2": "flor"
+     "near": "hoja",
+     "wrong": "flor",
+     "wrong2": "raya"
     },
     "es_de": {
      "correct": "Wurzel",
@@ -606,9 +606,9 @@
    "mc": {
     "de_es": {
      "correct": "capa",
-     "near": "surco",
-     "wrong": "montículo",
-     "wrong2": "hoyo"
+     "near": "zanja",
+     "wrong": "copa",
+     "wrong2": "capilla"
     },
     "es_de": {
      "correct": "Schicht",
@@ -1001,9 +1001,9 @@
    "mc": {
     "de_es": {
      "correct": "la piedra",
-     "near": "la roca",
-     "wrong": "la losa",
-     "wrong2": "la laja"
+     "near": "la losa",
+     "wrong": "la pierna",
+     "wrong2": "la pared"
     },
     "es_de": {
      "correct": "der Stein",
@@ -1083,9 +1083,9 @@
    "mc": {
     "de_es": {
      "correct": "la hojarasca",
-     "near": "la broza",
-     "wrong": "la maleza",
-     "wrong2": "la paja"
+     "near": "la hojalata",
+     "wrong": "la hogaza",
+     "wrong2": "la hojuela"
     },
     "es_de": {
      "correct": "das Laub",

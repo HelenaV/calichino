@@ -3,8 +3,8 @@
 @ ¡Ay, no! | Oh nein!
 Y: Wendung
 R: 1
-ES: ¡Ay, no! ; ¡Qué día más aburrido! ; ¿Cómo te fue? ; ¡Qué rico, aire fresco!
-DE: Oh nein! ; Sie kann nichts dafür ; Das ist mühsam! ; Endlich frische Luft!
+ES: ¡Ay, no! ; ¡Qué día más aburrido! ; ¡Qué bueno! ; ¡Qué rico, aire fresco!
+DE: Oh nein! ; Sie kann nichts dafür! ; Das ist mühsam! ; Endlich frische Luft!
 S: [[¡Ay, no!]] Se me olvidó la llave. || [[Oh nein!]] Ich habe den Schlüssel vergessen.
 S: [[¡Ay, no!]], ya se fue la luz otra vez. || [[Oh nein]], der Strom ist schon wieder weg.
 S: [[¡Ay, no!]] ¡Qué susto! || [[Oh nein!]] Was für ein Schreck!
@@ -12,7 +12,7 @@ S: [[¡Ay, no!]] ¡Qué susto! || [[Oh nein!]] Was für ein Schreck!
 @ ¡Qué día más aburrido! | Was für ein langweiliger Tag!
 Y: Wendung
 R: 2
-ES: ¡Qué día más aburrido! ; ¡Qué día más pesado! ; ¡Qué día más largo! ; ¡Qué día más seco!
+ES: ¡Qué día más aburrido! ; ¡Qué día más movido! ; ¡Qué día más seco! ; ¡Qué día más soleado!
 DE: Was für ein langweiliger Tag! ; Was für ein anstrengender Tag! ; Was für ein langer Tag! ; Was für ein trockener Tag!
 S: Llueve y no hay clientes. [[¡Qué día más aburrido!]] || Es regnet und es gibt keine Kunden. [[Was für ein langweiliger Tag!]]
 S: Hoy está [[bien aburrido]], no pasa nada. || Heute ist es [[total langweilig]], nichts los.
@@ -21,8 +21,8 @@ S: [[¡Qué película más aburrida!]] || [[Was für ein langweiliger Film!]]
 @ ¿Cómo te fue? | Wie war's? Wie ist es gelaufen?
 Y: Wendung
 R: 1
-ES: ¿Cómo te fue? ; ¿Cómo te sientes? ; ¿Qué te recetó? ; ¿Te dieron paleta?
-DE: Wie war's ; Wie fühlst du dich ; Was hat der Arzt gesagt ; Gab's einen Lutscher?
+ES: ¿Cómo te fue ; ¿Cómo te sientes ; ¿Qué te recetó ; ¿Te dieron paleta
+DE: Wie war's ; Wie fühlst du dich ; Was hat der Arzt gesagt ; Gab's einen Lutscher
 S: [[¿Cómo te fue]] en el médico? || [[Wie war's]] beim Arzt?
 S: ¿Y [[cómo le fue]] en el mercado hoy? || Und [[wie lief's]] heute auf dem Markt (bei Ihnen)?
 S: [[Me fue]] bien, gracias a Dios. || [[Es ist]] gut [[gelaufen]], Gott sei Dank.
@@ -39,7 +39,7 @@ S: No te [[pierdes]] de nada, estuvo aburrido. || Du [[verpasst]] nichts, es war
 @ No es culpa de ella | Sie kann nichts dafür
 Y: Wendung
 R: 2
-ES: No es culpa de ella ; Lo hizo adrede ; El pedido se retrasó por gusto ; Se lo llevó el viento
+ES: No es culpa de ella ; Lo hizo adrede ; Fue por el tráfico ; Se lo llevó el viento
 DE: Sie kann nichts dafür ; Sie hat es darauf angelegt ; Die Bestellung kam aus Jux zu spät ; Den hat der Wind verweht
 S: [[No es culpa de ella]], el pedido llegó tarde. || [[Sie kann nichts dafür]], die Bestellung kam zu spät.
 S: [[No fue mi culpa]], el vaso ya estaba rajado. || [[Das war nicht meine Schuld]], das Glas hatte schon einen Sprung.
@@ -48,7 +48,7 @@ S: ¿[[De quién es la culpa]]? || [[Wessen Schuld]] ist es?
 @ ¡Cuesta! | Das ist schwer! Es ist mühsam!
 Y: Wendung
 R: 3
-ES: ¡Cuesta! ; ¡Está difícil! ; ¡Qué pesado! ; ¡Qué fácil!
+ES: ¡Cuesta! ; ¡Cuenta! ; ¡Qué fácil! ; ¡Qué bonito!
 DE: das ist echt schwer! ; das ist kinderleicht! ; das macht Spaß! ; das kostet fünf Dollar!
 S: Aprender a conjugar, [[¡cuesta!]] || Konjugieren lernen – [[das ist echt schwer!]]
 S: Me [[cuesta]] levantarme temprano. || Es [[fällt mir schwer]], früh aufzustehen.
@@ -57,7 +57,7 @@ S: [[Cuesta bastante]] abrir este frasco. || Es ist [[ziemlich mühsam]], dieses
 @ es el colmo | das ist die Höhe
 Y: Wendung
 R: 3
-ES: es el colmo ; es el colmillo ; no es para tanto ; ya basta
+ES: ¡es el colmo! ; ¡es el colmillo! ; ¡no es para tanto! ; ¡es la colmena!
 DE: das ist die Höhe ; jetzt reicht es ; wir duschen eben im Regen ; das ist nicht so schlimm
 S: Tres días sin agua, [[¡es el colmo!]] || Drei Tage ohne Wasser – [[das ist die Höhe!]]
 S: Y para [[colmo]], se fue la luz. || Und [[zu allem Überfluss]] ist der Strom ausgefallen.
@@ -100,7 +100,7 @@ Y: Wendung
 R: 3
 T: caliche
 ES: todo galán ; todo galón ; es el colmo ; me alegra
-DE: alles super ; Oh nein! ; Sie kann nichts dafür ; Das ist mühsam!
+DE: alles super ; alles schlecht ; alles still ; alles Gala
 S: ¿Cómo estás? – [[Todo galán]], gracias. || Wie geht's? – [[Alles super]], danke.
 S: Tu casa quedó [[bien galana]]. || Dein Haus ist [[richtig schick]] geworden.
 S: ¿Cómo salió la fiesta? – [[Todo galán]]. || Wie war das Fest? – [[Alles bestens]].
@@ -110,7 +110,7 @@ Y: Wendung
 R: 2
 T: caliche
 ES: todo chivo ; todo chivato ; es el colmo ; me alegra
-DE: alles gut ; zum Glück ; Oh nein! ; alles voller Ziegen
+DE: alles gut ; zum Glück ; schlecht gelaufen ; alles voller Ziegen
 S: ¿Qué tal el viaje? – [[Todo chivo]]. || Wie war die Reise? – [[Alles bestens]].
 S: Si llega a las ocho, [[todo chivo]]. || Wenn er um acht kommt, [[alles gut]].
 S: Ya pagué la luz, [[todo chivo]]. || Ich habe den Strom bezahlt, [[alles erledigt]].
@@ -136,8 +136,8 @@ S: Todo [[salió]] mal ese día. || An dem Tag [[ging]] alles schief.
 @ una lástima | schade
 Y: Wendung
 R: 2
-ES: una lástima ; una vergüenza ; ¡Qué rico! ; ¡Gracias a Dios!
-DE: schade ; eine Schande ; Das ist mir Wurst! ; Gott sei Dank!
+ES: una lástima ; una vergüenza ; una alegría ; una maravilla
+DE: schade ; schön ; egal ; wunderbar
 S: Es [[una lástima]] que no pueda venir. || Es ist [[schade]], dass Sie nicht kommen können.
 S: [[¡Qué lástima!]] Ya no hay pupusas. || [[Wie schade!]] Es gibt keine Pupusas mehr.
 S: Sería [[una lástima]] tirar esa comida. || Es wäre [[schade]], das Essen wegzuwerfen.
@@ -166,7 +166,7 @@ S: [[Por casualidad]], ¿tiene cambio de veinte? || Haben Sie [[zufällig]] Wech
 Y: Wendung
 R: 2
 ES: ¿Y eso? ; ¿Y ahora? ; ¿Y eso qué? ; ¿Ah sí?
-DE: Wieso das denn? ; Und jetzt? ; Na und? ; Ach so, klar
+DE: Wieso das denn? ; Und jetzt? ; Na und? ; Echt jetzt?
 S: Hoy cierro temprano. – [[¿Y eso?]] || Heute mache ich früh zu. – [[Wieso das denn?]]
 S: ¿Ya no viene? [[¿Y eso?]] || Er kommt nicht mehr? [[Warum das?]]
 S: [[¿Y eso que]] no vino? || [[Wieso ist]] er denn nicht gekommen?
@@ -176,7 +176,7 @@ Y: Wendung
 R: 4
 T: latam, jugendlich
 ES: ¡Nos vidrios! ; ¡Nos vimos! ; ¡Adiós, ventanas! ; ¡Quédese!
-DE: Man sieht sich! ; Wir haben uns gesehen! ; Tschüss, Fensterscheiben! ; Bleiben Sie noch!
+DE: Man sieht sich! ; Wir haben uns gesehen! ; Tschüss, Fensterscheiben! ; Beeilen Sie sich!
 S: Bueno, me voy. [[¡Nos vidrios!]] || Gut, ich geh dann. [[Man sieht sich!]]
 S: [[¡Nos vidrios!]] el lunes. || [[Bis]] Montag [[dann!]]
 S: ¡Chao, [[nos vemos]]! || Tschüss, [[bis bald]]!
@@ -194,7 +194,7 @@ S: Dijo [[una barbaridad]]. || Er hat [[etwas Ungeheuerliches]] gesagt.
 @ Me llega visita | Ich bekomme Besuch
 Y: Wendung
 R: 3
-ES: Me llega visita ; Voy a visitar a alguien ; Se fue la visita ; Estoy solo
+ES: Me llega visita ; Me llega la cuenta ; Se fue la visita ; Estoy solo
 DE: Ich bekomme Besuch ; Ich gehe jemanden besuchen ; Der Besuch ist gerade gegangen ; Ich bin allein
 S: Hoy no puedo, [[me llega visita]]. || Heute kann ich nicht, [[ich bekomme Besuch]].
 S: El sábado [[nos llega visita]] de la capital. || Am Samstag [[bekommen wir Besuch]] aus der Hauptstadt.
@@ -214,7 +214,7 @@ N: Auch: no hay chance = keine Chance (chance maskulin).
 @ qué bueno | wie schön, wie gut
 Y: Wendung
 R: 1
-ES: Qué bueno ; qué lástima ; qué horrible ; qué tarde
+ES: Qué bueno ; Qué lástima ; Qué horrible ; Qué tarde
 DE: wie schön ; wie schade ; wie schrecklich ; wie spät
 S: [[Qué bueno]] que pudo venir. || [[Wie schön]], dass Sie kommen konnten.
 S: Le dieron el trabajo. — [[Qué bueno]], me alegra. || Sie haben ihr die Stelle gegeben. — [[Wie schön]], das freut mich.
@@ -223,8 +223,8 @@ S: [[Qué bueno]] está este café. || [[Wie gut]] dieser Kaffee ist.
 @ menos mal | zum Glück, immerhin gut
 Y: Wendung
 R: 2
-ES: Menos mal ; me alegra ; es inútil ; Qué bueno
-DE: zum Glück ; alles gut ; Oh nein! ; wirklich
+ES: Menos mal ; Qué lástima ; Mala suerte ; Menos mil
+DE: zum Glück ; alles gut ; schade nur ; wirklich
 S: [[Menos mal]] que trajo paraguas, si no se empapa. || [[Zum Glück]] haben Sie einen Schirm mitgebracht, sonst werden Sie durchnässt.
 S: No ganó mucho, pero [[menos mal]] no perdió. || Sie hat nicht viel gewonnen, aber [[immerhin]] hat sie nicht verloren.
 S: [[Menos mal]], ya llegó el bus. || [[Zum Glück]], der Bus ist da.
@@ -250,8 +250,8 @@ S: El arroz [[está bien]], no le falte sal. || Der Reis [[ist gut]], an Salz fe
 @ de verdad | wirklich, im Ernst
 Y: Wendung
 R: 1
-ES: De verdad ; me alegra ; es inútil ; de verdura
-DE: wirklich ; Oh nein! ; alles gut ; aus Gemüse
+ES: De verdad ; De mentira ; De pronto ; De verdura
+DE: wirklich ; zum Glück ; alles gut ; aus Gemüse
 S: ¿[[De verdad]] va a venir, o solo lo dijo? || Kommt sie [[wirklich]], oder hat sie es nur gesagt?
 S: [[De verdad]] no lo sabía, se lo juro. || [[Wirklich]], ich wusste es nicht, das schwöre ich.
 S: El pastel quedó bueno [[de verdad]], no es broma. || Der Kuchen ist [[wirklich]] gut geworden, das ist kein Scherz.

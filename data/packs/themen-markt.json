@@ -71,9 +71,9 @@
    "mc": {
     "de_es": {
      "correct": "¿A cómo me lo deja",
-     "near": "¿Me lo envuelve",
-     "wrong": "¿Me lo reserva",
-     "wrong2": "¿Me lo corta"
+     "near": "¿A cuándo me lo deja",
+     "wrong": "¿A dónde me lo deja",
+     "wrong2": "¿A quién me lo deja"
     },
     "es_de": {
      "correct": "Für wie viel lassen Sie es mir",
@@ -158,7 +158,7 @@
      "wrong2": "¿Me lo deja igual"
     },
     "es_de": {
-     "correct": "Geben Sie mir einen kleinen Rabatt",
+     "correct": "geben Sie mir einen kleinen Rabatt",
      "near": "geben Sie mir eine Tüte",
      "wrong": "geben Sie mir ein Bund",
      "wrong2": "lassen Sie den Preis"
@@ -235,7 +235,7 @@
    "mc": {
     "de_es": {
      "correct": "¿Algo más",
-     "near": "¿Eso es todo",
+     "near": "¿Algo menos",
      "wrong": "¿Lleva bolsa",
      "wrong2": "¿Paga ahora"
     },
@@ -281,7 +281,7 @@
      "wrong2": "¿Tiene bascula"
     },
     "es_de": {
-     "correct": "Können Sie wechseln",
+     "correct": "können Sie wechseln",
      "near": "können Sie Karte nehmen",
      "wrong": "haben Sie eine Tüte",
      "wrong2": "haben Sie eine Waage"
@@ -358,9 +358,9 @@
    "mc": {
     "de_es": {
      "correct": "le salen a",
-     "near": "le salen caras",
-     "wrong": "se las dejo",
-     "wrong2": "le rinden poco"
+     "near": "le suben a",
+     "wrong": "le salen de",
+     "wrong2": "le sirven a"
     },
     "es_de": {
      "correct": "kosten Sie",
@@ -440,9 +440,9 @@
    "mc": {
     "de_es": {
      "correct": "¡Lleve, lleve",
-     "near": "¡Pruebe, pruebe",
-     "wrong": "¡Pase, pase",
-     "wrong2": "¡Espere, espere"
+     "near": "¡Llene, llene",
+     "wrong": "¡Llueva, llueva",
+     "wrong2": "¡Lave, lave"
     },
     "es_de": {
      "correct": "Kaufen Sie, kaufen Sie",

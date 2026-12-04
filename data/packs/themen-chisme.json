@@ -95,13 +95,13 @@
    "rank": 2,
    "kind": "vokabel",
    "anchor": {
-    "es": "No le diga nada a [[el chismoso]], mañana lo sabe todo el mundo.",
-    "de": "Sagen Sie [[dem Schwätzer]] nichts, morgen weiß es die ganze Welt."
+    "es": "[[El chismoso]] siempre anda preguntando de la vida ajena.",
+    "de": "[[Der Schwätzer]] fragt immer nach dem Leben der anderen."
    },
    "alts": [
     {
-     "es": "[[El chismoso]] siempre anda preguntando de la vida ajena.",
-     "de": "[[Der Schwätzer]] fragt immer nach dem Leben der anderen."
+     "es": "No le diga nada [[al chismoso]], mañana lo sabe todo el mundo.",
+     "de": "Sagen Sie [[dem Schwätzer]] nichts, morgen weiß es die ganze Welt."
     },
     {
      "es": "No sea [[chismosa]], eso no le importa.",
@@ -244,9 +244,9 @@
     },
     "es_de": {
      "correct": "es spricht sich herum",
-     "near": "bleibt unter Verschluss",
-     "wrong": "wird rundweg bestritten",
-     "wrong2": "verliert die Stimme"
+     "near": "es verliert sich im Sand",
+     "wrong": "es wird bestritten",
+     "wrong2": "es bleibt unter Verschluss"
     }
    },
    "themes": [
@@ -279,7 +279,7 @@
    "mc": {
     "de_es": {
      "correct": "hablar a espaldas",
-     "near": "hablar en la cara",
+     "near": "hablar a gritos",
      "wrong": "quedarse callado",
      "wrong2": "escribir una nota"
     },

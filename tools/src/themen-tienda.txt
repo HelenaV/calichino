@@ -5,12 +5,12 @@ R: 2
 ES: el estante ; el mostrador ; el depósito ; el estanque
 DE: das Regal ; das Regenfass ; das Kühlfach ; das Schaufenster
 S: El arroz está en [[el estante]] de abajo. || Der Reis ist im unteren [[Regal]].
-S: ¿Me alcanza eso de [[el estante]] de arriba? || Reichen Sie mir das vom oberen [[Regal]]?
+S: ¿Me alcanza eso [[del estante]] de arriba? || Reichen Sie mir das vom oberen [[Regal]]?
 S: Ya no cabe nada en [[estos estantes]]. || In [[diese Regale]] passt nichts mehr.
 
 @ la caja (del negocio) | die Kasse
 R: 2
-ES: la caja ; la ventanilla ; la entrada ; la reja
+ES: la caja ; la casa ; la cabaña ; la entrada
 DE: die Kasse ; die Theke ; die Regalreihe ; die Eingangstür
 S: Pague en [[la caja]] de allá, esta está cerrada. || Zahlen Sie an [[der Kasse]] dort hinten, diese ist geschlossen.
 S: Hay una fila larga en [[la caja]]. || An [[der Kasse]] steht eine lange Schlange.
@@ -20,7 +20,7 @@ S: ¿Esta [[caja]] acepta tarjeta? || Nimmt [[diese Kasse]] Karte?
 R: 2
 ES: el cajero ; el gerente ; el bodeguero ; el vigilante
 DE: der Kassierer ; der Filialleiter ; der Lagerist ; der Aufseher
-S: Pregúntele [[el cajero]] si tienen cambio de veinte. || Fragen Sie [[den Kassierer]], ob sie auf zwanzig wechseln können.
+S: Ahí está [[el cajero]]: pregúntele si tienen cambio de veinte. || Dort ist [[der Kassierer]]: Fragen Sie, ob sie auf zwanzig wechseln können.
 S: [[La cajera]] le va a pedir el DUI si paga con cheque. || [[Die Kassiererin]] wird den Ausweis verlangen, wenn Sie mit Scheck zahlen.
 S: Había un solo [[cajero]] y una fila enorme. || Es gab nur einen [[Kassierer]] und eine riesige Schlange.
 N: el DUI = der salvadorianische Ausweis.
@@ -69,7 +69,7 @@ S: Se [[probó]] tres pares y se quedó con los negros. || Sie [[hat]] drei Paar
 
 @ el probador | die Umkleidekabine
 R: 3
-ES: el probador ; el cubículo ; el pasillo ; el almacén
+ES: el probador ; el protector ; el pasillo ; el almacén
 DE: die Umkleide ; die Kasse ; die Theke ; die Lagerkammer
 S: [[El probador]] está ocupado, espere tantito. || [[Die Umkleide]] ist besetzt, warten Sie einen Moment.
 S: Lleve solo tres prendas [[al probador]]. || Nehmen Sie nur drei Teile mit [[in die Umkleide]].
@@ -78,16 +78,16 @@ N: tantito = ein kleines Weilchen.
 
 @ cambiar | umtauschen (Ware)
 R: 2
-ES: lo puedo cambiar ; lo tengo que dejar ; lo puedo devolver sin cambio ; lo puedo reservar
+ES: Lo puedo cambiar ; Lo tengo que dejar ; Lo puedo devolver sin cambio ; Lo puedo reservar
 DE: ich kann es umtauschen ; ich muss es behalten ; ich bekomme nur Geld zurück ; ich kann es zurücklegen
-S: ¿[[lo puedo cambiar]] si no le queda a ella? || Kann ich es [[umtauschen]], wenn es ihr nicht passt?
+S: ¿[[Lo puedo cambiar]] si no le queda a ella? || Kann ich es [[umtauschen]], wenn es ihr nicht passt?
 S: Solo se [[cambia]] con el comprobante y dentro de ocho días. || [[Umtausch]] nur mit Beleg und innerhalb von acht Tagen.
 S: [[Cambié]] la blusa blanca por una azul. || Ich [[habe]] die weiße Bluse gegen eine blaue [[umgetauscht]].
 
 @ devolver el dinero | das Geld zurückerstatten
 Y: Wendung
 R: 3
-ES: le devuelven el dinero ; se lo cambian ; se lo reparan ; se lo reservan
+ES: le devuelven el dinero ; le regalan flores ; le dejan el recibo ; se lo reparan
 DE: sie erstatten Ihnen das Geld ; tauschen sie es um ; reparieren sie es ; legen sie es zurück
 S: Si sale defectuoso, [[le devuelven el dinero]]. || Wenn es fehlerhaft ist, [[erstatten sie Ihnen das Geld]].
 S: En esta tienda no [[devuelven el dinero]], solo cambian el producto. || In diesem Laden [[erstatten sie das Geld]] nicht, sie tauschen nur die Ware um.
@@ -113,7 +113,7 @@ S: ¿Tiene precio [[por mayor]] a partir de una docena? || Gibt es einen [[Groß
 @ al detalle | einzeln, im Einzelhandel
 Y: Wendung
 R: 3
-ES: al detalle ; por mayor ; por caja ; a granel
+ES: al detalle ; por mayor ; por caja ; al desastre
 DE: im Einzelhandel / einzeln ; im großen Großhandel ; ganze Kisten auf einmal ; lose nach dem Gewicht
 S: Aquí se vende [[al detalle]], no por caja. || Hier wird [[einzeln]] verkauft, nicht kistenweise.
 S: El precio [[al detalle]] es más alto que por mayor. || Der [[Einzelhandelspreis]] ist höher als im Großen.
@@ -156,7 +156,7 @@ S: Se le cayó [[la etiqueta]], pregunte en la caja. || [[Das Etikett]] ist abge
 @ la fecha de vencimiento | das Ablaufdatum, das Haltbarkeitsdatum
 Y: Wendung
 R: 2
-ES: la fecha de vencimiento ; la fecha de empaque ; la tanda ; la procedencia
+ES: la fecha de vencimiento ; la fecha de nacimiento ; la tanda ; la procedencia
 DE: das Ablaufdatum ; das Herstelldatum ; das Chargenfeld ; das Herkunftsmerkmal
 S: Revise [[la fecha de vencimiento]] antes de llevar la leche. || Prüfen Sie [[das Ablaufdatum]], bevor Sie die Milch mitnehmen.
 S: Esta lata ya pasó [[la fecha de vencimiento]], no la compre. || Bei dieser Dose ist [[das Haltbarkeitsdatum]] vorbei, kaufen Sie sie nicht.
@@ -210,13 +210,13 @@ R: 2
 ES: El supermercado ; El minisúper ; El mercado ; El mayoreo
 DE: der Supermarkt ; der kleine Laden ; der Markt ; der Wochenmarkt
 S: [[El supermercado]] cierra a las nueve, la pulpería no. || [[Der Supermarkt]] schließt um neun, der kleine Laden nicht.
-S: Voy el sábado a [[el supermercado]], que hay más oferta. || Am Samstag gehe ich in [[den Supermarkt]], da gibt es mehr Angebote.
+S: Voy el sábado [[al supermercado]], que hay más oferta. || Am Samstag gehe ich in [[den Supermarkt]], da gibt es mehr Angebote.
 S: En [[el supermercado]] se paga en caja, no se regatea. || Im [[Supermarkt]] zahlt man an der Kasse, man feilscht nicht.
 
 @ está vencido | ist abgelaufen
 Y: Wendung
 R: 2
-ES: está vencido ; está fresco ; está en oferta ; está por vencer
+ES: está vencido ; está fresco ; está en oferta ; está por venir
 DE: ist abgelaufen ; ist noch frisch ; ist im Angebot ; läuft bald ab
 S: Este yogur [[está vencido]], no lo tome. || Dieser Joghurt [[ist abgelaufen]], essen Sie ihn nicht.
 S: No lleve medicina que [[esté vencida]]. || Nehmen Sie keine Medizin mit, die [[abgelaufen ist]].
@@ -234,7 +234,7 @@ S: Esta [[marca]] rinde más que la barata. || Diese [[Marke]] reicht länger al
 Y: Wendung
 R: 3
 ES: pagar al contado ; pagar en cuotas ; pagar con tarjeta ; dejar un adelanto
-DE: auf einmal zahlen ; in Raten zahlen ; mit Karte zahlen ; eine Anzahlung lassen
+DE: auf einmal zahlen ; in Raten zahlen ; mit Karte zahlen ; mit Gutschein zahlen
 S: No tengo para [[pagar al contado]], ¿se puede a cuotas? || Ich kann nicht [[auf einmal zahlen]], geht es in Raten?
 S: Si [[paga al contado]], le hacen un descuento. || Wenn Sie [[auf einmal zahlen]], machen sie Ihnen einen Nachlass.
 S: [[Pague al contado]], las cuotas le salen más caras. || [[Zahlen Sie auf einmal]], die Raten kommen Sie teurer.

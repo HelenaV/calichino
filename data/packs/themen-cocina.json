@@ -71,8 +71,8 @@
    "mc": {
     "de_es": {
      "correct": "la cacerola",
-     "near": "la olla",
-     "wrong": "la sartén",
+     "near": "la cascada",
+     "wrong": "la cartera",
      "wrong2": "la fuente"
     },
     "es_de": {
@@ -113,7 +113,7 @@
     "de_es": {
      "correct": "la tapa",
      "near": "la base",
-     "wrong": "la asa",
+     "wrong": "la tapia",
      "wrong2": "la orilla"
     },
     "es_de": {
@@ -363,7 +363,7 @@
      "wrong2": "Déjelo entero"
     },
     "es_de": {
-     "correct": "Schneiden Sie es in Scheiben",
+     "correct": "schneiden Sie sie in Scheiben",
      "near": "schneiden Sie sie in Würfel",
      "wrong": "zerdrücken Sie sie",
      "wrong2": "lassen Sie sie ganz"
@@ -423,7 +423,7 @@
    "rank": 2,
    "kind": "vokabel",
    "anchor": {
-    "es": "[[revuelva la sopa]] para que no se pegue.",
+    "es": "[[Revuelva la sopa]] para que no se pegue.",
     "de": "[[Rühren Sie die Suppe um]], damit sie nicht ansetzt."
    },
    "alts": [
@@ -439,10 +439,10 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "revuelva la sopa",
-     "near": "deje quieta la sopa",
-     "wrong": "cubra la sopa",
-     "wrong2": "pruebe la sopa"
+     "correct": "Revuelva la sopa",
+     "near": "Deje quieta la sopa",
+     "wrong": "Cubra la sopa",
+     "wrong2": "Pruebe la sopa"
     },
     "es_de": {
      "correct": "rühren Sie die Suppe um",
@@ -464,7 +464,7 @@
    "rank": 3,
    "kind": "vokabel",
    "anchor": {
-    "es": "[[escurra el frijol]] antes de sofreírlo.",
+    "es": "[[Escurra el frijol]] antes de sofreírlo.",
     "de": "[[Lassen Sie die Bohnen abtropfen]], bevor Sie sie anbraten."
    },
    "alts": [
@@ -480,10 +480,10 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "escurra el frijol",
-     "near": "enjuague el frijol",
-     "wrong": "cueza el frijol",
-     "wrong2": "mache el frijol"
+     "correct": "Escurra el frijol",
+     "near": "Enjuague el frijol",
+     "wrong": "Cueza el frijol",
+     "wrong2": "Mache el frijol"
     },
     "es_de": {
      "correct": "lassen Sie die Bohnen abtropfen",
@@ -523,7 +523,7 @@
     "de_es": {
      "correct": "sofría la cebolla",
      "near": "hierva la cebolla",
-     "wrong": "fría la cebolla cruda",
+     "wrong": "sirva la cebolla",
      "wrong2": "deje cruda la cebolla"
     },
     "es_de": {
@@ -567,9 +567,9 @@
    "mc": {
     "de_es": {
      "correct": "el recaudo",
-     "near": "el caldo",
-     "wrong": "el adobo",
-     "wrong2": "el aliño"
+     "near": "el recado",
+     "wrong": "el recibo",
+     "wrong2": "el recuerdo"
     },
     "es_de": {
      "correct": "die Würzbasis",
@@ -854,7 +854,7 @@
    "mc": {
     "de_es": {
      "correct": "la taza",
-     "near": "la jícara",
+     "near": "la tasa",
      "wrong": "la jarra",
      "wrong2": "la botella"
     },
@@ -896,7 +896,7 @@
     "de_es": {
      "correct": "Fría el huevo",
      "near": "Hierva el huevo",
-     "wrong": "Asa el huevo",
+     "wrong": "Ase el huevo",
      "wrong2": "Deje crudo el huevo"
     },
     "es_de": {

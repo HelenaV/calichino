@@ -280,9 +280,9 @@
    "mc": {
     "de_es": {
      "correct": "está pendiente",
-     "near": "está alerta",
-     "wrong": "está distraído",
-     "wrong2": "está dormido"
+     "near": "está distraída",
+     "wrong": "está dormida",
+     "wrong2": "está harta"
     },
     "es_de": {
      "correct": "passt auf",
@@ -323,7 +323,7 @@
      "correct": "guardián",
      "near": "pastor",
      "wrong": "cazador",
-     "wrong2": "de compañía"
+     "wrong2": "compañero"
     },
     "es_de": {
      "correct": "Wachhund",
@@ -736,9 +736,9 @@
    "mc": {
     "de_es": {
      "correct": "hocico",
-     "near": "nariz",
-     "wrong": "belfos",
-     "wrong2": "dentadura"
+     "near": "hueso",
+     "wrong": "hombro",
+     "wrong2": "bozal"
     },
     "es_de": {
      "correct": "Schnauze",
@@ -777,9 +777,9 @@
    "mc": {
     "de_es": {
      "correct": "cola",
-     "near": "rabo",
-     "wrong": "orejas",
-     "wrong2": "pelaje"
+     "near": "oreja",
+     "wrong": "pata",
+     "wrong2": "cabeza"
     },
     "es_de": {
      "correct": "Schwanz",
@@ -859,9 +859,9 @@
    "mc": {
     "de_es": {
      "correct": "anda jugando",
-     "near": "anda correteando",
-     "wrong": "anda durmiendo",
-     "wrong2": "anda escondido"
+     "near": "anda durmiendo",
+     "wrong": "anda escondido",
+     "wrong2": "anda cocinando"
     },
     "es_de": {
      "correct": "tollt herum",
@@ -982,9 +982,9 @@
    "mc": {
     "de_es": {
      "correct": "cruzar",
-     "near": "aparear",
-     "wrong": "separar",
-     "wrong2": "vacunar"
+     "near": "curar",
+     "wrong": "cobrar",
+     "wrong2": "cuidar"
     },
     "es_de": {
      "correct": "decken lassen",

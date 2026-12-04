@@ -18,17 +18,17 @@ S: Vinieron todos [[los cuñados]] a la fiesta. || Alle [[Schwäger]] sind zum F
 
 @ el yerno | der Schwiegersohn (nuera: Schwiegertochter)
 R: 3
-ES: El yerno ; El cuñado ; El suegro ; El vecino
-DE: der Schwiegersohn ; der Schwager ; der Schwiegervater ; der Nachbar
-S: [[El yerno]] le ayuda con las reparaciones de la casa. || [[Der Schwiegersohn]] hilft ihm bei den Reparaturen am Haus.
-S: [[La nuera]] cocinó toda la comida de la fiesta. || [[Die Schwiegertochter]] hat das ganze Essen für das Fest gekocht.
-S: Quedó contenta con [[su nuera]], dice que es muy atenta. || Sie ist zufrieden mit [[ihrer Schwiegertochter]], sie sagt, sie sei sehr aufmerksam.
+ES: Mi yerno ; Mi cuñado ; Mi suegro ; Mi vecino
+DE: mein Schwiegersohn ; mein Schwager ; mein Schwiegervater ; mein Nachbar
+S: [[Mi yerno]] me ayuda con las reparaciones de la casa. || [[Mein Schwiegersohn]] hilft mir bei den Reparaturen am Haus.
+S: [[Mi yerno]] cocinó toda la comida de la fiesta. || [[Mein Schwiegersohn]] hat das ganze Essen für das Fest gekocht.
+S: Quedó contento con [[su yerno]], dice que es muy trabajador. || Er ist zufrieden mit [[seinem Schwiegersohn]], er sagt, er sei sehr fleißig.
 
 @ el nieto | der Enkel (nieta: Enkelin)
 R: 2
-ES: El nieto ; El sobrino ; El primo ; El ahijado
-DE: der Enkel ; der Neffe ; der Cousin ; der Patensohn
-S: [[El nieto]] se queda aquí los fines de semana. || [[Der Enkel]] bleibt am Wochenende hier.
+ES: Mi nieto ; Mi sobrino ; Mi primo ; Mi ahijado
+DE: mein Enkel ; mein Neffe ; mein Cousin ; mein Patensohn
+S: [[Mi nieto]] se queda aquí los fines de semana. || [[Mein Enkel]] bleibt am Wochenende hier.
 S: [[Mi nieta]] ya va a primer grado. || [[Meine Enkelin]] geht schon in die erste Klasse.
 S: Extraña mucho a [[sus nietos]] que viven lejos. || Sie vermisst [[ihre Enkel]] sehr, die weit weg wohnen.
 
@@ -36,26 +36,27 @@ S: Extraña mucho a [[sus nietos]] que viven lejos. || Sie vermisst [[ihre Enkel
 R: 3
 ES: El ahijado ; El nieto ; El sobrino ; El primo
 DE: der Patensohn ; der Enkel ; der Neffe ; der Cousin
-S: Le trajo un regalito a [[el ahijado]] para el cumpleaños. || Sie hat [[ihrem Patensohn]] ein kleines Geschenk zum Geburtstag mitgebracht.
-S: Soy madrina de [[esa ahijada]] desde que la bautizaron. || Ich bin die Patin [[dieser Patentochter]], seit sie getauft wurde.
 S: Los padrinos tienen que estar presentes, no solo [[el ahijado]]. || Die Paten müssen dasein, nicht nur [[der Patensohn]].
+S: Soy madrina de [[esa ahijada]] desde que la bautizaron. || Ich bin die Patin [[dieser Patentochter]], seit sie getauft wurde.
+S: Le trajo un regalito [[al ahijado]] para el cumpleaños. || Sie hat [[ihrem Patensohn]] ein kleines Geschenk zum Geburtstag mitgebracht.
 
 @ el padrino | der Pate (madrina: Patin)
 R: 2
-ES: El padrino ; El tío ; El suegro ; El vecino
-DE: der Pate ; der Onkel ; der Schwiegervater ; der Nachbar
-S: [[El padrino]] le pagó los estudios un tiempo. || [[Der Pate]] hat ihr eine Zeit lang die Schule bezahlt.
+ES: padrino ; tío ; suegro ; vecino
+DE: Pate ; Onkel ; Schwiegervater ; Nachbar
+S: Su [[padrino]] le pagó los estudios un tiempo. || Ihr [[Pate]] hat ihr eine Zeit lang die Ausbildung bezahlt.
 S: Inviten a [[la madrina]], si no se va a sentir mal. || Laden Sie [[die Patin]] ein, sonst ist sie beleidigt.
 S: [[Los padrinos]] del niño vienen el sábado de visita. || [[Die Paten]] des Kindes kommen am Samstag zu Besuch.
 
 @ el compadre | der Taufpate meines Kindes / der Vater meines Patenkinds
 R: 3
 T: latam
-ES: El compadre ; El padrino ; El cuñado ; El vecino
-DE: der Taufpate meines Kindes ; der Pate des Kindes ; der Schwager der Familie ; der Nachbar von nebenan
-S: [[El compadre]] me avisó que ya está el maíz. || [[Der Taufpate meines Kindes]] hat mir Bescheid gesagt, dass der Mais schon da ist.
+ES: Mi compadre ; Mi padrino ; Mi cuñado ; Mi vecino
+DE: der Taufpate meines Kindes ; der Trauzeuge meines Bruders ; der Schwager meiner Frau ; der Nachbar meiner Eltern
+S: [[Mi compadre]] me avisó que ya está el maíz. || [[Der Taufpate meines Kindes]] hat mir Bescheid gesagt, dass der Mais schon da ist.
 S: Voy a visitar a [[mi compadre]], está en casa hoy. || Ich besuche [[den Taufpaten meines Kindes]], er ist heute zu Hause.
-S: Entre [[compadres]] se ayudan cuando hay un apuro. || Unter [[Taufpaten der Familie]] hilft man sich, wenn es eng wird.
+S: Entre [[compadres]] se ayudan cuando hay un apuro. || Unter [[Eltern und Paten]] hilft man sich, wenn es eng wird.
+N: Eltern und Pate nennen sich gegenseitig so. In SV auch locker: Kumpel.
 
 @ el cumpleaños | der Geburtstag
 R: 1
@@ -68,7 +69,7 @@ N: Immer Singular, auch als Fest.
 
 @ la Navidad | Weihnachten
 R: 1
-ES: la Navidad ; la Pascua ; la Nochebuena ; la Cuaresma
+ES: la Navidad ; la Pascua ; la Cuaresma ; la Natación
 DE: Weihnachten ; Ostern ; Silvester ; Allerheiligen
 S: En [[la Navidad]] se reúne toda la familia. || Zu [[Weihnachten]] kommt die ganze Familie zusammen.
 S: ¿Se queda aquí [[la Navidad]] o se va al pueblo? || Bleiben Sie [[Weihnachten]] hier, oder fahren Sie in den Heimatort?
@@ -98,7 +99,7 @@ S: En el cumpleaños no puede faltar [[la piñata]]. || Beim Geburtstag darf [[d
 Y: Wendung
 R: 3
 T: latam
-ES: las fiestas patronales ; las ferias del pueblo ; las fiestas del barrio ; las kermeses
+ES: las fiestas patronales ; las posadas ; las kermeses ; las fiestas de cumpleaños
 DE: das Patronatsfest ; das Stadtfest ; das Erntedankfest ; das Kirchweihfest
 S: En agosto son [[las fiestas patronales]] del pueblo. || Im August ist [[das Patronatsfest]] im Ort.
 S: Para [[las fiestas patronales]] viene mucha gente de afuera. || Zum [[Patronatsfest]] kommen viele Leute von auswärts.
@@ -111,13 +112,13 @@ ES: el palo encebado ; el palo volador ; el palo de mayo ; el trapecio
 DE: der geschmierte Kletterbaum ; der geschmierte Maibaum ; der hohe Kletterstamm ; der hohe Festbaum
 S: Nadie pudo subir [[el palo encebado]] este año. || Dieses Jahr hat niemand [[den geschmierten Kletterbaum]] erklettert.
 S: En las fiestas ponen [[el palo encebado]] en la plaza. || Beim Fest stellen sie [[den geschmierten Kletterbaum]] auf den Platz.
-S: El premio está arriba de [[el palo encebado]]. || Der Preis hängt oben an [[dem geschmierten Kletterbaum]].
+S: El premio está arriba [[del palo encebado]]. || Der Preis hängt oben an [[dem geschmierten Kletterbaum]].
 N: Hoher, mit Fett oder Seife glatt gemachter Stamm, oben ein Preis.
 
 @ festear | feiern, ein Fest geben / begehen
 R: 3
 T: latam
-ES: Festejamos en casa ; Festejamos en el salón ; Festejamos en el restaurante ; Festejamos en el volcán
+ES: Festejamos en casa ; Fregamos en casa ; Dormimos en casa ; Pagamos en casa
 DE: Wir feiern zu Hause ; Wir feiern im Saal ; Wir feiern im Restaurant ; Wir feiern im Vulkan
 S: [[Festejamos en casa]] el cumpleaños, nada grande. || Wir [[feiern zu Hause]] den Geburtstag, nichts Großes.
 S: ¿Dónde van a [[festear]] el Año Nuevo? || Wo werden Sie das neue Jahr [[feiern]]?
@@ -134,88 +135,89 @@ S: ¿[[De parte de]] quién pregunta? || [[Von wem]] fragen Sie / in wessen Auft
 
 @ el suegro | der Schwiegervater
 R: 1
-ES: El suegro ; el cuñado ; el yerno ; el vecino
-DE: der Schwiegervater ; der Schwager ; der Schwiegersohn ; der Nachbar
-S: [[El suegro]] vive cerca y pasa casi todos los días. || [[Der Schwiegervater]] wohnt in der Nähe und kommt fast jeden Tag vorbei.
+ES: Mi suegro ; Mi cuñado ; Mi yerno ; Mi vecino
+DE: mein Schwiegervater ; mein Schwager ; mein Schwiegersohn ; mein Nachbar
+S: [[Mi suegro]] vive cerca y pasa casi todos los días. || [[Mein Schwiegervater]] wohnt in der Nähe und kommt fast jeden Tag vorbei.
 S: Mi [[suegro]] me prestó la camioneta. || Mein [[Schwiegervater]] hat mir den Pickup geliehen.
-S: ¿Se lleva bien con [[el suegro]]? || Verstehen Sie sich gut mit [[dem Schwiegervater]]?
+S: ¿Se lleva bien con [[su suegro]]? || Verstehen Sie sich gut mit [[Ihrem Schwiegervater]]?
 
 @ la nuera | die Schwiegertochter
 R: 2
-ES: La nuera ; La cuñada ; La suegra ; La vecina
-DE: die Schwiegertochter ; die Schwägerin ; die Schwiegermutter ; die Nachbarin
-S: [[La nuera]] llegó temprano a ayudar con la comida. || [[Die Schwiegertochter]] kam früh, um bei dem Essen zu helfen.
+ES: Mi nuera ; Mi cuñada ; Mi suegra ; Mi vecina
+DE: meine Schwiegertochter ; meine Schwägerin ; meine Schwiegermutter ; meine Nachbarin
+S: [[Mi nuera]] llegó temprano a ayudar con la comida. || [[Meine Schwiegertochter]] kam früh, um beim Essen zu helfen.
 S: Él habla muy bien de [[su nuera]]. || Er spricht sehr gut von [[seiner Schwiegertochter]].
-S: [[La nuera]] y el yerno se turnan para llevar a los suegros. || [[Die Schwiegertochter]] und der Schwiegersohn wechseln sich ab, die Schwiegereltern zu fahren.
+S: [[Mi nuera]] y mi yerno se turnan para llevarme al médico. || [[Meine Schwiegertochter]] und mein Schwiegersohn wechseln sich ab, mich zum Arzt zu fahren.
 
 @ la cuñada | die Schwägerin
 R: 1
-ES: La cuñada ; La nuera ; La prima ; La vecina
-DE: die Schwägerin ; die Schwiegertochter ; die Cousine ; die Nachbarin
-S: [[La cuñada]] va a traer el pastel. || [[Die Schwägerin]] bringt den Kuchen mit.
-S: Me llevo mejor con [[la cuñada]] que con el cuñado. || Mit [[der Schwägerin]] verstehe ich mich besser als mit dem Schwager.
+ES: Mi cuñada ; Mi nuera ; Mi prima ; Mi vecina
+DE: meine Schwägerin ; meine Schwiegertochter ; meine Cousine ; meine Nachbarin
+S: [[Mi cuñada]] va a traer el pastel. || [[Meine Schwägerin]] bringt den Kuchen mit.
+S: Me llevo mejor con [[mi cuñada]] que con mi cuñado. || Mit [[meiner Schwägerin]] verstehe ich mich besser als mit meinem Schwager.
 S: ¿Viene [[su cuñada]] a la posada? || Kommt [[Ihre Schwägerin]] zur Posada?
 
 @ la madrina | die Patin, die Patentante
 R: 2
-ES: La madrina ; La tía ; La abuela ; La testigo
-DE: die Patin ; die Tante ; die Großmutter ; die Trauzeugin
-S: [[La madrina]] le trajo un regalo al ahijado. || [[Die Patin]] hat dem Patenkind ein Geschenk mitgebracht.
+ES: Mi madrina ; Mi tía ; Mi abuela ; Mi vecina
+DE: meine Patin ; meine Tante ; meine Großmutter ; meine Nachbarin
+S: [[Mi madrina]] me trajo un regalo para mi cumpleaños. || [[Meine Patin]] hat mir zu meinem Geburtstag ein Geschenk mitgebracht.
 S: En el bautizo tiene que estar [[la madrina]]. || Bei der Taufe muss [[die Patin]] dabei sein.
 S: Le pedí a mi hermana que fuera [[madrina]] de la niña. || Ich habe meine Schwester gebeten, [[Patin]] des Mädchens zu sein.
 
 @ la comadre | die Taufpatin meines Kindes / die Mutter meines Patenkinds
 R: 3
 T: latam
-ES: la comadre ; la madrina ; la cuñada ; la vecina
-DE: die Taufpatin meines Kindes ; die Patin des Kindes ; die Schwägerin der Familie ; die Nachbarin von nebenan
-S: Voy a visitar a [[la comadre]], hace días que no la veo. || Ich besuche [[die Taufpatin meines Kindes]], ich habe sie seit Tagen nicht gesehen.
-S: [[La comadre]] me avisó que la posada es el sábado. || [[Die Taufpatin meines Kindes]] hat mir gesagt, dass die Vorweihnachtsfeier am Samstag ist.
-S: Entre [[comadres]] se ayudan con los niños. || Unter [[Taufpatinnen der Familie]] hilft man sich mit den Kindern.
+ES: mi comadre ; mi madrina ; mi cuñada ; mi vecina
+DE: die Taufpatin meines Kindes ; die Trauzeugin meiner Schwester ; die Schwägerin meines Mannes ; die Nachbarin meiner Eltern
+S: Voy a visitar a [[mi comadre]], hace días que no la veo. || Ich besuche [[die Taufpatin meines Kindes]], ich habe sie seit Tagen nicht gesehen.
+S: [[Mi comadre]] me avisó que la posada es el sábado. || [[Die Taufpatin meines Kindes]] hat mir gesagt, dass die Vorweihnachtsfeier am Samstag ist.
+S: Entre [[comadres]] se ayudan con los niños. || Unter [[Müttern und Patinnen]] hilft man sich mit den Kindern.
+N: Mutter und Patin nennen sich gegenseitig so. In SV auch locker: gute Freundin.
 
 @ el sobrino | der Neffe
 R: 1
-ES: El sobrino ; El nieto ; El primo ; El ahijado
-DE: der Neffe ; der Enkel ; der Cousin ; der Patensohn
-S: [[El sobrino]] se queda esta semana con nosotros. || [[Der Neffe]] bleibt diese Woche bei uns.
-S: Lleve esto a [[el sobrino]] de su hermana. || Bringen Sie das [[dem Neffen]] Ihrer Schwester.
+ES: Mi sobrino ; Mi nieto ; Mi primo ; Mi ahijado
+DE: mein Neffe ; mein Enkel ; mein Cousin ; mein Patensohn
+S: [[Mi sobrino]] se queda esta semana con nosotros. || [[Mein Neffe]] bleibt diese Woche bei uns.
+S: Lleve esto [[al sobrino]] de su hermana. || Bringen Sie das [[dem Neffen]] Ihrer Schwester.
 S: [[Mi sobrino]] ya tiene diez años. || [[Mein Neffe]] ist schon zehn.
 
 @ el tío | der Onkel
 R: 1
-ES: El tío ; El padrino ; El suegro ; El abuelo
-DE: der Onkel ; der Pate ; der Schwiegervater ; der Großvater
-S: [[El tío]] va a prestar la camioneta para la mudanza. || [[Der Onkel]] leiht den Pickup für den Umzug.
-S: Pregúntele a [[el tío]] si viene el domingo. || Fragen Sie [[den Onkel]], ob er am Sonntag kommt.
+ES: Mi tío ; Mi padrino ; Mi suegro ; Mi abuelo
+DE: mein Onkel ; mein Pate ; mein Schwiegervater ; mein Großvater
+S: [[Mi tío]] va a prestar la camioneta para la mudanza. || [[Mein Onkel]] leiht den Pickup für den Umzug.
+S: Pregúntele [[a su tío]] si viene el domingo. || Fragen Sie [[Ihren Onkel]], ob er am Sonntag kommt.
 S: [[Mi tío]] vive en Santa Ana. || [[Mein Onkel]] wohnt in Santa Ana.
 
 @ la tía | die Tante
 R: 1
-ES: La tía ; La madrina ; La abuela ; La suegra
-DE: die Tante ; die Patin ; die Großmutter ; die Schwiegermutter
-S: [[La tía]] va a cuidar a los niños el sábado. || [[Die Tante]] passt am Samstag auf die Kinder auf.
-S: Eso se lo voy a pedir a [[la tía]], ella cose bien. || Das bitte ich [[die Tante]], sie näht gut.
+ES: Mi tía ; Mi madrina ; Mi abuela ; Mi suegra
+DE: meine Tante ; meine Patin ; meine Großmutter ; meine Schwiegermutter
+S: [[Mi tía]] va a cuidar a los niños el sábado. || [[Meine Tante]] passt am Samstag auf die Kinder auf.
+S: Eso se lo voy a pedir a [[mi tía]], ella cose bien. || Das bitte ich [[meine Tante]], sie näht gut.
 S: [[Mi tía]] siempre llega temprano a las fiestas. || [[Meine Tante]] kommt zu Festen immer früh.
 
 @ el primo | der Cousin
 R: 1
-ES: El primo ; El sobrino ; El cuñado ; El nieto
-DE: der Cousin ; der Neffe ; der Schwager ; der Enkel
-S: [[El primo]] me va a ayudar con la mudanza. || [[Der Cousin]] hilft mir beim Umzug.
+ES: Mi primo ; Mi sobrino ; Mi cuñado ; Mi nieto
+DE: mein Cousin ; mein Neffe ; mein Schwager ; mein Enkel
+S: [[Mi primo]] me va a ayudar con la mudanza. || [[Mein Cousin]] hilft mir beim Umzug.
 S: Ese es [[primo]] mío, hijo de mi tía. || Das ist ein [[Cousin]] von mir, der Sohn meiner Tante.
 S: ¿Viene [[su primo]] a la parranda? || Kommt [[Ihr Cousin]] zur Feier?
 
 @ la prima | die Cousine
 R: 1
-ES: La prima ; La sobrina ; La cuñada ; La nieta
-DE: die Cousine ; die Nichte ; die Schwägerin ; die Enkelin
-S: [[La prima]] vive cerca y pasa seguido. || [[Die Cousine]] wohnt in der Nähe und kommt oft vorbei.
-S: Me voy con [[la prima]] al mercado. || Ich gehe mit [[der Cousine]] auf den Markt.
+ES: Mi prima ; Mi sobrina ; Mi cuñada ; Mi nieta
+DE: meine Cousine ; meine Nichte ; meine Schwägerin ; meine Enkelin
+S: [[Mi prima]] vive cerca y pasa seguido. || [[Meine Cousine]] wohnt in der Nähe und kommt oft vorbei.
+S: Me voy con [[mi prima]] al mercado. || Ich gehe mit [[meiner Cousine]] auf den Markt.
 S: [[Mi prima]] y yo nos criamos juntas. || [[Meine Cousine]] und ich sind zusammen aufgewachsen.
 
 @ la boda | die Hochzeit
 R: 2
-ES: La boda ; la confirmación ; la primera comunión ; la velación
+ES: La boda ; La confirmación ; La primera comunión ; La velación
 DE: die Hochzeit ; die Taufe ; die Verlobung ; die Firmung
 S: [[La boda]] es en diciembre, todavía no hay fecha fija. || [[Die Hochzeit]] ist im Dezember, ein festes Datum gibt es noch nicht.
 S: Fueron muchos a [[la boda]], hasta los primos del interior. || Viele sind zu [[der Hochzeit]] gekommen, sogar die Cousins aus dem Inland.
@@ -223,8 +225,8 @@ S: Después de [[la boda]] hay comida y baile. || Nach [[der Hochzeit]] gibt es 
 
 @ el bautizo | die Taufe, das Tauffest
 R: 2
-ES: El bautizo ; el matrimonio ; el funeral ; el velorio
+ES: El bautizo ; El matrimonio ; El funeral ; El velorio
 DE: die Taufe ; die Hochzeit ; die Erstkommunion ; die Firmung
 S: [[El bautizo]] es el sábado, hay que llegar temprano a la iglesia. || [[Die Taufe]] ist am Samstag, man muss früh in der Kirche sein.
 S: En [[el bautizo]] se nombra a los padrinos. || Bei [[der Taufe]] werden die Paten benannt.
-S: Después de [[el bautizo]] hay almuerzo en la casa. || Nach [[der Taufe]] gibt es zu Hause ein Mittagessen.
+S: Después [[del bautizo]] hay almuerzo en la casa. || Nach [[der Taufe]] gibt es zu Hause ein Mittagessen.

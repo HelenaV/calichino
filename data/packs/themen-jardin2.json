@@ -30,9 +30,9 @@
    "mc": {
     "de_es": {
      "correct": "plantar",
-     "near": "sembrar",
-     "wrong": "arrancar",
-     "wrong2": "plantear"
+     "near": "plantear",
+     "wrong": "planchar",
+     "wrong2": "arrancar"
     },
     "es_de": {
      "correct": "pflanzen",
@@ -71,15 +71,15 @@
    "mc": {
     "de_es": {
      "correct": "plántulas",
-     "near": "mata adulta",
-     "wrong": "semilla",
-     "wrong2": "rama"
+     "near": "semillas",
+     "wrong": "ramas",
+     "wrong2": "plantillas"
     },
     "es_de": {
      "correct": "Sämlinge",
      "near": "Samen",
      "wrong": "Äste",
-     "wrong2": "reife Früchte"
+     "wrong2": "Früchte"
     }
    },
    "themes": [
@@ -112,9 +112,9 @@
    "mc": {
     "de_es": {
      "correct": "trasplantar",
-     "near": "sembrar",
+     "near": "trasnochar",
      "wrong": "podar",
-     "wrong2": "dejarlas"
+     "wrong2": "tapar"
     },
     "es_de": {
      "correct": "umpflanzen",
@@ -160,7 +160,7 @@
     "es_de": {
      "correct": "Mulch",
      "near": "Kompost",
-     "wrong": "nackte Erde",
+     "wrong": "Sand",
      "wrong2": "Mantel"
     }
    },
@@ -277,9 +277,9 @@
    "mc": {
     "de_es": {
      "correct": "tamiz",
-     "near": "pala",
-     "wrong": "rastrillo",
-     "wrong2": "cubeta"
+     "near": "rastrillo",
+     "wrong": "azadón",
+     "wrong2": "tapiz"
     },
     "es_de": {
      "correct": "Sieb",
@@ -359,9 +359,9 @@
    "mc": {
     "de_es": {
      "correct": "pala",
-     "near": "rastrillo",
-     "wrong": "azadón",
-     "wrong2": "manguera"
+     "near": "carretilla",
+     "wrong": "regadera",
+     "wrong2": "palma"
     },
     "es_de": {
      "correct": "Schaufel",
@@ -400,9 +400,9 @@
    "mc": {
     "de_es": {
      "correct": "rastrillo",
-     "near": "pala",
-     "wrong": "escoba",
-     "wrong2": "manguera"
+     "near": "azadón",
+     "wrong": "cepillo",
+     "wrong2": "trapeador"
     },
     "es_de": {
      "correct": "Rechen",
@@ -442,8 +442,8 @@
     "de_es": {
      "correct": "manguera",
      "near": "regadera",
-     "wrong": "balde",
-     "wrong2": "caño"
+     "wrong": "llave",
+     "wrong2": "mangosta"
     },
     "es_de": {
      "correct": "Schlauch",
@@ -482,9 +482,9 @@
    "mc": {
     "de_es": {
      "correct": "regadera",
-     "near": "manguera",
-     "wrong": "balde",
-     "wrong2": "taza"
+     "near": "taza",
+     "wrong": "botella",
+     "wrong2": "regla"
     },
     "es_de": {
      "correct": "Gießkanne",
@@ -570,13 +570,13 @@
      "correct": "chapodar",
      "near": "sembrar",
      "wrong": "regar",
-     "wrong2": "dejar el monte"
+     "wrong2": "chapotear"
     },
     "es_de": {
      "correct": "Gestrüpp wegschlagen",
      "near": "Unkraut gründlich jäten",
      "wrong": "die Beete nur gießen",
-     "wrong2": "das Dickicht stehen lassen"
+     "wrong2": "Dickicht stehen lassen"
     }
    },
    "themes": [
@@ -651,8 +651,8 @@
     "de_es": {
      "correct": "maleza",
      "near": "hierbabuena",
-     "wrong": "pasto",
-     "wrong2": "abono"
+     "wrong": "cosecha",
+     "wrong2": "belleza"
     },
     "es_de": {
      "correct": "Unkraut",
@@ -691,15 +691,15 @@
    "mc": {
     "de_es": {
      "correct": "brote",
-     "near": "yema",
-     "wrong": "fruto",
-     "wrong2": "pan"
+     "near": "fruto",
+     "wrong": "pan",
+     "wrong2": "bote"
     },
     "es_de": {
      "correct": "Trieb",
      "near": "Ast",
      "wrong": "Brotlaib",
-     "wrong2": "dürrer Stängel"
+     "wrong2": "Dorn"
     }
    },
    "themes": [
@@ -732,9 +732,9 @@
    "mc": {
     "de_es": {
      "correct": "yema",
-     "near": "brote",
-     "wrong": "fruto",
-     "wrong2": "tallo"
+     "near": "clara",
+     "wrong": "cáscara",
+     "wrong2": "yerba"
     },
     "es_de": {
      "correct": "Knospe",
@@ -773,9 +773,9 @@
    "mc": {
     "de_es": {
      "correct": "fruto",
-     "near": "flor",
-     "wrong": "hoja",
-     "wrong2": "semilla"
+     "near": "frito",
+     "wrong": "furia",
+     "wrong2": "fuego"
     },
     "es_de": {
      "correct": "Frucht",
@@ -814,9 +814,9 @@
    "mc": {
     "de_es": {
      "correct": "plagas",
-     "near": "abonos",
-     "wrong": "lluvias",
-     "wrong2": "cosechas"
+     "near": "pagas",
+     "wrong": "pláticas",
+     "wrong2": "plazas"
     },
     "es_de": {
      "correct": "Schädlinge",
@@ -1106,9 +1106,9 @@
    "mc": {
     "de_es": {
      "correct": "balde",
-     "near": "regadera",
-     "wrong": "tazón",
-     "wrong2": "baldosa"
+     "near": "tazón",
+     "wrong": "vaso",
+     "wrong2": "balón"
     },
     "es_de": {
      "correct": "Eimer",
@@ -1152,9 +1152,9 @@
    "mc": {
     "de_es": {
      "correct": "cumbo",
-     "near": "regadera",
-     "wrong": "tazón",
-     "wrong2": "cumbia"
+     "near": "cuchillo",
+     "wrong": "cojín",
+     "wrong2": "cumpleaños"
     },
     "es_de": {
      "correct": "Eimer",

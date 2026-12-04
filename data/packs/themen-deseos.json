@@ -31,9 +31,9 @@
    "mc": {
     "de_es": {
      "correct": "¡Que le vaya bien!",
-     "near": "¡Vuelva pronto!",
-     "wrong": "¡Hasta luego!",
-     "wrong2": "¡Qué lástima!"
+     "near": "¡Que le caiga bien!",
+     "wrong": "¡Que se vaya!",
+     "wrong2": "¡Que le cobren!"
     },
     "es_de": {
      "correct": "Alles Gute!",
@@ -72,8 +72,8 @@
    "mc": {
     "de_es": {
      "correct": "¡Que se mejore!",
-     "near": "¡Que descanse!",
-     "wrong": "¡Que le vaya bien!",
+     "near": "¡Que se empeore!",
+     "wrong": "¡Que se moleste!",
      "wrong2": "¡Felicidades!"
     },
     "es_de": {
@@ -119,9 +119,9 @@
     },
     "es_de": {
      "correct": "Lassen Sie es sich schmecken!",
-     "near": "Was für eine Verschwendung!",
-     "wrong": "Bitte zahlen Sie!",
-     "wrong2": "Verkleiden Sie es!"
+     "near": "Schämen Sie sich!",
+     "wrong": "Beeilen Sie sich!",
+     "wrong2": "Bitte zahlen Sie!"
     }
    },
    "themes": [
@@ -237,10 +237,10 @@
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "¡Que cumplas muchos más!",
-     "near": "¡Feliz cumpleaños!",
-     "wrong": "¡Que te mejores!",
-     "wrong2": "¡Hasta el año que viene!"
+     "correct": "que cumplas muchos más",
+     "near": "que te mejores",
+     "wrong": "hasta el año que viene",
+     "wrong2": "que te portes mal"
     },
     "es_de": {
      "correct": "Auf viele weitere Jahre!",
@@ -364,9 +364,9 @@
    "mc": {
     "de_es": {
      "correct": "Con permiso",
-     "near": "Discúlpeme la molestia",
-     "wrong": "Quédese donde está",
-     "wrong2": "Con pepino"
+     "near": "Con pepino",
+     "wrong": "Con cuidado",
+     "wrong2": "Con paciencia"
     },
     "es_de": {
      "correct": "Darf ich mal",
@@ -448,7 +448,7 @@
     "de_es": {
      "correct": "muy amable",
      "near": "muy grosero",
-     "wrong": "igual da",
+     "wrong": "muy amarillo",
      "wrong2": "muy amarrado"
     },
     "es_de": {
@@ -494,9 +494,9 @@
     },
     "es_de": {
      "correct": "erholen Sie sich gut",
-     "near": "arbeiten Sie weiter",
-     "wrong": "bleiben Sie wach",
-     "wrong2": "stehen Sie auf"
+     "near": "verspäten Sie sich nicht",
+     "wrong": "arbeiten Sie weiter",
+     "wrong2": "bleiben Sie wach"
     }
    },
    "themes": [
@@ -529,14 +529,14 @@
    "mc": {
     "de_es": {
      "correct": "que tenga buen día",
-     "near": "que tenga buena noche",
+     "near": "que tenga mal día",
      "wrong": "que le vaya mal",
-     "wrong2": "hasta nunca"
+     "wrong2": "que tenga cuidado"
     },
     "es_de": {
      "correct": "schönen Tag noch",
      "near": "schönen Abend noch",
-     "wrong": "einen schlechten Tag",
+     "wrong": "schlechten Tag noch",
      "wrong2": "auf Nimmerwiedersehen"
     }
    },
@@ -611,15 +611,15 @@
    "mc": {
     "de_es": {
      "correct": "Felicitaciones",
-     "near": "condolencias",
-     "wrong": "saludos",
-     "wrong2": "reproches"
+     "near": "Condolencias",
+     "wrong": "Saludos",
+     "wrong2": "Reproches"
     },
     "es_de": {
      "correct": "Herzlichen Glückwunsch",
      "near": "herzliches Beileid",
      "wrong": "viele Grüße",
-     "wrong2": "ein Tadel"
+     "wrong2": "Tadel"
     }
    },
    "themes": [
@@ -652,9 +652,9 @@
    "mc": {
     "de_es": {
      "correct": "Bienvenido",
-     "near": "bien herido",
-     "wrong": "no moleste",
-     "wrong2": "adiós"
+     "near": "Bien herido",
+     "wrong": "No moleste",
+     "wrong2": "Adiós"
     },
     "es_de": {
      "correct": "willkommen",
@@ -693,15 +693,15 @@
    "mc": {
     "de_es": {
      "correct": "Igualmente",
-     "near": "en absoluto",
-     "wrong": "tampoco",
-     "wrong2": "nunca"
+     "near": "En absoluto",
+     "wrong": "Tampoco",
+     "wrong2": "Nunca"
     },
     "es_de": {
      "correct": "Gleichfalls",
-     "near": "ganz und gar nicht",
-     "wrong": "ich auch nicht",
-     "wrong2": "erst recht nicht"
+     "near": "Ganz und gar nicht",
+     "wrong": "Ich auch nicht",
+     "wrong2": "Erst recht nicht"
     }
    },
    "themes": [
@@ -734,9 +734,9 @@
    "mc": {
     "de_es": {
      "correct": "De nada",
-     "near": "usted lo debe",
-     "wrong": "fue un gran favor",
-     "wrong2": "de nadie"
+     "near": "Usted lo debe",
+     "wrong": "Fue un gran favor",
+     "wrong2": "De nadie"
     },
     "es_de": {
      "correct": "gern geschehen",
@@ -775,9 +775,9 @@
    "mc": {
     "de_es": {
      "correct": "No se preocupe",
-     "near": "no se ocupe",
-     "wrong": "preocúpese mucho",
-     "wrong2": "no se mueva"
+     "near": "Preocúpese mucho",
+     "wrong": "No se mueva",
+     "wrong2": "No se pierda"
     },
     "es_de": {
      "correct": "machen Sie sich keine Sorgen",
@@ -816,9 +816,9 @@
    "mc": {
     "de_es": {
      "correct": "Que tenga un buen viaje",
-     "near": "que tenga un mal viaje",
-     "wrong": "que se quede aquí",
-     "wrong2": "que llegue tarde"
+     "near": "Que tenga un mal viaje",
+     "wrong": "Que se quede aquí",
+     "wrong2": "Que llegue tarde"
     },
     "es_de": {
      "correct": "gute Reise",
@@ -857,9 +857,9 @@
    "mc": {
     "de_es": {
      "correct": "Disculpe",
-     "near": "oiga",
-     "wrong": "cállese",
-     "wrong2": "ignóreme"
+     "near": "Dispare",
+     "wrong": "Cállese",
+     "wrong2": "Ignóreme"
     },
     "es_de": {
      "correct": "entschuldigen Sie",
@@ -898,9 +898,9 @@
    "mc": {
     "de_es": {
      "correct": "Lo siento",
-     "near": "me alegro",
-     "wrong": "me da igual",
-     "wrong2": "no fue culpa mía"
+     "near": "Me alegro",
+     "wrong": "Me da igual",
+     "wrong2": "No fue culpa mía"
     },
     "es_de": {
      "correct": "es tut mir leid",
@@ -1024,9 +1024,9 @@
    "mc": {
     "de_es": {
      "correct": "Que le salga bien",
-     "near": "que le salga mal",
-     "wrong": "que lo deje estar",
-     "wrong2": "que lo posponga"
+     "near": "Que le salga mal",
+     "wrong": "Que lo deje estar",
+     "wrong2": "Que lo posponga"
     },
     "es_de": {
      "correct": "dass es gut gelingt",
