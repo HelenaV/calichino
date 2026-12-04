@@ -144,6 +144,12 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
 
+## v1.12.7 – Satzbau-Fallen nur noch zur Wendung
+
+- Bei den Wortkacheln (Satz bauen) kommen die zusätzlichen Steine nur noch aus der markierten Wendung, nicht aus dem Rest des Satzes. Ein „lo“ aus „Le digo“ ist keine Falle mehr, wenn die Wendung „no me hace caso“ heißt.
+- Der Beispielsatz lautet jetzt natürlicher: „Le digo que se ponga un suéter, pero no me hace caso.“
+- Die Prüfung in den Tests stellt sicher, dass keine Extra-Kachel aus einem Tausch im Umgebungssatz stammt.
+
 ## v1.12.6 – Lösungen passen in die Lücke: gleiche Form, ganze Sätze, klare Perspektive
 
 - **Gleiche Form bei allen Optionen:** Steht der Artikel oder das Possessivpronomen schon im Satz, haben die Optionen keinen (zum Beispiel `Su pedido` → „pedido ; entrega ; pecado ; peatón“). Auch Großschreibung, Satzzeichen, Klammer-Zusätze, `se`/`sich` und Singular/Plural verraten die Lösung nicht mehr. Klammer-Hinweise wie „Mistkerl (vulgär)“ standen nur bei der richtigen Option und sind weg.

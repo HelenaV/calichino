@@ -117,6 +117,45 @@ const allW = await C(() => { const C = window.__calichino; const bad = [];
   C.cards.filter(c => c.kind === 'wendung' && !c.passiveOnly).forEach(c => [c.anchor].concat(c.alts || []).forEach(s => { const r = C.builderTiles(c, s); if (r.distract.length < 2) bad.push(c.id); }));
   return [...new Set(bad)]; });
 ok(allW.length === 0, 'every Wendung sentence gets >= 2 distractors' + (allW.length ? ': ' + allW.slice(0, 10).join(',') : ''));
+const caso = await page.evaluate(() => {
+  const C = window.__calichino;
+  const c = C.cards.find(x => x.id === 'e-hacer-caso');
+  const es = c.anchor.es.replace(/\[\[|\]\]/g, '');
+  const r = C.builderTiles(c, c.anchor);
+  return { es, words: r.words, d: r.distract };
+});
+ok(/se ponga un suéter/.test(caso.es), 'hacer caso uses un suéter: ' + caso.es);
+ok(!caso.d.includes('lo'), 'hacer caso has no lo trap from Le digo: ' + caso.d.join(', '));
+const surroundTraps = await C(() => {
+  const C = window.__calichino;
+  const PUNCT = /[¡!¿?.,;:()«»"…]/g;
+  const bare = w => String(w).toLowerCase().replace(PUNCT, '');
+  const plain = s => String(s).replace(/\[\[|\]\]/g, '');
+  const marked = s => (String(s).match(/\[\[(.+?)\]\]/g) || []).map(x => x.slice(2, -2)).join(' ');
+  const SWAPS = { de: ['a', 'en'], a: ['en', 'de'], en: ['a', 'de'], por: ['para'], para: ['por'], con: ['sin', 'de'], sin: ['con'],
+    el: ['la'], la: ['el'], los: ['las'], las: ['los'], un: ['una'], una: ['un'], del: ['de'], al: ['a'],
+    lo: ['le'], le: ['lo'], les: ['los'], se: ['te'], me: ['te'], te: ['me'], mi: ['me'],
+    es: ['está'], está: ['es'], son: ['están'], están: ['son'], estoy: ['soy'], soy: ['estoy'], hay: ['ahí'],
+    tiene: ['tienes'], tengo: ['tiene'], va: ['vas'], voy: ['va'], hace: ['haces'], da: ['das'], dé: ['da'],
+    que: ['qué'], qué: ['que'], muy: ['mucho'], mucho: ['muy'], nada: ['nadie'], nadie: ['nada'] };
+  const skipSwap = { el: 1, la: 1, los: 1, las: 1, un: 1, una: 1, del: 1, al: 1 };
+  const bad = [];
+  C.cards.filter(c => c.kind === 'wendung' && !c.passiveOnly).forEach(c => [c.anchor].concat(c.alts || []).forEach(s => {
+    const words = plain(s.es).split(/\s+/).filter(Boolean);
+    const inSent = new Set(words.map(bare));
+    const target = marked(s.es).split(/\s+/).map(bare).filter(Boolean);
+    const allowed = new Set();
+    const add = w => { const b = bare(w); if (b && b.length < 16 && !inSent.has(b)) allowed.add(b); };
+    const mc = c.mc && c.mc.de_es;
+    if (mc) [mc.near, mc.wrong, mc.wrong2].forEach(o => plain(o).split(/\s+/).forEach(add));
+    target.forEach(w => (C.spellingVariants(w) || []).forEach(add));
+    target.forEach(w => (SWAPS[w] || []).forEach(x => { if (!skipSwap[w]) add(x); }));
+    C.builderTiles(c, s).distract.forEach(d => { if (!allowed.has(bare(d))) bad.push(c.id + ':' + d + ' @ ' + s.es); });
+  }));
+  return bad;
+});
+ok(surroundTraps.length === 0, 'builder extras come only from the highlighted Wendung' + (surroundTraps.length ? ': ' + surroundTraps.slice(0, 8).join(' | ') : ''));
+
 await page.evaluate(id => { const C = window.__calichino; const t = C.today(); C.state.cards = { [id]: { p: { s: 5, d: t + 20 }, a: { s: 2, d: t, r: 0 } } }; }, bid);
 await page.click('#moreBtn'); await page.click('#more [data-back]');
 await page.click('#reviewBtn'); await page.waitForSelector('.card.build');

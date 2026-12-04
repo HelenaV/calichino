@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.12.6';
+const APP_VERSION = '1.12.7';
 const STORE_KEY = 'calichino.state.v1';
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
@@ -1429,17 +1429,23 @@ function builderTiles(card, sent) {
   const extra = [];
   const add = w => { const b = bare(w); if (b && b.length < 16 && !inSent.has(b) && !extra.some(x => bare(x) === b)) extra.push(b); };
   const mc = card.mc && card.mc.de_es;
+  // Extra tiles come only from the highlighted Wendung, never from the rest of the sentence.
   // 1) words of the near-miss answer (spelling trap, wrong preposition, neighbouring word)
   if (mc) plain(mc.near).split(/\s+/).forEach(add);
   // 2) plausible misspellings of the target (ll/l/y, rr/r, German-looking forms)
   target.forEach(w => spellingVariants(w).forEach(add));
-  // 3) swaps inside the Wendung itself, then in the rest of the sentence (not article gender)
+  // 3) swaps inside the Wendung itself (not article gender)
   const skipSwap = { el: 1, la: 1, los: 1, las: 1, un: 1, una: 1, del: 1, al: 1 };
-  target.concat(words.map(bare)).forEach(w => (SWAPS[w] || []).forEach(x => { if (!skipSwap[w]) add(x); }));
-  // 4) the wrong answers as a last resort
-  if (mc && extra.length < 2) [mc.wrong, mc.wrong2].forEach(o => plain(o).split(/\s+/).forEach(add));
-  // 5) never fewer than two: small function words that are not in the sentence
-  ['de', 'que', 'lo', 'se', 'en', 'a'].forEach(w => { if (extra.length < 2) add(w); });
+  target.forEach(w => (SWAPS[w] || []).forEach(x => { if (!skipSwap[w]) add(x); }));
+  // 4) words of the other wrong answers, only until there are two extras
+  if (mc) {
+    for (const o of [mc.wrong, mc.wrong2]) {
+      for (const w of plain(o).split(/\s+/)) {
+        if (extra.length >= 2) break;
+        add(w);
+      }
+    }
+  }
   const distract = extra.slice(0, 4);
   return { words, distract, tiles: shuffle(words.map(t => ({ t, d: false })).concat(distract.map(t => ({ t, d: true })))) };
 }

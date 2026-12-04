@@ -9,14 +9,27 @@ const b = await puppeteer.launch({ executablePath: process.env.CHROME || '/usr/b
 const page = await b.newPage(); await page.setViewport({ width: 375, height: 667, deviceScaleFactor: 1, isMobile: true });
 await page.goto('http://127.0.0.1:8771/index.html', { waitUntil: 'networkidle0' });
 await page.waitForFunction(() => window.__calichino && window.__calichino.cards.length);
-const ids = await page.evaluate(() => window.__calichino.cards.map(c => c.id));
 const res = [];
-for (const side of ['p','a']) { const ids = await page.evaluate((side, only) => window.__calichino.cards.filter(c => (side === 'p' ? c.kind !== 'konjugation' : !!c.mc.de_es) && (!only || only.includes(c.id))).map(c => c.id), side, ONLY);
-  await page.evaluate(() => localStorage.clear()); await page.reload({ waitUntil: 'networkidle0' }); await page.waitForFunction(() => window.__calichino && window.__calichino.cards.length);
-  await page.click('#startBtn'); await page.waitForSelector('.card.mc');
-  await page.evaluate((ids, side) => { const s = window.__calichino.session; s.queue = [s.queue[0]].concat(ids.map(id => ({ id, side, kind: 'new' }))); s.total = s.queue.length; s.repeats = {}; }, ids, side);
+async function startRun(ids, side) {
+  await page.evaluate(() => localStorage.clear());
+  await page.reload({ waitUntil: 'networkidle0' });
+  await page.waitForFunction(() => window.__calichino && window.__calichino.cards.length);
+  await page.click('#startBtn');
+  await page.waitForSelector('.card.mc');
+  await page.evaluate((ids, side) => {
+    const s = window.__calichino.session;
+    s.queue = [s.queue[0]].concat(ids.map(id => ({ id, side, kind: 'new' })));
+    s.total = s.queue.length;
+    s.repeats = {};
+  }, ids, side);
   await page.evaluate(() => document.querySelector('[data-k="sure"]').click());
+}
+for (const side of ['p','a']) {
+  const ids = await page.evaluate((side, only) => window.__calichino.cards.filter(c => (side === 'p' ? c.kind !== 'konjugation' : !!c.mc.de_es) && (!only || only.includes(c.id))).map(c => c.id), side, ONLY);
+  await startRun(ids, side);
   for (let i = 0; i < ids.length; i++) {
+    // A single 1000+ card session can stall Chromium; start a fresh session every 200 cards.
+    if (i > 0 && i % 200 === 0) await startRun(ids.slice(i), side);
     await page.waitForSelector('.card');
     await reveal(page);
     const isMC = await page.$('.card.mc');
