@@ -1,0 +1,1238 @@
+{
+ "pack": "themen-pronomen",
+ "deck": "themen",
+ "title": "Thema: lo, la, le & se lo",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "lo (Person)",
+   "meaning": "ihn: Person als direktes Objekt (sehen, anrufen, warten auf)",
+   "id": "t-lo-person",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "¿Pedro? Sí, [[lo]] vi ayer en el bus.",
+    "de": "Pedro? Ja, ich habe [[ihn]] gestern im Bus gesehen."
+   },
+   "alts": [
+    {
+     "es": "¿Y tu papá? [[Lo]] esperé una hora y no llegó.",
+     "de": "Und dein Vater? Ich habe eine Stunde auf [[ihn]] gewartet, und er kam nicht."
+    },
+    {
+     "es": "Ese muchacho me cae bien, siempre [[lo]] saludo.",
+     "de": "Der Junge ist mir sympathisch, ich grüße [[ihn]] immer."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "lo",
+     "near": "le",
+     "wrong": "la",
+     "wrong2": "los"
+    },
+    "es_de": {
+     "correct": "ihn",
+     "near": "ihm",
+     "wrong": "sie",
+     "wrong2": "ihnen"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la (Person)",
+   "meaning": "sie: Person (f.) als direktes Objekt",
+   "id": "t-la-person",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "¿Tu mamá? Sí, [[la]] llamé anoche.",
+    "de": "Deine Mama? Ja, ich habe [[sie]] gestern Abend angerufen."
+   },
+   "alts": [
+    {
+     "es": "¿La maestra? [[La]] vi en el mercado el sábado.",
+     "de": "Die Lehrerin? Ich habe [[sie]] am Samstag auf dem Markt gesehen."
+    },
+    {
+     "es": "Mi abuela vive sola, por eso [[la]] visito cada semana.",
+     "de": "Meine Oma lebt allein, darum besuche ich [[sie]] jede Woche."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "la",
+     "near": "le",
+     "wrong": "lo",
+     "wrong2": "las"
+    },
+    "es_de": {
+     "correct": "sie",
+     "near": "ihr",
+     "wrong": "ihn",
+     "wrong2": "ihnen"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "los (mehrere)",
+   "meaning": "sie: mehrere als direktes Objekt",
+   "id": "t-los-mehrere",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "¿Los niños? [[Los]] dejé en la escuela.",
+    "de": "Die Kinder? Ich habe [[sie]] in der Schule gelassen."
+   },
+   "alts": [
+    {
+     "es": "Compré mangos y [[los]] puse en el refri.",
+     "de": "Ich habe Mangos gekauft und [[sie]] in den Kühlschrank gelegt."
+    },
+    {
+     "es": "¿Mis primos? [[Los]] invitamos al cumpleaños.",
+     "de": "Meine Cousins? Wir haben [[sie]] zum Geburtstag eingeladen."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "los",
+     "near": "les",
+     "wrong": "las",
+     "wrong2": "lo"
+    },
+    "es_de": {
+     "correct": "sie",
+     "near": "ihnen",
+     "wrong": "ihn",
+     "wrong2": "es"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "las (mehrere, f.)",
+   "meaning": "sie: mehrere (f.) als direktes Objekt",
+   "id": "t-las-mehrere-f",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "¿Las llaves? [[Las]] dejé en la mesa.",
+    "de": "Die Schlüssel? Ich habe [[sie]] auf dem Tisch gelassen."
+   },
+   "alts": [
+    {
+     "es": "Hice pupusas y [[las]] vendí todas.",
+     "de": "Ich habe Pupusas gemacht und [[sie]] alle verkauft."
+    },
+    {
+     "es": "¿Tus hermanas? [[Las]] espero en la parada.",
+     "de": "Deine Schwestern? Ich warte an der Haltestelle auf [[sie]]."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "las",
+     "near": "les",
+     "wrong": "los",
+     "wrong2": "la"
+    },
+    "es_de": {
+     "correct": "sie",
+     "near": "ihnen",
+     "wrong": "ihr",
+     "wrong2": "ihn"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "lo (Ding)",
+   "meaning": "ihn / es: Ding als direktes Objekt",
+   "id": "t-lo-ding",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "¿Mi suéter? No [[lo]] encuentro por ningún lado.",
+    "de": "Mein Pulli? Ich finde [[ihn]] nirgends."
+   },
+   "alts": [
+    {
+     "es": "El pan está en el horno; [[lo]] saco a las diez.",
+     "de": "Das Brot ist im Ofen; ich hole [[es]] um zehn raus."
+    },
+    {
+     "es": "Aquí está el recibo; [[lo]] guardo en la bolsa.",
+     "de": "Hier ist der Beleg; ich stecke [[ihn]] in die Tasche."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "lo",
+     "near": "le",
+     "wrong": "la",
+     "wrong2": "los"
+    },
+    "es_de": {
+     "correct": "ihn",
+     "near": "ihm",
+     "wrong": "sie",
+     "wrong2": "ihnen"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "le (wem? sie)",
+   "meaning": "ihr: indirektes Objekt (wem?)",
+   "id": "t-le-wem-sie",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Es el cumpleaños de mi mamá; [[le]] compré un regalo.",
+    "de": "Meine Mama hat Geburtstag; ich habe [[ihr]] ein Geschenk gekauft."
+   },
+   "alts": [
+    {
+     "es": "Mi abuela está enferma; [[le]] llevo sopa cada día.",
+     "de": "Meine Oma ist krank; ich bringe [[ihr]] jeden Tag Suppe."
+    },
+    {
+     "es": "La maestra preguntó algo; [[le]] respondí rápido.",
+     "de": "Die Lehrerin hat etwas gefragt; ich habe [[ihr]] schnell geantwortet."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "le",
+     "near": "la",
+     "wrong": "lo",
+     "wrong2": "les"
+    },
+    "es_de": {
+     "correct": "ihr",
+     "near": "sie",
+     "wrong": "ihn",
+     "wrong2": "ihnen"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "le (wem? er)",
+   "meaning": "ihm: indirektes Objekt (wem?)",
+   "id": "t-le-wem-er",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mi hermano necesita plata; [[le]] presto cien dólares.",
+    "de": "Mein Bruder braucht Geld; ich leihe [[ihm]] hundert Dollar."
+   },
+   "alts": [
+    {
+     "es": "Don Pedro pidió agua; [[le]] traje un vaso.",
+     "de": "Don Pedro hat um Wasser gebeten; ich habe [[ihm]] ein Glas gebracht."
+    },
+    {
+     "es": "El jefe está enojado; mejor no [[le]] digo nada.",
+     "de": "Der Chef ist sauer; ich sage [[ihm]] lieber nichts."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "le",
+     "near": "lo",
+     "wrong": "la",
+     "wrong2": "les"
+    },
+    "es_de": {
+     "correct": "ihm",
+     "near": "ihn",
+     "wrong": "sie",
+     "wrong2": "ihnen"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "les (wem? mehrere)",
+   "meaning": "ihnen: indirektes Objekt, Plural",
+   "id": "t-les-wem-mehrere",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mis papás están de viaje; [[les]] mando fotos cada día.",
+    "de": "Meine Eltern sind verreist; ich schicke [[ihnen]] jeden Tag Fotos."
+   },
+   "alts": [
+    {
+     "es": "Los niños tienen hambre; [[les]] preparo pupusas.",
+     "de": "Die Kinder haben Hunger; ich mache [[ihnen]] Pupusas."
+    },
+    {
+     "es": "Los vecinos hicieron ruido; mañana [[les]] hablo.",
+     "de": "Die Nachbarn haben Lärm gemacht; morgen rede ich mit [[ihnen]]."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "les",
+     "near": "los",
+     "wrong": "le",
+     "wrong2": "las"
+    },
+    "es_de": {
+     "correct": "ihnen",
+     "near": "sie",
+     "wrong": "ihm",
+     "wrong2": "ihr"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "le (gustar, doler)",
+   "meaning": "ihr / ihm: bei gustar und doler immer le",
+   "id": "t-le-gustar-doler",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mi abuela ama el café; [[le]] gusta con pan dulce.",
+    "de": "Meine Oma liebt Kaffee; er schmeckt [[ihr]] mit Süßbrot am besten."
+   },
+   "alts": [
+    {
+     "es": "Mi hermana es muy activa; [[le]] gusta bailar y correr.",
+     "de": "Meine Schwester ist sehr aktiv; [[ihr]] macht Tanzen und Laufen Spaß."
+    },
+    {
+     "es": "Mi papá no puede cargar; [[le]] duele la espalda.",
+     "de": "Mein Papa kann nichts tragen; [[ihm]] tut der Rücken weh."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "le",
+     "near": "la",
+     "wrong": "lo",
+     "wrong2": "les"
+    },
+    "es_de": {
+     "correct": "ihr",
+     "near": "sie",
+     "wrong": "ihn",
+     "wrong2": "ihnen"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "le … a Juan",
+   "meaning": "ihm: le + a Juan, die Verdopplung ist normal",
+   "id": "t-le-a-juan",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Si quieres, [[le]] digo a Juan que venga temprano.",
+    "de": "Wenn du willst, sage ich [[ihm]], Juan, dass er früh kommen soll."
+   },
+   "alts": [
+    {
+     "es": "Ayer [[le]] mandé un mensaje a Marta.",
+     "de": "Gestern habe ich [[ihr]] eine Nachricht geschickt, Marta."
+    },
+    {
+     "es": "Ya [[le]] avisé al dueño de la casa.",
+     "de": "Ich habe [[ihm]] schon Bescheid gesagt, dem Hausbesitzer."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "le",
+     "near": "lo",
+     "wrong": "la",
+     "wrong2": "les"
+    },
+    "es_de": {
+     "correct": "ihm",
+     "near": "ihn",
+     "wrong": "sie",
+     "wrong2": "ihnen"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ponle la correa al perro",
+   "meaning": "leg ihm die Leine an: ponle + al perro",
+   "id": "t-ponle-la-correa-al-perro",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El perro no se quiere quedar: [[ponle]] la correa al perro.",
+    "de": "Der Hund will nicht bleiben: [[leg ihm]] die Leine an."
+   },
+   "alts": [
+    {
+     "es": "Hace frío: [[ponle]] el suéter al niño.",
+     "de": "Es ist kalt: [[zieh ihm]] den Pulli an, dem Jungen."
+    },
+    {
+     "es": "El bebé tiene sueño: [[ponle]] el pijama al bebé.",
+     "de": "Das Baby ist müde: [[zieh ihm]] den Schlafanzug an."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "ponle",
+     "near": "ponlo",
+     "wrong": "ponla",
+     "wrong2": "ponles"
+    },
+    "es_de": {
+     "correct": "leg ihm",
+     "near": "leg ihn",
+     "wrong": "leg sie",
+     "wrong2": "leg ihnen"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "se lo (statt le lo)",
+   "meaning": "es ihm / es ihr: le wird vor lo zu se",
+   "id": "t-se-lo-statt-le-lo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El carro es de Pedro; mañana [[se lo]] devuelvo.",
+    "de": "Das Auto gehört Pedro; morgen gebe ich [[es ihm]] zurück."
+   },
+   "alts": [
+    {
+     "es": "Mi hijo pidió el libro; ya [[se lo]] di.",
+     "de": "Mein Sohn hat das Buch haben wollen; ich habe [[es ihm]] schon gegeben."
+    },
+    {
+     "es": "La jefa preguntó por el informe; hoy [[se lo]] mando.",
+     "de": "Die Chefin hat nach dem Bericht gefragt; heute schicke ich [[ihn ihr]]."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "se lo",
+     "near": "le lo",
+     "wrong": "te lo",
+     "wrong2": "me lo"
+    },
+    "es_de": {
+     "correct": "es ihm",
+     "near": "es ihr",
+     "wrong": "es dir",
+     "wrong2": "es mir"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "se la (statt le la)",
+   "meaning": "es ihr / es ihm: le wird vor la zu se",
+   "id": "t-se-la-statt-le-la",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "La bicicleta es de mi hermana; hoy [[se la]] presto.",
+    "de": "Das Fahrrad gehört meiner Schwester; heute leihe ich [[es ihr]]."
+   },
+   "alts": [
+    {
+     "es": "Mi tío pidió la receta; ya [[se la]] mandé.",
+     "de": "Mein Onkel hat nach dem Rezept gefragt; ich habe [[es ihm]] schon geschickt."
+    },
+    {
+     "es": "La vecina necesita la escalera; [[se la]] llevo ahorita.",
+     "de": "Die Nachbarin braucht die Leiter; ich bringe [[sie ihr]] gleich."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "se la",
+     "near": "le la",
+     "wrong": "te la",
+     "wrong2": "me la"
+    },
+    "es_de": {
+     "correct": "es ihr",
+     "near": "es ihm",
+     "wrong": "es dir",
+     "wrong2": "es mir"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "se los (statt le los)",
+   "meaning": "sie ihr / sie ihm: le wird vor los zu se",
+   "id": "t-se-los-statt-le-los",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Los papeles son de la jefa; mañana [[se los]] entrego.",
+    "de": "Die Papiere gehören der Chefin; morgen übergebe ich [[sie ihr]]."
+   },
+   "alts": [
+    {
+     "es": "Mi papá quiere los frijoles; hoy [[se los]] llevo.",
+     "de": "Mein Papa will die Bohnen; heute bringe ich [[sie ihm]]."
+    },
+    {
+     "es": "Los vecinos pidieron los tamales; ya [[se los]] mandé.",
+     "de": "Die Nachbarn haben um die Tamales gebeten; ich habe [[sie ihnen]] schon geschickt."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "se los",
+     "near": "le los",
+     "wrong": "te los",
+     "wrong2": "me los"
+    },
+    "es_de": {
+     "correct": "sie ihr",
+     "near": "sie ihm",
+     "wrong": "sie dir",
+     "wrong2": "sie mir"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "se las (statt les las)",
+   "meaning": "sie ihnen: les wird vor las zu se, nie „les las“",
+   "id": "t-se-las-statt-les-las",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Las llaves son de los vecinos; ahorita [[se las]] llevo.",
+    "de": "Die Schlüssel gehören den Nachbarn; ich bringe [[sie ihnen]] gleich."
+   },
+   "alts": [
+    {
+     "es": "Mis primos quieren las fotos; esta noche [[se las]] mando.",
+     "de": "Meine Cousins wollen die Fotos; heute Abend schicke ich [[sie ihnen]]."
+    },
+    {
+     "es": "La maestra pidió las tareas; mañana [[se las]] entrego.",
+     "de": "Die Lehrerin hat die Hausaufgaben verlangt; morgen gebe ich [[sie ihr]] ab."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "se las",
+     "near": "les las",
+     "wrong": "te las",
+     "wrong2": "nos las"
+    },
+    "es_de": {
+     "correct": "sie ihnen",
+     "near": "sie ihm",
+     "wrong": "sie dir",
+     "wrong2": "sie uns"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "dáselo",
+   "meaning": "gib es ihm: beim Imperativ hängt das Pronomen hinten dran",
+   "id": "t-daselo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Tu hermano quiere el libro; [[dáselo]].",
+    "de": "Dein Bruder will das Buch; [[gib es ihm]]."
+   },
+   "alts": [
+    {
+     "es": "La mamá pidió el recibo; [[dáselo]], por favor.",
+     "de": "Die Mama hat nach dem Beleg gefragt; [[gib ihn ihr]], bitte."
+    },
+    {
+     "es": "Si el niño quiere el pan, [[dáselo]].",
+     "de": "Wenn der Junge das Brot will, [[gib es ihm]]."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "dáselo",
+     "near": "daselo",
+     "wrong": "déselo",
+     "wrong2": "dásmelo"
+    },
+    "es_de": {
+     "correct": "gib es ihm",
+     "near": "gib es ihr",
+     "wrong": "gib es mir",
+     "wrong2": "gib es ihnen"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "dímela",
+   "meaning": "sag sie mir: Imperativ + me + la",
+   "id": "t-dimela",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Ya sabes la respuesta; [[dímela]].",
+    "de": "Du kennst die Antwort schon; [[sag sie mir]]."
+   },
+   "alts": [
+    {
+     "es": "Tienes la dirección; [[dímela]], por favor.",
+     "de": "Du hast die Adresse; [[sag sie mir]], bitte."
+    },
+    {
+     "es": "Quiero la verdad; [[dímela]] sin rodeos.",
+     "de": "Ich will die Wahrheit; [[sag sie mir]] ohne Umschweife."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "dímela",
+     "near": "dímelo",
+     "wrong": "dímele",
+     "wrong2": "dímelas"
+    },
+    "es_de": {
+     "correct": "sag sie mir",
+     "near": "sag sie dir",
+     "wrong": "sag sie ihm",
+     "wrong2": "sag sie uns"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "sacarlo",
+   "meaning": "es herausholen: beim Infinitiv hängt lo hinten dran",
+   "id": "t-sacarlo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El pan ya está en el horno; quiero [[sacarlo]] a las diez.",
+    "de": "Das Brot ist im Ofen; ich will [[es herausholen]] um zehn."
+   },
+   "alts": [
+    {
+     "es": "El pastel está listo; hay que [[sacarlo]] del molde.",
+     "de": "Der Kuchen ist fertig; man muss [[ihn herausnehmen]]."
+    },
+    {
+     "es": "Se quemó el arroz; mejor [[sacarlo]] ya.",
+     "de": "Der Reis brennt an; besser [[ihn herausnehmen]]."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "sacarlo",
+     "near": "sacarle",
+     "wrong": "sacarla",
+     "wrong2": "sacarlos"
+    },
+    "es_de": {
+     "correct": "es herausholen",
+     "near": "ihm herausholen",
+     "wrong": "sie herausholen",
+     "wrong2": "ihn herausholen"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "bañándolo",
+   "meaning": "badet ihn: beim Gerundium hängt lo hinten dran",
+   "id": "t-banandolo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El perro está sucio; mi esposo está [[bañándolo]] en el patio.",
+    "de": "Der Hund ist schmutzig; mein Mann [[badet ihn]] gerade im Hof."
+   },
+   "alts": [
+    {
+     "es": "Mi hijo se despertó llorando; estoy [[calmándolo]] ahorita.",
+     "de": "Mein Sohn ist weinend aufgewacht; ich [[beruhige ihn]] gerade."
+    },
+    {
+     "es": "Mi tío no puede caminar; estamos [[ayudándolo]] entre todos.",
+     "de": "Mein Onkel kann nicht gehen; wir [[helfen ihm]] alle zusammen."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "bañándolo",
+     "near": "bañándole",
+     "wrong": "bañándola",
+     "wrong2": "bañándolos"
+    },
+    "es_de": {
+     "correct": "badet ihn",
+     "near": "badet ihm",
+     "wrong": "badet sie",
+     "wrong2": "badet ihnen"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "voy a dárselo",
+   "meaning": "ich werde es ihr geben: Pronomen hinten am Infinitiv",
+   "id": "t-voy-a-darselo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mi mamá pidió el libro; hoy [[voy a dárselo]].",
+    "de": "Meine Mama hat nach dem Buch gefragt; heute [[werde ich es ihr geben]]."
+   },
+   "alts": [
+    {
+     "es": "Mi hermano quiere la bici; mañana [[voy a prestársela]].",
+     "de": "Mein Bruder will das Fahrrad; morgen [[werde ich sie ihm leihen]]."
+    },
+    {
+     "es": "Los niños pidieron las galletas; ahorita [[voy a dárselas]].",
+     "de": "Die Kinder haben nach den Keksen gefragt; gleich [[werde ich sie ihnen geben]]."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "voy a dárselo",
+     "near": "voy a se lo dar",
+     "wrong": "voy se lo a dar",
+     "wrong2": "voy a darle lo"
+    },
+    "es_de": {
+     "correct": "werde ich es ihr geben",
+     "near": "werde ich es ihm geben",
+     "wrong": "werde ich es dir geben",
+     "wrong2": "werde ich es ihnen geben"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "se lo voy a dar",
+   "meaning": "ich werde es ihm geben: Pronomen vor dem ganzen Verb",
+   "id": "t-se-lo-voy-a-dar",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mi papá necesita el carro; mañana [[se lo voy a dar]].",
+    "de": "Mein Papa braucht das Auto; morgen [[werde ich es ihm geben]]."
+   },
+   "alts": [
+    {
+     "es": "La profe quiere las notas; hoy [[se las voy a mandar]].",
+     "de": "Die Lehrerin will die Noten; heute [[werde ich sie ihr schicken]]."
+    },
+    {
+     "es": "Los vecinos necesitan la escalera; ahorita [[se la voy a llevar]].",
+     "de": "Die Nachbarn brauchen die Leiter; gleich [[werde ich sie ihnen bringen]]."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "se lo voy a dar",
+     "near": "lo se voy a dar",
+     "wrong": "se voy lo a dar",
+     "wrong2": "le lo voy a dar"
+    },
+    "es_de": {
+     "correct": "werde ich es ihm geben",
+     "near": "werde ich es ihr geben",
+     "wrong": "werde ich es dir geben",
+     "wrong2": "werde ich es ihnen geben"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "no se lo digas",
+   "meaning": "sag es nicht weiter: beim verneinten Imperativ steht das Pronomen vorn",
+   "id": "t-no-se-lo-digas",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Es un secreto: [[no se lo digas]] a nadie.",
+    "de": "Es ist ein Geheimnis: [[sag es nicht]] weiter."
+   },
+   "alts": [
+    {
+     "es": "Eso es privado; [[no se lo cuentes]] a tu mamá.",
+     "de": "Das ist privat; [[erzähl es nicht]] deiner Mama."
+    },
+    {
+     "es": "Es un regalo; [[no se lo enseñes]] a Marta.",
+     "de": "Es ist ein Geschenk; [[zeig es nicht]] Marta."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "no se lo digas",
+     "near": "no dígaselo",
+     "wrong": "no le lo digas",
+     "wrong2": "no lo se digas"
+    },
+    "es_de": {
+     "correct": "sag es nicht",
+     "near": "sag es ruhig",
+     "wrong": "sag es mir",
+     "wrong2": "sag es ihm"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "póntelo",
+   "meaning": "zieh ihn dir an: Nomen vorn + Pronomen im Imperativ",
+   "id": "t-pontelo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Hace frío; el suéter, [[póntelo]].",
+    "de": "Es ist kalt; den Pulli, [[zieh ihn dir an]]."
+   },
+   "alts": [
+    {
+     "es": "Va a llover; la chaqueta, [[póntela]].",
+     "de": "Es wird regnen; die Jacke, [[zieh sie dir an]]."
+    },
+    {
+     "es": "Saliste sin zapatos; los zapatos, [[póntelos]].",
+     "de": "Du bist ohne Schuhe losgegangen; die Schuhe, [[zieh sie dir an]]."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "póntelo",
+     "near": "ponte",
+     "wrong": "póntela",
+     "wrong2": "pónselo"
+    },
+    "es_de": {
+     "correct": "zieh ihn dir an",
+     "near": "zieh ihn ihm an",
+     "wrong": "zieh sie dir an",
+     "wrong2": "zieh es ihm an"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la (Nomen vorn)",
+   "meaning": "den/die/das: Ding vorn im Satz + la",
+   "id": "t-la-nomen-vorn",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Esa película ya [[la]] vi; es muy buena.",
+    "de": "Den Film, [[den]] habe ich schon gesehen; er ist sehr gut."
+   },
+   "alts": [
+    {
+     "es": "La sopa [[la]] hizo mi mamá; está riquísima.",
+     "de": "Die Suppe, [[die]] hat meine Mama gemacht; sie ist köstlich."
+    },
+    {
+     "es": "Ese carro [[lo]] compré yo; es mío.",
+     "de": "Das Auto, [[das]] habe ich gekauft; es gehört mir."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "la",
+     "near": "le",
+     "wrong": "lo",
+     "wrong2": "las"
+    },
+    "es_de": {
+     "correct": "den",
+     "near": "dem",
+     "wrong": "die",
+     "wrong2": "das"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "lo vi, el partido",
+   "meaning": "es: Nomen nachgeschoben nach einem Komma",
+   "id": "t-lo-vi-el-partido",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Ayer [[lo]] vi, el partido de Alianza.",
+    "de": "Gestern habe ich [[es]] gesehen, das Spiel von Alianza."
+   },
+   "alts": [
+    {
+     "es": "Ya [[la]] probé, la sopa de la abuela.",
+     "de": "Ich habe [[sie]] schon probiert, die Suppe von Oma."
+    },
+    {
+     "es": "Mañana [[los]] llevo, los papeles.",
+     "de": "Morgen bringe ich [[sie]], die Papiere."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "lo",
+     "near": "la",
+     "wrong": "le",
+     "wrong2": "los"
+    },
+    "es_de": {
+     "correct": "es",
+     "near": "ihn",
+     "wrong": "ihm",
+     "wrong2": "sie"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "se ponga (un suéter)",
+   "meaning": "anziehen: Nomen im Satz, dann kein lo",
+   "id": "t-se-ponga-un-sueter",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Le digo que [[se ponga]] un suéter, pero no me hace caso.",
+    "de": "Ich sage ihm, er soll einen Pulli [[anziehen]], aber er hört nicht auf mich."
+   },
+   "alts": [
+    {
+     "es": "Hace frío; dile que [[se ponga]] una chaqueta.",
+     "de": "Es ist kalt; sag ihm, er soll eine Jacke [[anziehen]]."
+    },
+    {
+     "es": "Antes de salir, dígale que [[se ponga]] un sombrero.",
+     "de": "Bevor er rausgeht, sagen Sie ihm, er soll einen Hut [[aufsetzen]]."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "se ponga",
+     "near": "se lo ponga",
+     "wrong": "se la ponga",
+     "wrong2": "se los ponga"
+    },
+    "es_de": {
+     "correct": "anziehen",
+     "near": "ausziehen",
+     "wrong": "hinstellen",
+     "wrong2": "stricken"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "decirle la verdad",
+   "meaning": "ihr die Wahrheit sagen: decir + le (nie lo / la)",
+   "id": "t-decirle-la-verdad",
+   "type": "Wendung",
+   "rank": 4,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Hay que [[decirle la verdad]] a mi mamá.",
+    "de": "Wir müssen [[ihr die Wahrheit sagen]], meiner Mama."
+   },
+   "alts": [
+    {
+     "es": "Alguien tiene que [[decirle la verdad]] a Marta.",
+     "de": "Jemand muss [[ihr die Wahrheit sagen]], Marta."
+    },
+    {
+     "es": "Prefiero [[decirle la verdad]] al jefe.",
+     "de": "Ich will [[ihm die Wahrheit sagen]], dem Chef."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "decirle la verdad",
+     "near": "decirla la verdad",
+     "wrong": "decirlo la verdad",
+     "wrong2": "decirles la verdad"
+    },
+    "es_de": {
+     "correct": "ihr die Wahrheit sagen",
+     "near": "sie die Wahrheit sagen",
+     "wrong": "ihn die Wahrheit sagen",
+     "wrong2": "ihnen die Wahrheit sagen"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "llamarla",
+   "meaning": "sie anrufen: llamar = direktes Objekt (nicht „ihr anrufen“)",
+   "id": "t-llamarla",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mi mamá está sola; voy a [[llamarla]] ahorita.",
+    "de": "Meine Mama ist allein; ich werde [[sie anrufen]] gleich."
+   },
+   "alts": [
+    {
+     "es": "Si tienes dudas, puedes [[llamarla]] a la doctora.",
+     "de": "Wenn du Fragen hast, kannst du [[sie anrufen]], die Ärztin."
+    },
+    {
+     "es": "Mi tía llegó hoy; mañana voy a [[llamarla]] para visitarla.",
+     "de": "Meine Tante ist heute angekommen; morgen werde ich [[sie anrufen]], um sie zu besuchen."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "llamarla",
+     "near": "llamarlas",
+     "wrong": "llamarlo",
+     "wrong2": "llamarte"
+    },
+    "es_de": {
+     "correct": "sie anrufen",
+     "near": "ihr anrufen",
+     "wrong": "ihn anrufen",
+     "wrong2": "ihnen anrufen"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "te lo",
+   "meaning": "es dir: me / te / nos funktionieren genauso wie se",
+   "id": "t-te-lo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Si necesitas el cargador, [[te lo]] presto.",
+    "de": "Wenn du das Ladegerät brauchst, leihe ich [[es dir]]."
+   },
+   "alts": [
+    {
+     "es": "Tu almuerzo está frío; [[te lo]] caliento.",
+     "de": "Dein Mittagessen ist kalt; ich wärme [[es dir]] auf."
+    },
+    {
+     "es": "Olvidaste el paraguas; [[te lo]] llevo a la oficina.",
+     "de": "Du hast den Schirm vergessen; ich bringe [[ihn dir]] ins Büro."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "te lo",
+     "near": "se lo",
+     "wrong": "me lo",
+     "wrong2": "nos lo"
+    },
+    "es_de": {
+     "correct": "es dir",
+     "near": "es mir",
+     "wrong": "es ihm",
+     "wrong2": "es euch"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "le (usted)",
+   "meaning": "Ihnen: le heißt auch „Ihnen“ (usted)",
+   "id": "t-le-usted",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Don Carlos, ¿qué [[le]] sirvo?",
+    "de": "Herr Carlos, was darf ich [[Ihnen]] servieren?"
+   },
+   "alts": [
+    {
+     "es": "Señora, ¿en qué [[le]] puedo servir?",
+     "de": "Gnädige Frau, wie kann ich [[Ihnen]] dienen?"
+    },
+    {
+     "es": "Licenciada, ya [[le]] mandé el documento.",
+     "de": "Frau Anwältin, ich habe [[Ihnen]] das Dokument schon geschickt."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "le",
+     "near": "lo",
+     "wrong": "la",
+     "wrong2": "les"
+    },
+    "es_de": {
+     "correct": "Ihnen",
+     "near": "Sie",
+     "wrong": "Ihr",
+     "wrong2": "Ihre"
+    }
+   },
+   "themes": [
+    "pronomen"
+   ]
+  }
+ ]
+}

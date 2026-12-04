@@ -98,6 +98,7 @@ THEMES = [
  ('animos', '💛', 'Gefühle genauer', 'estar de mal humor, dar vergüenza, ofenderse', 'themen-animos', 'e-estar-harto-de w-me-da-pena t-orgulloso'),
  ('familia', '👨‍👩‍👧‍👦', 'Familie, Verwandtschaft & Feste', 'suegro, compadre, fiestas patronales', 'themen-familia', 'c-cipote t-una-parranda t-apapachar'),
  ('lumbre', '🔥', 'Licht & Feuer', 'prender / encender / apagar, ya dio luz', 'themen-lumbre', 'w-se-fue-la-luz t-prender-apagar'),
+ ('pronomen', '🧩', 'lo, la, le & se lo', 'wen? (lo/la) oder wem? (le) – se lo, Stellung, Verdopplung', 'themen-pronomen', ''),
 ]
 
 for _t in THEMES:

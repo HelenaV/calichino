@@ -144,6 +144,15 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
 
+## v1.12.8 – Neues Thema: lo, la, le & se lo
+
+- Neues Thema „lo, la, le & se lo“ mit 30 Karten (Wendungen, ganze Sätze, kein vos, keine Spanien-Varianten). Es erscheint in der Themenliste wie alle anderen und kommt auch als „Thema des Tages“ dran.
+- Im Mittelpunkt steht der Unterschied **wen? (lo/la/los/las)** gegen **wem? (le/les)**: `Lo vi` (ihn gesehen) gegen `Le hablé` (mit ihm gesprochen), dazu `gustar`/`doler` immer mit `le`, `le` auch als „Ihnen“.
+- `le` wird vor `lo/la/los/las` zu `se` (`se lo doy`, nie „le lo“), dazu `te lo`.
+- Stellung: vor dem konjugierten Verb (`se lo voy a dar`), hinten am Infinitiv und Gerundium (`voy a dárselo`, `bañándolo`), hinten am bejahten Imperativ (`dáselo`, `dímela`), davor beim verneinten (`no se lo digas`).
+- Verdopplung: beim indirekten Objekt normal (`Le digo a Juan`, `Ponle la correa al perro`); beim direkten Objekt nur, wenn das Nomen vorne steht (`El suéter, póntelo`) oder nach einem Komma folgt (`Lo vi, el partido`); nie `se lo ponga un suéter`.
+- Die Falle ist immer ein falsches oder falsch gestelltes Pronomen, mit gleicher Form in allen Optionen. `lint_distractors.py` prüft bei diesen Karten die Nomen-Kongruenz nicht, weil lo/la/los/las ja absichtlich nebeneinander stehen.
+
 ## v1.12.7 – Satzbau-Fallen nur noch zur Wendung
 
 - Bei den Wortkacheln (Satz bauen) kommen die zusätzlichen Steine nur noch aus der markierten Wendung, nicht aus dem Rest des Satzes. Ein „lo“ aus „Le digo“ ist keine Falle mehr, wenn die Wendung „no me hace caso“ heißt.

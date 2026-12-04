@@ -821,6 +821,10 @@ def main():
             if not isinstance(o, dict):
                 continue
             for msg in issues_for_side(c, side, o, kind):
+                # v1.12.8: clitic-pronoun cards (theme "pronomen") are deliberately built from lo/la/los/las,
+                # le/les/se lo and word-order traps; noun agreement and "same words" heuristics do not apply.
+                if side == 'de_es' and 'pronomen' in (c.get('themes') or []) and msg.startswith(('agreement', 'number', 'synonym/paraphrase')):
+                    continue
                 problems.append(f"{c.get('id')} {side}: {msg}")
     # v1.12.6: every option must FIT the gap sentence and share one form (see gap_issues_es / gap_issues_de)
     lex = build_es_lexicon(cards)
@@ -830,7 +834,8 @@ def main():
         o = mc.get('de_es')
         if isinstance(o, dict):
             opts = [o.get(k) or '' for k in ('correct', 'near', 'wrong', 'wrong2')]
-            for msg in (gap_issues_es(c, opts, lex) + ([] if kon else adj_agreement_es(c, opts, lex))):
+            clitic = 'pronomen' in (c.get('themes') or [])
+            for msg in (gap_issues_es(c, opts, lex) + ([] if (kon or clitic) else adj_agreement_es(c, opts, lex))):
                 if kon and not msg.startswith(('doubled word', 'preposition after')):
                     continue
                 problems.append(f"{c.get('id')} de_es: gap fit: {msg}")

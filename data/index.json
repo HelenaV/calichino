@@ -478,6 +478,15 @@
    "source": "calichino-v1.5",
    "count": 28,
    "rev": "0c816c70"
+  },
+  {
+   "id": "themen-pronomen",
+   "file": "packs/themen-pronomen.json",
+   "deck": "themen",
+   "title": "Thema: lo, la, le & se lo",
+   "source": "calichino-v1.5",
+   "count": 30,
+   "rev": "c67f819c"
   }
  ],
  "themes": [
@@ -773,6 +782,13 @@
    "emoji": "🔥",
    "title": "Licht & Feuer",
    "focus": "prender / encender / apagar, ya dio luz",
+   "count": 30
+  },
+  {
+   "id": "pronomen",
+   "emoji": "🧩",
+   "title": "lo, la, le & se lo",
+   "focus": "wen? (lo/la) oder wem? (le) – se lo, Stellung, Verdopplung",
    "count": 30
   }
  ]

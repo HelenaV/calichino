@@ -154,6 +154,11 @@ await page.waitForFunction(() => window.__calichino && window.__calichino.cards.
 const th = await C(() => window.__calichino.themes);
 ok(th.length >= 12, 'themes in index: ' + th.length);
 ok(th.every(t => t.count >= 14), 'every theme has >= 14 cards: ' + th.map(t => t.id + ':' + t.count).join(' '));
+const pron = await C(() => { const C = window.__calichino; const cs = C.cards.filter(c => (c.themes || []).includes('pronomen'));
+  const bad = cs.filter(c => { const o = c.mc.de_es, g = (c.anchor.es.match(/\[\[(.+?)\]\]/) || [])[1];
+    return !g || g.toLowerCase() !== o.correct.toLowerCase() || /\bvos\b/i.test(JSON.stringify(c)) || c.kind !== 'wendung' || c.note; }).map(c => c.id);
+  return { n: cs.length, bad, th: C.themes.some(t => t.id === 'pronomen') }; });
+ok(pron.th && pron.n === 30 && pron.bad.length === 0, 'theme "lo, la, le & se lo": 30 Wendung cards, marker = correct option, no vos, no note ' + JSON.stringify(pron));
 const tod = await C(() => window.__calichino.themeOfDay());
 ok(!!tod && (await page.$eval('#themeTitle', e => e.textContent)) === tod.title, 'home shows theme of the day: ' + tod.title);
 await page.screenshot({ path: SHOTS_DIR + '/v13-home.png', fullPage: true });
