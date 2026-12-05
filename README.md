@@ -144,6 +144,14 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
 
+## v1.12.9 – Konjugation: nur eine Antwort ist richtig
+
+- **Auslöser:** „Wir waren sehr zufrieden mit dem Verkauf“ ließ *estábamos* und *estuvimos* zu. Deutsches Präteritum/Perfekt passt auf Imperfecto, Indefinido und das Perfekt mit *haber*; der Satz muss also selbst entscheiden.
+- **Prinzip (alle 100 Verb-Karten gelesen, 43 Karten angepasst, ~90 Sätze):** Jeder Satz bekommt einen kurzen zweiten Teil, der die Handlung beschreibt – Imperfecto = Kulisse („…zufrieden mit dem Verkauf, **als der Käufer anrief**“), Indefinido = abgeschlossenes Ereignis („Ayer … y los repartió esa tarde“, „de repente“, „El lunes …“). Keine künstlichen Signalwörter im Satz.
+- **Weitere Paare:** Subjuntivo-Sätze mit „cuando + Gewohnheit“ (kippt in den Indicativo) durch klare Auslöser ersetzt (*ojalá*, *quiero que*, *cualquier … que*); Futuro-Sätze mit „¿Cuánto será?“ präzisiert.
+- **Notizen:** `Akzent: …`, „darum steht yo im Satz“ und reine Stamm-Wiederholungen entfernt; es bleiben nur echte Sprachhinweise.
+- **Neuer Test:** `tools/tests/lint_konj_tense.py` (in `npm test`) verlangt in jedem Indefinido-/Imperfecto-Satz der Verb-Karten einen Kontext (Zeitpunkt, Folge, *cuando*/*mientras*, *de niña* …). Er prüft nur den Text; ob der Kontext wirklich passt, wurde von Hand gelesen.
+
 ## v1.12.8 – Neues Thema: lo, la, le & se lo
 
 - Neues Thema „lo, la, le & se lo“ mit 30 Karten (Wendungen, ganze Sätze, kein vos, keine Spanien-Varianten). Es erscheint in der Themenliste wie alle anderen und kommt auch als „Thema des Tages“ dran.

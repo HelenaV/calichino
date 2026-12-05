@@ -3,7 +3,7 @@
   "private": true,
   "description": "Browser tests for Calichino (puppeteer-core + local Chrome). Run: npm install && npm test",
   "scripts": {
-    "test": "node app.test.mjs && node layout.test.mjs && node v16.test.mjs && node v19.test.mjs && node log.test.mjs && python3 ../es_stress.py && python3 lint_distractors.py && python3 lint_notes.py"
+    "test": "node app.test.mjs && node layout.test.mjs && node v16.test.mjs && node v19.test.mjs && node log.test.mjs && python3 ../es_stress.py && python3 lint_distractors.py && python3 lint_konj_tense.py && python3 lint_notes.py"
   },
   "dependencies": {
     "puppeteer-core": "^23.11.1"
