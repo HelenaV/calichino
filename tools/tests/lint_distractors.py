@@ -825,6 +825,10 @@ def main():
                 # le/les/se lo and word-order traps; noun agreement and "same words" heuristics do not apply.
                 if side == 'de_es' and 'pronomen' in (c.get('themes') or []) and msg.startswith(('agreement', 'number', 'synonym/paraphrase')):
                     continue
+                # v1.12.11: a card with accepted extras (mc.de_es.accept) deliberately mixes standard and colloquial
+                # forms of different shape; those pairs are declared, so shape/synonym heuristics do not apply.
+                if side == 'de_es' and o.get('accept') and msg.startswith(('form', 'synonym/paraphrase', 'agreement', 'number', 'length outlier', 'substring')):
+                    continue
                 problems.append(f"{c.get('id')} {side}: {msg}")
     # v1.12.6: every option must FIT the gap sentence and share one form (see gap_issues_es / gap_issues_de)
     lex = build_es_lexicon(cards)
@@ -837,6 +841,8 @@ def main():
             clitic = 'pronomen' in (c.get('themes') or [])
             for msg in (gap_issues_es(c, opts, lex) + ([] if (kon or clitic) else adj_agreement_es(c, opts, lex))):
                 if kon and not msg.startswith(('doubled word', 'preposition after')):
+                    continue
+                if o.get('accept') and msg.startswith(('form', 'agreement', 'number')):
                     continue
                 problems.append(f"{c.get('id')} de_es: gap fit: {msg}")
         o = mc.get('es_de')
@@ -882,7 +888,8 @@ def main():
             corr = o.get('correct') or ''
             for r in ('near', 'wrong', 'wrong2'):
                 v = o.get(r) or ''
-                if v and form_mismatch(corr, v):
+                refs = [corr] + (o.get('accept') or [])  # v1.12.11: declared accepted forms are valid shape references
+                if v and all(form_mismatch(x, v) for x in refs):
                     problems.append(f"{c.get('id')} {side}: form mismatch {r}={v!r} vs correct {corr!r}")
                 if side == 'es_de' and v and looks_spanish_loan(v) and not looks_spanish_loan(corr):
                     problems.append(f"{c.get('id')} {side}: spanish loan in German distractor {r}={v!r}")

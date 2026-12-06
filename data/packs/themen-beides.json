@@ -1,0 +1,1325 @@
+{
+ "pack": "themen-beides",
+ "deck": "themen",
+ "title": "Thema: Beides geht",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "fue / estuvo (Urteil)",
+   "meaning": "war (Urteil über Spiel, Film, Unterricht)",
+   "id": "t-fue-estuvo-urteil",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El partido de anoche [[fue]] buenísimo: ganamos en el último minuto.",
+    "de": "Das Spiel gestern Abend [[war]] super: Wir gewannen in der letzten Minute."
+   },
+   "alts": [
+    {
+     "es": "Ayer la película [[fue]] muy buena, hasta lloré.",
+     "de": "Gestern [[war]] der Film sehr gut, ich habe sogar geweint."
+    },
+    {
+     "es": "La clase de ayer [[fue]] muy divertida: nos reímos toda la hora.",
+     "de": "Der Unterricht gestern [[war]] sehr lustig: Wir lachten die ganze Stunde."
+    }
+   ],
+   "note": "fue = Urteil über das Ganze; estuvo = umgangssprachlich, wie es war (sehr häufig).",
+   "mc": {
+    "de_es": {
+     "correct": "fue",
+     "near": "era",
+     "wrong": "estuvo",
+     "wrong2": "ha sido",
+     "accept": [
+      "estuvo"
+     ]
+    },
+    "es_de": {
+     "correct": "war",
+     "near": "wurde",
+     "wrong": "ist gewesen",
+     "wrong2": "wäre"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "fue en (Veranstaltung)",
+   "meaning": "war … in (stattfinden)",
+   "id": "t-fue-en-veranstaltung",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El concierto de anoche [[fue]] en el Estadio Cuscatlán.",
+    "de": "Das Konzert gestern Abend [[war]] im Estadio Cuscatlán."
+   },
+   "alts": [
+    {
+     "es": "Ayer la boda [[fue]] en la iglesia del pueblo.",
+     "de": "Gestern [[war]] die Hochzeit in der Kirche des Dorfes."
+    },
+    {
+     "es": "La reunión [[fue]] en la alcaldía y duró dos horas.",
+     "de": "Die Versammlung [[war]] im Rathaus und dauerte zwei Stunden."
+    }
+   ],
+   "note": "Ort einer Veranstaltung = ser (stattfinden); Ort von Dingen/Personen = estar.",
+   "mc": {
+    "de_es": {
+     "correct": "fue",
+     "near": "estuvo",
+     "wrong": "era",
+     "wrong2": "ha sido"
+    },
+    "es_de": {
+     "correct": "war",
+     "near": "befand sich",
+     "wrong": "wurde",
+     "wrong2": "ist gewesen"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "hablamos / estuvimos hablando",
+   "meaning": "wir sprachen (begrenzte Zeit)",
+   "id": "t-hablamos-estuvimos-hablando",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Anoche [[hablamos]] dos horas por teléfono.",
+    "de": "Gestern Abend [[sprachen]] wir zwei Stunden am Telefon."
+   },
+   "alts": [
+    {
+     "es": "Esa tarde [[hablamos]] un buen rato en el patio.",
+     "de": "An dem Nachmittag [[redeten]] wir eine gute Weile im Hof."
+    },
+    {
+     "es": "El domingo [[hablamos]] toda la mañana de la boda.",
+     "de": "Am Sonntag [[sprachen]] wir den ganzen Vormittag über die Hochzeit."
+    }
+   ],
+   "note": "Bei begrenzter Dauer klingt die Verlaufsform (estuvimos hablando) im Gespräch oft natürlicher.",
+   "mc": {
+    "de_es": {
+     "correct": "hablamos",
+     "near": "hablábamos",
+     "wrong": "estuvimos hablando",
+     "wrong2": "estábamos hablando",
+     "accept": [
+      "estuvimos hablando"
+     ]
+    },
+    "es_de": {
+     "correct": "sprachen",
+     "near": "sprechen",
+     "wrong": "haben gesprochen",
+     "wrong2": "würden sprechen"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "esperamos / estuvimos esperando",
+   "meaning": "wir warteten (begrenzte Zeit)",
+   "id": "t-esperamos-estuvimos-esperando",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Esperamos]] el bus una hora y al final no pasó.",
+    "de": "Wir [[warteten]] eine Stunde auf den Bus, und am Ende kam er nicht."
+   },
+   "alts": [
+    {
+     "es": "Ayer [[esperamos]] al electricista toda la tarde.",
+     "de": "Gestern [[warteten]] wir den ganzen Nachmittag auf den Elektriker."
+    },
+    {
+     "es": "Anoche [[esperamos]] media hora afuera del cine.",
+     "de": "Gestern Abend [[warteten]] wir eine halbe Stunde vor dem Kino."
+    }
+   ],
+   "note": "Bei begrenzter Dauer ist die Verlaufsform (estuvimos esperando) im Alltag sehr üblich.",
+   "mc": {
+    "de_es": {
+     "correct": "esperamos",
+     "near": "esperábamos",
+     "wrong": "estuvimos esperando",
+     "wrong2": "estábamos esperando",
+     "accept": [
+      "estuvimos esperando"
+     ]
+    },
+    "es_de": {
+     "correct": "warteten",
+     "near": "hofften",
+     "wrong": "haben gehofft",
+     "wrong2": "werden warten"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "trabajé / estuve trabajando",
+   "meaning": "ich arbeitete (begrenzte Zeit)",
+   "id": "t-trabaje-estuve-trabajando",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Ayer [[trabajé]] toda la tarde en el puesto.",
+    "de": "Gestern [[arbeitete]] ich den ganzen Nachmittag am Stand."
+   },
+   "alts": [
+    {
+     "es": "El sábado [[trabajé]] hasta las ocho de la noche.",
+     "de": "Am Samstag [[arbeitete]] ich bis acht Uhr abends."
+    },
+    {
+     "es": "El lunes [[trabajé]] cuatro horas sin parar.",
+     "de": "Am Montag [[arbeitete]] ich vier Stunden ohne Pause."
+    }
+   ],
+   "note": "Die Verlaufsform betont die Dauer; beides sagt man oft.",
+   "mc": {
+    "de_es": {
+     "correct": "trabajé",
+     "near": "trabajaba",
+     "wrong": "estuve trabajando",
+     "wrong2": "estaba trabajando",
+     "accept": [
+      "estuve trabajando"
+     ]
+    },
+    "es_de": {
+     "correct": "arbeitete",
+     "near": "arbeite",
+     "wrong": "habe gearbeitet",
+     "wrong2": "würde arbeiten"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "busqué / estuve buscando",
+   "meaning": "ich suchte (begrenzte Zeit)",
+   "id": "t-busque-estuve-buscando",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Ayer [[busqué]] mis llaves media hora y estaban en el bolsillo.",
+    "de": "Gestern [[suchte]] ich eine halbe Stunde meine Schlüssel, und sie waren in der Tasche."
+   },
+   "alts": [
+    {
+     "es": "[[Busqué]] el recibo toda la mañana y no lo encontré.",
+     "de": "Ich [[suchte]] den ganzen Vormittag die Quittung und fand sie nicht."
+    },
+    {
+     "es": "El lunes [[busqué]] casa por horas en internet.",
+     "de": "Am Montag [[suchte]] ich stundenlang im Internet ein Haus."
+    }
+   ],
+   "note": "Die Verlaufsform (estuve buscando) betont die Mühe, beides ist üblich.",
+   "mc": {
+    "de_es": {
+     "correct": "busqué",
+     "near": "buscaba",
+     "wrong": "estuve buscando",
+     "wrong2": "estaba buscando",
+     "accept": [
+      "estuve buscando"
+     ]
+    },
+    "es_de": {
+     "correct": "suchte",
+     "near": "suche",
+     "wrong": "habe gesucht",
+     "wrong2": "würde suchen"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "voy a llamar / llamo",
+   "meaning": "ich rufe an (Vorhaben)",
+   "id": "t-voy-a-llamar-llamo",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mañana te [[voy a llamar]] temprano.",
+    "de": "Morgen [[rufe]] ich dich früh [[an]]."
+   },
+   "alts": [
+    {
+     "es": "Más tarde [[voy a llamar]] a la clienta.",
+     "de": "Später [[rufe]] ich die Kundin [[an]]."
+    },
+    {
+     "es": "Esta noche [[voy a llamar]] a mi mamá.",
+     "de": "Heute Abend [[rufe]] ich meine Mama [[an]]."
+    }
+   ],
+   "note": "ir a + Infinitiv = Vorhaben; das Präsens klingt fester und kürzer, beides sehr häufig.",
+   "mc": {
+    "de_es": {
+     "correct": "voy a llamar",
+     "near": "llamé",
+     "wrong": "llamo",
+     "wrong2": "iba a llamar",
+     "accept": [
+      "llamo"
+     ]
+    },
+    "es_de": {
+     "correct": "rufe an",
+     "near": "rief an",
+     "wrong": "habe angerufen",
+     "wrong2": "würde anrufen"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "voy a hornear / horneo",
+   "meaning": "ich backe (Vorhaben)",
+   "id": "t-voy-a-hornear-horneo",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mañana [[voy a hornear]] pan para la feria.",
+    "de": "Morgen [[backe]] ich Brot für den Markt."
+   },
+   "alts": [
+    {
+     "es": "El viernes [[voy a hornear]] dos pasteles.",
+     "de": "Am Freitag [[backe]] ich zwei Kuchen."
+    },
+    {
+     "es": "Esta tarde [[voy a hornear]] unas galletas.",
+     "de": "Heute Nachmittag [[backe]] ich ein paar Kekse."
+    }
+   ],
+   "note": "ir a + Infinitiv = Vorhaben; das Präsens klingt fester und kürzer, beides sehr häufig.",
+   "mc": {
+    "de_es": {
+     "correct": "voy a hornear",
+     "near": "horneé",
+     "wrong": "horneo",
+     "wrong2": "horneaba",
+     "accept": [
+      "horneo"
+     ]
+    },
+    "es_de": {
+     "correct": "backe",
+     "near": "koche",
+     "wrong": "röste",
+     "wrong2": "frittiere"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "voy a ir / voy",
+   "meaning": "ich gehe (Vorhaben)",
+   "id": "t-voy-a-ir-voy",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mañana [[voy a ir]] al mercado.",
+    "de": "Morgen [[gehe]] ich auf den Markt."
+   },
+   "alts": [
+    {
+     "es": "El sábado [[voy a ir]] a Santa Ana.",
+     "de": "Am Samstag [[fahre]] ich nach Santa Ana."
+    },
+    {
+     "es": "Esta tarde [[voy a ir]] al banco.",
+     "de": "Heute Nachmittag [[gehe]] ich zur Bank."
+    }
+   ],
+   "note": "Bei ir sagt man fürs Futuro meist nur voy (nicht „voy a ir\"); beides geht.",
+   "mc": {
+    "de_es": {
+     "correct": "voy a ir",
+     "near": "fui",
+     "wrong": "voy",
+     "wrong2": "iba",
+     "accept": [
+      "voy"
+     ]
+    },
+    "es_de": {
+     "correct": "gehe",
+     "near": "ging",
+     "wrong": "bin gegangen",
+     "wrong2": "würde gehen"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "vamos a salir / salimos",
+   "meaning": "wir gehen los (Vorhaben)",
+   "id": "t-vamos-a-salir-salimos",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Este domingo [[vamos a salir]] temprano para el lago.",
+    "de": "Diesen Sonntag [[gehen]] wir früh zum See [[los]]."
+   },
+   "alts": [
+    {
+     "es": "Mañana [[vamos a salir]] a las seis.",
+     "de": "Morgen [[gehen]] wir um sechs [[los]]."
+    },
+    {
+     "es": "Esta noche [[vamos a salir]] a cenar.",
+     "de": "Heute Abend [[gehen]] wir zum Essen [[aus]]."
+    }
+   ],
+   "note": "Mit Zeitangabe klingt das Präsens (salimos) fest geplant; ir a = Vorhaben. Beides üblich.",
+   "mc": {
+    "de_es": {
+     "correct": "vamos a salir",
+     "near": "salíamos",
+     "wrong": "salimos",
+     "wrong2": "íbamos a salir",
+     "accept": [
+      "salimos"
+     ]
+    },
+    "es_de": {
+     "correct": "gehen los",
+     "near": "gingen los",
+     "wrong": "sind losgegangen",
+     "wrong2": "würden losgehen"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "van a venir / vienen",
+   "meaning": "sie kommen (Vorhaben)",
+   "id": "t-van-a-venir-vienen",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El mes que viene [[van a venir]] mis primos de Alemania.",
+    "de": "Nächsten Monat [[kommen]] meine Cousins aus Deutschland."
+   },
+   "alts": [
+    {
+     "es": "Mañana [[van a venir]] los albañiles.",
+     "de": "Morgen [[kommen]] die Maurer."
+    },
+    {
+     "es": "Esta tarde [[van a venir]] unos clientes.",
+     "de": "Heute Nachmittag [[kommen]] ein paar Kunden."
+    }
+   ],
+   "note": "Für feste Pläne reicht das Präsens (vienen); ir a klingt nach Vorhaben.",
+   "mc": {
+    "de_es": {
+     "correct": "van a venir",
+     "near": "vinieron",
+     "wrong": "vienen",
+     "wrong2": "venían",
+     "accept": [
+      "vienen"
+     ]
+    },
+    "es_de": {
+     "correct": "kommen",
+     "near": "gehen",
+     "wrong": "bleiben",
+     "wrong2": "fahren"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "va a haber / hay",
+   "meaning": "es gibt (bald)",
+   "id": "t-va-a-haber-hay",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mañana [[va a haber]] pupusas en la casa comunal.",
+    "de": "Morgen [[gibt]] es Pupusas im Gemeindehaus."
+   },
+   "alts": [
+    {
+     "es": "Este sábado [[va a haber]] música en la plaza.",
+     "de": "Diesen Samstag [[gibt]] es Musik auf dem Platz."
+    },
+    {
+     "es": "Esta noche [[va a haber]] tormenta.",
+     "de": "Heute Nacht [[gibt]] es ein Gewitter."
+    }
+   ],
+   "note": "Impersonal bleibt es immer Singular (va a haber); das Präsens hay ist im Alltag ebenso üblich.",
+   "mc": {
+    "de_es": {
+     "correct": "va a haber",
+     "near": "hubo",
+     "wrong": "hay",
+     "wrong2": "había",
+     "accept": [
+      "hay"
+     ]
+    },
+    "es_de": {
+     "correct": "wird geben",
+     "near": "gab",
+     "wrong": "gibt",
+     "wrong2": "hat gegeben"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "acabo de llegar / recién llegué",
+   "meaning": "ich bin gerade angekommen",
+   "id": "t-acabo-de-llegar-recien-llegue",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Perdón, [[acabo de llegar]] y todavía no sé dónde sentarme.",
+    "de": "Entschuldigung, ich [[bin]] gerade [[angekommen]] und weiß noch nicht, wo ich mich hinsetzen soll."
+   },
+   "alts": [
+    {
+     "es": "Sí, [[acabo de llegar]] del mercado.",
+     "de": "Ja, ich [[bin]] gerade vom Markt [[gekommen]]."
+    },
+    {
+     "es": "Hola, [[acabo de llegar]] a casa; te llamo después.",
+     "de": "Hallo, ich [[bin]] gerade nach Hause [[gekommen]]; ich rufe dich später an."
+    }
+   ],
+   "note": "recién + Vergangenheit ist in Lateinamerika sehr verbreitet; acabo de + Infinitiv gilt überall.",
+   "mc": {
+    "de_es": {
+     "correct": "acabo de llegar",
+     "near": "acabé de llegar",
+     "wrong": "recién llegué",
+     "wrong2": "recién llegar",
+     "accept": [
+      "recién llegué"
+     ]
+    },
+    "es_de": {
+     "correct": "bin angekommen",
+     "near": "kam an",
+     "wrong": "komme an",
+     "wrong2": "wäre angekommen"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "acabamos de comer / recién comimos",
+   "meaning": "wir haben gerade gegessen",
+   "id": "t-acabamos-de-comer-recien-comimos",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "No, gracias, [[acabamos de comer]].",
+    "de": "Nein danke, wir [[haben]] gerade [[gegessen]]."
+   },
+   "alts": [
+    {
+     "es": "Ya no tenemos hambre: [[acabamos de comer]].",
+     "de": "Wir haben keinen Hunger mehr: Wir [[haben]] gerade [[gegessen]]."
+    },
+    {
+     "es": "Después lavamos los platos: [[acabamos de comer]].",
+     "de": "Wir waschen später ab: Wir [[haben]] gerade [[gegessen]]."
+    }
+   ],
+   "note": "recién + Vergangenheit ist in Lateinamerika sehr verbreitet; acabar de + Infinitiv gilt überall.",
+   "mc": {
+    "de_es": {
+     "correct": "acabamos de comer",
+     "near": "acabábamos de comer",
+     "wrong": "recién comimos",
+     "wrong2": "recién comiendo",
+     "accept": [
+      "recién comimos"
+     ]
+    },
+    "es_de": {
+     "correct": "haben gegessen",
+     "near": "aßen",
+     "wrong": "essen",
+     "wrong2": "würden essen"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "acaba de salir / recién salió",
+   "meaning": "er ist gerade gegangen",
+   "id": "t-acaba-de-salir-recien-salio",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "El jefe [[acaba de salir]]; ¿quiere dejarle un mensaje?",
+    "de": "Der Chef [[ist]] gerade [[gegangen]]; möchten Sie ihm eine Nachricht hinterlassen?"
+   },
+   "alts": [
+    {
+     "es": "Mi esposo [[acaba de salir]] al mercado.",
+     "de": "Mein Mann [[ist]] gerade zum Markt [[gegangen]]."
+    },
+    {
+     "es": "El bus [[acaba de salir]], hay que esperar el siguiente.",
+     "de": "Der Bus [[ist]] gerade [[abgefahren]], wir müssen auf den nächsten warten."
+    }
+   ],
+   "note": "recién + Vergangenheit ist in Lateinamerika sehr verbreitet; acabar de + Infinitiv gilt überall.",
+   "mc": {
+    "de_es": {
+     "correct": "acaba de salir",
+     "near": "acabó de salir",
+     "wrong": "recién salió",
+     "wrong2": "recién salir",
+     "accept": [
+      "recién salió"
+     ]
+    },
+    "es_de": {
+     "correct": "ist gerade gegangen",
+     "near": "geht gleich los",
+     "wrong": "ging gestern fort",
+     "wrong2": "kommt bald zurück"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "les dije / le dije (a mis papás)",
+   "meaning": "ich sagte ihnen",
+   "id": "t-les-dije-le-dije-a-mis-papas",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Ayer [[les]] dije a mis papás que llegaría tarde.",
+    "de": "Gestern sagte ich [[meinen Eltern]], dass ich später komme."
+   },
+   "alts": [
+    {
+     "es": "Anoche [[les]] dije a los vecinos que bajaran la música.",
+     "de": "Gestern Abend sagte ich [[den Nachbarn]], sie sollten die Musik leiser machen."
+    },
+    {
+     "es": "Hoy [[les]] dije a mis hijos que no salieran.",
+     "de": "Heute sagte ich [[meinen Kindern]], sie sollten nicht rausgehen."
+    }
+   ],
+   "note": "Im Alltag sagt man auch bei Plural oft le („Le dije a mis papás\"); les ist die Standardform.",
+   "mc": {
+    "de_es": {
+     "correct": "les",
+     "near": "los",
+     "wrong": "le",
+     "wrong2": "se",
+     "accept": [
+      "le"
+     ]
+    },
+    "es_de": {
+     "correct": "ihnen",
+     "near": "sie",
+     "wrong": "ihm",
+     "wrong2": "sich"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "les pregunté / le pregunté (a las señoras)",
+   "meaning": "ich fragte sie",
+   "id": "t-les-pregunte-le-pregunte-a-las-senoras",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Ayer [[les]] pregunté a las señoras por el precio.",
+    "de": "Gestern fragte ich [[die Frauen]] nach dem Preis."
+   },
+   "alts": [
+    {
+     "es": "Hoy [[les]] pregunté a mis primas si venían.",
+     "de": "Heute fragte ich [[meine Cousinen]], ob sie kommen."
+    },
+    {
+     "es": "Anoche [[les]] pregunté a los vecinos por el perro.",
+     "de": "Gestern Abend fragte ich [[die Nachbarn]] nach dem Hund."
+    }
+   ],
+   "note": "Im Alltag sagt man auch bei Plural oft le („Le pregunté a las señoras\"); les ist die Standardform.",
+   "mc": {
+    "de_es": {
+     "correct": "les",
+     "near": "las",
+     "wrong": "le",
+     "wrong2": "nos",
+     "accept": [
+      "le"
+     ]
+    },
+    "es_de": {
+     "correct": "sie",
+     "near": "ihnen",
+     "wrong": "ihm",
+     "wrong2": "uns"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "les di / le di (las gracias)",
+   "meaning": "ich dankte ihnen",
+   "id": "t-les-di-le-di-las-gracias",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Ayer [[les]] di las gracias a los vecinos.",
+    "de": "Gestern bedankte ich mich bei [[den Nachbarn]]."
+   },
+   "alts": [
+    {
+     "es": "Hoy [[les]] di un regalo a mis suegros.",
+     "de": "Heute schenkte ich [[meinen Schwiegereltern]] etwas."
+    },
+    {
+     "es": "Anoche [[les]] di la receta a las señoras.",
+     "de": "Gestern Abend gab ich [[den Damen]] das Rezept."
+    }
+   ],
+   "note": "Im Alltag sagt man auch bei Plural oft le („Le di la receta a las señoras\"); les ist die Standardform.",
+   "mc": {
+    "de_es": {
+     "correct": "les",
+     "near": "los",
+     "wrong": "le",
+     "wrong2": "se",
+     "accept": [
+      "le"
+     ]
+    },
+    "es_de": {
+     "correct": "ihnen",
+     "near": "sie",
+     "wrong": "ihm",
+     "wrong2": "sich"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "olvidé / se me olvidó (la cartera)",
+   "meaning": "ich habe vergessen",
+   "id": "t-olvide-se-me-olvido-la-cartera",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Perdón, [[olvidé]] la cartera en la casa.",
+    "de": "Entschuldigung, ich [[habe]] die Geldbörse zu Hause [[vergessen]]."
+   },
+   "alts": [
+    {
+     "es": "Ayer [[olvidé]] el cargador en la oficina.",
+     "de": "Gestern [[habe]] ich das Ladegerät im Büro [[vergessen]]."
+    },
+    {
+     "es": "Esta mañana [[olvidé]] el paraguas y me mojé toda.",
+     "de": "Heute Morgen [[habe]] ich den Regenschirm [[vergessen]] und wurde ganz nass."
+    }
+   ],
+   "note": "se me olvidó = mir ist es entfallen (keine Absicht); olvidé klingt direkter. Beides sehr häufig.",
+   "mc": {
+    "de_es": {
+     "correct": "olvidé",
+     "near": "olvidaba",
+     "wrong": "se me olvidó",
+     "wrong2": "olvido",
+     "accept": [
+      "se me olvidó"
+     ]
+    },
+    "es_de": {
+     "correct": "habe vergessen",
+     "near": "vergesse",
+     "wrong": "vergaß",
+     "wrong2": "würde vergessen"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "perdí / se me perdió (el celular)",
+   "meaning": "ich habe verloren",
+   "id": "t-perdi-se-me-perdio-el-celular",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Ayer [[perdí]] mi celular en el bus.",
+    "de": "Gestern [[habe]] ich mein Handy im Bus [[verloren]]."
+   },
+   "alts": [
+    {
+     "es": "Anoche [[perdí]] las llaves de la casa.",
+     "de": "Gestern Abend [[habe]] ich den Haustürschlüssel [[verloren]]."
+    },
+    {
+     "es": "El lunes [[perdí]] la billetera en el mercado.",
+     "de": "Am Montag [[habe]] ich die Geldbörse auf dem Markt [[verloren]]."
+    }
+   ],
+   "note": "se me perdió = mir ist es abhandengekommen (keine Absicht); perdí klingt direkter. Beides sehr häufig.",
+   "mc": {
+    "de_es": {
+     "correct": "perdí",
+     "near": "perdía",
+     "wrong": "se me perdió",
+     "wrong2": "pierdo",
+     "accept": [
+      "se me perdió"
+     ]
+    },
+    "es_de": {
+     "correct": "habe verloren",
+     "near": "verliere",
+     "wrong": "verlor",
+     "wrong2": "würde verlieren"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "por la mañana / en la mañana",
+   "meaning": "morgens, am Vormittag",
+   "id": "t-por-la-manana-en-la-manana",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Yo hago el pan [[por la mañana]], antes de abrir.",
+    "de": "Ich backe das Brot [[morgens]], bevor ich öffne."
+   },
+   "alts": [
+    {
+     "es": "Mi hijo estudia [[por la mañana]] y trabaja en la tarde.",
+     "de": "Mein Sohn lernt [[vormittags]] und arbeitet nachmittags."
+    },
+    {
+     "es": "Llámame [[por la mañana]], antes de las nueve.",
+     "de": "Ruf mich [[morgens]] an, vor neun."
+    }
+   ],
+   "note": "In Mittelamerika sagt man meist en la mañana; por la mañana ist die Lehrbuchform. Beides ist richtig.",
+   "mc": {
+    "de_es": {
+     "correct": "por la mañana",
+     "near": "por mañana",
+     "wrong": "en la mañana",
+     "wrong2": "para la mañana",
+     "accept": [
+      "en la mañana"
+     ]
+    },
+    "es_de": {
+     "correct": "morgens",
+     "near": "abends",
+     "wrong": "nachts",
+     "wrong2": "mittags"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "por la tarde / en la tarde",
+   "meaning": "nachmittags",
+   "id": "t-por-la-tarde-en-la-tarde",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Los sábados vendo verduras [[por la tarde]].",
+    "de": "Samstags verkaufe ich [[nachmittags]] Gemüse."
+   },
+   "alts": [
+    {
+     "es": "[[Por la tarde]] hace más calor en el mercado.",
+     "de": "[[Nachmittags]] ist es auf dem Markt heißer."
+    },
+    {
+     "es": "Pasa a recoger el pedido [[por la tarde]].",
+     "de": "Hol die Bestellung [[nachmittags]] ab."
+    }
+   ],
+   "note": "In Mittelamerika sagt man meist en la tarde; por la tarde ist die Lehrbuchform. Beides ist richtig.",
+   "mc": {
+    "de_es": {
+     "correct": "por la tarde",
+     "near": "por tarde",
+     "wrong": "en la tarde",
+     "wrong2": "para la tarde",
+     "accept": [
+      "en la tarde"
+     ]
+    },
+    "es_de": {
+     "correct": "nachmittags",
+     "near": "vormittags",
+     "wrong": "morgens",
+     "wrong2": "mitternachts"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "a casa de / donde (mi tía)",
+   "meaning": "zu (meiner Tante) nach Hause",
+   "id": "t-a-casa-de-donde-mi-tia",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mañana voy [[a casa de]] mi tía con el pan.",
+    "de": "Morgen gehe ich [[zu]] meiner Tante und bringe das Brot mit."
+   },
+   "alts": [
+    {
+     "es": "Ayer fuimos [[a casa de]] mis suegros a almorzar.",
+     "de": "Gestern waren wir [[bei]] meinen Schwiegereltern zum Mittagessen."
+    },
+    {
+     "es": "Esta tarde paso [[a casa de]] mi comadre.",
+     "de": "Heute Nachmittag komme ich [[bei]] meiner Comadre vorbei."
+    }
+   ],
+   "note": "Statt a casa de sagt man im Alltag oft donde („voy donde mi tía\"); beides ist richtig.",
+   "mc": {
+    "de_es": {
+     "correct": "a casa de",
+     "near": "en casa de",
+     "wrong": "donde",
+     "wrong2": "desde casa de",
+     "accept": [
+      "donde"
+     ]
+    },
+    "es_de": {
+     "correct": "zu",
+     "near": "bei",
+     "wrong": "wo",
+     "wrong2": "von"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "quisiera / quiero (im Laden)",
+   "meaning": "ich möchte",
+   "id": "t-quisiera-quiero-im-laden",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Buenos días, [[quisiera]] una libra de queso.",
+    "de": "Guten Tag, [[ich möchte]] ein Pfund Käse."
+   },
+   "alts": [
+    {
+     "es": "Por favor, [[quisiera]] un café con leche.",
+     "de": "Bitte, [[ich möchte]] einen Milchkaffee."
+    },
+    {
+     "es": "Disculpe, [[quisiera]] ver esa blusa.",
+     "de": "Entschuldigung, [[ich möchte]] diese Bluse sehen."
+    }
+   ],
+   "note": "quisiera = besonders höflich; quiero = direkter, im Laden ganz normal.",
+   "mc": {
+    "de_es": {
+     "correct": "quisiera",
+     "near": "quise",
+     "wrong": "quiero",
+     "wrong2": "querré",
+     "accept": [
+      "quiero"
+     ]
+    },
+    "es_de": {
+     "correct": "möchte",
+     "near": "wollte",
+     "wrong": "will",
+     "wrong2": "werde wollen"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "podría / puede (ayudarme)",
+   "meaning": "könnten Sie / können Sie",
+   "id": "t-podria-puede-ayudarme",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Disculpe, ¿[[podría]] ayudarme con esta bolsa?",
+    "de": "Entschuldigung, [[könnten]] Sie mir mit dieser Tasche helfen?"
+   },
+   "alts": [
+    {
+     "es": "Señor, ¿[[podría]] decirme qué hora es?",
+     "de": "Mein Herr, [[könnten]] Sie mir sagen, wie spät es ist?"
+    },
+    {
+     "es": "Doña Rosa, ¿[[podría]] prestarme el teléfono?",
+     "de": "Doña Rosa, [[könnten]] Sie mir das Telefon leihen?"
+    }
+   ],
+   "note": "podría = höflicher; ¿puede …? = alltäglich und genauso freundlich.",
+   "mc": {
+    "de_es": {
+     "correct": "podría",
+     "near": "pudo",
+     "wrong": "puede",
+     "wrong2": "podrían",
+     "accept": [
+      "puede"
+     ]
+    },
+    "es_de": {
+     "correct": "könnte",
+     "near": "müsste",
+     "wrong": "wollte",
+     "wrong2": "sollte"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "ahora / ahorita",
+   "meaning": "jetzt, gleich",
+   "id": "t-ahora-ahorita",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Ahora]] no puedo hablar, estoy en el puesto.",
+    "de": "[[Jetzt]] kann ich nicht reden, ich bin am Stand."
+   },
+   "alts": [
+    {
+     "es": "Si quieres, te ayudo [[ahora]] con las cajas.",
+     "de": "Wenn du willst, helfe ich dir [[jetzt]] mit den Kisten."
+    },
+    {
+     "es": "¿Me puedes llamar [[ahora]]? Es urgente.",
+     "de": "Kannst du mich [[jetzt]] anrufen? Es ist dringend."
+    }
+   ],
+   "note": "ahorita = gleich/jetzt, in Mittelamerika sehr verbreitet; ahora ist neutral.",
+   "mc": {
+    "de_es": {
+     "correct": "ahora",
+     "near": "a la hora",
+     "wrong": "ahorita",
+     "wrong2": "ahorro",
+     "accept": [
+      "ahorita"
+     ]
+    },
+    "es_de": {
+     "correct": "jetzt",
+     "near": "morgen",
+     "wrong": "später",
+     "wrong2": "nie"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "un momento / un momentito",
+   "meaning": "einen Moment",
+   "id": "t-un-momento-un-momentito",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Espere [[un momento]], por favor, ya le atiendo.",
+    "de": "Warten Sie [[einen Moment]], bitte, ich bin gleich bei Ihnen."
+   },
+   "alts": [
+    {
+     "es": "Dame [[un momento]], todavía me estoy vistiendo.",
+     "de": "Gib mir [[einen Moment]], ich ziehe mich noch an."
+    },
+    {
+     "es": "Si me da [[un momento]], le busco su pedido.",
+     "de": "Wenn Sie mir [[einen Moment]] geben, suche ich Ihre Bestellung."
+    }
+   ],
+   "note": "Die Verkleinerung (-ito) ist in Mittelamerika allgegenwärtig und klingt freundlicher.",
+   "mc": {
+    "de_es": {
+     "correct": "un momento",
+     "near": "un monumento",
+     "wrong": "un momentito",
+     "wrong2": "un movimiento",
+     "accept": [
+      "un momentito"
+     ]
+    },
+    "es_de": {
+     "correct": "einen Moment",
+     "near": "einen Monat",
+     "wrong": "einen Mond",
+     "wrong2": "einen Mohn"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "está / queda (Ort)",
+   "meaning": "liegt, befindet sich",
+   "id": "t-esta-queda-ort",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "¿Dónde [[está]] la farmacia más cercana?",
+    "de": "Wo [[ist]] die nächste Apotheke?"
+   },
+   "alts": [
+    {
+     "es": "Perdón, ¿dónde [[está]] el mercado de artesanías?",
+     "de": "Entschuldigung, wo [[ist]] der Kunsthandwerksmarkt?"
+    },
+    {
+     "es": "¿Dónde [[está]] la parada del bus a Santa Tecla?",
+     "de": "Wo [[ist]] die Bushaltestelle nach Santa Tecla?"
+    }
+   ],
+   "note": "Für feste Orte sagt man oft queda („wo liegt …\"); está geht immer.",
+   "mc": {
+    "de_es": {
+     "correct": "está",
+     "near": "es",
+     "wrong": "queda",
+     "wrong2": "estás",
+     "accept": [
+      "queda"
+     ]
+    },
+    "es_de": {
+     "correct": "ist",
+     "near": "wird",
+     "wrong": "liegt",
+     "wrong2": "bist"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "haces / estás haciendo",
+   "meaning": "du machst (gerade)",
+   "id": "t-haces-estas-haciendo",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mamá, ¿qué [[haces]] en la cocina a medianoche?",
+    "de": "Mama, was [[machst]] du mitten in der Nacht in der Küche?"
+   },
+   "alts": [
+    {
+     "es": "Oye, ¿qué [[haces]] con ese martillo?",
+     "de": "Hey, was [[machst]] du mit diesem Hammer?"
+    },
+    {
+     "es": "¿Qué [[haces]] aquí tan temprano?",
+     "de": "Was [[machst]] du so früh hier?"
+    }
+   ],
+   "note": "Für „gerade jetzt\" ist die Verlaufsform häufig; das Präsens (haces) fragt auch nach dem, was man tut.",
+   "mc": {
+    "de_es": {
+     "correct": "haces",
+     "near": "hiciste",
+     "wrong": "estás haciendo",
+     "wrong2": "harás",
+     "accept": [
+      "estás haciendo"
+     ]
+    },
+    "es_de": {
+     "correct": "machst",
+     "near": "machtest",
+     "wrong": "hast gemacht",
+     "wrong2": "wirst machen"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "llueve / está lloviendo",
+   "meaning": "es regnet",
+   "id": "t-llueve-esta-lloviendo",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "¡Mira, [[llueve]] otra vez!",
+    "de": "Schau, es [[regnet]] schon wieder!"
+   },
+   "alts": [
+    {
+     "es": "No salgas, [[llueve]] muchísimo.",
+     "de": "Geh nicht raus, es [[regnet]] sehr stark."
+    },
+    {
+     "es": "Afuera [[llueve]] a cántaros.",
+     "de": "Draußen [[regnet]] es in Strömen."
+    }
+   ],
+   "note": "Für „gerade jetzt\" sagt man meist está lloviendo; llueve geht ebenso.",
+   "mc": {
+    "de_es": {
+     "correct": "llueve",
+     "near": "llovió",
+     "wrong": "está lloviendo",
+     "wrong2": "lloverá",
+     "accept": [
+      "está lloviendo"
+     ]
+    },
+    "es_de": {
+     "correct": "regnet",
+     "near": "schneit",
+     "wrong": "stürmt",
+     "wrong2": "blitzt"
+    }
+   },
+   "themes": [
+    "beides"
+   ]
+  }
+ ]
+}

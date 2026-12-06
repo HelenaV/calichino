@@ -52,13 +52,16 @@ def main():
         n = c.get('note') or ''
         if not n: continue
         iss = P.note_issues(c)
+        accepts = bool(((c.get('mc') or {}).get('de_es') or {}).get('accept')) or 'beides' in (c.get('themes') or [])
+        if accepts:  # v1.12.11: the note must compare the standard and the colloquial form, so naming them is its job
+            iss = [i for i in iss if not i.startswith(('repeats target', 'glosses'))]
         # repeats target only when the note STARTS with it or defines it ("X = ...")
         if any(i.startswith('repeats target') for i in iss):
             nn = P.norm(n)
             r = P.repeats_target(c)
             if not (nn.startswith(r) or re.search(re.escape(r) + r'\s*(\([^)]*\))?\s*=', n.lower())):
                 iss = [i for i in iss if not i.startswith('repeats target')]
-        g = leaked_gloss(c)
+        g = None if accepts else leaked_gloss(c)
         if g: iss.append(f'glosses another card\'s word "{g}"')
         if iss: bad.append((c['id'], iss, n))
     empty = sum(1 for c in cards if not c.get('note'))

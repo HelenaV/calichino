@@ -9,7 +9,7 @@ const b = await puppeteer.launch({ executablePath: process.env.CHROME || '/usr/b
 const page = await b.newPage(); await page.setViewport({ width: 375, height: 667, deviceScaleFactor: 1, isMobile: true });
 await page.goto('http://127.0.0.1:8772/index.html', { waitUntil: 'networkidle0' });
 await page.waitForFunction(() => window.__calichino && window.__calichino.cards.length);
-const jobs = await page.evaluate(() => window.__calichino.cards.filter(c => c.kind === 'wendung' && !c.passiveOnly).flatMap(c => [0, 1, 2, 3].slice(0, 1 + (c.alts || []).length).map(r => [c.id, r])));
+const jobs = await page.evaluate(() => window.__calichino.cards.filter(c => c.kind === 'wendung' && !c.passiveOnly && !(c.mc && c.mc.de_es && c.mc.de_es.accept)).flatMap(c => [0, 1, 2, 3].slice(0, 1 + (c.alts || []).length).map(r => [c.id, r])));
 const res = [];
 for (const [id, r] of jobs) {
   await page.evaluate((id, r) => { const C = window.__calichino; const t = C.today(); C.state.cards = { [id]: { a: { s: 2, d: t, r } } }; C.startReviewSession(); }, id, r);

@@ -144,6 +144,15 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
 
+## v1.12.11 – Mehrere richtige Antworten + Thema „Beides geht"
+
+- **Prinzip:** Sind zwei Varianten wirklich üblich, nimmt die Karte beide an – und die Notiz erklärt den Unterschied. „Genau eine richtige Antwort" gilt weiter beim Erfinden neuer Fallen; eine echte Alltagsvariante wird aber nicht gestrichen, sondern angenommen.
+- **Quellformat:** Zeile `OK: estuvo` (bis zu 2 Optionen, müssen unter den 3 anderen Optionen stehen). `build_packs.py` verlangt dann eine Notiz (≥ 12 Zeichen) und speichert `mc.de_es.accept`. Gilt für alle Karten, die als Lückensatz mit 4 Optionen gespielt werden (Konjugation, Thema-Karten). Der Satzbau (Kacheln) wird bei solchen Karten übersprungen.
+- **In der App:** Tippt sie eine angenommene Option, zählt die Karte als richtig (auch für die Wiederholung). Alle angenommenen Optionen werden grün; die nicht getippte trägt ein kleines „auch richtig". Bei einem Fehler bleiben ihre Wahl und beide richtigen Optionen stehen (kein Scrollen bei 375×667, kein Blau).
+- **Linter:** Angenommene Alternativen gelten nicht als Synonym-/Form-Problem. Alle anderen Optionen werden weiter geprüft; die Notiz darf beide Formen nennen.
+- **Umgestellt (Konjugation):** *fue/estuvo* (Urteil über ein Fest, jetzt mit drei passenden Sätzen) und neun Futuro-Karten mit Präsens als zweiter richtiger Antwort (*tendrás/tienes, haré/hago, podremos/podemos, diré/digo, vendrán/vienen, pondré/pongo, saldremos/salimos, cabrán/caben, habrá/hay*).
+- **Neues Thema 🗣️ Beides geht (30 Karten, `themen-beides.txt`):** fue/estuvo, estuvimos hablando, voy a + Infinitiv/Präsens, acabo de/recién, le/les bei Plural, olvidé/se me olvidó, por la/en la mañana, ahora/ahorita, quisiera/quiero, podría/puede u. a. Eine Karte (*fue en … Veranstaltung*) bleibt bewusst nur mit *ser*.
+
 ## v1.12.10 – Verlaufsform in Konjugationssätzen
 
 - **Auslöser:** „Esa tarde hablamos una hora, pero nunca supe su nombre.“ klingt im Ohr natürlicher mit Gerundium. Bei begrenzter Dauer steht das Indefinido der Verlaufsform (*estuvimos hablando una hora*); bei unterbrochener Kulisse das Imperfecto (*estábamos hablando cuando sonó el teléfono*).

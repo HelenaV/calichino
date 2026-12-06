@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.12.10';
+const APP_VERSION = '1.12.11';
 const STORE_KEY = 'calichino.state.v1';
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
@@ -936,7 +936,7 @@ function next() {
   // Konjugation: always a gap sentence with 4 verb forms to tap
   if (k === 'konjugation') return renderMC(card, item, 'de_es', stage, konjSentence(card, p, item));
   // Wendungen, Abrufen side, Neu + Festigen reviews: build the Spanish sentence from tiles
-  if (k === 'wendung' && item.side === 'a' && item.kind !== 'new' && stage <= 4) return renderBuilder(card, item, stage);
+  if (k === 'wendung' && item.side === 'a' && item.kind !== 'new' && stage <= 4 && !acceptOf(card, dir).length) return renderBuilder(card, item, stage);
   if (stage <= 2) renderMC(card, item, dir, stage);
   else renderFlip(card, item, dir, stage);
 }
@@ -1009,8 +1009,13 @@ function renderReview(entry, isLive) {
     if (entry.mode !== 'builder' && entry.verdict !== 'correct' && entry.pick && entry.pick !== entry.correctText) {
       keep.push(`<button class="opt wrong" disabled>${esc(entry.pick)}</button>`);
     }
-    if (entry.correctText && entry.mode !== 'builder') keep.push(`<button class="opt correct" disabled>${esc(entry.correctText)}</button>`);
-    if (keep.length) optsHtml = `<div class="opts kept ${keep.length === 1 ? 'one' : 'two'}">${keep.join('')}</div>`;
+    const acc = entry.acceptText || [];
+    const okTexts = entry.correctText ? [entry.correctText].concat(acc) : [];
+    if (entry.mode !== 'builder') okTexts.forEach(tx => {
+      const also = acc.length && tx !== entry.pick && (entry.verdict === 'correct' || tx !== entry.correctText);
+      keep.push(`<button class="opt correct${also ? ' also' : ''}" disabled>${esc(tx)}</button>`);
+    });
+    if (keep.length) optsHtml = `<div class="opts kept ${keep.length === 1 ? 'one' : keep.length === 3 ? 'three' : 'two'}">${keep.join('')}</div>`;
   }
   const ansInner = (dir === 'es_de' ? `<div class="sentence tr">${hl(sent.de)}</div>` : '') +
     (entry.mode === 'builder' ? esHTML(sent.es, 'tr') : '') +
@@ -1249,13 +1254,18 @@ function armReveal(area, card, item) {
 }
 
 // --- multiple choice: sentence + 2×2 tiles; after answering only the relevant tile(s) stay ---
+// v1.12.11: a card may accept further really natural options (mc.accept); any of them counts as correct
+function acceptOf(card, dir) { const m = card && card.mc && card.mc[dir]; return (m && m.accept) || []; }
 function renderMC(card, item, dir, stage, sentOverride) {
   curCard = card;
   const sent = sentOverride || card.anchor;
   const mc = card.mc[dir];
+  const accNorm = acceptOf(card, dir).map(norm);
+  const slot = (t, k) => ({ t, k: accNorm.includes(norm(t)) ? 'alt' : k });
   const opts = shuffle([
-    { t: mc.correct, k: 'correct' }, { t: mc.near, k: 'near' },
-    { t: mc.wrong, k: 'wrong' }, { t: mc.wrong2, k: 'wrong' }]);
+    { t: mc.correct, k: 'correct' }, slot(mc.near, 'near'),
+    slot(mc.wrong, 'wrong'), slot(mc.wrong2, 'wrong')]);
+  const isOk = o => o.k === 'correct' || o.k === 'alt';
   const area = $('cardArea');
   if (area._tileTimer) { clearTimeout(area._tileTimer); area._tileTimer = null; }
   const isNew = item.kind === 'new';
@@ -1274,17 +1284,18 @@ function renderMC(card, item, dir, stage, sentOverride) {
   area.querySelectorAll('.opt').forEach(btn => btn.onclick = () => {
     if (answered) return; answered = true;
     const o = opts[+btn.dataset.i];
-    const correct = o.k === 'correct';
+    const correct = isOk(o);
     const kind = correct ? 'correct' : (isGenuineNear(card.mc[dir].correct, o.t, card) ? 'near' : 'wrong');
     onMCResult(card, item, correct, kind);
     noteAnswer({ item, pos: session.pos, dir, stage, isNew, sent, mode: 'mc',
       verdict: correct ? 'correct' : (isGenuineNear(card.mc[dir].correct, o.t, card) ? 'near' : 'wrong'),
-      pick: o.t, correctText: card.mc[dir].correct });
+      pick: o.t, correctText: card.mc[dir].correct, acceptText: acceptOf(card, dir) });
     logEvent('answer', {
       id: card.id, dir: dirLabel(item.side), cardType: typeLabel(card),
       stage: isNew ? 'Neu' : (STAGE_NAMES[stageOf(stage)] || 'Neu'),
       theme: themeLabel(card), kind: item.kind || '',
       chosen: o.t, correct: card.mc[dir].correct, ok: correct, near: kind === 'near',
+      accepted: acceptOf(card, dir).length ? o.k === 'alt' : undefined,
       ms: answerMs(), order: opts.map(x => x.t), mode: 'mc'
     });
     // 1) the verdict: big, above the sentence, in its reserved row
@@ -1292,9 +1303,13 @@ function renderMC(card, item, dir, stage, sentOverride) {
     const kr = root.querySelector('.known-row'); if (kr) kr.remove();
     // 2) tiles: keep the right one (and her pick if it was wrong), the rest fade out
     const boxes = area.querySelectorAll('.opt');
+    // every accepted option turns green; the ones she did not tap carry a small "auch richtig" label
+    const mainI = opts.findIndex(x => x.k === 'correct');
     boxes.forEach((b, i) => {
-      if (opts[i].k === 'correct') b.classList.add('correct');
-      else if (b === btn) b.classList.add('wrong'); else b.classList.add('gone');
+      if (isOk(opts[i])) {
+        b.classList.add('correct');
+        if (b !== btn && (correct || i !== mainI) && accNorm.length) b.classList.add('also');
+      } else if (b === btn) b.classList.add('wrong'); else b.classList.add('gone');
     });
     // 3) below the sentence: translation + explanation fade in (the sentence itself never moves)
     if (dir === 'de_es') {
@@ -1318,7 +1333,7 @@ function renderMC(card, item, dir, stage, sentOverride) {
       // her wrong pick first, then the right one, so the row reads "you said X · right is Y"
       keep.sort((x, y) => (x.classList.contains('wrong') ? -1 : 0) - (y.classList.contains('wrong') ? -1 : 0));
       optsEl.innerHTML = ''; keep.forEach(b => optsEl.appendChild(b));
-      optsEl.classList.add('kept', keep.length === 1 ? 'one' : 'two');
+      optsEl.classList.add('kept', keep.length === 1 ? 'one' : keep.length === 3 ? 'three' : 'two');
       const act = area.querySelector('.actions');
       if (!act) return;
       act.hidden = false;
@@ -1725,7 +1740,7 @@ loadData().then(() => {
 
 // test hook
 window.__calichino = { get state() { return state; }, get cards() { return cards; }, get session() { return session; }, today, marksText, migrate, newUnits, newSessionUnits, activeReady, introduce, rate, reviewedToday, streak, themeOfDay, get themes() { return themes; }, startNewSession, startReviewSession,
-  startKonjSession, reviewQueue, konjDue, konjNew, stageOf, setStage, builderTiles, spellingVariants, INTERVAL, STEPS, dedupeQueue, goBack, goForward, isGenuineNear,
+  startKonjSession, beginSession, reviewQueue, konjDue, konjNew, stageOf, setStage, builderTiles, spellingVariants, INTERVAL, STEPS, dedupeQueue, goBack, goForward, isGenuineNear,
   log: { event: logEvent, all: logAll, clear: logClearAll, exportPayload: exportLogPayload, localISO, ready: () => _logReady.then(logWaitIdle) },
   uncover: () => { const a = $("cardArea"); if (a && a._uncover) a._uncover(); } };
 })();

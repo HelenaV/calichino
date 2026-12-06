@@ -114,7 +114,7 @@ const bid = hasW ? wid : await C(() => window.__calichino.cards.find(c => c.kind
 const tilesInfo = await page.evaluate(id => { const C = window.__calichino; const c = C.cards.find(x => x.id === id); const r = C.builderTiles(c, c.anchor); return { n: r.distract.length, d: r.distract, words: r.words }; }, bid);
 ok(tilesInfo.n >= 2 && tilesInfo.n <= 4, `builder adds 2–4 distractor tiles (${bid}: ${tilesInfo.d.join(', ')})`);
 const allW = await C(() => { const C = window.__calichino; const bad = [];
-  C.cards.filter(c => c.kind === 'wendung' && !c.passiveOnly).forEach(c => [c.anchor].concat(c.alts || []).forEach(s => { const r = C.builderTiles(c, s); if (r.distract.length < 2) bad.push(c.id); }));
+  C.cards.filter(c => c.kind === 'wendung' && !c.passiveOnly && !(c.mc && c.mc.de_es && c.mc.de_es.accept)).forEach(c => [c.anchor].concat(c.alts || []).forEach(s => { const r = C.builderTiles(c, s); if (r.distract.length < 2) bad.push(c.id); }));
   return [...new Set(bad)]; });
 ok(allW.length === 0, 'every Wendung sentence gets >= 2 distractors' + (allW.length ? ': ' + allW.slice(0, 10).join(',') : ''));
 const caso = await page.evaluate(() => {

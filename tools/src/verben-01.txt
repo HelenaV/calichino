@@ -1,13 +1,14 @@
 # deck: verben
 # Format: siehe README. Je Karte ein Block, Leerzeile dazwischen.
 
-@ ser | Indefinido | él/ella | war (einmalig, abgeschlossen)
-ES: fue ; era ; ha sido ; estuvo
-DE: war ; war (früher) ; ist gewesen ; war (sich befinden)
-S: Ayer la fiesta [[fue]] en la casa comunal y llegó todo el barrio. || Gestern [[war]] die Feier in der Gemeindehalle, und das ganze Viertel kam.
-S: El concierto de anoche [[fue]] en el Estadio Cuscatlán y terminó a medianoche. || Das Konzert gestern Abend [[war]] im Estadio Cuscatlán und endete um Mitternacht.
-S: Anoche se rompió la ventana. ¿Quién [[fue]] el que la rompió? || Gestern Nacht ging das Fenster kaputt. Wer [[war]] es, der es kaputt machte?
-N: Ort einer Veranstaltung = ser (stattfinden); Ort von Dingen/Personen = estar.
+@ ser | Indefinido | él/ella | war
+ES: fue ; era ; estuvo ; ha sido
+OK: estuvo
+DE: war ; war (früher) ; war (sich befinden) ; ist gewesen
+S: Ayer la fiesta [[fue]] increíble: bailamos hasta tarde. || Gestern [[war]] die Feier unglaublich: Wir tanzten bis spät.
+S: El concierto de anoche [[fue]] buenísimo: la banda tocó tres horas. || Das Konzert gestern Abend [[war]] super: Die Band spielte drei Stunden.
+S: Ayer la cena de la boda [[fue]] riquísima y repetí dos veces. || Gestern [[war]] das Essen bei der Hochzeit köstlich, und ich nahm zweimal nach.
+N: fue = Urteil über das Fest als Ganzes; estuvo = umgangssprachlich, wie es sich anfühlte (sehr häufig).
 
 @ ser | Imperfecto | yo | ich war (früher, Zustand)
 ES: era ; fui ; he sido ; eraba
@@ -118,10 +119,12 @@ S: Esa noche [[tuvimos]] una visita inesperada. || In jener Nacht [[hatten]] wir
 
 @ tener | Futuro | tú | du wirst haben
 ES: tendrás ; tendrías ; tienes ; tenerás
+OK: tienes
 DE: wirst haben ; würde ; jetzt ; wird
 S: Mañana [[tendrás]] tu pedido listo a las diez. || Morgen [[wirst]] du deine Bestellung um zehn fertig [[haben]].
-S: Con paciencia [[tendrás]] más clientes. || Mit Geduld [[wirst]] du mehr Kunden [[haben]].
+S: El lunes [[tendrás]] más tiempo para descansar. || Am Montag [[wirst]] du mehr Zeit zum Ausruhen [[haben]].
 S: ¿[[Tendrás]] tiempo el viernes? || [[Wirst]] du am Freitag Zeit [[haben]]?
+N: Fürs Zukünftige sagt man im Alltag oft das Präsens; das Futuro klingt nach Prognose oder Zusage.
 
 @ tener | Condicional | yo | ich hätte
 ES: tendría ; tendré ; tenía ; tenería
@@ -155,10 +158,12 @@ S: ¿Quién [[hizo]] el pastel de ayer? Estaba riquísimo. || Wer [[machte]] den
 
 @ hacer | Futuro | yo | ich werde machen
 ES: haré ; haría ; hago ; haceré
+OK: hago
 DE: werde machen ; würde ; jetzt ; wird
 S: Mañana [[haré]] dos pasteles de chocolate. || Morgen [[werde]] ich zwei Schokoladenkuchen [[machen]].
 S: Lo [[haré]] cuando tenga tiempo. || Ich [[werde]] es [[machen]], wenn ich Zeit habe.
-S: Te prometo que [[haré]] lo posible. || Ich verspreche dir, dass ich mein Möglichstes [[tun werde]].
+S: El viernes [[haré]] tamales para todos. || Am Freitag [[werde]] ich Tamales für alle [[machen]].
+N: Fürs Zukünftige sagt man im Alltag oft das Präsens; das Futuro klingt nach Prognose oder Zusage.
 
 @ hacer | Imperativo | tú | mach!
 ES: haz ; haces ; hagas ; hace
@@ -200,10 +205,12 @@ S: Doña Ana, ¿[[podría]] guardarme dos panes para mañana? || [[Könnten Sie]
 
 @ poder | Futuro | nosotros | wir werden können
 ES: podremos ; podríamos ; podemos ; poderemos
+OK: podemos
 DE: werden können ; würde ; jetzt ; wird
 S: Con el horno nuevo [[podremos]] hornear el doble. || Mit dem neuen Ofen [[werden]] wir doppelt so viel backen [[können]].
 S: ¿Cuándo [[podremos]] vernos? || Wann [[werden]] wir uns sehen [[können]]?
 S: Si llueve, no [[podremos]] poner el puesto afuera. || Wenn es regnet, [[werden]] wir den Stand nicht draußen aufbauen [[können]].
+N: Fürs Zukünftige sagt man im Alltag oft das Präsens; das Futuro klingt nach Prognose oder Zusage.
 
 @ poder | Subjuntivo | ustedes | Subjuntivo von poder (ustedes) – „(ihr) könnt“ (nach ojalá, para que …)
 ES: puedan ; pueden ; pudieron ; puedenes
@@ -253,10 +260,12 @@ S: El lunes llamamos a la empresa y nos [[dijeron]] que no habría agua el marte
 
 @ decir | Futuro | yo | ich werde sagen
 ES: diré ; diría ; digo ; deciré
+OK: digo
 DE: werde sagen ; würde ; jetzt ; wird
 S: Te lo [[diré]] mañana, ahora no puedo. || Ich [[werde]] es dir morgen [[sagen]], jetzt kann ich nicht.
 S: No [[diré]] nada a nadie. || Ich [[werde]] niemandem etwas [[sagen]].
 S: Se lo [[diré]] a tu papá. || Ich [[werde]] es deinem Papa [[sagen]].
+N: Fürs Zukünftige sagt man im Alltag oft das Präsens; das Futuro klingt nach Prognose oder Zusage.
 
 @ decir | Imperativo | usted | sagen Sie mir!
 ES: dígame ; me dijo ; me diría ; dícame
@@ -292,10 +301,12 @@ N: Stamm vin-. „Vino“ ist auch der Wein.
 
 @ venir | Futuro | ellos/ellas | sie werden kommen
 ES: vendrán ; vienen ; vinieron ; venirán
+OK: vienen
 DE: werden kommen ; würde ; jetzt ; wird
 S: Mis primos [[vendrán]] de Alemania en diciembre. || Meine Cousins [[werden]] im Dezember aus Deutschland [[kommen]].
 S: ¿A qué hora [[vendrán]] ellos? || Um wie viel Uhr [[werden]] sie [[kommen]]?
 S: Seguro [[vendrán]] más clientes en la tarde. || Sicher [[werden]] nachmittags mehr Kunden [[kommen]].
+N: Fürs Zukünftige sagt man im Alltag oft das Präsens; das Futuro klingt nach Prognose oder Zusage.
 
 @ venir | Imperativo | tú | komm!
 ES: ven ; vienes ; vengas ; viene
@@ -329,10 +340,12 @@ N: Ponerse = anziehen / werden (se puso triste).
 
 @ poner | Futuro | yo | ich werde legen / stellen
 ES: pondré ; pondría ; pongo ; poneré
+OK: pongo
 DE: werde stellen ; würde ; jetzt ; wird
 S: [[Pondré]] el puesto al lado de la iglesia. || Ich [[werde]] den Stand neben der Kirche [[aufstellen]].
 S: Mañana [[pondré]] los precios nuevos. || Morgen [[werde]] ich die neuen Preise [[aushängen]].
 S: Te [[pondré]] un mensaje cuando llegue. || Ich [[werde]] dir eine Nachricht [[schicken]], wenn ich ankomme.
+N: Fürs Zukünftige sagt man im Alltag oft das Präsens; das Futuro klingt nach Prognose oder Zusage.
 
 @ poner | Subjuntivo | usted | Subjuntivo von poner (usted) – „(Sie) legen / stellen“; no + ponga = stellen Sie nicht!
 ES: ponga ; pone ; puso ; pongá
@@ -383,10 +396,12 @@ N: salir bien/mal = gut/schlecht ausgehen.
 
 @ salir | Futuro | nosotros | wir werden losfahren
 ES: saldremos ; saldríamos ; salimos ; saliremos
+OK: salimos
 DE: werden losfahren ; würde ; jetzt ; wird
-S: [[Saldremos]] a las seis para evitar el tráfico. || Wir [[werden]] um sechs [[losfahren]], um den Verkehr zu vermeiden.
-S: ¿Cuándo [[saldremos]] de vacaciones? || Wann [[werden]] wir in Urlaub [[fahren]]?
-S: De esta [[saldremos]] juntos. || Da [[werden]] wir gemeinsam [[rauskommen]].
+S: [[Saldremos]] a las seis para evitar el tráfico. || Wir [[werden]] um sechs [[losgehen]], um den Verkehr zu vermeiden.
+S: ¿Cuándo [[saldremos]] de vacaciones? || Wann [[werden]] wir in den Urlaub [[fahren]]?
+S: El sábado [[saldremos]] juntos para el lago. || Am Samstag [[werden]] wir zusammen zum See [[fahren]].
+N: Fürs Zukünftige sagt man im Alltag oft das Präsens; das Futuro klingt nach Prognose oder Zusage.
 
 @ salir | Imperativo | tú | geh raus!
 ES: sal ; sales ; salgas ; sale
@@ -634,10 +649,12 @@ N: „No cabe duda“ = zweifellos.
 
 @ caber | Futuro | ellos/ellas | sie werden passen
 ES: cabrán ; caben ; cupieron ; caberán
+OK: caben
 DE: werden passen ; würde ; jetzt ; wird
 S: ¿[[Cabrán]] todas las sillas en el carro? || [[Werden]] alle Stühle ins Auto [[passen]]?
 S: No [[cabrán]] más de veinte personas en la sala. || Mehr als zwanzig Personen [[werden]] nicht ins Wohnzimmer [[passen]].
 S: Creo que las sillas [[cabrán]] si las apilamos. || Ich glaube, die Stühle [[werden passen]], wenn wir sie stapeln.
+N: Fürs Zukünftige sagt man im Alltag oft das Präsens; das Futuro klingt nach Prognose oder Zusage.
 
 @ andar | Indefinido | yo | ich ging / lief herum
 ES: anduve ; andaba ; he andado ; andé
@@ -672,11 +689,12 @@ N: hubo = Ereignis; había = Zustand, Beschreibung.
 
 @ haber | Futuro | (unpersönlich) | es wird geben
 ES: habrá ; habría ; hay ; haberá
+OK: hay
 DE: wird es geben ; würde ; jetzt ; wird
 S: Mañana [[habrá]] pupusas en la casa comunal. || Morgen [[wird es]] Pupusas im Gemeindehaus [[geben]].
 S: ¿[[Habrá]] clases el lunes? || [[Wird es]] am Montag Unterricht [[geben]]?
 S: Creo que no [[habrá]] tráfico a esta hora. || Ich glaube, um diese Uhrzeit [[wird]] es keinen Verkehr [[geben]].
-N: „¿Habrá…?“ auch als Vermutung.
+N: Fürs Zukünftige sagt man im Alltag oft das Präsens; das Futuro klingt nach Prognose oder Zusage.
 
 @ haber | Subjuntivo | (unpersönlich) | Subjuntivo von haber (unpersönlich) – „(es) gibt“ (nach ojalá, no creo que …)
 ES: haya ; hay ; hubiera ; haiga

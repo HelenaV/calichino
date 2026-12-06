@@ -99,6 +99,7 @@ THEMES = [
  ('familia', '👨‍👩‍👧‍👦', 'Familie, Verwandtschaft & Feste', 'suegro, compadre, fiestas patronales', 'themen-familia', 'c-cipote t-una-parranda t-apapachar'),
  ('lumbre', '🔥', 'Licht & Feuer', 'prender / encender / apagar, ya dio luz', 'themen-lumbre', 'w-se-fue-la-luz t-prender-apagar'),
  ('pronomen', '🧩', 'lo, la, le & se lo', 'wen? (lo/la) oder wem? (le) – se lo, Stellung, Verdopplung', 'themen-pronomen', ''),
+ ('beides', '🗣️', 'Beides geht', 'Standard- und Alltagsform: beide sind richtig', 'themen-beides', ''),
 ]
 
 for _t in THEMES:
@@ -171,7 +172,7 @@ def parse(path, deck):
             continue
         head = [x.strip() for x in lines[0][1:].split('|')]
         c = {'deck': deck}
-        sents, es, de, tags, note, ctype = [], None, None, [], '', None
+        sents, es, de, tags, note, ctype, accept = [], None, None, [], '', None, []
         for l in lines[1:]:
             k, _, v = l.partition(':')
             v = v.strip()
@@ -182,6 +183,7 @@ def parse(path, deck):
                 sents.append({'es': a.strip(), 'de': bb.strip()})
             elif k == 'T': tags = [x.strip() for x in v.split(',') if x.strip()]
             elif k == 'N': note = v
+            elif k == 'OK': accept = [x.strip() for x in v.split(';') if x.strip()]  # v1.12.11: further correct ES options (de_es)
             elif k == 'Y': ctype = v
             elif k == 'R': c['_rank'] = int(v)
             elif k == 'H': c['origin'] = v
@@ -211,6 +213,7 @@ def parse(path, deck):
         c['note'] = note
         mk = lambda o: {'correct': o[0], 'near': o[1], 'wrong': o[2], 'wrong2': o[3]} if o and len(o) == 4 else o
         c['mc'] = {'de_es': mk(es), 'es_de': mk(de)}
+        if accept and isinstance(c['mc'].get('de_es'), dict): c['mc']['de_es']['accept'] = accept
         cards.append(c)
     return cards
 
@@ -241,6 +244,13 @@ def validate(all_cards):
             o = c['mc'].get(d)
             if not isinstance(o, dict): e(f'mc {d} needs exactly 4 options'); continue
             vals = [o['correct'], o['near'], o['wrong'], o['wrong2']]
+            if o.get('accept'):
+                # v1.12.11: a card may accept a second (or third) really natural option; the note must explain the nuance
+                if d != 'de_es': e('accept only for de_es')
+                if len(o['accept']) > 2: e('at most 2 accepted extras')
+                for a in o['accept']:
+                    if norm(a) not in {norm(v) for v in vals[1:]}: e(f'accepted option {a!r} is not one of the 3 other options')
+                if len((c.get('note') or '').strip()) < 12: e('card with accepted extras needs a note that explains the nuance')
             if any(not v for v in vals): e(f'mc {d} empty option')
             if len({norm(v) for v in vals}) != 4: e(f'mc {d} options not distinct: {vals}')
             if any('~' in v for v in vals): e(f'mc {d} placeholder')

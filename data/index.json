@@ -9,7 +9,7 @@
    "title": "Unregelmäßige Verben 1",
    "source": "calichino-v1",
    "count": 100,
-   "rev": "ff6a13a3"
+   "rev": "d331f7a7"
   },
   {
    "id": "wortschatz-01",
@@ -487,6 +487,15 @@
    "source": "calichino-v1.5",
    "count": 30,
    "rev": "c67f819c"
+  },
+  {
+   "id": "themen-beides",
+   "file": "packs/themen-beides.json",
+   "deck": "themen",
+   "title": "Thema: Beides geht",
+   "source": "calichino-v1.5",
+   "count": 30,
+   "rev": "84322c13"
   }
  ],
  "themes": [
@@ -789,6 +798,13 @@
    "emoji": "🧩",
    "title": "lo, la, le & se lo",
    "focus": "wen? (lo/la) oder wem? (le) – se lo, Stellung, Verdopplung",
+   "count": 30
+  },
+  {
+   "id": "beides",
+   "emoji": "🗣️",
+   "title": "Beides geht",
+   "focus": "Standard- und Alltagsform: beide sind richtig",
    "count": 30
   }
  ]

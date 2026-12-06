@@ -177,6 +177,9 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .opt.wrong::before{content:"✗";font-weight:900;color:var(--bad);margin-right:8px;font-size:20px;display:inline-block;text-decoration:none}
 .opts.kept{animation:fadein .2s ease-out}
 .opts.kept.one{grid-template-columns:1fr}
+.opts.kept.three .opt.wrong{grid-column:1/-1}
+.opt.also{position:relative;padding-bottom:20px}
+.opt.also::after{content:"auch richtig";position:absolute;left:0;right:0;bottom:4px;text-align:center;font-size:11px;font-weight:600;color:var(--good);opacity:.9}
 .opts.kept .opt{min-height:54px;pointer-events:none}
 .answer{flex:1;min-height:0;overflow-y:auto;margin-top:12px;border-top:1px solid var(--line);padding-top:10px;animation:fadein .25s ease-out}
 .answer .sentence{font-size:20px}
@@ -235,3 +238,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
   .actions button{padding:12px 8px} #session{gap:8px} .card-area{gap:8px} .card{padding:12px 16px}
   .block{padding:14px;gap:10px} .block.slim{padding:10px 14px} .tile{font-size:16px;padding:7px 10px} .build-line{min-height:84px;margin-top:8px} .card.build .sentence.de{font-size:19px} .theme-emoji{font-size:34px} .theme-title{font-size:20px}
 }
+
+/* v1.12.11: accepted extras: the label sits in its own strip at the bottom of the tile */
+.opts.kept .opt.also{padding-top:6px;padding-bottom:20px;min-height:56px}
+.opts.kept.three .opt.wrong{min-height:38px;padding-top:4px;padding-bottom:4px}
