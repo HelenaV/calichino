@@ -18,8 +18,8 @@
    "rank": 2,
    "kind": "konjugation",
    "anchor": {
-    "es": "Ayer la fiesta [[fue]] increíble: bailamos hasta la medianoche.",
-    "de": "Gestern [[war]] die Feier unglaublich: Wir tanzten bis Mitternacht."
+    "es": "Ayer la fiesta [[fue]] en la casa comunal y llegó todo el barrio.",
+    "de": "Gestern [[war]] die Feier in der Gemeindehalle, und das ganze Viertel kam."
    },
    "alts": [
     {
@@ -31,19 +31,19 @@
      "de": "Gestern Nacht ging das Fenster kaputt. Wer [[war]] es, der es kaputt machte?"
     }
    ],
-   "note": "Gleiche Form wie ir (er ging) – der Kontext entscheidet.",
+   "note": "Ort einer Veranstaltung = ser (stattfinden); Ort von Dingen/Personen = estar.",
    "mc": {
     "de_es": {
      "correct": "fue",
      "near": "era",
      "wrong": "ha sido",
-     "wrong2": "fuió"
+     "wrong2": "estuvo"
     },
     "es_de": {
      "correct": "war",
      "near": "war (früher)",
      "wrong": "ist gewesen",
-     "wrong2": "wird sein"
+     "wrong2": "war (sich befinden)"
     }
    }
   },
@@ -1614,8 +1614,8 @@
    },
    "alts": [
     {
-     "es": "Esperamos al técnico todo el día, pero nunca [[vino]].",
-     "de": "Wir warteten den ganzen Tag auf den Techniker, aber er [[kam]] nie."
+     "es": "Estuvimos esperando al técnico todo el día, pero nunca [[vino]].",
+     "de": "Wir waren den ganzen Tag am Warten auf den Techniker, aber er [[kam]] nie."
     },
     {
      "es": "Ayer, cuando salí, alguien [[vino]] a preguntar por mí.",
@@ -1958,8 +1958,8 @@
    },
    "alts": [
     {
-     "es": "Esa tarde hablamos una hora, pero nunca [[supe]] su nombre.",
-     "de": "An dem Nachmittag redeten wir eine Stunde, aber ich [[erfuhr]] nie ihren Namen."
+     "es": "Esa tarde estuvimos hablando una hora, pero nunca [[supe]] su nombre.",
+     "de": "An dem Nachmittag waren wir eine Stunde am Reden, aber ich [[erfuhr]] nie ihren Namen."
     },
     {
      "es": "Cuando lo [[supe]], la llamé enseguida.",
@@ -4026,8 +4026,8 @@
      "de": "Am Samstag [[fanden]] meine Kumpels uns einen Platz für den Stand."
     },
     {
-     "es": "Buscaron al perro toda la tarde: ¿lo [[encontraron]]?",
-     "de": "Sie suchten den Hund den ganzen Nachmittag: [[Fanden]] sie ihn?"
+     "es": "Estuvieron buscando al perro toda la tarde: ¿lo [[encontraron]]?",
+     "de": "Sie waren den ganzen Nachmittag auf der Suche nach dem Hund: [[Fanden]] sie ihn?"
     }
    ],
    "note": "",

@@ -144,6 +144,14 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
 
+## v1.12.10 – Verlaufsform in Konjugationssätzen
+
+- **Auslöser:** „Esa tarde hablamos una hora, pero nunca supe su nombre.“ klingt im Ohr natürlicher mit Gerundium. Bei begrenzter Dauer steht das Indefinido der Verlaufsform (*estuvimos hablando una hora*); bei unterbrochener Kulisse das Imperfecto (*estábamos hablando cuando sonó el teléfono*).
+- Alle 103 Konjugationskarten (100 Verb-Karten + 3 aus dem Kindheitsthema) gelesen. Nur dort geändert, wo ein Muttersprachler klar die Verlaufsform wählen würde – und nur beim Kontextverb, nicht beim Zielwort.
+- Drei Sätze: *hablamos una hora* → *estuvimos hablando una hora*; *Esperamos al técnico todo el día* → *Estuvimos esperando …*; *Buscaron al perro toda la tarde* → *Estuvieron buscando …*. Deutsch jeweils mit *am Reden* / *am Warten* / *auf der Suche*.
+- **ser/estar am Veranstaltungsort:** Evelyn tippte bei „El concierto de anoche fue en el Estadio Cuscatlán …“ auf *estuvo* (Ort). Der Satz ist richtig: Ort einer Veranstaltung = *ser* (stattfinden), Ort von Dingen oder Personen = *estar*. Die Karte hat jetzt genau diese Notiz (statt „Gleiche Form wie ir“), die Falle *estuvo* statt der erfundenen Form *fuió*, und der erste Satz ist ebenfalls ein Veranstaltungsort („Ayer la fiesta fue en la casa comunal …“), damit *estuvo* in keinem Satz der Karte auch gelten kann. Im übrigen Deck gibt es keine weitere Konjugationskarte, in der *ser* den Ort einer Veranstaltung markiert.
+
+
 ## v1.12.9 – Konjugation: nur eine Antwort ist richtig
 
 - **Auslöser:** „Wir waren sehr zufrieden mit dem Verkauf“ ließ *estábamos* und *estuvimos* zu. Deutsches Präteritum/Perfekt passt auf Imperfecto, Indefinido und das Perfekt mit *haber*; der Satz muss also selbst entscheiden.
