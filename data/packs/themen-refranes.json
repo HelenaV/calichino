@@ -9,36 +9,35 @@
    "term": "mujer precavida vale por dos",
    "meaning": "Vorsicht ist besser als Nachsicht",
    "id": "t-mujer-precavida-vale-por-dos",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 3,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "Llevo paraguas aunque haya sol: mujer precavida [[vale por dos]].",
-    "de": "Ich nehme einen Schirm mit, auch wenn die Sonne scheint: Eine vorsichtige Frau [[ist doppelt so viel wert]]."
+    "es": "Llevo paraguas aunque haya sol: [[mujer precavida vale por dos]].",
+    "de": "Ich nehme einen Schirm mit, auch wenn die Sonne scheint: [[Vorsicht ist besser als Nachsicht]]."
    },
    "alts": [
     {
-     "es": "Compré pan de más por si acaso. Mujer precavida [[vale por dos]].",
-     "de": "Ich habe vorsichtshalber mehr Brot gekauft. Vorsicht [[ist besser als Nachsicht]]."
+     "es": "Compré pan de más por si acaso. [[Mujer precavida vale por dos]].",
+     "de": "Ich habe vorsichtshalber mehr Brot gekauft. [[Vorsicht ist besser als Nachsicht]]."
     },
     {
-     "es": "Mi abuela siempre decía: mujer precavida [[vale por dos]].",
-     "de": "Meine Oma sagte immer: Eine vorsichtige Frau [[ist doppelt so viel wert]]."
+     "es": "Mi abuela siempre decía: [[mujer precavida vale por dos]].",
+     "de": "Meine Oma sagte immer: [[Vorsicht ist besser als Nachsicht]]."
     }
    ],
-   "note": "Wörtlich: Eine vorausschauende Frau zählt für zwei. Etwa: Vorsicht ist besser als Nachsicht.",
+   "note": "Wörtlich: Eine vorsichtige Frau zählt für zwei. Man sagt es zustimmend, wenn jemand vorsorgt oder etwas auf Vorrat kauft.",
    "mc": {
-    "de_es": {
-     "correct": "vale por dos",
-     "near": "vale por mil",
-     "wrong": "llega tarde",
-     "wrong2": "no vale nada"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "ist doppelt so viel wert",
-     "near": "ist die halbe Miete",
-     "wrong": "kommt zu spät",
-     "wrong2": "geht leer aus"
+     "correct": "Vorsicht ist besser als Nachsicht",
+     "near": "Wer wagt, gewinnt",
+     "wrong": "Doppelt hält besser",
+     "wrong2": "Wer zuerst kommt, mahlt zuerst"
     }
    },
    "themes": [
@@ -50,36 +49,35 @@
    "term": "más vale tarde que nunca",
    "meaning": "besser spät als nie",
    "id": "t-mas-vale-tarde-que-nunca",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 2,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "Por fin llegaste. Bueno, más vale tarde [[que nunca]].",
-    "de": "Endlich bist du da. Na ja, besser spät [[als nie]]."
+    "es": "Por fin llegaste. Bueno, [[más vale tarde que nunca]].",
+    "de": "Endlich bist du da. Na ja, [[besser spät als nie]]."
    },
    "alts": [
     {
-     "es": "Empecé a estudiar español a los cincuenta: más vale tarde [[que nunca]].",
-     "de": "Ich habe mit fünfzig angefangen, Spanisch zu lernen: besser spät [[als nie]]."
+     "es": "Empecé a estudiar español a los cincuenta: [[más vale tarde que nunca]].",
+     "de": "Ich habe mit fünfzig angefangen, Spanisch zu lernen: [[besser spät als nie]]."
     },
     {
-     "es": "Me pidió perdón después de un año. Más vale tarde [[que nunca]].",
-     "de": "Er hat sich nach einem Jahr entschuldigt. Besser spät [[als nie]]."
+     "es": "Me pidió perdón después de un año. [[Más vale tarde que nunca]].",
+     "de": "Er hat sich nach einem Jahr entschuldigt. [[Besser spät als nie]]."
     }
    ],
-   "note": "",
+   "note": "Wie im Deutschen: tröstend oder scherzhaft, wenn etwas verspätet kommt oder jemand spät anfängt.",
    "mc": {
-    "de_es": {
-     "correct": "que nunca",
-     "near": "que temprano",
-     "wrong": "que puntual",
-     "wrong2": "que ayer"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "als nie",
-     "near": "als rechtzeitig",
-     "wrong": "als pünktlich",
-     "wrong2": "als gestern"
+     "correct": "Besser spät als nie",
+     "near": "Schiebe nichts auf, was heute geht",
+     "wrong": "Morgenstund hat Gold im Mund",
+     "wrong2": "Wer zuerst kommt, mahlt zuerst"
     }
    },
    "themes": [
@@ -91,36 +89,35 @@
    "term": "camarón que se duerme",
    "meaning": "wer schläft, verpasst es",
    "id": "t-camaron-que-se-duerme",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 4,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "Camarón que se duerme, [[se lo lleva la corriente]]: mañana ya no hay.",
-    "de": "Die Garnele, die einschläft, [[reißt die Strömung mit]]: Morgen gibt's keins mehr."
+    "es": "[[Camarón que se duerme, se lo lleva la corriente]]: mañana ya no hay.",
+    "de": "[[Wer nicht aufpasst, verpasst seine Chance]]: Morgen gibt's keins mehr."
    },
    "alts": [
     {
-     "es": "Otro se quedó con el puesto. Camarón que se duerme, [[se lo lleva la corriente]].",
-     "de": "Ein anderer hat die Stelle bekommen. Wer schläft, [[verpasst den Anschluss]]."
+     "es": "Otro se quedó con el puesto. [[Camarón que se duerme, se lo lleva la corriente]].",
+     "de": "Ein anderer hat die Stelle bekommen. [[Wer nicht aufpasst, verpasst seine Chance]]."
     },
     {
-     "es": "Ya vendieron las entradas. Camarón que se duerme, [[se lo lleva la corriente]].",
-     "de": "Die Karten sind schon verkauft. Wer schläft, [[geht leer aus]]."
+     "es": "Ya vendieron las entradas. [[Camarón que se duerme, se lo lleva la corriente]].",
+     "de": "Die Karten sind schon verkauft. [[Wer nicht aufpasst, verpasst seine Chance]]."
     }
    ],
-   "note": "",
+   "note": "Wörtlich: Die Garnele, die einschläft, reißt die Strömung mit. Ansporn: Sei wachsam, sonst schnappt dir jemand die Chance weg.",
    "mc": {
-    "de_es": {
-     "correct": "se lo lleva la corriente",
-     "near": "se lo come el gato",
-     "wrong": "se queda dormido",
-     "wrong2": "se salva solo"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "wird von der Strömung mitgerissen",
-     "near": "bleibt einfach liegen",
-     "wrong": "schwimmt davon",
-     "wrong2": "kommt von allein weiter"
+     "correct": "Wer nicht aufpasst, verpasst seine Chance",
+     "near": "In der Ruhe liegt die Kraft",
+     "wrong": "Wer zuletzt lacht, lacht am besten",
+     "wrong2": "Wer wagt, gewinnt"
     }
    },
    "themes": [
@@ -132,36 +129,35 @@
    "term": "no hay mal que por bien no venga",
    "meaning": "nichts ist so schlecht, dass es nicht für etwas gut wäre",
    "id": "t-no-hay-mal-que-por-bien-no-venga",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 4,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "Perdí el bus. No hay mal que [[por bien no venga]].",
-    "de": "Bus verpasst. Kein Unglück, [[das nicht auch sein Gutes hat]]."
+    "es": "Perdí el bus. [[No hay mal que por bien no venga]].",
+    "de": "Bus verpasst. [[Alles hat auch sein Gutes]]."
    },
    "alts": [
     {
-     "es": "Se fue la luz. No hay mal que [[por bien no venga]].",
-     "de": "Der Strom fiel aus. Alles [[hat auch sein Gutes]]."
+     "es": "Se fue la luz. [[No hay mal que por bien no venga]].",
+     "de": "Der Strom fiel aus. [[Alles hat auch sein Gutes]]."
     },
     {
-     "es": "Me despidieron. No hay mal que [[por bien no venga]].",
-     "de": "Ich flog raus. Jedes Unglück [[hat auch sein Gutes]]."
+     "es": "Me despidieron. [[No hay mal que por bien no venga]].",
+     "de": "Ich flog raus. [[Alles hat auch sein Gutes]]."
     }
    ],
-   "note": "Wörtlich: Kein Übel, das nicht für etwas Gutes käme. Subjuntivo „venga“ (nur gedacht).",
+   "note": "Tröstend nach einem Missgeschick: Daraus kann noch etwas Gutes entstehen.",
    "mc": {
-    "de_es": {
-     "correct": "por bien no venga",
-     "near": "por mal no acabe",
-     "wrong": "por miedo no venga",
-     "wrong2": "por bien no tenga"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "das nicht auch Gutes bringt",
-     "near": "das nicht auch Schaden bringt",
-     "wrong": "das ewig währt",
-     "wrong2": "das man nicht übersteht"
+     "correct": "Alles hat auch sein Gutes",
+     "near": "Ein Unglück kommt selten allein",
+     "wrong": "Nach dem Regen kommt die Sonne",
+     "wrong2": "Ende gut, alles gut"
     }
    },
    "themes": [
@@ -173,36 +169,35 @@
    "term": "al que madruga, Dios lo ayuda",
    "meaning": "Morgenstund hat Gold im Mund",
    "id": "t-al-que-madruga-dios-lo-ayuda",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 3,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "Abro a las cinco. [[Al que madruga]], Dios lo ayuda.",
-    "de": "Ich mache um fünf auf. [[Wer früh aufsteht]], dem hilft Gott."
+    "es": "Abro a las cinco. [[Al que madruga, Dios lo ayuda]].",
+    "de": "Ich mache um fünf auf. [[Morgenstund hat Gold im Mund]]."
    },
    "alts": [
     {
-     "es": "[[Al que madruga]], Dios lo ayuda: a las seis ya había vendido todo.",
-     "de": "[[Morgenstund]] hat Gold im Mund: Um sechs hatte ich schon alles verkauft."
+     "es": "[[Al que madruga, Dios lo ayuda]]: a las seis ya había vendido todo.",
+     "de": "[[Morgenstund hat Gold im Mund]]: Um sechs hatte ich schon alles verkauft."
     },
     {
-     "es": "[[Al que madruga]], Dios lo ayuda, dice mi vecino a las cuatro de la mañana.",
-     "de": "[[Wer früh aufsteht]], dem hilft Gott, sagt mein Nachbar um vier Uhr morgens."
+     "es": "[[Al que madruga, Dios lo ayuda]], dice mi vecino a las cuatro de la mañana.",
+     "de": "[[Morgenstund hat Gold im Mund]], sagt mein Nachbar um vier Uhr morgens."
     }
    ],
-   "note": "",
+   "note": "Wörtlich: Wer früh aufsteht, dem hilft Gott. Lobend für Fleißige, die früh anfangen.",
    "mc": {
-    "de_es": {
-     "correct": "Al que madruga",
-     "near": "Al que se atrasa",
-     "wrong": "Al que trabaja",
-     "wrong2": "Al que tiene suerte"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "Wer früh aufsteht",
-     "near": "Wer spät aufsteht",
-     "wrong": "Wer fleißig bleibt",
-     "wrong2": "Wer Glück hat"
+     "correct": "Morgenstund hat Gold im Mund",
+     "near": "Was lange währt, wird endlich gut",
+     "wrong": "Wer zuletzt lacht, lacht am besten",
+     "wrong2": "Kommt Zeit, kommt Rat"
     }
    },
    "themes": [
@@ -214,36 +209,35 @@
    "term": "en boca cerrada no entran moscas",
    "meaning": "Reden ist Silber, Schweigen ist Gold",
    "id": "t-en-boca-cerrada-no-entran-moscas",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 3,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "Mejor no digas nada: en boca cerrada [[no entran moscas]].",
-    "de": "Sag lieber nichts: In einen geschlossenen Mund [[kommen keine Fliegen]]."
+    "es": "Mejor no digas nada: [[en boca cerrada no entran moscas]].",
+    "de": "Sag lieber nichts: [[Reden ist Silber, Schweigen ist Gold]]."
    },
    "alts": [
     {
-     "es": "No opiné en la reunión. En boca cerrada [[no entran moscas]].",
-     "de": "Ich habe in der Versammlung nichts gesagt. Schweigen [[ist Gold]]."
+     "es": "No opiné en la reunión. [[En boca cerrada no entran moscas]].",
+     "de": "Ich habe in der Versammlung nichts gesagt. [[Reden ist Silber, Schweigen ist Gold]]."
     },
     {
-     "es": "Ni una palabra a nadie, ¿va? En boca cerrada [[no entran moscas]].",
-     "de": "Zu niemandem ein Wort, okay? In einen geschlossenen Mund [[fliegen keine Fliegen]]."
+     "es": "Ni una palabra a nadie, ¿va? [[En boca cerrada no entran moscas]].",
+     "de": "Zu niemandem ein Wort, okay? [[Reden ist Silber, Schweigen ist Gold]]."
     }
    ],
-   "note": "Wörtlich: In einen geschlossenen Mund fliegen keine Fliegen. Bedeutung: Wer schweigt, bringt sich nicht in Schwierigkeiten.",
+   "note": "Wörtlich: In einen geschlossenen Mund fliegen keine Fliegen. Rat oder Warnung: Wer schweigt, bringt sich nicht in Schwierigkeiten.",
    "mc": {
-    "de_es": {
-     "correct": "no entran moscas",
-     "near": "no salen palabras",
-     "wrong": "solo entran piropos",
-     "wrong2": "no entra nadie"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "kommen keine Fliegen rein",
-     "near": "kommen viele Fliegen rein",
-     "wrong": "bleibt es still",
-     "wrong2": "fällt kein Wort"
+     "correct": "Reden ist Silber, Schweigen ist Gold",
+     "near": "Wer schweigt, stimmt zu",
+     "wrong": "Wer viel fragt, bekommt viel Antwort",
+     "wrong2": "Lügen haben kurze Beine"
     }
    },
    "themes": [
@@ -255,36 +249,35 @@
    "term": "ojos que no ven, corazón que no siente",
    "meaning": "was ich nicht weiß, macht mich nicht heiß",
    "id": "t-ojos-que-no-ven-corazon-que-no-siente",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 3,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "No le cuentes lo del vaso roto. Ojos que no ven, [[corazón que no siente]].",
-    "de": "Erzähl ihr nichts von dem kaputten Glas. Was sie nicht weiß, [[macht sie nicht heiß]]."
+    "es": "No le cuentes lo del vaso roto. [[Ojos que no ven, corazón que no siente]].",
+    "de": "Erzähl ihr nichts von dem kaputten Glas. [[Was ich nicht weiß, macht mich nicht heiß]]."
    },
    "alts": [
     {
-     "es": "Prefiero no saber cuánto costó. Ojos que no ven, [[corazón que no siente]].",
-     "de": "Ich will lieber nicht wissen, was es gekostet hat. Augen, die nicht sehen – [[ein Herz, das nicht leidet]]."
+     "es": "Prefiero no saber cuánto costó. [[Ojos que no ven, corazón que no siente]].",
+     "de": "Ich will lieber nicht wissen, was es gekostet hat. [[Was ich nicht weiß, macht mich nicht heiß]]."
     },
     {
-     "es": "El perro rompió una maceta, pero la dueña no se dio cuenta. Ojos que no ven, [[corazón que no siente]].",
-     "de": "Der Hund hat einen Topf kaputt gemacht, aber die Besitzerin hat es nicht gemerkt. Was sie nicht weiß, [[macht sie nicht heiß]]."
+     "es": "El perro rompió una maceta, pero la dueña no se dio cuenta. [[Ojos que no ven, corazón que no siente]].",
+     "de": "Der Hund hat einen Topf kaputt gemacht, aber die Besitzerin hat es nicht gemerkt. [[Was ich nicht weiß, macht mich nicht heiß]]."
     }
    ],
-   "note": "Wörtlich: Augen, die nicht sehen – Herz, das nicht fühlt. Deutsch: Was ich nicht weiß, macht mich nicht heiß.",
+   "note": "Wörtlich: Augen, die nicht sehen – Herz, das nicht fühlt. Oft scherzhaft: Lieber gar nicht erst erfahren, was einen ärgern würde.",
    "mc": {
-    "de_es": {
-     "correct": "corazón que no siente",
-     "near": "corazón que sí siente",
-     "wrong": "boca que no habla",
-     "wrong2": "oído que no oye"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "Herz, das nicht fühlt",
-     "near": "Herz, das alles spürt",
-     "wrong": "Mund, der nichts sagt",
-     "wrong2": "Auge, das alles sieht"
+     "correct": "Was ich nicht weiß, macht mich nicht heiß",
+     "near": "Wissen ist Macht",
+     "wrong": "Wer nicht hören will, muss fühlen",
+     "wrong2": "Die Augen sind der Spiegel der Seele"
     }
    },
    "themes": [
@@ -296,36 +289,35 @@
    "term": "poco a poco se anda lejos",
    "meaning": "Steter Tropfen höhlt den Stein",
    "id": "t-poco-a-poco-se-anda-lejos",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 3,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "Cada día diez palabras nuevas. Poco a poco [[se anda lejos]].",
-    "de": "Jeden Tag zehn neue Wörter. Schritt für Schritt [[kommt man weit]]."
+    "es": "Cada día diez palabras nuevas. [[Poco a poco se anda lejos]].",
+    "de": "Jeden Tag zehn neue Wörter. [[Steter Tropfen höhlt den Stein]]."
    },
    "alts": [
     {
-     "es": "No se desanime: poco a poco [[se anda lejos]].",
-     "de": "Lassen Sie sich nicht entmutigen: Langsam, aber stetig [[kommt man ans Ziel]]."
+     "es": "No se desanime: [[poco a poco se anda lejos]].",
+     "de": "Lassen Sie sich nicht entmutigen: [[Steter Tropfen höhlt den Stein]]."
     },
     {
-     "es": "El jardín va creciendo; poco a poco [[se anda lejos]].",
-     "de": "Der Garten wächst langsam; Schritt für Schritt [[kommt man weit]]."
+     "es": "El jardín va creciendo; [[poco a poco se anda lejos]].",
+     "de": "Der Garten wächst langsam; [[Steter Tropfen höhlt den Stein]]."
     }
    ],
-   "note": "Wörtlich: Nach und nach geht man weit. Deutsch: Steter Tropfen höhlt den Stein / Kleinvieh macht auch Mist. Ähnlich: Paso a paso.",
+   "note": "Wörtlich: Nach und nach kommt man weit. Ermutigend: Kleine, regelmäßige Schritte führen zum Ziel.",
    "mc": {
-    "de_es": {
-     "correct": "se anda lejos",
-     "near": "se anda lento",
-     "wrong": "se queda uno",
-     "wrong2": "se pierde uno"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "kommt man weit",
-     "near": "bleibt man stehen",
-     "wrong": "kommt man schnell an",
-     "wrong2": "verirrt man sich"
+     "correct": "Steter Tropfen höhlt den Stein",
+     "near": "Je schneller, desto besser",
+     "wrong": "Wer rastet, der rostet",
+     "wrong2": "Aller Anfang ist schwer"
     }
    },
    "themes": [
@@ -337,36 +329,35 @@
    "term": "perro que ladra no muerde",
    "meaning": "Hunde, die bellen, beißen nicht",
    "id": "t-perro-que-ladra-no-muerde",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 2,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "Tranquila, el vecino grita mucho, pero perro que ladra [[no muerde]].",
-    "de": "Keine Sorge, der Nachbar schreit viel, aber Hunde, die bellen, [[beißen nicht]]."
+    "es": "Tranquila, el vecino grita mucho, pero [[perro que ladra no muerde]].",
+    "de": "Keine Sorge, der Nachbar schreit viel, aber [[Hunde, die bellen, beißen nicht]]."
    },
    "alts": [
     {
-     "es": "Ese chucho solo hace ruido: perro que ladra [[no muerde]].",
-     "de": "Der Köter macht nur Lärm: Ein Hund, der bellt, [[beißt nicht]]."
+     "es": "Ese chucho solo hace ruido: [[perro que ladra no muerde]].",
+     "de": "Der Köter macht nur Lärm: [[Hunde, die bellen, beißen nicht]]."
     },
     {
-     "es": "Amenaza con demandarnos, pero perro que ladra [[no muerde]].",
-     "de": "Er droht mit einer Klage, aber Hunde, die bellen, [[beißen nicht]]."
+     "es": "Amenaza con demandarnos, pero [[perro que ladra no muerde]].",
+     "de": "Er droht mit einer Klage, aber [[Hunde, die bellen, beißen nicht]]."
     }
    ],
-   "note": "",
+   "note": "Beruhigend: Wer laut droht oder schimpft, macht seine Drohung meist nicht wahr.",
    "mc": {
-    "de_es": {
-     "correct": "no muerde",
-     "near": "no baila",
-     "wrong": "no vuela",
-     "wrong2": "no corre"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "beißt nicht",
-     "near": "greift nicht an",
-     "wrong": "beißt zu",
-     "wrong2": "bleibt stumm"
+     "correct": "Hunde, die bellen, beißen nicht",
+     "near": "Bellende Hunde sind gefährlich",
+     "wrong": "Vorsicht ist die Mutter der Porzellankiste",
+     "wrong2": "Der Ton macht die Musik"
     }
    },
    "themes": [
@@ -378,36 +369,35 @@
    "term": "a caballo regalado no se le mira el diente",
    "meaning": "einem geschenkten Gaul schaut man nicht ins Maul",
    "id": "t-a-caballo-regalado-no-se-le-mira-el-diente",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 4,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "La silla está algo vieja, pero a caballo regalado [[no se le mira el diente]].",
-    "de": "Der Stuhl ist etwas alt, aber einem geschenkten Gaul [[schaut man nicht ins Maul]]."
+    "es": "La silla está algo vieja, pero [[a caballo regalado no se le mira el diente]].",
+    "de": "Der Stuhl ist etwas alt, aber [[einem geschenkten Gaul schaut man nicht ins Maul]]."
    },
    "alts": [
     {
-     "es": "Me regalaron una mata medio seca; a caballo regalado [[no se le mira el diente]].",
-     "de": "Man hat mir eine halb vertrocknete Pflanze geschenkt; einem geschenkten Gaul [[schaut man nicht ins Maul]]."
+     "es": "Me regalaron una mata medio seca; [[a caballo regalado no se le mira el diente]].",
+     "de": "Man hat mir eine halb vertrocknete Pflanze geschenkt; [[einem geschenkten Gaul schaut man nicht ins Maul]]."
     },
     {
-     "es": "El celular es viejito, pero a caballo regalado [[no se le mira el diente]].",
-     "de": "Das Handy ist ziemlich alt, aber einem geschenkten Gaul [[schaut man nicht ins Maul]]."
+     "es": "El celular es viejito, pero [[a caballo regalado no se le mira el diente]].",
+     "de": "Das Handy ist ziemlich alt, aber [[einem geschenkten Gaul schaut man nicht ins Maul]]."
     }
    ],
-   "note": "",
+   "note": "Über ein Geschenk meckert man nicht, auch wenn es nicht perfekt ist.",
    "mc": {
-    "de_es": {
-     "correct": "no se le mira el diente",
-     "near": "no se le mira el precio",
-     "wrong": "se le busca la herradura",
-     "wrong2": "se le dan las gracias"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "schaut man nicht auf den Zahn",
-     "near": "schaut man genau auf den Zahn",
-     "wrong": "prüft man den Preis",
-     "wrong2": "dankt man nicht einmal"
+     "correct": "Einem geschenkten Gaul schaut man nicht ins Maul",
+     "near": "Kleine Geschenke erhalten die Freundschaft",
+     "wrong": "Wer viel gibt, will auch viel",
+     "wrong2": "Geschenke soll man genau prüfen"
     }
    },
    "themes": [
@@ -419,36 +409,35 @@
    "term": "cada loco con su tema",
    "meaning": "jeder hat seinen Spleen",
    "id": "t-cada-loco-con-su-tema",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 3,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "Él colecciona tapitas, yo semillas: cada loco [[con su tema]].",
-    "de": "Er sammelt Kronkorken, ich Samen: Jeder Verrückte [[mit seinem Thema]]."
+    "es": "Él colecciona tapitas, yo semillas: [[cada loco con su tema]].",
+    "de": "Er sammelt Kronkorken, ich Samen: [[Jeder hat so seine Marotte]]."
    },
    "alts": [
     {
-     "es": "Mi vecina solo habla de sus gallinas. Bueno, cada loco [[con su tema]].",
-     "de": "Meine Nachbarin redet nur von ihren Hühnern. Na ja, jeder [[hat sein Steckenpferd]]."
+     "es": "Mi vecina solo habla de sus gallinas. Bueno, [[cada loco con su tema]].",
+     "de": "Meine Nachbarin redet nur von ihren Hühnern. Na ja, [[jeder hat so seine Marotte]]."
     },
     {
-     "es": "A mí me gustan las lombrices, a ella las orquídeas: cada loco [[con su tema]].",
-     "de": "Ich mag Regenwürmer, sie Orchideen: Jeder [[hat seinen Spleen]]."
+     "es": "A mí me gustan las lombrices, a ella las orquídeas: [[cada loco con su tema]].",
+     "de": "Ich mag Regenwürmer, sie Orchideen: [[Jeder hat so seine Marotte]]."
     }
    ],
-   "note": "Wörtlich: Jeder Verrückte mit seinem Thema. Freundlich-spöttisch: Jeder hat so seine Marotte.",
+   "note": "Wörtlich: Jeder Verrückte mit seinem Thema. Freundlich-spöttisch über die Eigenheiten anderer – ohne böse Absicht.",
    "mc": {
-    "de_es": {
-     "correct": "con su tema",
-     "near": "con su tren",
-     "wrong": "con su teja",
-     "wrong2": "con su temblor"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "mit seinem Thema",
-     "near": "mit seiner Marotte",
-     "wrong": "ohne jedes Thema",
-     "wrong2": "mit fremdem Thema"
+     "correct": "Jeder hat so seine Marotte",
+     "near": "Gleich und gleich gesellt sich gern",
+     "wrong": "Jeder ist seines Glückes Schmied",
+     "wrong2": "Viele Köche verderben den Brei"
     }
    },
    "themes": [
@@ -460,36 +449,35 @@
    "term": "dime con quién andas",
    "meaning": "sag mir, mit wem du umgehst",
    "id": "t-dime-con-quien-andas",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 3,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "Ese muchacho anda con malas compañías. Dime con quién andas [[y te diré quién eres]].",
-    "de": "Der Junge treibt sich mit schlechter Gesellschaft herum. Sag mir, mit wem du umgehst, [[und ich sage dir, wer du bist]]."
+    "es": "Ese muchacho anda con malas compañías. [[Dime con quién andas y te diré quién eres]].",
+    "de": "Der Junge treibt sich mit schlechter Gesellschaft herum. [[Sag mir, mit wem du umgehst, und ich sage dir, wer du bist]]."
    },
    "alts": [
     {
-     "es": "Como dice el dicho: dime con quién andas [[y te diré quién eres]].",
-     "de": "Wie das Sprichwort sagt: Sag mir, mit wem du gehst, [[und ich sage dir, wer du bist]]."
+     "es": "Como dice el dicho: [[dime con quién andas y te diré quién eres]].",
+     "de": "Wie das Sprichwort sagt: [[Sag mir, mit wem du umgehst, und ich sage dir, wer du bist]]."
     },
     {
-     "es": "Mi mamá me lo repetía siempre: dime con quién andas [[y te diré quién eres]].",
-     "de": "Meine Mutter hat es mir immer wieder gesagt: Sag mir, mit wem du umgehst, [[und ich sage dir, wer du bist]]."
+     "es": "Mi mamá me lo repetía siempre: [[dime con quién andas y te diré quién eres]].",
+     "de": "Meine Mutter hat es mir immer wieder gesagt: [[Sag mir, mit wem du umgehst, und ich sage dir, wer du bist]]."
     }
    ],
-   "note": "",
+   "note": "Oft als Warnung, besonders von Eltern: Deine Freunde prägen dich.",
    "mc": {
-    "de_es": {
-     "correct": "y te diré quién eres",
-     "near": "y te diré dónde vives",
-     "wrong": "y no diré nada",
-     "wrong2": "y te quedas en duda"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "und ich sage dir, wer du bist",
-     "near": "und ich sage dir, wo du wohnst",
-     "wrong": "und ich schweige dazu",
-     "wrong2": "und du bleibst unbekannt"
+     "correct": "Sag mir, mit wem du umgehst, und ich sage dir, wer du bist",
+     "near": "Der Apfel fällt nicht weit vom Stamm",
+     "wrong": "Wer rastet, der rostet",
+     "wrong2": "Andere Länder, andere Sitten"
     }
    },
    "themes": [
@@ -501,36 +489,35 @@
    "term": "el que no arriesga no gana",
    "meaning": "wer nicht wagt, der nicht gewinnt",
    "id": "t-el-que-no-arriesga-no-gana",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 3,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "Voy a abrir un segundo puesto. El que no arriesga [[no gana]].",
-    "de": "Ich mache einen zweiten Stand auf. Wer nicht wagt, [[der nicht gewinnt]]."
+    "es": "Voy a abrir un segundo puesto. [[El que no arriesga no gana]].",
+    "de": "Ich mache einen zweiten Stand auf. [[Wer nicht wagt, der nicht gewinnt]]."
    },
    "alts": [
     {
-     "es": "Pregúntale tú primero; el que no arriesga [[no gana]].",
-     "de": "Frag du zuerst; wer nichts wagt, [[gewinnt nichts]]."
+     "es": "Pregúntale tú primero; [[el que no arriesga no gana]].",
+     "de": "Frag du zuerst; [[wer nicht wagt, der nicht gewinnt]]."
     },
     {
-     "es": "Le escribí al dueño del local. El que no arriesga [[no gana]].",
-     "de": "Ich habe dem Ladenbesitzer geschrieben. Wer nicht wagt, [[der nicht gewinnt]]."
+     "es": "Le escribí al dueño del local. [[El que no arriesga no gana]].",
+     "de": "Ich habe dem Ladenbesitzer geschrieben. [[Wer nicht wagt, der nicht gewinnt]]."
     }
    ],
-   "note": "",
+   "note": "Ermutigend, wenn jemand zögert, etwas zu versuchen.",
    "mc": {
-    "de_es": {
-     "correct": "no gana",
-     "near": "no pierde",
-     "wrong": "no juega",
-     "wrong2": "queda empatado"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "gewinnt nicht",
-     "near": "verliert nicht",
-     "wrong": "gewinnt immer",
-     "wrong2": "bleibt unentschieden"
+     "correct": "Wer nicht wagt, der nicht gewinnt",
+     "near": "Vorsicht ist besser als Nachsicht",
+     "wrong": "Sicher ist sicher",
+     "wrong2": "Wer viel hat, will mehr"
     }
    },
    "themes": [
@@ -542,36 +529,35 @@
    "term": "del dicho al hecho hay mucho trecho",
    "meaning": "leichter gesagt als getan",
    "id": "t-del-dicho-al-hecho-hay-mucho-trecho",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 4,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "Dijo que arreglaba el techo el lunes, pero del dicho al hecho [[hay mucho trecho]].",
-    "de": "Er hat gesagt, er repariert das Dach am Montag, aber vom Sagen zum Tun [[ist es ein weiter Weg]]."
+    "es": "Dijo que arreglaba el techo el lunes, pero [[del dicho al hecho hay mucho trecho]].",
+    "de": "Er hat gesagt, er repariert das Dach am Montag, aber [[leichter gesagt als getan]]."
    },
    "alts": [
     {
-     "es": "Prometer es fácil; del dicho al hecho [[hay mucho trecho]].",
-     "de": "Versprechen ist leicht; zwischen Worten und Taten [[liegt ein weiter Weg]]."
+     "es": "Prometer es fácil; [[del dicho al hecho hay mucho trecho]].",
+     "de": "Versprechen ist leicht; [[leichter gesagt als getan]]."
     },
     {
-     "es": "Todos quieren ayudar, pero del dicho al hecho [[hay mucho trecho]].",
-     "de": "Alle wollen helfen, aber vom Reden zum Tun [[ist es ein weiter Weg]]."
+     "es": "Todos quieren ayudar, pero [[del dicho al hecho hay mucho trecho]].",
+     "de": "Alle wollen helfen, aber [[leichter gesagt als getan]]."
     }
    ],
-   "note": "el trecho = Strecke, Wegstück. Wörtlich: Vom Gesagten zum Getanen ist eine lange Strecke. Deutsch: Leichter gesagt als getan.",
+   "note": "Wörtlich: Vom Gesagten zum Getanen ist ein weiter Weg (el trecho = Wegstück). Skeptisch über Ankündigungen und Versprechen.",
    "mc": {
-    "de_es": {
-     "correct": "hay mucho trecho",
-     "near": "hay poco trecho",
-     "wrong": "es lo mismo",
-     "wrong2": "hay mucho techo"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "ist es ein weiter Weg",
-     "near": "ist es ein kurzer Weg",
-     "wrong": "ist es dasselbe",
-     "wrong2": "bleibt es beim Wort"
+     "correct": "Leichter gesagt als getan",
+     "near": "Gesagt, getan",
+     "wrong": "Versprochen ist versprochen",
+     "wrong2": "Reden ist Silber, Schweigen ist Gold"
     }
    },
    "themes": [
@@ -583,12 +569,16 @@
    "term": "salir a pedir de boca",
    "meaning": "wie gewünscht klappen",
    "id": "t-salir-a-pedir-de-boca",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 4,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
     "es": "La fiesta [[salió a pedir de boca]].",
-    "de": "Das Fest [[hat bestens geklappt]]."
+    "de": "Das Fest [[lief wie am Schnürchen]]."
    },
    "alts": [
     {
@@ -597,22 +587,17 @@
     },
     {
      "es": "El viaje [[salió a pedir de boca]], sin ningún problema.",
-     "de": "Die Reise [[lief perfekt]], ganz ohne Probleme."
+     "de": "Die Reise [[lief wie am Schnürchen]], ganz ohne Probleme."
     }
    ],
-   "note": "Wörtlich: herauskommen, wie man es mit dem Mund bestellt – genau wie gewünscht.",
+   "note": "Feste Redewendung, kein Sprichwort: etwas ist genau so gut gelaufen, wie man es sich gewünscht hat.",
    "mc": {
-    "de_es": {
-     "correct": "salió a pedir de boca",
-     "near": "salió regular",
-     "wrong": "salió mal",
-     "wrong2": "se canceló"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "hat bestens geklappt",
-     "near": "ist schiefgegangen",
-     "wrong": "ist durchwachsen gelaufen",
-     "wrong2": "wurde abgesagt"
+     "correct": "Es lief wie am Schnürchen",
+     "near": "Es ging gründlich schief",
+     "wrong": "Es war eher durchwachsen",
+     "wrong2": "Es wurde in letzter Minute abgesagt"
     }
    },
    "themes": [
@@ -621,40 +606,38 @@
   },
   {
    "deck": "themen",
-   "tone": "ironisch",
    "term": "lo que no mata, engorda",
-   "meaning": "was nicht tötet, macht dick 😉",
+   "meaning": "was nicht tötet, macht dick",
    "id": "t-lo-que-no-mata-engorda",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 3,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "¿La pupusa se cayó al suelo? Lo que no mata, [[engorda]].",
-    "de": "Die Pupusa ist auf den Boden gefallen? Was nicht umbringt, [[macht dick]]."
+    "es": "¿La pupusa se cayó al suelo? [[Lo que no mata, engorda]].",
+    "de": "Die Pupusa ist auf den Boden gefallen? [[Was nicht tötet, macht dick – also iss ruhig]]."
    },
    "alts": [
     {
-     "es": "Comí tamales de anteayer. Bueno, lo que no mata, [[engorda]].",
-     "de": "Ich habe Tamales von vorgestern gegessen. Na ja, was nicht tötet, [[macht dick]]."
+     "es": "Comí tamales de anteayer. Bueno, [[lo que no mata, engorda]].",
+     "de": "Ich habe Tamales von vorgestern gegessen. Na ja, [[was nicht tötet, macht dick – also iss ruhig]]."
     },
     {
-     "es": "¿Comer mango verde con sal y chile? Lo que no mata, [[engorda]].",
-     "de": "Grüne Mango mit Salz und Chili? Was nicht umbringt, [[macht dick]]."
+     "es": "¿Comer mango verde con sal y chile? [[Lo que no mata, engorda]].",
+     "de": "Grüne Mango mit Salz und Chili? [[Was nicht tötet, macht dick – also iss ruhig]]."
     }
    ],
-   "note": "",
+   "note": "Wörtlich: Was nicht tötet, macht dick. Scherzhafte, ermutigende Ausrede: trotzdem essen, auch vom Boden oder schon etwas älter.",
    "mc": {
-    "de_es": {
-     "correct": "engorda",
-     "near": "adelgaza",
-     "wrong": "enferma",
-     "wrong2": "cansa"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "macht dick",
-     "near": "macht krank",
-     "wrong": "macht schlank",
-     "wrong2": "macht müde"
+     "correct": "Was nicht tötet, macht dick – also iss ruhig",
+     "near": "Was nicht tötet, macht dich krank",
+     "wrong": "Lieber hungrig als krank",
+     "wrong2": "Was Hänschen nicht lernt, lernt Hans nimmermehr"
     }
    },
    "themes": [
@@ -666,36 +649,35 @@
    "term": "más vale pájaro en mano",
    "meaning": "lieber den Spatz in der Hand",
    "id": "t-mas-vale-pajaro-en-mano",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 4,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "Acepte la oferta: más vale pájaro en mano [[que cien volando]].",
-    "de": "Nehmen Sie das Angebot an: Lieber ein Vogel in der Hand [[als hundert in der Luft]]."
+    "es": "Acepte la oferta: [[más vale pájaro en mano que cien volando]].",
+    "de": "Nehmen Sie das Angebot an: [[Lieber den Spatz in der Hand als die Taube auf dem Dach]]."
    },
    "alts": [
     {
-     "es": "Me quedo con este trabajo; más vale pájaro en mano [[que cien volando]].",
-     "de": "Ich behalte diese Stelle; lieber den Spatz in der Hand [[als die Taube auf dem Dach]]."
+     "es": "Me quedo con este trabajo; [[más vale pájaro en mano que cien volando]].",
+     "de": "Ich behalte diese Stelle; [[lieber den Spatz in der Hand als die Taube auf dem Dach]]."
     },
     {
-     "es": "Vendí el carro al primer interesado: más vale pájaro en mano [[que cien volando]].",
-     "de": "Ich habe das Auto dem ersten Interessenten verkauft: Lieber den Spatz in der Hand [[als hundert in der Luft]]."
+     "es": "Vendí el carro al primer interesado: [[más vale pájaro en mano que cien volando]].",
+     "de": "Ich habe das Auto dem ersten Interessenten verkauft: [[Lieber den Spatz in der Hand als die Taube auf dem Dach]]."
     }
    ],
-   "note": "Wie der deutsche Spruch: Lieber den Spatz in der Hand als die Taube auf dem Dach – nur mit hundert fliegenden Vögeln.",
+   "note": "Wörtlich: Besser ein Vogel in der Hand als hundert in der Luft. Lieber das Sichere nehmen als auf etwas Besseres zu hoffen.",
    "mc": {
-    "de_es": {
-     "correct": "que cien volando",
-     "near": "que dos volando",
-     "wrong": "que ninguno en mano",
-     "wrong2": "que mil prometidos"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "als hundert fliegend",
-     "near": "als zwei im Busch",
-     "wrong": "als keiner in der Hand",
-     "wrong2": "als tausend versprochen"
+     "correct": "Lieber den Spatz in der Hand als die Taube auf dem Dach",
+     "near": "Besser spät als nie",
+     "wrong": "Wer viel hat, will mehr",
+     "wrong2": "Alles oder nichts"
     }
    },
    "themes": [
@@ -707,36 +689,35 @@
    "term": "no por mucho madrugar amanece más temprano",
    "meaning": "früher aufstehen macht den Morgen nicht früher",
    "id": "t-no-por-mucho-madrugar-amanece-mas-temprano",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 3,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "No sirve salir a las cuatro: no por mucho madrugar [[amanece más temprano]].",
-    "de": "Es nützt nichts, um vier loszugehen: durch früheres Aufstehen [[kommt der Morgen nicht früher]]."
+    "es": "No sirve salir a las cuatro: [[no por mucho madrugar amanece más temprano]].",
+    "de": "Es nützt nichts, um vier loszugehen: [[Manches braucht seine Zeit, Eile hilft nicht]]."
    },
    "alts": [
     {
-     "es": "Quiere adelantar el trabajo madrugando, pero no por mucho madrugar [[amanece más temprano]].",
-     "de": "Sie will die Arbeit durch frühes Aufstehen vorziehen, aber [[der Morgen kommt dadurch nicht früher]]."
+     "es": "Quiere adelantar el trabajo madrugando, pero [[no por mucho madrugar amanece más temprano]].",
+     "de": "Sie will die Arbeit durch frühes Aufstehen vorziehen, aber [[manches braucht seine Zeit, Eile hilft nicht]]."
     },
     {
-     "es": "Se lo digo siempre: no por mucho madrugar [[amanece más temprano]].",
-     "de": "Ich sage es immer: [[der Morgen kommt nicht früher]], nur weil man früher aufsteht."
+     "es": "Se lo digo siempre: [[no por mucho madrugar amanece más temprano]].",
+     "de": "Ich sage es immer: [[Manches braucht seine Zeit, Eile hilft nicht]]."
     }
    ],
-   "note": "",
+   "note": "Wörtlich: Weil man früh aufsteht, wird es nicht früher Morgen. Beruhigend: Manches lässt sich nicht erzwingen.",
    "mc": {
-    "de_es": {
-     "correct": "amanece más temprano",
-     "near": "amanece más tarde",
-     "wrong": "anochece más temprano",
-     "wrong2": "sale el sol antes"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "kommt der Morgen nicht früher",
-     "near": "verschläft der Hahn den Morgen",
-     "wrong": "wird die Nacht kürzer",
-     "wrong2": "geht die Sonne unter"
+     "correct": "Manches braucht seine Zeit, Eile hilft nicht",
+     "near": "Morgenstund hat Gold im Mund",
+     "wrong": "Wer zuerst kommt, mahlt zuerst",
+     "wrong2": "Aller guten Dinge sind drei"
     }
    },
    "themes": [
@@ -748,36 +729,35 @@
    "term": "agua que no has de beber, déjala correr",
    "meaning": "was dich nichts angeht, lass es laufen",
    "id": "t-agua-que-no-has-de-beber-dejala-correr",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 3,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "Eso no le toca: agua que no has de beber, [[déjala correr]].",
-    "de": "Das geht Sie nichts an: was Sie nicht brauchen, [[lassen Sie es laufen]]."
+    "es": "Eso no le toca: [[agua que no has de beber, déjala correr]].",
+    "de": "Das geht Sie nichts an: [[Was dich nichts angeht, da misch dich nicht ein]]."
    },
    "alts": [
     {
-     "es": "No se meta en ese chisme. Agua que no has de beber, [[déjala correr]].",
-     "de": "Mischen Sie sich nicht in den Klatsch. [[Lassen Sie]] das Wasser [[laufen]]."
+     "es": "No se meta en ese chisme. [[Agua que no has de beber, déjala correr]].",
+     "de": "Mischen Sie sich nicht in den Klatsch. [[Was dich nichts angeht, da misch dich nicht ein]]."
     },
     {
-     "es": "Mi mamá decía: agua que no has de beber, [[déjala correr]].",
-     "de": "Meine Mutter sagte: Wasser, das du nicht trinken musst, [[lass es laufen]]."
+     "es": "Mi mamá decía: [[agua que no has de beber, déjala correr]].",
+     "de": "Meine Mutter sagte: [[Was dich nichts angeht, da misch dich nicht ein]]."
     }
    ],
-   "note": "",
+   "note": "Wörtlich: Wasser, das du nicht trinken wirst, lass fließen. Rat: Halt dich aus fremden Angelegenheiten und Klatsch heraus.",
    "mc": {
-    "de_es": {
-     "correct": "déjala correr",
-     "near": "tómalo tú",
-     "wrong": "bébela toda",
-     "wrong2": "revuélvela"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "lass es laufen",
-     "near": "halt es fest",
-     "wrong": "trink sie aus",
-     "wrong2": "rühr sie um"
+     "correct": "Was dich nichts angeht, da misch dich nicht ein",
+     "near": "Geteiltes Leid ist halbes Leid",
+     "wrong": "Hilf anderen, dann helfen sie dir",
+     "wrong2": "Wer fragt, der führt"
     }
    },
    "themes": [
@@ -789,36 +769,35 @@
    "term": "a palabras necias, oídos sordos",
    "meaning": "auf dumme Reden taube Ohren",
    "id": "t-a-palabras-necias-oidos-sordos",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 3,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "No le conteste: a palabras necias, [[oídos sordos]].",
-    "de": "Antworten Sie nicht: auf dumme Reden [[taube Ohren]]."
+    "es": "No le conteste: [[a palabras necias, oídos sordos]].",
+    "de": "Antworten Sie nicht: [[Auf dumme Sprüche reagiert man am besten gar nicht]]."
    },
    "alts": [
     {
-     "es": "Dejó que hablaran y no dijo nada: a palabras necias, [[oídos sordos]].",
-     "de": "Sie ließ sie reden und sagte nichts: auf dumme Reden [[taube Ohren]]."
+     "es": "Dejó que hablaran y no dijo nada: [[a palabras necias, oídos sordos]].",
+     "de": "Sie ließ sie reden und sagte nichts: [[Auf dumme Sprüche reagiert man am besten gar nicht]]."
     },
     {
-     "es": "Que hablen: [[oídos sordos]].",
-     "de": "Sollen sie reden: [[taube Ohren]]."
+     "es": "Que hablen: [[a palabras necias, oídos sordos]].",
+     "de": "Sollen sie reden: [[Auf dumme Sprüche reagiert man am besten gar nicht]]."
     }
    ],
-   "note": "",
+   "note": "Wörtlich: Auf dumme Worte taube Ohren. Rat, dumme oder beleidigende Bemerkungen zu überhören, statt sich zu streiten.",
    "mc": {
-    "de_es": {
-     "correct": "oídos sordos",
-     "near": "oídos abiertos",
-     "wrong": "respuestas altas",
-     "wrong2": "lenguas afiladas"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "taube Ohren",
-     "near": "offene Ohren",
-     "wrong": "laute Antworten",
-     "wrong2": "scharfe Zungen"
+     "correct": "Auf dumme Sprüche reagiert man am besten gar nicht",
+     "near": "Wer fragt, bekommt eine Antwort",
+     "wrong": "Reden ist Silber, Schweigen ist Gold",
+     "wrong2": "Sag immer, was du denkst"
     }
    },
    "themes": [
@@ -830,36 +809,35 @@
    "term": "en casa de herrero, cuchillo de palo",
    "meaning": "der Fachmann hat zu Hause oft das Schlechteste",
    "id": "t-en-casa-de-herrero-cuchillo-de-palo",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 4,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "El fontanero tiene la pila mala: en casa de herrero, [[cuchillo de palo]].",
-    "de": "Der Klempner hat selbst ein defektes Waschbecken: [[ein Messer aus Holz]]."
+    "es": "El fontanero tiene la pila mala: [[en casa de herrero, cuchillo de palo]].",
+    "de": "Der Klempner hat selbst ein defektes Waschbecken: [[Der Schuster trägt die schlechtesten Schuhe]]."
    },
    "alts": [
     {
-     "es": "Se le rompió el destornillador al técnico. En casa de herrero, [[cuchillo de palo]].",
-     "de": "Dem Techniker ist der Schraubenzieher zerbrochen: [[ein Messer aus Holz]]."
+     "es": "Se le rompió el destornillador al técnico. [[En casa de herrero, cuchillo de palo]].",
+     "de": "Dem Techniker ist der Schraubenzieher zerbrochen: [[Der Schuster trägt die schlechtesten Schuhe]]."
     },
     {
-     "es": "Siempre se dice: en casa de herrero, [[cuchillo de palo]].",
-     "de": "Man sagt immer: im Haus des Schmieds [[ein hölzernes Messer]]."
+     "es": "Siempre se dice: [[en casa de herrero, cuchillo de palo]].",
+     "de": "Man sagt immer: [[Der Schuster trägt die schlechtesten Schuhe]]."
     }
    ],
-   "note": "",
+   "note": "Wörtlich: Im Haus des Schmieds ein Messer aus Holz. Scherzhaft: Fachleute vernachlässigen oft gerade das eigene Zuhause.",
    "mc": {
-    "de_es": {
-     "correct": "cuchillo de palo",
-     "near": "cuchillo de acero",
-     "wrong": "martillo de oro",
-     "wrong2": "plato de barro"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "ein Messer aus Holz",
-     "near": "ein Messer aus Stahl",
-     "wrong": "ein Hammer aus Gold",
-     "wrong2": "ein Teller aus Ton"
+     "correct": "Der Schuster trägt die schlechtesten Schuhe",
+     "near": "Übung macht den Meister",
+     "wrong": "Handwerk hat goldenen Boden",
+     "wrong2": "Kleider machen Leute"
     }
    },
    "themes": [
@@ -871,36 +849,35 @@
    "term": "no hay peor ciego que el que no quiere ver",
    "meaning": "es gibt keinen Blinderen als den, der nicht sehen will",
    "id": "t-no-hay-peor-ciego-que-el-que-no-quiere-ver",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 3,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "Le mostré las cuentas y no hizo caso: no hay peor ciego que [[el que no quiere ver]].",
-    "de": "Ich zeigte ihr die Rechnungen, sie hörte nicht hin: keinen Blinderen als [[den, der nicht sehen will]]."
+    "es": "Le mostré las cuentas y no hizo caso: [[no hay peor ciego que el que no quiere ver]].",
+    "de": "Ich zeigte ihr die Rechnungen, sie hörte nicht hin: [[Niemand ist so blind wie der, der nicht sehen will]]."
    },
    "alts": [
     {
-     "es": "Sabe que el techo gotea y no lo repara. No hay peor ciego que [[el que no quiere ver]].",
-     "de": "Er weiß, dass das Dach tropft, und repariert es nicht. Es gibt keinen Blinderen als [[den, der nicht sehen will]]."
+     "es": "Sabe que el techo gotea y no lo repara. [[No hay peor ciego que el que no quiere ver]].",
+     "de": "Er weiß, dass das Dach tropft, und repariert es nicht. [[Niemand ist so blind wie der, der nicht sehen will]]."
     },
     {
-     "es": "Se usa mucho: no hay peor ciego que [[el que no quiere ver]].",
-     "de": "Man sagt oft: es gibt keinen Blinderen als [[den, der nicht sehen will]]."
+     "es": "Se usa mucho: [[no hay peor ciego que el que no quiere ver]].",
+     "de": "Man sagt oft: [[Niemand ist so blind wie der, der nicht sehen will]]."
     }
    ],
-   "note": "",
+   "note": "Vorwurfsvoll über jemanden, der Offensichtliches nicht wahrhaben will.",
    "mc": {
-    "de_es": {
-     "correct": "el que no quiere ver",
-     "near": "el que no quiere oír",
-     "wrong": "el que quiere verlo todo",
-     "wrong2": "el que no puede saber"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "der nicht sehen will",
-     "near": "der nicht hören will",
-     "wrong": "der alles sehen möchte",
-     "wrong2": "der nichts wissen darf"
+     "correct": "Niemand ist so blind wie der, der nicht sehen will",
+     "near": "Wer nicht hören will, muss fühlen",
+     "wrong": "Liebe macht blind",
+     "wrong2": "Vier Augen sehen mehr als zwei"
     }
    },
    "themes": [
@@ -912,36 +889,35 @@
    "term": "quien mucho abarca poco aprieta",
    "meaning": "wer zu viel auf einmal will, richtet wenig aus",
    "id": "t-quien-mucho-abarca-poco-aprieta",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 4,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "Tomó cinco encargos a la vez: quien mucho abarca [[poco aprieta]].",
-    "de": "Sie hat fünf Aufträge auf einmal angenommen: wer zu viel umarmt, [[drückt wenig fest]]."
+    "es": "Tomó cinco encargos a la vez: [[quien mucho abarca poco aprieta]].",
+    "de": "Sie hat fünf Aufträge auf einmal angenommen: [[Wer zu viel auf einmal will, schafft wenig]]."
    },
    "alts": [
     {
-     "es": "No prometa de más. Quien mucho abarca [[poco aprieta]].",
-     "de": "Versprechen Sie nicht zu viel. Wer zu viel auf einmal will, [[richtet wenig gründlich aus]]."
+     "es": "No prometa de más. [[Quien mucho abarca poco aprieta]].",
+     "de": "Versprechen Sie nicht zu viel. [[Wer zu viel auf einmal will, schafft wenig]]."
     },
     {
-     "es": "Mi abuelo lo decía: quien mucho abarca [[poco aprieta]].",
-     "de": "Mein Großvater sagte es: wer zu viel umfasst, [[hält wenig fest]]."
+     "es": "Mi abuelo lo decía: [[quien mucho abarca poco aprieta]].",
+     "de": "Mein Großvater sagte es: [[Wer zu viel auf einmal will, schafft wenig]]."
     }
    ],
-   "note": "",
+   "note": "Wörtlich: Wer viel umarmt, drückt wenig fest. Warnung, sich nicht zu viel auf einmal vorzunehmen.",
    "mc": {
-    "de_es": {
-     "correct": "poco aprieta",
-     "near": "mucho aprieta",
-     "wrong": "nada sostiene",
-     "wrong2": "todo suelta"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "drückt wenig fest",
-     "near": "drückt ganz fest zu",
-     "wrong": "fasst kaum etwas an",
-     "wrong2": "lässt alles fallen"
+     "correct": "Wer zu viel auf einmal will, schafft wenig",
+     "near": "Je mehr, desto besser",
+     "wrong": "Viele Hände machen der Arbeit schnell ein Ende",
+     "wrong2": "Wer viel hat, kann viel geben"
     }
    },
    "themes": [
@@ -953,36 +929,35 @@
    "term": "a buen entendedor, pocas palabras",
    "meaning": "dem Kenner genügen wenige Worte",
    "id": "t-a-buen-entendedor-pocas-palabras",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 3,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "No hace falta explicarlo todo: a buen entendedor, [[pocas palabras]].",
-    "de": "Man muss nicht alles erklären: dem Kenner genügen [[wenige Worte]]."
+    "es": "No hace falta explicarlo todo: [[a buen entendedor, pocas palabras]].",
+    "de": "Man muss nicht alles erklären: [[Dem Kenner genügen wenige Worte]]."
    },
    "alts": [
     {
-     "es": "Le hice una seña: [[pocas palabras]].",
-     "de": "Ich gab ihr ein Zeichen: [[wenige Worte]]."
+     "es": "Le hice una seña: [[a buen entendedor, pocas palabras]].",
+     "de": "Ich gab ihr ein Zeichen: [[Dem Kenner genügen wenige Worte]]."
     },
     {
-     "es": "Así dice el refrán: a buen entendedor, [[pocas palabras]].",
-     "de": "So sagt das Sprichwort: einem guten Versteher [[wenige Worte]]."
+     "es": "Así dice el refrán: [[a buen entendedor, pocas palabras]].",
+     "de": "So sagt das Sprichwort: [[Dem Kenner genügen wenige Worte]]."
     }
    ],
-   "note": "",
+   "note": "Man muss nicht alles aussprechen; eine Andeutung reicht, wenn der andere versteht. Manchmal auch als leiser Hinweis gemeint.",
    "mc": {
-    "de_es": {
-     "correct": "pocas palabras",
-     "near": "muchas palabras",
-     "wrong": "ninguna explicación",
-     "wrong2": "discurso largo"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "wenige Worte",
-     "near": "viele Worte",
-     "wrong": "keine Erklärung",
-     "wrong2": "langes Gerede"
+     "correct": "Dem Kenner genügen wenige Worte",
+     "near": "Wer viel redet, sagt wenig",
+     "wrong": "Fragen kostet nichts",
+     "wrong2": "Wer nicht fragt, bleibt dumm"
     }
    },
    "themes": [
@@ -994,36 +969,35 @@
    "term": "no dejes para mañana lo que puedes hacer hoy",
    "meaning": "was du heute tun kannst, verschiebe nicht auf morgen",
    "id": "t-no-dejes-para-manana-lo-que-puedes-hacer-hoy",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 3,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "Haga el trámite hoy: no dejes para mañana [[lo que puedes hacer hoy]].",
-    "de": "Erledigen Sie den Amtsgang heute: verschieben Sie nicht auf morgen, [[was sich heute tun lässt]]."
+    "es": "Haga el trámite hoy: [[no dejes para mañana lo que puedes hacer hoy]].",
+    "de": "Erledigen Sie den Amtsgang heute: [[Was du heute kannst besorgen, das verschiebe nicht auf morgen]]."
    },
    "alts": [
     {
-     "es": "La masa hay que hacerla ya, no dejes para mañana [[lo que puedes hacer hoy]].",
-     "de": "Der Teig muss jetzt gemacht werden, nicht auf morgen verschieben, [[was heute geht]]."
+     "es": "La masa hay que hacerla ya, [[no dejes para mañana lo que puedes hacer hoy]].",
+     "de": "Der Teig muss jetzt gemacht werden: [[Was du heute kannst besorgen, das verschiebe nicht auf morgen]]."
     },
     {
-     "es": "Es un refrán muy usado: no dejes para mañana [[lo que puedes hacer hoy]].",
-     "de": "Es ist ein sehr gebräuchliches Sprichwort: verschiebe nicht auf morgen, [[was du heute tun kannst]]."
+     "es": "Es un refrán muy usado: [[no dejes para mañana lo que puedes hacer hoy]].",
+     "de": "Es ist ein sehr gebräuchliches Sprichwort: [[Was du heute kannst besorgen, das verschiebe nicht auf morgen]]."
     }
    ],
-   "note": "",
+   "note": "Aufforderung, nicht zu trödeln.",
    "mc": {
-    "de_es": {
-     "correct": "lo que puedes hacer hoy",
-     "near": "lo que puedes dejar para mañana",
-     "wrong": "lo que ya hiciste",
-     "wrong2": "lo que hagan otros"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "was du heute tun kannst",
-     "near": "was sich auf morgen schieben lässt",
-     "wrong": "was schon erledigt ist",
-     "wrong2": "was andere tun sollen"
+     "correct": "Was du heute kannst besorgen, das verschiebe nicht auf morgen",
+     "near": "Morgen ist auch noch ein Tag",
+     "wrong": "Kommt Zeit, kommt Rat",
+     "wrong2": "Besser spät als nie"
     }
    },
    "themes": [
@@ -1033,38 +1007,37 @@
   {
    "deck": "themen",
    "term": "cuando el río suena, piedras lleva",
-   "meaning": "wenn der Fluss rauscht, führt er Steine mit sich (wo Rauch ist, ist auch Feuer)",
+   "meaning": "wo Rauch ist, ist auch Feuer",
    "id": "t-cuando-el-rio-suena-piedras-lleva",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 3,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "Se oye el mismo rumor en todas partes: cuando el río suena, [[piedras lleva]].",
-    "de": "Man hört dasselbe Gerücht überall: wenn der Fluss rauscht, [[führt er Steine mit sich]]."
+    "es": "Se oye el mismo rumor en todas partes: [[cuando el río suena, piedras lleva]].",
+    "de": "Man hört dasselbe Gerücht überall: [[Wo Rauch ist, ist auch Feuer]]."
    },
    "alts": [
     {
-     "es": "No digo que sea cierto, pero cuando el río suena, [[piedras lleva]].",
-     "de": "Ich sage nicht, dass es stimmt, aber wenn der Fluss rauscht, [[führt er Steine]]."
+     "es": "No digo que sea cierto, pero [[cuando el río suena, piedras lleva]].",
+     "de": "Ich sage nicht, dass es stimmt, aber [[wo Rauch ist, ist auch Feuer]]."
     },
     {
-     "es": "El refrán es: cuando el río suena, [[piedras lleva]].",
-     "de": "Das Sprichwort heißt: wenn der Fluss rauscht, [[führt er Steine mit sich]]."
+     "es": "El refrán es: [[cuando el río suena, piedras lleva]].",
+     "de": "Das Sprichwort heißt: [[Wo Rauch ist, ist auch Feuer]]."
     }
    ],
-   "note": "",
+   "note": "Wörtlich: Wenn der Fluss rauscht, führt er Steine mit sich. Über Gerüchte: Irgendetwas Wahres ist meist dran.",
    "mc": {
-    "de_es": {
-     "correct": "piedras lleva",
-     "near": "oro lleva",
-     "wrong": "no lleva nada",
-     "wrong2": "se queda callado"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "führt er Steine mit sich",
-     "near": "führt er Gold mit sich",
-     "wrong": "bleibt er still",
-     "wrong2": "trägt er nichts"
+     "correct": "Wo Rauch ist, ist auch Feuer",
+     "near": "Stille Wasser sind tief",
+     "wrong": "Lügen haben kurze Beine",
+     "wrong2": "Der Ton macht die Musik"
     }
    },
    "themes": [
@@ -1076,36 +1049,35 @@
    "term": "de tal palo, tal astilla",
    "meaning": "der Apfel fällt nicht weit vom Stamm",
    "id": "t-de-tal-palo-tal-astilla",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 3,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "La hija trabaja igual que la mamá: de tal palo, [[tal astilla]].",
-    "de": "Die Tochter arbeitet wie die Mutter: von solchem Holz [[solch ein Splitter]]."
+    "es": "La hija trabaja igual que la mamá: [[de tal palo, tal astilla]].",
+    "de": "Die Tochter arbeitet wie die Mutter: [[Der Apfel fällt nicht weit vom Stamm]]."
    },
    "alts": [
     {
-     "es": "Se le parece en el genio, de tal palo, [[tal astilla]].",
-     "de": "Sie ähnelt ihm im Temperament, von solchem Holz [[solch ein Splitter]]."
+     "es": "Se le parece en el genio, [[de tal palo, tal astilla]].",
+     "de": "Sie ähnelt ihm im Temperament, [[der Apfel fällt nicht weit vom Stamm]]."
     },
     {
-     "es": "Siempre se dice: de tal palo, [[tal astilla]].",
-     "de": "Man sagt immer: von solchem Holz [[solch ein Splitter]]."
+     "es": "Siempre se dice: [[de tal palo, tal astilla]].",
+     "de": "Man sagt immer: [[Der Apfel fällt nicht weit vom Stamm]]."
     }
    ],
-   "note": "Kinder ähneln den Eltern. Wörtlich: von solchem Stock ein solcher Splitter.",
+   "note": "Wörtlich: Von solchem Holz solch ein Splitter. Kinder ähneln ihren Eltern.",
    "mc": {
-    "de_es": {
-     "correct": "tal astilla",
-     "near": "tal astila",
-     "wrong": "tal astiya",
-     "wrong2": "tal rama"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "solch ein Splitter",
-     "near": "solch ein Stamm",
-     "wrong": "so ein Zweig",
-     "wrong2": "so eine Spur"
+     "correct": "Der Apfel fällt nicht weit vom Stamm",
+     "near": "Gegensätze ziehen sich an",
+     "wrong": "Gleich und gleich gesellt sich gern",
+     "wrong2": "Blut ist dicker als Wasser"
     }
    },
    "themes": [
@@ -1117,36 +1089,35 @@
    "term": "el que calla otorga",
    "meaning": "wer schweigt, stimmt zu",
    "id": "t-el-que-calla-otorga",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 4,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "Le pregunté y no dijo que no: el que calla [[otorga]].",
-    "de": "Ich habe gefragt, und sie hat nicht nein gesagt: wer schweigt, [[stimmt zu]]."
+    "es": "Le pregunté y no dijo que no: [[el que calla otorga]].",
+    "de": "Ich habe gefragt, und sie hat nicht nein gesagt: [[Wer schweigt, stimmt zu]]."
    },
    "alts": [
     {
-     "es": "Si no reclama ahora, el que calla [[otorga]].",
-     "de": "Wenn Sie jetzt nicht widersprechen, [[stimmt]] wer schweigt [[zu]]."
+     "es": "Si no reclama ahora, [[el que calla otorga]].",
+     "de": "Wenn Sie jetzt nicht widersprechen: [[Wer schweigt, stimmt zu]]."
     },
     {
-     "es": "Es un dicho clásico: el que calla [[otorga]].",
-     "de": "Es ist ein klassisches Sprichwort: wer schweigt, [[erklärt sich einverstanden]]."
+     "es": "Es un dicho clásico: [[el que calla otorga]].",
+     "de": "Es ist ein klassisches Sprichwort: [[Wer schweigt, stimmt zu]]."
     }
    ],
-   "note": "",
+   "note": "Wenn jemand auf eine Frage oder einen Vorschlag nichts sagt, gilt das als Zustimmung.",
    "mc": {
-    "de_es": {
-     "correct": "otorga",
-     "near": "niega",
-     "wrong": "solo calla",
-     "wrong2": "se marcha"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "stimmt zu",
-     "near": "widerspricht",
-     "wrong": "schweigt nur",
-     "wrong2": "geht weg"
+     "correct": "Wer schweigt, stimmt zu",
+     "near": "Reden ist Silber, Schweigen ist Gold",
+     "wrong": "Wer schweigt, hat etwas zu verbergen",
+     "wrong2": "Wer schweigt, ist dagegen"
     }
    },
    "themes": [
@@ -1158,36 +1129,35 @@
    "term": "no es oro todo lo que reluce",
    "meaning": "es ist nicht alles Gold, was glänzt",
    "id": "t-no-es-oro-todo-lo-que-reluce",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 3,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "La oferta se ve bonita, pero no es oro [[todo lo que reluce]].",
-    "de": "Das Angebot sieht schön aus, aber es ist nicht Gold, [[alles, was glänzt]]."
+    "es": "La oferta se ve bonita, pero [[no es oro todo lo que reluce]].",
+    "de": "Das Angebot sieht schön aus, aber [[es ist nicht alles Gold, was glänzt]]."
    },
    "alts": [
     {
-     "es": "Desconfíe un poco: no es oro [[todo lo que reluce]].",
-     "de": "Seien Sie ein wenig misstrauisch: nicht alles, [[was glänzt]], ist Gold."
+     "es": "Desconfíe un poco: [[no es oro todo lo que reluce]].",
+     "de": "Seien Sie ein wenig misstrauisch: [[Es ist nicht alles Gold, was glänzt]]."
     },
     {
-     "es": "El refrán advierte: no es oro [[todo lo que reluce]].",
-     "de": "Das Sprichwort warnt: nicht alles, [[was glänzt]], ist Gold."
+     "es": "El refrán advierte: [[no es oro todo lo que reluce]].",
+     "de": "Das Sprichwort warnt: [[Es ist nicht alles Gold, was glänzt]]."
     }
    ],
-   "note": "",
+   "note": "Warnung: Was gut aussieht, ist nicht immer gut.",
    "mc": {
-    "de_es": {
-     "correct": "todo lo que reluce",
-     "near": "todo lo que pesa",
-     "wrong": "nada de lo que brilla",
-     "wrong2": "solo lo que huele"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "alles, was glänzt",
-     "near": "alles, was stinkt",
-     "wrong": "nur was schwer ist",
-     "wrong2": "nichts, was glänzt"
+     "correct": "Es ist nicht alles Gold, was glänzt",
+     "near": "Kleider machen Leute",
+     "wrong": "Aller Anfang ist schwer",
+     "wrong2": "Ende gut, alles gut"
     }
    },
    "themes": [
@@ -1199,36 +1169,35 @@
    "term": "a lo hecho, pecho",
    "meaning": "geschehen ist geschehen",
    "id": "t-a-lo-hecho-pecho",
+   "tags": [
+    "passiv"
+   ],
    "type": "Wendung",
    "rank": 3,
    "kind": "wendung",
+   "passiveOnly": true,
    "anchor": {
-    "es": "Ya se rompió, no hay que llorar: a lo hecho, [[pecho]].",
-    "de": "Schon zerbrochen, nicht jammern: zu dem Getanen [[die Brust]]."
+    "es": "Ya se rompió, no hay que llorar: [[a lo hecho, pecho]].",
+    "de": "Schon zerbrochen, nicht jammern: [[Geschehen ist geschehen, also weiter]]."
    },
    "alts": [
     {
-     "es": "Se equivocó y ahora hay que seguir. A lo hecho, [[pecho]].",
-     "de": "Sie hat einen Fehler gemacht, und jetzt muss es weitergehen. Zu dem Getanen [[die Brust]]."
+     "es": "Se equivocó y ahora hay que seguir. [[A lo hecho, pecho]].",
+     "de": "Sie hat einen Fehler gemacht, und jetzt muss es weitergehen. [[Geschehen ist geschehen, also weiter]]."
     },
     {
-     "es": "Mi papá decía: a lo hecho, [[pecho]].",
-     "de": "Mein Vater sagte: zu dem Getanen [[die Brust]]."
+     "es": "Mi papá decía: [[a lo hecho, pecho]].",
+     "de": "Mein Vater sagte: [[Geschehen ist geschehen, also weiter]]."
     }
    ],
-   "note": "",
+   "note": "Wörtlich: Dem Getanen die Brust (entgegenstellen). Ermutigend: Nicht jammern, sondern die Folgen tragen und weitermachen.",
    "mc": {
-    "de_es": {
-     "correct": "pecho",
-     "near": "espalda",
-     "wrong": "llanto",
-     "wrong2": "huida"
-    },
+    "de_es": null,
     "es_de": {
-     "correct": "die Brust",
-     "near": "die Schulter",
-     "wrong": "die Klage",
-     "wrong2": "die Flucht"
+     "correct": "Geschehen ist geschehen, also weiter",
+     "near": "Vorbeugen ist besser als heilen",
+     "wrong": "Nach mir die Sintflut",
+     "wrong2": "Wer A sagt, muss auch B sagen"
     }
    },
    "themes": [

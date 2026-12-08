@@ -167,9 +167,12 @@ await page.evaluate(() => {
   const all = [c.anchor].concat(c.alts || []); const wc = x => x.es.replace(/\[\[|\]\]/g, '').split(/\s+/).length;
   const de = document.querySelector('.sentence.de').textContent;
   const sent = all.find(x => x.de.replace(/\[\[|\]\]/g, '') === de);
-  const words = sent.es.replace(/\[\[|\]\]/g, '').split(/\s+/);
+  // v1.12.13: only the highlighted part is built; tiles are lowercase without punctuation
+  const TK = /[¡!¿?.,;:()«»"“”„…–—]/g;
+  const key = w => String(w).toLowerCase().replace(TK, '');
+  const words = C.builderParts(sent).words;
   const used = new Set();
-  words.forEach(w => { const b = [...document.querySelectorAll('.bank .tile')].find(x => x.textContent === w && !used.has(x)); used.add(b); b.click(); });
+  words.forEach(w => { const b = [...document.querySelectorAll('.bank .tile:not(.used)')].find(x => key(x.textContent) === key(w) && !used.has(x)); used.add(b); b.click(); });
 });
 ok((await page.$$('.build-line .tile')).length > 2, 'tapped tiles appear in the answer line');
 await page.screenshot({ path: '/tmp/cal-builder.png' });

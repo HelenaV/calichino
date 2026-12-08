@@ -878,6 +878,10 @@ def main():
                 # forms of different shape; those pairs are declared, so shape/synonym heuristics do not apply.
                 if side == 'de_es' and o.get('accept') and msg.startswith(('form', 'synonym/paraphrase', 'agreement', 'number', 'length outlier', 'substring')):
                     continue
+                # v1.12.13: Sprichwörter – options are whole German meanings/sayings of naturally different length,
+                # not gap fillers; the proverb itself is fully highlighted, so length is no giveaway.
+                if side == 'es_de' and 'refranes' in (c.get('themes') or []) and msg.startswith('length outlier'):
+                    continue
                 problems.append(f"{c.get('id')} {side}: {msg}")
     # v1.12.6: every option must FIT the gap sentence and share one form (see gap_issues_es / gap_issues_de)
     lex = build_es_lexicon(cards)

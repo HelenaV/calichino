@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.12.12';
+const APP_VERSION = '1.12.13';
 const STORE_KEY = 'calichino.state.v1';
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
@@ -1437,22 +1437,42 @@ function builderSentence(card, p) {
   const pick = all[((p && p.r) || 0) % all.length];
   return wc(pick) <= 12 ? pick : all.slice().sort((a, b) => wc(a) - wc(b))[0];
 }
+// v1.12.13: the highlighted part of the sentence is exactly what has to be built.
+// Everything outside the highlight is shown as fixed text (normal spelling) around the tile slot.
+const TILE_PUNCT = /[¡!¿?.,;:()«»"“”„…–—]/g;
+function tileKey(w) { return String(w).toLowerCase().replace(TILE_PUNCT, '').normalize('NFC'); }
+function builderParts(sent) {
+  const es = String(sent.es);
+  const a = es.indexOf('[['), b = es.lastIndexOf(']]');
+  let pre = es.slice(0, a), tgt = es.slice(a + 2, b).replace(/\[\[|\]\]/g, ''), post = es.slice(b + 2);
+  // opening ¿ / ¡ directly before the highlight belong to the slot's bracket
+  const m = pre.match(/[¿¡]\s*$/);
+  let open = '';
+  if (m) { open = m[0].trim(); pre = pre.slice(0, m.index); }
+  else { const m2 = tgt.match(/^\s*[¿¡]/); if (m2) { open = m2[0].trim(); tgt = tgt.slice(m2[0].length); } }
+  // closing ? / ! directly after the highlight (or at the end of it)
+  let close = '';
+  const m3 = post.match(/^\s*[?!]/);
+  if (m3) { close = m3[0].trim(); post = post.slice(m3[0].length); }
+  else { const m4 = tgt.match(/[?!]\s*$/); if (m4) { close = m4[0].trim(); tgt = tgt.slice(0, m4.index); } }
+  const clean = s => s.replace(/[«»"“”„.,;:]/g, '');   // quotes, commas and periods appear only in the solution
+  const words = tgt.split(/\s+/).map(tileKey).filter(Boolean);
+  return { pre: clean(pre), post: clean(post), open, close, words, target: tgt };
+}
 function builderTiles(card, sent) {
-  const words = plain(sent.es).split(/\s+/).filter(Boolean);
-  const inSent = new Set(words.map(bare));
-  const target = marked(sent.es).split(/\s+/).map(bare).filter(Boolean);
+  const parts = builderParts(sent);
+  const words = parts.words;
+  const inTarget = new Set(words);
+  // no trap tile that merely repeats a word already shown as fixed context around the slot
+  const inContext = new Set((parts.pre + ' ' + parts.post).split(/\s+/).map(tileKey).filter(Boolean));
   const extra = [];
-  const add = w => { const b = bare(w); if (b && b.length < 16 && !inSent.has(b) && !extra.some(x => bare(x) === b)) extra.push(b); };
+  const add = w => { const b = tileKey(w); if (b && b.length < 16 && !inTarget.has(b) && !inContext.has(b) && !extra.some(x => tileKey(x) === b)) extra.push(b); };
   const mc = card.mc && card.mc.de_es;
   // Extra tiles come only from the highlighted Wendung, never from the rest of the sentence.
-  // 1) words of the near-miss answer (spelling trap, wrong preposition, neighbouring word)
   if (mc) plain(mc.near).split(/\s+/).forEach(add);
-  // 2) plausible misspellings of the target (ll/l/y, rr/r, German-looking forms)
-  target.forEach(w => spellingVariants(w).forEach(add));
-  // 3) swaps inside the Wendung itself (not article gender)
+  words.forEach(w => spellingVariants(w).forEach(add));
   const skipSwap = { el: 1, la: 1, los: 1, las: 1, un: 1, una: 1, del: 1, al: 1 };
-  target.forEach(w => (SWAPS[w] || []).forEach(x => { if (!skipSwap[w]) add(x); }));
-  // 4) words of the other wrong answers, only until there are two extras
+  words.forEach(w => (SWAPS[w] || []).forEach(x => { if (!skipSwap[w]) add(x); }));
   if (mc) {
     for (const o of [mc.wrong, mc.wrong2]) {
       for (const w of plain(o).split(/\s+/)) {
@@ -1462,51 +1482,59 @@ function builderTiles(card, sent) {
     }
   }
   const distract = extra.slice(0, 4);
-  return { words, distract, tiles: shuffle(words.map(t => ({ t, d: false })).concat(distract.map(t => ({ t, d: true })))) };
+  return { words, distract, parts, tiles: shuffle(words.map(t => ({ t, d: false })).concat(distract.map(t => ({ t, d: true })))) };
+}
+// normalized comparison: lowercase, no punctuation, same order; which tile copy was used does not matter
+function builderMatches(builtTokens, targetTokens) {
+  const a = builtTokens.map(tileKey).filter(Boolean), b = targetTokens.map(tileKey).filter(Boolean);
+  return a.length === b.length && a.every((x, i) => x === b[i]);
 }
 function renderBuilder(card, item, stage) {
   curCard = card;
   const p = prog(card.id, item.side);
   const sent = builderSentence(card, p);
-  const { tiles } = builderTiles(card, sent);
+  const { tiles, parts } = builderTiles(card, sent);
   const area = $('cardArea');
+  const fixed = (s, cls) => s && s.trim() ? `<span class="bfixed ${cls}">${esc(s.trim())}</span>` : '';
+  const br = (s, cls) => s ? `<span class="bbracket ${cls}">${esc(s)}</span>` : '';
   area.innerHTML = `<div class="card build">${topHTML(stage, false)}${VERDICT_SLOT}
     <div class="hero"><div class="sentence de">${hl(sent.de)}</div></div>
-    <div class="build-line" aria-label="Dein Satz"></div>
+    <div class="build-line" aria-label="Dein Satz">${fixed(parts.pre, 'pre')}${br(parts.open, 'open')}<span class="bslot"></span>${br(parts.close, 'close')}${fixed(parts.post, 'post')}</div>
     <div class="answer" hidden></div>${(state.meta.builds || 0) < 3 ? '<div class="flip-hint">Wörter antippen, in der richtigen Reihenfolge</div>' : ''}</div>
     <div class="bank">${tiles.map((x, i) => `<button class="tile" data-i="${i}">${esc(x.t)}</button>`).join('')}</div>
     <div class="actions"><button class="act-check" disabled>Prüfen</button></div>`;
   const root = area.querySelector('.card');
   bindCard(root, card, sent);
   armReveal(area, card, item);
-  const line = root.querySelector('.build-line'), bank = area.querySelector('.bank');
+  const line = root.querySelector('.build-line'), slot = line.querySelector('.bslot'), bank = area.querySelector('.bank');
   const check = area.querySelector('.act-check');
   const picked = [];   // tile indices in order
   const paint = () => {
-    line.innerHTML = picked.map(i => `<button class="tile in" data-j="${i}">${esc(tiles[i].t)}</button>`).join('');
+    slot.innerHTML = picked.map(i => `<button class="tile in" data-j="${i}">${esc(tiles[i].t)}</button>`).join('');
     bank.querySelectorAll('.tile').forEach(b => b.classList.toggle('used', picked.includes(+b.dataset.i)));
     check.disabled = !picked.length;
   };
   let done = false, adds = 0, removes = 0;
   bank.onclick = ev => { const b = ev.target.closest('.tile'); if (done || !b || b.classList.contains('used')) return; picked.push(+b.dataset.i); adds++; paint(); };
-  line.onclick = ev => { const b = ev.target.closest('.tile'); if (done || !b) return; picked.splice(picked.indexOf(+b.dataset.j), 1); removes++; paint(); };
+  slot.onclick = ev => { const b = ev.target.closest('.tile'); if (done || !b) return; picked.splice(picked.indexOf(+b.dataset.j), 1); removes++; paint(); };
   check.onclick = () => {
     if (done) return; done = true;
     state.meta.builds = (state.meta.builds || 0) + 1;
     const h = root.querySelector('.flip-hint'); if (h) h.remove();
-    const built = picked.map(i => tiles[i].t).join(' ');
-    const correct = norm(built) === norm(plain(sent.es));
+    const builtTokens = picked.map(i => tiles[i].t);
+    const built = builtTokens.join(' ');
+    const correct = builderMatches(builtTokens, parts.words);
     const st = session.stats;
     if (correct) { st.right++; session.doneOk[unitKey(item)] = 1; } else st.wrong++;
     if (item.kind === 'review') { rate(card.id, item.side, correct, 'clueless'); if (!correct) requeue(item, 0, 'practice'); }
     else if (!correct) requeue(item, 0, 'practice');
     noteAnswer({ item, pos: session.pos, dir: 'de_es', stage, isNew: false, sent, mode: 'builder',
-      verdict: correct ? 'correct' : 'wrong', pick: built, correctText: plain(sent.es) });
+      verdict: correct ? 'correct' : 'wrong', pick: built, correctText: parts.words.join(' ') });
     logEvent('answer', {
       id: card.id, dir: 'DE→ES', cardType: 'Wendung',
       stage: STAGE_NAMES[stageOf(stage)] || 'Festigen',
       theme: themeLabel(card), kind: item.kind || '',
-      chosen: built, correct: plain(sent.es), ok: correct, near: false,
+      chosen: built, correct: parts.words.join(' '), ok: correct, near: false,
       ms: answerMs(), mode: 'builder', attempts: 1, adds, removes
     });
     root.querySelector('.verdict').innerHTML = verdictHTML(correct ? 'correct' : 'wrong');
@@ -1740,7 +1768,7 @@ loadData().then(() => {
 
 // test hook
 window.__calichino = { get state() { return state; }, get cards() { return cards; }, get session() { return session; }, today, marksText, migrate, newUnits, newSessionUnits, activeReady, introduce, rate, reviewedToday, streak, themeOfDay, get themes() { return themes; }, startNewSession, startReviewSession,
-  startKonjSession, beginSession, reviewQueue, konjDue, konjNew, stageOf, setStage, builderTiles, spellingVariants, INTERVAL, STEPS, dedupeQueue, goBack, goForward, isGenuineNear,
+  startKonjSession, beginSession, reviewQueue, konjDue, konjNew, stageOf, setStage, builderTiles, builderParts, builderMatches, spellingVariants, INTERVAL, STEPS, dedupeQueue, goBack, goForward, isGenuineNear,
   log: { event: logEvent, all: logAll, clear: logClearAll, exportPayload: exportLogPayload, localISO, ready: () => _logReady.then(logWaitIdle) },
   uncover: () => { const a = $("cardArea"); if (a && a._uncover) a._uncover(); } };
 })();

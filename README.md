@@ -144,6 +144,19 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
 
+## v1.12.13 – Sprichwörter auf Bedeutungsebene
+
+- **Neu (Evelyn):** Im Thema 📜 Sprichwörter (30 Karten) ist jetzt das **ganze** Sprichwort im spanischen Satz markiert. Die vier Optionen sind deutsche Bedeutungen oder deutsche Entsprechungen (z. B. „Jeder hat so seine Marotte“, „Besser spät als nie“). Die drei Fallen sind plausible oder lustige Fehldeutungen, meist andere echte deutsche Sprichwörter. Wort-für-Wort-Übersetzungen werden nicht mehr abgefragt.
+- **Nur ES→DE:** Die Karten sind mit `T: passiv` markiert, die spanischen Optionen (ES:) sind entfernt. Damit gibt es keine Wortkacheln und keine Abrufen-Seite mehr für dieses Thema.
+- **Notizen:** kurz auf Deutsch, was das Sprichwort bedeutet und wie/wann man es sagt (ermutigend, tröstend, scherzhaft, vorwurfsvoll …), plus die wörtliche Lesart, wo sie hilft. „Lo que no mata, engorda“: scherzhafte, ermutigende Ausrede, etwas trotzdem zu essen; die Kennzeichnung „ironisch“ ist entfernt.
+- **Linter:** `lint_distractors.py` überspringt für das Thema refranes die Prüfung auf Längen-Ausreißer (ganze Sprichwörter sind naturgemäß unterschiedlich lang).
+
+- **Satzbau-Kacheln (Evelyn):** Alle Kacheln, auch die Fallen, sind kleingeschrieben und ohne Satzzeichen (¿ ? ¡ ! , . ; : und Anführungszeichen). Großschreibung und Satzzeichen verrieten sonst Anfang und Ende. Geprüft wird der normalisierte Text in der richtigen Reihenfolge; welche von zwei gleichen Kacheln benutzt wird, spielt keine Rolle. Die Auflösung zeigt den Satz danach richtig geschrieben.
+- **Feste Frage-/Ausrufezeichen (Evelyn):** Steht direkt am zu bauenden Teil ein ¿ / ¡ bzw. ? / !, bleibt es als feste Klammer im Antwortfeld stehen, und die Kacheln kommen dazwischen.
+- **Fehler „no me hace caso“ (Evelyn):** Der Satzbau verglich die Kacheln mit dem **ganzen** spanischen Satz und bot alle Satzwörter als Kacheln an, obwohl nur „no me hace caso“ markiert war. Evelyns Vermutung stimmte. Jetzt gilt: Gebaut wird genau der markierte spanische Teil. Der Rest des spanischen Satzes steht als fester Text in normaler Schreibweise vor bzw. nach dem Kachel-Platz, z. B. „Le digo que se ponga un suéter pero [ no me hace caso ]“ (Kommas und Punkte erst in der Auflösung). Fallen-Kacheln wiederholen keine Wörter, die schon als fester Kontext dastehen.
+- **Markierungen zusammengeführt:** 14 spanische Sätze hatten zwei getrennte Markierungen; sie sind jetzt eine zusammenhängende Markierung, damit das Bauziel eindeutig ist. Bei „¿De quién es la culpa?“ war nur „Wessen Schuld“ markiert, jetzt der ganze deutsche Satz.
+- **Neuer Test `tools/tests/builder.test.mjs`:** Kacheln kleingeschrieben/ohne Satzzeichen, Bauziel = markierter Teil, doppelte Kacheln zählen, ¿/¡-Klammern, Abgleich ganze/teilweise Markierung DE↔ES über alle 1440 Satzbau-Sätze, plus Evelyns Karte „e-hacer-caso“ in der Oberfläche.
+
 ## v1.12.12 – Fallen aus Sicht der Lernenden, Häkchen nach jeder Wiederholung
 
 - **Fallen-Prinzip (Evelyn):** Eine Falle ist das, was jemand rät, der das spanische Wort noch nicht kennt – aus dem Satz, dem Klang oder dem Thema. Sie passt zur Situation, ist aber kein Synonym, keine Unterart und kein Nachbar, den nur jemand wählt, der das Wort schon kennt (also nicht „Schnauze“ für *nariz*, nicht „Schädel“ für *cabeza*). Fallen aus derselben Kategorie sind gut, wenn sie wirklich ein anderes Wort sind (z. B. *tos*: Schnupfen, Schluckauf, Schwindel). Absurde Fallen, die niemand raten würde (Hut für Bart, Brot für Fass), machen die Karte zu leicht und wurden ersetzt.

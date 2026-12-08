@@ -242,3 +242,8 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 /* v1.12.11: accepted extras: the label sits in its own strip at the bottom of the tile */
 .opts.kept .opt.also{padding-top:6px;padding-bottom:20px;min-height:56px}
 .opts.kept.three .opt.wrong{min-height:38px;padding-top:4px;padding-bottom:4px}
+
+/* v1.12.13 builder: fixed context text and fixed ¿ ¡ ? ! brackets around the tile slot */
+.build-line .bfixed{align-self:center;font-size:18px;font-weight:600;color:var(--muted);padding:0 2px}
+.build-line .bbracket{align-self:center;font-size:24px;font-weight:800;color:var(--text);padding:0 1px;user-select:none}
+.build-line .bslot{display:contents}
