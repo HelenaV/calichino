@@ -213,7 +213,15 @@ def parse(path, deck):
         c['note'] = note
         mk = lambda o: {'correct': o[0], 'near': o[1], 'wrong': o[2], 'wrong2': o[3]} if o and len(o) == 4 else o
         c['mc'] = {'de_es': mk(es), 'es_de': mk(de)}
-        if accept and isinstance(c['mc'].get('de_es'), dict): c['mc']['de_es']['accept'] = accept
+        # v1.12.11/12: OK: lists further correct options; each goes to the side (de_es = ES options, es_de = DE options) that offers it
+        for a in accept:
+            placed = False
+            for d in ('de_es', 'es_de'):
+                o = c['mc'].get(d)
+                if isinstance(o, dict) and norm(a) in {norm(o.get(k) or '') for k in ('near', 'wrong', 'wrong2')}:
+                    o.setdefault('accept', []).append(a); placed = True
+            if not placed and isinstance(c['mc'].get('de_es'), dict):
+                c['mc']['de_es'].setdefault('accept', []).append(a)   # reported by the check below
         cards.append(c)
     return cards
 
@@ -246,7 +254,6 @@ def validate(all_cards):
             vals = [o['correct'], o['near'], o['wrong'], o['wrong2']]
             if o.get('accept'):
                 # v1.12.11: a card may accept a second (or third) really natural option; the note must explain the nuance
-                if d != 'de_es': e('accept only for de_es')
                 if len(o['accept']) > 2: e('at most 2 accepted extras')
                 for a in o['accept']:
                     if norm(a) not in {norm(v) for v in vals[1:]}: e(f'accepted option {a!r} is not one of the 3 other options')

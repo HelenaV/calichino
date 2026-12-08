@@ -828,8 +828,8 @@
     },
     "es_de": {
      "correct": "die Windschutzscheibe",
-     "near": "die Seitenscheibe",
-     "wrong": "die Heckscheibe",
+     "near": "die Motorhaube",
+     "wrong": "die Sonnenblende",
      "wrong2": "die Sonnenbrille"
     }
    },
@@ -992,9 +992,9 @@
     },
     "es_de": {
      "correct": "die Fahrspur",
-     "near": "die linke Spur",
-     "wrong": "die Gegenfahrbahn",
-     "wrong2": "die Standspur"
+     "near": "die Ausfahrt",
+     "wrong": "die Kreuzung",
+     "wrong2": "die Ampel"
     }
    },
    "themes": [

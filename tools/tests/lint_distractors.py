@@ -627,6 +627,55 @@ def gap_issues_es(card, opts, lex):
                 found.append(f'gender vs following {r1!r}: {who}')
     return found
 
+# v1.12.12: German colloquial / regional synonyms. A trap that a native German speaker would accept
+# in the same sentence (Schädel = Kopf, Matsch = Schlamm ...) is flagged unless the card accepts it (OK:).
+_DE_SYN_GROUPS = [
+    {'kopf', 'schädel', 'birne', 'rübe'},
+    {'schlamm', 'matsch', 'morast'},
+    {'schwanz', 'rute'},
+    {'socken', 'strümpfe'},
+    {'bauch', 'magen', 'wanst'},
+    {'kumpel', 'freund', 'kamerad'},
+    {'auto', 'karre', 'wagen'},
+    {'kriegen', 'bekommen'},
+    {'gucken', 'kucken', 'schauen'},
+    {'quatschen', 'plaudern', 'schwätzen'},
+    {'geld', 'kohle', 'knete'},
+    {'klamotten', 'kleidung'},
+    {'handy', 'telefon'},
+    {'mädchen', 'mädel'},
+    {'junge', 'bub'},
+    {'brötchen', 'semmel'},
+    {'kartoffel', 'erdapfel'},
+    {'sahne', 'rahm'},
+    {'metzger', 'fleischer'},
+    {'fegen', 'kehren'},
+    {'klo', 'toilette'},
+    {'pennen', 'schlafen'},
+    {'kapieren', 'verstehen'},
+    {'super', 'toll', 'klasse', 'spitze'},
+    {'hund', 'köter'},
+    {'klatsch', 'tratsch'},
+]
+
+def _de_words(s):
+    return set(re.findall(r'[a-zäöüß]+', (s or '').lower()))
+
+def de_synonym_traps(opts, accept):
+    """opts = [correct, near, wrong, wrong2]; returns messages for traps that are German synonyms of the correct option."""
+    found = []
+    corr = _de_words(opts[0])
+    acc = {fold(a).lower() for a in (accept or [])}
+    for r, v in zip(('near', 'wrong', 'wrong2'), opts[1:]):
+        if not v or fold(v).lower() in acc:
+            continue
+        vw = _de_words(v)
+        for g in _DE_SYN_GROUPS:
+            if (corr & g) and (vw & g) and not ((corr & g) & (vw & g)):
+                found.append(f'German synonym {r}={v!r} of correct {opts[0]!r}')
+                break
+    return found
+
 def gap_issues_de(card, opts):
     """Form consistency of the German option set (es_de)."""
     found = []
@@ -850,6 +899,8 @@ def main():
             opts = [o.get(k) or '' for k in ('correct', 'near', 'wrong', 'wrong2')]
             for msg in gap_issues_de(c, opts):
                 problems.append(f"{c.get('id')} es_de: form: {msg}")
+            for msg in de_synonym_traps(opts, o.get('accept')):
+                problems.append(f"{c.get('id')} es_de: {msg}")
         # every sentence of the card (anchor + alts) must stay grammatical with the marked text in place
         for s_ in [c.get('anchor') or {}] + list(c.get('alts') or []):
             es = s_.get('es') or ''

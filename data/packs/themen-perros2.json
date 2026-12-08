@@ -286,7 +286,7 @@
     },
     "es_de": {
      "correct": "passt auf",
-     "near": "ist wachsam",
+     "near": "schläft",
      "wrong": "ist unaufmerksam",
      "wrong2": "ist abgelenkt"
     }
@@ -327,9 +327,9 @@
     },
     "es_de": {
      "correct": "Wachhund",
-     "near": "Hirtenhund",
-     "wrong": "Jagdhund",
-     "wrong2": "Begleithund"
+     "near": "Straßenhund",
+     "wrong": "Welpe",
+     "wrong2": "Schoßhund"
     }
    },
    "themes": [
@@ -742,9 +742,9 @@
     },
     "es_de": {
      "correct": "Schnauze",
-     "near": "Nase",
-     "wrong": "Lefzen",
-     "wrong2": "Gebiss"
+     "near": "Kopf",
+     "wrong": "Zunge",
+     "wrong2": "Pfote"
     }
    },
    "themes": [
@@ -783,7 +783,7 @@
     },
     "es_de": {
      "correct": "Schwanz",
-     "near": "Rute",
+     "near": "Pfoten",
      "wrong": "Ohren",
      "wrong2": "Fell"
     }
@@ -824,9 +824,9 @@
     },
     "es_de": {
      "correct": "Pfoten",
-     "near": "Krallen",
-     "wrong": "Ballen",
-     "wrong2": "Tatzen"
+     "near": "Ohren",
+     "wrong": "Schwanz",
+     "wrong2": "Fell"
     }
    },
    "themes": [

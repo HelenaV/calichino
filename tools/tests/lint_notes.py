@@ -52,7 +52,7 @@ def main():
         n = c.get('note') or ''
         if not n: continue
         iss = P.note_issues(c)
-        accepts = bool(((c.get('mc') or {}).get('de_es') or {}).get('accept')) or 'beides' in (c.get('themes') or [])
+        accepts = any(bool(((c.get('mc') or {}).get(sd) or {}).get('accept')) for sd in ('de_es', 'es_de')) or 'beides' in (c.get('themes') or [])
         if accepts:  # v1.12.11: the note must compare the standard and the colloquial form, so naming them is its job
             iss = [i for i in iss if not i.startswith(('repeats target', 'glosses'))]
         # repeats target only when the note STARTS with it or defines it ("X = ...")

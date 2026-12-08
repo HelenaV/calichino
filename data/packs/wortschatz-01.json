@@ -773,7 +773,7 @@
   {
    "deck": "wortschatz",
    "term": "agotado",
-   "meaning": "ausverkauft / erschöpft",
+   "meaning": "ausverkauft",
    "id": "w-agotado",
    "type": "Wort",
    "rank": 4,
@@ -784,12 +784,12 @@
    },
    "alts": [
     {
-     "es": "Después del mercado quedo [[agotada]].",
-     "de": "Nach dem Markt bin ich [[erschöpft]]."
+     "es": "Las pupusas de loroco ya están [[agotadas]].",
+     "de": "Die Loroco-Pupusas sind schon [[ausverkauft]]."
     },
     {
-     "es": "Fue un día [[agotador]].",
-     "de": "Es war ein [[anstrengender]] Tag."
+     "es": "El café de altura está [[agotado]] hasta la próxima cosecha.",
+     "de": "Der Hochlandkaffee ist bis zur nächsten Ernte [[ausverkauft]]."
     }
    ],
    "note": "",
@@ -1513,8 +1513,8 @@
    "rank": 2,
    "kind": "vokabel",
    "anchor": {
-    "es": "Pon los frijoles en la [[olla]] de presión.",
-    "de": "Gib die Bohnen in den Schnellkoch[[topf]]."
+    "es": "Pon los frijoles en la [[olla]] grande.",
+    "de": "Gib die Bohnen in den großen [[Topf]]."
    },
    "alts": [
     {
@@ -1537,8 +1537,8 @@
     "es_de": {
      "correct": "Topf",
      "near": "Pfanne",
-     "wrong": "Kasserole",
-     "wrong2": "Schnellkochtopf"
+     "wrong": "Sieb",
+     "wrong2": "Teller"
     }
    },
    "themes": [
@@ -2555,8 +2555,8 @@
     },
     "es_de": {
      "correct": "Regenguss",
-     "near": "Nieselregen",
-     "wrong": "Dauerregen",
+     "near": "Gewitter",
+     "wrong": "Hagel",
      "wrong2": "Wasserhahn"
     }
    },
@@ -3020,8 +3020,8 @@
    },
    "alts": [
     {
-     "es": "Llegó el [[recibo]] del agua.",
-     "de": "Die Wasser[[rechnung]] ist gekommen."
+     "es": "Pida el [[recibo]] cuando pague en la caja.",
+     "de": "Verlangen Sie die [[Quittung]], wenn Sie an der Kasse zahlen."
     },
     {
      "es": "¿Me firma el [[recibo]]?",

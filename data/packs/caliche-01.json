@@ -176,9 +176,9 @@
     },
     "es_de": {
      "correct": "Kind",
-     "near": "Junge",
-     "wrong": "Knirps",
-     "wrong2": "Typ"
+     "near": "Baby",
+     "wrong": "Opa",
+     "wrong2": "Nachbar"
     }
    },
    "themes": [
@@ -353,9 +353,9 @@
     },
     "es_de": {
      "correct": "alles klar",
-     "near": "in Ordnung",
-     "wrong": "einverstanden",
-     "wrong2": "genau"
+     "near": "vielleicht",
+     "wrong": "keine Ahnung",
+     "wrong2": "lieber nicht"
     }
    },
    "themes": [
@@ -622,9 +622,9 @@
     },
     "es_de": {
      "correct": "okay!",
-     "near": "alles klar",
-     "wrong": "in Ordnung",
-     "wrong2": "klar!"
+     "near": "warte!",
+     "wrong": "später!",
+     "wrong2": "nein danke!"
     }
    },
    "themes": [
@@ -1097,9 +1097,9 @@
     },
     "es_de": {
      "correct": "stellt sich dumm",
-     "near": "stellt sich taub",
-     "wrong": "tut so, als wüsste er nichts",
-     "wrong2": "stellt sich beschäftigt"
+     "near": "stellt sich beschäftigt",
+     "wrong": "stellt sich mutig",
+     "wrong2": "stellt sich lustig"
     }
    }
   },
@@ -1367,8 +1367,8 @@
     "es_de": {
      "correct": "Raspeleis",
      "near": "Zeitfenster",
-     "wrong": "Speiseeis",
-     "wrong2": "Softeis"
+     "wrong": "Limonade",
+     "wrong2": "Kaugummi"
     }
    },
    "themes": [
@@ -2372,8 +2372,8 @@
     },
     "es_de": {
      "correct": "klar",
-     "near": "genau",
-     "wrong": "alles klar",
+     "near": "vielleicht",
+     "wrong": "nein",
      "wrong2": "ach was"
     }
    },
@@ -2418,8 +2418,8 @@
     },
     "es_de": {
      "correct": "genau",
-     "near": "klar",
-     "wrong": "alles klar",
+     "near": "vielleicht",
+     "wrong": "nein",
      "wrong2": "ach was"
     }
    },
@@ -2493,8 +2493,8 @@
      "de": "–Sehen wir uns Samstag? –[[So Gott will]]."
     },
     {
-     "es": "[[Primero Dios]] que todo salga bien.",
-     "de": "[[Hoffentlich]] geht alles gut."
+     "es": "El lunes, [[primero Dios]], empezamos con la obra.",
+     "de": "Montag fangen wir, [[so Gott will]], mit dem Bau an."
     }
    ],
    "note": "",
@@ -2820,9 +2820,9 @@
     },
     "es_de": {
      "correct": "halt dich ran",
-     "near": "seien Sie auf Zack",
-     "wrong": "passen Sie auf",
-     "wrong2": "machen Sie langsam"
+     "near": "passen Sie auf",
+     "wrong": "machen Sie langsam",
+     "wrong2": "ruhen Sie sich aus"
     }
    },
    "themes": [
@@ -2865,9 +2865,9 @@
     },
     "es_de": {
      "correct": "pass auf",
-     "near": "seien Sie auf Zack",
-     "wrong": "halten Sie sich ran",
-     "wrong2": "machen Sie langsam"
+     "near": "machen Sie langsam",
+     "wrong": "ruhen Sie sich aus",
+     "wrong2": "schlafen Sie"
     }
    }
   },
@@ -4125,8 +4125,8 @@
    },
    "alts": [
     {
-     "es": "Ya conseguiste [[cherita]], ¿verdad?",
-     "de": "Du hast schon eine [[Freundin]] (Liebste), oder?"
+     "es": "Mi primo le dice „[[cherita]]“ a su novia.",
+     "de": "Mein Cousin nennt seine Freundin „[[Kleine]]“."
     },
     {
      "es": "No me digas [[cherita]], que no soy tu novia.",

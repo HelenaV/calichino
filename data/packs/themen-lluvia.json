@@ -241,9 +241,9 @@
     },
     "es_de": {
      "correct": "Dauerregen",
-     "near": "Platzregen",
-     "wrong": "Nieselregen",
-     "wrong2": "Landregen"
+     "near": "Regenbogen",
+     "wrong": "Nebel",
+     "wrong2": "Sonnenschein"
     }
    },
    "themes": [
@@ -447,9 +447,9 @@
     },
     "es_de": {
      "correct": "der Regen",
-     "near": "der Platzregen",
-     "wrong": "der Nieselregen",
-     "wrong2": "der Schauer"
+     "near": "der Wind",
+     "wrong": "der Sonnenschein",
+     "wrong2": "der Nebel"
     }
    },
    "themes": [
@@ -529,8 +529,8 @@
     },
     "es_de": {
      "correct": "der Schlamm",
-     "near": "der Morast",
-     "wrong": "der Matsch",
+     "near": "der Kies",
+     "wrong": "der Sand",
      "wrong2": "der Staub"
     }
    },

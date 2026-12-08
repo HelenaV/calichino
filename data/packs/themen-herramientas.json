@@ -36,9 +36,9 @@
     },
     "es_de": {
      "correct": "der Hammer",
-     "near": "der Holzhammer",
-     "wrong": "der Schlegel",
-     "wrong2": "der Stein"
+     "near": "der Schraubenzieher",
+     "wrong": "der Meißel",
+     "wrong2": "der Hobel"
     }
    },
    "themes": [
@@ -77,9 +77,9 @@
     },
     "es_de": {
      "correct": "der Nagel",
-     "near": "der Bolzen",
-     "wrong": "der Fingernagel",
-     "wrong2": "der Dübel"
+     "near": "der Dübel",
+     "wrong": "der Haken",
+     "wrong2": "der Draht"
     }
    },
    "themes": [
@@ -364,8 +364,8 @@
     },
     "es_de": {
      "correct": "die Handsäge",
-     "near": "die Stichsäge",
-     "wrong": "die Motorsäge",
+     "near": "die Zange",
+     "wrong": "die Schere",
      "wrong2": "die Feile"
     }
    },
@@ -405,9 +405,9 @@
     },
     "es_de": {
      "correct": "der Bohrer / die Bohrmaschine",
-     "near": "der Bohrhammer / die Schlagbohrmaschine",
-     "wrong": "der Meißel / die Stemme",
-     "wrong2": "der Nagel / die Ahle"
+     "near": "die Säge / die Stichsäge",
+     "wrong": "die Zange / der Seitenschneider",
+     "wrong2": "der Meißel / die Stemme"
     }
    },
    "themes": [
@@ -446,9 +446,9 @@
     },
     "es_de": {
      "correct": "der Bohreinsatz",
-     "near": "der Meißeleinsatz",
-     "wrong": "der Schraubeinsatz",
-     "wrong2": "der Schleifeinsatz"
+     "near": "der Meißel",
+     "wrong": "der Schraubenzieher",
+     "wrong2": "der Hobel"
     }
    },
    "themes": [
@@ -487,9 +487,9 @@
     },
     "es_de": {
      "correct": "der Dübel",
-     "near": "der Keil",
-     "wrong": "der Stift",
-     "wrong2": "der Bolzen"
+     "near": "der Nagel",
+     "wrong": "der Haken",
+     "wrong2": "der Draht"
     }
    },
    "themes": [

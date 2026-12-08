@@ -144,6 +144,14 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
 
+## v1.12.12 – Fallen aus Sicht der Lernenden, Häkchen nach jeder Wiederholung
+
+- **Fallen-Prinzip (Evelyn):** Eine Falle ist das, was jemand rät, der das spanische Wort noch nicht kennt – aus dem Satz, dem Klang oder dem Thema. Sie passt zur Situation, ist aber kein Synonym, keine Unterart und kein Nachbar, den nur jemand wählt, der das Wort schon kennt (also nicht „Schnauze“ für *nariz*, nicht „Schädel“ für *cabeza*). Fallen aus derselben Kategorie sind gut, wenn sie wirklich ein anderes Wort sind (z. B. *tos*: Schnupfen, Schluckauf, Schwindel). Absurde Fallen, die niemand raten würde (Hut für Bart, Brot für Fass), machen die Karte zu leicht und wurden ersetzt.
+- **Überarbeitet:** u. a. Körper, Werkzeug, Behälter, Kleidung, Tiere, Caliche, Hunde 2, Gesundheit 2, Bus, Verkehr, Wendungen. Beispiele: *el barril* → das Becken / das Regal / das Glas; *va pues* → vielleicht / keine Ahnung / lieber nicht; *la olla* (Satz jetzt „olla grande“).
+- **ilusionar:** Falle „macht mir Hoffnung“ (Synonym) → „macht mich müde“.
+- **Bewusste Kontraste** (eine Falle ist die Lösung eines anderen Satzes derselben Karte) bleiben unverändert.
+- **Häkchen:** Jede abgeschlossene Wiederholungsrunde bringt das Wiederholungs-Häkchen, auch wenn noch Karten fällig sind. Neuer Test `tools/tests/reviewcheck.test.mjs` (sucht sich einen freien Port ab 8820).
+
 ## v1.12.11 – Mehrere richtige Antworten + Thema „Beides geht"
 
 - **Prinzip:** Sind zwei Varianten wirklich üblich, nimmt die Karte beide an – und die Notiz erklärt den Unterschied. „Genau eine richtige Antwort" gilt weiter beim Erfinden neuer Fallen; eine echte Alltagsvariante wird aber nicht gestrichen, sondern angenommen.

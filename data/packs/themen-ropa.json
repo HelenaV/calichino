@@ -242,8 +242,8 @@
     "es_de": {
      "correct": "der Bezug",
      "near": "der Bezirk",
-     "wrong": "der Polsterstoff",
-     "wrong2": "der Federkern"
+     "wrong": "der Vorhang",
+     "wrong2": "der Schleier"
     }
    },
    "themes": [
@@ -268,8 +268,8 @@
      "de": "Am [[Hemd]] ist ein Knopf abgegangen."
     },
     {
-     "es": "Prefiero [[la camiseta]] para trabajar en el jardín.",
-     "de": "Für die Gartenarbeit nehme ich lieber [[das T-Shirt]]."
+     "es": "Me pongo [[la camisa]] blanca para ir a la iglesia.",
+     "de": "Ich ziehe das weiße [[Hemd]] an, um in die Kirche zu gehen."
     }
    ],
    "note": "",
@@ -282,9 +282,9 @@
     },
     "es_de": {
      "correct": "das Hemd",
-     "near": "das Oberteil",
-     "wrong": "das Jackett",
-     "wrong2": "das T-Shirt"
+     "near": "das T-Shirt",
+     "wrong": "das Sakko",
+     "wrong2": "das Nachthemd"
     }
    },
    "themes": [
@@ -429,8 +429,8 @@
    },
    "alts": [
     {
-     "es": "¿Me puede coser este [[ruedo]]?",
-     "de": "Können Sie mir diesen [[Saum]] nähen?"
+     "es": "¿Me puede arreglar [[la costura]] de la falda?",
+     "de": "Können Sie mir [[die Naht]] am Rock reparieren?"
     },
     {
      "es": "Mi vecina hace arreglos de [[costura]].",
@@ -447,9 +447,9 @@
     },
     "es_de": {
      "correct": "die Naht",
-     "near": "die Saumlinie",
-     "wrong": "die Knopfleiste",
-     "wrong2": "die Bundkante"
+     "near": "die Knopfleiste",
+     "wrong": "die Falte",
+     "wrong2": "die Schleife"
     }
    },
    "themes": [
@@ -488,8 +488,8 @@
     },
     "es_de": {
      "correct": "der Knopf",
-     "near": "der Druckknopf",
-     "wrong": "der Haken",
+     "near": "der Kragen",
+     "wrong": "der Saum",
      "wrong2": "der Reißverschluss"
     }
    },
@@ -611,9 +611,9 @@
     },
     "es_de": {
      "correct": "die Hose",
-     "near": "die Jeans",
-     "wrong": "die Shorts",
-     "wrong2": "die Latzhose"
+     "near": "die Jacke",
+     "wrong": "die Tasche",
+     "wrong2": "die Mütze"
     }
    },
    "themes": [
@@ -652,9 +652,9 @@
     },
     "es_de": {
      "correct": "der Rock",
-     "near": "der Hosenrock",
-     "wrong": "der Rocker",
-     "wrong2": "der Träger"
+     "near": "der Rocker",
+     "wrong": "der Schal",
+     "wrong2": "der Pullover"
     }
    },
    "themes": [
@@ -694,8 +694,8 @@
     "es_de": {
      "correct": "das Kleid",
      "near": "das Kostüm",
-     "wrong": "das Ensemble",
-     "wrong2": "das Abendteil"
+     "wrong": "das Hemd",
+     "wrong2": "das Nachthemd"
     }
    },
    "themes": [
@@ -734,9 +734,9 @@
     },
     "es_de": {
      "correct": "die Schuhe",
-     "near": "die Stiefel",
-     "wrong": "die Sandalen",
-     "wrong2": "die Turnschuhe"
+     "near": "die Socken",
+     "wrong": "die Handschuhe",
+     "wrong2": "die Mütze"
     }
    },
    "themes": [
@@ -775,7 +775,7 @@
     },
     "es_de": {
      "correct": "die Socken",
-     "near": "die Strümpfe",
+     "near": "die Sandalen",
      "wrong": "die Handschuhe",
      "wrong2": "die Hausschuhe"
     }
@@ -817,8 +817,8 @@
     "es_de": {
      "correct": "die Bluse",
      "near": "die Jacke",
-     "wrong": "die Tunika",
-     "wrong2": "die Strickjacke"
+     "wrong": "die Hose",
+     "wrong2": "die Tasche"
     }
    },
    "themes": [

@@ -40,8 +40,8 @@
     },
     "es_de": {
      "correct": "der Eimer",
-     "near": "der Zuber",
-     "wrong": "der Bottich",
+     "near": "der Korb",
+     "wrong": "der Topf",
      "wrong2": "der Kanister"
     }
    },
@@ -743,9 +743,9 @@
     },
     "es_de": {
      "correct": "der Gewebesack",
-     "near": "der Papiersack",
-     "wrong": "der Plastiksack",
-     "wrong2": "der Korb"
+     "near": "der Eimer",
+     "wrong": "der Korb",
+     "wrong2": "der Topf"
     }
    },
    "themes": [
@@ -907,9 +907,9 @@
     },
     "es_de": {
      "correct": "die Wanne / der Zuber",
-     "near": "die Schüssel / der Bottich",
-     "wrong": "die Schale / der Topf",
-     "wrong2": "die Mulde / der Trog"
+     "near": "die Tasse / der Becher",
+     "wrong": "die Flasche / der Krug",
+     "wrong2": "der Korb / die Tüte"
     }
    },
    "themes": [
@@ -1118,9 +1118,9 @@
     },
     "es_de": {
      "correct": "das Fass",
-     "near": "das Holzgefäß",
-     "wrong": "das Vorratsgefäß",
-     "wrong2": "das Sammelgefäß"
+     "near": "das Becken",
+     "wrong": "das Regal",
+     "wrong2": "das Glas"
     }
    },
    "themes": [

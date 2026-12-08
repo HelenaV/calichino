@@ -118,9 +118,9 @@
     },
     "es_de": {
      "correct": "Leguan",
-     "near": "Gecko",
-     "wrong": "Basilisk",
-     "wrong2": "Waran"
+     "near": "Frosch",
+     "wrong": "Papagei",
+     "wrong2": "Schildkröte"
     }
    },
    "themes": [
@@ -283,9 +283,9 @@
     },
     "es_de": {
      "correct": "Huhn",
-     "near": "Küken",
-     "wrong": "Hähnchen",
-     "wrong2": "Entlein"
+     "near": "Hund",
+     "wrong": "Katze",
+     "wrong2": "Ente"
     }
    },
    "themes": [
@@ -483,15 +483,15 @@
    "mc": {
     "de_es": {
      "correct": "El ratón",
-     "near": "El hamster",
-     "wrong": "El topillo",
-     "wrong2": "El lirón"
+     "near": "El rastrillo",
+     "wrong": "El cartón",
+     "wrong2": "El botón"
     },
     "es_de": {
      "correct": "die Maus",
-     "near": "die Wühlmaus",
-     "wrong": "die Spitzmaus",
-     "wrong2": "die Haselmaus"
+     "near": "die Ratte",
+     "wrong": "die Kakerlake",
+     "wrong2": "die Katze"
     }
    },
    "themes": [
@@ -530,9 +530,9 @@
     },
     "es_de": {
      "correct": "die Ratte",
-     "near": "die Wühlmaus",
-     "wrong": "die Spitzmaus",
-     "wrong2": "die Haselmaus"
+     "near": "die Maus",
+     "wrong": "die Kakerlake",
+     "wrong2": "die Katze"
     }
    },
    "themes": [
@@ -612,9 +612,9 @@
     },
     "es_de": {
      "correct": "das Pferd",
-     "near": "das Maultier",
-     "wrong": "das Fohlen",
-     "wrong2": "das Rind"
+     "near": "das Huhn",
+     "wrong": "das Kaninchen",
+     "wrong2": "das Schaf"
     }
    },
    "themes": [
@@ -653,9 +653,9 @@
     },
     "es_de": {
      "correct": "der Esel",
-     "near": "der Hengst",
-     "wrong": "der Muli",
-     "wrong2": "der Ochse"
+     "near": "der Ochse",
+     "wrong": "der Stier",
+     "wrong2": "der Hund"
     }
    },
    "themes": [
@@ -735,9 +735,9 @@
     },
     "es_de": {
      "correct": "der Fisch",
-     "near": "der Speisefisch",
-     "wrong": "der Hai",
-     "wrong2": "der Krebs"
+     "near": "der Frosch",
+     "wrong": "der Krebs",
+     "wrong2": "der Aal"
     }
    },
    "themes": [
@@ -982,7 +982,7 @@
     "es_de": {
      "correct": "das Vieh",
      "near": "das Rudel",
-     "wrong": "das Federvieh",
+     "wrong": "das Pferd",
      "wrong2": "das Wild"
     }
    },

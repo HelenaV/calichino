@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.12.11';
+const APP_VERSION = '1.12.12';
 const STORE_KEY = 'calichino.state.v1';
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
@@ -1057,7 +1057,7 @@ function finish() {
     $('doneText').textContent = `${s.right} richtig · ${s.wrong} daneben`;
     $('doneReview').hidden = true; session = null; show('done'); return;
   }
-  markDay('n'); if (type === 'review' && !dueUnits().length) markDay('r');   // any finished round keeps the streak
+  markDay('n'); if (type === 'review') markDay('r');   // v1.12.12: any finished review round earns the check, whatever is still due
   const due = dueUnits().length;
   $('doneEmoji').textContent = type === 'new' ? '🔥' : '🎉';
   $('doneTitle').textContent = '¡Chivo!';
