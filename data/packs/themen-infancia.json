@@ -11,7 +11,32 @@
    "verb": {
     "inf": "jugar",
     "tense": "Imperfecto",
-    "person": "nosotros"
+    "person": "nosotros",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "jugaba"
+      ],
+      [
+       "tú",
+       "jugabas"
+      ],
+      [
+       "él/ella/usted",
+       "jugaba"
+      ],
+      [
+       "nosotros",
+       "jugábamos"
+      ],
+      [
+       "ellos/ustedes",
+       "jugaban"
+      ]
+     ],
+     "hi": 3
+    }
    },
    "id": "t-jugar-imperfecto-nosotros",
    "type": "Wort",
@@ -54,7 +79,32 @@
    "verb": {
     "inf": "vivir",
     "tense": "Imperfecto",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "vivía"
+      ],
+      [
+       "tú",
+       "vivías"
+      ],
+      [
+       "él/ella/usted",
+       "vivía"
+      ],
+      [
+       "nosotros",
+       "vivíamos"
+      ],
+      [
+       "ellos/ustedes",
+       "vivían"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "t-vivir-imperfecto-yo",
    "type": "Wort",
@@ -97,7 +147,32 @@
    "verb": {
     "inf": "tener",
     "tense": "Imperfecto",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "tenía"
+      ],
+      [
+       "tú",
+       "tenías"
+      ],
+      [
+       "él/ella/usted",
+       "tenía"
+      ],
+      [
+       "nosotros",
+       "teníamos"
+      ],
+      [
+       "ellos/ustedes",
+       "tenían"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "t-tener-imperfecto-yo",
    "type": "Wort",

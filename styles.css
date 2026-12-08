@@ -247,3 +247,13 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .build-line .bfixed{align-self:center;font-size:18px;font-weight:600;color:var(--muted);padding:0 2px}
 .build-line .bbracket{align-self:center;font-size:24px;font-weight:800;color:var(--text);padding:0 1px;user-select:none}
 .build-line .bslot{display:contents}
+
+/* v1.12.14: full conjugation table at the bottom of the Konjugation answer page (3 columns × 2 rows) */
+.conj-table{margin-top:8px;padding:4px 8px 5px;border:1px solid var(--line);border-radius:12px}
+.conj-table .ct-head{font-size:11.5px;color:var(--muted);margin-bottom:2px;letter-spacing:.01em;line-height:1.3}
+.conj-table .ct-grid{display:grid;grid-template-columns:repeat(3,1fr);column-gap:6px;row-gap:2px}
+.conj-table .ct-cell{display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:1px 4px;border-radius:6px}
+.conj-table .ct-p{font-size:var(--k-label,10px);color:var(--muted);line-height:1.2;white-space:nowrap}
+.conj-table .ct-f{font-size:var(--k-form,13px);font-weight:600;line-height:1.25;white-space:nowrap}
+.conj-table .ct-cell.hi .ct-p,.conj-table .ct-cell.hi .ct-f{color:var(--orange);font-weight:800}
+.answer.kfit .note{font-size:var(--k-note)}

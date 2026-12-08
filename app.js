@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.12.13';
+const APP_VERSION = '1.12.14';
 const STORE_KEY = 'calichino.state.v1';
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
@@ -1135,14 +1135,40 @@ function explainHTML(card, sent) {
   if (card.verb) {
     h += `<div class="verbtag">${esc(card.verb.inf)} · ${esc(card.verb.tense)} · ${esc(card.verb.person)}</div>`;
     const why = TENSE_WHY[card.verb.tense];
-    if (why) h += `<div class="note">${esc(why)}</div>`;
+    // v1.12.14: with a conjugation table the tense explanation becomes the table's caption
+    if (why && !card.verb.table) h += `<div class="note">${esc(why)}</div>`;
   }
   if (card.tone === 'ironisch') h += `<div class="tone">😉 ironisch gemeint</div>`;
   if (card.tone === 'vulgär') h += `<div class="tone vulg">⚠️ vulgär – nur unter Freunden</div>`;
   if (card.caliche) h += `<div class="tone cal-note">🫓 Caliche – typisch salvadorianisch</div>`;
   if (card.note) h += `<div class="note">${esc(card.note)}</div>`;
   if (card.origin) h += `<div class="origin"><b>💡 Herleitung</b>${esc(card.origin)}</div>`;
+  if (card.verb && card.verb.table) h += conjTableHTML(card.verb);
   return h;
+}
+// v1.12.14: full conjugation of this verb in this tense, the asked form highlighted (built in tools/conj_tables.py)
+function conjTableHTML(verb) {
+  const tb = verb.table;
+  const why = TENSE_WHY[verb.tense];
+  const tense = verb.tense === 'Subjuntivo' ? 'Subjuntivo presente' : verb.tense;
+  const caption = why ? why.replace(/^([^:]+):\s*/, '$1 – ').replace(/\.$/, '') : `${verb.inf} · ${tense}`;
+  // 3 columns × 2 rows: yo / tú / él-ella-usted on top, nosotros / ellos-ustedes below (Imperativo: 4 forms, one empty cell)
+  const cells = tb.rows.map((r, i) => `<div class="ct-cell${i === tb.hi ? ' hi' : ''}"><span class="ct-p">${esc(r[0])}</span><span class="ct-f">${esc(r[1])}</span></div>`).join('');
+  return `<div class="conj-table" aria-label="Konjugation ${esc(verb.inf)} ${esc(tense)}"><div class="ct-head">${esc(caption)}</div><div class="ct-grid">${cells}</div></div>`;
+}
+// v1.12.14: Konjugation answer pages only – if the answer area still scrolls, shrink notes and table stepwise
+// (forms down to 11px). The big sentences are never touched.
+function fitKonjAnswer(root) {
+  const ans = root && root.querySelector('.answer');
+  if (!ans || !root.querySelector('.conj-table')) return;
+  const steps = [[14, 13, 10], [13, 12.5, 9.5], [12.5, 12, 9.5], [12, 11.5, 9], [11.5, 11, 9], [11, 11, 9]];
+  ans.style.removeProperty('--k-note'); ans.style.removeProperty('--k-form'); ans.style.removeProperty('--k-label');
+  ans.classList.remove('kfit');
+  for (const [n, f, l] of steps) {
+    if (ans.scrollHeight <= ans.clientHeight + 1) break;
+    ans.classList.add('kfit');
+    ans.style.setProperty('--k-note', n + 'px'); ans.style.setProperty('--k-form', f + 'px'); ans.style.setProperty('--k-label', l + 'px');
+  }
 }
 // ---------- "Wendung merken" ----------
 function markKey(card, sent) { return card.id + '|' + plain(sent.es); }
@@ -1319,12 +1345,15 @@ function renderMC(card, item, dir, stage, sentOverride) {
     const ans = root.querySelector('.answer');
     ans.innerHTML = (dir === 'es_de' ? `<div class="sentence tr">${hl(sent.de)}</div>` : '') + explainHTML(card, sent);
     ans.hidden = false;
+    fitKonjAnswer(root);
     bindCard(root, card, sent);
     const seq = renderSeq;
     if (area._tileTimer) clearTimeout(area._tileTimer);
     area._tileTimer = setTimeout(() => {
       area._tileTimer = null;
       // A later card or a quit must not inherit this shrink; the nodes belong to the answered card.
+      // v1.12.14: fit the Konjugation answer even if the session ended or the kept options were not rearranged
+      if (seq === renderSeq) fitKonjAnswer(root);
       if (seq !== renderSeq || !session) return;
       const keep = [...boxes].filter(b => b.isConnected && !b.classList.contains('gone'));
       if (!keep.length) return;
@@ -1334,11 +1363,13 @@ function renderMC(card, item, dir, stage, sentOverride) {
       keep.sort((x, y) => (x.classList.contains('wrong') ? -1 : 0) - (y.classList.contains('wrong') ? -1 : 0));
       optsEl.innerHTML = ''; keep.forEach(b => optsEl.appendChild(b));
       optsEl.classList.add('kept', keep.length === 1 ? 'one' : keep.length === 3 ? 'three' : 'two');
+      fitKonjAnswer(root);   // v1.12.14: the kept options change the free height
       const act = area.querySelector('.actions');
       if (!act) return;
       act.hidden = false;
       const nxt = act.querySelector('.act-next');
       if (nxt) nxt.onclick = advance;
+      if (seq === renderSeq) fitKonjAnswer(root);   // v1.12.14: after "Weiter" appears and takes its space
     }, 220);
   });
   if (dir === 'de_es') armReveal(area, card, item);
@@ -1573,6 +1604,7 @@ function renderFlip(card, item, dir, stage) {
     const ans = root.querySelector('.answer');
     ans.innerHTML = (dir === 'es_de' ? `<div class="sentence tr">${hl(sent.de)}</div>` : esHTML(sent.es, 'tr')) + explainHTML(card, sent);
     ans.hidden = false;
+    fitKonjAnswer(root);
     bindCard(ans, card, sent);
     const h = root.querySelector('.flip-hint'); if (h) h.remove();
   };

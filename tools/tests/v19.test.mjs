@@ -207,9 +207,9 @@ if (await page.$eval('#konjBtn', e => !e.hidden)) {
   ok(!before.hint && !before.tag, 'Konjugation question has no verb/tense/person hint: ' + JSON.stringify(before));
   await page.evaluate(text => { const b = [...document.querySelectorAll('.opt')].find(x => x.textContent.trim() === text); if (b) b.click(); }, before.correct);
   await page.waitForSelector('.verbtag, .answer .note');
-  const after = await C(() => ({ tag: (document.querySelector('.verbtag') || {}).textContent, why: (document.querySelector('.answer .note') || {}).textContent }));
+  const after = await C(() => ({ tag: (document.querySelector('.verbtag') || {}).textContent, why: (document.querySelector('.answer .conj-table .ct-head') || document.querySelector('.answer .note') || {}).textContent }));
   ok(after.tag && after.tag.includes(before.inf) && after.tag.includes(before.tense), 'verb/tense/person appear after answering: ' + JSON.stringify(after));
-  ok(after.why && after.why.includes(before.tense), 'explanation says why this tense fits: ' + JSON.stringify(after));
+  ok(after.why && after.why.includes(before.tense), 'explanation says why this tense fits (v1.12.14: caption of the conjugation table): ' + JSON.stringify(after));
 }
 
 // ---- isGenuineNear: "Knapp daneben" only for a real near miss ----

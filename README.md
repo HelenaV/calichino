@@ -144,6 +144,15 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
 
+## v1.12.14 – Ganze Konjugationstabelle auf der Konjugations-Auflösung
+
+- **Neu (Evelyn, 8. Dez.):** Auf der Auflösungsseite jeder Konjugationskarte steht ganz unten die vollständige Konjugation dieses Verbs in dieser Zeit: yo, tú, él/ella/usted, nosotros, ellos/ustedes (kein vos, kein vosotros). Die abgefragte Form ist orange markiert. Beispiel *querer · Futuro*: yo querré, tú querrás, **él/ella/usted querrá**, nosotros querremos, ellos/ustedes querrán.
+- **Imperativo:** vier Felder tú, usted, nosotros, ustedes; yo entfällt (es gibt keinen yo-Imperativ).
+- **Angeheftete Pronomen:** Steht in der Karte eine Form mit Pronomen (dígame, deme), zeigt das markierte Feld beide: „diga / dígame“, „dé / deme“.
+- **Erzeugung beim Bauen:** `tools/conj_tables.py`, aufgerufen von `tools/build_packs.py`, schreibt `verb.table` in die Daten. Die App rät nichts zur Laufzeit. Ein regelbasierter Konjugator (regelmäßig, Stammwechsel, orthografische Wechsel, starke Indefinido-Stämme, Futurstämme) wird durch von Hand geschriebene Paradigmen für alle 32 Verben des Konjugationspakets überschrieben. Reflexive Verben bekommen ihre Pronomen (me levanto …, levántate, levantémonos); auch „irse“ wird als reflexiv erkannt.
+- **Layout ohne Scrollen (375×667):** Die Zeile „Futuro: zukünftige Handlung …“ ist bei Konjugationskarten nicht mehr separat, sondern die kleine graue Überschrift der Tabelle („Futuro – zukünftige Handlung oder Vermutung“). Die Tabelle ist ein Raster mit 3 Spalten × 2 Reihen; in jedem Feld steht das Pronomen klein und grau über der Form (Form ~13 px, Pronomen ~10 px). Reicht das nicht, verkleinert ein Anpassungsschritt nur auf Konjugations-Auflösungen die Schrift von Notizen und Tabelle stufenweise (Formen bis mindestens 11 px); die großen Sätze bleiben unverändert. Der Hinweis „Update geladen“ ist ein `position:fixed`-Toast, der nach 2,6 s verschwindet; er liegt über dem Inhalt und verschiebt nichts.
+- **Test `tools/tests/conj.test.mjs`** (in `npm test`): alle 103 Konjugationskarten haben eine Tabelle mit den richtigen Reihen, die Antwort steht im markierten Feld, 18 gespeicherte Tabellen stimmen mit von Hand geprüften unregelmäßigen Formen überein, die Tabelle ist der letzte Block, und alle 103 Auflösungen passen bei 375×667 ohne Scrollen.
+
 ## v1.12.13 – Sprichwörter auf Bedeutungsebene
 
 - **Neu (Evelyn):** Im Thema 📜 Sprichwörter (30 Karten) ist jetzt das **ganze** Sprichwort im spanischen Satz markiert. Die vier Optionen sind deutsche Bedeutungen oder deutsche Entsprechungen (z. B. „Jeder hat so seine Marotte“, „Besser spät als nie“). Die drei Fallen sind plausible oder lustige Fehldeutungen, meist andere echte deutsche Sprichwörter. Wort-für-Wort-Übersetzungen werden nicht mehr abgefragt.

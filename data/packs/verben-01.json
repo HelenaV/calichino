@@ -11,7 +11,32 @@
    "verb": {
     "inf": "ser",
     "tense": "Indefinido",
-    "person": "él/ella"
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "fui"
+      ],
+      [
+       "tú",
+       "fuiste"
+      ],
+      [
+       "él/ella/usted",
+       "fue"
+      ],
+      [
+       "nosotros",
+       "fuimos"
+      ],
+      [
+       "ellos/ustedes",
+       "fueron"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-ser-indefinido-el-ella",
    "type": "Wort",
@@ -57,7 +82,32 @@
    "verb": {
     "inf": "ser",
     "tense": "Imperfecto",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "era"
+      ],
+      [
+       "tú",
+       "eras"
+      ],
+      [
+       "él/ella/usted",
+       "era"
+      ],
+      [
+       "nosotros",
+       "éramos"
+      ],
+      [
+       "ellos/ustedes",
+       "eran"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-ser-imperfecto-yo",
    "type": "Wort",
@@ -100,7 +150,32 @@
    "verb": {
     "inf": "ser",
     "tense": "Subjuntivo",
-    "person": "él/ella"
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "sea"
+      ],
+      [
+       "tú",
+       "seas"
+      ],
+      [
+       "él/ella/usted",
+       "sea"
+      ],
+      [
+       "nosotros",
+       "seamos"
+      ],
+      [
+       "ellos/ustedes",
+       "sean"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-ser-subjuntivo-el-ella",
    "type": "Wort",
@@ -143,7 +218,28 @@
    "verb": {
     "inf": "ser",
     "tense": "Imperativo",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "sé"
+      ],
+      [
+       "usted",
+       "sea"
+      ],
+      [
+       "nosotros",
+       "seamos"
+      ],
+      [
+       "ustedes",
+       "sean"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-ser-imperativo-tu",
    "type": "Wort",
@@ -186,7 +282,32 @@
    "verb": {
     "inf": "ser",
     "tense": "Futuro",
-    "person": "él/ella"
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "seré"
+      ],
+      [
+       "tú",
+       "serás"
+      ],
+      [
+       "él/ella/usted",
+       "será"
+      ],
+      [
+       "nosotros",
+       "seremos"
+      ],
+      [
+       "ellos/ustedes",
+       "serán"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-ser-futuro-el-ella",
    "type": "Wort",
@@ -229,7 +350,32 @@
    "verb": {
     "inf": "estar",
     "tense": "Indefinido",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "estuve"
+      ],
+      [
+       "tú",
+       "estuviste"
+      ],
+      [
+       "él/ella/usted",
+       "estuvo"
+      ],
+      [
+       "nosotros",
+       "estuvimos"
+      ],
+      [
+       "ellos/ustedes",
+       "estuvieron"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-estar-indefinido-yo",
    "type": "Wort",
@@ -272,7 +418,32 @@
    "verb": {
     "inf": "estar",
     "tense": "Imperfecto",
-    "person": "nosotros"
+    "person": "nosotros",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "estaba"
+      ],
+      [
+       "tú",
+       "estabas"
+      ],
+      [
+       "él/ella/usted",
+       "estaba"
+      ],
+      [
+       "nosotros",
+       "estábamos"
+      ],
+      [
+       "ellos/ustedes",
+       "estaban"
+      ]
+     ],
+     "hi": 3
+    }
    },
    "id": "v-estar-imperfecto-nosotros",
    "type": "Wort",
@@ -315,7 +486,32 @@
    "verb": {
     "inf": "estar",
     "tense": "Subjuntivo",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "esté"
+      ],
+      [
+       "tú",
+       "estés"
+      ],
+      [
+       "él/ella/usted",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "estemos"
+      ],
+      [
+       "ellos/ustedes",
+       "estén"
+      ]
+     ],
+     "hi": 1
+    }
    },
    "id": "v-estar-subjuntivo-tu",
    "type": "Wort",
@@ -358,7 +554,32 @@
    "verb": {
     "inf": "estar",
     "tense": "Condicional",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "estaría"
+      ],
+      [
+       "tú",
+       "estarías"
+      ],
+      [
+       "él/ella/usted",
+       "estaría"
+      ],
+      [
+       "nosotros",
+       "estaríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "estarían"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-estar-condicional-yo",
    "type": "Wort",
@@ -401,7 +622,32 @@
    "verb": {
     "inf": "ir",
     "tense": "Indefinido",
-    "person": "nosotros"
+    "person": "nosotros",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "fui"
+      ],
+      [
+       "tú",
+       "fuiste"
+      ],
+      [
+       "él/ella/usted",
+       "fue"
+      ],
+      [
+       "nosotros",
+       "fuimos"
+      ],
+      [
+       "ellos/ustedes",
+       "fueron"
+      ]
+     ],
+     "hi": 3
+    }
    },
    "id": "v-ir-indefinido-nosotros",
    "type": "Wort",
@@ -444,7 +690,32 @@
    "verb": {
     "inf": "ir",
     "tense": "Imperfecto",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "iba"
+      ],
+      [
+       "tú",
+       "ibas"
+      ],
+      [
+       "él/ella/usted",
+       "iba"
+      ],
+      [
+       "nosotros",
+       "íbamos"
+      ],
+      [
+       "ellos/ustedes",
+       "iban"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-ir-imperfecto-yo",
    "type": "Wort",
@@ -487,7 +758,32 @@
    "verb": {
     "inf": "ir",
     "tense": "Subjuntivo",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "vaya"
+      ],
+      [
+       "tú",
+       "vayas"
+      ],
+      [
+       "él/ella/usted",
+       "vaya"
+      ],
+      [
+       "nosotros",
+       "vayamos"
+      ],
+      [
+       "ellos/ustedes",
+       "vayan"
+      ]
+     ],
+     "hi": 1
+    }
    },
    "id": "v-ir-subjuntivo-tu",
    "type": "Wort",
@@ -530,7 +826,28 @@
    "verb": {
     "inf": "ir",
     "tense": "Imperativo",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "ve"
+      ],
+      [
+       "usted",
+       "vaya"
+      ],
+      [
+       "nosotros",
+       "vamos"
+      ],
+      [
+       "ustedes",
+       "vayan"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-ir-imperativo-tu",
    "type": "Wort",
@@ -573,7 +890,28 @@
    "verb": {
     "inf": "ir",
     "tense": "Imperativo",
-    "person": "usted"
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "ve"
+      ],
+      [
+       "usted",
+       "vaya"
+      ],
+      [
+       "nosotros",
+       "vamos"
+      ],
+      [
+       "ustedes",
+       "vayan"
+      ]
+     ],
+     "hi": 1
+    }
    },
    "id": "v-ir-imperativo-usted",
    "type": "Wort",
@@ -616,7 +954,32 @@
    "verb": {
     "inf": "tener",
     "tense": "Indefinido",
-    "person": "nosotros"
+    "person": "nosotros",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "tuve"
+      ],
+      [
+       "tú",
+       "tuviste"
+      ],
+      [
+       "él/ella/usted",
+       "tuvo"
+      ],
+      [
+       "nosotros",
+       "tuvimos"
+      ],
+      [
+       "ellos/ustedes",
+       "tuvieron"
+      ]
+     ],
+     "hi": 3
+    }
    },
    "id": "v-tener-indefinido-nosotros",
    "type": "Wort",
@@ -659,7 +1022,32 @@
    "verb": {
     "inf": "tener",
     "tense": "Futuro",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "tendré"
+      ],
+      [
+       "tú",
+       "tendrás"
+      ],
+      [
+       "él/ella/usted",
+       "tendrá"
+      ],
+      [
+       "nosotros",
+       "tendremos"
+      ],
+      [
+       "ellos/ustedes",
+       "tendrán"
+      ]
+     ],
+     "hi": 1
+    }
    },
    "id": "v-tener-futuro-tu",
    "type": "Wort",
@@ -705,7 +1093,32 @@
    "verb": {
     "inf": "tener",
     "tense": "Condicional",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "tendría"
+      ],
+      [
+       "tú",
+       "tendrías"
+      ],
+      [
+       "él/ella/usted",
+       "tendría"
+      ],
+      [
+       "nosotros",
+       "tendríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "tendrían"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-tener-condicional-yo",
    "type": "Wort",
@@ -748,7 +1161,32 @@
    "verb": {
     "inf": "tener",
     "tense": "Subjuntivo",
-    "person": "usted"
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "tenga"
+      ],
+      [
+       "tú",
+       "tengas"
+      ],
+      [
+       "él/ella/usted",
+       "tenga"
+      ],
+      [
+       "nosotros",
+       "tengamos"
+      ],
+      [
+       "ellos/ustedes",
+       "tengan"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-tener-subjuntivo-usted",
    "type": "Wort",
@@ -791,7 +1229,28 @@
    "verb": {
     "inf": "tener",
     "tense": "Imperativo",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "ten"
+      ],
+      [
+       "usted",
+       "tenga"
+      ],
+      [
+       "nosotros",
+       "tengamos"
+      ],
+      [
+       "ustedes",
+       "tengan"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-tener-imperativo-tu",
    "type": "Wort",
@@ -834,7 +1293,32 @@
    "verb": {
     "inf": "hacer",
     "tense": "Indefinido",
-    "person": "él/ella"
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "hice"
+      ],
+      [
+       "tú",
+       "hiciste"
+      ],
+      [
+       "él/ella/usted",
+       "hizo"
+      ],
+      [
+       "nosotros",
+       "hicimos"
+      ],
+      [
+       "ellos/ustedes",
+       "hicieron"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-hacer-indefinido-el-ella",
    "type": "Wort",
@@ -877,7 +1361,32 @@
    "verb": {
     "inf": "hacer",
     "tense": "Futuro",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "haré"
+      ],
+      [
+       "tú",
+       "harás"
+      ],
+      [
+       "él/ella/usted",
+       "hará"
+      ],
+      [
+       "nosotros",
+       "haremos"
+      ],
+      [
+       "ellos/ustedes",
+       "harán"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-hacer-futuro-yo",
    "type": "Wort",
@@ -923,7 +1432,28 @@
    "verb": {
     "inf": "hacer",
     "tense": "Imperativo",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "haz"
+      ],
+      [
+       "usted",
+       "haga"
+      ],
+      [
+       "nosotros",
+       "hagamos"
+      ],
+      [
+       "ustedes",
+       "hagan"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-hacer-imperativo-tu",
    "type": "Wort",
@@ -966,7 +1496,32 @@
    "verb": {
     "inf": "hacer",
     "tense": "Subjuntivo",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "haga"
+      ],
+      [
+       "tú",
+       "hagas"
+      ],
+      [
+       "él/ella/usted",
+       "haga"
+      ],
+      [
+       "nosotros",
+       "hagamos"
+      ],
+      [
+       "ellos/ustedes",
+       "hagan"
+      ]
+     ],
+     "hi": 1
+    }
    },
    "id": "v-hacer-subjuntivo-tu",
    "type": "Wort",
@@ -1009,7 +1564,32 @@
    "verb": {
     "inf": "hacer",
     "tense": "Condicional",
-    "person": "usted"
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "haría"
+      ],
+      [
+       "tú",
+       "harías"
+      ],
+      [
+       "él/ella/usted",
+       "haría"
+      ],
+      [
+       "nosotros",
+       "haríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "harían"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-hacer-condicional-usted",
    "type": "Wort",
@@ -1052,7 +1632,32 @@
    "verb": {
     "inf": "poder",
     "tense": "Indefinido",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "pude"
+      ],
+      [
+       "tú",
+       "pudiste"
+      ],
+      [
+       "él/ella/usted",
+       "pudo"
+      ],
+      [
+       "nosotros",
+       "pudimos"
+      ],
+      [
+       "ellos/ustedes",
+       "pudieron"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-poder-indefinido-yo",
    "type": "Wort",
@@ -1095,7 +1700,32 @@
    "verb": {
     "inf": "poder",
     "tense": "Condicional",
-    "person": "usted"
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "podría"
+      ],
+      [
+       "tú",
+       "podrías"
+      ],
+      [
+       "él/ella/usted",
+       "podría"
+      ],
+      [
+       "nosotros",
+       "podríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "podrían"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-poder-condicional-usted",
    "type": "Wort",
@@ -1138,7 +1768,32 @@
    "verb": {
     "inf": "poder",
     "tense": "Futuro",
-    "person": "nosotros"
+    "person": "nosotros",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "podré"
+      ],
+      [
+       "tú",
+       "podrás"
+      ],
+      [
+       "él/ella/usted",
+       "podrá"
+      ],
+      [
+       "nosotros",
+       "podremos"
+      ],
+      [
+       "ellos/ustedes",
+       "podrán"
+      ]
+     ],
+     "hi": 3
+    }
    },
    "id": "v-poder-futuro-nosotros",
    "type": "Wort",
@@ -1184,7 +1839,32 @@
    "verb": {
     "inf": "poder",
     "tense": "Subjuntivo",
-    "person": "ustedes"
+    "person": "ustedes",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "pueda"
+      ],
+      [
+       "tú",
+       "puedas"
+      ],
+      [
+       "él/ella/usted",
+       "pueda"
+      ],
+      [
+       "nosotros",
+       "podamos"
+      ],
+      [
+       "ellos/ustedes",
+       "puedan"
+      ]
+     ],
+     "hi": 4
+    }
    },
    "id": "v-poder-subjuntivo-ustedes",
    "type": "Wort",
@@ -1227,7 +1907,32 @@
    "verb": {
     "inf": "querer",
     "tense": "Indefinido",
-    "person": "él/ella"
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "quise"
+      ],
+      [
+       "tú",
+       "quisiste"
+      ],
+      [
+       "él/ella/usted",
+       "quiso"
+      ],
+      [
+       "nosotros",
+       "quisimos"
+      ],
+      [
+       "ellos/ustedes",
+       "quisieron"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-querer-indefinido-el-ella",
    "type": "Wort",
@@ -1270,7 +1975,32 @@
    "verb": {
     "inf": "querer",
     "tense": "Imperfecto",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "quería"
+      ],
+      [
+       "tú",
+       "querías"
+      ],
+      [
+       "él/ella/usted",
+       "quería"
+      ],
+      [
+       "nosotros",
+       "queríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "querían"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-querer-imperfecto-yo",
    "type": "Wort",
@@ -1313,7 +2043,32 @@
    "verb": {
     "inf": "querer",
     "tense": "Futuro",
-    "person": "él/ella"
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "querré"
+      ],
+      [
+       "tú",
+       "querrás"
+      ],
+      [
+       "él/ella/usted",
+       "querrá"
+      ],
+      [
+       "nosotros",
+       "querremos"
+      ],
+      [
+       "ellos/ustedes",
+       "querrán"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-querer-futuro-el-ella",
    "type": "Wort",
@@ -1356,7 +2111,32 @@
    "verb": {
     "inf": "querer",
     "tense": "Subjuntivo",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "quiera"
+      ],
+      [
+       "tú",
+       "quieras"
+      ],
+      [
+       "él/ella/usted",
+       "quiera"
+      ],
+      [
+       "nosotros",
+       "queramos"
+      ],
+      [
+       "ellos/ustedes",
+       "quieran"
+      ]
+     ],
+     "hi": 1
+    }
    },
    "id": "v-querer-subjuntivo-tu",
    "type": "Wort",
@@ -1399,7 +2179,32 @@
    "verb": {
     "inf": "decir",
     "tense": "Indefinido",
-    "person": "ellos/ellas"
+    "person": "ellos/ellas",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "dije"
+      ],
+      [
+       "tú",
+       "dijiste"
+      ],
+      [
+       "él/ella/usted",
+       "dijo"
+      ],
+      [
+       "nosotros",
+       "dijimos"
+      ],
+      [
+       "ellos/ustedes",
+       "dijeron"
+      ]
+     ],
+     "hi": 4
+    }
    },
    "id": "v-decir-indefinido-ellos-ellas",
    "type": "Wort",
@@ -1442,7 +2247,32 @@
    "verb": {
     "inf": "decir",
     "tense": "Futuro",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "diré"
+      ],
+      [
+       "tú",
+       "dirás"
+      ],
+      [
+       "él/ella/usted",
+       "dirá"
+      ],
+      [
+       "nosotros",
+       "diremos"
+      ],
+      [
+       "ellos/ustedes",
+       "dirán"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-decir-futuro-yo",
    "type": "Wort",
@@ -1488,7 +2318,28 @@
    "verb": {
     "inf": "decir",
     "tense": "Imperativo",
-    "person": "usted"
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "di"
+      ],
+      [
+       "usted",
+       "diga / dígame"
+      ],
+      [
+       "nosotros",
+       "digamos"
+      ],
+      [
+       "ustedes",
+       "digan"
+      ]
+     ],
+     "hi": 1
+    }
    },
    "id": "v-decir-imperativo-usted",
    "type": "Wort",
@@ -1531,7 +2382,32 @@
    "verb": {
     "inf": "decir",
     "tense": "Subjuntivo",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "diga"
+      ],
+      [
+       "tú",
+       "digas"
+      ],
+      [
+       "él/ella/usted",
+       "diga"
+      ],
+      [
+       "nosotros",
+       "digamos"
+      ],
+      [
+       "ellos/ustedes",
+       "digan"
+      ]
+     ],
+     "hi": 1
+    }
    },
    "id": "v-decir-subjuntivo-tu",
    "type": "Wort",
@@ -1574,7 +2450,28 @@
    "verb": {
     "inf": "decir",
     "tense": "Imperativo",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "di"
+      ],
+      [
+       "usted",
+       "diga"
+      ],
+      [
+       "nosotros",
+       "digamos"
+      ],
+      [
+       "ustedes",
+       "digan"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-decir-imperativo-tu",
    "type": "Wort",
@@ -1617,7 +2514,32 @@
    "verb": {
     "inf": "venir",
     "tense": "Indefinido",
-    "person": "él/ella"
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "vine"
+      ],
+      [
+       "tú",
+       "viniste"
+      ],
+      [
+       "él/ella/usted",
+       "vino"
+      ],
+      [
+       "nosotros",
+       "vinimos"
+      ],
+      [
+       "ellos/ustedes",
+       "vinieron"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-venir-indefinido-el-ella",
    "type": "Wort",
@@ -1660,7 +2582,32 @@
    "verb": {
     "inf": "venir",
     "tense": "Futuro",
-    "person": "ellos/ellas"
+    "person": "ellos/ellas",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "vendré"
+      ],
+      [
+       "tú",
+       "vendrás"
+      ],
+      [
+       "él/ella/usted",
+       "vendrá"
+      ],
+      [
+       "nosotros",
+       "vendremos"
+      ],
+      [
+       "ellos/ustedes",
+       "vendrán"
+      ]
+     ],
+     "hi": 4
+    }
    },
    "id": "v-venir-futuro-ellos-ellas",
    "type": "Wort",
@@ -1706,7 +2653,28 @@
    "verb": {
     "inf": "venir",
     "tense": "Imperativo",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "ven"
+      ],
+      [
+       "usted",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "vengamos"
+      ],
+      [
+       "ustedes",
+       "vengan"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-venir-imperativo-tu",
    "type": "Wort",
@@ -1749,7 +2717,32 @@
    "verb": {
     "inf": "venir",
     "tense": "Subjuntivo",
-    "person": "él/ella"
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "venga"
+      ],
+      [
+       "tú",
+       "vengas"
+      ],
+      [
+       "él/ella/usted",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "vengamos"
+      ],
+      [
+       "ellos/ustedes",
+       "vengan"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-venir-subjuntivo-el-ella",
    "type": "Wort",
@@ -1792,7 +2785,32 @@
    "verb": {
     "inf": "poner",
     "tense": "Indefinido",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "puse"
+      ],
+      [
+       "tú",
+       "pusiste"
+      ],
+      [
+       "él/ella/usted",
+       "puso"
+      ],
+      [
+       "nosotros",
+       "pusimos"
+      ],
+      [
+       "ellos/ustedes",
+       "pusieron"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-poner-indefinido-yo",
    "type": "Wort",
@@ -1835,7 +2853,28 @@
    "verb": {
     "inf": "poner",
     "tense": "Imperativo",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "pon"
+      ],
+      [
+       "usted",
+       "ponga"
+      ],
+      [
+       "nosotros",
+       "pongamos"
+      ],
+      [
+       "ustedes",
+       "pongan"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-poner-imperativo-tu",
    "type": "Wort",
@@ -1878,7 +2917,32 @@
    "verb": {
     "inf": "poner",
     "tense": "Futuro",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "pondré"
+      ],
+      [
+       "tú",
+       "pondrás"
+      ],
+      [
+       "él/ella/usted",
+       "pondrá"
+      ],
+      [
+       "nosotros",
+       "pondremos"
+      ],
+      [
+       "ellos/ustedes",
+       "pondrán"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-poner-futuro-yo",
    "type": "Wort",
@@ -1924,7 +2988,32 @@
    "verb": {
     "inf": "poner",
     "tense": "Subjuntivo",
-    "person": "usted"
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "ponga"
+      ],
+      [
+       "tú",
+       "pongas"
+      ],
+      [
+       "él/ella/usted",
+       "ponga"
+      ],
+      [
+       "nosotros",
+       "pongamos"
+      ],
+      [
+       "ellos/ustedes",
+       "pongan"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-poner-subjuntivo-usted",
    "type": "Wort",
@@ -1967,7 +3056,32 @@
    "verb": {
     "inf": "saber",
     "tense": "Indefinido",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "supe"
+      ],
+      [
+       "tú",
+       "supiste"
+      ],
+      [
+       "él/ella/usted",
+       "supo"
+      ],
+      [
+       "nosotros",
+       "supimos"
+      ],
+      [
+       "ellos/ustedes",
+       "supieron"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-saber-indefinido-yo",
    "type": "Wort",
@@ -2010,7 +3124,32 @@
    "verb": {
     "inf": "saber",
     "tense": "Futuro",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "sabré"
+      ],
+      [
+       "tú",
+       "sabrás"
+      ],
+      [
+       "él/ella/usted",
+       "sabrá"
+      ],
+      [
+       "nosotros",
+       "sabremos"
+      ],
+      [
+       "ellos/ustedes",
+       "sabrán"
+      ]
+     ],
+     "hi": 1
+    }
    },
    "id": "v-saber-futuro-tu",
    "type": "Wort",
@@ -2053,7 +3192,32 @@
    "verb": {
     "inf": "saber",
     "tense": "Subjuntivo",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "sepa"
+      ],
+      [
+       "tú",
+       "sepas"
+      ],
+      [
+       "él/ella/usted",
+       "sepa"
+      ],
+      [
+       "nosotros",
+       "sepamos"
+      ],
+      [
+       "ellos/ustedes",
+       "sepan"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-saber-subjuntivo-yo",
    "type": "Wort",
@@ -2096,7 +3260,32 @@
    "verb": {
     "inf": "saber",
     "tense": "Condicional",
-    "person": "usted"
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "sabría"
+      ],
+      [
+       "tú",
+       "sabrías"
+      ],
+      [
+       "él/ella/usted",
+       "sabría"
+      ],
+      [
+       "nosotros",
+       "sabríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "sabrían"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-saber-condicional-usted",
    "type": "Wort",
@@ -2139,7 +3328,32 @@
    "verb": {
     "inf": "salir",
     "tense": "Indefinido",
-    "person": "él/ella"
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "salí"
+      ],
+      [
+       "tú",
+       "saliste"
+      ],
+      [
+       "él/ella/usted",
+       "salió"
+      ],
+      [
+       "nosotros",
+       "salimos"
+      ],
+      [
+       "ellos/ustedes",
+       "salieron"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-salir-indefinido-el-ella",
    "type": "Wort",
@@ -2182,7 +3396,32 @@
    "verb": {
     "inf": "salir",
     "tense": "Futuro",
-    "person": "nosotros"
+    "person": "nosotros",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "saldré"
+      ],
+      [
+       "tú",
+       "saldrás"
+      ],
+      [
+       "él/ella/usted",
+       "saldrá"
+      ],
+      [
+       "nosotros",
+       "saldremos"
+      ],
+      [
+       "ellos/ustedes",
+       "saldrán"
+      ]
+     ],
+     "hi": 3
+    }
    },
    "id": "v-salir-futuro-nosotros",
    "type": "Wort",
@@ -2228,7 +3467,28 @@
    "verb": {
     "inf": "salir",
     "tense": "Imperativo",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "sal"
+      ],
+      [
+       "usted",
+       "salga"
+      ],
+      [
+       "nosotros",
+       "salgamos"
+      ],
+      [
+       "ustedes",
+       "salgan"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-salir-imperativo-tu",
    "type": "Wort",
@@ -2271,7 +3531,32 @@
    "verb": {
     "inf": "salir",
     "tense": "Condicional",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "saldría"
+      ],
+      [
+       "tú",
+       "saldrías"
+      ],
+      [
+       "él/ella/usted",
+       "saldría"
+      ],
+      [
+       "nosotros",
+       "saldríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "saldrían"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-salir-condicional-yo",
    "type": "Wort",
@@ -2314,7 +3599,32 @@
    "verb": {
     "inf": "dar",
     "tense": "Indefinido",
-    "person": "él/ella"
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "di"
+      ],
+      [
+       "tú",
+       "diste"
+      ],
+      [
+       "él/ella/usted",
+       "dio"
+      ],
+      [
+       "nosotros",
+       "dimos"
+      ],
+      [
+       "ellos/ustedes",
+       "dieron"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-dar-indefinido-el-ella",
    "type": "Wort",
@@ -2357,7 +3667,32 @@
    "verb": {
     "inf": "dar",
     "tense": "Subjuntivo",
-    "person": "usted"
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "dé"
+      ],
+      [
+       "tú",
+       "des"
+      ],
+      [
+       "él/ella/usted",
+       "dé"
+      ],
+      [
+       "nosotros",
+       "demos"
+      ],
+      [
+       "ellos/ustedes",
+       "den"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-dar-subjuntivo-usted",
    "type": "Wort",
@@ -2400,7 +3735,28 @@
    "verb": {
     "inf": "dar",
     "tense": "Imperativo",
-    "person": "usted"
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "da"
+      ],
+      [
+       "usted",
+       "dé / deme"
+      ],
+      [
+       "nosotros",
+       "demos"
+      ],
+      [
+       "ustedes",
+       "den"
+      ]
+     ],
+     "hi": 1
+    }
    },
    "id": "v-dar-imperativo-usted",
    "type": "Wort",
@@ -2443,7 +3799,32 @@
    "verb": {
     "inf": "ver",
     "tense": "Indefinido",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "vi"
+      ],
+      [
+       "tú",
+       "viste"
+      ],
+      [
+       "él/ella/usted",
+       "vio"
+      ],
+      [
+       "nosotros",
+       "vimos"
+      ],
+      [
+       "ellos/ustedes",
+       "vieron"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-ver-indefinido-yo",
    "type": "Wort",
@@ -2486,7 +3867,32 @@
    "verb": {
     "inf": "ver",
     "tense": "Imperfecto",
-    "person": "nosotros"
+    "person": "nosotros",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "veía"
+      ],
+      [
+       "tú",
+       "veías"
+      ],
+      [
+       "él/ella/usted",
+       "veía"
+      ],
+      [
+       "nosotros",
+       "veíamos"
+      ],
+      [
+       "ellos/ustedes",
+       "veían"
+      ]
+     ],
+     "hi": 3
+    }
    },
    "id": "v-ver-imperfecto-nosotros",
    "type": "Wort",
@@ -2529,7 +3935,32 @@
    "verb": {
     "inf": "ver",
     "tense": "Subjuntivo",
-    "person": "nosotros"
+    "person": "nosotros",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "vea"
+      ],
+      [
+       "tú",
+       "veas"
+      ],
+      [
+       "él/ella/usted",
+       "vea"
+      ],
+      [
+       "nosotros",
+       "veamos"
+      ],
+      [
+       "ellos/ustedes",
+       "vean"
+      ]
+     ],
+     "hi": 3
+    }
    },
    "id": "v-ver-subjuntivo-nosotros",
    "type": "Wort",
@@ -2572,7 +4003,32 @@
    "verb": {
     "inf": "traer",
     "tense": "Presente",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "traigo"
+      ],
+      [
+       "tú",
+       "traes"
+      ],
+      [
+       "él/ella/usted",
+       "trae"
+      ],
+      [
+       "nosotros",
+       "traemos"
+      ],
+      [
+       "ellos/ustedes",
+       "traen"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-traer-presente-yo",
    "type": "Wort",
@@ -2615,7 +4071,32 @@
    "verb": {
     "inf": "traer",
     "tense": "Indefinido",
-    "person": "él/ella"
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "traje"
+      ],
+      [
+       "tú",
+       "trajiste"
+      ],
+      [
+       "él/ella/usted",
+       "trajo"
+      ],
+      [
+       "nosotros",
+       "trajimos"
+      ],
+      [
+       "ellos/ustedes",
+       "trajeron"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-traer-indefinido-el-ella",
    "type": "Wort",
@@ -2658,7 +4139,28 @@
    "verb": {
     "inf": "traer",
     "tense": "Imperativo",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "trae"
+      ],
+      [
+       "usted",
+       "traiga"
+      ],
+      [
+       "nosotros",
+       "traigamos"
+      ],
+      [
+       "ustedes",
+       "traigan"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-traer-imperativo-tu",
    "type": "Wort",
@@ -2701,7 +4203,32 @@
    "verb": {
     "inf": "traer",
     "tense": "Subjuntivo",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "traiga"
+      ],
+      [
+       "tú",
+       "traigas"
+      ],
+      [
+       "él/ella/usted",
+       "traiga"
+      ],
+      [
+       "nosotros",
+       "traigamos"
+      ],
+      [
+       "ellos/ustedes",
+       "traigan"
+      ]
+     ],
+     "hi": 1
+    }
    },
    "id": "v-traer-subjuntivo-tu",
    "type": "Wort",
@@ -2744,7 +4271,32 @@
    "verb": {
     "inf": "conocer",
     "tense": "Presente",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "conozco"
+      ],
+      [
+       "tú",
+       "conoces"
+      ],
+      [
+       "él/ella/usted",
+       "conoce"
+      ],
+      [
+       "nosotros",
+       "conocemos"
+      ],
+      [
+       "ellos/ustedes",
+       "conocen"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-conocer-presente-yo",
    "type": "Wort",
@@ -2787,7 +4339,32 @@
    "verb": {
     "inf": "conocer",
     "tense": "Indefinido",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "conocí"
+      ],
+      [
+       "tú",
+       "conociste"
+      ],
+      [
+       "él/ella/usted",
+       "conoció"
+      ],
+      [
+       "nosotros",
+       "conocimos"
+      ],
+      [
+       "ellos/ustedes",
+       "conocieron"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-conocer-indefinido-yo",
    "type": "Wort",
@@ -2830,7 +4407,32 @@
    "verb": {
     "inf": "conocer",
     "tense": "Subjuntivo",
-    "person": "él/ella"
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "conozca"
+      ],
+      [
+       "tú",
+       "conozcas"
+      ],
+      [
+       "él/ella/usted",
+       "conozca"
+      ],
+      [
+       "nosotros",
+       "conozcamos"
+      ],
+      [
+       "ellos/ustedes",
+       "conozcan"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-conocer-subjuntivo-el-ella",
    "type": "Wort",
@@ -2873,7 +4475,32 @@
    "verb": {
     "inf": "conocer",
     "tense": "Imperfecto",
-    "person": "nosotros"
+    "person": "nosotros",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "conocía"
+      ],
+      [
+       "tú",
+       "conocías"
+      ],
+      [
+       "él/ella/usted",
+       "conocía"
+      ],
+      [
+       "nosotros",
+       "conocíamos"
+      ],
+      [
+       "ellos/ustedes",
+       "conocían"
+      ]
+     ],
+     "hi": 3
+    }
    },
    "id": "v-conocer-imperfecto-nosotros",
    "type": "Wort",
@@ -2916,7 +4543,32 @@
    "verb": {
     "inf": "pedir",
     "tense": "Presente",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "pido"
+      ],
+      [
+       "tú",
+       "pides"
+      ],
+      [
+       "él/ella/usted",
+       "pide"
+      ],
+      [
+       "nosotros",
+       "pedimos"
+      ],
+      [
+       "ellos/ustedes",
+       "piden"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-pedir-presente-yo",
    "type": "Wort",
@@ -2959,7 +4611,32 @@
    "verb": {
     "inf": "pedir",
     "tense": "Indefinido",
-    "person": "él/ella"
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "pedí"
+      ],
+      [
+       "tú",
+       "pediste"
+      ],
+      [
+       "él/ella/usted",
+       "pidió"
+      ],
+      [
+       "nosotros",
+       "pedimos"
+      ],
+      [
+       "ellos/ustedes",
+       "pidieron"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-pedir-indefinido-el-ella",
    "type": "Wort",
@@ -3002,7 +4679,32 @@
    "verb": {
     "inf": "pedir",
     "tense": "Indefinido",
-    "person": "ellos/ellas"
+    "person": "ellos/ellas",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "pedí"
+      ],
+      [
+       "tú",
+       "pediste"
+      ],
+      [
+       "él/ella/usted",
+       "pidió"
+      ],
+      [
+       "nosotros",
+       "pedimos"
+      ],
+      [
+       "ellos/ustedes",
+       "pidieron"
+      ]
+     ],
+     "hi": 4
+    }
    },
    "id": "v-pedir-indefinido-ellos-ellas",
    "type": "Wort",
@@ -3045,7 +4747,32 @@
    "verb": {
     "inf": "pedir",
     "tense": "Subjuntivo",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "pida"
+      ],
+      [
+       "tú",
+       "pidas"
+      ],
+      [
+       "él/ella/usted",
+       "pida"
+      ],
+      [
+       "nosotros",
+       "pidamos"
+      ],
+      [
+       "ellos/ustedes",
+       "pidan"
+      ]
+     ],
+     "hi": 1
+    }
    },
    "id": "v-pedir-subjuntivo-tu",
    "type": "Wort",
@@ -3088,7 +4815,32 @@
    "verb": {
     "inf": "dormir",
     "tense": "Indefinido",
-    "person": "él/ella"
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "dormí"
+      ],
+      [
+       "tú",
+       "dormiste"
+      ],
+      [
+       "él/ella/usted",
+       "durmió"
+      ],
+      [
+       "nosotros",
+       "dormimos"
+      ],
+      [
+       "ellos/ustedes",
+       "durmieron"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-dormir-indefinido-el-ella",
    "type": "Wort",
@@ -3131,7 +4883,32 @@
    "verb": {
     "inf": "dormir",
     "tense": "Indefinido",
-    "person": "ellos/ellas"
+    "person": "ellos/ellas",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "dormí"
+      ],
+      [
+       "tú",
+       "dormiste"
+      ],
+      [
+       "él/ella/usted",
+       "durmió"
+      ],
+      [
+       "nosotros",
+       "dormimos"
+      ],
+      [
+       "ellos/ustedes",
+       "durmieron"
+      ]
+     ],
+     "hi": 4
+    }
    },
    "id": "v-dormir-indefinido-ellos-ellas",
    "type": "Wort",
@@ -3174,7 +4951,32 @@
    "verb": {
     "inf": "dormir",
     "tense": "Subjuntivo",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "duerma"
+      ],
+      [
+       "tú",
+       "duermas"
+      ],
+      [
+       "él/ella/usted",
+       "duerma"
+      ],
+      [
+       "nosotros",
+       "durmamos"
+      ],
+      [
+       "ellos/ustedes",
+       "duerman"
+      ]
+     ],
+     "hi": 1
+    }
    },
    "id": "v-dormir-subjuntivo-tu",
    "type": "Wort",
@@ -3217,7 +5019,32 @@
    "verb": {
     "inf": "seguir",
     "tense": "Presente",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "sigo"
+      ],
+      [
+       "tú",
+       "sigues"
+      ],
+      [
+       "él/ella/usted",
+       "sigue"
+      ],
+      [
+       "nosotros",
+       "seguimos"
+      ],
+      [
+       "ellos/ustedes",
+       "siguen"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-seguir-presente-yo",
    "type": "Wort",
@@ -3260,7 +5087,32 @@
    "verb": {
     "inf": "seguir",
     "tense": "Indefinido",
-    "person": "él/ella"
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "seguí"
+      ],
+      [
+       "tú",
+       "seguiste"
+      ],
+      [
+       "él/ella/usted",
+       "siguió"
+      ],
+      [
+       "nosotros",
+       "seguimos"
+      ],
+      [
+       "ellos/ustedes",
+       "siguieron"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-seguir-indefinido-el-ella",
    "type": "Wort",
@@ -3303,7 +5155,28 @@
    "verb": {
     "inf": "seguir",
     "tense": "Imperativo",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "sigue"
+      ],
+      [
+       "usted",
+       "siga"
+      ],
+      [
+       "nosotros",
+       "sigamos"
+      ],
+      [
+       "ustedes",
+       "sigan"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-seguir-imperativo-tu",
    "type": "Wort",
@@ -3346,7 +5219,32 @@
    "verb": {
     "inf": "seguir",
     "tense": "Subjuntivo",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "siga"
+      ],
+      [
+       "tú",
+       "sigas"
+      ],
+      [
+       "él/ella/usted",
+       "siga"
+      ],
+      [
+       "nosotros",
+       "sigamos"
+      ],
+      [
+       "ellos/ustedes",
+       "sigan"
+      ]
+     ],
+     "hi": 1
+    }
    },
    "id": "v-seguir-subjuntivo-tu",
    "type": "Wort",
@@ -3389,7 +5287,32 @@
    "verb": {
     "inf": "oír",
     "tense": "Presente",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "oigo"
+      ],
+      [
+       "tú",
+       "oyes"
+      ],
+      [
+       "él/ella/usted",
+       "oye"
+      ],
+      [
+       "nosotros",
+       "oímos"
+      ],
+      [
+       "ellos/ustedes",
+       "oyen"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-oir-presente-yo",
    "type": "Wort",
@@ -3432,7 +5355,32 @@
    "verb": {
     "inf": "oír",
     "tense": "Presente",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "oigo"
+      ],
+      [
+       "tú",
+       "oyes"
+      ],
+      [
+       "él/ella/usted",
+       "oye"
+      ],
+      [
+       "nosotros",
+       "oímos"
+      ],
+      [
+       "ellos/ustedes",
+       "oyen"
+      ]
+     ],
+     "hi": 1
+    }
    },
    "id": "v-oir-presente-tu",
    "type": "Wort",
@@ -3475,7 +5423,32 @@
    "verb": {
     "inf": "oír",
     "tense": "Indefinido",
-    "person": "él/ella"
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "oí"
+      ],
+      [
+       "tú",
+       "oíste"
+      ],
+      [
+       "él/ella/usted",
+       "oyó"
+      ],
+      [
+       "nosotros",
+       "oímos"
+      ],
+      [
+       "ellos/ustedes",
+       "oyeron"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-oir-indefinido-el-ella",
    "type": "Wort",
@@ -3518,7 +5491,28 @@
    "verb": {
     "inf": "oír",
     "tense": "Imperativo",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "oye"
+      ],
+      [
+       "usted",
+       "oiga"
+      ],
+      [
+       "nosotros",
+       "oigamos"
+      ],
+      [
+       "ustedes",
+       "oigan"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-oir-imperativo-tu",
    "type": "Wort",
@@ -3561,7 +5555,32 @@
    "verb": {
     "inf": "caber",
     "tense": "Presente",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "quepo"
+      ],
+      [
+       "tú",
+       "cabes"
+      ],
+      [
+       "él/ella/usted",
+       "cabe"
+      ],
+      [
+       "nosotros",
+       "cabemos"
+      ],
+      [
+       "ellos/ustedes",
+       "caben"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-caber-presente-yo",
    "type": "Wort",
@@ -3604,7 +5623,32 @@
    "verb": {
     "inf": "caber",
     "tense": "Presente",
-    "person": "él/ella"
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "quepo"
+      ],
+      [
+       "tú",
+       "cabes"
+      ],
+      [
+       "él/ella/usted",
+       "cabe"
+      ],
+      [
+       "nosotros",
+       "cabemos"
+      ],
+      [
+       "ellos/ustedes",
+       "caben"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-caber-presente-el-ella",
    "type": "Wort",
@@ -3647,7 +5691,32 @@
    "verb": {
     "inf": "caber",
     "tense": "Futuro",
-    "person": "ellos/ellas"
+    "person": "ellos/ellas",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "cabré"
+      ],
+      [
+       "tú",
+       "cabrás"
+      ],
+      [
+       "él/ella/usted",
+       "cabrá"
+      ],
+      [
+       "nosotros",
+       "cabremos"
+      ],
+      [
+       "ellos/ustedes",
+       "cabrán"
+      ]
+     ],
+     "hi": 4
+    }
    },
    "id": "v-caber-futuro-ellos-ellas",
    "type": "Wort",
@@ -3693,7 +5762,32 @@
    "verb": {
     "inf": "andar",
     "tense": "Indefinido",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "anduve"
+      ],
+      [
+       "tú",
+       "anduviste"
+      ],
+      [
+       "él/ella/usted",
+       "anduvo"
+      ],
+      [
+       "nosotros",
+       "anduvimos"
+      ],
+      [
+       "ellos/ustedes",
+       "anduvieron"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-andar-indefinido-yo",
    "type": "Wort",
@@ -3736,7 +5830,32 @@
    "verb": {
     "inf": "andar",
     "tense": "Indefinido",
-    "person": "ustedes / ellos"
+    "person": "ustedes / ellos",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "anduve"
+      ],
+      [
+       "tú",
+       "anduviste"
+      ],
+      [
+       "él/ella/usted",
+       "anduvo"
+      ],
+      [
+       "nosotros",
+       "anduvimos"
+      ],
+      [
+       "ellos/ustedes",
+       "anduvieron"
+      ]
+     ],
+     "hi": 4
+    }
    },
    "id": "v-andar-indefinido-ustedes-ellos",
    "type": "Wort",
@@ -3779,7 +5898,32 @@
    "verb": {
     "inf": "andar",
     "tense": "Presente",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "ando"
+      ],
+      [
+       "tú",
+       "andas"
+      ],
+      [
+       "él/ella/usted",
+       "anda"
+      ],
+      [
+       "nosotros",
+       "andamos"
+      ],
+      [
+       "ellos/ustedes",
+       "andan"
+      ]
+     ],
+     "hi": 1
+    }
    },
    "id": "v-andar-presente-tu",
    "type": "Wort",
@@ -3822,7 +5966,32 @@
    "verb": {
     "inf": "haber",
     "tense": "Indefinido",
-    "person": "(unpersönlich)"
+    "person": "(unpersönlich)",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "hube"
+      ],
+      [
+       "tú",
+       "hubiste"
+      ],
+      [
+       "él/ella/usted",
+       "hubo"
+      ],
+      [
+       "nosotros",
+       "hubimos"
+      ],
+      [
+       "ellos/ustedes",
+       "hubieron"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-haber-indefinido-unpersonlich",
    "type": "Wort",
@@ -3865,7 +6034,32 @@
    "verb": {
     "inf": "haber",
     "tense": "Futuro",
-    "person": "(unpersönlich)"
+    "person": "(unpersönlich)",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "habré"
+      ],
+      [
+       "tú",
+       "habrás"
+      ],
+      [
+       "él/ella/usted",
+       "habrá"
+      ],
+      [
+       "nosotros",
+       "habremos"
+      ],
+      [
+       "ellos/ustedes",
+       "habrán"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-haber-futuro-unpersonlich",
    "type": "Wort",
@@ -3911,7 +6105,32 @@
    "verb": {
     "inf": "haber",
     "tense": "Subjuntivo",
-    "person": "(unpersönlich)"
+    "person": "(unpersönlich)",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "haya"
+      ],
+      [
+       "tú",
+       "hayas"
+      ],
+      [
+       "él/ella/usted",
+       "haya"
+      ],
+      [
+       "nosotros",
+       "hayamos"
+      ],
+      [
+       "ellos/ustedes",
+       "hayan"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-haber-subjuntivo-unpersonlich",
    "type": "Wort",
@@ -3954,7 +6173,32 @@
    "verb": {
     "inf": "volver",
     "tense": "Indefinido",
-    "person": "él/ella"
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "volví"
+      ],
+      [
+       "tú",
+       "volviste"
+      ],
+      [
+       "él/ella/usted",
+       "volvió"
+      ],
+      [
+       "nosotros",
+       "volvimos"
+      ],
+      [
+       "ellos/ustedes",
+       "volvieron"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-volver-indefinido-el-ella",
    "type": "Wort",
@@ -3997,7 +6241,32 @@
    "verb": {
     "inf": "volver",
     "tense": "Subjuntivo",
-    "person": "tú"
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "vuelva"
+      ],
+      [
+       "tú",
+       "vuelvas"
+      ],
+      [
+       "él/ella/usted",
+       "vuelva"
+      ],
+      [
+       "nosotros",
+       "volvamos"
+      ],
+      [
+       "ellos/ustedes",
+       "vuelvan"
+      ]
+     ],
+     "hi": 1
+    }
    },
    "id": "v-volver-subjuntivo-tu",
    "type": "Wort",
@@ -4040,7 +6309,32 @@
    "verb": {
     "inf": "encontrar",
     "tense": "Indefinido",
-    "person": "ellos/ellas"
+    "person": "ellos/ellas",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "encontré"
+      ],
+      [
+       "tú",
+       "encontraste"
+      ],
+      [
+       "él/ella/usted",
+       "encontró"
+      ],
+      [
+       "nosotros",
+       "encontramos"
+      ],
+      [
+       "ellos/ustedes",
+       "encontraron"
+      ]
+     ],
+     "hi": 4
+    }
    },
    "id": "v-encontrar-indefinido-ellos-ellas",
    "type": "Wort",
@@ -4083,7 +6377,32 @@
    "verb": {
     "inf": "empezar",
     "tense": "Presente",
-    "person": "nosotros"
+    "person": "nosotros",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "empiezo"
+      ],
+      [
+       "tú",
+       "empiezas"
+      ],
+      [
+       "él/ella/usted",
+       "empieza"
+      ],
+      [
+       "nosotros",
+       "empezamos"
+      ],
+      [
+       "ellos/ustedes",
+       "empiezan"
+      ]
+     ],
+     "hi": 3
+    }
    },
    "id": "v-empezar-presente-nosotros",
    "type": "Wort",
@@ -4126,7 +6445,32 @@
    "verb": {
     "inf": "empezar",
     "tense": "Indefinido",
-    "person": "yo"
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "empecé"
+      ],
+      [
+       "tú",
+       "empezaste"
+      ],
+      [
+       "él/ella/usted",
+       "empezó"
+      ],
+      [
+       "nosotros",
+       "empezamos"
+      ],
+      [
+       "ellos/ustedes",
+       "empezaron"
+      ]
+     ],
+     "hi": 0
+    }
    },
    "id": "v-empezar-indefinido-yo",
    "type": "Wort",
@@ -4169,7 +6513,32 @@
    "verb": {
     "inf": "sentir",
     "tense": "Indefinido",
-    "person": "él/ella"
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "sentí"
+      ],
+      [
+       "tú",
+       "sentiste"
+      ],
+      [
+       "él/ella/usted",
+       "sintió"
+      ],
+      [
+       "nosotros",
+       "sentimos"
+      ],
+      [
+       "ellos/ustedes",
+       "sintieron"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-sentir-indefinido-el-ella",
    "type": "Wort",
@@ -4212,7 +6581,32 @@
    "verb": {
     "inf": "construir",
     "tense": "Indefinido",
-    "person": "ellos/ellas"
+    "person": "ellos/ellas",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "construí"
+      ],
+      [
+       "tú",
+       "construiste"
+      ],
+      [
+       "él/ella/usted",
+       "construyó"
+      ],
+      [
+       "nosotros",
+       "construimos"
+      ],
+      [
+       "ellos/ustedes",
+       "construyeron"
+      ]
+     ],
+     "hi": 4
+    }
    },
    "id": "v-construir-indefinido-ellos-ellas",
    "type": "Wort",
@@ -4255,7 +6649,32 @@
    "verb": {
     "inf": "caer",
     "tense": "Indefinido",
-    "person": "él/ella"
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "caí"
+      ],
+      [
+       "tú",
+       "caíste"
+      ],
+      [
+       "él/ella/usted",
+       "cayó"
+      ],
+      [
+       "nosotros",
+       "caímos"
+      ],
+      [
+       "ellos/ustedes",
+       "cayeron"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-caer-indefinido-el-ella",
    "type": "Wort",
@@ -4298,7 +6717,32 @@
    "verb": {
     "inf": "servir",
     "tense": "Presente",
-    "person": "él/ella"
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "sirvo"
+      ],
+      [
+       "tú",
+       "sirves"
+      ],
+      [
+       "él/ella/usted",
+       "sirve"
+      ],
+      [
+       "nosotros",
+       "servimos"
+      ],
+      [
+       "ellos/ustedes",
+       "sirven"
+      ]
+     ],
+     "hi": 2
+    }
    },
    "id": "v-servir-presente-el-ella",
    "type": "Wort",

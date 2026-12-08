@@ -291,6 +291,15 @@ def main():
         n = sum(1 for c in allc if tid in c.get('themes', []))
         theme_meta.append({'id': tid, 'emoji': emoji, 'title': title, 'focus': focus, 'count': n})
     index['themes'] = theme_meta
+    # v1.12.14: full conjugation table (built here, not at runtime) for every Konjugation card
+    from conj_tables import card_table
+    for c in allc:
+        if c['kind'] == 'konjugation' and c.get('verb'):
+            v = c['verb']
+            try:
+                v['table'] = card_table(v['inf'], v['tense'], v['person'], c['mc']['de_es']['correct'])
+            except Exception as ex:
+                errs_pre.append(f"{c['id']}: conjugation table: {ex}")
     errs = errs_pre + validate(allc)
     # duplicate terms across packs (article / punctuation / Caliche spelling variants ignored)
     def tkey(t):
