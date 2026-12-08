@@ -252,7 +252,12 @@
    },
    "themes": [
     "chisme"
-   ]
+   ],
+   "sib": {
+    "form": "hacerse el tonto",
+    "tag": "neutral, gesprochen",
+    "group": "hacerse"
+   }
   },
   {
    "deck": "wendungen",
@@ -470,7 +475,12 @@
    },
    "themes": [
     "deseos"
-   ]
+   ],
+   "sib": {
+    "form": "¡qué lástima!",
+    "tag": "neutral, überall",
+    "group": "pena-schade"
+   }
   },
   {
    "deck": "wendungen",
@@ -512,7 +522,12 @@
    },
    "themes": [
     "tiempo"
-   ]
+   ],
+   "sib": {
+    "form": "de pronto",
+    "tag": "neutral, gesprochen",
+    "group": "de-repente"
+   }
   },
   {
    "deck": "wendungen",
@@ -606,6 +621,11 @@
      "wrong": "bin schon satt",
      "wrong2": "mir ist schlecht"
     }
+   },
+   "sib": {
+    "form": "querer",
+    "tag": "neutral, direkter („wollen“)",
+    "group": "ganas"
    }
   },
   {
@@ -645,6 +665,11 @@
      "wrong": "ist mir peinlich",
      "wrong2": "macht mich wütend"
     }
+   },
+   "sib": {
+    "form": "no me importa",
+    "tag": "neutral, etwas direkter",
+    "group": "igual"
    }
   },
   {
@@ -852,7 +877,12 @@
    },
    "themes": [
     "planes"
-   ]
+   ],
+   "sib": {
+    "form": "tal vez",
+    "tag": "neutral, überall",
+    "group": "quiza"
+   }
   },
   {
    "deck": "wendungen",
@@ -1061,7 +1091,12 @@
    "themes": [
     "chisme",
     "animos"
-   ]
+   ],
+   "sib": {
+    "form": "estar hasta la coronilla",
+    "tag": "Redewendung, stärker, locker",
+    "group": "harto"
+   }
   },
   {
    "deck": "wendungen",
@@ -1769,7 +1804,12 @@
    },
    "themes": [
     "tiempo"
-   ]
+   ],
+   "sib": {
+    "form": "al fin",
+    "tag": "neutral, etwas knapper",
+    "group": "por-fin"
+   }
   },
   {
    "deck": "wendungen",

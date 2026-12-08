@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.12.15';
+const APP_VERSION = '1.12.16';
 const STORE_KEY = 'calichino.state.v1';
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
@@ -10,6 +10,7 @@ const DECKS = {
   vokabel:     { label: 'Vokabeln' },
   wendung:     { label: 'Wendungen' },
   konjugation: { label: 'Konjugation' },
+  synonym:     { label: 'Synonyme', icon: '≈' },
   literatur:   { label: 'Literatur' }
 };
 function kindOf(c) {
@@ -240,7 +241,7 @@ function activeReady(id) {
 }
 function newUnits(allDecks) {
   const list = [];
-  (allDecks ? cards.filter(c => kindOf(c) !== 'konjugation') : activeCards()).forEach(c => {
+  (allDecks ? cards.filter(c => kindOf(c) !== 'konjugation' && kindOf(c) !== 'synonym') : activeCards()).forEach(c => {
     if (isNew(c.id, 'p')) list.push({ id: c.id, side: 'p', c });
     if (!passiveOnly(c) && isNew(c.id, 'a') && activeReady(c.id)) list.push({ id: c.id, side: 'a', c });
   });
@@ -300,7 +301,7 @@ function renderHome() {
     const n = cards.filter(c => kindOf(c) === k && !fullyRetired(c.id)).length;
     const b = document.createElement('button');
     b.className = 'chip' + (state.settings.kinds.includes(k) ? ' on' : '');
-    b.innerHTML = esc(DECKS[k].label) + ' <small>' + n + '</small>';
+    b.innerHTML = (DECKS[k].icon ? '<span class="chip-ic" aria-hidden="true">' + DECKS[k].icon + '</span> ' : '') + esc(DECKS[k].label) + ' <small>' + n + '</small>';
     b.onclick = () => {
       const ds = state.settings.kinds;
       if (ds.includes(k)) { if (ds.length > 1) ds.splice(ds.indexOf(k), 1); else toast('Mindestens ein Stapel'); }
@@ -618,6 +619,7 @@ function typeLabel(c) {
   const k = kindOf(c);
   if (k === 'konjugation') return 'Konjugation';
   if (k === 'literatur') return 'Literatur';
+  if (k === 'synonym') return 'Synonyme';
   if (k === 'wendung') return 'Wendung';
   return 'Wort';
 }
@@ -936,6 +938,8 @@ function next() {
   });
   // Konjugation: always a gap sentence with 4 verb forms to tap
   if (k === 'konjugation') return renderMC(card, item, 'de_es', stage, konjSentence(card, p, item));
+  // v1.12.16: "Synonyme finden" – tap every Spanish expression that fits the German one
+  if (k === 'synonym') return renderSyn(card, item, stage);
   // Wendungen, Abrufen side, Neu + Festigen reviews: build the Spanish sentence from tiles
   if (k === 'wendung' && item.side === 'a' && item.kind !== 'new' && stage <= 4 && !acceptOf(card, dir).length) return renderBuilder(card, item, stage);
   if (stage <= 2) renderMC(card, item, dir, stage);
@@ -997,7 +1001,8 @@ function renderReview(entry, isLive) {
   curCard = card;
   const sent = entry.sent, dir = entry.dir, stage = entry.stage, isNew = entry.isNew;
   const area = $('cardArea');
-  const hero = dir === 'es_de'
+  const isSyn = entry.mode === 'syn';
+  const hero = isSyn ? `<div class="sentence">${hl('[[' + card.syn.prompt + ']]')}</div>` : dir === 'es_de'
     ? esHTML(sent.es)
     : `<div class="sentence">${hl(sent.de)}</div>` + esHTML(sent.es, 'sec filled');
   let mid = '';
@@ -1020,10 +1025,10 @@ function renderReview(entry, isLive) {
     });
     if (keep.length) optsHtml = `<div class="opts kept ${keep.length === 1 ? 'one' : keep.length === 3 ? 'three' : 'two'}">${keep.join('')}</div>`;
   }
-  const ansInner = (dir === 'es_de' ? `<div class="sentence tr">${hl(sent.de)}</div>` : '') +
+  const ansInner = isSyn ? entry.synHTML : (dir === 'es_de' ? `<div class="sentence tr">${hl(sent.de)}</div>` : '') +
     (entry.mode === 'builder' ? builderAnswerHTML(null, sent, entry.judge) : '') +
     explainHTML(card, sent);
-  area.innerHTML = `<div class="card ${entry.mode === 'builder' ? 'build' : 'mc'} review">${topHTML(stage, isNew)}${VERDICT_SLOT}
+  area.innerHTML = `<div class="card ${entry.mode === 'builder' ? 'build' : isSyn ? 'syn' : 'mc'} review">${topHTML(stage, isNew)}${VERDICT_SLOT}
     <div class="hero">${hero}</div>${mid}
     <div class="answer">${ansInner}</div></div>
     ${optsHtml}
@@ -1088,7 +1093,8 @@ function pipsHTML(step, isNew) {
 }
 let curCard = null;   // set by the renderers so the card chrome can show the Caliche mark
 function topHTML(stage, isNew) {
-  const cal = curCard && curCard.caliche ? '<span class="cal" title="Caliche – so sagt man es in El Salvador" aria-label="Caliche">🫓</span>' : '';
+  const cal = (curCard && curCard.caliche ? '<span class="cal" title="Caliche – so sagt man es in El Salvador" aria-label="Caliche">🫓</span>' : '') +
+    (curCard && curCard.kind === 'synonym' ? '<span class="cal synic" title="Synonyme finden" aria-label="Synonyme">≈</span>' : '');
   return `<div class="card-top"><div class="tl">${stage == null ? '' : pipsHTML(stage, isNew)}${cal}</div><div class="icons">` +
     `<button class="ic" data-mark aria-label="Wendung merken">${ICON_STAR}</button>` +
     `<button class="ic" data-ask aria-label="Calichino fragen">${ICON_ASK}</button></div></div>`;
@@ -1132,6 +1138,11 @@ const TENSE_WHY = {
   Perfecto: 'Perfecto (he …): Vergangenheit mit Bezug zur Gegenwart.',
   Pluscuamperfecto: 'Pluscuamperfecto (había …): Vorvergangenheit.'
 };
+// v1.12.16: one short line naming the most common sibling expression (tools/src/synonyme.txt)
+function sibHTML(card) {
+  const sb = card && card.sib;
+  return sb ? `<div class="sib">≈ <b>${esc(sb.form)}</b> · ${esc(sb.tag)}</div>` : '';
+}
 function explainHTML(card, sent) {
   const same = sent && norm(marked(sent.es)) === norm(card.term) && norm(marked(sent.de)) === norm(card.meaning);
   let h = same ? '' : `<div class="term-line"><b>${esc(card.term)}</b> = ${esc(card.meaning)}</div>`;
@@ -1145,6 +1156,7 @@ function explainHTML(card, sent) {
   if (card.tone === 'vulgär') h += `<div class="tone vulg">⚠️ vulgär – nur unter Freunden</div>`;
   if (card.caliche) h += `<div class="tone cal-note">🫓 Caliche – typisch salvadorianisch</div>`;
   if (card.note) h += `<div class="note">${esc(card.note)}</div>`;
+  h += sibHTML(card);
   if (card.origin) h += `<div class="origin"><b>💡 Herleitung</b>${esc(card.origin)}</div>`;
   if (card.verb && card.verb.table) h += conjTableHTML(card.verb);
   return h;
@@ -1378,9 +1390,10 @@ function renderMC(card, item, dir, stage, sentOverride) {
   });
   if (dir === 'de_es') armReveal(area, card, item);
 }
-function onMCResult(card, item, correct, kind) {
+function onMCResult(card, item, correct, kind, rateOpts) {
   const st = session.stats;
   if (correct) st.right++; else { st.wrong++; if (kind === 'near') st.near++; }
+  if (rateOpts && rateOpts.why === 'almost') st.almost = (st.almost || 0) + 1;
   const err = kind === 'near' ? 'near' : 'clueless';
   if (correct) session.doneOk[unitKey(item)] = 1;
   if (item.kind === 'new') {
@@ -1389,7 +1402,7 @@ function onMCResult(card, item, correct, kind) {
     if (!correct) { p.l = (p.l || 0) + 1; if (err === 'near') p.nm = (p.nm || 0) + 1; else p.cl = (p.cl || 0) + 1; saveState(); }
     if (!correct) requeue(item, 0, 'practice');
   } else if (item.kind === 'review') {
-    rate(card.id, item.side, correct, err);
+    rate(card.id, item.side, correct, err, rateOpts || null);
     if (!correct) requeue(item, 0, 'practice');
   } else {
     if (!correct) {
@@ -1607,7 +1620,7 @@ function builderAlsoHTML(sent, J) {
 function builderAnswerHTML(card, sent, J) {
   const hint = J && J.kind === 'almost' ? `<div class="near-hint">${NEAR_HINT[J.spot] || ''}</div>` : '';
   return hint + esHTML(sent.es, 'tr') + builderAlsoHTML(sent, J) +
-    (card ? `<div class="term-line"><b>${esc(card.term)}</b> = ${esc(card.meaning)}</div>` : '');
+    (card ? `<div class="term-line"><b>${esc(card.term)}</b> = ${esc(card.meaning)}</div>` + sibHTML(card) : '');
 }
 function renderBuilder(card, item, stage) {
   curCard = card;
@@ -1669,6 +1682,73 @@ function renderBuilder(card, item, stage) {
     ans.innerHTML = builderAnswerHTML(card, sent, J);
     ans.hidden = false;
     bindCard(root, card, sent);
+    check.textContent = 'Weiter'; check.className = 'act-next'; check.disabled = false;
+    check.onclick = advance;
+  };
+}
+
+// --- Synonyme finden (v1.12.16): a German expression on top, 4-6 Spanish tiles, 1-3 fit ---
+const synKey = t => String(t).toLowerCase().trim();
+function synJudge(picked, fit) {
+  const f = new Set(fit.map(synKey)), p = new Set(picked.map(synKey));
+  const missed = [...f].filter(x => !p.has(x)), extra = [...p].filter(x => !f.has(x));
+  const dist = missed.length + extra.length;
+  return { kind: dist === 0 ? 'correct' : dist === 1 ? 'almost' : 'wrong', missed, extra, dist };
+}
+function synTiles(card) {
+  const y = card.syn;
+  return shuffle(y.fit.map(f => ({ t: f.t, k: synKey(f.t), fit: true })).concat(y.wrong.map(w => ({ t: w, k: synKey(w), fit: false }))));
+}
+function synAnswerHTML(card, J, pickedKeys) {
+  const y = card.syn, pk = new Set(pickedKeys);
+  const hint = J.kind === 'almost' ? `<div class="near-hint">${J.missed.length ? 'Eins fehlt noch' : 'Eins ist zu viel'}</div>` : '';
+  const rows = y.fit.map(f => `<div class="syn-row ${pk.has(synKey(f.t)) ? 'ok' : 'miss'}"><b>${esc(f.t)}</b><span>${esc(f.tag)}</span></div>`).join('') +
+    y.wrong.filter(w => pk.has(synKey(w))).map(w => `<div class="syn-row bad"><s>${esc(w)}</s><span>passt nicht</span></div>`).join('');
+  return hint + `<div class="syn-res">${rows}</div>`;
+}
+function renderSyn(card, item, stage) {
+  curCard = card;
+  const sent = card.anchor, isNew = item.kind === 'new';
+  const tiles = synTiles(card), area = $('cardArea');
+  area.innerHTML = `<div class="card syn">${topHTML(stage, isNew)}${VERDICT_SLOT}
+    <div class="hero"><div class="sentence">${hl('[[' + card.syn.prompt + ']]')}</div><div class="syn-hint">Tippe alles an, was passt (1–3)</div></div>
+    <div class="answer" hidden></div></div>
+    <div class="opts syn-opts">${tiles.map((x, i) => `<button class="opt syn-tile" data-i="${i}" aria-pressed="false">${esc(x.t.toLowerCase())}</button>`).join('')}</div>
+    <div class="actions"><button class="act-check" disabled>Prüfen</button></div>`;
+  const root = area.querySelector('.card');
+  bindCard(root, card, sent);
+  const picked = new Set();
+  const check = area.querySelector('.act-check'), grid = area.querySelector('.syn-opts');
+  let done = false, toggles = 0;
+  grid.onclick = ev => {
+    const b = ev.target.closest('.syn-tile'); if (done || !b) return;
+    const i = +b.dataset.i; toggles++;
+    if (picked.has(i)) picked.delete(i); else picked.add(i);
+    b.classList.toggle('on', picked.has(i)); b.setAttribute('aria-pressed', picked.has(i) ? 'true' : 'false');
+    check.disabled = !picked.size;
+  };
+  check.onclick = () => {
+    if (done) return; done = true;
+    const pickedKeys = [...picked].map(i => tiles[i].k);
+    const J = synJudge(pickedKeys, card.syn.fit.map(f => f.t));
+    const correct = J.kind === 'correct', almost = J.kind === 'almost', ok = correct || almost;
+    onMCResult(card, item, ok, ok ? 'correct' : 'wrong', almost ? { factor: 0.5, why: 'almost' } : null);
+    const verdict = correct ? 'correct' : almost ? 'almost' : 'wrong';
+    const html = synAnswerHTML(card, J, pickedKeys);
+    noteAnswer({ item, pos: session.pos, dir: 'de_es', stage, isNew, sent, mode: 'syn', verdict,
+      pick: pickedKeys.join(' | '), correctText: card.syn.fit.map(f => f.t).join(' | '), synHTML: html });
+    logEvent('answer', {
+      id: card.id, dir: 'DE→ES', cardType: 'Synonyme',
+      stage: isNew ? 'Neu' : (STAGE_NAMES[stageOf(stage)] || 'Neu'),
+      theme: themeLabel(card), kind: item.kind || '',
+      chosen: pickedKeys.join(' | '), correct: card.syn.fit.map(f => f.t).join(' | '), ok, near: almost, verdict,
+      missed: J.missed.length, extra: J.extra.length, tiles: tiles.length,
+      ms: answerMs(), order: tiles.map(x => x.t), mode: 'syn', toggles
+    });
+    root.querySelector('.verdict').innerHTML = verdictHTML(verdict);
+    grid.remove();
+    const ans = root.querySelector('.answer');
+    ans.innerHTML = html; ans.hidden = false;
     check.textContent = 'Weiter'; check.className = 'act-next'; check.disabled = false;
     check.onclick = advance;
   };
@@ -1894,7 +1974,7 @@ loadData().then(() => {
 
 // test hook
 window.__calichino = { get state() { return state; }, get cards() { return cards; }, get session() { return session; }, today, marksText, migrate, newUnits, newSessionUnits, activeReady, introduce, rate, reviewedToday, streak, themeOfDay, get themes() { return themes; }, startNewSession, startReviewSession,
-  startKonjSession, beginSession, reviewQueue, konjDue, konjNew, stageOf, setStage, builderTiles, builderParts, builderMatches, builderSentence, builderSentences, builderJudge, builderAccepted, tokDist, withTarget, builderLevel, NEAR_MIN_TILES, spellingVariants, INTERVAL, STEPS, dedupeQueue, goBack, goForward, isGenuineNear,
+  startKonjSession, beginSession, reviewQueue, konjDue, konjNew, stageOf, setStage, builderTiles, builderParts, builderMatches, builderSentence, builderSentences, builderJudge, builderAccepted, tokDist, withTarget, builderLevel, NEAR_MIN_TILES, synJudge, synTiles, spellingVariants, INTERVAL, STEPS, dedupeQueue, goBack, goForward, isGenuineNear,
   log: { event: logEvent, all: logAll, clear: logClearAll, exportPayload: exportLogPayload, localISO, ready: () => _logReady.then(logWaitIdle) },
   uncover: () => { const a = $("cardArea"); if (a && a._uncover) a._uncover(); } };
 })();

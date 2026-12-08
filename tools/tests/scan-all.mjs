@@ -25,7 +25,7 @@ async function startRun(ids, side) {
   await page.evaluate(() => document.querySelector('[data-k="sure"]').click());
 }
 for (const side of ['p','a']) {
-  const ids = await page.evaluate((side, only) => window.__calichino.cards.filter(c => (side === 'p' ? c.kind !== 'konjugation' : !!c.mc.de_es) && (!only || only.includes(c.id))).map(c => c.id), side, ONLY);
+  const ids = await page.evaluate((side, only) => window.__calichino.cards.filter(c => (side === 'p' ? c.kind !== 'konjugation' && c.kind !== 'synonym' : !!c.mc.de_es) && (!only || only.includes(c.id))).map(c => c.id), side, ONLY);
   await startRun(ids, side);
   for (let i = 0; i < ids.length; i++) {
     // A single 1000+ card session can stall Chromium; start a fresh session every 200 cards.

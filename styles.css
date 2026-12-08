@@ -262,3 +262,25 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .conj-table .ct-f{font-size:var(--k-form,13px);font-weight:600;line-height:1.25;white-space:nowrap}
 .conj-table .ct-cell.hi .ct-p,.conj-table .ct-cell.hi .ct-f{color:var(--orange);font-weight:800}
 .answer.kfit .note{font-size:var(--k-note)}
+
+/* v1.12.16: sibling line + "Synonyme finden" */
+.sib{font-size:14px;line-height:1.35;color:var(--muted);margin-top:5px}
+.sib b{color:var(--text);font-weight:700}
+.syn-hint{font-size:14px;color:var(--muted);margin-top:8px}
+.syn-opts{margin-top:2px}
+.opt.syn-tile{min-height:52px;text-transform:none}
+.opt.syn-tile.on{border:3px solid var(--almost);background:rgba(255,179,71,.16);color:var(--text)}
+.syn-res{display:flex;flex-direction:column;gap:6px}
+.syn-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;font-size:17px;line-height:1.25;padding-left:26px;position:relative}
+.syn-row b{font-weight:700}
+.syn-row span{font-size:13px;color:var(--muted)}
+.syn-row::before{position:absolute;left:0;top:0;font-weight:900;font-size:18px}
+.syn-row.ok::before{content:"✓";color:var(--good)}
+.syn-row.miss::before{content:"+";color:var(--almost)}
+.syn-row.miss span{color:var(--almost)}
+.syn-row.miss span::before{content:"fehlte · "}
+.syn-row.bad::before{content:"✗";color:var(--bad)}
+.syn-row.bad s{color:var(--muted);text-decoration-thickness:2px}
+@media (max-height:700px){ .sib{font-size:13px;margin-top:3px} .syn-row{font-size:16px} .opt.syn-tile{min-height:46px;padding:6px 8px} }
+.chip-ic{color:var(--almost);font-weight:900}
+.synic{color:var(--almost);font-weight:900;font-size:20px;line-height:1}

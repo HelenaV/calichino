@@ -308,6 +308,89 @@ def validate(all_cards):
         if '~' in blob: e('placeholder ~ found')
     return errs
 
+# ---------------------------------------------------------------------------------------------
+# v1.12.16: Synonymgruppen (tools/src/synonyme.txt) -> Verwandten-Zeilen auf bestehenden Karten + Karten "Synonyme finden"
+def parse_synonyme(path):
+    groups, cards, cur, curc = [], [], None, None
+    for raw in path.read_text(encoding='utf-8').split('\n'):
+        l = raw.strip()
+        if not l or l.startswith('#'): continue
+        if l.startswith('=='):
+            gid, _, de = l[2:].partition('|')
+            cur = {'id': gid.strip(), 'de': de.strip(), 'members': []}; groups.append(cur); curc = None
+        elif l.startswith('@@'):
+            pr, _, gid = l[2:].partition('|')
+            curc = {'prompt': pr.strip(), 'group': gid.strip(), 'fit': [], 'wrong': []}; cards.append(curc); cur = None
+        elif curc is not None and l.startswith('FIT:'):
+            curc['fit'] = [x.strip() for x in l[4:].split(';') if x.strip()]
+        elif curc is not None and l.startswith('X:'):
+            curc['wrong'] = [x.strip() for x in l[2:].split(';') if x.strip()]
+        elif cur is not None:
+            f = [x.strip() for x in l.split('|')]
+            if len(f) != 3: raise ValueError(f'synonyme.txt: member line needs form | tag | card-id: {l!r}')
+            cur['members'].append({'form': f[0], 'tag': f[1], 'card': None if f[2] == '-' else f[2]})
+        else:
+            raise ValueError(f'synonyme.txt: stray line {l!r}')
+    return groups, cards
+
+SIB_TAG_MAX = 44
+def build_synonyme(groups, syncards, byid):
+    """returns (errors, card dicts for the pack). Also adds card['sib'] to every carded group member."""
+    errs = []
+    gmap = {g['id']: g for g in groups}
+    if len(gmap) != len(groups): errs.append('synonyme: duplicate group id')
+    owner = {}
+    for g in groups:
+        if len(g['members']) < 2: errs.append(f"synonyme {g['id']}: needs at least 2 members")
+        forms = [m['form'].lower() for m in g['members']]
+        if len(set(forms)) != len(forms): errs.append(f"synonyme {g['id']}: duplicate member")
+        if not any(m['card'] for m in g['members']) and not any(c['group'] == g['id'] for c in syncards):
+            errs.append(f"synonyme {g['id']}: group is used by nothing (no carded member, no card)")
+        for m in g['members']:
+            if not m['tag'] or len(m['tag']) > SIB_TAG_MAX: errs.append(f"synonyme {g['id']}/{m['form']}: tag missing or longer than {SIB_TAG_MAX}")
+            if re.search(r'spanien|españa|spain|kastili|castellan', m['tag'] + m['form'] + g['de'], re.I): errs.append(f"synonyme {g['id']}: mentions Spain")
+            if m['card']:
+                if m['card'] not in byid: errs.append(f"synonyme {g['id']}/{m['form']}: card {m['card']} does not exist")
+                elif m['card'] in owner: errs.append(f"synonyme: card {m['card']} is in two groups ({owner[m['card']]}, {g['id']})")
+                else: owner[m['card']] = g['id']
+    for g in groups:      # sibling = the first other member of the group (most common one)
+        for i, m in enumerate(g['members']):
+            if m['card'] and m['card'] in byid:
+                sib = next(x for j, x in enumerate(g['members']) if j != i)
+                byid[m['card']]['sib'] = {'form': sib['form'], 'tag': sib['tag'], 'group': g['id']}
+    out, seen = [], set()
+    allforms = {g['id']: {m['form'].lower() for m in g['members']} for g in groups}
+    for c in syncards:
+        g = gmap.get(c['group'])
+        pre = f"synonym card {c['prompt']!r}"
+        if not g: errs.append(f'{pre}: unknown group {c["group"]}'); continue
+        mem = {m['form'].lower(): m for m in g['members']}
+        if not (1 <= len(c['fit']) <= 3): errs.append(f'{pre}: needs 1-3 fitting options, has {len(c["fit"])}')
+        if not (4 <= len(c['fit']) + len(c['wrong']) <= 6): errs.append(f'{pre}: needs 4-6 tiles, has {len(c["fit"]) + len(c["wrong"])}')
+        for f in c['fit']:
+            if f.lower() not in mem: errs.append(f'{pre}: fitting {f!r} is not a member of group {g["id"]}')
+        tiles = [t.lower() for t in c['fit'] + c['wrong']]
+        if len(set(tiles)) != len(tiles): errs.append(f'{pre}: duplicate tile')
+        # a wrong tile may not be a real synonym: no member of this group, and none of any group that holds one of the fitting forms
+        bad = set(allforms[g['id']])
+        for og in groups:
+            if any(f.lower() in allforms[og['id']] for f in c['fit']): bad |= allforms[og['id']]
+        for w in c['wrong']:
+            if w.lower() in bad: errs.append(f'{pre}: wrong tile {w!r} is a real synonym (group member)')
+        for t in c['fit'] + c['wrong']:
+            if re.search(r'[.,;:!?()«»"“”„…–—]', t.replace('¿', '').replace('¡', '').replace('?', '').replace('!', '')): errs.append(f'{pre}: tile {t!r} must have no punctuation (¿? ¡! allowed; tiles are shown in lowercase)')
+            if re.search(r'spanien|españa|spain', t, re.I): errs.append(f'{pre}: mentions Spain')
+        cid = 's-' + slug(c['prompt'])
+        if cid in seen: errs.append(f'{pre}: duplicate id {cid}')
+        seen.add(cid)
+        fit = [{'t': f, 'tag': mem[f.lower()]['tag']} for f in c['fit'] if f.lower() in mem]
+        out.append({'id': cid, 'deck': 'synonyme', 'term': c['prompt'], 'meaning': ' · '.join(c['fit']), 'type': 'Wendung',
+                    'rank': 3, 'kind': 'synonym', 'passiveOnly': True,
+                    'anchor': {'es': '[[' + c['fit'][0] + ']]', 'de': '[[' + c['prompt'] + ']]'}, 'alts': [], 'note': '',
+                    'mc': {'de_es': None, 'es_de': None},
+                    'syn': {'group': g['id'], 'prompt': c['prompt'], 'fit': fit, 'wrong': c['wrong']}})
+    return errs, out
+
 def main():
     check_only = '--check' in sys.argv
     allc, index = [], {'app': 'calichino', 'format': 1, 'packs': []}
@@ -341,6 +424,14 @@ def main():
             except Exception as ex:
                 errs_pre.append(f"{c['id']}: conjugation table: {ex}")
     errs = errs_pre + validate(allc)
+    # v1.12.16: synonym groups -> sibling lines + the "Synonyme finden" pack
+    sgroups, scards = parse_synonyme(SRC / 'synonyme.txt')
+    serrs, syn_cards = build_synonyme(sgroups, scards, {c['id']: c for c in allc})
+    errs += serrs
+    packs['synonyme-01'] = ('synonyme-01', 'synonyme', 'Synonyme finden', 'calichino-v1.12.16', syn_cards)
+    allc += syn_cards
+    n_sib = sum(1 for c in allc if c.get('sib'))
+    print(f'synonym groups {len(sgroups)} · sibling notes {n_sib} · synonym cards {len(syn_cards)}')
     # duplicate terms across packs (article / punctuation / Caliche spelling variants ignored)
     def tkey(t):
         t = norm(t.split('/')[0]); w = t.split()
@@ -376,6 +467,7 @@ def main():
         rev = hashlib.sha1(txt.encode()).hexdigest()[:8]
         index['packs'].append({'id': pid, 'file': f'packs/{pid}.json', 'deck': deck, 'title': title,
                                'source': source, 'count': len(cards), 'rev': rev})
+    (OUT / 'synonyme.json').write_text(json.dumps({'groups': sgroups}, ensure_ascii=False, indent=1), encoding='utf-8')
     (OUT / 'index.json').write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding='utf-8')
     print('wrote data/index.json +', len(packs), 'packs')
 

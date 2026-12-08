@@ -1,0 +1,1393 @@
+{
+ "pack": "synonyme-01",
+ "deck": "synonyme",
+ "title": "Synonyme finden",
+ "source": "calichino-v1.12.16",
+ "cards": [
+  {
+   "id": "s-das-heit-also",
+   "deck": "synonyme",
+   "term": "das heißt / also",
+   "meaning": "es decir · o sea",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[es decir]]",
+    "de": "[[das heißt / also]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "es-decir",
+    "prompt": "das heißt / also",
+    "fit": [
+     {
+      "t": "es decir",
+      "tag": "neutral, auch schriftlich"
+     },
+     {
+      "t": "o sea",
+      "tag": "locker, gesprochen"
+     }
+    ],
+    "wrong": [
+     "por ejemplo",
+     "sin embargo",
+     "en cambio"
+    ]
+   }
+  },
+  {
+   "id": "s-jetzt",
+   "deck": "synonyme",
+   "term": "jetzt",
+   "meaning": "ahora · ahorita",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[ahora]]",
+    "de": "[[jetzt]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "ahora",
+    "prompt": "jetzt",
+    "fit": [
+     {
+      "t": "ahora",
+      "tag": "neutral, jetzt sofort"
+     },
+     {
+      "t": "ahorita",
+      "tag": "locker, gesprochen, „gleich“ (oft später)"
+     }
+    ],
+    "wrong": [
+     "luego",
+     "ahí",
+     "la hora"
+    ]
+   }
+  },
+  {
+   "id": "s-fast-beinahe",
+   "deck": "synonyme",
+   "term": "fast, beinahe",
+   "meaning": "casi · por poco · ya mero",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[casi]]",
+    "de": "[[fast, beinahe]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "casi",
+    "prompt": "fast, beinahe",
+    "fit": [
+     {
+      "t": "casi",
+      "tag": "neutral"
+     },
+     {
+      "t": "por poco",
+      "tag": "neutral, knapp verfehlt"
+     },
+     {
+      "t": "ya mero",
+      "tag": "Caliche, locker, gesprochen"
+     }
+    ],
+    "wrong": [
+     "ya no",
+     "casa",
+     "poco a poco"
+    ]
+   }
+  },
+  {
+   "id": "s-sehr-vor-einem-adjektiv",
+   "deck": "synonyme",
+   "term": "sehr (vor einem Adjektiv)",
+   "meaning": "muy · bien",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[muy]]",
+    "de": "[[sehr (vor einem Adjektiv)]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "muy",
+    "prompt": "sehr (vor einem Adjektiv)",
+    "fit": [
+     {
+      "t": "muy",
+      "tag": "neutral, überall"
+     },
+     {
+      "t": "bien",
+      "tag": "Caliche, locker, vor Adjektiv"
+     }
+    ],
+    "wrong": [
+     "mucho",
+     "más",
+     "mal"
+    ]
+   }
+  },
+  {
+   "id": "s-lust-haben-auf",
+   "deck": "synonyme",
+   "term": "Lust haben auf",
+   "meaning": "tener ganas de · querer · me provoca",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[tener ganas de]]",
+    "de": "[[Lust haben auf]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "ganas",
+    "prompt": "Lust haben auf",
+    "fit": [
+     {
+      "t": "tener ganas de",
+      "tag": "neutral, sehr häufig"
+     },
+     {
+      "t": "querer",
+      "tag": "neutral, direkter („wollen“)"
+     },
+     {
+      "t": "me provoca",
+      "tag": "locker, gesprochen, Lateinamerika"
+     }
+    ],
+    "wrong": [
+     "tener hambre",
+     "tener razón"
+    ]
+   }
+  },
+  {
+   "id": "s-wutend-sauer",
+   "deck": "synonyme",
+   "term": "wütend, sauer",
+   "meaning": "enojado · bravo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[enojado]]",
+    "de": "[[wütend, sauer]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "enojo",
+    "prompt": "wütend, sauer",
+    "fit": [
+     {
+      "t": "enojado",
+      "tag": "neutral, überall"
+     },
+     {
+      "t": "bravo",
+      "tag": "locker, gesprochen"
+     }
+    ],
+    "wrong": [
+     "cansado",
+     "ocupado",
+     "enfermo"
+    ]
+   }
+  },
+  {
+   "id": "s-was-geht-wie-laufts",
+   "deck": "synonyme",
+   "term": "Was geht? / Wie läuft’s?",
+   "meaning": "¿qué tal? · ¿qué onda? · ¿cómo andas?",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[¿qué tal?]]",
+    "de": "[[Was geht? / Wie läuft’s?]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "onda",
+    "prompt": "Was geht? / Wie läuft’s?",
+    "fit": [
+     {
+      "t": "¿qué tal?",
+      "tag": "neutral, jedes Alter"
+     },
+     {
+      "t": "¿qué onda?",
+      "tag": "locker, jung, gesprochen"
+     },
+     {
+      "t": "¿cómo andas?",
+      "tag": "freundlich, gesprochen"
+     }
+    ],
+    "wrong": [
+     "¿qué hora es?",
+     "¿dónde estás?",
+     "¿cuánto cuesta?"
+    ]
+   }
+  },
+  {
+   "id": "s-geld",
+   "deck": "synonyme",
+   "term": "Geld",
+   "meaning": "dinero · pisto · plata",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[dinero]]",
+    "de": "[[Geld]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "dinero",
+    "prompt": "Geld",
+    "fit": [
+     {
+      "t": "dinero",
+      "tag": "neutral, offiziell"
+     },
+     {
+      "t": "pisto",
+      "tag": "Caliche, locker, gesprochen"
+     },
+     {
+      "t": "plata",
+      "tag": "Lateinamerika, locker"
+     }
+    ],
+    "wrong": [
+     "pista",
+     "moneda",
+     "precio"
+    ]
+   }
+  },
+  {
+   "id": "s-arbeit-job",
+   "deck": "synonyme",
+   "term": "Arbeit, Job",
+   "meaning": "trabajo · chamba · empleo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[trabajo]]",
+    "de": "[[Arbeit, Job]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "trabajo",
+    "prompt": "Arbeit, Job",
+    "fit": [
+     {
+      "t": "trabajo",
+      "tag": "neutral, offiziell"
+     },
+     {
+      "t": "chamba",
+      "tag": "Caliche, locker, gesprochen"
+     },
+     {
+      "t": "empleo",
+      "tag": "formell, Stelle/Anstellung"
+     }
+    ],
+    "wrong": [
+     "chambre",
+     "tarea",
+     "jefe"
+    ]
+   }
+  },
+  {
+   "id": "s-kind",
+   "deck": "synonyme",
+   "term": "Kind",
+   "meaning": "niño · cipote · bicho",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[niño]]",
+    "de": "[[Kind]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "nino",
+    "prompt": "Kind",
+    "fit": [
+     {
+      "t": "niño",
+      "tag": "neutral, überall"
+     },
+     {
+      "t": "cipote",
+      "tag": "Caliche, liebevoll, locker"
+     },
+     {
+      "t": "bicho",
+      "tag": "Caliche, locker, etwas frech"
+     }
+    ],
+    "wrong": [
+     "chele",
+     "tunco",
+     "chucho"
+    ]
+   }
+  },
+  {
+   "id": "s-freund-kumpel",
+   "deck": "synonyme",
+   "term": "Freund, Kumpel",
+   "meaning": "amigo · chero · compa",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[amigo]]",
+    "de": "[[Freund, Kumpel]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "amigo",
+    "prompt": "Freund, Kumpel",
+    "fit": [
+     {
+      "t": "amigo",
+      "tag": "neutral, überall"
+     },
+     {
+      "t": "chero",
+      "tag": "Caliche, jung, locker"
+     },
+     {
+      "t": "compa",
+      "tag": "Lateinamerika, locker, unter Freunden"
+     }
+    ],
+    "wrong": [
+     "chele",
+     "vecino",
+     "jefe"
+    ]
+   }
+  },
+  {
+   "id": "s-hubsch",
+   "deck": "synonyme",
+   "term": "hübsch",
+   "meaning": "bonito · lindo · chulo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[bonito]]",
+    "de": "[[hübsch]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "lindo",
+    "prompt": "hübsch",
+    "fit": [
+     {
+      "t": "bonito",
+      "tag": "neutral, überall"
+     },
+     {
+      "t": "lindo",
+      "tag": "Lateinamerika, warm, gesprochen"
+     },
+     {
+      "t": "chulo",
+      "tag": "Caliche, locker, „süß/hübsch“"
+     }
+    ],
+    "wrong": [
+     "grande",
+     "barato",
+     "bueno"
+    ]
+   }
+  },
+  {
+   "id": "s-toll-cool",
+   "deck": "synonyme",
+   "term": "toll, cool",
+   "meaning": "genial · chivo · chilero",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[genial]]",
+    "de": "[[toll, cool]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "chivo",
+    "prompt": "toll, cool",
+    "fit": [
+     {
+      "t": "genial",
+      "tag": "neutral, überall verstanden"
+     },
+     {
+      "t": "chivo",
+      "tag": "Caliche, jung, locker"
+     },
+     {
+      "t": "chilero",
+      "tag": "Caliche, jung, locker"
+     }
+    ],
+    "wrong": [
+     "chucho",
+     "chiste",
+     "tunco"
+    ]
+   }
+  },
+  {
+   "id": "s-okay-einverstanden",
+   "deck": "synonyme",
+   "term": "okay, einverstanden",
+   "meaning": "está bien · dale · va pues",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[está bien]]",
+    "de": "[[okay, einverstanden]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "okay",
+    "prompt": "okay, einverstanden",
+    "fit": [
+     {
+      "t": "está bien",
+      "tag": "neutral, überall"
+     },
+     {
+      "t": "dale",
+      "tag": "Lateinamerika, locker, Zustimmung"
+     },
+     {
+      "t": "va pues",
+      "tag": "Caliche, locker, gesprochen"
+     }
+    ],
+    "wrong": [
+     "está mal",
+     "ya veo",
+     "vaya"
+    ]
+   }
+  },
+  {
+   "id": "s-gern-geschehen",
+   "deck": "synonyme",
+   "term": "gern geschehen",
+   "meaning": "de nada · con mucho gusto · no hay por qué",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[de nada]]",
+    "de": "[[gern geschehen]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "de-nada",
+    "prompt": "gern geschehen",
+    "fit": [
+     {
+      "t": "de nada",
+      "tag": "neutral, Standard"
+     },
+     {
+      "t": "con mucho gusto",
+      "tag": "herzlich, höflich"
+     },
+     {
+      "t": "no hay por qué",
+      "tag": "etwas förmlicher"
+     }
+    ],
+    "wrong": [
+     "mucho gusto",
+     "muchas gracias",
+     "de verdad"
+    ]
+   }
+  },
+  {
+   "id": "s-wie-bitte",
+   "deck": "synonyme",
+   "term": "wie bitte?",
+   "meaning": "¿cómo? · ¿perdón? · ¿mande?",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[¿cómo?]]",
+    "de": "[[wie bitte?]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "mande",
+    "prompt": "wie bitte?",
+    "fit": [
+     {
+      "t": "¿cómo?",
+      "tag": "neutral, überall"
+     },
+     {
+      "t": "¿perdón?",
+      "tag": "höflich, neutral"
+     },
+     {
+      "t": "¿mande?",
+      "tag": "Caliche/Mexiko, freundlich-höflich"
+     }
+    ],
+    "wrong": [
+     "¿por qué?",
+     "¿quién?",
+     "¿cuándo?"
+    ]
+   }
+  },
+  {
+   "id": "s-vielleicht",
+   "deck": "synonyme",
+   "term": "vielleicht",
+   "meaning": "tal vez · quizás · a lo mejor",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[tal vez]]",
+    "de": "[[vielleicht]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "quiza",
+    "prompt": "vielleicht",
+    "fit": [
+     {
+      "t": "tal vez",
+      "tag": "neutral, überall"
+     },
+     {
+      "t": "quizás",
+      "tag": "neutral, auch schriftlich"
+     },
+     {
+      "t": "a lo mejor",
+      "tag": "locker, gesprochen"
+     }
+    ],
+    "wrong": [
+     "por si acaso",
+     "seguro",
+     "claro"
+    ]
+   }
+  },
+  {
+   "id": "s-endlich",
+   "deck": "synonyme",
+   "term": "endlich",
+   "meaning": "por fin · al fin · finalmente",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[por fin]]",
+    "de": "[[endlich]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "por-fin",
+    "prompt": "endlich",
+    "fit": [
+     {
+      "t": "por fin",
+      "tag": "neutral, erleichtert"
+     },
+     {
+      "t": "al fin",
+      "tag": "neutral, etwas knapper"
+     },
+     {
+      "t": "finalmente",
+      "tag": "formell, eher schriftlich"
+     }
+    ],
+    "wrong": [
+     "al final",
+     "por favor",
+     "fin de semana"
+    ]
+   }
+  },
+  {
+   "id": "s-plotzlich",
+   "deck": "synonyme",
+   "term": "plötzlich",
+   "meaning": "de repente · de pronto · de golpe",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[de repente]]",
+    "de": "[[plötzlich]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "de-repente",
+    "prompt": "plötzlich",
+    "fit": [
+     {
+      "t": "de repente",
+      "tag": "neutral, überall"
+     },
+     {
+      "t": "de pronto",
+      "tag": "neutral, gesprochen"
+     },
+     {
+      "t": "de golpe",
+      "tag": "betont abrupt, „schlagartig“"
+     }
+    ],
+    "wrong": [
+     "de nuevo",
+     "de vez en cuando",
+     "de todos modos"
+    ]
+   }
+  },
+  {
+   "id": "s-die-nase-voll-haben",
+   "deck": "synonyme",
+   "term": "die Nase voll haben",
+   "meaning": "estar harto de · estar hasta la coronilla",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[estar harto de]]",
+    "de": "[[die Nase voll haben]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "harto",
+    "prompt": "die Nase voll haben",
+    "fit": [
+     {
+      "t": "estar harto de",
+      "tag": "neutral, locker"
+     },
+     {
+      "t": "estar hasta la coronilla",
+      "tag": "Redewendung, stärker, locker"
+     }
+    ],
+    "wrong": [
+     "estar lleno",
+     "tener la nariz tapada"
+    ]
+   }
+  },
+  {
+   "id": "s-peinlich-sein",
+   "deck": "synonyme",
+   "term": "peinlich sein",
+   "meaning": "me da pena · me da vergüenza",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[me da pena]]",
+    "de": "[[peinlich sein]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "pena",
+    "prompt": "peinlich sein",
+    "fit": [
+     {
+      "t": "me da pena",
+      "tag": "Lateinamerika, gesprochen, auch „schüchtern“"
+     },
+     {
+      "t": "me da vergüenza",
+      "tag": "neutral, deutlicher „Scham“"
+     }
+    ],
+    "wrong": [
+     "me da miedo",
+     "me da risa",
+     "me da hambre"
+    ]
+   }
+  },
+  {
+   "id": "s-geizig",
+   "deck": "synonyme",
+   "term": "geizig",
+   "meaning": "tacaño · chucho · agarrado",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[tacaño]]",
+    "de": "[[geizig]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "tacano",
+    "prompt": "geizig",
+    "fit": [
+     {
+      "t": "tacaño",
+      "tag": "neutral, überall"
+     },
+     {
+      "t": "chucho",
+      "tag": "Caliche, locker, abwertend"
+     },
+     {
+      "t": "agarrado",
+      "tag": "Lateinamerika, locker, milder"
+     }
+    ],
+    "wrong": [
+     "pobre",
+     "rico",
+     "tonto"
+    ]
+   }
+  },
+  {
+   "id": "s-betrunken",
+   "deck": "synonyme",
+   "term": "betrunken",
+   "meaning": "borracho · bolo · ebrio",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[borracho]]",
+    "de": "[[betrunken]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "bolo",
+    "prompt": "betrunken",
+    "fit": [
+     {
+      "t": "borracho",
+      "tag": "neutral, überall"
+     },
+     {
+      "t": "bolo",
+      "tag": "Caliche, locker, scherzhaft"
+     },
+     {
+      "t": "ebrio",
+      "tag": "formell, schriftlich"
+     }
+    ],
+    "wrong": [
+     "bobo",
+     "borrado",
+     "cansado"
+    ]
+   }
+  },
+  {
+   "id": "s-so-tun-als-merke-man-nichts",
+   "deck": "synonyme",
+   "term": "so tun, als merke man nichts",
+   "meaning": "hacerse el loco · hacerse el tonto · hacerse el maje",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[hacerse el loco]]",
+    "de": "[[so tun, als merke man nichts]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "hacerse",
+    "prompt": "so tun, als merke man nichts",
+    "fit": [
+     {
+      "t": "hacerse el loco",
+      "tag": "locker, gesprochen"
+     },
+     {
+      "t": "hacerse el tonto",
+      "tag": "neutral, gesprochen"
+     },
+     {
+      "t": "hacerse el maje",
+      "tag": "Caliche, locker"
+     }
+    ],
+    "wrong": [
+     "hacerse daño",
+     "hacerse tarde",
+     "hacerse rico"
+    ]
+   }
+  },
+  {
+   "id": "s-geistesabwesend-sein",
+   "deck": "synonyme",
+   "term": "geistesabwesend sein",
+   "meaning": "estar en la luna · estar distraído · andar en las nubes",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[estar en la luna]]",
+    "de": "[[geistesabwesend sein]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "luna",
+    "prompt": "geistesabwesend sein",
+    "fit": [
+     {
+      "t": "estar en la luna",
+      "tag": "Redewendung, locker"
+     },
+     {
+      "t": "estar distraído",
+      "tag": "neutral, sachlich"
+     },
+     {
+      "t": "andar en las nubes",
+      "tag": "Redewendung, locker"
+     }
+    ],
+    "wrong": [
+     "estar en casa",
+     "estar en la mesa",
+     "estar en forma"
+    ]
+   }
+  },
+  {
+   "id": "s-erschopft",
+   "deck": "synonyme",
+   "term": "erschöpft",
+   "meaning": "estar cansado · estar rendido · estar agotado",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[estar cansado]]",
+    "de": "[[erschöpft]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "cansado",
+    "prompt": "erschöpft",
+    "fit": [
+     {
+      "t": "estar cansado",
+      "tag": "neutral, überall"
+     },
+     {
+      "t": "estar rendido",
+      "tag": "stärker, völlig erschöpft"
+     },
+     {
+      "t": "estar agotado",
+      "tag": "stärker, neutral-schriftlich"
+     }
+    ],
+    "wrong": [
+     "estar dormido",
+     "estar ocupado",
+     "estar enfermo"
+    ]
+   }
+  },
+  {
+   "id": "s-plaudern",
+   "deck": "synonyme",
+   "term": "plaudern",
+   "meaning": "platicar · conversar · charlar",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[platicar]]",
+    "de": "[[plaudern]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "platicar",
+    "prompt": "plaudern",
+    "fit": [
+     {
+      "t": "platicar",
+      "tag": "Mittelamerika/Mexiko, locker"
+     },
+     {
+      "t": "conversar",
+      "tag": "neutral, etwas gewählter"
+     },
+     {
+      "t": "charlar",
+      "tag": "gemütlich, locker"
+     }
+    ],
+    "wrong": [
+     "platillo",
+     "plantar",
+     "preguntar"
+    ]
+   }
+  },
+  {
+   "id": "s-schaffen-erreichen",
+   "deck": "synonyme",
+   "term": "schaffen, erreichen",
+   "meaning": "lograr · conseguir",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[lograr]]",
+    "de": "[[schaffen, erreichen]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "lograr",
+    "prompt": "schaffen, erreichen",
+    "fit": [
+     {
+      "t": "lograr",
+      "tag": "neutral, auch schriftlich"
+     },
+     {
+      "t": "conseguir",
+      "tag": "neutral, auch „besorgen“"
+     }
+    ],
+    "wrong": [
+     "luchar",
+     "ligar",
+     "lugar"
+    ]
+   }
+  },
+  {
+   "id": "s-ist-mir-egal",
+   "deck": "synonyme",
+   "term": "ist mir egal",
+   "meaning": "me da igual · no me importa · me vale",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[me da igual]]",
+    "de": "[[ist mir egal]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "igual",
+    "prompt": "ist mir egal",
+    "fit": [
+     {
+      "t": "me da igual",
+      "tag": "neutral, überall"
+     },
+     {
+      "t": "no me importa",
+      "tag": "neutral, etwas direkter"
+     },
+     {
+      "t": "me vale",
+      "tag": "Caliche, derb, locker"
+     }
+    ],
+    "wrong": [
+     "vale la pena",
+     "me duele",
+     "me falta"
+    ]
+   }
+  },
+  {
+   "id": "s-wie-schade",
+   "deck": "synonyme",
+   "term": "wie schade!",
+   "meaning": "¡qué lástima! · ¡qué pena!",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[¡qué lástima!]]",
+    "de": "[[wie schade!]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "pena-schade",
+    "prompt": "wie schade!",
+    "fit": [
+     {
+      "t": "¡qué lástima!",
+      "tag": "neutral, überall"
+     },
+     {
+      "t": "¡qué pena!",
+      "tag": "Lateinamerika, gesprochen, auch „peinlich“"
+     }
+    ],
+    "wrong": [
+     "¡qué bueno!",
+     "¡qué suerte!",
+     "¡qué rico!"
+    ]
+   }
+  },
+  {
+   "id": "s-hoffentlich-so-gott-will",
+   "deck": "synonyme",
+   "term": "hoffentlich, so Gott will",
+   "meaning": "ojalá · si Dios quiere · primero Dios",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[ojalá]]",
+    "de": "[[hoffentlich, so Gott will]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "ojala",
+    "prompt": "hoffentlich, so Gott will",
+    "fit": [
+     {
+      "t": "ojalá",
+      "tag": "neutral, überall"
+     },
+     {
+      "t": "si Dios quiere",
+      "tag": "gläubig, auch ältere Leute"
+     },
+     {
+      "t": "primero Dios",
+      "tag": "Caliche, gläubig, locker"
+     }
+    ],
+    "wrong": [
+     "gracias a Dios",
+     "ay Dios mío",
+     "por Dios"
+    ]
+   }
+  },
+  {
+   "id": "s-feier-party",
+   "deck": "synonyme",
+   "term": "Feier, Party",
+   "meaning": "la fiesta · la parranda · la cherada",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[la fiesta]]",
+    "de": "[[Feier, Party]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "fiesta",
+    "prompt": "Feier, Party",
+    "fit": [
+     {
+      "t": "la fiesta",
+      "tag": "neutral, überall"
+     },
+     {
+      "t": "la parranda",
+      "tag": "locker, Feiern mit Trinken"
+     },
+     {
+      "t": "la cherada",
+      "tag": "Caliche, unter Freunden"
+     }
+    ],
+    "wrong": [
+     "la parada",
+     "la cena",
+     "la merienda"
+    ]
+   }
+  },
+  {
+   "id": "s-schnaps",
+   "deck": "synonyme",
+   "term": "Schnaps",
+   "meaning": "el aguardiente · el guaro · el trago",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "synonym",
+   "passiveOnly": true,
+   "anchor": {
+    "es": "[[el aguardiente]]",
+    "de": "[[Schnaps]]"
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "syn": {
+    "group": "guaro",
+    "prompt": "Schnaps",
+    "fit": [
+     {
+      "t": "el aguardiente",
+      "tag": "neutral, offiziell"
+     },
+     {
+      "t": "el guaro",
+      "tag": "Caliche, locker"
+     },
+     {
+      "t": "el trago",
+      "tag": "gesprochen, jedes Getränk mit Alkohol"
+     }
+    ],
+    "wrong": [
+     "el agua",
+     "el aguacate",
+     "el atol"
+    ]
+   }
+  }
+ ]
+}

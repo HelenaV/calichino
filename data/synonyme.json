@@ -1,0 +1,715 @@
+{
+ "groups": [
+  {
+   "id": "es-decir",
+   "de": "das heißt, also",
+   "members": [
+    {
+     "form": "es decir",
+     "tag": "neutral, auch schriftlich",
+     "card": "t-es-decir"
+    },
+    {
+     "form": "o sea",
+     "tag": "locker, gesprochen",
+     "card": "t-o-sea"
+    }
+   ]
+  },
+  {
+   "id": "ahora",
+   "de": "jetzt, gleich",
+   "members": [
+    {
+     "form": "ahora",
+     "tag": "neutral, jetzt sofort",
+     "card": null
+    },
+    {
+     "form": "ahorita",
+     "tag": "locker, gesprochen, „gleich“ (oft später)",
+     "card": "c-ahorita"
+    }
+   ]
+  },
+  {
+   "id": "casi",
+   "de": "fast, beinahe",
+   "members": [
+    {
+     "form": "casi",
+     "tag": "neutral",
+     "card": null
+    },
+    {
+     "form": "por poco",
+     "tag": "neutral, knapp verfehlt",
+     "card": null
+    },
+    {
+     "form": "ya mero",
+     "tag": "Caliche, locker, gesprochen",
+     "card": "c-ya-mero"
+    }
+   ]
+  },
+  {
+   "id": "muy",
+   "de": "sehr",
+   "members": [
+    {
+     "form": "muy",
+     "tag": "neutral, überall",
+     "card": null
+    },
+    {
+     "form": "bien",
+     "tag": "Caliche, locker, vor Adjektiv",
+     "card": "t-ser-bien-vivo"
+    }
+   ]
+  },
+  {
+   "id": "ganas",
+   "de": "Lust haben auf",
+   "members": [
+    {
+     "form": "tener ganas de",
+     "tag": "neutral, sehr häufig",
+     "card": "e-tener-ganas-de"
+    },
+    {
+     "form": "querer",
+     "tag": "neutral, direkter („wollen“)",
+     "card": null
+    },
+    {
+     "form": "me provoca",
+     "tag": "locker, gesprochen, Lateinamerika",
+     "card": null
+    }
+   ]
+  },
+  {
+   "id": "enojo",
+   "de": "wütend, sauer",
+   "members": [
+    {
+     "form": "enojado",
+     "tag": "neutral, überall",
+     "card": null
+    },
+    {
+     "form": "bravo",
+     "tag": "locker, gesprochen",
+     "card": null
+    },
+    {
+     "form": "enojón",
+     "tag": "schnell wütend, Charakterzug",
+     "card": null
+    }
+   ]
+  },
+  {
+   "id": "onda",
+   "de": "Was geht? / Wie läuft’s?",
+   "members": [
+    {
+     "form": "¿qué tal?",
+     "tag": "neutral, jedes Alter",
+     "card": null
+    },
+    {
+     "form": "¿qué onda?",
+     "tag": "locker, jung, gesprochen",
+     "card": "c-que-onda"
+    },
+    {
+     "form": "¿cómo andas?",
+     "tag": "freundlich, gesprochen",
+     "card": null
+    }
+   ]
+  },
+  {
+   "id": "dinero",
+   "de": "Geld",
+   "members": [
+    {
+     "form": "dinero",
+     "tag": "neutral, offiziell",
+     "card": null
+    },
+    {
+     "form": "pisto",
+     "tag": "Caliche, locker, gesprochen",
+     "card": "c-pisto"
+    },
+    {
+     "form": "plata",
+     "tag": "Lateinamerika, locker",
+     "card": null
+    }
+   ]
+  },
+  {
+   "id": "trabajo",
+   "de": "Arbeit, Job",
+   "members": [
+    {
+     "form": "trabajo",
+     "tag": "neutral, offiziell",
+     "card": "t-el-trabajo"
+    },
+    {
+     "form": "chamba",
+     "tag": "Caliche, locker, gesprochen",
+     "card": "c-chamba"
+    },
+    {
+     "form": "empleo",
+     "tag": "formell, Stelle/Anstellung",
+     "card": null
+    }
+   ]
+  },
+  {
+   "id": "nino",
+   "de": "Kind",
+   "members": [
+    {
+     "form": "niño",
+     "tag": "neutral, überall",
+     "card": null
+    },
+    {
+     "form": "cipote",
+     "tag": "Caliche, liebevoll, locker",
+     "card": "c-cipote"
+    },
+    {
+     "form": "bicho",
+     "tag": "Caliche, locker, etwas frech",
+     "card": "c-bicho"
+    }
+   ]
+  },
+  {
+   "id": "amigo",
+   "de": "Freund, Kumpel",
+   "members": [
+    {
+     "form": "amigo",
+     "tag": "neutral, überall",
+     "card": "t-el-amigo"
+    },
+    {
+     "form": "chero",
+     "tag": "Caliche, jung, locker",
+     "card": "c-chero"
+    },
+    {
+     "form": "compa",
+     "tag": "Lateinamerika, locker, unter Freunden",
+     "card": null
+    }
+   ]
+  },
+  {
+   "id": "lindo",
+   "de": "hübsch, schön",
+   "members": [
+    {
+     "form": "bonito",
+     "tag": "neutral, überall",
+     "card": null
+    },
+    {
+     "form": "lindo",
+     "tag": "Lateinamerika, warm, gesprochen",
+     "card": null
+    },
+    {
+     "form": "chulo",
+     "tag": "Caliche, locker, „süß/hübsch“",
+     "card": "c-que-chulo"
+    }
+   ]
+  },
+  {
+   "id": "chivo",
+   "de": "toll, cool",
+   "members": [
+    {
+     "form": "genial",
+     "tag": "neutral, überall verstanden",
+     "card": null
+    },
+    {
+     "form": "chivo",
+     "tag": "Caliche, jung, locker",
+     "card": "c-chivo"
+    },
+    {
+     "form": "chilero",
+     "tag": "Caliche, jung, locker",
+     "card": null
+    }
+   ]
+  },
+  {
+   "id": "okay",
+   "de": "okay, einverstanden",
+   "members": [
+    {
+     "form": "está bien",
+     "tag": "neutral, überall",
+     "card": "t-esta-bien"
+    },
+    {
+     "form": "dale",
+     "tag": "Lateinamerika, locker, Zustimmung",
+     "card": "c-dale"
+    },
+    {
+     "form": "va pues",
+     "tag": "Caliche, locker, gesprochen",
+     "card": "c-va-pues"
+    },
+    {
+     "form": "de acuerdo",
+     "tag": "etwas förmlicher",
+     "card": null
+    }
+   ]
+  },
+  {
+   "id": "de-nada",
+   "de": "gern geschehen",
+   "members": [
+    {
+     "form": "de nada",
+     "tag": "neutral, Standard",
+     "card": "t-de-nada"
+    },
+    {
+     "form": "con mucho gusto",
+     "tag": "herzlich, höflich",
+     "card": "c-con-mucho-gusto"
+    },
+    {
+     "form": "no hay por qué",
+     "tag": "etwas förmlicher",
+     "card": "t-no-hay-por-que"
+    }
+   ]
+  },
+  {
+   "id": "mande",
+   "de": "wie bitte?",
+   "members": [
+    {
+     "form": "¿cómo?",
+     "tag": "neutral, überall",
+     "card": null
+    },
+    {
+     "form": "¿perdón?",
+     "tag": "höflich, neutral",
+     "card": null
+    },
+    {
+     "form": "¿mande?",
+     "tag": "Caliche/Mexiko, freundlich-höflich",
+     "card": "c-mande"
+    }
+   ]
+  },
+  {
+   "id": "quiza",
+   "de": "vielleicht",
+   "members": [
+    {
+     "form": "tal vez",
+     "tag": "neutral, überall",
+     "card": null
+    },
+    {
+     "form": "quizás",
+     "tag": "neutral, auch schriftlich",
+     "card": null
+    },
+    {
+     "form": "a lo mejor",
+     "tag": "locker, gesprochen",
+     "card": "e-a-lo-mejor"
+    }
+   ]
+  },
+  {
+   "id": "por-fin",
+   "de": "endlich",
+   "members": [
+    {
+     "form": "por fin",
+     "tag": "neutral, erleichtert",
+     "card": "e-por-fin"
+    },
+    {
+     "form": "al fin",
+     "tag": "neutral, etwas knapper",
+     "card": null
+    },
+    {
+     "form": "finalmente",
+     "tag": "formell, eher schriftlich",
+     "card": null
+    }
+   ]
+  },
+  {
+   "id": "de-repente",
+   "de": "plötzlich",
+   "members": [
+    {
+     "form": "de repente",
+     "tag": "neutral, überall",
+     "card": "e-de-repente"
+    },
+    {
+     "form": "de pronto",
+     "tag": "neutral, gesprochen",
+     "card": null
+    },
+    {
+     "form": "de golpe",
+     "tag": "betont abrupt, „schlagartig“",
+     "card": "t-de-golpe"
+    }
+   ]
+  },
+  {
+   "id": "harto",
+   "de": "die Nase voll haben",
+   "members": [
+    {
+     "form": "estar harto de",
+     "tag": "neutral, locker",
+     "card": "e-estar-harto-de"
+    },
+    {
+     "form": "estar hasta la coronilla",
+     "tag": "Redewendung, stärker, locker",
+     "card": "e-estar-hasta-la-coronilla"
+    }
+   ]
+  },
+  {
+   "id": "pena",
+   "de": "peinlich sein",
+   "members": [
+    {
+     "form": "me da pena",
+     "tag": "Lateinamerika, gesprochen, auch „schüchtern“",
+     "card": "w-me-da-pena"
+    },
+    {
+     "form": "me da vergüenza",
+     "tag": "neutral, deutlicher „Scham“",
+     "card": "t-dar-verguenza"
+    }
+   ]
+  },
+  {
+   "id": "tacano",
+   "de": "geizig",
+   "members": [
+    {
+     "form": "tacaño",
+     "tag": "neutral, überall",
+     "card": "t-tacano"
+    },
+    {
+     "form": "chucho",
+     "tag": "Caliche, locker, abwertend",
+     "card": "c-ser-chucho"
+    },
+    {
+     "form": "agarrado",
+     "tag": "Lateinamerika, locker, milder",
+     "card": null
+    }
+   ]
+  },
+  {
+   "id": "bolo",
+   "de": "betrunken",
+   "members": [
+    {
+     "form": "borracho",
+     "tag": "neutral, überall",
+     "card": null
+    },
+    {
+     "form": "bolo",
+     "tag": "Caliche, locker, scherzhaft",
+     "card": "c-bolo"
+    },
+    {
+     "form": "ebrio",
+     "tag": "formell, schriftlich",
+     "card": null
+    }
+   ]
+  },
+  {
+   "id": "hacerse",
+   "de": "so tun, als merke man nichts",
+   "members": [
+    {
+     "form": "hacerse el loco",
+     "tag": "locker, gesprochen",
+     "card": "e-hacerse-el-loco"
+    },
+    {
+     "form": "hacerse el tonto",
+     "tag": "neutral, gesprochen",
+     "card": null
+    },
+    {
+     "form": "hacerse el maje",
+     "tag": "Caliche, locker",
+     "card": "c-hacerse-el-maje"
+    }
+   ]
+  },
+  {
+   "id": "luna",
+   "de": "geistesabwesend sein",
+   "members": [
+    {
+     "form": "estar en la luna",
+     "tag": "Redewendung, locker",
+     "card": "e-estar-en-la-luna"
+    },
+    {
+     "form": "estar distraído",
+     "tag": "neutral, sachlich",
+     "card": null
+    },
+    {
+     "form": "andar en las nubes",
+     "tag": "Redewendung, locker",
+     "card": null
+    }
+   ]
+  },
+  {
+   "id": "cansado",
+   "de": "erschöpft",
+   "members": [
+    {
+     "form": "estar cansado",
+     "tag": "neutral, überall",
+     "card": null
+    },
+    {
+     "form": "estar rendido",
+     "tag": "stärker, völlig erschöpft",
+     "card": "t-estar-rendido"
+    },
+    {
+     "form": "estar agotado",
+     "tag": "stärker, neutral-schriftlich",
+     "card": null
+    }
+   ]
+  },
+  {
+   "id": "platicar",
+   "de": "plaudern",
+   "members": [
+    {
+     "form": "platicar",
+     "tag": "Mittelamerika/Mexiko, locker",
+     "card": "t-platicar"
+    },
+    {
+     "form": "conversar",
+     "tag": "neutral, etwas gewählter",
+     "card": null
+    },
+    {
+     "form": "charlar",
+     "tag": "gemütlich, locker",
+     "card": null
+    }
+   ]
+  },
+  {
+   "id": "chumpa",
+   "de": "Jacke",
+   "members": [
+    {
+     "form": "la chumpa",
+     "tag": "Caliche (El Salvador/Guatemala), Alltag",
+     "card": "c-la-chumpa"
+    },
+    {
+     "form": "la chaqueta",
+     "tag": "neutral, überall",
+     "card": null
+    }
+   ]
+  },
+  {
+   "id": "lograr",
+   "de": "schaffen, erreichen",
+   "members": [
+    {
+     "form": "conseguir",
+     "tag": "neutral, auch „besorgen“",
+     "card": "t-conseguir"
+    },
+    {
+     "form": "lograr",
+     "tag": "neutral, auch schriftlich",
+     "card": "w-lograr"
+    }
+   ]
+  },
+  {
+   "id": "igual",
+   "de": "egal sein",
+   "members": [
+    {
+     "form": "me da igual",
+     "tag": "neutral, überall",
+     "card": "e-dar-igual"
+    },
+    {
+     "form": "no me importa",
+     "tag": "neutral, etwas direkter",
+     "card": null
+    },
+    {
+     "form": "me vale",
+     "tag": "Caliche, derb, locker",
+     "card": "c-me-vale"
+    }
+   ]
+  },
+  {
+   "id": "pena-schade",
+   "de": "schade",
+   "members": [
+    {
+     "form": "¡qué lástima!",
+     "tag": "neutral, überall",
+     "card": "t-una-lastima"
+    },
+    {
+     "form": "¡qué pena!",
+     "tag": "Lateinamerika, gesprochen, auch „peinlich“",
+     "card": "e-que-pena"
+    }
+   ]
+  },
+  {
+   "id": "ojala",
+   "de": "hoffentlich, so Gott will",
+   "members": [
+    {
+     "form": "ojalá",
+     "tag": "neutral, überall",
+     "card": "t-ojala"
+    },
+    {
+     "form": "si Dios quiere",
+     "tag": "gläubig, auch ältere Leute",
+     "card": null
+    },
+    {
+     "form": "primero Dios",
+     "tag": "Caliche, gläubig, locker",
+     "card": "c-primero-dios"
+    }
+   ]
+  },
+  {
+   "id": "bus",
+   "de": "Bus",
+   "members": [
+    {
+     "form": "el autobús",
+     "tag": "neutral, offiziell",
+     "card": "t-el-autobus"
+    },
+    {
+     "form": "el bus",
+     "tag": "gesprochen, kürzer",
+     "card": null
+    }
+   ]
+  },
+  {
+   "id": "fiesta",
+   "de": "Feier, Party",
+   "members": [
+    {
+     "form": "la fiesta",
+     "tag": "neutral, überall",
+     "card": null
+    },
+    {
+     "form": "la parranda",
+     "tag": "locker, Feiern mit Trinken",
+     "card": "t-una-parranda"
+    },
+    {
+     "form": "la cherada",
+     "tag": "Caliche, unter Freunden",
+     "card": "c-la-cherada"
+    }
+   ]
+  },
+  {
+   "id": "guaro",
+   "de": "Schnaps",
+   "members": [
+    {
+     "form": "el aguardiente",
+     "tag": "neutral, offiziell",
+     "card": null
+    },
+    {
+     "form": "el guaro",
+     "tag": "Caliche, locker",
+     "card": "c-el-guaro"
+    },
+    {
+     "form": "el trago",
+     "tag": "gesprochen, jedes Getränk mit Alkohol",
+     "card": null
+    }
+   ]
+  },
+  {
+   "id": "caites",
+   "de": "Sandalen",
+   "members": [
+    {
+     "form": "las sandalias",
+     "tag": "neutral, überall",
+     "card": null
+    },
+    {
+     "form": "los caites",
+     "tag": "Caliche, einfache Sandalen",
+     "card": "c-los-caites"
+    }
+   ]
+  }
+ ]
+}

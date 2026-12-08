@@ -332,6 +332,7 @@ def load_cards():
     for p in sorted(PACKS.glob('*.json')):
         data = json.loads(p.read_text())
         for c in data.get('cards') or []:
+            if c.get('kind') == 'synonym': continue   # v1.12.16: checked in synonym.test.mjs (tiles, not 4 options)
             c['_pack'] = p.name
             cards.append(c)
     return cards

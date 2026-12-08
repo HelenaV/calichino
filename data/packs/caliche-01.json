@@ -92,7 +92,12 @@
    },
    "themes": [
     "cheros"
-   ]
+   ],
+   "sib": {
+    "form": "genial",
+    "tag": "neutral, überall verstanden",
+    "group": "chivo"
+   }
   },
   {
    "deck": "caliche",
@@ -138,7 +143,12 @@
    "themes": [
     "infancia",
     "familia"
-   ]
+   ],
+   "sib": {
+    "form": "niño",
+    "tag": "neutral, überall",
+    "group": "nino"
+   }
   },
   {
    "deck": "caliche",
@@ -183,7 +193,12 @@
    },
    "themes": [
     "infancia"
-   ]
+   ],
+   "sib": {
+    "form": "niño",
+    "tag": "neutral, überall",
+    "group": "nino"
+   }
   },
   {
    "deck": "caliche",
@@ -225,6 +240,11 @@
      "wrong": "Schulden",
      "wrong2": "Mist"
     }
+   },
+   "sib": {
+    "form": "dinero",
+    "tag": "neutral, offiziell",
+    "group": "dinero"
    }
   },
   {
@@ -270,7 +290,12 @@
    },
    "themes": [
     "cheros"
-   ]
+   ],
+   "sib": {
+    "form": "amigo",
+    "tag": "neutral, überall",
+    "group": "amigo"
+   }
   },
   {
    "deck": "caliche",
@@ -315,7 +340,12 @@
    },
    "themes": [
     "cheros"
-   ]
+   ],
+   "sib": {
+    "form": "¿qué tal?",
+    "tag": "neutral, jedes Alter",
+    "group": "onda"
+   }
   },
   {
    "deck": "caliche",
@@ -360,7 +390,12 @@
    },
    "themes": [
     "cheros"
-   ]
+   ],
+   "sib": {
+    "form": "está bien",
+    "tag": "neutral, überall",
+    "group": "okay"
+   }
   },
   {
    "deck": "caliche",
@@ -585,7 +620,12 @@
    },
    "themes": [
     "tiempo"
-   ]
+   ],
+   "sib": {
+    "form": "ahora",
+    "tag": "neutral, jetzt sofort",
+    "group": "ahora"
+   }
   },
   {
    "deck": "caliche",
@@ -629,7 +669,12 @@
    },
    "themes": [
     "cheros"
-   ]
+   ],
+   "sib": {
+    "form": "está bien",
+    "tag": "neutral, überall",
+    "group": "okay"
+   }
   },
   {
    "deck": "caliche",
@@ -674,7 +719,12 @@
    },
    "themes": [
     "preguntar"
-   ]
+   ],
+   "sib": {
+    "form": "¿cómo?",
+    "tag": "neutral, überall",
+    "group": "mande"
+   }
   },
   {
    "deck": "caliche",
@@ -1101,6 +1151,11 @@
      "wrong": "stellt sich mutig",
      "wrong2": "stellt sich lustig"
     }
+   },
+   "sib": {
+    "form": "hacerse el loco",
+    "tag": "locker, gesprochen",
+    "group": "hacerse"
    }
   },
   {
@@ -1145,7 +1200,12 @@
    },
    "themes": [
     "planes"
-   ]
+   ],
+   "sib": {
+    "form": "trabajo",
+    "tag": "neutral, offiziell",
+    "group": "trabajo"
+   }
   },
   {
    "deck": "caliche",
@@ -1776,6 +1836,11 @@
      "wrong": "Wolldecke",
      "wrong2": "Taschenlampe"
     }
+   },
+   "sib": {
+    "form": "la chaqueta",
+    "tag": "neutral, überall",
+    "group": "chumpa"
    }
   },
   {
@@ -1818,6 +1883,11 @@
      "wrong": "Schuhe",
      "wrong2": "Flip-Flops"
     }
+   },
+   "sib": {
+    "form": "las sandalias",
+    "tag": "neutral, überall",
+    "group": "caites"
    }
   },
   {
@@ -1947,6 +2017,11 @@
      "wrong": "Wein",
      "wrong2": "Limo"
     }
+   },
+   "sib": {
+    "form": "el aguardiente",
+    "tag": "neutral, offiziell",
+    "group": "guaro"
    }
   },
   {
@@ -1989,6 +2064,11 @@
      "wrong": "verärgert",
      "wrong2": "durchnässt"
     }
+   },
+   "sib": {
+    "form": "borracho",
+    "tag": "neutral, überall",
+    "group": "bolo"
    }
   },
   {
@@ -2514,7 +2594,12 @@
    },
    "themes": [
     "deseos"
-   ]
+   ],
+   "sib": {
+    "form": "ojalá",
+    "tag": "neutral, überall",
+    "group": "ojala"
+   }
   },
   {
    "deck": "caliche",
@@ -2558,7 +2643,12 @@
    },
    "themes": [
     "deseos"
-   ]
+   ],
+   "sib": {
+    "form": "de nada",
+    "tag": "neutral, Standard",
+    "group": "de-nada"
+   }
   },
   {
    "deck": "caliche",
@@ -2603,7 +2693,12 @@
    "themes": [
     "tiempo",
     "bus"
-   ]
+   ],
+   "sib": {
+    "form": "casi",
+    "tag": "neutral",
+    "group": "casi"
+   }
   },
   {
    "deck": "caliche",
@@ -2691,7 +2786,12 @@
    },
    "themes": [
     "jardin"
-   ]
+   ],
+   "sib": {
+    "form": "bonito",
+    "tag": "neutral, überall",
+    "group": "lindo"
+   }
   },
   {
    "deck": "caliche",
@@ -3137,7 +3237,12 @@
    },
    "themes": [
     "chisme"
-   ]
+   ],
+   "sib": {
+    "form": "me da igual",
+    "tag": "neutral, überall",
+    "group": "igual"
+   }
   },
   {
    "deck": "caliche",
@@ -3441,7 +3546,12 @@
    },
    "themes": [
     "cheros"
-   ]
+   ],
+   "sib": {
+    "form": "la fiesta",
+    "tag": "neutral, überall",
+    "group": "fiesta"
+   }
   },
   {
    "deck": "caliche",
@@ -4065,6 +4175,11 @@
      "wrong": "Sei nicht so lieb",
      "wrong2": "Sei ein braver Hund"
     }
+   },
+   "sib": {
+    "form": "tacaño",
+    "tag": "neutral, überall",
+    "group": "tacano"
    }
   },
   {

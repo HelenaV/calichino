@@ -18,7 +18,7 @@
    "title": "Wortschatz B1/B2 – Alltag, Markt & Backen",
    "source": "calichino-v1",
    "count": 80,
-   "rev": "1331aa93"
+   "rev": "b77d4235"
   },
   {
    "id": "caliche-01",
@@ -27,7 +27,7 @@
    "title": "Caliche & lateinamerikanische Ausdrücke 1",
    "source": "calichino-v1",
    "count": 94,
-   "rev": "2f2c69b0"
+   "rev": "9e3f5a4a"
   },
   {
    "id": "wendungen-01",
@@ -36,7 +36,7 @@
    "title": "Alltagswendungen 1",
    "source": "calichino-v1.2",
    "count": 43,
-   "rev": "a0bd1beb"
+   "rev": "f76283bd"
   },
   {
    "id": "caliche-02",
@@ -54,7 +54,7 @@
    "title": "Alltagswendungen 2",
    "source": "calichino-v1.5",
    "count": 13,
-   "rev": "b98ee0de"
+   "rev": "4589a0f0"
   },
   {
    "id": "literatur-01",
@@ -153,7 +153,7 @@
    "title": "Thema: Gute Wünsche & Höflichkeit",
    "source": "calichino-v1.3",
    "count": 25,
-   "rev": "a9e58739"
+   "rev": "11d067fb"
   },
   {
    "id": "themen-preguntar",
@@ -198,7 +198,7 @@
    "title": "Thema: Beim Arzt",
    "source": "calichino-v1.5",
    "count": 17,
-   "rev": "aca7994e"
+   "rev": "157045cd"
   },
   {
    "id": "themen-bus",
@@ -207,7 +207,7 @@
    "title": "Thema: Unterwegs",
    "source": "calichino-v1.3",
    "count": 21,
-   "rev": "af7db03b"
+   "rev": "db986fde"
   },
   {
    "id": "themen-chisme",
@@ -234,7 +234,7 @@
    "title": "Thema: Mit Freunden",
    "source": "calichino-v1.5",
    "count": 6,
-   "rev": "0305af70"
+   "rev": "dd81adec"
   },
   {
    "id": "themen-planes",
@@ -243,7 +243,7 @@
    "title": "Thema: Arbeit & Pläne",
    "source": "calichino-v1.5",
    "count": 12,
-   "rev": "17df90f6"
+   "rev": "c6744ca3"
   },
   {
    "id": "themen-cuerdas",
@@ -270,7 +270,7 @@
    "title": "Thema: Ausbüxen & Durchzwängen",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "86f989b2"
+   "rev": "3cedaf8e"
   },
   {
    "id": "themen-llevar",
@@ -279,7 +279,7 @@
    "title": "Thema: Geben, Nehmen, Holen",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "40f5332b"
+   "rev": "3a246049"
   },
   {
    "id": "themen-poner",
@@ -306,7 +306,7 @@
    "title": "Thema: Strom & Technik",
    "source": "calichino-v1.5",
    "count": 29,
-   "rev": "8357378a"
+   "rev": "9cfd89c8"
   },
   {
    "id": "themen-casa",
@@ -333,7 +333,7 @@
    "title": "Thema: Satzverbinder",
    "source": "calichino-v1.5",
    "count": 28,
-   "rev": "fdb3e09c"
+   "rev": "6c88b083"
   },
   {
    "id": "themen-refranes",
@@ -360,7 +360,7 @@
    "title": "Thema: Kleine Sätze für jeden Tag",
    "source": "calichino-v1.5",
    "count": 27,
-   "rev": "1946bd29"
+   "rev": "94cc2cf5"
   },
   {
    "id": "themen-gente",
@@ -369,7 +369,7 @@
    "title": "Thema: Menschen & Charakter",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "36f25bfa"
+   "rev": "b707d562"
   },
   {
    "id": "themen-ropa",
@@ -459,7 +459,7 @@
    "title": "Thema: Gefühle genauer",
    "source": "calichino-v1.5",
    "count": 27,
-   "rev": "ea824840"
+   "rev": "493c5cb7"
   },
   {
    "id": "themen-familia",
@@ -496,6 +496,15 @@
    "source": "calichino-v1.5",
    "count": 30,
    "rev": "84322c13"
+  },
+  {
+   "id": "synonyme-01",
+   "file": "packs/synonyme-01.json",
+   "deck": "synonyme",
+   "title": "Synonyme finden",
+   "source": "calichino-v1.12.16",
+   "count": 33,
+   "rev": "9db36ee5"
   }
  ],
  "themes": [

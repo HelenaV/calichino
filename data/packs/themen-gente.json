@@ -427,7 +427,12 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "sib": {
+    "form": "conversar",
+    "tag": "neutral, etwas gewählter",
+    "group": "platicar"
+   }
   },
   {
    "deck": "themen",
@@ -469,7 +474,12 @@
    "themes": [
     "gente",
     "familia"
-   ]
+   ],
+   "sib": {
+    "form": "la fiesta",
+    "tag": "neutral, überall",
+    "group": "fiesta"
+   }
   },
   {
    "deck": "themen",
@@ -723,7 +733,12 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "sib": {
+    "form": "chucho",
+    "tag": "Caliche, locker, abwertend",
+    "group": "tacano"
+   }
   },
   {
    "deck": "themen",
