@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.12.14';
+const APP_VERSION = '1.12.15';
 const STORE_KEY = 'calichino.state.v1';
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
@@ -702,6 +702,7 @@ function setStage(id, side, stage, opts = {}) {
   stage = Math.max(1, Math.min(STEPS, stage));
   p.s = stage;
   let days = INTERVAL[stage];
+  if (opts.factor) days = Math.max(1, Math.round(days * opts.factor));   // v1.12.15: "Fast richtig" = half the interval
   if (opts.failed) days = 1;
   p.d = today() + days;
   if (p.seen == null) p.seen = today();
@@ -712,12 +713,12 @@ function setStage(id, side, stage, opts = {}) {
   }
   return p;
 }
-function rate(id, side, correct, errType) {
+function rate(id, side, correct, errType, opts) {
   const p = ensure(id, side);
   p.r = (p.r || 0) + 1;
   if (!correct) { p.l = (p.l || 0) + 1; if (errType === 'near') p.nm = (p.nm || 0) + 1; else p.cl = (p.cl || 0) + 1; }
   const s = p.s || 1;
-  if (correct) setStage(id, side, s + 1, { why: 'correct' }); else setStage(id, side, s - 1, { failed: true, why: 'wrong' });
+  if (correct) setStage(id, side, s + 1, Object.assign({ why: 'correct' }, opts || {})); else setStage(id, side, s - 1, { failed: true, why: 'wrong' });
   saveState();
 }
 function introduce(id, side, noCount) {      // first sight of a new unit
@@ -1001,7 +1002,9 @@ function renderReview(entry, isLive) {
     : `<div class="sentence">${hl(sent.de)}</div>` + esHTML(sent.es, 'sec filled');
   let mid = '';
   if (entry.mode === 'builder') {
-    mid = `<div class="build-line ${entry.verdict === 'correct' ? 'good' : 'bad'}">${esc(entry.pick || '')}</div>`;
+    mid = entry.verdict === 'almost' && entry.builtTokens
+      ? `<div class="build-line almost">${builtLineHTML(entry.builtTokens, entry.judge)}</div>`
+      : `<div class="build-line ${entry.verdict === 'correct' ? 'good' : 'bad'}">${esc(entry.pick || '')}</div>`;
   }
   let optsHtml = '';
   if (entry.mode !== 'flip') {
@@ -1018,7 +1021,7 @@ function renderReview(entry, isLive) {
     if (keep.length) optsHtml = `<div class="opts kept ${keep.length === 1 ? 'one' : keep.length === 3 ? 'three' : 'two'}">${keep.join('')}</div>`;
   }
   const ansInner = (dir === 'es_de' ? `<div class="sentence tr">${hl(sent.de)}</div>` : '') +
-    (entry.mode === 'builder' ? esHTML(sent.es, 'tr') : '') +
+    (entry.mode === 'builder' ? builderAnswerHTML(null, sent, entry.judge) : '') +
     explainHTML(card, sent);
   area.innerHTML = `<div class="card ${entry.mode === 'builder' ? 'build' : 'mc'} review">${topHTML(stage, isNew)}${VERDICT_SLOT}
     <div class="hero">${hero}</div>${mid}
@@ -1234,6 +1237,7 @@ function bindKnown(root, card, item) {
 const VERDICT_OK = '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="currentColor"/><path d="M13.5 24.5l7 7 14-15" fill="none" stroke="#14110f" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const VERDICT_NO = '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="4.5"/><path d="M16.5 16.5l15 15M31.5 16.5l-15 15" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/></svg>';
 function verdictHTML(kind) {
+  if (kind === 'almost') return `<div class="v almost">${VERDICT_OK}<span>Fast richtig!</span></div>`;
   if (kind === 'correct') return `<div class="v good">${VERDICT_OK}<span>Richtig</span></div>`;
   return `<div class="v ${kind === 'near' ? 'near' : 'bad'}">${VERDICT_NO}<span>${kind === 'near' ? 'Knapp daneben' : 'Falsch'}</span></div>`;
 }
@@ -1462,11 +1466,22 @@ function isGenuineNear(correct, pick, card) {
   return false;
 }
 
-function builderSentence(card, p) {
-  const all = [card.anchor].concat(card.alts || []);
-  const wc = x => plain(x.es).split(/\s+/).length;
-  const pick = all[((p && p.r) || 0) % all.length];
-  return wc(pick) <= 12 ? pick : all.slice().sort((a, b) => wc(a) - wc(b))[0];
+// v1.12.15: the sentence follows the level. Early reviews (Neu, steps 1-2) use the short sentences of the card;
+// from step 3 on (or step 2 on a hard card, rank 4-5) the builder takes the long B: sentences (6-10 tiles),
+// or - if a card has none - the sentence with the longest build target.
+function builderSentences(card) { return [card.anchor].concat(card.alts || [], card.build || []); }
+function builderLevel(card, stage) { return (stage || 1) + ((card.rank || 3) >= 4 ? 1 : 0); }
+function builderSentence(card, p, stage) {
+  const base = [card.anchor].concat(card.alts || []);
+  const len = x => builderParts(x).words.length;
+  const fit = base.filter(x => len(x) <= 12);
+  const short = fit.length ? fit : [base.slice().sort((a, b) => len(a) - len(b))[0]];
+  const r = (p && p.r) || 0;
+  if (builderLevel(card, stage) <= 2) return short[r % short.length];
+  if (card.build && card.build.length) return card.build[r % card.build.length];
+  const mx = Math.max.apply(null, short.map(len));
+  const longest = short.filter(x => len(x) === mx);
+  return longest[r % longest.length];
 }
 // v1.12.13: the highlighted part of the sentence is exactly what has to be built.
 // Everything outside the highlight is shown as fixed text (normal spelling) around the tile slot.
@@ -1490,10 +1505,76 @@ function builderParts(sent) {
   const words = tgt.split(/\s+/).map(tileKey).filter(Boolean);
   return { pre: clean(pre), post: clean(post), open, close, words, target: tgt };
 }
+// v1.12.15: accepted versions of the built part. sent.v lists variants (replacement text of the highlight).
+function withTarget(sent, tgt) {
+  const es = String(sent.es), a = es.indexOf('[['), b = es.lastIndexOf(']]');
+  return { es: es.slice(0, a) + '[[' + tgt + ']]' + es.slice(b + 2) };
+}
+function plainSentence(sent) { return String(sent.es).replace(/\[\[|\]\]/g, ''); }
+function builderAccepted(sent) {
+  const out = [{ words: builderParts(sent).words, text: null }];
+  (sent.v || []).forEach(v => {
+    const w = builderParts(withTarget(sent, v)).words;
+    if (w.length && !out.some(o => o.words.length === w.length && o.words.every((x, i) => x === w[i]))) out.push({ words: w, text: v });
+  });
+  return out;
+}
+// Damerau-style distance on tiles: wrong, missing, extra tile or one adjacent swap each count 1
+function tokDist(a, b) {
+  const n = a.length, m = b.length, d = [];
+  for (let i = 0; i <= n; i++) { d.push([i]); }
+  for (let j = 1; j <= m; j++) d[0][j] = j;
+  for (let i = 1; i <= n; i++) for (let j = 1; j <= m; j++) {
+    const c = a[i - 1] === b[j - 1] ? 0 : 1;
+    d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + c);
+    if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+  }
+  return d[n][m];
+}
+// where is the one difference (distance 1)? kind: swap | wrong | extra | missing
+function nearSpot(a, t) {
+  if (a.length === t.length) {
+    let i = 0; while (i < a.length && a[i] === t[i]) i++;
+    if (i + 1 < a.length && a[i] === t[i + 1] && a[i + 1] === t[i] && a.slice(i + 2).join(' ') === t.slice(i + 2).join(' ')) return { spot: 'swap', marks: [i, i + 1], gap: -1 };
+    return { spot: 'wrong', marks: [i], gap: -1 };
+  }
+  if (a.length > t.length) { let i = 0; while (i < t.length && a[i] === t[i]) i++; return { spot: 'extra', marks: [i], gap: -1 }; }
+  let i = 0; while (i < a.length && a[i] === t[i]) i++;
+  return { spot: 'missing', marks: [], gap: i, word: t[i] };
+}
+const NEAR_MIN_TILES = 3;   // a 1- or 2-tile target has no "almost": one wrong tile there is simply wrong
+function builderJudge(builtTokens, sent) {
+  const a = builtTokens.map(tileKey).filter(Boolean);
+  let best = null;
+  builderAccepted(sent).forEach(v => {
+    const dist = tokDist(a, v.words);
+    if (!best || dist < best.dist) best = { dist, v };
+  });
+  const t = best.v.words, via = best.v.text;
+  if (best.dist === 0) return { kind: 'correct', dist: 0, via, built: a };
+  if (best.dist === 1 && t.length >= NEAR_MIN_TILES) return Object.assign({ kind: 'almost', dist: 1, via, built: a }, nearSpot(a, t));
+  return { kind: 'wrong', dist: best.dist, via, built: a };
+}
+function builtLineHTML(tokens, J) {
+  const marks = J && J.marks || [], gap = J && J.gap != null ? J.gap : -1;
+  let h = '';
+  const gapEl = '<span class="tile gap" aria-label="hier fehlt ein Wort"></span>';
+  tokens.forEach((t, i) => { if (i === gap) h += gapEl; h += `<span class="tile in${marks.includes(i) ? ' off' : ''}">${esc(t)}</span>`; });
+  if (gap === tokens.length) h += gapEl;
+  return h;
+}
+const NEAR_HINT = { swap: 'Diese zwei Wörter sind vertauscht', wrong: 'Dieses Wort passt nicht', extra: 'Dieses Wort ist zu viel', missing: 'Hier fehlt ein Wort' };
 function builderTiles(card, sent) {
   const parts = builderParts(sent);
   const words = parts.words;
-  const inTarget = new Set(words);
+  // every accepted version has to be buildable: the bank holds the most copies of each word any version needs
+  const need = words.slice();
+  builderAccepted(sent).slice(1).forEach(v => {
+    const have = {}; need.forEach(w => have[w] = (have[w] || 0) + 1);
+    const cnt = {}; v.words.forEach(w => { cnt[w] = (cnt[w] || 0) + 1; });
+    Object.keys(cnt).forEach(w => { for (let k = have[w] || 0; k < cnt[w]; k++) need.push(w); });
+  });
+  const inTarget = new Set(need);
   // no trap tile that merely repeats a word already shown as fixed context around the slot
   const inContext = new Set((parts.pre + ' ' + parts.post).split(/\s+/).map(tileKey).filter(Boolean));
   const extra = [];
@@ -1513,17 +1594,25 @@ function builderTiles(card, sent) {
     }
   }
   const distract = extra.slice(0, 4);
-  return { words, distract, parts, tiles: shuffle(words.map(t => ({ t, d: false })).concat(distract.map(t => ({ t, d: true })))) };
+  return { words, need, distract, parts, tiles: shuffle(need.map(t => ({ t, d: false })).concat(distract.map(t => ({ t, d: true })))) };
 }
 // normalized comparison: lowercase, no punctuation, same order; which tile copy was used does not matter
 function builderMatches(builtTokens, targetTokens) {
   const a = builtTokens.map(tileKey).filter(Boolean), b = targetTokens.map(tileKey).filter(Boolean);
   return a.length === b.length && a.every((x, i) => x === b[i]);
 }
+function builderAlsoHTML(sent, J) {
+  return J && J.via ? `<div class="also-ok">Auch richtig: <b>${esc(plainSentence(withTarget(sent, J.via)))}</b></div>` : '';
+}
+function builderAnswerHTML(card, sent, J) {
+  const hint = J && J.kind === 'almost' ? `<div class="near-hint">${NEAR_HINT[J.spot] || ''}</div>` : '';
+  return hint + esHTML(sent.es, 'tr') + builderAlsoHTML(sent, J) +
+    (card ? `<div class="term-line"><b>${esc(card.term)}</b> = ${esc(card.meaning)}</div>` : '');
+}
 function renderBuilder(card, item, stage) {
   curCard = card;
   const p = prog(card.id, item.side);
-  const sent = builderSentence(card, p);
+  const sent = builderSentence(card, p, stage);
   const { tiles, parts } = builderTiles(card, sent);
   const area = $('cardArea');
   const fixed = (s, cls) => s && s.trim() ? `<span class="bfixed ${cls}">${esc(s.trim())}</span>` : '';
@@ -1554,25 +1643,30 @@ function renderBuilder(card, item, stage) {
     const h = root.querySelector('.flip-hint'); if (h) h.remove();
     const builtTokens = picked.map(i => tiles[i].t);
     const built = builtTokens.join(' ');
-    const correct = builderMatches(builtTokens, parts.words);
+    const J = builderJudge(builtTokens, sent);
+    const correct = J.kind === 'correct', almost = J.kind === 'almost', ok = correct || almost;
     const st = session.stats;
-    if (correct) { st.right++; session.doneOk[unitKey(item)] = 1; } else st.wrong++;
-    if (item.kind === 'review') { rate(card.id, item.side, correct, 'clueless'); if (!correct) requeue(item, 0, 'practice'); }
-    else if (!correct) requeue(item, 0, 'practice');
+    if (ok) { st.right++; if (almost) st.almost = (st.almost || 0) + 1; session.doneOk[unitKey(item)] = 1; } else st.wrong++;
+    // "Fast richtig!" passes (step up, streak, round) but comes back sooner: half the interval of a clean answer
+    if (item.kind === 'review') { rate(card.id, item.side, ok, 'clueless', almost ? { factor: 0.5, why: 'almost' } : null); if (!ok) requeue(item, 0, 'practice'); }
+    else if (!ok) requeue(item, 0, 'practice');
+    const verdict = correct ? 'correct' : almost ? 'almost' : 'wrong';
     noteAnswer({ item, pos: session.pos, dir: 'de_es', stage, isNew: false, sent, mode: 'builder',
-      verdict: correct ? 'correct' : 'wrong', pick: built, correctText: parts.words.join(' ') });
+      verdict, pick: built, correctText: parts.words.join(' '), builtTokens, judge: J });
     logEvent('answer', {
       id: card.id, dir: 'DE→ES', cardType: 'Wendung',
       stage: STAGE_NAMES[stageOf(stage)] || 'Festigen',
       theme: themeLabel(card), kind: item.kind || '',
-      chosen: built, correct: parts.words.join(' '), ok: correct, near: false,
+      chosen: built, correct: parts.words.join(' '), ok, near: almost, verdict,
+      variant: J.via || '', tiles: parts.words.length,
       ms: answerMs(), mode: 'builder', attempts: 1, adds, removes
     });
-    root.querySelector('.verdict').innerHTML = verdictHTML(correct ? 'correct' : 'wrong');
-    line.classList.add(correct ? 'good' : 'bad');
+    root.querySelector('.verdict').innerHTML = verdictHTML(verdict);
+    line.classList.add(correct ? 'good' : almost ? 'almost' : 'bad');
+    if (almost) slot.innerHTML = builtLineHTML(builtTokens, J);
     bank.remove();
     const ans = root.querySelector('.answer');
-    ans.innerHTML = esHTML(sent.es, 'tr') + `<div class="term-line"><b>${esc(card.term)}</b> = ${esc(card.meaning)}</div>`;
+    ans.innerHTML = builderAnswerHTML(card, sent, J);
     ans.hidden = false;
     bindCard(root, card, sent);
     check.textContent = 'Weiter'; check.className = 'act-next'; check.disabled = false;
@@ -1800,7 +1894,7 @@ loadData().then(() => {
 
 // test hook
 window.__calichino = { get state() { return state; }, get cards() { return cards; }, get session() { return session; }, today, marksText, migrate, newUnits, newSessionUnits, activeReady, introduce, rate, reviewedToday, streak, themeOfDay, get themes() { return themes; }, startNewSession, startReviewSession,
-  startKonjSession, beginSession, reviewQueue, konjDue, konjNew, stageOf, setStage, builderTiles, builderParts, builderMatches, spellingVariants, INTERVAL, STEPS, dedupeQueue, goBack, goForward, isGenuineNear,
+  startKonjSession, beginSession, reviewQueue, konjDue, konjNew, stageOf, setStage, builderTiles, builderParts, builderMatches, builderSentence, builderSentences, builderJudge, builderAccepted, tokDist, withTarget, builderLevel, NEAR_MIN_TILES, spellingVariants, INTERVAL, STEPS, dedupeQueue, goBack, goForward, isGenuineNear,
   log: { event: logEvent, all: logAll, clear: logClearAll, exportPayload: exportLogPayload, localISO, ready: () => _logReady.then(logWaitIdle) },
   uncover: () => { const a = $("cardArea"); if (a && a._uncover) a._uncover(); } };
 })();

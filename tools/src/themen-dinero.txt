@@ -122,6 +122,7 @@ R: 2
 ES: en efectivo, por favor ; con tarjeta, por favor ; con cariño, por favor ; más tarde, por favor
 DE: bitte in bar ; bitte mit Karte ; bitte per Überweisung ; bitte später
 S: ¿Me lo puede pagar [[en efectivo, por favor]]? La terminal no está funcionando. || Können Sie [[bitte in bar]] zahlen? Das Kartengerät geht nicht.
+V: por favor, en efectivo
 S: En el mercado casi todo es [[en efectivo]]. || Auf dem Markt ist fast alles [[in bar]].
 S: Prefiero [[en efectivo]], así no pago comisión. || Ich zahle lieber [[bar]], dann zahle ich keine Gebühr.
 
@@ -130,7 +131,9 @@ R: 2
 ES: la tarjeta de débito ; la tarjeta de crédito ; la tarjeta de puntos ; la tarjeta de cliente
 DE: die Debitkarte ; die Kreditkarte ; die Guthabenkarte ; die Kundenkarte
 S: ¿Puedo pagar con [[la tarjeta de débito]]? || Kann ich mit [[der Debitkarte]] zahlen?
+V: tarjeta de débito
 S: En esta pulpería no aceptan [[la tarjeta de débito]], solo efectivo. || In diesem kleinen Laden nehmen sie [[die Debitkarte]] nicht, nur Bargeld.
+V: tarjeta de débito
 S: Saque [[la tarjeta de débito]] del monedero antes de la caja. || Holen Sie [[die Debitkarte]] vor der Kasse aus dem Portemonnaie.
 
 @ la tarjeta de crédito | die Kreditkarte
@@ -138,8 +141,10 @@ R: 2
 ES: la tarjeta de crédito ; la tarjeta de débito ; la tarjeta de puntos ; la tarjeta de cliente
 DE: die Kreditkarte ; die Debitkarte ; die Guthabenkarte ; die Kundenkarte
 S: Pagué con [[la tarjeta de crédito]] y lo voy a pagar en cuotas. || Ich habe mit [[der Kreditkarte]] bezahlt und zahle es in Raten.
+V: tarjeta de crédito
 S: No lleve tanta deuda en [[la tarjeta de crédito]]. || Machen Sie nicht so viele Schulden auf [[der Kreditkarte]].
 S: ¿Aceptan [[la tarjeta de crédito]] o solo débito? || Nehmen Sie [[die Kreditkarte]] oder nur Debit?
+V: tarjeta de crédito
 
 @ el banco | die Bank (Geldinstitut)
 R: 2
@@ -215,3 +220,5 @@ DE: Geld abheben ; Geld einzahlen ; Geld überweisen ; Geld ausgeben
 S: Tengo que [[sacar dinero]] antes de ir al mercado. || Ich muss [[Geld abheben]], bevor ich auf den Markt gehe.
 S: ¿Dónde se puede [[sacar dinero]] cerca de aquí? || Wo kann man hier in der Nähe [[Geld abheben]]?
 S: No pude [[sacar dinero]], el cajero estaba fuera de servicio. || Ich konnte kein [[Geld abheben]], der Automat war außer Betrieb.
+B: [[Tengo que sacar dinero antes de ir al mercado]]. || [[Ich muss Geld abheben, bevor ich auf den Markt gehe]].
+V: Antes de ir al mercado tengo que sacar dinero ; Yo tengo que sacar dinero antes de ir al mercado

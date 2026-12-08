@@ -55,16 +55,25 @@
    "kind": "wendung",
    "anchor": {
     "es": "Llueve y no hay clientes. [[¡Qué día más aburrido!]]",
-    "de": "Es regnet und es gibt keine Kunden. [[Was für ein langweiliger Tag!]]"
+    "de": "Es regnet und es gibt keine Kunden. [[Was für ein langweiliger Tag!]]",
+    "v": [
+     "¡Qué día tan aburrido!"
+    ]
    },
    "alts": [
     {
      "es": "Hoy está [[bien aburrido]], no pasa nada.",
-     "de": "Heute ist es [[total langweilig]], nichts los."
+     "de": "Heute ist es [[total langweilig]], nichts los.",
+     "v": [
+      "muy aburrido"
+     ]
     },
     {
      "es": "[[¡Qué película más aburrida!]]",
-     "de": "[[Was für ein langweiliger Film!]]"
+     "de": "[[Was für ein langweiliger Film!]]",
+     "v": [
+      "¡Qué película tan aburrida!"
+     ]
     }
    ],
    "note": "",
@@ -179,7 +188,10 @@
    "kind": "wendung",
    "anchor": {
     "es": "[[No es culpa de ella]], el pedido llegó tarde.",
-    "de": "[[Sie kann nichts dafür]], die Bestellung kam zu spät."
+    "de": "[[Sie kann nichts dafür]], die Bestellung kam zu spät.",
+    "v": [
+     "No es su culpa"
+    ]
    },
    "alts": [
     {
@@ -262,7 +274,10 @@
    "kind": "wendung",
    "anchor": {
     "es": "Tres días sin agua, [[¡es el colmo!]]",
-    "de": "Drei Tage ohne Wasser – [[das ist die Höhe!]]"
+    "de": "Drei Tage ohne Wasser – [[das ist die Höhe!]]",
+    "v": [
+     "¡esto es el colmo!"
+    ]
    },
    "alts": [
     {
@@ -271,7 +286,10 @@
     },
     {
      "es": "[[¡Esto es el colmo!]] Me cobraron dos veces.",
-     "de": "[[Das ist doch die Höhe!]] Sie haben mir zweimal berechnet."
+     "de": "[[Das ist doch die Höhe!]] Sie haben mir zweimal berechnet.",
+     "v": [
+      "¡Es el colmo!"
+     ]
     }
    ],
    "note": "Ursprünglich: was über den Rand eines vollen Gefäßes ragt.",
@@ -308,7 +326,10 @@
    "alts": [
     {
      "es": "[[Me alegro]] mucho por usted.",
-     "de": "[[Ich freue mich]] sehr für Sie."
+     "de": "[[Ich freue mich]] sehr für Sie.",
+     "v": [
+      "Yo me alegro"
+     ]
     },
     {
      "es": "[[Me da gusto]] que haya venido.",
@@ -349,7 +370,10 @@
    "alts": [
     {
      "es": "Gracias por ayudarme, [[es usted un sol]].",
-     "de": "Danke für die Hilfe, [[Sie sind ein Schatz]]."
+     "de": "Danke für die Hilfe, [[Sie sind ein Schatz]].",
+     "v": [
+      "usted es un sol"
+     ]
     },
     {
      "es": "Tu hija [[es un amor]].",
@@ -438,7 +462,10 @@
    "alts": [
     {
      "es": "Tu casa quedó [[bien galana]].",
-     "de": "Dein Haus ist [[richtig schick]] geworden."
+     "de": "Dein Haus ist [[richtig schick]] geworden.",
+     "v": [
+      "muy galana"
+     ]
     },
     {
      "es": "¿Cómo salió la fiesta? – [[Todo galán]].",
@@ -985,6 +1012,12 @@
     {
      "es": "[[Menos mal]], ya llegó el bus.",
      "de": "[[Zum Glück]], der Bus ist da."
+    }
+   ],
+   "build": [
+    {
+     "es": "[[Menos mal que trajo paraguas porque está lloviendo muy fuerte]].",
+     "de": "[[Zum Glück haben Sie einen Schirm mitgebracht, denn es regnet sehr stark]]."
     }
    ],
    "note": "",

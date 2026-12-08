@@ -301,7 +301,10 @@
    "kind": "wendung",
    "anchor": {
     "es": "[[Estoy resfriada]], tengo la nariz tapada.",
-    "de": "[[Ich bin erkältet]], meine Nase ist zu."
+    "de": "[[Ich bin erkältet]], meine Nase ist zu.",
+    "v": [
+     "Yo estoy resfriada"
+    ]
    },
    "alts": [
     {
@@ -311,6 +314,15 @@
     {
      "es": "No vengas si [[estás resfriado]].",
      "de": "Komm nicht, wenn du [[erkältet bist]]."
+    }
+   ],
+   "build": [
+    {
+     "es": "[[Estoy resfriada desde ayer y tengo la nariz tapada]].",
+     "de": "[[Ich bin seit gestern erkältet und meine Nase ist zu]].",
+     "v": [
+      "Desde ayer estoy resfriada y tengo la nariz tapada"
+     ]
     }
    ],
    "note": "",

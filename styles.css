@@ -2,7 +2,7 @@
 :root{
   --bg:#14110f; --bg2:#1d1916; --card:#241f1b; --line:#3a322b;
   --text:#f4ede4; --muted:#a89a8a; --amber:#ffb347; --orange:#ff8a3d;
-  --good:#9ccc65; --bad:#ef6b4f; --near:#ffcf6e;
+  --good:#9ccc65; --bad:#ef6b4f; --near:#ffcf6e; --almost:#ffb347;
   --sat:env(safe-area-inset-top); --sab:env(safe-area-inset-bottom);
   --sal:env(safe-area-inset-left); --sar:env(safe-area-inset-right);
 }
@@ -142,6 +142,11 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .tile.used{visibility:hidden}
 .build-line.good .tile{border-color:var(--good)}
 .build-line.bad .tile{border:1.5px dashed var(--bad);color:var(--muted)}
+.build-line.almost .tile{border-color:var(--almost)}
+.build-line .tile.off{border:2px solid var(--almost);background:rgba(255,179,71,.18);color:var(--text)}
+.build-line .tile.gap{display:inline-block;min-width:38px;min-height:36px;padding:0;border:2px dashed var(--almost);background:rgba(255,179,71,.08)}
+.near-hint{color:var(--almost);font-weight:700;font-size:15px;margin:0 0 6px}
+.also-ok{font-size:16px;margin:6px 0 2px;color:var(--muted)} .also-ok b{color:var(--text);font-weight:600}
 .act-check{background:var(--orange);color:#1a1009}
 .act-check:disabled{opacity:.4}
 .icons{display:flex;gap:4px}
@@ -152,7 +157,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .verdict{height:64px;flex:none;display:flex;align-items:center;justify-content:center}
 .v{display:flex;align-items:center;gap:10px;font-size:24px;font-weight:900;letter-spacing:.2px;animation:pop .28s cubic-bezier(.2,1.4,.4,1)}
 .v svg{width:56px;height:56px;flex:none}
-.v.good{color:var(--good)} .v.bad{color:var(--bad)} .v.near{color:var(--near)}
+.v.good{color:var(--good)} .v.bad{color:var(--bad)} .v.near{color:var(--near)} .v.almost{color:var(--almost)}
 @keyframes pop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
 @keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .hero{flex:none;display:flex;flex-direction:column}

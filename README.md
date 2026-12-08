@@ -134,7 +134,7 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 - Themenplanung für künftige Pakete: `tools/THEMEN-ROADMAP.md`.
 
 ## Quellen & Werkzeuge (`tools/`)
-- `tools/src/*.txt`: Kartenquellen. `@ Begriff | Bedeutung`, dann `ES:`/`DE:` (je 4 Optionen), `S:` (Satz ES || DE, Ziel in `[[ ]]`), `N:` Notiz, optional `Y:` Typ, `R:` Rang, `H:` Herleitung, `I:` Ton, `T:` Tags (`caliche`, `latam`, `derb`, `vulgär`, `passiv`). Dateien `literatur-*.txt` sind automatisch nur passiv.
+- `tools/src/*.txt`: Kartenquellen. `@ Begriff | Bedeutung`, dann `ES:`/`DE:` (je 4 Optionen), `S:` (Satz ES || DE, Ziel in `[[ ]]`), darunter optional `V:` (weitere richtige Fassungen des markierten Teils, mit `;` getrennt, ersetzen den Text zwischen `[[ ]]`) und `B:` (zusätzlicher langer Satz nur für den Satzbau, 6–10 Kacheln, ebenfalls mit `V:`), `N:` Notiz, optional `Y:` Typ, `R:` Rang, `H:` Herleitung, `I:` Ton, `T:` Tags (`caliche`, `latam`, `derb`, `vulgär`, `passiv`). Dateien `literatur-*.txt` sind automatisch nur passiv.
 - `python3 tools/build_packs.py` baut `data/` und prüft alles (mit `--check` nur prüfen). Themen und ihre Zuordnung stehen in `THEMES` im Skript.
 - `python3 tools/herleitungen.py` trägt die gepflegten Herleitungen (H:) in die Quellen ein.
 - `cd tools/tests && npm install && npm test`: Browsertests (puppeteer-core, lokales Chrome, `CHROME=` für einen anderen Pfad). `log.test.mjs` prüft das Nutzungs-Log.
@@ -143,6 +143,17 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
+
+## v1.12.15 – Nachsichtigerer Satzbau: Varianten, „Fast richtig!“, längere Sätze
+
+- **Neu (Evelyn, 8. Dez.):** Beim Satzbauen zählen jetzt mehrere natürliche Fassungen als richtig, und wer nur eine Kleinigkeit falsch macht, bekommt „Fast richtig!“ statt „Falsch“. Alles ist Daten plus feste Regeln, keine KI auf dem Handy.
+- **Varianten (`V:`):** Unter einem `S:`- oder `B:`-Satz stehen weitere richtige Fassungen des markierten Teils, z. B. `Acabo de verlo` zu `Lo acabo de ver`, `anda de mal humor` zu `está de mal humor`, `¡Qué día tan aburrido!` zu `¡Qué día más aburrido!`, optionales `yo`/`tú`, `por favor, en efectivo`, `muy` statt `bien`. `build_packs.py` prüft: keine Wiederholung einer Fassung, höchstens 3 Varianten, höchstens 2 neue Wörter gegenüber der Hauptfassung, höchstens 12 Kacheln, kein vos, gleiche Groß-/Kleinschreibung wie die Markierung. Die Kachelreihe enthält automatisch alle Wörter, die irgendeine Fassung braucht (Test: jede Variante ist aus den Kacheln baubar). Die Lösung zeigt die Hauptfassung; hat sie eine Variante gebaut, steht darunter „Auch richtig: …“.
+- **„Fast richtig!“:** Vergleich Wort für Wort (klein, ohne Satzzeichen) mit der nächsten erlaubten Fassung. Abstand genau 1 (eine falsche, fehlende oder überzählige Kachel, oder zwei Nachbarn vertauscht) ergibt „Fast richtig!“ in warmem Orange (kein Rot, kein Blau). Ihr Satz bleibt stehen, die abweichende Stelle ist orange markiert (fehlendes Wort: gestrichelte Lücke), darüber eine kurze Zeile („Hier fehlt ein Wort“ …), darunter der richtige Satz. Abstand 0 = Richtig, ab 2 = Falsch wie bisher. Bei Zielen mit nur 1–2 Kacheln gibt es kein „Fast richtig“ (dort wäre jeder Fehler „fast“).
+- **Planung:** „Fast richtig“ gilt als bestanden (Stufe +1, Runde und Serie zählen, kommt in dieser Sitzung nicht zurück, Statistik „richtig“), aber der nächste Abstand ist halb so lang wie bei einer sauberen Antwort (Stufe 3→4: 7 statt 14 Tage; mindestens 1 Tag). Es zählt nicht als Fehlversuch. Im Log: `verdict: almost`, `variant`.
+- **Wie Schwierigkeit beim Satzbau funktioniert (Befund):** Der Satzbau erscheint nur bei Wendungen in Wiederholungen auf Stufe 1–4 (Neu/Festigen); darüber sind es Umdreh-Karten. Bisher wählte er den Satz nur reihum nach Wiederholungszähler, nie nach Stufe; fast alle Bauziele waren 1–4 Kacheln lang (216 Sätze: 1, 544: 2, 414: 3, 197: 4, nur 19 mit 5 oder mehr).
+- **Länge jetzt nach Stufe:** Stufe 1–2 (bei schweren Karten, Rang 4–5, ab Stufe 2 schon die längere) nehmen die kurzen Sätze der Karte. Ab Stufe 3 gilt: hat die Karte einen langen `B:`-Satz, kommt der (6–10 Kacheln, ganze Satzteile); sonst der Satz mit dem längsten Bauziel. 22 neue lange Sätze auf vorhandenen Karten (Vokabeln und Wendungen aus dem Bestand, nur für den Satzbau; sie erscheinen nicht als Lückensatz).
+- **Tests:** neuer `tools/tests/forgiving.test.mjs` (in `npm test`): Varianten richtig, Fehlerarten falsche/fehlende/überzählige Kachel und Nachbartausch → „Fast richtig“ mit markierter Stelle, Abstand 2 → Falsch, kurze Ziele ohne „fast“, Planung (7 Tage statt 14, kein Fehlversuch, keine Wiederholung), Farbe nicht blau, Länge nach Stufe, jede Variante baubar, 10-Kacheln-Sätze ohne Scrollen, Pfeil zurück. `scan-builder.mjs` prüft jetzt kurze und lange Sätze, alle „Fast richtig“-Ergebnisse und alle „Auch richtig“-Ergebnisse bei 375×667 (Ergebnis: 0 Überläufe).
+- Einmalskript der Inhalte: `tools/content/add_variants_1_12_15.py`.
 
 ## v1.12.14 – Ganze Konjugationstabelle auf der Konjugations-Auflösung
 

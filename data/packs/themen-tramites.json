@@ -140,12 +140,18 @@
    "kind": "wendung",
    "anchor": {
     "es": "Buenos días. [[Esperamos se encuentre muy bien]].",
-    "de": "Guten Tag. [[Wir hoffen, es geht Ihnen gut]]."
+    "de": "Guten Tag. [[Wir hoffen, es geht Ihnen gut]].",
+    "v": [
+     "Esperamos que se encuentre muy bien"
+    ]
    },
    "alts": [
     {
      "es": "[[Espero que se encuentre bien]]. Le confirmo la cita para el lunes.",
-     "de": "[[Ich hoffe, es geht Ihnen gut]]. Ich bestätige Ihnen den Termin am Montag."
+     "de": "[[Ich hoffe, es geht Ihnen gut]]. Ich bestätige Ihnen den Termin am Montag.",
+     "v": [
+      "Espero se encuentre bien"
+     ]
     },
     {
      "es": "[[Esperamos que se encuentren bien]] en familia.",

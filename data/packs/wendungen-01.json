@@ -316,6 +316,15 @@
      "de": "[[Gib mir]] nicht [[die Schuld]], ich war's nicht."
     }
    ],
+   "build": [
+    {
+     "es": "[[Siempre me echa la culpa de todo lo que pasa]].",
+     "de": "[[Er gibt mir immer die Schuld an allem, was passiert]].",
+     "v": [
+      "Me echa siempre la culpa de todo lo que pasa"
+     ]
+    }
+   ],
    "note": "",
    "mc": {
     "de_es": {
@@ -387,12 +396,18 @@
    "kind": "wendung",
    "anchor": {
     "es": "Hablamos con el dueño, pero [[seguimos en las mismas]].",
-    "de": "Wir haben mit dem Besitzer gesprochen, aber [[wir sind keinen Schritt weiter]]."
+    "de": "Wir haben mit dem Besitzer gesprochen, aber [[wir sind keinen Schritt weiter]].",
+    "v": [
+     "estamos en las mismas"
+    ]
    },
    "alts": [
     {
      "es": "Pasó un mes y [[estamos en las mismas]].",
-     "de": "Ein Monat ist vergangen und [[wir sind genauso weit wie vorher]]."
+     "de": "Ein Monat ist vergangen und [[wir sind genauso weit wie vorher]].",
+     "v": [
+      "seguimos en las mismas"
+     ]
     },
     {
      "es": "Si no cambias nada, vas a [[estar en las mismas]].",
@@ -550,7 +565,10 @@
    "kind": "wendung",
    "anchor": {
     "es": "[[Tengo ganas de]] una sopa de gallina.",
-    "de": "[[Ich habe Lust auf]] eine Hühnersuppe."
+    "de": "[[Ich habe Lust auf]] eine Hühnersuppe.",
+    "v": [
+     "Yo tengo ganas de"
+    ]
    },
    "alts": [
     {
@@ -559,7 +577,19 @@
     },
     {
      "es": "¿[[Tienes ganas de]] ir a la playa el domingo?",
-     "de": "[[Hast]] du [[Lust]], am Sonntag an den Strand zu fahren?"
+     "de": "[[Hast]] du [[Lust]], am Sonntag an den Strand zu fahren?",
+     "v": [
+      "Tú tienes ganas de"
+     ]
+    }
+   ],
+   "build": [
+    {
+     "es": "Con este frío [[tengo ganas de comer una sopa de gallina]].",
+     "de": "Bei dieser Kälte [[habe ich Lust, eine Hühnersuppe zu essen]].",
+     "v": [
+      "yo tengo ganas de comer una sopa de gallina"
+     ]
     }
    ],
    "note": "",
@@ -956,7 +986,10 @@
    "kind": "wendung",
    "anchor": {
     "es": "[[Me quedo con]] el pastel de piña, gracias.",
-    "de": "[[Ich nehme]] den Ananaskuchen, danke."
+    "de": "[[Ich nehme]] den Ananaskuchen, danke.",
+    "v": [
+     "Yo me quedo con"
+    ]
    },
    "alts": [
     {
@@ -995,7 +1028,10 @@
    "kind": "wendung",
    "anchor": {
     "es": "[[Estoy harta de]] tanta lluvia.",
-    "de": "[[Ich habe die Nase voll von]] so viel Regen."
+    "de": "[[Ich habe die Nase voll von]] so viel Regen.",
+    "v": [
+     "Yo estoy harta de"
+    ]
    },
    "alts": [
     {
@@ -1038,16 +1074,31 @@
    "kind": "wendung",
    "anchor": {
     "es": "[[Echo de menos]] el pan alemán.",
-    "de": "[[Ich vermisse]] das deutsche Brot."
+    "de": "[[Ich vermisse]] das deutsche Brot.",
+    "v": [
+     "Yo echo de menos"
+    ]
    },
    "alts": [
     {
      "es": "¿[[Echas de menos]] a tu familia?",
-     "de": "[[Vermisst]] du deine Familie?"
+     "de": "[[Vermisst]] du deine Familie?",
+     "v": [
+      "Tú echas de menos"
+     ]
     },
     {
      "es": "Te [[echamos de menos]] en la fiesta.",
      "de": "Wir [[haben]] dich auf dem Fest [[vermisst]]."
+    }
+   ],
+   "build": [
+    {
+     "es": "[[Echo de menos el pan alemán de mi pueblo]], pero aquí hay pupusas.",
+     "de": "[[Ich vermisse das deutsche Brot aus meinem Dorf]], aber hier gibt es Pupusas.",
+     "v": [
+      "Yo echo de menos el pan alemán de mi pueblo"
+     ]
     }
    ],
    "note": "",
@@ -1298,6 +1349,15 @@
      "de": "Ich glaube, mit dem „cherita“ [[bin ich ins Fettnäpfchen getreten]]."
     }
    ],
+   "build": [
+    {
+     "es": "[[Metí la pata cuando le pregunté por su trabajo]].",
+     "de": "[[Ich bin ins Fettnäpfchen getreten, als ich ihn nach seiner Arbeit fragte]].",
+     "v": [
+      "Cuando le pregunté por su trabajo, metí la pata"
+     ]
+    }
+   ],
    "note": "",
    "mc": {
     "de_es": {
@@ -1328,7 +1388,10 @@
    "kind": "wendung",
    "anchor": {
     "es": "¿Cien dólares? [[Me estás tomando el pelo]].",
-    "de": "Hundert Dollar? [[Du nimmst mich auf den Arm]]."
+    "de": "Hundert Dollar? [[Du nimmst mich auf den Arm]].",
+    "v": [
+     "Me tomas el pelo"
+    ]
    },
    "alts": [
     {
@@ -1370,7 +1433,10 @@
    "kind": "wendung",
    "anchor": {
     "es": "No salgas, [[está lloviendo a cántaros]].",
-    "de": "Geh nicht raus, [[es regnet in Strömen]]."
+    "de": "Geh nicht raus, [[es regnet in Strömen]].",
+    "v": [
+     "llueve a cántaros"
+    ]
    },
    "alts": [
     {
@@ -1411,7 +1477,10 @@
    "kind": "wendung",
    "anchor": {
     "es": "[[Estoy de acuerdo]] contigo.",
-    "de": "[[Ich bin]] mit dir [[einverstanden]]."
+    "de": "[[Ich bin]] mit dir [[einverstanden]].",
+    "v": [
+     "Yo estoy de acuerdo"
+    ]
    },
    "alts": [
     {
@@ -1534,7 +1603,10 @@
    "kind": "wendung",
    "anchor": {
     "es": "[[Tienes razón]], está muy caro.",
-    "de": "[[Du hast recht]], es ist sehr teuer."
+    "de": "[[Du hast recht]], es ist sehr teuer.",
+    "v": [
+     "Tú tienes razón"
+    ]
    },
    "alts": [
     {
@@ -1544,6 +1616,15 @@
     {
      "es": "Usted [[tiene razón]], me equivoqué con el vuelto.",
      "de": "Sie [[haben recht]], ich habe mich beim Wechselgeld vertan."
+    }
+   ],
+   "build": [
+    {
+     "es": "[[Tienes razón, la verdad es que está muy caro]].",
+     "de": "[[Du hast recht, es ist wirklich sehr teuer]].",
+     "v": [
+      "La verdad es que tienes razón, está muy caro"
+     ]
     }
    ],
    "note": "",
@@ -1614,7 +1695,10 @@
    "kind": "wendung",
    "anchor": {
     "es": "[[Llevo tres años]] viviendo aquí.",
-    "de": "[[Ich lebe seit drei Jahren]] hier."
+    "de": "[[Ich lebe seit drei Jahren]] hier.",
+    "v": [
+     "Yo llevo tres años"
+    ]
    },
    "alts": [
     {

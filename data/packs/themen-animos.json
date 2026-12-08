@@ -14,12 +14,18 @@
    "kind": "wendung",
    "anchor": {
     "es": "Hoy [[está de mal humor]], mejor lo dejamos para mañana.",
-    "de": "Heute [[ist er schlecht gelaunt]], wir lassen es besser bis morgen."
+    "de": "Heute [[ist er schlecht gelaunt]], wir lassen es besser bis morgen.",
+    "v": [
+     "anda de mal humor"
+    ]
    },
    "alts": [
     {
      "es": "No le diga nada ahora, [[anda de mal humor]].",
-     "de": "Sagen Sie ihm jetzt nichts, er [[ist schlecht gelaunt]]."
+     "de": "Sagen Sie ihm jetzt nichts, er [[ist schlecht gelaunt]].",
+     "v": [
+      "está de mal humor"
+     ]
     },
     {
      "es": "Me [[puse de mal humor]] con tanto ruido.",
@@ -55,7 +61,10 @@
    "kind": "wendung",
    "anchor": {
     "es": "Hoy [[está de buen humor]], aproveche para pedirle el favor.",
-    "de": "Heute [[ist sie gut gelaunt]], nutzen Sie das, um sie um den Gefallen zu bitten."
+    "de": "Heute [[ist sie gut gelaunt]], nutzen Sie das, um sie um den Gefallen zu bitten.",
+    "v": [
+     "anda de buen humor"
+    ]
    },
    "alts": [
     {
@@ -96,7 +105,11 @@
    "kind": "wendung",
    "anchor": {
     "es": "[[Ya estoy harto]], esto no puede seguir así.",
-    "de": "[[Ich habe die Nase voll]], so kann das nicht weitergehen."
+    "de": "[[Ich habe die Nase voll]], so kann das nicht weitergehen.",
+    "v": [
+     "Yo ya estoy harto",
+     "Estoy harto ya"
+    ]
    },
    "alts": [
     {
@@ -178,7 +191,10 @@
    "kind": "wendung",
    "anchor": {
     "es": "[[Me siento decepcionado]] de que hayan cancelado la visita.",
-    "de": "[[Ich bin enttäuscht]], dass sie den Besuch abgesagt haben."
+    "de": "[[Ich bin enttäuscht]], dass sie den Besuch abgesagt haben.",
+    "v": [
+     "Yo me siento decepcionado"
+    ]
    },
    "alts": [
     {
@@ -676,7 +692,10 @@
    "alts": [
     {
      "es": "[[Estoy emocionada]] con la noticia, no me lo esperaba.",
-     "de": "Ich [[bin]] von der Nachricht ganz [[bewegt]], das habe ich nicht erwartet."
+     "de": "Ich [[bin]] von der Nachricht ganz [[bewegt]], das habe ich nicht erwartet.",
+     "v": [
+      "Yo estoy emocionada"
+     ]
     },
     {
      "es": "No ponga esa cara, no [[esté tan emocionado]]: todavía no es seguro.",
@@ -762,7 +781,10 @@
     },
     {
      "es": "[[Tengo miedo]] de que se vaya la luz en la noche.",
-     "de": "Ich [[habe Angst]], dass nachts der Strom ausfällt."
+     "de": "Ich [[habe Angst]], dass nachts der Strom ausfällt.",
+     "v": [
+      "Yo tengo miedo"
+     ]
     }
    ],
    "note": "",
@@ -922,7 +944,10 @@
    "alts": [
     {
      "es": "[[Estoy agobiada]] de tanto trabajo, necesito un descanso.",
-     "de": "Ich [[bin]] von so viel Arbeit [[erdrückt]], ich brauche eine Pause."
+     "de": "Ich [[bin]] von so viel Arbeit [[erdrückt]], ich brauche eine Pause.",
+     "v": [
+      "Yo estoy agobiada"
+     ]
     },
     {
      "es": "Cuando uno [[está agobiado]], hasta dormir cuesta.",

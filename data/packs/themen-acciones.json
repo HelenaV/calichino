@@ -342,12 +342,18 @@
    "kind": "wendung",
    "anchor": {
     "es": "[[Acabo de llegar]], deme un minuto.",
-    "de": "[[Ich bin gerade angekommen]], geben Sie mir eine Minute."
+    "de": "[[Ich bin gerade angekommen]], geben Sie mir eine Minute.",
+    "v": [
+     "Yo acabo de llegar"
+    ]
    },
    "alts": [
     {
      "es": "[[Lo acabo de ver]] en la tienda.",
-     "de": "[[Ich habe ihn gerade eben]] im Laden [[gesehen]]."
+     "de": "[[Ich habe ihn gerade eben]] im Laden [[gesehen]].",
+     "v": [
+      "Acabo de verlo"
+     ]
     },
     {
      "es": "[[Estaban acabando de]] cenar cuando llegamos.",
@@ -393,6 +399,12 @@
     {
      "es": "[[No dejes de]] llamarme.",
      "de": "[[Vergiss nicht]], mich anzurufen."
+    }
+   ],
+   "build": [
+    {
+     "es": "[[Por fin dejó de llover y salió el sol]].",
+     "de": "[[Endlich hat es aufgehört zu regnen und die Sonne kam heraus]]."
     }
    ],
    "note": "Ohne „de“ heißt dejar + Infinitiv „lassen“: déjame pasar.",
@@ -553,7 +565,10 @@
    "alts": [
     {
      "es": "¿[[Sigues trabajando]] en el mercado?",
-     "de": "[[Arbeitest]] du [[immer noch]] auf dem Markt?"
+     "de": "[[Arbeitest]] du [[immer noch]] auf dem Markt?",
+     "v": [
+      "Tú sigues trabajando"
+     ]
     },
     {
      "es": "El perro [[sigue ladrando]].",

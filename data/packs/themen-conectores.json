@@ -108,6 +108,15 @@
      "de": "[[Wenn du nicht]] für immer hierbleiben willst, beeil dich."
     }
    ],
+   "build": [
+    {
+     "es": "[[Vamos a la playa el sábado, a menos que llueva]].",
+     "de": "[[Wir fahren am Samstag an den Strand, es sei denn, es regnet]].",
+     "v": [
+      "A menos que llueva, vamos a la playa el sábado"
+     ]
+    }
+   ],
    "note": "Immer mit Subjuntivo (llueva, haya, quieras).",
    "mc": {
     "de_es": {
@@ -352,6 +361,15 @@
     {
      "es": "[[Aunque]] no tenga ganas, voy a ir.",
      "de": "[[Auch wenn]] ich keine Lust habe, gehe ich hin."
+    }
+   ],
+   "build": [
+    {
+     "es": "[[Mañana abro el puesto aunque llueva a cántaros]].",
+     "de": "[[Morgen mache ich den Stand auf, auch wenn es in Strömen regnet]].",
+     "v": [
+      "Aunque llueva a cántaros, mañana abro el puesto"
+     ]
     }
    ],
    "note": "Subjuntivo = unsicher / egal ob; Indikativ = Tatsache.",
@@ -600,6 +618,12 @@
      "de": "[[Man merkt]], dass ihm seine Arbeit gefällt."
     }
    ],
+   "build": [
+    {
+     "es": "[[Se ve que el perro tiene mucha hambre]].",
+     "de": "[[Man sieht, dass der Hund großen Hunger hat]]."
+    }
+   ],
    "note": "",
    "mc": {
     "de_es": {
@@ -844,6 +868,12 @@
     {
      "es": "Le dejo la llave [[para que]] pueda entrar.",
      "de": "Ich lasse Ihnen den Schlüssel da, [[damit]] Sie reinkönnen."
+    }
+   ],
+   "build": [
+    {
+     "es": "[[Se lo repito despacio para que lo entienda bien]].",
+     "de": "[[Ich wiederhole es Ihnen langsam, damit Sie es gut verstehen]]."
     }
    ],
    "note": "Bei gleicher Person: para + Infinitiv (Vine para ayudar).",

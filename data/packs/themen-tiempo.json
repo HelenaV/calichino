@@ -26,6 +26,16 @@
      "de": "Ich kenne sie [[seit]] Kurzem."
     }
    ],
+   "build": [
+    {
+     "es": "[[Vivo en El Salvador desde hace tres años]] y me encanta.",
+     "de": "[[Ich lebe seit drei Jahren in El Salvador]] und liebe es.",
+     "v": [
+      "Desde hace tres años vivo en El Salvador",
+      "Yo vivo en El Salvador desde hace tres años"
+     ]
+    }
+   ],
    "note": "",
    "mc": {
     "de_es": {
@@ -102,7 +112,10 @@
    "alts": [
     {
      "es": "[[¿Cuánto lleva usted aquí]] en el país?",
-     "de": "[[Wie lange sind Sie schon hier]] im Land?"
+     "de": "[[Wie lange sind Sie schon hier]] im Land?",
+     "v": [
+      "¿Cuánto lleva aquí"
+     ]
     },
     {
      "es": "[[Llevamos aquí]] desde esta mañana.",

@@ -588,7 +588,10 @@
    "kind": "wendung",
    "anchor": {
     "es": "¿Me lo puede pagar [[en efectivo, por favor]]? La terminal no está funcionando.",
-    "de": "Können Sie [[bitte in bar]] zahlen? Das Kartengerät geht nicht."
+    "de": "Können Sie [[bitte in bar]] zahlen? Das Kartengerät geht nicht.",
+    "v": [
+     "por favor, en efectivo"
+    ]
    },
    "alts": [
     {
@@ -629,12 +632,18 @@
    "kind": "wendung",
    "anchor": {
     "es": "¿Puedo pagar con [[la tarjeta de débito]]?",
-    "de": "Kann ich mit [[der Debitkarte]] zahlen?"
+    "de": "Kann ich mit [[der Debitkarte]] zahlen?",
+    "v": [
+     "tarjeta de débito"
+    ]
    },
    "alts": [
     {
      "es": "En esta pulpería no aceptan [[la tarjeta de débito]], solo efectivo.",
-     "de": "In diesem kleinen Laden nehmen sie [[die Debitkarte]] nicht, nur Bargeld."
+     "de": "In diesem kleinen Laden nehmen sie [[die Debitkarte]] nicht, nur Bargeld.",
+     "v": [
+      "tarjeta de débito"
+     ]
     },
     {
      "es": "Saque [[la tarjeta de débito]] del monedero antes de la caja.",
@@ -670,7 +679,10 @@
    "kind": "wendung",
    "anchor": {
     "es": "Pagué con [[la tarjeta de crédito]] y lo voy a pagar en cuotas.",
-    "de": "Ich habe mit [[der Kreditkarte]] bezahlt und zahle es in Raten."
+    "de": "Ich habe mit [[der Kreditkarte]] bezahlt und zahle es in Raten.",
+    "v": [
+     "tarjeta de crédito"
+    ]
    },
    "alts": [
     {
@@ -679,7 +691,10 @@
     },
     {
      "es": "¿Aceptan [[la tarjeta de crédito]] o solo débito?",
-     "de": "Nehmen Sie [[die Kreditkarte]] oder nur Debit?"
+     "de": "Nehmen Sie [[die Kreditkarte]] oder nur Debit?",
+     "v": [
+      "tarjeta de crédito"
+     ]
     }
    ],
    "note": "",
@@ -1049,6 +1064,16 @@
     {
      "es": "No pude [[sacar dinero]], el cajero estaba fuera de servicio.",
      "de": "Ich konnte kein [[Geld abheben]], der Automat war außer Betrieb."
+    }
+   ],
+   "build": [
+    {
+     "es": "[[Tengo que sacar dinero antes de ir al mercado]].",
+     "de": "[[Ich muss Geld abheben, bevor ich auf den Markt gehe]].",
+     "v": [
+      "Antes de ir al mercado tengo que sacar dinero",
+      "Yo tengo que sacar dinero antes de ir al mercado"
+     ]
     }
    ],
    "note": "",

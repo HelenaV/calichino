@@ -178,7 +178,11 @@
    "kind": "wendung",
    "anchor": {
     "es": "[[¿Usted sabe si]] hoy abre el mercado?",
-    "de": "[[Wissen Sie, ob]] heute der Markt aufmacht?"
+    "de": "[[Wissen Sie, ob]] heute der Markt aufmacht?",
+    "v": [
+     "¿Sabe usted si",
+     "¿Sabe si"
+    ]
    },
    "alts": [
     {
@@ -187,7 +191,11 @@
     },
     {
      "es": "[[¿Tú sabes si]] don Mario vende huevos?",
-     "de": "[[Weißt du, ob]] Don Mario Eier verkauft?"
+     "de": "[[Weißt du, ob]] Don Mario Eier verkauft?",
+     "v": [
+      "¿Sabes si",
+      "¿Sabes tú si"
+     ]
     }
    ],
    "note": "",

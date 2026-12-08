@@ -173,6 +173,7 @@ def parse(path, deck):
         head = [x.strip() for x in lines[0][1:].split('|')]
         c = {'deck': deck}
         sents, es, de, tags, note, ctype, accept = [], None, None, [], '', None, []
+        builds, last = [], None   # v1.12.15: B: = extra long build-only sentences; V: = accepted variants of the sentence above
         for l in lines[1:]:
             k, _, v = l.partition(':')
             v = v.strip()
@@ -180,7 +181,15 @@ def parse(path, deck):
             elif k == 'DE': de = [x.strip() for x in v.split(';')]
             elif k == 'S':
                 a, _, bb = v.partition('||')
-                sents.append({'es': a.strip(), 'de': bb.strip()})
+                last = {'es': a.strip(), 'de': bb.strip()}
+                sents.append(last)
+            elif k == 'B':
+                a, _, bb = v.partition('||')
+                last = {'es': a.strip(), 'de': bb.strip()}
+                builds.append(last)
+            elif k == 'V':
+                if last is None: raise ValueError(f'{path.name}: V: without a sentence above: {l!r}')
+                last.setdefault('v', []).extend(x.strip() for x in v.split(';') if x.strip())
             elif k == 'T': tags = [x.strip() for x in v.split(',') if x.strip()]
             elif k == 'N': note = v
             elif k == 'OK': accept = [x.strip() for x in v.split(';') if x.strip()]  # v1.12.11: further correct ES options (de_es)
@@ -210,6 +219,7 @@ def parse(path, deck):
         if 'passiv' in tags or deck == 'literatur': c['passiveOnly'] = True
         c['anchor'] = sents[0] if sents else None
         c['alts'] = sents[1:]
+        if builds: c['build'] = builds
         c['note'] = note
         mk = lambda o: {'correct': o[0], 'near': o[1], 'wrong': o[2], 'wrong2': o[3]} if o and len(o) == 4 else o
         c['mc'] = {'de_es': mk(es), 'es_de': mk(de)}
@@ -227,6 +237,32 @@ def parse(path, deck):
 
 VOS = re.compile(r'\b(vos|tenés|sos|vení|tené|podés|querés|hacés|decís|ponés|sabés|salís|andá|mirá|ponete|venís|estás vos)\b', re.I)
 
+TILE_PUNCT = re.compile(r'[¡!¿?.,;:()«»"“”„…–—]')
+def tile_words(es):
+    '''the words that have to be built = the highlighted part (first [[ to last ]]), lowercase, no punctuation'''
+    a, b = es.index('[['), es.rindex(']]')
+    tgt = es[a + 2:b].replace('[[', '').replace(']]', '')
+    return [TILE_PUNCT.sub('', w.lower()) for w in tgt.split() if TILE_PUNCT.sub('', w.lower())]
+
+def check_sentence_variants(s, e, is_build=False):
+    if '[[' not in s['es']: return
+    main = tile_words(s['es'])
+    if is_build and not (6 <= len(main) <= 10): e(f"B: sentence needs 6-10 tiles, has {len(main)}: {s['es']}")
+    if not is_build and len(main) > 12: e(f'build target has {len(main)} tiles: {s["es"]}')
+    seen = [main]
+    for v in s.get('v', []):
+        w = [TILE_PUNCT.sub('', x.lower()) for x in v.split() if TILE_PUNCT.sub('', x.lower())]
+        if not w: e(f'empty variant in {s["es"]}'); continue
+        if w in seen: e(f'variant {v!r} repeats another accepted version of {s["es"]}'); continue
+        seen.append(w)
+        if len(w) > 12: e(f'variant {v!r} has more than 12 tiles')
+        if set(w) - set(main) and len(set(w) - set(main)) > 2: e(f'variant {v!r} brings more than 2 new tiles')
+        if VOS.search(v): e(f'vos form in variant {v!r}')
+        # same capitalisation as the highlight it replaces (sentence start vs. middle of the sentence)
+        fm = re.search(r'[A-Za-zÁÉÍÓÚÑáéíóúñ]', s['es'][s['es'].index('[[') + 2:]); fv = re.search(r'[A-Za-zÁÉÍÓÚÑáéíóúñ]', v)
+        if fm and fv and fm.group(0).isupper() != fv.group(0).isupper(): e(f'variant {v!r} has different capitalisation than the highlight in {s["es"]!r}')
+    if len(s.get('v', [])) > 3: e(f'at most 3 variants: {s["es"]}')
+
 def validate(all_cards):
     errs, ids, anchors = [], set(), set()
     for c in all_cards:
@@ -241,13 +277,17 @@ def validate(all_cards):
         if norm(c['anchor']['es']) in anchors: e('duplicate anchor sentence')
         anchors.add(norm(c['anchor']['es']))
         if not ((1 if c.get('passiveOnly') else 2) <= len(c['alts']) <= 3): e(f'{len(c["alts"])} alt sentences (want 2-3, passive 1-3)')
-        for s in [c['anchor']] + c['alts']:
+        for s in [c['anchor']] + c['alts'] + c.get('build', []):
             for lang in ('es', 'de'):
                 if not s.get(lang): e(f'empty {lang} sentence')
                 elif '[[' not in s[lang]: e(f'no [[marker]] in {lang}: {s[lang]}')
                 if s.get(lang, '').count('[[') != s.get(lang, '').count(']]'): e(f'unbalanced marker: {s[lang]}')
         po = c.get('passiveOnly')
         if not po and not (2 <= len(c['alts']) <= 3): pass
+        if c.get('build') and (po or c['kind'] != 'wendung'): e('B: build sentences only on Wendung cards that have a builder')
+        for s in [c['anchor']] + c['alts'] + c.get('build', []):
+            check_sentence_variants(s, e, is_build=s in c.get('build', []))
+            if VOS.search(s['es']): e(f"vos form in {s['es']!r}")
         for d in (('es_de',) if po else ('de_es', 'es_de')):
             o = c['mc'].get(d)
             if not isinstance(o, dict): e(f'mc {d} needs exactly 4 options'); continue

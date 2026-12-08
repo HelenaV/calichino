@@ -166,7 +166,10 @@
    "kind": "wendung",
    "anchor": {
     "es": "[[Estoy hasta la coronilla]] de tanto ruido.",
-    "de": "[[Ich habe die Nase gestrichen voll]] von dem ganzen Lärm."
+    "de": "[[Ich habe die Nase gestrichen voll]] von dem ganzen Lärm.",
+    "v": [
+     "Yo estoy hasta la coronilla"
+    ]
    },
    "alts": [
     {
@@ -252,6 +255,15 @@
     {
      "es": "Ante el problema, nadie se quedó [[de brazos cruzados]].",
      "de": "Bei dem Problem hat niemand [[tatenlos zugesehen]]."
+    }
+   ],
+   "build": [
+    {
+     "es": "[[No me voy a quedar de brazos cruzados esperando]].",
+     "de": "[[Ich werde nicht tatenlos herumsitzen und warten]].",
+     "v": [
+      "No voy a quedarme de brazos cruzados esperando"
+     ]
     }
    ],
    "note": "Wörtlich: mit verschränkten Armen.",

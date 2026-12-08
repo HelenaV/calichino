@@ -588,7 +588,10 @@
    "kind": "wendung",
    "anchor": {
     "es": "Este puesto [[está bien surtido]], encuentra uno de todo.",
-    "de": "Dieser Stand [[ist gut sortiert]], man findet von allem etwas."
+    "de": "Dieser Stand [[ist gut sortiert]], man findet von allem etwas.",
+    "v": [
+     "está muy surtido"
+    ]
    },
    "alts": [
     {
@@ -1052,6 +1055,12 @@
     {
      "es": "El cupón ya [[está vencido]], no se lo aceptan.",
      "de": "Der Gutschein [[ist]] schon [[abgelaufen]], sie nehmen ihn nicht an."
+    }
+   ],
+   "build": [
+    {
+     "es": "[[Este yogur está vencido desde hace dos días]].",
+     "de": "[[Dieser Joghurt ist seit zwei Tagen abgelaufen]]."
     }
    ],
    "note": "",
