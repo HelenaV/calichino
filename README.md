@@ -144,6 +144,18 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
 
+## v1.12.17 – Automatischer Log-Upload auf wangenrot.de
+
+- **Neu:** Die App schickt ihr Nutzungs-Log automatisch an den eigenen Webspace der Besitzerin (`POST https://wangenrot.de/calichino/api/log.php`, nur an diese Adresse, nirgends sonst). Nur wenn online, höchstens ein erfolgreicher Upload pro lokalem Tag, und nur Einträge, die neuer sind als der letzte erfolgreiche Upload.
+- **Auslöser:** App-Start, das `online`-Ereignis und `visibilitychange` → sichtbar (jeweils 1,5 s verzögert, ohne die Oberfläche zu blockieren). Alle Auslöser laufen durch dieselbe Prüfung: online, heute noch kein erfolgreicher Upload, keine 429-Sperre.
+- **Hochwassermarke:** Gespeichert in `localStorage` (`calichino.log.uploaded`, mit Speichermodus). Sie wird nur nach HTTP 201 weitergesetzt, jedes Stück für sich. IndexedDB nummeriert die Einträge über seinen Schlüssel; der localStorage-Ersatz bekommt dieselbe Nummerierung (`k`).
+- **Stückelung:** Der Body bleibt höchstens 400 KB (Servergrenze 512 KB); große Logs werden in Stücke geteilt, die Reihenfolge bleibt erhalten.
+- **Fehler:** still. Netzwerkfehler → beim nächsten Online-Sein erneut; 429 → `Retry-After` wird beachtet (mindestens 60 s), nie sofort erneut; andere Fehler → beim nächsten Auslöser. Keine Meldung in der Oberfläche.
+- **Body:** `{app_version, device_id, sent_at, entries}`. `device_id` ist eine `crypto.randomUUID()`, einmal erzeugt und in `localStorage` gespeichert; `entries` sind die Log-Ereignisse ohne das interne Feld `k`.
+- **Nur auf der Live-Adresse:** Gesendet wird nur, wenn die Seite unter `https://helenav.github.io` läuft (nur dieser Origin ist beim Server erlaubt); auf localhost und in Tests wird nichts gesendet.
+- **Service Worker:** bearbeitet nur GET-Anfragen der eigenen Herkunft, der POST wird weder abgefangen noch gespeichert.
+- **Test `tools/tests/upload.test.mjs`** (in `npm test`, `fetch` ist nachgebaut, nichts verlässt den Rechner): Payload-Zuordnung, Stückelung, Hochwassermarke, Tagesgrenze, 429, Netzfehler, offline.
+
 ## v1.12.16 – Verwandten-Zeilen und neue Karten „Synonyme finden“
 
 - **Neu (Evelyn, 7./8. Dez.):** Ähnliche Ausdrücke sind jetzt einmal für das ganze Deck erfasst, in `tools/src/synonyme.txt`: 36 Gruppen (es decir / o sea, ahora / ahorita, dinero / pisto / plata, trabajo / chamba, niño / cipote / bicho, tener ganas de / querer, enojado / bravo / enojón, ¿qué onda? / ¿qué tal? …). Jedes Mitglied hat eine kurze deutsche Nuance (neutral vs. Caliche, gesprochen vs. schriftlich, jung vs. älter, Beiklang) und, wenn es eine Karte hat, die Karten-id. Nur echter salvadorianischer oder lateinamerikanischer Gebrauch.

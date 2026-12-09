@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.12.16';
+const APP_VERSION = '1.12.17';
 const STORE_KEY = 'calichino.state.v1';
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
@@ -358,12 +358,13 @@ function renderRetired() {
 }
 
 
-// ---------- usage log (local only, never sent automatically) ----------
+// ---------- usage log (local only, uploaded only to the owner's own webspace, v1.12.17) ----------
 const LOG_DB_NAME = 'calichino-log';
 const LOG_STORE = 'events';
 const LOG_MAX_EVENTS = 50000;
 const LOG_MAX_DAYS = 90;
 const LOG_LS_KEY = 'calichino.log.v1';
+const LOG_LS_SEQ_KEY = 'calichino.log.lsSeq';
 const LOG_VER_KEY = 'calichino.lastVersion';
 
 function localISO(d) {
@@ -433,6 +434,7 @@ function logFlush() {
           });
         } else {
           const arr = logLsRead();
+          logStampLsSeq(arr, batch);
           arr.push(...batch);
           logLsWrite(arr);
         }
@@ -445,6 +447,15 @@ function logFlush() {
       if (_logQueue.length) logFlush();
     }
   }).catch(() => { _logWriting = false; });
+}
+// v1.12.17: the localStorage fallback gets its own increasing number per event (like IndexedDB's key), so the upload
+// high-water mark also works there. Numbering continues after the highest number already stored.
+function logStampLsSeq(arr, batch) {
+  let seq = 0;
+  try { seq = +localStorage.getItem(LOG_LS_SEQ_KEY) || 0; } catch (e) {}
+  arr.forEach(e => { if (e && typeof e.k === 'number' && e.k > seq) seq = e.k; });
+  batch.forEach(e => { seq++; e.k = seq; });
+  try { localStorage.setItem(LOG_LS_SEQ_KEY, String(seq)); } catch (e) {}
 }
 function logLsRead() {
   try {
@@ -697,6 +708,109 @@ function bootLog() {
   } catch (e) {}
 }
 
+
+// ---------- v1.12.17: automatic log upload to the owner's own webspace (only that URL) ----------
+// At most one successful upload per local day, only when online, only log entries newer than the last
+// successful upload. Fails silently. The key is write-only (the server stores only its hash).
+const UPLOAD_URL = 'https://wangenrot.de/calichino/api/log.php';
+const UPLOAD_KEY = 'af36a98e02ba3533013f9d68b7aa4849332726f1e6a73529';
+const UP_DEVICE_KEY = 'calichino_device_id';
+const UP_MARK_KEY = 'calichino.log.uploaded';      // high-water mark {mode, seq}
+const UP_DAY_KEY = 'calichino.log.uploadDay';      // local day of the last successful upload
+const UP_RETRY_KEY = 'calichino.log.uploadRetryAt'; // after 429: epoch ms before which we do not try again
+const UP_CHUNK_BYTES = 400 * 1024;
+const UP_DAY_MS = 86400000;
+const _upload = { busy: false, fetch: null };
+
+function upStore(k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, String(v)); } catch (e) {} }
+function upLoad(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+function uploadDeviceId() {
+  let id = upLoad(UP_DEVICE_KEY);
+  if (!id || !/^[A-Za-z0-9._-]{4,100}$/.test(id)) {
+    try { id = crypto.randomUUID(); } catch (e) { id = 'd-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10); }
+    upStore(UP_DEVICE_KEY, id);
+  }
+  return id;
+}
+function localDay() { return localISO(new Date()).slice(0, 10); }
+function uploadMark() { try { return JSON.parse(upLoad(UP_MARK_KEY) || 'null'); } catch (e) { return null; } }
+// log entries in storage order, each with a comparable sequence number (IndexedDB key or localStorage counter)
+function uploadEntries(all, mode) {
+  if (mode === 'idb') return all.filter(e => e && typeof e.k === 'number').map(e => ({ seq: e.k, ev: e }));
+  let run = 0; const out = [];
+  all.forEach(e => { if (!e) return; if (typeof e.k === 'number') run = e.k; else run++; out.push({ seq: run, ev: e }); });
+  return out;
+}
+function uploadBody(entries) {
+  return JSON.stringify({ app_version: APP_VERSION, device_id: uploadDeviceId(), sent_at: localISO(), entries: entries.map(x => { const o = Object.assign({}, x.ev); delete o.k; return o; }) });
+}
+// split into chunks whose JSON body stays <= limit bytes (a single huge entry goes alone)
+function uploadChunks(list, limit) {
+  const chunks = []; let cur = [], size = 0;
+  const overhead = new TextEncoder().encode(uploadBody([])).length;
+  list.forEach(x => {
+    const one = new TextEncoder().encode(JSON.stringify(Object.assign({}, x.ev, { k: undefined }))).length + 1;
+    if (cur.length && overhead + size + one > limit) { chunks.push(cur); cur = []; size = 0; }
+    cur.push(x); size += one;
+  });
+  if (cur.length) chunks.push(cur);
+  return chunks;
+}
+function uploadAllowed(now) {
+  if (typeof navigator !== 'undefined' && navigator.onLine === false) return false;
+  // the server accepts only the app's own origin; on localhost / tests nothing is sent (no failed request, no console noise)
+  if (!(location.origin === 'https://helenav.github.io' || _upload.allowLocal)) return false;
+  if (upLoad(UP_DAY_KEY) === localDay()) return false;
+  const retry = +upLoad(UP_RETRY_KEY) || 0;
+  if (retry > now) return false;
+  return true;
+}
+function retryAfterMs(res) {
+  const h = res && res.headers && res.headers.get ? res.headers.get('Retry-After') : null;
+  let ms = 0;
+  if (h) { const n = Number(h); ms = isFinite(n) ? n * 1000 : (Date.parse(h) - Date.now()); }
+  return Math.max(60000, isFinite(ms) ? ms : 0, 0);
+}
+// runs one upload round; resolves with a short status string (for tests), never throws, never shows UI
+async function maybeUploadLog(reason) {
+  if (_upload.busy) return 'busy';
+  if (!uploadAllowed(Date.now())) return 'skipped';
+  _upload.busy = true;
+  try {
+    const all = await logAll();
+    const mode = _logMode;
+    const mark = uploadMark();
+    const since = mark && mark.mode === mode ? mark.seq : 0;
+    const fresh = uploadEntries(all, mode).filter(x => x.seq > since);
+    if (!fresh.length) return 'nothing-new';
+    const doFetch = _upload.fetch || ((...a) => fetch(...a));
+    let sent = 0;
+    for (const chunk of uploadChunks(fresh, UP_CHUNK_BYTES)) {
+      let res;
+      try {
+        res = await doFetch(UPLOAD_URL, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Calichino-Key': UPLOAD_KEY }, body: uploadBody(chunk), cache: 'no-store', keepalive: false });
+      } catch (e) { return sent ? 'partial' : 'network'; }   // offline again: next online moment
+      if (res.status === 201) {
+        upStore(UP_MARK_KEY, JSON.stringify({ mode, seq: chunk[chunk.length - 1].seq }));
+        sent++;
+        continue;
+      }
+      if (res.status === 429) { upStore(UP_RETRY_KEY, String(Date.now() + retryAfterMs(res))); return sent ? 'partial' : 'rate'; }
+      return sent ? 'partial' : 'error';   // 400/401/413/...: try again on a later trigger, no tight loop
+    }
+    upStore(UP_DAY_KEY, localDay());
+    upStore(UP_RETRY_KEY, null);
+    return 'ok';
+  } catch (e) { return 'error'; }
+  finally { _upload.busy = false; }
+}
+function uploadLater(reason) { setTimeout(() => { maybeUploadLog(reason); }, 1500); }
+function wireUpload() {
+  try {
+    window.addEventListener('online', () => uploadLater('online'));
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') uploadLater('visible'); });
+  } catch (e) {}
+}
 // ---------- scheduling ----------
 function setStage(id, side, stage, opts = {}) {
   const p = ensure(id, side);
@@ -1966,15 +2080,18 @@ if ('serviceWorker' in navigator) {
 
 bootLog();
 wire();
+wireUpload();
 loadData().then(() => {
   renderHome(); show('home');
   logEvent('app_open', { version: APP_VERSION, cards: cards.length });
+  uploadLater('start');
 })
   .catch(e => { console.error(e); $('footer').textContent = 'Daten konnten nicht geladen werden.'; });
 
 // test hook
 window.__calichino = { get state() { return state; }, get cards() { return cards; }, get session() { return session; }, today, marksText, migrate, newUnits, newSessionUnits, activeReady, introduce, rate, reviewedToday, streak, themeOfDay, get themes() { return themes; }, startNewSession, startReviewSession,
   startKonjSession, beginSession, reviewQueue, konjDue, konjNew, stageOf, setStage, builderTiles, builderParts, builderMatches, builderSentence, builderSentences, builderJudge, builderAccepted, tokDist, withTarget, builderLevel, NEAR_MIN_TILES, synJudge, synTiles, spellingVariants, INTERVAL, STEPS, dedupeQueue, goBack, goForward, isGenuineNear,
+  upload: { run: maybeUploadLog, allowed: uploadAllowed, chunks: uploadChunks, entries: uploadEntries, body: uploadBody, deviceId: uploadDeviceId, state: _upload, url: UPLOAD_URL, get mode() { return _logMode; } },
   log: { event: logEvent, all: logAll, clear: logClearAll, exportPayload: exportLogPayload, localISO, ready: () => _logReady.then(logWaitIdle) },
   uncover: () => { const a = $("cardArea"); if (a && a._uncover) a._uncover(); } };
 })();

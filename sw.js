@@ -3,7 +3,7 @@
    - data/index.json is network-first, so new packs are discovered when online;
      pack files are requested as data/packs/<file>?v=<rev> and cached on first fetch.
    - Bump CACHE_VERSION whenever app files (html/css/js/icons) change. */
-const CACHE_VERSION = 'calichino-v1.12.16';
+const CACHE_VERSION = 'calichino-v1.12.17';
 const SHELL = [
   './', './index.html', './styles.css', './app.js', './manifest.json',
   './icons/apple-touch-icon.png', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-512-maskable.png'
