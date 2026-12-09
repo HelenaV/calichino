@@ -284,3 +284,14 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 @media (max-height:700px){ .sib{font-size:13px;margin-top:3px} .syn-row{font-size:16px} .opt.syn-tile{min-height:46px;padding:6px 8px} }
 .chip-ic{color:var(--almost);font-weight:900}
 .synic{color:var(--almost);font-weight:900;font-size:20px;line-height:1}
+
+/* v1.12.18: tight steps of the Konjugation fit – only spacing, the fonts stay as in the last font step */
+.answer.ktight{padding-top:4px}
+.answer.ktight .term-line{margin-top:2px;margin-bottom:0}
+.answer.ktight .note{margin-top:3px}
+.answer.ktight .conj-table{margin-top:4px;padding-top:2px;padding-bottom:3px}
+.answer.ktight .sib{margin-top:2px}
+.answer.ktight2{padding-top:2px}
+.answer.ktight2 .note{margin-top:2px}
+.answer.ktight2 .conj-table{margin-top:2px;padding-top:1px;padding-bottom:2px}
+.answer.ktight2 .ct-grid{row-gap:0}

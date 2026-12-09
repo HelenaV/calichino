@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.12.17';
+const APP_VERSION = '1.12.18';
 const STORE_KEY = 'calichino.state.v1';
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
@@ -1290,12 +1290,15 @@ function conjTableHTML(verb) {
 function fitKonjAnswer(root) {
   const ans = root && root.querySelector('.answer');
   if (!ans || !root.querySelector('.conj-table')) return;
-  const steps = [[14, 13, 10], [13, 12.5, 9.5], [12.5, 12, 9.5], [12, 11.5, 9], [11.5, 11, 9], [11, 11, 9]];
+  // step = [note px, table form px, table label px, tight?] – after the font steps a "tight" step also shrinks the
+  // spacing of the answer area (padding, margins, table caption) by a few px. The big sentences are never touched.
+  const steps = [[14, 13, 10], [13, 12.5, 9.5], [12.5, 12, 9.5], [12, 11.5, 9], [11.5, 11, 9], [11, 11, 9], [11, 11, 9, 1], [11, 11, 9, 2]];
   ans.style.removeProperty('--k-note'); ans.style.removeProperty('--k-form'); ans.style.removeProperty('--k-label');
-  ans.classList.remove('kfit');
-  for (const [n, f, l] of steps) {
+  ans.classList.remove('kfit', 'ktight', 'ktight2');
+  for (const [n, f, l, tight] of steps) {
     if (ans.scrollHeight <= ans.clientHeight + 1) break;
     ans.classList.add('kfit');
+    if (tight) { ans.classList.add('ktight'); if (tight === 2) ans.classList.add('ktight2'); }
     ans.style.setProperty('--k-note', n + 'px'); ans.style.setProperty('--k-form', f + 'px'); ans.style.setProperty('--k-label', l + 'px');
   }
 }
@@ -2091,7 +2094,7 @@ loadData().then(() => {
 // test hook
 window.__calichino = { get state() { return state; }, get cards() { return cards; }, get session() { return session; }, today, marksText, migrate, newUnits, newSessionUnits, activeReady, introduce, rate, reviewedToday, streak, themeOfDay, get themes() { return themes; }, startNewSession, startReviewSession,
   startKonjSession, beginSession, reviewQueue, konjDue, konjNew, stageOf, setStage, builderTiles, builderParts, builderMatches, builderSentence, builderSentences, builderJudge, builderAccepted, tokDist, withTarget, builderLevel, NEAR_MIN_TILES, synJudge, synTiles, spellingVariants, INTERVAL, STEPS, dedupeQueue, goBack, goForward, isGenuineNear,
-  upload: { run: maybeUploadLog, allowed: uploadAllowed, chunks: uploadChunks, entries: uploadEntries, body: uploadBody, deviceId: uploadDeviceId, state: _upload, url: UPLOAD_URL, get mode() { return _logMode; } },
+  upload: { run: maybeUploadLog, allowed: uploadAllowed, chunks: uploadChunks, entries: uploadEntries, body: uploadBody, deviceId: uploadDeviceId, state: _upload, url: UPLOAD_URL, appVersion: () => APP_VERSION, get mode() { return _logMode; } },
   log: { event: logEvent, all: logAll, clear: logClearAll, exportPayload: exportLogPayload, localISO, ready: () => _logReady.then(logWaitIdle) },
   uncover: () => { const a = $("cardArea"); if (a && a._uncover) a._uncover(); } };
 })();

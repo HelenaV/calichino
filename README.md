@@ -144,6 +144,11 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
 
+## v1.12.18 – Konjugations-Auflösungen ohne Überlauf
+
+- **Behoben:** 4 Konjugations-Auflösungen (ser Indefinido él/ella, tener Futuro tú, poder/salir Futuro nosotros) liefen bei 375×667 um 4–18 px über den Antwortbereich, wenn drei Antwortkacheln stehen blieben (falscher Griff plus zwei richtige). Die Schrift-Stufen des Anpassungsschritts (`fitKonjAnswer`) endeten bei 11 px für Notiz und Tabellenformen und reichten dann nicht mehr.
+- **Allgemein gelöst:** Nach den Schrift-Stufen folgen zwei „enge“ Stufen (`ktight`, `ktight2`), die nur Abstände im Antwortbereich verkleinern (Innenabstand oben, Abstände von Begriffszeile, Notiz, Tabelle, Verwandten-Zeile, Reihenabstand der Tabelle). Die Schriftgrößen bleiben wie bisher (Formen mindestens 11 px). Die ganze Tabelle mit markierter Form bleibt erhalten, keine neue Farbe, kein Scrollen.
+
 ## v1.12.17 – Automatischer Log-Upload auf wangenrot.de
 
 - **Neu:** Die App schickt ihr Nutzungs-Log automatisch an den eigenen Webspace der Besitzerin (`POST https://wangenrot.de/calichino/api/log.php`, nur an diese Adresse, nirgends sonst). Nur wenn online, höchstens ein erfolgreicher Upload pro lokalem Tag, und nur Einträge, die neuer sind als der letzte erfolgreiche Upload.
