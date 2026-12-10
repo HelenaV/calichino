@@ -3,11 +3,14 @@ import puppeteer from 'puppeteer-core';
 import { reveal } from './reveal.mjs';
 const ONLY = process.env.ONLY ? process.env.ONLY.split(',') : null; // e.g. ONLY=id1,id2 node scan-all.mjs
 import { spawn } from 'child_process';
-const srv = spawn('python3', ['-m','http.server','8771','--bind','127.0.0.1'], { cwd: new URL('../..', import.meta.url).pathname, stdio: 'ignore' });
+import net from 'net';
+const free = p => new Promise(res => { const s = net.createServer(); s.once('error', () => res(false)); s.listen(p, '127.0.0.1', () => s.close(() => res(true))); });
+let PORT = 8771; while (!(await free(PORT))) PORT++;
+const srv = spawn('python3', ['-m', 'http.server', String(PORT), '--bind', '127.0.0.1'], { cwd: new URL('../..', import.meta.url).pathname, stdio: 'ignore' });
 await new Promise(r => setTimeout(r, 800));
 const b = await puppeteer.launch({ executablePath: process.env.CHROME || '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox'] });
 const page = await b.newPage(); await page.setViewport({ width: 375, height: 667, deviceScaleFactor: 1, isMobile: true });
-await page.goto('http://127.0.0.1:8771/index.html', { waitUntil: 'networkidle0' });
+await page.goto(`http://127.0.0.1:${PORT}/index.html`, { waitUntil: 'networkidle0' });
 await page.waitForFunction(() => window.__calichino && window.__calichino.cards.length);
 const res = [];
 async function startRun(ids, side) {

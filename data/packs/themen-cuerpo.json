@@ -625,7 +625,7 @@
    "themes": [
     "cuerpo"
    ],
-   "lit": "estar (Verb) = sein · mamado (Partizip von mamar) = gesäugt, vollgesogen → „vollgesogen sein“ · Herkunft der Bedeutung „muskulös“ unsicher"
+   "lit": "estar (Verb) = sein · mamado (Partizip von mamar) = gesäugt, an der Brust getrunken · Herkunft der Bedeutung „muskulös“ unsicher"
   },
   {
    "deck": "themen",
@@ -962,14 +962,14 @@
   {
    "deck": "themen",
    "term": "el cuello",
-   "meaning": "der Hals",
+   "meaning": "der Nacken, der Hals",
    "id": "t-el-cuello",
    "type": "Wort",
    "rank": 1,
    "kind": "vokabel",
    "anchor": {
     "es": "Me duele [[el cuello]] de tanto mirar hacia abajo.",
-    "de": "Mir tut [[der Hals]] weh, weil ich so viel nach unten geschaut habe."
+    "de": "Mir tut [[der Nacken]] weh, weil ich so viel nach unten geschaut habe."
    },
    "alts": [
     {
@@ -981,7 +981,7 @@
      "de": "Sie hat eine Narbe am [[Hals]], von einer Operation."
     }
    ],
-   "note": "",
+   "note": "cuello = Hals/Nacken (außen); Halsweh innen: la garganta",
    "mc": {
     "de_es": {
      "correct": "el cuello",
@@ -990,10 +990,13 @@
      "wrong2": "el cuerno"
     },
     "es_de": {
-     "correct": "der Hals",
-     "near": "der Nacken",
+     "correct": "der Nacken",
+     "near": "der Hals",
      "wrong": "der Rücken",
-     "wrong2": "der Kiefer"
+     "wrong2": "der Kiefer",
+     "accept": [
+      "der Hals"
+     ]
     }
    },
    "themes": [
@@ -1186,7 +1189,7 @@
      "de": "Trinken Sie einen Tee, dann beruhigt sich [[der Magen]]."
     }
    ],
-   "note": "",
+   "note": "Bauchweh heißt im Alltag meist dolor de estómago.",
    "mc": {
     "de_es": {
      "correct": "el estómago",

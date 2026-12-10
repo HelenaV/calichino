@@ -70,7 +70,7 @@ let spotBad = [], spotN = 0;
 for (const [v, te, want] of SPOTS) { const got = stored[v + '|' + te]; if (got === undefined) continue; spotN++; if (got !== want) spotBad.push(`${v} ${te}: ${got} (want ${want})`); }
 ok(spotN >= 12 && spotBad.length === 0, `stored tables match hand-checked irregular forms (${spotN} spot-checks in the deck)` + (spotBad.length ? ': ' + spotBad.join(' | ') : ''));
 
-// 3) UI: open Konjugation cards, answer, check the table is shown last and highlighted in orange, no scroll
+// 3) UI (v1.12.20: slim page): open Konjugation cards, answer; the page ends with "<inf> · <tense>" and the forms in one row, no pronouns, no caption
 async function openKonj(id) {
   await page.evaluate(id => { const K = window.__calichino; K.beginSession([{ id, side: 'a', kind: 'new' }], 'konj'); }, id);
   await page.waitForSelector('.card.mc');
@@ -81,28 +81,37 @@ async function openKonj(id) {
   await new Promise(r => setTimeout(r, 300));
 }
 const ids = await page.evaluate(() => window.__calichino.cards.filter(c => c.kind === 'konjugation').map(c => c.id));
-const over = [], missing = [];
+const over = [], missing = [], oldStuff = [], badTag = [];
 let qTable = null;
 for (const id of ids) {
   await openKonj(id);
-  const r = await page.evaluate(() => {
-    const a = document.querySelector('.answer'); const t = a && a.querySelector('.conj-table');
-    const last = a && a.lastElementChild && a.lastElementChild.classList.contains('conj-table');
-    const hi = t ? [...t.querySelectorAll('.ct-cell.hi .ct-f')].map(e => e.textContent) : [];
-    const col = t && t.querySelector('.ct-cell.hi .ct-f') ? getComputedStyle(t.querySelector('.ct-cell.hi .ct-f')).color : '';
-    return { has: !!t, last, hi, col, text: t ? [...t.querySelectorAll('.ct-grid > div')].map(e => e.textContent).join(' ') : '',
-      head: t ? t.querySelector('.ct-head').textContent : '',
+  const r = await page.evaluate(id => {
+    const c = window.__calichino.cards.find(x => x.id === id);
+    const a = document.querySelector('.answer');
+    const tag = a && a.querySelector('.verbtag'), forms = a && a.querySelector('.forms');
+    const f = forms ? [...forms.querySelectorAll('.f')] : [];
+    const hi = f.filter(e => e.classList.contains('hi')).map(e => e.textContent);
+    const col = forms && forms.querySelector('.f.hi') ? getComputedStyle(forms.querySelector('.f.hi')).color : '';
+    return { hasTag: !!tag, hasForms: !!forms, tag: tag ? tag.textContent : '', forms: f.map(e => e.textContent), hi, col, text: forms ? forms.textContent : '',
+      old: !!(a && a.querySelector('.conj-table, .ct-head, .ct-grid, .ct-p, .term-line')), rows: c.verb.table.rows.map(r => r[1]), inf: c.verb.inf, tense: c.verb.tense, person: c.verb.person,
+      order: a ? [...a.children].map(e => e.className.split(' ')[0]) : [],
       ov: a ? a.scrollHeight - a.clientHeight : 0, page: document.scrollingElement.scrollHeight <= innerHeight + 1,
       cardOv: (() => { const c = document.querySelector('.card'); return c.scrollHeight - c.clientHeight; })() };
-  });
-  if (!r.has || !r.last) missing.push(id);
+  }, id);
+  if (!r.hasTag || !r.hasForms || r.order[0] !== 'verbtag' || r.order[1] !== 'forms') missing.push(id + ' ' + r.order.join('>'));
+  if (r.old) oldStuff.push(id);
+  if (r.tag !== `${r.inf} · ${r.tense.toLowerCase()}`) badTag.push(id + ': ' + r.tag);
+  if (r.forms.join('|') !== r.rows.join('|') || r.text !== r.rows.join(', ')) badTag.push(id + ' forms: ' + r.forms.join('|'));
   if (r.ov > 0 || !r.page || r.cardOv > 0) over.push(id + ' ' + JSON.stringify({ ov: r.ov, page: r.page, cardOv: r.cardOv }));
-  if (id === 'v-querer-futuro-el-ella') { qTable = r; await page.screenshot({ path: '/workspace/conj-querer-futuro.png' }); }
+  if (id === 'v-querer-futuro-el-ella') qTable = r;
 }
-ok(missing.length === 0, `answer page shows the table as the last block (${ids.length} Konjugation cards)` + (missing.length ? ': ' + missing.join(', ') : ''));
+ok(missing.length === 0, `answer page = verb line, then the forms row (${ids.length} Konjugation cards)` + (missing.length ? ': ' + missing.join(', ') : ''));
+ok(oldStuff.length === 0, 'no table, caption, grid, person label or gloss line any more' + (oldStuff.length ? ': ' + oldStuff.join(', ') : ''));
+ok(badTag.length === 0, 'verb line is "<infinitive> · <tense>" (no person) and the row shows the stored forms without pronoun labels' + (badTag.length ? ': ' + badTag.slice(0, 8).join(' | ') : ''));
 ok(over.length === 0, 'Konjugation answer pages fit at 375x667 without scrolling' + (over.length ? ': ' + over.join(' | ') : ''));
 if (qTable) {
-  console.log('querer Futuro table:', qTable.head, '|', qTable.text, '| highlighted:', qTable.hi.join(','), qTable.col);
+  console.log('querer Futuro:', qTable.tag, '|', qTable.text, '| highlighted:', qTable.hi.join(','), qTable.col);
+  ok(qTable.text === 'querré, querrás, querrá, querremos, querrán', 'querer Futuro: five forms in one row: ' + qTable.text);
   ok(qTable.hi.length === 1 && qTable.hi[0] === 'querrá', 'querer Futuro: querrá is the highlighted form');
   ok(qTable.col === 'rgb(255, 138, 61)', 'highlight uses the accent orange: ' + qTable.col);
 }

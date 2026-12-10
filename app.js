@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.12.19';
+const APP_VERSION = '1.12.20';
 const STORE_KEY = 'calichino.state.v1';
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
@@ -1083,26 +1083,54 @@ function commitAnswer() {
   if (!session || !session.currentAnswer) return;
   session.log.push(session.currentAnswer);
   session.currentAnswer = null;
+  session.qv = false;
 }
+// v1.12.20: on an answer page the first Back shows the SAME card's question view (read-only, not graded, not logged as an answer)
+function liveAnswer() { return session && session.look == null && session.currentAnswer && session.currentAnswer.pos === session.pos ? session.currentAnswer : null; }
 function updateBackBtn() {
   const b = $('backBtn');
   if (!b) return;
-  const can = !!(session && (session.look == null ? (session.log && session.log.length) : session.look > 0));
+  let can = false;
+  if (session) {
+    if (session.look == null) can = !!((liveAnswer() && !session.qv && liveAnswer().q) || (session.log && session.log.length));
+    else can = !!((!session.qv && session.log[session.look] && session.log[session.look].q) || session.look > 0);
+  }
   b.disabled = !can;
 }
 function goBack() {
   bumpRender();
-  if (!session || !session.log || !session.log.length) return;
-  if (session.look == null) session.look = session.log.length - 1;
-  else if (session.look > 0) session.look--;
-  else return;
+  if (!session) return;
+  if (session.look == null) {
+    const live = liveAnswer();
+    if (live && live.q && !session.qv) {
+      session.qv = true;
+      logEvent('back_arrow', { id: live.item && live.item.id, pos: live.pos, view: 'question' });
+      return renderQView(live, true);
+    }
+    if (!session.log || !session.log.length) return;
+    session.look = session.log.length - 1; session.qv = false;
+  } else {
+    const cur = session.log[session.look];
+    if (!session.qv && cur && cur.q) {
+      session.qv = true;
+      logEvent('back_arrow', { id: cur.item && cur.item.id, pos: cur.pos, view: 'question' });
+      return renderQView(cur, false);
+    }
+    if (session.look > 0) { session.look--; session.qv = false; } else return;
+  }
   const entry = session.log[session.look];
   logEvent('back_arrow', { id: entry && entry.item && entry.item.id, pos: entry && entry.pos });
   renderReview(entry, false);
 }
 function goForward() {
   bumpRender();
-  if (!session || session.look == null) return;
+  if (!session) return;
+  if (session.qv) {   // from a question view back to the answer page of the same card
+    session.qv = false;
+    if (session.look == null) return showLive();
+    return renderReview(session.log[session.look], false);
+  }
+  if (session.look == null) return;
   if (session.look < session.log.length - 1) {
     session.look++;
     renderReview(session.log[session.look], false);
@@ -1150,7 +1178,7 @@ function renderReview(entry, isLive) {
   }
   const ansInner = isSig ? entry.sigHTML : isSyn ? entry.synHTML : (dir === 'es_de' ? `<div class="sentence tr">${hl(sent.de)}</div>` : '') +
     (entry.mode === 'builder' ? builderAnswerHTML(null, sent, entry.judge) : '') +
-    explainHTML(card, sent);
+    explainHTML(card, sent, entry.showNote);
   area.innerHTML = `<div class="card ${entry.mode === 'builder' ? 'build' : isSig ? 'sig' : isSyn ? 'syn' : 'mc'} review">${topHTML(stage, isNew)}${VERDICT_SLOT}
     <div class="hero${isSig ? ' small' : ''}">${hero}</div>${mid}
     <div class="answer">${ansInner}</div></div>
@@ -1160,7 +1188,59 @@ function renderReview(entry, isLive) {
   const verd = root.querySelector('.verdict');
   if (verd) verd.innerHTML = verdictHTML(entry.verdict === 'correct' ? 'correct' : entry.verdict);
   bindCard(root, card, sent);
+  fitKonjAnswer(root);
   area.querySelector('.act-next').onclick = isLive ? advance : goForward;
+  updateProgress();
+  updateBackBtn();
+}
+// v1.12.20: read-only question view of an answered card: the original options in their original order, her pick and the right
+// answer marked. It never grades, never logs an answer and never touches the spaced-repetition state.
+function renderQView(entry, isLive) {
+  const card = byId[entry.item.id];
+  curCard = card;
+  const sent = entry.sent, dir = entry.dir, stage = entry.stage, isNew = entry.isNew, q = entry.q;
+  const area = $('cardArea');
+  const note = '<div class="qv-note">So sah die Karte vor deiner Antwort aus – nur Ansicht, nichts wird neu gewertet.</div>';
+  let cls = 'mc', hero = '', body = '', below = '';
+  if (entry.mode === 'mc') {
+    hero = dir === 'es_de' ? esHTML(sent.es) : `<div class="sentence">${hl(sent.de)}</div><div class="sentence sec">${gapped(sent.es)}</div>`;
+    const acc = (entry.acceptText || []).length;
+    below = `<div class="opts qv-opts">${q.opts.map((o, i) => {
+      const c = ['opt'];
+      if (o.ok) { c.push('correct'); if (i !== q.pick && acc && (entry.verdict === 'correct' || !o.main)) c.push('also'); }
+      else if (i === q.pick) c.push('wrong');
+      if (i === q.pick) c.push('picked');
+      return `<button class="${c.join(' ')}" disabled>${esc(o.t)}</button>`;
+    }).join('')}</div>`;
+  } else if (entry.mode === 'builder') {
+    cls = 'build';
+    const { parts } = builderTiles(card, sent);
+    const fixed = (t, k) => t && t.trim() ? `<span class="bfixed ${k}">${esc(t.trim())}</span>` : '';
+    const br = (t, k) => t ? `<span class="bbracket ${k}">${esc(t)}</span>` : '';
+    hero = `<div class="sentence de">${hl(sent.de)}</div>`;
+    const used = new Set(q.picked);
+    body = `<div class="build-line ${entry.verdict === 'correct' ? 'good' : entry.verdict === 'almost' ? 'almost' : 'bad'}" aria-label="Dein Satz">${fixed(parts.pre, 'pre')}${br(parts.open, 'open')}<span class="bslot">${q.picked.map(i => `<button class="tile in" disabled>${esc(q.tiles[i])}</button>`).join('')}</span>${br(parts.close, 'close')}${fixed(parts.post, 'post')}</div>`;
+    below = `<div class="bank qv-bank">${q.tiles.map((t, i) => `<button class="tile${used.has(i) ? ' qv-used' : ''}" disabled>${esc(t)}</button>`).join('')}</div>`;
+  } else if (entry.mode === 'sig') {
+    cls = 'sig';
+    const items = card.sig.items, pk = new Set(q.picked);
+    hero = `<div class="sig-q">Welche Sätze brauchen den Subjuntivo?</div><div class="syn-hint">Tippe alle an, die ihn brauchen.</div>`;
+    body = `<div class="sig-opts qv-sig">${q.order.map(i => `<button class="sig-item${pk.has(i) ? ' on' : ''}${!!items[i].subj !== pk.has(i) ? ' qv-bad' : pk.has(i) ? ' qv-ok' : ''}" disabled>${sigGapHTML(items[i])}</button>`).join('')}</div>`;
+  } else if (entry.mode === 'syn') {
+    cls = 'syn';
+    const pk = new Set(q.picked);
+    hero = `<div class="sentence">${hl('[[' + card.syn.prompt + ']]')}</div><div class="syn-hint">Tippe alles an, was passt (1–3)</div>`;
+    below = `<div class="opts syn-opts qv-opts">${q.tiles.map((x, i) => `<button class="opt syn-tile${pk.has(i) ? ' on' : ''}${x.fit ? ' correct' : pk.has(i) ? ' wrong' : ''}" disabled>${esc(x.t.toLowerCase())}</button>`).join('')}</div>`;
+  } else {   // flip card: the front side and her rating
+    cls = 'flip';
+    hero = dir === 'es_de' ? esHTML(sent.es) : `<div class="sentence">${hl(sent.de)}</div>`;
+    body = `<div class="qv-flip ${q.knew ? 'ok' : 'bad'}">Deine Antwort: ${q.knew ? 'Gewusst' : 'Nochmal'}</div>`;
+  }
+  area.innerHTML = `<div class="card ${cls} review qview">${topHTML(stage, isNew)}<div class="hero${entry.mode === 'sig' ? ' small' : ''}">${hero}</div>${body}${note}</div>${below}
+    <div class="actions"><button class="act-next">Weiter</button></div>`;
+  const root = area.querySelector('.card');
+  bindCard(root, card, sent);
+  area.querySelector('.act-next').onclick = goForward;
   updateProgress();
   updateBackBtn();
 }
@@ -1250,35 +1330,49 @@ function personHint(card) {
 // the "term = meaning" line is skipped when it would only repeat the two highlighted parts of the sentence pair
 function marked(s) { return (String(s).match(/\[\[(.+?)\]\]/g) || []).map(x => x.slice(2, -2)).join(' '); }
 function norm(s) { return String(s).toLowerCase().replace(/[¡!¿?.,;:()]/g, '').replace(/\s+/g, ' ').trim(); }
-const TENSE_WHY = {
-  Presente: 'Presente: jetzt, allgemein oder gewohnheitsmäßig in der Gegenwart.',
-  Indefinido: 'Indefinido: einmalige, abgeschlossene Handlung in der Vergangenheit.',
-  Imperfecto: 'Imperfecto: Gewohnheit, Hintergrund oder Zustand in der Vergangenheit.',
-  Futuro: 'Futuro: zukünftige Handlung oder Vermutung.',
-  Condicional: 'Condicional: hypothetisch, höflich oder eine Folgewirkung.',
-  Subjuntivo: 'Subjuntivo: Wunsch, Zweifel, Bewertung oder noch nicht Eingetretenes.',
-  Imperativo: 'Imperativo: Aufforderung oder Bitte.',
-  'Imperativo negativo': 'Imperativo verneint: no + Subjuntivo.',
-  Perfecto: 'Perfecto (he …): Vergangenheit mit Bezug zur Gegenwart.',
-  Pluscuamperfecto: 'Pluscuamperfecto (había …): Vorvergangenheit.'
-};
 const FORM_NAME = { Subjuntivo: 'Subjuntivo', Imperativo: 'Imperativo', 'Imperativo negativo': 'Imperativo verneint (no + Subjuntivo)', Condicional: 'Condicional' };
 // v1.12.16: one short line naming the most common sibling expression (tools/src/synonyme.txt)
 function sibHTML(card) {
   const sb = card && card.sib;
   return sb ? `<div class="sib">≈ <b>${esc(sb.form)}</b> · ${esc(sb.tag)}</div>` : '';
 }
-function explainHTML(card, sent) {
+// v1.12.20: slim Konjugation answer page – "<infinitive> · <tense>" and the five forms like a poem (no pronouns, no caption, no gloss).
+// Notes that repeat on several cards of one tense (e.g. "Fürs Zukünftige sagt man im Alltag oft das Präsens …") show only the first 2 times
+// she meets that tense (counted in localStorage per tense); a note that belongs to one card only is always shown.
+const TENSE_NOTE_KEY = 'calichino.tenseNotes', TENSE_NOTE_MAX = 2;
+let _tenseNoteCache = null;
+function isTenseNote(card) {
+  if (!card.verb || !card.note) return false;
+  if (!_tenseNoteCache) {
+    _tenseNoteCache = {};
+    cards.forEach(c => { if (c.verb && c.note) { const k = c.verb.tense + '|' + c.note; _tenseNoteCache[k] = (_tenseNoteCache[k] || 0) + 1; } });
+  }
+  return _tenseNoteCache[card.verb.tense + '|' + card.note] > 1;
+}
+function tenseNoteCounts() { try { return JSON.parse(localStorage.getItem(TENSE_NOTE_KEY)) || {}; } catch (e) { return {}; } }
+// called once when an answer page is shown for the first time; returns whether the (tense-wide) note is shown this time
+function takeTenseNote(card) {
+  if (!isTenseNote(card)) return true;
+  const m = tenseNoteCounts(), n = m[card.verb.tense] || 0;
+  m[card.verb.tense] = n + 1;
+  try { localStorage.setItem(TENSE_NOTE_KEY, JSON.stringify(m)); } catch (e) {}
+  return n < TENSE_NOTE_MAX;
+}
+function formsHTML(verb) {
+  const tb = verb.table;
+  return `<div class="forms" aria-label="Formen ${esc(verb.inf)} ${esc(verb.tense)}">` +
+    tb.rows.map((r, i) => `<span class="f${i === tb.hi ? ' hi' : ''}">${esc(r[1])}</span>`).join('<span class="fc">, </span>') + `</div>`;
+}
+function explainHTML(card, sent, showNote) {
+  if (card.verb && card.verb.table) {
+    let h = `<div class="verbtag">${esc(card.verb.inf)} · ${esc(card.verb.tense.toLowerCase())}</div>` + formsHTML(card.verb);
+    // Im Wechsel: name the form and the signal in this sentence that points to it
+    if (sent && sent.sig) h += `<div class="signal"><span class="sg-l">Signal</span> <b>${esc(sent.sig.split(' · ')[0])}</b>${sent.sig.includes(' · ') ? ' · ' + esc(sent.sig.split(' · ').slice(1).join(' · ')) : ''} → <b class="sg-f">${esc(FORM_NAME[card.verb.tense] || card.verb.tense)}</b></div>`;
+    if (card.note && showNote !== false) h += `<div class="note">${esc(card.note)}</div>`;
+    return h;
+  }
   const same = sent && norm(marked(sent.es)) === norm(card.term) && norm(marked(sent.de)) === norm(card.meaning);
   let h = same ? '' : `<div class="term-line"><b>${esc(card.term)}</b> = ${esc(card.meaning)}</div>`;
-  if (card.verb) {
-    h += `<div class="verbtag">${esc(card.verb.inf)} · ${esc(card.verb.tense)} · ${esc(card.verb.person)}</div>`;
-    // v1.12.19 (Im Wechsel): name the form and the signal in this sentence that points to it
-    if (sent && sent.sig) h += `<div class="signal"><span class="sg-l">Signal</span> <b>${esc(sent.sig.split(' · ')[0])}</b>${sent.sig.includes(' · ') ? ' · ' + esc(sent.sig.split(' · ').slice(1).join(' · ')) : ''} → <b class="sg-f">${esc(FORM_NAME[card.verb.tense] || card.verb.tense)}</b></div>`;
-    const why = TENSE_WHY[card.verb.tense];
-    // v1.12.14: with a conjugation table the tense explanation becomes the table's caption
-    if (why && !card.verb.table) h += `<div class="note">${esc(why)}</div>`;
-  }
   if (card.tone === 'ironisch') h += `<div class="tone">😉 ironisch gemeint</div>`;
   if (card.tone === 'vulgär') h += `<div class="tone vulg">⚠️ vulgär – nur unter Freunden</div>`;
   if (card.caliche) h += `<div class="tone cal-note">🫓 Caliche – typisch salvadorianisch</div>`;
@@ -1286,34 +1380,22 @@ function explainHTML(card, sent) {
   h += sibHTML(card);
   if (card.lit) h += `<div class="lit"><span class="lit-l">wörtlich</span> ${esc(card.lit)}</div>`;   // v1.12.19: Wortart + Grundbedeutung der Teile
   if (card.origin) h += `<div class="origin"><b>💡 Herleitung</b>${esc(card.origin)}</div>`;
-  if (card.verb && card.verb.table) h += conjTableHTML(card.verb);
   return h;
 }
-// v1.12.14: full conjugation of this verb in this tense, the asked form highlighted (built in tools/conj_tables.py)
-function conjTableHTML(verb) {
-  const tb = verb.table;
-  const why = TENSE_WHY[verb.tense];
-  const tense = verb.tense === 'Subjuntivo' ? 'Subjuntivo presente' : verb.tense;
-  const caption = why ? why.replace(/^([^:]+):\s*/, '$1 – ').replace(/\.$/, '') : `${verb.inf} · ${tense}`;
-  // 3 columns × 2 rows: yo / tú / él-ella-usted on top, nosotros / ellos-ustedes below (Imperativo: 4 forms, one empty cell)
-  const cells = tb.rows.map((r, i) => `<div class="ct-cell${i === tb.hi ? ' hi' : ''}"><span class="ct-p">${esc(r[0])}</span><span class="ct-f">${esc(r[1])}</span></div>`).join('');
-  return `<div class="conj-table" aria-label="Konjugation ${esc(verb.inf)} ${esc(tense)}"><div class="ct-head">${esc(caption)}</div><div class="ct-grid">${cells}</div></div>`;
-}
-// v1.12.14: Konjugation answer pages only – if the answer area still scrolls, shrink notes and table stepwise
-// (forms down to 11px). The big sentences are never touched.
+// v1.12.20: if an answer area still scrolls, shrink the notes / wörtlich line / Herleitung and the five forms stepwise (down to 11 / 12 px);
+// the last step also tightens the spacing a little. The big sentences are never touched.
 function fitKonjAnswer(root) {
   const ans = root && root.querySelector('.answer');
-  if (!ans || !root.querySelector('.conj-table, .lit, .origin')) return;   // v1.12.19: also pages with a wörtlich line or Herleitung
-  // step = [note px, table form px, table label px, tight?] – after the font steps a "tight" step also shrinks the
-  // spacing of the answer area (padding, margins, table caption) by a few px. The big sentences are never touched.
-  const steps = [[14, 13, 10], [13, 12.5, 9.5], [12.5, 12, 9.5], [12, 11.5, 9], [11.5, 11, 9], [11, 11, 9], [11, 11, 9, 1], [11, 11, 9, 2]];
-  ans.style.removeProperty('--k-note'); ans.style.removeProperty('--k-form'); ans.style.removeProperty('--k-label');
+  if (!ans || !root.querySelector('.forms, .lit, .origin, .note')) return;
+  // [note px, forms px, tight?] – tight 1 = ktight, tight 2 = ktight2 (v1.12.18 spacing step, restored in v1.12.20 for pages with a wörtlich line)
+  const steps = [[14, 17], [13, 16], [12.5, 15], [12, 14], [11.5, 13], [11, 12], [11, 12, 1], [11, 12, 2]];
+  ans.style.removeProperty('--k-note'); ans.style.removeProperty('--k-form');
   ans.classList.remove('kfit', 'ktight', 'ktight2');
-  for (const [n, f, l, tight] of steps) {
+  for (const [n, f, tight] of steps) {
     if (ans.scrollHeight <= ans.clientHeight + 1) break;
     ans.classList.add('kfit');
     if (tight) { ans.classList.add('ktight'); if (tight === 2) ans.classList.add('ktight2'); }
-    ans.style.setProperty('--k-note', n + 'px'); ans.style.setProperty('--k-form', f + 'px'); ans.style.setProperty('--k-label', l + 'px');
+    ans.style.setProperty('--k-note', n + 'px'); ans.style.setProperty('--k-form', f + 'px');
   }
 }
 // ---------- "Wendung merken" ----------
@@ -1460,9 +1542,11 @@ function renderMC(card, item, dir, stage, sentOverride) {
     const correct = isOk(o);
     const kind = correct ? 'correct' : (isGenuineNear(card.mc[dir].correct, o.t, card) ? 'near' : 'wrong');
     onMCResult(card, item, correct, kind);
-    noteAnswer({ item, pos: session.pos, dir, stage, isNew, sent, mode: 'mc',
+    const showNote = takeTenseNote(card);   // v1.12.20: tense-wide notes only the first 2 times per tense
+    noteAnswer({ item, pos: session.pos, dir, stage, isNew, sent, mode: 'mc', showNote,
       verdict: correct ? 'correct' : (isGenuineNear(card.mc[dir].correct, o.t, card) ? 'near' : 'wrong'),
-      pick: o.t, correctText: card.mc[dir].correct, acceptText: acceptOf(card, dir) });
+      pick: o.t, correctText: card.mc[dir].correct, acceptText: acceptOf(card, dir),
+      q: { opts: opts.map(x => ({ t: x.t, ok: isOk(x), main: x.k === 'correct' })), pick: +btn.dataset.i } });
     logEvent('answer', {
       id: card.id, dir: dirLabel(item.side), cardType: typeLabel(card),
       stage: isNew ? 'Neu' : (STAGE_NAMES[stageOf(stage)] || 'Neu'),
@@ -1490,7 +1574,7 @@ function renderMC(card, item, dir, stage, sentOverride) {
       if (sec) { sec.outerHTML = esHTML(sent.es, 'sec filled'); }
     }
     const ans = root.querySelector('.answer');
-    ans.innerHTML = (dir === 'es_de' ? `<div class="sentence tr">${hl(sent.de)}</div>` : '') + explainHTML(card, sent);
+    ans.innerHTML = (dir === 'es_de' ? `<div class="sentence tr">${hl(sent.de)}</div>` : '') + explainHTML(card, sent, showNote);
     ans.hidden = false;
     fitKonjAnswer(root);
     bindCard(root, card, sent);
@@ -1796,7 +1880,8 @@ function renderBuilder(card, item, stage) {
     else if (!ok) requeue(item, 0, 'practice');
     const verdict = correct ? 'correct' : almost ? 'almost' : 'wrong';
     noteAnswer({ item, pos: session.pos, dir: 'de_es', stage, isNew: false, sent, mode: 'builder',
-      verdict, pick: built, correctText: parts.words.join(' '), builtTokens, judge: J });
+      verdict, pick: built, correctText: parts.words.join(' '), builtTokens, judge: J,
+      q: { tiles: tiles.map(x => x.t), picked: picked.slice() } });
     logEvent('answer', {
       id: card.id, dir: 'DE→ES', cardType: 'Wendung',
       stage: STAGE_NAMES[stageOf(stage)] || 'Festigen',
@@ -1867,7 +1952,8 @@ function renderSyn(card, item, stage) {
     const verdict = correct ? 'correct' : almost ? 'almost' : 'wrong';
     const html = synAnswerHTML(card, J, pickedKeys);
     noteAnswer({ item, pos: session.pos, dir: 'de_es', stage, isNew, sent, mode: 'syn', verdict,
-      pick: pickedKeys.join(' | '), correctText: card.syn.fit.map(f => f.t).join(' | '), synHTML: html });
+      pick: pickedKeys.join(' | '), correctText: card.syn.fit.map(f => f.t).join(' | '), synHTML: html,
+      q: { tiles: tiles.map(x => ({ t: x.t, fit: !!x.fit })), picked: [...picked] } });
     logEvent('answer', {
       id: card.id, dir: 'DE→ES', cardType: 'Synonyme',
       stage: isNew ? 'Neu' : (STAGE_NAMES[stageOf(stage)] || 'Neu'),
@@ -1921,7 +2007,8 @@ function renderFlip(card, item, dir, stage) {
     if (item.kind === 'practice') { if (!knew) requeue(item, 0, 'practice'); }
     else { rate(card.id, item.side, knew, 'clueless'); if (!knew) requeue(item, 0, 'practice'); }
     noteAnswer({ item, pos: session.pos, dir, stage, isNew: false, sent, mode: 'flip',
-      verdict: knew ? 'correct' : 'wrong', pick: knew ? 'Gewusst' : 'Nochmal', correctText: dir === 'es_de' ? plain(sent.de) : plain(sent.es) });
+      verdict: knew ? 'correct' : 'wrong', pick: knew ? 'Gewusst' : 'Nochmal', correctText: dir === 'es_de' ? plain(sent.de) : plain(sent.es),
+      q: { knew } });
     logEvent('answer', {
       id: card.id, dir: dirLabel(item.side), cardType: typeLabel(card),
       stage: STAGE_NAMES[stageOf(stage)] || 'Sitzt',
@@ -2207,7 +2294,8 @@ function renderSignal(card, item, stage) {
     const html = sigAnswerHTML(card, order, picked);
     const pickTxt = order.filter(i => picked.has(i)).map(i => plain(items[i].es)).join(' | ');
     const rightTxt = items.filter(x => x.subj).map(x => plain(x.es)).join(' | ');
-    noteAnswer({ item, pos: session.pos, dir: 'de_es', stage, isNew, sent, mode: 'sig', verdict, pick: pickTxt, correctText: rightTxt, sigHTML: html });
+    noteAnswer({ item, pos: session.pos, dir: 'de_es', stage, isNew, sent, mode: 'sig', verdict, pick: pickTxt, correctText: rightTxt, sigHTML: html,
+      q: { order: order.slice(), picked: [...picked] } });
     logEvent('answer', {
       id: card.id, dir: 'DE→ES', cardType: 'Signalwörter',
       stage: isNew ? 'Neu' : (STAGE_NAMES[stageOf(stage)] || 'Neu'),

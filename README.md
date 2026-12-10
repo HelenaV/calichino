@@ -144,6 +144,16 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
 
+## v1.12.20 – schlanke Konjugations-Antwort, Zurück zur Frage, wörtlich geprüft, Nacken/Hals
+
+- **Konjugation, Antwortseite:** Urteil · großer deutscher Satz · kleiner spanischer Satz · eine Zeile `Infinitiv · Zeit` (z. B. `poder · futuro`) · die fünf Formen in einer Reihe wie ein Gedicht (yo, tú, él, nosotros, ellos), ohne Pronomen und ohne Tabellenüberschrift; die gefragte Form ist dezent hervorgehoben. Die Glosse („podremos = wir werden können") entfällt. Imperativ: tú, usted, nosotros, ustedes in einer Reihe, der verneinte Imperativ mit „no …". „Im Wechsel" behält die Signalzeile.
+- **Zeit-Hinweise** (gleicher Satz auf allen Karten einer Zeit, z. B. „Fürs Zukünftige sagt man im Alltag oft das Präsens …") erscheinen nur bei den ersten zwei Begegnungen mit dieser Zeit (Zähler pro Zeit in `localStorage`, Schlüssel `calichino.tenseNotes`). Kartenspezifische Regeln („Stamm vom yo …") bleiben immer sichtbar.
+- **Zurück:** auf einer Antwortseite zeigt der erste Druck dieselbe Karte als Frage (nur Ansicht: Optionen in Originalreihenfolge, deine Wahl und die richtige Antwort markiert; bei Satzbau dein gebauter Satz, bei Signalwörter deine Auswahl). Es wird nichts neu gewertet, kein Antwort-Log, kein SRS-Eintrag. „Weiter" führt zur Antwortseite zurück; der zweite Druck geht zur vorigen Karte.
+- **Wörtlich:** alle ~350 „wörtlich"-Zeilen geprüft; falsche Bedeutungen, Wortarten, Zeitenangaben und erzwungene Wörtlichkeit korrigiert, wo unsicher vereinfacht oder „Herkunft unsicher".
+- **Startseite:** passt wieder auf 375×667 ohne Scrollen, auch wenn die Zahl bei „Gemerkt“ angezeigt wird. Der Modi-Knopf („Subjuntivo · Imperativo · Condicional“) sitzt jetzt in einer schmalen Zeile mit Trennlinie im Konjugations-Block; der Zähler steht neben „Gemerkt“ statt darunter.
+- **Körperteile:** `el cuello` = der Nacken (der Hals wird akzeptiert), Notiz zu la garganta; `el estómago` mit Hinweis auf „Bauch".
+- Tests: `tools/tests/v1120.test.mjs` (neu), `conj.test.mjs` und `v19.test.mjs` angepasst.
+
 ## v1.12.19 – Modi: Einführung und Pakete für Subjuntivo, Imperativo, Condicional, Signalwörter und Im Wechsel
 
 - **Neu (Wunsch der Lernerin, 9. Dez.):** Unter dem Konjugationsblock auf der Startseite gibt es den Einstieg **„Subjuntivo · Imperativo · Condicional ›“**. Er öffnet die Seite **Modi** mit fünf eigenen Konjugationspaketen, in dieser Reihenfolge:

@@ -194,7 +194,12 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .feedback.good{color:var(--good)} .feedback.bad{color:var(--bad)} .feedback.near{color:var(--near)}
 .term-line{font-size:17px;margin:8px 0 2px}
 .term-line b{color:var(--amber)}
-.verbtag{font-size:13px;color:var(--muted)}
+.verbtag{font-size:15px;color:var(--muted);margin-top:10px;letter-spacing:.01em}
+/* v1.12.20: the five forms like a poem – no pronouns, no caption; the asked form is subtly highlighted */
+.forms{margin-top:4px;font-size:17px;font-weight:600;line-height:1.35;color:var(--text)}
+.forms .f{white-space:nowrap}
+.forms .fc{color:var(--muted);font-weight:400}
+.forms .f.hi{color:var(--orange);font-weight:700}
 .note{font-size:15px;opacity:.9;margin-top:8px;line-height:1.5;white-space:pre-line}
 .tone{display:inline-block;margin-top:8px;font-size:14px;color:var(--near);background:rgba(255,207,110,.1);border-radius:8px;padding:3px 8px}
 .origin{margin-top:8px;padding:8px 10px;border-left:3px solid var(--amber);background:rgba(255,179,71,.08);border-radius:6px;font-size:14px;line-height:1.45}
@@ -257,14 +262,8 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .build-line .bslot{display:contents}
 
 /* v1.12.14: full conjugation table at the bottom of the Konjugation answer page (3 columns × 2 rows) */
-.conj-table{margin-top:8px;padding:4px 8px 5px;border:1px solid var(--line);border-radius:12px}
-.conj-table .ct-head{font-size:11.5px;color:var(--muted);margin-bottom:2px;letter-spacing:.01em;line-height:1.3}
-.conj-table .ct-grid{display:grid;grid-template-columns:repeat(3,1fr);column-gap:6px;row-gap:2px}
-.conj-table .ct-cell{display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:1px 4px;border-radius:6px}
-.conj-table .ct-p{font-size:var(--k-label,10px);color:var(--muted);line-height:1.2;white-space:nowrap}
-.conj-table .ct-f{font-size:var(--k-form,13px);font-weight:600;line-height:1.25;white-space:nowrap}
-.conj-table .ct-cell.hi .ct-p,.conj-table .ct-cell.hi .ct-f{color:var(--orange);font-weight:800}
-.answer.kfit .note,.answer.kfit .lit,.answer.kfit .origin{font-size:var(--k-note)}
+.answer.kfit .note,.answer.kfit .lit,.answer.kfit .origin,.answer.kfit .signal{font-size:var(--k-note)}
+.answer.kfit .forms{font-size:var(--k-form)}
 .answer.kfit .origin{padding-top:4px;padding-bottom:4px}
 
 /* v1.12.16: sibling line + "Synonyme finden" */
@@ -293,12 +292,11 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .answer.ktight{padding-top:4px}
 .answer.ktight .term-line{margin-top:2px;margin-bottom:0}
 .answer.ktight .note,.answer.ktight .lit,.answer.ktight .origin{margin-top:3px}
-.answer.ktight .conj-table{margin-top:4px;padding-top:2px;padding-bottom:3px}
 .answer.ktight .sib{margin-top:2px}
+.answer.ktight .verbtag{margin-top:4px}
+.answer.ktight .forms{margin-top:2px}
 .answer.ktight2{padding-top:2px}
 .answer.ktight2 .note,.answer.ktight2 .lit,.answer.ktight2 .origin{margin-top:2px}
-.answer.ktight2 .conj-table{margin-top:2px;padding-top:1px;padding-bottom:2px}
-.answer.ktight2 .ct-grid{row-gap:0}
 
 /* ---------- v1.12.19: Modi, Einführung, Signalwörter ---------- */
 .modos-btn{display:flex;align-items:center;gap:8px;width:100%;margin-top:4px;padding:4px 10px;border-radius:12px;background:var(--bg2);text-align:left}
@@ -360,3 +358,26 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .signal .sg-f{color:var(--text)}
 @media (max-height:700px){ .intro-page{padding:14px 16px} .intro-page h3{font-size:22px;margin-bottom:8px} .intro-page .ib{font-size:17px;line-height:1.36} .intro-page .ix-es{font-size:18px} .intro-page .ix{margin-bottom:10px}
   .sig-item{font-size:17px;padding:9px 11px} .sig-item.on{padding:7.5px 9.5px} .sig-q{font-size:19px} .sig-s{font-size:15px} .sig-res{gap:5px} }
+
+/* v1.12.20: read-only question view (first Back press on an answer page) */
+.qv-note{margin-top:8px;font-size:12px;line-height:1.35;color:var(--muted);text-align:center}
+.card.qview button:disabled,.qv-opts button:disabled,.qv-bank button:disabled,.qv-sig button:disabled{opacity:1}
+.opt.picked{box-shadow:0 0 0 3px var(--text)}
+.opt.picked.wrong{opacity:1;box-shadow:0 0 0 3px var(--text)}
+.opt.picked.correct{box-shadow:0 0 0 3px var(--text)}
+.tile.qv-used{visibility:hidden}
+.sig-item.on.qv-ok{border:3px solid var(--good);background:#222a19}
+.sig-item.qv-bad{border:3px dashed var(--bad);background:transparent}
+.sig-item.on.qv-bad{padding:9.5px 10.5px}
+.qv-flip{margin-top:12px;font-size:16px;font-weight:700;text-align:center}
+.qv-flip.ok{color:var(--good)} .qv-flip.bad{color:var(--bad)}
+@media (max-height:700px){ .qv-note{margin-top:6px;font-size:11.5px} }
+
+/* v1.12.20: home fits 375x667 again, also when the "Gemerkt" counter is shown.
+   The Modi button sits in a thin divider row of the Konjugation block; the counter sits beside "Gemerkt" instead of under it. */
+#konjBox{gap:6px}
+.modos-row{border-top:1px solid var(--line);margin-top:2px;padding-top:4px}
+.modos-row .modos-btn{margin-top:0;padding:0 2px;min-height:26px;background:none}
+.modos-row .modos-btn .chev{font-size:20px}
+.dock button .dock-l{display:inline-flex;align-items:baseline;gap:4px;font-size:13px;color:inherit}
+.dock small{display:inline}
