@@ -303,12 +303,13 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .modos-btn .mb-t{flex:1;font-size:15px;font-weight:600;color:var(--amber)}
 .modos-btn .mb-s{font-size:13px;color:var(--muted)}
 .modos-btn .chev{font-size:22px}
-.modo-list{gap:10px}
+.modo-list{gap:8px}
 .modo-item{display:flex;align-items:stretch;gap:8px}
-.modo-go{flex:1;display:flex;align-items:center;gap:12px;padding:10px 14px;border-radius:18px;background:var(--bg2);text-align:left}
+.modo-go{flex:1;display:flex;align-items:center;gap:12px;padding:6px 14px;border-radius:18px;background:var(--bg2);text-align:left}
 .modo-go .te{font-size:28px}
 .modo-go .tt{display:flex;flex-direction:column;gap:2px}
 .modo-go b{font-size:18px}
+.modo-go .tr{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
 .modo-go small{font-size:14px;color:var(--muted)}
 .modo-go small.ms{color:var(--amber);font-weight:600}
 .modo-info{flex:none;width:58px;border-radius:18px;background:var(--card);border:1px solid var(--line);color:var(--amber);font-size:15px;font-weight:700}

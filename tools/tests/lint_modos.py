@@ -17,6 +17,7 @@ def forms(inf):
 bad, n = [], 0
 for name in sorted(os.listdir(DATA)):
     if not name.startswith('modo-'): continue
+    if name in ('modo-pronomen.json', 'modo-ustedle.json'): continue   # v1.12.21: pronoun packs have no verb tables
     for c in json.load(open(os.path.join(DATA, name)))['cards']:
         blob = json.dumps({k: v for k, v in c.items() if k != 'verb'}, ensure_ascii=False)
         if VOS.search(blob): bad.append(f"{c['id']}: vos/vosotros: {VOS.search(blob).group(0)}")

@@ -144,6 +144,16 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
 
+## v1.12.21 – Objektpronomen (lo/la/le, Stellung, se lo), „Usted: le“ und chuña
+
+- **Neue Pakete unter „Modi“:** **Objektpronomen** (31 Satzkarten, nur Deutsch→Spanisch, 6 Einführungsseiten) und **Usted: le** (7 belegte höfliche Wendungen, 2 Einführungsseiten). Quellen: `tools/src/modo-pronomen.txt`, `tools/src/modo-ustedle.txt`.
+- **Inhalt Objektpronomen:** direkt (la veo, lo visito, los invito, las espero) gegen indirekt (le hablo, le digo, le doy …); Verben mit anderem Fall als im Deutschen (ayudar → la ayudo, escuchar → lo escucho, llamar → la llamo, preguntar → le pregunto, pedir → le pido, gustar → le gusta); Stellung (la puedo llamar = puedo llamarla; angehängt: antes de llamarla, dámela; davor: no me lo digas); se lo (se lo doy, se la mando, se los presto, díselo); usted als direktes Objekt: verla / verlo, la conozco. Mittelamerikanischer Gebrauch, kein Leísmo.
+- **Usted: le:** ¿Le ayudo?, No le quiero molestar, Le espero aquí, Le llamo mañana, Le saludo, Le acompaño, Le atiendo. Auf diesen Karten zählt auch lo/la (`OK:`); die Notiz sagt, dass le höflicher klingt.
+- **Beide Wortstellungen:** Positionskarten akzeptieren beide per `OK:` (Mehrfachwahl), im Satzbau-Modus per `V:`-Varianten. Dafür darf der Satzbau jetzt auch bei Karten mit `OK:` laufen, wenn jeder Satz die andere Form als `V:` führt (Kartenfeld `bv`).
+- Modo-Karten erscheinen nie in den allgemeinen Neu-/Wiederholungsrunden und nicht im Einstufungstest.
+- **Caliche:** neue Vokabelkarte `chuña` (barfuß; Adjektiv, El Salvador/Honduras).
+- Test: `tools/tests/v1121.test.mjs`; `scan-all.mjs` überspringt Karten ohne Spanisch→Deutsch-Seite.
+
 ## v1.12.20 – schlanke Konjugations-Antwort, Zurück zur Frage, wörtlich geprüft, Nacken/Hals
 
 - **Konjugation, Antwortseite:** Urteil · großer deutscher Satz · kleiner spanischer Satz · eine Zeile `Infinitiv · Zeit` (z. B. `poder · futuro`) · die fünf Formen in einer Reihe wie ein Gedicht (yo, tú, él, nosotros, ellos), ohne Pronomen und ohne Tabellenüberschrift; die gefragte Form ist dezent hervorgehoben. Die Glosse („podremos = wir werden können") entfällt. Imperativ: tú, usted, nosotros, ustedes in einer Reihe, der verneinte Imperativ mit „no …". „Im Wechsel" behält die Signalzeile.

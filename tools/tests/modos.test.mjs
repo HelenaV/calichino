@@ -103,9 +103,9 @@ let f = await fits(); ok(f.page, 'home with the Modi button fits at 375x667');
 ok(!!(await page.$('#modosBtn')), 'home has a Modi entry');
 await page.click('#modosBtn');
 const rows = await page.$$eval('#modoList .modo-go b', bs => bs.map(b => b.textContent));
-ok(rows.join('|') === 'Subjuntivo|Signalwörter Subjuntivo|Imperativo|Condicional|Im Wechsel', 'Modi order: ' + rows.join(' · '));
-ok((await page.$$eval('#modoList .modo-info', b => b.length)) === 5, 'every pack has an Intro button');
-ok((await page.$eval('#modoList .modo-item:last-child .ms', e => e.textContent)).includes('nach den drei'), 'Im Wechsel is recommended after the three packs');
+ok(rows.join('|') === 'Subjuntivo|Signalwörter Subjuntivo|Imperativo|Condicional|Im Wechsel|Objektpronomen|Usted: le', 'Modi order: ' + rows.join(' · '));
+ok((await page.$$eval('#modoList .modo-info', b => b.length)) === 7, 'every pack has an Intro button');
+ok((await page.$eval('#modoList .modo-item:nth-child(5) .ms', e => e.textContent)).includes('Nach den drei'), 'Im Wechsel is recommended after the three packs');
 f = await fits(); ok(f.page, 'Modi list fits');
 
 // 4) intro: auto on first open, every page fits (dark + light preference), reopenable

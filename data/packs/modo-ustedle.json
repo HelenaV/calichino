@@ -1,0 +1,354 @@
+{
+ "pack": "modo-ustedle",
+ "deck": "verben",
+ "title": "Usted: le",
+ "source": "calichino-v1.12.21",
+ "cards": [
+  {
+   "deck": "verben",
+   "term": "¿le ayudo?",
+   "meaning": "kann ich Ihnen helfen?",
+   "id": "v-le-ayudo",
+   "modo": "ustedle",
+   "ord": 0,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Buenas tardes, señora, ¿[[le ayudo]] en algo?",
+    "de": "Guten Tag, gnädige Frau, kann [[ich Ihnen]] bei etwas [[helfen]]?",
+    "v": [
+     "la ayudo"
+    ]
+   },
+   "alts": [
+    {
+     "es": "¿[[Le ayudo]] con las bolsas, doña Rosa?",
+     "de": "[[Kann ich Ihnen]] mit den Taschen [[helfen]], Doña Rosa?",
+     "v": [
+      "La ayudo"
+     ]
+    },
+    {
+     "es": "Señor, ¿[[le ayudo]] a buscar el número?",
+     "de": "Mein Herr, [[kann ich Ihnen]] helfen, die Nummer zu finden?",
+     "v": [
+      "lo ayudo"
+     ]
+    }
+   ],
+   "note": "Mit usted sind le und la/lo richtig; le klingt höflicher.",
+   "bv": true,
+   "mc": {
+    "de_es": {
+     "correct": "le ayudo",
+     "near": "la ayudo",
+     "wrong": "les ayudo",
+     "wrong2": "los ayudo",
+     "accept": [
+      "la ayudo"
+     ]
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "no le quiero molestar",
+   "meaning": "ich will Sie nicht stören",
+   "id": "v-no-le-quiero-molestar",
+   "modo": "ustedle",
+   "ord": 1,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Perdone, señora, [[no le quiero molestar]].",
+    "de": "Verzeihen Sie, gnädige Frau, [[ich will Sie nicht stören]].",
+    "v": [
+     "no quiero molestarle",
+     "no quiero molestarla"
+    ]
+   },
+   "alts": [
+    {
+     "es": "Doña Chela, [[no le quiero molestar]] a esta hora.",
+     "de": "Doña Chela, [[ich will Sie]] um diese Uhrzeit [[nicht stören]].",
+     "v": [
+      "no quiero molestarle",
+      "no quiero molestarla"
+     ]
+    },
+    {
+     "es": "Señorita, [[no le quiero molestar]], pero ya cerraron.",
+     "de": "Fräulein, [[ich will Sie nicht stören]], aber sie haben schon zugemacht.",
+     "v": [
+      "no quiero molestarle",
+      "no quiero molestarla"
+     ]
+    }
+   ],
+   "note": "Mit usted sind le und la/lo richtig; le klingt höflicher. Beide Stellungen gehen.",
+   "bv": true,
+   "mc": {
+    "de_es": {
+     "correct": "no le quiero molestar",
+     "near": "no la quiero molestar",
+     "wrong": "no les quiero molestar",
+     "wrong2": "no los quiero molestar",
+     "accept": [
+      "no la quiero molestar"
+     ]
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "le espero aquí",
+   "meaning": "ich warte hier auf Sie",
+   "id": "v-le-espero-aqui",
+   "modo": "ustedle",
+   "ord": 2,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Vaya con calma, señora, [[le espero]] aquí.",
+    "de": "Gehen Sie in Ruhe, gnädige Frau, [[ich warte]] hier [[auf Sie]].",
+    "v": [
+     "la espero"
+    ]
+   },
+   "alts": [
+    {
+     "es": "[[Le espero]] aquí afuera, doña Tere.",
+     "de": "[[Ich warte]] hier draußen [[auf Sie]], Doña Tere.",
+     "v": [
+      "La espero"
+     ]
+    },
+    {
+     "es": "Tómese su tiempo, don Beto, [[le espero]] aquí.",
+     "de": "Lassen Sie sich Zeit, Don Beto, [[ich warte]] hier [[auf Sie]].",
+     "v": [
+      "lo espero"
+     ]
+    }
+   ],
+   "note": "Mit usted sind le und la/lo richtig; le klingt höflicher.",
+   "bv": true,
+   "mc": {
+    "de_es": {
+     "correct": "le espero",
+     "near": "la espero",
+     "wrong": "les espero",
+     "wrong2": "los espero",
+     "accept": [
+      "la espero"
+     ]
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "le llamo mañana",
+   "meaning": "ich rufe Sie morgen an",
+   "id": "v-le-llamo-manana",
+   "modo": "ustedle",
+   "ord": 3,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Señora Ana, [[le llamo]] mañana en la mañana.",
+    "de": "Frau Ana, [[ich rufe Sie]] morgen früh [[an]].",
+    "v": [
+     "la llamo"
+    ]
+   },
+   "alts": [
+    {
+     "es": "Doña Lucía, [[le llamo]] mañana para confirmar.",
+     "de": "Doña Lucía, [[ich rufe Sie]] morgen [[an]], um zu bestätigen.",
+     "v": [
+      "la llamo"
+     ]
+    },
+    {
+     "es": "Don Mario, [[le llamo]] mañana apenas tenga el precio.",
+     "de": "Don Mario, [[ich rufe Sie]] morgen [[an]], sobald ich den Preis habe.",
+     "v": [
+      "lo llamo"
+     ]
+    }
+   ],
+   "note": "Mit usted sind le und la/lo richtig; le klingt höflicher.",
+   "bv": true,
+   "mc": {
+    "de_es": {
+     "correct": "le llamo",
+     "near": "la llamo",
+     "wrong": "les llamo",
+     "wrong2": "los llamo",
+     "accept": [
+      "la llamo"
+     ]
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "le saludo",
+   "meaning": "ich grüße Sie",
+   "id": "v-le-saludo",
+   "modo": "ustedle",
+   "ord": 4,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Doña Carmen, [[le saludo]] de parte de mi mamá.",
+    "de": "Doña Carmen, [[ich grüße Sie]] von meiner Mama.",
+    "v": [
+     "la saludo"
+    ]
+   },
+   "alts": [
+    {
+     "es": "Buenos días, señora, [[le saludo]] y le deseo un buen día.",
+     "de": "Guten Morgen, gnädige Frau, [[ich grüße Sie]] und wünsche Ihnen einen schönen Tag.",
+     "v": [
+      "la saludo"
+     ]
+    },
+    {
+     "es": "Don Chepe, [[le saludo]] de parte de toda la familia.",
+     "de": "Don Chepe, [[ich grüße Sie]] im Namen der ganzen Familie.",
+     "v": [
+      "lo saludo"
+     ]
+    }
+   ],
+   "note": "Mit usted sind le und la/lo richtig; le klingt höflicher.",
+   "bv": true,
+   "mc": {
+    "de_es": {
+     "correct": "le saludo",
+     "near": "la saludo",
+     "wrong": "les saludo",
+     "wrong2": "los saludo",
+     "accept": [
+      "la saludo"
+     ]
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "le acompaño",
+   "meaning": "ich begleite Sie",
+   "id": "v-le-acompano",
+   "modo": "ustedle",
+   "ord": 5,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Señora, [[le acompaño]] hasta la puerta.",
+    "de": "Gnädige Frau, [[ich begleite Sie]] bis zur Tür.",
+    "v": [
+     "la acompaño"
+    ]
+   },
+   "alts": [
+    {
+     "es": "Doña Rosa, está oscuro; [[le acompaño]] a su casa.",
+     "de": "Doña Rosa, es ist dunkel; [[ich begleite Sie]] nach Hause.",
+     "v": [
+      "la acompaño"
+     ]
+    },
+    {
+     "es": "Don Luis, [[le acompaño]] a la parada del bus.",
+     "de": "Don Luis, [[ich begleite Sie]] zur Bushaltestelle.",
+     "v": [
+      "lo acompaño"
+     ]
+    }
+   ],
+   "note": "Mit usted sind le und la/lo richtig; le klingt höflicher.",
+   "bv": true,
+   "mc": {
+    "de_es": {
+     "correct": "le acompaño",
+     "near": "la acompaño",
+     "wrong": "les acompaño",
+     "wrong2": "los acompaño",
+     "accept": [
+      "la acompaño"
+     ]
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "le atiendo",
+   "meaning": "ich bediene Sie gleich",
+   "id": "v-le-atiendo",
+   "modo": "ustedle",
+   "ord": 6,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Un momentito, señora, ya [[le atiendo]].",
+    "de": "Einen Moment, gnädige Frau, [[ich bin gleich für Sie da]].",
+    "v": [
+     "la atiendo"
+    ]
+   },
+   "alts": [
+    {
+     "es": "Siéntese, doña Tere, ahorita [[le atiendo]].",
+     "de": "Setzen Sie sich, Doña Tere, gleich [[bin ich für Sie da]].",
+     "v": [
+      "la atiendo"
+     ]
+    },
+    {
+     "es": "Don Beto, espéreme tantito, ya [[le atiendo]].",
+     "de": "Don Beto, warten Sie kurz, [[ich bin gleich für Sie da]].",
+     "v": [
+      "lo atiendo"
+     ]
+    }
+   ],
+   "note": "Mit usted sind le und la/lo richtig; le klingt höflicher.",
+   "bv": true,
+   "mc": {
+    "de_es": {
+     "correct": "le atiendo",
+     "near": "la atiendo",
+     "wrong": "les atiendo",
+     "wrong2": "los atiendo",
+     "accept": [
+      "la atiendo"
+     ]
+    },
+    "es_de": null
+   },
+   "litOk": true
+  }
+ ]
+}

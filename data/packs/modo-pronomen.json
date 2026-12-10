@@ -1,0 +1,1189 @@
+{
+ "pack": "modo-pronomen",
+ "deck": "verben",
+ "title": "Objektpronomen",
+ "source": "calichino-v1.12.21",
+ "cards": [
+  {
+   "deck": "verben",
+   "term": "la veo",
+   "meaning": "ich sehe sie (wen?)",
+   "id": "v-la-veo",
+   "modo": "pronomen",
+   "ord": 0,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mi hermana llega hoy y [[la veo]] en la terminal a las cinco.",
+    "de": "Meine Schwester kommt heute an, und [[ich sehe sie]] um fünf am Busbahnhof."
+   },
+   "alts": [
+    {
+     "es": "¿Marta? [[La veo]] casi todos los días en el mercado.",
+     "de": "Marta? [[Ich sehe sie]] fast jeden Tag auf dem Markt."
+    },
+    {
+     "es": "Mi vecina barre su patio; desde la ventana [[la veo]].",
+     "de": "Meine Nachbarin fegt ihren Hof; vom Fenster aus [[sehe ich sie]]."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "la veo",
+     "near": "le veo",
+     "wrong": "las veo",
+     "wrong2": "lo veo"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "lo visito",
+   "meaning": "ich besuche ihn",
+   "id": "v-lo-visito",
+   "modo": "pronomen",
+   "ord": 1,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mi abuelo vive solo y [[lo visito]] cada domingo.",
+    "de": "Mein Opa lebt allein, und [[ich besuche ihn]] jeden Sonntag."
+   },
+   "alts": [
+    {
+     "es": "¿Don Chepe está enfermo? Mañana [[lo visito]].",
+     "de": "Don Chepe ist krank? Morgen [[besuche ich ihn]]."
+    },
+    {
+     "es": "A mi tío [[lo visito]] siempre en diciembre.",
+     "de": "Meinen Onkel [[besuche ich]] immer im Dezember."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "lo visito",
+     "near": "le visito",
+     "wrong": "los visito",
+     "wrong2": "la visito"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "los invito",
+   "meaning": "ich lade sie ein (mehrere)",
+   "id": "v-los-invito",
+   "modo": "pronomen",
+   "ord": 2,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mis primos cumplen años, así que [[los invito]] a la casa.",
+    "de": "Meine Cousins haben Geburtstag, also [[lade ich sie]] zu uns [[ein]]."
+   },
+   "alts": [
+    {
+     "es": "Vienen mis compañeros de trabajo y [[los invito]] a cenar.",
+     "de": "Meine Arbeitskollegen kommen, und [[ich lade sie]] zum Abendessen [[ein]]."
+    },
+    {
+     "es": "A mis amigos [[los invito]] siempre a mi cumpleaños.",
+     "de": "Meine Freunde [[lade ich]] immer zu meinem Geburtstag [[ein]]."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "los invito",
+     "near": "les invito",
+     "wrong": "las invito",
+     "wrong2": "lo invito"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "las espero",
+   "meaning": "ich warte auf sie (mehrere, f.)",
+   "id": "v-las-espero",
+   "modo": "pronomen",
+   "ord": 3,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mis hijas salen a las cuatro y [[las espero]] en la puerta.",
+    "de": "Meine Töchter kommen um vier heraus, und [[ich warte]] an der Tür [[auf sie]]."
+   },
+   "alts": [
+    {
+     "es": "Las muchachas van tarde; yo [[las espero]] aquí.",
+     "de": "Die Mädchen sind spät dran; ich [[warte]] hier [[auf sie]]."
+    },
+    {
+     "es": "Mis amigas llegan en el bus de las seis; [[las espero]] en la parada.",
+     "de": "Meine Freundinnen kommen mit dem Bus um sechs; [[ich warte]] an der Haltestelle [[auf sie]]."
+    }
+   ],
+   "note": "esperar: Akkusativ (las espero), deutsch „auf sie warten“.",
+   "mc": {
+    "de_es": {
+     "correct": "las espero",
+     "near": "les espero",
+     "wrong": "los espero",
+     "wrong2": "la espero"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "la llamo",
+   "meaning": "ich rufe sie an",
+   "id": "v-la-llamo",
+   "modo": "pronomen",
+   "ord": 4,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mi mamá cumple años hoy, así que [[la llamo]] en la noche.",
+    "de": "Meine Mama hat heute Geburtstag, also [[rufe ich sie]] heute Abend [[an]]."
+   },
+   "alts": [
+    {
+     "es": "¿Ya llegó tu hermana? [[La llamo]] ahorita.",
+     "de": "Ist deine Schwester schon da? [[Ich rufe sie]] gleich [[an]]."
+    },
+    {
+     "es": "A la doctora [[la llamo]] mañana temprano.",
+     "de": "Die Ärztin [[rufe ich]] morgen früh [[an]]."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "la llamo",
+     "near": "le llamo",
+     "wrong": "las llamo",
+     "wrong2": "lo llamo"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "la ayudo",
+   "meaning": "ich helfe ihr",
+   "id": "v-la-ayudo",
+   "modo": "pronomen",
+   "ord": 5,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mi mamá carga bolsas pesadas y yo [[la ayudo]] con el mandado.",
+    "de": "Meine Mama trägt schwere Taschen, und ich [[helfe ihr]] beim Einkauf."
+   },
+   "alts": [
+    {
+     "es": "Mi vecina está sola con los niños, así que [[la ayudo]] en las tardes.",
+     "de": "Meine Nachbarin ist allein mit den Kindern, also [[helfe ich ihr]] nachmittags."
+    },
+    {
+     "es": "A mi suegra [[la ayudo]] en la cocina cada domingo.",
+     "de": "Meiner Schwiegermutter [[helfe ich]] jeden Sonntag in der Küche."
+    }
+   ],
+   "note": "ayudar a alguien: Akkusativ (la ayudo), obwohl deutsch „ihr helfen“ (Dativ).",
+   "mc": {
+    "de_es": {
+     "correct": "la ayudo",
+     "near": "le ayudo",
+     "wrong": "las ayudo",
+     "wrong2": "lo ayudo"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "lo escucho",
+   "meaning": "ich höre ihm zu",
+   "id": "v-lo-escucho",
+   "modo": "pronomen",
+   "ord": 6,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mi papá cuenta historias y yo [[lo escucho]] con gusto.",
+    "de": "Mein Papa erzählt Geschichten, und ich [[höre ihm]] gern [[zu]]."
+   },
+   "alts": [
+    {
+     "es": "El maestro explica y yo [[lo escucho]] con atención.",
+     "de": "Der Lehrer erklärt, und ich [[höre ihm]] aufmerksam [[zu]]."
+    },
+    {
+     "es": "A mi abuelo [[lo escucho]] horas sin cansarme.",
+     "de": "Meinem Opa [[höre ich]] stundenlang [[zu]], ohne müde zu werden."
+    }
+   ],
+   "note": "escuchar a alguien: Akkusativ (lo escucho), deutsch „ihm zuhören“ (Dativ).",
+   "mc": {
+    "de_es": {
+     "correct": "lo escucho",
+     "near": "le escucho",
+     "wrong": "la escucho",
+     "wrong2": "los escucho"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "le hablo",
+   "meaning": "ich spreche mit ihm / ihr",
+   "id": "v-le-hablo",
+   "modo": "pronomen",
+   "ord": 7,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "A mi vecino [[le hablo]] cada mañana.",
+    "de": "Mit meinem Nachbarn [[spreche ich]] jeden Morgen."
+   },
+   "alts": [
+    {
+     "es": "Mi tía vive lejos, por eso [[le hablo]] por teléfono.",
+     "de": "Meine Tante wohnt weit weg, deshalb [[spreche ich mit ihr]] am Telefon."
+    },
+    {
+     "es": "A la señora de la tienda [[le hablo]] de usted.",
+     "de": "Mit der Frau vom Laden [[spreche ich]] per Sie."
+    }
+   ],
+   "note": "hablar a alguien: Dativ (le hablo), deutsch „mit ihm sprechen“.",
+   "mc": {
+    "de_es": {
+     "correct": "le hablo",
+     "near": "la hablo",
+     "wrong": "les hablo",
+     "wrong2": "lo hablo"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "le digo",
+   "meaning": "ich sage ihm / ihr",
+   "id": "v-le-digo",
+   "modo": "pronomen",
+   "ord": 8,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Si Pedro llega tarde, [[le digo]] que espere.",
+    "de": "Wenn Pedro spät kommt, [[sage ich ihm]], er soll warten."
+   },
+   "alts": [
+    {
+     "es": "A mi mamá [[le digo]] todo.",
+     "de": "Meiner Mama [[sage ich]] alles."
+    },
+    {
+     "es": "Ana todavía no sabe nada; esta noche [[le digo]].",
+     "de": "Ana weiß noch nichts; heute Abend [[sage ich es ihr]]."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "le digo",
+     "near": "la digo",
+     "wrong": "les digo",
+     "wrong2": "lo digo"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "le doy",
+   "meaning": "ich gebe ihm / ihr",
+   "id": "v-le-doy",
+   "modo": "pronomen",
+   "ord": 9,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mi abuela cumple años y [[le doy]] un abrazo grande.",
+    "de": "Meine Oma hat Geburtstag, und [[ich gebe ihr]] eine große Umarmung."
+   },
+   "alts": [
+    {
+     "es": "Al niño [[le doy]] un pedazo de pan.",
+     "de": "Dem Jungen [[gebe ich]] ein Stück Brot."
+    },
+    {
+     "es": "A la maestra [[le doy]] el cuaderno mañana.",
+     "de": "Der Lehrerin [[gebe ich]] morgen das Heft."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "le doy",
+     "near": "la doy",
+     "wrong": "les doy",
+     "wrong2": "lo doy"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "le escribo",
+   "meaning": "ich schreibe ihm / ihr",
+   "id": "v-le-escribo",
+   "modo": "pronomen",
+   "ord": 10,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mi hermano vive en Alemania; cada semana [[le escribo]].",
+    "de": "Mein Bruder lebt in Deutschland; jede Woche [[schreibe ich ihm]]."
+   },
+   "alts": [
+    {
+     "es": "A mi mamá [[le escribo]] por WhatsApp todas las noches.",
+     "de": "Meiner Mama [[schreibe ich]] jeden Abend per WhatsApp."
+    },
+    {
+     "es": "A la directora [[le escribo]] una carta.",
+     "de": "Der Direktorin [[schreibe ich]] einen Brief."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "le escribo",
+     "near": "la escribo",
+     "wrong": "les escribo",
+     "wrong2": "lo escribo"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "le pregunto",
+   "meaning": "ich frage ihn / sie",
+   "id": "v-le-pregunto",
+   "modo": "pronomen",
+   "ord": 11,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "No sé el precio; ahorita [[le pregunto]] al vendedor.",
+    "de": "Ich kenne den Preis nicht; gleich [[frage ich]] den Verkäufer."
+   },
+   "alts": [
+    {
+     "es": "Si no entiendo, [[le pregunto]] a la maestra.",
+     "de": "Wenn ich es nicht verstehe, [[frage ich]] die Lehrerin."
+    },
+    {
+     "es": "A mi mamá [[le pregunto]] cómo se hace la salsa.",
+     "de": "[[Ich frage]] meine Mama, wie man die Soße macht."
+    }
+   ],
+   "note": "preguntar a alguien: Dativ (le pregunto), deutsch „ihn fragen“ (Akkusativ).",
+   "mc": {
+    "de_es": {
+     "correct": "le pregunto",
+     "near": "la pregunto",
+     "wrong": "lo pregunto",
+     "wrong2": "les pregunto"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "le pido",
+   "meaning": "ich bitte ihn / sie (um etwas)",
+   "id": "v-le-pido",
+   "modo": "pronomen",
+   "ord": 12,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Necesito dinero, así que [[le pido]] un adelanto a mi jefe.",
+    "de": "Ich brauche Geld, also [[bitte ich]] meinen Chef um einen Vorschuss."
+   },
+   "alts": [
+    {
+     "es": "A mi vecina [[le pido]] prestada la escalera.",
+     "de": "Meine Nachbarin [[bitte ich]], mir die Leiter zu leihen."
+    },
+    {
+     "es": "A mi hermano siempre [[le pido]] un favor.",
+     "de": "Meinen Bruder [[bitte ich]] immer um einen Gefallen."
+    }
+   ],
+   "note": "pedir a alguien: Dativ (le pido), deutsch „ihn bitten“ (Akkusativ).",
+   "mc": {
+    "de_es": {
+     "correct": "le pido",
+     "near": "la pido",
+     "wrong": "lo pido",
+     "wrong2": "les pido"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "le gusta",
+   "meaning": "ihm / ihr gefällt",
+   "id": "v-le-gusta",
+   "modo": "pronomen",
+   "ord": 13,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "A mi abuela [[le gusta]] el café con pan dulce.",
+    "de": "Meiner Oma [[schmeckt]] Kaffee mit Süßbrot."
+   },
+   "alts": [
+    {
+     "es": "A mi papá [[le gusta]] pescar los domingos.",
+     "de": "Meinem Papa [[gefällt es]], sonntags zu angeln."
+    },
+    {
+     "es": "A la maestra [[le gusta]] que lleguemos temprano.",
+     "de": "Der Lehrerin [[gefällt es]], wenn wir früh kommen."
+    }
+   ],
+   "note": "gustar: immer le/les (Dativ): le gusta.",
+   "mc": {
+    "de_es": {
+     "correct": "le gusta",
+     "near": "la gusta",
+     "wrong": "lo gusta",
+     "wrong2": "les gusta"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "les gusta",
+   "meaning": "ihnen gefällt (mehrere)",
+   "id": "v-les-gusta",
+   "modo": "pronomen",
+   "ord": 14,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "A mis hijos [[les gusta]] la sopa de gallina.",
+    "de": "Meinen Kindern [[schmeckt]] die Hühnersuppe."
+   },
+   "alts": [
+    {
+     "es": "A las vecinas [[les gusta]] platicar en la tarde.",
+     "de": "Den Nachbarinnen [[gefällt es]], nachmittags zu plaudern."
+    },
+    {
+     "es": "A mis primos [[les gusta]] el fútbol.",
+     "de": "Meinen Cousins [[gefällt]] Fußball."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "les gusta",
+     "near": "los gusta",
+     "wrong": "las gusta",
+     "wrong2": "le gusta"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "le duele",
+   "meaning": "ihm / ihr tut weh",
+   "id": "v-le-duele",
+   "modo": "pronomen",
+   "ord": 15,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "A mi papá [[le duele]] la espalda desde ayer.",
+    "de": "Meinem Papa [[tut]] seit gestern der Rücken [[weh]]."
+   },
+   "alts": [
+    {
+     "es": "A la niña [[le duele]] la muela.",
+     "de": "Dem Mädchen [[tut]] der Zahn [[weh]]."
+    },
+    {
+     "es": "¿Qué tiene Marta? Es que [[le duele]] la cabeza.",
+     "de": "Was hat Marta? [[Ihr tut]] der Kopf [[weh]]."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "le duele",
+     "near": "la duele",
+     "wrong": "lo duele",
+     "wrong2": "les duele"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "la puedo llamar",
+   "meaning": "ich kann sie anrufen",
+   "id": "v-la-puedo-llamar",
+   "modo": "pronomen",
+   "ord": 16,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mi tía vive cerca; [[la puedo llamar]] cuando quiera.",
+    "de": "Meine Tante wohnt in der Nähe; [[ich kann sie anrufen]], wann ich will.",
+    "v": [
+     "puedo llamarla"
+    ]
+   },
+   "alts": [
+    {
+     "es": "Doña Lucía no contesta, pero [[la puedo llamar]] otra vez.",
+     "de": "Doña Lucía geht nicht ran, aber [[ich kann sie]] noch einmal [[anrufen]].",
+     "v": [
+      "puedo llamarla"
+     ]
+    },
+    {
+     "es": "Mi mamá está sola; [[la puedo llamar]] en la noche.",
+     "de": "Meine Mama ist allein; [[ich kann sie]] heute Abend [[anrufen]].",
+     "v": [
+      "puedo llamarla"
+     ]
+    }
+   ],
+   "note": "Beide Stellungen sind richtig: la puedo llamar = puedo llamarla.",
+   "bv": true,
+   "mc": {
+    "de_es": {
+     "correct": "la puedo llamar",
+     "near": "puedo llamarla",
+     "wrong": "le puedo llamar",
+     "wrong2": "puedo llamarle",
+     "accept": [
+      "puedo llamarla"
+     ]
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "lo voy a buscar",
+   "meaning": "ich hole ihn ab",
+   "id": "v-lo-voy-a-buscar",
+   "modo": "pronomen",
+   "ord": 17,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mi hijo sale a las cuatro; [[lo voy a buscar]] a la escuela.",
+    "de": "Mein Sohn hat um vier Schluss; [[ich hole ihn]] von der Schule [[ab]].",
+    "v": [
+     "voy a buscarlo"
+    ]
+   },
+   "alts": [
+    {
+     "es": "Don Beto llega al aeropuerto y [[lo voy a buscar]] en mi carro.",
+     "de": "Don Beto kommt am Flughafen an, und [[ich hole ihn]] mit meinem Auto [[ab]].",
+     "v": [
+      "voy a buscarlo"
+     ]
+    },
+    {
+     "es": "Mi papá no maneja de noche, así que [[lo voy a buscar]] yo.",
+     "de": "Mein Papa fährt nachts nicht, also [[hole ich ihn ab]].",
+     "v": [
+      "voy a buscarlo"
+     ]
+    }
+   ],
+   "note": "Beide Stellungen sind richtig: lo voy a buscar = voy a buscarlo.",
+   "bv": true,
+   "mc": {
+    "de_es": {
+     "correct": "lo voy a buscar",
+     "near": "voy a buscarlo",
+     "wrong": "le voy a buscar",
+     "wrong2": "voy a buscarle",
+     "accept": [
+      "voy a buscarlo"
+     ]
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "los tengo que lavar",
+   "meaning": "ich muss sie waschen (Dinge)",
+   "id": "v-los-tengo-que-lavar",
+   "modo": "pronomen",
+   "ord": 18,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Los platos están sucios; [[los tengo que lavar]] ahorita.",
+    "de": "Die Teller sind schmutzig; [[ich muss sie]] gleich [[spülen]].",
+    "v": [
+     "tengo que lavarlos"
+    ]
+   },
+   "alts": [
+    {
+     "es": "Esos pantalones tienen lodo y [[los tengo que lavar]] a mano.",
+     "de": "Diese Hosen sind voller Schlamm, und [[ich muss sie]] mit der Hand [[waschen]].",
+     "v": [
+      "tengo que lavarlos"
+     ]
+    },
+    {
+     "es": "Los trapos están llenos de grasa; [[los tengo que lavar]] hoy.",
+     "de": "Die Lappen sind voller Fett; [[ich muss sie]] heute [[waschen]].",
+     "v": [
+      "tengo que lavarlos"
+     ]
+    }
+   ],
+   "note": "Beide Stellungen sind richtig. Sachen als Objekt: lo/la/los/las, nie le.",
+   "bv": true,
+   "mc": {
+    "de_es": {
+     "correct": "los tengo que lavar",
+     "near": "tengo que lavarlos",
+     "wrong": "les tengo que lavar",
+     "wrong2": "tengo que lavarles",
+     "accept": [
+      "tengo que lavarlos"
+     ]
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "la estoy esperando",
+   "meaning": "ich warte gerade auf sie",
+   "id": "v-la-estoy-esperando",
+   "modo": "pronomen",
+   "ord": 19,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mi hermana viene en el bus de las seis y [[la estoy esperando]] aquí.",
+    "de": "Meine Schwester kommt mit dem Sechs-Uhr-Bus, und [[ich warte hier auf sie]].",
+    "v": [
+     "estoy esperándola"
+    ]
+   },
+   "alts": [
+    {
+     "es": "Mi jefa llegó tarde, pero [[la estoy esperando]] para empezar.",
+     "de": "Meine Chefin kam spät, aber [[ich warte auf sie]], um anzufangen.",
+     "v": [
+      "estoy esperándola"
+     ]
+    },
+    {
+     "es": "La maestra dijo que viene; yo [[la estoy esperando]] afuera.",
+     "de": "Die Lehrerin hat gesagt, sie kommt; ich [[warte draußen auf sie]].",
+     "v": [
+      "estoy esperándola"
+     ]
+    }
+   ],
+   "note": "Beide Stellungen sind richtig; angehängt bekommt das Gerundio einen Akzent (esperándola).",
+   "bv": true,
+   "mc": {
+    "de_es": {
+     "correct": "la estoy esperando",
+     "near": "estoy esperándola",
+     "wrong": "le estoy esperando",
+     "wrong2": "estoy esperándole",
+     "accept": [
+      "estoy esperándola"
+     ]
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "antes de llamarla",
+   "meaning": "bevor ich sie anrufe (nach Präposition: angehängt)",
+   "id": "v-antes-de-llamarla",
+   "modo": "pronomen",
+   "ord": 20,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Busco el número de Marta antes de [[llamarla]].",
+    "de": "Ich suche Martas Nummer, bevor [[ich sie anrufe]]."
+   },
+   "alts": [
+    {
+     "es": "Mi mamá no contesta; después de [[llamarla]] tres veces, me preocupo.",
+     "de": "Meine Mama geht nicht ran; nachdem [[ich sie]] dreimal [[angerufen habe]], mache ich mir Sorgen."
+    },
+    {
+     "es": "Para [[llamarla]] a mi tía, uso el teléfono de la tienda.",
+     "de": "Um [[sie anzurufen]], meine Tante, benutze ich das Telefon vom Laden."
+    }
+   ],
+   "note": "Nach Präposition und beim einzelnen Infinitiv wird das Pronomen angehängt: llamarla.",
+   "mc": {
+    "de_es": {
+     "correct": "llamarla",
+     "near": "la llamar",
+     "wrong": "llamarlo",
+     "wrong2": "llamarle"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "dámela",
+   "meaning": "gib sie mir",
+   "id": "v-damela",
+   "modo": "pronomen",
+   "ord": 21,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Necesito la llave; por favor, [[dámela]].",
+    "de": "Ich brauche den Schlüssel; bitte, [[gib ihn mir]]."
+   },
+   "alts": [
+    {
+     "es": "¿Tienes la cuchara? [[Dámela]], por favor.",
+     "de": "Hast du den Löffel? [[Gib ihn mir]], bitte."
+    },
+    {
+     "es": "Esa bolsa pesa mucho; [[dámela]] y yo la cargo.",
+     "de": "Die Tasche ist schwer; [[gib sie mir]], und ich trage sie."
+    }
+   ],
+   "note": "Beim bejahten Imperativ werden die Pronomen angehängt: dámela (me + la).",
+   "mc": {
+    "de_es": {
+     "correct": "dámela",
+     "near": "dálame",
+     "wrong": "dame la",
+     "wrong2": "dámelo"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "no me lo digas",
+   "meaning": "sag es mir nicht",
+   "id": "v-no-me-lo-digas",
+   "modo": "pronomen",
+   "ord": 22,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Todavía no vi el partido; [[no me lo digas]].",
+    "de": "Ich habe das Spiel noch nicht gesehen; [[sag es mir nicht]]."
+   },
+   "alts": [
+    {
+     "es": "Quiero adivinar yo sola: [[no me lo digas]].",
+     "de": "Ich will selbst raten: [[sag es mir nicht]]."
+    },
+    {
+     "es": "Es una sorpresa, ¿verdad? ¡[[No me lo digas]]!",
+     "de": "Es ist eine Überraschung, oder? [[Sag es mir nicht]]!"
+    }
+   ],
+   "note": "Beim verneinten Imperativ stehen die Pronomen davor: no me lo digas.",
+   "mc": {
+    "de_es": {
+     "correct": "no me lo digas",
+     "near": "no dímelo",
+     "wrong": "no digasmelo",
+     "wrong2": "no me la digas"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "se lo doy",
+   "meaning": "ich gebe es ihm / ihr",
+   "id": "v-se-lo-doy",
+   "modo": "pronomen",
+   "ord": 23,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mi tío necesita el libro, así que mañana [[se lo doy]].",
+    "de": "Mein Onkel braucht das Buch, also [[gebe ich es ihm]] morgen."
+   },
+   "alts": [
+    {
+     "es": "La maestra pidió el cuaderno; mañana [[se lo doy]].",
+     "de": "Die Lehrerin hat das Heft verlangt; morgen [[gebe ich es ihr]]."
+    },
+    {
+     "es": "Don Luis quiere el recibo; ahorita [[se lo doy]].",
+     "de": "Don Luis möchte den Beleg; gleich [[gebe ich ihn ihm]]."
+    }
+   ],
+   "note": "le/les + lo/la/los/las wird zu se: se lo doy (nicht le lo doy).",
+   "mc": {
+    "de_es": {
+     "correct": "se lo doy",
+     "near": "le lo doy",
+     "wrong": "lo le doy",
+     "wrong2": "se la doy"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "se la mando",
+   "meaning": "ich schicke sie ihm / ihr",
+   "id": "v-se-la-mando",
+   "modo": "pronomen",
+   "ord": 24,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mi abuela espera la carta; esta tarde [[se la mando]].",
+    "de": "Meine Oma wartet auf den Brief; heute Nachmittag [[schicke ich ihn ihr]]."
+   },
+   "alts": [
+    {
+     "es": "La foto es para mi tío; en la noche [[se la mando]].",
+     "de": "Das Foto ist für meinen Onkel; heute Abend [[schicke ich es ihm]]."
+    },
+    {
+     "es": "La doctora necesita la receta; mañana [[se la mando]].",
+     "de": "Die Ärztin braucht das Rezept; morgen [[schicke ich es ihr]]."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "se la mando",
+     "near": "le la mando",
+     "wrong": "la le mando",
+     "wrong2": "se lo mando"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "se los presto",
+   "meaning": "ich leihe sie ihm / ihnen",
+   "id": "v-se-los-presto",
+   "modo": "pronomen",
+   "ord": 25,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mis primos quieren los zapatos de fútbol; [[se los presto]].",
+    "de": "Meine Cousins wollen die Fußballschuhe; [[ich leihe sie ihnen]]."
+   },
+   "alts": [
+    {
+     "es": "Mis vecinos necesitan los platos para la fiesta; [[se los presto]].",
+     "de": "Meine Nachbarn brauchen die Teller für das Fest; [[ich leihe sie ihnen]]."
+    },
+    {
+     "es": "Mi hermano quiere mis lentes de sol; hoy [[se los presto]].",
+     "de": "Mein Bruder will meine Sonnenbrille; heute [[leihe ich sie ihm]]."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "se los presto",
+     "near": "le los presto",
+     "wrong": "los le presto",
+     "wrong2": "se las presto"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "díselo",
+   "meaning": "sag es ihm / ihr",
+   "id": "v-diselo",
+   "modo": "pronomen",
+   "ord": 26,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Tu mamá no sabe que pasaste el examen; [[díselo]] hoy.",
+    "de": "Deine Mama weiß nicht, dass du die Prüfung bestanden hast; [[sag es ihr]] heute."
+   },
+   "alts": [
+    {
+     "es": "Don Mario tiene que saber que su perro está enfermo; [[díselo]] con calma.",
+     "de": "Don Mario muss wissen, dass sein Hund krank ist; [[sag es ihm]] in Ruhe."
+    },
+    {
+     "es": "Mi hermana no sabe que vamos de viaje; [[díselo]] mañana.",
+     "de": "Meine Schwester weiß nicht, dass wir verreisen; [[sag es ihr]] morgen."
+    }
+   ],
+   "note": "Beim Imperativ werden se und lo zusammen an das Verb gehängt; der Akzent bleibt auf dí-.",
+   "mc": {
+    "de_es": {
+     "correct": "díselo",
+     "near": "dilelo",
+     "wrong": "dísela",
+     "wrong2": "dilo"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "se lo voy a decir",
+   "meaning": "ich werde es ihm / ihr sagen",
+   "id": "v-se-lo-voy-a-decir",
+   "modo": "pronomen",
+   "ord": 27,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Marta no sabe que vienen mis suegros; mañana [[se lo voy a decir]].",
+    "de": "Marta weiß nicht, dass meine Schwiegereltern kommen; morgen [[werde ich es ihr sagen]].",
+    "v": [
+     "voy a decírselo"
+    ]
+   },
+   "alts": [
+    {
+     "es": "Mi papá no sabe lo del regalo; esta noche [[se lo voy a decir]].",
+     "de": "Mein Papa weiß nichts von dem Geschenk; heute Abend [[werde ich es ihm sagen]].",
+     "v": [
+      "voy a decírselo"
+     ]
+    },
+    {
+     "es": "Don Pablo todavía no sabe que se canceló; ahorita [[se lo voy a decir]].",
+     "de": "Don Pablo weiß noch nicht, dass es abgesagt wurde; gleich [[werde ich es ihm sagen]].",
+     "v": [
+      "voy a decírselo"
+     ]
+    }
+   ],
+   "note": "Beide Stellungen sind richtig; angehängt: voy a decírselo (mit Akzent).",
+   "bv": true,
+   "mc": {
+    "de_es": {
+     "correct": "se lo voy a decir",
+     "near": "voy a decírselo",
+     "wrong": "le lo voy a decir",
+     "wrong2": "voy a decírlelo",
+     "accept": [
+      "voy a decírselo"
+     ]
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "verla",
+   "meaning": "sie zu sehen (Frau, mit usted)",
+   "id": "v-verla",
+   "modo": "pronomen",
+   "ord": 28,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Doña Rosa, me alegra [[verla]] tan bien.",
+    "de": "Frau Rosa, ich freue mich, [[Sie]] so wohlauf [[zu sehen]]."
+   },
+   "alts": [
+    {
+     "es": "Señora Marta, qué gusto [[verla]] otra vez por aquí.",
+     "de": "Frau Marta, wie schön, [[Sie]] hier wieder [[zu sehen]]."
+    },
+    {
+     "es": "Doña Lupe, me da mucho gusto [[verla]] con tanta energía.",
+     "de": "Frau Lupe, es freut mich sehr, [[Sie]] so energiegeladen [[zu sehen]]."
+    }
+   ],
+   "note": "usted als direktes Objekt: lo/la. Zu einer Frau: verla.",
+   "mc": {
+    "de_es": {
+     "correct": "verla",
+     "near": "verlo",
+     "wrong": "verlas",
+     "wrong2": "verlos"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "verlo",
+   "meaning": "ihn zu sehen (Mann, mit usted)",
+   "id": "v-verlo",
+   "modo": "pronomen",
+   "ord": 29,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Don Carlos, me alegra [[verlo]] tan bien.",
+    "de": "Herr Carlos, ich freue mich, [[Sie]] so wohlauf [[zu sehen]]."
+   },
+   "alts": [
+    {
+     "es": "Señor Pérez, qué gusto [[verlo]] otra vez por aquí.",
+     "de": "Herr Pérez, wie schön, [[Sie]] hier wieder [[zu sehen]]."
+    },
+    {
+     "es": "Don Chepe, me da mucho gusto [[verlo]] tan animado.",
+     "de": "Herr Chepe, es freut mich sehr, [[Sie]] so fröhlich [[zu sehen]]."
+    }
+   ],
+   "note": "usted als direktes Objekt: lo/la. Zu einem Mann: verlo.",
+   "mc": {
+    "de_es": {
+     "correct": "verlo",
+     "near": "verla",
+     "wrong": "verlos",
+     "wrong2": "verlas"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  },
+  {
+   "deck": "verben",
+   "term": "la conozco",
+   "meaning": "ich kenne Sie (Frau, mit usted)",
+   "id": "v-la-conozco",
+   "modo": "pronomen",
+   "ord": 30,
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Señora Ana, yo [[la conozco]] de la iglesia.",
+    "de": "Frau Ana, [[ich kenne Sie]] aus der Kirche."
+   },
+   "alts": [
+    {
+     "es": "Doña Carmen, [[la conozco]] desde que era niña.",
+     "de": "Doña Carmen, [[ich kenne Sie]], seit ich ein Kind war."
+    },
+    {
+     "es": "Perdone, señorita, ¿[[la conozco]] de algún lado?",
+     "de": "Entschuldigung, Fräulein, [[kenne ich Sie]] von irgendwoher?"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "la conozco",
+     "near": "lo conozco",
+     "wrong": "las conozco",
+     "wrong2": "los conozco"
+    },
+    "es_de": null
+   },
+   "litOk": true
+  }
+ ]
+}

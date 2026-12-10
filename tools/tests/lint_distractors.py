@@ -875,6 +875,10 @@ def main():
                 # le/les/se lo and word-order traps; noun agreement and "same words" heuristics do not apply.
                 if side == 'de_es' and 'pronomen' in (c.get('themes') or []) and msg.startswith(('agreement', 'number', 'synonym/paraphrase')):
                     continue
+                # v1.12.21: the Modo packs "Objektpronomen" / "Usted: le" are clitic cards too – the pronoun's gender and
+                # number (la/las/lo/los, le/les) are the intended traps, so noun-agreement heuristics do not apply.
+                if side == 'de_es' and c.get('modo') in ('pronomen', 'ustedle') and msg.startswith(('agreement', 'number', 'inflection')):
+                    continue
                 # v1.12.11: a card with accepted extras (mc.de_es.accept) deliberately mixes standard and colloquial
                 # forms of different shape; those pairs are declared, so shape/synonym heuristics do not apply.
                 if side == 'de_es' and o.get('accept') and msg.startswith(('form', 'synonym/paraphrase', 'agreement', 'number', 'length outlier', 'substring')):
@@ -892,8 +896,10 @@ def main():
         o = mc.get('de_es')
         if isinstance(o, dict):
             opts = [o.get(k) or '' for k in ('correct', 'near', 'wrong', 'wrong2')]
-            clitic = 'pronomen' in (c.get('themes') or [])
+            clitic = 'pronomen' in (c.get('themes') or []) or c.get('modo') in ('pronomen', 'ustedle')
             for msg in (gap_issues_es(c, opts, lex) + ([] if (kon or clitic) else adj_agreement_es(c, opts, lex))):
+                if c.get('modo') in ('pronomen', 'ustedle') and msg.startswith('article form'):
+                    continue   # v1.12.21: lo/la/los/las/le/les are pronouns here, not articles
                 if kon and not msg.startswith(('doubled word', 'preposition after')):
                     continue
                 if o.get('accept') and msg.startswith(('form', 'agreement', 'number')):

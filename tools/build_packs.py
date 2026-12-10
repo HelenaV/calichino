@@ -24,9 +24,12 @@ PACKS = [  # id, file stem, deck, title, source
     ('modo-imperativo', 'modo-imperativo', 'verben', 'Imperativo', 'calichino-v1.12.19'),
     ('modo-condicional', 'modo-condicional', 'verben', 'Condicional', 'calichino-v1.12.19'),
     ('modo-wechsel', 'modo-wechsel', 'verben', 'Im Wechsel', 'calichino-v1.12.19'),
+    # v1.12.21: Objektpronomen (lo/la/le, Stellung, se lo) + „Usted: le“ – Satzkarten ohne Verbtabelle
+    ('modo-pronomen', 'modo-pronomen', 'verben', 'Objektpronomen', 'calichino-v1.12.21'),
+    ('modo-ustedle', 'modo-ustedle', 'verben', 'Usted: le', 'calichino-v1.12.21'),
 ]
 # v1.12.19: which Modo pack a source file feeds (card field `modo`), and the id prefix of the mixed pack
-MODO_OF = {'modo-subjuntivo': 'subjuntivo', 'modo-imperativo': 'imperativo', 'modo-condicional': 'condicional', 'modo-wechsel': 'wechsel'}
+MODO_OF = {'modo-subjuntivo': 'subjuntivo', 'modo-imperativo': 'imperativo', 'modo-condicional': 'condicional', 'modo-wechsel': 'wechsel', 'modo-pronomen': 'pronomen', 'modo-ustedle': 'ustedle'}
 ID_PREFIX_OF = {'modo-wechsel': 'vw'}
 MODO_TENSES = {'subjuntivo': {'Subjuntivo'}, 'imperativo': {'Imperativo', 'Imperativo negativo'}, 'condicional': {'Condicional'},
                'wechsel': {'Subjuntivo', 'Imperativo', 'Imperativo negativo', 'Condicional'}}
@@ -235,6 +238,7 @@ def parse(path, deck):
         c['alts'] = sents[1:]
         if builds: c['build'] = builds
         c['note'] = note
+        if accept and sents and all(x.get('v') for x in sents) and c.get('modo') in ('pronomen', 'ustedle'): c['bv'] = True   # v1.12.21: builder accepts the other word order via V:
         mk = lambda o: {'correct': o[0], 'near': o[1], 'wrong': o[2], 'wrong2': o[3]} if o and len(o) == 4 else o
         c['mc'] = {'de_es': mk(es), 'es_de': mk(de)}
         if c.get('modo') and de is None: c['mc']['es_de'] = None   # v1.12.19: Modo packs ask DE→ES only
@@ -443,7 +447,7 @@ def check_modos(cards):
     errs = []
     for c in cards:
         m = c.get('modo')
-        if not m: continue
+        if not m or m in ('pronomen', 'ustedle'): continue   # v1.12.21: Satzkarten ohne Verbtabelle
         def e(msg): errs.append(f"{c['id']}: {msg}")
         v = c['verb']
         if v['tense'] not in MODO_TENSES[m]: e(f"tense {v['tense']} does not belong in pack {m}")

@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.12.20';
+const APP_VERSION = '1.12.21';
 const STORE_KEY = 'calichino.state.v1';
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
@@ -186,7 +186,7 @@ function isNew(id, side) { const p = prog(id, side); return !p || (!p.s && !p.x)
 function isRetired(id, side) { const p = prog(id, side); return !!(p && p.x); }
 function fullyRetired(id) { return isRetired(id, 'p') && (passiveOnly(byId[id]) || isRetired(id, 'a')); }
 // Konjugation has its own entry and is never part of the new / review / theme sessions
-function activeCards() { const ks = state.settings.kinds; return cards.filter(c => kindOf(c) !== 'konjugation' && ks.includes(kindOf(c))); }
+function activeCards() { const ks = state.settings.kinds; return cards.filter(c => kindOf(c) !== 'konjugation' && !c.modo && ks.includes(kindOf(c))); }   // v1.12.21: Modo packs never enter the general sessions
 // v1.12.19: new forms of the general Konjugation entry come only from the general pack (no `modo`);
 // due reviews include every verb form and Signalwörter card, so no learned card is ever orphaned.
 function konjCards() { return cards.filter(c => kindOf(c) === 'konjugation' && c.mc && c.mc.de_es && !c.modo); }
@@ -244,7 +244,7 @@ function activeReady(id) {
 }
 function newUnits(allDecks) {
   const list = [];
-  (allDecks ? cards.filter(c => kindOf(c) !== 'konjugation' && kindOf(c) !== 'synonym' && kindOf(c) !== 'signal') : activeCards()).forEach(c => {
+  (allDecks ? cards.filter(c => kindOf(c) !== 'konjugation' && kindOf(c) !== 'synonym' && kindOf(c) !== 'signal' && !c.modo) : activeCards()).forEach(c => {
     if (isNew(c.id, 'p')) list.push({ id: c.id, side: 'p', c });
     if (!passiveOnly(c) && isNew(c.id, 'a') && activeReady(c.id)) list.push({ id: c.id, side: 'a', c });
   });
@@ -303,7 +303,7 @@ function renderHome() {
   // deck chips (Konjugation is separate, see its own block)
   const chips = $('deckChips'); chips.innerHTML = '';
   Object.keys(DECKS).filter(k => k !== 'konjugation').forEach(k => {
-    const n = cards.filter(c => kindOf(c) === k && !fullyRetired(c.id)).length;
+    const n = cards.filter(c => kindOf(c) === k && !c.modo && !fullyRetired(c.id)).length;
     const b = document.createElement('button');
     b.className = 'chip' + (state.settings.kinds.includes(k) ? ' on' : '');
     b.innerHTML = (DECKS[k].icon ? '<span class="chip-ic" aria-hidden="true">' + DECKS[k].icon + '</span> ' : '') + esc(DECKS[k].label) + ' <small>' + n + '</small>';
@@ -1064,7 +1064,7 @@ function next() {
   // v1.12.19: "Signalwörter Subjuntivo" – tap every sentence that needs the Subjuntivo
   if (k === 'signal') return renderSignal(card, item, stage);
   // Wendungen, Abrufen side, Neu + Festigen reviews: build the Spanish sentence from tiles
-  if (k === 'wendung' && item.side === 'a' && item.kind !== 'new' && stage <= 4 && !acceptOf(card, dir).length) return renderBuilder(card, item, stage);
+  if (k === 'wendung' && item.side === 'a' && item.kind !== 'new' && stage <= 4 && (!acceptOf(card, dir).length || card.bv)) return renderBuilder(card, item, stage);
   if (stage <= 2) renderMC(card, item, dir, stage);
   else renderFlip(card, item, dir, stage);
 }
@@ -2145,7 +2145,9 @@ const MODOS = [
   { id: 'signal', emoji: '🔎', title: 'Signalwörter Subjuntivo', sub: 'Braucht der Satz Subjuntivo?' },
   { id: 'imperativo', emoji: '👉', title: 'Imperativo', sub: 'Befehl: ¡ven! – ¡no vengas!' },
   { id: 'condicional', emoji: '🌤️', title: 'Condicional', sub: 'würde, hätte: vendría' },
-  { id: 'wechsel', emoji: '🔀', title: 'Im Wechsel', sub: 'Alle drei gemischt' }
+  { id: 'wechsel', emoji: '🔀', title: 'Im Wechsel', sub: 'Alle drei gemischt' },
+  { id: 'pronomen', emoji: '🧩', title: 'Objektpronomen', sub: 'lo, la, le · Stellung · se lo' },
+  { id: 'ustedle', emoji: '🎩', title: 'Usted: le', sub: '¿Le ayudo? – höfliches le' }
 ];
 const MODO_SINGLE = ['subjuntivo', 'imperativo', 'condicional'];
 function modoInfo(m) { return MODOS.find(x => x.id === m) || null; }
@@ -2178,10 +2180,10 @@ function renderModos() {
   list.innerHTML = '';
   MODOS.forEach(x => {
     const st = modoStatus(x.id);
-    const hint = x.id === 'wechsel' && !wechselReady() ? 'Am besten nach den drei Paketen' : st.txt;
+    const early = x.id === 'wechsel' && !wechselReady() ? 'Nach den drei Paketen' : x.id === 'ustedle' && modoNew('pronomen').length ? 'Nach „Objektpronomen“' : '';
     const row = document.createElement('div');
     row.className = 'modo-item';
-    row.innerHTML = `<button class="modo-go" data-m="${x.id}"><span class="te">${x.emoji}</span><span class="tt"><b>${esc(x.title)}</b><small>${esc(x.sub)}</small><small class="ms">${esc(hint)}</small></span></button>` +
+    row.innerHTML = `<button class="modo-go" data-m="${x.id}"><span class="te">${x.emoji}</span><span class="tt"><span class="tr"><b>${esc(x.title)}</b>${early ? '' : `<small class="ms">${esc(st.txt)}</small>`}</span><small>${esc(x.sub)}</small>${early ? `<small class="ms">${esc(early)}</small>` : ''}</span></button>` +
       (INTRO[x.id] ? `<button class="modo-info" data-intro="${x.id}" aria-label="Einführung ${esc(x.title)}">Intro</button>` : '');
     row.querySelector('.modo-go').onclick = () => startModoSession(x.id);
     const ib = row.querySelector('.modo-info');
@@ -2216,6 +2218,18 @@ const INTRO = {
   ] },
   wechsel: { title: 'Im Wechsel', pages: [
     { h: 'Welche Form passt?', b: `<ul class="il wl"><li><i>Subjuntivo</i> Wunsch, Gefühl, Zweifel + que, ojalá, para que, cuando + Zukunft: que <b>vengas</b></li><li><i>Imperativo</i> direkte Aufforderung, oft mit ¡…!: ¡<b>ven</b>! – verneint: ¡no <b>vengas</b>!</li><li><i>Condicional</i> nur gedacht oder höflich, oft mit si + tuviera: <b>vendrías</b></li><li><i>Indikativ</i> einfache Tatsache: <b>vienes</b></li></ul><p class="im">Achte auf das Signal im Satz.</p>` }
+  ] },
+  pronomen: { title: 'Objektpronomen', pages: [
+    { h: 'Wen? Wem?', b: `<p>Wie im Deutschen gibt es zwei Fälle:</p><ul class="il"><li><b>lo, la, los, las</b> = wen? (Akkusativ): <b>la</b> veo = ich sehe sie</li><li><b>le, les</b> = wem? (Dativ): <b>le</b> hablo = ich spreche mit ihr</li></ul><p class="im">Aber der Fall ist nicht immer derselbe wie im Deutschen. Das üben die Karten.</p>` },
+    { h: 'Anders als im Deutschen', b: `<ul class="il"><li>ayudar: <b>la</b> ayudo (ihr helfen)</li><li>escuchar: <b>lo</b> escucho (ihm zuhören)</li><li>preguntar: <b>le</b> pregunto (ihn fragen)</li><li>pedir: <b>le</b> pido (ihn bitten)</li><li>gustar: <b>le</b> gusta (ihm gefällt)</li><li>llamar: <b>la</b> llamo (anrufen)</li></ul>` },
+    { h: 'usted: le oder lo / la?', b: `<p><b>le</b> heißt auch <b>Ihnen</b>: le doy = ich gebe Ihnen.</p><p>Ist usted das <b>direkte Objekt</b>, nimmst du lo / la:</p><ul class="il"><li>Doña Rosa, me alegra <b>verla</b>.</li><li>Don Carlos, me alegra <b>verlo</b>.</li></ul>` },
+    { h: 'Wohin mit dem Pronomen?', b: `<ul class="il"><li>vor dem Verb: <b>la</b> llamo</li><li>Verb + Infinitiv: beides: <b>la</b> puedo llamar · puedo llamar<b>la</b></li><li>nur Infinitiv: angehängt: antes de llamar<b>la</b></li><li>bejahter Imperativ: angehängt: dá<b>mela</b></li><li>verneint: davor: no <b>me lo</b> digas</li></ul>` },
+    { h: 'se lo', b: `<p>le / les + lo / la / los / las wird zu <b>se</b>:</p><ul class="il"><li>le doy el libro → <b>se lo</b> doy</li><li>le mando la carta → <b>se la</b> mando</li><li>dile la verdad → di<b>sela</b></li></ul><p class="im">Nie „le lo“. Das se kann ihm, ihr, Ihnen oder ihnen heißen.</p>` },
+    { h: 'Beispiele', b: ex('A mi abuela <b>la</b> visito cada semana.', 'Meine Oma besuche ich jede Woche.') + ex('A mi abuela <b>le</b> llevo sopa.', 'Meiner Oma bringe ich Suppe.') + ex('La sopa? Ahorita <b>se la</b> llevo.', 'Die Suppe? Gleich bringe ich sie ihr.') }
+  ] },
+  ustedle: { title: 'Usted: le', pages: [
+    { h: 'Das höfliche le', b: `<p>Mit <b>usted</b> sagt man in Mittelamerika bei diesen Wendungen gern <b>le</b>:</p><ul class="il"><li>¿<b>Le</b> ayudo?</li><li>No <b>le</b> quiero molestar</li><li><b>Le</b> espero aquí · <b>Le</b> llamo mañana</li><li><b>Le</b> saludo · <b>Le</b> acompaño · <b>Le</b> atiendo</li></ul><p class="im">Auch lo / la ist richtig. le klingt höflicher.</p>` },
+    { h: 'Beispiele', b: ex('Un momentito, señora, ya <b>le</b> atiendo.', 'Einen Moment, gnädige Frau, ich bin gleich für Sie da.') + ex('Perdone, no <b>le</b> quiero molestar.', 'Verzeihen Sie, ich will Sie nicht stören.') + ex('Don Beto, <b>le</b> llamo mañana.', 'Don Beto, ich rufe Sie morgen an.') }
   ] }
 };
 let introRun = null;

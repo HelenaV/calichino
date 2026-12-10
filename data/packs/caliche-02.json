@@ -706,6 +706,48 @@
      "wrong2": "die Streife"
     }
    }
+  },
+  {
+   "deck": "caliche",
+   "term": "chuña",
+   "meaning": "barfuß",
+   "id": "c-chuna",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "A los cipotes les gusta andar [[chuña]] en la casa.",
+    "de": "Den Kindern gefällt es, im Haus [[barfuß]] herumzulaufen."
+   },
+   "alts": [
+    {
+     "es": "Mi hijo anda [[chuña]] todo el día y nunca se enferma.",
+     "de": "Mein Sohn läuft den ganzen Tag [[barfuß]] herum und wird nie krank."
+    },
+    {
+     "es": "Ayer anduve [[chuña]] por la playa y la arena quemaba.",
+     "de": "Gestern bin ich [[barfuß]] am Strand gelaufen, und der Sand war heiß."
+    }
+   ],
+   "note": "Adjektiv, El Salvador/Honduras. Standard: descalzo.",
+   "mc": {
+    "de_es": {
+     "correct": "chuña",
+     "near": "chueca",
+     "wrong": "chula",
+     "wrong2": "chata"
+    },
+    "es_de": {
+     "correct": "barfuß",
+     "near": "schief",
+     "wrong": "hübsch",
+     "wrong2": "plattnasig"
+    }
+   }
   }
  ]
 }

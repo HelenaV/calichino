@@ -9,7 +9,7 @@ def np_(p): return 'él/ella/usted' if p in ('usted', '(unpersönlich)') else ('
 CLIT = ('me', 'te', 'le', 'lo', 'la', 'se', 'nos')
 bad, n = [], 0
 for f in sorted(glob.glob(os.path.join(HERE, '..', '..', 'data', 'packs', 'modo-*.json'))):
-    if 'signal' in f: continue
+    if 'signal' in f or f.endswith(('modo-pronomen.json', 'modo-ustedle.json')): continue   # v1.12.21: pronoun packs have no verb tables
     for c in json.load(open(f))['cards']:
         n += 1
         v = c['verb']

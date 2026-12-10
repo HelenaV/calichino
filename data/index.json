@@ -44,8 +44,8 @@
    "deck": "caliche",
    "title": "Caliche & Mittelamerika 2",
    "source": "calichino-v1.5",
-   "count": 16,
-   "rev": "f06ffdf3"
+   "count": 17,
+   "rev": "464f5cb9"
   },
   {
    "id": "wendungen-02",
@@ -100,6 +100,24 @@
    "source": "calichino-v1.12.19",
    "count": 30,
    "rev": "cc7a2bff"
+  },
+  {
+   "id": "modo-pronomen",
+   "file": "packs/modo-pronomen.json",
+   "deck": "verben",
+   "title": "Objektpronomen",
+   "source": "calichino-v1.12.21",
+   "count": 31,
+   "rev": "f90e92fa"
+  },
+  {
+   "id": "modo-ustedle",
+   "file": "packs/modo-ustedle.json",
+   "deck": "verben",
+   "title": "Usted: le",
+   "source": "calichino-v1.12.21",
+   "count": 7,
+   "rev": "b6dd3e76"
   },
   {
    "id": "themen-markt",
