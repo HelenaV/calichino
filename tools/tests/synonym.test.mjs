@@ -1,4 +1,4 @@
-// v1.12.16: synonym groups, sibling notes, card type "Synonyme finden" (Evelyn, 7./8. Dez.)
+// v1.12.16: synonym groups, sibling notes, card type "Synonyme finden" (Wunsch der Lernerin, 7./8. Dez.)
 import puppeteer from 'puppeteer-core';
 import { spawn } from 'child_process';
 import net from 'net';

@@ -8,8 +8,8 @@
    "deck": "verben",
    "title": "Unregelmäßige Verben 1",
    "source": "calichino-v1",
-   "count": 100,
-   "rev": "0b3591da"
+   "count": 60,
+   "rev": "13854b10"
   },
   {
    "id": "wortschatz-01",
@@ -18,7 +18,7 @@
    "title": "Wortschatz B1/B2 – Alltag, Markt & Backen",
    "source": "calichino-v1",
    "count": 80,
-   "rev": "b77d4235"
+   "rev": "3b8451c9"
   },
   {
    "id": "caliche-01",
@@ -27,7 +27,7 @@
    "title": "Caliche & lateinamerikanische Ausdrücke 1",
    "source": "calichino-v1",
    "count": 94,
-   "rev": "9e3f5a4a"
+   "rev": "27a2de34"
   },
   {
    "id": "wendungen-01",
@@ -36,7 +36,7 @@
    "title": "Alltagswendungen 1",
    "source": "calichino-v1.2",
    "count": 43,
-   "rev": "f76283bd"
+   "rev": "1c14607c"
   },
   {
    "id": "caliche-02",
@@ -45,7 +45,7 @@
    "title": "Caliche & Mittelamerika 2",
    "source": "calichino-v1.5",
    "count": 16,
-   "rev": "074839ca"
+   "rev": "236974b5"
   },
   {
    "id": "wendungen-02",
@@ -54,7 +54,7 @@
    "title": "Alltagswendungen 2",
    "source": "calichino-v1.5",
    "count": 13,
-   "rev": "4589a0f0"
+   "rev": "ac1258bf"
   },
   {
    "id": "literatur-01",
@@ -63,7 +63,43 @@
    "title": "Literatur 1 – Wörter aus dem Lesen (nur passiv)",
    "source": "calichino-v1.5",
    "count": 74,
-   "rev": "86219b87"
+   "rev": "7896ce26"
+  },
+  {
+   "id": "modo-subjuntivo",
+   "file": "packs/modo-subjuntivo.json",
+   "deck": "verben",
+   "title": "Subjuntivo",
+   "source": "calichino-v1.12.19",
+   "count": 30,
+   "rev": "a36871a8"
+  },
+  {
+   "id": "modo-imperativo",
+   "file": "packs/modo-imperativo.json",
+   "deck": "verben",
+   "title": "Imperativo",
+   "source": "calichino-v1.12.19",
+   "count": 30,
+   "rev": "ed2c7999"
+  },
+  {
+   "id": "modo-condicional",
+   "file": "packs/modo-condicional.json",
+   "deck": "verben",
+   "title": "Condicional",
+   "source": "calichino-v1.12.19",
+   "count": 30,
+   "rev": "ea1279a4"
+  },
+  {
+   "id": "modo-wechsel",
+   "file": "packs/modo-wechsel.json",
+   "deck": "verben",
+   "title": "Im Wechsel",
+   "source": "calichino-v1.12.19",
+   "count": 30,
+   "rev": "cc7a2bff"
   },
   {
    "id": "themen-markt",
@@ -72,7 +108,7 @@
    "title": "Thema: Preise & Handeln",
    "source": "calichino-v1.3",
    "count": 13,
-   "rev": "1e7c3688"
+   "rev": "b9824e2e"
   },
   {
    "id": "themen-fruta",
@@ -81,7 +117,7 @@
    "title": "Thema: Obst, Gemüse & Essen",
    "source": "calichino-v1.3",
    "count": 14,
-   "rev": "9a9338f1"
+   "rev": "876ea47b"
   },
   {
    "id": "themen-fruta2",
@@ -90,7 +126,7 @@
    "title": "Thema: Obst, Gemüse & Essen",
    "source": "calichino-v1.5",
    "count": 10,
-   "rev": "4e3a44d8"
+   "rev": "47c41615"
   },
   {
    "id": "themen-infancia",
@@ -99,7 +135,7 @@
    "title": "Thema: Als ich klein war",
    "source": "calichino-v1.3",
    "count": 26,
-   "rev": "9ea529ec"
+   "rev": "1a1213f6"
   },
   {
    "id": "themen-perros",
@@ -108,7 +144,7 @@
    "title": "Thema: Hunde: Charakter & Ausrüstung",
    "source": "calichino-v1.3",
    "count": 15,
-   "rev": "c35aaa1a"
+   "rev": "5a906a8c"
   },
   {
    "id": "themen-perros2",
@@ -117,7 +153,7 @@
    "title": "Thema: Hunde: Charakter & Ausrüstung",
    "source": "calichino-v1.5",
    "count": 26,
-   "rev": "c3f957a3"
+   "rev": "7b87b55e"
   },
   {
    "id": "themen-jardin",
@@ -126,7 +162,7 @@
    "title": "Thema: Im Garten",
    "source": "calichino-v1.3",
    "count": 13,
-   "rev": "84b88403"
+   "rev": "6e91b3e9"
   },
   {
    "id": "themen-jardin2",
@@ -135,7 +171,7 @@
    "title": "Thema: Im Garten",
    "source": "calichino-v1.5",
    "count": 28,
-   "rev": "2b4533fc"
+   "rev": "47301117"
   },
   {
    "id": "themen-tiempo",
@@ -144,7 +180,7 @@
    "title": "Thema: Zeit: seit wann, wie lange, wie oft",
    "source": "calichino-v1.5",
    "count": 21,
-   "rev": "8d8d1a00"
+   "rev": "80e0a517"
   },
   {
    "id": "themen-deseos",
@@ -153,7 +189,7 @@
    "title": "Thema: Gute Wünsche & Höflichkeit",
    "source": "calichino-v1.3",
    "count": 25,
-   "rev": "11d067fb"
+   "rev": "54cad043"
   },
   {
    "id": "themen-preguntar",
@@ -162,7 +198,7 @@
    "title": "Thema: Nachfragen & Bitten",
    "source": "calichino-v1.3",
    "count": 20,
-   "rev": "03b9bb8b"
+   "rev": "7f656246"
   },
   {
    "id": "themen-lluvia",
@@ -171,7 +207,7 @@
    "title": "Thema: Regenzeit & Wetter",
    "source": "calichino-v1.3",
    "count": 25,
-   "rev": "baf98e61"
+   "rev": "df443243"
   },
   {
    "id": "themen-horno",
@@ -180,7 +216,7 @@
    "title": "Thema: In der Backstube",
    "source": "calichino-v1.5",
    "count": 15,
-   "rev": "6b6d513f"
+   "rev": "411bb6ac"
   },
   {
    "id": "themen-salud",
@@ -189,7 +225,7 @@
    "title": "Thema: Beim Arzt",
    "source": "calichino-v1.3",
    "count": 10,
-   "rev": "7bc00f30"
+   "rev": "05da19e0"
   },
   {
    "id": "themen-salud2",
@@ -198,7 +234,7 @@
    "title": "Thema: Beim Arzt",
    "source": "calichino-v1.5",
    "count": 17,
-   "rev": "157045cd"
+   "rev": "dba90267"
   },
   {
    "id": "themen-bus",
@@ -207,7 +243,7 @@
    "title": "Thema: Unterwegs",
    "source": "calichino-v1.3",
    "count": 21,
-   "rev": "db986fde"
+   "rev": "0ddc0715"
   },
   {
    "id": "themen-chisme",
@@ -216,7 +252,7 @@
    "title": "Thema: Gefühle & Tratsch",
    "source": "calichino-v1.5",
    "count": 7,
-   "rev": "ac6b8ecb"
+   "rev": "81aca17c"
   },
   {
    "id": "themen-animales",
@@ -225,7 +261,7 @@
    "title": "Thema: Tiere",
    "source": "calichino-v1.3",
    "count": 26,
-   "rev": "e10c3d85"
+   "rev": "cbead956"
   },
   {
    "id": "themen-cheros",
@@ -234,7 +270,7 @@
    "title": "Thema: Mit Freunden",
    "source": "calichino-v1.5",
    "count": 6,
-   "rev": "dd81adec"
+   "rev": "a38a881e"
   },
   {
    "id": "themen-planes",
@@ -243,7 +279,7 @@
    "title": "Thema: Arbeit & Pläne",
    "source": "calichino-v1.5",
    "count": 12,
-   "rev": "c6744ca3"
+   "rev": "634bea0a"
   },
   {
    "id": "themen-cuerdas",
@@ -261,7 +297,7 @@
    "title": "Thema: Boden & Bodenleben",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "ad72d6be"
+   "rev": "1660a362"
   },
   {
    "id": "themen-escape",
@@ -270,7 +306,7 @@
    "title": "Thema: Ausbüxen & Durchzwängen",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "3cedaf8e"
+   "rev": "8e456072"
   },
   {
    "id": "themen-llevar",
@@ -279,7 +315,7 @@
    "title": "Thema: Geben, Nehmen, Holen",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "3a246049"
+   "rev": "e9b0dd70"
   },
   {
    "id": "themen-poner",
@@ -288,7 +324,7 @@
    "title": "Thema: Hinstellen, Reintun, Wegwerfen",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "599cca0f"
+   "rev": "80292314"
   },
   {
    "id": "themen-kaputt",
@@ -297,7 +333,7 @@
    "title": "Thema: Kaputt & alle",
    "source": "calichino-v1.5",
    "count": 28,
-   "rev": "78ccabc2"
+   "rev": "e2a72831"
   },
   {
    "id": "themen-strom",
@@ -306,7 +342,7 @@
    "title": "Thema: Strom & Technik",
    "source": "calichino-v1.5",
    "count": 29,
-   "rev": "9cfd89c8"
+   "rev": "420e9dbd"
   },
   {
    "id": "themen-casa",
@@ -315,7 +351,7 @@
    "title": "Thema: Haus, Putzen & Reparaturen",
    "source": "calichino-v1.5",
    "count": 25,
-   "rev": "86cb33b4"
+   "rev": "8074785b"
   },
   {
    "id": "themen-tramites",
@@ -324,7 +360,7 @@
    "title": "Thema: Amt, Bank & Nachrichten",
    "source": "calichino-v1.5",
    "count": 27,
-   "rev": "58b712f7"
+   "rev": "723c85c9"
   },
   {
    "id": "themen-conectores",
@@ -333,7 +369,7 @@
    "title": "Thema: Satzverbinder",
    "source": "calichino-v1.5",
    "count": 28,
-   "rev": "6c88b083"
+   "rev": "2bfa81fe"
   },
   {
    "id": "themen-refranes",
@@ -342,7 +378,7 @@
    "title": "Thema: Sprichwörter",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "06efb3b1"
+   "rev": "a5914563"
   },
   {
    "id": "themen-cuerpo",
@@ -351,7 +387,7 @@
    "title": "Thema: Körper & Aussehen",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "67fcf230"
+   "rev": "e9410240"
   },
   {
    "id": "themen-dia",
@@ -360,7 +396,7 @@
    "title": "Thema: Kleine Sätze für jeden Tag",
    "source": "calichino-v1.5",
    "count": 27,
-   "rev": "94cc2cf5"
+   "rev": "c6e3a603"
   },
   {
    "id": "themen-gente",
@@ -369,7 +405,7 @@
    "title": "Thema: Menschen & Charakter",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "b707d562"
+   "rev": "43461e71"
   },
   {
    "id": "themen-ropa",
@@ -378,7 +414,7 @@
    "title": "Thema: Wäsche, Kleidung & Stoffe",
    "source": "calichino-v1.5",
    "count": 28,
-   "rev": "7924fe37"
+   "rev": "c6b03ef8"
   },
   {
    "id": "themen-acciones",
@@ -387,7 +423,7 @@
    "title": "Thema: Verben für jeden Tag",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "0100d1b6"
+   "rev": "638bbd09"
   },
   {
    "id": "themen-cocina",
@@ -396,7 +432,7 @@
    "title": "Thema: Küche: Geschirr & Zubereiten",
    "source": "calichino-v1.5",
    "count": 28,
-   "rev": "9052ffad"
+   "rev": "bf32d4a6"
   },
   {
    "id": "themen-herramientas",
@@ -405,7 +441,7 @@
    "title": "Thema: Werkzeug: Hammer, Zange, Schraube",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "6f068bd5"
+   "rev": "afed1bc0"
   },
   {
    "id": "themen-recipientes",
@@ -414,7 +450,7 @@
    "title": "Thema: Behälter: Eimer, Kiste, Tüte, Glas",
    "source": "calichino-v1.5",
    "count": 27,
-   "rev": "beaee9a1"
+   "rev": "d06a2f02"
   },
   {
    "id": "themen-roturas",
@@ -423,7 +459,7 @@
    "title": "Thema: Löcher, Risse & Flecken",
    "source": "calichino-v1.5",
    "count": 27,
-   "rev": "6ea58156"
+   "rev": "394093d9"
   },
   {
    "id": "themen-trafico",
@@ -432,7 +468,7 @@
    "title": "Thema: Verkehr & Auto",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "96405ff4"
+   "rev": "d22ee73b"
   },
   {
    "id": "themen-tienda",
@@ -441,7 +477,7 @@
    "title": "Thema: Einkaufen & Laden",
    "source": "calichino-v1.5",
    "count": 28,
-   "rev": "c6be3bf4"
+   "rev": "5c084528"
   },
   {
    "id": "themen-dinero",
@@ -450,7 +486,7 @@
    "title": "Thema: Geld & Bezahlen",
    "source": "calichino-v1.5",
    "count": 26,
-   "rev": "02ff0d68"
+   "rev": "77c9f611"
   },
   {
    "id": "themen-animos",
@@ -459,7 +495,7 @@
    "title": "Thema: Gefühle genauer",
    "source": "calichino-v1.5",
    "count": 27,
-   "rev": "493c5cb7"
+   "rev": "38ba454e"
   },
   {
    "id": "themen-familia",
@@ -468,7 +504,7 @@
    "title": "Thema: Familie, Verwandtschaft & Feste",
    "source": "calichino-v1.5",
    "count": 27,
-   "rev": "917ada67"
+   "rev": "971a8189"
   },
   {
    "id": "themen-lumbre",
@@ -477,7 +513,7 @@
    "title": "Thema: Licht & Feuer",
    "source": "calichino-v1.5",
    "count": 28,
-   "rev": "c7b43213"
+   "rev": "f725842d"
   },
   {
    "id": "themen-pronomen",
@@ -486,7 +522,7 @@
    "title": "Thema: lo, la, le & se lo",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "c67f819c"
+   "rev": "1f4ab030"
   },
   {
    "id": "themen-beides",
@@ -495,7 +531,7 @@
    "title": "Thema: Beides geht",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "84322c13"
+   "rev": "49b87b70"
   },
   {
    "id": "synonyme-01",
@@ -505,6 +541,15 @@
    "source": "calichino-v1.12.16",
    "count": 33,
    "rev": "9db36ee5"
+  },
+  {
+   "id": "modo-signal",
+   "file": "packs/modo-signal.json",
+   "deck": "signal",
+   "title": "Signalwörter Subjuntivo",
+   "source": "calichino-v1.12.19",
+   "count": 30,
+   "rev": "8cabc826"
   }
  ],
  "themes": [

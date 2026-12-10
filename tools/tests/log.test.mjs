@@ -122,7 +122,7 @@ ok(/^calichino-log-\d{4}-\d{2}-\d{2}\.json$/.test(payload.name), 'export filenam
 ok(payload.payload.app === 'calichino' && /^\d+\.\d+\.\d+$/.test(payload.payload.version) && typeof payload.payload.cards === 'number', 'export header has app, version, cards: ' + payload.payload.version);
 ok(payload.payload.summary && typeof payload.payload.summary.events === 'number', 'export has summary header');
 ok(Array.isArray(payload.payload.events) && payload.payload.events.length >= 3, 'export contains events');
-ok(!JSON.stringify(payload.payload).includes('Evelyn') && !('name' in payload.payload && payload.payload.name && /Evelyn/.test(payload.payload.name)), 'export has no personal name');
+ok(!JSON.stringify(payload.payload).includes('Maria Testfrau') && !('name' in payload.payload && payload.payload.name && /Maria Testfrau/.test(payload.payload.name)), 'export has no personal name');
 
 // a throwing / broken record must not break answering
 const survived = await C(() => {

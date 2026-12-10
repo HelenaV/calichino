@@ -1,0 +1,1958 @@
+{
+ "pack": "modo-condicional",
+ "deck": "verben",
+ "title": "Condicional",
+ "source": "calichino-v1.12.19",
+ "cards": [
+  {
+   "deck": "verben",
+   "term": "gustaría",
+   "meaning": "(mir/dir …) würde gefallen – me gustaría = ich hätte gern",
+   "verb": {
+    "inf": "gustar",
+    "tense": "Condicional",
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "gustaría"
+      ],
+      [
+       "tú",
+       "gustarías"
+      ],
+      [
+       "él/ella/usted",
+       "gustaría"
+      ],
+      [
+       "nosotros",
+       "gustaríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "gustarían"
+      ]
+     ],
+     "hi": 2
+    }
+   },
+   "id": "v-gustar-condicional-el-ella",
+   "modo": "condicional",
+   "ord": 0,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Me [[gustaría]] un café, por favor.",
+    "de": "Ich [[hätte]] [[gern]] einen Kaffee, bitte."
+   },
+   "alts": [
+    {
+     "es": "¿Te [[gustaría]] venir el domingo?",
+     "de": "[[Würdest]] du am Sonntag [[gern]] kommen?"
+    },
+    {
+     "es": "A mi mamá le [[gustaría]] conocerte.",
+     "de": "Meine Mama [[würde]] dich [[gern]] kennenlernen."
+    }
+   ],
+   "note": "me gustaría = ich hätte gern / ich würde gern. Infinitiv + -ía.",
+   "mc": {
+    "de_es": {
+     "correct": "gustaría",
+     "near": "gustará",
+     "wrong": "gustaba",
+     "wrong2": "gusta"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "compraría",
+   "meaning": "ich würde kaufen",
+   "verb": {
+    "inf": "comprar",
+    "tense": "Condicional",
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "compraría"
+      ],
+      [
+       "tú",
+       "comprarías"
+      ],
+      [
+       "él/ella/usted",
+       "compraría"
+      ],
+      [
+       "nosotros",
+       "compraríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "comprarían"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-comprar-condicional-yo",
+   "modo": "condicional",
+   "ord": 1,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Si tuviera más dinero, [[compraría]] una casa en la playa.",
+    "de": "Wenn ich mehr Geld hätte, [[würde]] ich ein Haus am Strand [[kaufen]]."
+   },
+   "alts": [
+    {
+     "es": "Yo no [[compraría]] ese carro, gasta mucha gasolina.",
+     "de": "Ich [[würde]] das Auto nicht [[kaufen]], es verbraucht viel Benzin."
+    },
+    {
+     "es": "Yo [[compraría]] el más barato.",
+     "de": "Ich [[würde]] das billigste [[kaufen]]."
+    }
+   ],
+   "note": "comprar + -ía. Futuro: compraré, Imperfecto: compraba.",
+   "mc": {
+    "de_es": {
+     "correct": "compraría",
+     "near": "compraré",
+     "wrong": "compraba",
+     "wrong2": "compro"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "ayudaría",
+   "meaning": "würden Sie helfen",
+   "verb": {
+    "inf": "ayudar",
+    "tense": "Condicional",
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "ayudaría"
+      ],
+      [
+       "tú",
+       "ayudarías"
+      ],
+      [
+       "él/ella/usted",
+       "ayudaría"
+      ],
+      [
+       "nosotros",
+       "ayudaríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "ayudarían"
+      ]
+     ],
+     "hi": 2
+    }
+   },
+   "id": "v-ayudar-condicional-usted",
+   "modo": "condicional",
+   "ord": 2,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Disculpe, ¿me [[ayudaría]] con esta caja?",
+    "de": "Entschuldigung, [[würden]] Sie mir mit dieser Kiste [[helfen]]?"
+   },
+   "alts": [
+    {
+     "es": "¿Me [[ayudaría]] a cruzar la calle?",
+     "de": "[[Würden]] Sie mir über die Straße [[helfen]]?"
+    },
+    {
+     "es": "Señora, ¿me [[ayudaría]] a llenar este formulario?",
+     "de": "Frau …, [[würden]] Sie mir [[helfen]], dieses Formular auszufüllen?"
+    }
+   ],
+   "note": "Höfliche Bitte → Condicional.",
+   "mc": {
+    "de_es": {
+     "correct": "ayudaría",
+     "near": "ayudará",
+     "wrong": "ayudaba",
+     "wrong2": "ayuda"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "viviríamos",
+   "meaning": "wir würden wohnen",
+   "verb": {
+    "inf": "vivir",
+    "tense": "Condicional",
+    "person": "nosotros",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "viviría"
+      ],
+      [
+       "tú",
+       "vivirías"
+      ],
+      [
+       "él/ella/usted",
+       "viviría"
+      ],
+      [
+       "nosotros",
+       "viviríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "vivirían"
+      ]
+     ],
+     "hi": 3
+    }
+   },
+   "id": "v-vivir-condicional-nosotros",
+   "modo": "condicional",
+   "ord": 3,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Si tuviéramos más dinero, [[viviríamos]] cerca del mar.",
+    "de": "Wenn wir mehr Geld hätten, [[würden]] wir am Meer [[wohnen]]."
+   },
+   "alts": [
+    {
+     "es": "Sin carro, no [[viviríamos]] tan lejos del pueblo.",
+     "de": "Ohne Auto [[würden]] wir nicht so weit vom Dorf [[wohnen]]."
+    },
+    {
+     "es": "Nosotros [[viviríamos]] en el campo, pero el trabajo está en la ciudad.",
+     "de": "Wir [[würden]] auf dem Land [[wohnen]], aber die Arbeit ist in der Stadt."
+    }
+   ],
+   "note": "vivir + -íamos. Imperfecto ohne r: vivíamos.",
+   "mc": {
+    "de_es": {
+     "correct": "viviríamos",
+     "near": "viviremos",
+     "wrong": "vivíamos",
+     "wrong2": "vivimos"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "sería",
+   "meaning": "es wäre",
+   "verb": {
+    "inf": "ser",
+    "tense": "Condicional",
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "sería"
+      ],
+      [
+       "tú",
+       "serías"
+      ],
+      [
+       "él/ella/usted",
+       "sería"
+      ],
+      [
+       "nosotros",
+       "seríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "serían"
+      ]
+     ],
+     "hi": 2
+    }
+   },
+   "id": "v-ser-condicional-el-ella",
+   "modo": "condicional",
+   "ord": 4,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "[[Sería]] mejor llamar antes de ir.",
+    "de": "Es [[wäre]] besser, vorher anzurufen."
+   },
+   "alts": [
+    {
+     "es": "Sin tu ayuda, todo [[sería]] más difícil.",
+     "de": "Ohne deine Hilfe [[wäre]] alles schwieriger."
+    },
+    {
+     "es": "¿No [[sería]] más fácil tomar el bus?",
+     "de": "[[Wäre]] es nicht einfacher, den Bus zu nehmen?"
+    }
+   ],
+   "note": "sería = wäre, será = wird sein, era = war.",
+   "mc": {
+    "de_es": {
+     "correct": "sería",
+     "near": "será",
+     "wrong": "era",
+     "wrong2": "es"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "comerías",
+   "meaning": "du würdest essen",
+   "verb": {
+    "inf": "comer",
+    "tense": "Condicional",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "comería"
+      ],
+      [
+       "tú",
+       "comerías"
+      ],
+      [
+       "él/ella/usted",
+       "comería"
+      ],
+      [
+       "nosotros",
+       "comeríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "comerían"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-comer-condicional-tu",
+   "modo": "condicional",
+   "ord": 5,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "¿[[Comerías]] pupusas todos los días?",
+    "de": "[[Würdest]] du jeden Tag Pupusas [[essen]]?"
+   },
+   "alts": [
+    {
+     "es": "Si no estuvieras a dieta, ¿[[comerías]] postre?",
+     "de": "Wenn du nicht auf Diät wärst, [[würdest]] du Nachtisch [[essen]]?"
+    },
+    {
+     "es": "Tú nunca [[comerías]] garrobo, ¿verdad?",
+     "de": "Du [[würdest]] nie Leguan [[essen]], oder?"
+    }
+   ],
+   "note": "comer + -ías. Imperfecto ohne r: comías.",
+   "mc": {
+    "de_es": {
+     "correct": "comerías",
+     "near": "comerás",
+     "wrong": "comías",
+     "wrong2": "comes"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "deberías",
+   "meaning": "du solltest",
+   "verb": {
+    "inf": "deber",
+    "tense": "Condicional",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "debería"
+      ],
+      [
+       "tú",
+       "deberías"
+      ],
+      [
+       "él/ella/usted",
+       "debería"
+      ],
+      [
+       "nosotros",
+       "deberíamos"
+      ],
+      [
+       "ellos/ustedes",
+       "deberían"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-deber-condicional-tu",
+   "modo": "condicional",
+   "ord": 6,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "[[Deberías]] descansar más.",
+    "de": "Du [[solltest]] dich mehr ausruhen."
+   },
+   "alts": [
+    {
+     "es": "[[Deberías]] llamar a tu mamá, está preocupada.",
+     "de": "Du [[solltest]] deine Mama anrufen, sie macht sich Sorgen."
+    },
+    {
+     "es": "No [[deberías]] manejar tan cansada.",
+     "de": "Du [[solltest]] nicht so müde Auto fahren."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "deberías",
+     "near": "deberás",
+     "wrong": "debías",
+     "wrong2": "debes"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "llamarían",
+   "meaning": "sie würden anrufen",
+   "verb": {
+    "inf": "llamar",
+    "tense": "Condicional",
+    "person": "ellos/ustedes",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "llamaría"
+      ],
+      [
+       "tú",
+       "llamarías"
+      ],
+      [
+       "él/ella/usted",
+       "llamaría"
+      ],
+      [
+       "nosotros",
+       "llamaríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "llamarían"
+      ]
+     ],
+     "hi": 4
+    }
+   },
+   "id": "v-llamar-condicional-ellos-ustedes",
+   "modo": "condicional",
+   "ord": 7,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Si tuvieran saldo, te [[llamarían]].",
+    "de": "Wenn sie Guthaben hätten, [[würden]] sie dich [[anrufen]]."
+   },
+   "alts": [
+    {
+     "es": "Mis primos te [[llamarían]], pero no tienen tu número.",
+     "de": "Meine Cousins [[würden]] dich [[anrufen]], aber sie haben deine Nummer nicht."
+    },
+    {
+     "es": "Si supieran la noticia, nos [[llamarían]] enseguida.",
+     "de": "Wenn sie die Nachricht wüssten, [[würden]] sie uns sofort [[anrufen]]."
+    }
+   ],
+   "note": "llamar + -ían.",
+   "mc": {
+    "de_es": {
+     "correct": "llamarían",
+     "near": "llamarán",
+     "wrong": "llamaban",
+     "wrong2": "llaman"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "iríamos",
+   "meaning": "wir würden gehen / fahren",
+   "verb": {
+    "inf": "ir",
+    "tense": "Condicional",
+    "person": "nosotros",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "iría"
+      ],
+      [
+       "tú",
+       "irías"
+      ],
+      [
+       "él/ella/usted",
+       "iría"
+      ],
+      [
+       "nosotros",
+       "iríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "irían"
+      ]
+     ],
+     "hi": 3
+    }
+   },
+   "id": "v-ir-condicional-nosotros",
+   "modo": "condicional",
+   "ord": 8,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Si no lloviera, [[iríamos]] a la playa.",
+    "de": "Wenn es nicht regnen würde, [[würden]] wir an den Strand [[fahren]]."
+   },
+   "alts": [
+    {
+     "es": "Con más tiempo, [[iríamos]] al lago de Coatepeque.",
+     "de": "Mit mehr Zeit [[würden]] wir zum Coatepeque-See [[fahren]]."
+    },
+    {
+     "es": "Nosotros [[iríamos]], pero no tenemos carro.",
+     "de": "Wir [[würden]] [[hinfahren]], aber wir haben kein Auto."
+    }
+   ],
+   "note": "ir + -íamos. Imperfecto: íbamos.",
+   "mc": {
+    "de_es": {
+     "correct": "iríamos",
+     "near": "iremos",
+     "wrong": "íbamos",
+     "wrong2": "vamos"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "daría",
+   "meaning": "ich würde geben",
+   "verb": {
+    "inf": "dar",
+    "tense": "Condicional",
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "daría"
+      ],
+      [
+       "tú",
+       "darías"
+      ],
+      [
+       "él/ella/usted",
+       "daría"
+      ],
+      [
+       "nosotros",
+       "daríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "darían"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-dar-condicional-yo",
+   "modo": "condicional",
+   "ord": 9,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Yo [[daría]] cualquier cosa por un día libre.",
+    "de": "Ich [[würde]] alles für einen freien Tag [[geben]]."
+   },
+   "alts": [
+    {
+     "es": "Si pudiera, le [[daría]] trabajo a tu primo.",
+     "de": "Wenn ich könnte, [[würde]] ich deinem Cousin Arbeit [[geben]]."
+    },
+    {
+     "es": "Yo le [[daría]] otra oportunidad.",
+     "de": "Ich [[würde]] ihm noch eine Chance [[geben]]."
+    }
+   ],
+   "note": "dar + -ía.",
+   "mc": {
+    "de_es": {
+     "correct": "daría",
+     "near": "daré",
+     "wrong": "daba",
+     "wrong2": "doy"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "vendería",
+   "meaning": "er/sie würde verkaufen",
+   "verb": {
+    "inf": "vender",
+    "tense": "Condicional",
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "vendería"
+      ],
+      [
+       "tú",
+       "venderías"
+      ],
+      [
+       "él/ella/usted",
+       "vendería"
+      ],
+      [
+       "nosotros",
+       "venderíamos"
+      ],
+      [
+       "ellos/ustedes",
+       "venderían"
+      ]
+     ],
+     "hi": 2
+    }
+   },
+   "id": "v-vender-condicional-el-ella",
+   "modo": "condicional",
+   "ord": 10,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Mi tía [[vendería]] más si tuviera un puesto en el centro.",
+    "de": "Meine Tante [[würde]] mehr [[verkaufen]], wenn sie einen Stand im Zentrum hätte."
+   },
+   "alts": [
+    {
+     "es": "Con un rótulo, la tienda [[vendería]] más.",
+     "de": "Mit einem Schild [[würde]] der Laden mehr [[verkaufen]]."
+    },
+    {
+     "es": "Don Toño nunca [[vendería]] su finca.",
+     "de": "Don Toño [[würde]] seine Finca nie [[verkaufen]]."
+    }
+   ],
+   "note": "vender + -ía. Imperfecto ohne r: vendía.",
+   "mc": {
+    "de_es": {
+     "correct": "vendería",
+     "near": "venderá",
+     "wrong": "vendía",
+     "wrong2": "vende"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "estaría",
+   "meaning": "ich wäre",
+   "verb": {
+    "inf": "estar",
+    "tense": "Condicional",
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "estaría"
+      ],
+      [
+       "tú",
+       "estarías"
+      ],
+      [
+       "él/ella/usted",
+       "estaría"
+      ],
+      [
+       "nosotros",
+       "estaríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "estarían"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-estar-condicional-yo",
+   "modo": "condicional",
+   "ord": 11,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Sin ti, yo no [[estaría]] aquí.",
+    "de": "Ohne dich [[wäre]] ich nicht hier."
+   },
+   "alts": [
+    {
+     "es": "Yo [[estaría]] más tranquila con un contrato.",
+     "de": "Ich [[wäre]] mit einem Vertrag ruhiger."
+    },
+    {
+     "es": "Si yo tuviera más tiempo, [[estaría]] en clases de baile.",
+     "de": "Wenn ich mehr Zeit hätte, [[wäre]] ich im Tanzkurs."
+    }
+   ],
+   "note": "estar + -ía (regelmäßig).",
+   "mc": {
+    "de_es": {
+     "correct": "estaría",
+     "near": "estaré",
+     "wrong": "estaba",
+     "wrong2": "estoy"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "tendría",
+   "meaning": "ich hätte",
+   "verb": {
+    "inf": "tener",
+    "tense": "Condicional",
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "tendría"
+      ],
+      [
+       "tú",
+       "tendrías"
+      ],
+      [
+       "él/ella/usted",
+       "tendría"
+      ],
+      [
+       "nosotros",
+       "tendríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "tendrían"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-tener-condicional-yo",
+   "modo": "condicional",
+   "ord": 12,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Si yo vendiera más, [[tendría]] un local propio.",
+    "de": "Wenn ich mehr verkaufen würde, [[hätte]] ich einen eigenen Laden."
+   },
+   "alts": [
+    {
+     "es": "Yo en tu lugar [[tendría]] más cuidado.",
+     "de": "An deiner Stelle [[wäre]] ich vorsichtiger."
+    },
+    {
+     "es": "Con más tiempo, yo [[tendría]] un jardín.",
+     "de": "Mit mehr Zeit [[hätte]] ich einen Garten."
+    }
+   ],
+   "note": "tendría = hätte, tendré = werde haben, tenía = hatte. Stamm tendr-.",
+   "mc": {
+    "de_es": {
+     "correct": "tendría",
+     "near": "tendré",
+     "wrong": "tenía",
+     "wrong2": "tengo"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "tendrías",
+   "meaning": "du hättest / du müsstest",
+   "verb": {
+    "inf": "tener",
+    "tense": "Condicional",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "tendría"
+      ],
+      [
+       "tú",
+       "tendrías"
+      ],
+      [
+       "él/ella/usted",
+       "tendría"
+      ],
+      [
+       "nosotros",
+       "tendríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "tendrían"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-tener-condicional-tu",
+   "modo": "condicional",
+   "ord": 13,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Si vivieras aquí, [[tendrías]] que manejar mucho.",
+    "de": "Wenn du hier wohnen würdest, [[müsstest]] du viel fahren."
+   },
+   "alts": [
+    {
+     "es": "Con un perro [[tendrías]] más compañía.",
+     "de": "Mit einem Hund [[hättest]] du mehr Gesellschaft."
+    },
+    {
+     "es": "¿[[Tendrías]] tiempo para ayudarme mañana?",
+     "de": "[[Hättest]] du morgen Zeit, mir zu helfen?"
+    }
+   ],
+   "note": "tener que im Condicional: tendrías que = du müsstest.",
+   "mc": {
+    "de_es": {
+     "correct": "tendrías",
+     "near": "tendrás",
+     "wrong": "tenías",
+     "wrong2": "tienes"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "haría",
+   "meaning": "ich würde machen",
+   "verb": {
+    "inf": "hacer",
+    "tense": "Condicional",
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "haría"
+      ],
+      [
+       "tú",
+       "harías"
+      ],
+      [
+       "él/ella/usted",
+       "haría"
+      ],
+      [
+       "nosotros",
+       "haríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "harían"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-hacer-condicional-yo",
+   "modo": "condicional",
+   "ord": 14,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Yo en tu lugar no [[haría]] eso.",
+    "de": "Ich [[würde]] das an deiner Stelle nicht [[machen]]."
+   },
+   "alts": [
+    {
+     "es": "Si tuviera un horno grande, [[haría]] pan todos los días.",
+     "de": "Wenn ich einen großen Ofen hätte, [[würde]] ich jeden Tag Brot [[backen]]."
+    },
+    {
+     "es": "Con gusto lo [[haría]], pero no tengo tiempo.",
+     "de": "Ich [[würde]] es gern [[machen]], aber ich habe keine Zeit."
+    }
+   ],
+   "note": "Stamm har-: haría. Imperfecto: hacía.",
+   "mc": {
+    "de_es": {
+     "correct": "haría",
+     "near": "haré",
+     "wrong": "hacía",
+     "wrong2": "hago"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "haría",
+   "meaning": "würden Sie machen",
+   "verb": {
+    "inf": "hacer",
+    "tense": "Condicional",
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "haría"
+      ],
+      [
+       "tú",
+       "harías"
+      ],
+      [
+       "él/ella/usted",
+       "haría"
+      ],
+      [
+       "nosotros",
+       "haríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "harían"
+      ]
+     ],
+     "hi": 2
+    }
+   },
+   "id": "v-hacer-condicional-usted",
+   "modo": "condicional",
+   "ord": 15,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Doña Marta, ¿me [[haría]] un pastel para el sábado?",
+    "de": "Doña Marta, [[würden]] Sie mir einen Kuchen für Samstag [[backen]]?"
+   },
+   "alts": [
+    {
+     "es": "¿Qué [[haría]] usted en mi lugar?",
+     "de": "Was [[würden]] Sie an meiner Stelle [[tun]]?"
+    },
+    {
+     "es": "Señor, ¿me [[haría]] un descuento si llevo tres?",
+     "de": "[[Würden]] Sie mir einen Rabatt [[geben]], wenn ich drei nehme?"
+    }
+   ],
+   "note": "usted = gleiche Form wie yo: haría.",
+   "mc": {
+    "de_es": {
+     "correct": "haría",
+     "near": "hará",
+     "wrong": "hacía",
+     "wrong2": "hace"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "diría",
+   "meaning": "ich würde sagen",
+   "verb": {
+    "inf": "decir",
+    "tense": "Condicional",
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "diría"
+      ],
+      [
+       "tú",
+       "dirías"
+      ],
+      [
+       "él/ella/usted",
+       "diría"
+      ],
+      [
+       "nosotros",
+       "diríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "dirían"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-decir-condicional-yo",
+   "modo": "condicional",
+   "ord": 16,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Yo no le [[diría]] nada todavía.",
+    "de": "Ich [[würde]] ihm noch nichts [[sagen]]."
+   },
+   "alts": [
+    {
+     "es": "Si me preguntaran, [[diría]] que sí.",
+     "de": "Wenn man mich fragen würde, [[würde]] ich Ja [[sagen]]."
+    },
+    {
+     "es": "Yo [[diría]] que va a llover en la tarde.",
+     "de": "Ich [[würde]] [[sagen]], es regnet heute Nachmittag."
+    }
+   ],
+   "note": "Stamm dir-: diría.",
+   "mc": {
+    "de_es": {
+     "correct": "diría",
+     "near": "diré",
+     "wrong": "decía",
+     "wrong2": "digo"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "diría",
+   "meaning": "würden Sie sagen",
+   "verb": {
+    "inf": "decir",
+    "tense": "Condicional",
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "diría"
+      ],
+      [
+       "tú",
+       "dirías"
+      ],
+      [
+       "él/ella/usted",
+       "diría"
+      ],
+      [
+       "nosotros",
+       "diríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "dirían"
+      ]
+     ],
+     "hi": 2
+    }
+   },
+   "id": "v-decir-condicional-usted",
+   "modo": "condicional",
+   "ord": 17,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Disculpe, ¿me [[diría]] dónde queda el banco?",
+    "de": "Entschuldigung, [[würden]] Sie mir [[sagen]], wo die Bank ist?"
+   },
+   "alts": [
+    {
+     "es": "¿Me [[diría]] su nombre, por favor?",
+     "de": "[[Würden]] Sie mir bitte Ihren Namen [[sagen]]?"
+    },
+    {
+     "es": "¿Qué le [[diría]] usted a un cipote de quince años?",
+     "de": "Was [[würden]] Sie einem Fünfzehnjährigen [[sagen]]?"
+    }
+   ],
+   "note": "Höfliche Frage mit usted.",
+   "mc": {
+    "de_es": {
+     "correct": "diría",
+     "near": "dirá",
+     "wrong": "decía",
+     "wrong2": "dice"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "podría",
+   "meaning": "ich könnte",
+   "verb": {
+    "inf": "poder",
+    "tense": "Condicional",
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "podría"
+      ],
+      [
+       "tú",
+       "podrías"
+      ],
+      [
+       "él/ella/usted",
+       "podría"
+      ],
+      [
+       "nosotros",
+       "podríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "podrían"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-poder-condicional-yo",
+   "modo": "condicional",
+   "ord": 18,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Si tuviera carro, te [[podría]] llevar al aeropuerto.",
+    "de": "Wenn ich ein Auto hätte, [[könnte]] ich dich zum Flughafen bringen."
+   },
+   "alts": [
+    {
+     "es": "Yo [[podría]] ayudarte, pero hoy trabajo hasta tarde.",
+     "de": "Ich [[könnte]] dir helfen, aber heute arbeite ich bis spät."
+    },
+    {
+     "es": "Si no hiciera tanto calor, [[podría]] trabajar en el jardín.",
+     "de": "Wenn es nicht so heiß wäre, [[könnte]] ich im Garten arbeiten."
+    }
+   ],
+   "note": "Stamm podr-: podría = könnte, podía = konnte.",
+   "mc": {
+    "de_es": {
+     "correct": "podría",
+     "near": "podré",
+     "wrong": "podía",
+     "wrong2": "puedo"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "podría",
+   "meaning": "könnten Sie",
+   "verb": {
+    "inf": "poder",
+    "tense": "Condicional",
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "podría"
+      ],
+      [
+       "tú",
+       "podrías"
+      ],
+      [
+       "él/ella/usted",
+       "podría"
+      ],
+      [
+       "nosotros",
+       "podríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "podrían"
+      ]
+     ],
+     "hi": 2
+    }
+   },
+   "id": "v-poder-condicional-usted",
+   "modo": "condicional",
+   "ord": 19,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Señora, ¿[[podría]] repetirlo más despacio, por favor?",
+    "de": "[[Könnten]] Sie das bitte langsamer wiederholen?"
+   },
+   "alts": [
+    {
+     "es": "Disculpe, ¿me [[podría]] decir dónde para el bus?",
+     "de": "Entschuldigung, [[könnten]] Sie mir sagen, wo der Bus hält?"
+    },
+    {
+     "es": "Doña Ana, ¿[[podría]] guardarme dos panes para mañana?",
+     "de": "Doña Ana, [[könnten]] Sie mir zwei Brote für morgen zurücklegen?"
+    }
+   ],
+   "note": "Höfliche Bitte: ¿podría …?",
+   "mc": {
+    "de_es": {
+     "correct": "podría",
+     "near": "podrá",
+     "wrong": "podía",
+     "wrong2": "puede"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "podrían",
+   "meaning": "könntet ihr / könnten Sie",
+   "verb": {
+    "inf": "poder",
+    "tense": "Condicional",
+    "person": "ellos/ustedes",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "podría"
+      ],
+      [
+       "tú",
+       "podrías"
+      ],
+      [
+       "él/ella/usted",
+       "podría"
+      ],
+      [
+       "nosotros",
+       "podríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "podrían"
+      ]
+     ],
+     "hi": 4
+    }
+   },
+   "id": "v-poder-condicional-ellos-ustedes",
+   "modo": "condicional",
+   "ord": 20,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "¿[[Podrían]] hablar más bajo, por favor?",
+    "de": "[[Könntet]] ihr bitte leiser sprechen?"
+   },
+   "alts": [
+    {
+     "es": "¿Me [[podrían]] ayudar con la mudanza el sábado?",
+     "de": "[[Könntet]] ihr mir am Samstag beim Umzug helfen?"
+    },
+    {
+     "es": "Si vinieran temprano, [[podrían]] ver el amanecer.",
+     "de": "Wenn ihr früh kämt, [[könntet]] ihr den Sonnenaufgang sehen."
+    }
+   ],
+   "note": "ustedes = ellos: podrían.",
+   "mc": {
+    "de_es": {
+     "correct": "podrían",
+     "near": "podrán",
+     "wrong": "podían",
+     "wrong2": "pueden"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "saldría",
+   "meaning": "ich würde rausgehen",
+   "verb": {
+    "inf": "salir",
+    "tense": "Condicional",
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "saldría"
+      ],
+      [
+       "tú",
+       "saldrías"
+      ],
+      [
+       "él/ella/usted",
+       "saldría"
+      ],
+      [
+       "nosotros",
+       "saldríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "saldrían"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-salir-condicional-yo",
+   "modo": "condicional",
+   "ord": 21,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Con este calor yo no [[saldría]] al mediodía.",
+    "de": "Bei dieser Hitze [[würde]] ich mittags nicht [[rausgehen]]."
+   },
+   "alts": [
+    {
+     "es": "Si yo fuera tú, [[saldría]] más temprano.",
+     "de": "An deiner Stelle [[würde]] ich früher [[losgehen]]."
+    },
+    {
+     "es": "Yo [[saldría]] con él, parece buena gente.",
+     "de": "Ich [[würde]] mit ihm [[ausgehen]], er scheint nett zu sein."
+    }
+   ],
+   "note": "Stamm saldr-. Imperfecto: salía.",
+   "mc": {
+    "de_es": {
+     "correct": "saldría",
+     "near": "saldré",
+     "wrong": "salía",
+     "wrong2": "salgo"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "saldríamos",
+   "meaning": "wir würden rausgehen",
+   "verb": {
+    "inf": "salir",
+    "tense": "Condicional",
+    "person": "nosotros",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "saldría"
+      ],
+      [
+       "tú",
+       "saldrías"
+      ],
+      [
+       "él/ella/usted",
+       "saldría"
+      ],
+      [
+       "nosotros",
+       "saldríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "saldrían"
+      ]
+     ],
+     "hi": 3
+    }
+   },
+   "id": "v-salir-condicional-nosotros",
+   "modo": "condicional",
+   "ord": 22,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Si no hiciera tanto calor, [[saldríamos]] a caminar.",
+    "de": "Wenn es nicht so heiß wäre, [[würden]] wir spazieren [[gehen]]."
+   },
+   "alts": [
+    {
+     "es": "Nosotros [[saldríamos]] más temprano, pero el bus pasa a las siete.",
+     "de": "Wir [[würden]] früher [[losfahren]], aber der Bus kommt um sieben."
+    },
+    {
+     "es": "Sin la lluvia, [[saldríamos]] al patio.",
+     "de": "Ohne den Regen [[würden]] wir in den Hof [[gehen]]."
+    }
+   ],
+   "note": "saldr- + -íamos.",
+   "mc": {
+    "de_es": {
+     "correct": "saldríamos",
+     "near": "saldremos",
+     "wrong": "salíamos",
+     "wrong2": "salimos"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "pondrías",
+   "meaning": "du würdest stellen / legen",
+   "verb": {
+    "inf": "poner",
+    "tense": "Condicional",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "pondría"
+      ],
+      [
+       "tú",
+       "pondrías"
+      ],
+      [
+       "él/ella/usted",
+       "pondría"
+      ],
+      [
+       "nosotros",
+       "pondríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "pondrían"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-poner-condicional-tu",
+   "modo": "condicional",
+   "ord": 23,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Si fuera tu casa, ¿dónde [[pondrías]] el sofá?",
+    "de": "Wenn es dein Haus wäre, wo [[würdest]] du das Sofa [[hinstellen]]?"
+   },
+   "alts": [
+    {
+     "es": "¿Le [[pondrías]] más sal a la sopa?",
+     "de": "[[Würdest]] du mehr Salz in die Suppe [[tun]]?"
+    },
+    {
+     "es": "Para la fiesta, ¿qué música [[pondrías]]?",
+     "de": "Welche Musik [[würdest]] du auf der Feier [[auflegen]]?"
+    }
+   ],
+   "note": "Stamm pondr-.",
+   "mc": {
+    "de_es": {
+     "correct": "pondrías",
+     "near": "pondrás",
+     "wrong": "ponías",
+     "wrong2": "pones"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "vendrías",
+   "meaning": "du würdest kommen",
+   "verb": {
+    "inf": "venir",
+    "tense": "Condicional",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "vendría"
+      ],
+      [
+       "tú",
+       "vendrías"
+      ],
+      [
+       "él/ella/usted",
+       "vendría"
+      ],
+      [
+       "nosotros",
+       "vendríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "vendrían"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-venir-condicional-tu",
+   "modo": "condicional",
+   "ord": 24,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "¿[[Vendrías]] conmigo al mercado mañana?",
+    "de": "[[Würdest]] du morgen mit mir zum Markt [[kommen]]?"
+   },
+   "alts": [
+    {
+     "es": "Si te invitara a la playa, ¿[[vendrías]]?",
+     "de": "Wenn ich dich an den Strand einladen würde, [[würdest]] du [[mitkommen]]?"
+    },
+    {
+     "es": "Sin trabajo, ¿[[vendrías]] a vivir aquí?",
+     "de": "Ohne Arbeit, [[würdest]] du hierher [[ziehen]]?"
+    }
+   ],
+   "note": "Stamm vendr-: vendrías. Imperfecto: venías.",
+   "mc": {
+    "de_es": {
+     "correct": "vendrías",
+     "near": "vendrás",
+     "wrong": "venías",
+     "wrong2": "vienes"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "vendrían",
+   "meaning": "sie würden kommen",
+   "verb": {
+    "inf": "venir",
+    "tense": "Condicional",
+    "person": "ellos/ustedes",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "vendría"
+      ],
+      [
+       "tú",
+       "vendrías"
+      ],
+      [
+       "él/ella/usted",
+       "vendría"
+      ],
+      [
+       "nosotros",
+       "vendríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "vendrían"
+      ]
+     ],
+     "hi": 4
+    }
+   },
+   "id": "v-venir-condicional-ellos-ustedes",
+   "modo": "condicional",
+   "ord": 25,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Si los invitáramos, [[vendrían]] seguro.",
+    "de": "Wenn wir sie einladen würden, [[würden]] sie sicher [[kommen]]."
+   },
+   "alts": [
+    {
+     "es": "Mis tíos [[vendrían]], pero el bus no pasa los domingos.",
+     "de": "Meine Onkel [[würden]] [[kommen]], aber der Bus fährt sonntags nicht."
+    },
+    {
+     "es": "Sin la lluvia, más clientes [[vendrían]] al mercado.",
+     "de": "Ohne den Regen [[würden]] mehr Kunden zum Markt [[kommen]]."
+    }
+   ],
+   "note": "vendr- + -ían.",
+   "mc": {
+    "de_es": {
+     "correct": "vendrían",
+     "near": "vendrán",
+     "wrong": "venían",
+     "wrong2": "vienen"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "querrías",
+   "meaning": "du würdest wollen",
+   "verb": {
+    "inf": "querer",
+    "tense": "Condicional",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "querría"
+      ],
+      [
+       "tú",
+       "querrías"
+      ],
+      [
+       "él/ella/usted",
+       "querría"
+      ],
+      [
+       "nosotros",
+       "querríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "querrían"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-querer-condicional-tu",
+   "modo": "condicional",
+   "ord": 26,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Si pudieras vivir en otro país, ¿dónde [[querrías]] vivir?",
+    "de": "Wenn du in einem anderen Land leben könntest, wo [[würdest]] du leben [[wollen]]?"
+   },
+   "alts": [
+    {
+     "es": "Si ganaras la lotería, ¿qué [[querrías]] comprar?",
+     "de": "Wenn du im Lotto gewinnen würdest, was [[würdest]] du kaufen [[wollen]]?"
+    },
+    {
+     "es": "Con más tiempo, ¿[[querrías]] aprender a tocar guitarra?",
+     "de": "Mit mehr Zeit, [[würdest]] du Gitarre spielen lernen [[wollen]]?"
+    }
+   ],
+   "note": "Stamm querr- (zwei r). Höflicher und häufiger: me gustaría, quisiera.",
+   "mc": {
+    "de_es": {
+     "correct": "querrías",
+     "near": "querrás",
+     "wrong": "querías",
+     "wrong2": "quieres"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "sabría",
+   "meaning": "ich wüsste",
+   "verb": {
+    "inf": "saber",
+    "tense": "Condicional",
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "sabría"
+      ],
+      [
+       "tú",
+       "sabrías"
+      ],
+      [
+       "él/ella/usted",
+       "sabría"
+      ],
+      [
+       "nosotros",
+       "sabríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "sabrían"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-saber-condicional-yo",
+   "modo": "condicional",
+   "ord": 27,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Sin el mapa, yo no [[sabría]] llegar.",
+    "de": "Ohne die Karte [[wüsste]] ich nicht, wie ich hinkomme."
+   },
+   "alts": [
+    {
+     "es": "Si me lo explicaras, [[sabría]] hacerlo.",
+     "de": "Wenn du es mir erklären würdest, [[wüsste]] ich, wie es geht."
+    },
+    {
+     "es": "Si viviera aquí, [[sabría]] dónde comprar barato.",
+     "de": "Wenn ich hier wohnen würde, [[wüsste]] ich, wo man billig einkauft."
+    }
+   ],
+   "note": "Stamm sabr-: sabría = wüsste, sabía = wusste.",
+   "mc": {
+    "de_es": {
+     "correct": "sabría",
+     "near": "sabré",
+     "wrong": "sabía",
+     "wrong2": "sé"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "sabría",
+   "meaning": "wüssten Sie",
+   "verb": {
+    "inf": "saber",
+    "tense": "Condicional",
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "sabría"
+      ],
+      [
+       "tú",
+       "sabrías"
+      ],
+      [
+       "él/ella/usted",
+       "sabría"
+      ],
+      [
+       "nosotros",
+       "sabríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "sabrían"
+      ]
+     ],
+     "hi": 2
+    }
+   },
+   "id": "v-saber-condicional-usted",
+   "modo": "condicional",
+   "ord": 28,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Disculpe, ¿[[sabría]] decirme dónde queda la farmacia?",
+    "de": "Entschuldigung, [[wüssten]] Sie, wo die Apotheke ist?"
+   },
+   "alts": [
+    {
+     "es": "¿Usted [[sabría]] arreglar esta licuadora?",
+     "de": "[[Wüssten]] Sie, wie man diesen Mixer repariert?"
+    },
+    {
+     "es": "Señor, ¿[[sabría]] si hay buses a Santa Tecla?",
+     "de": "[[Wüssten]] Sie, ob es Busse nach Santa Tecla gibt?"
+    }
+   ],
+   "note": "Höfliche Frage: ¿sabría …?",
+   "mc": {
+    "de_es": {
+     "correct": "sabría",
+     "near": "sabrá",
+     "wrong": "sabía",
+     "wrong2": "sabe"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "habría",
+   "meaning": "es gäbe",
+   "verb": {
+    "inf": "haber",
+    "tense": "Condicional",
+    "person": "(unpersönlich)",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "habría"
+      ],
+      [
+       "tú",
+       "habrías"
+      ],
+      [
+       "él/ella/usted",
+       "habría"
+      ],
+      [
+       "nosotros",
+       "habríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "habrían"
+      ]
+     ],
+     "hi": 2
+    }
+   },
+   "id": "v-haber-condicional-unpersonlich",
+   "modo": "condicional",
+   "ord": 29,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Si lloviera más, [[habría]] más mangos.",
+    "de": "Wenn es mehr regnen würde, [[gäbe]] es mehr Mangos."
+   },
+   "alts": [
+    {
+     "es": "Si hubiera más buses, no [[habría]] tanto tráfico.",
+     "de": "Wenn es mehr Busse gäbe, [[gäbe]] es nicht so viel Verkehr."
+    },
+    {
+     "es": "Si la gente reciclara, [[habría]] menos basura.",
+     "de": "Wenn die Leute recyceln würden, [[gäbe]] es weniger Müll."
+    }
+   ],
+   "note": "hay → habría (gäbe). Unpersönlich immer Singular: habría, nie habrían.",
+   "mc": {
+    "de_es": {
+     "correct": "habría",
+     "near": "habrá",
+     "wrong": "había",
+     "wrong2": "hay"
+    },
+    "es_de": null
+   }
+  }
+ ]
+}

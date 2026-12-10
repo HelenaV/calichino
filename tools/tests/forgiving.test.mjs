@@ -1,5 +1,5 @@
 // v1.12.15: forgiving sentence builder – accepted variants, "Fast richtig!" (edit distance 1),
-// shorter next interval for a near-miss, longer build targets at higher levels (Evelyn t128u).
+// shorter next interval for a near-miss, longer build targets at higher levels (learner t128u).
 import puppeteer from 'puppeteer-core';
 import { reveal } from './reveal.mjs';
 import { spawn } from 'child_process';

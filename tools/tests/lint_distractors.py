@@ -746,7 +746,7 @@ def is_short_np(s: str) -> bool:
     return len(words) == 1
 
 def form_mismatch(corr: str, dist: str) -> bool:
-    # only a clear word/NP versus a full clause (Evelyn: "ein Wort oben, unten ein Satz")
+    # only a clear word/NP versus a full clause (Lernerin: "ein Wort oben, unten ein Satz")
     return (is_clause(corr) and is_short_np(dist)) or (is_short_np(corr) and is_clause(dist))
 
 # note lemmas "x = gloss" that are neither in the sentences/term nor a contrast/related form

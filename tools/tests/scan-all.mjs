@@ -25,7 +25,7 @@ async function startRun(ids, side) {
   await page.evaluate(() => document.querySelector('[data-k="sure"]').click());
 }
 for (const side of ['p','a']) {
-  const ids = await page.evaluate((side, only) => window.__calichino.cards.filter(c => (side === 'p' ? c.kind !== 'konjugation' && c.kind !== 'synonym' : !!c.mc.de_es) && (!only || only.includes(c.id))).map(c => c.id), side, ONLY);
+  const ids = await page.evaluate((side, only) => window.__calichino.cards.filter(c => c.kind !== 'signal' && (side === 'p' ? c.kind !== 'konjugation' && c.kind !== 'synonym' : !!c.mc.de_es) && (!only || only.includes(c.id))).map(c => c.id), side, ONLY);
   await startRun(ids, side);
   for (let i = 0; i < ids.length; i++) {
     // A single 1000+ card session can stall Chromium; start a fresh session every 200 cards.
@@ -45,6 +45,36 @@ for (const side of ['p','a']) {
     // drop requeued copies
     await page.evaluate(id => { const s = window.__calichino.session; if (!s) return; s.queue = s.queue.filter((q, i) => i <= s.pos || q.kind === 'new'); s.total = s.queue.length; }, id);
   }
+}
+// v1.12.19: Einführung pages (every page of every Modo intro) and all "Signalwörter Subjuntivo" cards (question + answer)
+if (!ONLY) {
+  await page.evaluate(() => localStorage.clear()); await page.reload({ waitUntil: 'networkidle0' });
+  await page.waitForFunction(() => window.__calichino && window.__calichino.cards.length);
+  for (const m of await page.evaluate(() => Object.keys(window.__calichino.INTRO))) {
+    await page.evaluate(m => window.__calichino.openIntro(m, false), m);
+    const n = await page.evaluate(m => window.__calichino.INTRO[m].pages.length, m);
+    for (let i = 0; i < n; i++) {
+      const f = await page.evaluate(() => { const e = document.querySelector('.intro-page'); return { ov: e.scrollHeight - e.clientHeight, page: document.scrollingElement.scrollHeight <= innerHeight + 1 }; });
+      if (f.ov > 0 || !f.page) res.push(`intro ${m} page ${i + 1} ${JSON.stringify(f)}`);
+      await page.click('#introNext');
+    }
+  }
+  const sig = await page.evaluate(() => window.__calichino.modoCards('signal').map(c => c.id));
+  await page.evaluate(ids => { const C = window.__calichino; C.state.meta.introSeen = { signal: 1 }; C.beginSession(ids.map(id => ({ id, side: 'a', kind: 'new' })), 'konj', { modo: 'signal' }); }, sig);
+  for (let i = 0; i < sig.length; i++) {
+    await page.waitForSelector('.sig-item');
+    const q = await page.evaluate(() => ({ page: document.scrollingElement.scrollHeight <= innerHeight + 1, card: (c => c.scrollHeight - c.clientHeight)(document.querySelector('.card')) }));
+    const id = await page.evaluate(() => { const s = window.__calichino.session; return s.queue[s.pos].id; });
+    if (!q.page || q.card > 0) res.push('a ' + id + ' (Signalwörter question) ' + JSON.stringify(q));
+    await page.evaluate(() => { const C = window.__calichino, s = C.session, c = C.cards.find(x => x.id === s.queue[s.pos].id); const b = [...document.querySelectorAll('.sig-item')]; b.forEach(x => { if (!c.sig.items[+x.dataset.i].subj) x.click(); }); });
+    await page.click('.act-check');
+    await page.waitForSelector('.act-next', { visible: true });
+    const f = await page.evaluate(() => { const a = document.querySelector('.answer'); return { ov: a.scrollHeight - a.clientHeight, page: document.scrollingElement.scrollHeight <= innerHeight + 1 }; });
+    if (f.ov > 0 || !f.page) res.push('a ' + id + ' (Signalwörter answer) ' + JSON.stringify(f));
+    await page.click('.act-next');
+    await page.evaluate(() => { const s = window.__calichino.session; if (!s) return; s.queue = s.queue.filter((q, i) => i <= s.pos || q.kind === 'new'); s.total = s.queue.length; });
+  }
+  console.log(`checked intro pages + ${sig.length} Signalwörter cards`);
 }
 console.log('overflowing at 375x667 (MC knapp daneben):', res.length); res.forEach(r => console.log(r));
 await b.close(); srv.kill();

@@ -1,5 +1,5 @@
 // v1.12.13: builder = only the highlighted part; tiles lowercase without punctuation;
-// fixed ¿/¡ … ?/! brackets; normalized text comparison (Evelyn t121u, t122u, t124u, t125u).
+// fixed ¿/¡ … ?/! brackets; normalized text comparison (learner t121u, t122u, t124u, t125u).
 import puppeteer from 'puppeteer-core';
 import { reveal } from './reveal.mjs';
 import { spawn } from 'child_process';
@@ -52,7 +52,7 @@ ok(data.bad.dup.length === 0, 'duplicate trap tiles with the same text count as 
 ok(data.bad.bracket.length === 0, `opening ¿/¡ shown as fixed bracket (${data.brackets} sentences)` + (data.bad.bracket.length ? ': ' + data.bad.bracket.slice(0, 5).join(' | ') : ''));
 ok(data.bad.fixed.length === 0, 'fixed context text shows no commas, periods or quotes' + (data.bad.fixed.length ? ': ' + data.bad.fixed.slice(0, 5).join(' | ') : ''));
 
-// 2) UI: Evelyn's card "hacer caso" in review mode – place no / me / hace / caso
+// 2) UI: the learner's card "hacer caso" in review mode – place no / me / hace / caso
 async function openBuilder(id) {
   await page.evaluate(id => { const K = window.__calichino; const t = K.today();
     K.state.cards = { [id]: { p: { s: 5, d: t + 20 }, a: { s: 3, d: t, r: 0 } } }; K.beginSession([{ id, side: 'a', kind: 'review' }], 'review'); }, id);

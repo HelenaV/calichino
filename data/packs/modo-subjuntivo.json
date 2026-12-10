@@ -1,0 +1,1958 @@
+{
+ "pack": "modo-subjuntivo",
+ "deck": "verben",
+ "title": "Subjuntivo",
+ "source": "calichino-v1.12.19",
+ "cards": [
+  {
+   "deck": "verben",
+   "term": "hables",
+   "meaning": "(dass du) sprichst – nach quiero que",
+   "verb": {
+    "inf": "hablar",
+    "tense": "Subjuntivo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "hable"
+      ],
+      [
+       "tú",
+       "hables"
+      ],
+      [
+       "él/ella/usted",
+       "hable"
+      ],
+      [
+       "nosotros",
+       "hablemos"
+      ],
+      [
+       "ellos/ustedes",
+       "hablen"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-hablar-subjuntivo-tu",
+   "modo": "subjuntivo",
+   "ord": 0,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Mi mamá quiere que [[hables]] más despacio por teléfono.",
+    "de": "Meine Mama möchte, dass du am Telefon langsamer [[sprichst]]."
+   },
+   "alts": [
+    {
+     "es": "Espero que [[hables]] con tu jefe mañana.",
+     "de": "Ich hoffe, dass du morgen mit deinem Chef [[sprichst]]."
+    },
+    {
+     "es": "Es importante que [[hables]] con el doctor antes de tomar esa pastilla.",
+     "de": "Es ist wichtig, dass du mit dem Arzt [[sprichst]], bevor du die Tablette nimmst."
+    }
+   ],
+   "note": "-ar → -e: hablo → hable, hables.",
+   "mc": {
+    "de_es": {
+     "correct": "hables",
+     "near": "hablas",
+     "wrong": "hablaste",
+     "wrong2": "hablarías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "comas",
+   "meaning": "(dass du) isst",
+   "verb": {
+    "inf": "comer",
+    "tense": "Subjuntivo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "coma"
+      ],
+      [
+       "tú",
+       "comas"
+      ],
+      [
+       "él/ella/usted",
+       "coma"
+      ],
+      [
+       "nosotros",
+       "comamos"
+      ],
+      [
+       "ellos/ustedes",
+       "coman"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-comer-subjuntivo-tu",
+   "modo": "subjuntivo",
+   "ord": 1,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Mi abuela quiere que [[comas]] más.",
+    "de": "Meine Oma möchte, dass du mehr [[isst]]."
+   },
+   "alts": [
+    {
+     "es": "No quiero que [[comas]] tantos dulces antes de la cena.",
+     "de": "Ich will nicht, dass du vor dem Abendessen so viele Süßigkeiten [[isst]]."
+    },
+    {
+     "es": "Es mejor que [[comas]] algo antes de salir.",
+     "de": "Es ist besser, dass du etwas [[isst]], bevor du losgehst."
+    }
+   ],
+   "note": "-er/-ir → -a: como → coma, comas.",
+   "mc": {
+    "de_es": {
+     "correct": "comas",
+     "near": "comes",
+     "wrong": "comiste",
+     "wrong2": "comerías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "escribas",
+   "meaning": "(dass du) schreibst",
+   "verb": {
+    "inf": "escribir",
+    "tense": "Subjuntivo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "escriba"
+      ],
+      [
+       "tú",
+       "escribas"
+      ],
+      [
+       "él/ella/usted",
+       "escriba"
+      ],
+      [
+       "nosotros",
+       "escribamos"
+      ],
+      [
+       "ellos/ustedes",
+       "escriban"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-escribir-subjuntivo-tu",
+   "modo": "subjuntivo",
+   "ord": 2,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Quiero que me [[escribas]] cuando llegues.",
+    "de": "Ich möchte, dass du mir [[schreibst]], wenn du ankommst."
+   },
+   "alts": [
+    {
+     "es": "Mi mamá espera que le [[escribas]] para su cumpleaños.",
+     "de": "Meine Mama hofft, dass du ihr zum Geburtstag [[schreibst]]."
+    },
+    {
+     "es": "Es importante que [[escribas]] bien la dirección.",
+     "de": "Es ist wichtig, dass du die Adresse richtig [[schreibst]]."
+    }
+   ],
+   "note": "escribo → escriba, escribas.",
+   "mc": {
+    "de_es": {
+     "correct": "escribas",
+     "near": "escribes",
+     "wrong": "escribiste",
+     "wrong2": "escribirías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "trabaje",
+   "meaning": "(dass ich) arbeite",
+   "verb": {
+    "inf": "trabajar",
+    "tense": "Subjuntivo",
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "trabaje"
+      ],
+      [
+       "tú",
+       "trabajes"
+      ],
+      [
+       "él/ella/usted",
+       "trabaje"
+      ],
+      [
+       "nosotros",
+       "trabajemos"
+      ],
+      [
+       "ellos/ustedes",
+       "trabajen"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-trabajar-subjuntivo-yo",
+   "modo": "subjuntivo",
+   "ord": 3,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Mi jefe quiere que yo [[trabaje]] el sábado.",
+    "de": "Mein Chef will, dass ich am Samstag [[arbeite]]."
+   },
+   "alts": [
+    {
+     "es": "No es justo que yo [[trabaje]] mientras ustedes descansan.",
+     "de": "Es ist nicht fair, dass ich [[arbeite]], während ihr euch ausruht."
+    },
+    {
+     "es": "Mi esposo prefiere que yo no [[trabaje]] de noche.",
+     "de": "Mein Mann ist es lieber, wenn ich nicht nachts [[arbeite]]."
+    }
+   ],
+   "note": "yo und él/ella sind im Subjuntivo gleich: que yo trabaje, que él trabaje.",
+   "mc": {
+    "de_es": {
+     "correct": "trabaje",
+     "near": "trabajo",
+     "wrong": "trabajé",
+     "wrong2": "trabajaría"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "llegue",
+   "meaning": "(dass er/sie/es) ankommt",
+   "verb": {
+    "inf": "llegar",
+    "tense": "Subjuntivo",
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "llegue"
+      ],
+      [
+       "tú",
+       "llegues"
+      ],
+      [
+       "él/ella/usted",
+       "llegue"
+      ],
+      [
+       "nosotros",
+       "lleguemos"
+      ],
+      [
+       "ellos/ustedes",
+       "lleguen"
+      ]
+     ],
+     "hi": 2
+    }
+   },
+   "id": "v-llegar-subjuntivo-el-ella",
+   "modo": "subjuntivo",
+   "ord": 4,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Ojalá que el bus [[llegue]] a tiempo.",
+    "de": "Hoffentlich [[kommt]] der Bus pünktlich."
+   },
+   "alts": [
+    {
+     "es": "Te llamo cuando mi hermano [[llegue]] a la casa.",
+     "de": "Ich rufe dich an, wenn mein Bruder nach Hause [[kommt]]."
+    },
+    {
+     "es": "Espero que el pedido [[llegue]] antes del viernes.",
+     "de": "Ich hoffe, dass die Bestellung vor Freitag [[ankommt]]."
+    }
+   ],
+   "note": "g → gu vor e: llegue, pague, juegue. cuando + Zukunft → Subjuntivo.",
+   "mc": {
+    "de_es": {
+     "correct": "llegue",
+     "near": "llega",
+     "wrong": "llegó",
+     "wrong2": "llegaría"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "llame",
+   "meaning": "(dass Sie) anrufen",
+   "verb": {
+    "inf": "llamar",
+    "tense": "Subjuntivo",
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "llame"
+      ],
+      [
+       "tú",
+       "llames"
+      ],
+      [
+       "él/ella/usted",
+       "llame"
+      ],
+      [
+       "nosotros",
+       "llamemos"
+      ],
+      [
+       "ellos/ustedes",
+       "llamen"
+      ]
+     ],
+     "hi": 2
+    }
+   },
+   "id": "v-llamar-subjuntivo-usted",
+   "modo": "subjuntivo",
+   "ord": 5,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Le pido que me [[llame]] mañana temprano.",
+    "de": "Ich bitte Sie, mich morgen früh [[anzurufen]]."
+   },
+   "alts": [
+    {
+     "es": "Es mejor que usted [[llame]] antes de venir.",
+     "de": "Es ist besser, wenn Sie [[anrufen]], bevor Sie kommen."
+    },
+    {
+     "es": "Cuando usted [[llame]], pregunte por doña Rosa.",
+     "de": "Wenn Sie [[anrufen]], fragen Sie nach Doña Rosa."
+    }
+   ],
+   "note": "usted = gleiche Form wie él/ella.",
+   "mc": {
+    "de_es": {
+     "correct": "llame",
+     "near": "llama",
+     "wrong": "llamó",
+     "wrong2": "llamaría"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "abra",
+   "meaning": "(dass er/sie/es) öffnet",
+   "verb": {
+    "inf": "abrir",
+    "tense": "Subjuntivo",
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "abra"
+      ],
+      [
+       "tú",
+       "abras"
+      ],
+      [
+       "él/ella/usted",
+       "abra"
+      ],
+      [
+       "nosotros",
+       "abramos"
+      ],
+      [
+       "ellos/ustedes",
+       "abran"
+      ]
+     ],
+     "hi": 2
+    }
+   },
+   "id": "v-abrir-subjuntivo-el-ella",
+   "modo": "subjuntivo",
+   "ord": 6,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Espero que la farmacia [[abra]] el domingo.",
+    "de": "Ich hoffe, dass die Apotheke am Sonntag [[aufmacht]]."
+   },
+   "alts": [
+    {
+     "es": "Ojalá que el banco [[abra]] temprano mañana.",
+     "de": "Hoffentlich [[macht]] die Bank morgen früh [[auf]]."
+    },
+    {
+     "es": "Voy a esperar aquí hasta que [[abra]] la tienda.",
+     "de": "Ich warte hier, bis der Laden [[aufmacht]]."
+    }
+   ],
+   "note": "hasta que + Zukunft → Subjuntivo.",
+   "mc": {
+    "de_es": {
+     "correct": "abra",
+     "near": "abre",
+     "wrong": "abrió",
+     "wrong2": "abriría"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "aprendamos",
+   "meaning": "(dass wir) lernen",
+   "verb": {
+    "inf": "aprender",
+    "tense": "Subjuntivo",
+    "person": "nosotros",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "aprenda"
+      ],
+      [
+       "tú",
+       "aprendas"
+      ],
+      [
+       "él/ella/usted",
+       "aprenda"
+      ],
+      [
+       "nosotros",
+       "aprendamos"
+      ],
+      [
+       "ellos/ustedes",
+       "aprendan"
+      ]
+     ],
+     "hi": 3
+    }
+   },
+   "id": "v-aprender-subjuntivo-nosotros",
+   "modo": "subjuntivo",
+   "ord": 7,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "La maestra quiere que [[aprendamos]] los verbos de memoria.",
+    "de": "Die Lehrerin will, dass wir die Verben auswendig [[lernen]]."
+   },
+   "alts": [
+    {
+     "es": "Es importante que [[aprendamos]] a usar la computadora.",
+     "de": "Es ist wichtig, dass wir [[lernen]], mit dem Computer umzugehen."
+    },
+    {
+     "es": "Mi suegra quiere que [[aprendamos]] a hacer tamales.",
+     "de": "Meine Schwiegermutter möchte, dass wir [[lernen]], Tamales zu machen."
+    }
+   ],
+   "note": "aprendo → aprenda, aprendamos.",
+   "mc": {
+    "de_es": {
+     "correct": "aprendamos",
+     "near": "aprendemos",
+     "wrong": "aprendimos",
+     "wrong2": "aprenderíamos"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "ayuden",
+   "meaning": "(dass sie / ihr) helfen",
+   "verb": {
+    "inf": "ayudar",
+    "tense": "Subjuntivo",
+    "person": "ellos/ustedes",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "ayude"
+      ],
+      [
+       "tú",
+       "ayudes"
+      ],
+      [
+       "él/ella/usted",
+       "ayude"
+      ],
+      [
+       "nosotros",
+       "ayudemos"
+      ],
+      [
+       "ellos/ustedes",
+       "ayuden"
+      ]
+     ],
+     "hi": 4
+    }
+   },
+   "id": "v-ayudar-subjuntivo-ellos-ustedes",
+   "modo": "subjuntivo",
+   "ord": 8,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Les pido que me [[ayuden]] con las bolsas.",
+    "de": "Ich bitte euch, mir mit den Taschen zu [[helfen]]."
+   },
+   "alts": [
+    {
+     "es": "Ojalá que los vecinos nos [[ayuden]] a limpiar la calle.",
+     "de": "Hoffentlich [[helfen]] uns die Nachbarn, die Straße sauber zu machen."
+    },
+    {
+     "es": "Mi papá quiere que mis hermanos le [[ayuden]] en la milpa.",
+     "de": "Mein Papa will, dass meine Brüder ihm auf dem Maisfeld [[helfen]]."
+    }
+   ],
+   "note": "ustedes = gleiche Form wie ellos.",
+   "mc": {
+    "de_es": {
+     "correct": "ayuden",
+     "near": "ayudan",
+     "wrong": "ayudaron",
+     "wrong2": "ayudarían"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "vivan",
+   "meaning": "(dass sie) wohnen",
+   "verb": {
+    "inf": "vivir",
+    "tense": "Subjuntivo",
+    "person": "ellos/ustedes",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "viva"
+      ],
+      [
+       "tú",
+       "vivas"
+      ],
+      [
+       "él/ella/usted",
+       "viva"
+      ],
+      [
+       "nosotros",
+       "vivamos"
+      ],
+      [
+       "ellos/ustedes",
+       "vivan"
+      ]
+     ],
+     "hi": 4
+    }
+   },
+   "id": "v-vivir-subjuntivo-ellos-ustedes",
+   "modo": "subjuntivo",
+   "ord": 9,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Ojalá que mis hijos [[vivan]] cerca cuando sean grandes.",
+    "de": "Hoffentlich [[wohnen]] meine Kinder in der Nähe, wenn sie groß sind."
+   },
+   "alts": [
+    {
+     "es": "Me alegra que tus papás [[vivan]] tan cerca.",
+     "de": "Es freut mich, dass deine Eltern so nah [[wohnen]]."
+    },
+    {
+     "es": "No creo que [[vivan]] aquí todo el año, solo vienen en vacaciones.",
+     "de": "Ich glaube nicht, dass sie das ganze Jahr hier [[wohnen]], sie kommen nur in den Ferien."
+    }
+   ],
+   "note": "Gefühl (me alegra que) und Zweifel (no creo que) → Subjuntivo.",
+   "mc": {
+    "de_es": {
+     "correct": "vivan",
+     "near": "viven",
+     "wrong": "vivieron",
+     "wrong2": "vivirían"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "sea",
+   "meaning": "(dass er/sie/es) ist – nach ojalá, no creo que",
+   "verb": {
+    "inf": "ser",
+    "tense": "Subjuntivo",
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "sea"
+      ],
+      [
+       "tú",
+       "seas"
+      ],
+      [
+       "él/ella/usted",
+       "sea"
+      ],
+      [
+       "nosotros",
+       "seamos"
+      ],
+      [
+       "ellos/ustedes",
+       "sean"
+      ]
+     ],
+     "hi": 2
+    }
+   },
+   "id": "v-ser-subjuntivo-el-ella",
+   "modo": "subjuntivo",
+   "ord": 10,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Ojalá que el pastel no [[sea]] muy caro.",
+    "de": "Hoffentlich [[ist]] der Kuchen nicht zu teuer."
+   },
+   "alts": [
+    {
+     "es": "No creo que [[sea]] tan fácil.",
+     "de": "Ich glaube nicht, dass es so einfach [[ist]]."
+    },
+    {
+     "es": "Busco una casa que [[sea]] tranquila.",
+     "de": "Ich suche ein Haus, das ruhig [[ist]]."
+    }
+   ],
+   "note": "Gesuchtes, noch Unbekanntes (busco una casa que …) → Subjuntivo.",
+   "mc": {
+    "de_es": {
+     "correct": "sea",
+     "near": "es",
+     "wrong": "fue",
+     "wrong2": "sería"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "vayas",
+   "meaning": "Subjuntivo von ir (tú) – „(du) gehst“; no + vayas = geh nicht!",
+   "verb": {
+    "inf": "ir",
+    "tense": "Subjuntivo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "vaya"
+      ],
+      [
+       "tú",
+       "vayas"
+      ],
+      [
+       "él/ella/usted",
+       "vaya"
+      ],
+      [
+       "nosotros",
+       "vayamos"
+      ],
+      [
+       "ellos/ustedes",
+       "vayan"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-ir-subjuntivo-tu",
+   "modo": "subjuntivo",
+   "ord": 11,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "No [[vayas]] sola de noche por esa calle.",
+    "de": "[[Geh]] nachts nicht allein durch diese Straße."
+   },
+   "alts": [
+    {
+     "es": "No te [[vayas]] todavía, quédate a cenar.",
+     "de": "[[Geh]] noch nicht, bleib zum Abendessen."
+    },
+    {
+     "es": "Ojalá que [[vayas]] a la fiesta.",
+     "de": "Hoffentlich [[gehst]] du zur Feier."
+    }
+   ],
+   "note": "Verneinter Imperativ = no + Subjuntivo (bejaht: ¡ve!).",
+   "mc": {
+    "de_es": {
+     "correct": "vayas",
+     "near": "vas",
+     "wrong": "fuiste",
+     "wrong2": "irías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "estés",
+   "meaning": "(dass du) bist – nach espero que",
+   "verb": {
+    "inf": "estar",
+    "tense": "Subjuntivo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "esté"
+      ],
+      [
+       "tú",
+       "estés"
+      ],
+      [
+       "él/ella/usted",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "estemos"
+      ],
+      [
+       "ellos/ustedes",
+       "estén"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-estar-subjuntivo-tu",
+   "modo": "subjuntivo",
+   "ord": 12,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Espero que [[estés]] bien.",
+    "de": "Ich hoffe, dass es dir gut [[geht]]."
+   },
+   "alts": [
+    {
+     "es": "Ya casi llegamos; ojalá que [[estés]] lista.",
+     "de": "Wir sind gleich da; hoffentlich [[bist]] du fertig."
+    },
+    {
+     "es": "No quiero que [[estés]] triste.",
+     "de": "Ich will nicht, dass du traurig [[bist]]."
+    }
+   ],
+   "note": "Wunsch oder Gefühl (espero que, ojalá, no quiero que) → Subjuntivo.",
+   "mc": {
+    "de_es": {
+     "correct": "estés",
+     "near": "estás",
+     "wrong": "estuviste",
+     "wrong2": "estarías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "tenga",
+   "meaning": "(dass Sie) haben",
+   "verb": {
+    "inf": "tener",
+    "tense": "Subjuntivo",
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "tenga"
+      ],
+      [
+       "tú",
+       "tengas"
+      ],
+      [
+       "él/ella/usted",
+       "tenga"
+      ],
+      [
+       "nosotros",
+       "tengamos"
+      ],
+      [
+       "ellos/ustedes",
+       "tengan"
+      ]
+     ],
+     "hi": 2
+    }
+   },
+   "id": "v-tener-subjuntivo-usted",
+   "modo": "subjuntivo",
+   "ord": 13,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Que [[tenga]] buen día.",
+    "de": "Einen schönen Tag noch! ([[Haben]] Sie einen schönen Tag.)"
+   },
+   "alts": [
+    {
+     "es": "Espero que usted [[tenga]] suerte con el negocio.",
+     "de": "Ich hoffe, Sie [[haben]] Glück mit dem Geschäft."
+    },
+    {
+     "es": "Ojalá que usted [[tenga]] un buen viaje.",
+     "de": "Hoffentlich [[haben]] Sie eine gute Reise."
+    }
+   ],
+   "note": "Que + Subjuntivo = guter Wunsch: que tenga buen día.",
+   "mc": {
+    "de_es": {
+     "correct": "tenga",
+     "near": "tiene",
+     "wrong": "tuvo",
+     "wrong2": "tendría"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "hagas",
+   "meaning": "(dass du) machst; no hagas = mach nicht!",
+   "verb": {
+    "inf": "hacer",
+    "tense": "Subjuntivo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "haga"
+      ],
+      [
+       "tú",
+       "hagas"
+      ],
+      [
+       "él/ella/usted",
+       "haga"
+      ],
+      [
+       "nosotros",
+       "hagamos"
+      ],
+      [
+       "ellos/ustedes",
+       "hagan"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-hacer-subjuntivo-tu",
+   "modo": "subjuntivo",
+   "ord": 14,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "No [[hagas]] tanto ruido, el niño está durmiendo.",
+    "de": "[[Mach]] nicht so viel Lärm, das Kind schläft."
+   },
+   "alts": [
+    {
+     "es": "No te [[hagas]] el loco.",
+     "de": "[[Tu]] nicht so, als wüsstest du von nichts."
+    },
+    {
+     "es": "Quiero que [[hagas]] la tarea antes de jugar.",
+     "de": "Ich will, dass du die Hausaufgaben [[machst]], bevor du spielst."
+    }
+   ],
+   "note": "Stamm vom yo: hago → haga, hagas.",
+   "mc": {
+    "de_es": {
+     "correct": "hagas",
+     "near": "haces",
+     "wrong": "hiciste",
+     "wrong2": "harías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "puedan",
+   "meaning": "(dass ihr) könnt",
+   "verb": {
+    "inf": "poder",
+    "tense": "Subjuntivo",
+    "person": "ustedes",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "pueda"
+      ],
+      [
+       "tú",
+       "puedas"
+      ],
+      [
+       "él/ella/usted",
+       "pueda"
+      ],
+      [
+       "nosotros",
+       "podamos"
+      ],
+      [
+       "ellos/ustedes",
+       "puedan"
+      ]
+     ],
+     "hi": 4
+    }
+   },
+   "id": "v-poder-subjuntivo-ustedes",
+   "modo": "subjuntivo",
+   "ord": 15,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Les doy mi número para que [[puedan]] hacer pedidos.",
+    "de": "Ich gebe euch meine Nummer, damit ihr bestellen [[könnt]]."
+   },
+   "alts": [
+    {
+     "es": "Ojalá que [[puedan]] venir a la fiesta.",
+     "de": "Hoffentlich [[könnt]] ihr zur Feier kommen."
+    },
+    {
+     "es": "No creo que [[puedan]] llegar antes de las seis.",
+     "de": "Ich glaube nicht, dass ihr vor sechs ankommen [[könnt]]."
+    }
+   ],
+   "note": "para que (damit) → immer Subjuntivo.",
+   "mc": {
+    "de_es": {
+     "correct": "puedan",
+     "near": "pueden",
+     "wrong": "pudieron",
+     "wrong2": "podrían"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "digas",
+   "meaning": "(dass du) sagst; no digas = sag nicht!",
+   "verb": {
+    "inf": "decir",
+    "tense": "Subjuntivo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "diga"
+      ],
+      [
+       "tú",
+       "digas"
+      ],
+      [
+       "él/ella/usted",
+       "diga"
+      ],
+      [
+       "nosotros",
+       "digamos"
+      ],
+      [
+       "ellos/ustedes",
+       "digan"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-decir-subjuntivo-tu",
+   "modo": "subjuntivo",
+   "ord": 16,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "No le [[digas]] a nadie lo del regalo.",
+    "de": "[[Sag]] niemandem etwas vom Geschenk."
+   },
+   "alts": [
+    {
+     "es": "¡No me [[digas]]!",
+     "de": "Was du nicht [[sagst]]!"
+    },
+    {
+     "es": "Quiero que me [[digas]] la verdad.",
+     "de": "Ich will, dass du mir die Wahrheit [[sagst]]."
+    }
+   ],
+   "note": "Verneinter Imperativ = no + Subjuntivo (bejaht: ¡di!).",
+   "mc": {
+    "de_es": {
+     "correct": "digas",
+     "near": "dices",
+     "wrong": "dijiste",
+     "wrong2": "dirías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "venga",
+   "meaning": "(dass er/sie) kommt",
+   "verb": {
+    "inf": "venir",
+    "tense": "Subjuntivo",
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "venga"
+      ],
+      [
+       "tú",
+       "vengas"
+      ],
+      [
+       "él/ella/usted",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "vengamos"
+      ],
+      [
+       "ellos/ustedes",
+       "vengan"
+      ]
+     ],
+     "hi": 2
+    }
+   },
+   "id": "v-venir-subjuntivo-el-ella",
+   "modo": "subjuntivo",
+   "ord": 17,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Dile que [[venga]] mañana temprano.",
+    "de": "Sag ihm, er [[soll]] morgen früh [[kommen]]."
+   },
+   "alts": [
+    {
+     "es": "Ojalá que [[venga]] la lluvia, las plantas la necesitan.",
+     "de": "Hoffentlich [[kommt]] der Regen, die Pflanzen brauchen ihn."
+    },
+    {
+     "es": "Espero que [[venga]] pronto el bus.",
+     "de": "Ich hoffe, der Bus [[kommt]] bald."
+    }
+   ],
+   "note": "decir que + Subjuntivo = jemandem sagen, dass er etwas tun soll.",
+   "mc": {
+    "de_es": {
+     "correct": "venga",
+     "near": "viene",
+     "wrong": "vino",
+     "wrong2": "vendría"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "ponga",
+   "meaning": "(dass Sie) legen / stellen",
+   "verb": {
+    "inf": "poner",
+    "tense": "Subjuntivo",
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "ponga"
+      ],
+      [
+       "tú",
+       "pongas"
+      ],
+      [
+       "él/ella/usted",
+       "ponga"
+      ],
+      [
+       "nosotros",
+       "pongamos"
+      ],
+      [
+       "ellos/ustedes",
+       "pongan"
+      ]
+     ],
+     "hi": 2
+    }
+   },
+   "id": "v-poner-subjuntivo-usted",
+   "modo": "subjuntivo",
+   "ord": 18,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Por favor, no [[ponga]] la bolsa en la mesa.",
+    "de": "Bitte [[stellen]] Sie die Tasche nicht auf den Tisch."
+   },
+   "alts": [
+    {
+     "es": "Es mejor que [[ponga]] su nombre aquí.",
+     "de": "Es ist besser, wenn Sie Ihren Namen hier [[hinschreiben]]."
+    },
+    {
+     "es": "Le pido que [[ponga]] atención.",
+     "de": "Ich bitte Sie, [[aufzupassen]]."
+    }
+   ],
+   "note": "Stamm vom yo: pongo → ponga. Auch Imperativ usted.",
+   "mc": {
+    "de_es": {
+     "correct": "ponga",
+     "near": "pone",
+     "wrong": "puso",
+     "wrong2": "pondría"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "sepa",
+   "meaning": "(dass ich) weiß",
+   "verb": {
+    "inf": "saber",
+    "tense": "Subjuntivo",
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "sepa"
+      ],
+      [
+       "tú",
+       "sepas"
+      ],
+      [
+       "él/ella/usted",
+       "sepa"
+      ],
+      [
+       "nosotros",
+       "sepamos"
+      ],
+      [
+       "ellos/ustedes",
+       "sepan"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-saber-subjuntivo-yo",
+   "modo": "subjuntivo",
+   "ord": 19,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Que yo [[sepa]], el mercado abre el domingo.",
+    "de": "Soviel ich [[weiß]], hat der Markt am Sonntag offen."
+   },
+   "alts": [
+    {
+     "es": "No creo que yo [[sepa]] hacerlo sola.",
+     "de": "Ich glaube nicht, dass ich es allein [[kann]]."
+    },
+    {
+     "es": "Avísame para que yo lo [[sepa]].",
+     "de": "Sag mir Bescheid, damit ich es [[weiß]]."
+    }
+   ],
+   "note": "„Que yo sepa“ = soviel ich weiß.",
+   "mc": {
+    "de_es": {
+     "correct": "sepa",
+     "near": "sé",
+     "wrong": "supe",
+     "wrong2": "sabría"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "haya",
+   "meaning": "(dass es) gibt",
+   "verb": {
+    "inf": "haber",
+    "tense": "Subjuntivo",
+    "person": "(unpersönlich)",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "haya"
+      ],
+      [
+       "tú",
+       "hayas"
+      ],
+      [
+       "él/ella/usted",
+       "haya"
+      ],
+      [
+       "nosotros",
+       "hayamos"
+      ],
+      [
+       "ellos/ustedes",
+       "hayan"
+      ]
+     ],
+     "hi": 2
+    }
+   },
+   "id": "v-haber-subjuntivo-unpersonlich",
+   "modo": "subjuntivo",
+   "ord": 20,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Ojalá que [[haya]] buses todavía.",
+    "de": "Hoffentlich [[gibt]] es noch Busse."
+   },
+   "alts": [
+    {
+     "es": "No creo que [[haya]] problema.",
+     "de": "Ich glaube nicht, dass es ein Problem [[gibt]]."
+    },
+    {
+     "es": "Espero que te [[haya]] gustado.",
+     "de": "Ich hoffe, es [[hat]] dir gefallen."
+    }
+   ],
+   "note": "hay → haya. Klingt wie halla (von hallar).",
+   "mc": {
+    "de_es": {
+     "correct": "haya",
+     "near": "hay",
+     "wrong": "hubo",
+     "wrong2": "había"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "dé",
+   "meaning": "(dass Sie) geben",
+   "verb": {
+    "inf": "dar",
+    "tense": "Subjuntivo",
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "dé"
+      ],
+      [
+       "tú",
+       "des"
+      ],
+      [
+       "él/ella/usted",
+       "dé"
+      ],
+      [
+       "nosotros",
+       "demos"
+      ],
+      [
+       "ellos/ustedes",
+       "den"
+      ]
+     ],
+     "hi": 2
+    }
+   },
+   "id": "v-dar-subjuntivo-usted",
+   "modo": "subjuntivo",
+   "ord": 21,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Le pido que me [[dé]] un recibo, por favor.",
+    "de": "Ich bitte Sie, mir eine Quittung zu [[geben]]."
+   },
+   "alts": [
+    {
+     "es": "Ojalá que usted me [[dé]] una oportunidad.",
+     "de": "Hoffentlich [[geben]] Sie mir eine Chance."
+    },
+    {
+     "es": "No hace falta que usted me [[dé]] las gracias.",
+     "de": "Sie brauchen sich nicht zu [[bedanken]]."
+    }
+   ],
+   "note": "dé mit Akzent, zur Unterscheidung von der Präposition de.",
+   "mc": {
+    "de_es": {
+     "correct": "dé",
+     "near": "da",
+     "wrong": "dio",
+     "wrong2": "daría"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "quieras",
+   "meaning": "(wie / wann) du willst",
+   "verb": {
+    "inf": "querer",
+    "tense": "Subjuntivo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "quiera"
+      ],
+      [
+       "tú",
+       "quieras"
+      ],
+      [
+       "él/ella/usted",
+       "quiera"
+      ],
+      [
+       "nosotros",
+       "queramos"
+      ],
+      [
+       "ellos/ustedes",
+       "quieran"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-querer-subjuntivo-tu",
+   "modo": "subjuntivo",
+   "ord": 22,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Ven mañana cuando [[quieras]].",
+    "de": "Komm morgen, wann du [[willst]]."
+   },
+   "alts": [
+    {
+     "es": "Ojalá que [[quieras]] venir con nosotros.",
+     "de": "Hoffentlich [[willst]] du mit uns kommen."
+    },
+    {
+     "es": "Llévate cualquier pan que [[quieras]].",
+     "de": "Nimm dir irgendein Brot, das du [[willst]]."
+    }
+   ],
+   "note": "Offene Wahl → Subjuntivo: como quieras, cuando quieras.",
+   "mc": {
+    "de_es": {
+     "correct": "quieras",
+     "near": "quieres",
+     "wrong": "quisiste",
+     "wrong2": "querrías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "veamos",
+   "meaning": "(dass wir uns) sehen",
+   "verb": {
+    "inf": "ver",
+    "tense": "Subjuntivo",
+    "person": "nosotros",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "vea"
+      ],
+      [
+       "tú",
+       "veas"
+      ],
+      [
+       "él/ella/usted",
+       "vea"
+      ],
+      [
+       "nosotros",
+       "veamos"
+      ],
+      [
+       "ellos/ustedes",
+       "vean"
+      ]
+     ],
+     "hi": 3
+    }
+   },
+   "id": "v-ver-subjuntivo-nosotros",
+   "modo": "subjuntivo",
+   "ord": 23,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Espero que nos [[veamos]] pronto.",
+    "de": "Ich hoffe, wir [[sehen]] uns bald."
+   },
+   "alts": [
+    {
+     "es": "Cuando nos [[veamos]], te cuento todo.",
+     "de": "Wenn wir uns [[sehen]], erzähle ich dir alles."
+    },
+    {
+     "es": "Ojalá que [[veamos]] ballenas en la playa.",
+     "de": "Hoffentlich [[sehen]] wir Wale am Strand."
+    }
+   ],
+   "note": "cuando + Zukunft → Subjuntivo.",
+   "mc": {
+    "de_es": {
+     "correct": "veamos",
+     "near": "vemos",
+     "wrong": "vimos",
+     "wrong2": "veríamos"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "traigas",
+   "meaning": "(dass du) bringst; no traigas = bring nicht!",
+   "verb": {
+    "inf": "traer",
+    "tense": "Subjuntivo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "traiga"
+      ],
+      [
+       "tú",
+       "traigas"
+      ],
+      [
+       "él/ella/usted",
+       "traiga"
+      ],
+      [
+       "nosotros",
+       "traigamos"
+      ],
+      [
+       "ellos/ustedes",
+       "traigan"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-traer-subjuntivo-tu",
+   "modo": "subjuntivo",
+   "ord": 24,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "No [[traigas]] nada, ya tenemos de todo.",
+    "de": "[[Bring]] nichts mit, wir haben schon alles."
+   },
+   "alts": [
+    {
+     "es": "Quiero que me [[traigas]] la factura.",
+     "de": "Ich will, dass du mir die Rechnung [[bringst]]."
+    },
+    {
+     "es": "Ojalá que [[traigas]] los huevos, ya casi no quedan.",
+     "de": "Hoffentlich [[bringst]] du die Eier, es sind fast keine mehr da."
+    }
+   ],
+   "note": "Stamm vom yo: traigo → traiga.",
+   "mc": {
+    "de_es": {
+     "correct": "traigas",
+     "near": "traes",
+     "wrong": "trajiste",
+     "wrong2": "traerías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "conozca",
+   "meaning": "(dass er/sie) kennt",
+   "verb": {
+    "inf": "conocer",
+    "tense": "Subjuntivo",
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "conozca"
+      ],
+      [
+       "tú",
+       "conozcas"
+      ],
+      [
+       "él/ella/usted",
+       "conozca"
+      ],
+      [
+       "nosotros",
+       "conozcamos"
+      ],
+      [
+       "ellos/ustedes",
+       "conozcan"
+      ]
+     ],
+     "hi": 2
+    }
+   },
+   "id": "v-conocer-subjuntivo-el-ella",
+   "modo": "subjuntivo",
+   "ord": 25,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "¿Hay alguien que [[conozca]] un buen mecánico?",
+    "de": "Gibt es jemanden, der einen guten Mechaniker [[kennt]]?"
+   },
+   "alts": [
+    {
+     "es": "Busco a alguien que [[conozca]] bien la zona.",
+     "de": "Ich suche jemanden, der die Gegend gut [[kennt]]."
+    },
+    {
+     "es": "Quiero que mi mamá te [[conozca]].",
+     "de": "Ich möchte, dass meine Mama dich [[kennenlernt]]."
+    }
+   ],
+   "note": "Gesuchte, unbekannte Person → Subjuntivo.",
+   "mc": {
+    "de_es": {
+     "correct": "conozca",
+     "near": "conoce",
+     "wrong": "conoció",
+     "wrong2": "conocería"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "pidas",
+   "meaning": "(dass du) bittest / bestellst",
+   "verb": {
+    "inf": "pedir",
+    "tense": "Subjuntivo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "pida"
+      ],
+      [
+       "tú",
+       "pidas"
+      ],
+      [
+       "él/ella/usted",
+       "pida"
+      ],
+      [
+       "nosotros",
+       "pidamos"
+      ],
+      [
+       "ellos/ustedes",
+       "pidan"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-pedir-subjuntivo-tu",
+   "modo": "subjuntivo",
+   "ord": 26,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Quiero que [[pidas]] perdón.",
+    "de": "Ich will, dass du dich [[entschuldigst]]."
+   },
+   "alts": [
+    {
+     "es": "No le [[pidas]] dinero a tu tío.",
+     "de": "[[Bitte]] deinen Onkel nicht um Geld."
+    },
+    {
+     "es": "Quiero que [[pidas]] la receta y la anotes bien.",
+     "de": "Ich will, dass du nach dem Rezept [[fragst]] und es gut aufschreibst."
+    }
+   ],
+   "note": "e → i: pido → pida.",
+   "mc": {
+    "de_es": {
+     "correct": "pidas",
+     "near": "pides",
+     "wrong": "pediste",
+     "wrong2": "pedirías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "duermas",
+   "meaning": "(dass du) schläfst",
+   "verb": {
+    "inf": "dormir",
+    "tense": "Subjuntivo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "duerma"
+      ],
+      [
+       "tú",
+       "duermas"
+      ],
+      [
+       "él/ella/usted",
+       "duerma"
+      ],
+      [
+       "nosotros",
+       "durmamos"
+      ],
+      [
+       "ellos/ustedes",
+       "duerman"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-dormir-subjuntivo-tu",
+   "modo": "subjuntivo",
+   "ord": 27,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Que [[duermas]] bien.",
+    "de": "[[Schlaf]] gut."
+   },
+   "alts": [
+    {
+     "es": "No te [[duermas]] en el bus, que te pasas de parada.",
+     "de": "[[Schlaf]] im Bus nicht ein, sonst verpasst du deine Haltestelle."
+    },
+    {
+     "es": "Es importante que [[duermas]] ocho horas.",
+     "de": "Es ist wichtig, dass du acht Stunden [[schläfst]]."
+    }
+   ],
+   "note": "o → ue: duermo → duerma.",
+   "mc": {
+    "de_es": {
+     "correct": "duermas",
+     "near": "duermes",
+     "wrong": "dormiste",
+     "wrong2": "dormirías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "sigas",
+   "meaning": "(dass du) weitermachst",
+   "verb": {
+    "inf": "seguir",
+    "tense": "Subjuntivo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "siga"
+      ],
+      [
+       "tú",
+       "sigas"
+      ],
+      [
+       "él/ella/usted",
+       "siga"
+      ],
+      [
+       "nosotros",
+       "sigamos"
+      ],
+      [
+       "ellos/ustedes",
+       "sigan"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-seguir-subjuntivo-tu",
+   "modo": "subjuntivo",
+   "ord": 28,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Espero que [[sigas]] con tus clases de español.",
+    "de": "Ich hoffe, dass du mit deinem Spanischkurs [[weitermachst]]."
+   },
+   "alts": [
+    {
+     "es": "No [[sigas]] por esa calle, está cerrada.",
+     "de": "[[Fahr]] nicht diese Straße [[weiter]], sie ist gesperrt."
+    },
+    {
+     "es": "Que [[sigas]] bien.",
+     "de": "Mach's weiter gut! (Möge es dir weiter gut [[gehen]].)"
+    }
+   ],
+   "note": "sigo → siga (ohne u vor a).",
+   "mc": {
+    "de_es": {
+     "correct": "sigas",
+     "near": "sigues",
+     "wrong": "seguiste",
+     "wrong2": "seguirías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "vuelvas",
+   "meaning": "(dass du) zurückkommst",
+   "verb": {
+    "inf": "volver",
+    "tense": "Subjuntivo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "vuelva"
+      ],
+      [
+       "tú",
+       "vuelvas"
+      ],
+      [
+       "él/ella/usted",
+       "vuelva"
+      ],
+      [
+       "nosotros",
+       "volvamos"
+      ],
+      [
+       "ellos/ustedes",
+       "vuelvan"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-volver-subjuntivo-tu",
+   "modo": "subjuntivo",
+   "ord": 29,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Espero que [[vuelvas]] pronto.",
+    "de": "Ich hoffe, dass du bald [[zurückkommst]]."
+   },
+   "alts": [
+    {
+     "es": "No [[vuelvas]] a hacer eso.",
+     "de": "[[Tu]] das nie wieder."
+    },
+    {
+     "es": "Te guardo una sorpresa para que [[vuelvas]] pronto.",
+     "de": "Ich habe eine Überraschung für dich, damit du bald [[zurückkommst]]."
+    }
+   ],
+   "note": "volver a + Infinitiv = wieder tun: no vuelvas a …",
+   "mc": {
+    "de_es": {
+     "correct": "vuelvas",
+     "near": "vuelves",
+     "wrong": "volviste",
+     "wrong2": "volverías"
+    },
+    "es_de": null
+   }
+  }
+ ]
+}

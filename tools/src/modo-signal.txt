@@ -1,0 +1,185 @@
+# Paket „Signalwörter Subjuntivo“ (v1.12.19) – Karte „Welche brauchen Subjuntivo?“
+# @@ id
+# + infinitiv | Satz mit [[Form]] | Signal | Grund (eine Zeile)   → braucht Subjuntivo
+# - infinitiv | Satz mit [[Form]] | Signal | Grund                → Indikativ
+# Je Karte 4 Sätze, davon 1–3 mit Subjuntivo (meist 2). Karten-IDs: g-<id>
+
+@@ creer-esperar
++ llover | No creo que [[llueva]] hoy. | no creo que | Zweifel
+- llover | Creo que [[llueve]] en la tarde. | creo que | Meinung, bejaht
+- llegar | Sé que mi hermana [[llega]] mañana. | sé que | Wissen, Tatsache
++ llegar | Espero que mi hermana [[llegue]] mañana. | espero que | Hoffnung
+
+@@ ojala-saber
++ hacer | Ojalá que no [[haga]] tanto calor mañana. | ojalá | Wunsch
+- tener | Sé que [[tienes]] razón, pero estoy cansada. | sé que | Wissen, Tatsache
+- venir | Dicen que el bus [[viene]] lleno. | dicen que | Bericht
++ venir | Quiero que mi primo [[venga]] a la fiesta. | quiero que | Wunsch an jemand anderen
+
+@@ verdad-posible
+- ser | Es verdad que la tienda [[es]] cara. | es verdad que | Tatsache
++ ser | Es posible que la tienda [[sea]] cara. | es posible que | Möglichkeit
+- estar | Es obvio que el niño [[está]] cansado. | es obvio que | Tatsache
++ estar | Es raro que el niño [[esté]] tan callado. | es raro que | Bewertung
+
+@@ cuando-antes
+- llegar | Cuando [[llego]] a casa, siempre tomo café. | cuando + Gewohnheit | Gewohnheit → Indikativ
++ llegar | Cuando [[llegues]] a casa, llámame. | cuando + Zukunft | noch nicht passiert
+- llamar | Cuando mi mamá [[llama]], siempre habla una hora. | cuando + Gewohnheit | Gewohnheit → Indikativ
+- ver | Cuando te [[veo]], me alegro. | cuando + Gewohnheit | immer so → Indikativ
+
+@@ aunque-1
+- llover | Aunque [[llueve]] ahorita, vamos a salir. | aunque + Tatsache | es regnet wirklich
++ llover | Aunque [[llueva]] mañana, vamos a salir. | aunque + Annahme | vielleicht, ungewiss
++ costar | No sé el precio, pero aunque [[cueste]] mucho, lo compro. | aunque + Annahme | Preis noch unklar
+- costar | Ya vi el precio: aunque [[cuesta]] mucho, lo compro. | aunque + Tatsache | Preis ist bekannt
+
+@@ para-porque
++ entender | Te lo explico para que lo [[entiendas]]. | para que | Zweck
+- entender | Te lo explico porque no lo [[entiendes]]. | porque | Grund, Tatsache
++ poder | Hablo despacio para que todos [[puedan]] seguirme. | para que | Zweck
+- poder | Hablo despacio porque así todos [[pueden]] seguirme. | porque | Grund, Tatsache
+
+@@ emociones-1
++ venir | Me alegra que [[vengas]] el sábado. | me alegra que | Gefühl
++ ir | Me da miedo que [[vayas]] sola de noche. | me da miedo que | Gefühl
+- venir | Veo que [[vienes]] cansada. | veo que | Wahrnehmung
+- ir | Me dijo que [[va]] al mercado. | me dijo que | Bericht
+
+@@ pensar-negado
+- tener | Pienso que [[tiene]] razón. | pienso que | Meinung, bejaht
++ tener | No pienso que [[tenga]] razón. | no pienso que | verneinte Meinung = Zweifel
++ saber | Dudo que [[sepa]] la dirección. | dudo que | Zweifel
+- saber | Estoy segura de que [[sabe]] la dirección. | estoy segura de que | Gewissheit
+
+@@ pedir-decir
++ cerrar | Te pido que [[cierres]] la puerta. | te pido que | Bitte
+- cerrar | Te digo que la tienda [[cierra]] a las seis. | te digo que | Information
++ traer | Dile que [[traiga]] pan. | dile que | Aufforderung über jemanden
+- traer | Me dijo que [[trae]] pan. | me dijo que | Bericht
+
+@@ antes-despues
++ salir | Cierra la ventana antes de que [[salgas]]. | antes de que | immer Subjuntivo
+- salir | Siempre cierro la ventana cuando [[salgo]]. | cuando + Gewohnheit | Gewohnheit → Indikativ
+- comer | Siempre lavo los platos después de que [[comemos]]. | después de que + Gewohnheit | Gewohnheit → Indikativ
+- pasar | Todos los días llego temprano porque el bus [[pasa]] a las seis. | porque | Grund, Tatsache
+
+@@ importante-claro
++ dormir | Es importante que [[duermas]] bien. | es importante que | Bewertung
+- dormir | Es claro que no [[duermes]] bien. | es claro que | Tatsache
++ tomar | Es mejor que [[tomes]] agua. | es mejor que | Bewertung
++ hacer | Es necesario que [[hagamos]] una lista. | es necesario que | Bewertung
+
+@@ ojala-hasta
++ salir | Ojalá que [[salga]] el sol. | ojalá | Wunsch
++ volver | Espero aquí hasta que [[vuelvas]]. | hasta que + Zukunft | noch nicht passiert
+- volver | Siempre espero hasta que [[vuelve]] del trabajo. | hasta que + Gewohnheit | Gewohnheit → Indikativ
+- salir | Parece que ya [[sale]] el sol. | parece que | Feststellung
+
+@@ quiero-yo
+- ir | Quiero [[ir]] al mercado mañana. | quiero + Infinitiv | gleiche Person → Infinitiv
++ ir | Quiero que tú [[vayas]] al mercado mañana. | quiero que | Wunsch an jemand anderen
+- cocinar | Prefiero [[cocinar]] en casa. | prefiero + Infinitiv | gleiche Person → Infinitiv
++ cocinar | Prefiero que mi esposo [[cocine]] hoy. | prefiero que | Wunsch an jemand anderen
+
+@@ buscar-tener
++ hablar | Busco a alguien que [[hable]] inglés. | busco a alguien que | gesucht, unbekannt
+- hablar | Tengo una vecina que [[habla]] inglés. | tengo una vecina que | gibt es wirklich
+- saber | Conozco a un señor que [[sabe]] arreglar refris. | conozco a … que | gibt es wirklich
++ saber | ¿Hay alguien que [[sepa]] arreglar refris? | ¿hay alguien que…? | gesucht, unbekannt
+
+@@ tal-vez
+- estar | Seguro que [[está]] en la casa. | seguro que | Gewissheit
+- estar | Me imagino que [[está]] cansada del viaje. | me imagino que | Vermutung, bejaht
++ estar | No es seguro que [[esté]] en la casa. | no es seguro que | Ungewissheit
+- tener | Me parece que [[tiene]] fiebre. | me parece que | Meinung, bejaht
+
+@@ molestar-gustar
++ hacer | Me molesta que [[hagas]] tanto ruido. | me molesta que | Gefühl
++ ayudar | Me gusta que mis hijos me [[ayuden]] en la cocina. | me gusta que | Gefühl
+- ayudar | Mis hijos siempre me [[ayudan]] en la cocina. | (kein Signal) | einfache Aussage
++ llamar | Me encanta que me [[llames]] los domingos. | me encanta que | Gefühl
+
+@@ sin-que-porque
++ saber | Me voy a ir sin que nadie lo [[sepa]]. | sin que | immer Subjuntivo
+- venir | Llego tarde porque el bus siempre [[viene]] lleno. | porque | Grund, Tatsache
+- ser | Dicen que la comida [[es]] rica. | dicen que | Bericht
++ ser | Ojalá que la comida [[sea]] rica. | ojalá | Wunsch
+
+@@ en-cuanto
++ terminar | En cuanto [[termine]], te aviso. | en cuanto + Zukunft | noch nicht passiert
+- terminar | En cuanto [[termino]] de trabajar, siempre me baño. | en cuanto + Gewohnheit | Gewohnheit → Indikativ
+- tener | Te ayudo porque [[tengo]] tiempo. | porque | Grund, Tatsache
+- tener | Ya sé que no [[tienes]] tiempo. | sé que | Wissen, Tatsache
+
+@@ recomendar
++ ir | Te recomiendo que [[vayas]] al médico. | te recomiendo que | Rat
++ descansar | El doctor dice que [[descanses]] una semana. | dice que (= Rat) | Aufforderung → Subjuntivo
+- descansar | El doctor dice que ya [[descansas]] mejor. | dice que (= Info) | Information → Indikativ
++ tomar | Te aconsejo que [[tomes]] té de manzanilla. | te aconsejo que | Rat
+
+@@ negar
++ ser | No es verdad que [[sea]] tan peligroso. | no es verdad que | Verneinung
+- ser | Es verdad que [[es]] un poco peligroso. | es verdad que | Tatsache
++ ser | Niego que [[sea]] mi culpa. | niego que | Verneinung
+- ser | Admito que [[es]] mi culpa. | admito que | Zugabe, Tatsache
+
+@@ tristeza
++ irse | Me da tristeza que te [[vayas]]. | me da tristeza que | Gefühl
+- irse | Ya sé que te [[vas]] mañana. | sé que | Wissen, Tatsache
+- estar | Mi mamá dice que [[está]] bien. | dice que (= Info) | Bericht
+- poder | Creo que [[puedes]] hacerlo. | creo que | Meinung, bejaht
+
+@@ mientras
++ estar | Mientras [[estés]] aquí, puedes usar mi cuarto. | mientras + Zukunft | solange (noch offen)
+- estar | Mientras [[estoy]] en la cocina, escucho radio. | mientras + Gewohnheit | Gewohnheit → Indikativ
++ vivir | Mientras [[vivas]] en mi casa, ayudas en la limpieza. | mientras + Zukunft | solange (noch offen)
+- vivir | Mi tía [[vive]] sola desde hace años. | (kein Signal) | einfache Aussage
+
+@@ ojala-no-creo-2
++ gustar | Ojalá que te [[guste]] el regalo. | ojalá | Wunsch
++ quedar | No creo que [[quede]] pastel. | no creo que | Zweifel
++ caber | Dudo que [[quepan]] todos en el carro. | dudo que | Zweifel
+- caber | Creo que [[caben]] todos en el carro. | creo que | Meinung, bejaht
+
+@@ permitir
++ entrar | No permiten que los perros [[entren]] al mercado. | no permiten que | Erlaubnis / Verbot
+- entrar | Los perros siempre [[entran]] al mercado. | (kein Signal) | einfache Aussage
++ fumar | Prohíben que la gente [[fume]] en el bus. | prohíben que | Verbot
+- fumar | Veo que la gente [[fuma]] en la parada. | veo que | Wahrnehmung
+
+@@ alegrarse-saber
+- ganar | Sé que [[ganaste]] el premio. | sé que | Wissen, Tatsache
++ estar | Me alegra que [[estés]] mejor. | me alegra que | Gefühl
+- estar | Me contaron que [[estás]] mejor. | me contaron que | Bericht
+- estar | Noto que [[estás]] más tranquila. | noto que | Wahrnehmung
+
+@@ es-una-lastima
++ poder | Es una lástima que no [[puedas]] venir. | es una lástima que | Bewertung
+- poder | Me dijiste que no [[puedes]] venir. | me dijiste que | Bericht
++ llover | Qué bueno que [[llueva]], las plantas lo necesitan. | qué bueno que | Bewertung
+- llover | Cuando [[llueve]], el camino se pone feo. | cuando + Gewohnheit | Gewohnheit → Indikativ
+
+@@ a-menos
++ llover | Vamos a la playa, a menos que [[llueva]]. | a menos que | Bedingung, immer Subjuntivo
++ estar | Te presto el carro con tal de que [[esté]] limpio mañana. | con tal de que | Bedingung, immer Subjuntivo
+- llover | Si [[llueve]], nos quedamos en casa. | si + Präsens | realer Fall → Indikativ
+- estar | Como [[está]] limpio, te lo presto. | como (= weil) | Grund, Tatsache
+
+@@ quizas
+- tener | Es cierto que [[tengo]] poco tiempo. | es cierto que | Tatsache
++ tener | No es cierto que [[tenga]] poco tiempo. | no es cierto que | Verneinung
+- llegar | Estoy seguro de que [[llega]] hoy. | estoy seguro de que | Gewissheit
+- llegar | Ya sabemos que [[llega]] hoy. | sabemos que | Wissen, Tatsache
+
+@@ deseos-buenos
++ ir | Que te [[vaya]] bien. | que … (Wunsch) | guter Wunsch
++ pasar | Que [[pases]] un feliz cumpleaños. | que … (Wunsch) | guter Wunsch
+- pasar | Sé que [[pasas]] tu cumpleaños con tu familia. | sé que | Wissen, Tatsache
++ descansar | Que [[descanses]]. | que … (Wunsch) | guter Wunsch
+
+@@ cuando-pasado
+- ser | Cuando [[era]] niña, vivía en el campo. | cuando + Vergangenheit | Vergangenheit → Indikativ
++ ser | Cuando [[seas]] grande, vas a entender. | cuando + Zukunft | noch nicht passiert
++ tener | Cuando [[tengas]] tiempo, ven a visitarme. | cuando + Zukunft | noch nicht passiert
+- tener | Cuando [[tengo]] tiempo, leo un libro. | cuando + Gewohnheit | Gewohnheit → Indikativ

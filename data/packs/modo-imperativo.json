@@ -1,0 +1,1838 @@
+{
+ "pack": "modo-imperativo",
+ "deck": "verben",
+ "title": "Imperativo",
+ "source": "calichino-v1.12.19",
+ "cards": [
+  {
+   "deck": "verben",
+   "term": "llama",
+   "meaning": "ruf an!",
+   "verb": {
+    "inf": "llamar",
+    "tense": "Imperativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "llama"
+      ],
+      [
+       "usted",
+       "llame"
+      ],
+      [
+       "nosotros",
+       "llamemos"
+      ],
+      [
+       "ustedes",
+       "llamen"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-llamar-imperativo-tu",
+   "modo": "imperativo",
+   "ord": 0,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "[[Llama]] a tu abuela, hoy es su cumpleaños.",
+    "de": "[[Ruf]] deine Oma [[an]], heute ist ihr Geburtstag."
+   },
+   "alts": [
+    {
+     "es": "Si vas a llegar tarde, [[llama]] a la casa.",
+     "de": "Wenn du spät kommst, [[ruf]] zu Hause [[an]]."
+    },
+    {
+     "es": "[[Llama]] al técnico, la refri no enfría.",
+     "de": "[[Ruf]] den Techniker [[an]], der Kühlschrank kühlt nicht."
+    }
+   ],
+   "note": "Imperativ tú = 3. Person Präsens: él llama → ¡llama!",
+   "mc": {
+    "de_es": {
+     "correct": "llama",
+     "near": "llamas",
+     "wrong": "llames",
+     "wrong2": "llamaste"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "come",
+   "meaning": "iss!",
+   "verb": {
+    "inf": "comer",
+    "tense": "Imperativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "come"
+      ],
+      [
+       "usted",
+       "coma"
+      ],
+      [
+       "nosotros",
+       "comamos"
+      ],
+      [
+       "ustedes",
+       "coman"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-comer-imperativo-tu",
+   "modo": "imperativo",
+   "ord": 1,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "[[Come]] despacio, mija, nadie te va a quitar el plato.",
+    "de": "[[Iss]] langsam, Kleine, niemand nimmt dir den Teller weg."
+   },
+   "alts": [
+    {
+     "es": "[[Come]] algo antes de salir.",
+     "de": "[[Iss]] etwas, bevor du gehst."
+    },
+    {
+     "es": "[[Come]] fruta, que te hace bien.",
+     "de": "[[Iss]] Obst, das tut dir gut."
+    }
+   ],
+   "note": "él come → ¡come! Verneint: no comas.",
+   "mc": {
+    "de_es": {
+     "correct": "come",
+     "near": "comes",
+     "wrong": "comas",
+     "wrong2": "comiste"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "espere",
+   "meaning": "warten Sie!",
+   "verb": {
+    "inf": "esperar",
+    "tense": "Imperativo",
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "espera"
+      ],
+      [
+       "usted",
+       "espere"
+      ],
+      [
+       "nosotros",
+       "esperemos"
+      ],
+      [
+       "ustedes",
+       "esperen"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-esperar-imperativo-usted",
+   "modo": "imperativo",
+   "ord": 2,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "[[Espere]] un momentito, ya le atiendo.",
+    "de": "[[Warten]] Sie einen Moment, ich bin gleich bei Ihnen."
+   },
+   "alts": [
+    {
+     "es": "[[Espere]] aquí, ya viene el doctor.",
+     "de": "[[Warten]] Sie hier, der Arzt kommt gleich."
+    },
+    {
+     "es": "Por favor, [[espere]] su turno en la fila.",
+     "de": "Bitte [[warten]] Sie in der Schlange, bis Sie dran sind."
+    }
+   ],
+   "note": "usted: -ar → -e (wie Subjuntivo): espere.",
+   "mc": {
+    "de_es": {
+     "correct": "espere",
+     "near": "espera",
+     "wrong": "esperó",
+     "wrong2": "esperaba"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "pase",
+   "meaning": "kommen Sie herein!",
+   "verb": {
+    "inf": "pasar",
+    "tense": "Imperativo",
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "pasa"
+      ],
+      [
+       "usted",
+       "pase"
+      ],
+      [
+       "nosotros",
+       "pasemos"
+      ],
+      [
+       "ustedes",
+       "pasen"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-pasar-imperativo-usted",
+   "modo": "imperativo",
+   "ord": 3,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "[[Pase]] adelante, está en su casa.",
+    "de": "[[Kommen]] Sie [[herein]], fühlen Sie sich wie zu Hause."
+   },
+   "alts": [
+    {
+     "es": "[[Pase]] por aquí, por favor.",
+     "de": "[[Gehen]] Sie bitte hier entlang."
+    },
+    {
+     "es": "[[Pase]] mañana por su pedido.",
+     "de": "[[Holen]] Sie Ihre Bestellung morgen [[ab]]."
+    }
+   ],
+   "note": "¡Pase adelante! = typische Einladung ins Haus.",
+   "mc": {
+    "de_es": {
+     "correct": "pase",
+     "near": "pasa",
+     "wrong": "pasó",
+     "wrong2": "pasaba"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "laven",
+   "meaning": "wascht! / spült!",
+   "verb": {
+    "inf": "lavar",
+    "tense": "Imperativo",
+    "person": "ustedes",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "lava"
+      ],
+      [
+       "usted",
+       "lave"
+      ],
+      [
+       "nosotros",
+       "lavemos"
+      ],
+      [
+       "ustedes",
+       "laven"
+      ]
+     ],
+     "hi": 3
+    }
+   },
+   "id": "v-lavar-imperativo-ustedes",
+   "modo": "imperativo",
+   "ord": 4,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Cipotes, [[laven]] los platos antes de ver tele.",
+    "de": "Kinder, [[spült]] das Geschirr, bevor ihr fernseht."
+   },
+   "alts": [
+    {
+     "es": "[[Laven]] bien las verduras antes de cocinar.",
+     "de": "[[Wascht]] das Gemüse gut, bevor ihr kocht."
+    },
+    {
+     "es": "[[Laven]] la ropa blanca aparte.",
+     "de": "[[Wascht]] die weiße Wäsche getrennt."
+    }
+   ],
+   "note": "ustedes: -ar → -en (wie Subjuntivo): laven.",
+   "mc": {
+    "de_es": {
+     "correct": "laven",
+     "near": "lavan",
+     "wrong": "lavaban",
+     "wrong2": "lavaron"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "toques",
+   "meaning": "fass nicht an!",
+   "verb": {
+    "inf": "tocar",
+    "tense": "Imperativo negativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "no toques"
+      ],
+      [
+       "usted",
+       "no toque"
+      ],
+      [
+       "nosotros",
+       "no toquemos"
+      ],
+      [
+       "ustedes",
+       "no toquen"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-tocar-imperativo-negativo-tu",
+   "modo": "imperativo",
+   "ord": 5,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "No [[toques]] la plancha, está caliente.",
+    "de": "[[Fass]] das Bügeleisen nicht [[an]], es ist heiß."
+   },
+   "alts": [
+    {
+     "es": "No [[toques]] el pan todavía, está saliendo del horno.",
+     "de": "[[Fass]] das Brot noch nicht [[an]], es kommt gerade aus dem Ofen."
+    },
+    {
+     "es": "No [[toques]] nada en mi escritorio.",
+     "de": "[[Fass]] nichts auf meinem Schreibtisch [[an]]."
+    }
+   ],
+   "note": "Verneint = no + Subjuntivo: toca → no toques (c → qu).",
+   "mc": {
+    "de_es": {
+     "correct": "toques",
+     "near": "toca",
+     "wrong": "tocas",
+     "wrong2": "tocaste"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "llores",
+   "meaning": "wein nicht!",
+   "verb": {
+    "inf": "llorar",
+    "tense": "Imperativo negativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "no llores"
+      ],
+      [
+       "usted",
+       "no llore"
+      ],
+      [
+       "nosotros",
+       "no lloremos"
+      ],
+      [
+       "ustedes",
+       "no lloren"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-llorar-imperativo-negativo-tu",
+   "modo": "imperativo",
+   "ord": 6,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "No [[llores]], mija, todo va a salir bien.",
+    "de": "[[Wein]] nicht, Kleine, alles wird gut."
+   },
+   "alts": [
+    {
+     "es": "No [[llores]] por eso, no vale la pena.",
+     "de": "[[Wein]] nicht deswegen, das lohnt sich nicht."
+    },
+    {
+     "es": "No [[llores]], ya viene tu mamá.",
+     "de": "[[Wein]] nicht, deine Mama kommt gleich."
+    }
+   ],
+   "note": "llora → no llores.",
+   "mc": {
+    "de_es": {
+     "correct": "llores",
+     "near": "llora",
+     "wrong": "lloras",
+     "wrong2": "lloraste"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "preocupes",
+   "meaning": "mach dir keine Sorgen!",
+   "verb": {
+    "inf": "preocuparse",
+    "tense": "Imperativo negativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "no te preocupes"
+      ],
+      [
+       "usted",
+       "no se preocupe"
+      ],
+      [
+       "nosotros",
+       "no nos preocupemos"
+      ],
+      [
+       "ustedes",
+       "no se preocupen"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-preocuparse-imperativo-negativo-tu",
+   "modo": "imperativo",
+   "ord": 7,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "No te [[preocupes]], yo llevo el pastel.",
+    "de": "[[Mach]] dir keine Sorgen, ich bringe den Kuchen mit."
+   },
+   "alts": [
+    {
+     "es": "No te [[preocupes]] por el dinero.",
+     "de": "[[Mach]] dir keine Sorgen wegen des Geldes."
+    },
+    {
+     "es": "No te [[preocupes]], mañana lo arreglamos.",
+     "de": "[[Mach]] dir keine Sorgen, morgen reparieren wir es."
+    }
+   ],
+   "note": "Verneint steht das Pronomen vorn: preocúpate → no te preocupes.",
+   "mc": {
+    "de_es": {
+     "correct": "preocupes",
+     "near": "preocupas",
+     "wrong": "preocupaste",
+     "wrong2": "preocupabas"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "olvide",
+   "meaning": "vergessen Sie nicht!",
+   "verb": {
+    "inf": "olvidarse",
+    "tense": "Imperativo negativo",
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "no te olvides"
+      ],
+      [
+       "usted",
+       "no se olvide"
+      ],
+      [
+       "nosotros",
+       "no nos olvidemos"
+      ],
+      [
+       "ustedes",
+       "no se olviden"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-olvidarse-imperativo-negativo-usted",
+   "modo": "imperativo",
+   "ord": 8,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "No se [[olvide]] de su sombrilla.",
+    "de": "[[Vergessen]] Sie Ihren Schirm nicht."
+   },
+   "alts": [
+    {
+     "es": "No se [[olvide]] de traer la factura.",
+     "de": "[[Vergessen]] Sie nicht, die Rechnung mitzubringen."
+    },
+    {
+     "es": "Don Carlos, no se [[olvide]] de la reunión del martes.",
+     "de": "Don Carlos, [[vergessen]] Sie die Versammlung am Dienstag nicht."
+    }
+   ],
+   "note": "usted: bejaht und verneint dieselbe Form: olvídese / no se olvide.",
+   "mc": {
+    "de_es": {
+     "correct": "olvide",
+     "near": "olvida",
+     "wrong": "olvidó",
+     "wrong2": "olvidaba"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "corran",
+   "meaning": "rennt nicht!",
+   "verb": {
+    "inf": "correr",
+    "tense": "Imperativo negativo",
+    "person": "ustedes",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "no corras"
+      ],
+      [
+       "usted",
+       "no corra"
+      ],
+      [
+       "nosotros",
+       "no corramos"
+      ],
+      [
+       "ustedes",
+       "no corran"
+      ]
+     ],
+     "hi": 3
+    }
+   },
+   "id": "v-correr-imperativo-negativo-ustedes",
+   "modo": "imperativo",
+   "ord": 9,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Niños, no [[corran]] en la calle.",
+    "de": "Kinder, [[rennt]] nicht auf der Straße."
+   },
+   "alts": [
+    {
+     "es": "No [[corran]], todavía hay tiempo.",
+     "de": "[[Rennt]] nicht, wir haben noch Zeit."
+    },
+    {
+     "es": "No [[corran]] cerca de la pila, el piso está mojado.",
+     "de": "[[Rennt]] nicht neben dem Waschbecken, der Boden ist nass."
+    }
+   ],
+   "note": "ustedes: bejaht und verneint dieselbe Form: corran / no corran.",
+   "mc": {
+    "de_es": {
+     "correct": "corran",
+     "near": "corren",
+     "wrong": "corrían",
+     "wrong2": "corrieron"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "sé",
+   "meaning": "sei!",
+   "verb": {
+    "inf": "ser",
+    "tense": "Imperativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "sé"
+      ],
+      [
+       "usted",
+       "sea"
+      ],
+      [
+       "nosotros",
+       "seamos"
+      ],
+      [
+       "ustedes",
+       "sean"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-ser-imperativo-tu",
+   "modo": "imperativo",
+   "ord": 10,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "[[Sé]] paciente con los clientes nuevos.",
+    "de": "[[Sei]] geduldig mit den neuen Kunden."
+   },
+   "alts": [
+    {
+     "es": "[[Sé]] honesta conmigo, ¿te gustó el pan?",
+     "de": "[[Sei]] ehrlich zu mir, hat dir das Brot geschmeckt?"
+    },
+    {
+     "es": "No tengas miedo, [[sé]] valiente.",
+     "de": "Hab keine Angst, [[sei]] mutig."
+    }
+   ],
+   "note": "Mit Akzent (wie „ich weiß“). Verneint: no seas.",
+   "mc": {
+    "de_es": {
+     "correct": "sé",
+     "near": "eres",
+     "wrong": "seas",
+     "wrong2": "eras"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "ve",
+   "meaning": "geh!",
+   "verb": {
+    "inf": "ir",
+    "tense": "Imperativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "ve"
+      ],
+      [
+       "usted",
+       "vaya"
+      ],
+      [
+       "nosotros",
+       "vamos"
+      ],
+      [
+       "ustedes",
+       "vayan"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-ir-imperativo-tu",
+   "modo": "imperativo",
+   "ord": 11,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "[[Ve]] a la tienda y trae dos libras de azúcar.",
+    "de": "[[Geh]] zum Laden und bring zwei Pfund Zucker mit."
+   },
+   "alts": [
+    {
+     "es": "[[Ve]] tranquila, yo cuido el puesto.",
+     "de": "[[Geh]] ruhig, ich passe auf den Stand auf."
+    },
+    {
+     "es": "Si te duele, [[ve]] al médico.",
+     "de": "Wenn es dir wehtut, [[geh]] zum Arzt."
+    }
+   ],
+   "note": "Identisch mit „er sieht“ (von ver). Verneint: no vayas.",
+   "mc": {
+    "de_es": {
+     "correct": "ve",
+     "near": "vas",
+     "wrong": "vayas",
+     "wrong2": "ibas"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "vaya",
+   "meaning": "gehen Sie!",
+   "verb": {
+    "inf": "ir",
+    "tense": "Imperativo",
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "ve"
+      ],
+      [
+       "usted",
+       "vaya"
+      ],
+      [
+       "nosotros",
+       "vamos"
+      ],
+      [
+       "ustedes",
+       "vayan"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-ir-imperativo-usted",
+   "modo": "imperativo",
+   "ord": 12,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "[[Vaya]] derecho y en la esquina doble a la izquierda.",
+    "de": "[[Gehen]] Sie geradeaus und an der Ecke links."
+   },
+   "alts": [
+    {
+     "es": "[[Vaya]] con Dios.",
+     "de": "[[Gehen]] Sie mit Gott."
+    },
+    {
+     "es": "Si no hay en la tienda, [[vaya]] al mercado.",
+     "de": "Wenn es im Laden keins gibt, [[gehen]] Sie zum Markt."
+    }
+   ],
+   "note": "¡Vaya! ist auch ein Ausruf („Na sowas!“); klingt wie valla (Zaun).",
+   "mc": {
+    "de_es": {
+     "correct": "vaya",
+     "near": "va",
+     "wrong": "fue",
+     "wrong2": "iba"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "ten",
+   "meaning": "hab! / pass auf! (ten cuidado)",
+   "verb": {
+    "inf": "tener",
+    "tense": "Imperativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "ten"
+      ],
+      [
+       "usted",
+       "tenga"
+      ],
+      [
+       "nosotros",
+       "tengamos"
+      ],
+      [
+       "ustedes",
+       "tengan"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-tener-imperativo-tu",
+   "modo": "imperativo",
+   "ord": 13,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "[[Ten]] cuidado, el horno está caliente.",
+    "de": "[[Pass]] [[auf]], der Ofen ist heiß."
+   },
+   "alts": [
+    {
+     "es": "[[Ten]] paciencia, ya viene el bus.",
+     "de": "[[Hab]] Geduld, der Bus kommt gleich."
+    },
+    {
+     "es": "[[Ten]], aquí está tu pedazo de pastel.",
+     "de": "[[Hier]], das ist dein Stück Kuchen."
+    }
+   ],
+   "note": "Kurze Imperative tú: ten, ven, pon, sal, haz, di, ve, sé.",
+   "mc": {
+    "de_es": {
+     "correct": "ten",
+     "near": "tienes",
+     "wrong": "tengas",
+     "wrong2": "tenías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "tengan",
+   "meaning": "habt! / passt auf!",
+   "verb": {
+    "inf": "tener",
+    "tense": "Imperativo",
+    "person": "ustedes",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "ten"
+      ],
+      [
+       "usted",
+       "tenga"
+      ],
+      [
+       "nosotros",
+       "tengamos"
+      ],
+      [
+       "ustedes",
+       "tengan"
+      ]
+     ],
+     "hi": 3
+    }
+   },
+   "id": "v-tener-imperativo-ustedes",
+   "modo": "imperativo",
+   "ord": 14,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "[[Tengan]] cuidado con el perro del vecino.",
+    "de": "[[Passt]] beim Hund des Nachbarn [[auf]]."
+   },
+   "alts": [
+    {
+     "es": "[[Tengan]] paciencia, ya casi llegamos.",
+     "de": "[[Habt]] Geduld, wir sind fast da."
+    },
+    {
+     "es": "[[Tengan]] los papeles listos para la entrevista.",
+     "de": "[[Haltet]] die Papiere für das Gespräch bereit."
+    }
+   ],
+   "note": "ustedes = Subjuntivo-Form: tengan.",
+   "mc": {
+    "de_es": {
+     "correct": "tengan",
+     "near": "tienen",
+     "wrong": "tenían",
+     "wrong2": "tuvieron"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "haz",
+   "meaning": "mach!",
+   "verb": {
+    "inf": "hacer",
+    "tense": "Imperativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "haz"
+      ],
+      [
+       "usted",
+       "haga"
+      ],
+      [
+       "nosotros",
+       "hagamos"
+      ],
+      [
+       "ustedes",
+       "hagan"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-hacer-imperativo-tu",
+   "modo": "imperativo",
+   "ord": 15,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "[[Haz]] lo que quieras, a mí me da igual.",
+    "de": "[[Mach]], was du willst, mir ist es egal."
+   },
+   "alts": [
+    {
+     "es": "[[Haz]] la lista de compras, por favor.",
+     "de": "[[Mach]] bitte die Einkaufsliste."
+    },
+    {
+     "es": "[[Haz]] más pupusas, que ya viene la familia.",
+     "de": "[[Mach]] mehr Pupusas, die Familie kommt gleich."
+    }
+   ],
+   "note": "haz (Imperativ) vs. has (von haber) – gleiche Aussprache.",
+   "mc": {
+    "de_es": {
+     "correct": "haz",
+     "near": "haces",
+     "wrong": "hagas",
+     "wrong2": "hacías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "haga",
+   "meaning": "machen Sie!",
+   "verb": {
+    "inf": "hacer",
+    "tense": "Imperativo",
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "haz"
+      ],
+      [
+       "usted",
+       "haga"
+      ],
+      [
+       "nosotros",
+       "hagamos"
+      ],
+      [
+       "ustedes",
+       "hagan"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-hacer-imperativo-usted",
+   "modo": "imperativo",
+   "ord": 16,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "[[Haga]] fila aquí, por favor.",
+    "de": "[[Stellen]] Sie sich bitte hier an."
+   },
+   "alts": [
+    {
+     "es": "[[Haga]] el favor de cerrar la puerta.",
+     "de": "[[Seien]] Sie so gut und schließen Sie die Tür."
+    },
+    {
+     "es": "[[Haga]] la cuenta otra vez, me cobró de más.",
+     "de": "[[Rechnen]] Sie noch einmal nach, Sie haben mir zu viel berechnet."
+    }
+   ],
+   "note": "usted = Subjuntivo-Form: haga.",
+   "mc": {
+    "de_es": {
+     "correct": "haga",
+     "near": "hace",
+     "wrong": "hizo",
+     "wrong2": "hacía"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "di",
+   "meaning": "sag!",
+   "verb": {
+    "inf": "decir",
+    "tense": "Imperativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "di"
+      ],
+      [
+       "usted",
+       "diga"
+      ],
+      [
+       "nosotros",
+       "digamos"
+      ],
+      [
+       "ustedes",
+       "digan"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-decir-imperativo-tu",
+   "modo": "imperativo",
+   "ord": 17,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "[[Di]] la verdad, ¿te comiste el último pedazo?",
+    "de": "[[Sag]] die Wahrheit, hast du das letzte Stück gegessen?"
+   },
+   "alts": [
+    {
+     "es": "[[Di]] algo, no te quedes callada.",
+     "de": "[[Sag]] etwas, bleib nicht stumm."
+    },
+    {
+     "es": "[[Di]] tu nombre completo, por favor.",
+     "de": "[[Sag]] bitte deinen vollständigen Namen."
+    }
+   ],
+   "note": "Mit Pronomen: dime, dímelo.",
+   "mc": {
+    "de_es": {
+     "correct": "di",
+     "near": "dices",
+     "wrong": "digas",
+     "wrong2": "dijiste"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "dígame",
+   "meaning": "sagen Sie mir!",
+   "verb": {
+    "inf": "decir",
+    "tense": "Imperativo",
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "di"
+      ],
+      [
+       "usted",
+       "diga / dígame"
+      ],
+      [
+       "nosotros",
+       "digamos"
+      ],
+      [
+       "ustedes",
+       "digan"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-decir-imperativo-usted",
+   "modo": "imperativo",
+   "ord": 18,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "[[Dígame]], ¿en qué le puedo ayudar?",
+    "de": "[[Sagen]] Sie [[mir]], wie kann ich Ihnen helfen?"
+   },
+   "alts": [
+    {
+     "es": "[[Dígame]] cuánto le debo.",
+     "de": "[[Sagen]] Sie [[mir]], was ich Ihnen schulde."
+    },
+    {
+     "es": "[[Dígame]] la verdad.",
+     "de": "[[Sagen]] Sie [[mir]] die Wahrheit."
+    }
+   ],
+   "note": "Auch am Telefon: ¿Dígame? Akzent auf dí-. dime = tú.",
+   "mc": {
+    "de_es": {
+     "correct": "dígame",
+     "near": "me dice",
+     "wrong": "me diga",
+     "wrong2": "me dijo"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "ven",
+   "meaning": "komm!",
+   "verb": {
+    "inf": "venir",
+    "tense": "Imperativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "ven"
+      ],
+      [
+       "usted",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "vengamos"
+      ],
+      [
+       "ustedes",
+       "vengan"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-venir-imperativo-tu",
+   "modo": "imperativo",
+   "ord": 19,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "[[Ven]], te quiero enseñar algo.",
+    "de": "[[Komm]], ich will dir etwas zeigen."
+   },
+   "alts": [
+    {
+     "es": "[[Ven]] a comer, que se enfría.",
+     "de": "[[Komm]] essen, sonst wird es kalt."
+    },
+    {
+     "es": "¡[[Ven]] acá, cipote!",
+     "de": "[[Komm]] her, Junge!"
+    }
+   ],
+   "note": "Verneint: no vengas.",
+   "mc": {
+    "de_es": {
+     "correct": "ven",
+     "near": "vienes",
+     "wrong": "vengas",
+     "wrong2": "venías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "vengan",
+   "meaning": "kommt!",
+   "verb": {
+    "inf": "venir",
+    "tense": "Imperativo",
+    "person": "ustedes",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "ven"
+      ],
+      [
+       "usted",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "vengamos"
+      ],
+      [
+       "ustedes",
+       "vengan"
+      ]
+     ],
+     "hi": 3
+    }
+   },
+   "id": "v-venir-imperativo-ustedes",
+   "modo": "imperativo",
+   "ord": 20,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "[[Vengan]] a comer, ya está la sopa.",
+    "de": "[[Kommt]] essen, die Suppe ist fertig."
+   },
+   "alts": [
+    {
+     "es": "[[Vengan]] temprano el sábado.",
+     "de": "[[Kommt]] am Samstag früh."
+    },
+    {
+     "es": "Muchachos, [[vengan]] a ver esto.",
+     "de": "Leute, [[kommt]] und schaut euch das an."
+    }
+   ],
+   "note": "ustedes = Subjuntivo-Form: vengan.",
+   "mc": {
+    "de_es": {
+     "correct": "vengan",
+     "near": "vienen",
+     "wrong": "venían",
+     "wrong2": "vinieron"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "pon",
+   "meaning": "stell! / leg!",
+   "verb": {
+    "inf": "poner",
+    "tense": "Imperativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "pon"
+      ],
+      [
+       "usted",
+       "ponga"
+      ],
+      [
+       "nosotros",
+       "pongamos"
+      ],
+      [
+       "ustedes",
+       "pongan"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-poner-imperativo-tu",
+   "modo": "imperativo",
+   "ord": 21,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "[[Pon]] el agua a hervir, por favor.",
+    "de": "[[Setz]] bitte das Wasser auf."
+   },
+   "alts": [
+    {
+     "es": "[[Pon]] la música más bajito.",
+     "de": "[[Mach]] die Musik leiser."
+    },
+    {
+     "es": "[[Pon]] las tortillas en el comal.",
+     "de": "[[Leg]] die Tortillas auf den Comal."
+    }
+   ],
+   "note": "Ponerse = anziehen / werden: ponte el suéter.",
+   "mc": {
+    "de_es": {
+     "correct": "pon",
+     "near": "pones",
+     "wrong": "pongas",
+     "wrong2": "ponías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "sal",
+   "meaning": "geh raus!",
+   "verb": {
+    "inf": "salir",
+    "tense": "Imperativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "sal"
+      ],
+      [
+       "usted",
+       "salga"
+      ],
+      [
+       "nosotros",
+       "salgamos"
+      ],
+      [
+       "ustedes",
+       "salgan"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-salir-imperativo-tu",
+   "modo": "imperativo",
+   "ord": 22,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "[[Sal]] de la cocina, que te quemas.",
+    "de": "[[Geh]] aus der Küche [[raus]], sonst verbrennst du dich."
+   },
+   "alts": [
+    {
+     "es": "[[Sal]] un rato, hace buen día.",
+     "de": "[[Geh]] ein bisschen [[raus]], es ist ein schöner Tag."
+    },
+    {
+     "es": "¡[[Sal]] de ahí!",
+     "de": "[[Komm]] da [[raus]]!"
+    }
+   ],
+   "note": "sal heißt auch „Salz“! Verneint: no salgas.",
+   "mc": {
+    "de_es": {
+     "correct": "sal",
+     "near": "sales",
+     "wrong": "salgas",
+     "wrong2": "salías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "deme",
+   "meaning": "geben Sie mir!",
+   "verb": {
+    "inf": "dar",
+    "tense": "Imperativo",
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "da"
+      ],
+      [
+       "usted",
+       "dé / deme"
+      ],
+      [
+       "nosotros",
+       "demos"
+      ],
+      [
+       "ustedes",
+       "den"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "v-dar-imperativo-usted",
+   "modo": "imperativo",
+   "ord": 23,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "[[Deme]] una libra de frijoles, por favor.",
+    "de": "[[Geben]] Sie [[mir]] bitte ein Pfund Bohnen."
+   },
+   "alts": [
+    {
+     "es": "[[Deme]] un momentito, ya le atiendo.",
+     "de": "[[Geben]] Sie [[mir]] einen Moment, ich bin gleich bei Ihnen."
+    },
+    {
+     "es": "[[Deme]] dos, que están bonitos.",
+     "de": "[[Geben]] Sie [[mir]] zwei, die sind schön."
+    }
+   ],
+   "note": "„Deme“ (usted) vs. „dame“ (tú).",
+   "mc": {
+    "de_es": {
+     "correct": "deme",
+     "near": "me da",
+     "wrong": "me dé",
+     "wrong2": "me dio"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "trae",
+   "meaning": "bring!",
+   "verb": {
+    "inf": "traer",
+    "tense": "Imperativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "trae"
+      ],
+      [
+       "usted",
+       "traiga"
+      ],
+      [
+       "nosotros",
+       "traigamos"
+      ],
+      [
+       "ustedes",
+       "traigan"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-traer-imperativo-tu",
+   "modo": "imperativo",
+   "ord": 24,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "[[Trae]] la escoba, por favor.",
+    "de": "[[Bring]] bitte den Besen."
+   },
+   "alts": [
+    {
+     "es": "[[Trae]] hielo cuando vengas.",
+     "de": "[[Bring]] Eis mit, wenn du kommst."
+    },
+    {
+     "es": "[[Trae]] las sillas del patio.",
+     "de": "[[Bring]] die Stühle aus dem Hof."
+    }
+   ],
+   "note": "Mit Pronomen: tráeme, tráelo.",
+   "mc": {
+    "de_es": {
+     "correct": "trae",
+     "near": "traes",
+     "wrong": "traigas",
+     "wrong2": "trajiste"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "sigue",
+   "meaning": "geh weiter / mach weiter!",
+   "verb": {
+    "inf": "seguir",
+    "tense": "Imperativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "sigue"
+      ],
+      [
+       "usted",
+       "siga"
+      ],
+      [
+       "nosotros",
+       "sigamos"
+      ],
+      [
+       "ustedes",
+       "sigan"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-seguir-imperativo-tu",
+   "modo": "imperativo",
+   "ord": 25,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "[[Sigue]] derecho hasta la iglesia.",
+    "de": "[[Geh]] geradeaus [[weiter]] bis zur Kirche."
+   },
+   "alts": [
+    {
+     "es": "¡[[Sigue]] así, vas muy bien!",
+     "de": "[[Mach]] so [[weiter]], du bist auf einem guten Weg!"
+    },
+    {
+     "es": "[[Sigue]] practicando y verás.",
+     "de": "Üb [[weiter]], du wirst sehen."
+    }
+   ],
+   "note": "Verneint: no sigas.",
+   "mc": {
+    "de_es": {
+     "correct": "sigue",
+     "near": "sigues",
+     "wrong": "sigas",
+     "wrong2": "seguías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "oye",
+   "meaning": "hör mal!",
+   "verb": {
+    "inf": "oír",
+    "tense": "Imperativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "oye"
+      ],
+      [
+       "usted",
+       "oiga"
+      ],
+      [
+       "nosotros",
+       "oigamos"
+      ],
+      [
+       "ustedes",
+       "oigan"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-oir-imperativo-tu",
+   "modo": "imperativo",
+   "ord": 26,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "[[Oye]], ¿tienes un minuto?",
+    "de": "[[Hör]] [[mal]], hast du eine Minute?"
+   },
+   "alts": [
+    {
+     "es": "[[Oye]], ¡qué rico te quedó el pan!",
+     "de": "[[Hör]] [[mal]], das Brot ist dir super gelungen!"
+    },
+    {
+     "es": "[[Oye]], ¿a qué hora cierras?",
+     "de": "[[Hör]] [[mal]], wann machst du zu?"
+    }
+   ],
+   "note": "„Oye“ = Hey / hör mal. Mit usted: oiga.",
+   "mc": {
+    "de_es": {
+     "correct": "oye",
+     "near": "oyes",
+     "wrong": "oigas",
+     "wrong2": "oías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "seas",
+   "meaning": "sei nicht …!",
+   "verb": {
+    "inf": "ser",
+    "tense": "Imperativo negativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "no seas"
+      ],
+      [
+       "usted",
+       "no sea"
+      ],
+      [
+       "nosotros",
+       "no seamos"
+      ],
+      [
+       "ustedes",
+       "no sean"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-ser-imperativo-negativo-tu",
+   "modo": "imperativo",
+   "ord": 27,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "No [[seas]] así con tu hermano.",
+    "de": "[[Sei]] nicht so zu deinem Bruder."
+   },
+   "alts": [
+    {
+     "es": "No [[seas]] malo, préstame tu bici.",
+     "de": "[[Sei]] nicht gemein, leih mir dein Fahrrad."
+    },
+    {
+     "es": "No [[seas]] impaciente, ya casi está la comida.",
+     "de": "[[Sei]] nicht ungeduldig, das Essen ist fast fertig."
+    }
+   ],
+   "note": "sé → no seas.",
+   "mc": {
+    "de_es": {
+     "correct": "seas",
+     "near": "sé",
+     "wrong": "eres",
+     "wrong2": "eras"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "salgas",
+   "meaning": "geh nicht raus!",
+   "verb": {
+    "inf": "salir",
+    "tense": "Imperativo negativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "no salgas"
+      ],
+      [
+       "usted",
+       "no salga"
+      ],
+      [
+       "nosotros",
+       "no salgamos"
+      ],
+      [
+       "ustedes",
+       "no salgan"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-salir-imperativo-negativo-tu",
+   "modo": "imperativo",
+   "ord": 28,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "No [[salgas]] sin sombrilla, va a llover.",
+    "de": "[[Geh]] nicht ohne Schirm [[raus]], es wird regnen."
+   },
+   "alts": [
+    {
+     "es": "No [[salgas]] sola de noche.",
+     "de": "[[Geh]] nachts nicht allein [[raus]]."
+    },
+    {
+     "es": "No [[salgas]] todavía, el bus no ha pasado.",
+     "de": "[[Geh]] noch nicht [[raus]], der Bus ist noch nicht vorbeigekommen."
+    }
+   ],
+   "note": "sal → no salgas (Stamm vom yo: salgo).",
+   "mc": {
+    "de_es": {
+     "correct": "salgas",
+     "near": "sal",
+     "wrong": "sales",
+     "wrong2": "salías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "pongas",
+   "meaning": "stell / leg nicht …!",
+   "verb": {
+    "inf": "poner",
+    "tense": "Imperativo negativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "no pongas"
+      ],
+      [
+       "usted",
+       "no ponga"
+      ],
+      [
+       "nosotros",
+       "no pongamos"
+      ],
+      [
+       "ustedes",
+       "no pongan"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "v-poner-imperativo-negativo-tu",
+   "modo": "imperativo",
+   "ord": 29,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "No [[pongas]] la olla caliente en la mesa.",
+    "de": "[[Stell]] den heißen Topf nicht auf den Tisch."
+   },
+   "alts": [
+    {
+     "es": "No [[pongas]] tanta sal en los frijoles.",
+     "de": "[[Tu]] nicht so viel Salz an die Bohnen."
+    },
+    {
+     "es": "No [[pongas]] los zapatos en la cama.",
+     "de": "[[Leg]] die Schuhe nicht aufs Bett."
+    }
+   ],
+   "note": "pon → no pongas (Stamm vom yo: pongo).",
+   "mc": {
+    "de_es": {
+     "correct": "pongas",
+     "near": "pon",
+     "wrong": "pones",
+     "wrong2": "ponías"
+    },
+    "es_de": null
+   }
+  }
+ ]
+}

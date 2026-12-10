@@ -1,4 +1,4 @@
-// v1.12.14: full conjugation table on every Konjugation answer page (Evelyn, 8 Dec).
+// v1.12.14: full conjugation table on every Konjugation answer page (requested by the learner, 8 Dec).
 import puppeteer from 'puppeteer-core';
 import { reveal } from './reveal.mjs';
 import { spawn } from 'child_process';
@@ -25,7 +25,7 @@ const data = await page.evaluate(() => {
   for (const c of ks) {
     const tb = c.verb && c.verb.table;
     if (!tb || !Array.isArray(tb.rows)) { bad.none.push(c.id); continue; }
-    const imp = c.verb.tense === 'Imperativo';
+    const imp = c.verb.tense === 'Imperativo' || c.verb.tense === 'Imperativo negativo';
     const want = imp ? ['tú', 'usted', 'nosotros', 'ustedes'] : ['yo', 'tú', 'él/ella/usted', 'nosotros', 'ellos/ustedes'];
     if (tb.rows.map(r => r[0]).join('|') !== want.join('|')) bad.rows.push(c.id + ':' + tb.rows.map(r => r[0]).join('|'));
     const ans = c.mc.de_es.correct.toLowerCase();

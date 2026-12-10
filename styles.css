@@ -199,6 +199,9 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .tone{display:inline-block;margin-top:8px;font-size:14px;color:var(--near);background:rgba(255,207,110,.1);border-radius:8px;padding:3px 8px}
 .origin{margin-top:8px;padding:8px 10px;border-left:3px solid var(--amber);background:rgba(255,179,71,.08);border-radius:6px;font-size:14px;line-height:1.45}
 .origin b{color:var(--amber);display:block;font-size:12px;margin-bottom:2px}
+/* v1.12.19: wörtlich line (Wortart + Grundbedeutung der Teile) */
+.lit{margin-top:6px;font-size:14px;line-height:1.4;color:var(--text)}
+.lit .lit-l{color:var(--amber);font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.4px;margin-right:4px}
 .flip-hint{text-align:center;color:var(--muted);font-size:13px;opacity:.6;margin-top:auto;padding-top:8px}
 .card-area.covered .sentence.sec,
 .card-area.covered .opts,
@@ -239,7 +242,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
   .verdict{height:48px} .v svg{width:44px;height:44px} .v{font-size:21px}
   .opts.kept .opt{min-height:44px;padding:6px 10px} .sentence.tr,.answer .sentence{font-size:18px}
   .answer{margin-top:8px;padding-top:8px}
-  .note{font-size:14px;line-height:1.36;margin-top:5px} .origin{font-size:13px;line-height:1.38;margin-top:6px;padding:6px 9px} .term-line{font-size:16px;margin-top:4px}
+  .note{font-size:14px;line-height:1.36;margin-top:5px} .lit{font-size:13.5px;line-height:1.36;margin-top:5px} .origin{font-size:13px;line-height:1.38;margin-top:6px;padding:6px 9px} .term-line{font-size:16px;margin-top:4px}
   .actions button{padding:12px 8px} #session{gap:8px} .card-area{gap:8px} .card{padding:12px 16px}
   .block{padding:14px;gap:10px} .block.slim{padding:10px 14px} .tile{font-size:16px;padding:7px 10px} .build-line{min-height:84px;margin-top:8px} .card.build .sentence.de{font-size:19px} .theme-emoji{font-size:34px} .theme-title{font-size:20px}
 }
@@ -261,7 +264,8 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .conj-table .ct-p{font-size:var(--k-label,10px);color:var(--muted);line-height:1.2;white-space:nowrap}
 .conj-table .ct-f{font-size:var(--k-form,13px);font-weight:600;line-height:1.25;white-space:nowrap}
 .conj-table .ct-cell.hi .ct-p,.conj-table .ct-cell.hi .ct-f{color:var(--orange);font-weight:800}
-.answer.kfit .note{font-size:var(--k-note)}
+.answer.kfit .note,.answer.kfit .lit,.answer.kfit .origin{font-size:var(--k-note)}
+.answer.kfit .origin{padding-top:4px;padding-bottom:4px}
 
 /* v1.12.16: sibling line + "Synonyme finden" */
 .sib{font-size:14px;line-height:1.35;color:var(--muted);margin-top:5px}
@@ -288,10 +292,71 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 /* v1.12.18: tight steps of the Konjugation fit – only spacing, the fonts stay as in the last font step */
 .answer.ktight{padding-top:4px}
 .answer.ktight .term-line{margin-top:2px;margin-bottom:0}
-.answer.ktight .note{margin-top:3px}
+.answer.ktight .note,.answer.ktight .lit,.answer.ktight .origin{margin-top:3px}
 .answer.ktight .conj-table{margin-top:4px;padding-top:2px;padding-bottom:3px}
 .answer.ktight .sib{margin-top:2px}
 .answer.ktight2{padding-top:2px}
-.answer.ktight2 .note{margin-top:2px}
+.answer.ktight2 .note,.answer.ktight2 .lit,.answer.ktight2 .origin{margin-top:2px}
 .answer.ktight2 .conj-table{margin-top:2px;padding-top:1px;padding-bottom:2px}
 .answer.ktight2 .ct-grid{row-gap:0}
+
+/* ---------- v1.12.19: Modi, Einführung, Signalwörter ---------- */
+.modos-btn{display:flex;align-items:center;gap:8px;width:100%;margin-top:4px;padding:4px 10px;border-radius:12px;background:var(--bg2);text-align:left}
+.modos-btn .mb-t{flex:1;font-size:15px;font-weight:600;color:var(--amber)}
+.modos-btn .mb-s{font-size:13px;color:var(--muted)}
+.modos-btn .chev{font-size:22px}
+.modo-list{gap:10px}
+.modo-item{display:flex;align-items:stretch;gap:8px}
+.modo-go{flex:1;display:flex;align-items:center;gap:12px;padding:10px 14px;border-radius:18px;background:var(--bg2);text-align:left}
+.modo-go .te{font-size:28px}
+.modo-go .tt{display:flex;flex-direction:column;gap:2px}
+.modo-go b{font-size:18px}
+.modo-go small{font-size:14px;color:var(--muted)}
+.modo-go small.ms{color:var(--amber);font-weight:600}
+.modo-info{flex:none;width:58px;border-radius:18px;background:var(--card);border:1px solid var(--line);color:var(--amber);font-size:15px;font-weight:700}
+#intro{gap:10px}
+.intro-page{flex:1;min-height:0;overflow:hidden;background:var(--card);border-radius:24px;padding:18px 20px}
+.intro-page h3{margin:0 0 10px;font-size:24px;line-height:1.2;color:var(--amber)}
+.intro-page .ib{font-size:18px;line-height:1.42}
+.intro-page p{margin:0 0 10px}
+.intro-page b{color:var(--amber);font-weight:700}
+.intro-page .im{font-size:16px;color:var(--muted)}
+.intro-page .im b{color:var(--text)}
+.intro-page .il{margin:0 0 10px;padding-left:20px}
+.intro-page .il li{margin:0 0 6px}
+.intro-page .il.sg li,.intro-page .il.wl li{list-style:none;margin-left:-20px;margin-bottom:8px}
+.intro-page .il i{display:block;font-style:normal;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:var(--muted)}
+.intro-page .ix{margin:0 0 14px;padding-left:12px;border-left:3px solid var(--amber)}
+.intro-page .ix-es{font-size:20px;font-weight:600}
+.intro-page .ix-de{font-size:16px;color:var(--muted)}
+.intro-dots{display:flex;justify-content:center;gap:8px;flex:none}
+.intro-dots i{width:9px;height:9px;border-radius:50%;background:var(--line)}
+.intro-dots i.on{background:var(--amber)}
+.intro-nav{display:flex;gap:10px;flex:none}
+.intro-nav button{flex:1;border-radius:16px;padding:15px 8px;font-size:17px;font-weight:700}
+.intro-prev{background:var(--bg2);color:var(--muted)}
+.intro-prev:disabled{opacity:.35}
+.intro-next{background:var(--orange);color:#1a1009}
+.sig-gap{display:inline-block;padding:0 6px;margin:0 1px;border-radius:7px;border:1.5px dashed var(--amber);color:var(--amber);font-size:.88em;font-weight:700}
+.sig-q{font-size:21px;font-weight:700;line-height:1.25}
+.hero.small .sig-q{font-size:16px;color:var(--muted)}
+.sig-opts{display:flex;flex-direction:column;gap:8px;margin-top:10px;flex:1;justify-content:center}
+.sig-item{text-align:left;padding:11px 12px;border-radius:14px;background:var(--bg2);border:1.5px solid var(--line);font-size:18px;line-height:1.35}
+.sig-item.on{border:3px solid var(--almost);background:rgba(255,179,71,.16);padding:9.5px 10.5px}
+.card.sig .answer{margin-top:6px;padding-top:6px}
+.sig-res{display:flex;flex-direction:column;gap:7px}
+.sig-row{position:relative;padding-left:24px}
+.sig-row::before{position:absolute;left:0;top:0;font-weight:900;font-size:17px}
+.sig-row.ok::before{content:"✓";color:var(--good)}
+.sig-row.bad::before{content:"✗";color:var(--bad)}
+.sig-s{font-size:16px;line-height:1.3}
+.sig-why{font-size:13px;line-height:1.3;color:var(--muted)}
+.sig-why b{color:var(--text)}
+.sig-why .sj{color:var(--amber);font-weight:700}
+.sig-why .ind{color:var(--text);font-weight:600}
+.signal{font-size:15px;margin-top:6px;line-height:1.35}
+.signal .sg-l{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:var(--muted)}
+.signal b{color:var(--amber)}
+.signal .sg-f{color:var(--text)}
+@media (max-height:700px){ .intro-page{padding:14px 16px} .intro-page h3{font-size:22px;margin-bottom:8px} .intro-page .ib{font-size:17px;line-height:1.36} .intro-page .ix-es{font-size:18px} .intro-page .ix{margin-bottom:10px}
+  .sig-item{font-size:17px;padding:9px 11px} .sig-item.on{padding:7.5px 9.5px} .sig-q{font-size:19px} .sig-s{font-size:15px} .sig-res{gap:5px} }

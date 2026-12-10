@@ -1,4 +1,4 @@
-"""v1.12.14: full conjugation tables for the Konjugation answer pages (Evelyn, 8 Dec).
+"""v1.12.14: full conjugation tables for the Konjugation answer pages (requested by the learner, 8 Dec).
 
 Built at build time by tools/build_packs.py (no runtime guessing in the app).
 Rows: yo, tú, él/ella/usted, nosotros, ellos/ustedes (no vos, no vosotros).
@@ -27,8 +27,8 @@ def split_inf(inf):
 
 # ---------- irregular data ----------
 STEM = {  # diphthong/vowel change in stressed syllables
-    'querer': 'ie', 'empezar': 'ie', 'sentir': 'ie', 'venir': 'ie', 'tener': 'ie',
-    'poder': 'ue', 'dormir': 'ue', 'volver': 'ue', 'encontrar': 'ue', 'jugar': 'ue',
+    'querer': 'ie', 'empezar': 'ie', 'entender': 'ie', 'cerrar': 'ie', 'costar': 'ue', 'sentir': 'ie', 'venir': 'ie', 'tener': 'ie',
+    'poder': 'ue', 'llover': 'ue', 'dormir': 'ue', 'volver': 'ue', 'encontrar': 'ue', 'jugar': 'ue',
     'pedir': 'i', 'seguir': 'i', 'servir': 'i',
 }
 PRES_YO = {  # irregular yo of the presente (also the subjuntivo stem)
@@ -42,7 +42,7 @@ STRONG = {  # strong indefinido: stem + e/iste/o/imos/ieron
 J_STEM = {'decir': 'dij', 'traer': 'traj'}   # + e/iste/o/imos/eron
 FUT_STEM = {
     'tener': 'tendr', 'poner': 'pondr', 'venir': 'vendr', 'salir': 'saldr', 'poder': 'podr',
-    'saber': 'sabr', 'haber': 'habr', 'caber': 'cabr', 'querer': 'querr', 'hacer': 'har', 'decir': 'dir',
+    'saber': 'sabr', 'haber': 'habr', 'caber': 'cabr', 'querer': 'querr', 'hacer': 'har', 'decir': 'dir', 'valer': 'valdr',
 }
 IMP_TU = {'decir': 'di', 'hacer': 'haz', 'ir': 've', 'poner': 'pon', 'salir': 'sal', 'ser': 'sé',
           'tener': 'ten', 'venir': 'ven'}
@@ -528,6 +528,10 @@ def _add_clitic_accent(form, clitic_syllables=1):
 
 def table(inf, tense):
     base, stem, end, refl = split_inf(inf)
+    if tense == 'Imperativo negativo':
+        # v1.12.19: no + Subjuntivo for tú / usted / nosotros / ustedes (no te vayas, no se preocupe)
+        sj = forms_of(base, 'Subjuntivo')
+        return [[p, 'no ' + (r + ' ' if refl else '') + f] for p, r, f in zip(P_IMP, REFL_IMP, [sj[1], sj[2], sj[3], sj[4]])]
     forms = forms_of(base, tense)
     if tense == 'Imperativo':
         rows = [[p, f] for p, f in zip(P_IMP, forms)]
@@ -550,7 +554,7 @@ def table(inf, tense):
 
 def person_row(person, tense):
     p = person.lower().strip()
-    if tense == 'Imperativo':
+    if tense in ('Imperativo', 'Imperativo negativo'):
         if p.startswith('tú'): return 0
         if p.startswith('nosotros'): return 2
         if p.startswith('ustedes') or 'ellos' in p: return 3

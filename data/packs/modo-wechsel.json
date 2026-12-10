@@ -1,0 +1,2000 @@
+{
+ "pack": "modo-wechsel",
+ "deck": "verben",
+ "title": "Im Wechsel",
+ "source": "calichino-v1.12.19",
+ "cards": [
+  {
+   "deck": "verben",
+   "term": "vengas",
+   "meaning": "(dass du) kommst",
+   "verb": {
+    "inf": "venir",
+    "tense": "Subjuntivo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "venga"
+      ],
+      [
+       "tú",
+       "vengas"
+      ],
+      [
+       "él/ella/usted",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "vengamos"
+      ],
+      [
+       "ellos/ustedes",
+       "vengan"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "vw-venir-subjuntivo-tu",
+   "modo": "wechsel",
+   "ord": 0,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Mi mamá quiere que [[vengas]] el domingo.",
+    "de": "Meine Mama möchte, dass du am Sonntag [[kommst]].",
+    "sig": "quiere que · Wunsch an jemand anderen"
+   },
+   "alts": [
+    {
+     "es": "Ojalá que [[vengas]] a la fiesta.",
+     "de": "Hoffentlich [[kommst]] du zur Feier.",
+     "sig": "ojalá · Wunsch"
+    },
+    {
+     "es": "Te espero aquí hasta que [[vengas]].",
+     "de": "Ich warte hier auf dich, bis du [[kommst]].",
+     "sig": "hasta que · noch nicht passiert"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "vengas",
+     "near": "vienes",
+     "wrong": "vendrías",
+     "wrong2": "ven"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "llames",
+   "meaning": "(dass du) anrufst",
+   "verb": {
+    "inf": "llamar",
+    "tense": "Subjuntivo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "llame"
+      ],
+      [
+       "tú",
+       "llames"
+      ],
+      [
+       "él/ella/usted",
+       "llame"
+      ],
+      [
+       "nosotros",
+       "llamemos"
+      ],
+      [
+       "ellos/ustedes",
+       "llamen"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "vw-llamar-subjuntivo-tu",
+   "modo": "wechsel",
+   "ord": 1,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Espero que me [[llames]] pronto.",
+    "de": "Ich hoffe, dass du mich bald [[anrufst]].",
+    "sig": "espero que · Hoffnung"
+   },
+   "alts": [
+    {
+     "es": "Te doy su número para que la [[llames]].",
+     "de": "Ich gebe dir ihre Nummer, damit du sie [[anrufst]].",
+     "sig": "para que · Zweck"
+    },
+    {
+     "es": "Cuando [[llames]] a tu abuela, salúdala de mi parte.",
+     "de": "Wenn du deine Oma [[anrufst]], grüß sie von mir.",
+     "sig": "cuando + Zukunft"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "llames",
+     "near": "llamas",
+     "wrong": "llamarías",
+     "wrong2": "llama"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "estés",
+   "meaning": "(dass du) bist",
+   "verb": {
+    "inf": "estar",
+    "tense": "Subjuntivo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "esté"
+      ],
+      [
+       "tú",
+       "estés"
+      ],
+      [
+       "él/ella/usted",
+       "esté"
+      ],
+      [
+       "nosotros",
+       "estemos"
+      ],
+      [
+       "ellos/ustedes",
+       "estén"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "vw-estar-subjuntivo-tu",
+   "modo": "wechsel",
+   "ord": 2,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Me alegra que [[estés]] mejor.",
+    "de": "Es freut mich, dass es dir besser [[geht]].",
+    "sig": "me alegra que · Gefühl"
+   },
+   "alts": [
+    {
+     "es": "No quiero que [[estés]] sola esta noche.",
+     "de": "Ich will nicht, dass du heute Nacht allein [[bist]].",
+     "sig": "no quiero que · Wunsch"
+    },
+    {
+     "es": "Ojalá que [[estés]] en casa cuando llegue el paquete.",
+     "de": "Hoffentlich [[bist]] du zu Hause, wenn das Paket kommt.",
+     "sig": "ojalá · Wunsch"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "estés",
+     "near": "estás",
+     "wrong": "estarías",
+     "wrong2": "está"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "tengas",
+   "meaning": "(dass du) hast",
+   "verb": {
+    "inf": "tener",
+    "tense": "Subjuntivo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "tenga"
+      ],
+      [
+       "tú",
+       "tengas"
+      ],
+      [
+       "él/ella/usted",
+       "tenga"
+      ],
+      [
+       "nosotros",
+       "tengamos"
+      ],
+      [
+       "ellos/ustedes",
+       "tengan"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "vw-tener-subjuntivo-tu",
+   "modo": "wechsel",
+   "ord": 3,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Es importante que [[tengas]] cuidado en la carretera.",
+    "de": "Es ist wichtig, dass du auf der Landstraße [[aufpasst]].",
+    "sig": "es importante que · Bewertung"
+   },
+   "alts": [
+    {
+     "es": "No creo que [[tengas]] tiempo hoy.",
+     "de": "Ich glaube nicht, dass du heute Zeit [[hast]].",
+     "sig": "no creo que · Zweifel"
+    },
+    {
+     "es": "Te presto mi sombrilla para que no [[tengas]] que mojarte.",
+     "de": "Ich leihe dir meinen Schirm, damit du nicht nass werden [[musst]].",
+     "sig": "para que · Zweck"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "tengas",
+     "near": "tienes",
+     "wrong": "tendrías",
+     "wrong2": "ten"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "hagas",
+   "meaning": "(dass du) machst",
+   "verb": {
+    "inf": "hacer",
+    "tense": "Subjuntivo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "haga"
+      ],
+      [
+       "tú",
+       "hagas"
+      ],
+      [
+       "él/ella/usted",
+       "haga"
+      ],
+      [
+       "nosotros",
+       "hagamos"
+      ],
+      [
+       "ellos/ustedes",
+       "hagan"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "vw-hacer-subjuntivo-tu",
+   "modo": "wechsel",
+   "ord": 4,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Te doy la receta para que [[hagas]] el pan en tu casa.",
+    "de": "Ich gebe dir das Rezept, damit du das Brot zu Hause [[backst]].",
+    "sig": "para que · Zweck"
+   },
+   "alts": [
+    {
+     "es": "Mi papá quiere que [[hagas]] la tarea primero.",
+     "de": "Mein Papa will, dass du zuerst die Hausaufgaben [[machst]].",
+     "sig": "quiere que · Wunsch an jemand anderen"
+    },
+    {
+     "es": "Es mejor que lo [[hagas]] mañana temprano.",
+     "de": "Es ist besser, wenn du es morgen früh [[machst]].",
+     "sig": "es mejor que · Bewertung"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "hagas",
+     "near": "haces",
+     "wrong": "harías",
+     "wrong2": "haz"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "llegues",
+   "meaning": "(wenn du) ankommst",
+   "verb": {
+    "inf": "llegar",
+    "tense": "Subjuntivo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "llegue"
+      ],
+      [
+       "tú",
+       "llegues"
+      ],
+      [
+       "él/ella/usted",
+       "llegue"
+      ],
+      [
+       "nosotros",
+       "lleguemos"
+      ],
+      [
+       "ellos/ustedes",
+       "lleguen"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "vw-llegar-subjuntivo-tu",
+   "modo": "wechsel",
+   "ord": 5,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Avísame cuando [[llegues]] a la casa.",
+    "de": "Sag mir Bescheid, wenn du zu Hause [[ankommst]].",
+    "sig": "cuando + Zukunft"
+   },
+   "alts": [
+    {
+     "es": "Ojalá que [[llegues]] antes de la lluvia.",
+     "de": "Hoffentlich [[kommst]] du vor dem Regen [[an]].",
+     "sig": "ojalá · Wunsch"
+    },
+    {
+     "es": "Antes de que [[llegues]], voy a limpiar la cocina.",
+     "de": "Bevor du [[kommst]], putze ich die Küche.",
+     "sig": "antes de que · immer Subjuntivo"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "llegues",
+     "near": "llegas",
+     "wrong": "llegarías",
+     "wrong2": "llega"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "encuentres",
+   "meaning": "(dass du) findest",
+   "verb": {
+    "inf": "encontrar",
+    "tense": "Subjuntivo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "encuentre"
+      ],
+      [
+       "tú",
+       "encuentres"
+      ],
+      [
+       "él/ella/usted",
+       "encuentre"
+      ],
+      [
+       "nosotros",
+       "encontremos"
+      ],
+      [
+       "ellos/ustedes",
+       "encuentren"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "vw-encontrar-subjuntivo-tu",
+   "modo": "wechsel",
+   "ord": 6,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Dudo que [[encuentres]] taxi a esta hora.",
+    "de": "Ich bezweifle, dass du um diese Uhrzeit ein Taxi [[findest]].",
+    "sig": "dudo que · Zweifel"
+   },
+   "alts": [
+    {
+     "es": "Ojalá que [[encuentres]] tus llaves.",
+     "de": "Hoffentlich [[findest]] du deine Schlüssel.",
+     "sig": "ojalá · Wunsch"
+    },
+    {
+     "es": "Llámame cuando [[encuentres]] la dirección.",
+     "de": "Ruf mich an, wenn du die Adresse [[findest]].",
+     "sig": "cuando + Zukunft"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "encuentres",
+     "near": "encuentras",
+     "wrong": "encontrarías",
+     "wrong2": "encuentra"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "sea",
+   "meaning": "(dass er/sie/es) ist",
+   "verb": {
+    "inf": "ser",
+    "tense": "Subjuntivo",
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "sea"
+      ],
+      [
+       "tú",
+       "seas"
+      ],
+      [
+       "él/ella/usted",
+       "sea"
+      ],
+      [
+       "nosotros",
+       "seamos"
+      ],
+      [
+       "ellos/ustedes",
+       "sean"
+      ]
+     ],
+     "hi": 2
+    }
+   },
+   "id": "vw-ser-subjuntivo-el-ella",
+   "modo": "wechsel",
+   "ord": 7,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Me alegra que tu hija [[sea]] tan feliz en su trabajo.",
+    "de": "Es freut mich, dass deine Tochter in ihrer Arbeit so glücklich [[ist]].",
+    "sig": "me alegra que · Gefühl"
+   },
+   "alts": [
+    {
+     "es": "No creo que [[sea]] tan caro.",
+     "de": "Ich glaube nicht, dass es so teuer [[ist]].",
+     "sig": "no creo que · Zweifel"
+    },
+    {
+     "es": "Es posible que [[sea]] la última vez.",
+     "de": "Es kann sein, dass es das letzte Mal [[ist]].",
+     "sig": "es posible que · Möglichkeit"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "sea",
+     "near": "es",
+     "wrong": "sería",
+     "wrong2": "será"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "salgas",
+   "meaning": "(dass du) rausgehst",
+   "verb": {
+    "inf": "salir",
+    "tense": "Subjuntivo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "salga"
+      ],
+      [
+       "tú",
+       "salgas"
+      ],
+      [
+       "él/ella/usted",
+       "salga"
+      ],
+      [
+       "nosotros",
+       "salgamos"
+      ],
+      [
+       "ellos/ustedes",
+       "salgan"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "vw-salir-subjuntivo-tu",
+   "modo": "wechsel",
+   "ord": 8,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Antes de que [[salgas]], cierra la ventana.",
+    "de": "Bevor du [[gehst]], mach das Fenster zu.",
+    "sig": "antes de que · immer Subjuntivo"
+   },
+   "alts": [
+    {
+     "es": "No quiero que [[salgas]] con este aguacero.",
+     "de": "Ich will nicht, dass du bei diesem Platzregen [[rausgehst]].",
+     "sig": "no quiero que · Wunsch"
+    },
+    {
+     "es": "Llámame en cuanto [[salgas]] del trabajo.",
+     "de": "Ruf mich an, sobald du von der Arbeit [[losgehst]].",
+     "sig": "en cuanto + Zukunft"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "salgas",
+     "near": "sales",
+     "wrong": "saldrías",
+     "wrong2": "sal"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "trabaje",
+   "meaning": "(dass ich) arbeite",
+   "verb": {
+    "inf": "trabajar",
+    "tense": "Subjuntivo",
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "trabaje"
+      ],
+      [
+       "tú",
+       "trabajes"
+      ],
+      [
+       "él/ella/usted",
+       "trabaje"
+      ],
+      [
+       "nosotros",
+       "trabajemos"
+      ],
+      [
+       "ellos/ustedes",
+       "trabajen"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "vw-trabajar-subjuntivo-yo",
+   "modo": "wechsel",
+   "ord": 9,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Mi jefe quiere que yo [[trabaje]] el domingo.",
+    "de": "Mein Chef will, dass ich am Sonntag [[arbeite]].",
+    "sig": "quiere que · Wunsch an jemand anderen"
+   },
+   "alts": [
+    {
+     "es": "Es necesario que yo [[trabaje]] más horas este mes.",
+     "de": "Es ist nötig, dass ich diesen Monat mehr Stunden [[arbeite]].",
+     "sig": "es necesario que · Bewertung"
+    },
+    {
+     "es": "Mi hija me pide que no [[trabaje]] tanto.",
+     "de": "Meine Tochter bittet mich, nicht so viel zu [[arbeiten]].",
+     "sig": "me pide que · Bitte"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "trabaje",
+     "near": "trabajo",
+     "wrong": "trabajaría",
+     "wrong2": "trabajaré"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "ven",
+   "meaning": "komm!",
+   "verb": {
+    "inf": "venir",
+    "tense": "Imperativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "ven"
+      ],
+      [
+       "usted",
+       "venga"
+      ],
+      [
+       "nosotros",
+       "vengamos"
+      ],
+      [
+       "ustedes",
+       "vengan"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "vw-venir-imperativo-tu",
+   "modo": "wechsel",
+   "ord": 10,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "¡Mija, [[ven]] acá un ratito!",
+    "de": "Kleine, [[komm]] mal kurz her!",
+    "sig": "¡…! · direkte Aufforderung"
+   },
+   "alts": [
+    {
+     "es": "¡[[Ven]] rápido, se está quemando el arroz!",
+     "de": "[[Komm]] schnell, der Reis brennt an!",
+     "sig": "¡…! · direkte Aufforderung"
+    },
+    {
+     "es": "¡[[Ven]] a ver el atardecer!",
+     "de": "[[Komm]], schau dir den Sonnenuntergang an!",
+     "sig": "¡…! · direkte Aufforderung"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "ven",
+     "near": "vienes",
+     "wrong": "vengas",
+     "wrong2": "vendrías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "llama",
+   "meaning": "ruf an!",
+   "verb": {
+    "inf": "llamar",
+    "tense": "Imperativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "llama"
+      ],
+      [
+       "usted",
+       "llame"
+      ],
+      [
+       "nosotros",
+       "llamemos"
+      ],
+      [
+       "ustedes",
+       "llamen"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "vw-llamar-imperativo-tu",
+   "modo": "wechsel",
+   "ord": 11,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "¡[[Llama]] a tu papá, está preocupado!",
+    "de": "[[Ruf]] deinen Papa [[an]], er macht sich Sorgen!",
+    "sig": "¡…! · direkte Aufforderung"
+   },
+   "alts": [
+    {
+     "es": "¡[[Llama]] a los bomberos!",
+     "de": "[[Ruf]] die Feuerwehr!",
+     "sig": "¡…! · direkte Aufforderung"
+    },
+    {
+     "es": "Si te pierdes, ¡[[llama]] a este número!",
+     "de": "Wenn du dich verläufst, [[ruf]] diese Nummer [[an]]!",
+     "sig": "¡…! · Anweisung im Hauptsatz"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "llama",
+     "near": "llamas",
+     "wrong": "llames",
+     "wrong2": "llamarías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "pon",
+   "meaning": "stell! / leg!",
+   "verb": {
+    "inf": "poner",
+    "tense": "Imperativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "pon"
+      ],
+      [
+       "usted",
+       "ponga"
+      ],
+      [
+       "nosotros",
+       "pongamos"
+      ],
+      [
+       "ustedes",
+       "pongan"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "vw-poner-imperativo-tu",
+   "modo": "wechsel",
+   "ord": 12,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "¡[[Pon]] la mesa, que ya vamos a comer!",
+    "de": "[[Deck]] den Tisch, wir essen gleich!",
+    "sig": "¡…! · direkte Aufforderung"
+   },
+   "alts": [
+    {
+     "es": "¡[[Pon]] el agua a hervir!",
+     "de": "[[Setz]] das Wasser auf!",
+     "sig": "¡…! · direkte Aufforderung"
+    },
+    {
+     "es": "¡[[Pon]] atención, mija!",
+     "de": "[[Pass]] [[auf]], Kleine!",
+     "sig": "¡…! · direkte Aufforderung"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "pon",
+     "near": "pones",
+     "wrong": "pongas",
+     "wrong2": "pondrías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "haz",
+   "meaning": "mach!",
+   "verb": {
+    "inf": "hacer",
+    "tense": "Imperativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "haz"
+      ],
+      [
+       "usted",
+       "haga"
+      ],
+      [
+       "nosotros",
+       "hagamos"
+      ],
+      [
+       "ustedes",
+       "hagan"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "vw-hacer-imperativo-tu",
+   "modo": "wechsel",
+   "ord": 13,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "¡[[Haz]] la tarea antes de jugar!",
+    "de": "[[Mach]] die Hausaufgaben, bevor du spielst!",
+    "sig": "¡…! · direkte Aufforderung"
+   },
+   "alts": [
+    {
+     "es": "¡[[Haz]] lo que te digo!",
+     "de": "[[Mach]], was ich dir sage!",
+     "sig": "¡…! · direkte Aufforderung"
+    },
+    {
+     "es": "¡[[Haz]] un esfuerzo, ya casi terminamos!",
+     "de": "[[Streng]] dich [[an]], wir sind fast fertig!",
+     "sig": "¡…! · direkte Aufforderung"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "haz",
+     "near": "haces",
+     "wrong": "hagas",
+     "wrong2": "harías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "ten",
+   "meaning": "hab! / pass auf!",
+   "verb": {
+    "inf": "tener",
+    "tense": "Imperativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "ten"
+      ],
+      [
+       "usted",
+       "tenga"
+      ],
+      [
+       "nosotros",
+       "tengamos"
+      ],
+      [
+       "ustedes",
+       "tengan"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "vw-tener-imperativo-tu",
+   "modo": "wechsel",
+   "ord": 14,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "¡[[Ten]] cuidado, el piso está mojado!",
+    "de": "[[Pass]] [[auf]], der Boden ist nass!",
+    "sig": "¡…! · Warnung"
+   },
+   "alts": [
+    {
+     "es": "¡[[Ten]] paciencia con tu hermanito!",
+     "de": "[[Hab]] Geduld mit deinem kleinen Bruder!",
+     "sig": "¡…! · direkte Aufforderung"
+    },
+    {
+     "es": "¡[[Ten]] fe, todo va a salir bien!",
+     "de": "[[Hab]] Vertrauen, alles wird gut!",
+     "sig": "¡…! · direkte Aufforderung"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "ten",
+     "near": "tienes",
+     "wrong": "tengas",
+     "wrong2": "tendrías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "pase",
+   "meaning": "kommen Sie herein!",
+   "verb": {
+    "inf": "pasar",
+    "tense": "Imperativo",
+    "person": "usted",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "pasa"
+      ],
+      [
+       "usted",
+       "pase"
+      ],
+      [
+       "nosotros",
+       "pasemos"
+      ],
+      [
+       "ustedes",
+       "pasen"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "vw-pasar-imperativo-usted",
+   "modo": "wechsel",
+   "ord": 15,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "¡[[Pase]] adelante, doña Marta!",
+    "de": "[[Kommen]] Sie [[herein]], Doña Marta!",
+    "sig": "¡…! · Einladung an usted"
+   },
+   "alts": [
+    {
+     "es": "¡[[Pase]], la puerta está abierta!",
+     "de": "[[Kommen]] Sie [[rein]], die Tür ist offen!",
+     "sig": "¡…! · Einladung an usted"
+    },
+    {
+     "es": "¡[[Pase]] por aquí, señor!",
+     "de": "[[Gehen]] Sie hier entlang, mein Herr!",
+     "sig": "¡…! · Anweisung an usted"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "pase",
+     "near": "pasa",
+     "wrong": "pasaría",
+     "wrong2": "pasará"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "di",
+   "meaning": "sag!",
+   "verb": {
+    "inf": "decir",
+    "tense": "Imperativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "di"
+      ],
+      [
+       "usted",
+       "diga"
+      ],
+      [
+       "nosotros",
+       "digamos"
+      ],
+      [
+       "ustedes",
+       "digan"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "vw-decir-imperativo-tu",
+   "modo": "wechsel",
+   "ord": 16,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "¡[[Di]] algo, no te quedes callado!",
+    "de": "[[Sag]] etwas, bleib nicht stumm!",
+    "sig": "¡…! · direkte Aufforderung"
+   },
+   "alts": [
+    {
+     "es": "¡[[Di]] la verdad!",
+     "de": "[[Sag]] die Wahrheit!",
+     "sig": "¡…! · direkte Aufforderung"
+    },
+    {
+     "es": "¡[[Di]] tu nombre en voz alta!",
+     "de": "[[Sag]] deinen Namen laut!",
+     "sig": "¡…! · direkte Aufforderung"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "di",
+     "near": "dices",
+     "wrong": "digas",
+     "wrong2": "dirías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "toques",
+   "meaning": "fass nicht an!",
+   "verb": {
+    "inf": "tocar",
+    "tense": "Imperativo negativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "no toques"
+      ],
+      [
+       "usted",
+       "no toque"
+      ],
+      [
+       "nosotros",
+       "no toquemos"
+      ],
+      [
+       "ustedes",
+       "no toquen"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "vw-tocar-imperativo-negativo-tu",
+   "modo": "wechsel",
+   "ord": 17,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "¡No [[toques]] eso, está caliente!",
+    "de": "[[Fass]] das nicht [[an]], es ist heiß!",
+    "sig": "¡No …! · Verbot = no + Subjuntivo"
+   },
+   "alts": [
+    {
+     "es": "¡No [[toques]] al perro del vecino, muerde!",
+     "de": "[[Fass]] den Hund des Nachbarn nicht [[an]], er beißt!",
+     "sig": "¡No …! · Verbot = no + Subjuntivo"
+    },
+    {
+     "es": "¡No [[toques]] los cables!",
+     "de": "[[Fass]] die Kabel nicht [[an]]!",
+     "sig": "¡No …! · Verbot = no + Subjuntivo"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "toques",
+     "near": "tocas",
+     "wrong": "toca",
+     "wrong2": "tocarías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "salgas",
+   "meaning": "geh nicht raus!",
+   "verb": {
+    "inf": "salir",
+    "tense": "Imperativo negativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "no salgas"
+      ],
+      [
+       "usted",
+       "no salga"
+      ],
+      [
+       "nosotros",
+       "no salgamos"
+      ],
+      [
+       "ustedes",
+       "no salgan"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "vw-salir-imperativo-negativo-tu",
+   "modo": "wechsel",
+   "ord": 18,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "¡No [[salgas]] sin sombrilla!",
+    "de": "[[Geh]] nicht ohne Schirm [[raus]]!",
+    "sig": "¡No …! · Verbot = no + Subjuntivo"
+   },
+   "alts": [
+    {
+     "es": "¡No [[salgas]] a la calle descalzo!",
+     "de": "[[Geh]] nicht barfuß auf die Straße!",
+     "sig": "¡No …! · Verbot = no + Subjuntivo"
+    },
+    {
+     "es": "¡No [[salgas]] todavía, está lloviendo fuerte!",
+     "de": "[[Geh]] noch nicht [[raus]], es regnet stark!",
+     "sig": "¡No …! · Verbot = no + Subjuntivo"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "salgas",
+     "near": "sales",
+     "wrong": "sal",
+     "wrong2": "saldrías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "digas",
+   "meaning": "sag nicht!",
+   "verb": {
+    "inf": "decir",
+    "tense": "Imperativo negativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "no digas"
+      ],
+      [
+       "usted",
+       "no diga"
+      ],
+      [
+       "nosotros",
+       "no digamos"
+      ],
+      [
+       "ustedes",
+       "no digan"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "vw-decir-imperativo-negativo-tu",
+   "modo": "wechsel",
+   "ord": 19,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "¡No [[digas]] eso!",
+    "de": "[[Sag]] das nicht!",
+    "sig": "¡No …! · Verbot = no + Subjuntivo"
+   },
+   "alts": [
+    {
+     "es": "¡No le [[digas]] nada a mi mamá!",
+     "de": "[[Sag]] meiner Mama nichts!",
+     "sig": "¡No …! · Verbot = no + Subjuntivo"
+    },
+    {
+     "es": "¡No [[digas]] mentiras!",
+     "de": "[[Lüg]] nicht!",
+     "sig": "¡No …! · Verbot = no + Subjuntivo"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "digas",
+     "near": "dices",
+     "wrong": "di",
+     "wrong2": "dirías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "vayas",
+   "meaning": "geh nicht!",
+   "verb": {
+    "inf": "ir",
+    "tense": "Imperativo negativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "no vayas"
+      ],
+      [
+       "usted",
+       "no vaya"
+      ],
+      [
+       "nosotros",
+       "no vayamos"
+      ],
+      [
+       "ustedes",
+       "no vayan"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "vw-ir-imperativo-negativo-tu",
+   "modo": "wechsel",
+   "ord": 20,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "¡No te [[vayas]] todavía!",
+    "de": "[[Geh]] noch nicht!",
+    "sig": "¡No …! · Verbot = no + Subjuntivo"
+   },
+   "alts": [
+    {
+     "es": "¡No [[vayas]] solo al río!",
+     "de": "[[Geh]] nicht allein zum Fluss!",
+     "sig": "¡No …! · Verbot = no + Subjuntivo"
+    },
+    {
+     "es": "¡No te [[vayas]] sin comer!",
+     "de": "[[Geh]] nicht, ohne zu essen!",
+     "sig": "¡No …! · Verbot = no + Subjuntivo"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "vayas",
+     "near": "vas",
+     "wrong": "ve",
+     "wrong2": "irías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "comas",
+   "meaning": "iss nicht!",
+   "verb": {
+    "inf": "comer",
+    "tense": "Imperativo negativo",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "tú",
+       "no comas"
+      ],
+      [
+       "usted",
+       "no coma"
+      ],
+      [
+       "nosotros",
+       "no comamos"
+      ],
+      [
+       "ustedes",
+       "no coman"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "vw-comer-imperativo-negativo-tu",
+   "modo": "wechsel",
+   "ord": 21,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "¡No [[comas]] tan rápido!",
+    "de": "[[Iss]] nicht so schnell!",
+    "sig": "¡No …! · Verbot = no + Subjuntivo"
+   },
+   "alts": [
+    {
+     "es": "¡No [[comas]] eso, está vencido!",
+     "de": "[[Iss]] das nicht, es ist abgelaufen!",
+     "sig": "¡No …! · Verbot = no + Subjuntivo"
+    },
+    {
+     "es": "¡No te [[comas]] todo el pastel!",
+     "de": "[[Iss]] nicht den ganzen Kuchen [[auf]]!",
+     "sig": "¡No …! · Verbot = no + Subjuntivo"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "comas",
+     "near": "comes",
+     "wrong": "come",
+     "wrong2": "comerías"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "vendrías",
+   "meaning": "du würdest kommen",
+   "verb": {
+    "inf": "venir",
+    "tense": "Condicional",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "vendría"
+      ],
+      [
+       "tú",
+       "vendrías"
+      ],
+      [
+       "él/ella/usted",
+       "vendría"
+      ],
+      [
+       "nosotros",
+       "vendríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "vendrían"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "vw-venir-condicional-tu",
+   "modo": "wechsel",
+   "ord": 22,
+   "type": "Wort",
+   "rank": 4,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Si tuvieras tiempo, ¿[[vendrías]] conmigo?",
+    "de": "Wenn du Zeit hättest, [[würdest]] du mit mir [[kommen]]?",
+    "sig": "si + tuvieras · nur gedacht"
+   },
+   "alts": [
+    {
+     "es": "Si te invitara, ¿[[vendrías]] a mi cumpleaños?",
+     "de": "Wenn ich dich einladen würde, [[würdest]] du zu meinem Geburtstag [[kommen]]?",
+     "sig": "si + invitara · nur gedacht"
+    },
+    {
+     "es": "Si no lloviera, ¿[[vendrías]] a caminar?",
+     "de": "Wenn es nicht regnen würde, [[würdest]] du spazieren [[kommen]]?",
+     "sig": "si + lloviera · nur gedacht"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "vendrías",
+     "near": "vienes",
+     "wrong": "vengas",
+     "wrong2": "ven"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "tendría",
+   "meaning": "ich hätte",
+   "verb": {
+    "inf": "tener",
+    "tense": "Condicional",
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "tendría"
+      ],
+      [
+       "tú",
+       "tendrías"
+      ],
+      [
+       "él/ella/usted",
+       "tendría"
+      ],
+      [
+       "nosotros",
+       "tendríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "tendrían"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "vw-tener-condicional-yo",
+   "modo": "wechsel",
+   "ord": 23,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Si ganara más, [[tendría]] un carro nuevo.",
+    "de": "Wenn ich mehr verdienen würde, [[hätte]] ich ein neues Auto.",
+    "sig": "si + ganara · nur gedacht"
+   },
+   "alts": [
+    {
+     "es": "Si viviera sola, [[tendría]] un perro.",
+     "de": "Wenn ich allein wohnen würde, [[hätte]] ich einen Hund.",
+     "sig": "si + viviera · nur gedacht"
+    },
+    {
+     "es": "Yo en tu lugar [[tendría]] más paciencia.",
+     "de": "Ich an deiner Stelle [[hätte]] mehr Geduld.",
+     "sig": "yo en tu lugar · Ratschlag"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "tendría",
+     "near": "tengo",
+     "wrong": "tenga",
+     "wrong2": "tendré"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "harías",
+   "meaning": "du würdest machen",
+   "verb": {
+    "inf": "hacer",
+    "tense": "Condicional",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "haría"
+      ],
+      [
+       "tú",
+       "harías"
+      ],
+      [
+       "él/ella/usted",
+       "haría"
+      ],
+      [
+       "nosotros",
+       "haríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "harían"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "vw-hacer-condicional-tu",
+   "modo": "wechsel",
+   "ord": 24,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "¿Qué [[harías]] tú en mi lugar?",
+    "de": "Was [[würdest]] du an meiner Stelle [[tun]]?",
+    "sig": "en mi lugar · nur gedacht"
+   },
+   "alts": [
+    {
+     "es": "Si fueras presidente, ¿qué [[harías]] primero?",
+     "de": "Wenn du Präsident wärst, was [[würdest]] du zuerst [[tun]]?",
+     "sig": "si + fueras · nur gedacht"
+    },
+    {
+     "es": "Si tuvieras un día libre, ¿qué [[harías]]?",
+     "de": "Wenn du einen freien Tag hättest, was [[würdest]] du [[machen]]?",
+     "sig": "si + tuvieras · nur gedacht"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "harías",
+     "near": "haces",
+     "wrong": "hagas",
+     "wrong2": "haz"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "viviría",
+   "meaning": "ich würde wohnen",
+   "verb": {
+    "inf": "vivir",
+    "tense": "Condicional",
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "viviría"
+      ],
+      [
+       "tú",
+       "vivirías"
+      ],
+      [
+       "él/ella/usted",
+       "viviría"
+      ],
+      [
+       "nosotros",
+       "viviríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "vivirían"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "vw-vivir-condicional-yo",
+   "modo": "wechsel",
+   "ord": 25,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Si pudiera, [[viviría]] en la playa.",
+    "de": "Wenn ich könnte, [[würde]] ich am Strand [[wohnen]].",
+    "sig": "si + pudiera · nur gedacht"
+   },
+   "alts": [
+    {
+     "es": "Si tuviera dinero, [[viviría]] cerca de mi familia.",
+     "de": "Wenn ich Geld hätte, [[würde]] ich in der Nähe meiner Familie [[wohnen]].",
+     "sig": "si + tuviera · nur gedacht"
+    },
+    {
+     "es": "Yo que tú, no [[viviría]] tan lejos del trabajo.",
+     "de": "An deiner Stelle [[würde]] ich nicht so weit von der Arbeit [[wohnen]].",
+     "sig": "yo que tú · Ratschlag"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "viviría",
+     "near": "vivo",
+     "wrong": "viva",
+     "wrong2": "viviré"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "gustaría",
+   "meaning": "würde gefallen (me gustaría)",
+   "verb": {
+    "inf": "gustar",
+    "tense": "Condicional",
+    "person": "él/ella",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "gustaría"
+      ],
+      [
+       "tú",
+       "gustarías"
+      ],
+      [
+       "él/ella/usted",
+       "gustaría"
+      ],
+      [
+       "nosotros",
+       "gustaríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "gustarían"
+      ]
+     ],
+     "hi": 2
+    }
+   },
+   "id": "vw-gustar-condicional-el-ella",
+   "modo": "wechsel",
+   "ord": 26,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Si fuera más barato, me [[gustaría]] viajar a Guatemala.",
+    "de": "Wenn es billiger wäre, [[würde]] ich [[gern]] nach Guatemala reisen.",
+    "sig": "si + fuera · nur gedacht"
+   },
+   "alts": [
+    {
+     "es": "Si tuviera tiempo, me [[gustaría]] aprender a bailar.",
+     "de": "Wenn ich Zeit hätte, [[würde]] ich [[gern]] tanzen lernen.",
+     "sig": "si + tuviera · nur gedacht"
+    },
+    {
+     "es": "Si no hiciera tanto calor, me [[gustaría]] caminar un rato.",
+     "de": "Wenn es nicht so heiß wäre, [[würde]] ich [[gern]] ein bisschen spazieren gehen.",
+     "sig": "si + hiciera · nur gedacht"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "gustaría",
+     "near": "gusta",
+     "wrong": "guste",
+     "wrong2": "gustará"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "iríamos",
+   "meaning": "wir würden gehen / fahren",
+   "verb": {
+    "inf": "ir",
+    "tense": "Condicional",
+    "person": "nosotros",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "iría"
+      ],
+      [
+       "tú",
+       "irías"
+      ],
+      [
+       "él/ella/usted",
+       "iría"
+      ],
+      [
+       "nosotros",
+       "iríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "irían"
+      ]
+     ],
+     "hi": 3
+    }
+   },
+   "id": "vw-ir-condicional-nosotros",
+   "modo": "wechsel",
+   "ord": 27,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Si no hiciera tanto calor, [[iríamos]] al centro a pie.",
+    "de": "Wenn es nicht so heiß wäre, [[würden]] wir zu Fuß ins Zentrum [[gehen]].",
+    "sig": "si + hiciera · nur gedacht"
+   },
+   "alts": [
+    {
+     "es": "Si tuviéramos carro, [[iríamos]] más seguido al lago.",
+     "de": "Wenn wir ein Auto hätten, [[würden]] wir öfter an den See [[fahren]].",
+     "sig": "si + tuviéramos · nur gedacht"
+    },
+    {
+     "es": "Si hubiera bus, [[iríamos]] al mercado de Santa Tecla.",
+     "de": "Wenn es einen Bus gäbe, [[würden]] wir zum Markt in Santa Tecla [[fahren]].",
+     "sig": "si + hubiera · nur gedacht"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "iríamos",
+     "near": "vamos",
+     "wrong": "vayamos",
+     "wrong2": "iremos"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "diría",
+   "meaning": "ich würde sagen",
+   "verb": {
+    "inf": "decir",
+    "tense": "Condicional",
+    "person": "yo",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "diría"
+      ],
+      [
+       "tú",
+       "dirías"
+      ],
+      [
+       "él/ella/usted",
+       "diría"
+      ],
+      [
+       "nosotros",
+       "diríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "dirían"
+      ]
+     ],
+     "hi": 0
+    }
+   },
+   "id": "vw-decir-condicional-yo",
+   "modo": "wechsel",
+   "ord": 28,
+   "type": "Wort",
+   "rank": 3,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Si me preguntaran, [[diría]] que sí.",
+    "de": "Wenn man mich fragen würde, [[würde]] ich Ja [[sagen]].",
+    "sig": "si + preguntaran · nur gedacht"
+   },
+   "alts": [
+    {
+     "es": "Yo que tú, no le [[diría]] nada.",
+     "de": "An deiner Stelle [[würde]] ich ihm nichts [[sagen]].",
+     "sig": "yo que tú · Ratschlag"
+    },
+    {
+     "es": "Si supiera la verdad, te la [[diría]].",
+     "de": "Wenn ich die Wahrheit wüsste, [[würde]] ich sie dir [[sagen]].",
+     "sig": "si + supiera · nur gedacht"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "diría",
+     "near": "digo",
+     "wrong": "diga",
+     "wrong2": "diré"
+    },
+    "es_de": null
+   }
+  },
+  {
+   "deck": "verben",
+   "term": "comprarías",
+   "meaning": "du würdest kaufen",
+   "verb": {
+    "inf": "comprar",
+    "tense": "Condicional",
+    "person": "tú",
+    "table": {
+     "rows": [
+      [
+       "yo",
+       "compraría"
+      ],
+      [
+       "tú",
+       "comprarías"
+      ],
+      [
+       "él/ella/usted",
+       "compraría"
+      ],
+      [
+       "nosotros",
+       "compraríamos"
+      ],
+      [
+       "ellos/ustedes",
+       "comprarían"
+      ]
+     ],
+     "hi": 1
+    }
+   },
+   "id": "vw-comprar-condicional-tu",
+   "modo": "wechsel",
+   "ord": 29,
+   "type": "Wort",
+   "rank": 5,
+   "kind": "konjugation",
+   "anchor": {
+    "es": "Si te ganaras la lotería, ¿qué [[comprarías]]?",
+    "de": "Wenn du im Lotto gewinnen würdest, was [[würdest]] du [[kaufen]]?",
+    "sig": "si + ganaras · nur gedacht"
+   },
+   "alts": [
+    {
+     "es": "Si tuvieras más espacio, ¿[[comprarías]] un horno grande?",
+     "de": "Wenn du mehr Platz hättest, [[würdest]] du einen großen Ofen [[kaufen]]?",
+     "sig": "si + tuvieras · nur gedacht"
+    },
+    {
+     "es": "Si fuera más barato, ¿lo [[comprarías]]?",
+     "de": "Wenn es billiger wäre, [[würdest]] du es [[kaufen]]?",
+     "sig": "si + fuera · nur gedacht"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "comprarías",
+     "near": "compras",
+     "wrong": "compres",
+     "wrong2": "compra"
+    },
+    "es_de": null
+   }
+  }
+ ]
+}

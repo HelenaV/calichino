@@ -1,4 +1,4 @@
-"""Shared policy for card notes (Evelyn's rules, v1.12.3).
+"""Shared policy for card notes (the learner's rules, v1.12.3).
 
 A note exists only if something is genuinely worth explaining: Salvadoran
 specifics, a surprising second meaning, a grammar pitfall, a real etymology.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lint card notes against Evelyn's note policy (see tools/notes_policy.py).
+"""Lint card notes against the learner's note policy (see tools/notes_policy.py).
 
 Default for a note is EMPTY. A note stays only if it explains something
 genuinely worth it (Salvadoran specifics, a surprising second meaning, a

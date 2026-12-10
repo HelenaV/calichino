@@ -103,7 +103,7 @@ const afterBad = await C(key => {
 ok(afterBad.copies === 2 && afterBad.last === second.key && afterBad.n === second.n + 1, 'wrong answer is re-asked once, at the end of the session: ' + JSON.stringify(afterBad));
 await page.click('#quitBtn');
 
-// ---- Evelyn's pull-in hypothesis ----
+// ---- the learner's pull-in hypothesis ----
 // A correct Neu review moves step 1 → 2 and sets due to today+3, which equals the
 // pull-in window. That unit must not be pulled into a review (Neu is never pullable,
 // and a card reviewed today is never pulled in).
@@ -113,7 +113,7 @@ const pull = await C(() => {
   // pick two familia cards with a Verstehen side
   const fam = C.cards.filter(c => (c.themes || []).includes('familia') && c.mc && c.mc.es_de);
   const a = fam[0], b = fam[1], c = fam[2];
-  // a: just answered correctly in Neu (Evelyn's case): was step 1, now step 2, due +3
+  // a: just answered correctly in Neu (the learner's case): was step 1, now step 2, due +3
   C.state.cards = {};
   C.rate(a.id, 'p', true, 'clueless'); // from new (no s) rate uses s||1 → step 2, d=t+3
   const pa = C.state.cards[a.id].p;

@@ -52,6 +52,7 @@
         <div class="konj-txt"><div class="kicker">Konjugation</div><div class="due-sub" id="konjSub"></div></div>
         <button class="btn-secondary" id="konjBtn">Üben</button>
       </div>
+      <button class="modos-btn" id="modosBtn"><span class="mb-t">Subjuntivo · Imperativo · Condicional</span><span class="mb-s" id="modosSub"></span><span class="chev">›</span></button>
     </div>
 
     <nav class="dock">
@@ -65,6 +66,20 @@
   <section id="themes" class="screen">
     <header class="sub"><button class="back" data-back>‹</button><h2>Thema wählen</h2><span></span></header>
     <div class="scroll theme-list" id="themeList"></div>
+  </section>
+
+  <!-- MODI (v1.12.19) -->
+  <section id="modos" class="screen">
+    <header class="sub"><button class="back" data-back>‹</button><h2>Modi</h2><span></span></header>
+    <div class="scroll modo-list" id="modoList"></div>
+  </section>
+
+  <!-- EINFÜHRUNG (v1.12.19) -->
+  <section id="intro" class="screen">
+    <header class="sub"><button class="back" id="introClose" aria-label="Schließen">‹</button><h2 id="introTitle">Einführung</h2><span></span></header>
+    <div class="intro-page" id="introPage"></div>
+    <div class="intro-dots" id="introDots"></div>
+    <div class="intro-nav"><button class="intro-prev" id="introPrev">Zurück</button><button class="intro-next" id="introNext">Weiter</button></div>
   </section>
 
   <!-- MARKS -->

@@ -19,7 +19,17 @@ PACKS = [  # id, file stem, deck, title, source
     ('caliche-02', 'caliche-02', 'caliche', 'Caliche & Mittelamerika 2', 'calichino-v1.5'),
     ('wendungen-02', 'wendungen-02', 'wendungen', 'Alltagswendungen 2', 'calichino-v1.5'),
     ('literatur-01', 'literatur-01', 'literatur', 'Literatur 1 – Wörter aus dem Lesen (nur passiv)', 'calichino-v1.5'),
+    # v1.12.19: eigene Konjugationspakete für die drei Modi + „Im Wechsel“ (Signalwörter-Paket: tools/src/modo-signal.txt, eigenes Format)
+    ('modo-subjuntivo', 'modo-subjuntivo', 'verben', 'Subjuntivo', 'calichino-v1.12.19'),
+    ('modo-imperativo', 'modo-imperativo', 'verben', 'Imperativo', 'calichino-v1.12.19'),
+    ('modo-condicional', 'modo-condicional', 'verben', 'Condicional', 'calichino-v1.12.19'),
+    ('modo-wechsel', 'modo-wechsel', 'verben', 'Im Wechsel', 'calichino-v1.12.19'),
 ]
+# v1.12.19: which Modo pack a source file feeds (card field `modo`), and the id prefix of the mixed pack
+MODO_OF = {'modo-subjuntivo': 'subjuntivo', 'modo-imperativo': 'imperativo', 'modo-condicional': 'condicional', 'modo-wechsel': 'wechsel'}
+ID_PREFIX_OF = {'modo-wechsel': 'vw'}
+MODO_TENSES = {'subjuntivo': {'Subjuntivo'}, 'imperativo': {'Imperativo', 'Imperativo negativo'}, 'condicional': {'Condicional'},
+               'wechsel': {'Subjuntivo', 'Imperativo', 'Imperativo negativo', 'Condicional'}}
 PREFIX = {'verben': 'v', 'wortschatz': 'w', 'caliche': 'c', 'wendungen': 'e', 'themen': 't', 'literatur': 'l'}
 OLD_THEME_FILES = set('themen-markt themen-fruta themen-infancia themen-perros themen-jardin themen-deseos themen-preguntar themen-lluvia themen-salud themen-bus themen-animales'.split())
 # genuinely Salvadoran items in files that predate the T: caliche convention
@@ -111,7 +121,7 @@ for _t in THEMES:
 # ---- difficulty / frequency rank: 1 = sehr häufig/leicht … 5 = selten/schwer ----
 VERB_TIER = {v: 0 for v in 'ser estar ir tener hacer poder decir querer haber dar ver saber'.split()}
 VERB_TIER.update({v: 1 for v in 'venir poner salir conocer traer pedir dormir seguir volver encontrar empezar sentir jugar servir'.split()})
-TENSE_W = {'Presente': 0, 'Indefinido': 1, 'Imperfecto': 1, 'Imperativo': 2, 'Futuro': 2, 'Condicional': 2, 'Subjuntivo': 3}
+TENSE_W = {'Presente': 0, 'Indefinido': 1, 'Imperfecto': 1, 'Imperativo': 2, 'Imperativo negativo': 3, 'Futuro': 2, 'Condicional': 2, 'Subjuntivo': 3}
 RANK = {
  1: 'w-embarazada w-el-exito w-actualmente w-molestar w-el-puesto w-el-vuelto w-cambio w-la-libra w-la-factura w-el-recibo '
     'w-se-me-olvido w-extranar w-la-propina w-el-permiso '
@@ -190,6 +200,9 @@ def parse(path, deck):
             elif k == 'V':
                 if last is None: raise ValueError(f'{path.name}: V: without a sentence above: {l!r}')
                 last.setdefault('v', []).extend(x.strip() for x in v.split(';') if x.strip())
+            elif k == 'G':   # v1.12.19: the signal in the sentence above (Im Wechsel)
+                if last is None: raise ValueError(f'{path.name}: G: without a sentence above: {l!r}')
+                last['sig'] = v
             elif k == 'T': tags = [x.strip() for x in v.split(',') if x.strip()]
             elif k == 'N': note = v
             elif k == 'OK': accept = [x.strip() for x in v.split(';') if x.strip()]  # v1.12.11: further correct ES options (de_es)
@@ -203,13 +216,14 @@ def parse(path, deck):
             c['term'] = es[0]
             c['meaning'] = meaning
             c['verb'] = {'inf': inf, 'tense': tense, 'person': person}
-            c['id'] = f"{PREFIX[deck]}-{slug(inf)}-{slug(tense)}-{slug(person)}"
+            c['id'] = f"{ID_PREFIX_OF.get(path.stem, PREFIX[deck])}-{slug(inf)}-{slug(tense)}-{slug(person)}"
         else:
             term, meaning = head[0], head[1]
             c['term'] = term
             c['meaning'] = meaning
             c['id'] = f"{PREFIX[deck]}-{slug(term)}"
         if tags: c['tags'] = tags
+        if path.stem in MODO_OF: c['modo'] = MODO_OF[path.stem]; c['ord'] = len(cards)
         if ctype and ctype not in ('Wort', 'Wendung'): raise ValueError(f'{path.name}: bad Y: {ctype!r}')
         c['type'] = ctype or ('Wort' if 'verb' in c else infer_type(c['term']))
         c['rank'] = rank_for(c); c.pop('_rank', None)
@@ -223,6 +237,7 @@ def parse(path, deck):
         c['note'] = note
         mk = lambda o: {'correct': o[0], 'near': o[1], 'wrong': o[2], 'wrong2': o[3]} if o and len(o) == 4 else o
         c['mc'] = {'de_es': mk(es), 'es_de': mk(de)}
+        if c.get('modo') and de is None: c['mc']['es_de'] = None   # v1.12.19: Modo packs ask DE→ES only
         # v1.12.11/12: OK: lists further correct options; each goes to the side (de_es = ES options, es_de = DE options) that offers it
         for a in accept:
             placed = False
@@ -236,6 +251,35 @@ def parse(path, deck):
     return cards
 
 VOS = re.compile(r'\b(vos|tenés|sos|vení|tené|podés|querés|hacés|decís|ponés|sabés|salís|andá|mirá|ponete|venís|estás vos)\b', re.I)
+
+def is_wend(c): return c['type'] == 'Wendung' and c['kind'] not in ('konjugation', 'synonym', 'signal')
+
+def apply_woertlich(allc):
+    '''v1.12.19: merge tools/src/woertlich.txt ("wörtlich" lines) into the Wendung cards. Every Wendung card needs a line, "=" (word-for-word transparent / grammar only) or its own H: origin.'''
+    errs, lines = [], {}
+    f = SRC / 'woertlich.txt'
+    for n, l in enumerate(f.read_text(encoding='utf-8').split('\n'), 1):
+        l = l.strip()
+        if not l or l.startswith('#'): continue
+        k, sep, t = l.partition(' | ')
+        if not sep: errs.append(f'woertlich.txt:{n}: expected "id | text"'); continue
+        if k in lines: errs.append(f'woertlich.txt:{n}: duplicate id {k}')
+        lines[k] = t.strip()
+    byid = {c['id']: c for c in allc}
+    for k, t in lines.items():
+        c = byid.get(k)
+        if not c: errs.append(f'woertlich.txt: unknown card {k}'); continue
+        if not is_wend(c): errs.append(f'woertlich.txt: {k} is not a Wendung / idiom card')
+        if t == '=': c['litOk'] = True; continue
+        if VOS.search(t) or re.search(r'\bvosotros\b', t, re.I): errs.append(f'{k}: vos in the wörtlich line')
+        if re.search(r'Spanien|spanisch|España|Madrid|Iberi', t): errs.append(f'{k}: Spain in the wörtlich line')
+        if len(t) > 190: errs.append(f'{k}: wörtlich line too long ({len(t)} > 190)')
+        c['lit'] = t
+    for c in allc:
+        if is_wend(c) and not (c.get('lit') or c.get('litOk') or c.get('origin')):
+            errs.append(f"{c['id']}: Wendung without a wörtlich line (add it to woertlich.txt, or '=' if transparent)")
+    print('wörtlich lines', sum(1 for c in allc if c.get('lit')), '· transparent marks', sum(1 for c in allc if c.get('litOk')))
+    return errs
 
 TILE_PUNCT = re.compile(r'[¡!¿?.,;:()«»"“”„…–—]')
 def tile_words(es):
@@ -288,7 +332,8 @@ def validate(all_cards):
         for s in [c['anchor']] + c['alts'] + c.get('build', []):
             check_sentence_variants(s, e, is_build=s in c.get('build', []))
             if VOS.search(s['es']): e(f"vos form in {s['es']!r}")
-        for d in (('es_de',) if po else ('de_es', 'es_de')):
+        sides = ('es_de',) if po else ('de_es',) if (c.get('modo') and c['mc'].get('es_de') is None) else ('de_es', 'es_de')
+        for d in sides:
             o = c['mc'].get(d)
             if not isinstance(o, dict): e(f'mc {d} needs exactly 4 options'); continue
             vals = [o['correct'], o['near'], o['wrong'], o['wrong2']]
@@ -391,6 +436,87 @@ def build_synonyme(groups, syncards, byid):
                     'syn': {'group': g['id'], 'prompt': c['prompt'], 'fit': fit, 'wrong': c['wrong']}})
     return errs, out
 
+# ---------------------------------------------------------------------------------------------
+# v1.12.19: Modo packs – checks + the "Signalwörter Subjuntivo" multi-select cards (tools/src/modo-signal.txt)
+def check_modos(cards):
+    from conj_tables import table as ctable, person_row
+    errs = []
+    for c in cards:
+        m = c.get('modo')
+        if not m: continue
+        def e(msg): errs.append(f"{c['id']}: {msg}")
+        v = c['verb']
+        if v['tense'] not in MODO_TENSES[m]: e(f"tense {v['tense']} does not belong in pack {m}")
+        sents = [c['anchor']] + c['alts']
+        for st in sents:
+            if norm(marked(st['es'])) != norm(c['mc']['de_es']['correct']): e(f"gap differs from the answer: {st['es']}")
+            if m == 'wechsel' and not st.get('sig'): e(f'no G: signal for {st["es"]}')
+            if st.get('sig') and len(st['sig']) > 44: e(f"signal too long: {st['sig']}")
+        if m == 'wechsel':
+            # the Indikativ Präsens of the same verb + person must be one of the traps
+            pres = ctable(v['inf'], 'Presente'); i = person_row(v['person'], 'Presente')
+            want = pres[i][1].split()[-1]
+            opts = [c['mc']['de_es'][k] for k in ('near', 'wrong', 'wrong2')]
+            if norm(want) not in {norm(o) for o in opts}: e(f'Im Wechsel needs the indicativo presente {want!r} among the options {opts}')
+    return errs
+
+def parse_signal(path):
+    cards, cur = [], None
+    for raw in path.read_text(encoding='utf-8').split('\n'):
+        l = raw.strip()
+        if not l or l.startswith('#'): continue
+        if l.startswith('@@'):
+            cur = {'id': l[2:].strip(), 'items': []}; cards.append(cur)
+        elif l[:1] in '+-' and cur is not None:
+            f = [x.strip() for x in l[1:].split('|')]
+            if len(f) != 4: raise ValueError(f'modo-signal.txt: needs + / - inf | sentence | signal | reason: {l!r}')
+            cur['items'].append({'subj': l[0] == '+', 'inf': f[0], 'es': f[1], 'trigger': f[2], 'why': f[3]})
+        else:
+            raise ValueError(f'modo-signal.txt: stray line {l!r}')
+    return cards
+
+def build_signal(raw):
+    from conj_tables import table as ctable
+    errs, out, seen = [], [], set()
+    for i, c in enumerate(raw):
+        pre = f"signal card {c['id']}"
+        cid = 'g-' + slug(c['id'])
+        if cid in seen: errs.append(f'{pre}: duplicate id')
+        seen.add(cid)
+        it = c['items']
+        if len(it) != 4: errs.append(f'{pre}: needs exactly 4 sentences, has {len(it)}')
+        n = sum(1 for x in it if x['subj'])
+        if not 1 <= n <= 3: errs.append(f'{pre}: 1-3 sentences must need the Subjuntivo, has {n}')
+        for x in it:
+            es = x['es']
+            if es.count('[[') != 1 or es.count(']]') != 1: errs.append(f'{pre}: exactly one [[gap]] needed: {es}'); continue
+            if VOS.search(es) or re.search(r'\bvosotros\b', es, re.I): errs.append(f'{pre}: vos / vosotros in {es}')
+            if len(x['why']) > 34: errs.append(f"{pre}: reason longer than 34: {x['why']}")
+            trig = re.sub(r'\s*\(.*?\)|\s*\+.*$|[¿?]', '', x['trigger']).strip().lower()
+            if trig and trig not in ('kein signal', 'que', 'que …') and trig.split('…')[0].strip() not in plainlow(es):
+                errs.append(f"{pre}: signal {x['trigger']!r} not found in {es!r}")
+            form = norm(marked(es))
+            try:
+                sj = {norm(r[1].split()[-1]) for r in ctable(x['inf'], 'Subjuntivo')}
+                ind = set()
+                for t in ('Presente', 'Indefinido', 'Imperfecto', 'Futuro'):
+                    ind |= {norm(r[1].split()[-1]) for r in ctable(x['inf'], t)}
+            except Exception as ex:
+                errs.append(f"{pre}: cannot conjugate {x['inf']}: {ex}"); continue
+            infin = norm(re.sub(r'se$', '', x['inf'])) if x['inf'].endswith('se') else norm(x['inf'])
+            if x['subj'] and form not in sj: errs.append(f"{pre}: {form!r} is not a Subjuntivo form of {x['inf']}")
+            if not x['subj'] and (form in sj and form not in ind): errs.append(f"{pre}: {form!r} is a Subjuntivo form but marked '-'")
+            if not x['subj'] and form not in ind and form != infin: errs.append(f"{pre}: {form!r} is not an indicative form / infinitive of {x['inf']}")
+        out.append({'id': cid, 'deck': 'signal', 'term': 'Subjuntivo oder nicht?', 'meaning': 'Signalwörter für den Subjuntivo',
+                    'type': 'Wendung', 'rank': 3, 'kind': 'signal', 'modo': 'signal', 'ord': i,
+                    'anchor': {'es': it[0]['es'] if it else '', 'de': ''}, 'alts': [], 'note': '',
+                    'mc': {'de_es': None, 'es_de': None},
+                    'sig': {'items': [{'es': x['es'], 'inf': x['inf'], 'subj': x['subj'], 'trigger': x['trigger'], 'why': x['why']} for x in it]}})
+    return errs, out
+
+def plainlow(s):
+    return re.sub(r'\[\[|\]\]', '', s).lower()
+
 def main():
     check_only = '--check' in sys.argv
     allc, index = [], {'app': 'calichino', 'format': 1, 'packs': []}
@@ -430,6 +556,15 @@ def main():
     errs += serrs
     packs['synonyme-01'] = ('synonyme-01', 'synonyme', 'Synonyme finden', 'calichino-v1.12.16', syn_cards)
     allc += syn_cards
+    # v1.12.19: Modo packs (checks) + Signalwörter Subjuntivo (multi-select)
+    errs += check_modos(allc)
+    errs += apply_woertlich(allc)
+    gerrs, sig_cards = build_signal(parse_signal(SRC / 'modo-signal.txt'))
+    errs += gerrs
+    packs['modo-signal'] = ('modo-signal', 'signal', 'Signalwörter Subjuntivo', 'calichino-v1.12.19', sig_cards)
+    allc += sig_cards
+    from collections import Counter as _C
+    print('signal cards', len(sig_cards), '· Subjuntivo per card', sorted(_C(sum(1 for x in c['sig']['items'] if x['subj']) for c in sig_cards).items()))
     n_sib = sum(1 for c in allc if c.get('sib'))
     print(f'synonym groups {len(sgroups)} · sibling notes {n_sib} · synonym cards {len(syn_cards)}')
     # duplicate terms across packs (article / punctuation / Caliche spelling variants ignored)
@@ -439,7 +574,7 @@ def main():
         return ' '.join(w)
     seen = {}
     for c in allc:
-        if c['kind'] == 'konjugation': continue
+        if c['kind'] in ('konjugation', 'signal'): continue
         k = tkey(c['term'])
         if k in seen and c['id'] not in DUP_OK: errs.append(f"{c['id']}: same term as {seen[k]} ({c['term']!r})")
         seen.setdefault(k, c['id'])

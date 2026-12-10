@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.12.18';
+const APP_VERSION = '1.12.19';
 const STORE_KEY = 'calichino.state.v1';
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
@@ -187,7 +187,10 @@ function isRetired(id, side) { const p = prog(id, side); return !!(p && p.x); }
 function fullyRetired(id) { return isRetired(id, 'p') && (passiveOnly(byId[id]) || isRetired(id, 'a')); }
 // Konjugation has its own entry and is never part of the new / review / theme sessions
 function activeCards() { const ks = state.settings.kinds; return cards.filter(c => kindOf(c) !== 'konjugation' && ks.includes(kindOf(c))); }
-function konjCards() { return cards.filter(c => kindOf(c) === 'konjugation' && c.mc && c.mc.de_es); }
+// v1.12.19: new forms of the general Konjugation entry come only from the general pack (no `modo`);
+// due reviews include every verb form and Signalwörter card, so no learned card is ever orphaned.
+function konjCards() { return cards.filter(c => kindOf(c) === 'konjugation' && c.mc && c.mc.de_es && !c.modo); }
+function konjAllCards() { return cards.filter(c => (kindOf(c) === 'konjugation' && c.mc && c.mc.de_es) || kindOf(c) === 'signal'); }
 function unitKey(u) { return u.id + ':' + u.side; }
 
 // ---------- speech ----------
@@ -241,7 +244,7 @@ function activeReady(id) {
 }
 function newUnits(allDecks) {
   const list = [];
-  (allDecks ? cards.filter(c => kindOf(c) !== 'konjugation' && kindOf(c) !== 'synonym') : activeCards()).forEach(c => {
+  (allDecks ? cards.filter(c => kindOf(c) !== 'konjugation' && kindOf(c) !== 'synonym' && kindOf(c) !== 'signal') : activeCards()).forEach(c => {
     if (isNew(c.id, 'p')) list.push({ id: c.id, side: 'p', c });
     if (!passiveOnly(c) && isNew(c.id, 'a') && activeReady(c.id)) list.push({ id: c.id, side: 'a', c });
   });
@@ -295,6 +298,8 @@ function renderHome() {
   $('konjSub').textContent = kd ? kd + ' fällig' : kn ? kn + ' neue Formen' : 'alles gelernt ✓';
   $('konjBtn').textContent = kd ? 'Wiederholen' : 'Üben';
   $('konjBtn').hidden = !kd && !kn;
+  const md = MODOS.reduce((a, x) => a + modoDue(x.id).length, 0);
+  $('modosSub').textContent = md ? md + ' fällig' : '';
   // deck chips (Konjugation is separate, see its own block)
   const chips = $('deckChips'); chips.innerHTML = '';
   Object.keys(DECKS).filter(k => k !== 'konjugation').forEach(k => {
@@ -631,6 +636,7 @@ function typeLabel(c) {
   if (k === 'konjugation') return 'Konjugation';
   if (k === 'literatur') return 'Literatur';
   if (k === 'synonym') return 'Synonyme';
+  if (k === 'signal') return 'Signalwörter';
   if (k === 'wendung') return 'Wendung';
   return 'Wort';
 }
@@ -930,7 +936,7 @@ function startReviewSession() {
 // 3) "Konjugation": separate. Due verb forms first (grouped by verb); if none are due, a round of new forms.
 function konjDue() {
   const t = today();
-  return konjCards().filter(c => { const p = prog(c.id, 'a'); return p && p.s && !p.x && p.d <= t; }).map(c => ({ id: c.id, side: 'a' }));
+  return konjAllCards().filter(c => { const p = prog(c.id, 'a'); return p && p.s && !p.x && p.d <= t; }).map(c => ({ id: c.id, side: 'a' }));
 }
 function konjNew() {
   return konjCards().filter(c => isNew(c.id, 'a')).sort((a, b) => (a.rank || 3) - (b.rank || 3)).map(c => ({ id: c.id, side: 'a' }));
@@ -958,11 +964,12 @@ function dedupeQueue(queue) {
   });
   return out;
 }
-function beginSession(queue, type) {
+function beginSession(queue, type, extra) {
   // freeze the queue at session start (no later pull-in) and drop duplicate id+side entries
   const frozen = dedupeQueue(queue);
   session = { type, sid: newSid(), t0: Date.now(), loggedEnd: false, revealed: {}, queue: frozen, pos: 0, total: frozen.length, shows: {}, repeats: {}, doneOk: {}, log: [], look: null, currentAnswer: null, stats: { right: 0, wrong: 0, near: 0, retired: 0, sure: 0 } };
-  logEvent('session_start', { mode: type, theme: sessionTheme(type, frozen), queue: frozen.length, mix: mixOf(frozen) });
+  if (extra) Object.assign(session, extra);   // v1.12.19: { modo } for the Modo packs
+  logEvent('session_start', Object.assign({ mode: type, theme: sessionTheme(type, frozen), queue: frozen.length, mix: mixOf(frozen) }, session.modo ? { modo: session.modo } : {}));
   show('session'); next();
 }
 // ---------- theme of the day + streak ----------
@@ -1008,7 +1015,7 @@ function sessionModeLabel(type, item) {
 }
 function sessionThemeTitle(item) {
   if (!session) return '';
-  if (session.type === 'konj') return 'Konjugation';
+  if (session.type === 'konj') return session.modo && modoInfo(session.modo) ? modoInfo(session.modo).title : 'Konjugation';
   if (session.type === 'place' || session.placement) return 'Einstufen';
   const card = item && byId[item.id];
   const themesOf = (card && card.themes) || [];
@@ -1054,6 +1061,8 @@ function next() {
   if (k === 'konjugation') return renderMC(card, item, 'de_es', stage, konjSentence(card, p, item));
   // v1.12.16: "Synonyme finden" – tap every Spanish expression that fits the German one
   if (k === 'synonym') return renderSyn(card, item, stage);
+  // v1.12.19: "Signalwörter Subjuntivo" – tap every sentence that needs the Subjuntivo
+  if (k === 'signal') return renderSignal(card, item, stage);
   // Wendungen, Abrufen side, Neu + Festigen reviews: build the Spanish sentence from tiles
   if (k === 'wendung' && item.side === 'a' && item.kind !== 'new' && stage <= 4 && !acceptOf(card, dir).length) return renderBuilder(card, item, stage);
   if (stage <= 2) renderMC(card, item, dir, stage);
@@ -1115,8 +1124,8 @@ function renderReview(entry, isLive) {
   curCard = card;
   const sent = entry.sent, dir = entry.dir, stage = entry.stage, isNew = entry.isNew;
   const area = $('cardArea');
-  const isSyn = entry.mode === 'syn';
-  const hero = isSyn ? `<div class="sentence">${hl('[[' + card.syn.prompt + ']]')}</div>` : dir === 'es_de'
+  const isSyn = entry.mode === 'syn', isSig = entry.mode === 'sig';
+  const hero = isSig ? `<div class="sig-q">Welche Sätze brauchen den Subjuntivo?</div>` : isSyn ? `<div class="sentence">${hl('[[' + card.syn.prompt + ']]')}</div>` : dir === 'es_de'
     ? esHTML(sent.es)
     : `<div class="sentence">${hl(sent.de)}</div>` + esHTML(sent.es, 'sec filled');
   let mid = '';
@@ -1126,7 +1135,7 @@ function renderReview(entry, isLive) {
       : `<div class="build-line ${entry.verdict === 'correct' ? 'good' : 'bad'}">${esc(entry.pick || '')}</div>`;
   }
   let optsHtml = '';
-  if (entry.mode !== 'flip') {
+  if (entry.mode !== 'flip' && !isSig) {
     const keep = [];
     if (entry.mode !== 'builder' && entry.verdict !== 'correct' && entry.pick && entry.pick !== entry.correctText) {
       keep.push(`<button class="opt wrong" disabled>${esc(entry.pick)}</button>`);
@@ -1139,11 +1148,11 @@ function renderReview(entry, isLive) {
     });
     if (keep.length) optsHtml = `<div class="opts kept ${keep.length === 1 ? 'one' : keep.length === 3 ? 'three' : 'two'}">${keep.join('')}</div>`;
   }
-  const ansInner = isSyn ? entry.synHTML : (dir === 'es_de' ? `<div class="sentence tr">${hl(sent.de)}</div>` : '') +
+  const ansInner = isSig ? entry.sigHTML : isSyn ? entry.synHTML : (dir === 'es_de' ? `<div class="sentence tr">${hl(sent.de)}</div>` : '') +
     (entry.mode === 'builder' ? builderAnswerHTML(null, sent, entry.judge) : '') +
     explainHTML(card, sent);
-  area.innerHTML = `<div class="card ${entry.mode === 'builder' ? 'build' : isSyn ? 'syn' : 'mc'} review">${topHTML(stage, isNew)}${VERDICT_SLOT}
-    <div class="hero">${hero}</div>${mid}
+  area.innerHTML = `<div class="card ${entry.mode === 'builder' ? 'build' : isSig ? 'sig' : isSyn ? 'syn' : 'mc'} review">${topHTML(stage, isNew)}${VERDICT_SLOT}
+    <div class="hero${isSig ? ' small' : ''}">${hero}</div>${mid}
     <div class="answer">${ansInner}</div></div>
     ${optsHtml}
     <div class="actions"><button class="act-next">Weiter</button></div>`;
@@ -1249,9 +1258,11 @@ const TENSE_WHY = {
   Condicional: 'Condicional: hypothetisch, höflich oder eine Folgewirkung.',
   Subjuntivo: 'Subjuntivo: Wunsch, Zweifel, Bewertung oder noch nicht Eingetretenes.',
   Imperativo: 'Imperativo: Aufforderung oder Bitte.',
+  'Imperativo negativo': 'Imperativo verneint: no + Subjuntivo.',
   Perfecto: 'Perfecto (he …): Vergangenheit mit Bezug zur Gegenwart.',
   Pluscuamperfecto: 'Pluscuamperfecto (había …): Vorvergangenheit.'
 };
+const FORM_NAME = { Subjuntivo: 'Subjuntivo', Imperativo: 'Imperativo', 'Imperativo negativo': 'Imperativo verneint (no + Subjuntivo)', Condicional: 'Condicional' };
 // v1.12.16: one short line naming the most common sibling expression (tools/src/synonyme.txt)
 function sibHTML(card) {
   const sb = card && card.sib;
@@ -1262,6 +1273,8 @@ function explainHTML(card, sent) {
   let h = same ? '' : `<div class="term-line"><b>${esc(card.term)}</b> = ${esc(card.meaning)}</div>`;
   if (card.verb) {
     h += `<div class="verbtag">${esc(card.verb.inf)} · ${esc(card.verb.tense)} · ${esc(card.verb.person)}</div>`;
+    // v1.12.19 (Im Wechsel): name the form and the signal in this sentence that points to it
+    if (sent && sent.sig) h += `<div class="signal"><span class="sg-l">Signal</span> <b>${esc(sent.sig.split(' · ')[0])}</b>${sent.sig.includes(' · ') ? ' · ' + esc(sent.sig.split(' · ').slice(1).join(' · ')) : ''} → <b class="sg-f">${esc(FORM_NAME[card.verb.tense] || card.verb.tense)}</b></div>`;
     const why = TENSE_WHY[card.verb.tense];
     // v1.12.14: with a conjugation table the tense explanation becomes the table's caption
     if (why && !card.verb.table) h += `<div class="note">${esc(why)}</div>`;
@@ -1271,6 +1284,7 @@ function explainHTML(card, sent) {
   if (card.caliche) h += `<div class="tone cal-note">🫓 Caliche – typisch salvadorianisch</div>`;
   if (card.note) h += `<div class="note">${esc(card.note)}</div>`;
   h += sibHTML(card);
+  if (card.lit) h += `<div class="lit"><span class="lit-l">wörtlich</span> ${esc(card.lit)}</div>`;   // v1.12.19: Wortart + Grundbedeutung der Teile
   if (card.origin) h += `<div class="origin"><b>💡 Herleitung</b>${esc(card.origin)}</div>`;
   if (card.verb && card.verb.table) h += conjTableHTML(card.verb);
   return h;
@@ -1289,7 +1303,7 @@ function conjTableHTML(verb) {
 // (forms down to 11px). The big sentences are never touched.
 function fitKonjAnswer(root) {
   const ans = root && root.querySelector('.answer');
-  if (!ans || !root.querySelector('.conj-table')) return;
+  if (!ans || !root.querySelector('.conj-table, .lit, .origin')) return;   // v1.12.19: also pages with a wörtlich line or Herleitung
   // step = [note px, table form px, table label px, tight?] – after the font steps a "tight" step also shrinks the
   // spacing of the answer area (padding, margins, table caption) by a few px. The big sentences are never touched.
   const steps = [[14, 13, 10], [13, 12.5, 9.5], [12.5, 12, 9.5], [12, 11.5, 9], [11.5, 11, 9], [11, 11, 9], [11, 11, 9, 1], [11, 11, 9, 2]];
@@ -1514,7 +1528,7 @@ function onMCResult(card, item, correct, kind, rateOpts) {
   const err = kind === 'near' ? 'near' : 'clueless';
   if (correct) session.doneOk[unitKey(item)] = 1;
   if (item.kind === 'new') {
-    introduce(card.id, item.side, kindOf(card) === 'konjugation');
+    introduce(card.id, item.side, kindOf(card) === 'konjugation' || kindOf(card) === 'signal');
     const p = prog(card.id, item.side);
     if (!correct) { p.l = (p.l || 0) + 1; if (err === 'near') p.nm = (p.nm || 0) + 1; else p.cl = (p.cl || 0) + 1; saveState(); }
     if (!correct) requeue(item, 0, 'practice');
@@ -2038,11 +2052,188 @@ function importProgress(file) {
   r.readAsText(file);
 }
 
+// ---------- v1.12.19: Modi – Subjuntivo, Signalwörter, Imperativo, Condicional, Im Wechsel ----------
+const MODOS = [
+  { id: 'subjuntivo', emoji: '💭', title: 'Subjuntivo', sub: 'Wunsch, Zweifel: que vengas' },
+  { id: 'signal', emoji: '🔎', title: 'Signalwörter Subjuntivo', sub: 'Braucht der Satz Subjuntivo?' },
+  { id: 'imperativo', emoji: '👉', title: 'Imperativo', sub: 'Befehl: ¡ven! – ¡no vengas!' },
+  { id: 'condicional', emoji: '🌤️', title: 'Condicional', sub: 'würde, hätte: vendría' },
+  { id: 'wechsel', emoji: '🔀', title: 'Im Wechsel', sub: 'Alle drei gemischt' }
+];
+const MODO_SINGLE = ['subjuntivo', 'imperativo', 'condicional'];
+function modoInfo(m) { return MODOS.find(x => x.id === m) || null; }
+function modoCards(m) {
+  return cards.filter(c => c.modo === m && (kindOf(c) === 'signal' || (c.mc && c.mc.de_es))).sort((a, b) => (a.ord || 0) - (b.ord || 0));
+}
+function modoDue(m) {
+  const t = today();
+  return modoCards(m).filter(c => { const p = prog(c.id, 'a'); return p && p.s && !p.x && p.d <= t; }).map(c => ({ id: c.id, side: 'a' }));
+}
+function modoNew(m) { return modoCards(m).filter(c => isNew(c.id, 'a')).map(c => ({ id: c.id, side: 'a' })); }
+// "Im Wechsel" is recommended once nothing is new any more in the three single packs (it is never locked)
+function wechselReady() { return MODO_SINGLE.every(m => !modoNew(m).length); }
+function introSeen(m) { return !!(state.meta.introSeen && state.meta.introSeen[m]); }
+function startModoSession(m, skipIntro) {
+  if (!skipIntro && !introSeen(m) && INTRO[m]) { openIntro(m, true); return; }
+  const due = modoDue(m), nu = modoNew(m).slice(0, KONJ_PER_ROUND);
+  if (!due.length && !nu.length) { toast('Alles gelernt ✓'); return; }
+  const q = due.length ? due.map(u => ({ id: u.id, side: 'a', kind: 'review' })) : nu.map(u => ({ id: u.id, side: 'a', kind: 'new' }));
+  beginSession(q, 'konj', { modo: m });
+}
+function modoStatus(m) {
+  const d = modoDue(m).length, n = modoNew(m).length;
+  if (d) return { txt: d + ' fällig', n: d };
+  if (n) return { txt: n + ' neu', n };
+  return { txt: 'alles gelernt ✓', n: 0 };
+}
+function renderModos() {
+  const list = $('modoList');
+  list.innerHTML = '';
+  MODOS.forEach(x => {
+    const st = modoStatus(x.id);
+    const hint = x.id === 'wechsel' && !wechselReady() ? 'Am besten nach den drei Paketen' : st.txt;
+    const row = document.createElement('div');
+    row.className = 'modo-item';
+    row.innerHTML = `<button class="modo-go" data-m="${x.id}"><span class="te">${x.emoji}</span><span class="tt"><b>${esc(x.title)}</b><small>${esc(x.sub)}</small><small class="ms">${esc(hint)}</small></span></button>` +
+      (INTRO[x.id] ? `<button class="modo-info" data-intro="${x.id}" aria-label="Einführung ${esc(x.title)}">Intro</button>` : '');
+    row.querySelector('.modo-go').onclick = () => startModoSession(x.id);
+    const ib = row.querySelector('.modo-info');
+    if (ib) ib.onclick = () => openIntro(x.id, false);
+    list.appendChild(row);
+  });
+}
+// ---------- v1.12.19: Einführung (paged, no scrolling; shown automatically the first time a Modo pack opens) ----------
+const ex = (es, de) => `<div class="ix"><div class="ix-es">${es}</div><div class="ix-de">${de}</div></div>`;
+const INTRO = {
+  subjuntivo: { title: 'Subjuntivo', pages: [
+    { h: 'Wozu ist er da?', b: `<p>Der Subjuntivo ist eine eigene Verbform für alles, was <b>keine einfache Tatsache</b> ist: Wünsche, Gefühle, Zweifel, Zwecke und Dinge, die noch nicht passiert sind.</p><p>Im Deutschen gibt es dafür <b>keine echte Entsprechung</b>. Wir sagen einfach „dass du kommst“. Im Spanischen ändert sich das Verb:</p>` + ex('Sé que <b>vienes</b>.', 'Ich weiß, dass du kommst. (Tatsache)') + ex('Quiero que <b>vengas</b>.', 'Ich will, dass du kommst. (Wunsch)') },
+    { h: 'Typische Auslöser', b: `<ul class="il"><li><b>quiero que</b> · <b>espero que</b></li><li><b>ojalá</b> (hoffentlich)</li><li><b>para que</b> (damit)</li><li><b>cuando</b> + Zukunft</li><li><b>es importante que</b></li><li><b>no creo que</b></li></ul><p class="im">Aber: <b>creo que</b>, <b>sé que</b> und <b>cuando</b> + Gewohnheit nehmen den normalen Indikativ.</p>` },
+    { h: 'So bildest du ihn', b: `<p>Nimm die <b>yo-Form</b> des Präsens, streich das <b>-o</b> und tausch den Vokal:</p><ul class="il"><li>-ar → <b>-e</b>: hablo → <b>hable</b>, hables</li><li>-er/-ir → <b>-a</b>: como → <b>coma</b>, comas</li><li>tengo → <b>tenga</b> · hago → <b>haga</b></li></ul><p class="im">Ganz eigen: ser → <b>sea</b>, ir → <b>vaya</b>, estar → <b>esté</b>, saber → <b>sepa</b>, haber → <b>haya</b>, dar → <b>dé</b>.</p>` },
+    { h: 'Beispiele', b: ex('Mi mamá quiere que yo <b>venga</b> el domingo.', 'Meine Mama will, dass ich am Sonntag komme.') + ex('Ojalá que no <b>llueva</b> en las fiestas.', 'Hoffentlich regnet es beim Fest nicht.') + ex('Avísame cuando <b>llegues</b>, pues.', 'Sag Bescheid, wenn du ankommst.') }
+  ] },
+  signal: { title: 'Signalwörter', pages: [
+    { h: 'Diese Wörter rufen den Subjuntivo', b: `<ul class="il sg"><li><i>Wunsch</i> quiero que, espero que, te pido que</li><li><i>Gefühl</i> me alegra que, me da miedo que</li><li><i>Zweifel, Verneinung</i> no creo que, dudo que, es posible que</li><li><i>Zweck</i> para que, sin que</li><li><i>Zukunft</i> cuando, hasta que, antes de que</li><li><i>immer</i> ojalá</li></ul><p class="im">Kein Subjuntivo: creo que, sé que, es verdad que, cuando + Gewohnheit.</p>` },
+    { h: 'So geht die Karte', b: `<p>Du siehst <b>vier Sätze</b>. Das Verb steht in Klammern, z. B. <span class="sig-gap">llegar</span>.</p><p>Tippe <b>jeden Satz</b> an, der den Subjuntivo braucht. Mal ist es einer, meist zwei, manchmal drei.</p><p>Danach siehst du bei jedem Satz das Signalwort und einen kurzen Grund.</p>` }
+  ] },
+  imperativo: { title: 'Imperativo', pages: [
+    { h: 'Wozu ist er da?', b: `<p>Der Imperativ ist die <b>Befehls- und Bitteform</b>, wie im Deutschen „Komm!“, „Kommen Sie!“, „Kommt!“.</p><p>Im Alltag brauchst du drei Personen:</p><ul class="il"><li><b>tú</b> (du): ¡ven!</li><li><b>usted</b> (Sie): ¡venga!</li><li><b>ustedes</b> (ihr / Sie, mehrere): ¡vengan!</li></ul><p class="im">Mit <b>por favor</b> klingt jede Form freundlich.</p>` },
+    { h: 'Bejaht', b: `<ul class="il"><li><b>tú</b> = er/sie-Form des Präsens: habla, come, escribe</li><li>Kurz und eigen: <b>ten, ven, pon, sal, haz, di, ve, sé</b></li><li><b>usted / ustedes</b> = Subjuntivo-Form: hable / hablen, venga / vengan</li></ul><p class="im">Pronomen hängen hinten dran: <b>dime</b>, <b>tráelo</b>, <b>siéntese</b>.</p>` },
+    { h: 'Verneint', b: `<p>Verneint nimmst du <b>immer den Subjuntivo</b>:</p><ul class="il"><li>¡ven! → ¡no <b>vengas</b>!</li><li>¡come! → ¡no <b>comas</b>!</li><li>¡vete! → ¡no te <b>vayas</b>!</li></ul><p class="im">Pronomen stehen dann vorn: dímelo → no me lo <b>digas</b>.</p>` },
+    { h: 'Beispiele', b: ex('¡<b>Pase</b> adelante, está en su casa!', 'Kommen Sie herein, fühlen Sie sich wie zu Hause!') + ex('Mija, <b>ven</b> a comer, que se enfría.', 'Kleine, komm essen, sonst wird es kalt.') + ex('No te <b>preocupes</b>, yo te llevo.', 'Mach dir keine Sorgen, ich bringe dich hin.') }
+  ] },
+  condicional: { title: 'Condicional', pages: [
+    { h: 'Wozu ist er da?', b: `<p>Der Condicional ist der deutsche <b>Konjunktiv II</b>: würde, hätte, wäre, könnte.</p><ul class="il"><li><b>Gedachtes</b>: Si tuviera tiempo, <b>iría</b>.</li><li><b>Höfliche Bitte</b>: ¿<b>Podría</b> ayudarme?</li><li><b>Rat</b>: <b>Deberías</b> descansar.</li></ul>` },
+    { h: 'So bildest du ihn', b: `<p>Ganzer <b>Infinitiv + -ía</b>:</p><ul class="il"><li>hablar → hablar<b>ía</b>, hablar<b>ías</b></li><li>comer → comer<b>ía</b> · vivir → vivir<b>ía</b></li></ul><p class="im">Eigene Stämme: <b>tendr-</b> (tener), <b>har-</b> (hacer), <b>dir-</b> (decir), <b>podr-</b>, <b>saldr-</b>, <b>pondr-</b>, <b>vendr-</b>, <b>querr-</b>, <b>sabr-</b>, <b>habr-</b>.</p>` },
+    { h: 'Nicht verwechseln', b: `<ul class="il"><li><b>tendría</b> = hätte (Condicional)</li><li>tendré = werde haben (Futuro)</li><li>tenía = hatte (Imperfecto)</li></ul><p>Merke: Condicional hat <b>r + ía</b>. Das Futuro hat kein <b>í</b>, das Imperfecto kein <b>r</b>.</p>` },
+    { h: 'Beispiele', b: ex('Si tuviera más tiempo, <b>aprendería</b> a bailar cumbia.', 'Wenn ich mehr Zeit hätte, würde ich Cumbia tanzen lernen.') + ex('Disculpe, ¿me <b>podría</b> decir dónde para el bus?', 'Entschuldigung, könnten Sie mir sagen, wo der Bus hält?') + ex('Yo que tú, no <b>saldría</b> con este aguacero.', 'An deiner Stelle würde ich bei dem Platzregen nicht rausgehen.') }
+  ] },
+  wechsel: { title: 'Im Wechsel', pages: [
+    { h: 'Welche Form passt?', b: `<ul class="il wl"><li><i>Subjuntivo</i> Wunsch, Gefühl, Zweifel + que, ojalá, para que, cuando + Zukunft: que <b>vengas</b></li><li><i>Imperativo</i> direkte Aufforderung, oft mit ¡…!: ¡<b>ven</b>! – verneint: ¡no <b>vengas</b>!</li><li><i>Condicional</i> nur gedacht oder höflich, oft mit si + tuviera: <b>vendrías</b></li><li><i>Indikativ</i> einfache Tatsache: <b>vienes</b></li></ul><p class="im">Achte auf das Signal im Satz.</p>` }
+  ] }
+};
+let introRun = null;
+function openIntro(m, thenStart) {
+  if (!INTRO[m]) return;
+  introRun = { m, i: 0, thenStart: !!thenStart };
+  logEvent('intro_open', { modo: m, auto: !!thenStart });
+  show('intro'); renderIntro();
+}
+function renderIntro() {
+  const r = introRun, it = INTRO[r.m], pg = it.pages[r.i], last = r.i === it.pages.length - 1;
+  $('introTitle').textContent = 'Einführung · ' + it.title;
+  $('introPage').innerHTML = `<h3>${esc(pg.h)}</h3><div class="ib">${pg.b}</div>`;
+  $('introDots').innerHTML = it.pages.map((_, i) => `<i class="${i === r.i ? 'on' : ''}"></i>`).join('');
+  $('introPrev').disabled = r.i === 0;
+  $('introNext').textContent = last ? (r.thenStart ? 'Los geht’s' : 'Fertig') : 'Weiter';
+}
+function closeIntro(done) {
+  const r = introRun; if (!r) return;
+  state.meta.introSeen = state.meta.introSeen || {};
+  state.meta.introSeen[r.m] = today(); saveState();
+  logEvent('intro_close', { modo: r.m, page: r.i + 1, of: INTRO[r.m].pages.length, done: !!done });
+  introRun = null;
+  if (done && r.thenStart) { startModoSession(r.m, true); return; }
+  renderModos(); show('modos');
+}
+function introStep(d) {
+  const r = introRun; if (!r) return;
+  const n = INTRO[r.m].pages.length;
+  if (r.i + d >= n) return closeIntro(true);
+  r.i = Math.max(0, r.i + d); renderIntro();
+}
+
+// --- Signalwörter Subjuntivo (v1.12.19): 4 sentences, tap every one that needs the Subjuntivo ---
+function sigJudge(items, picked) {
+  const wrong = items.map((x, i) => i).filter(i => !!items[i].subj !== picked.has(i));
+  return { kind: wrong.length === 0 ? 'correct' : wrong.length === 1 ? 'almost' : 'wrong', wrong };
+}
+function sigGapHTML(x) { return esc(x.es).replace(/\[\[(.+?)\]\]/, `<span class="sig-gap">${esc(x.inf)}</span>`); }
+function sigAnswerHTML(card, order, picked) {
+  const items = card.sig.items;
+  return `<div class="sig-res">` + order.map(i => {
+    const x = items[i], right = !!x.subj === picked.has(i);
+    return `<div class="sig-row ${right ? 'ok' : 'bad'}"><div class="sig-s">${hl(x.es)}</div>` +
+      `<div class="sig-why"><b>${esc(x.trigger)}</b> → <span class="${x.subj ? 'sj' : 'ind'}">${x.subj ? 'Subjuntivo' : 'kein Subjuntivo'}</span> · ${esc(x.why)}</div></div>`;
+  }).join('') + `</div>`;
+}
+function renderSignal(card, item, stage) {
+  curCard = card;
+  const isNew = item.kind === 'new', items = card.sig.items, area = $('cardArea');
+  const order = shuffle(items.map((_, i) => i));
+  const sent = { es: plain(items[order[0]].es), de: '' };
+  area.innerHTML = `<div class="card sig">${topHTML(stage, isNew)}${VERDICT_SLOT}
+    <div class="hero"><div class="sig-q">Welche Sätze brauchen den Subjuntivo?</div><div class="syn-hint">Tippe alle an, die ihn brauchen.</div></div>
+    <div class="sig-opts">${order.map(i => `<button class="sig-item" data-i="${i}" aria-pressed="false">${sigGapHTML(items[i])}</button>`).join('')}</div>
+    <div class="answer" hidden></div></div>
+    <div class="actions"><button class="act-check" disabled>Prüfen</button></div>`;
+  const root = area.querySelector('.card');
+  bindCard(root, card, sent);
+  const picked = new Set();
+  const check = area.querySelector('.act-check'), grid = area.querySelector('.sig-opts');
+  let done = false, toggles = 0;
+  grid.onclick = ev => {
+    const b = ev.target.closest('.sig-item'); if (done || !b) return;
+    const i = +b.dataset.i; toggles++;
+    if (picked.has(i)) picked.delete(i); else picked.add(i);
+    b.classList.toggle('on', picked.has(i)); b.setAttribute('aria-pressed', picked.has(i) ? 'true' : 'false');
+    check.disabled = !picked.size;
+  };
+  check.onclick = () => {
+    if (done) return; done = true;
+    const J = sigJudge(items, picked);
+    const correct = J.kind === 'correct', almost = J.kind === 'almost', ok = correct || almost;
+    onMCResult(card, item, ok, ok ? 'correct' : 'wrong', almost ? { factor: 0.5, why: 'almost' } : null);
+    const verdict = correct ? 'correct' : almost ? 'almost' : 'wrong';
+    const html = sigAnswerHTML(card, order, picked);
+    const pickTxt = order.filter(i => picked.has(i)).map(i => plain(items[i].es)).join(' | ');
+    const rightTxt = items.filter(x => x.subj).map(x => plain(x.es)).join(' | ');
+    noteAnswer({ item, pos: session.pos, dir: 'de_es', stage, isNew, sent, mode: 'sig', verdict, pick: pickTxt, correctText: rightTxt, sigHTML: html });
+    logEvent('answer', {
+      id: card.id, dir: 'DE→ES', cardType: 'Signalwörter',
+      stage: isNew ? 'Neu' : (STAGE_NAMES[stageOf(stage)] || 'Neu'),
+      theme: 'Signalwörter Subjuntivo', kind: item.kind || '',
+      chosen: pickTxt, correct: rightTxt, ok, near: almost, verdict,
+      wrongItems: J.wrong.length, ms: answerMs(), order: order.map(i => items[i].trigger), mode: 'sig', toggles
+    });
+    root.querySelector('.verdict').innerHTML = verdictHTML(verdict);
+    grid.remove();
+    root.querySelector('.hero').classList.add('small');
+    const ans = root.querySelector('.answer');
+    ans.innerHTML = html; ans.hidden = false;
+    check.textContent = 'Weiter'; check.className = 'act-next'; check.disabled = false;
+    check.onclick = advance;
+  };
+}
+
 // ---------- wiring ----------
 function wire() {
   $('startBtn').onclick = startNewSession;
   $('reviewBtn').onclick = startReviewSession;
   $('konjBtn').onclick = startKonjSession;
+  $('modosBtn').onclick = () => { renderModos(); show('modos'); };
+  $('introClose').onclick = () => closeIntro(false);
+  $('introPrev').onclick = () => introStep(-1);
+  $('introNext').onclick = () => introStep(1);
   $('doneReview').onclick = startReviewSession;
   $('placeBtn').onclick = startPlacement;
   $('themeBtn').onclick = () => { renderThemeList(themeOfDay()); show('themes'); };
@@ -2096,5 +2287,6 @@ window.__calichino = { get state() { return state; }, get cards() { return cards
   startKonjSession, beginSession, reviewQueue, konjDue, konjNew, stageOf, setStage, builderTiles, builderParts, builderMatches, builderSentence, builderSentences, builderJudge, builderAccepted, tokDist, withTarget, builderLevel, NEAR_MIN_TILES, synJudge, synTiles, spellingVariants, INTERVAL, STEPS, dedupeQueue, goBack, goForward, isGenuineNear,
   upload: { run: maybeUploadLog, allowed: uploadAllowed, chunks: uploadChunks, entries: uploadEntries, body: uploadBody, deviceId: uploadDeviceId, state: _upload, url: UPLOAD_URL, appVersion: () => APP_VERSION, get mode() { return _logMode; } },
   log: { event: logEvent, all: logAll, clear: logClearAll, exportPayload: exportLogPayload, localISO, ready: () => _logReady.then(logWaitIdle) },
+  MODOS, INTRO, modoCards, modoDue, modoNew, startModoSession, openIntro, sigJudge, wechselReady, konjAllCards, renderModos,
   uncover: () => { const a = $("cardArea"); if (a && a._uncover) a._uncover(); } };
 })();

@@ -1,0 +1,1598 @@
+{
+ "pack": "modo-signal",
+ "deck": "signal",
+ "title": "Signalwörter Subjuntivo",
+ "source": "calichino-v1.12.19",
+ "cards": [
+  {
+   "id": "g-creer-esperar",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 0,
+   "anchor": {
+    "es": "No creo que [[llueva]] hoy.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "No creo que [[llueva]] hoy.",
+      "inf": "llover",
+      "subj": true,
+      "trigger": "no creo que",
+      "why": "Zweifel"
+     },
+     {
+      "es": "Creo que [[llueve]] en la tarde.",
+      "inf": "llover",
+      "subj": false,
+      "trigger": "creo que",
+      "why": "Meinung, bejaht"
+     },
+     {
+      "es": "Sé que mi hermana [[llega]] mañana.",
+      "inf": "llegar",
+      "subj": false,
+      "trigger": "sé que",
+      "why": "Wissen, Tatsache"
+     },
+     {
+      "es": "Espero que mi hermana [[llegue]] mañana.",
+      "inf": "llegar",
+      "subj": true,
+      "trigger": "espero que",
+      "why": "Hoffnung"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-ojala-saber",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 1,
+   "anchor": {
+    "es": "Ojalá que no [[haga]] tanto calor mañana.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Ojalá que no [[haga]] tanto calor mañana.",
+      "inf": "hacer",
+      "subj": true,
+      "trigger": "ojalá",
+      "why": "Wunsch"
+     },
+     {
+      "es": "Sé que [[tienes]] razón, pero estoy cansada.",
+      "inf": "tener",
+      "subj": false,
+      "trigger": "sé que",
+      "why": "Wissen, Tatsache"
+     },
+     {
+      "es": "Dicen que el bus [[viene]] lleno.",
+      "inf": "venir",
+      "subj": false,
+      "trigger": "dicen que",
+      "why": "Bericht"
+     },
+     {
+      "es": "Quiero que mi primo [[venga]] a la fiesta.",
+      "inf": "venir",
+      "subj": true,
+      "trigger": "quiero que",
+      "why": "Wunsch an jemand anderen"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-verdad-posible",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 2,
+   "anchor": {
+    "es": "Es verdad que la tienda [[es]] cara.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Es verdad que la tienda [[es]] cara.",
+      "inf": "ser",
+      "subj": false,
+      "trigger": "es verdad que",
+      "why": "Tatsache"
+     },
+     {
+      "es": "Es posible que la tienda [[sea]] cara.",
+      "inf": "ser",
+      "subj": true,
+      "trigger": "es posible que",
+      "why": "Möglichkeit"
+     },
+     {
+      "es": "Es obvio que el niño [[está]] cansado.",
+      "inf": "estar",
+      "subj": false,
+      "trigger": "es obvio que",
+      "why": "Tatsache"
+     },
+     {
+      "es": "Es raro que el niño [[esté]] tan callado.",
+      "inf": "estar",
+      "subj": true,
+      "trigger": "es raro que",
+      "why": "Bewertung"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-cuando-antes",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 3,
+   "anchor": {
+    "es": "Cuando [[llego]] a casa, siempre tomo café.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Cuando [[llego]] a casa, siempre tomo café.",
+      "inf": "llegar",
+      "subj": false,
+      "trigger": "cuando + Gewohnheit",
+      "why": "Gewohnheit → Indikativ"
+     },
+     {
+      "es": "Cuando [[llegues]] a casa, llámame.",
+      "inf": "llegar",
+      "subj": true,
+      "trigger": "cuando + Zukunft",
+      "why": "noch nicht passiert"
+     },
+     {
+      "es": "Cuando mi mamá [[llama]], siempre habla una hora.",
+      "inf": "llamar",
+      "subj": false,
+      "trigger": "cuando + Gewohnheit",
+      "why": "Gewohnheit → Indikativ"
+     },
+     {
+      "es": "Cuando te [[veo]], me alegro.",
+      "inf": "ver",
+      "subj": false,
+      "trigger": "cuando + Gewohnheit",
+      "why": "immer so → Indikativ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-aunque-1",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 4,
+   "anchor": {
+    "es": "Aunque [[llueve]] ahorita, vamos a salir.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Aunque [[llueve]] ahorita, vamos a salir.",
+      "inf": "llover",
+      "subj": false,
+      "trigger": "aunque + Tatsache",
+      "why": "es regnet wirklich"
+     },
+     {
+      "es": "Aunque [[llueva]] mañana, vamos a salir.",
+      "inf": "llover",
+      "subj": true,
+      "trigger": "aunque + Annahme",
+      "why": "vielleicht, ungewiss"
+     },
+     {
+      "es": "No sé el precio, pero aunque [[cueste]] mucho, lo compro.",
+      "inf": "costar",
+      "subj": true,
+      "trigger": "aunque + Annahme",
+      "why": "Preis noch unklar"
+     },
+     {
+      "es": "Ya vi el precio: aunque [[cuesta]] mucho, lo compro.",
+      "inf": "costar",
+      "subj": false,
+      "trigger": "aunque + Tatsache",
+      "why": "Preis ist bekannt"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-para-porque",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 5,
+   "anchor": {
+    "es": "Te lo explico para que lo [[entiendas]].",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Te lo explico para que lo [[entiendas]].",
+      "inf": "entender",
+      "subj": true,
+      "trigger": "para que",
+      "why": "Zweck"
+     },
+     {
+      "es": "Te lo explico porque no lo [[entiendes]].",
+      "inf": "entender",
+      "subj": false,
+      "trigger": "porque",
+      "why": "Grund, Tatsache"
+     },
+     {
+      "es": "Hablo despacio para que todos [[puedan]] seguirme.",
+      "inf": "poder",
+      "subj": true,
+      "trigger": "para que",
+      "why": "Zweck"
+     },
+     {
+      "es": "Hablo despacio porque así todos [[pueden]] seguirme.",
+      "inf": "poder",
+      "subj": false,
+      "trigger": "porque",
+      "why": "Grund, Tatsache"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-emociones-1",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 6,
+   "anchor": {
+    "es": "Me alegra que [[vengas]] el sábado.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Me alegra que [[vengas]] el sábado.",
+      "inf": "venir",
+      "subj": true,
+      "trigger": "me alegra que",
+      "why": "Gefühl"
+     },
+     {
+      "es": "Me da miedo que [[vayas]] sola de noche.",
+      "inf": "ir",
+      "subj": true,
+      "trigger": "me da miedo que",
+      "why": "Gefühl"
+     },
+     {
+      "es": "Veo que [[vienes]] cansada.",
+      "inf": "venir",
+      "subj": false,
+      "trigger": "veo que",
+      "why": "Wahrnehmung"
+     },
+     {
+      "es": "Me dijo que [[va]] al mercado.",
+      "inf": "ir",
+      "subj": false,
+      "trigger": "me dijo que",
+      "why": "Bericht"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-pensar-negado",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 7,
+   "anchor": {
+    "es": "Pienso que [[tiene]] razón.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Pienso que [[tiene]] razón.",
+      "inf": "tener",
+      "subj": false,
+      "trigger": "pienso que",
+      "why": "Meinung, bejaht"
+     },
+     {
+      "es": "No pienso que [[tenga]] razón.",
+      "inf": "tener",
+      "subj": true,
+      "trigger": "no pienso que",
+      "why": "verneinte Meinung = Zweifel"
+     },
+     {
+      "es": "Dudo que [[sepa]] la dirección.",
+      "inf": "saber",
+      "subj": true,
+      "trigger": "dudo que",
+      "why": "Zweifel"
+     },
+     {
+      "es": "Estoy segura de que [[sabe]] la dirección.",
+      "inf": "saber",
+      "subj": false,
+      "trigger": "estoy segura de que",
+      "why": "Gewissheit"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-pedir-decir",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 8,
+   "anchor": {
+    "es": "Te pido que [[cierres]] la puerta.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Te pido que [[cierres]] la puerta.",
+      "inf": "cerrar",
+      "subj": true,
+      "trigger": "te pido que",
+      "why": "Bitte"
+     },
+     {
+      "es": "Te digo que la tienda [[cierra]] a las seis.",
+      "inf": "cerrar",
+      "subj": false,
+      "trigger": "te digo que",
+      "why": "Information"
+     },
+     {
+      "es": "Dile que [[traiga]] pan.",
+      "inf": "traer",
+      "subj": true,
+      "trigger": "dile que",
+      "why": "Aufforderung über jemanden"
+     },
+     {
+      "es": "Me dijo que [[trae]] pan.",
+      "inf": "traer",
+      "subj": false,
+      "trigger": "me dijo que",
+      "why": "Bericht"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-antes-despues",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 9,
+   "anchor": {
+    "es": "Cierra la ventana antes de que [[salgas]].",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Cierra la ventana antes de que [[salgas]].",
+      "inf": "salir",
+      "subj": true,
+      "trigger": "antes de que",
+      "why": "immer Subjuntivo"
+     },
+     {
+      "es": "Siempre cierro la ventana cuando [[salgo]].",
+      "inf": "salir",
+      "subj": false,
+      "trigger": "cuando + Gewohnheit",
+      "why": "Gewohnheit → Indikativ"
+     },
+     {
+      "es": "Siempre lavo los platos después de que [[comemos]].",
+      "inf": "comer",
+      "subj": false,
+      "trigger": "después de que + Gewohnheit",
+      "why": "Gewohnheit → Indikativ"
+     },
+     {
+      "es": "Todos los días llego temprano porque el bus [[pasa]] a las seis.",
+      "inf": "pasar",
+      "subj": false,
+      "trigger": "porque",
+      "why": "Grund, Tatsache"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-importante-claro",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 10,
+   "anchor": {
+    "es": "Es importante que [[duermas]] bien.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Es importante que [[duermas]] bien.",
+      "inf": "dormir",
+      "subj": true,
+      "trigger": "es importante que",
+      "why": "Bewertung"
+     },
+     {
+      "es": "Es claro que no [[duermes]] bien.",
+      "inf": "dormir",
+      "subj": false,
+      "trigger": "es claro que",
+      "why": "Tatsache"
+     },
+     {
+      "es": "Es mejor que [[tomes]] agua.",
+      "inf": "tomar",
+      "subj": true,
+      "trigger": "es mejor que",
+      "why": "Bewertung"
+     },
+     {
+      "es": "Es necesario que [[hagamos]] una lista.",
+      "inf": "hacer",
+      "subj": true,
+      "trigger": "es necesario que",
+      "why": "Bewertung"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-ojala-hasta",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 11,
+   "anchor": {
+    "es": "Ojalá que [[salga]] el sol.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Ojalá que [[salga]] el sol.",
+      "inf": "salir",
+      "subj": true,
+      "trigger": "ojalá",
+      "why": "Wunsch"
+     },
+     {
+      "es": "Espero aquí hasta que [[vuelvas]].",
+      "inf": "volver",
+      "subj": true,
+      "trigger": "hasta que + Zukunft",
+      "why": "noch nicht passiert"
+     },
+     {
+      "es": "Siempre espero hasta que [[vuelve]] del trabajo.",
+      "inf": "volver",
+      "subj": false,
+      "trigger": "hasta que + Gewohnheit",
+      "why": "Gewohnheit → Indikativ"
+     },
+     {
+      "es": "Parece que ya [[sale]] el sol.",
+      "inf": "salir",
+      "subj": false,
+      "trigger": "parece que",
+      "why": "Feststellung"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-quiero-yo",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 12,
+   "anchor": {
+    "es": "Quiero [[ir]] al mercado mañana.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Quiero [[ir]] al mercado mañana.",
+      "inf": "ir",
+      "subj": false,
+      "trigger": "quiero + Infinitiv",
+      "why": "gleiche Person → Infinitiv"
+     },
+     {
+      "es": "Quiero que tú [[vayas]] al mercado mañana.",
+      "inf": "ir",
+      "subj": true,
+      "trigger": "quiero que",
+      "why": "Wunsch an jemand anderen"
+     },
+     {
+      "es": "Prefiero [[cocinar]] en casa.",
+      "inf": "cocinar",
+      "subj": false,
+      "trigger": "prefiero + Infinitiv",
+      "why": "gleiche Person → Infinitiv"
+     },
+     {
+      "es": "Prefiero que mi esposo [[cocine]] hoy.",
+      "inf": "cocinar",
+      "subj": true,
+      "trigger": "prefiero que",
+      "why": "Wunsch an jemand anderen"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-buscar-tener",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 13,
+   "anchor": {
+    "es": "Busco a alguien que [[hable]] inglés.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Busco a alguien que [[hable]] inglés.",
+      "inf": "hablar",
+      "subj": true,
+      "trigger": "busco a alguien que",
+      "why": "gesucht, unbekannt"
+     },
+     {
+      "es": "Tengo una vecina que [[habla]] inglés.",
+      "inf": "hablar",
+      "subj": false,
+      "trigger": "tengo una vecina que",
+      "why": "gibt es wirklich"
+     },
+     {
+      "es": "Conozco a un señor que [[sabe]] arreglar refris.",
+      "inf": "saber",
+      "subj": false,
+      "trigger": "conozco a … que",
+      "why": "gibt es wirklich"
+     },
+     {
+      "es": "¿Hay alguien que [[sepa]] arreglar refris?",
+      "inf": "saber",
+      "subj": true,
+      "trigger": "¿hay alguien que…?",
+      "why": "gesucht, unbekannt"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-tal-vez",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 14,
+   "anchor": {
+    "es": "Seguro que [[está]] en la casa.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Seguro que [[está]] en la casa.",
+      "inf": "estar",
+      "subj": false,
+      "trigger": "seguro que",
+      "why": "Gewissheit"
+     },
+     {
+      "es": "Me imagino que [[está]] cansada del viaje.",
+      "inf": "estar",
+      "subj": false,
+      "trigger": "me imagino que",
+      "why": "Vermutung, bejaht"
+     },
+     {
+      "es": "No es seguro que [[esté]] en la casa.",
+      "inf": "estar",
+      "subj": true,
+      "trigger": "no es seguro que",
+      "why": "Ungewissheit"
+     },
+     {
+      "es": "Me parece que [[tiene]] fiebre.",
+      "inf": "tener",
+      "subj": false,
+      "trigger": "me parece que",
+      "why": "Meinung, bejaht"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-molestar-gustar",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 15,
+   "anchor": {
+    "es": "Me molesta que [[hagas]] tanto ruido.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Me molesta que [[hagas]] tanto ruido.",
+      "inf": "hacer",
+      "subj": true,
+      "trigger": "me molesta que",
+      "why": "Gefühl"
+     },
+     {
+      "es": "Me gusta que mis hijos me [[ayuden]] en la cocina.",
+      "inf": "ayudar",
+      "subj": true,
+      "trigger": "me gusta que",
+      "why": "Gefühl"
+     },
+     {
+      "es": "Mis hijos siempre me [[ayudan]] en la cocina.",
+      "inf": "ayudar",
+      "subj": false,
+      "trigger": "(kein Signal)",
+      "why": "einfache Aussage"
+     },
+     {
+      "es": "Me encanta que me [[llames]] los domingos.",
+      "inf": "llamar",
+      "subj": true,
+      "trigger": "me encanta que",
+      "why": "Gefühl"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-sin-que-porque",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 16,
+   "anchor": {
+    "es": "Me voy a ir sin que nadie lo [[sepa]].",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Me voy a ir sin que nadie lo [[sepa]].",
+      "inf": "saber",
+      "subj": true,
+      "trigger": "sin que",
+      "why": "immer Subjuntivo"
+     },
+     {
+      "es": "Llego tarde porque el bus siempre [[viene]] lleno.",
+      "inf": "venir",
+      "subj": false,
+      "trigger": "porque",
+      "why": "Grund, Tatsache"
+     },
+     {
+      "es": "Dicen que la comida [[es]] rica.",
+      "inf": "ser",
+      "subj": false,
+      "trigger": "dicen que",
+      "why": "Bericht"
+     },
+     {
+      "es": "Ojalá que la comida [[sea]] rica.",
+      "inf": "ser",
+      "subj": true,
+      "trigger": "ojalá",
+      "why": "Wunsch"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-en-cuanto",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 17,
+   "anchor": {
+    "es": "En cuanto [[termine]], te aviso.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "En cuanto [[termine]], te aviso.",
+      "inf": "terminar",
+      "subj": true,
+      "trigger": "en cuanto + Zukunft",
+      "why": "noch nicht passiert"
+     },
+     {
+      "es": "En cuanto [[termino]] de trabajar, siempre me baño.",
+      "inf": "terminar",
+      "subj": false,
+      "trigger": "en cuanto + Gewohnheit",
+      "why": "Gewohnheit → Indikativ"
+     },
+     {
+      "es": "Te ayudo porque [[tengo]] tiempo.",
+      "inf": "tener",
+      "subj": false,
+      "trigger": "porque",
+      "why": "Grund, Tatsache"
+     },
+     {
+      "es": "Ya sé que no [[tienes]] tiempo.",
+      "inf": "tener",
+      "subj": false,
+      "trigger": "sé que",
+      "why": "Wissen, Tatsache"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-recomendar",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 18,
+   "anchor": {
+    "es": "Te recomiendo que [[vayas]] al médico.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Te recomiendo que [[vayas]] al médico.",
+      "inf": "ir",
+      "subj": true,
+      "trigger": "te recomiendo que",
+      "why": "Rat"
+     },
+     {
+      "es": "El doctor dice que [[descanses]] una semana.",
+      "inf": "descansar",
+      "subj": true,
+      "trigger": "dice que (= Rat)",
+      "why": "Aufforderung → Subjuntivo"
+     },
+     {
+      "es": "El doctor dice que ya [[descansas]] mejor.",
+      "inf": "descansar",
+      "subj": false,
+      "trigger": "dice que (= Info)",
+      "why": "Information → Indikativ"
+     },
+     {
+      "es": "Te aconsejo que [[tomes]] té de manzanilla.",
+      "inf": "tomar",
+      "subj": true,
+      "trigger": "te aconsejo que",
+      "why": "Rat"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-negar",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 19,
+   "anchor": {
+    "es": "No es verdad que [[sea]] tan peligroso.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "No es verdad que [[sea]] tan peligroso.",
+      "inf": "ser",
+      "subj": true,
+      "trigger": "no es verdad que",
+      "why": "Verneinung"
+     },
+     {
+      "es": "Es verdad que [[es]] un poco peligroso.",
+      "inf": "ser",
+      "subj": false,
+      "trigger": "es verdad que",
+      "why": "Tatsache"
+     },
+     {
+      "es": "Niego que [[sea]] mi culpa.",
+      "inf": "ser",
+      "subj": true,
+      "trigger": "niego que",
+      "why": "Verneinung"
+     },
+     {
+      "es": "Admito que [[es]] mi culpa.",
+      "inf": "ser",
+      "subj": false,
+      "trigger": "admito que",
+      "why": "Zugabe, Tatsache"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-tristeza",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 20,
+   "anchor": {
+    "es": "Me da tristeza que te [[vayas]].",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Me da tristeza que te [[vayas]].",
+      "inf": "irse",
+      "subj": true,
+      "trigger": "me da tristeza que",
+      "why": "Gefühl"
+     },
+     {
+      "es": "Ya sé que te [[vas]] mañana.",
+      "inf": "irse",
+      "subj": false,
+      "trigger": "sé que",
+      "why": "Wissen, Tatsache"
+     },
+     {
+      "es": "Mi mamá dice que [[está]] bien.",
+      "inf": "estar",
+      "subj": false,
+      "trigger": "dice que (= Info)",
+      "why": "Bericht"
+     },
+     {
+      "es": "Creo que [[puedes]] hacerlo.",
+      "inf": "poder",
+      "subj": false,
+      "trigger": "creo que",
+      "why": "Meinung, bejaht"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-mientras",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 21,
+   "anchor": {
+    "es": "Mientras [[estés]] aquí, puedes usar mi cuarto.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Mientras [[estés]] aquí, puedes usar mi cuarto.",
+      "inf": "estar",
+      "subj": true,
+      "trigger": "mientras + Zukunft",
+      "why": "solange (noch offen)"
+     },
+     {
+      "es": "Mientras [[estoy]] en la cocina, escucho radio.",
+      "inf": "estar",
+      "subj": false,
+      "trigger": "mientras + Gewohnheit",
+      "why": "Gewohnheit → Indikativ"
+     },
+     {
+      "es": "Mientras [[vivas]] en mi casa, ayudas en la limpieza.",
+      "inf": "vivir",
+      "subj": true,
+      "trigger": "mientras + Zukunft",
+      "why": "solange (noch offen)"
+     },
+     {
+      "es": "Mi tía [[vive]] sola desde hace años.",
+      "inf": "vivir",
+      "subj": false,
+      "trigger": "(kein Signal)",
+      "why": "einfache Aussage"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-ojala-no-creo-2",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 22,
+   "anchor": {
+    "es": "Ojalá que te [[guste]] el regalo.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Ojalá que te [[guste]] el regalo.",
+      "inf": "gustar",
+      "subj": true,
+      "trigger": "ojalá",
+      "why": "Wunsch"
+     },
+     {
+      "es": "No creo que [[quede]] pastel.",
+      "inf": "quedar",
+      "subj": true,
+      "trigger": "no creo que",
+      "why": "Zweifel"
+     },
+     {
+      "es": "Dudo que [[quepan]] todos en el carro.",
+      "inf": "caber",
+      "subj": true,
+      "trigger": "dudo que",
+      "why": "Zweifel"
+     },
+     {
+      "es": "Creo que [[caben]] todos en el carro.",
+      "inf": "caber",
+      "subj": false,
+      "trigger": "creo que",
+      "why": "Meinung, bejaht"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-permitir",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 23,
+   "anchor": {
+    "es": "No permiten que los perros [[entren]] al mercado.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "No permiten que los perros [[entren]] al mercado.",
+      "inf": "entrar",
+      "subj": true,
+      "trigger": "no permiten que",
+      "why": "Erlaubnis / Verbot"
+     },
+     {
+      "es": "Los perros siempre [[entran]] al mercado.",
+      "inf": "entrar",
+      "subj": false,
+      "trigger": "(kein Signal)",
+      "why": "einfache Aussage"
+     },
+     {
+      "es": "Prohíben que la gente [[fume]] en el bus.",
+      "inf": "fumar",
+      "subj": true,
+      "trigger": "prohíben que",
+      "why": "Verbot"
+     },
+     {
+      "es": "Veo que la gente [[fuma]] en la parada.",
+      "inf": "fumar",
+      "subj": false,
+      "trigger": "veo que",
+      "why": "Wahrnehmung"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-alegrarse-saber",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 24,
+   "anchor": {
+    "es": "Sé que [[ganaste]] el premio.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Sé que [[ganaste]] el premio.",
+      "inf": "ganar",
+      "subj": false,
+      "trigger": "sé que",
+      "why": "Wissen, Tatsache"
+     },
+     {
+      "es": "Me alegra que [[estés]] mejor.",
+      "inf": "estar",
+      "subj": true,
+      "trigger": "me alegra que",
+      "why": "Gefühl"
+     },
+     {
+      "es": "Me contaron que [[estás]] mejor.",
+      "inf": "estar",
+      "subj": false,
+      "trigger": "me contaron que",
+      "why": "Bericht"
+     },
+     {
+      "es": "Noto que [[estás]] más tranquila.",
+      "inf": "estar",
+      "subj": false,
+      "trigger": "noto que",
+      "why": "Wahrnehmung"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-es-una-lastima",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 25,
+   "anchor": {
+    "es": "Es una lástima que no [[puedas]] venir.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Es una lástima que no [[puedas]] venir.",
+      "inf": "poder",
+      "subj": true,
+      "trigger": "es una lástima que",
+      "why": "Bewertung"
+     },
+     {
+      "es": "Me dijiste que no [[puedes]] venir.",
+      "inf": "poder",
+      "subj": false,
+      "trigger": "me dijiste que",
+      "why": "Bericht"
+     },
+     {
+      "es": "Qué bueno que [[llueva]], las plantas lo necesitan.",
+      "inf": "llover",
+      "subj": true,
+      "trigger": "qué bueno que",
+      "why": "Bewertung"
+     },
+     {
+      "es": "Cuando [[llueve]], el camino se pone feo.",
+      "inf": "llover",
+      "subj": false,
+      "trigger": "cuando + Gewohnheit",
+      "why": "Gewohnheit → Indikativ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-a-menos",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 26,
+   "anchor": {
+    "es": "Vamos a la playa, a menos que [[llueva]].",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Vamos a la playa, a menos que [[llueva]].",
+      "inf": "llover",
+      "subj": true,
+      "trigger": "a menos que",
+      "why": "Bedingung, immer Subjuntivo"
+     },
+     {
+      "es": "Te presto el carro con tal de que [[esté]] limpio mañana.",
+      "inf": "estar",
+      "subj": true,
+      "trigger": "con tal de que",
+      "why": "Bedingung, immer Subjuntivo"
+     },
+     {
+      "es": "Si [[llueve]], nos quedamos en casa.",
+      "inf": "llover",
+      "subj": false,
+      "trigger": "si + Präsens",
+      "why": "realer Fall → Indikativ"
+     },
+     {
+      "es": "Como [[está]] limpio, te lo presto.",
+      "inf": "estar",
+      "subj": false,
+      "trigger": "como (= weil)",
+      "why": "Grund, Tatsache"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-quizas",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 27,
+   "anchor": {
+    "es": "Es cierto que [[tengo]] poco tiempo.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Es cierto que [[tengo]] poco tiempo.",
+      "inf": "tener",
+      "subj": false,
+      "trigger": "es cierto que",
+      "why": "Tatsache"
+     },
+     {
+      "es": "No es cierto que [[tenga]] poco tiempo.",
+      "inf": "tener",
+      "subj": true,
+      "trigger": "no es cierto que",
+      "why": "Verneinung"
+     },
+     {
+      "es": "Estoy seguro de que [[llega]] hoy.",
+      "inf": "llegar",
+      "subj": false,
+      "trigger": "estoy seguro de que",
+      "why": "Gewissheit"
+     },
+     {
+      "es": "Ya sabemos que [[llega]] hoy.",
+      "inf": "llegar",
+      "subj": false,
+      "trigger": "sabemos que",
+      "why": "Wissen, Tatsache"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-deseos-buenos",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 28,
+   "anchor": {
+    "es": "Que te [[vaya]] bien.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Que te [[vaya]] bien.",
+      "inf": "ir",
+      "subj": true,
+      "trigger": "que … (Wunsch)",
+      "why": "guter Wunsch"
+     },
+     {
+      "es": "Que [[pases]] un feliz cumpleaños.",
+      "inf": "pasar",
+      "subj": true,
+      "trigger": "que … (Wunsch)",
+      "why": "guter Wunsch"
+     },
+     {
+      "es": "Sé que [[pasas]] tu cumpleaños con tu familia.",
+      "inf": "pasar",
+      "subj": false,
+      "trigger": "sé que",
+      "why": "Wissen, Tatsache"
+     },
+     {
+      "es": "Que [[descanses]].",
+      "inf": "descansar",
+      "subj": true,
+      "trigger": "que … (Wunsch)",
+      "why": "guter Wunsch"
+     }
+    ]
+   }
+  },
+  {
+   "id": "g-cuando-pasado",
+   "deck": "signal",
+   "term": "Subjuntivo oder nicht?",
+   "meaning": "Signalwörter für den Subjuntivo",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "signal",
+   "modo": "signal",
+   "ord": 29,
+   "anchor": {
+    "es": "Cuando [[era]] niña, vivía en el campo.",
+    "de": ""
+   },
+   "alts": [],
+   "note": "",
+   "mc": {
+    "de_es": null,
+    "es_de": null
+   },
+   "sig": {
+    "items": [
+     {
+      "es": "Cuando [[era]] niña, vivía en el campo.",
+      "inf": "ser",
+      "subj": false,
+      "trigger": "cuando + Vergangenheit",
+      "why": "Vergangenheit → Indikativ"
+     },
+     {
+      "es": "Cuando [[seas]] grande, vas a entender.",
+      "inf": "ser",
+      "subj": true,
+      "trigger": "cuando + Zukunft",
+      "why": "noch nicht passiert"
+     },
+     {
+      "es": "Cuando [[tengas]] tiempo, ven a visitarme.",
+      "inf": "tener",
+      "subj": true,
+      "trigger": "cuando + Zukunft",
+      "why": "noch nicht passiert"
+     },
+     {
+      "es": "Cuando [[tengo]] tiempo, leo un libro.",
+      "inf": "tener",
+      "subj": false,
+      "trigger": "cuando + Gewohnheit",
+      "why": "Gewohnheit → Indikativ"
+     }
+    ]
+   }
+  }
+ ]
+}
