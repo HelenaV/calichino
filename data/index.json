@@ -108,7 +108,7 @@
    "title": "Objektpronomen",
    "source": "calichino-v1.12.21",
    "count": 31,
-   "rev": "f90e92fa"
+   "rev": "55171103"
   },
   {
    "id": "modo-ustedle",
@@ -543,6 +543,15 @@
    "rev": "1f4ab030"
   },
   {
+   "id": "themen-vida",
+   "file": "packs/themen-vida.json",
+   "deck": "themen",
+   "title": "Thema: Mi estilo de vida",
+   "source": "calichino-v1.5",
+   "count": 31,
+   "rev": "ca7b1648"
+  },
+  {
    "id": "themen-beides",
    "file": "packs/themen-beides.json",
    "deck": "themen",
@@ -871,6 +880,13 @@
    "title": "lo, la, le & se lo",
    "focus": "wen? (lo/la) oder wem? (le) – se lo, Stellung, Verdopplung",
    "count": 30
+  },
+  {
+   "id": "vida",
+   "emoji": "🌞",
+   "title": "Mi estilo de vida",
+   "focus": "Sonne, Licht & Strahlung: me asoleo, desenchufo, bien bronceada",
+   "count": 31
   },
   {
    "id": "beides",

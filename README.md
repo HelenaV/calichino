@@ -144,6 +144,13 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
 
+## v1.12.22 – Thema „Mi estilo de vida“ und Karte 21
+
+- **Neues Thema „Mi estilo de vida“** (🌞, 31 Karten, `tools/src/themen-vida.txt`): wenig Kunstlicht und Bildschirme am Abend, Morgensonne, Sonnenbaden und Bräune, Barfußlaufen, Strahlung und Funkmasten. Wort- und Wendungskarten sind getrennt; alle Wendungen haben eine wörtlich-Zeile. Einige Sätze spielen am Marktstand.
+- Vokabeln u. a.: la antena, la antena de celular, la torre de telefonía, la radiación, los campos electromagnéticos, poner el celular en modo avión, el cable de red (auch cable Ethernet), el wifi, tomar el sol, asolearse, caminar descalza sobre la tierra, la grama, bien bronceada / bien quemada (Kompliment gegen Sonnenbrand), ¡ya está bien grandecito!. *Chuña* bleibt die eine Caliche-Karte und kommt nur als Kontext im Satz bei „la grama“ vor.
+- **Karte 21** (`antes de llamarla`): der Satz mit doppeltem Objekt ist ersetzt durch „Mi tía no contesta; para llamarla uso el teléfono de la tienda.“
+- Test: `tools/tests/v1122.test.mjs`.
+
 ## v1.12.21 – Objektpronomen (lo/la/le, Stellung, se lo), „Usted: le“ und chuña
 
 - **Neue Pakete unter „Modi“:** **Objektpronomen** (31 Satzkarten, nur Deutsch→Spanisch, 6 Einführungsseiten) und **Usted: le** (7 belegte höfliche Wendungen, 2 Einführungsseiten). Quellen: `tools/src/modo-pronomen.txt`, `tools/src/modo-ustedle.txt`.

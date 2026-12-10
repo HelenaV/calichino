@@ -1,0 +1,1293 @@
+{
+ "pack": "themen-vida",
+ "deck": "themen",
+ "title": "Thema: Mi estilo de vida",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "la luz artificial",
+   "meaning": "das künstliche Licht",
+   "id": "t-la-luz-artificial",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Después de las siete apagamos [[la luz artificial]] y dejamos solo una lamparita.",
+    "de": "Nach sieben schalten wir [[das künstliche Licht]] aus und lassen nur ein kleines Lämpchen an."
+   },
+   "alts": [
+    {
+     "es": "En la noche trato de usar poca [[luz artificial]].",
+     "de": "Abends versuche ich, wenig [[künstliches Licht]] zu benutzen."
+    },
+    {
+     "es": "Con tanta [[luz artificial]] en la sala, a los cipotes les cuesta dormir.",
+     "de": "Bei so viel [[künstlichem Licht]] im Wohnzimmer fällt es den Kindern schwer einzuschlafen."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "la luz artificial",
+     "near": "la luz del portón",
+     "wrong": "la luz de la luna",
+     "wrong2": "la luz de emergencia"
+    },
+    "es_de": {
+     "correct": "das künstliche Licht",
+     "near": "das Licht am Tor",
+     "wrong": "das Mondlicht",
+     "wrong2": "das Notlicht"
+    }
+   },
+   "themes": [
+    "vida"
+   ],
+   "litOk": true
+  },
+  {
+   "deck": "themen",
+   "term": "la pantalla",
+   "meaning": "der Bildschirm",
+   "id": "t-la-pantalla",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Dos horas antes de dormir ya no miro [[la pantalla]] del celular.",
+    "de": "Zwei Stunden vor dem Schlafen schaue ich nicht mehr auf [[den Bildschirm]] des Handys."
+   },
+   "alts": [
+    {
+     "es": "Me arden los ojos de tanto mirar [[la pantalla]].",
+     "de": "Mir brennen die Augen vom vielen Starren auf [[den Bildschirm]]."
+    },
+    {
+     "es": "Bájele el brillo a [[la pantalla]] en la noche.",
+     "de": "Stellen Sie nachts [[den Bildschirm]] dunkler."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "la pantalla",
+     "near": "la pantufla",
+     "wrong": "la panza",
+     "wrong2": "la pala"
+    },
+    "es_de": {
+     "correct": "der Bildschirm",
+     "near": "der Hausschuh",
+     "wrong": "der Bauch",
+     "wrong2": "der Spaten"
+    }
+   },
+   "themes": [
+    "vida"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "desvelarse",
+   "meaning": "nicht schlafen können, wach liegen",
+   "id": "t-desvelarse",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Si miro el celular en la cama, [[me desvelo]].",
+    "de": "Wenn ich im Bett aufs Handy schaue, [[liege ich wach]]."
+   },
+   "alts": [
+    {
+     "es": "Ayer [[me desvelé]] viendo videos hasta las dos.",
+     "de": "Gestern [[bin ich wach geblieben]] und habe bis zwei Uhr Videos geschaut."
+    },
+    {
+     "es": "Mi hijo [[se desveló]] con la luz de la computadora.",
+     "de": "Mein Sohn [[konnte nicht einschlafen]] wegen dem Licht vom Computer."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "me desvelo",
+     "near": "me desvisto",
+     "wrong": "me desvanezco",
+     "wrong2": "me desmayo"
+    },
+    "es_de": {
+     "correct": "ich liege wach",
+     "near": "ich ziehe mich aus",
+     "wrong": "ich löse mich auf",
+     "wrong2": "ich werde ohnmächtig"
+    }
+   },
+   "themes": [
+    "vida"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "a oscuras",
+   "meaning": "im Dunkeln",
+   "id": "t-a-oscuras",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Anoche se fue la luz y cenamos [[a oscuras]].",
+    "de": "Gestern Abend fiel der Strom aus, und wir aßen [[im Dunkeln]]."
+   },
+   "alts": [
+    {
+     "es": "Prefiero dormir [[a oscuras]], sin ninguna lucecita.",
+     "de": "Ich schlafe am liebsten [[im Dunkeln]], ohne ein Lämpchen."
+    },
+    {
+     "es": "Caminé [[a oscuras]] hasta el baño para no despertar a nadie.",
+     "de": "Ich ging [[im Dunkeln]] zum Bad, um niemanden zu wecken."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "a oscuras",
+     "near": "a ciegas",
+     "wrong": "a escondidas",
+     "wrong2": "a regañadientes"
+    },
+    "es_de": {
+     "correct": "im Dunkeln",
+     "near": "blindlings",
+     "wrong": "heimlich",
+     "wrong2": "widerwillig"
+    }
+   },
+   "themes": [
+    "vida"
+   ],
+   "lit": "a (Präp.) = in · oscuras (weibl. Plural von oscuro, dunkel) = Dunkles → „in Dunkelheiten“"
+  },
+  {
+   "deck": "themen",
+   "term": "el amanecer",
+   "meaning": "der Sonnenaufgang, der Morgen",
+   "id": "t-el-amanecer",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Me gusta salir al patio con [[el amanecer]].",
+    "de": "Ich gehe gern bei [[Sonnenaufgang]] in den Hof."
+   },
+   "alts": [
+    {
+     "es": "Desde la terraza se ve [[el amanecer]] sobre el cerro.",
+     "de": "Von der Terrasse sieht man [[den Sonnenaufgang]] über dem Berg."
+    },
+    {
+     "es": "Todos los días veo [[el amanecer]] con un café en la mano.",
+     "de": "Jeden Tag sehe ich [[den Sonnenaufgang]] mit einem Kaffee in der Hand."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "el amanecer",
+     "near": "el aguacero",
+     "wrong": "el aparato",
+     "wrong2": "el apagón"
+    },
+    "es_de": {
+     "correct": "der Sonnenaufgang",
+     "near": "der Platzregen",
+     "wrong": "der Apparat",
+     "wrong2": "der Stromausfall"
+    }
+   },
+   "themes": [
+    "vida"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el atardecer",
+   "meaning": "der Sonnenuntergang, der Spätnachmittag",
+   "id": "t-el-atardecer",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Me siento en el corredor a mirar [[el atardecer]].",
+    "de": "Ich setze mich auf die Veranda und schaue [[den Sonnenuntergang]] an."
+   },
+   "alts": [
+    {
+     "es": "[[El atardecer]] en la playa es lo mejor del día.",
+     "de": "[[Der Sonnenuntergang]] am Strand ist das Beste am Tag."
+    },
+    {
+     "es": "Con [[el atardecer]] el cielo se pone todo naranja.",
+     "de": "Beim [[Sonnenuntergang]] wird der ganze Himmel orange."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "el atardecer",
+     "near": "el almacén",
+     "wrong": "el atajo",
+     "wrong2": "el atún"
+    },
+    "es_de": {
+     "correct": "der Sonnenuntergang",
+     "near": "der Lagerraum",
+     "wrong": "der Schleichweg",
+     "wrong2": "der Thunfisch"
+    }
+   },
+   "themes": [
+    "vida"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "madrugar",
+   "meaning": "früh aufstehen",
+   "id": "t-madrugar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Los sábados [[madrugo]] para ver salir el sol.",
+    "de": "Samstags [[stehe ich früh auf]], um die Sonne aufgehen zu sehen."
+   },
+   "alts": [
+    {
+     "es": "Si [[madrugas]], vas a ver el sol salir sobre el cerro.",
+     "de": "Wenn du [[früh aufstehst]], siehst du die Sonne über dem Berg aufgehen."
+    },
+    {
+     "es": "Mañana [[vamos a madrugar]] porque hay que ir al mercado.",
+     "de": "Morgen [[stehen wir früh auf]], weil wir zum Markt müssen."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "madrugo",
+     "near": "maduro",
+     "wrong": "maldigo",
+     "wrong2": "mando"
+    },
+    "es_de": {
+     "correct": "ich stehe früh auf",
+     "near": "ich reife",
+     "wrong": "ich fluche",
+     "wrong2": "ich schicke"
+    }
+   },
+   "themes": [
+    "vida"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "tomar el sol",
+   "meaning": "sich sonnen, in der Sonne sein",
+   "id": "t-tomar-el-sol",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Todas las mañanas [[tomo el sol]] media hora en el patio.",
+    "de": "Jeden Morgen [[sonne ich mich]] eine halbe Stunde im Hof."
+   },
+   "alts": [
+    {
+     "es": "Mi mamá dice que hay que [[tomar el sol]] antes de las diez.",
+     "de": "Meine Mama sagt, man soll sich vor zehn Uhr [[sonnen]]."
+    },
+    {
+     "es": "Ayer [[tomamos el sol]] en la playa hasta las once.",
+     "de": "Gestern [[haben wir uns gesonnt]] am Strand bis elf."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "tomo el sol",
+     "near": "tomo el bus",
+     "wrong": "tomo la sopa",
+     "wrong2": "tomo el desayuno"
+    },
+    "es_de": {
+     "correct": "ich sonne mich",
+     "near": "ich nehme den Bus",
+     "wrong": "ich esse die Suppe",
+     "wrong2": "ich frühstücke"
+    }
+   },
+   "themes": [
+    "vida"
+   ],
+   "lit": "tomar (Verb) = nehmen · el sol = die Sonne → „die Sonne nehmen“"
+  },
+  {
+   "deck": "themen",
+   "term": "asolearse",
+   "meaning": "sich in die Sonne legen",
+   "id": "t-asolearse",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "A las siete [[me asoleo]] un ratito en el patio.",
+    "de": "Um sieben [[sonne ich mich]] ein Weilchen im Hof."
+   },
+   "alts": [
+    {
+     "es": "Los gatos [[se asolean]] en el techo de lámina.",
+     "de": "Die Katzen [[sonnen sich]] auf dem Blechdach."
+    },
+    {
+     "es": "Ya [[me asoleé]] bastante, ahora me voy a la sombra.",
+     "de": "Ich habe mich genug [[gesonnt]], jetzt gehe ich in den Schatten."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "me asoleo",
+     "near": "me asusto",
+     "wrong": "me asombro",
+     "wrong2": "me asfixio"
+    },
+    "es_de": {
+     "correct": "ich sonne mich",
+     "near": "ich erschrecke",
+     "wrong": "ich staune",
+     "wrong2": "ich ersticke"
+    }
+   },
+   "themes": [
+    "vida"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "bien bronceada",
+   "meaning": "schön gebräunt",
+   "id": "t-bien-bronceada",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Doña Rosa volvió de la playa [[bien bronceada]].",
+    "de": "Doña Rosa kam [[schön gebräunt]] vom Strand zurück."
+   },
+   "alts": [
+    {
+     "es": "Mi hermana anda [[bien bronceada]] después de las vacaciones.",
+     "de": "Meine Schwester ist nach den Ferien [[schön gebräunt]]."
+    },
+    {
+     "es": "Ay, doña, ¡qué linda viene del mar, [[bien bronceada]]!",
+     "de": "Ach, Doña, wie hübsch Sie vom Meer kommen, [[schön gebräunt]]!"
+    }
+   ],
+   "note": "Ein Kompliment; das Gegenstück „bien quemada“ klingt härter, eher nach Sonnenbrand.",
+   "mc": {
+    "de_es": {
+     "correct": "bien bronceada",
+     "near": "bien peinada",
+     "wrong": "bien cansada",
+     "wrong2": "bien bañada"
+    },
+    "es_de": {
+     "correct": "schön gebräunt",
+     "near": "frisch frisiert",
+     "wrong": "ganz müde",
+     "wrong2": "frisch gebadet"
+    }
+   },
+   "themes": [
+    "vida"
+   ],
+   "litOk": true
+  },
+  {
+   "deck": "themen",
+   "term": "bien quemada",
+   "meaning": "ordentlich verbrannt (Sonnenbrand)",
+   "id": "t-bien-quemada",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Se durmió en la playa y salió [[bien quemada]].",
+    "de": "Sie schlief am Strand ein und kam [[ordentlich verbrannt]] heraus."
+   },
+   "alts": [
+    {
+     "es": "Con ese sol del mediodía uno sale [[bien quemado]].",
+     "de": "Bei dieser Mittagssonne kommt man [[ordentlich verbrannt]] raus."
+    },
+    {
+     "es": "Mi prima se olvidó del protector y volvió [[bien quemada]] de la espalda.",
+     "de": "Meine Cousine hat den Sonnenschutz vergessen und kam am Rücken [[ordentlich verbrannt]] zurück."
+    }
+   ],
+   "note": "Klingt härter als das Kompliment „bien bronceada“ und meint eher einen Sonnenbrand.",
+   "mc": {
+    "de_es": {
+     "correct": "bien quemada",
+     "near": "bien cuidada",
+     "wrong": "bien casada",
+     "wrong2": "bien quebrada"
+    },
+    "es_de": {
+     "correct": "ordentlich verbrannt",
+     "near": "gut gepflegt",
+     "wrong": "gut verheiratet",
+     "wrong2": "ganz zerbrochen"
+    }
+   },
+   "themes": [
+    "vida"
+   ],
+   "litOk": true
+  },
+  {
+   "deck": "themen",
+   "term": "el bronceado",
+   "meaning": "die Bräune",
+   "id": "t-el-bronceado",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Con una hora de sol al día, [[el bronceado]] sale parejo.",
+    "de": "Mit einer Stunde Sonne am Tag wird [[die Bräune]] gleichmäßig."
+   },
+   "alts": [
+    {
+     "es": "Me encanta [[el bronceado]] que me quedó de la playa.",
+     "de": "Ich liebe [[die Bräune]], die mir vom Strand geblieben ist."
+    },
+    {
+     "es": "[[El bronceado]] se va rápido si no sales al sol.",
+     "de": "[[Die Bräune]] geht schnell weg, wenn du nicht in die Sonne gehst."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "el bronceado",
+     "near": "el bronce",
+     "wrong": "el broche",
+     "wrong2": "el brote"
+    },
+    "es_de": {
+     "correct": "die Bräune",
+     "near": "die Bronze",
+     "wrong": "die Brosche",
+     "wrong2": "die Knospe"
+    }
+   },
+   "themes": [
+    "vida"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la quemadura de sol",
+   "meaning": "der Sonnenbrand",
+   "id": "t-la-quemadura-de-sol",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Póngase sábila en [[la quemadura de sol]], que le va a aliviar.",
+    "de": "Tragen Sie Aloe auf [[den Sonnenbrand]] auf, das lindert."
+   },
+   "alts": [
+    {
+     "es": "Me salió [[una quemadura de sol]] en los hombros.",
+     "de": "Ich habe [[einen Sonnenbrand]] auf den Schultern bekommen."
+    },
+    {
+     "es": "Para evitar [[la quemadura de sol]], mejor tome el sol temprano.",
+     "de": "Um [[den Sonnenbrand]] zu vermeiden, sonnen Sie sich lieber früh."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "la quemadura de sol",
+     "near": "la mancha de sol",
+     "wrong": "la picadura de zancudo",
+     "wrong2": "la mordedura de perro"
+    },
+    "es_de": {
+     "correct": "der Sonnenbrand",
+     "near": "der Sonnenfleck",
+     "wrong": "der Mückenstich",
+     "wrong2": "der Hundebiss"
+    }
+   },
+   "themes": [
+    "vida"
+   ],
+   "litOk": true
+  },
+  {
+   "deck": "themen",
+   "term": "soleado",
+   "meaning": "sonnig",
+   "id": "t-soleado",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Amaneció [[soleado]], ideal para tender la ropa.",
+    "de": "Der Morgen war [[sonnig]], ideal zum Wäscheaufhängen."
+   },
+   "alts": [
+    {
+     "es": "Hoy el día está [[soleado]] y sin una nube.",
+     "de": "Heute ist der Tag [[sonnig]] und ohne eine Wolke."
+    },
+    {
+     "es": "Con el cielo [[soleado]], los cipotes salieron a jugar.",
+     "de": "Bei [[sonnigem]] Himmel sind die Kinder zum Spielen rausgegangen."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "soleado",
+     "near": "soltero",
+     "wrong": "solitario",
+     "wrong2": "salado"
+    },
+    "es_de": {
+     "correct": "sonnig",
+     "near": "ledig",
+     "wrong": "einsam",
+     "wrong2": "salzig"
+    }
+   },
+   "themes": [
+    "vida"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la sombra",
+   "meaning": "der Schatten",
+   "id": "t-la-sombra",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Cuando el sol pega fuerte, me siento en [[la sombra]] del árbol de mango.",
+    "de": "Wenn die Sonne stark brennt, setze ich mich in [[den Schatten]] vom Mangobaum."
+   },
+   "alts": [
+    {
+     "es": "A las doce no hay [[sombra]] en el patio.",
+     "de": "Um zwölf gibt es keinen [[Schatten]] im Hof."
+    },
+    {
+     "es": "¿Hay un lugarcito en [[la sombra]] para el puesto?",
+     "de": "Gibt es ein Plätzchen im [[Schatten]] für den Stand?"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "la sombra",
+     "near": "la sombrilla",
+     "wrong": "la sobra",
+     "wrong2": "la soga"
+    },
+    "es_de": {
+     "correct": "der Schatten",
+     "near": "der Sonnenschirm",
+     "wrong": "der Rest",
+     "wrong2": "der Strick"
+    }
+   },
+   "themes": [
+    "vida"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "caminar descalza sobre la tierra",
+   "meaning": "barfuß auf der Erde laufen",
+   "id": "t-caminar-descalza-sobre-la-tierra",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Me quito las chancletas para [[caminar descalza sobre la tierra]].",
+    "de": "Ich ziehe die Flip-Flops aus, um [[barfuß auf der Erde zu laufen]]."
+   },
+   "alts": [
+    {
+     "es": "Cada mañana [[camino descalza sobre la tierra]] mojada.",
+     "de": "Jeden Morgen [[laufe ich barfuß auf der nassen Erde]]."
+    },
+    {
+     "es": "Dicen que hace bien [[caminar descalza sobre la tierra]].",
+     "de": "Man sagt, es tut gut, [[barfuß auf der Erde zu laufen]]."
+    }
+   ],
+   "note": "Männlich: caminar descalzo.",
+   "mc": {
+    "de_es": {
+     "correct": "caminar descalza sobre la tierra",
+     "near": "caminar desabrigada sobre la tierra",
+     "wrong": "caminar despeinada sobre la tierra",
+     "wrong2": "caminar desvelada sobre la tierra"
+    },
+    "es_de": {
+     "correct": "barfuß auf der Erde laufen",
+     "near": "ungeschützt auf der Erde laufen",
+     "wrong": "zerzaust auf der Erde laufen",
+     "wrong2": "übernächtigt auf der Erde laufen"
+    }
+   },
+   "themes": [
+    "vida"
+   ],
+   "litOk": true
+  },
+  {
+   "deck": "themen",
+   "term": "la grama",
+   "meaning": "der Rasen, das Gras",
+   "id": "t-la-grama",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Los cipotes andan chuña en [[la grama]] mojada.",
+    "de": "Die Kinder laufen barfuß auf dem nassen [[Rasen]]."
+   },
+   "alts": [
+    {
+     "es": "Hay que cortar [[la grama]] antes del fin de semana.",
+     "de": "Man muss [[den Rasen]] vor dem Wochenende mähen."
+    },
+    {
+     "es": "Me acuesto en [[la grama]] a mirar las nubes.",
+     "de": "Ich lege mich auf [[den Rasen]] und schaue in die Wolken."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "la grama",
+     "near": "la grúa",
+     "wrong": "la granja",
+     "wrong2": "la grieta"
+    },
+    "es_de": {
+     "correct": "der Rasen",
+     "near": "der Kran",
+     "wrong": "der Bauernhof",
+     "wrong2": "der Riss"
+    }
+   },
+   "themes": [
+    "vida"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "las chancletas",
+   "meaning": "die Flip-Flops, Sandalen",
+   "id": "t-las-chancletas",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Dejé [[las chancletas]] en la puerta y entré descalza.",
+    "de": "Ich ließ [[die Flip-Flops]] an der Tür und ging barfuß hinein."
+   },
+   "alts": [
+    {
+     "es": "Se me rompió [[una chancleta]] camino al mercado.",
+     "de": "Mir ist auf dem Weg zum Markt [[ein Flip-Flop]] kaputtgegangen."
+    },
+    {
+     "es": "Doña, ¿cuánto valen [[las chancletas]] de allá?",
+     "de": "Doña, was kosten [[die Flip-Flops]] dort drüben?"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "las chancletas",
+     "near": "las chamarras",
+     "wrong": "las charolas",
+     "wrong2": "las chapas"
+    },
+    "es_de": {
+     "correct": "die Flip-Flops",
+     "near": "die Jacken",
+     "wrong": "die Tabletts",
+     "wrong2": "die Schlösser"
+    }
+   },
+   "themes": [
+    "vida"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la antena",
+   "meaning": "die Antenne",
+   "id": "t-la-antena",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Pusieron [[la antena]] a doscientos metros de la escuela.",
+    "de": "Sie haben [[die Antenne]] zweihundert Meter von der Schule entfernt aufgestellt."
+   },
+   "alts": [
+    {
+     "es": "Desde mi casa se ve [[la antena]] del cerro.",
+     "de": "Von meinem Haus sieht man [[die Antenne]] auf dem Berg."
+    },
+    {
+     "es": "Mi vecino subió al techo para arreglar [[la antena]] de la tele.",
+     "de": "Mein Nachbar ist aufs Dach gestiegen, um [[die Antenne]] vom Fernseher zu reparieren."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "la antena",
+     "near": "la azotea",
+     "wrong": "la anciana",
+     "wrong2": "la anchoa"
+    },
+    "es_de": {
+     "correct": "die Antenne",
+     "near": "die Dachterrasse",
+     "wrong": "die Seniorin",
+     "wrong2": "die Sardelle"
+    }
+   },
+   "themes": [
+    "vida"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "la antena de celular",
+   "meaning": "die Mobilfunkantenne",
+   "id": "t-la-antena-de-celular",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Los vecinos no quieren [[la antena de celular]] tan cerca de las casas.",
+    "de": "Die Nachbarn wollen [[die Mobilfunkantenne]] nicht so nah an den Häusern."
+   },
+   "alts": [
+    {
+     "es": "Pusieron [[una antena de celular]] en el cerro.",
+     "de": "Sie haben [[eine Mobilfunkantenne]] auf dem Berg aufgestellt."
+    },
+    {
+     "es": "Mi casa queda lejos de [[la antena de celular]] y casi no hay señal.",
+     "de": "Mein Haus liegt weit von [[der Mobilfunkantenne]] entfernt, und es gibt kaum Empfang."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "la antena de celular",
+     "near": "la funda de celular",
+     "wrong": "la tapa de celular",
+     "wrong2": "la clave de celular"
+    },
+    "es_de": {
+     "correct": "die Mobilfunkantenne",
+     "near": "die Handyhülle",
+     "wrong": "die Handyabdeckung",
+     "wrong2": "die Handy-PIN"
+    }
+   },
+   "themes": [
+    "vida"
+   ],
+   "litOk": true
+  },
+  {
+   "deck": "themen",
+   "term": "la torre de telefonía",
+   "meaning": "der Mobilfunkmast",
+   "id": "t-la-torre-de-telefonia",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Dicen que [[la torre de telefonía]] nueva va a quedar junto al río.",
+    "de": "Man sagt, [[der neue Mobilfunkmast]] kommt neben den Fluss."
+   },
+   "alts": [
+    {
+     "es": "Desde el corredor se ve [[la torre de telefonía]] roja y blanca.",
+     "de": "Von der Veranda sieht man [[den rot-weißen Mobilfunkmast]]."
+    },
+    {
+     "es": "El alcalde dijo que [[la torre de telefonía]] tiene permiso.",
+     "de": "Der Bürgermeister sagte, [[der Mobilfunkmast]] hat eine Genehmigung."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "la torre de telefonía",
+     "near": "la torre de la iglesia",
+     "wrong": "la torre de agua",
+     "wrong2": "la torre de vigilancia"
+    },
+    "es_de": {
+     "correct": "der Mobilfunkmast",
+     "near": "der Kirchturm",
+     "wrong": "der Wasserturm",
+     "wrong2": "der Wachturm"
+    }
+   },
+   "themes": [
+    "vida"
+   ],
+   "litOk": true
+  },
+  {
+   "deck": "themen",
+   "term": "la radiación",
+   "meaning": "die Strahlung",
+   "id": "t-la-radiacion",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Quiero medir [[la radiación]] de la antena en mi cuarto.",
+    "de": "Ich möchte [[die Strahlung]] der Antenne in meinem Zimmer messen."
+   },
+   "alts": [
+    {
+     "es": "Mi vecino dice que [[la radiación]] de la torre le da dolor de cabeza.",
+     "de": "Mein Nachbar sagt, [[die Strahlung]] vom Mast verursache ihm Kopfschmerzen."
+    },
+    {
+     "es": "Cerca de la antena, [[la radiación]] es más fuerte.",
+     "de": "In der Nähe der Antenne ist [[die Strahlung]] stärker."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "la radiación",
+     "near": "la reparación",
+     "wrong": "la respiración",
+     "wrong2": "la relación"
+    },
+    "es_de": {
+     "correct": "die Strahlung",
+     "near": "die Reparatur",
+     "wrong": "die Atmung",
+     "wrong2": "die Beziehung"
+    }
+   },
+   "themes": [
+    "vida"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "los campos electromagnéticos",
+   "meaning": "die elektromagnetischen Felder",
+   "id": "t-los-campos-electromagneticos",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Leí un artículo sobre [[los campos electromagnéticos]] del celular.",
+    "de": "Ich habe einen Artikel über [[die elektromagnetischen Felder]] des Handys gelesen."
+   },
+   "alts": [
+    {
+     "es": "Los cables de la casa también crean [[campos electromagnéticos]].",
+     "de": "Auch die Kabel im Haus erzeugen [[elektromagnetische Felder]]."
+    },
+    {
+     "es": "Hay aparatos que miden [[los campos electromagnéticos]] en la casa.",
+     "de": "Es gibt Geräte, die [[die elektromagnetischen Felder]] im Haus messen."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "los campos electromagnéticos",
+     "near": "los campos de cultivo",
+     "wrong": "los campos de golf",
+     "wrong2": "los campos de caña"
+    },
+    "es_de": {
+     "correct": "die elektromagnetischen Felder",
+     "near": "die landwirtschaftlichen Felder",
+     "wrong": "die großen Golfplätze",
+     "wrong2": "die weiten Zuckerrohrfelder"
+    }
+   },
+   "themes": [
+    "vida"
+   ],
+   "litOk": true
+  },
+  {
+   "deck": "themen",
+   "term": "poner el celular en modo avión",
+   "meaning": "das Handy auf Flugmodus stellen",
+   "id": "t-poner-el-celular-en-modo-avion",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Todas las noches [[pongo el celular en modo avión]].",
+    "de": "Jede Nacht [[stelle ich das Handy auf Flugmodus]]."
+   },
+   "alts": [
+    {
+     "es": "Mi mamá [[pone el celular en modo avión]] cuando se va a dormir.",
+     "de": "Meine Mama [[stellt das Handy auf Flugmodus]], wenn sie schlafen geht."
+    },
+    {
+     "es": "Ayer [[puse el celular en modo avión]] y dormí mejor.",
+     "de": "Gestern [[habe ich das Handy auf Flugmodus gestellt]] und besser geschlafen."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "pongo el celular en modo avión",
+     "near": "pongo el celular en modo silencio",
+     "wrong": "pongo el celular en modo ahorro",
+     "wrong2": "pongo el celular en modo oscuro"
+    },
+    "es_de": {
+     "correct": "ich stelle das Handy auf Flugmodus",
+     "near": "ich stelle das Handy auf lautlos",
+     "wrong": "ich stelle das Handy auf Energiesparmodus",
+     "wrong2": "ich stelle das Handy auf dunklen Modus"
+    }
+   },
+   "themes": [
+    "vida"
+   ],
+   "litOk": true
+  },
+  {
+   "deck": "themen",
+   "term": "el cable de red",
+   "meaning": "das Netzwerkkabel",
+   "id": "t-el-cable-de-red",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Conecto la computadora con [[el cable de red]] y apago el wifi.",
+    "de": "Ich verbinde den Computer mit [[dem Netzwerkkabel]] und schalte das WLAN aus."
+   },
+   "alts": [
+    {
+     "es": "Compré [[un cable de red]] de cinco metros en el mercado.",
+     "de": "Ich habe auf dem Markt [[ein Netzwerkkabel]] von fünf Metern gekauft."
+    },
+    {
+     "es": "Prefiero [[el cable de red]] porque no hay señal en el aire.",
+     "de": "Ich nehme lieber [[das Netzwerkkabel]], weil dann kein Funksignal in der Luft ist."
+    }
+   ],
+   "note": "Auch: cable Ethernet.",
+   "mc": {
+    "de_es": {
+     "correct": "el cable de red",
+     "near": "el cable de luz",
+     "wrong": "el cable de freno",
+     "wrong2": "el cable de acero"
+    },
+    "es_de": {
+     "correct": "das Netzwerkkabel",
+     "near": "das Stromkabel",
+     "wrong": "das Bremskabel",
+     "wrong2": "das Stahlseil"
+    }
+   },
+   "themes": [
+    "vida"
+   ],
+   "litOk": true
+  },
+  {
+   "deck": "themen",
+   "term": "el wifi",
+   "meaning": "das WLAN",
+   "id": "t-el-wifi",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Por la noche apago [[el wifi]] para dormir tranquila.",
+    "de": "Nachts schalte ich [[das WLAN]] aus, um in Ruhe zu schlafen."
+   },
+   "alts": [
+    {
+     "es": "En el comedor del mercado no hay [[wifi]], solo señal del celular.",
+     "de": "In der Essecke vom Markt gibt es kein [[WLAN]], nur Handyempfang."
+    },
+    {
+     "es": "Doña, ¿tiene [[wifi]] en el puesto?",
+     "de": "Doña, haben Sie [[WLAN]] am Stand?"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "el wifi",
+     "near": "el volante",
+     "wrong": "el vidrio",
+     "wrong2": "el valle"
+    },
+    "es_de": {
+     "correct": "das WLAN",
+     "near": "das Lenkrad",
+     "wrong": "das Glas",
+     "wrong2": "das Tal"
+    }
+   },
+   "themes": [
+    "vida"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "desenchufar",
+   "meaning": "den Stecker ziehen",
+   "id": "t-desenchufar",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Antes de dormir [[desenchufo]] el router.",
+    "de": "Vor dem Schlafen [[ziehe ich den Stecker]] vom Router."
+   },
+   "alts": [
+    {
+     "es": "Cuando hay tormenta, [[desenchufamos]] la tele y la refri.",
+     "de": "Bei Gewitter [[ziehen wir den Stecker]] von Fernseher und Kühlschrank."
+    },
+    {
+     "es": "¿Podría [[desenchufar]] el cargador, por favor?",
+     "de": "Könnten Sie das Ladegerät bitte [[ausstecken]]?"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "desenchufo",
+     "near": "desenvuelvo",
+     "wrong": "desenredo",
+     "wrong2": "descuelgo"
+    },
+    "es_de": {
+     "correct": "ich ziehe den Stecker",
+     "near": "ich wickle aus",
+     "wrong": "ich entwirre",
+     "wrong2": "ich hänge ab"
+    }
+   },
+   "themes": [
+    "vida"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "¡ya está bien grandecito!",
+   "meaning": "der ist ja schon ganz schön groß geworden!",
+   "id": "t-ya-esta-bien-grandecito",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[¡Ya está bien grandecito]], el cipote! Cuando lo vi, apenas caminaba.",
+    "de": "[[Der ist ja schon ganz schön groß]], der Kleine! Als ich ihn sah, lief er kaum."
+   },
+   "alts": [
+    {
+     "es": "Doña, [[¡ya está bien grandecito]] su nieto!",
+     "de": "Doña, [[der ist ja schon ganz schön groß]], Ihr Enkel!"
+    },
+    {
+     "es": "[[¡Ya está bien grandecita]] la niña! Hace nada era un bebé.",
+     "de": "[[Die ist ja schon ganz schön groß]], die Kleine! Vor kurzem war sie noch ein Baby."
+    }
+   ],
+   "note": "Bedeutet: schon recht groß geworden, oft liebevoll oder ironisch.",
+   "mc": {
+    "de_es": {
+     "correct": "¡Ya está bien grandecito",
+     "near": "¡Ya está bien tardecito",
+     "wrong": "¡Ya está bien despacito",
+     "wrong2": "¡Ya está bien cansadito"
+    },
+    "es_de": {
+     "correct": "Der ist ja schon ganz schön groß",
+     "near": "Der ist ja schon ganz schön spät dran",
+     "wrong": "Der ist ja schon ganz schön langsam",
+     "wrong2": "Der ist ja schon ganz schön müde"
+    }
+   },
+   "themes": [
+    "vida"
+   ],
+   "lit": "ya (Adverb) = schon · está (Verb estar) = ist · bien (Adverb) = gut, sehr · grandecito (Verkleinerung von grande) = „großchen“ → „schon ist er recht großchen“"
+  },
+  {
+   "deck": "themen",
+   "term": "la sábila",
+   "meaning": "die Aloe vera",
+   "id": "t-la-sabila",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "En el mercado compré [[la sábila]] para la quemadura.",
+    "de": "Auf dem Markt habe ich [[die Aloe vera]] für den Sonnenbrand gekauft."
+   },
+   "alts": [
+    {
+     "es": "Doña, ¿a cómo la hoja de [[sábila]]?",
+     "de": "Doña, wie viel kostet das Blatt [[Aloe vera]]?"
+    },
+    {
+     "es": "Mi abuela siempre tiene [[sábila]] en el patio.",
+     "de": "Meine Oma hat immer [[Aloe vera]] im Hof."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "la sábila",
+     "near": "la sandía",
+     "wrong": "la sábana",
+     "wrong2": "la saliva"
+    },
+    "es_de": {
+     "correct": "die Aloe vera",
+     "near": "die Wassermelone",
+     "wrong": "das Laken",
+     "wrong2": "der Speichel"
+    }
+   },
+   "themes": [
+    "vida"
+   ]
+  },
+  {
+   "deck": "themen",
+   "term": "el protector solar",
+   "meaning": "die Sonnencreme",
+   "id": "t-el-protector-solar",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Doña, ¿dónde está [[el protector solar]] para niños?",
+    "de": "Doña, wo steht [[die Sonnencreme]] für Kinder?"
+   },
+   "alts": [
+    {
+     "es": "Antes de ir a la playa me pongo [[el protector solar]] en la cara.",
+     "de": "Bevor ich zum Strand gehe, trage ich [[die Sonnencreme]] im Gesicht auf."
+    },
+    {
+     "es": "Se me acabó [[el protector solar]] y me quemé.",
+     "de": "Meine [[Sonnencreme]] war alle, und ich habe mich verbrannt."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "el protector solar",
+     "near": "el protector de pantalla",
+     "wrong": "el protector de colchón",
+     "wrong2": "el protector de enchufe"
+    },
+    "es_de": {
+     "correct": "die Sonnencreme",
+     "near": "die Schutzfolie",
+     "wrong": "die Matratzenauflage",
+     "wrong2": "die Steckdosensicherung"
+    }
+   },
+   "themes": [
+    "vida"
+   ],
+   "litOk": true
+  },
+  {
+   "deck": "themen",
+   "term": "la candela",
+   "meaning": "die Kerze",
+   "id": "t-la-candela",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Cenamos con [[la candela]] en el centro de la mesa.",
+    "de": "Wir essen mit [[der Kerze]] in der Mitte vom Tisch."
+   },
+   "alts": [
+    {
+     "es": "Si se va la luz, prendo [[una candela]].",
+     "de": "Wenn der Strom ausfällt, zünde ich [[eine Kerze]] an."
+    },
+    {
+     "es": "Doña, ¿a cómo me deja [[la candela]] grande?",
+     "de": "Doña, für wie viel lassen Sie mir [[die große Kerze]]?"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "la candela",
+     "near": "la cadena",
+     "wrong": "la campana",
+     "wrong2": "la candidata"
+    },
+    "es_de": {
+     "correct": "die Kerze",
+     "near": "die Kette",
+     "wrong": "die Glocke",
+     "wrong2": "die Kandidatin"
+    }
+   },
+   "themes": [
+    "vida"
+   ]
+  }
+ ]
+}
