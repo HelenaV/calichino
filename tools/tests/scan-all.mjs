@@ -17,15 +17,9 @@ async function startRun(ids, side) {
   await page.evaluate(() => localStorage.clear());
   await page.reload({ waitUntil: 'networkidle0' });
   await page.waitForFunction(() => window.__calichino && window.__calichino.cards.length);
-  await page.click('#startBtn');
-  await page.waitForSelector('.card.mc');
   await page.evaluate((ids, side) => {
-    const s = window.__calichino.session;
-    s.queue = [s.queue[0]].concat(ids.map(id => ({ id, side, kind: 'new' })));
-    s.total = s.queue.length;
-    s.repeats = {};
+    window.__calichino.beginSession(ids.map(id => ({ id, side, kind: 'new' })), 'new');
   }, ids, side);
-  await page.evaluate(() => document.querySelector('[data-k="sure"]').click());
 }
 for (const side of ['p','a']) {
   const ids = await page.evaluate((side, only) => window.__calichino.cards.filter(c => c.kind !== 'signal' && (side === 'p' ? c.kind !== 'konjugation' && c.kind !== 'synonym' && !!c.mc.es_de : !!c.mc.de_es) && (!only || only.includes(c.id))).map(c => c.id), side, ONLY);

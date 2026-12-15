@@ -40,18 +40,9 @@ for (const [w, h] of [[390, 844], [375, 667]]) {
       if (l > bl) { bl = l; best = { id: c.id, side: d === 'es_de' ? 'p' : 'a' }; } }));
     return best; });
   for (const side of ['p', 'a']) {
-    await page.click('#startBtn'); await page.waitForSelector('.card.mc');
-  await reveal(page);
-    // swap first queue item for the worst-case card on this side
-    await page.evaluate((id, side) => { const s = window.__calichino.session; s.queue[s.pos] = { id, side, kind: 'new' }; }, worst.id, side);
-    await page.click('#quitBtn'); // re-render via restart with patched queue
-    await page.click('#startBtn'); await page.waitForSelector('.card.mc');
-  await reveal(page);
-    await page.evaluate((id, side) => { const s = window.__calichino.session; s.queue.splice(s.pos + 1, 0, { id, side, kind: 'new' }); }, worst.id, side);
-    // advance to it: retire current then re-render through known button
-    await page.evaluate(() => document.querySelector('[data-k="sure"]').click());
+    await page.evaluate((id, side) => window.__calichino.beginSession([{ id, side, kind: 'new' }], 'new'), worst.id, side);
     await page.waitForSelector('.card.mc');
-  await reveal(page);
+    await reveal(page);
     const cur = await page.evaluate(() => { const s = window.__calichino.session; return s.queue[s.pos].id; });
     const f = await fits();
     ok(cur === worst.id && f.page && f.bottom && f.cardOverflow <= 0, `${tag} worst-case MC (${side}) fits [${worst.id}]: ${JSON.stringify(f)}`);
@@ -74,10 +65,10 @@ for (const [w, h] of [[390, 844], [375, 667]]) {
   // v1.4.1: answered states – sentence must not move, verdict above it, only kept tiles remain
   const sentTop = () => page.evaluate(() => { const r = document.querySelector('.card .hero .sentence').getBoundingClientRect(); return Math.round(r.top * 10) / 10; });
   for (const [label, pick, id, side] of [['correct', 'correct', null, null], ['wrong', 'wrong', null, null], ['spelling-near', 'near', 'w-la-mantequilla', 'a']]) {
-    await page.click('#startBtn'); await page.waitForSelector('.card.mc');
-  await reveal(page);
-    if (id) { await page.evaluate((id, side) => { const s = window.__calichino.session; s.queue.splice(s.pos + 1, 0, { id, side: side || 'p', kind: 'new' }); }, id, side);
-      await page.evaluate(() => document.querySelector('[data-k="sure"]').click()); await page.waitForSelector('.card.mc'); await reveal(page); }
+    if (id) await page.evaluate((id, side) => window.__calichino.beginSession([{ id, side, kind: 'new' }], 'new'), id, side);
+    else await page.click('#startBtn');
+    await page.waitForSelector('.card.mc');
+    await reveal(page);
     const before = await sentTop();
     await page.evaluate(pick => { const C = window.__calichino; const s = C.session; const it = s.queue[s.pos]; const card = C.cards.find(c => c.id === it.id);
       const want = card.mc[it.side === 'p' ? 'es_de' : 'de_es'][pick]; [...document.querySelectorAll('.opt')].find(b => b.textContent === want).click(); }, pick);
@@ -122,11 +113,17 @@ for (const [w, h] of [[390, 844], [375, 667]]) {
   // placement
   await page.click('#placeBtn'); await page.waitForSelector('.card.place');
   f = await fits(); ok(f.page && f.bottom && f.cardOverflow <= 0, `${tag} placement fits ${JSON.stringify(f)}`);
+  const placement = await page.$$eval('.actions.place button', buttons => buttons.map(button => ({
+    label: button.textContent, width: button.offsetWidth, top: button.getBoundingClientRect().top
+  })));
+  ok(placement.length === 2 && placement[0].label === 'Lernen' && placement[1].label === 'Kenn ich' &&
+    placement[0].width === placement[1].width && placement[0].top === placement[1].top,
+    `${tag} placement buttons sit side by side at equal widths`);
   await page.screenshot({ path: `${OUT}/place-${tag}.png` });
   await page.click('#quitBtn');
   // other views
   await page.click('#themeBtn'); await page.screenshot({ path: `${OUT}/themes-${tag}.png` }); await page.click('#themes [data-back]');
-  await page.click('#moreBtn'); await page.screenshot({ path: `${OUT}/more-${tag}.png` }); console.log('INFO ' + tag + ' Mehr fits without scrolling: ' + (await fits()).page + ' (scrolling allowed outside card views)'); await page.click('#more [data-back]');
+  await page.click('#moreBtn'); await page.screenshot({ path: `${OUT}/more-${tag}.png` }); await page.click('#more [data-back]');
   await page.evaluate(() => window.__calichino.state.marks.push({ k: 'a', id: 'w-la-libra', es: '¿A cómo está la libra de tomate?', de: 'Was kostet das Pfund Tomaten?', term: 'la libra', t: 1 }));
   await page.click('#marksBtn'); await page.screenshot({ path: `${OUT}/marks-${tag}.png` }); await page.click('#marks [data-back]');
   await page.close();

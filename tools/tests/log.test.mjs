@@ -62,7 +62,7 @@ const more = await C(() => {
 });
 ok(more.export && more.clear, 'Mehr has Log exportieren and Log löschen');
 ok(/Eintrag|leer|–/.test(more.stats), 'log size/count is shown: ' + more.stats);
-ok(/nie von selbst/.test(more.hint), 'privacy hint is visible');
+ok(/einmal täglich automatisch/.test(more.hint), 'daily upload hint is visible by default');
 ok(!more.blue, 'export button is not blue');
 
 // start a new session and answer one card (right or wrong)

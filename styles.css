@@ -81,6 +81,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .toggle span{position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:var(--text);transition:left .2s}
 .toggle[aria-pressed=true]{background:var(--orange)}
 .toggle[aria-pressed=true] span{left:23px}
+.toggle:focus-visible,.actions.place button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 .stats-wrap{display:flex;flex-direction:column;gap:8px;padding-bottom:10px}
 .stats-row{display:flex;align-items:flex-end;gap:10px}
 .stats-label{font-size:13px;color:var(--muted);width:66px;flex:none}
@@ -151,6 +152,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .act-check:disabled{opacity:.4}
 .icons{display:flex;gap:4px}
 .ic{width:34px;height:34px;border-radius:50%;font-size:17px;color:var(--muted);display:flex;align-items:center;justify-content:center}
+.ic[data-report]{height:44px;margin-block:-5px}
 .ic.on{color:var(--amber)}
 .ic svg{width:19px;height:19px}
 /* fixed sentence spot: top bar + reserved verdict row + sentence; only what is below changes */
@@ -226,8 +228,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .act-no{background:#2e1d18;color:var(--bad)}
 .act-yes{background:#222a19;color:var(--good)}
 .act-next{background:var(--orange);color:#1a1009}
-.actions.place button{font-size:15px;padding:12px 6px;font-weight:600}
-.act-known{background:var(--bg2);color:var(--muted)}
+.actions.place button{flex:1 1 0;min-width:0;font-size:15px;padding:12px 6px;font-weight:600}
 .place-de{font-size:18px;color:var(--muted);margin-top:12px}
 .swipe-label{position:absolute;top:18px;font-weight:900;font-size:20px;padding:4px 10px;border-radius:10px;opacity:0;pointer-events:none}
 .swipe-label.yes{right:18px;color:var(--good);border:2px solid var(--good)}
@@ -242,7 +243,41 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
   background:#2b241e;color:var(--text);padding:9px 16px;border-radius:999px;
   opacity:0;transition:all .25s;pointer-events:none;width:max-content;max-width:88%;text-align:center;font-size:15px;z-index:9}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ---------- bug report ---------- */
+[data-report]:focus-visible,.report-sheet button:focus-visible,.report-sheet textarea:focus{
+  outline:2px solid var(--amber);outline-offset:2px}
+.report-sheet{position:fixed;inset:calc(var(--sat) + 12px) 0 auto;margin:0 auto;
+  width:calc(100% - 28px);max-width:420px;padding:0;border:1px solid var(--line);
+  border-radius:18px;background:var(--card);color:var(--text);color-scheme:dark;overflow:hidden}
+.report-sheet::backdrop{background:rgba(0,0,0,.65)}
+.report-sheet form{display:grid;gap:10px;padding:12px}
+.report-sheet h2{margin:0;font-size:18px}
+.report-sheet textarea{display:block;width:100%;padding:7px 9px;resize:none;max-height:82px;
+  border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--text);
+  font:inherit;font-size:16px;line-height:1.3;caret-color:var(--amber);
+  -webkit-user-select:text;user-select:text}
+.report-sheet textarea::placeholder{color:var(--muted);opacity:1}
+.report-sheet textarea::selection{background:var(--amber);color:var(--bg)}
+.report-error{margin:0;color:var(--muted);font-size:14px}
+.report-actions{display:flex;gap:8px}
+.report-actions button{flex:1;min-height:44px;padding:8px}
+.report-actions .btn-primary{background:var(--amber);color:var(--bg)}
 @media (max-height:700px){
+  #more{gap:3px;padding-top:calc(var(--sat) + 8px);padding-bottom:calc(var(--sab) + 8px)}
+  #more .group{padding-block:4px}
+  #more .glabel{line-height:1.2;padding:1px 0 2px}
+  #more .row{min-height:44px}
+  #more .log-local{min-height:32px;font-size:14px;line-height:1.15}
+  #more .chips{gap:4px;padding-bottom:0}
+  #more .chip{line-height:1.25;padding-block:4px}
+  #more .stats-wrap{gap:4px;padding-bottom:0}
+  #more .stats{height:38px}
+  #more .stat{gap:1px;line-height:1.1}
+  #more .stat .sl{margin-top:0}
+  #more .group.two{padding:0}
+  #more .group.two button{min-height:44px;padding-block:8px}
+  #more .log-hint{margin-block:2px;line-height:1.25}
   .sentence{font-size:22px} .opt{min-height:62px;font-size:16px} .card{padding:14px 16px}
   .verdict{height:48px} .v svg{width:44px;height:44px} .v{font-size:21px}
   .opts.kept .opt{min-height:44px;padding:6px 10px} .sentence.tr,.answer .sentence{font-size:18px}

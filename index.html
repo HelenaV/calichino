@@ -113,9 +113,10 @@
     </div>
     <div class="group">
       <div class="glabel">Nutzungslog</div>
-      <div class="row"><span>Lokal auf diesem Gerät</span><span class="muted" id="logStats">–</span></div>
+      <div class="row log-local"><span>Lokal auf diesem Gerät</span><span class="muted" id="logStats">–</span></div>
+      <div class="row"><span>Automatisch senden</span><button class="toggle" id="autoUploadToggle" aria-label="Automatisch senden" aria-pressed="true"><span></span></button></div>
     </div>
-    <p class="log-hint">Wird nie von selbst verschickt. Du kannst die Datei exportieren und an Calichino schicken.</p>
+    <p class="log-hint" id="logHint">Wird einmal täglich automatisch an Calichino geschickt, wenn du online bist.</p>
     <div class="group two">
       <button class="btn-secondary" id="logExportBtn">Log exportieren</button>
       <button class="btn-secondary" id="logClearBtn">Log löschen</button>

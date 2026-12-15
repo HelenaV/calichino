@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.12.23';
+const APP_VERSION = '1.12.24';
 const STORE_KEY = 'calichino.state.v1';
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
@@ -29,7 +29,6 @@ const STEPS = 7;
 const INTERVAL = { 1: 1, 2: 3, 3: 7, 4: 14, 5: 30, 6: 90, 7: 180 };   // days until next review when a card ENTERS a step
 const STAGE_NAMES = { 1: 'Neu', 2: 'Festigen', 3: 'Sitzt' };
 function stageOf(step) { return step <= 2 ? 1 : step <= 4 ? 2 : 3; }
-const SURE_STEP = 5;              // "Ziemlich sicher" = start of Sitzt
 const PULL_AHEAD_DAYS = 3;        // theme reviews pull in Festigen/Sitzt cards of the same theme due within 3 days
 const MAX_PULL_AHEAD = 30;
 const KONJ_PER_ROUND = 12;        // new verb forms per Konjugation round
@@ -213,18 +212,6 @@ function speak(text, slow) {
   u.rate = (slow || state.settings.slow) ? 0.6 : 0.95;
   speechSynthesis.speak(u);
 }
-async function askCalichino(sentence, term) {
-  const text = 'Frage zu: ' + plain(sentence) + ' – ' + term;
-  try { await navigator.clipboard.writeText(text); toast('Kopiert'); return; } catch (e) {}
-  try {   // older iOS: copy via a hidden textarea
-    const ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', '');
-    ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select();
-    const ok = document.execCommand('copy'); ta.remove();
-    if (ok) { toast('Kopiert'); return; }
-  } catch (e) {}
-  prompt('Kopieren:', text);
-}
-
 // ---------- home ----------
 function dueUnits() {
   const t = today(), out = [];
@@ -293,6 +280,11 @@ function renderHome() {
   $('reviewBox').classList.toggle('done', !due.length);
   $('newPerDay').textContent = state.settings.newPerDay;
   $('slowToggle').setAttribute('aria-pressed', state.settings.slow ? 'true' : 'false');
+  const autoUpload = autoUploadEnabled();
+  $('autoUploadToggle').setAttribute('aria-pressed', String(autoUpload));
+  $('logHint').textContent = autoUpload
+    ? 'Wird einmal täglich automatisch an Calichino geschickt, wenn du online bist.'
+    : 'Wird nicht automatisch verschickt. Du kannst die Datei selbst exportieren.';
   // Konjugation block
   const kd = konjDue().length, kn = konjNew().length;
   $('konjSub').textContent = kd ? kd + ' fällig' : kn ? kn + ' neue Formen' : 'alles gelernt ✓';
@@ -721,6 +713,7 @@ function bootLog() {
 const UPLOAD_URL = 'https://wangenrot.de/calichino/api/log.php';
 const UPLOAD_KEY = 'af36a98e02ba3533013f9d68b7aa4849332726f1e6a73529';
 const UP_DEVICE_KEY = 'calichino_device_id';
+const UP_AUTO_KEY = 'calichino.log.autoUpload';
 const UP_MARK_KEY = 'calichino.log.uploaded';      // high-water mark {mode, seq}
 const UP_DAY_KEY = 'calichino.log.uploadDay';      // local day of the last successful upload
 const UP_RETRY_KEY = 'calichino.log.uploadRetryAt'; // after 429: epoch ms before which we do not try again
@@ -730,6 +723,7 @@ const _upload = { busy: false, fetch: null };
 
 function upStore(k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, String(v)); } catch (e) {} }
 function upLoad(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+function autoUploadEnabled() { return upLoad(UP_AUTO_KEY) !== '0'; }
 function uploadDeviceId() {
   let id = upLoad(UP_DEVICE_KEY);
   if (!id || !/^[A-Za-z0-9._-]{4,100}$/.test(id)) {
@@ -763,6 +757,7 @@ function uploadChunks(list, limit) {
   return chunks;
 }
 function uploadAllowed(now) {
+  if (!autoUploadEnabled()) return false;
   if (typeof navigator !== 'undefined' && navigator.onLine === false) return false;
   // the server accepts only the app's own origin; on localhost / tests nothing is sent (no failed request, no console noise)
   if (!(location.origin === 'https://helenav.github.io' || _upload.allowLocal)) return false;
@@ -779,11 +774,12 @@ function retryAfterMs(res) {
 }
 // runs one upload round; resolves with a short status string (for tests), never throws, never shows UI
 async function maybeUploadLog(reason) {
-  if (_upload.busy) return 'busy';
   if (!uploadAllowed(Date.now())) return 'skipped';
+  if (_upload.busy) return 'busy';
   _upload.busy = true;
   try {
     const all = await logAll();
+    if (!autoUploadEnabled()) return 'skipped';
     const mode = _logMode;
     const mark = uploadMark();
     const since = mark && mark.mode === mode ? mark.seq : 0;
@@ -796,6 +792,7 @@ async function maybeUploadLog(reason) {
       try {
         res = await doFetch(UPLOAD_URL, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Calichino-Key': UPLOAD_KEY }, body: uploadBody(chunk), cache: 'no-store', keepalive: false });
       } catch (e) { return sent ? 'partial' : 'network'; }   // offline again: next online moment
+      if (!autoUploadEnabled()) return sent ? 'partial' : 'skipped';
       if (res.status === 201) {
         upStore(UP_MARK_KEY, JSON.stringify({ mode, seq: chunk[chunk.length - 1].seq }));
         sent++;
@@ -810,13 +807,131 @@ async function maybeUploadLog(reason) {
   } catch (e) { return 'error'; }
   finally { _upload.busy = false; }
 }
-function uploadLater(reason) { setTimeout(() => { maybeUploadLog(reason); }, 1500); }
+function uploadLater(reason) { setTimeout(() => { maybeUploadLog(reason); reportUploadRun(); }, 1500); }
 function wireUpload() {
   try {
     window.addEventListener('online', () => uploadLater('online'));
     document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') uploadLater('visible'); });
   } catch (e) {}
 }
+
+// ---------- bug report queue and upload ----------
+const REPORT_URL = 'https://wangenrot.de/calichino/api/report.php';
+const REPORT_STORE = 'reports';
+const REPORT_LS_KEY = 'calichino.reports';
+const REPORT_RETRY_KEY = 'calichino.report.uploadRetryAt';
+const REPORT_LIMIT = 200;
+let reportDb, reportBusy = false;
+
+function openReportDb() {
+  if (!reportDb) reportDb = new Promise(resolve => {
+    try {
+      if (!window.indexedDB) return resolve(null);
+      const req = indexedDB.open('calichino-reports', 1);
+      req.onupgradeneeded = () => req.result.createObjectStore(REPORT_STORE, { keyPath: 'id' });
+      req.onsuccess = () => {
+        const db = req.result;
+        db.onversionchange = () => { db.close(); reportDb = null; };
+        resolve(db);
+      };
+      req.onerror = req.onblocked = () => resolve(null);
+    } catch (e) { resolve(null); }
+  });
+  return reportDb;
+}
+function readReportFallback(raw) {
+  try {
+    const all = JSON.parse(raw);
+    return Array.isArray(all) ? all.filter(r => r && typeof r.id === 'string') : [];
+  } catch (e) { return []; }
+}
+function capReports(all) {
+  return all.sort((a, b) => Date.parse(a.created_at) - Date.parse(b.created_at)).slice(-REPORT_LIMIT);
+}
+// Commit each mutation atomically, including the cap and any reports saved while IndexedDB was down.
+async function accessReports(update, removeId) {
+  const db = await openReportDb();
+  if (db) try {
+    return await new Promise((resolve, reject) => {
+      const tx = db.transaction(REPORT_STORE, 'readwrite');
+      const store = tx.objectStore(REPORT_STORE);
+      const req = store.getAll();
+      let raw, reports;
+      req.onsuccess = () => {
+        try {
+          // Preserve insertion order when several reports share a timestamp.
+          const rows = req.result.sort((a, b) => a.order - b.order);
+          const stored = new Map(rows.map(row => [row.id, row]));
+          const merged = new Map(rows.map(row => [row.id, row.report]));
+          raw = upLoad(REPORT_LS_KEY);
+          readReportFallback(raw).forEach(r => { if (!merged.has(r.id)) merged.set(r.id, r); });
+          const all = [...merged.values()];
+          reports = capReports(update ? update(all) : all);
+          const keep = new Set(reports.map(r => r.id));
+          for (const id of stored.keys()) if (!keep.has(id)) store.delete(id);
+          let order = rows.length ? rows[rows.length - 1].order : 0;
+          for (const report of reports) {
+            const row = stored.get(report.id);
+            if (row?.report !== report) store.put({ id: report.id, order: row?.order ?? ++order, report });
+          }
+        } catch (e) { tx.abort(); }
+      };
+      tx.onabort = () => reject(tx.error);
+      tx.oncomplete = () => {
+        if (raw != null && upLoad(REPORT_LS_KEY) === raw) upStore(REPORT_LS_KEY, null);
+        resolve(update ? true : reports);
+      };
+    });
+  } catch (e) { /* try localStorage */ }
+  const all = readReportFallback(upLoad(REPORT_LS_KEY));
+  if (!update) return capReports(all);
+  // If an IndexedDB deletion failed, don't acknowledge a deletion from an empty fallback.
+  if (db && removeId && !all.some(r => r.id === removeId)) return false;
+  try {
+    localStorage.setItem(REPORT_LS_KEY, JSON.stringify(capReports(update(all))));
+    return true;
+  } catch (e) { return false; }
+}
+const reportQueue = {
+  all: () => accessReports(),
+  add: report => accessReports(all => [...all.filter(r => r.id !== report.id), report]),
+  clear: () => accessReports(() => [])
+};
+
+function reportUploadAllowed() {
+  return navigator.onLine !== false && (location.origin === 'https://helenav.github.io' || _upload.allowLocal) &&
+    (+upLoad(REPORT_RETRY_KEY) || 0) <= Date.now();
+}
+async function reportUploadRun() {
+  if (reportBusy || !reportUploadAllowed()) return 'skipped';
+  reportBusy = true;
+  try {
+    const doFetch = _upload.fetch || ((...args) => fetch(...args));
+    let sent = false;
+    while (reportUploadAllowed()) {
+      const [report] = await reportQueue.all();
+      if (!report) return sent ? 'ok' : 'empty';
+      if (!reportUploadAllowed()) break;
+      const body = JSON.stringify({ app_version: APP_VERSION, device_id: uploadDeviceId(), sent_at: localISO(), report_id: report.id, report });
+      let res;
+      try {
+        res = await doFetch(REPORT_URL, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Calichino-Key': UPLOAD_KEY }, body, cache: 'no-store', keepalive: false });
+      } catch (e) { return 'network'; }
+      if (res.status === 429) {
+        upStore(REPORT_RETRY_KEY, Date.now() + retryAfterMs(res));
+        return 'rate';
+      }
+      if (res.status !== 201 && res.status !== 200) return 'error';
+      if (!await accessReports(all => all.filter(r => r.id !== report.id), report.id)) return 'error';
+      logEvent('report_sent', { id: report.id });
+      toast('Meldung gesendet');
+      sent = true;
+    }
+    return sent ? 'ok' : 'skipped';
+  } catch (e) { return 'error'; }
+  finally { reportBusy = false; }
+}
+
 // ---------- scheduling ----------
 function setStage(id, side, stage, opts = {}) {
   const p = ensure(id, side);
@@ -1039,6 +1154,7 @@ function updateSessionHead(item) {
 
 let renderSeq = 0;
 function bumpRender() {
+  curReport = null;
   // The container survives navigation. Its reveal state belongs only to the outgoing question.
   const area = $('cardArea');
   if (area) {
@@ -1086,6 +1202,7 @@ function konjSentence(card, p, item) {
 function noteAnswer(entry) {
   if (!session) return;
   session.currentAnswer = entry;
+  curReport = () => ({ ...entry, card: byId[entry.item.id], view: 'answer' });
   updateBackBtn();
 }
 function commitAnswer() {
@@ -1159,6 +1276,7 @@ function showLive() {
 function renderReview(entry, isLive) {
   const card = byId[entry.item.id];
   curCard = card;
+  curReport = () => ({ ...entry, card, view: 'answer' });
   const sent = entry.sent, dir = entry.dir, stage = entry.stage, isNew = entry.isNew;
   const area = $('cardArea');
   const isSyn = entry.mode === 'syn', isSig = entry.mode === 'sig';
@@ -1207,6 +1325,7 @@ function renderReview(entry, isLive) {
 function renderQView(entry, isLive) {
   const card = byId[entry.item.id];
   curCard = card;
+  curReport = () => ({ ...entry, card, view: 'question' });
   const sent = entry.sent, dir = entry.dir, stage = entry.stage, isNew = entry.isNew, q = entry.q;
   const area = $('cardArea');
   const note = '<div class="qv-note">So sah die Karte vor deiner Antwort aus – nur Ansicht, nichts wird neu gewertet.</div>';
@@ -1282,7 +1401,7 @@ function finish() {
   $('doneEmoji').textContent = type === 'new' ? '🔥' : '🎉';
   $('doneTitle').textContent = '¡Chivo!';
   $('doneText').textContent = `${s.right} richtig · ${s.wrong} daneben` +
-    (s.retired || s.sure ? `\n${s.retired} aussortiert · ${s.sure} ziemlich sicher` : '') +
+    (s.retired ? `\n${s.retired} aussortiert` : '') +
     (type === 'new' ? `\n🔥 ${streak()} ${streak() === 1 ? 'Tag' : 'Tage'} in Folge` : '');
   $('doneReview').textContent = due + ' Wiederholungen starten';
   $('doneReview').hidden = !(type === 'new' && due);
@@ -1295,7 +1414,7 @@ function sentenceFor(card, stage, p) {
 // ---------- card chrome: stage pips + two quiet icons ----------
 const ICON_STAR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg>';
 const ICON_STAR_ON = ICON_STAR.replace('fill="none"', 'fill="currentColor"');
-const ICON_ASK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 5.5h16v10H9l-4 3.5v-3.5H4z"/><path d="M10 9.2a2 2 0 113 1.7c-.6.4-1 .8-1 1.5" stroke-linecap="round"/><circle cx="12" cy="13.6" r=".4" fill="currentColor"/></svg>';
+const ICON_REPORT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 5.5h16v10H9l-4 3.5v-3.5H4z"/><path d="M10 9.2a2 2 0 113 1.7c-.6.4-1 .8-1 1.5" stroke-linecap="round"/><circle cx="12" cy="13.6" r=".4" fill="currentColor"/></svg>';
 // three pips = three visible stages; the label names the stage (Neu · Festigen · Sitzt)
 function pipsHTML(step, isNew) {
   const st = isNew ? 0 : stageOf(step);
@@ -1304,12 +1423,13 @@ function pipsHTML(step, isNew) {
   return h + `</div><span class="stg">${isNew ? 'Neu' : STAGE_NAMES[st]}</span>`;
 }
 let curCard = null;   // set by the renderers so the card chrome can show the Caliche mark
+let curReport = null;
 function topHTML(stage, isNew) {
   const cal = (curCard && curCard.caliche ? '<span class="cal" title="Caliche – so sagt man es in El Salvador" aria-label="Caliche">🫓</span>' : '') +
     (curCard && curCard.kind === 'synonym' ? '<span class="cal synic" title="Synonyme finden" aria-label="Synonyme">≈</span>' : '');
   return `<div class="card-top"><div class="tl">${stage == null ? '' : pipsHTML(stage, isNew)}${cal}</div><div class="icons">` +
     `<button class="ic" data-mark aria-label="Wendung merken">${ICON_STAR}</button>` +
-    `<button class="ic" data-ask aria-label="Calichino fragen">${ICON_ASK}</button></div></div>`;
+    `<button class="ic" data-report aria-label="Fehler melden" title="Fehler melden">${ICON_REPORT}</button></div></div>`;
 }
 // Spanish sentence: tap = read aloud. A small speaker glyph shows only for the first few uses.
 function esHTML(sentEs, cls) {
@@ -1322,9 +1442,74 @@ function bindCard(root, card, sent) {
     speak(sent.es, false);
     state.meta.spoke = (state.meta.spoke || 0) + 1; saveState();
   });
-  const ask = root.querySelector('[data-ask]');
-  if (ask) ask.onclick = ev => { ev.stopPropagation(); logEvent('ask_calichino', { id: card.id }); askCalichino(sent.es, card.term); };
+  const report = root.querySelector('[data-report]');
+  if (report) report.onclick = ev => { ev.stopPropagation(); openReportSheet(); };
   bindMark(root, card, sent);
+}
+function reportOptions(mode, view, pick) {
+  const area = $('cardArea');
+  if (area.classList.contains('covered')) return [];
+  if (mode === 'builder' && view === 'answer') return pick ? [pick] : [];
+  const selectors = {
+    mc: '.opts .opt:not(.gone)',
+    builder: '.build-line .tile.in, .bank .tile:not(.used)',
+    syn: view === 'answer' ? '.syn-row b, .syn-row s' : '.syn-tile',
+    sig: view === 'answer' ? '.sig-s' : '.sig-item'
+  };
+  return selectors[mode] ? [...area.querySelectorAll(selectors[mode])].map(el => el.textContent) : [];
+}
+function reportComment(comment) { return String(comment ?? '').trim().slice(0, 2000).trimEnd(); }
+function buildReport(comment) {
+  if (!session || !curReport) return null;
+  const { card, item, sent, dir, mode, stage, isNew, view = 'question', pick = null, verdict = null, correctText = null } = curReport();
+  return JSON.parse(JSON.stringify({
+    id: newSid(), created_at: localISO(), app_version: APP_VERSION, comment: reportComment(comment),
+    pack: card.pack, card_id: card.id, card, sentence: sent, dir, side: item.side,
+    mode: mode === 'mc' && session.type === 'konj' ? 'konj' : mode, session_type: session.type,
+    stage, is_new: isNew, options: reportOptions(mode, view, pick), pick, verdict,
+    correct_text: view === 'answer' ? correctText : null, view, device_id: uploadDeviceId()
+  }));
+}
+function openReportSheet() {
+  if ($('reportSheet')) return;
+  const report = buildReport('');
+  if (!report) return;
+  const sheet = document.createElement('dialog');
+  sheet.id = 'reportSheet';
+  sheet.className = 'report-sheet';
+  sheet.setAttribute('aria-labelledby', 'reportTitle');
+  sheet.innerHTML = `<form>
+    <h2 id="reportTitle">Fehler melden</h2>
+    <textarea rows="3" maxlength="2000" aria-label="Kommentar (optional)" placeholder="Was stimmt hier nicht? (optional)"></textarea>
+    <p class="report-error" role="alert" hidden>Meldung konnte nicht gespeichert werden.</p>
+    <div class="report-actions"><button class="btn-secondary" type="button" autofocus>Abbrechen</button><button class="btn-primary" type="submit">Senden</button></div>
+  </form>`;
+  const form = sheet.querySelector('form');
+  const send = form.querySelector('[type="submit"]');
+  const cancel = form.querySelector('[type="button"]');
+  sheet.addEventListener('close', () => sheet.remove());
+  sheet.addEventListener('click', ev => { ev.stopPropagation(); if (ev.target === sheet) sheet.close(); });
+  for (const type of ['keydown', 'keypress', 'keyup']) sheet.addEventListener(type, ev => ev.stopPropagation());
+  cancel.onclick = () => sheet.close();
+  form.onsubmit = async ev => {
+    ev.preventDefault();
+    ev.stopPropagation();
+    if (send.disabled) return;
+    send.disabled = true;
+    report.comment = reportComment(form.querySelector('textarea').value);
+    if (!await reportQueue.add(report)) {
+      send.disabled = false;
+      form.querySelector('.report-error').hidden = false;
+      return;
+    }
+    logEvent('report_saved', { id: report.id });
+    toast('Meldung gespeichert');
+    sheet.close();
+    reportUploadRun();
+  };
+  document.body.appendChild(sheet);
+  sheet.showModal();
+  logEvent('report_open', { id: report.id });
 }
 function verbHint(card) {
   if (!card.verb) return '';
@@ -1451,20 +1636,20 @@ function renderMarks() {
   });
 }
 function knownRowHTML() {
-  return `<div class="known-row"><button data-k="retire">Kenn ich sowieso</button><button data-k="sure">Ziemlich sicher</button></div>`;
+  return `<div class="known-row"><button data-k="retire">Kenn ich sowieso</button></div>`;
 }
 function bindKnown(root, card, item) {
-  root.querySelectorAll('[data-k]').forEach(b => b.onclick = ev => {
+  root.querySelector('[data-k="retire"]').onclick = ev => {
     ev.stopPropagation();
     newCountToday();
-    const side = item.side;
-    if (b.dataset.k === 'retire') { retire(card.id, side); session.stats.retired++; toast('Aussortiert'); }
-    else { setStage(card.id, side, SURE_STEP, { why: 'sure' }); saveState(); session.stats.sure++; toast('Sitzt – in ~1 Monat wieder'); }
+    retire(card.id, item.side);
+    session.stats.retired++;
+    toast('Aussortiert');
     const key = unitKey(item);
     session.queue = session.queue.filter((q, i) => i <= session.pos || unitKey(q) !== key);
     session.total = session.queue.length;
     advance();
-  });
+  };
 }
 
 // --- verdict: big shape-coded symbol above the sentence (readable under a red night filter) ---
@@ -1507,7 +1692,7 @@ function armReveal(area, card, item) {
       else setTimeout(clear, 50);
     };
     const onReveal = ev => {
-      if (ev && ev.target && ev.target.closest('.ic, [data-ask], [data-mark], .opt, .tile, .act-check, .act-next, .act-yes, .act-no')) return;
+      if (ev && ev.target && ev.target.closest('.ic, .opt, .tile, .act-check, .act-next, .act-yes, .act-no')) return;
       ev && ev.preventDefault && ev.preventDefault();
       uncover();
     };
@@ -1533,6 +1718,7 @@ function renderMC(card, item, dir, stage, sentOverride) {
   const area = $('cardArea');
   if (area._tileTimer) { clearTimeout(area._tileTimer); area._tileTimer = null; }
   const isNew = item.kind === 'new';
+  curReport = () => ({ card, item, sent, dir, stage, isNew, mode: 'mc' });
   // verb / tense / person are shown only after the answer (explainHTML), never as a hint
   const hero = dir === 'es_de'
     ? esHTML(sent.es)
@@ -1850,6 +2036,7 @@ function renderBuilder(card, item, stage) {
   curCard = card;
   const p = prog(card.id, item.side);
   const sent = builderSentence(card, p, stage);
+  curReport = () => ({ card, item, sent, dir: 'de_es', stage, isNew: false, mode: 'builder' });
   const { tiles, parts } = builderTiles(card, sent);
   const area = $('cardArea');
   const fixed = (s, cls) => s && s.trim() ? `<span class="bfixed ${cls}">${esc(s.trim())}</span>` : '';
@@ -1935,6 +2122,7 @@ function synAnswerHTML(card, J, pickedKeys) {
 function renderSyn(card, item, stage) {
   curCard = card;
   const sent = card.anchor, isNew = item.kind === 'new';
+  curReport = () => ({ card, item, sent, dir: 'de_es', stage, isNew, mode: 'syn' });
   const tiles = synTiles(card), area = $('cardArea');
   area.innerHTML = `<div class="card syn">${topHTML(stage, isNew)}${VERDICT_SLOT}
     <div class="hero"><div class="sentence">${hl('[[' + card.syn.prompt + ']]')}</div><div class="syn-hint">Tippe alles an, was passt (1–3)</div></div>
@@ -1999,6 +2187,7 @@ function renderFlip(card, item, dir, stage) {
   const root = area.querySelector('.card');
   bindCard(root, card, sent);
   let flipped = false;
+  curReport = () => ({ card, item, sent, dir, stage, isNew: false, mode: 'flip', view: flipped ? 'answer' : 'question' });
   const flip = () => {
     if (flipped) return; flipped = true;
     state.meta.flips = (state.meta.flips || 0) + 1; saveState();
@@ -2087,12 +2276,13 @@ function nextPlace() {
     const s = session.stats;
     endSession('finished');
     $('doneEmoji').textContent = '⚡'; $('doneTitle').textContent = 'Eingestuft'; $('doneReview').hidden = true;
-    $('doneText').textContent = `${s.retired} aussortiert · ${s.sure} ziemlich sicher · ${s.learn} zum Lernen`;
+    $('doneText').textContent = `${s.retired} aussortiert · ${s.learn} zum Lernen`;
     session = null; show('done'); return;
   }
   updateProgress();
-  const card = byId[session.queue[session.pos].id];
+  const item = session.queue[session.pos], card = byId[item.id];
   curCard = card;
+  curReport = () => ({ card, item, sent: card.anchor, dir: 'es_de', stage: null, isNew: true, mode: 'place' });
   session.shownAt = Date.now();
   logEvent('card_shown', { id: card.id, dir: 'ES→DE', cardType: typeLabel(card), stage: 'Neu', theme: themeLabel(card), kind: 'place' });
   const area = $('cardArea');
@@ -2101,18 +2291,17 @@ function nextPlace() {
     <div class="hero">${esHTML(card.anchor.es)}
     <div class="place-de">${hl(card.anchor.de)}</div></div>
     <div class="flip-hint">← lernen · kenn ich →</div></div>
-    <div class="actions place"><button class="act-no" data-p="learn">Lernen</button><button class="act-known" data-p="sure">Ziemlich sicher</button><button class="act-yes" data-p="retire">Kenn ich</button></div>`;
+    <div class="actions place"><button class="act-no" data-p="learn">Lernen</button><button class="act-yes" data-p="retire">Kenn ich</button></div>`;
   const root = area.querySelector('.card');
   bindCard(root, card, card.anchor);
   const decide = what => {
     logEvent('answer', {
       id: card.id, dir: 'ES→DE', cardType: typeLabel(card), stage: 'Neu', theme: themeLabel(card), kind: 'place',
-      chosen: what === 'retire' ? 'Kenn ich' : what === 'sure' ? 'Ziemlich sicher' : 'Lernen',
+      chosen: what === 'retire' ? 'Kenn ich' : 'Lernen',
       ok: null, near: false, ms: answerMs(), mode: 'place'
     });
     const s = session.stats;
     if (what === 'retire') { retire(card.id, 'p'); s.retired++; }
-    else if (what === 'sure') { setStage(card.id, 'p', SURE_STEP); saveState(); s.sure++; }
     else { ensure(card.id, 'p').q = 1; saveState(); s.learn++; }
     session.pos++; nextPlace();
   };
@@ -2292,6 +2481,7 @@ function renderSignal(card, item, stage) {
   const isNew = item.kind === 'new', items = card.sig.items, area = $('cardArea');
   const order = shuffle(items.map((_, i) => i));
   const sent = { es: plain(items[order[0]].es), de: '' };
+  curReport = () => ({ card, item, sent, dir: 'de_es', stage, isNew, mode: 'sig' });
   area.innerHTML = `<div class="card sig">${topHTML(stage, isNew)}${VERDICT_SLOT}
     <div class="hero"><div class="sig-q">Welche Sätze brauchen den Subjuntivo?</div><div class="syn-hint">Tippe alle an, die ihn brauchen.</div></div>
     <div class="sig-opts">${order.map(i => `<button class="sig-item" data-i="${i}" aria-pressed="false">${sigGapHTML(items[i])}</button>`).join('')}</div>
@@ -2359,6 +2549,7 @@ function wire() {
   $('newMinus').onclick = () => { state.settings.newPerDay = Math.max(5, state.settings.newPerDay - 5); saveState(); renderHome(); };
   $('newPlus').onclick = () => { state.settings.newPerDay = Math.min(100, state.settings.newPerDay + 5); saveState(); renderHome(); };
   $('slowToggle').onclick = () => { state.settings.slow = !state.settings.slow; saveState(); renderHome(); };
+  $('autoUploadToggle').onclick = () => { upStore(UP_AUTO_KEY, autoUploadEnabled() ? '0' : '1'); renderHome(); };
   $('exportBtn').onclick = exportProgress;
   $('importBtn').onclick = () => $('importFile').click();
   $('importFile').onchange = e => { if (e.target.files[0]) importProgress(e.target.files[0]); e.target.value = ''; };
@@ -2398,6 +2589,7 @@ loadData().then(() => {
 window.__calichino = { get state() { return state; }, get cards() { return cards; }, get session() { return session; }, today, marksText, migrate, newUnits, newSessionUnits, activeReady, introduce, rate, reviewedToday, streak, themeOfDay, get themes() { return themes; }, startNewSession, startReviewSession,
   startKonjSession, beginSession, reviewQueue, konjDue, konjNew, stageOf, setStage, builderTiles, builderParts, builderMatches, builderSentence, builderSentences, builderJudge, builderAccepted, tokDist, withTarget, builderLevel, NEAR_MIN_TILES, synJudge, synTiles, spellingVariants, INTERVAL, STEPS, dedupeQueue, goBack, goForward, isGenuineNear,
   upload: { run: maybeUploadLog, allowed: uploadAllowed, chunks: uploadChunks, entries: uploadEntries, body: uploadBody, deviceId: uploadDeviceId, state: _upload, url: UPLOAD_URL, appVersion: () => APP_VERSION, get mode() { return _logMode; } },
+  report: { build: buildReport, queue: reportQueue, run: reportUploadRun, open: openReportSheet, url: REPORT_URL },
   log: { event: logEvent, all: logAll, clear: logClearAll, exportPayload: exportLogPayload, localISO, ready: () => _logReady.then(logWaitIdle) },
   MODOS, INTRO, modoCards, modoDue, modoNew, startModoSession, openIntro, sigJudge, wechselReady, konjAllCards, renderModos,
   uncover: () => { const a = $("cardArea"); if (a && a._uncover) a._uncover(); } };
