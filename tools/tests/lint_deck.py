@@ -19,10 +19,11 @@ import notes_policy as P
 
 RULE_NAMES = (
     'VOS', 'VOSOTROS', 'TRAP_IS_ACCEPTED', 'HIGHLIGHT_MISMATCH',
-    'NOTE_FOREIGN_WORD', 'SPLIT_HIGHLIGHT', 'NOTE_SPAIN', 'TILES', 'MISSING_FIELDS',
+    'NOTE_FOREIGN_WORD', 'SPLIT_HIGHLIGHT', 'NOTE_SPAIN', 'TILES', 'TILE_ACCENT_TWIN', 'MISSING_FIELDS',
 )
 ROLES = ('correct', 'near', 'wrong', 'wrong2')
 MARK = re.compile(r'\[\[([^\[\]]+)\]\]')
+TILE_DIACRITICS = re.compile(r'n[\u0300-\u036f]*\u0303[\u0300-\u036f]*|[\u0300-\u036f]')
 WORD = re.compile(r'[^\W\d_]+')
 NOTE_WORD = re.compile(r'[¿¡]?[^\W\d_]+')
 QUOTES = re.compile(r'„([^“]+)“|"([^"]+)"')
@@ -71,6 +72,22 @@ def sentences(card, key):
 
 def option_texts(options, roles=ROLES):
     return [string(options.get(role)) for role in roles] + list(map(string, items(options.get('accept'))))
+
+
+def tile_fold_key(tile):
+    decomposed = unicodedata.normalize('NFD', tile.strip().lower())
+    return unicodedata.normalize('NFC', TILE_DIACRITICS.sub(lambda m: 'ñ' if m[0][0] == 'n' else '', decomposed))
+
+
+def tile_accent_twins(fit, wrong):
+    by_key = defaultdict(list)
+    for tile in fit:
+        key = tile_fold_key(tile)
+        if key:
+            by_key[key].append(tile)
+    for tile in wrong:
+        for match in by_key.get(tile_fold_key(tile), ()):
+            yield f'{match!r} / {tile!r}'
 
 
 def german_stems(value):
@@ -201,8 +218,17 @@ def audit(cards):
         standard = verb_words(inf) | {w for row in rows for cell in items(row) for w in words(string(cell))}
         # The standalone synonym index has members; the exercise tiles live on pack cards.
         syn = mapping(card.get('syn'))
-        tiles = [string(mapping(t).get('t')) if isinstance(t, dict) else string(t) for t in items(syn.get('fit'))]
-        tiles += list(map(string, items(syn.get('wrong'))))
+        fit = [string(mapping(t).get('t')) if isinstance(t, dict) else string(t) for t in items(syn.get('fit'))]
+        wrong = list(map(string, items(syn.get('wrong'))))
+        tiles = fit + wrong
+        hits['TILE_ACCENT_TWIN'].extend((card_id, msg) for msg in tile_accent_twins(fit, wrong))
+        # Signal cards show the infinitive in place of the highlighted form.
+        sig_fit, sig_wrong = [], []
+        for raw in items(mapping(card.get('sig')).get('items')):
+            item = mapping(raw)
+            text = MARK.sub(lambda _: string(item.get('inf')), string(item.get('es')), count=1)
+            (sig_fit if item.get('subj') else sig_wrong).append(text)
+        hits['TILE_ACCENT_TWIN'].extend((card_id, msg) for msg in tile_accent_twins(sig_fit, sig_wrong))
         for s in builds:
             es = string(s.get('es'))
             if MARK.search(es):
@@ -319,7 +345,7 @@ def main():
     print(report(hits, counts), end='')
     if args.md:
         args.md.write_text(report(hits, counts, markdown=True), encoding='utf-8')
-    return int(args.strict and any(counts.values()))
+    return int(counts['TILE_ACCENT_TWIN'] > 0 or (args.strict and any(counts.values())))
 
 
 if __name__ == '__main__':

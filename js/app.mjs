@@ -1112,7 +1112,7 @@ function renderQView(entry, isLive) {
   const sent = entry.sent, dir = entry.dir, stage = entry.stage, isNew = entry.isNew, q = entry.q;
   const area = $('cardArea');
   const note = '<div class="qv-note">So sah die Karte vor deiner Antwort aus – nur Ansicht, nichts wird neu gewertet.</div>';
-  let cls = 'mc', hero = '', body = '', below = '';
+  let cls = 'mc', hero = '', body = '', below = '', explanation = '';
   if (entry.mode === 'mc') {
     hero = dir === 'es_de' ? esHTML(sent.es) : `<div class="sentence">${hl(sent.de)}</div><div class="sentence sec">${gapped(sent.es)}</div>`;
     const acc = (entry.acceptText || []).length;
@@ -1123,15 +1123,29 @@ function renderQView(entry, isLive) {
       if (i === q.pick) c.push('picked');
       return `<button class="${c.join(' ')}" disabled>${esc(o.t)}</button>`;
     }).join('')}</div>`;
+    explanation = explainHTML(card, sent, entry.showNote);
   } else if (entry.mode === 'builder') {
     cls = 'build';
-    const { parts } = builderTiles(card, sent);
+    const parts = builderParts(sent);
     const fixed = (t, k) => t && t.trim() ? `<span class="bfixed ${k}">${esc(t.trim())}</span>` : '';
     const br = (t, k) => t ? `<span class="bbracket ${k}">${esc(t)}</span>` : '';
     hero = `<div class="sentence de">${hl(sent.de)}</div>`;
-    const used = new Set(q.picked);
-    body = `<div class="build-line ${entry.verdict === 'correct' ? 'good' : entry.verdict === 'almost' ? 'almost' : 'bad'}" aria-label="Dein Satz">${fixed(parts.pre, 'pre')}${br(parts.open, 'open')}<span class="bslot">${q.picked.map(i => `<button class="tile in" disabled>${esc(q.tiles[i])}</button>`).join('')}</span>${br(parts.close, 'close')}${fixed(parts.post, 'post')}</div>`;
-    below = `<div class="bank qv-bank">${q.tiles.map((t, i) => `<button class="tile${used.has(i) ? ' qv-used' : ''}" disabled>${esc(t)}</button>`).join('')}</div>`;
+    body = `<div class="build-line" aria-label="Dein Satz">${fixed(parts.pre, 'pre')}${br(parts.open, 'open')}<span class="bslot"></span>${br(parts.close, 'close')}${fixed(parts.post, 'post')}</div>`;
+    // Reuse the solution chosen when the answer was graded.
+    const target = (entry.judge?.via ? builderParts(withTarget(sent, entry.judge.via)).words : parts.words).map(foldKey);
+    const keys = q.tiles.map(t => foldKey(tileKey(t)));
+    const picked = new Map(q.picked.map((i, pos) => [i, pos]));
+    const missing = target.filter((key, pos) => key !== keys[q.picked[pos]]);
+    below = `<div class="bank qv-bank">${q.tiles.map((t, i) => {
+      const classes = ['tile'];
+      if (picked.has(i)) classes.push('picked', keys[i] === target[picked.get(i)] ? 'correct' : 'wrong');
+      else {
+        const pos = missing.indexOf(keys[i]);
+        if (pos !== -1) { classes.push('correct', 'also'); missing.splice(pos, 1); }
+      }
+      return `<button class="${classes.join(' ')}" disabled>${esc(t)}</button>`;
+    }).join('')}</div>`;
+    explanation = builderAnswerHTML(null, sent, entry.judge) + explainHTML(card, sent, entry.showNote);
   } else if (entry.mode === 'sig') {
     cls = 'sig';
     const items = card.sig.items, pk = new Set(q.picked);
@@ -1148,9 +1162,9 @@ function renderQView(entry, isLive) {
     body = `<div class="qv-flip ${q.knew ? 'ok' : 'bad'}">Deine Antwort: ${q.knew ? 'Gewusst' : 'Nochmal'}</div>`;
   }
   area.innerHTML = `<div class="card ${cls} review qview">${topHTML(stage, isNew)}<div class="hero${entry.mode === 'sig' ? ' small' : ''}">${hero}</div>${body}${note}</div>${below}
+    ${explanation ? `<div class="answer qv-explain">${explanation}</div>` : ''}
     <div class="actions"><button class="act-next">Weiter</button></div>`;
-  const root = area.querySelector('.card');
-  bindCard(root, card, sent);
+  bindCard(area, card, sent);
   area.querySelector('.act-next').onclick = goForward;
   updateProgress();
   updateBackBtn();
@@ -1693,6 +1707,12 @@ function builderSentence(card, p, stage) {
 // Everything outside the highlight is shown as fixed text (normal spelling) around the tile slot.
 const TILE_PUNCT = /[¡!¿?.,;:()«»"“”„…–—]/g;
 function tileKey(w) { return String(w).toLowerCase().replace(TILE_PUNCT, '').normalize('NFC'); }
+function foldKey(word) {
+  // The tilde on n marks a separate letter, even when it is decomposed.
+  return String(word).toLowerCase().normalize('NFD')
+    .replace(/n[\u0300-\u036f]*\u0303[\u0300-\u036f]*|[\u0300-\u036f]/g, m => m[0] === 'n' ? 'ñ' : '')
+    .normalize('NFC');
+}
 function builderParts(sent) {
   const es = String(sent.es);
   const a = es.indexOf('[['), b = es.lastIndexOf(']]');
@@ -1721,12 +1741,13 @@ function builderAccepted(sent) {
   const out = [{ words: builderParts(sent).words, text: null }];
   (sent.v || []).forEach(v => {
     const w = builderParts(withTarget(sent, v)).words;
-    if (w.length && !out.some(o => o.words.length === w.length && o.words.every((x, i) => x === w[i]))) out.push({ words: w, text: v });
+    if (w.length && !out.some(o => builderMatches(o.words, w))) out.push({ words: w, text: v });
   });
   return out;
 }
 // Damerau-style distance on tiles: wrong, missing, extra tile or one adjacent swap each count 1
-function tokDist(a, b) {
+function tokDist(left, right) {
+  const a = left.map(foldKey), b = right.map(foldKey);
   const n = a.length, m = b.length, d = [];
   for (let i = 0; i <= n; i++) { d.push([i]); }
   for (let j = 1; j <= m; j++) d[0][j] = j;
@@ -1738,7 +1759,8 @@ function tokDist(a, b) {
   return d[n][m];
 }
 // where is the one difference (distance 1)? kind: swap | wrong | extra | missing
-function nearSpot(a, t) {
+function nearSpot(built, target) {
+  const a = built.map(foldKey), t = target.map(foldKey);
   if (a.length === t.length) {
     let i = 0; while (i < a.length && a[i] === t[i]) i++;
     if (i + 1 < a.length && a[i] === t[i + 1] && a[i + 1] === t[i] && a.slice(i + 2).join(' ') === t.slice(i + 2).join(' ')) return { spot: 'swap', marks: [i, i + 1], gap: -1 };
@@ -1746,7 +1768,7 @@ function nearSpot(a, t) {
   }
   if (a.length > t.length) { let i = 0; while (i < t.length && a[i] === t[i]) i++; return { spot: 'extra', marks: [i], gap: -1 }; }
   let i = 0; while (i < a.length && a[i] === t[i]) i++;
-  return { spot: 'missing', marks: [], gap: i, word: t[i] };
+  return { spot: 'missing', marks: [], gap: i, word: target[i] };
 }
 const NEAR_MIN_TILES = 3;   // a 1- or 2-tile target has no "almost": one wrong tile there is simply wrong
 function builderJudge(builtTokens, sent) {
@@ -1780,11 +1802,14 @@ function builderTiles(card, sent) {
     const cnt = {}; v.words.forEach(w => { cnt[w] = (cnt[w] || 0) + 1; });
     Object.keys(cnt).forEach(w => { for (let k = have[w] || 0; k < cnt[w]; k++) need.push(w); });
   });
-  const inTarget = new Set(need);
+  const inTarget = new Set(need.map(foldKey));
   // no trap tile that merely repeats a word already shown as fixed context around the slot
-  const inContext = new Set((parts.pre + ' ' + parts.post).split(/\s+/).map(tileKey).filter(Boolean));
+  const inContext = new Set((parts.pre + ' ' + parts.post).split(/\s+/).map(w => foldKey(tileKey(w))).filter(Boolean));
   const extra = [];
-  const add = w => { const b = tileKey(w); if (b && b.length < 16 && !inTarget.has(b) && !inContext.has(b) && !extra.some(x => tileKey(x) === b)) extra.push(b); };
+  const add = w => {
+    const b = tileKey(w), key = foldKey(b);
+    if (b && b.length < 16 && !inTarget.has(key) && !inContext.has(key) && !extra.includes(b)) extra.push(b);
+  };
   const mc = card.mc && card.mc.de_es;
   // Extra tiles come only from the highlighted Wendung, never from the rest of the sentence.
   if (mc) plain(mc.near).split(/\s+/).forEach(add);
@@ -1802,9 +1827,10 @@ function builderTiles(card, sent) {
   const distract = extra.slice(0, 4);
   return { words, need, distract, parts, tiles: shuffle(need.map(t => ({ t, d: false })).concat(distract.map(t => ({ t, d: true })))) };
 }
-// normalized comparison: lowercase, no punctuation, same order; which tile copy was used does not matter
+// Tile order matters. Capitalization, punctuation and accents are ignored.
 function builderMatches(builtTokens, targetTokens) {
-  const a = builtTokens.map(tileKey).filter(Boolean), b = targetTokens.map(tileKey).filter(Boolean);
+  const keys = tokens => tokens.map(t => foldKey(tileKey(t))).filter(Boolean);
+  const a = keys(builtTokens), b = keys(targetTokens);
   return a.length === b.length && a.every((x, i) => x === b[i]);
 }
 function builderAlsoHTML(sent, J) {
@@ -1884,7 +1910,8 @@ function renderBuilder(card, item, stage) {
 }
 
 // --- Synonyme finden (v1.12.16): a German expression on top, 4-6 Spanish tiles, 1-3 fit ---
-const synKey = t => String(t).toLowerCase().trim();
+const synText = t => String(t).toLowerCase().trim();
+const synKey = t => foldKey(synText(t));
 function synJudge(picked, fit) {
   const f = new Set(fit.map(synKey)), p = new Set(picked.map(synKey));
   const missed = [...f].filter(x => !p.has(x)), extra = [...p].filter(x => !f.has(x));
@@ -1893,10 +1920,10 @@ function synJudge(picked, fit) {
 }
 function synTiles(card) {
   const y = card.syn;
-  return shuffle(y.fit.map(f => ({ t: f.t, k: synKey(f.t), fit: true })).concat(y.wrong.map(w => ({ t: w, k: synKey(w), fit: false }))));
+  return shuffle(y.fit.map(f => ({ t: f.t, k: synText(f.t), fit: true })).concat(y.wrong.map(w => ({ t: w, k: synText(w), fit: false }))));
 }
 function synAnswerHTML(card, J, pickedKeys) {
-  const y = card.syn, pk = new Set(pickedKeys);
+  const y = card.syn, pk = new Set(pickedKeys.map(synKey));
   const hint = J.kind === 'almost' ? `<div class="near-hint">${J.missed.length ? 'Eins fehlt noch' : 'Eins ist zu viel'}</div>` : '';
   const rows = y.fit.map(f => `<div class="syn-row ${pk.has(synKey(f.t)) ? 'ok' : 'miss'}"><b>${esc(f.t)}</b><span>${esc(f.tag)}</span></div>`).join('') +
     y.wrong.filter(w => pk.has(synKey(w))).map(w => `<div class="syn-row bad"><s>${esc(w)}</s><span>passt nicht</span></div>`).join('');
@@ -2364,7 +2391,7 @@ loadData().then(() => {
 
 // test hook
 window.__calichino = { get state() { return state; }, get cards() { return cards; }, get session() { return session; }, today, marksText, migrate, newUnits, newSessionUnits, activeReady, introduce, rate, reviewedToday, streak, themeOfDay, get themes() { return themes; }, startNewSession, startReviewSession,
-  startKonjSession, beginSession, reviewQueue, konjDue, konjNew, stageOf, setStage, builderTiles, builderParts, builderMatches, builderSentence, builderSentences, builderJudge, builderAccepted, tokDist, withTarget, builderLevel, NEAR_MIN_TILES, synJudge, synTiles, spellingVariants, INTERVAL, STEPS, dedupeQueue, goBack, goForward, isGenuineNear,
+  startKonjSession, beginSession, reviewQueue, konjDue, konjNew, stageOf, setStage, builderTiles, builderParts, builderMatches, builderSentence, builderSentences, builderJudge, builderAccepted, tokDist, foldKey, withTarget, builderLevel, NEAR_MIN_TILES, synJudge, synTiles, spellingVariants, INTERVAL, STEPS, dedupeQueue, goBack, goForward, isGenuineNear,
   upload: { run: maybeUploadLog, allowed: uploadAllowed, chunks: uploadChunks, entries: uploadEntries, body: uploadBody, deviceId: uploadDeviceId, state: _upload, url: UPLOAD_URL, appVersion: () => APP_VERSION, get mode() { return _logMode; } },
   report: { build: buildReport, queue: reportQueue, run: reportUploadRun, open: openReportSheet, url: REPORT_URL },
   log: { event: logEvent, all: logAll, clear: logClearAll, exportPayload: exportLogPayload, localISO, ready: () => _logReady.then(logWaitIdle) },
