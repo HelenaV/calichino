@@ -1,5 +1,6 @@
 /* Calichino – offline Spanish trainer. Plain JS, no dependencies. */
 import { APP_VERSION } from './version.mjs';
+import { loadCatalog } from './data/catalog.mjs';
 import { SIDES, decodeBackup, encodeBackup, migrate } from './storage/progress-codec.mjs';
 import { backupBeforeImport, loadProgress, saveProgress } from './storage/progress.mjs';
 
@@ -58,29 +59,25 @@ function newCountToday() {
 
 // ---------- data loading (pack index) ----------
 async function loadData() {
-  const idx = await fetch('data/index.json', { cache: 'no-cache' }).then(r => r.json());
-  packsInfo = idx.packs || [];
-  themes = idx.themes || [];
-  const packs = await Promise.all(packsInfo.map(p =>
-    fetch('data/' + p.file + '?v=' + (p.rev || 1)).then(r => r.json()).catch(() => null)));
-  cards = []; byId = {};
-  packs.forEach((pk, i) => {
-    if (!pk) return;
-    const info = packsInfo[i];
-    (pk.cards || []).forEach(c => {
-      c.deck = c.deck || pk.deck || info.deck;
-      c.pack = info.id;
-      c.source = c.source || pk.source || info.source || '';
-      if (!byId[c.id]) { byId[c.id] = c; cards.push(c); }
-    });
+  const catalog = await loadCatalog({
+    fetch: (url, options) => fetch(url, options),
+    caches: globalThis.caches,
+    baseUrl: document.baseURI,
+    locks: navigator.locks
   });
+  if (catalog.status === 'failed') {
+    cards = []; byId = {}; packsInfo = []; themes = [];
+    console.error(catalog.reason);
+    return;
+  }
+  ({ cards, byId, packsInfo, themes } = catalog);
   // announce new packs
   const known = state.meta.knownPacks || [];
   const fresh = packsInfo.filter(p => !known.includes(p.id));
   if (known.length && fresh.length) toast('Neu: ' + fresh.map(p => p.title).join(', '));
   state.meta.knownPacks = packsInfo.map(p => p.id);
   saveState();
-  return idx;
+  return catalog.index;
 }
 
 // ---------- helpers ----------

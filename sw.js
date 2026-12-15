@@ -1,23 +1,31 @@
 /* Calichino service worker.
    - App shell + all card packs are precached on install (cache-first afterwards).
-   - data/index.json is network-first, so new packs are discovered when online;
-     pack files are requested as data/packs/<file>?v=<rev> and cached on first fetch.
+   - data/index.json is network-first and cached once all its versioned packs are cached.
    - Bump CACHE_VERSION whenever app files (html/css/js/icons) change. */
-const CACHE_VERSION = 'calichino-v1.12.26';
+const CACHE_VERSION = 'calichino-v1.12.27';
 const SHELL = [
   './', './index.html', './styles.css', './js/main.mjs', './js/app.mjs', './js/version.mjs', './manifest.json',
+  './js/data/catalog.mjs', './js/data/pack-codec.mjs',
   './js/storage/progress-codec.mjs', './js/storage/progress.mjs',
   './icons/apple-touch-icon.png', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-512-maskable.png'
 ];
 
+function packUrls(index) {
+  if (!Array.isArray(index?.packs)) throw new Error('Invalid pack index');
+  return index.packs.map(pack => {
+    if (typeof pack?.file !== 'string' || !pack.file) throw new Error('Invalid pack file');
+    return './data/' + pack.file + '?v=' + (pack.rev || 1);
+  });
+}
+
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE_VERSION);
-    await cache.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })));   // bypass the HTTP cache
     const res = await fetch('./data/index.json', { cache: 'no-cache' });
-    await cache.put('./data/index.json', res.clone());
-    const idx = await res.json();
-    await cache.addAll((idx.packs || []).map(p => './data/' + p.file + '?v=' + (p.rev || 1)));
+    if (!res.ok) throw new Error('Cannot load pack index');
+    await cache.addAll(packUrls(await res.clone().json()));
+    await cache.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })));   // bypass the HTTP cache
+    await cache.put('./data/index.json', res);
     await self.skipWaiting();
   })());
 });
@@ -42,10 +50,21 @@ self.addEventListener('fetch', event => {
       try {
         const ctrl = new AbortController();
         const t = setTimeout(() => ctrl.abort(), 4000);
-        const res = await fetch(req, { signal: ctrl.signal, cache: 'no-cache' });
-        clearTimeout(t);
-        if (res.ok) { cache.put('./data/index.json', res.clone()); return res; }
-        throw new Error('bad status');
+        const res = await fetch(req, { signal: ctrl.signal, cache: 'no-cache' }).finally(() => clearTimeout(t));
+        if (!res.ok) throw new Error('bad status');
+        try {
+          const urls = packUrls(await res.clone().json());
+          await Promise.all(urls.map(async url => {
+            if ((await cache.match(url))?.ok) return;
+            const pack = await fetch(url);
+            if (!pack.ok) throw new Error('Cannot load ' + url);
+            await cache.put(url, pack);
+          }));
+          await cache.put('./data/index.json', res.clone());
+        } catch {
+          // The page can still try the network index while the previous cached index stays available.
+        }
+        return res;
       } catch (e) {
         return (await cache.match('./data/index.json')) || Response.error();
       }

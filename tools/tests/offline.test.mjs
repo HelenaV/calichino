@@ -38,6 +38,29 @@ try {
   const waitForApp = () => page.waitForFunction(() => window.__calichino?.cards.length > 0);
   await waitForApp();
 
+  const countCards = () => page.evaluate(() => window.__calichino.cards.length);
+  const onlineCount = await countCards();
+  const packPrefix = new URL('data/packs/', origin).href;
+  let blockedPack;
+  const interceptPack = request => {
+    if (!blockedPack && request.url().startsWith(packPrefix)) blockedPack = request.url();
+    return request.url() === blockedPack ? request.respond({ status: 404 }) : request.continue();
+  };
+  // Bypass the worker so its precache cannot satisfy the intercepted pack request.
+  await page.setBypassServiceWorker(true);
+  await page.setRequestInterception(true);
+  page.on('request', interceptPack);
+  await Promise.all([
+    page.waitForResponse(response => response.url() === blockedPack && response.status() === 404),
+    page.reload()
+  ]);
+  await waitForApp();
+  assert.equal(await countCards(), onlineCount, 'The last complete snapshot supplies every card');
+  await page.setRequestInterception(false);
+  page.off('request', interceptPack);
+  await page.setBypassServiceWorker(false);
+  console.log('PASS reload uses the complete snapshot when a pack returns 404');
+
   const seed = await page.evaluate(key => {
     const app = window.__calichino;
     const saved = JSON.parse(localStorage.getItem(key));
