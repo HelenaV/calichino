@@ -3,6 +3,13 @@ import { APP_VERSION } from './version.mjs';
 import { loadCatalog } from './data/catalog.mjs';
 import { SIDES, decodeBackup, encodeBackup, migrate } from './storage/progress-codec.mjs';
 import { backupBeforeImport, loadProgress, saveProgress } from './storage/progress.mjs';
+import { kindOf, passiveOnly } from './learning/card-kinds.mjs';
+import { studyDay, streakOf } from './learning/day.mjs';
+import * as progress from './learning/progress.mjs';
+import * as planner from './learning/planner.mjs';
+
+const { STEPS, INTERVAL, STAGE_NAMES, stageOf } = progress;
+const { KONJ_PER_ROUND } = planner;
 
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
@@ -13,24 +20,8 @@ const DECKS = {
   synonym:     { label: 'Synonyme', icon: '≈' },
   literatur:   { label: 'Literatur' }
 };
-function kindOf(c) {
-  if (c.deck === 'literatur') return 'literatur';
-  return c.kind || (c.verb ? 'konjugation' : c.type === 'Wendung' ? 'wendung' : 'vokabel');
-}
-function passiveOnly(c) { return !!(c && (c.passiveOnly || c.deck === 'literatur')); }
 const SIDE_DIR = { p: 'es_de', a: 'de_es' };
 const SIDE_LABEL = { p: 'Verstehen', a: 'Abrufen' };
-// v1.6: three visible stages (Neu · Festigen · Sitzt). Internally each stage has steps, so the
-// interval still grows inside a stage. Swipe / right / wrong moves a card one STEP up or down.
-// step: 1 Neu (1 Tag) · 2 Neu (3 Tage) · 3 Festigen (1 Woche) · 4 Festigen (2 Wochen) · 5 Sitzt (1 Monat) · 6 Sitzt (3 Monate) · 7 Sitzt (6 Monate)
-const STEPS = 7;
-const INTERVAL = { 1: 1, 2: 3, 3: 7, 4: 14, 5: 30, 6: 90, 7: 180 };   // days until next review when a card ENTERS a step
-const STAGE_NAMES = { 1: 'Neu', 2: 'Festigen', 3: 'Sitzt' };
-function stageOf(step) { return step <= 2 ? 1 : step <= 4 ? 2 : 3; }
-const PULL_AHEAD_DAYS = 3;        // theme reviews pull in Festigen/Sitzt cards of the same theme due within 3 days
-const MAX_PULL_AHEAD = 30;
-const KONJ_PER_ROUND = 12;        // new verb forms per Konjugation round
-const DAY_CUTOFF_HOURS = 3;       // a "day" starts at 03:00 local time
 const MAX_REPEATS_IN_SESSION = 3;
 const TENSE_DE = {};              // tense labels come from data as-is
 
@@ -48,10 +39,7 @@ function saveState() {
   return saved;
 }
 
-function today() {
-  const d = new Date(Date.now() - DAY_CUTOFF_HOURS * 3600e3);
-  return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86400e3);
-}
+function today() { return studyDay(Date.now()); }
 function newCountToday() {
   if (state.meta.newDay !== today()) { state.meta.newDay = today(); state.meta.newCount = 0; }
   return state.meta.newCount;
@@ -86,7 +74,7 @@ function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<':
 function hl(s) { return esc(s).replace(/\[\[(.+?)\]\]/g, '<span class="hl">$1</span>'); }
 function gapped(s) { return esc(s).replace(/\[\[(.+?)\]\]/g, '<span class="gap">&nbsp;?&nbsp;</span>'); }
 function plain(s) { return String(s).replace(/\[\[|\]\]/g, ''); }
-function shuffle(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function shuffle(a) { return planner.shuffle(a, () => Math.random()); }
 function show(id) { const t = document.getElementById('toast'); if (t && id !== 'session') t.classList.remove('show'); document.querySelectorAll('.screen').forEach(s => s.classList.toggle('active', s.id === id)); window.scrollTo(0, 0); }
 let toastT;
 function toast(msg) { const t = $('toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2600); }
@@ -95,16 +83,16 @@ function ensure(id, side) {
   const e = state.cards[id] || (state.cards[id] = {});
   return e[side] || (e[side] = { r: 0, l: 0, nm: 0, cl: 0 });
 }
-function isNew(id, side) { const p = prog(id, side); return !p || (!p.s && !p.x); }
-function isRetired(id, side) { const p = prog(id, side); return !!(p && p.x); }
+function isNew(id, side) { return progress.isNew(prog(id, side)); }
+function isRetired(id, side) { return progress.isRetired(prog(id, side)); }
 function fullyRetired(id) { return isRetired(id, 'p') && (passiveOnly(byId[id]) || isRetired(id, 'a')); }
-// Konjugation has its own entry and is never part of the new / review / theme sessions
-function activeCards() { const ks = state.settings.kinds; return cards.filter(c => kindOf(c) !== 'konjugation' && !c.modo && ks.includes(kindOf(c))); }   // v1.12.21: Modo packs never enter the general sessions
-// v1.12.19: new forms of the general Konjugation entry come only from the general pack (no `modo`);
-// due reviews include every verb form and Signalwörter card, so no learned card is ever orphaned.
-function konjCards() { return cards.filter(c => kindOf(c) === 'konjugation' && c.mc && c.mc.de_es && !c.modo); }
-function konjAllCards() { return cards.filter(c => (kindOf(c) === 'konjugation' && c.mc && c.mc.de_es) || kindOf(c) === 'signal'); }
-function unitKey(u) { return u.id + ':' + u.side; }
+function learningContext(day) {
+  return { cards, progress: state.cards, settings: state.settings, meta: state.meta, themes, byId, day };
+}
+function activeCards() { return planner.activeCards(learningContext()); }
+function konjCards() { return planner.konjCards(learningContext()); }
+function konjAllCards() { return planner.konjAllCards(learningContext()); }
+function unitKey(u) { return planner.unitKey(u); }
 
 // ---------- speech ----------
 let esVoice = null;
@@ -127,39 +115,9 @@ function speak(text, slow) {
   speechSynthesis.speak(u);
 }
 // ---------- home ----------
-function dueUnits() {
-  const t = today(), out = [];
-  activeCards().forEach(c => SIDES.forEach(side => {
-    const p = prog(c.id, side);
-    if (p && p.s && !p.x && p.d <= t) out.push({ id: c.id, side });
-  }));
-  return out;
-}
-// the active side of a card becomes "new" only after its passive side was met (learned, placed or retired)
-// and not on the same day it was introduced, so you first understand a word, then learn to produce it
-function activeReady(id) {
-  const pp = prog(id, 'p');
-  if (!pp) return false;
-  if (pp.x) return true;                 // "Kenn ich sowieso" on Verstehen: Abrufen may start now
-  return !!pp.s && pp.seen !== today();  // after learning, Abrufen waits until the next day
-}
-function newUnits(allDecks) {
-  const list = [];
-  (allDecks ? cards.filter(c => kindOf(c) !== 'konjugation' && kindOf(c) !== 'synonym' && kindOf(c) !== 'signal' && !c.modo) : activeCards()).forEach(c => {
-    if (isNew(c.id, 'p')) list.push({ id: c.id, side: 'p', c });
-    if (!passiveOnly(c) && isNew(c.id, 'a') && activeReady(c.id)) list.push({ id: c.id, side: 'a', c });
-  });
-  // round-robin across decks so a session mixes Verben / Wortschatz / Caliche / Wendungen
-  const groups = {};
-  list.forEach(u => { const k = kindOf(u.c); (groups[k] = groups[k] || []).push(u); });
-  const keys = Object.keys(groups), mixed = [];
-  for (let i = 0; mixed.length < list.length; i++) keys.forEach(k => { if (groups[k][i]) mixed.push(groups[k][i]); });
-  // easier / more frequent cards first (rank 1 = leicht … 5 = schwer); stable sort keeps the deck mix
-  mixed.sort((a, b) => (a.c.rank || 3) - (b.c.rank || 3));
-  // units flagged "lernen" in placement come first
-  const flagged = u => { const p = prog(u.id, u.side); return p && p.q; };
-  return mixed.filter(flagged).concat(mixed.filter(u => !flagged(u))).map(u => ({ id: u.id, side: u.side }));
-}
+function dueUnits() { return planner.dueUnits(learningContext(today())); }
+function activeReady(id) { return progress.activeReady(prog(id, 'p'), today()); }
+function newUnits(allDecks) { return planner.newUnits(learningContext(today()), allDecks); }
 function renderHome() {
   const t = today(), rec = state.meta.days[t] || {};
   // streak
@@ -847,66 +805,45 @@ async function reportUploadRun() {
 }
 
 // ---------- scheduling ----------
+function storeRecord(id, side, record) {
+  const e = state.cards[id] || (state.cards[id] = {});
+  e[side] = record;
+}
 function setStage(id, side, stage, opts = {}) {
-  const p = ensure(id, side);
-  const prev = p.s || 0;
-  stage = Math.max(1, Math.min(STEPS, stage));
-  p.s = stage;
-  let days = INTERVAL[stage];
-  if (opts.factor) days = Math.max(1, Math.round(days * opts.factor));   // v1.12.15: "Fast richtig" = half the interval
-  if (opts.failed) days = 1;
-  p.d = today() + days;
-  if (p.seen == null) p.seen = today();
-  p.lr = today();   // last reviewed: never pull this unit back in today
-  delete p.q;
-  if (!opts.silent && prev !== stage) {
-    logEvent('stage', { id, side, from: prev, to: stage, why: opts.why || (opts.failed ? 'wrong' : (prev ? 'correct' : 'new')) });
-  }
-  return p;
+  const { record, event } = progress.stageRecord(prog(id, side), stage, opts, today());
+  storeRecord(id, side, record);
+  if (event) logEvent('stage', { id, side, ...event });
+  return record;
 }
 function rate(id, side, correct, errType, opts) {
-  const p = ensure(id, side);
-  p.r = (p.r || 0) + 1;
-  if (!correct) { p.l = (p.l || 0) + 1; if (errType === 'near') p.nm = (p.nm || 0) + 1; else p.cl = (p.cl || 0) + 1; }
-  const s = p.s || 1;
-  if (correct) setStage(id, side, s + 1, Object.assign({ why: 'correct' }, opts || {})); else setStage(id, side, s - 1, { failed: true, why: 'wrong' });
+  const { record, event } = progress.applyOutcome(prog(id, side), { correct, errType, opts }, today());
+  storeRecord(id, side, record);
+  if (event) logEvent('stage', { id, side, ...event });
   saveState();
 }
 function introduce(id, side, noCount) {      // first sight of a new unit
   if (!noCount) { newCountToday(); state.meta.newCount++; }
-  const p = ensure(id, side);
-  p.s = 1; p.d = today() + 1; p.seen = today(); p.lr = today(); delete p.q;
+  const { record } = progress.introduceRecord(prog(id, side), today());
+  storeRecord(id, side, record);
   saveState();
 }
 function retire(id, side) {
-  const p = ensure(id, side);
-  const prev = p.s || 0;
-  p.x = 1; p.xd = today(); delete p.q; saveState();
-  logEvent('stage', { id, side, from: prev, to: 0, retired: true, why: 'retire' });
+  const { record, event } = progress.retireRecord(prog(id, side), today());
+  storeRecord(id, side, record);
+  saveState();
+  logEvent('stage', { id, side, ...event });
 }
 
 // ---------- session ----------
 // NEW and REVIEW are strictly separate sessions.
 // 1) "Neue Karten": only new units, preferably from the theme of the day (~20 min)
 function themeNewUnits(tid) {
-  return newUnits(true).filter(u => (byId[u.id].themes || []).includes(tid));
+  return planner.themeNewUnits(learningContext(today()), tid);
 }
 function newSessionUnits() {
-  const rec = state.meta.days[today()] || {};
-  // first round of the day: up to newPerDay; after it is done, each extra round offers another full batch
-  const left = rec.n ? state.settings.newPerDay : Math.max(0, state.settings.newPerDay - newCountToday());
-  const th = themeOfDay();
-  const own = th ? themeNewUnits(th.id) : [];
-  const out = own.slice(0, left);
-  if (out.length < left) {   // theme used up: top up with other new cards
-    const have = new Set(out.map(unitKey));
-    newUnits().forEach(u => { if (out.length < left && !have.has(unitKey(u))) out.push(u); });
-  }
-  // never both directions of the same card in one new session (Abrufen waits until a later day)
-  const seen = new Set();
-  const uniq = [];
-  out.forEach(u => { if (!seen.has(u.id)) { seen.add(u.id); uniq.push(u); } });
-  return { units: uniq, fromTheme: Math.min(own.length, left) };
+  const day = today();
+  if (!state.meta.days[day]?.n) newCountToday();
+  return planner.newSessionUnits(learningContext(day));
 }
 function startNewSession() {
   const { units } = newSessionUnits();
@@ -914,48 +851,10 @@ function startNewSession() {
   const queue = units.map(u => ({ id: u.id, side: u.side, kind: 'new' }));
   beginSession(queue, 'new');
 }
-// 2) "Wiederholung": only due reviews
-// Reviews are grouped by theme. Cards of the same theme that are almost due (Festigen/Sitzt, within
-// PULL_AHEAD_DAYS) are pulled in early, so a theme is repeated together and does not drift apart.
-// a unit was already seen today (answered, introduced, or staged). Also infer from a due date
-// that was just set to today + this step's interval, so pre-1.9 saves are covered.
-function reviewedToday(p) {
-  if (!p) return false;
-  if (p.lr === today()) return true;
-  if (p.s && p.d === today() + (INTERVAL[p.s] || 0)) return true;
-  return false;
-}
-// Pull-in is computed once, when a review session starts (reviewQueue is not called mid-session).
-// Neu is never pulled in. A card reviewed today is never pulled in, even if its new due date
-// (e.g. Neu step 1 → step 2, +3 days) sits exactly on the pull-in window.
+// 2) "Wiederholung": due reviews and their theme's pull-ahead units
+function reviewedToday(p) { return progress.reviewedToday(p, today()); }
 function reviewQueue() {
-  const t = today();
-  const due = dueUnits();
-  const ths = u => byId[u.id].themes || [];
-  const cnt = {};
-  due.forEach(u => ths(u).forEach(x => { cnt[x] = (cnt[x] || 0) + 1; }));
-  const have = new Set(due.map(unitKey));
-  const answered = session && session.doneOk ? session.doneOk : {};
-  let early = [];
-  activeCards().forEach(c => SIDES.forEach(side => {
-    if (side === 'a' && passiveOnly(c)) return;
-    const p = prog(c.id, side);
-    if (!p || !p.s || p.x || p.d <= t || p.d > t + PULL_AHEAD_DAYS) return;
-    if (stageOf(p.s) < 2) return;          // Neu is never pullable
-    if (reviewedToday(p)) return;          // answered or introduced today
-    if (have.has(c.id + ':' + side)) return;
-    if (answered[c.id + ':' + side]) return;
-    if ((c.themes || []).some(x => cnt[x])) early.push({ id: c.id, side, early: true });
-  }));
-  early = early.sort((a, b) => prog(a.id, a.side).d - prog(b.id, b.side).d).slice(0, MAX_PULL_AHEAD);
-  // each unit joins the group of its theme with the most due cards; cards without a due theme go last, by pack
-  const groupOf = u => { const ts = ths(u).filter(x => cnt[x]); return ts.length ? ts.sort((a, b) => cnt[b] - cnt[a])[0] : '~' + kindOf(byId[u.id]); };
-  const groups = new Map();
-  shuffle(due).sort((a, b) => prog(a.id, a.side).d - prog(b.id, b.side).d).concat(early).forEach(u => {
-    const g = groupOf(u); if (!groups.has(g)) groups.set(g, []); groups.get(g).push(u);
-  });
-  const order = [...groups.keys()].sort((a, b) => (a[0] === '~') - (b[0] === '~') || groups.get(b).length - groups.get(a).length);
-  return order.flatMap(g => groups.get(g).map(u => ({ id: u.id, side: u.side, kind: 'review', group: g, early: !!u.early })));
+  return planner.reviewQueue({ ...learningContext(today()), answered: session?.doneOk || {}, rng: () => Math.random() });
 }
 function startReviewSession() {
   const queue = reviewQueue();
@@ -963,13 +862,8 @@ function startReviewSession() {
   beginSession(queue, 'review');
 }
 // 3) "Konjugation": separate. Due verb forms first (grouped by verb); if none are due, a round of new forms.
-function konjDue() {
-  const t = today();
-  return konjAllCards().filter(c => { const p = prog(c.id, 'a'); return p && p.s && !p.x && p.d <= t; }).map(c => ({ id: c.id, side: 'a' }));
-}
-function konjNew() {
-  return konjCards().filter(c => isNew(c.id, 'a')).sort((a, b) => (a.rank || 3) - (b.rank || 3)).map(c => ({ id: c.id, side: 'a' }));
-}
+function konjDue() { return planner.konjDue(learningContext(today())); }
+function konjNew() { return planner.konjNew(learningContext()); }
 function startKonjSession() {
   const due = konjDue();
   if (due.length) {
@@ -982,17 +876,7 @@ function startKonjSession() {
   if (!nu.length) { toast('Alle Verbformen gelernt'); return; }
   beginSession(nu.map(u => ({ id: u.id, side: 'a', kind: 'new' })), 'konj');
 }
-function dedupeQueue(queue) {
-  const seen = new Set();
-  const out = [];
-  (queue || []).forEach(u => {
-    const k = unitKey(u);
-    if (seen.has(k)) return;
-    seen.add(k);
-    out.push(u);
-  });
-  return out;
-}
+function dedupeQueue(queue) { return planner.dedupeQueue(queue); }
 function beginSession(queue, type, extra) {
   // freeze the queue at session start (no later pull-in) and drop duplicate id+side entries
   const frozen = dedupeQueue(queue);
@@ -1002,17 +886,7 @@ function beginSession(queue, type, extra) {
   show('session'); next();
 }
 // ---------- theme of the day + streak ----------
-function themeOfDay() {
-  if (!themes.length) return null;
-  const pick = state.meta.themePick;
-  if (pick && pick.day === today()) { const t = themes.find(x => x.id === pick.id); if (t) return t; }
-  // rotate by day; skip themes that have nothing new left
-  for (let k = 0; k < themes.length; k++) {
-    const t = themes[(today() + k) % themes.length];
-    if (themeNewUnits(t.id).length) return t;
-  }
-  return themes[today() % themes.length];
-}
+function themeOfDay() { return planner.themeOfDay(learningContext(today())); }
 function dayRec(d) { return state.meta.days[d] || (state.meta.days[d] = {}); }
 function markDay(kind) {
   dayRec(today())[kind] = 1;
@@ -1021,12 +895,7 @@ function markDay(kind) {
   state.meta.best = Math.max(state.meta.best || 0, streak());
   saveState();
 }
-function streak() {
-  const days = state.meta.days; let d = today();
-  if (!(days[d] && days[d].n)) d--;      // today not done yet: streak still alive from yesterday
-  let n = 0; while (days[d] && days[d].n) { n++; d--; }
-  return n;
-}
+function streak() { return streakOf(state.meta.days, today()); }
 function requeue(item, offset, kind) {
   const key = unitKey(item);
   if (session.doneOk && session.doneOk[key]) return;  // a correct answer never comes back in this session
@@ -2263,18 +2132,11 @@ const MODOS = [
   { id: 'pronomen', emoji: '🧩', title: 'Objektpronomen', sub: 'lo, la, le · Stellung · se lo' },
   { id: 'ustedle', emoji: '🎩', title: 'Usted: le', sub: '¿Le ayudo? – höfliches le' }
 ];
-const MODO_SINGLE = ['subjuntivo', 'imperativo', 'condicional'];
 function modoInfo(m) { return MODOS.find(x => x.id === m) || null; }
-function modoCards(m) {
-  return cards.filter(c => c.modo === m && (kindOf(c) === 'signal' || (c.mc && c.mc.de_es))).sort((a, b) => (a.ord || 0) - (b.ord || 0));
-}
-function modoDue(m) {
-  const t = today();
-  return modoCards(m).filter(c => { const p = prog(c.id, 'a'); return p && p.s && !p.x && p.d <= t; }).map(c => ({ id: c.id, side: 'a' }));
-}
-function modoNew(m) { return modoCards(m).filter(c => isNew(c.id, 'a')).map(c => ({ id: c.id, side: 'a' })); }
-// "Im Wechsel" is recommended once nothing is new any more in the three single packs (it is never locked)
-function wechselReady() { return MODO_SINGLE.every(m => !modoNew(m).length); }
+function modoCards(m) { return planner.modoCards(learningContext(), m); }
+function modoDue(m) { return planner.modoDue(learningContext(today()), m); }
+function modoNew(m) { return planner.modoNew(learningContext(), m); }
+function wechselReady() { return planner.wechselReady(learningContext()); }
 function introSeen(m) { return !!(state.meta.introSeen && state.meta.introSeen[m]); }
 function startModoSession(m, skipIntro) {
   if (!skipIntro && !introSeen(m) && INTRO[m]) { openIntro(m, true); return; }

@@ -1,0 +1,375 @@
+import assert from 'node:assert/strict';
+import { test } from 'node:test';
+import { kindOf, passiveOnly } from '../../js/learning/card-kinds.mjs';
+import { DAY_CUTOFF_HOURS, studyDay, streakOf } from '../../js/learning/day.mjs';
+import {
+  STEPS, INTERVAL, STAGE_NAMES, stageOf, isNew, isRetired, reviewedToday, isDue, activeReady,
+  stageRecord, applyOutcome, introduceRecord, retireRecord
+} from '../../js/learning/progress.mjs';
+import * as planner from '../../js/learning/planner.mjs';
+
+const day = 300;
+const p = id => ({ id, side: 'p' });
+const a = id => ({ id, side: 'a' });
+
+function deepFreeze(value) {
+  if (value && typeof value === 'object') {
+    Object.values(value).forEach(deepFreeze);
+    Object.freeze(value);
+  }
+  return value;
+}
+
+function assertSerialized(actual, expected, message) {
+  assert.deepEqual(actual, expected, message);
+  assert.equal(JSON.stringify(actual), JSON.stringify(expected), message);
+}
+
+function context(overrides) {
+  return deepFreeze({
+    cards: [], progress: {}, settings: { kinds: ['vokabel', 'wendung'], newPerDay: 5 },
+    meta: { days: {}, newDay: day, newCount: 0, themePick: null }, themes: [], day, ...overrides
+  });
+}
+
+test('rates every step for correct, near and far outcomes with all legacy options', () => {
+  // Each row gives the next correct step, full days, half days, and next wrong step.
+  const outcomes = [
+    [2, 3, 2, 1],
+    [2, 3, 2, 1],
+    [3, 7, 4, 1],
+    [4, 14, 7, 2],
+    [5, 30, 15, 3],
+    [6, 90, 45, 4],
+    [7, 180, 90, 5],
+    [7, 180, 90, 6]
+  ];
+  const options = deepFreeze([undefined, { factor: 0.5 }, { silent: true }]);
+  for (const [step, [up, full, half, down]] of outcomes.entries()) {
+    const record = deepFreeze({ s: step, r: 8, q: 1, l: 3, nm: 2, cl: 1, d: 290, seen: 280 });
+    for (const correct of [true, false]) {
+      for (const errType of ['near', 'far']) {
+        for (const opts of options) {
+          const next = correct ? up : down;
+          const days = correct ? (opts?.factor ? half : full) : 1;
+          const outcome = deepFreeze({ correct, errType, opts });
+          const actual = applyOutcome(record, outcome, day);
+          const expected = {
+            record: {
+              s: next, r: 9, l: correct ? 3 : 4,
+              nm: !correct && errType === 'near' ? 3 : 2, cl: !correct && errType === 'far' ? 2 : 1,
+              d: day + days, seen: 280, lr: day
+            },
+            event: next === step || (correct && opts?.silent) ? null : { from: step, to: next, why: correct ? 'correct' : 'wrong' }
+          };
+          assertSerialized(actual, expected, `step ${step}, correct ${correct}, ${errType}, opts ${JSON.stringify(opts)}`);
+          assert.notEqual(actual.record, record);
+        }
+      }
+    }
+  }
+});
+
+test('stages with exact clamps, intervals, event reasons and record key order', () => {
+  assert.equal(STEPS, 7);
+  assert.deepEqual(INTERVAL, { 1: 1, 2: 3, 3: 7, 4: 14, 5: 30, 6: 90, 7: 180 });
+  assert.deepEqual(STAGE_NAMES, { 1: 'Neu', 2: 'Festigen', 3: 'Sitzt' });
+  assert.deepEqual([1, 2, 3, 4, 5, 6, 7].map(stageOf), [1, 1, 2, 2, 3, 3, 3]);
+  assertSerialized(stageRecord(undefined, -2, deepFreeze({ factor: 0.1 }), day), {
+    record: { r: 0, l: 0, nm: 0, cl: 0, s: 1, d: 301, seen: 300, lr: 300 },
+    event: { from: 0, to: 1, why: 'new' }
+  });
+  const old = deepFreeze({ lr: 290, d: 301, q: 1, seen: null, s: 2, r: 1 });
+  assertSerialized(stageRecord(old, 8, {}, day), {
+    record: { lr: 300, d: 480, seen: 300, s: 7, r: 1 }, event: { from: 2, to: 7, why: 'correct' }
+  });
+  assertSerialized(stageRecord(old, 3, deepFreeze({ factor: 0.5 }), day), {
+    record: { lr: 300, d: 304, seen: 300, s: 3, r: 1 }, event: { from: 2, to: 3, why: 'correct' }
+  });
+  assertSerialized(stageRecord(old, 3, deepFreeze({ failed: true, factor: 0.5 }), day), {
+    record: { lr: 300, d: 301, seen: 300, s: 3, r: 1 }, event: { from: 2, to: 3, why: 'wrong' }
+  });
+  assert.equal(stageRecord(old, 3, deepFreeze({ silent: true }), day).event, null);
+  assert.equal(stageRecord(old, 2, undefined, day).event, null);
+
+  assertSerialized(applyOutcome(deepFreeze({ q: 1 }), deepFreeze({ correct: false, errType: 'near' }), day), {
+    record: { r: 1, l: 1, nm: 1, s: 1, d: 301, seen: 300, lr: 300 }, event: { from: 0, to: 1, why: 'wrong' }
+  });
+  assertSerialized(applyOutcome(undefined, deepFreeze({ correct: true }), day), {
+    record: { r: 1, l: 0, nm: 0, cl: 0, s: 2, d: 303, seen: 300, lr: 300 },
+    event: { from: 0, to: 2, why: 'correct' }
+  });
+  assertSerialized(applyOutcome(old, deepFreeze({ correct: true, opts: { why: 'almost', factor: 0.5 } }), day), {
+    record: { lr: 300, d: 304, seen: 300, s: 3, r: 2 }, event: { from: 2, to: 3, why: 'almost' }
+  });
+});
+
+test('introduces and retires records without changing their inputs', () => {
+  const old = deepFreeze({ seen: 270, q: 1, r: 2, s: 4, d: 290 });
+  assertSerialized(introduceRecord(old, day), {
+    record: { seen: 300, r: 2, s: 1, d: 301, lr: 300 }, event: null
+  });
+  assertSerialized(introduceRecord(undefined, day), {
+    record: { r: 0, l: 0, nm: 0, cl: 0, s: 1, d: 301, seen: 300, lr: 300 }, event: null
+  });
+  assertSerialized(retireRecord(old, day), {
+    record: { seen: 270, r: 2, s: 4, d: 290, x: 1, xd: 300 },
+    event: { from: 4, to: 0, retired: true, why: 'retire' }
+  });
+  assertSerialized(retireRecord(undefined, day), {
+    record: { r: 0, l: 0, nm: 0, cl: 0, x: 1, xd: 300 },
+    event: { from: 0, to: 0, retired: true, why: 'retire' }
+  });
+});
+
+test('study days switch at 03:00 local time and streaks survive until the next day', () => {
+  const justBefore = new Date(2026, 0, 15, 2, 59, 59, 999).getTime();
+  const cutoff = new Date(2026, 0, 15, 3).getTime();
+  const jan15 = Date.UTC(2026, 0, 15) / 86_400_000;
+  assert.equal(DAY_CUTOFF_HOURS, 3);
+  assert.equal(studyDay(justBefore), jan15 - 1);
+  assert.equal(studyDay(cutoff), jan15);
+  assert.equal(studyDay(cutoff, 4), jan15 - 1);
+  assert.equal(studyDay(justBefore, 0), jan15);
+
+  const days = deepFreeze({ 295: { n: 1 }, 297: { r: 1 }, 298: { n: 1 }, 299: { n: 1 }, 300: { n: 1 } });
+  assert.equal(streakOf(days, 300), 3);
+  assert.equal(streakOf(days, 301), 3);
+  assert.equal(streakOf(days, 302), 0);
+  assert.equal(streakOf(days, 297), 0);
+});
+
+test('classifies legacy cards and progress, including inferred review dates and active readiness', () => {
+  const literature = deepFreeze({ deck: 'literatur', kind: 'wendung' });
+  assert.equal(kindOf(literature), 'literatur');
+  assert.equal(passiveOnly(literature), true);
+  assert.equal(passiveOnly(undefined), false);
+  assert.equal(passiveOnly(deepFreeze({ passiveOnly: true })), true);
+  assert.equal(kindOf(deepFreeze({ kind: 'signal', verb: {} })), 'signal');
+  assert.equal(kindOf(deepFreeze({ verb: {} })), 'konjugation');
+  assert.equal(kindOf(deepFreeze({ type: 'Wendung' })), 'wendung');
+  assert.equal(kindOf(deepFreeze({})), 'vokabel');
+
+  const retired = deepFreeze({ x: 1, s: 4, d: day, seen: day });
+  const flagged = deepFreeze({ q: 1 });
+  const old = deepFreeze({ s: 3, d: day + 7 });
+  const due = deepFreeze({ s: 1, d: day, seen: day });
+  assert.equal(isNew(undefined), true);
+  assert.equal(isNew(flagged), true);
+  assert.equal(isNew(old), false);
+  assert.equal(isNew(retired), false);
+  assert.equal(isRetired(flagged), false);
+  assert.equal(isRetired(retired), true);
+  assert.equal(isDue(undefined, day), false);
+  assert.equal(isDue(flagged, day), false);
+  assert.equal(isDue(old, day), false);
+  assert.equal(isDue(retired, day), false);
+  assert.equal(isDue(due, day), true);
+  assert.equal(reviewedToday(undefined, day), false);
+  assert.equal(reviewedToday(deepFreeze({ lr: day, d: day + 1 }), day), true);
+  assert.equal(reviewedToday(old, day), true);
+  assert.equal(reviewedToday(deepFreeze({ ...old, lr: day - 1 }), day), true);
+  assert.equal(reviewedToday(old, day + 1), false);
+  assert.equal(reviewedToday(deepFreeze({ s: 8, d: day }), day), true);
+  assert.equal(activeReady(undefined, day), false);
+  assert.equal(activeReady(flagged, day), false);
+  assert.equal(activeReady(retired, day), true);
+  assert.equal(activeReady(due, day), false);
+  assert.equal(activeReady(due, day + 1), true);
+  assert.equal(activeReady(old, day), true);
+});
+
+test('new cards mix kinds within rank, prioritize flagged units and fill the daily theme first', () => {
+  const ctx = context({
+    cards: [
+      { id: 'v1' }, { id: 'v2', rank: 3 }, { id: 'easy', rank: 1 },
+      { id: 'active', rank: 2 }, { id: 'retired-passive', rank: 4 }, { id: 'same-day' }, { id: 'retired' },
+      { id: 'w1', type: 'Wendung' }, { id: 'w2', type: 'Wendung', themes: ['featured'] },
+      { id: 'flagged', type: 'Wendung', rank: 5 }, { id: 'passive-only', passiveOnly: true },
+      { id: 'book', deck: 'literatur', rank: 2, themes: ['featured'] },
+      { id: 'syn', kind: 'synonym', themes: ['empty'] }, { id: 'signal', kind: 'signal', themes: ['empty'] },
+      { id: 'verb', verb: {}, themes: ['empty'] }, { id: 'modo', modo: 'subjuntivo', themes: ['empty'] }
+    ],
+    progress: {
+      active: { p: { s: 2, seen: 299 } }, 'retired-passive': { p: { x: 1 } },
+      'same-day': { p: { s: 1, seen: 300 } }, retired: { p: { x: 1 }, a: { x: 1 } },
+      flagged: { p: { q: 1 } }, 'passive-only': { p: { s: 2, seen: 299 } }
+    },
+    themes: [{ id: 'empty' }, { id: 'featured' }, { id: 'other' }]
+  });
+  const general = [p('flagged'), p('easy'), a('active'), p('v1'), p('w1'), p('v2'), p('w2'), a('retired-passive')];
+  assertSerialized(planner.newUnits(ctx), general);
+  assertSerialized(planner.newUnits(ctx, true), [...general.slice(0, 2), p('book'), ...general.slice(2)]);
+  assertSerialized(planner.themeNewUnits(ctx, 'featured'), [p('book'), p('w2')]);
+  assert.deepEqual(planner.themeOfDay(ctx), { id: 'featured' });
+  const chosen = { ...ctx, meta: deepFreeze({ ...ctx.meta, themePick: { day, id: 'other' } }) };
+  assert.deepEqual(planner.themeOfDay(chosen), { id: 'other' });
+  assert.deepEqual(planner.themeOfDay(context({ themes: ctx.themes })), { id: 'empty' });
+  assert.equal(planner.themeOfDay(context()), null);
+
+  const full = { units: [p('book'), p('w2'), p('flagged'), p('easy'), a('active')], fromTheme: 2 };
+  assertSerialized(planner.newSessionUnits(ctx), full);
+  const first = deepFreeze({ ...ctx, meta: { ...ctx.meta, newCount: 3 } });
+  assertSerialized(planner.newSessionUnits(first), { units: [p('book'), p('w2')], fromTheme: 2 });
+  const done = deepFreeze({ ...first, meta: { ...first.meta, days: { [day]: { n: 1 } } } });
+  assertSerialized(planner.newSessionUnits(done), full);
+  const stale = deepFreeze({ ...first, meta: { ...first.meta, newDay: day - 1 } });
+  assertSerialized(planner.newSessionUnits(stale), full);
+});
+
+test('new sessions keep one unit per card and retain the pre-deduplication theme count', () => {
+  const card = { id: 'duplicate', themes: ['featured'] };
+  const ctx = context({ cards: [card, { ...card }], themes: [{ id: 'featured' }] });
+  assertSerialized(planner.newSessionUnits(ctx), { units: [p('duplicate')], fromTheme: 2 });
+});
+
+function review(id, group, early = false) {
+  return { id, side: 'p', kind: 'review', group, early };
+}
+
+test('reviews group by theme, sort by due date, and apply legacy pull-ahead filters', () => {
+  const rows = [
+    ['beta', ['beta'], 298], ['no-older', [], 296], ['latest', ['alpha'], 300],
+    ['shared', ['beta', 'alpha'], 299], ['oldest', ['alpha'], 297, { lr: day }], ['no-newer', [], 300],
+    ['unthemed-phrase', [], 295, {}, { type: 'Wendung' }],
+    ['plus-three', ['alpha'], 303, { s: 5 }], ['plus-one', ['alpha'], 301], ['plus-one-tie', ['alpha'], 301],
+    ['late', ['alpha'], 304], ['neu', ['alpha'], 302, { s: 2 }], ['legacy-neu', ['alpha'], 303, { s: 2 }],
+    ['reviewed', ['alpha'], 301, { lr: day }], ['answered', ['alpha'], 301], ['retired', ['alpha'], 299, { x: 1 }],
+    ['retired-early', ['alpha'], 301, { x: 1 }], ['other-theme', ['empty'], 301],
+    ['modo', ['alpha'], 299, {}, { modo: 'condicional' }], ['verb', ['alpha'], 299, {}, { verb: {} }]
+  ];
+  const passive = { id: 'passive', passiveOnly: true, themes: ['alpha'] };
+  const ctx = context({
+    cards: [...rows.map(([id, themes, , , card]) => ({ id, themes, ...card })), passive],
+    progress: {
+      ...Object.fromEntries(rows.map(([id, , d, record]) => [id, { p: { s: 3, d, ...record } }])),
+      passive: { a: { s: 3, d: 301 } }
+    },
+    answered: { 'answered:p': 1, 'oldest:p': 1 }, rng: () => 0.99
+  });
+  assertSerialized(planner.dueUnits(ctx), ['beta', 'no-older', 'latest', 'shared', 'oldest', 'no-newer', 'unthemed-phrase'].map(p));
+  assertSerialized(planner.reviewQueue(ctx), [
+    review('oldest', 'alpha'), review('shared', 'alpha'), review('latest', 'alpha'),
+    review('plus-one', 'alpha', true), review('plus-one-tie', 'alpha', true), review('plus-three', 'alpha', true),
+    review('beta', 'beta'), review('no-older', '~vokabel'), review('no-newer', '~vokabel'),
+    review('unthemed-phrase', '~wendung')
+  ]);
+  const twoSides = context({ cards: [passive], progress: { passive: { p: { s: 4, d: day }, a: { s: 3, d: day } } } });
+  assertSerialized(planner.dueUnits(twoSides), [p('passive'), a('passive')]);
+});
+
+test('pull-ahead sorts stably by date before applying the global 30-unit cap', () => {
+  const ties = Array.from({ length: 31 }, (_, i) => `tie-${i}`);
+  const ids = ['due', ...ties, 'sooner'];
+  const ctx = context({
+    cards: ids.map(id => ({ id, themes: ['daily'] })),
+    progress: Object.fromEntries(ids.map(id => [id, { p: { s: 4, d: id === 'due' ? 300 : id === 'sooner' ? 301 : 303 } }])),
+    rng: () => { throw new Error('A single due unit needs no randomness'); }
+  });
+  assertSerialized(planner.reviewQueue(ctx), [
+    review('due', 'daily'), review('sooner', 'daily', true), ...ties.slice(0, 29).map(id => review(id, 'daily', true))
+  ]);
+});
+
+function seededRng(seed) {
+  return () => {
+    seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+    return seed / 2 ** 32;
+  };
+}
+
+test('review ties follow the seeded shuffle with one random draw per swap', () => {
+  const ids = ['a', 'b', 'c', 'd'];
+  const ctx = context({
+    cards: ids.map(id => ({ id })),
+    progress: Object.fromEntries(ids.map(id => [id, { p: { s: 3, d: day } }]))
+  });
+  let draws = 0;
+  const next = seededRng(1);
+  const rng = () => { draws++; return next(); };
+  const expected = ['d', 'c', 'b', 'a'].map(id => review(id, '~vokabel'));
+  assertSerialized(planner.reviewQueue(deepFreeze({ ...ctx, rng })), expected);
+  assert.equal(draws, 3);
+  assertSerialized(planner.reviewQueue({ ...ctx, rng: seededRng(1) }), expected);
+  assert.notDeepEqual(planner.reviewQueue({ ...ctx, rng: seededRng(42) }), expected);
+});
+
+test('Konjugation preserves catalog order for due cards and stable rank order for new forms', () => {
+  const mc = { de_es: {} };
+  const ctx = context({
+    cards: [
+      { id: 'modo-due', verb: {}, modo: 'subjuntivo', ord: 5, mc }, { id: 'signal-due', kind: 'signal' },
+      { id: 'regular', verb: {}, mc }, { id: 'fast', verb: {}, rank: 1, mc },
+      { id: 'regular-tie', verb: {}, rank: 3, mc }, { id: 'due', verb: {}, mc },
+      { id: 'modo-new', verb: {}, modo: 'subjuntivo', mc }, { id: 'missing-mc', verb: {} },
+      { id: 'retired', verb: {}, mc }
+    ],
+    progress: {
+      'modo-due': { a: { s: 1, d: 300 } }, 'signal-due': { a: { s: 3, d: 290 } }, due: { a: { s: 5, d: 295 } },
+      retired: { a: { s: 5, d: 280, x: 1 } }
+    }
+  });
+  assert.equal(planner.KONJ_PER_ROUND, 12);
+  assertSerialized(planner.konjDue(ctx), ['modo-due', 'signal-due', 'due'].map(a));
+  assertSerialized(planner.konjNew(ctx), ['fast', 'regular', 'regular-tie'].map(a));
+});
+
+test('Modo orders due and new by ord and checks all three single packs for Wechsel', () => {
+  const mc = { de_es: {} };
+  const form = (id, ord, modo = 'subjuntivo') => ({ id, ord, modo, verb: {}, mc });
+  const ctx = context({
+    cards: [
+      form('new-tie-1', 3), form('due-late', 5), form('no-ord'), form('new-tie-2', 3),
+      { id: 'due-signal', kind: 'signal', modo: 'subjuntivo', ord: 1 }, form('retired', 2),
+      form('conditional', 1, 'condicional'), form('imperative', 1, 'imperativo'), form('mixed', 1, 'wechsel'),
+      { id: 'missing-mc', modo: 'subjuntivo', verb: {} }
+    ],
+    progress: {
+      'due-late': { a: { s: 3, d: 290 } }, 'due-signal': { a: { s: 4, d: day } }, retired: { a: { x: 1 } }
+    }
+  });
+  assert.deepEqual(planner.modoCards(ctx, 'subjuntivo').map(c => c.id), ['no-ord', 'due-signal', 'retired', 'new-tie-1', 'new-tie-2', 'due-late']);
+  assertSerialized(planner.modoDue(ctx, 'subjuntivo'), ['due-signal', 'due-late'].map(a));
+  assertSerialized(planner.modoNew(ctx, 'subjuntivo'), ['no-ord', 'new-tie-1', 'new-tie-2'].map(a));
+  const singles = ctx.cards.filter(c => ['subjuntivo', 'imperativo', 'condicional'].includes(c.modo));
+  const learned = Object.fromEntries(singles.map(c => [c.id, { a: { s: 1 } }]));
+  for (const id of ['no-ord', 'imperative', 'conditional']) {
+    assert.equal(planner.wechselReady(context({ cards: ctx.cards, progress: { ...learned, [id]: {} } })), false);
+  }
+  assert.equal(planner.wechselReady(context({ cards: ctx.cards, progress: learned })), true);
+});
+
+test('planners only use the supplied day and rng and work with a deeply frozen context', ({ mock }) => {
+  const fail = () => { throw new Error('Unexpected clock or randomness access'); };
+  mock.method(Date, 'now', fail);
+  mock.method(Math, 'random', fail);
+  const word = { id: 'word', themes: ['daily'] };
+  const verb = { id: 'verb', verb: {}, mc: { de_es: {} } };
+  const ctx = context({
+    cards: [word, verb], byId: { word, verb }, themes: [{ id: 'daily' }], rng: () => 0
+  });
+  assert.deepEqual(planner.activeCards(ctx), [word]);
+  assert.deepEqual(planner.dueUnits(ctx), []);
+  assert.deepEqual(planner.newUnits(ctx), [p('word')]);
+  assert.deepEqual(planner.themeNewUnits(ctx, 'daily'), [p('word')]);
+  assert.deepEqual(planner.themeOfDay(ctx), { id: 'daily' });
+  assert.deepEqual(planner.newSessionUnits(ctx), { units: [p('word')], fromTheme: 1 });
+  assert.deepEqual(planner.reviewQueue(ctx), []);
+  assert.deepEqual(planner.konjCards(ctx), [verb]);
+  assert.deepEqual(planner.konjAllCards(ctx), [verb]);
+  assert.deepEqual(planner.konjDue(ctx), []);
+  assert.deepEqual(planner.konjNew(ctx), [a('verb')]);
+  assert.deepEqual(planner.modoCards(ctx, 'subjuntivo'), []);
+  assert.deepEqual(planner.modoDue(ctx, 'subjuntivo'), []);
+  assert.deepEqual(planner.modoNew(ctx, 'subjuntivo'), []);
+  assert.equal(planner.wechselReady(ctx), true);
+  assert.equal(planner.unitKey(p('word')), 'word:p');
+  assert.deepEqual(planner.shuffle(deepFreeze([1, 2]), ctx.rng), [2, 1]);
+  const queue = deepFreeze([{ ...p('word'), kind: 'new' }, { ...p('word'), kind: 'review' }, a('word')]);
+  assertSerialized(planner.dedupeQueue(queue), [{ ...p('word'), kind: 'new' }, a('word')]);
+  assert.deepEqual(planner.dedupeQueue(undefined), []);
+  const due = context({ ...ctx, progress: { word: { p: { s: 1, d: day }, a: { s: 2, d: day } } } });
+  assertSerialized(planner.reviewQueue(due), [
+    { ...review('word', 'daily'), side: 'a' }, review('word', 'daily')
+  ]);
+});
