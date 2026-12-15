@@ -1,8 +1,6 @@
 /* Calichino – offline Spanish trainer. Plain JS, no dependencies. */
-(function () {
-'use strict';
+import { APP_VERSION } from './version.mjs';
 
-const APP_VERSION = '1.12.25';
 const STORE_KEY = 'calichino.state.v1';
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
@@ -2593,4 +2591,3 @@ window.__calichino = { get state() { return state; }, get cards() { return cards
   log: { event: logEvent, all: logAll, clear: logClearAll, exportPayload: exportLogPayload, localISO, ready: () => _logReady.then(logWaitIdle) },
   MODOS, INTRO, modoCards, modoDue, modoNew, startModoSession, openIntro, sigJudge, wechselReady, konjAllCards, renderModos,
   uncover: () => { const a = $("cardArea"); if (a && a._uncover) a._uncover(); } };
-})();

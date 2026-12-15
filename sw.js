@@ -5,7 +5,7 @@
    - Bump CACHE_VERSION whenever app files (html/css/js/icons) change. */
 const CACHE_VERSION = 'calichino-v1.12.25';
 const SHELL = [
-  './', './index.html', './styles.css', './app.js', './manifest.json',
+  './', './index.html', './styles.css', './js/main.mjs', './js/app.mjs', './js/version.mjs', './manifest.json',
   './icons/apple-touch-icon.png', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-512-maskable.png'
 ];
 

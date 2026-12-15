@@ -7,7 +7,7 @@ Reines HTML/CSS/JS, kein Build-Schritt, keine CDNs. Läuft nach dem ersten Öffn
 ```
 index.html            App-Shell (Home, Session, Fertig-Bildschirm), iOS-Meta-Tags
 styles.css            Dunkles, warmes Theme (Amber/Orange, keine Blau-Akzente), Safe-Area-Insets
-app.js                Logik: Laden der Pakete, Stufen/Intervalle, MC, Umdrehkarten, Wischen, Vorlesen, Backup
+js/app.mjs            Logik: Laden der Pakete, Stufen/Intervalle, MC, Umdrehkarten, Wischen, Vorlesen, Backup
 sw.js                 Service Worker (App-Shell + alle Pakete vorab gecacht)
 manifest.json         PWA-Manifest
 icons/                apple-touch-icon (180), 192, 512, 512-maskable
@@ -53,7 +53,7 @@ Ein Paket `data/packs/<id>.json` = `{ pack, deck, title, source, cards: [...] }`
 2. `python3 tools/build_packs.py` → validiert (Marker, 4 verschiedene Optionen je Richtung, keine Duplikate, kein vos) und schreibt `data/`.
 3. `data/` neu hochladen. Fertig: `index.json` wird vom Service Worker *network-first* geholt, neue/geänderte Pakete
    (`?v=<rev>`) werden beim nächsten Öffnen mit Netz geladen und offline gecacht. Die App zeigt „Neu: …“.
-   Nur wenn sich `index.html/styles.css/app.js/sw.js/icons` ändern, `CACHE_VERSION` in `sw.js` erhöhen.
+   Nur bei Änderungen an `index.html`, `styles.css`, `js/*.mjs`, `sw.js` oder `icons/` die `CACHE_VERSION` in `sw.js` erhöhen.
 
 Blockformat (`tools/src/*.txt`, Leerzeile zwischen Karten, `#` = Kommentar):
 ```
@@ -105,7 +105,7 @@ Fortschritt in `localStorage` (`calichino.state.v1`). „Fortschritt sichern“ 
 ## Veröffentlichung (GitHub Pages)
 Live: https://helenav.github.io/calichino/ · Repo: https://github.com/HelenaV/calichino (Branch `main`, Root).
 Update: Karten in `tools/src/` ändern → `python3 tools/build_packs.py` → `git add -A && git commit -m "…" && git push`.
-Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_VERSION` in `sw.js` erhöhen.
+Bei Änderungen an `index.html`, `styles.css`, `js/*.mjs`, `sw.js` oder `icons/` zusätzlich `CACHE_VERSION` in `sw.js` erhöhen.
 `tools/` ist per `.gitignore` nicht im Repo (liegt nur auf der Box unter /workspace/calichino-app/tools).
 
 ## v1.3 – Themen, Streak, getrennte Wiederholung, Herleitung
@@ -142,7 +142,7 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 - `python3 tools/es_stress.py`: Silben und Betonung im Spanischen; prüft, ob zwei Schreibweisen gleich klingen (dio/dió ja, dío/dio nein). Der Lint in `lint_distractors.py` verbietet gleich klingende Akzent-Varianten als falsche Option.
 
 ## Versionen
-Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
+Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `js/version.mjs` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
 
 ## v1.12.23 – Korrekturen aus dem Testen
 
