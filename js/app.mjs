@@ -7,9 +7,10 @@ import { kindOf, passiveOnly } from './learning/card-kinds.mjs';
 import { studyDay, streakOf } from './learning/day.mjs';
 import * as progress from './learning/progress.mjs';
 import * as planner from './learning/planner.mjs';
+import { createSessionController } from './session/controller.mjs';
+import * as round from './session/round.mjs';
 
 const { STEPS, INTERVAL, STAGE_NAMES, stageOf } = progress;
-const { KONJ_PER_ROUND } = planner;
 
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
@@ -20,9 +21,7 @@ const DECKS = {
   synonym:     { label: 'Synonyme', icon: '≈' },
   literatur:   { label: 'Literatur' }
 };
-const SIDE_DIR = { p: 'es_de', a: 'de_es' };
 const SIDE_LABEL = { p: 'Verstehen', a: 'Abrufen' };
-const MAX_REPEATS_IN_SESSION = 3;
 const TENSE_DE = {};              // tense labels come from data as-is
 
 // ---------- state ----------
@@ -511,44 +510,7 @@ function themeLabel(c) {
   const t = themes.find(x => x.id === ids[0]);
   return t ? t.title : ids[0];
 }
-function mixOf(queue) {
-  const mix = { Neu: 0, Festigen: 0, Sitzt: 0 };
-  (queue || []).forEach(u => {
-    if (u.kind === 'new' || u.kind === 'place') { mix.Neu++; return; }
-    const p = prog(u.id, u.side);
-    const n = STAGE_NAMES[p && p.s ? stageOf(p.s) : 1] || 'Neu';
-    mix[n] = (mix[n] || 0) + 1;
-  });
-  return mix;
-}
-function sessionTheme(type, queue) {
-  if (type === 'konj') return 'Konjugation';
-  if (type === 'place') return 'Einstufen';
-  const th = themeOfDay();
-  if (type === 'new' && th) return th.title;
-  const cnt = {};
-  (queue || []).forEach(u => {
-    const lab = themeLabel(byId[u.id]) || 'Sonstiges';
-    cnt[lab] = (cnt[lab] || 0) + 1;
-  });
-  const keys = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a]);
-  return keys[0] || (th ? th.title : '');
-}
 function answerMs() { return Math.max(0, Date.now() - ((session && session.shownAt) || Date.now())); }
-function endSession(reason) {
-  bumpRender();
-  try {
-    if (!session || session.loggedEnd) return;
-    session.loggedEnd = true;
-    const s = session.stats || {};
-    logEvent('session_end', {
-      mode: session.type, reason: reason || 'finished',
-      done: session.pos || 0, total: session.total || 0,
-      right: s.right || 0, wrong: s.wrong || 0, near: s.near || 0,
-      durationMs: session.t0 ? Date.now() - session.t0 : 0
-    });
-  } catch (e) {}
-}
 function bootLog() {
   try {
     logOpen();
@@ -835,8 +797,17 @@ function retire(id, side) {
 }
 
 // ---------- session ----------
-// NEW and REVIEW are strictly separate sessions.
-// 1) "Neue Karten": only new units, preferably from the theme of the day (~20 min)
+const sessionController = createSessionController({
+  getSession: () => session,
+  setSession: value => { session = value; },
+  newSid, now: () => Date.now(), rng: () => Math.random(),
+  newSessionUnits, reviewQueue, konjDue, konjNew, modoDue, modoNew, newUnits, dueUnits,
+  introSeen, hasIntro: m => INTRO[m], openIntro, getCard: id => byId[id], prog, isRetired,
+  mixOf, sessionTheme, dirLabel, typeLabel, themeLabel,
+  logEvent, toast, show, markDay, saveState, bumpRender, updateProgress,
+  renderCard, renderPlacement, renderQView, renderReview, showLive, renderHome, renderDone, renderPlacementDone
+});
+
 function themeNewUnits(tid) {
   return planner.themeNewUnits(learningContext(today()), tid);
 }
@@ -845,46 +816,19 @@ function newSessionUnits() {
   if (!state.meta.days[day]?.n) newCountToday();
   return planner.newSessionUnits(learningContext(day));
 }
-function startNewSession() {
-  const { units } = newSessionUnits();
-  if (!units.length) { toast('Heute keine neuen Karten mehr'); return; }
-  const queue = units.map(u => ({ id: u.id, side: u.side, kind: 'new' }));
-  beginSession(queue, 'new');
-}
-// 2) "Wiederholung": due reviews and their theme's pull-ahead units
+function startNewSession() { return sessionController.startNew(); }
 function reviewedToday(p) { return progress.reviewedToday(p, today()); }
 function reviewQueue() {
   return planner.reviewQueue({ ...learningContext(today()), answered: session?.doneOk || {}, rng: () => Math.random() });
 }
-function startReviewSession() {
-  const queue = reviewQueue();
-  if (!queue.length) { toast('Heute nichts fällig'); return; }
-  beginSession(queue, 'review');
-}
-// 3) "Konjugation": separate. Due verb forms first (grouped by verb); if none are due, a round of new forms.
+function startReviewSession() { return sessionController.startReview(); }
 function konjDue() { return planner.konjDue(learningContext(today())); }
 function konjNew() { return planner.konjNew(learningContext()); }
-function startKonjSession() {
-  const due = konjDue();
-  if (due.length) {
-    const inf = u => byId[u.id].verb ? byId[u.id].verb.inf : '';
-    const q = shuffle(due).sort((a, b) => inf(a).localeCompare(inf(b)));
-    beginSession(q.map(u => ({ id: u.id, side: 'a', kind: 'review' })), 'konj');
-    return;
-  }
-  const nu = konjNew().slice(0, KONJ_PER_ROUND);
-  if (!nu.length) { toast('Alle Verbformen gelernt'); return; }
-  beginSession(nu.map(u => ({ id: u.id, side: 'a', kind: 'new' })), 'konj');
-}
+function startKonjSession() { return sessionController.startKonj(); }
 function dedupeQueue(queue) { return planner.dedupeQueue(queue); }
-function beginSession(queue, type, extra) {
-  // freeze the queue at session start (no later pull-in) and drop duplicate id+side entries
-  const frozen = dedupeQueue(queue);
-  session = { type, sid: newSid(), t0: Date.now(), loggedEnd: false, revealed: {}, queue: frozen, pos: 0, total: frozen.length, shows: {}, repeats: {}, doneOk: {}, log: [], look: null, currentAnswer: null, stats: { right: 0, wrong: 0, near: 0, retired: 0, sure: 0 } };
-  if (extra) Object.assign(session, extra);   // v1.12.19: { modo } for the Modo packs
-  logEvent('session_start', Object.assign({ mode: type, theme: sessionTheme(type, frozen), queue: frozen.length, mix: mixOf(frozen) }, session.modo ? { modo: session.modo } : {}));
-  show('session'); next();
-}
+function beginSession(queue, type, extra) { return sessionController.begin(queue, type, extra); }
+function mixOf(queue) { return round.mixOf(queue, prog); }
+function sessionTheme(type, queue) { return round.sessionTheme(type, queue, { byId, themeOfDay, themeLabel }); }
 // ---------- theme of the day + streak ----------
 function themeOfDay() { return planner.themeOfDay(learningContext(today())); }
 function dayRec(d) { return state.meta.days[d] || (state.meta.days[d] = {}); }
@@ -893,39 +837,14 @@ function markDay(kind) {
   const keys = Object.keys(state.meta.days).map(Number).sort((a, b) => a - b);
   while (keys.length > 120) delete state.meta.days[keys.shift()];   // keep ~4 months
   state.meta.best = Math.max(state.meta.best || 0, streak());
-  saveState();
 }
 function streak() { return streakOf(state.meta.days, today()); }
 function requeue(item, offset, kind) {
-  const key = unitKey(item);
-  if (session.doneOk && session.doneOk[key]) return;  // a correct answer never comes back in this session
-  const n = session.repeats[key] = (session.repeats[key] || 0) + 1;
-  if (n > MAX_REPEATS_IN_SESSION) return;
-  // wrong answers return at the end, after the remaining cards
-  session.queue.push({ id: item.id, side: item.side, kind: kind || 'practice' });
-  session.total++;
+  round.requeue(session, item, kind, round.MAX_REPEATS_IN_SESSION);
 }
-function sessionModeLabel(type, item) {
-  if (type === 'konj') return (item && item.kind === 'review') ? 'Wiederholen' : 'Neu';
-  if (type === 'place' || (session && session.placement)) return 'Einstufen';
-  if (type === 'review') return 'Wiederholen';
-  return 'Neu';
-}
+function sessionModeLabel(type, item) { return round.sessionModeLabel(type, item, session); }
 function sessionThemeTitle(item) {
-  if (!session) return '';
-  if (session.type === 'konj') return session.modo && modoInfo(session.modo) ? modoInfo(session.modo).title : 'Konjugation';
-  if (session.type === 'place' || session.placement) return 'Einstufen';
-  const card = item && byId[item.id];
-  const themesOf = (card && card.themes) || [];
-  const byGroup = item && item.group && item.group[0] !== '~' ? themes.find(t => t.id === item.group) : null;
-  if (byGroup) return byGroup.title;
-  if (session.type === 'new') {
-    const tod = themeOfDay();
-    if (tod && themesOf.includes(tod.id)) return tod.title;
-  }
-  for (const id of themesOf) { const t = themes.find(x => x.id === id); if (t) return t.title; }
-  if (session.type === 'new') { const tod = themeOfDay(); if (tod) return tod.title; return 'Neue Karten'; }
-  return 'Wiederholung';
+  return round.sessionThemeTitle(session, item, { byId, themes, themeOfDay, modoInfo });
 }
 function updateSessionHead(item) {
   const el = $('sessionHead');
@@ -948,23 +867,8 @@ function bumpRender() {
   return ++renderSeq;
 }
 
-function next() {
-  bumpRender();
-  if (session.pos >= session.queue.length) return finish();
-  const item = session.queue[session.pos];
-  const card = byId[item.id];
-  if (!card || isRetired(item.id, item.side) || (session.doneOk && session.doneOk[unitKey(item)] && item.kind === 'practice')) { session.pos++; return next(); }
-  updateProgress();
-  const p = prog(card.id, item.side);
-  const stage = item.kind === 'new' ? 1 : (p && p.s) || 1;
-  const dir = SIDE_DIR[item.side];
-  const k = kindOf(card);
-  session.shownAt = Date.now();
-  logEvent('card_shown', {
-    id: card.id, dir: dirLabel(item.side), cardType: typeLabel(card),
-    stage: item.kind === 'new' ? 'Neu' : (STAGE_NAMES[stageOf(stage)] || 'Neu'),
-    theme: themeLabel(card), kind: item.kind || ''
-  });
+function next() { return sessionController.next(); }
+function renderCard(card, item, dir, stage, k, p) {
   // Konjugation: always a gap sentence with 4 verb forms to tap
   if (k === 'konjugation') return renderMC(card, item, 'de_es', stage, konjSentence(card, p, item));
   // v1.12.16: "Synonyme finden" – tap every Spanish expression that fits the German one
@@ -984,74 +888,23 @@ function konjSentence(card, p, item) {
 }
 function noteAnswer(entry) {
   if (!session) return;
-  session.currentAnswer = entry;
+  round.noteAnswer(session, entry);
   curReport = () => ({ ...entry, card: byId[entry.item.id], view: 'answer' });
   updateBackBtn();
 }
-function commitAnswer() {
-  if (!session || !session.currentAnswer) return;
-  session.log.push(session.currentAnswer);
-  session.currentAnswer = null;
-  session.qv = false;
-}
-// v1.12.20: on an answer page the first Back shows the SAME card's question view (read-only, not graded, not logged as an answer)
-function liveAnswer() { return session && session.look == null && session.currentAnswer && session.currentAnswer.pos === session.pos ? session.currentAnswer : null; }
+function liveAnswer() { return round.liveAnswer(session); }
 function updateBackBtn() {
   const b = $('backBtn');
   if (!b) return;
-  let can = false;
-  if (session) {
-    if (session.look == null) can = !!((liveAnswer() && !session.qv && liveAnswer().q) || (session.log && session.log.length));
-    else can = !!((!session.qv && session.log[session.look] && session.log[session.look].q) || session.look > 0);
-  }
-  b.disabled = !can;
+  b.disabled = !round.canGoBack(session);
 }
-function goBack() {
-  bumpRender();
-  if (!session) return;
-  if (session.look == null) {
-    const live = liveAnswer();
-    if (live && live.q && !session.qv) {
-      session.qv = true;
-      logEvent('back_arrow', { id: live.item && live.item.id, pos: live.pos, view: 'question' });
-      return renderQView(live, true);
-    }
-    if (!session.log || !session.log.length) return;
-    session.look = session.log.length - 1; session.qv = false;
-  } else {
-    const cur = session.log[session.look];
-    if (!session.qv && cur && cur.q) {
-      session.qv = true;
-      logEvent('back_arrow', { id: cur.item && cur.item.id, pos: cur.pos, view: 'question' });
-      return renderQView(cur, false);
-    }
-    if (session.look > 0) { session.look--; session.qv = false; } else return;
-  }
-  const entry = session.log[session.look];
-  logEvent('back_arrow', { id: entry && entry.item && entry.item.id, pos: entry && entry.pos });
-  renderReview(entry, false);
-}
-function goForward() {
-  bumpRender();
-  if (!session) return;
-  if (session.qv) {   // from a question view back to the answer page of the same card
-    session.qv = false;
-    if (session.look == null) return showLive();
-    return renderReview(session.log[session.look], false);
-  }
-  if (session.look == null) return;
-  if (session.look < session.log.length - 1) {
-    session.look++;
-    renderReview(session.log[session.look], false);
-    return;
-  }
-  session.look = null;
-  showLive();
-}
+function goBack() { return sessionController.back(); }
+function goForward() { return sessionController.forward(); }
 function showLive() {
   updateBackBtn();
-  if (session.currentAnswer && session.currentAnswer.pos === session.pos) {
-    renderReview(session.currentAnswer, true);
+  const entry = liveAnswer();
+  if (entry) {
+    renderReview(entry, true);
     return;
   }
   next();
@@ -1169,32 +1022,22 @@ function renderQView(entry, isLive) {
   updateProgress();
   updateBackBtn();
 }
-function advance() {
-  if (session.look != null) return goForward();
-  commitAnswer();
-  session.pos++;
-  next();
-}
+function advance() { return sessionController.advance(); }
 function updateProgress() {
   if (!session) return;
-  const i = (session.look != null && session.log[session.look]) ? session.log[session.look].pos : session.pos;
+  const i = round.progressIndex(session);
   $('counter').textContent = Math.min(i + 1, session.total) + '/' + session.total;
   $('progFill').style.width = (100 * session.pos / Math.max(1, session.total)) + '%';
   const it = session.look != null && session.log[session.look] ? session.log[session.look].item : session.queue[session.pos];
   if (it) updateSessionHead(it);
   updateBackBtn();
 }
-function finish() {
-  const s = session.stats, type = session.type;
-  endSession('finished');
+function renderDone(s, type, due) {
   if (type === 'konj') {
-    markDay('n');   // Konjugation rounds keep the streak too
     $('doneEmoji').textContent = '🔁'; $('doneTitle').textContent = '¡Chivo!';
     $('doneText').textContent = `${s.right} richtig · ${s.wrong} daneben`;
-    $('doneReview').hidden = true; session = null; show('done'); return;
+    $('doneReview').hidden = true; return;
   }
-  markDay('n'); if (type === 'review') markDay('r');   // v1.12.12: any finished review round earns the check, whatever is still due
-  const due = dueUnits().length;
   $('doneEmoji').textContent = type === 'new' ? '🔥' : '🎉';
   $('doneTitle').textContent = '¡Chivo!';
   $('doneText').textContent = `${s.right} richtig · ${s.wrong} daneben` +
@@ -1202,7 +1045,6 @@ function finish() {
     (type === 'new' ? `\n🔥 ${streak()} ${streak() === 1 ? 'Tag' : 'Tage'} in Folge` : '');
   $('doneReview').textContent = due + ' Wiederholungen starten';
   $('doneReview').hidden = !(type === 'new' && due);
-  session = null; show('done');
 }
 function sentenceFor(card, stage, p) {
   if (stage <= 2 || !card.alts || !card.alts.length) return card.anchor;
@@ -1442,9 +1284,7 @@ function bindKnown(root, card, item) {
     retire(card.id, item.side);
     session.stats.retired++;
     toast('Aussortiert');
-    const key = unitKey(item);
-    session.queue = session.queue.filter((q, i) => i <= session.pos || unitKey(q) !== key);
-    session.total = session.queue.length;
+    round.removeUpcoming(session, item);
     advance();
   };
 }
@@ -2072,24 +1912,12 @@ function attachSwipe(el, h) {
 }
 
 // ---------- placement mode (Schnell einstufen) ----------
-function startPlacement() {
-  // placement asks the passive side (Verstehen) only; the active side stays in learning
-  const list = newUnits().filter(u => u.side === 'p' && !prog(u.id, 'p')?.q).slice(0, 40);
-  if (!list.length) { toast('Keine unbekannten Karten mehr zum Einstufen'); return; }
-  session = { type: 'place', sid: newSid(), t0: Date.now(), loggedEnd: false, placement: true, queue: list.map(u => ({ id: u.id, side: 'p', kind: 'place' })), pos: 0, total: list.length, shows: {}, repeats: {}, doneOk: {},
-    stats: { right: 0, wrong: 0, near: 0, retired: 0, sure: 0, learn: 0 } };
-  logEvent('session_start', { mode: 'place', theme: 'Einstufen', queue: list.length, mix: { Neu: list.length, Festigen: 0, Sitzt: 0 } });
-  show('session'); nextPlace();
+function startPlacement() { return sessionController.startPlacement(); }
+function renderPlacementDone(s) {
+  $('doneEmoji').textContent = '⚡'; $('doneTitle').textContent = 'Eingestuft'; $('doneReview').hidden = true;
+  $('doneText').textContent = `${s.retired} aussortiert · ${s.learn} zum Lernen`;
 }
-function nextPlace() {
-  if (session.pos >= session.queue.length) {
-    const s = session.stats;
-    endSession('finished');
-    $('doneEmoji').textContent = '⚡'; $('doneTitle').textContent = 'Eingestuft'; $('doneReview').hidden = true;
-    $('doneText').textContent = `${s.retired} aussortiert · ${s.learn} zum Lernen`;
-    session = null; show('done'); return;
-  }
-  updateProgress();
+function renderPlacement() {
   const item = session.queue[session.pos], card = byId[item.id];
   curCard = card;
   curReport = () => ({ card, item, sent: card.anchor, dir: 'es_de', stage: null, isNew: true, mode: 'place' });
@@ -2113,7 +1941,7 @@ function nextPlace() {
     const s = session.stats;
     if (what === 'retire') { retire(card.id, 'p'); s.retired++; }
     else { ensure(card.id, 'p').q = 1; saveState(); s.learn++; }
-    session.pos++; nextPlace();
+    sessionController.advancePlacement();
   };
   area.querySelectorAll('[data-p]').forEach(b => b.onclick = () => decide(b.dataset.p));
   attachSwipe(root, { onTap: () => {}, onLeft: () => decide('learn'), onRight: () => decide('retire') });
@@ -2165,13 +1993,7 @@ function modoDue(m) { return planner.modoDue(learningContext(today()), m); }
 function modoNew(m) { return planner.modoNew(learningContext(), m); }
 function wechselReady() { return planner.wechselReady(learningContext()); }
 function introSeen(m) { return !!(state.meta.introSeen && state.meta.introSeen[m]); }
-function startModoSession(m, skipIntro) {
-  if (!skipIntro && !introSeen(m) && INTRO[m]) { openIntro(m, true); return; }
-  const due = modoDue(m), nu = modoNew(m).slice(0, KONJ_PER_ROUND);
-  if (!due.length && !nu.length) { toast('Alles gelernt ✓'); return; }
-  const q = due.length ? due.map(u => ({ id: u.id, side: 'a', kind: 'review' })) : nu.map(u => ({ id: u.id, side: 'a', kind: 'new' }));
-  beginSession(q, 'konj', { modo: m });
-}
+function startModoSession(m, skipIntro) { return sessionController.startModo(m, skipIntro); }
 function modoStatus(m) {
   const d = modoDue(m).length, n = modoNew(m).length;
   if (d) return { txt: d + ' fällig', n: d };
@@ -2347,7 +2169,7 @@ function wire() {
   $('moreBtn').onclick = () => { renderHome(); show('more'); };
   $('retiredBtn').onclick = () => { renderRetired(); show('retired'); };
   document.querySelectorAll('[data-back]').forEach(b => b.onclick = () => { renderHome(); show(b.dataset.back || 'home'); });
-  $('quitBtn').onclick = () => { endSession('quit'); session = null; renderHome(); show('home'); };
+  $('quitBtn').onclick = sessionController.quit;
   $('backBtn').onclick = goBack;
   $('doneBtn').onclick = () => { renderHome(); show('home'); };
   $('newMinus').onclick = () => { state.settings.newPerDay = Math.max(5, state.settings.newPerDay - 5); saveState(); renderHome(); };

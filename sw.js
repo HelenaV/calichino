@@ -2,12 +2,13 @@
    - App shell + all card packs are precached on install (cache-first afterwards).
    - data/index.json is network-first and cached once all its versioned packs are cached.
    - Bump CACHE_VERSION whenever app files (html/css/js/icons) change. */
-const CACHE_VERSION = 'calichino-v1.12.29';
+const CACHE_VERSION = 'calichino-v1.12.30';
 const SHELL = [
   './', './index.html', './styles.css', './js/main.mjs', './js/app.mjs', './js/version.mjs', './manifest.json',
   './js/data/catalog.mjs', './js/data/pack-codec.mjs',
   './js/storage/progress-codec.mjs', './js/storage/progress.mjs',
   './js/learning/card-kinds.mjs', './js/learning/day.mjs', './js/learning/progress.mjs', './js/learning/planner.mjs',
+  './js/session/round.mjs', './js/session/controller.mjs',
   './icons/apple-touch-icon.png', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-512-maskable.png'
 ];
 
