@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { APP_VERSION } from '../../js/version.mjs';
 import { spawn } from 'node:child_process';
 import net from 'node:net';
 import puppeteer from 'puppeteer-core';
@@ -128,7 +129,7 @@ try {
   assert.match(question.id, /^[A-Za-z0-9._-]{8,100}$/);
   assert.match(question.created_at, iso);
   assert.deepEqual(question, {
-    id: question.id, created_at: question.created_at, app_version: '1.12.25', comment: 'Die Variante passt nicht.',
+    id: question.id, created_at: question.created_at, app_version: APP_VERSION, comment: 'Die Variante passt nicht.',
     pack: card.pack, card_id: card.id, card, sentence: card.anchor, dir: 'es_de', side: 'p', mode: 'mc', session_type: 'new',
     stage: 1, is_new: true, options: originalOptions, pick: null, verdict: null, correct_text: null, view: 'question',
     device_id: await page.evaluate(() => window.__calichino.upload.deviceId())
@@ -192,7 +193,7 @@ try {
     assert.ok(request.keyLength >= 20);
     assert.match(request.body.sent_at, iso);
     assert.deepEqual(request.body, {
-      app_version: '1.12.25', device_id: report.device_id, sent_at: request.body.sent_at, report_id: report.id, report
+      app_version: APP_VERSION, device_id: report.device_id, sent_at: request.body.sent_at, report_id: report.id, report
     });
   }
   const events = await page.evaluate(async () => {

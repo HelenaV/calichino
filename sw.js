@@ -3,7 +3,7 @@
    - data/index.json is network-first, so new packs are discovered when online;
      pack files are requested as data/packs/<file>?v=<rev> and cached on first fetch.
    - Bump CACHE_VERSION whenever app files (html/css/js/icons) change. */
-const CACHE_VERSION = 'calichino-v1.12.25';
+const CACHE_VERSION = 'calichino-v1.12.26';
 const SHELL = [
   './', './index.html', './styles.css', './js/main.mjs', './js/app.mjs', './js/version.mjs', './manifest.json',
   './js/storage/progress-codec.mjs', './js/storage/progress.mjs',
@@ -13,7 +13,7 @@ const SHELL = [
 self.addEventListener('install', event => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE_VERSION);
-    await cache.addAll(SHELL);
+    await cache.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })));   // bypass the HTTP cache
     const res = await fetch('./data/index.json', { cache: 'no-cache' });
     await cache.put('./data/index.json', res.clone());
     const idx = await res.json();

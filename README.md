@@ -144,6 +144,11 @@ Bei Änderungen an `index.html`, `styles.css`, `js/*.mjs`, `sw.js` oder `icons/`
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `js/version.mjs` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
 
+## v1.12.26 – Umbau Schritt 1–3 (ohne sichtbare Änderung)
+- Charakterisierungstests (Lerntag ab 03:00, Planer, Speichern, Sichern/Laden), Offline-Test und Test, dass `sw.js` alle Module cacht.
+- App als ES-Module: `js/main.mjs` (Einstieg), `js/app.mjs`, `js/version.mjs`.
+- `js/storage/`: Fortschritt laden/speichern und Sicherungen. Unlesbarer Fortschritt wird als `calichino.state.v1.recovery-<Zeit>` aufbewahrt statt überschrieben, vor einem Import bleibt `calichino.state.v1.before-import`, ein fehlgeschlagener Import meldet sich und ändert nichts.
+
 ## v1.12.23 – Korrekturen aus dem Testen
 
 - **Inhalt:** sin querer (por accidente gilt auch), ¿qué le damos?, receta (falsche Notiz entfernt), consulta = Arzttermin (cita gilt auch), estoy rendida (völlig erschöpft, Notiz „stärker als estar cansado“), derecho statt todo recto (directo und todo recto gelten auch), „Nimm, hier ist dein Stück Kuchen“ (ten = nimm), ver/Indefinido („Nunca vi tanta lluvia como esa tarde de tormenta“, deutsches Perfekt „habe … gesehen“ als Antwort, he visto gilt auch), motorista als Hauptwort (conductor gilt auch), Pedo-Witz aus den Notizen, echar-Hinweise bei puse/poner, la candela in „Mi estilo de vida“ entfernt (la vela bleibt in Lumbre, das Thema hat 30 Karten).
