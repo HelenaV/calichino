@@ -150,7 +150,7 @@ RANK = {
 }
 RANK_OF = {cid: r for r, ids in RANK.items() for cid in ids.split()}
 
-DUP_OK = set()   # ids allowed to share a term with an earlier card (different meaning)
+DUP_OK = set()
 
 def rank_for(c):
     if 'verb' in c:
@@ -186,12 +186,18 @@ def parse(path, deck):
             continue
         head = [x.strip() for x in lines[0][1:].split('|')]
         c = {'deck': deck}
+        card_id = None  # ID: full legacy id, including deck prefix
         sents, es, de, tags, note, ctype, accept = [], None, None, [], '', None, []
         builds, last = [], None   # v1.12.15: B: = extra long build-only sentences; V: = accepted variants of the sentence above
         for l in lines[1:]:
             k, _, v = l.partition(':')
             v = v.strip()
             if k == 'ES': es = [x.strip() for x in v.split(';')]
+            elif k == 'ID':
+                prefix = ID_PREFIX_OF.get(path.stem, PREFIX[deck])
+                if card_id is not None or not re.fullmatch(prefix + r'(?:-[a-z0-9]+)+', v):
+                    raise ValueError(f'{path.name}: invalid or repeated ID: {v!r}')
+                card_id = v
             elif k == 'DE': de = [x.strip() for x in v.split(';')]
             elif k == 'S':
                 a, _, bb = v.partition('||')
@@ -226,6 +232,7 @@ def parse(path, deck):
             c['term'] = term
             c['meaning'] = meaning
             c['id'] = f"{PREFIX[deck]}-{slug(term)}"
+        if card_id: c['id'] = card_id
         if tags: c['tags'] = tags
         if path.stem in MODO_OF: c['modo'] = MODO_OF[path.stem]; c['ord'] = len(cards)
         if ctype and ctype not in ('Wort', 'Wendung'): raise ValueError(f'{path.name}: bad Y: {ctype!r}')
@@ -581,7 +588,7 @@ def main():
     for c in allc:
         if c['kind'] in ('konjugation', 'signal'): continue
         k = tkey(c['term'])
-        if k in seen and c['id'] not in DUP_OK: errs.append(f"{c['id']}: same term as {seen[k]} ({c['term']!r})")
+        if k in seen and (seen[k], c['id']) not in DUP_OK: errs.append(f"{c['id']}: same term as {seen[k]} ({c['term']!r})")
         seen.setdefault(k, c['id'])
     for t in theme_meta: print(f"theme {t['id']:10s} {t['count']:3d}")
     print('with Herleitung:', sum(1 for c in allc if c.get('origin')))

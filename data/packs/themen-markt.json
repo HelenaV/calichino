@@ -183,45 +183,45 @@
   },
   {
    "deck": "themen",
-   "term": "¿qué le doy?",
+   "term": "¿qué le damos?",
    "meaning": "was darf's sein? (Verkäufer)",
    "id": "t-que-le-doy",
    "type": "Wendung",
    "rank": 1,
    "kind": "wendung",
    "anchor": {
-    "es": "Buenos días, [[¿qué le doy]]?",
+    "es": "Buenos días, ¿[[qué le damos]]?",
     "de": "Guten Morgen, [[was darf's sein]]?"
    },
    "alts": [
     {
-     "es": "Pase adelante, [[¿qué le damos]]?",
+     "es": "Pase adelante, ¿[[qué le damos]]?",
      "de": "Kommen Sie näher, [[was darf's sein]]?"
     },
     {
-     "es": "[[¿Qué va a llevar]] hoy?",
-     "de": "[[Was nehmen Sie]] heute?"
+     "es": "¿[[Qué le damos]] hoy?",
+     "de": "[[Was darf's sein]] heute?"
     }
    ],
    "note": "",
    "mc": {
     "de_es": {
-     "correct": "¿Qué le doy",
-     "near": "¿Qué le debo",
-     "wrong": "¿Qué le sobra",
-     "wrong2": "¿Qué le parece"
+     "correct": "qué le damos",
+     "near": "qué le debemos",
+     "wrong": "qué le guardamos",
+     "wrong2": "qué le cobramos"
     },
     "es_de": {
-     "correct": "Was darf's sein",
-     "near": "Was schulde ich Ihnen",
-     "wrong": "Was bleibt übrig",
-     "wrong2": "Was halten Sie davon"
+     "correct": "was darf's sein",
+     "near": "was schulden wir Ihnen",
+     "wrong": "was legen wir Ihnen zurück",
+     "wrong2": "was berechnen wir Ihnen"
     }
    },
    "themes": [
     "preise"
    ],
-   "lit": "qué = was · le doy (Verb dar) = gebe ich Ihnen → „was gebe ich Ihnen?“"
+   "lit": "qué = was · le damos (Verb dar) = geben wir Ihnen → „was geben wir Ihnen?“"
   },
   {
    "deck": "themen",

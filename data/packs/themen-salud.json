@@ -132,38 +132,41 @@
   {
    "deck": "themen",
    "term": "la consulta",
-   "meaning": "die Sprechstunde, Arztpraxis",
+   "meaning": "der Arzttermin",
    "id": "t-la-consulta",
    "type": "Wort",
    "rank": 2,
    "kind": "vokabel",
    "anchor": {
-    "es": "Tengo [[consulta]] con la doctora a las diez.",
-    "de": "Ich habe um zehn einen [[Termin]] bei der Ärztin."
+    "es": "Tengo una [[consulta]] con la doctora a las diez.",
+    "de": "Ich habe um zehn einen [[Arzttermin]]."
    },
    "alts": [
     {
-     "es": "¿Cuánto cobra la [[consulta]]?",
-     "de": "Wie viel kostet die [[Sprechstunde]]?"
+     "es": "¿Cuánto dura la [[consulta]]?",
+     "de": "Wie lange dauert der [[Arzttermin]]?"
     },
     {
-     "es": "La [[consulta]] está en el segundo piso.",
-     "de": "Die [[Praxis]] ist im zweiten Stock."
+     "es": "La [[consulta]] es mañana.",
+     "de": "Der [[Arzttermin]] ist morgen."
     }
    ],
-   "note": "In SV auch „la clínica“.",
+   "note": "la consulta = der Arzttermin; auch: tengo cita con la doctora. Arztpraxis heißt in El Salvador auch „la clínica“.",
    "mc": {
     "de_es": {
      "correct": "consulta",
      "near": "receta",
      "wrong": "cirugía",
-     "wrong2": "análisis"
+     "wrong2": "cita",
+     "accept": [
+      "cita"
+     ]
     },
     "es_de": {
-     "correct": "Sprechstunde",
-     "near": "Rezept",
-     "wrong": "Operation",
-     "wrong2": "Blutbild"
+     "correct": "Arzttermin",
+     "near": "Befund",
+     "wrong": "Eingriff",
+     "wrong2": "Bluttest"
     }
    },
    "themes": [
@@ -192,7 +195,7 @@
      "de": "Gibst du mir das [[Rezept]] für deine Quesadilla?"
     }
    ],
-   "note": "Quesadilla in SV = süßer Käsekuchen, nicht die mexikanische Tortilla!",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "receta",

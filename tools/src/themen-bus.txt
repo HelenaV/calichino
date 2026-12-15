@@ -46,15 +46,17 @@ S: Vivo [[a la vuelta]] del parque. || Ich wohne [[um die Ecke]] vom Park.
 S: Hay una tienda [[a la vuelta de la esquina]]. || Es gibt einen Laden [[gleich um die Ecke]].
 H: vuelta = Drehung. „Bei der Drehung“ – gleich nachdem man um die Ecke biegt.
 
-@ todo recto | geradeaus
+@ derecho | geradeaus
+ID: t-todo-recto
 Y: Wendung
 R: 1
-ES: todo recto ; a la derecha ; a la izquierda ; hacia atrás
+ES: derecho ; directo ; todo recto ; hacia atrás
+OK: directo ; todo recto
 DE: geradeaus ; rechts ; links ; zurück
-S: Siga [[todo recto]] dos cuadras y luego a la derecha. || Gehen Sie zwei Blocks [[geradeaus]] und dann rechts.
+S: Siga [[derecho]] dos cuadras y luego a la derecha. || Gehen Sie zwei Blocks [[geradeaus]] und dann rechts.
 S: Vaya [[derecho]] hasta el semáforo. || Gehen Sie [[geradeaus]] bis zur Ampel.
-S: Es fácil: [[todo recto]] y ya llegó. || Ganz einfach: [[geradeaus]], und schon sind Sie da.
-N: In SV sagt man meist „derecho“.
+S: Siga [[derecho]] y ya llegó. || Gehen Sie [[geradeaus]], und schon sind Sie da.
+N: In El Salvador sagt man meist „derecho“; auch „todo recto“ und „directo“ gehen.
 
 @ quedar lejos / cerca | weit weg / nah sein
 Y: Wendung
@@ -150,13 +152,16 @@ S: Este bus termina en [[la terminal]] de occidente. || Dieser Bus endet am [[Bu
 S: En [[la terminal]] hay que hacer fila para el pasaje. || Am [[Busbahnhof]] muss man für die Fahrkarte Schlange stehen.
 S: [[La terminal]] queda lejos, mejor tome un bus directo. || [[Der Busbahnhof]] ist weit, nehmen Sie lieber einen direkten Bus.
 
-@ el conductor | der Fahrer, der Busfahrer
+@ el motorista | der Fahrer, der Busfahrer
+ID: t-el-conductor
 R: 1
-ES: el conductor ; el pasajero ; el cobrador ; el vigilante
+ES: el motorista ; el pasajero ; el cobrador ; el conductor
+OK: el conductor
+N: In El Salvador heißt der Busfahrer meist motorista. Conductor ist allgemeiner.
 DE: der Fahrer ; der Fahrgast ; der Schaffner ; der Aufseher
-S: [[El conductor]] no paró porque iba lleno. || [[Der Fahrer]] hat nicht gehalten, weil der Bus voll war.
-S: Dígale [[al conductor]] que se baja en la esquina. || Sagen Sie [[dem Fahrer]], dass Sie an der Ecke aussteigen.
-S: El [[conductor]] espera que le paguen el pasaje al subir. || [[Der Fahrer]] erwartet, dass man beim Einsteigen den Fahrpreis zahlt.
+S: [[El motorista]] no paró porque iba lleno. || [[Der Fahrer]] hat nicht gehalten, weil der Bus voll war.
+S: [[El motorista]] ya sabe que se baja en la esquina. || [[Der Fahrer]] weiß schon, dass Sie an der Ecke aussteigen.
+S: [[El motorista]] espera que le paguen el pasaje al subir. || [[Der Fahrer]] erwartet, dass man beim Einsteigen den Fahrpreis zahlt.
 
 @ el pasajero | der Fahrgast, der Passagier
 R: 1

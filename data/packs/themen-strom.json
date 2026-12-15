@@ -298,7 +298,7 @@
    ],
    "sib": {
     "form": "de repente",
-    "tag": "neutral, überall",
+    "tag": "überall gebräuchlich",
     "group": "de-repente"
    },
    "lit": "de (Präp.) = mit · golpe (Nomen) = Schlag → „mit einem Schlag“"
@@ -393,14 +393,14 @@
   },
   {
    "deck": "themen",
-   "term": "por accidente",
+   "term": "sin querer",
    "meaning": "aus Versehen",
    "id": "t-por-accidente",
    "type": "Wendung",
    "rank": 2,
    "kind": "wendung",
    "anchor": {
-    "es": "Presionó el botón [[por accidente]].",
+    "es": "Presionó el botón [[sin querer]].",
     "de": "Er hat den Knopf [[aus Versehen]] gedrückt."
    },
    "alts": [
@@ -409,17 +409,20 @@
      "de": "Entschuldigung, ich habe es [[aus Versehen]] gelöscht."
     },
     {
-     "es": "Se me cayó el vaso [[por accidente]], perdón.",
+     "es": "Se me cayó el vaso [[sin querer]], perdón.",
      "de": "Mir ist das Glas [[aus Versehen]] runtergefallen, sorry."
     }
    ],
-   "note": "",
+   "note": "Auch „por accidente“.",
    "mc": {
     "de_es": {
-     "correct": "por accidente",
+     "correct": "sin querer",
      "near": "a propósito",
      "wrong": "con cuidado",
-     "wrong2": "por costumbre"
+     "wrong2": "por accidente",
+     "accept": [
+      "por accidente"
+     ]
     },
     "es_de": {
      "correct": "aus Versehen",
@@ -431,7 +434,7 @@
    "themes": [
     "strom"
    ],
-   "lit": "por (Präp.) = durch · accidente (Nomen) = Unfall, Zufall → „durch Zufall“"
+   "lit": "sin (Präp.) = ohne · querer (Verb) = wollen → „ohne zu wollen“"
   },
   {
    "deck": "themen",

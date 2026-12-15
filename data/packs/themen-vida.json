@@ -1247,47 +1247,6 @@
     "vida"
    ],
    "litOk": true
-  },
-  {
-   "deck": "themen",
-   "term": "la candela",
-   "meaning": "die Kerze",
-   "id": "t-la-candela",
-   "type": "Wort",
-   "rank": 2,
-   "kind": "vokabel",
-   "anchor": {
-    "es": "Cenamos con [[la candela]] en el centro de la mesa.",
-    "de": "Wir essen mit [[der Kerze]] in der Mitte vom Tisch."
-   },
-   "alts": [
-    {
-     "es": "Si se va la luz, prendo [[una candela]].",
-     "de": "Wenn der Strom ausfällt, zünde ich [[eine Kerze]] an."
-    },
-    {
-     "es": "Doña, ¿a cómo me deja [[la candela]] grande?",
-     "de": "Doña, für wie viel lassen Sie mir [[die große Kerze]]?"
-    }
-   ],
-   "note": "",
-   "mc": {
-    "de_es": {
-     "correct": "la candela",
-     "near": "la cadena",
-     "wrong": "la campana",
-     "wrong2": "la candidata"
-    },
-    "es_de": {
-     "correct": "die Kerze",
-     "near": "die Kette",
-     "wrong": "die Glocke",
-     "wrong2": "die Kandidatin"
-    }
-   },
-   "themes": [
-    "vida"
-   ]
   }
  ]
 }

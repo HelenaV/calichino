@@ -29,14 +29,16 @@ S: Con el cambio de clima a todos nos dio [[gripe]]. || Beim Wetterwechsel haben
 S: Tómese un té de jengibre para la [[gripe]]. || Trinken Sie einen Ingwertee gegen die [[Erkältung]].
 N: In SV auch für eine normale Erkältung.
 
-@ la consulta | die Sprechstunde, Arztpraxis
+@ la consulta | der Arzttermin
+ID: t-la-consulta
 R: 2
-ES: consulta ; receta ; cirugía ; análisis
-DE: Sprechstunde ; Rezept ; Operation ; Blutbild
-S: Tengo [[consulta]] con la doctora a las diez. || Ich habe um zehn einen [[Termin]] bei der Ärztin.
-S: ¿Cuánto cobra la [[consulta]]? || Wie viel kostet die [[Sprechstunde]]?
-S: La [[consulta]] está en el segundo piso. || Die [[Praxis]] ist im zweiten Stock.
-N: In SV auch „la clínica“.
+ES: consulta ; receta ; cirugía ; cita
+OK: cita
+DE: Arzttermin ; Befund ; Eingriff ; Bluttest
+S: Tengo una [[consulta]] con la doctora a las diez. || Ich habe um zehn einen [[Arzttermin]].
+S: ¿Cuánto dura la [[consulta]]? || Wie lange dauert der [[Arzttermin]]?
+S: La [[consulta]] es mañana. || Der [[Arzttermin]] ist morgen.
+N: la consulta = der Arzttermin; auch: tengo cita con la doctora. Arztpraxis heißt in El Salvador auch „la clínica“.
 
 @ la receta | das Rezept
 R: 2
@@ -45,7 +47,6 @@ DE: Rezept ; Überweisung ; Befund ; Diagnose
 S: El doctor me dio una [[receta]] para la farmacia. || Der Arzt hat mir ein [[Rezept]] für die Apotheke gegeben.
 S: Sin [[receta]] no le puedo vender ese antibiótico. || Ohne [[Rezept]] kann ich Ihnen dieses Antibiotikum nicht verkaufen.
 S: ¿Me pasas la [[receta]] de tu quesadilla? || Gibst du mir das [[Rezept]] für deine Quesadilla?
-N: Quesadilla in SV = süßer Käsekuchen, nicht die mexikanische Tortilla!
 
 @ la pastilla | die Tablette
 R: 1

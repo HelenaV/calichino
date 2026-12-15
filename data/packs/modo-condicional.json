@@ -1293,13 +1293,16 @@
      "de": "Doña Ana, [[könnten]] Sie mir zwei Brote für morgen zurücklegen?"
     }
    ],
-   "note": "Höfliche Bitte: ¿podría …?",
+   "note": "¿Podría …? klingt höflicher als die direkte Bitte mit ¿puede …?",
    "mc": {
     "de_es": {
      "correct": "podría",
      "near": "podrá",
      "wrong": "podía",
-     "wrong2": "puede"
+     "wrong2": "puede",
+     "accept": [
+      "puede"
+     ]
     },
     "es_de": null
    }
@@ -1553,7 +1556,7 @@
      "de": "Welche Musik [[würdest]] du auf der Feier [[auflegen]]?"
     }
    ],
-   "note": "Stamm pondr-.",
+   "note": "Stamm pondr-. Auch: ¿Le echarías más sal a la sopa?",
    "mc": {
     "de_es": {
      "correct": "pondrías",

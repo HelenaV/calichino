@@ -144,9 +144,17 @@ Bei Änderungen an index.html/styles.css/app.js/sw.js/icons zusätzlich `CACHE_V
 ## Versionen
 Jedes Release ist ein Commit mit einem annotierten Tag `vX.Y.Z`. `APP_VERSION` in `app.js` und `CACHE_VERSION` in `sw.js` werden mitgezogen.
 
+## v1.12.23 – Korrekturen aus dem Testen
+
+- **Inhalt:** sin querer (por accidente gilt auch), ¿qué le damos?, receta (falsche Notiz entfernt), consulta = Arzttermin (cita gilt auch), estoy rendida (völlig erschöpft, Notiz „stärker als estar cansado“), derecho statt todo recto (directo und todo recto gelten auch), „Nimm, hier ist dein Stück Kuchen“ (ten = nimm), ver/Indefinido („Nunca vi tanta lluvia como esa tarde de tormenta“, deutsches Perfekt „habe … gesehen“ als Antwort, he visto gilt auch), motorista als Hauptwort (conductor gilt auch), Pedo-Witz aus den Notizen, echar-Hinweise bei puse/poner, la candela in „Mi estilo de vida“ entfernt (la vela bleibt in Lumbre, das Thema hat 30 Karten).
+- **Futuro:** Präsens und ir a + Infinitiv gelten als richtig, wo sie den Sinn nicht ändern. Auf den Vermutungskarten (ser, querer, saber, venir, caber, haber) zählt das Präsens nicht, die Notiz erklärt kurz warum („Vermutung → Futur“); die Vermutungssätze („¿Será que va a llover hoy?“, „Tú sabrás lo que haces“) sind wieder drin. Andere Futuro-Sätze sind Zusagen oder Ankündigungen.
+- **Glossen:** vier Karten mit einer kurzen Wortzeile (la pala, el aventón, estar regalado, la horneada).
+- **Fehler:** Antwortseite zeigt nach Zurück/Vor immer den vollständigen Satz und „Weiter“ (`answer-navigation.test.mjs`).
+- **Prüfung:** neuer Lint `lint_synonym_traps.py` (ein auf einer Karte gültiges Wort ist nie Falle auf einer anderen); neuer `ID:`-Eintrag in den Quellen hält Karten-IDs stabil, wenn eine Überschrift sich ändert.
+
 ## v1.12.22 – Thema „Mi estilo de vida“ und Karte 21
 
-- **Neues Thema „Mi estilo de vida“** (🌞, 31 Karten, `tools/src/themen-vida.txt`): wenig Kunstlicht und Bildschirme am Abend, Morgensonne, Sonnenbaden und Bräune, Barfußlaufen, Strahlung und Funkmasten. Wort- und Wendungskarten sind getrennt; alle Wendungen haben eine wörtlich-Zeile. Einige Sätze spielen am Marktstand.
+- **Neues Thema „Mi estilo de vida“** (🌞, 30 Karten, `tools/src/themen-vida.txt`): wenig Kunstlicht und Bildschirme am Abend, Morgensonne, Sonnenbaden und Bräune, Barfußlaufen, Strahlung und Funkmasten. Wort- und Wendungskarten sind getrennt; alle Wendungen haben eine wörtlich-Zeile. Einige Sätze spielen am Marktstand.
 - Vokabeln u. a.: la antena, la antena de celular, la torre de telefonía, la radiación, los campos electromagnéticos, poner el celular en modo avión, el cable de red (auch cable Ethernet), el wifi, tomar el sol, asolearse, caminar descalza sobre la tierra, la grama, bien bronceada / bien quemada (Kompliment gegen Sonnenbrand), ¡ya está bien grandecito!. *Chuña* bleibt die eine Caliche-Karte und kommt nur als Kontext im Satz bei „la grama“ vor.
 - **Karte 21** (`antes de llamarla`): der Satz mit doppeltem Objekt ist ersetzt durch „Mi tía no contesta; para llamarla uso el teléfono de la tienda.“
 - Test: `tools/tests/v1122.test.mjs`.

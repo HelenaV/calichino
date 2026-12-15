@@ -95,7 +95,7 @@
    ],
    "sib": {
     "form": "genial",
-    "tag": "neutral, überall verstanden",
+    "tag": "überall verständlich",
     "group": "chivo"
    }
   },
@@ -146,7 +146,7 @@
    ],
    "sib": {
     "form": "niño",
-    "tag": "neutral, überall",
+    "tag": "überall gebräuchlich",
     "group": "nino"
    }
   },
@@ -196,7 +196,7 @@
    ],
    "sib": {
     "form": "niño",
-    "tag": "neutral, überall",
+    "tag": "überall gebräuchlich",
     "group": "nino"
    }
   },
@@ -243,7 +243,7 @@
    },
    "sib": {
     "form": "dinero",
-    "tag": "neutral, offiziell",
+    "tag": "auch in formellen Situationen üblich",
     "group": "dinero"
    }
   },
@@ -293,7 +293,7 @@
    ],
    "sib": {
     "form": "amigo",
-    "tag": "neutral, überall",
+    "tag": "überall gebräuchlich",
     "group": "amigo"
    }
   },
@@ -393,7 +393,7 @@
    ],
    "sib": {
     "form": "está bien",
-    "tag": "neutral, überall",
+    "tag": "überall gebräuchlich",
     "group": "okay"
    },
    "lit": "va (Verb ir) = geht · pues (Partikel) = also, nun → „geht also“"
@@ -471,13 +471,16 @@
      "de": "[[Mist]], der Bus ist schon weg!"
     }
    ],
-   "note": "",
+   "note": "Puya klingt etwas derber.",
    "mc": {
     "de_es": {
      "correct": "puchica",
      "near": "puya",
-     "wrong": "a la gran",
-     "wrong2": "qué clavo"
+     "wrong": "qué suerte",
+     "wrong2": "qué alivio",
+     "accept": [
+      "puya"
+     ]
     },
     "es_de": {
      "correct": "Mensch!",
@@ -518,19 +521,22 @@
      "de": "[[Wow]], Alianza hat gewonnen!"
     }
    ],
-   "note": "Ausruf, ein Euphemismus, aber selbst etwas derb.",
+   "note": "Euphemistischer Ausruf, etwas derber als puchica.",
    "mc": {
     "de_es": {
      "correct": "puya",
      "near": "puchica",
-     "wrong": "a la gran",
-     "wrong2": "qué clavo"
+     "wrong": "qué suerte",
+     "wrong2": "qué alivio",
+     "accept": [
+      "puchica"
+     ]
     },
     "es_de": {
-     "correct": "Mist!",
-     "near": "Mensch!",
-     "wrong": "Wahnsinn!",
-     "wrong2": "Hilfe!"
+     "correct": "Wow!",
+     "near": "Endlich!",
+     "wrong": "Zum Glück!",
+     "wrong2": "Danke!"
     }
    }
   },
@@ -674,7 +680,7 @@
    ],
    "sib": {
     "form": "está bien",
-    "tag": "neutral, überall",
+    "tag": "überall gebräuchlich",
     "group": "okay"
    }
   },
@@ -714,7 +720,7 @@
     },
     "es_de": {
      "correct": "ja, bitte",
-     "near": "wie bitte",
+     "near": "bis gleich",
      "wrong": "gleich komme ich",
      "wrong2": "wer ist am Apparat"
     }
@@ -724,7 +730,7 @@
    ],
    "sib": {
     "form": "¿cómo?",
-    "tag": "neutral, überall",
+    "tag": "überall gebräuchlich",
     "group": "mande"
    }
   },
@@ -1207,7 +1213,7 @@
    ],
    "sib": {
     "form": "trabajo",
-    "tag": "neutral, offiziell",
+    "tag": "auch in formellen Situationen üblich",
     "group": "trabajo"
    }
   },
@@ -1843,7 +1849,7 @@
    },
    "sib": {
     "form": "la chaqueta",
-    "tag": "neutral, überall",
+    "tag": "überall gebräuchlich",
     "group": "chumpa"
    }
   },
@@ -1890,7 +1896,7 @@
    },
    "sib": {
     "form": "las sandalias",
-    "tag": "neutral, überall",
+    "tag": "überall gebräuchlich",
     "group": "caites"
    }
   },
@@ -2025,7 +2031,7 @@
    },
    "sib": {
     "form": "el aguardiente",
-    "tag": "neutral, offiziell",
+    "tag": "auch in formellen Situationen üblich",
     "group": "guaro"
    }
   },
@@ -2072,7 +2078,7 @@
    },
    "sib": {
     "form": "borracho",
-    "tag": "neutral, überall",
+    "tag": "überall gebräuchlich",
     "group": "bolo"
    }
   },
@@ -2605,7 +2611,7 @@
    ],
    "sib": {
     "form": "ojalá",
-    "tag": "neutral, überall",
+    "tag": "überall gebräuchlich",
     "group": "ojala"
    }
   },
@@ -2644,7 +2650,7 @@
     },
     "es_de": {
      "correct": "gern geschehen",
-     "near": "zu Diensten",
+     "near": "freut mich",
      "wrong": "vergelt's Gott",
      "wrong2": "mit viel Geschmack"
     }
@@ -2654,7 +2660,7 @@
    ],
    "sib": {
     "form": "de nada",
-    "tag": "neutral, Standard",
+    "tag": "die übliche Antwort auf „gracias“",
     "group": "de-nada"
    },
    "lit": "con (Präp.) = mit · mucho (Adjektiv) = viel · gusto (Nomen) = Vergnügen → „mit viel Vergnügen“"
@@ -2800,7 +2806,7 @@
    ],
    "sib": {
     "form": "bonito",
-    "tag": "neutral, überall",
+    "tag": "überall gebräuchlich",
     "group": "lindo"
    },
    "lit": "qué (Ausruf) = was für · chulo (Adjektiv, Mittelamerika) = hübsch, schön → „was für ein hübsches“ · Herkunft von chulo unsicher"
@@ -3256,7 +3262,7 @@
    ],
    "sib": {
     "form": "me da igual",
-    "tag": "neutral, überall",
+    "tag": "überall gebräuchlich",
     "group": "igual"
    }
   },
@@ -3570,7 +3576,7 @@
    ],
    "sib": {
     "form": "la fiesta",
-    "tag": "neutral, überall",
+    "tag": "überall gebräuchlich",
     "group": "fiesta"
    }
   },
@@ -4052,9 +4058,9 @@
     },
     "es_de": {
      "correct": "zu Diensten",
-     "near": "gern geschehen",
+     "near": "pünktlich",
      "wrong": "vergelt's Gott",
-     "wrong2": "keine Ursache"
+     "wrong2": "zwangsweise"
     }
    },
    "themes": [
@@ -4203,7 +4209,7 @@
    },
    "sib": {
     "form": "tacaño",
-    "tag": "neutral, überall",
+    "tag": "überall gebräuchlich",
     "group": "tacano"
    },
    "lit": "ser (Verb) = sein · chucho (Nomen, Mittelamerika) = Hund → „ein Hund sein“ · Herkunft unsicher"

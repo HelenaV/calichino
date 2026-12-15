@@ -2,7 +2,7 @@
 (function () {
 'use strict';
 
-const APP_VERSION = '1.12.22';
+const APP_VERSION = '1.12.23';
 const STORE_KEY = 'calichino.state.v1';
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
@@ -1038,7 +1038,16 @@ function updateSessionHead(item) {
 }
 
 let renderSeq = 0;
-function bumpRender() { renderSeq++; return renderSeq; }
+function bumpRender() {
+  // The container survives navigation. Its reveal state belongs only to the outgoing question.
+  const area = $('cardArea');
+  if (area) {
+    area.classList.remove('covered', 'just-revealed');
+    if (area._onReveal) area.removeEventListener('click', area._onReveal);
+    area._onReveal = area._uncover = null;
+  }
+  return ++renderSeq;
+}
 
 function next() {
   bumpRender();
@@ -1153,7 +1162,7 @@ function renderReview(entry, isLive) {
   const sent = entry.sent, dir = entry.dir, stage = entry.stage, isNew = entry.isNew;
   const area = $('cardArea');
   const isSyn = entry.mode === 'syn', isSig = entry.mode === 'sig';
-  const hero = isSig ? `<div class="sig-q">Welche Sätze brauchen den Subjuntivo?</div>` : isSyn ? `<div class="sentence">${hl('[[' + card.syn.prompt + ']]')}</div>` : dir === 'es_de'
+  const hero = entry.mode === 'builder' ? `<div class="sentence de">${hl(sent.de)}</div>` : isSig ? `<div class="sig-q">Welche Sätze brauchen den Subjuntivo?</div>` : isSyn ? `<div class="sentence">${hl('[[' + card.syn.prompt + ']]')}</div>` : dir === 'es_de'
     ? esHTML(sent.es)
     : `<div class="sentence">${hl(sent.de)}</div>` + esHTML(sent.es, 'sec filled');
   let mid = '';
@@ -1897,6 +1906,7 @@ function renderBuilder(card, item, stage) {
     const ans = root.querySelector('.answer');
     ans.innerHTML = builderAnswerHTML(card, sent, J);
     ans.hidden = false;
+    fitKonjAnswer(root);
     bindCard(root, card, sent);
     check.textContent = 'Weiter'; check.className = 'act-next'; check.disabled = false;
     check.onclick = advance;

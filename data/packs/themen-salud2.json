@@ -67,7 +67,7 @@
      "de": "Die Haut [[warf Blasen]] in der Sonne."
     }
    ],
-   "note": "",
+   "note": "la pala = die Schaufel",
    "mc": {
     "de_es": {
      "correct": "una ampolla",
@@ -306,19 +306,19 @@
    "kind": "wendung",
    "anchor": {
     "es": "Después del mercado [[estoy rendida]].",
-    "de": "Nach dem Markt [[bin ich völlig erledigt]]."
+    "de": "[[Ich bin völlig erschöpft]] nach dem Markt."
    },
    "alts": [
     {
      "es": "Los niños quedaron [[rendidos]] después de la playa.",
-     "de": "Die Kinder waren nach dem Strand [[todmüde]]."
+     "de": "Die Kinder waren nach dem Strand [[völlig erschöpft]]."
     },
     {
      "es": "Llegó [[rendido]] y se durmió en el sillón.",
      "de": "Er kam [[völlig erschöpft]] an und schlief im Sessel ein."
     }
    ],
-   "note": "",
+   "note": "stärker als estar cansado (= müde)",
    "mc": {
     "de_es": {
      "correct": "estoy rendida",
@@ -336,11 +336,6 @@
    "themes": [
     "salud"
    ],
-   "sib": {
-    "form": "estar cansado",
-    "tag": "neutral, überall",
-    "group": "cansado"
-   },
    "lit": "rendido (Partizip von rendir) = erschöpft (rendir: besiegen, ermüden)"
   },
   {

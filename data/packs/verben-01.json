@@ -182,8 +182,8 @@
    "rank": 3,
    "kind": "konjugation",
    "anchor": {
-    "es": "Mañana [[será]] un día largo en el mercado.",
-    "de": "Morgen [[wird]] ein langer Tag auf dem Markt [[sein]]."
+    "es": "¿[[Será]] que va a llover hoy?",
+    "de": "Ob es heute wohl regnen [[wird]]?"
    },
    "alts": [
     {
@@ -191,23 +191,23 @@
      "de": "Ich weiß noch nicht, wie viel es [[sein]] [[wird]], ich rechne morgen nach."
     },
     {
-     "es": "¿[[Será]] que va a llover hoy?",
-     "de": "Ob es heute wohl regnen [[wird]]?"
+     "es": "Según el programa, la final [[será]] mañana.",
+     "de": "Laut Programm [[wird]] das Finale morgen [[sein]]."
     }
    ],
-   "note": "„¿Será que…?“ = Ob wohl…?",
+   "note": "Vermutung: Futur; hier ändert das Präsens den Sinn.",
    "mc": {
     "de_es": {
      "correct": "será",
      "near": "sería",
      "wrong": "es",
-     "wrong2": "seréá"
+     "wrong2": "va a ser"
     },
     "es_de": {
      "correct": "wird sein",
      "near": "wäre",
-     "wrong": "jetzt",
-     "wrong2": "passt nicht"
+     "wrong": "war",
+     "wrong2": "ist gewesen"
     }
    }
   },
@@ -590,35 +590,36 @@
    "rank": 3,
    "kind": "konjugation",
    "anchor": {
-    "es": "Mañana [[tendrás]] tu pedido listo a las diez.",
-    "de": "Morgen [[wirst]] du deine Bestellung um zehn fertig [[haben]]."
+    "es": "Mañana [[tendrás]] tu pedido sin falta.",
+    "de": "Morgen [[wirst]] du deine Bestellung ganz bestimmt [[haben]]."
    },
    "alts": [
     {
-     "es": "El lunes [[tendrás]] más tiempo para descansar.",
-     "de": "Am Montag [[wirst]] du mehr Zeit zum Ausruhen [[haben]]."
+     "es": "Te prometo que [[tendrás]] el lunes libre.",
+     "de": "Ich verspreche dir, am Montag [[wirst]] du frei [[haben]]."
     },
     {
      "es": "¿[[Tendrás]] tiempo el viernes?",
      "de": "[[Wirst]] du am Freitag Zeit [[haben]]?"
     }
    ],
-   "note": "Fürs Zukünftige sagt man im Alltag oft das Präsens; das Futuro klingt nach Prognose oder Zusage.",
+   "note": "Im Alltag gehen auch Präsens und ir a + Infinitiv. Das Futuro klingt nach Zusage, Ankündigung oder Vermutung.",
    "mc": {
     "de_es": {
      "correct": "tendrás",
      "near": "tendrías",
      "wrong": "tienes",
-     "wrong2": "tenerás",
+     "wrong2": "vas a tener",
      "accept": [
-      "tienes"
+      "tienes",
+      "vas a tener"
      ]
     },
     "es_de": {
      "correct": "wirst haben",
-     "near": "würde",
-     "wrong": "jetzt",
-     "wrong2": "wird"
+     "near": "hättest",
+     "wrong": "hattest",
+     "wrong2": "hast gehabt"
     }
    }
   },
@@ -729,8 +730,8 @@
    "rank": 3,
    "kind": "konjugation",
    "anchor": {
-    "es": "Mañana [[haré]] dos pasteles de chocolate.",
-    "de": "Morgen [[werde]] ich zwei Schokoladenkuchen [[machen]]."
+    "es": "Te prometo que mañana [[haré]] el pastel.",
+    "de": "Ich verspreche dir, morgen [[werde]] ich den Kuchen [[machen]]."
    },
    "alts": [
     {
@@ -738,26 +739,27 @@
      "de": "Ich [[werde]] es [[machen]], wenn ich Zeit habe."
     },
     {
-     "es": "El viernes [[haré]] tamales para todos.",
-     "de": "Am Freitag [[werde]] ich Tamales für alle [[machen]]."
+     "es": "El viernes [[haré]] los tamales sin falta.",
+     "de": "Am Freitag [[werde]] ich auf jeden Fall die Tamales [[machen]]."
     }
    ],
-   "note": "Fürs Zukünftige sagt man im Alltag oft das Präsens; das Futuro klingt nach Prognose oder Zusage.",
+   "note": "Im Alltag gehen auch Präsens und ir a + Infinitiv. Das Futuro klingt nach Zusage, Ankündigung oder Vermutung.",
    "mc": {
     "de_es": {
      "correct": "haré",
      "near": "haría",
      "wrong": "hago",
-     "wrong2": "haceré",
+     "wrong2": "voy a hacer",
      "accept": [
-      "hago"
+      "hago",
+      "voy a hacer"
      ]
     },
     "es_de": {
      "correct": "werde machen",
-     "near": "würde",
-     "wrong": "jetzt",
-     "wrong2": "wird"
+     "near": "würde machen",
+     "wrong": "machte",
+     "wrong2": "habe gemacht"
     }
    }
   },
@@ -868,8 +870,8 @@
    "rank": 3,
    "kind": "konjugation",
    "anchor": {
-    "es": "Con el horno nuevo [[podremos]] hornear el doble.",
-    "de": "Mit dem neuen Ofen [[werden]] wir doppelt so viel backen [[können]]."
+    "es": "Según el aviso, desde mañana [[podremos]] entrar gratis.",
+    "de": "Laut Aushang [[werden]] wir ab morgen kostenlos eintreten [[können]]."
    },
    "alts": [
     {
@@ -881,22 +883,23 @@
      "de": "Wenn es regnet, [[werden]] wir den Stand nicht draußen aufbauen [[können]]."
     }
    ],
-   "note": "Fürs Zukünftige sagt man im Alltag oft das Präsens; das Futuro klingt nach Prognose oder Zusage.",
+   "note": "Im Alltag gehen auch Präsens und ir a + Infinitiv. Das Futuro klingt nach Zusage, Ankündigung oder Vermutung.",
    "mc": {
     "de_es": {
      "correct": "podremos",
      "near": "podríamos",
      "wrong": "podemos",
-     "wrong2": "poderemos",
+     "wrong2": "vamos a poder",
      "accept": [
-      "podemos"
+      "podemos",
+      "vamos a poder"
      ]
     },
     "es_de": {
      "correct": "werden können",
-     "near": "würde",
-     "wrong": "jetzt",
-     "wrong2": "wird"
+     "near": "könnten",
+     "wrong": "konnten",
+     "wrong2": "hätten können"
     }
    }
   },
@@ -1080,27 +1083,30 @@
    },
    "alts": [
     {
-     "es": "Mañana tu hermano [[querrá]] venir con nosotros, ya verás.",
-     "de": "Morgen [[wird]] dein Bruder mit uns kommen [[wollen]], du wirst sehen."
+     "es": "¿[[Querrá]] tu hermano venir mañana?",
+     "de": "[[Wird]] dein Bruder morgen wohl mitkommen [[wollen]]?"
     },
     {
-     "es": "Nadie [[querrá]] comprar pan duro.",
-     "de": "Niemand [[wird]] hartes Brot kaufen [[wollen]]."
+     "es": "Seguro que nadie [[querrá]] pagar tanto.",
+     "de": "So viel [[wird]] bestimmt niemand zahlen [[wollen]]."
     }
    ],
-   "note": "",
+   "note": "Vermutung → Futur. Das Präsens „quiere“ fragt nach dem Wunsch oder beschreibt ihn.",
    "mc": {
     "de_es": {
      "correct": "querrá",
      "near": "querría",
      "wrong": "quiere",
-     "wrong2": "quererá"
+     "wrong2": "va a querer",
+     "accept": [
+      "va a querer"
+     ]
     },
     "es_de": {
      "correct": "wird wollen",
-     "near": "würde",
-     "wrong": "jetzt",
-     "wrong2": "wird"
+     "near": "würde wollen",
+     "wrong": "wollte",
+     "wrong2": "hätte gewollt"
     }
    }
   },
@@ -1220,26 +1226,27 @@
      "de": "Ich [[werde]] niemandem etwas [[sagen]]."
     },
     {
-     "es": "Se lo [[diré]] a tu papá.",
-     "de": "Ich [[werde]] es deinem Papa [[sagen]]."
+     "es": "Te prometo que le [[diré]] la verdad.",
+     "de": "Ich verspreche dir, ich [[werde]] ihm die Wahrheit [[sagen]]."
     }
    ],
-   "note": "Fürs Zukünftige sagt man im Alltag oft das Präsens; das Futuro klingt nach Prognose oder Zusage.",
+   "note": "Im Alltag gehen auch Präsens und ir a + Infinitiv. Das Futuro klingt nach Zusage, Ankündigung oder Vermutung.",
    "mc": {
     "de_es": {
      "correct": "diré",
      "near": "diría",
      "wrong": "digo",
-     "wrong2": "deciré",
+     "wrong2": "voy a decir",
      "accept": [
-      "digo"
+      "digo",
+      "voy a decir"
      ]
     },
     "es_de": {
      "correct": "werde sagen",
-     "near": "würde",
-     "wrong": "jetzt",
-     "wrong2": "wird"
+     "near": "würde sagen",
+     "wrong": "sagte",
+     "wrong2": "habe gesagt"
     }
    }
   },
@@ -1350,8 +1357,8 @@
    "rank": 4,
    "kind": "konjugation",
    "anchor": {
-    "es": "Mis primos [[vendrán]] de Alemania en diciembre.",
-    "de": "Meine Cousins [[werden]] im Dezember aus Deutschland [[kommen]]."
+    "es": "Según el director, mañana [[vendrán]] dos médicos.",
+    "de": "Laut Schulleiter [[werden]] morgen zwei Ärzte [[kommen]]."
    },
    "alts": [
     {
@@ -1363,22 +1370,22 @@
      "de": "Sicher [[werden]] nachmittags mehr Kunden [[kommen]]."
     }
    ],
-   "note": "Fürs Zukünftige sagt man im Alltag oft das Präsens; das Futuro klingt nach Prognose oder Zusage.",
+   "note": "Mit „seguro“ drückt das Futuro eine Vermutung aus.",
    "mc": {
     "de_es": {
      "correct": "vendrán",
-     "near": "vienen",
+     "near": "vendrían",
      "wrong": "vinieron",
-     "wrong2": "venirán",
+     "wrong2": "van a venir",
      "accept": [
-      "vienen"
+      "van a venir"
      ]
     },
     "es_de": {
      "correct": "werden kommen",
-     "near": "würde",
-     "wrong": "jetzt",
-     "wrong2": "wird"
+     "near": "würden kommen",
+     "wrong": "kamen",
+     "wrong2": "sind gekommen"
     }
    }
   },
@@ -1434,7 +1441,7 @@
      "de": "Am Montag [[stellte]] ich eine Anzeige auf Facebook, und noch am selben Tag riefen sie an."
     }
    ],
-   "note": "",
+   "note": "Hier sagt man oft: le eché demasiada sal a la masa.",
    "mc": {
     "de_es": {
      "correct": "puse",
@@ -1489,35 +1496,36 @@
    "rank": 4,
    "kind": "konjugation",
    "anchor": {
-    "es": "[[Pondré]] el puesto al lado de la iglesia.",
-    "de": "Ich [[werde]] den Stand neben der Kirche [[aufstellen]]."
+    "es": "Te prometo que [[pondré]] las sillas afuera.",
+    "de": "Ich verspreche dir, ich [[werde]] die Stühle nach draußen [[stellen]]."
    },
    "alts": [
     {
-     "es": "Mañana [[pondré]] los precios nuevos.",
-     "de": "Morgen [[werde]] ich die neuen Preise [[aushängen]]."
+     "es": "Mañana [[pondré]] la mesa afuera sin falta.",
+     "de": "Morgen [[werde]] ich den Tisch auf jeden Fall nach draußen [[stellen]]."
     },
     {
-     "es": "Te [[pondré]] un mensaje cuando llegue.",
-     "de": "Ich [[werde]] dir eine Nachricht [[schicken]], wenn ich ankomme."
+     "es": "Yo [[pondré]] el aviso en la entrada, se lo prometo.",
+     "de": "Ich [[werde]] das Schild an den Eingang [[stellen]], versprochen."
     }
    ],
-   "note": "Fürs Zukünftige sagt man im Alltag oft das Präsens; das Futuro klingt nach Prognose oder Zusage.",
+   "note": "Im Alltag gehen auch Präsens und ir a + Infinitiv. Das Futuro klingt nach Zusage, Ankündigung oder Vermutung.",
    "mc": {
     "de_es": {
      "correct": "pondré",
      "near": "pondría",
      "wrong": "pongo",
-     "wrong2": "poneré",
+     "wrong2": "voy a poner",
      "accept": [
-      "pongo"
+      "pongo",
+      "voy a poner"
      ]
     },
     "es_de": {
      "correct": "werde stellen",
-     "near": "würde",
-     "wrong": "jetzt",
-     "wrong2": "wird"
+     "near": "würde stellen",
+     "wrong": "stellte",
+     "wrong2": "habe gestellt"
     }
    }
   },
@@ -1628,32 +1636,32 @@
    "rank": 3,
    "kind": "konjugation",
    "anchor": {
-    "es": "Mañana [[sabrás]] el resultado.",
-    "de": "Morgen [[wirst]] du das Ergebnis [[wissen]]."
+    "es": "Te prometo que mañana [[sabrás]] la verdad.",
+    "de": "Ich verspreche dir, morgen [[wirst]] du die Wahrheit [[wissen]]."
    },
    "alts": [
     {
-     "es": "Tú [[sabrás]] lo que haces.",
-     "de": "Du [[wirst]] schon [[wissen]], was du tust."
+     "es": "¿Cuándo [[sabrás]] el resultado?",
+     "de": "Wann [[wirst]] du das Ergebnis [[wissen]]?"
     },
     {
-     "es": "Pronto [[sabrás]] hablar como guanaca.",
-     "de": "Bald [[wirst]] du wie eine Salvadorianerin sprechen [[können]]."
+     "es": "Tú [[sabrás]] lo que haces.",
+     "de": "Du [[wirst]] schon [[wissen]], was du tust."
     }
    ],
-   "note": "„Tú sabrás“ = deine Sache (leicht distanziert).",
+   "note": "„Tú sabrás“ heißt auch „deine Sache“ (distanziert).",
    "mc": {
     "de_es": {
      "correct": "sabrás",
      "near": "sabrías",
      "wrong": "sabes",
-     "wrong2": "saberás"
+     "wrong2": "vas a saber"
     },
     "es_de": {
      "correct": "wirst wissen",
-     "near": "würde",
-     "wrong": "jetzt",
-     "wrong2": "wird"
+     "near": "wüsstest",
+     "wrong": "wusstest",
+     "wrong2": "hast gewusst"
     }
    }
   },
@@ -1764,8 +1772,8 @@
    "rank": 4,
    "kind": "konjugation",
    "anchor": {
-    "es": "[[Saldremos]] a las seis para evitar el tráfico.",
-    "de": "Wir [[werden]] um sechs [[losgehen]], um den Verkehr zu vermeiden."
+    "es": "Según el itinerario, [[saldremos]] a las seis.",
+    "de": "Laut Reiseplan [[werden]] wir um sechs [[losfahren]]."
    },
    "alts": [
     {
@@ -1773,26 +1781,27 @@
      "de": "Wann [[werden]] wir in den Urlaub [[fahren]]?"
     },
     {
-     "es": "El sábado [[saldremos]] juntos para el lago.",
-     "de": "Am Samstag [[werden]] wir zusammen zum See [[fahren]]."
+     "es": "Les confirmo que [[saldremos]] el sábado.",
+     "de": "Ich bestätige Ihnen, dass wir am Samstag [[losfahren werden]]."
     }
    ],
-   "note": "Fürs Zukünftige sagt man im Alltag oft das Präsens; das Futuro klingt nach Prognose oder Zusage.",
+   "note": "Im Alltag gehen auch Präsens und ir a + Infinitiv. Das Futuro klingt nach Zusage, Ankündigung oder Vermutung.",
    "mc": {
     "de_es": {
      "correct": "saldremos",
      "near": "saldríamos",
      "wrong": "salimos",
-     "wrong2": "saliremos",
+     "wrong2": "vamos a salir",
      "accept": [
-      "salimos"
+      "salimos",
+      "vamos a salir"
      ]
     },
     "es_de": {
      "correct": "werden losfahren",
-     "near": "würde",
-     "wrong": "jetzt",
-     "wrong2": "wird"
+     "near": "würden losfahren",
+     "wrong": "fuhren los",
+     "wrong2": "sind losgefahren"
     }
    }
   },
@@ -1903,32 +1912,35 @@
    "rank": 2,
    "kind": "konjugation",
    "anchor": {
-    "es": "Ayer [[vi]] un torogoz en el jardín y le tomé una foto.",
-    "de": "Gestern [[sah]] ich einen Torogoz im Garten und machte ein Foto."
+    "es": "Esta mañana [[vi]] un torogoz en el jardín.",
+    "de": "Heute Morgen [[habe]] ich einen Torogoz im Garten [[gesehen]]."
    },
    "alts": [
     {
-     "es": "¿Viste el partido de anoche? – Sí, lo [[vi]] completo.",
-     "de": "Hast du das Spiel von gestern Abend gesehen? – Ja, ich [[sah]] es ganz."
+     "es": "Ya [[vi]] el partido completo tres veces.",
+     "de": "Ich [[habe]] das ganze Spiel schon dreimal [[gesehen]]."
     },
     {
-     "es": "Esa tarde de tormenta nunca [[vi]] tanta lluvia.",
-     "de": "An jenem Sturmnachmittag [[sah]] ich nie so viel Regen."
+     "es": "Nunca [[vi]] tanta lluvia como esa tarde de tormenta.",
+     "de": "Ich [[habe]] noch nie so viel Regen [[gesehen]] wie an jenem Sturmnachmittag."
     }
    ],
-   "note": "",
+   "note": "In Lateinamerika meist Indefinido; he visto geht auch.",
    "mc": {
     "de_es": {
      "correct": "vi",
      "near": "veía",
      "wrong": "he visto",
-     "wrong2": "vide"
+     "wrong2": "vide",
+     "accept": [
+      "he visto"
+     ]
     },
     "es_de": {
-     "correct": "sah",
-     "near": "früher, gewohnheitsmäßig",
-     "wrong": "habe/hat …",
-     "wrong2": "wird"
+     "correct": "habe … gesehen",
+     "near": "sah",
+     "wrong": "hatte … gesehen",
+     "wrong2": "werde … sehen"
     }
    }
   },
@@ -2392,7 +2404,7 @@
      "de": "Ich [[bitte]] um Erlaubnis, etwas früher zu gehen."
     }
    ],
-   "note": "e → i. Klingt ähnlich wie „pedo“ (Furz, in SV auch betrunken). Im Restaurant geht auch tomar.",
+   "note": "e → i. Im Restaurant geht auch tomar.",
    "mc": {
     "de_es": {
      "correct": "pido",
@@ -3208,22 +3220,22 @@
      "de": "Ich glaube, die Stühle [[werden passen]], wenn wir sie stapeln."
     }
    ],
-   "note": "Fürs Zukünftige sagt man im Alltag oft das Präsens; das Futuro klingt nach Prognose oder Zusage.",
+   "note": "„¿Cabrán…?“ heißt hier „Werden sie wohl passen?“",
    "mc": {
     "de_es": {
      "correct": "cabrán",
      "near": "caben",
      "wrong": "cupieron",
-     "wrong2": "caberán",
+     "wrong2": "van a caber",
      "accept": [
-      "caben"
+      "van a caber"
      ]
     },
     "es_de": {
      "correct": "werden passen",
-     "near": "würde",
-     "wrong": "jetzt",
-     "wrong2": "wird"
+     "near": "würden passen",
+     "wrong": "passten",
+     "wrong2": "haben gepasst"
     }
    }
   },
@@ -3538,8 +3550,8 @@
    "rank": 3,
    "kind": "konjugation",
    "anchor": {
-    "es": "Mañana [[habrá]] pupusas en la casa comunal.",
-    "de": "Morgen [[wird es]] Pupusas im Gemeindehaus [[geben]]."
+    "es": "Según el aviso, mañana [[habrá]] clases.",
+    "de": "Laut Aushang [[wird es]] morgen Unterricht [[geben]]."
    },
    "alts": [
     {
@@ -3551,22 +3563,22 @@
      "de": "Ich glaube, um diese Uhrzeit [[wird]] es keinen Verkehr [[geben]]."
     }
    ],
-   "note": "Fürs Zukünftige sagt man im Alltag oft das Präsens; das Futuro klingt nach Prognose oder Zusage.",
+   "note": "„Habrá“ kann auch eine Vermutung über die Gegenwart ausdrücken.",
    "mc": {
     "de_es": {
      "correct": "habrá",
      "near": "habría",
      "wrong": "hay",
-     "wrong2": "haberá",
+     "wrong2": "va a haber",
      "accept": [
-      "hay"
+      "va a haber"
      ]
     },
     "es_de": {
      "correct": "wird es geben",
-     "near": "würde",
-     "wrong": "jetzt",
-     "wrong2": "wird"
+     "near": "würde es geben",
+     "wrong": "gab es",
+     "wrong2": "hat es gegeben"
     }
    }
   },

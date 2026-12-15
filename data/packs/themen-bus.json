@@ -214,14 +214,14 @@
   },
   {
    "deck": "themen",
-   "term": "todo recto",
+   "term": "derecho",
    "meaning": "geradeaus",
    "id": "t-todo-recto",
    "type": "Wendung",
    "rank": 1,
    "kind": "wendung",
    "anchor": {
-    "es": "Siga [[todo recto]] dos cuadras y luego a la derecha.",
+    "es": "Siga [[derecho]] dos cuadras y luego a la derecha.",
     "de": "Gehen Sie zwei Blocks [[geradeaus]] und dann rechts."
    },
    "alts": [
@@ -230,17 +230,21 @@
      "de": "Gehen Sie [[geradeaus]] bis zur Ampel."
     },
     {
-     "es": "Es fácil: [[todo recto]] y ya llegó.",
-     "de": "Ganz einfach: [[geradeaus]], und schon sind Sie da."
+     "es": "Siga [[derecho]] y ya llegó.",
+     "de": "Gehen Sie [[geradeaus]], und schon sind Sie da."
     }
    ],
-   "note": "In SV sagt man meist „derecho“.",
+   "note": "In El Salvador sagt man meist „derecho“; auch „todo recto“ und „directo“ gehen.",
    "mc": {
     "de_es": {
-     "correct": "todo recto",
-     "near": "a la derecha",
-     "wrong": "a la izquierda",
-     "wrong2": "hacia atrás"
+     "correct": "derecho",
+     "near": "directo",
+     "wrong": "todo recto",
+     "wrong2": "hacia atrás",
+     "accept": [
+      "directo",
+      "todo recto"
+     ]
     },
     "es_de": {
      "correct": "geradeaus",
@@ -718,33 +722,36 @@
   },
   {
    "deck": "themen",
-   "term": "el conductor",
+   "term": "el motorista",
    "meaning": "der Fahrer, der Busfahrer",
    "id": "t-el-conductor",
    "type": "Wort",
    "rank": 1,
    "kind": "vokabel",
    "anchor": {
-    "es": "[[El conductor]] no paró porque iba lleno.",
+    "es": "[[El motorista]] no paró porque iba lleno.",
     "de": "[[Der Fahrer]] hat nicht gehalten, weil der Bus voll war."
    },
    "alts": [
     {
-     "es": "Dígale [[al conductor]] que se baja en la esquina.",
-     "de": "Sagen Sie [[dem Fahrer]], dass Sie an der Ecke aussteigen."
+     "es": "[[El motorista]] ya sabe que se baja en la esquina.",
+     "de": "[[Der Fahrer]] weiß schon, dass Sie an der Ecke aussteigen."
     },
     {
-     "es": "El [[conductor]] espera que le paguen el pasaje al subir.",
+     "es": "[[El motorista]] espera que le paguen el pasaje al subir.",
      "de": "[[Der Fahrer]] erwartet, dass man beim Einsteigen den Fahrpreis zahlt."
     }
    ],
-   "note": "",
+   "note": "In El Salvador heißt der Busfahrer meist motorista. Conductor ist allgemeiner.",
    "mc": {
     "de_es": {
-     "correct": "el conductor",
+     "correct": "el motorista",
      "near": "el pasajero",
      "wrong": "el cobrador",
-     "wrong2": "el vigilante"
+     "wrong2": "el conductor",
+     "accept": [
+      "el conductor"
+     ]
     },
     "es_de": {
      "correct": "der Fahrer",
