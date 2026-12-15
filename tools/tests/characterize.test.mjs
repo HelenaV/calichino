@@ -1,0 +1,236 @@
+import { isDeepStrictEqual } from 'node:util';
+import { spawn } from 'node:child_process';
+import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { setTimeout as delay } from 'node:timers/promises';
+import puppeteer from 'puppeteer-core';
+
+const PORT = 8797;
+const KEY = 'calichino.state.v1';
+const CUTOFF = Date.parse('2026-01-15T09:00:00.000Z');
+const DAY = 20468;
+const kinds = ['vokabel', 'wendung', 'konjugation', 'synonym', 'literatur'];
+const tmp = await mkdtemp(join(tmpdir(), 'calichino-characterize-'));
+const srv = spawn('python3', ['-m', 'http.server', String(PORT), '--bind', '127.0.0.1'], {
+  cwd: new URL('../..', import.meta.url).pathname, stdio: 'ignore'
+});
+const ok = (condition, message) => {
+  console.log((condition ? 'PASS ' : 'FAIL ') + message);
+  if (!condition) process.exitCode = 1;
+};
+const equal = (actual, expected, message) => {
+  const matches = isDeepStrictEqual(actual, expected);
+  ok(matches, message);
+  if (!matches) console.error({ actual, expected });
+};
+
+let browser;
+try {
+  await delay(800);
+  browser = await puppeteer.launch({
+    executablePath: process.env.CHROME || '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox'],
+    downloadBehavior: { policy: 'allow', downloadPath: tmp }
+  });
+  const page = await browser.newPage();
+  await page.setViewport({ width: 390, height: 844, isMobile: true });
+  await page.emulateTimezone('America/El_Salvador');
+  await page.evaluateOnNewDocument(cutoff => {
+    const RealDate = Date;
+    window.testNow = cutoff;
+    window.Date = class extends RealDate {
+      constructor(...args) { super(...(args.length ? args : [window.testNow])); }
+      static now() { return window.testNow; }
+    };
+    Object.defineProperty(navigator, 'canShare', { value: () => false });
+  }, CUTOFF);
+  const C = (fn, ...args) => page.evaluate(fn, ...args);
+  const ready = () => page.waitForFunction(() => window.__calichino?.cards.length > 0);
+  const readState = () => C(() => window.__calichino.state);
+  const saved = () => C(key => localStorage.getItem(key), KEY);
+  const reload = async () => { await page.reload(); await ready(); };
+  const seedRaw = async raw => {
+    await C((key, value) => localStorage.setItem(key, value), KEY, raw);
+    await reload();
+  };
+  const seed = state => seedRaw(JSON.stringify(state));
+  const stateWith = cards => ({
+    v: 3, cards, meta: { newDay: DAY, newCount: 1, knownKinds: kinds },
+    settings: { newPerDay: 3, kinds, slow: true }
+  });
+  await page.goto(`http://127.0.0.1:${PORT}/index.html`);
+  await ready();
+
+  const days = await C(cutoff => [cutoff - 60_000, cutoff].map(now => {
+    window.testNow = now;
+    return [new Date().getHours(), new Date().getMinutes(), window.__calichino.today()];
+  }), CUTOFF);
+  equal(days, [[2, 59, DAY - 1], [3, 0, DAY]], 'study day changes at 03:00 local time');
+
+  await seed(stateWith({ 'w-el-exito': { p: { q: 1 } } }));
+  const schedule = await C(cutoff => {
+    const K = window.__calichino;
+    const id = 'w-el-exito';
+    const progress = K.state.cards[id];
+    const snapshot = side => {
+      const { s, d, r, l, nm, cl } = progress[side];
+      return [s, K.stageOf(s), d - K.today(), r, l ?? null, nm ?? null, cl ?? null];
+    };
+    const steps = (side, answers) => answers.map(answer => {
+      K.rate(id, side, answer === 'correct', answer);
+      return snapshot(side);
+    });
+    window.testNow = cutoff - 60_000;
+    const unseen = K.activeReady(id);
+    K.introduce(id, 'p');
+    const passiveIntro = { ...progress.p };
+    const passive = steps('p', ['correct', 'correct', 'near', 'clueless', 'clueless']);
+    const sameDay = K.activeReady(id);
+    const beforeCutoff = [K.state.meta.newDay, K.state.meta.newCount];
+    window.testNow = cutoff;
+    const nextDay = K.activeReady(id);
+    K.introduce(id, 'a');
+    const activeIntro = { ...progress.a };
+    const active = steps('a', [...Array(7).fill('correct'), 'clueless']);
+    return {
+      unlock: [unseen, sameDay, nextDay], passiveIntro, passive, activeIntro, active,
+      passiveAfterActive: progress.p, counts: [beforeCutoff, [K.state.meta.newDay, K.state.meta.newCount]]
+    };
+  }, CUTOFF);
+  const intro = day => ({ s: 1, d: day + 1, seen: day, lr: day, r: 0, l: 0, nm: 0, cl: 0 });
+  equal(schedule.unlock, [false, false, true], 'active side unlocks the study day after passive introduction');
+  equal(schedule.passiveIntro, { s: 1, d: DAY, seen: DAY - 1, lr: DAY - 1 },
+    'passive introduction clears the placement flag and schedules tomorrow');
+  equal(schedule.activeIntro, intro(DAY), 'active introduction starts its own step and counters');
+  // Step, stage, days until due, reviews, lapses, near misses, clueless.
+  equal(schedule.passive, [
+    [2, 1, 3, 1, null, null, null], [3, 2, 7, 2, null, null, null], [2, 1, 1, 3, 1, 1, null],
+    [1, 1, 1, 4, 2, 1, 1], [1, 1, 1, 5, 3, 1, 2]
+  ], 'passive correct answers advance and lapses drop a step with a one-day wait');
+  equal(schedule.active, [
+    [2, 1, 3, 1, 0, 0, 0], [3, 2, 7, 2, 0, 0, 0], [4, 2, 14, 3, 0, 0, 0],
+    [5, 3, 30, 4, 0, 0, 0], [6, 3, 90, 5, 0, 0, 0], [7, 3, 180, 6, 0, 0, 0],
+    [7, 3, 180, 7, 0, 0, 0], [6, 3, 1, 8, 1, 0, 1]
+  ], 'active steps reach the 180-day cap and a lapse is due tomorrow');
+  equal(schedule.passiveAfterActive, { ...intro(DAY - 1), r: 5, l: 3, nm: 1, cl: 2 }, 'active ratings preserve passive progress');
+  equal(schedule.counts, [[DAY - 1, 1], [DAY, 1]], 'introductions count against their own study day');
+
+  const ids = await C(() => window.__calichino.cards.map(card => card.id));
+  const learned = { s: 7, d: DAY + 90 };
+  await seed(stateWith({
+    ...Object.fromEntries(ids.map(id => [id, { p: learned, a: learned }])),
+    'w-el-exito': { p: { s: 3, d: DAY - 1 }, a: { s: 4, d: DAY } },
+    'e-a-lo-mejor': { p: { s: 3, d: DAY + 2 }, a: { s: 4, d: DAY + 2, lr: DAY } },
+    'w-la-libra': { p: { s: 2, d: DAY + 1 }, a: { s: 4, d: DAY, x: 1, xd: DAY } },
+    'c-pisto': { p: { s: 2, d: DAY + 3, seen: DAY - 1 } },
+    'c-chivo': {},
+    'e-hacer-caso': {}
+  }));
+  const counts = await C(() => {
+    const K = window.__calichino;
+    const { settings, meta } = K.state;
+    const initial = [K.newUnits().length, K.newSessionUnits().units.length];
+    settings.newPerDay = 0;
+    const zero = [K.newUnits().length, K.newSessionUnits().units.length];
+    settings.newPerDay = 3;
+    meta.days[K.today()] = { n: 1 };
+    const extra = K.newSessionUnits().units.length;
+    delete meta.days[K.today()];
+    return { initial, zero, extra };
+  });
+  equal(counts, { initial: [3, 2], zero: [3, 0], extra: 3 },
+    'newUnits lists all eligible sides and newSessionUnits applies the first and extra round budgets');
+  const queue = [
+    { id: 'w-el-exito', side: 'p', kind: 'review', group: 'planes', early: false },
+    { id: 'w-el-exito', side: 'a', kind: 'review', group: 'planes', early: false },
+    { id: 'e-a-lo-mejor', side: 'p', kind: 'review', group: 'planes', early: true }
+  ];
+  equal(await page.$eval('#dueNum', node => node.textContent), '2', 'home due count includes the two learned, non-retired due sides');
+  equal(await C(() => window.__calichino.reviewQueue()), queue, 'review queue orders the two due sides and pulls in one same-theme side');
+  await C(() => window.__calichino.startReviewSession());
+  equal(await C(() => window.__calichino.session.queue), queue, 'review session starts with the computed queue');
+  await page.click('#quitBtn');
+
+  await page.click('#placeBtn');
+  equal(await C(() => window.__calichino.session.queue[0].id), 'c-chivo', 'placement starts with the seeded passive card');
+  await page.click('[data-p="retire"]');
+  const retired = await C(() => {
+    const K = window.__calichino;
+    return { p: K.state.cards['c-chivo'].p, ready: K.activeReady('c-chivo'),
+      units: K.newUnits().filter(unit => unit.id === 'c-chivo') };
+  });
+  equal(retired, { p: { r: 0, l: 0, nm: 0, cl: 0, x: 1, xd: DAY }, ready: true,
+    units: [{ id: 'c-chivo', side: 'a' }] }, 'retiring passive immediately makes active eligible');
+  await page.click('#quitBtn');
+  await C(() => window.__calichino.introduce('c-chivo', 'a', true));
+  await page.click('#moreBtn');
+  await page.click('#retiredBtn');
+  await page.$$eval('#retiredList .item', rows => rows
+    .find(row => row.querySelector('small').textContent === 'Verstehen').querySelector('button').click());
+  equal((await readState()).cards['c-chivo'], { a: intro(DAY) }, 'restore deletes the retired side and preserves the other side');
+
+  const roundTrip = JSON.parse(await saved());
+  equal(roundTrip.v, 3, 'the v1 storage key holds a v3 payload');
+  equal(await readState(), roundTrip, 'scheduler changes are saved to localStorage');
+  await reload();
+  equal(await readState(), roundTrip, 'reload round-trips all saved progress');
+
+  await page.click('#moreBtn');
+  await page.click('#exportBtn');
+  const filename = join(tmp, 'calichino-sicherung-2026-01-15.json');
+  let exported;
+  for (let i = 0; i < 50; i++) {
+    const raw = await readFile(filename, 'utf8').catch(error => {
+      if (error.code !== 'ENOENT') throw error;
+    });
+    if (raw !== undefined) { exported = JSON.parse(raw); break; }
+    await delay(100);
+  }
+  equal(exported, {
+    app: 'calichino', version: await C(() => window.__calichino.upload.appVersion()),
+    exported: '2026-01-15T09:00:00.000Z', state: roundTrip
+  }, 'export downloads the app, version, timestamp and complete state');
+
+  const legacy = { s: 4, d: DAY - 1, r: 5, l: 1, seen: DAY - 20 };
+  const v2Sides = { p: { s: 6, d: DAY + 10 }, a: { s: 3, d: DAY - 2, l: 2 } };
+  const v3Sides = { p: { s: 7, d: DAY + 180, seen: DAY }, a: { x: 1, xd: DAY } };
+  const backups = [
+    [1, 'w-la-libra', { 'w-la-libra': legacy, 'e-hacer-caso': { q: 1 } },
+      { 'w-la-libra': { p: legacy, a: legacy }, 'e-hacer-caso': { p: { q: 1 } } }],
+    [2, 'e-a-lo-mejor', { 'e-a-lo-mejor': v2Sides }, { 'e-a-lo-mejor': v2Sides }],
+    [3, 'c-pisto', { 'c-pisto': v3Sides }, { 'c-pisto': v3Sides }]
+  ];
+  const input = await page.$('#importFile');
+  for (const [v, id, cards, expected] of backups) {
+    const path = join(tmp, `backup-v${v}.json`);
+    await writeFile(path, JSON.stringify({
+      app: 'calichino', version: '1.0.0', exported: '2026-01-14T09:00:00.000Z',
+      state: { ...stateWith(cards), v }
+    }));
+    page.once('dialog', dialog => dialog.accept());
+    await input.uploadFile(path);
+    await page.waitForFunction(cardId => window.__calichino.state.cards[cardId]
+      && document.querySelector('#toast').textContent === 'Sicherung geladen ✓', {}, id);
+    const imported = await readState();
+    equal([imported.v, imported.cards, imported.meta.migratedFrom], [3, expected, v < 3 ? 2 : undefined],
+      `backup v${v} imports as v3 with the expected per-side progress`);
+    equal(JSON.parse(await saved()), imported, `backup v${v} import persists the normalized state`);
+  }
+
+  for (const [label, raw] of [
+    ['malformed JSON', '{"v":3,"cards":'],
+    ['unknown future version', JSON.stringify({ v: 99, cards: { 'w-el-exito': { p: { s: 7, d: DAY } } } })]
+  ]) {
+    await seedRaw(raw);
+    const { v, cards, marks, settings, meta } = await readState();
+    equal({ v, cards, marks, settings, newCount: meta.newCount },
+      { v: 3, cards: {}, marks: [], settings: { newPerDay: 15, kinds, slow: false }, newCount: 0 },
+      `${label} loads fresh v3 progress`);
+    const retrievable = await C(original => Object.values(localStorage).includes(original), raw);
+    if (retrievable) ok(true, `${label} raw save is still retrievable from localStorage`);
+    else console.log(`KNOWN-BUG ${label}: startup overwrites the raw save without a localStorage backup`);
+  }
+} finally {
+  try { await browser?.close(); }
+  finally { srv.kill(); await rm(tmp, { recursive: true, force: true }); }
+}
