@@ -2219,7 +2219,7 @@
   {
    "deck": "verben",
    "term": "conocí",
-   "meaning": "ich lernte kennen",
+   "meaning": "ich habe kennengelernt",
    "verb": {
     "inf": "conocer",
     "tense": "Indefinido",
@@ -2256,30 +2256,30 @@
    "kind": "konjugation",
    "anchor": {
     "es": "[[Conocí]] a mi esposo en una feria hace diez años.",
-    "de": "Ich [[lernte]] meinen Mann vor zehn Jahren auf einem Jahrmarkt [[kennen]]."
+    "de": "Ich habe meinen Mann vor zehn Jahren auf einem Jahrmarkt [[kennengelernt]]."
    },
    "alts": [
     {
      "es": "Ayer [[conocí]] a tus papás.",
-     "de": "Gestern [[lernte]] ich deine Eltern [[kennen]]."
+     "de": "Gestern habe ich deine Eltern [[kennengelernt]]."
     },
     {
      "es": "[[Conocí]] El Salvador en 2015, en un viaje de una semana.",
-     "de": "Ich [[lernte]] El Salvador 2015 auf einer einwöchigen Reise [[kennen]]."
+     "de": "Ich habe El Salvador 2015 auf einer einwöchigen Reise [[kennengelernt]]."
     }
    ],
-   "note": "Indefinido = kennenlernen; Imperfecto conocía = kannte schon.",
+   "note": "Indefinido = kennengelernt (erstes Treffen); Imperfecto conocía = kannte schon.",
    "mc": {
     "de_es": {
      "correct": "conocí",
      "near": "conocía",
-     "wrong": "he conocido",
-     "wrong2": "conocé"
+     "wrong": "conozco",
+     "wrong2": "conoceré"
     },
     "es_de": {
-     "correct": "lernte kennen",
+     "correct": "kennengelernt",
      "near": "früher, gewohnheitsmäßig",
-     "wrong": "habe/hat …",
+     "wrong": "kenne",
      "wrong2": "wird"
     }
    }
