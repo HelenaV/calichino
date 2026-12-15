@@ -217,6 +217,30 @@ try {
     equal(JSON.parse(await saved()), imported, `backup v${v} import persists the normalized state`);
   }
 
+  const beforeImport = await readState();
+  const beforeImportRaw = await saved();
+  const originalSetItem = await page.evaluateHandle(() => Storage.prototype.setItem);
+  await C(key => {
+    const setItem = Storage.prototype.setItem;
+    Storage.prototype.setItem = function (name, value) {
+      if (this === localStorage && name === key) throw new DOMException('Storage full', 'QuotaExceededError');
+      return setItem.call(this, name, value);
+    };
+  }, KEY);
+  try {
+    page.once('dialog', dialog => dialog.accept());
+    await input.uploadFile(filename);
+    await page.waitForFunction(() => document.querySelector('#toast').textContent
+      === 'Sicherung konnte nicht gespeichert werden – Fortschritt unverändert');
+    equal([await readState(), await saved()], [beforeImport, beforeImportRaw],
+      'a failed import preserves in-memory and stored progress');
+    equal(await C(key => localStorage.getItem(key + '.before-import'), KEY), beforeImportRaw,
+      'import copies the previous raw progress before attempting to save');
+  } finally {
+    await C(setItem => { Storage.prototype.setItem = setItem; }, originalSetItem);
+    await originalSetItem.dispose();
+  }
+
   for (const [label, raw] of [
     ['malformed JSON', '{"v":3,"cards":'],
     ['unknown future version', JSON.stringify({ v: 99, cards: { 'w-el-exito': { p: { s: 7, d: DAY } } } })]
@@ -226,9 +250,9 @@ try {
     equal({ v, cards, marks, settings, newCount: meta.newCount },
       { v: 3, cards: {}, marks: [], settings: { newPerDay: 15, kinds, slow: false }, newCount: 0 },
       `${label} loads fresh v3 progress`);
-    const retrievable = await C(original => Object.values(localStorage).includes(original), raw);
-    if (retrievable) ok(true, `${label} raw save is still retrievable from localStorage`);
-    else console.log(`KNOWN-BUG ${label}: startup overwrites the raw save without a localStorage backup`);
+    const retrievable = await C((storeKey, original) => Object.keys(localStorage).some(key =>
+      key.startsWith(storeKey + '.recovery-') && localStorage.getItem(key) === original), KEY, raw);
+    ok(retrievable, `${label} raw save is preserved under a recovery key`);
   }
 } finally {
   try { await browser?.close(); }

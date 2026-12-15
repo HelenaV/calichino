@@ -6,6 +6,7 @@
 const CACHE_VERSION = 'calichino-v1.12.25';
 const SHELL = [
   './', './index.html', './styles.css', './js/main.mjs', './js/app.mjs', './js/version.mjs', './manifest.json',
+  './js/storage/progress-codec.mjs', './js/storage/progress.mjs',
   './icons/apple-touch-icon.png', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-512-maskable.png'
 ];
 

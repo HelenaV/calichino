@@ -1,7 +1,8 @@
 /* Calichino – offline Spanish trainer. Plain JS, no dependencies. */
 import { APP_VERSION } from './version.mjs';
+import { SIDES, decodeBackup, encodeBackup, migrate } from './storage/progress-codec.mjs';
+import { backupBeforeImport, loadProgress, saveProgress } from './storage/progress.mjs';
 
-const STORE_KEY = 'calichino.state.v1';
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
 const DECKS = {
@@ -16,8 +17,6 @@ function kindOf(c) {
   return c.kind || (c.verb ? 'konjugation' : c.type === 'Wendung' ? 'wendung' : 'vokabel');
 }
 function passiveOnly(c) { return !!(c && (c.passiveOnly || c.deck === 'literatur')); }
-// each card has two sides, tracked separately: p = passiv (ES→DE, Verstehen), a = aktiv (DE→ES, Abrufen)
-const SIDES = ['p', 'a'];
 const SIDE_DIR = { p: 'es_de', a: 'de_es' };
 const SIDE_LABEL = { p: 'Verstehen', a: 'Abrufen' };
 // v1.6: three visible stages (Neu · Festigen · Sitzt). Internally each stage has steps, so the
@@ -30,9 +29,6 @@ function stageOf(step) { return step <= 2 ? 1 : step <= 4 ? 2 : 3; }
 const PULL_AHEAD_DAYS = 3;        // theme reviews pull in Festigen/Sitzt cards of the same theme due within 3 days
 const MAX_PULL_AHEAD = 30;
 const KONJ_PER_ROUND = 12;        // new verb forms per Konjugation round
-// old 6-stage progress (state v2) -> steps. The old intervals were 1/3/7/14/30/90 days, which are exactly
-// steps 1–6, so every card keeps its place and its due date. Step 7 (6 months) is new.
-const V2_STAGE_TO_STEP = { 1: 1, 2: 2, 3: 3, 4: 4, 5: 5, 6: 6 };
 const DAY_CUTOFF_HOURS = 3;       // a "day" starts at 03:00 local time
 const MAX_REPEATS_IN_SESSION = 3;
 const TENSE_DE = {};              // tense labels come from data as-is
@@ -42,90 +38,13 @@ let cards = [];          // all cards (flattened from packs)
 let byId = {};
 let packsInfo = [];
 let themes = [];         // [{id, emoji, title, focus, count}] from index.json
-let state = loadState();
+let { state } = loadProgress(Object.keys(DECKS));
 let session = null;
 
-function defaultState() {
-  return {
-    v: 3,
-    // id -> { p: side, a: side }; side = {s:step 1–7, d:dueDay, r:reps, l:lapses, nm:nearMiss, cl:clueless, x:retired(1), xd, seen:day, q:flagged}
-    cards: {},
-    // days: {dayNumber: {n: new session done, r: review done}}; streak counts days with n
-    meta: { newDay: -1, newCount: 0, knownPacks: [], days: {}, best: 0, themePick: null },
-    marks: [],  // "Wendung merken": [{id, es, de, term, t}] – independent of any rating
-    settings: { newPerDay: 15, kinds: Object.keys(DECKS), slow: false }
-  };
-}
-// v1 stored one progress object per card. v2 splits it into passive + active.
-function migrate(s) {
-  if (!s || typeof s !== 'object') return null;
-  if (s.v === 1) {
-    const cardsV2 = {};
-    Object.entries(s.cards || {}).forEach(([id, o]) => {
-      if (!o) return;
-      const base = {};
-      ['s', 'd', 'r', 'l', 'nm', 'cl', 'seen'].forEach(k => { if (o[k] != null) base[k] = o[k]; });
-      const e = {};
-      if (o.x) {                       // "Kenn ich sowieso" was asked passively -> only passive retired
-        e.p = { x: 1, xd: o.xd || 0 };
-      } else if (base.s) {             // learned / placed: copy the stage to both sides
-        e.p = { ...base }; e.a = { ...base };
-      } else if (o.q) {                // flagged "lernen" in placement
-        e.p = { q: 1 };
-      }
-      if (Object.keys(e).length) cardsV2[id] = e;
-    });
-    s = { ...s, v: 2, cards: cardsV2 };
-  }
-  // v2 -> v3 (v1.6): stages 1–6 become steps 1–6 of the three visible stages; due dates stay as they are
-  if (s.v === 2) {
-    const cardsV3 = {};
-    Object.entries(s.cards || {}).forEach(([id, e]) => {
-      if (!e || typeof e !== 'object') return;
-      const ne = {};
-      SIDES.forEach(side => {
-        const o = e[side];
-        if (!o || typeof o !== 'object') return;
-        const n = { ...o };
-        if (n.s) n.s = V2_STAGE_TO_STEP[Math.max(1, Math.min(6, Math.round(n.s)))];
-        ne[side] = n;
-      });
-      if (Object.keys(ne).length) cardsV3[id] = ne;
-    });
-    s = { ...s, v: 3, cards: cardsV3, meta: { ...(s.meta || {}), migratedFrom: 2 } };
-  }
-  return s.v === 3 ? s : null;
-}
-function loadState() {
-  try {
-    const raw = localStorage.getItem(STORE_KEY);
-    const old = JSON.parse(raw);
-    const s = migrate(old);
-    if (s) {
-      // keep an untouched copy of the old-format progress, just in case
-      if (old && old.v < 3 && !localStorage.getItem(STORE_KEY + '.backup-v' + old.v)) {
-        try { localStorage.setItem(STORE_KEY + '.backup-v' + old.v, raw); } catch (e) {}
-      }
-      return normalizeState(s);
-    }
-  } catch (e) {}
-  return defaultState();
-}
-function normalizeState(s) {
-  const d = defaultState();
-  const st = { ...d, ...s, meta: { ...d.meta, ...s.meta }, settings: { ...d.settings, ...s.settings } };
-  // packs (kinds) added in a later release are switched on automatically
-  if (!Array.isArray(st.settings.kinds)) st.settings.kinds = Object.keys(DECKS);
-  const seen = st.meta.knownKinds || [];
-  Object.keys(DECKS).forEach(k => { if (!seen.includes(k) && !st.settings.kinds.includes(k)) st.settings.kinds.push(k); });
-  st.meta.knownKinds = Object.keys(DECKS);
-  if (!Array.isArray(st.marks)) st.marks = [];
-  if (!st.meta.days || typeof st.meta.days !== 'object') st.meta.days = {};
-  return st;
-}
 function saveState() {
-  try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); }
-  catch (e) { toast('Speichern fehlgeschlagen – bitte Sicherung exportieren'); }
+  const saved = saveProgress(state);
+  if (!saved) toast('Speichern fehlgeschlagen – bitte Sicherung exportieren');
+  return saved;
 }
 
 function today() {
@@ -2309,8 +2228,9 @@ function nextPlace() {
 
 // ---------- backup ----------
 async function exportProgress() {
-  const data = JSON.stringify({ app: 'calichino', version: APP_VERSION, exported: new Date().toISOString(), state }, null, 1);
-  const name = 'calichino-sicherung-' + new Date().toISOString().slice(0, 10) + '.json';
+  const now = new Date();
+  const data = encodeBackup(state, APP_VERSION, now);
+  const name = 'calichino-sicherung-' + now.toISOString().slice(0, 10) + '.json';
   try {
     const file = new File([data], name, { type: 'application/json' });
     if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], title: 'Calichino Sicherung' }); return; }
@@ -2323,15 +2243,15 @@ async function exportProgress() {
 function importProgress(file) {
   const r = new FileReader();
   r.onload = () => {
-    try {
-      const obj = JSON.parse(r.result);
-      if (obj.app !== 'calichino' || !obj.state || !obj.state.cards) throw new Error('format');
-      if (!confirm('Aktuellen Fortschritt durch die Sicherung ersetzen?')) return;
-      const s = migrate(obj.state);
-      if (!s) throw new Error('version');
-      state = normalizeState(s);
-      saveState(); renderHome(); toast('Sicherung geladen ✓');
-    } catch (e) { toast('Das ist keine gültige Calichino-Sicherung'); }
+    const decoded = decodeBackup(r.result, Object.keys(DECKS));
+    if ((decoded.ok || decoded.reason === 'version') && !confirm('Aktuellen Fortschritt durch die Sicherung ersetzen?')) return;
+    if (!decoded.ok) { toast('Das ist keine gültige Calichino-Sicherung'); return; }
+    if (!backupBeforeImport() || !saveProgress(decoded.state)) {
+      toast('Sicherung konnte nicht gespeichert werden – Fortschritt unverändert');
+      return;
+    }
+    state = decoded.state;
+    renderHome(); toast('Sicherung geladen ✓');
   };
   r.readAsText(file);
 }
