@@ -4,9 +4,13 @@ import { plain } from './text.mjs';
 const PUNCT = /[¡!¿?.,;:()«»"…]/g;
 function bare(w) { return String(w).toLowerCase().replace(PUNCT, ''); }
 // small swaps for typical traps: preposition, article, ser/estar, pronoun, person
+const PRONOUN_SWAPS = {
+  me: ['te', 'le', 'nos', 'se'], se: ['me', 'le', 'nos', 'te'], te: ['me', 'le', 'se', 'nos'],
+  le: ['lo', 'les', 'me'], lo: ['le', 'la'], nos: ['les', 'los', 'me'], les: ['los', 'le']
+};
 const SWAPS = { de: ['a', 'en'], a: ['en', 'de'], en: ['a', 'de'], por: ['para'], para: ['por'], con: ['sin', 'de'], sin: ['con'],
   el: ['la'], la: ['el'], los: ['las'], las: ['los'], un: ['una'], una: ['un'], del: ['de'], al: ['a'],
-  lo: ['le'], le: ['lo'], les: ['los'], se: ['te'], me: ['te'], te: ['me'], mi: ['me'],
+  mi: ['me'],
   es: ['está'], está: ['es'], son: ['están'], están: ['son'], estoy: ['soy'], soy: ['estoy'], hay: ['ahí'],
   tiene: ['tienes'], tengo: ['tiene'], va: ['vas'], voy: ['va'], hace: ['haces'], da: ['das'], dé: ['da'],
   que: ['qué'], qué: ['que'], muy: ['mucho'], mucho: ['muy'], nada: ['nadie'], nadie: ['nada'] };
@@ -51,6 +55,25 @@ export function foldKey(word) {
   return String(word).toLowerCase().normalize('NFD')
     .replace(/n[\u0300-\u036f]*\u0303[\u0300-\u036f]*|[\u0300-\u036f]/g, m => m[0] === 'n' ? 'ñ' : '')
     .normalize('NFC');
+}
+function phoneticKey(word) {
+  return foldKey(word).replace(/ll/g, 'y').replace(/v/g, 'b').replace(/z/g, 's')
+    .replace(/c([ei])/g, 's$1').replace(/g([ei])/g, 'j$1').replace(/qu/g, 'k')
+    .replace(/c([aou])/g, 'k$1').replace(/h/g, '');
+}
+function collapseLetters(word) { return word.replace(/(.)\1+/gu, '$1'); }
+const DOUBLED_LETTER_WORDS = new Set(['pero', 'peros', 'perro', 'perros', 'caro', 'caros', 'carro', 'carros', 'coro', 'corro']);
+const REAL_LL_LOOKALIKES = new Set([
+  'lo', 'la', 'le', 'les', 'los', 'las', 'ya', 'yo', 'y',
+  'lama', 'lamas', 'lave', 'laves', 'lega', 'legas', 'lego', 'legó', 'legue', 'legues', 'legué',
+  'lora', 'loras', 'loro', 'loros', 'yanta', 'yantas'
+]);
+const TOP_UP_WORDS = ['ya', 'también', 'siempre', 'nunca', 'aquí', 'ahora', 'después', 'hoy', 'muy', 'bien'];
+
+function hashStart(key, count) {
+  let hash = 2166136261;
+  for (let i = 0; i < key.length; i++) hash = Math.imul(hash ^ key.charCodeAt(i), 16777619);
+  return (hash >>> 0) % count;
 }
 export function builderParts(sent) {
   const es = String(sent.es);
@@ -133,26 +156,62 @@ export function builderTiles(card, sent, shuffle) {
     const cnt = {}; v.words.forEach(w => { cnt[w] = (cnt[w] || 0) + 1; });
     Object.keys(cnt).forEach(w => { for (let k = have[w] || 0; k < cnt[w]; k++) need.push(w); });
   });
-  const inTarget = new Set(need.map(foldKey));
-  // no trap tile that merely repeats a word already shown as fixed context around the slot
-  const inContext = new Set((parts.pre + ' ' + parts.post).split(/\s+/).map(w => foldKey(tileKey(w))).filter(Boolean));
+  const context = (parts.pre + ' ' + parts.post).split(/\s+/).map(tileKey).filter(Boolean);
+  const protectedWords = need.concat(context);
+  const sounds = new Set(protectedWords.map(phoneticKey));
+  const collapsedSounds = new Set([...sounds].map(collapseLetters));
+  // Check spelling too, since the sound key maps ll to y before looking for repeated letters.
+  const collapsedWords = new Set(protectedWords.map(w => collapseLetters(foldKey(w))));
+  const cardWords = new Set(builderSentences(card).concat(sent).filter(s => s?.es)
+    .flatMap(s => plainSentence(s).toLowerCase().normalize('NFC').match(/\p{L}+/gu) || []));
+  // Strip one final s before comparing so a change in s alone preserves valid forms like llamarlas.
+  const withoutFinalS = word => word.replace(/s$/, '');
+  const llKey = word => word.replace(/ll|l|y/g, 'l');
+  const llStems = [...cardWords].filter(word => word.includes('ll')).map(withoutFinalS);
   const extra = [];
   const add = w => {
-    const b = tileKey(w), key = foldKey(b);
-    if (b && b.length < 16 && !inTarget.has(key) && !inContext.has(key) && !extra.includes(b)) extra.push(b);
+    const b = tileKey(w);
+    if (!b || b.length >= 16 || extra.includes(b)) return false;
+    const sound = phoneticKey(b);
+    if (sounds.has(sound)) return false;
+    if (!DOUBLED_LETTER_WORDS.has(b) &&
+        (collapsedSounds.has(collapseLetters(sound)) || collapsedWords.has(collapseLetters(foldKey(b))))) return false;
+    if (/^[ly]/.test(b) && !cardWords.has(b) && !REAL_LL_LOOKALIKES.has(b)) {
+      const stem = withoutFinalS(b);
+      const key = llKey(stem);
+      if (llStems.some(word => word !== stem && llKey(word) === key)) return false;
+    }
+    extra.push(b);
+    return true;
   };
   const mc = card.mc && card.mc.de_es;
-  // Extra tiles come only from the highlighted Wendung, never from the rest of the sentence.
-  if (mc) plain(mc.near).split(/\s+/).forEach(add);
-  words.forEach(w => spellingVariants(w).forEach(add));
+  // Try traps from the multiple-choice options and highlighted words first.
+  if (mc) plain(mc.near ?? '').split(/\s+/).forEach(add);
   const skipSwap = { el: 1, la: 1, los: 1, las: 1, un: 1, una: 1, del: 1, al: 1 };
-  words.forEach(w => (SWAPS[w] || []).forEach(x => { if (!skipSwap[w]) add(x); }));
+  for (const w of new Set(words)) {
+    if (skipSwap[w]) continue;
+    const swaps = PRONOUN_SWAPS[w];
+    if (swaps) {
+      const start = hashStart([card.id, sent.es, w].join('|'), swaps.length);
+      for (let i = 0; i < swaps.length; i++) {
+        if (add(swaps[(start + i) % swaps.length])) break;
+      }
+    } else {
+      (SWAPS[w] || []).forEach(add);
+    }
+  }
   if (mc) {
     for (const o of [mc.wrong, mc.wrong2]) {
-      for (const w of plain(o).split(/\s+/)) {
+      for (const w of plain(o ?? '').split(/\s+/)) {
         if (extra.length >= 2) break;
         add(w);
       }
+    }
+  }
+  if (extra.length < 2) {
+    const start = hashStart([card.id, sent.es].join('|'), TOP_UP_WORDS.length);
+    for (let i = 0; i < TOP_UP_WORDS.length && extra.length < 2; i++) {
+      add(TOP_UP_WORDS[(start + i) % TOP_UP_WORDS.length]);
     }
   }
   const distract = extra.slice(0, 4);

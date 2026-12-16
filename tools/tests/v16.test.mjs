@@ -134,7 +134,8 @@ const surroundTraps = await C(() => {
   const marked = s => (String(s).match(/\[\[(.+?)\]\]/g) || []).map(x => x.slice(2, -2)).join(' ');
   const SWAPS = { de: ['a', 'en'], a: ['en', 'de'], en: ['a', 'de'], por: ['para'], para: ['por'], con: ['sin', 'de'], sin: ['con'],
     el: ['la'], la: ['el'], los: ['las'], las: ['los'], un: ['una'], una: ['un'], del: ['de'], al: ['a'],
-    lo: ['le'], le: ['lo'], les: ['los'], se: ['te'], me: ['te'], te: ['me'], mi: ['me'],
+    me: ['te', 'le', 'nos', 'se'], se: ['me', 'le', 'nos', 'te'], te: ['me', 'le', 'se', 'nos'],
+    le: ['lo', 'les', 'me'], lo: ['le', 'la'], nos: ['les', 'los', 'me'], les: ['los', 'le'], mi: ['me'],
     es: ['está'], está: ['es'], son: ['están'], están: ['son'], estoy: ['soy'], soy: ['estoy'], hay: ['ahí'],
     tiene: ['tienes'], tengo: ['tiene'], va: ['vas'], voy: ['va'], hace: ['haces'], da: ['das'], dé: ['da'],
     que: ['qué'], qué: ['que'], muy: ['mucho'], mucho: ['muy'], nada: ['nadie'], nadie: ['nada'] };
@@ -150,6 +151,7 @@ const surroundTraps = await C(() => {
     if (mc) [mc.near, mc.wrong, mc.wrong2].forEach(o => plain(o).split(/\s+/).forEach(add));
     target.forEach(w => (C.spellingVariants(w) || []).forEach(add));
     target.forEach(w => (SWAPS[w] || []).forEach(x => { if (!skipSwap[w]) add(x); }));
+    ['ya', 'también', 'siempre', 'nunca', 'aquí', 'ahora', 'después', 'hoy', 'muy', 'bien'].forEach(add);
     C.builderTiles(c, s).distract.forEach(d => { if (!allowed.has(bare(d))) bad.push(c.id + ':' + d + ' @ ' + s.es); });
   }));
   return bad;
