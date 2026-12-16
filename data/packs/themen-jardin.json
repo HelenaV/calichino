@@ -537,6 +537,47 @@
    "themes": [
     "jardin"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "el jardinero",
+   "meaning": "der Gärtner",
+   "id": "t-el-jardinero",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El [[jardinero]] vino a podar los palos de mango.",
+    "de": "Der [[Gärtner]] kam, um die Mangobäume zu schneiden."
+   },
+   "alts": [
+    {
+     "es": "¿Usted conoce a un buen [[jardinero]]?",
+     "de": "Kennen Sie einen guten [[Gärtner]]?"
+    },
+    {
+     "es": "El [[jardinero]] riega las matas temprano.",
+     "de": "Der [[Gärtner]] gießt die Pflanzen früh."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "jardinero",
+     "near": "albañil",
+     "wrong": "carpintero",
+     "wrong2": "vigilante"
+    },
+    "es_de": {
+     "correct": "der Gärtner",
+     "near": "der Maurer",
+     "wrong": "der Schreiner",
+     "wrong2": "der Wachmann"
+    }
+   },
+   "themes": [
+    "jardin"
+   ]
   }
  ]
 }

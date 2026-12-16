@@ -851,6 +851,48 @@
     "preguntar"
    ],
    "litOk": true
+  },
+  {
+   "deck": "themen",
+   "term": "¿me puede mandar el contacto?",
+   "meaning": "können Sie mir den Kontakt schicken?",
+   "id": "t-me-puede-mandar-el-contacto",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[¿Me puede mandar el contacto]] del mecánico?",
+    "de": "[[Können Sie mir den Kontakt]] des Mechanikers [[schicken]]?"
+   },
+   "alts": [
+    {
+     "es": "Cuando tenga el número, [[¿me puede mandar el contacto?]]",
+     "de": "Wenn Sie die Nummer haben, [[können Sie mir den Kontakt schicken?]]"
+    },
+    {
+     "es": "Por WhatsApp, [[¿me puede mandar el contacto?]]",
+     "de": "Über WhatsApp, [[können Sie mir den Kontakt schicken?]]"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "¿Me puede mandar el contacto?",
+     "near": "¿Me puede borrar el contacto?",
+     "wrong": "¿Me puede cobrar el contacto?",
+     "wrong2": "¿Me puede esconder el contacto?"
+    },
+    "es_de": {
+     "correct": "Können Sie mir den Kontakt schicken?",
+     "near": "Können Sie mir den Kontakt zeigen?",
+     "wrong": "Können Sie den Kontakt speichern?",
+     "wrong2": "Können Sie den Kontakt löschen?"
+    }
+   },
+   "themes": [
+    "preguntar"
+   ],
+   "litOk": true
   }
  ]
 }

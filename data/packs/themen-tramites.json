@@ -1135,6 +1135,174 @@
    "themes": [
     "tramites"
    ]
+  },
+  {
+   "deck": "themen",
+   "term": "se llevaron mis cosas",
+   "meaning": "sie haben meine Sachen mitgenommen / gestohlen",
+   "id": "t-se-llevaron-mis-cosas",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Se llevaron mis cosas]] del patio.",
+    "de": "[[Sie haben meine Sachen]] aus dem Hof [[mitgenommen]]."
+   },
+   "alts": [
+    {
+     "es": "Anoche [[se llevaron mis cosas]].",
+     "de": "Heute Nacht [[haben sie meine Sachen mitgenommen]]."
+    },
+    {
+     "es": "Cuando volví, [[se habían llevado mis cosas]].",
+     "de": "Als ich zurückkam, [[hatten sie meine Sachen mitgenommen]]."
+    }
+   ],
+   "note": "Llevarse heißt hier: mitnehmen, ohne zu fragen.",
+   "mc": {
+    "de_es": {
+     "correct": "Se llevaron mis cosas",
+     "near": "Se dejaron mis cosas",
+     "wrong": "Me devolvieron mis cosas",
+     "wrong2": "Me prestaron mis cosas"
+    },
+    "es_de": {
+     "correct": "Sie haben meine Sachen mitgenommen",
+     "near": "Sie haben meine Sachen dagelassen",
+     "wrong": "Sie haben mir meine Sachen zurückgebracht",
+     "wrong2": "Sie haben mir meine Sachen geliehen"
+    }
+   },
+   "themes": [
+    "tramites"
+   ],
+   "litOk": true
+  },
+  {
+   "deck": "themen",
+   "term": "entraron a mi patio sin permiso",
+   "meaning": "sie sind ohne Erlaubnis in meinen Hof gekommen",
+   "id": "t-entraron-a-mi-patio-sin-permiso",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Entraron a mi patio sin permiso]].",
+    "de": "[[Sie sind ohne Erlaubnis in meinen Hof gekommen]]."
+   },
+   "alts": [
+    {
+     "es": "Unos hombres [[entraron a mi patio sin permiso]] en la noche.",
+     "de": "Ein paar Männer [[sind]] nachts [[ohne Erlaubnis in meinen Hof gekommen]]."
+    },
+    {
+     "es": "Le dije que [[entraron a mi patio sin permiso]].",
+     "de": "Ich habe ihm gesagt, dass [[sie ohne Erlaubnis in meinen Hof gekommen sind]]."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "Entraron a mi patio sin permiso",
+     "near": "Salieron de mi patio sin permiso",
+     "wrong": "Pasaron por mi patio sin permiso",
+     "wrong2": "Llegaron a mi patio con permiso"
+    },
+    "es_de": {
+     "correct": "Sie sind ohne Erlaubnis in meinen Hof gekommen",
+     "near": "Sie sind ohne Erlaubnis aus meinem Hof gegangen",
+     "wrong": "Sie sind ohne Erlaubnis durch meinen Hof gegangen",
+     "wrong2": "Sie sind mit Erlaubnis in meinen Hof gekommen"
+    }
+   },
+   "themes": [
+    "tramites"
+   ],
+   "litOk": true
+  },
+  {
+   "deck": "themen",
+   "term": "puedo llamar a la policía",
+   "meaning": "ich kann die Polizei rufen",
+   "id": "t-puedo-llamar-a-la-policia",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Si siguen aquí, [[puedo llamar a la policía]].",
+    "de": "Wenn Sie hier bleiben, [[kann ich die Polizei rufen]]."
+   },
+   "alts": [
+    {
+     "es": "[[Puedo llamar a la policía]], no se acerquen.",
+     "de": "[[Ich kann die Polizei rufen]], kommen Sie nicht näher."
+    },
+    {
+     "es": "Le avisé que [[puedo llamar a la policía]].",
+     "de": "Ich habe ihn gewarnt, dass [[ich die Polizei rufen kann]]."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "Puedo llamar a la policía",
+     "near": "Tengo que llamar a la policía",
+     "wrong": "Voy a esperar a la policía",
+     "wrong2": "No quiero llamar a la policía"
+    },
+    "es_de": {
+     "correct": "Ich kann die Polizei rufen",
+     "near": "Ich muss die Polizei rufen",
+     "wrong": "Ich werde auf die Polizei warten",
+     "wrong2": "Ich will die Polizei nicht rufen"
+    }
+   },
+   "themes": [
+    "tramites"
+   ],
+   "litOk": true
+  },
+  {
+   "deck": "themen",
+   "term": "no se acerquen más",
+   "meaning": "kommen Sie nicht näher (an mehrere)",
+   "id": "t-no-se-acerquen-mas",
+   "type": "Wendung",
+   "rank": 3,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[¡No se acerquen más!]]",
+    "de": "[[Kommen Sie nicht näher!]]"
+   },
+   "alts": [
+    {
+     "es": "Les grité: [[¡no se acerquen más!]]",
+     "de": "Ich habe ihnen zugerufen: [[Kommt nicht näher!]]"
+    },
+    {
+     "es": "[[No se acerquen más]] a la puerta.",
+     "de": "[[Kommen Sie]] der Tür [[nicht näher]]."
+    }
+   ],
+   "note": "Zu mehreren Personen (ustedes). Zu einer Person: no se acerque más.",
+   "mc": {
+    "de_es": {
+     "correct": "No se acerquen más",
+     "near": "No se metan más",
+     "wrong": "No se queden más",
+     "wrong2": "No se alejen más"
+    },
+    "es_de": {
+     "correct": "Kommen Sie nicht näher",
+     "near": "Mischen Sie sich nicht weiter ein",
+     "wrong": "Bleiben Sie nicht länger",
+     "wrong2": "Entfernen Sie sich nicht weiter"
+    }
+   },
+   "themes": [
+    "tramites"
+   ],
+   "litOk": true
   }
  ]
 }

@@ -891,6 +891,48 @@
     "bus"
    ],
    "lit": "va (Verb ir) = geht · lleno (Adjektiv) = voll → „er geht voll“"
+  },
+  {
+   "deck": "themen",
+   "origin": "orilla = Rand, Ufer → „am Rand der Straße“.",
+   "term": "a la orilla de la calle",
+   "meaning": "am Straßenrand",
+   "id": "t-a-la-orilla-de-la-calle",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Deje el carro [[a la orilla de la calle]].",
+    "de": "Stellen Sie das Auto [[am Straßenrand]] ab."
+   },
+   "alts": [
+    {
+     "es": "La señora vende mangos [[a la orilla de la calle]].",
+     "de": "Die Frau verkauft Mangos [[am Straßenrand]]."
+    },
+    {
+     "es": "Hay un perro dormido [[a la orilla de la calle]].",
+     "de": "[[Am Straßenrand]] schläft ein Hund."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "a la orilla de la calle",
+     "near": "en medio de la calle",
+     "wrong": "al final de la calle",
+     "wrong2": "a la vuelta de la calle"
+    },
+    "es_de": {
+     "correct": "am Straßenrand",
+     "near": "mitten auf der Straße",
+     "wrong": "am Ende der Straße",
+     "wrong2": "um die Ecke der Straße"
+    }
+   },
+   "themes": [
+    "bus"
+   ]
   }
  ]
 }

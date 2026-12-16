@@ -1197,6 +1197,51 @@
     "dia"
    ],
    "litOk": true
+  },
+  {
+   "deck": "themen",
+   "term": "eso es injusto",
+   "meaning": "das ist unfair",
+   "id": "t-eso-es-injusto",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Eso es injusto]], a ella le pagaron más por el mismo trabajo.",
+    "de": "[[Das ist unfair]], sie hat für dieselbe Arbeit mehr bekommen."
+   },
+   "alts": [
+    {
+     "es": "Le quitaron el turno sin avisar. — [[Eso no es justo]].",
+     "de": "Man hat ihr ohne Bescheid die Schicht weggenommen. — [[Das ist nicht fair]]."
+    },
+    {
+     "es": "[[Eso es injusto]], yo llegué primero.",
+     "de": "[[Das ist unfair]], ich war zuerst da."
+    }
+   ],
+   "note": "Eso no es justo heißt dasselbe.",
+   "mc": {
+    "de_es": {
+     "correct": "Eso es injusto",
+     "near": "Eso no es justo",
+     "wrong": "Eso es imposible",
+     "wrong2": "Eso es inútil",
+     "accept": [
+      "Eso no es justo"
+     ]
+    },
+    "es_de": {
+     "correct": "Das ist unfair",
+     "near": "Das ist unmöglich",
+     "wrong": "Das ist zwecklos",
+     "wrong2": "Das ist unglaublich"
+    }
+   },
+   "themes": [
+    "dia"
+   ],
+   "litOk": true
   }
  ]
 }

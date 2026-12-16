@@ -4304,6 +4304,48 @@
    "themes": [
     "cheros"
    ]
+  },
+  {
+   "deck": "caliche",
+   "term": "el volado",
+   "meaning": "die Erledigung, die Sache",
+   "id": "c-el-volado",
+   "tags": [
+    "caliche"
+   ],
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "caliche": true,
+   "anchor": {
+    "es": "Hoy tengo que ir a Santa Tecla a hacer un [[volado]].",
+    "de": "Heute muss ich wegen einer [[Erledigung]] nach Santa Tecla."
+   },
+   "alts": [
+    {
+     "es": "Tengo un [[volado]] pendiente en el banco.",
+     "de": "Ich habe noch eine [[Erledigung]] bei der Bank offen."
+    },
+    {
+     "es": "¿Me hace un [[volado]]? Necesito que recoja un paquete.",
+     "de": "Machen Sie mir eine [[Erledigung]]? Ich brauche jemanden, der ein Paket abholt."
+    }
+   ],
+   "note": "In El Salvador ist „volado“ das Allzweckwort für ein Ding, eine Sache oder eine Erledigung („páseme ese volado“).",
+   "mc": {
+    "de_es": {
+     "correct": "volado",
+     "near": "volcán",
+     "wrong": "volante",
+     "wrong2": "velorio"
+    },
+    "es_de": {
+     "correct": "eine Erledigung",
+     "near": "eine Beerdigung",
+     "wrong": "eine Verspätung",
+     "wrong2": "eine Einladung"
+    }
+   }
   }
  ]
 }

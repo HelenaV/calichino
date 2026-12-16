@@ -1163,6 +1163,47 @@
     "infancia"
    ],
    "litOk": true
+  },
+  {
+   "deck": "themen",
+   "term": "el peluche",
+   "meaning": "das Plüschtier, das Kuscheltier",
+   "id": "t-el-peluche",
+   "type": "Wort",
+   "rank": 2,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "La niña no se duerme sin su [[peluche]].",
+    "de": "Das Mädchen schläft ohne ihr [[Plüschtier]] nicht ein."
+   },
+   "alts": [
+    {
+     "es": "Le regalé un [[peluche]] a mi sobrina.",
+     "de": "Ich habe meiner Nichte ein [[Plüschtier]] geschenkt."
+    },
+    {
+     "es": "El perro mordió el [[peluche]] del cipote.",
+     "de": "Der Hund hat das [[Plüschtier]] des Kleinen zerbissen."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "peluche",
+     "near": "payaso",
+     "wrong": "patín",
+     "wrong2": "pañuelo"
+    },
+    "es_de": {
+     "correct": "das Plüschtier",
+     "near": "das Spielzeug",
+     "wrong": "das Puzzle",
+     "wrong2": "das Dreirad"
+    }
+   },
+   "themes": [
+    "infancia"
+   ]
   }
  ]
 }

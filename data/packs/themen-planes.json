@@ -505,6 +505,48 @@
     "planes"
    ],
    "lit": "ocupado (Partizip von ocupar) = besetzt → „besetzt sein“"
+  },
+  {
+   "deck": "themen",
+   "origin": "dedicarse a = sich einer Sache widmen → „Womit beschäftigen Sie sich?“",
+   "term": "¿a qué se dedica usted?",
+   "meaning": "was machen Sie beruflich?",
+   "id": "t-a-que-se-dedica-usted",
+   "type": "Wendung",
+   "rank": 2,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Mucho gusto. [[¿A qué se dedica usted?]]",
+    "de": "Freut mich. [[Was machen Sie beruflich?]]"
+   },
+   "alts": [
+    {
+     "es": "Mi vecino me preguntó [[a qué me dedico]].",
+     "de": "Mein Nachbar fragte mich, [[was ich beruflich mache]]."
+    },
+    {
+     "es": "[[¿A qué se dedica]] su esposo?",
+     "de": "[[Was macht]] Ihr Mann [[beruflich]]?"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "¿A qué se dedica usted?",
+     "near": "¿A qué se parece usted?",
+     "wrong": "¿Dónde vive usted?",
+     "wrong2": "¿Cuánto gana usted?"
+    },
+    "es_de": {
+     "correct": "Was machen Sie beruflich?",
+     "near": "Wem sehen Sie ähnlich?",
+     "wrong": "Wo wohnen Sie?",
+     "wrong2": "Wie viel verdienen Sie?"
+    }
+   },
+   "themes": [
+    "planes"
+   ]
   }
  ]
 }

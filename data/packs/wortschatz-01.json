@@ -3278,6 +3278,44 @@
    "themes": [
     "recipientes"
    ]
+  },
+  {
+   "deck": "wortschatz",
+   "term": "el tambo de repuesto",
+   "meaning": "die Ersatzgasflasche, die Vorratsgasflasche",
+   "id": "w-el-tambo-de-repuesto",
+   "type": "Wort",
+   "rank": 3,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Tengo [[un tambo de repuesto]] por si se acaba el gas.",
+    "de": "Ich habe [[eine Ersatzgasflasche]], falls das Gas ausgeht."
+   },
+   "alts": [
+    {
+     "es": "Cuando se acabó el gas, conectamos [[el tambo de repuesto]].",
+     "de": "Als das Gas ausging, haben wir [[die Ersatzgasflasche]] angeschlossen."
+    },
+    {
+     "es": "¿Tiene [[otro tambo]] guardado?",
+     "de": "Haben Sie [[noch eine Gasflasche]] auf Vorrat?"
+    }
+   ],
+   "note": "In El Salvador heißt die Gasflasche el tambo de gas.",
+   "mc": {
+    "de_es": {
+     "correct": "un tambo de repuesto",
+     "near": "un tambo vacío",
+     "wrong": "un garrafón de repuesto",
+     "wrong2": "un bidón de repuesto"
+    },
+    "es_de": {
+     "correct": "die Ersatzgasflasche",
+     "near": "die leere Gasflasche",
+     "wrong": "die Ersatzwasserflasche",
+     "wrong2": "die Ersatzkanne"
+    }
+   }
   }
  ]
 }
