@@ -7,7 +7,8 @@ import { setTimeout as delay } from 'node:timers/promises';
 import puppeteer from 'puppeteer-core';
 
 const PORT = 8797;
-const KEY = 'calichino.state.v1';
+const KEY = 'calichino.progress.v2';
+const LEGACY_KEY = 'calichino.state.v1';
 const CUTOFF = Date.parse('2026-01-15T09:00:00.000Z');
 const DAY = 20468;
 const kinds = ['vokabel', 'wendung', 'konjugation', 'synonym', 'literatur'];
@@ -49,11 +50,10 @@ try {
   const readState = () => C(() => window.__calichino.state);
   const saved = () => C(key => localStorage.getItem(key), KEY);
   const reload = async () => { await page.reload(); await ready(); };
-  const seedRaw = async raw => {
-    await C((key, value) => localStorage.setItem(key, value), KEY, raw);
+  const seed = async state => {
+    await C((key, raw) => localStorage.setItem(key, raw), LEGACY_KEY, JSON.stringify(state));
     await reload();
   };
-  const seed = state => seedRaw(JSON.stringify(state));
   const stateWith = cards => ({
     v: 3, cards, meta: { newDay: DAY, newCount: 1, knownKinds: kinds },
     settings: { newPerDay: 3, kinds, slow: true }
@@ -169,8 +169,10 @@ try {
     .find(row => row.querySelector('small').textContent === 'Verstehen').querySelector('button').click());
   equal((await readState()).cards['c-chivo'], { a: intro(DAY) }, 'restore deletes the retired side and preserves the other side');
 
-  const roundTrip = JSON.parse(await saved());
-  equal(roundTrip.v, 3, 'the v1 storage key holds a v3 payload');
+  const envelope = JSON.parse(await saved());
+  const roundTrip = { ...envelope.state, v: 3 };
+  equal([envelope.format, envelope.schemaVersion, envelope.state.v], ['calichino.progress', 2, undefined],
+    'the progress key holds a v2 envelope');
   equal(await readState(), roundTrip, 'scheduler changes are saved to localStorage');
   await reload();
   equal(await readState(), roundTrip, 'reload round-trips all saved progress');
@@ -186,35 +188,31 @@ try {
     if (raw !== undefined) { exported = JSON.parse(raw); break; }
     await delay(100);
   }
+  const appVersion = await C(() => window.__calichino.upload.appVersion());
   equal(exported, {
-    app: 'calichino', version: await C(() => window.__calichino.upload.appVersion()),
-    exported: '2026-01-15T09:00:00.000Z', state: roundTrip
+    app: 'calichino', backupVersion: 2, appVersion, exportedAt: '2026-01-15T09:00:00.000Z',
+    progress: { format: 'calichino.progress', schemaVersion: 2, revision: 0, savedAt: CUTOFF, appVersion, state: envelope.state }
   }, 'export downloads the app, version, timestamp and complete state');
 
-  const legacy = { s: 4, d: DAY - 1, r: 5, l: 1, seen: DAY - 20 };
-  const v2Sides = { p: { s: 6, d: DAY + 10 }, a: { s: 3, d: DAY - 2, l: 2 } };
-  const v3Sides = { p: { s: 7, d: DAY + 180, seen: DAY }, a: { x: 1, xd: DAY } };
+  const legacyCards = { 'c-pisto': { p: { s: 7, d: DAY + 180, seen: DAY }, a: { x: 1, xd: DAY } } };
+  const legacyPath = join(tmp, 'legacy-v3-backup.json');
+  await writeFile(legacyPath, JSON.stringify({
+    app: 'calichino', version: '1.12.33', exported: '2026-01-14T09:00:00.000Z',
+    state: stateWith(legacyCards)
+  }));
   const backups = [
-    [1, 'w-la-libra', { 'w-la-libra': legacy, 'e-hacer-caso': { q: 1 } },
-      { 'w-la-libra': { p: legacy, a: legacy }, 'e-hacer-caso': { p: { q: 1 } } }],
-    [2, 'e-a-lo-mejor', { 'e-a-lo-mejor': v2Sides }, { 'e-a-lo-mejor': v2Sides }],
-    [3, 'c-pisto', { 'c-pisto': v3Sides }, { 'c-pisto': v3Sides }]
+    ['legacy v3 backup', legacyPath, 'c-pisto', legacyCards],
+    ['v2 backup envelope', filename, 'w-el-exito', roundTrip.cards]
   ];
   const input = await page.$('#importFile');
-  for (const [v, id, cards, expected] of backups) {
-    const path = join(tmp, `backup-v${v}.json`);
-    await writeFile(path, JSON.stringify({
-      app: 'calichino', version: '1.0.0', exported: '2026-01-14T09:00:00.000Z',
-      state: { ...stateWith(cards), v }
-    }));
+  for (const [label, path, id, expected] of backups) {
     page.once('dialog', dialog => dialog.accept());
     await input.uploadFile(path);
     await page.waitForFunction(cardId => window.__calichino.state.cards[cardId]
       && document.querySelector('#toast').textContent === 'Sicherung geladen ✓', {}, id);
     const imported = await readState();
-    equal([imported.v, imported.cards, imported.meta.migratedFrom], [3, expected, v < 3 ? 2 : undefined],
-      `backup v${v} imports as v3 with the expected per-side progress`);
-    equal(JSON.parse(await saved()), imported, `backup v${v} import persists the normalized state`);
+    equal([imported.v, imported.cards], [3, expected], `${label} imports with the expected per-side progress`);
+    equal({ ...JSON.parse(await saved()).state, v: 3 }, imported, `${label} import persists the normalized state`);
   }
 
   const beforeImport = await readState();
@@ -242,10 +240,14 @@ try {
   }
 
   for (const [label, raw] of [
-    ['malformed JSON', '{"v":3,"cards":'],
-    ['unknown future version', JSON.stringify({ v: 99, cards: { 'w-el-exito': { p: { s: 7, d: DAY } } } })]
+    ['malformed JSON', '{"format":"calichino.progress","state":'],
+    ['unknown future version', JSON.stringify({ ...envelope, schemaVersion: 99 })]
   ]) {
-    await seedRaw(raw);
+    await C((key, legacyKey, value) => {
+      localStorage.removeItem(legacyKey);
+      localStorage.setItem(key, value);
+    }, KEY, LEGACY_KEY, raw);
+    await reload();
     const { v, cards, marks, settings, meta } = await readState();
     equal({ v, cards, marks, settings, newCount: meta.newCount },
       { v: 3, cards: {}, marks: [], settings: { newPerDay: 15, kinds, slow: false }, newCount: 0 },

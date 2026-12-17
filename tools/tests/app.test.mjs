@@ -16,23 +16,24 @@ page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
 const APP_URL = `http://127.0.0.1:${PORT}/index.html`;
 const C = fn => page.evaluate(fn);
 
-// ---- migration from v1 ----
+// ---- migration from the legacy storage key ----
 await page.goto(APP_URL, { waitUntil: 'networkidle0' });
 await page.evaluate(() => {
   const t = Math.floor(Date.now() / 86400e3);
-  localStorage.setItem('calichino.state.v1', JSON.stringify({ v: 1,
-    cards: { 'w-el-exito': { s: 4, d: t + 3, r: 5, l: 1, nm: 0, cl: 1, seen: t - 20 },
-             'w-la-libra': { s: 5, d: t + 30 },
-             'c-chivo': { x: 1, xd: t - 1 },
-             'c-pisto': { q: 1 } },
+  localStorage.setItem('calichino.state.v1', JSON.stringify({ v: 3,
+    cards: { 'w-el-exito': { p: { s: 4, d: t + 3, r: 5, l: 1, nm: 0, cl: 1, seen: t - 20 }, a: { s: 3, d: t + 7 } },
+             'w-la-libra': { p: { s: 5, d: t + 30 } },
+             'c-chivo': { p: { x: 1, xd: t - 1 } },
+             'c-pisto': { p: { q: 1 } } },
     meta: { newDay: -1, newCount: 0, knownPacks: ['verben-01', 'wortschatz-01', 'caliche-01'] },
-    settings: { newPerDay: 15, decks: ['verben', 'wortschatz', 'caliche'], slow: false } }));
+    settings: { newPerDay: 15, kinds: ['vokabel'], slow: false } }));
 });
 await page.reload({ waitUntil: 'networkidle0' });
 await page.waitForFunction(() => window.__calichino && window.__calichino.cards.length > 0);
 const st = await C(() => window.__calichino.state);
-ok(st.v === 3, 'state migrated v1 -> v2 -> v3');
-ok(st.cards['w-el-exito'].p.s === 4 && st.cards['w-el-exito'].a.s === 4, 'learned stage copied to both sides');
+const saved = await C(() => JSON.parse(localStorage.getItem('calichino.progress.v2')));
+ok(st.v === 3 && saved.schemaVersion === 2 && saved.state.v === undefined, 'legacy v3 state is stored in a v2 envelope');
+ok(st.cards['w-el-exito'].p.s === 4 && st.cards['w-el-exito'].a.s === 3, 'each side keeps its learned step');
 ok(st.cards['w-la-libra'].p.s === 5, 'saved step 5 progress remains at the start of Sitzt');
 ok(st.cards['c-chivo'].p.x === 1 && !st.cards['c-chivo'].a, 'old "Kenn ich sowieso" retires passive only');
 ok(st.cards['c-pisto'].p.q === 1, 'placement flag kept on passive');

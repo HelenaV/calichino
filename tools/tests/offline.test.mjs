@@ -5,7 +5,7 @@ import puppeteer from 'puppeteer-core';
 import { CACHE_VERSION, SHELL } from './shell.test.mjs';
 
 const PORT = 8798;
-const KEY = 'calichino.state.v1';
+const KEY = 'calichino.progress.v2';
 const origin = `http://127.0.0.1:${PORT}/`;
 const server = spawn('python3', ['-u', '-m', 'http.server', String(PORT), '--bind', '127.0.0.1'], {
   cwd: new URL('../../', import.meta.url), stdio: ['ignore', 'pipe', 'inherit']
@@ -63,20 +63,23 @@ try {
 
   const seed = await page.evaluate(key => {
     const app = window.__calichino;
-    const saved = JSON.parse(localStorage.getItem(key));
+    const envelope = JSON.parse(localStorage.getItem(key));
+    const saved = envelope.state;
     const id = 'w-el-exito';
     const day = app.today();
     saved.cards[id] = { p: { s: 3, d: day + 7, r: 4, l: 1 }, a: { s: 1, d: day + 1, r: 1, l: 0 } };
     saved.meta.knownKinds = [...saved.settings.kinds];
     saved.settings.newPerDay = 25;
-    const raw = JSON.stringify(saved);
+    const raw = JSON.stringify(envelope);
     localStorage.setItem(key, raw);
     return { id, raw, progress: saved.cards[id] };
   }, KEY);
   const readSaved = () => page.evaluate(key => localStorage.getItem(key), KEY);
   const before = await readSaved();
   assert.equal(before, seed.raw);
-  assert.equal(JSON.parse(before).v, 3);
+  const beforeEnvelope = JSON.parse(before);
+  assert.equal(beforeEnvelope.schemaVersion, 2);
+  assert.deepEqual(beforeEnvelope.state.cards[seed.id], seed.progress);
 
   // Stop the origin so the worker itself also loses network access.
   const stopped = once(server, 'exit');
@@ -97,7 +100,10 @@ try {
     assert.ok(servedModules.has(url), `The service worker serves ${new URL(url).pathname} offline`);
   }
   assert.deepEqual(errors, [], 'No page errors');
-  assert.equal(await readSaved(), before, 'Offline startup preserves the stored v3 payload byte for byte');
+  const afterEnvelope = JSON.parse(await readSaved());
+  assert.equal(afterEnvelope.revision, beforeEnvelope.revision + 1, 'Offline startup records one save');
+  assert.equal(JSON.stringify(afterEnvelope.state), JSON.stringify(beforeEnvelope.state),
+    'Offline startup preserves the saved state byte for byte');
   assert.deepEqual(await page.evaluate(id => window.__calichino.state.cards[id], seed.id), seed.progress);
   console.log('PASS offline reload boots from the service worker and preserves saved progress');
 } finally {

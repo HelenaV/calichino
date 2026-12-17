@@ -1,6 +1,14 @@
-// Card sides: passive (ES→DE) and active (DE→ES).
+// Progress v2 envelope: format and schemaVersion identify the storage format.
+// revision starts at 1 in storage and increases on each save. savedAt is Unix
+// time in milliseconds. appVersion identifies the writer. Optional legacySig
+// identifies the exact legacy JSON last migrated into this envelope.
+// state holds the app's v3 cards, meta, marks, settings and plan without the
+// in-memory v field. Card entries have passive (p) and active (a) sides. The
+// codec preserves extra fields, including future side fields such as h/stage.
+// plan reserves dailyGoalMinutes, activePack, packs and history for later use.
 export const SIDES = ['p', 'a'];
-const V2_STAGE_TO_STEP = { 1: 1, 2: 2, 3: 3, 4: 4, 5: 5, 6: 6 };
+const FORMAT = 'calichino.progress';
+const SCHEMA_VERSION = 2;
 
 export function defaultState(kinds) {
   return {
@@ -10,89 +18,115 @@ export function defaultState(kinds) {
     // days: {dayNumber: {n: new session done, r: review done}}; streak counts days with n
     meta: { newDay: -1, newCount: 0, knownPacks: [], days: {}, best: 0, themePick: null },
     marks: [],  // "Wendung merken": [{id, es, de, term, t}] – independent of any rating
-    settings: { newPerDay: 15, kinds: [...kinds], slow: false }
+    settings: { newPerDay: 15, kinds: [...kinds], slow: false },
+    plan: { dailyGoalMinutes: null, activePack: null, packs: {}, history: false }
   };
 }
-// v1 stored one progress object per card. v2 splits it into passive + active.
-export function migrate(s) {
-  if (!s || typeof s !== 'object') return null;
-  if (s.v === 1) {
-    const cardsV2 = {};
-    Object.entries(s.cards || {}).forEach(([id, o]) => {
-      if (!o) return;
-      const base = {};
-      ['s', 'd', 'r', 'l', 'nm', 'cl', 'seen'].forEach(k => { if (o[k] != null) base[k] = o[k]; });
-      const e = {};
-      if (o.x) {                       // "Kenn ich sowieso" was asked passively -> only passive retired
-        e.p = { x: 1, xd: o.xd || 0 };
-      } else if (base.s) {             // learned / placed: copy the stage to both sides
-        e.p = { ...base }; e.a = { ...base };
-      } else if (o.q) {                // flagged "lernen" in placement
-        e.p = { q: 1 };
-      }
-      if (Object.keys(e).length) cardsV2[id] = e;
-    });
-    s = { ...s, v: 2, cards: cardsV2 };
-  }
-  // v2 -> v3 (v1.6): stages 1–6 become steps 1–6 of the three visible stages; due dates stay as they are
-  if (s.v === 2) {
-    const cardsV3 = {};
-    Object.entries(s.cards || {}).forEach(([id, e]) => {
-      if (!e || typeof e !== 'object') return;
-      const ne = {};
-      SIDES.forEach(side => {
-        const o = e[side];
-        if (!o || typeof o !== 'object') return;
-        const n = { ...o };
-        if (n.s) n.s = V2_STAGE_TO_STEP[Math.max(1, Math.min(6, Math.round(n.s)))];
-        ne[side] = n;
-      });
-      if (Object.keys(ne).length) cardsV3[id] = ne;
-    });
-    s = { ...s, v: 3, cards: cardsV3, meta: { ...(s.meta || {}), migratedFrom: 2 } };
-  }
-  return s.v === 3 ? s : null;
+
+const isObject = value => value !== null && typeof value === 'object' && !Array.isArray(value);
+
+export function legacyV3State(value) {
+  return isObject(value) && value.v === 3 ? value : null;
 }
+
 export function normalizeState(s, kinds) {
   const d = defaultState(kinds);
-  const st = { ...d, ...s, meta: { ...d.meta, ...s.meta }, settings: { ...d.settings, ...s.settings } };
+  const st = {
+    ...d, ...s,
+    meta: { ...d.meta, ...s.meta },
+    settings: { ...d.settings, ...s.settings },
+    plan: { ...d.plan, ...(isObject(s.plan) ? s.plan : {}) }
+  };
   // packs (kinds) added in a later release are switched on automatically
   st.settings.kinds = Array.isArray(st.settings.kinds) ? [...st.settings.kinds] : [...kinds];
   const seen = st.meta.knownKinds || [];
-  kinds.forEach(k => { if (!seen.includes(k) && !st.settings.kinds.includes(k)) st.settings.kinds.push(k); });
-  st.meta.knownKinds = [...kinds];
+  const added = kinds.filter(k => !seen.includes(k));
+  added.forEach(k => { if (!st.settings.kinds.includes(k)) st.settings.kinds.push(k); });
+  st.meta.knownKinds = Array.isArray(seen) ? [...seen, ...added] : [...kinds];
   if (!Array.isArray(st.marks)) st.marks = [];
   if (!st.meta.days || typeof st.meta.days !== 'object') st.meta.days = {};
   return st;
+}
+
+function envelope(state, { revision, appVersion, now, legacySig }) {
+  const { v, ...data } = state;
+  return { format: FORMAT, schemaVersion: SCHEMA_VERSION, revision, savedAt: Number(now), appVersion, legacySig, state: data };
+}
+
+export function encodeProgress(state, options) {
+  return JSON.stringify(envelope(state, options));
+}
+
+function decodeEnvelope(stored, kinds) {
+  const info = {};
+  if (Number.isSafeInteger(stored.revision) && stored.revision >= 0) info.revision = stored.revision;
+  if (typeof stored.legacySig === 'string') info.legacySig = stored.legacySig;
+
+  let status = 'corrupt';
+  if (stored.format !== FORMAT || stored.schemaVersion !== SCHEMA_VERSION) {
+    status = 'unsupported';
+  } else if (info.revision !== undefined && Number.isSafeInteger(stored.savedAt) && typeof stored.appVersion === 'string'
+    && (stored.legacySig === undefined || info.legacySig !== undefined) && isObject(stored.state)) {
+    try {
+      return { status: 'ok', state: normalizeState({ ...stored.state, v: 3 }, kinds), ...info };
+    } catch {}
+  }
+  return { status, state: defaultState(kinds), ...info };
 }
 
 export function decodeProgress(raw, kinds) {
   if (raw === null) return { status: 'empty', state: defaultState(kinds) };
   try {
     const stored = JSON.parse(raw);
-    if (stored && typeof stored === 'object' && !Array.isArray(stored)) {
-      const migrated = migrate(stored);
-      if (!migrated) return { status: 'unsupported', state: defaultState(kinds) };
-      const result = { status: 'ok', state: normalizeState(migrated, kinds) };
-      if (stored.v < 3) result.legacyVersion = stored.v;
-      return result;
-    }
+    if (isObject(stored)) return decodeEnvelope(stored, kinds);
   } catch {}
   return { status: 'corrupt', state: defaultState(kinds) };
+}
+
+function decodeLegacyState(stored, kinds) {
+  if (!legacyV3State(stored)) return { status: 'unsupported', state: defaultState(kinds) };
+  return { status: 'ok', state: normalizeState(stored, kinds) };
+}
+
+export function decodeLegacyV3(raw, kinds) {
+  if (raw === null) return { status: 'empty', state: defaultState(kinds) };
+  try {
+    const stored = JSON.parse(raw);
+    if (isObject(stored)) return decodeLegacyState(stored, kinds);
+  } catch {}
+  return { status: 'corrupt', state: defaultState(kinds) };
+}
+
+export function legacySignature(raw) {
+  let hash = 0x811c9dc5;
+  for (let i = 0; i < raw.length; i++) hash = Math.imul(hash ^ raw.charCodeAt(i), 0x01000193);
+  return (hash >>> 0).toString(16).padStart(8, '0');
 }
 
 export function decodeBackup(text, kinds) {
   let backup;
   try { backup = JSON.parse(text); }
   catch { return { ok: false, reason: 'json' }; }
-  if (backup?.app !== 'calichino' || !backup.state?.cards) return { ok: false, reason: 'format' };
+  if (backup?.app !== 'calichino') return { ok: false, reason: 'format' };
+
   try {
-    const migrated = migrate(backup.state);
-    if (!migrated) return { ok: false, reason: 'version' };
-    return { ok: true, state: normalizeState(migrated, kinds) };
+    let decoded;
+    if (backup.backupVersion === undefined) {
+      if (!isObject(backup.state?.cards)) return { ok: false, reason: 'format' };
+      decoded = decodeLegacyState(backup.state, kinds);
+    } else {
+      if (backup.backupVersion !== 2) return { ok: false, reason: 'version' };
+      if (!isObject(backup.progress?.state?.cards)) return { ok: false, reason: 'format' };
+      decoded = decodeEnvelope(backup.progress, kinds);
+    }
+    if (decoded.status === 'ok') return { ok: true, state: decoded.state };
+    return { ok: false, reason: decoded.status === 'unsupported' ? 'version' : 'format' };
   } catch { return { ok: false, reason: 'format' }; }
 }
 
 export function encodeBackup(state, appVersion, now) {
-  return JSON.stringify({ app: 'calichino', version: appVersion, exported: new Date(now).toISOString(), state }, null, 1);
+  return JSON.stringify({
+    app: 'calichino', backupVersion: 2, appVersion, exportedAt: new Date(now).toISOString(),
+    progress: envelope(state, { revision: 0, appVersion, now })
+  }, null, 1);
 }

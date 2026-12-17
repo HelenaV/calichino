@@ -1,7 +1,7 @@
 /* Calichino – offline Spanish trainer. Plain JS, no dependencies. */
 import { APP_VERSION } from './version.mjs';
 import { loadCatalog } from './data/catalog.mjs';
-import { SIDES, decodeBackup, encodeBackup, migrate } from './storage/progress-codec.mjs';
+import { SIDES, decodeBackup, encodeBackup, legacyV3State } from './storage/progress-codec.mjs';
 import { backupBeforeImport, loadProgress, saveProgress } from './storage/progress.mjs';
 import { createLogStore, exportLogPayload as buildLogExport, localISO } from './storage/log-store.mjs';
 import { createReportStore } from './storage/report-store.mjs';
@@ -45,7 +45,7 @@ let cards = [];          // all cards (flattened from packs)
 let byId = {};
 let packsInfo = [];
 let themes = [];         // [{id, emoji, title, focus, count}] from index.json
-let { state } = loadProgress(Object.keys(DECKS));
+let { state } = loadProgress(Object.keys(DECKS), undefined, APP_VERSION);
 let session = null;
 
 function saveState() {
@@ -800,7 +800,7 @@ loadData().then(() => {
   .catch(e => { console.error(e); $('footer').textContent = 'Daten konnten nicht geladen werden.'; });
 
 // test hook
-window.__calichino = { get state() { return state; }, get cards() { return cards; }, get session() { return session; }, today, marksText, migrate, newUnits, newSessionUnits, activeReady, introduce, rate, reviewedToday, streak, themeOfDay, get themes() { return themes; }, startNewSession, startReviewSession,
+window.__calichino = { get state() { return state; }, get cards() { return cards; }, get session() { return session; }, today, marksText, migrate: legacyV3State, newUnits, newSessionUnits, activeReady, introduce, rate, reviewedToday, streak, themeOfDay, get themes() { return themes; }, startNewSession, startReviewSession,
   startKonjSession, beginSession, reviewQueue, konjDue, konjNew, stageOf, setStage, builderTiles, builderParts, builderMatches, builderSentence, builderSentences, builderJudge, builderAccepted, tokDist, foldKey, withTarget, builderLevel, NEAR_MIN_TILES, synJudge, synTiles, spellingVariants, INTERVAL, STEPS, dedupeQueue, goBack, goForward, isGenuineNear,
   upload: logUpload,
   report: { build: buildReport, queue: reportQueue, run: reportUploadRun, open: openReportSheet, url: reportUpload.url },

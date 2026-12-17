@@ -22,11 +22,11 @@ const fits = () => page.evaluate(() => {
   return { page: document.scrollingElement.scrollHeight <= H + 1, bottom: Math.max(...els.map(e => e.getBoundingClientRect().bottom)) <= H + 1, cardOverflow: card ? card.scrollHeight - card.clientHeight : 0 };
 });
 
-// ---- migration v2 (6 stages) -> v3 (steps) ----
+// ---- migrate legacy v3 progress into the v2 envelope ----
 await page.goto(URL_, { waitUntil: 'networkidle0' });
-const v2 = await page.evaluate(() => {
+const legacy = await page.evaluate(() => {
   const t = Math.floor((Date.now() - 3 * 3600e3 - new Date().getTimezoneOffset() * 60e3) / 86400e3);
-  const s = { v: 2, cards: {
+  const s = { v: 3, cards: {
     'w-el-exito': { p: { s: 6, d: t + 40, r: 9, l: 1, seen: t - 200 }, a: { s: 3, d: t + 2, r: 4 } },
     'c-chivo': { p: { x: 1, xd: t - 3 }, a: { s: 1, d: t, r: 1 } },
     'e-a-lo-mejor': { p: { s: 5, d: t + 10 }, a: { q: 1 } },
@@ -39,31 +39,29 @@ const v2 = await page.evaluate(() => {
 });
 await page.reload({ waitUntil: 'networkidle0' }); await ready();
 let st = await C(() => window.__calichino.state);
-ok(st.v === 3 && st.meta.migratedFrom === 2, 'v2 state migrated to v3');
-ok(st.cards['w-el-exito'].p.s === 6 && st.cards['w-el-exito'].p.d === v2.cards['w-el-exito'].p.d && st.cards['w-el-exito'].p.r === 9, 'old stage 6 -> step 6 (Sitzt), due date + reps kept');
-ok(st.cards['w-el-exito'].a.s === 3 && st.cards['w-el-exito'].a.d === v2.cards['w-el-exito'].a.d, 'old stage 3 -> step 3 (Festigen), due date kept');
+ok(st.v === 3 && await C(() => JSON.parse(localStorage.getItem('calichino.progress.v2')).schemaVersion === 2), 'legacy v3 state stored in a v2 envelope');
+ok(st.cards['w-el-exito'].p.s === 6 && st.cards['w-el-exito'].p.d === legacy.cards['w-el-exito'].p.d && st.cards['w-el-exito'].p.r === 9, 'step 6 (Sitzt), due date and reps kept');
+ok(st.cards['w-el-exito'].a.s === 3 && st.cards['w-el-exito'].a.d === legacy.cards['w-el-exito'].a.d, 'step 3 (Festigen) and due date kept');
 ok(st.cards['c-chivo'].p.x === 1 && st.cards['c-chivo'].a.s === 1, 'retired side stays retired, other side kept');
-ok(st.cards['e-a-lo-mejor'].a.q === 1 && st.cards['e-a-lo-mejor'].p.s === 5, 'placement flag + stage 5 -> step 5 kept');
+ok(st.cards['e-a-lo-mejor'].a.q === 1 && st.cards['e-a-lo-mejor'].p.s === 5, 'placement flag and step 5 kept');
 ok(st.meta.best === 4 && st.marks.length === 1 && st.settings.newPerDay === 20 && st.settings.slow === true, 'streak record, marks and settings kept');
-ok(await C(() => !!localStorage.getItem('calichino.state.v1.backup-v2')), 'untouched v2 copy kept in localStorage');
+const legacyCopies = await C(() => ['calichino.state.v1', 'calichino.state.v1.pre-v2'].map(key => localStorage.getItem(key)));
+ok(legacyCopies.every(raw => raw === JSON.stringify(legacy)), 'legacy progress and pre-v2 safety copy kept byte for byte');
 const stages = await C(() => [1, 2, 3, 4, 5, 6, 7].map(window.__calichino.stageOf).join(''));
 ok(stages === '1122333', 'steps 1–7 map to Neu/Neu/Festigen/Festigen/Sitzt/Sitzt/Sitzt: ' + stages);
 ok(await C(() => JSON.stringify(window.__calichino.INTERVAL) === JSON.stringify({ 1: 1, 2: 3, 3: 7, 4: 14, 5: 30, 6: 90, 7: 180 })), 'intervals 1d/3d · 1w/2w · 1m/3m/6m');
-// importing an old v2 / v1 backup goes through the same migration
-const imp = await C(() => { const m = window.__calichino.migrate; const a = m({ v: 2, cards: { x: { p: { s: 4, d: 5 } } } }); const b = m({ v: 1, cards: { y: { s: 6, d: 9 } } });
-  return a.v === 3 && a.cards.x.p.s === 4 && b.v === 3 && b.cards.y.p.s === 6 && b.cards.y.a.s === 6 && m({ v: 9 }) === null; });
-ok(imp, 'old-format backups (v1, v2) import via migrate; unknown versions rejected');
-// import through the UI with a v2 backup file
+// import through the UI with a legacy v3 backup file
 await page.click('#moreBtn');
 page.once('dialog', d => d.accept());
 const input = await page.$('#importFile');
 const fs = await import('fs');
-const tmp = '/tmp/calichino-v2-backup.json';
-fs.writeFileSync(tmp, JSON.stringify({ app: 'calichino', version: '1.5.0', state: { ...v2, cards: { 'w-la-libra': { p: { s: 4, d: 1 } } } } }));
+const tmp = '/tmp/calichino-legacy-v3-backup.json';
+fs.writeFileSync(tmp, JSON.stringify({ app: 'calichino', version: '1.12.33', exported: new Date().toISOString(),
+  state: { ...legacy, cards: { 'w-la-libra': { p: { s: 4, d: 1 } } } } }));
 await input.uploadFile(tmp);
 await page.waitForFunction(() => window.__calichino.state.cards['w-la-libra']);
 st = await C(() => window.__calichino.state);
-ok(st.v === 3 && st.cards['w-la-libra'].p.s === 4, 'v2 backup file imported through Mehr → Laden');
+ok(st.v === 3 && st.cards['w-la-libra'].p.s === 4, 'legacy v3 backup file imported through Mehr → Laden');
 await page.click('#more [data-back]');
 
 // ---- step logic ----
