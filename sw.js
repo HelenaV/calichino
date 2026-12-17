@@ -7,6 +7,8 @@ const SHELL = [
   './', './index.html', './styles.css', './js/main.mjs', './js/app.mjs', './js/version.mjs', './manifest.json',
   './js/data/catalog.mjs', './js/data/pack-codec.mjs',
   './js/storage/progress-codec.mjs', './js/storage/progress.mjs',
+  './js/storage/log-store.mjs', './js/storage/report-store.mjs',
+  './js/network/delivery-state.mjs', './js/network/log-upload.mjs', './js/network/report-upload.mjs',
   './js/learning/card-kinds.mjs', './js/learning/day.mjs', './js/learning/progress.mjs', './js/learning/planner.mjs',
   './js/session/round.mjs', './js/session/controller.mjs',
   './js/learning/exercises/text.mjs', './js/learning/exercises/mc.mjs', './js/learning/exercises/konj.mjs', './js/learning/exercises/builder.mjs',
