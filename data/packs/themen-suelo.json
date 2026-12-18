@@ -43,7 +43,25 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "an earthworm",
+     "anchor": "Where there are [[earthworms]], the soil is healthy.",
+     "alts": [
+      "I found a huge [[earthworm]] while digging.",
+      "[[Earthworms]] come out when it rains a lot."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "an earthworm",
+       "near": "a millipede",
+       "wrong": "a grub",
+       "wrong2": "a beetle"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -79,7 +97,24 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a worm bin / a worm farm",
+     "anchor": "I put the kitchen scraps in [[the worm bin]].",
+     "alts": [
+      "Keep [[the worm bin]] out of the sun."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a worm bin",
+       "near": "a regular compost bin",
+       "wrong": "a planter",
+       "wrong2": "a trash can"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -120,7 +155,25 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a fungus / a mushroom",
+     "anchor": "With all that rain, [[a fungus]] started growing on the leaf.",
+     "alts": [
+      "Soil [[fungi]] help the roots.",
+      "White [[mushrooms]] grew on the trunk."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a fungus",
+       "near": "a bacterium",
+       "wrong": "a virus",
+       "wrong2": "a worm"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -161,7 +214,26 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to decompose / to break down",
+     "note": "With appliances, it means “to break down,” as in la refri se descompuso, “the fridge broke down.”",
+     "anchor": "Organic matter [[breaks down]] faster in warm, damp conditions.",
+     "alts": [
+      "The leaves [[decompose]] in a few weeks.",
+      "Plastic doesn't [[decompose]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it decomposes",
+       "near": "it hardens",
+       "wrong": "it stays fresh",
+       "wrong2": "it dries out"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -202,7 +274,25 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to rot",
+     "anchor": "The banana [[rotted]] in the bag.",
+     "alts": [
+      "With that much water, the roots [[rot]].",
+      "That board's already [[rotten]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it rotted",
+       "near": "it dried out",
+       "wrong": "it ripened",
+       "wrong2": "it kept well"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -243,7 +333,25 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a root",
+     "anchor": "This plant has [[a root]] that goes way down.",
+     "alts": [
+      "The soil sticks to the [[roots]] as if they were dreadlocks.",
+      "Pull the weeds up by [[the roots]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a root",
+       "near": "a stem",
+       "wrong": "a leaf",
+       "wrong2": "a flower"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -280,7 +388,25 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "root hairs",
+     "origin": "Radical comes from the Latin radix, radicis, meaning “root.” The word “radical” originally meant “going to the root.”",
+     "anchor": "[[Root hairs]] absorb water and nutrients.",
+     "alts": [
+      "Lots of [[root hairs]] break off when you transplant a plant."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "root hairs",
+       "near": "lateral roots",
+       "wrong": "leaf veins",
+       "wrong2": "soil particles"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -316,7 +442,24 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "organic matter",
+     "anchor": "Soil with plenty of [[organic matter]] holds water better.",
+     "alts": [
+      "Earthworms feed on [[organic matter]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "organic matter",
+       "near": "mineral matter",
+       "wrong": "pure sand",
+       "wrong2": "bare rock"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -357,7 +500,26 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "fertilizer",
+     "note": "The verb abonar can also mean “to make a down payment.”",
+     "anchor": "I gave the tomato plant some [[fertilizer]], and it's already flowering.",
+     "alts": [
+      "Chicken manure makes good [[fertilizer]].",
+      "I prefer organic [[fertilizer]] to synthetic fertilizer."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "fertilizer",
+       "near": "pesticide",
+       "wrong": "potting soil",
+       "wrong2": "irrigation water"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -393,7 +555,25 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "green manure",
+     "note": "Plants grown specifically to improve the soil between or alongside harvests.",
+     "anchor": "We sow beans as [[green manure]] between harvests.",
+     "alts": [
+      "[[Green manure]] protects the soil and adds nitrogen."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "green manure",
+       "near": "mineral fertilizer",
+       "wrong": "a pesticide",
+       "wrong2": "plastic mulch"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -429,7 +609,24 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "cover crops",
+     "anchor": "[[Cover crops]] keep the rain from washing the soil away.",
+     "alts": [
+      "We planted [[cover crops]] between the rows of corn."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "cover crops",
+       "near": "single-crop plantings",
+       "wrong": "fallow fields",
+       "wrong2": "crop residues"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -465,7 +662,24 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "monoculture / growing a single crop",
+     "anchor": "Sugarcane [[monoculture]] wears out the soil.",
+     "alts": [
+      "A milpa has no [[monoculture]]. Corn, beans, and squash grow together."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "monoculture",
+       "near": "mixed cropping",
+       "wrong": "crop rotation",
+       "wrong2": "fallowing"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -502,7 +716,25 @@
    "themes": [
     "suelo"
    ],
-   "lit": "suelo (Nomen) = Boden · desnudo (Adjektiv) = nackt → „der nackte Boden“"
+   "lit": "suelo (Nomen) = Boden · desnudo (Adjektiv) = nackt → „der nackte Boden“",
+   "i18n": {
+    "en": {
+     "meaning": "bare soil",
+     "literal": "Suelo means “soil” or “ground,” and desnudo means “bare” or “naked.”",
+     "anchor": "[[Bare soil]] dries out and washes away in the rain.",
+     "alts": [
+      "Never leave the [[soil bare]]. Cover it with dry grass."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "bare soil",
+       "near": "soil under plastic",
+       "wrong": "mulched soil",
+       "wrong2": "soil under grass"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -544,7 +776,26 @@
    "themes": [
     "suelo"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "fertile soil",
+     "note": "Suelo sounds a lot like sueldo, which means “salary.”",
+     "anchor": "There's [[fertile soil]] along the coast thanks to the volcanic ash.",
+     "alts": [
+      "Compost makes the soil more [[fertile]].",
+      "Soil [[fertility]] depends on what lives in it."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "fertile soil",
+       "near": "poor soil",
+       "wrong": "sandy soil",
+       "wrong2": "rocky soil"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -580,7 +831,24 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a clod / a lump of soil",
+     "anchor": "Bacteria bind the soil into [[clumps]] that don't break apart in the rain.",
+     "alts": [
+      "Break up the big [[clods]] with the rake."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a clod",
+       "near": "a pebble",
+       "wrong": "a puddle",
+       "wrong2": "a crack"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -621,7 +889,25 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a layer",
+     "anchor": "Put a [[layer]] of humus on top of the soil.",
+     "alts": [
+      "The mulch forms a protective [[layer]].",
+      "He put on a rain [[cape]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a layer",
+       "near": "a furrow",
+       "wrong": "a mound",
+       "wrong2": "a hole"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -662,7 +948,25 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "compost",
+     "anchor": "I put [[compost]] in each hole before sowing.",
+     "alts": [
+      "The compost bin is full, and the [[compost]] is ready.",
+      "Eggshells can go in the [[compost]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "compost",
+       "near": "synthetic fertilizer",
+       "wrong": "sand",
+       "wrong2": "garden lime"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -698,7 +1002,24 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "crop residue / stubble",
+     "anchor": "Don't burn the [[crop residue]]. Leave it on the ground to cover the soil.",
+     "alts": [
+      "The corn [[stubble]] is left after the harvest."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "crop residue",
+       "near": "fresh seed",
+       "wrong": "ripe crops",
+       "wrong2": "weeds"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -739,7 +1060,25 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "poison",
+     "anchor": "We don't use [[poison]] here, even on the weeds.",
+     "alts": [
+      "They sprayed [[poison]], and the bees died.",
+      "That mushroom is [[poisonous]]. Don't touch it."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "poison",
+       "near": "fertilizer",
+       "wrong": "plant food",
+       "wrong2": "compost"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -775,7 +1114,24 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "rock dust / rock powder",
+     "anchor": "[[Rock dust]] puts minerals back into the soil.",
+     "alts": [
+      "Mix the [[rock dust]] into the compost."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "rock dust",
+       "near": "lime powder",
+       "wrong": "sawdust",
+       "wrong2": "wood ash"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -816,7 +1172,25 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to feed / to nourish",
+     "anchor": "You have to [[feed]] the dogs twice a day.",
+     "alts": [
+      "Plants [[feed]] microbes with sugars from their roots.",
+      "I barely earn enough to [[feed]] my family."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to feed",
+       "near": "to water",
+       "wrong": "to house",
+       "wrong2": "to tend"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -852,7 +1226,25 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to supply / to provide",
+     "note": "The past participle can be provisto or proveído.",
+     "anchor": "The fungi [[supply]] the plant with water and nutrients.",
+     "alts": [
+      "The municipality [[supplies]] water twice a week."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to supply",
+       "near": "to hold back",
+       "wrong": "to ration",
+       "wrong2": "to use up"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -893,7 +1285,25 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "soil / earth (the material)",
+     "anchor": "You have to loosen [[the soil]] before planting.",
+     "alts": [
+      "[[The soil]] is really dry. It hasn't rained.",
+      "She brought fresh [[soil]] for the flowerpots."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "soil",
+       "near": "clay",
+       "wrong": "sand",
+       "wrong2": "compost"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -934,7 +1344,25 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "mud / clay",
+     "anchor": "With all that rain, the whole entrance turned to [[mud]].",
+     "alts": [
+      "Once it dries well, [[clay]] can be used to make adobe bricks.",
+      "Clean [[the mud]] off the tires before you drive in."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "mud or clay",
+       "near": "sand or grit",
+       "wrong": "dust or ash",
+       "wrong2": "gravel or rubble"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -975,7 +1403,25 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "sand",
+     "anchor": "They mixed cement with [[sand]] for the repair.",
+     "alts": [
+      "[[River sand]] is finer.",
+      "He got [[sand]] in his shoes."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "sand",
+       "near": "clay",
+       "wrong": "cement",
+       "wrong2": "gravel"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1016,7 +1462,25 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a stone / a rock",
+     "anchor": "Move [[the stone]] off the path before someone trips on it.",
+     "alts": [
+      "[[The rock]] was under the soil. That's why nothing sprouted.",
+      "You could make a border with those [[stones]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a stone",
+       "near": "a branch",
+       "wrong": "a brick",
+       "wrong2": "a block of wood"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1057,7 +1521,25 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "dust",
+     "anchor": "In the dry season, [[dust]] covers the whole street.",
+     "alts": [
+      "[[Dust]] blows into the house when it's windy.",
+      "Brush off [[the dust]] before you sit down."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "dust",
+       "near": "mud",
+       "wrong": "leaf litter",
+       "wrong2": "sand"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1098,7 +1580,25 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "leaf litter / fallen leaves",
+     "anchor": "Rake up [[the fallen leaves]] and put them in the compost.",
+     "alts": [
+      "Covering the soil with [[leaves]] helps it hold moisture.",
+      "Lots of earthworms live under [[the leaf litter]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "fallen leaves",
+       "near": "straw",
+       "wrong": "weeds",
+       "wrong2": "grass clippings"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1139,7 +1639,25 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a furrow / a planting row",
+     "anchor": "Make [[a straight furrow]] to sow the corn in.",
+     "alts": [
+      "When it rains hard, water runs down [[the furrows]].",
+      "[[The furrow]] is too deep, so the seeds won't come up properly."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a furrow",
+       "near": "a raised row",
+       "wrong": "a planting hole",
+       "wrong2": "a sloping bank"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1180,7 +1698,25 @@
    },
    "themes": [
     "suelo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "moisture / humidity / dampness",
+     "anchor": "The soil needs more [[moisture]]. Time to water it.",
+     "alts": [
+      "[[Moisture]] stays in the soil longer when there are leaves on top.",
+      "With this much [[dampness]], mold grows on the walls."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "moisture",
+       "near": "dryness",
+       "wrong": "a puddle",
+       "wrong2": "waterlogging"
+      }
+     }
+    }
+   }
   }
  ]
 }

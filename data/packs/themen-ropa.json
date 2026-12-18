@@ -44,7 +44,26 @@
    "themes": [
     "ropa"
    ],
-   "lit": "tender (Verb) = ausbreiten, aufspannen · ropa (Nomen) = Kleidung, Wäsche → „die Wäsche ausbreiten“"
+   "lit": "tender (Verb) = ausbreiten, aufspannen · ropa (Nomen) = Kleidung, Wäsche → „die Wäsche ausbreiten“",
+   "i18n": {
+    "en": {
+     "meaning": "to hang out the laundry",
+     "literal": "Tender means “to spread out” or “stretch out,” and ropa means “clothes” or “laundry.” The idea is to spread the clothes out to dry.",
+     "anchor": "I'm going to [[hang out the laundry]] before it rains.",
+     "alts": [
+      "[[Hang the laundry]] in the shade so it doesn't fade.",
+      "The clothes on the [[clothesline]] are already dry."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to hang out the laundry",
+       "near": "to take down the laundry",
+       "wrong": "to wash the laundry",
+       "wrong2": "to iron the laundry"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -85,7 +104,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to fade / to bleed color",
+     "anchor": "The red shirt [[bled]] and stained everything.",
+     "alts": [
+      "With all that sun, the curtain [[faded]].",
+      "Wash clothes that [[bleed color]] separately."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it faded",
+       "near": "it shrank",
+       "wrong": "it frayed",
+       "wrong2": "it stretched"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -126,7 +163,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to fray",
+     "anchor": "The hem of the pants [[frayed]].",
+     "alts": [
+      "The old towel is already [[frayed]].",
+      "Trim the loose threads so it doesn't [[fray]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it frayed",
+       "near": "it faded",
+       "wrong": "it shrank",
+       "wrong2": "it was patched"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -167,7 +222,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "cotton",
+     "anchor": "[[Cotton]] shrinks if you wash it in hot water.",
+     "alts": [
+      "[[Cotton]] clothes are better in this heat.",
+      "The sheet is pure [[cotton]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "cotton",
+       "near": "wool",
+       "wrong": "linen",
+       "wrong2": "polyester"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -208,7 +281,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to shrink (in the wash)",
+     "anchor": "The T-shirt [[shrank]] in the washing machine.",
+     "alts": [
+      "Wash it in cold water so it doesn't [[shrink]].",
+      "He [[shrugged]] his shoulders."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it shrank",
+       "near": "it bled color",
+       "wrong": "it stretched",
+       "wrong2": "it stayed the same size"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -249,7 +340,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a cover / a case",
+     "anchor": "Change the [[pillowcase]].",
+     "alts": [
+      "I bought a [[case]] for my phone.",
+      "Wash the armchair [[covers]] separately."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a cover",
+       "near": "a lining",
+       "wrong": "a curtain",
+       "wrong2": "a cushion"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -290,7 +399,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a shirt",
+     "anchor": "Iron [[his shirt]] for the wedding.",
+     "alts": [
+      "A button fell off the [[shirt]].",
+      "I'm putting on my white [[shirt]] for church."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a button-up shirt",
+       "near": "a T-shirt",
+       "wrong": "a blazer",
+       "wrong2": "a nightshirt"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -331,7 +458,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to iron",
+     "anchor": "I don't like [[ironing]]. It takes me forever.",
+     "alts": [
+      "The blouse is all wrinkled. It needs [[ironing]].",
+      "Unplug [[the iron]] when you're done."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to iron",
+       "near": "to fold",
+       "wrong": "to hang up",
+       "wrong2": "to wash"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -373,7 +518,25 @@
    "themes": [
     "ropa",
     "roturas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a stain",
+     "anchor": "I've got a coffee [[stain]] on my blouse.",
+     "alts": [
+      "That [[stain]] won't come out even with bleach.",
+      "Soak the [[stained]] clothes in soapy water."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a stain",
+       "near": "a tear",
+       "wrong": "a hem",
+       "wrong2": "a hole"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -414,7 +577,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a washing machine",
+     "anchor": "Take the clothes out of [[the washing machine]].",
+     "alts": [
+      "[[The washing machine]] isn't spinning properly.",
+      "I take the comforters to [[the laundromat]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a washing machine",
+       "near": "a tumble dryer",
+       "wrong": "a wash tub",
+       "wrong2": "a laundry sink"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -455,7 +636,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a seam",
+     "anchor": "[[The seam]] on the pants split open.",
+     "alts": [
+      "Could you fix [[the seam]] on my skirt?",
+      "My neighbor [[sews]] and does alterations."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a seam",
+       "near": "a placket",
+       "wrong": "a pleat",
+       "wrong2": "a hem"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -496,7 +695,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a button",
+     "anchor": "[[A button]] came off my shirt.",
+     "alts": [
+      "Do up [[your buttons]]. It's cold.",
+      "The pants have [[a zipper]] instead of buttons."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a button",
+       "near": "a collar",
+       "wrong": "a hem",
+       "wrong2": "a zipper"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -538,7 +755,26 @@
    "themes": [
     "ropa"
    ],
-   "lit": "quedar (Verb) = bleiben, sitzen · flojo (Adjektiv) = schlaff, locker → „locker sitzen“"
+   "lit": "quedar (Verb) = bleiben, sitzen · flojo (Adjektiv) = schlaff, locker → „locker sitzen“",
+   "i18n": {
+    "en": {
+     "meaning": "to be too loose (clothing)",
+     "literal": "Quedar is about how something fits here, and flojo means “loose” or “slack.”",
+     "anchor": "These pants [[are too loose on me]].",
+     "alts": [
+      "The blouse [[is too tight on her]].",
+      "[[How does it fit]]? “It fits you perfectly.”"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it fits me too loosely",
+       "near": "it fits me just right",
+       "wrong": "it fits me too tightly",
+       "wrong2": "it comes down too far on me"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -579,7 +815,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a size (clothing)",
+     "anchor": "Do you have this shirt in [[size M]]?",
+     "alts": [
+      "That's not my [[size]]. It's too big for me.",
+      "I'm looking for [[size]] 38 shoes."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a size",
+       "near": "a width",
+       "wrong": "a color",
+       "wrong2": "a fabric weight"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -620,7 +874,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "pants",
+     "anchor": "Her [[pants]] shrank in the wash.",
+     "alts": [
+      "These [[pants]] are too loose around your waist.",
+      "Hang the [[pants]] inside out so they'll dry better."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "pants",
+       "near": "shorts",
+       "wrong": "overalls",
+       "wrong2": "leggings"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -661,7 +933,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a skirt",
+     "anchor": "[[The skirt]] fits you well. It's just the right length.",
+     "alts": [
+      "Iron [[the skirt]] before you leave.",
+      "Her [[skirt]] caught on the metal gate."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a skirt",
+       "near": "a dress",
+       "wrong": "a shawl",
+       "wrong2": "a sweater"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -702,7 +992,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a dress",
+     "anchor": "She wore [[the dress]] she'd worn to her cousin's wedding.",
+     "alts": [
+      "[[The dress]] bled color in the washing machine.",
+      "That [[dress]] is a little snug on you. Try the other one."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a dress",
+       "near": "a costume",
+       "wrong": "a shirt",
+       "wrong2": "a nightgown"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -743,7 +1051,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "shoes",
+     "anchor": "Wipe [[your shoes]] before you come in. They're covered in mud.",
+     "alts": [
+      "These [[shoes]] are pinching your feet. Try a different size.",
+      "Her [[shoes]] got soaked in the downpour."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "shoes",
+       "near": "socks",
+       "wrong": "insoles",
+       "wrong2": "shoelaces"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -784,7 +1110,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "socks",
+     "anchor": "She lost one of her [[socks]] in the wash.",
+     "alts": [
+      "These [[socks]] shrank. They don't fit anymore.",
+      "Put on your [[socks]] before your shoes."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "socks",
+       "near": "sandals",
+       "wrong": "tights",
+       "wrong2": "slippers"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -825,7 +1169,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a blouse",
+     "anchor": "The white [[blouse]] picked up dye from the colored one.",
+     "alts": [
+      "Give [[the blouse]] a quick iron. It's wrinkled.",
+      "This [[blouse]] goes well with your skirt."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a blouse",
+       "near": "a jacket",
+       "wrong": "a vest",
+       "wrong2": "a sweatshirt"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -866,7 +1228,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a sleeve",
+     "anchor": "Roll up [[your sleeve]] before it gets wet.",
+     "alts": [
+      "[[The sleeve]] on this shirt was too short for her.",
+      "Her [[sleeve]] tore at the seam."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a sleeve",
+       "near": "a collar",
+       "wrong": "a waistband",
+       "wrong2": "a hem"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -907,7 +1287,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a pocket (on clothing)",
+     "anchor": "Her [[pocket]] tore, and her keys fell out.",
+     "alts": [
+      "Put the handkerchief in your front [[pocket]].",
+      "Those pants don't have a back [[pocket]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a pocket",
+       "near": "a belt loop",
+       "wrong": "a seam",
+       "wrong2": "a lining"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -951,7 +1349,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a zipper",
+     "anchor": "Her [[zipper]] got stuck, and she can't do up her pants.",
+     "alts": [
+      "[[The zipper]] on the jacket is broken.",
+      "Pull [[the zipper]] all the way up, or it'll come undone."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a zipper",
+       "near": "a button",
+       "wrong": "a hook",
+       "wrong2": "a hook-and-loop fastener"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -992,7 +1408,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a belt",
+     "anchor": "Tighten [[your belt]] so your pants don't slide down.",
+     "alts": [
+      "[[The leather belt]] will last you longer than the cloth one.",
+      "Her [[belt]] broke at the buckle."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a belt",
+       "near": "a shoulder strap",
+       "wrong": "a pair of suspenders",
+       "wrong2": "a drawstring"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1033,7 +1467,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a clothes hanger",
+     "anchor": "Put your shirt on [[a hanger]] instead of leaving it lying around.",
+     "alts": [
+      "There aren't enough [[hangers]] in the closet, so the clothes get wrinkled.",
+      "[[The hanger]] broke. It was made of cheap plastic."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a clothes hanger",
+       "near": "a wall hook",
+       "wrong": "a coat rack",
+       "wrong2": "a drying rack"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1074,7 +1526,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a cap (with a brim)",
+     "anchor": "Put on [[your cap]]. The sun's really strong.",
+     "alts": [
+      "Her [[cap]] blew off in the wind.",
+      "This [[cap]] is too big for her."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a cap",
+       "near": "a beanie",
+       "wrong": "a headband",
+       "wrong2": "a pair of sunglasses"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1115,7 +1585,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "laundry detergent",
+     "anchor": "Don't use so much [[detergent]] or it won't rinse out properly.",
+     "alts": [
+      "We're out of [[laundry detergent]]. We need to get some from the corner store.",
+      "This [[detergent]] makes the colors bleed less than the other one."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "laundry detergent",
+       "near": "fabric softener",
+       "wrong": "laundry bleach",
+       "wrong2": "dish soap"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1156,7 +1644,25 @@
    },
    "themes": [
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to wash (clothes, hands, etc.)",
+     "anchor": "[[Wash]] colored clothes separately so they don't bleed.",
+     "alts": [
+      "You have to [[wash]] that shirt by hand. It can't go in the machine.",
+      "I've already [[washed]] the rags. They're on the line."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "wash them",
+       "near": "iron them",
+       "wrong": "hang them up",
+       "wrong2": "fold them"
+      }
+     }
+    }
+   }
   }
  ]
 }

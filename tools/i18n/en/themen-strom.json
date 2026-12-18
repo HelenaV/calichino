@@ -1,0 +1,483 @@
+{
+  "t-el-apagon": {
+    "meaning": "a blackout (widespread power outage)",
+    "anchor": "Everything in the freezer thawed during [[the blackout]].",
+    "alts": [
+      "There was [[a blackout]] across the whole country.",
+      "We used candles during [[the blackout]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a blackout",
+        "near": "a scheduled shutoff",
+        "wrong": "a voltage drop",
+        "wrong2": "a short circuit"
+      }
+    }
+  },
+  "t-el-corte-de-luz": {
+    "meaning": "a power shutoff (often scheduled)",
+    "literal": "Corte means “cut” or “interruption,” and luz means “light” or “electricity” here.",
+    "anchor": "They announced that [[the power shutoff]] is tomorrow from eight to noon.",
+    "alts": [
+      "Is it an electrical fault or [[a scheduled shutoff]]?",
+      "They announced [[the water shutoff]] on the radio."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a power shutoff",
+        "near": "a water shutoff",
+        "wrong": "a gas shutoff",
+        "wrong2": "an internet outage"
+      }
+    }
+  },
+  "t-una-falla-electrica": {
+    "meaning": "an electrical fault",
+    "note": "El fallo can also mean “a court ruling.”",
+    "literal": "Falla means “fault” or “failure,” and eléctrica means “electrical.”",
+    "anchor": "There's no power in the neighborhood because of [[an electrical fault]].",
+    "alts": [
+      "The power company reports [[faults]] in the area."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "an electrical fault",
+        "near": "a total power outage",
+        "wrong": "a scheduled shutoff",
+        "wrong2": "a water main break"
+      }
+    }
+  },
+  "t-la-corriente": {
+    "meaning": "electric current / power",
+    "anchor": "Turn off [[the power]] before you change the light bulb.",
+    "alts": [
+      "That wire [[is live]]. Don't touch it.",
+      "I got [[an electric shock]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "electric current",
+        "near": "electrical resistance",
+        "wrong": "electrical voltage",
+        "wrong2": "electrical power output"
+      }
+    }
+  },
+  "t-la-caja-de-breakers": {
+    "meaning": "a breaker panel / breaker box",
+    "note": "El breaker comes from English. Locally it sounds roughly like “BREH-kar.”",
+    "literal": "Caja means “box,” and breaker is borrowed from English. Literally, it's the box that holds the circuit breakers.",
+    "anchor": "The power's only out in the kitchen. Check [[the breaker panel]].",
+    "alts": [
+      "[[The breaker tripped]] when I turned on the iron.",
+      "You need to reset [[the breaker]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a breaker panel",
+        "near": "a power meter",
+        "wrong": "a junction box",
+        "wrong2": "a transformer"
+      }
+    }
+  },
+  "t-el-voltaje": {
+    "meaning": "voltage",
+    "anchor": "[[The voltage]] on this power bank drops gradually.",
+    "alts": [
+      "[[Voltage]] fluctuations can damage appliances."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "voltage",
+        "near": "amperage",
+        "wrong": "wattage",
+        "wrong2": "frequency"
+      }
+    }
+  },
+  "t-de-golpe": {
+    "meaning": "all of a sudden / all at once",
+    "literal": "De is a preposition, and golpe means “a blow.” The image is of something happening in one stroke.",
+    "sibTag": "widely used",
+    "anchor": "The battery won't cut out [[all of a sudden]]. It'll warn you first.",
+    "alts": [
+      "He let go of the rope [[all of a sudden]].",
+      "Don't drink it all [[in one go]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "all of a sudden",
+        "near": "little by little",
+        "wrong": "ahead of time",
+        "wrong2": "after a warning"
+      }
+    }
+  },
+  "t-ahorrar-energia": {
+    "meaning": "to save energy",
+    "anchor": "Turn off the light to [[save energy]].",
+    "alts": [
+      "The battery lasts longer in [[power-saving mode]].",
+      "I unplug the charger to [[save]] a little power."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to save energy",
+        "near": "to waste energy",
+        "wrong": "to use more energy",
+        "wrong2": "to keep everything running"
+      }
+    }
+  },
+  "t-prender-apagar": {
+    "meaning": "to turn on / to turn off",
+    "literal": "Prender can mean “to light” or “to switch on.” Apagar means “to put out” or “to switch off.”",
+    "anchor": "Please [[turn on the light]]. I can't see a thing.",
+    "alts": [
+      "Can you [[turn off]] the fan?",
+      "My phone [[won't turn on]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "turn on the light",
+        "near": "turn off the light",
+        "wrong": "leave the light on",
+        "wrong2": "change the light bulb"
+      }
+    }
+  },
+  "t-por-accidente": {
+    "meaning": "by accident",
+    "note": "You can also say por accidente.",
+    "literal": "Sin means “without,” and querer means “to want” or “to mean to.” Literally, “without meaning to.”",
+    "anchor": "He pressed the button [[by accident]].",
+    "alts": [
+      "Sorry, I deleted it [[by accident]].",
+      "I dropped the glass [[by accident]]. Sorry."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "by accident",
+        "near": "on purpose",
+        "wrong": "in a hurry",
+        "wrong2": "out of habit"
+      }
+    }
+  },
+  "t-la-captura-de-pantalla": {
+    "meaning": "a screenshot",
+    "literal": "Captura means “capture,” and pantalla means “screen.” Literally, “a capture of the screen.”",
+    "anchor": "You can see this exact screen in [[the screenshot]] I just sent you.",
+    "alts": [
+      "Take [[a screenshot]] of the receipt.",
+      "I'll send you [[a screenshot]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a screenshot",
+        "near": "a screen recording",
+        "wrong": "a link",
+        "wrong2": "a photo attachment"
+      }
+    }
+  },
+  "t-deslizar": {
+    "meaning": "to swipe / to slide",
+    "anchor": "[[Swipe]] left to see more photos.",
+    "alts": [
+      "Tap the three lines and [[scroll]] down.",
+      "The lid [[slides]] to one side."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "swipe",
+        "near": "tap",
+        "wrong": "pinch",
+        "wrong2": "press and hold"
+      }
+    }
+  },
+  "t-no-hay-senal": {
+    "meaning": "there's no signal",
+    "anchor": "[[There's no signal]] here. Go out to the street.",
+    "alts": [
+      "I can't get [[a signal]] in the yard.",
+      "My call dropped when [[the signal went out]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "there's no signal",
+        "near": "there's a weak signal",
+        "wrong": "the network is overloaded",
+        "wrong2": "the data plan has run out"
+      }
+    }
+  },
+  "t-recargar-saldo": {
+    "meaning": "to top up your prepaid phone credit",
+    "literal": "Recargar means “to recharge” or “to top up,” and saldo means “balance” or “credit.”",
+    "anchor": "I've got to [[top up my phone credit]] at the store.",
+    "alts": [
+      "I ran out of [[credit]] halfway through the call.",
+      "Could I get [[a five-dollar top-up]]?"
+    ],
+    "build": [
+      "[[I have to top up my phone credit at the corner store]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "top up your credit",
+        "near": "check your balance",
+        "wrong": "transfer your credit",
+        "wrong2": "cancel your number"
+      }
+    }
+  },
+  "t-el-cargador": {
+    "meaning": "a charger",
+    "anchor": "Can I borrow [[the charger]]? My battery's almost dead.",
+    "alts": [
+      "I [[charge]] my phone at night.",
+      "The outlet doesn't work. Use [[an extension cord]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a charger",
+        "near": "a charging cable",
+        "wrong": "a plug adapter",
+        "wrong2": "an extension cord"
+      }
+    }
+  },
+  "t-el-enchufe": {
+    "meaning": "a plug",
+    "anchor": "Pull out [[the plug]] before cleaning the appliance.",
+    "alts": [
+      "[[The plug]] is loose and slips out by itself.",
+      "Don't pull on the cord. Grab [[the plug]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a plug",
+        "near": "an outlet",
+        "wrong": "a switch",
+        "wrong2": "a fuse"
+      }
+    }
+  },
+  "t-el-tomacorriente": {
+    "meaning": "an electrical outlet",
+    "anchor": "[[The outlet]] has no power. Try the other one.",
+    "alts": [
+      "Don't overload [[the outlet]] with so many extension cords.",
+      "[[The outlet]] in the kitchen is behind the stove."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "an electrical outlet",
+        "near": "a power strip",
+        "wrong": "a switch box",
+        "wrong2": "a cable jack"
+      }
+    }
+  },
+  "t-el-interruptor": {
+    "meaning": "a switch / a light switch",
+    "anchor": "[[The switch]] in the living room isn't turning on the light.",
+    "alts": [
+      "Replace [[the switch]]. It's loose.",
+      "[[The switch]] is next to the door, not behind it."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a switch",
+        "near": "a plug",
+        "wrong": "a dimmer",
+        "wrong2": "a push button"
+      }
+    }
+  },
+  "t-la-extension": {
+    "meaning": "an extension cord",
+    "anchor": "Get [[the extension cord]]. This cord won't reach.",
+    "alts": [
+      "Don't leave [[the extension cord]] out in the yard if it's going to rain.",
+      "[[The extension cord]] has exposed wiring. It's dangerous to use."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "an extension cord",
+        "near": "a charging cable",
+        "wrong": "a power adapter",
+        "wrong2": "a replacement plug"
+      }
+    }
+  },
+  "t-el-aparato": {
+    "meaning": "an electrical device / an appliance",
+    "anchor": "Unplug [[the appliance]] if the power keeps going out.",
+    "alts": [
+      "[[The appliance]] is making a strange noise. Don't use it.",
+      "Which [[appliance]] is using that much electricity?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "an appliance",
+        "near": "a power cord",
+        "wrong": "a plug adapter",
+        "wrong2": "a circuit breaker"
+      }
+    }
+  },
+  "t-la-pila-bateria": {
+    "meaning": "a battery / a battery cell",
+    "literal": "Pila can mean “a stack” as well as “a battery,” as in the stacked cells of Volta's battery.",
+    "anchor": "The flashlight [[battery]] ran out.",
+    "alts": [
+      "Buy [[a battery]] in the right size.",
+      "[[The battery]] is dead. That's why it won't turn on."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a battery",
+        "near": "a battery holder",
+        "wrong": "a charging dock",
+        "wrong2": "a power cord"
+      }
+    }
+  },
+  "t-esta-descargado": {
+    "meaning": "it's out of charge / the battery is dead",
+    "literal": "Descargado is the past participle of descargar, “to discharge.” Literally, “it's discharged.”",
+    "anchor": "My phone [[is dead]]. I can't make a call.",
+    "alts": [
+      "If [[the battery is dead]], leave it on the charger for a while.",
+      "The flashlight's [[batteries are dead]]. It needs new ones."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it's out of charge",
+        "near": "it's fully charged",
+        "wrong": "it's switched off",
+        "wrong2": "it's broken"
+      }
+    }
+  },
+  "t-conectar": {
+    "meaning": "to plug in / to connect",
+    "anchor": "[[Plug]] the charger into the wall first, then connect it to the phone.",
+    "alts": [
+      "Don't [[plug]] so many things into the same extension cord.",
+      "I've already [[connected]] the printer, but it doesn't work."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "plug it in",
+        "near": "unplug it",
+        "wrong": "switch it on",
+        "wrong2": "switch it off"
+      }
+    }
+  },
+  "t-desconectar": {
+    "meaning": "to unplug / to disconnect",
+    "anchor": "[[Unplug]] everything before you start the repair.",
+    "alts": [
+      "The internet [[went down]] during the blackout.",
+      "[[Unplug]] the extension cord when you're done using it."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "unplug it",
+        "near": "plug it in",
+        "wrong": "switch it on",
+        "wrong2": "leave it plugged in"
+      }
+    }
+  },
+  "t-el-medidor": {
+    "meaning": "a meter / a power meter",
+    "anchor": "Someone came to read [[the power meter]].",
+    "alts": [
+      "[[The meter]] is out back, next to the gate.",
+      "If [[the meter]] is spinning fast, something is using a lot of electricity."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a power meter",
+        "near": "a circuit breaker",
+        "wrong": "a transformer",
+        "wrong2": "a utility pole"
+      }
+    }
+  },
+  "t-la-factura-de-luz": {
+    "meaning": "an electricity bill",
+    "literal": "Factura means “bill,” and luz means “light” or “electricity” here. Literally, “the light bill.”",
+    "anchor": "[[The electricity bill]] was higher this month because of the air conditioner.",
+    "alts": [
+      "We need to pay [[the electricity bill]] before they cut us off.",
+      "Check [[the electricity bill]]. Sometimes there's a mistake."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "the electricity bill",
+        "near": "the water bill",
+        "wrong": "the gas bill",
+        "wrong2": "the phone bill"
+      }
+    }
+  },
+  "t-le-dio-un-toque": {
+    "meaning": "they got an electric shock",
+    "literal": "Le dio, from dar, means “it gave him or her,” and toque means “touch,” from tocar. Here the “touch” is a jolt of electricity.",
+    "anchor": "He [[got an electric shock]] when he touched the wet plug.",
+    "alts": [
+      "Careful. She [[got a shock]] from that damaged extension cord.",
+      "If you [[get an electric shock]], let go right away and don't touch it again."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "they got an electric shock",
+        "near": "they got a jolt from the impact",
+        "wrong": "they got burned",
+        "wrong2": "they got cut"
+      }
+    }
+  },
+  "t-el-ventilador": {
+    "meaning": "a fan",
+    "anchor": "Switch on [[the fan]]. It's really hot.",
+    "alts": [
+      "[[The fan]] is making a noise. It might need some oil.",
+      "Switch off [[the fan]] when you leave to save power."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a fan",
+        "near": "an air conditioner",
+        "wrong": "a space heater",
+        "wrong2": "an air purifier"
+      }
+    }
+  },
+  "t-reiniciar": {
+    "meaning": "to restart / to reboot",
+    "anchor": "[[Restart]] the router if there's no signal.",
+    "alts": [
+      "The phone froze. We need to [[restart it]].",
+      "I've already [[restarted]] it twice and it's still doing the same thing."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "restart it",
+        "near": "shut it down",
+        "wrong": "unplug it",
+        "wrong2": "leave it running"
+      }
+    }
+  }
+}

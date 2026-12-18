@@ -1,0 +1,441 @@
+{
+  "t-la-grieta": {
+    "meaning": "a crack (in a wall, floor, or masonry)",
+    "anchor": "[[A crack]] appeared in the wall after the earthquake.",
+    "alts": [
+      "That [[crack]] in the patio is getting wider.",
+      "Fill [[the crack]] with mortar before water gets in."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a crack",
+        "near": "a stain",
+        "wrong": "a patch of mold",
+        "wrong2": "a coat of paint"
+      }
+    }
+  },
+  "t-la-raja": {
+    "meaning": "a split / a crack (in wood, plastic, or fruit)",
+    "anchor": "The board has [[a split]] running the length of it.",
+    "alts": [
+      "The bucket developed [[a crack]], and the water's leaking out.",
+      "Don't use that glass. It has [[a crack]] and could break."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a split",
+        "near": "a shallow scratch",
+        "wrong": "a deep dent",
+        "wrong2": "a round hole"
+      }
+    }
+  },
+  "t-la-rendija": {
+    "meaning": "a narrow gap / a slit",
+    "anchor": "There's a draft coming through [[the gap]] by the door.",
+    "alts": [
+      "He dropped a coin into [[the gap]] in the floor.",
+      "Close it properly. You can see light through [[that gap]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a narrow gap",
+        "near": "a wide opening",
+        "wrong": "a door frame",
+        "wrong2": "a keyhole"
+      }
+    }
+  },
+  "t-el-agujero": {
+    "meaning": "a hole (often small or made deliberately)",
+    "anchor": "Drill [[a hole]] for the screw.",
+    "alts": [
+      "A moth made [[holes]] in the shirt.",
+      "Plug [[that hole]] or mosquitoes will get in."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a hole",
+        "near": "a groove",
+        "wrong": "a notch",
+        "wrong2": "a dent"
+      }
+    }
+  },
+  "t-el-tajo": {
+    "meaning": "a cut / a gash / a notch",
+    "anchor": "The table has [[a gash]] from all that cutting on it.",
+    "alts": [
+      "I [[cut]] my finger with the knife.",
+      "A machete made that [[notch]] in the stick."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a gash",
+        "near": "a stain",
+        "wrong": "a dent",
+        "wrong2": "a scuff"
+      }
+    }
+  },
+  "t-el-manchon": {
+    "meaning": "a big blotch / a large, irregular stain",
+    "anchor": "It left [[a big damp stain]] on the ceiling.",
+    "alts": [
+      "That [[big oil stain]] won't come out.",
+      "We painted over it, but [[the blotch]] still shows through."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a big blotch",
+        "near": "a tiny spot",
+        "wrong": "a chipped patch",
+        "wrong2": "a thin scratch"
+      }
+    }
+  },
+  "t-mancharse": {
+    "meaning": "to get stained",
+    "anchor": "The pants [[got stained]] with curry.",
+    "alts": [
+      "Careful with the juice. It'll [[stain]] everything.",
+      "The wall [[will get marked up]] if you lean the bike there."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it got stained",
+        "near": "it tore",
+        "wrong": "it bled color",
+        "wrong2": "it stayed clean"
+      }
+    }
+  },
+  "t-el-desgarron": {
+    "meaning": "a rip / a big tear (in fabric or similar material)",
+    "anchor": "She got [[a tear]] in the knee of her pants.",
+    "alts": [
+      "With [[a rip]] like that, the bag's no good anymore.",
+      "I sewed up [[the tear]], but you can still see it."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a rip in the fabric",
+        "near": "a finished hem",
+        "wrong": "a loose thread",
+        "wrong2": "a stain on the fabric"
+      }
+    }
+  },
+  "t-descascararse": {
+    "meaning": "to peel / to flake off (paint or plaster)",
+    "anchor": "The paint on the metal gate [[is peeling]].",
+    "alts": [
+      "The damp made the plaster on the ceiling [[flake off]].",
+      "Sand the spots where it [[peels]] before painting again."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it's peeling",
+        "near": "it's cracking",
+        "wrong": "it's rusting",
+        "wrong2": "it's fading"
+      }
+    }
+  },
+  "t-tapar": {
+    "meaning": "to plug / to cover / to block",
+    "note": "Taparse can mean “to cover yourself up,” as with a blanket in bed.",
+    "anchor": "[[Plug the hole]] with a rag until you get some mortar.",
+    "alts": [
+      "You need to [[block up]] those gaps properly. A lot of dust is coming in.",
+      "This paint won't [[cover]] the stain."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "plug the hole",
+        "near": "leave the hole open",
+        "wrong": "widen the hole",
+        "wrong2": "paint around the hole"
+      }
+    }
+  },
+  "t-hacerse-un-hueco": {
+    "meaning": "to get a hole",
+    "literal": "Hacerse here is about something forming, and hueco means “hole” or “gap.” The phrase describes a hole developing in something.",
+    "anchor": "The sock [[got a hole]] in the heel.",
+    "alts": [
+      "The mango left [[a hole]] in the sheet-metal roof.",
+      "If they keep rubbing there, the pants [[will get a hole]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it got a hole",
+        "near": "it stayed intact",
+        "wrong": "it got patched",
+        "wrong2": "it wore thinner"
+      }
+    }
+  },
+  "t-de-cabo-a-rabo": {
+    "meaning": "from end to end / all the way through",
+    "note": "Literally, “from tip to tail.”",
+    "literal": "Cabo means “end,” and rabo means “tail.”",
+    "anchor": "The pants are torn [[from end to end]].",
+    "alts": [
+      "I read the contract [[from start to finish]] before I signed.",
+      "The crack runs [[all the way across]] the wall."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "from end to end",
+        "near": "just at the waistband",
+        "wrong": "just at the hem",
+        "wrong2": "along one side only"
+      }
+    }
+  },
+  "t-ni-un-rasguno": {
+    "meaning": "not even a scratch",
+    "literal": "Ni means “not even,” and rasguño means “scratch,” from rasguñar.",
+    "anchor": "The glass fell and didn't get [[so much as a scratch]].",
+    "alts": [
+      "The car brushed the wall, but there's [[not a scratch]] on it.",
+      "She came out of it without [[so much as a scratch]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "not even a scratch",
+        "near": "a deep crack",
+        "wrong": "several scratches",
+        "wrong2": "a big split"
+      }
+    }
+  },
+  "t-esta-hecho-una-lastima": {
+    "meaning": "it's in awful shape / it looks a mess",
+    "literal": "Hecho means “made,” from hacer, and lástima means “pity.” The expression describes something that's become a sorry sight.",
+    "anchor": "Those pants [[are in awful shape]]. They're beyond mending.",
+    "alts": [
+      "After the downpour, the patio [[was a mess]].",
+      "The chair [[is in terrible shape]] from so much use."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it's in awful shape",
+        "near": "it looks like new",
+        "wrong": "it's barely been worn",
+        "wrong2": "it's just been mended"
+      }
+    }
+  },
+  "t-remendar": {
+    "meaning": "to mend / to patch up",
+    "anchor": "Could you [[mend this]], please? My pocket tore.",
+    "alts": [
+      "This sock's beyond [[mending]].",
+      "My grandmother [[mended]] all the clothes. Nothing got thrown out."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "mend this",
+        "near": "throw this out",
+        "wrong": "wash this",
+        "wrong2": "iron this"
+      }
+    }
+  },
+  "t-cuartearse": {
+    "meaning": "to develop cracks (often a network)",
+    "anchor": "The wall [[developed cracks]] after the earthquake.",
+    "alts": [
+      "The patio [[is cracking]] in this heat.",
+      "If the concrete [[cracks]], water gets in and damages it further."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it developed cracks",
+        "near": "it started flaking",
+        "wrong": "it stayed intact",
+        "wrong2": "it got damp"
+      }
+    }
+  },
+  "t-astillarse": {
+    "meaning": "to splinter / to get a splinter",
+    "anchor": "The board [[splintered]] when someone nailed it too close to the edge.",
+    "alts": [
+      "I [[got a splinter]] in my finger from this stick.",
+      "The glass didn't break. The rim just [[chipped]] a little."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it splintered",
+        "near": "it snapped cleanly",
+        "wrong": "it stayed intact",
+        "wrong2": "it got dented"
+      }
+    }
+  },
+  "t-el-parche": {
+    "meaning": "a patch (for a repair or a dressing)",
+    "anchor": "I put [[the patch]] on the inside of the pants. You can barely see it.",
+    "alts": [
+      "[[The patch]] on the tire didn't hold, and it went flat again.",
+      "That [[patch]] on the wall is left over from when someone filled the crack."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a patch",
+        "near": "a stitch",
+        "wrong": "a strip of binding",
+        "wrong2": "a replacement panel"
+      }
+    }
+  },
+  "t-parchar": {
+    "meaning": "to patch (a tire, inner tube, or sometimes fabric)",
+    "anchor": "[[Get the tire patched]] at the shop so you don't get another flat.",
+    "alts": [
+      "Could you [[patch]] this bike tube for me?",
+      "It can't be [[patched]] anymore. It needs a new tire."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "patch the tire",
+        "near": "replace the tire",
+        "wrong": "inflate the tire",
+        "wrong2": "rotate the tire"
+      }
+    }
+  },
+  "t-la-masilla": {
+    "meaning": "filler / putty",
+    "anchor": "Fill the crack with [[putty]], then paint over it.",
+    "alts": [
+      "[[The filler]] dries quickly, so work a bit at a time.",
+      "If you don't smooth out [[the filler]], the repair will show."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "filler or putty",
+        "near": "paint or primer",
+        "wrong": "cement or mortar",
+        "wrong2": "plaster or stucco"
+      }
+    }
+  },
+  "t-sellar": {
+    "meaning": "to seal / to seal off",
+    "anchor": "[[Seal the gap]] with silicone to keep water out.",
+    "alts": [
+      "You need to [[seal]] all the way around the washbasin.",
+      "If you don't [[seal it]], the mold will come back."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "seal the gap",
+        "near": "leave the gap open",
+        "wrong": "widen the gap",
+        "wrong2": "paint over the gap"
+      }
+    }
+  },
+  "t-abollar": {
+    "meaning": "to dent",
+    "anchor": "The fender [[got dented]] in the crash.",
+    "alts": [
+      "Don't sit on the box. You'll [[dent]] the can.",
+      "The bucket [[is dented]], but it still works."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it got dented",
+        "near": "it got scratched",
+        "wrong": "it broke",
+        "wrong2": "it stayed intact"
+      }
+    }
+  },
+  "t-el-rayon": {
+    "meaning": "a scratch (on paint, plastic, or glass)",
+    "anchor": "The car got [[a scratch]] in the parking lot.",
+    "alts": [
+      "Even sandpaper won't take that [[scratch]] out of the table.",
+      "Don't drag the chair, or you'll [[scratch]] the floor."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a scratch",
+        "near": "a crack",
+        "wrong": "a chip",
+        "wrong2": "a dent"
+      }
+    }
+  },
+  "t-rayarse": {
+    "meaning": "to get scratched",
+    "anchor": "The screen [[got scratched]] from being in my bag with my keys.",
+    "alts": [
+      "The wood floor [[gets scratched]] if you walk in with little stones in your shoes.",
+      "The ring [[is scratched]], but it didn't break."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it got scratched",
+        "near": "it got dented",
+        "wrong": "it cracked",
+        "wrong2": "it stayed intact"
+      }
+    }
+  },
+  "t-hacerse-trizas": {
+    "meaning": "to shatter / to break into pieces",
+    "literal": "Hacerse means “to become,” and trizas means “shreds” or “bits.” Literally, “to become bits.”",
+    "anchor": "The glass [[shattered]] when it hit the floor.",
+    "alts": [
+      "The flowerpot [[broke into pieces]]. All that was left was a shard.",
+      "If you drop it, [[it'll shatter]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it shattered",
+        "near": "it chipped",
+        "wrong": "it stayed intact",
+        "wrong2": "it got dented"
+      }
+    }
+  },
+  "t-el-desconchon": {
+    "meaning": "a chipped spot (in plaster or paint)",
+    "anchor": "[[The chipped spot]] on the wall appeared when we moved the furniture.",
+    "alts": [
+      "There are several [[chipped spots]] on the gate. It needs painting.",
+      "More paint is coming loose around [[that chipped spot]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a chipped spot",
+        "near": "a scratch mark",
+        "wrong": "a hairline crack",
+        "wrong2": "a damp patch"
+      }
+    }
+  },
+  "t-resquebrajarse": {
+    "meaning": "to develop a fine crack / to start cracking",
+    "anchor": "The mug [[developed a hairline crack]]. It's still in one piece, but it's no good anymore.",
+    "alts": [
+      "The wall next to the window [[is developing fine cracks]].",
+      "The clay in the yard [[develops fine cracks]] when the sun beats down on it."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it developed a hairline crack",
+        "near": "it broke into pieces",
+        "wrong": "it stayed intact",
+        "wrong2": "it picked up a stain"
+      }
+    }
+  }
+}

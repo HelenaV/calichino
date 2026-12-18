@@ -1,0 +1,541 @@
+{
+  "t-mujer-precavida-vale-por-dos": {
+    "meaning": "Better safe than sorry.",
+    "note": "Literally, “A woman who plans ahead is worth two.” Say it approvingly when someone takes precautions or stocks up.",
+    "literal": "Mujer means “woman,” precavida means “cautious” or “prepared,” and vale por dos means “is worth two,” from valer.",
+    "anchor": "I'm taking an umbrella even though it's sunny. [[Better safe than sorry]].",
+    "alts": [
+      "I bought extra bread just in case. [[Better safe than sorry]].",
+      "My grandma always said, “[[Better safe than sorry]].”"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Better safe than sorry.",
+        "near": "Nothing ventured, nothing gained.",
+        "wrong": "Two heads are better than one.",
+        "wrong2": "First come, first served."
+      }
+    }
+  },
+  "t-mas-vale-tarde-que-nunca": {
+    "meaning": "Better late than never.",
+    "note": "Say it to soften the blow or make light of something that happens late. It works for a late arrival or a late start.",
+    "literal": "Más vale, from valer, means “is worth more,” tarde means “late,” and nunca means “never.”",
+    "anchor": "You finally made it. Well, [[better late than never]].",
+    "alts": [
+      "I started learning Spanish at fifty. [[Better late than never]].",
+      "They apologized to me a year later. [[Better late than never]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Better late than never.",
+        "near": "Don't put off till tomorrow what you can do today.",
+        "wrong": "The early bird catches the worm.",
+        "wrong2": "First come, first served."
+      }
+    }
+  },
+  "t-camaron-que-se-duerme": {
+    "meaning": "Pay attention or you'll miss your chance.",
+    "note": "Literally, “The shrimp that falls asleep gets swept away by the current.” It's a nudge to stay alert so someone else doesn't get there first.",
+    "literal": "Camarón means “shrimp.” Se duerme means “falls asleep,” from dormirse.",
+    "anchor": "[[Pay attention or you'll miss your chance]]. There won't be any left tomorrow.",
+    "alts": [
+      "Someone else got the job. [[Pay attention or you'll miss your chance]].",
+      "They've already sold the tickets. [[Pay attention or you'll miss your chance]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Pay attention or you'll miss your chance.",
+        "near": "Slow and steady wins the race.",
+        "wrong": "He who laughs last laughs best.",
+        "wrong2": "Nothing ventured, nothing gained."
+      }
+    }
+  },
+  "t-no-hay-mal-que-por-bien-no-venga": {
+    "meaning": "Every cloud has a silver lining.",
+    "note": "Say it after a setback to look for the good that might come out of it.",
+    "literal": "Mal here means “something bad,” and bien means “something good.” Venga is the subjunctive of venir, “to come.” The idea is that something good can come out of any setback.",
+    "anchor": "I missed the bus. [[Every cloud has a silver lining]].",
+    "alts": [
+      "The power went out. [[Every cloud has a silver lining]].",
+      "I got fired. [[Every cloud has a silver lining]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Every cloud has a silver lining.",
+        "near": "Bad things come in threes.",
+        "wrong": "This too shall pass.",
+        "wrong2": "All's well that ends well."
+      }
+    }
+  },
+  "t-al-que-madruga-dios-lo-ayuda": {
+    "meaning": "The early bird catches the worm.",
+    "note": "Literally, “God helps the one who gets up early.” It praises people who get an early start.",
+    "literal": "Madruga is from madrugar, “to get up early.”",
+    "anchor": "I open at five. [[The early bird catches the worm]].",
+    "alts": [
+      "[[The early bird catches the worm]]. By six I'd already sold everything.",
+      "“[[The early bird catches the worm]],” my neighbor says at four in the morning."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "The early bird catches the worm.",
+        "near": "Good things come to those who wait.",
+        "wrong": "He who laughs last laughs best.",
+        "wrong2": "Time will tell."
+      }
+    }
+  },
+  "t-en-boca-cerrada-no-entran-moscas": {
+    "meaning": "Silence is golden.",
+    "note": "Literally, “Flies don't get into a closed mouth.” It's advice or a warning that keeping quiet can keep you out of trouble.",
+    "literal": "Boca means “mouth,” cerrada means “closed,” and moscas means “flies.”",
+    "anchor": "You'd better keep quiet. [[Silence is golden]].",
+    "alts": [
+      "I kept my opinions to myself at the meeting. [[Silence is golden]].",
+      "Don't tell a soul, okay? [[Silence is golden]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Silence is golden.",
+        "near": "Silence means consent.",
+        "wrong": "If you don't ask, you don't get.",
+        "wrong2": "The truth will come out."
+      }
+    }
+  },
+  "t-ojos-que-no-ven-corazon-que-no-siente": {
+    "meaning": "What you don't know won't hurt you.",
+    "note": "Literally, “Eyes that don't see, a heart that doesn't feel.” Often jokingly said about something you'd rather never find out.",
+    "literal": "Ojos means “eyes,” corazón means “heart,” and siente means “feels,” from sentir.",
+    "anchor": "Don't tell her about the broken glass. [[What you don't know won't hurt you]].",
+    "alts": [
+      "I'd rather not know how much it cost. [[What you don't know won't hurt you]].",
+      "The dog broke a flowerpot, but its owner didn't notice. [[What you don't know won't hurt you]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "What you don't know won't hurt you.",
+        "near": "Knowledge is power.",
+        "wrong": "If you won't listen, you'll learn the hard way.",
+        "wrong2": "The eyes are the window to the soul."
+      }
+    }
+  },
+  "t-poco-a-poco-se-anda-lejos": {
+    "meaning": "Little by little, you get a long way.",
+    "note": "Literally, “Little by little, you travel far.” It's encouragement to keep taking small, steady steps toward a goal.",
+    "literal": "Poco a poco means “little by little.” Se anda lejos means “you get far,” from andar.",
+    "anchor": "Ten new words a day. [[Little by little, you get a long way]].",
+    "alts": [
+      "Don't get discouraged. [[Little by little, you get a long way]].",
+      "The garden is coming along. [[Little by little, you get a long way]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Little by little, you get a long way.",
+        "near": "The faster you go, the better.",
+        "wrong": "Use it or lose it.",
+        "wrong2": "Getting started is the hardest part."
+      }
+    }
+  },
+  "t-perro-que-ladra-no-muerde": {
+    "meaning": "Their bark is worse than their bite.",
+    "note": "A way to reassure someone that people who make loud threats rarely follow through.",
+    "literal": "Ladra means “barks,” from ladrar, and muerde means “bites,” from morder. Literally, “A dog that barks doesn't bite.”",
+    "anchor": "Don't worry. The neighbor yells a lot, but [[his bark is worse than his bite]].",
+    "alts": [
+      "That mutt just makes a lot of noise. [[His bark is worse than his bite]].",
+      "He's threatening to sue us, but [[his bark is worse than his bite]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Their bark is worse than their bite.",
+        "near": "Where there's smoke, there's fire.",
+        "wrong": "Better safe than sorry.",
+        "wrong2": "It's all in how you say it."
+      }
+    }
+  },
+  "t-a-caballo-regalado-no-se-le-mira-el-diente": {
+    "meaning": "Don't look a gift horse in the mouth.",
+    "note": "Take a gift graciously even if it isn't exactly what you'd have chosen.",
+    "literal": "Caballo means “horse,” regalado means “given as a gift,” from regalar, and diente means “tooth.” Literally, “You don't check a gift horse's teeth.”",
+    "anchor": "The chair's a little old, but [[don't look a gift horse in the mouth]].",
+    "alts": [
+      "They gave me a plant that was half dried out. Well, [[don't look a gift horse in the mouth]].",
+      "The phone's pretty old, but [[don't look a gift horse in the mouth]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Don't look a gift horse in the mouth.",
+        "near": "It's the thought that counts.",
+        "wrong": "There's no such thing as a free lunch.",
+        "wrong2": "All that glitters is not gold."
+      }
+    }
+  },
+  "t-cada-loco-con-su-tema": {
+    "meaning": "Everyone has their own thing.",
+    "note": "Literally, “Every crazy person with their own pet subject.” It's a good-natured way to tease people about their quirks.",
+    "literal": "Cada means “each,” loco here means “crazy person,” and tema means “subject” or “pet obsession.”",
+    "anchor": "He collects bottle caps and I collect seeds. [[Everyone has their own thing]].",
+    "alts": [
+      "My neighbor only talks about her hens. Well, [[everyone has their own thing]].",
+      "I like earthworms and she likes orchids. [[Everyone has their own thing]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Everyone has their own thing.",
+        "near": "Birds of a feather flock together.",
+        "wrong": "You make your own luck.",
+        "wrong2": "Too many cooks spoil the broth."
+      }
+    }
+  },
+  "t-dime-con-quien-andas": {
+    "meaning": "Tell me who you hang out with, and I'll tell you who you are.",
+    "note": "Often a warning from parents about the influence your friends have on you.",
+    "literal": "Andas is from andar, “to go around.” Andar con someone means to spend time with them.",
+    "anchor": "That boy's fallen in with a bad crowd. [[Tell me who you hang out with, and I'll tell you who you are]].",
+    "alts": [
+      "As the saying goes, “[[Tell me who you hang out with, and I'll tell you who you are]].”",
+      "My mom used to tell me over and over, “[[Tell me who you hang out with, and I'll tell you who you are]].”"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Tell me who you hang out with, and I'll tell you who you are.",
+        "near": "The apple doesn't fall far from the tree.",
+        "wrong": "A friend in need is a friend indeed.",
+        "wrong2": "When in Rome, do as the Romans do."
+      }
+    }
+  },
+  "t-el-que-no-arriesga-no-gana": {
+    "meaning": "Nothing ventured, nothing gained.",
+    "note": "Say it to encourage someone who's hesitating to give something a try.",
+    "literal": "Arriesga means “takes a risk,” from arriesgar, and gana means “wins,” from ganar. Literally, “Whoever doesn't take a risk doesn't win.”",
+    "anchor": "I'm opening a second stall. [[Nothing ventured, nothing gained]].",
+    "alts": [
+      "You ask first. [[Nothing ventured, nothing gained]].",
+      "I wrote to the owner of the shop. [[Nothing ventured, nothing gained]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Nothing ventured, nothing gained.",
+        "near": "Better safe than sorry.",
+        "wrong": "A bird in the hand is worth two in the bush.",
+        "wrong2": "The more you have, the more you want."
+      }
+    }
+  },
+  "t-del-dicho-al-hecho-hay-mucho-trecho": {
+    "meaning": "Easier said than done.",
+    "note": "Literally, “It's a long way from saying to doing.” It's a skeptical response to announcements and promises.",
+    "literal": "Dicho means “what's been said,” from decir. Hecho means “what's been done,” from hacer. Trecho means “a stretch of road” or “a distance.”",
+    "anchor": "He said he'd fix the roof on Monday, but that's [[easier said than done]].",
+    "alts": [
+      "Making promises is easy. Keeping them is [[easier said than done]].",
+      "Everyone wants to help, but that's [[easier said than done]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Easier said than done.",
+        "near": "Say no more.",
+        "wrong": "A promise is a promise.",
+        "wrong2": "Actions speak louder than words."
+      }
+    }
+  },
+  "t-salir-a-pedir-de-boca": {
+    "meaning": "To turn out just the way you hoped.",
+    "note": "This fixed expression describes something that goes just as well as you could have wished.",
+    "literal": "Salir means “to come out” or “turn out,” pedir means “to ask for,” and boca means “mouth.” Picture things turning out just as you asked.",
+    "anchor": "The party [[went off without a hitch]].",
+    "alts": [
+      "Everything [[went just as we'd hoped]]. We sold all the bread.",
+      "The trip [[went without a hitch]]. We didn't have a single problem."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "It went off without a hitch.",
+        "near": "It went completely wrong.",
+        "wrong": "It was a bit of a mixed bag.",
+        "wrong2": "It got called off at the last minute."
+      }
+    }
+  },
+  "t-lo-que-no-mata-engorda": {
+    "meaning": "What doesn't kill you makes you fat.",
+    "note": "A joke about going ahead and eating something questionable. Anteayer is “the day before yesterday.” In El Salvador, you're more likely to hear antier.",
+    "literal": "Mata means “kills,” from matar. Engorda means “makes you gain weight,” from engordar.",
+    "anchor": "The pupusa fell on the floor? [[What doesn't kill you makes you fat]].",
+    "alts": [
+      "I ate tamales from the day before yesterday. Well, [[what doesn't kill you makes you fat]].",
+      "Green mango with salt and chili? [[What doesn't kill you makes you fat]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "What doesn't kill you makes you fat.",
+        "near": "What doesn't kill you makes you stronger.",
+        "wrong": "Better hungry than sick.",
+        "wrong2": "You are what you eat."
+      }
+    }
+  },
+  "t-mas-vale-pajaro-en-mano": {
+    "meaning": "A bird in the hand is worth two in the bush.",
+    "note": "Literally, “A bird in the hand is worth more than a hundred flying.” It's advice to take the sure thing over the chance of something better.",
+    "literal": "Pájaro means “bird,” and mano means “hand.”",
+    "anchor": "Take the offer. [[A bird in the hand is worth two in the bush]].",
+    "alts": [
+      "I'm keeping this job. [[A bird in the hand is worth two in the bush]].",
+      "I sold the car to the first interested buyer. [[A bird in the hand is worth two in the bush]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "A bird in the hand is worth two in the bush.",
+        "near": "Better late than never.",
+        "wrong": "The more you have, the more you want.",
+        "wrong2": "Nothing ventured, nothing gained."
+      }
+    }
+  },
+  "t-no-por-mucho-madrugar-amanece-mas-temprano": {
+    "meaning": "Getting up earlier won't make the sun rise any sooner.",
+    "note": "A reminder that some things take their own time, however early you start.",
+    "literal": "Amanece means “dawn breaks,” from amanecer.",
+    "anchor": "There's no point leaving at four. [[Getting up earlier won't make the sun rise any sooner]].",
+    "alts": [
+      "She wants to get ahead by getting up early, but [[some things just take time]].",
+      "I tell them all the time, “[[Getting up earlier won't make the sun rise any sooner]].”"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Some things just take time.",
+        "near": "The early bird catches the worm.",
+        "wrong": "First come, first served.",
+        "wrong2": "Third time's the charm."
+      }
+    }
+  },
+  "t-agua-que-no-has-de-beber-dejala-correr": {
+    "meaning": "If it's none of your business, let it go.",
+    "note": "Literally, “Let the water flow if you're not going to drink it.” It's advice to stay out of other people's affairs and gossip.",
+    "literal": "Agua means “water,” beber means “to drink,” and déjala correr means “let it run.”",
+    "anchor": "That doesn't concern you. [[If it's none of your business, let it go]].",
+    "alts": [
+      "Stay out of that gossip. [[If it's none of your business, let it go]].",
+      "My mom used to say, “[[If it's none of your business, let it go]].”"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "If it's none of your business, let it go.",
+        "near": "A trouble shared is a trouble halved.",
+        "wrong": "Help others and they'll help you.",
+        "wrong2": "Nothing ventured, nothing gained."
+      }
+    }
+  },
+  "t-a-palabras-necias-oidos-sordos": {
+    "meaning": "Turn a deaf ear to foolish talk.",
+    "note": "The saying advises you to tune out foolish remarks. Oído refers to hearing or the inner ear. Oreja refers to the outer ear.",
+    "literal": "Palabras means “words,” necias means “foolish,” oídos means “ears,” and sordos means “deaf.”",
+    "anchor": "Don't answer them. [[Turn a deaf ear to foolish talk]].",
+    "alts": [
+      "She let them talk and kept quiet. [[Turn a deaf ear to foolish talk]].",
+      "Let them talk. [[Turn a deaf ear to foolish talk]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Turn a deaf ear to foolish talk.",
+        "near": "Ask a question and you'll get an answer.",
+        "wrong": "Silence means consent.",
+        "wrong2": "Always speak your mind."
+      }
+    }
+  },
+  "t-en-casa-de-herrero-cuchillo-de-palo": {
+    "meaning": "The cobbler's children have no shoes.",
+    "note": "Literally, “In the blacksmith's house, a wooden knife.” A joke about people who make a living fixing things and let the same things slide at home.",
+    "literal": "Herrero means “blacksmith,” cuchillo means “knife,” and palo here means “wood.”",
+    "anchor": "The plumber's own washbasin is broken. [[The cobbler's children have no shoes]].",
+    "alts": [
+      "The repairman's screwdriver broke. [[The cobbler's children have no shoes]].",
+      "People always say, “[[The cobbler's children have no shoes]].”"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "The cobbler's children have no shoes.",
+        "near": "Practice makes perfect.",
+        "wrong": "A good worker never blames their tools.",
+        "wrong2": "Clothes make the man."
+      }
+    }
+  },
+  "t-no-hay-peor-ciego-que-el-que-no-quiere-ver": {
+    "meaning": "There are none so blind as those who will not see.",
+    "note": "A reproach for someone who refuses to face what's right in front of them.",
+    "literal": "Peor means “worse,” and ciego means “a blind person.” Literally, “There's no one blinder than someone who doesn't want to see.”",
+    "anchor": "I showed her the bills, and she paid no attention. [[There are none so blind as those who will not see]].",
+    "alts": [
+      "He knows the roof leaks and still won't fix it. [[There are none so blind as those who will not see]].",
+      "You often hear, “[[There are none so blind as those who will not see]].”"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "There are none so blind as those who will not see.",
+        "near": "If you won't listen, you'll learn the hard way.",
+        "wrong": "Love is blind.",
+        "wrong2": "Two pairs of eyes are better than one."
+      }
+    }
+  },
+  "t-quien-mucho-abarca-poco-aprieta": {
+    "meaning": "Take on too much and you won't get much done.",
+    "note": "Literally, “Whoever tries to grab a lot can't hold on tight.” It's a warning about taking on too much at once.",
+    "literal": "Abarca means “takes in” or “encompasses,” from abarcar. Aprieta means “squeezes” or “holds tight,” from apretar.",
+    "anchor": "She took five orders at once. [[Take on too much and you won't get much done]].",
+    "alts": [
+      "Don't promise too much. [[Take on too much and you won't get much done]].",
+      "My grandpa used to say, “[[Take on too much and you won't get much done]].”"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Take on too much and you won't get much done.",
+        "near": "The more, the merrier.",
+        "wrong": "Many hands make light work.",
+        "wrong2": "You get out what you put in."
+      }
+    }
+  },
+  "t-a-buen-entendedor-pocas-palabras": {
+    "meaning": "A word to the wise is enough.",
+    "note": "A hint will do if the other person is quick to catch on. The saying can itself be a discreet hint.",
+    "literal": "Entendedor comes from entender, “to understand.” Literally, “A few words are enough for someone who's quick to understand.”",
+    "anchor": "There's no need to spell it all out. [[A word to the wise is enough]].",
+    "alts": [
+      "I gave her a signal. [[A word to the wise is enough]].",
+      "As the saying goes, “[[A word to the wise is enough]].”"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "A word to the wise is enough.",
+        "near": "People who talk a lot often say very little.",
+        "wrong": "It never hurts to ask.",
+        "wrong2": "There's no such thing as a stupid question."
+      }
+    }
+  },
+  "t-no-dejes-para-manana-lo-que-puedes-hacer-hoy": {
+    "meaning": "Don't put off till tomorrow what you can do today.",
+    "note": "A nudge to stop putting things off and get on with them.",
+    "anchor": "Get the paperwork done today. [[Don't put off till tomorrow what you can do today]].",
+    "alts": [
+      "We need to make the dough now. [[Don't put off till tomorrow what you can do today]].",
+      "It's a common saying. “[[Don't put off till tomorrow what you can do today]].”"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Don't put off till tomorrow what you can do today.",
+        "near": "Tomorrow is another day.",
+        "wrong": "Good things come to those who wait.",
+        "wrong2": "Better late than never."
+      }
+    }
+  },
+  "t-cuando-el-rio-suena-piedras-lleva": {
+    "meaning": "Where there's smoke, there's fire.",
+    "note": "Literally, “When the river rumbles, it's carrying stones.” Said about rumors when you think there may be some truth to them.",
+    "literal": "Río means “river,” suena means “makes a sound,” from sonar, piedras means “stones,” and lleva means “carries,” from llevar.",
+    "anchor": "You hear the same rumor everywhere. [[Where there's smoke, there's fire]].",
+    "alts": [
+      "I'm not saying it's true, but [[where there's smoke, there's fire]].",
+      "The saying goes, “[[Where there's smoke, there's fire]].”"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Where there's smoke, there's fire.",
+        "near": "Still waters run deep.",
+        "wrong": "The truth will come out.",
+        "wrong2": "Appearances can be deceiving."
+      }
+    }
+  },
+  "t-de-tal-palo-tal-astilla": {
+    "meaning": "The apple doesn't fall far from the tree.",
+    "note": "Literally, “From such a piece of wood comes such a splinter.” Children often take after their parents.",
+    "literal": "Palo means “a piece of wood,” and astilla means “splinter.”",
+    "anchor": "The daughter works just like her mom. [[The apple doesn't fall far from the tree]].",
+    "alts": [
+      "She's got his temperament. [[The apple doesn't fall far from the tree]].",
+      "People always say, “[[The apple doesn't fall far from the tree]].”"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "The apple doesn't fall far from the tree.",
+        "near": "Opposites attract.",
+        "wrong": "Birds of a feather flock together.",
+        "wrong2": "Blood is thicker than water."
+      }
+    }
+  },
+  "t-el-que-calla-otorga": {
+    "meaning": "Silence means consent.",
+    "note": "In this saying, a lack of response to a question or suggestion is taken as agreement.",
+    "literal": "Calla means “keeps quiet,” from callar. Otorga means “grants” or “agrees,” from otorgar. Literally, “Whoever stays silent gives their consent.”",
+    "anchor": "I asked her and she didn't say no. [[Silence means consent]].",
+    "alts": [
+      "If you don't object now, [[silence means consent]].",
+      "It's an old saying. “[[Silence means consent]].”"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Silence means consent.",
+        "near": "Silence is golden.",
+        "wrong": "People stay quiet when they've got something to hide.",
+        "wrong2": "Keeping quiet is a way to show you disagree."
+      }
+    }
+  },
+  "t-no-es-oro-todo-lo-que-reluce": {
+    "meaning": "All that glitters is not gold.",
+    "note": "A warning that something can look good and still be a bad deal.",
+    "literal": "Oro means “gold,” and reluce means “shines,” from relucir. Literally, “Not everything that shines is gold.”",
+    "anchor": "The deal looks good, but [[all that glitters is not gold]].",
+    "alts": [
+      "Be a little skeptical. [[All that glitters is not gold]].",
+      "The saying warns, “[[All that glitters is not gold]].”"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "All that glitters is not gold.",
+        "near": "Clothes make the man.",
+        "wrong": "The first step is always the hardest.",
+        "wrong2": "All's well that ends well."
+      }
+    }
+  },
+  "t-a-lo-hecho-pecho": {
+    "meaning": "What's done is done. Face it and move on.",
+    "note": "The literal image is of facing what's already happened with your chest out. It's encouragement to deal with the consequences and keep going.",
+    "literal": "Hecho means “what's been done,” from hacer, and pecho means “chest.”",
+    "anchor": "It's already broken, so there's no point crying. [[What's done is done. Face it and move on]].",
+    "alts": [
+      "She made a mistake, and now she has to keep going. [[What's done is done. Face it and move on]].",
+      "My dad used to say, “[[What's done is done. Face it and move on]].”"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "What's done is done. Face it and move on.",
+        "near": "An ounce of prevention is worth a pound of cure.",
+        "wrong": "Let someone else deal with the fallout.",
+        "wrong2": "If you start something, see it through."
+      }
+    }
+  }
+}

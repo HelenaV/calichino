@@ -1,0 +1,493 @@
+{
+  "t-la-llanta": {
+    "meaning": "a tire",
+    "anchor": "[[The front tire]] is low.",
+    "alts": [
+      "You need to rotate [[the tires]] every so often.",
+      "This [[tire]] is bald. There's no tread left."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a tire",
+        "near": "a wheel rim",
+        "wrong": "a hubcap",
+        "wrong2": "an axle"
+      }
+    }
+  },
+  "t-la-llanta-de-refaccion": {
+    "meaning": "a spare tire",
+    "literal": "In Latin America, llanta means “tire.” Refacción here means “replacement part.”",
+    "anchor": "I don't have [[a spare tire]] with me. Let's hope we don't get a flat.",
+    "alts": [
+      "[[The spare tire]] is under the truck bed.",
+      "Make sure you inflate [[the spare tire]] too."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a spare tire",
+        "near": "a tire repair kit",
+        "wrong": "a replacement rim",
+        "wrong2": "a spare inner tube"
+      }
+    }
+  },
+  "t-se-le-pincho-la-llanta": {
+    "meaning": "they got a flat tire",
+    "literal": "Se pinchó, from pinchar, means “got punctured.” Le tells you who's affected, and llanta means “tire.” Literally, “their tire got punctured.”",
+    "anchor": "The bus [[got a flat tire]] right in the middle of the road.",
+    "alts": [
+      "I [[got a flat]] from a nail on the road.",
+      "If you [[get a flat tire]], use the spare."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "they got a flat tire",
+        "near": "they blew a fuse",
+        "wrong": "they ran out of gas",
+        "wrong2": "they lost a hubcap"
+      }
+    }
+  },
+  "t-el-freno": {
+    "meaning": "a brake",
+    "anchor": "Check [[the brakes]] before going down the hill.",
+    "alts": [
+      "This car's [[brakes]] aren't working well. It needs to go to the shop.",
+      "Hit [[the brake]] now. There's a dog coming."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a brake",
+        "near": "a clutch",
+        "wrong": "a windshield wiper",
+        "wrong2": "a gearshift"
+      }
+    }
+  },
+  "t-el-atasco": {
+    "meaning": "a traffic jam",
+    "note": "In casual Salvadoran Spanish, you may also hear está tramado when traffic is backed up.",
+    "anchor": "There's [[the traffic jam]]. It goes all the way to the Santa Tecla turnoff.",
+    "alts": [
+      "I got there half an hour late because of [[the traffic jam]].",
+      "There's always [[a traffic jam]] on the boulevard at this hour."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a traffic jam",
+        "near": "a road closure",
+        "wrong": "a detour",
+        "wrong2": "a toll booth"
+      }
+    }
+  },
+  "t-hay-mucho-trafico": {
+    "meaning": "there's heavy traffic",
+    "anchor": "At five [[there's a lot of traffic]] heading out of the city.",
+    "alts": [
+      "Avoid that route. [[Traffic is heavy]] at noon.",
+      "Today [[there's not much traffic]]. We'll get there quickly."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "there's heavy traffic",
+        "near": "there's a little traffic",
+        "wrong": "there's no traffic",
+        "wrong2": "traffic is being diverted"
+      }
+    }
+  },
+  "t-parquear": {
+    "meaning": "to park",
+    "anchor": "I [[parked here]] for a minute. I'll be right back.",
+    "alts": [
+      "You can't [[park]] in front of the entrance.",
+      "Where can I [[park]] around here?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I parked here",
+        "near": "I pulled over here",
+        "wrong": "I turned around here",
+        "wrong2": "I picked someone up here"
+      }
+    }
+  },
+  "t-el-parqueo": {
+    "meaning": "a parking lot / parking",
+    "anchor": "[[The market parking lot]] is already full.",
+    "alts": [
+      "They charge a dollar for [[parking]].",
+      "Leave the car in [[the parking lot out back]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a parking lot",
+        "near": "a loading zone",
+        "wrong": "a bus stop",
+        "wrong2": "a drop-off area"
+      }
+    }
+  },
+  "t-el-tumulo": {
+    "meaning": "a speed bump",
+    "anchor": "Slow down. There's [[a speed bump]] up ahead.",
+    "alts": [
+      "All those [[speed bumps]] messed up my suspension.",
+      "They painted [[the speed bumps]] yellow so people could see them."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a speed bump",
+        "near": "a pothole",
+        "wrong": "a curb",
+        "wrong2": "a crosswalk"
+      }
+    }
+  },
+  "t-el-tanque": {
+    "meaning": "a fuel tank",
+    "anchor": "Fill up [[the tank]]. We've still got a ways to go.",
+    "alts": [
+      "[[The tank]] is down to reserve. We need to get gas.",
+      "How much did they put in [[the tank]]?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a fuel tank",
+        "near": "a radiator",
+        "wrong": "a gas can",
+        "wrong2": "a fuel pump"
+      }
+    }
+  },
+  "t-cargar-gasolina": {
+    "meaning": "to get gas / to fill up",
+    "literal": "Cargar means “to load” or “to fill up,” and gasolina means “gasoline.”",
+    "anchor": "I'm going to [[get gas]] at the station on the corner.",
+    "alts": [
+      "Have you [[gotten gas]] yet, or are we heading out as is?",
+      "[[Gas is expensive today. I think I'll just put in ten dollars' worth]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to get gas",
+        "near": "to check the oil",
+        "wrong": "to put air in the tires",
+        "wrong2": "to charge the battery"
+      }
+    }
+  },
+  "t-el-desvio": {
+    "meaning": "a turnoff / a detour",
+    "anchor": "Take [[the turnoff]] on the right. The bridge is closed.",
+    "alts": [
+      "[[The detour]] takes longer, but there's no traffic jam.",
+      "He missed [[the turnoff]] and had to turn around."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a turnoff",
+        "near": "a shortcut",
+        "wrong": "a bridge",
+        "wrong2": "a rest area"
+      }
+    }
+  },
+  "t-dar-la-vuelta": {
+    "meaning": "to turn around / to make a U-turn",
+    "note": "Dar la vuelta means to turn around here. Dar una vuelta can mean to go for a drive or take a spin.",
+    "literal": "Dar means “to give,” and vuelta means “a turn” or “a lap.” Literally, “to give a turn.”",
+    "anchor": "You can't do it here. [[Turn around]] at the next intersection.",
+    "alts": [
+      "We're on the wrong street. We need to [[turn around]].",
+      "The truck can't [[turn around]] on this block."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "turn around",
+        "near": "go around the block",
+        "wrong": "pick up speed",
+        "wrong2": "pull over"
+      }
+    }
+  },
+  "t-ceder-el-paso": {
+    "meaning": "to yield / to give way",
+    "literal": "Ceder means “to give up” or “to yield,” and paso means “passage” or “step.” The idea is to let someone else pass first.",
+    "anchor": "[[Yield]] at this intersection.",
+    "alts": [
+      "The sign says “[[Yield]].”",
+      "He didn't [[yield]] to the bus, and they nearly crashed."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "yield to other traffic",
+        "near": "stop and wait for the light",
+        "wrong": "turn at the intersection",
+        "wrong2": "keep going straight"
+      }
+    }
+  },
+  "t-el-choque": {
+    "meaning": "a crash / a collision",
+    "anchor": "Luckily it was a minor [[crash]], and nobody got hurt.",
+    "alts": [
+      "His fender was dented in [[that crash]].",
+      "Have you heard about [[the crash]] on the road to Comalapa?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a crash",
+        "near": "a breakdown",
+        "wrong": "a traffic jam",
+        "wrong2": "a road closure"
+      }
+    }
+  },
+  "t-manejar-con-cuidado": {
+    "meaning": "to drive carefully",
+    "literal": "Manejar is related to mano, “hand.” It means “to handle” and, in the Americas, “to drive.” Cuidado means “care.”",
+    "anchor": "[[Drive carefully]] in the rain. The road's slippery.",
+    "alts": [
+      "Tell him to [[drive carefully]] around the bend.",
+      "People who [[drive carefully]] still get there, just a little later."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "drive carefully",
+        "near": "drive slowly",
+        "wrong": "drive straight ahead",
+        "wrong2": "drive in single file"
+      }
+    }
+  },
+  "t-el-volante": {
+    "meaning": "a steering wheel",
+    "anchor": "Ease your grip on [[the steering wheel]]. You're too tense.",
+    "alts": [
+      "It's hard to drive well with only one hand on [[the wheel]].",
+      "[[The steering wheel]] feels stiff. The steering needs checking."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a steering wheel",
+        "near": "a dashboard",
+        "wrong": "a glove compartment",
+        "wrong2": "a gearshift"
+      }
+    }
+  },
+  "t-el-acelerador": {
+    "meaning": "an accelerator / a gas pedal",
+    "anchor": "Don't press so hard on [[the gas pedal]] before the bend.",
+    "alts": [
+      "Don't give it so much [[gas]] going over the speed bump.",
+      "This car has a really sensitive [[gas pedal]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a gas pedal",
+        "near": "a brake pedal",
+        "wrong": "a clutch pedal",
+        "wrong2": "a parking brake"
+      }
+    }
+  },
+  "t-la-cajuela": {
+    "meaning": "a trunk (of a car)",
+    "anchor": "Put the bags in [[the trunk]] instead of on the seats.",
+    "alts": [
+      "[[The trunk]] won't close. We need to move the suitcase around.",
+      "The spare tire is under [[the trunk]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a trunk",
+        "near": "a glove compartment",
+        "wrong": "a center console",
+        "wrong2": "a back seat"
+      }
+    }
+  },
+  "t-el-parabrisas": {
+    "meaning": "a windshield",
+    "anchor": "Clean [[the windshield]]. I can't see a thing with all this dust.",
+    "alts": [
+      "A rock hit [[the windshield]] and cracked it.",
+      "The [[windshield]] wipers don't clear it very well anymore."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a windshield",
+        "near": "a hood",
+        "wrong": "a sun visor",
+        "wrong2": "a side window"
+      }
+    }
+  },
+  "t-el-mecanico": {
+    "meaning": "an auto mechanic",
+    "anchor": "[[The mechanic]] said the noise was coming from the engine.",
+    "alts": [
+      "The oil needs changing, said [[the mechanic]].",
+      "Ask [[the mechanic]] how long the repair will take."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "an auto mechanic",
+        "near": "an auto electrician",
+        "wrong": "a car salesperson",
+        "wrong2": "a tow truck driver"
+      }
+    }
+  },
+  "t-la-licencia-de-conducir": {
+    "meaning": "a driver's license",
+    "literal": "Licencia means “permission” or “license,” and conducir means “to drive.” Literally, “permission to drive.”",
+    "anchor": "Bring [[your driver's license]] in case you get pulled over.",
+    "alts": [
+      "[[Your driver's license]] has expired. You need to renew it.",
+      "They won't rent you the car without [[a driver's license]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a driver's license",
+        "near": "a vehicle registration",
+        "wrong": "a parking permit",
+        "wrong2": "a car insurance card"
+      }
+    }
+  },
+  "t-el-semaforo": {
+    "meaning": "a traffic light",
+    "anchor": "Stop. [[The light]] is red.",
+    "alts": [
+      "This [[light]] takes a long time to turn green.",
+      "He ran [[the red light]] and got a ticket."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a traffic light",
+        "near": "a stop line",
+        "wrong": "a yield sign",
+        "wrong2": "an intersection"
+      }
+    }
+  },
+  "t-el-carril": {
+    "meaning": "a traffic lane",
+    "anchor": "Stay in [[the right lane]].",
+    "alts": [
+      "[[The left lane]] is for passing only.",
+      "One [[lane]] is closed because of a crash."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a traffic lane",
+        "near": "a highway exit",
+        "wrong": "a road shoulder",
+        "wrong2": "an intersection"
+      }
+    }
+  },
+  "t-el-pito": {
+    "meaning": "a horn (on a vehicle)",
+    "anchor": "Tap [[the horn]]. They can't see you.",
+    "alts": [
+      "Don't keep blaring [[your horn]]. It's annoying.",
+      "[[The horn]] doesn't work. It needs checking."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a horn",
+        "near": "an alarm",
+        "wrong": "a doorbell",
+        "wrong2": "a siren"
+      }
+    }
+  },
+  "t-tocar-pito": {
+    "meaning": "to honk / to sound the horn",
+    "literal": "Tocar means “to touch” or “to play,” and pito can mean “whistle” or “horn.” Here it means to sound a vehicle's horn.",
+    "anchor": "[[Honk]] before the bend. You can't see who's coming.",
+    "alts": [
+      "Don't [[honk]] like crazy. It scares people.",
+      "The bus driver [[honked]] to get the dog out of the way."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "honk the horn",
+        "near": "flash the headlights",
+        "wrong": "signal a turn",
+        "wrong2": "tap the brakes"
+      }
+    }
+  },
+  "t-la-curva": {
+    "meaning": "a bend / a curve",
+    "anchor": "Slow down on [[the bend]]. It's wet.",
+    "alts": [
+      "[[The bend]] is sharp. You shouldn't pass there.",
+      "He went off the road on [[the bend]] because he was going too fast."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a bend",
+        "near": "a straight stretch",
+        "wrong": "an uphill stretch",
+        "wrong2": "an intersection"
+      }
+    }
+  },
+  "t-el-peaton": {
+    "meaning": "a pedestrian",
+    "anchor": "Here comes [[a pedestrian]]. Let them cross.",
+    "alts": [
+      "[[The pedestrian]] came out from between the cars. I didn't see them.",
+      "There are lots of [[pedestrians]] on this street when school lets out."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a pedestrian",
+        "near": "a cyclist",
+        "wrong": "a motorcyclist",
+        "wrong2": "a driver"
+      }
+    }
+  },
+  "t-pasarse-el-alto": {
+    "meaning": "to run a stop sign",
+    "literal": "Pasarse means “to go past,” and alto means “stop” here. Literally, “to go past the stop.”",
+    "anchor": "The truck [[ran the stop sign]] and nearly crashed.",
+    "alts": [
+      "If you [[run a stop sign]], you'll get a ticket.",
+      "Don't [[run the stop sign]], even if nobody's coming."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "they ran a stop sign",
+        "near": "they crossed a solid line",
+        "wrong": "they drove without lights",
+        "wrong2": "they exceeded the speed limit"
+      }
+    }
+  },
+  "t-la-reversa": {
+    "meaning": "reverse gear",
+    "anchor": "Put it in [[reverse]] carefully. There's a kid behind the car.",
+    "alts": [
+      "This car has a [[backup camera]] so you can see better.",
+      "Don't leave the car in [[reverse]] when you park on a hill."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "reverse gear",
+        "near": "first gear",
+        "wrong": "neutral",
+        "wrong2": "the parking brake"
+      }
+    }
+  }
+}

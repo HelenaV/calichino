@@ -1,0 +1,505 @@
+{
+  "t-la-sucursal": {
+    "meaning": "a branch (of a business or bank)",
+    "note": "For banks in El Salvador, you may also hear la agencia.",
+    "anchor": "You can pick it up at [[the downtown branch]].",
+    "alts": [
+      "What time does [[the branch]] close?",
+      "There's always a line at that bank [[branch]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a branch",
+        "near": "the head office",
+        "wrong": "a service counter",
+        "wrong2": "a distribution center"
+      }
+    }
+  },
+  "t-a-domicilio": {
+    "meaning": "to your home / at your home (delivery or service)",
+    "literal": "Domicilio means “place of residence.” Literally, “to the residence.”",
+    "anchor": "Do you offer [[home delivery]]?",
+    "alts": [
+      "The mechanic doesn't [[make house calls]].",
+      "We [[deliver to your home]] on Saturdays."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "with home delivery",
+        "near": "with in-store pickup",
+        "wrong": "with office delivery",
+        "wrong2": "with curbside pickup"
+      }
+    }
+  },
+  "t-lastimosamente": {
+    "meaning": "unfortunately",
+    "note": "It comes from lástima, “pity.” It's a common way to say “unfortunately” in Central America.",
+    "anchor": "[[Unfortunately]], they can't deliver today because they're not in the area.",
+    "alts": [
+      "[[Unfortunately]], there are no spots left.",
+      "[[Unfortunately]], we lost the harvest."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "unfortunately",
+        "near": "luckily",
+        "wrong": "certainly",
+        "wrong2": "of course"
+      }
+    }
+  },
+  "t-esperamos-se-encuentre-bien": {
+    "meaning": "We hope you're doing well.",
+    "note": "Que is often left out in this expression. The verb still takes the subjunctive.",
+    "literal": "Esperamos means “we hope,” from esperar. Se encuentre is the subjunctive of encontrarse, used here for how someone is doing. Bien means “well.”",
+    "anchor": "Good morning. [[We hope you're doing very well]].",
+    "alts": [
+      "[[I hope you're doing well]]. I'm writing to confirm your appointment on Monday.",
+      "[[We hope you and your family are doing well]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "We hope you're doing well.",
+        "near": "We hope you get well soon.",
+        "wrong": "We hope to hear from you soon.",
+        "wrong2": "We hope to see you again soon."
+      }
+    }
+  },
+  "t-el-tramite": {
+    "meaning": "an official procedure / paperwork",
+    "anchor": "[[The permit process]] takes two weeks.",
+    "alts": [
+      "I've got some [[paperwork]] to take care of at city hall today.",
+      "What [[formalities]] do I need to take care of to open an account?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "an official procedure",
+        "near": "an official document",
+        "wrong": "an office appointment",
+        "wrong2": "an application fee"
+      }
+    }
+  },
+  "t-el-requisito": {
+    "meaning": "a requirement / a required document",
+    "note": "DUI stands for Documento Único de Identidad, El Salvador's national ID card.",
+    "anchor": "What are [[the requirements]] for the permit?",
+    "alts": [
+      "You're missing [[a required document]], a copy of your DUI.",
+      "If you meet [[the requirements]], they'll approve your loan."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "the requirements",
+        "near": "the fees",
+        "wrong": "the office hours",
+        "wrong2": "the penalties"
+      }
+    }
+  },
+  "t-el-dui": {
+    "meaning": "the Salvadoran national ID card",
+    "anchor": "Bring [[your ID card]] and a copy.",
+    "alts": [
+      "Could I see [[your ID card]], please?",
+      "They ask foreign nationals for [[a residency card]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "the national ID card",
+        "near": "the residency card",
+        "wrong": "the driver's license",
+        "wrong2": "the birth certificate"
+      }
+    }
+  },
+  "t-la-cita": {
+    "meaning": "an appointment",
+    "anchor": "I have [[an appointment]] at the bank at nine.",
+    "alts": [
+      "You have to book [[an appointment]] online.",
+      "I'd like to move [[my appointment]] to Thursday."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "an appointment",
+        "near": "a loan",
+        "wrong": "a bank statement",
+        "wrong2": "a service ticket"
+      }
+    }
+  },
+  "t-hacer-una-transferencia": {
+    "meaning": "to make a bank transfer",
+    "literal": "Hacer means “to make,” and transferencia means “transfer.”",
+    "anchor": "I can [[make a bank transfer]] if you prefer.",
+    "alts": [
+      "I've already [[transferred]] the money to you.",
+      "Send me the receipt for [[the transfer]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to make a bank transfer",
+        "near": "to make a deposit",
+        "wrong": "to make a withdrawal",
+        "wrong2": "to pay in cash"
+      }
+    }
+  },
+  "t-retirar-dinero": {
+    "meaning": "to withdraw money",
+    "literal": "Retirar means “to take out” or “to withdraw,” and dinero means “money.”",
+    "anchor": "I'm going to the ATM to [[withdraw some money]].",
+    "alts": [
+      "You can [[pick up]] the package at the branch.",
+      "He [[retired]] last year."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to withdraw money",
+        "near": "to deposit money",
+        "wrong": "to transfer money",
+        "wrong2": "to exchange money"
+      }
+    }
+  },
+  "t-jubilarse": {
+    "meaning": "to retire",
+    "origin": "According to the RAE, it goes back to Latin iubilare, “to rejoice,” the same root as júbilo, “joy” or “jubilation.” Retirement is something to celebrate.",
+    "anchor": "My neighbor [[retired]], and now he spends all day planting things.",
+    "alts": [
+      "What age do people [[retire]] here?",
+      "He lives on his [[pension]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "they retired",
+        "near": "they resigned",
+        "wrong": "they were laid off",
+        "wrong2": "they went on leave"
+      }
+    }
+  },
+  "t-despedir": {
+    "meaning": "to fire / to say goodbye",
+    "anchor": "They [[fired]] my cousin from his job at the factory.",
+    "alts": [
+      "Well, [[I'll say goodbye now]]. Have a good day.",
+      "We threw [[a farewell party]] for our neighbor."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "they fired someone",
+        "near": "they hired someone",
+        "wrong": "they promoted someone",
+        "wrong2": "they transferred someone"
+      }
+    }
+  },
+  "t-vencer": {
+    "meaning": "to expire / to defeat",
+    "anchor": "The permit [[expires]] at the end of the month.",
+    "alts": [
+      "This milk has already [[expired]].",
+      "What's the [[expiration]] date?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it expires",
+        "near": "it's issued",
+        "wrong": "it's approved",
+        "wrong2": "it's renewed"
+      }
+    }
+  },
+  "t-el-comprobante": {
+    "meaning": "a receipt / proof of payment",
+    "anchor": "Keep [[the payment receipt]].",
+    "alts": [
+      "Can you send me [[the receipt]] on WhatsApp?",
+      "Without [[proof of payment]], they can't give you your money back."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a receipt",
+        "near": "an invoice",
+        "wrong": "a contract",
+        "wrong2": "a bank statement"
+      }
+    }
+  },
+  "t-llenar-el-formulario": {
+    "meaning": "to fill out the form",
+    "literal": "Llenar means “to fill,” and formulario means “form.”",
+    "anchor": "First you have to [[fill out the form]].",
+    "alts": [
+      "[[Fill out]] this sheet and sign here.",
+      "Please [[sign]] at the bottom."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "fill out the form",
+        "near": "print the form",
+        "wrong": "sign the form",
+        "wrong2": "submit the form"
+      }
+    }
+  },
+  "t-el-terreno": {
+    "meaning": "a plot of land / a lot",
+    "note": "In El Salvador, land is often measured in varas cuadradas, or square varas.",
+    "anchor": "I'm interested in [[a plot of land]] near the beach.",
+    "alts": [
+      "[[The lot]] has water and electricity.",
+      "They're selling [[a lot]] of five hundred square varas."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a plot of land",
+        "near": "a house",
+        "wrong": "an apartment",
+        "wrong2": "a commercial unit"
+      }
+    }
+  },
+  "t-estar-en-numeros-rojos": {
+    "meaning": "to be in the red",
+    "literal": "Números means “numbers,” and rojos means “red.” Literally, “to be in red numbers.”",
+    "anchor": "The company [[is in the red]].",
+    "alts": [
+      "The co-op [[is losing money]] this year."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it's in the red",
+        "near": "it's in the black",
+        "wrong": "it's breaking even",
+        "wrong2": "it's up to date on payments"
+      }
+    }
+  },
+  "t-culminar": {
+    "meaning": "to come to an end / to culminate",
+    "anchor": "The project [[will wrap up]] in December.",
+    "alts": [
+      "That work [[capped off]] his career."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it will wrap up",
+        "near": "it will get underway",
+        "wrong": "it will be canceled",
+        "wrong2": "it will be put on hold"
+      }
+    }
+  },
+  "t-abordar": {
+    "meaning": "to tackle a topic or problem / to board",
+    "anchor": "The government wants to [[tackle]] the water problem.",
+    "alts": [
+      "Passengers can now [[board]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to tackle a problem",
+        "near": "to ignore a problem",
+        "wrong": "to cover up a problem",
+        "wrong2": "to put off dealing with a problem"
+      }
+    }
+  },
+  "t-destacar": {
+    "meaning": "to highlight / to stand out",
+    "anchor": "The report [[highlights]] the lack of rain.",
+    "alts": [
+      "She [[stood out]] as the top student."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it highlights the issue",
+        "near": "it skips over the issue",
+        "wrong": "it downplays the issue",
+        "wrong2": "it takes the issue out of context"
+      }
+    }
+  },
+  "t-el-rechazo": {
+    "meaning": "a rejection / opposition",
+    "anchor": "The proposal met with [[opposition]] from local residents.",
+    "alts": [
+      "His application [[was rejected]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a rejection",
+        "near": "an approval",
+        "wrong": "an objection",
+        "wrong2": "a counteroffer"
+      }
+    }
+  },
+  "t-el-coyote": {
+    "meaning": "a people smuggler / a coyote",
+    "note": "It can refer to a smuggler who guides people across the border into the United States.",
+    "anchor": "They paid [[a people smuggler]] thousands of dollars.",
+    "alts": [
+      "[[A people smuggler]] was arrested at the border."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a people smuggler",
+        "near": "an immigration lawyer",
+        "wrong": "a customs officer",
+        "wrong2": "a travel agent"
+      }
+    }
+  },
+  "t-el-cuartel": {
+    "meaning": "barracks / a station or headquarters",
+    "anchor": "The soldiers went back [[to the barracks]].",
+    "alts": [
+      "The police [[station]] is near the park."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to the barracks",
+        "near": "to the mess hall",
+        "wrong": "to the field hospital",
+        "wrong2": "to the armory"
+      }
+    }
+  },
+  "t-el-regimen-de-excepcion": {
+    "meaning": "a state of emergency",
+    "literal": "Régimen means “system” or “set of rules,” and excepción means “exception.” The phrase refers to rules that apply under exceptional circumstances.",
+    "anchor": "They extended [[the state of emergency]] again.",
+    "alts": [
+      "He was arrested during [[the state of emergency]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a state of emergency",
+        "near": "a state of siege",
+        "wrong": "a declaration of war",
+        "wrong2": "a change of government"
+      }
+    }
+  },
+  "t-la-multa": {
+    "meaning": "a fine / a penalty fee",
+    "anchor": "He got [[a parking fine]] for parking where he shouldn't have.",
+    "alts": [
+      "If you pay late, there's [[a late fee]].",
+      "[[The fine]] is fifty dollars."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a fine",
+        "near": "a warning",
+        "wrong": "a parking fee",
+        "wrong2": "a permit fee"
+      }
+    }
+  },
+  "t-el-impuesto": {
+    "meaning": "a tax",
+    "anchor": "The price already includes [[the tax]].",
+    "alts": [
+      "Do you have to pay [[taxes]] on that?",
+      "VAT is [[a tax]] of thirteen percent."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a tax",
+        "near": "a delivery charge",
+        "wrong": "a service fee",
+        "wrong2": "a deposit"
+      }
+    }
+  },
+  "t-la-denuncia": {
+    "meaning": "a report to the police / a formal complaint",
+    "anchor": "He went to the police to [[file a report]].",
+    "alts": [
+      "The neighbor [[reported]] the theft."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a police report",
+        "near": "a customer complaint",
+        "wrong": "a lawsuit",
+        "wrong2": "a witness statement"
+      }
+    }
+  },
+  "t-se-llevaron-mis-cosas": {
+    "meaning": "they took my stuff / they stole my things",
+    "note": "Here, llevarse means to take something away without asking.",
+    "anchor": "[[They took my stuff]] from the yard.",
+    "alts": [
+      "[[They took my stuff]] last night.",
+      "When I came back, [[they'd taken my stuff]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "They took my stuff.",
+        "near": "They left my stuff behind.",
+        "wrong": "They brought my stuff back.",
+        "wrong2": "They lent me their stuff."
+      }
+    }
+  },
+  "t-entraron-a-mi-patio-sin-permiso": {
+    "meaning": "they came into my yard without permission",
+    "anchor": "[[They came into my yard without permission]].",
+    "alts": [
+      "Some men [[came into my yard without permission]] at night.",
+      "I told him [[they came into my yard without permission]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "They came into my yard without permission.",
+        "near": "They stayed in my yard without permission.",
+        "wrong": "They walked past my yard without asking.",
+        "wrong2": "They came into my yard with permission."
+      }
+    }
+  },
+  "t-puedo-llamar-a-la-policia": {
+    "meaning": "I can call the police.",
+    "anchor": "If you stay here, [[I can call the police]].",
+    "alts": [
+      "[[I can call the police]]. Don't come any closer.",
+      "I warned him that [[I could call the police]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I can call the police.",
+        "near": "I have to call the police.",
+        "wrong": "I'll wait for the police.",
+        "wrong2": "I don't want to call the police."
+      }
+    }
+  },
+  "t-no-se-acerquen-mas": {
+    "meaning": "Don't come any closer. (to a group)",
+    "note": "Use no se acerquen más for a group you're addressing as ustedes. To one person, say no se acerque más.",
+    "anchor": "[[Don't come any closer!]]",
+    "alts": [
+      "I yelled at them, “[[Don't come any closer!]]”",
+      "[[Don't come any closer]] to the door."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Don't come any closer.",
+        "near": "Don't get any more involved.",
+        "wrong": "Don't stay any longer.",
+        "wrong2": "Don't go any farther away."
+      }
+    }
+  }
+}
