@@ -1,0 +1,235 @@
+{
+  "e-echarle-ganas": {
+    "meaning": "to give it your all / to put your back into it",
+    "literal": "Echar means “to throw,” and ganas means “desire” or “drive.” The image is of throwing your energy into something.",
+    "anchor": "It's hard, but [[give it your all]].",
+    "alts": [
+      "If you [[really put in the effort]], you'll get there.",
+      "The guys [[gave it their all]] in the game."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "give it your all",
+        "near": "take your time",
+        "wrong": "go easy on yourself",
+        "wrong2": "take a breather"
+      }
+    }
+  },
+  "e-no-tener-pelos-en-la-lengua": {
+    "meaning": "to speak your mind / to pull no punches",
+    "note": "Literally, “to have no hair on your tongue.”",
+    "literal": "Pelos means “hairs,” and lengua means “tongue.”",
+    "anchor": "My neighbor [[speaks her mind]]. She says exactly what she thinks.",
+    "alts": [
+      "That journalist [[pulls no punches]].",
+      "My grandma [[doesn't mince words]]. She tells everyone the truth."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "speaks their mind",
+        "near": "sugarcoats everything",
+        "wrong": "keeps their thoughts to themselves",
+        "wrong2": "speaks before thinking"
+      }
+    }
+  },
+  "e-estar-en-la-luna": {
+    "meaning": "to be spaced out / to have your head in the clouds",
+    "note": "In El Salvador, people usually say andar en la luna.",
+    "literal": "Luna means “moon.” Literally, “to be on the moon.”",
+    "sibTag": "neutral, matter-of-fact",
+    "anchor": "He didn't hear me. [[He's in his own little world]].",
+    "alts": [
+      "Sorry, [[I spaced out]]. What did you say?",
+      "I'm [[so out of it]] today. I keep forgetting everything."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "has their head in the clouds",
+        "near": "is paying close attention",
+        "wrong": "is caught up in the moment",
+        "wrong2": "is up to speed"
+      }
+    }
+  },
+  "e-ser-pan-comido": {
+    "meaning": "to be a piece of cake",
+    "note": "Literally, “bread that's already been eaten.” In El Salvador you can also say está papaya.",
+    "literal": "Pan means “bread,” and comido is the past participle of comer, “to eat.”",
+    "anchor": "Making pupusas [[is a piece of cake]] for her.",
+    "alts": [
+      "The exam [[was a breeze]].",
+      "With this recipe, making pan dulce [[is a piece of cake]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it's a piece of cake",
+        "near": "it's a real slog",
+        "wrong": "it's barely manageable",
+        "wrong2": "it's beyond their abilities"
+      }
+    }
+  },
+  "e-estar-hasta-la-coronilla": {
+    "meaning": "to be completely fed up",
+    "literal": "Hasta means “up to,” and coronilla means “the crown of the head.” Picture being fed up to the top of your head.",
+    "sibTag": "common in casual conversation",
+    "anchor": "[[I've had it]] with all that noise.",
+    "alts": [
+      "She's [[completely fed up]] with his excuses.",
+      "The neighbors [[are sick and tired]] of the water being shut off."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I've had it",
+        "near": "I can still put up with it",
+        "wrong": "I'm getting used to it",
+        "wrong2": "I don't mind it"
+      }
+    }
+  },
+  "e-salirse-con-la-suya": {
+    "meaning": "to get your way",
+    "literal": "Salirse means “to get out,” and la suya is “what's his or hers” or “their own way.” The image is of coming out of a situation with what you wanted.",
+    "anchor": "He cried until [[he got his way]].",
+    "alts": [
+      "The dog always [[gets his way]].",
+      "This time you won't [[get your way]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "they got their way",
+        "near": "they gave in",
+        "wrong": "they met halfway",
+        "wrong2": "they got away with it"
+      }
+    }
+  },
+  "e-quedarse-de-brazos-cruzados": {
+    "meaning": "to stand by and do nothing",
+    "note": "Literally, “with your arms crossed.”",
+    "literal": "Brazos means “arms,” and cruzados means “crossed.”",
+    "anchor": "I won't [[stand by and do nothing]].",
+    "alts": [
+      "Everyone was working and he was just [[standing around]].",
+      "When the problem came up, nobody [[just stood by]]."
+    ],
+    "build": [
+      "[[I'm not going to sit around waiting]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "idly",
+        "near": "reluctantly",
+        "wrong": "quietly",
+        "wrong2": "impatiently"
+      }
+    }
+  },
+  "e-darse-por-vencido": {
+    "meaning": "to give up / to admit defeat",
+    "literal": "Darse means “to give oneself,” and vencido is the past participle of vencer, “to defeat.” The phrase means counting yourself as defeated.",
+    "anchor": "[[Don't give up]]. You're almost there.",
+    "alts": [
+      "After three tries [[she gave up]].",
+      "My dog never [[gives up]] on getting the ball."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "don't give up",
+        "near": "don't rush it",
+        "wrong": "don't start over",
+        "wrong2": "don't put it off"
+      }
+    }
+  },
+  "e-dar-el-visto-bueno": {
+    "meaning": "to give the green light / to sign off on something",
+    "note": "The phrase comes from “visto, bueno,” a note on documents to say they'd been reviewed and approved.",
+    "literal": "Visto is the past participle of ver, “to see,” and bueno means “good.” The expression means giving something the official “seen and approved.”",
+    "anchor": "City hall has already [[given the green light]] for the stall.",
+    "alts": [
+      "The boss still needs to [[sign off on it]].",
+      "The doctor [[gave the go-ahead]] for the trip."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "gave the green light",
+        "near": "turned it down",
+        "wrong": "put it on hold",
+        "wrong2": "looked it over"
+      }
+    }
+  },
+  "e-de-una-vez": {
+    "meaning": "right away / once and for all",
+    "note": "In El Salvador, people also say “¡De una!” on its own, meaning “Sure!” or “Right away!”",
+    "literal": "De means “from” or “of,” and una vez means “one time.” The idea is to do something in one go.",
+    "anchor": "Pay me what you owe for the week [[right now]].",
+    "alts": [
+      "[[Just say it already]].",
+      "While we're here, let's get the gas [[now and get it over with]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "right away",
+        "near": "in stages",
+        "wrong": "a little later",
+        "wrong2": "whenever you can"
+      }
+    }
+  },
+  "e-a-la-fuerza": {
+    "meaning": "by force / against one's will",
+    "literal": "Fuerza means “strength” or “force.” Literally, “by force.”",
+    "anchor": "The dog took the medicine [[only because we made him]].",
+    "alts": [
+      "He went to the meeting [[because he had to]].",
+      "Don't [[force]] it in. It'll break."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "by force",
+        "near": "by choice",
+        "wrong": "for fun",
+        "wrong2": "by accident"
+      }
+    }
+  },
+  "e-hacer-bulla": {
+    "meaning": "to make noise / to make a racket",
+    "literal": "Hacer means “to make,” and bulla means “noise” or “a racket.”",
+    "anchor": "Don't [[make a racket]]. The baby's asleep.",
+    "alts": [
+      "The neighbors [[make noise]] all night.",
+      "What a [[racket]] at the market today!"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "make a racket",
+        "near": "keep quiet",
+        "wrong": "speak up",
+        "wrong2": "cheer them on"
+      }
+    }
+  },
+  "e-le-esta-costando-la-vida": {
+    "meaning": "they're really struggling / it's taking a lot out of them",
+    "note": "Literally, “it's costing him his life.”",
+    "literal": "Le means “to him” here, está costando is the progressive form of costar, “to cost,” and vida means “life.”",
+    "anchor": "My neighbor [[has been having a really hard time]] since he lost his job.",
+    "alts": [
+      "[[Life's been really hard for her]] since she got sick.",
+      "With all that debt, the family [[is really struggling]] to get by."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "he's really struggling",
+        "near": "he's managing fine",
+        "wrong": "he's getting the hang of it",
+        "wrong2": "he's putting it off"
+      }
+    }
+  }
+}

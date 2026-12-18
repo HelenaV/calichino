@@ -47,7 +47,27 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "it was (giving an opinion about a game, movie, or class)",
+     "term": "fue / estuvo (giving an opinion)",
+     "note": "Fue sums up the experience as a whole. Estuvo is a very common conversational way to say how something went.",
+     "anchor": "Last night's game [[was]] amazing. We won in the last minute.",
+     "alts": [
+      "The movie yesterday [[was]] so good I even cried.",
+      "Yesterday's class [[was]] a lot of fun. We laughed the whole time."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it was",
+       "near": "it became",
+       "wrong": "it seemed",
+       "wrong2": "it would be"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -89,7 +109,27 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "it was in / at (where an event took place)",
+     "term": "fue en (event location)",
+     "note": "Use ser for where an event takes place. Use estar for where people or things are.",
+     "anchor": "Last night's concert [[was at]] Estadio Cuscatlán.",
+     "alts": [
+      "The wedding yesterday [[was at]] the village church.",
+      "The meeting [[was at]] city hall and lasted two hours."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it was at",
+       "near": "it moved to",
+       "wrong": "it was supposed to be at",
+       "wrong2": "it will be at"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -134,7 +174,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "we talked (for a set amount of time)",
+     "note": "When you say how long you talked, the progressive form estuvimos hablando often sounds more natural in conversation.",
+     "anchor": "Last night we [[talked]] on the phone for two hours.",
+     "alts": [
+      "That afternoon we [[chatted]] out in the yard for a good while.",
+      "On Sunday we [[talked]] about the wedding all morning."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "we talked",
+       "near": "we talk",
+       "wrong": "we would talk",
+       "wrong2": "we will talk"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -179,7 +238,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "we waited (for a set amount of time)",
+     "note": "When you say how long you waited, the progressive form estuvimos esperando is very common in everyday speech.",
+     "anchor": "We [[waited]] an hour for the bus, and it never came.",
+     "alts": [
+      "Yesterday we [[waited]] for the electrician all afternoon.",
+      "Last night we [[waited]] half an hour outside the movie theater."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "we waited",
+       "near": "we hoped",
+       "wrong": "we kept someone waiting",
+       "wrong2": "we'll wait"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -224,7 +302,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "I worked (for a set amount of time)",
+     "note": "The progressive form emphasizes how long you worked. Both forms are common.",
+     "anchor": "Yesterday I [[worked]] at the stall all afternoon.",
+     "alts": [
+      "On Saturday I [[worked]] until eight that evening.",
+      "On Monday I [[worked]] four hours straight."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I worked",
+       "near": "I work",
+       "wrong": "I would work",
+       "wrong2": "I'll work"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -269,7 +366,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "I looked for something (for a set amount of time)",
+     "note": "The progressive form estuve buscando emphasizes the effort that went into looking. Both forms are common.",
+     "anchor": "Yesterday I [[looked for]] my keys for half an hour. They were in my pocket.",
+     "alts": [
+      "I [[looked for]] the receipt all morning and couldn't find it.",
+      "On Monday I [[looked for]] a house online for hours."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I looked for it",
+       "near": "I'm looking for it",
+       "wrong": "I found it",
+       "wrong2": "I'd look for it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -314,7 +430,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "I'm going to call (a plan)",
+     "note": "Ir a followed by an infinitive expresses an intention. The present tense is shorter and sounds more definite. Both are very common.",
+     "anchor": "[[I'll call]] you early tomorrow.",
+     "alts": [
+      "[[I'm going to call]] the customer later.",
+      "[[I'm going to call]] my mom tonight."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I'm going to call",
+       "near": "I called",
+       "wrong": "I've already called",
+       "wrong2": "I'd call"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -359,7 +494,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "I'm going to bake (a plan)",
+     "note": "Ir a followed by an infinitive expresses an intention. The present tense is shorter and sounds more definite. Both are very common.",
+     "anchor": "Tomorrow [[I'm going to bake]] bread for the fair.",
+     "alts": [
+      "On Friday [[I'm going to bake]] two cakes.",
+      "This afternoon [[I'm going to bake]] some cookies."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I'm going to bake it",
+       "near": "I'm going to boil it",
+       "wrong": "I'm going to toast it",
+       "wrong2": "I'm going to fry it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -404,7 +558,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "I'm going to go (a plan)",
+     "note": "When talking about future plans with ir, people usually just say voy. Voy a ir also works.",
+     "anchor": "[[I'm going to go]] to the market tomorrow.",
+     "alts": [
+      "[[I'm going to go]] to Santa Ana on Saturday.",
+      "[[I'm going to go]] to the bank this afternoon."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I'm going to go",
+       "near": "I went",
+       "wrong": "I've already gone",
+       "wrong2": "I'd go"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -449,7 +622,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "we're going to head out (a plan)",
+     "note": "With a time expression, the present tense salimos sounds like a firm plan. Ir a expresses an intention. Both are common.",
+     "anchor": "This Sunday [[we're heading out]] early for the lake.",
+     "alts": [
+      "Tomorrow [[we're leaving]] at six.",
+      "Tonight [[we're going out]] for dinner."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "we're going to head out",
+       "near": "we already headed out",
+       "wrong": "we're going to stay in",
+       "wrong2": "we're going to come back"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -494,7 +686,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "they're going to come (a plan)",
+     "note": "The present tense vienen works for firm plans. Ir a sounds more like an intention.",
+     "anchor": "My cousins from Germany [[are coming]] next month.",
+     "alts": [
+      "The bricklayers [[are coming]] tomorrow.",
+      "Some customers [[are coming]] this afternoon."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "they're coming",
+       "near": "they're leaving",
+       "wrong": "they're staying",
+       "wrong2": "they're coming back"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -542,7 +753,29 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "there's going to be / there will be",
+     "note": "The impersonal form stays singular, va a haber. In everyday speech, the present tense hay is just as common.",
+     "anchor": "Tomorrow [[there'll be]] pupusas at the community center.",
+     "alts": [
+      "This Saturday [[there'll be]] music in the town square.",
+      "Tonight [[there's going to be]] a storm."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "there's going to be",
+       "near": "there used to be",
+       "wrong": "there will be",
+       "wrong2": "there has already been",
+       "accept": [
+        "there will be"
+       ]
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -587,7 +820,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "I just got here",
+     "note": "Recién with a past tense is very common in Latin America. Acabo de followed by an infinitive is used everywhere.",
+     "anchor": "Sorry, [[I just got here]] and I still don't know where to sit.",
+     "alts": [
+      "Yeah, [[I just got back]] from the market.",
+      "Hi, [[I just got]] home. I'll call you later."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I just got here",
+       "near": "I got here earlier",
+       "wrong": "I'm getting there now",
+       "wrong2": "I would've gotten there"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -632,7 +884,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "we just ate",
+     "note": "Recién with a past tense is very common in Latin America. Acabar de followed by an infinitive is used everywhere.",
+     "anchor": "No, thanks. [[We just ate]].",
+     "alts": [
+      "We're full. [[We just ate]].",
+      "We'll do the dishes later. [[We just ate]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "we just ate",
+       "near": "we ate earlier",
+       "wrong": "we're eating now",
+       "wrong2": "we would eat"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -677,7 +948,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "he just left",
+     "note": "Recién with a past tense is very common in Latin America. Acabar de followed by an infinitive is used everywhere.",
+     "anchor": "The boss [[just stepped out]]. Would you like to leave him a message?",
+     "alts": [
+      "My husband [[just left]] for the market.",
+      "The bus [[just left]]. We'll have to wait for the next one."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "he just left",
+       "near": "he's about to leave",
+       "wrong": "he left yesterday",
+       "wrong2": "he'll be back soon"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -722,7 +1012,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "I told them",
+     "note": "In everyday speech, people often use le even with a plural recipient, as in “Le dije a mis papás.” Les is the standard plural form.",
+     "anchor": "Yesterday I told [[my parents]] I'd be home late.",
+     "alts": [
+      "Last night I told [[the neighbors]] to turn the music down.",
+      "Today I told [[my kids]] to stay inside."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to them",
+       "near": "to him",
+       "wrong": "to us",
+       "wrong2": "to you all"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -767,7 +1076,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "I asked them",
+     "note": "In everyday speech, people often use le even with a plural recipient, as in “Le pregunté a las señoras.” Les is the standard plural form.",
+     "anchor": "Yesterday I asked [[the women]] about the price.",
+     "alts": [
+      "Today I asked [[my cousins]] if they were coming.",
+      "Last night I asked [[the neighbors]] about the dog."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "them",
+       "near": "her",
+       "wrong": "him",
+       "wrong2": "us"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -812,7 +1140,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "I thanked them",
+     "note": "In everyday speech, people often use le even with a plural recipient, as in “Le di la receta a las señoras.” Les is the standard plural form.",
+     "anchor": "Yesterday I thanked [[the neighbors]].",
+     "alts": [
+      "Today I gave [[my in-laws]] a gift.",
+      "Last night I gave [[the ladies]] the recipe."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to them",
+       "near": "to her",
+       "wrong": "to him",
+       "wrong2": "to us"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -857,7 +1204,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "I forgot",
+     "note": "Se me olvidó is like “it slipped my mind” and emphasizes that it was accidental. Olvidé is more direct. Both are very common.",
+     "anchor": "Sorry, I [[left]] my wallet at home.",
+     "alts": [
+      "Yesterday I [[forgot]] my charger at the office.",
+      "This morning I [[forgot]] my umbrella and got soaked."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I forgot",
+       "near": "I forget",
+       "wrong": "I had forgotten",
+       "wrong2": "I'd forget"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -902,7 +1268,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "I lost",
+     "note": "Se me perdió is like “it went missing on me” and emphasizes that it was accidental. Perdí is more direct. Both are very common.",
+     "anchor": "Yesterday I [[lost]] my phone on the bus.",
+     "alts": [
+      "Last night I [[lost]] my house keys.",
+      "On Monday I [[lost]] my wallet at the market."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I lost it",
+       "near": "I lose it",
+       "wrong": "I had lost it",
+       "wrong2": "I'd lose it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -947,7 +1332,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "in the morning",
+     "note": "En la mañana is more usual in Central America. Por la mañana is the form you'll often see in textbooks. Both are correct.",
+     "anchor": "I bake the bread [[in the morning]], before I open.",
+     "alts": [
+      "My son studies [[in the morning]] and works in the afternoon.",
+      "Call me [[in the morning]], before nine."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "in the morning",
+       "near": "at noon",
+       "wrong": "in the evening",
+       "wrong2": "at night"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -992,7 +1396,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "in the afternoon",
+     "note": "En la tarde is more usual in Central America. Por la tarde is the form you'll often see in textbooks. Both are correct.",
+     "anchor": "On Saturdays I sell vegetables [[in the afternoon]].",
+     "alts": [
+      "It's hotter at the market [[in the afternoon]].",
+      "Come by to pick up the order [[in the afternoon]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "in the afternoon",
+       "near": "in the morning",
+       "wrong": "around noon",
+       "wrong2": "in the evening"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1037,7 +1460,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "to someone's house / over to someone's place",
+     "note": "In conversation, people often say donde instead of a casa de, as in “voy donde mi tía.” Both are correct.",
+     "anchor": "Tomorrow I'm going [[over to my aunt's]] with the bread.",
+     "alts": [
+      "Yesterday we went [[to my in-laws' place]] for lunch.",
+      "This afternoon I'm stopping by [[my comadre's place]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to someone's place",
+       "near": "at someone's place",
+       "wrong": "from someone's place",
+       "wrong2": "near someone's place"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1082,7 +1524,27 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "I'd like",
+     "term": "quisiera / quiero (when shopping)",
+     "note": "Quisiera is especially polite. Quiero is more direct and perfectly normal when you're shopping.",
+     "anchor": "Good morning. [[I'd like]] a pound of cheese.",
+     "alts": [
+      "[[I'd like]] a coffee with milk, please.",
+      "Excuse me, [[I'd like]] to see that blouse."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I'd like",
+       "near": "I wanted",
+       "wrong": "I want",
+       "wrong2": "I'll want"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1127,7 +1589,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "could you / can you",
+     "note": "¿Podría …? is more polite. ¿Puede …? is an everyday alternative and can sound just as friendly.",
+     "anchor": "Excuse me, [[could you]] help me with this bag?",
+     "alts": [
+      "Sir, [[could you]] tell me what time it is?",
+      "Doña Rosa, [[could you]] lend me your phone?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "could you",
+       "near": "would you have to",
+       "wrong": "did you want to",
+       "wrong2": "should you"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1172,7 +1653,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "now / in a moment",
+     "note": "Ahorita can mean “right now” or “in a moment” and is very common in Central America. Ahora is neutral.",
+     "anchor": "I can't talk [[right now]]. I'm at the stall.",
+     "alts": [
+      "If you want, I can help you with the boxes [[now]].",
+      "Can you call me [[now]]? It's urgent."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "now",
+       "near": "tomorrow",
+       "wrong": "later",
+       "wrong2": "never"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1217,7 +1717,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "a moment / a second",
+     "note": "The diminutive ending -ito is everywhere in Central American Spanish. It gives requests like this a friendlier sound.",
+     "anchor": "Please wait [[a moment]]. I'll be right with you.",
+     "alts": [
+      "Give me [[a second]]. I'm still getting dressed.",
+      "If you give me [[a moment]], I'll find your order."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a moment",
+       "near": "a little while longer",
+       "wrong": "a few hours",
+       "wrong2": "a whole day"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1265,7 +1784,30 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "is / is located (location)",
+     "term": "está / queda (location)",
+     "note": "For fixed locations, queda is a common way to ask where something is. Está works for those locations too.",
+     "anchor": "Where [[is]] the nearest pharmacy?",
+     "alts": [
+      "Excuse me, where [[is]] the craft market?",
+      "Where [[is]] the stop for the bus to Santa Tecla?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "is",
+       "near": "is going to be",
+       "wrong": "is located",
+       "wrong2": "used to be",
+       "accept": [
+        "is located"
+       ]
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1310,7 +1852,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "you're doing (right now)",
+     "note": "The progressive form is common for something happening right now. The simple present haces can also ask what someone is doing.",
+     "anchor": "Mom, what [[are you doing]] in the kitchen at midnight?",
+     "alts": [
+      "Hey, what [[are you doing]] with that hammer?",
+      "What [[are you doing]] here so early?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "you're doing",
+       "near": "you were doing",
+       "wrong": "you've done",
+       "wrong2": "you'll do"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1355,7 +1916,26 @@
    "themes": [
     "beides"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "it's raining",
+     "note": "Está lloviendo is the usual way to say it's raining right now. Llueve also works.",
+     "anchor": "Look, [[it's raining]] again!",
+     "alts": [
+      "Don't go outside. It's [[pouring]].",
+      "It's [[raining]] cats and dogs out there."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it's raining",
+       "near": "it's drizzling",
+       "wrong": "it's hailing",
+       "wrong2": "there's lightning"
+      }
+     }
+    }
+   }
   }
  ]
 }

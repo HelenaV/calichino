@@ -1,0 +1,1341 @@
+{
+  "w-embarazada": {
+    "meaning": "pregnant",
+    "note": "A false friend: embarazada means “pregnant.” “Embarrassed” is avergonzada.",
+    "anchor": "My neighbor is [[pregnant]] with her second child.",
+    "alts": [
+      "When I was [[pregnant]], I ate pan dulce every day.",
+      "How far along in her [[pregnancy]] is she?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "pregnant",
+        "near": "embarrassed",
+        "wrong": "trying to conceive",
+        "wrong2": "newly postpartum"
+      }
+    }
+  },
+  "w-me-da-pena": {
+    "meaning": "I'm embarrassed / I feel awkward",
+    "note": "In Central America and Mexico, this usually expresses shame or embarrassment.",
+    "literal": "Me means “to me,” da means “gives,” and pena can mean sorrow or shame. Literally, “it gives me shame.”",
+    "sibTag": "neutral, conveys shame more explicitly",
+    "anchor": "[[I feel awkward]] asking you for the favor again.",
+    "alts": [
+      "[[Don't be shy]]. Just ask.",
+      "[[I feel self-conscious]] speaking Spanish in front of so many people."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I feel embarrassed",
+        "near": "I'm pleased",
+        "wrong": "I don't mind",
+        "wrong2": "I'm confused"
+      }
+    }
+  },
+  "w-la-carpeta": {
+    "meaning": "folder / binder",
+    "note": "Carpeta is a false friend. A carpet is an alfombra.",
+    "anchor": "I keep all my bills in a blue [[folder]].",
+    "alts": [
+      "Pass me the [[folder]] with the documents.",
+      "Create a new [[folder]] on the computer."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "folder",
+        "near": "carpet",
+        "wrong": "drawer",
+        "wrong2": "backpack"
+      }
+    }
+  },
+  "w-la-carpa": {
+    "meaning": "tent / market canopy",
+    "anchor": "I need a new [[canopy]] for my stall. The old one has holes.",
+    "alts": [
+      "They put up a big [[tent]] for the party.",
+      "In this sun we won't last without a [[canopy]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a market canopy",
+        "near": "a display case",
+        "wrong": "a folding table",
+        "wrong2": "a tablecloth"
+      }
+    }
+  },
+  "w-me-di-cuenta": {
+    "meaning": "I realized (darse cuenta = to notice / realize)",
+    "literal": "Me di is the preterite of darse, “I gave myself.” Cuenta here means “an account.” The literal image is “I gave myself an account.”",
+    "anchor": "I didn't [[realize]] it was already so late.",
+    "alts": [
+      "Did you [[notice]] they changed the prices?",
+      "She [[notices]] everything."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I realized it",
+        "near": "I overlooked it",
+        "wrong": "I remembered it",
+        "wrong2": "I worked it out"
+      }
+    }
+  },
+  "w-realizar": {
+    "meaning": "to carry out / to hold an event",
+    "note": "Use darse cuenta for “to realize” in the sense of noticing or becoming aware.",
+    "anchor": "City hall is going to [[hold]] a fair on Sunday.",
+    "alts": [
+      "The meeting [[took place]] at the community center.",
+      "I want to [[make]] my dream of owning a bakery [[come true]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to hold an event",
+        "near": "to cancel an event",
+        "wrong": "to postpone an event",
+        "wrong2": "to find out about an event"
+      }
+    }
+  },
+  "w-actualmente": {
+    "meaning": "currently",
+    "note": "A false friend: “actually” is en realidad.",
+    "anchor": "[[Right now]] I only sell on Saturdays.",
+    "alts": [
+      "We [[currently]] live in Comasagua.",
+      "The [[current]] price of eggs is ridiculous."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "currently",
+        "near": "actually",
+        "wrong": "formerly",
+        "wrong2": "soon"
+      }
+    }
+  },
+  "w-el-exito": {
+    "meaning": "success",
+    "note": "A false friend: “exit” is salida.",
+    "anchor": "The carrot cake was a huge [[success]]!",
+    "alts": [
+      "I wish you lots of [[success]] with your business.",
+      "The fair was a big [[success]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "success",
+        "near": "failure",
+        "wrong": "exit",
+        "wrong2": "outcome"
+      }
+    }
+  },
+  "w-molestar": {
+    "meaning": "to bother / to annoy",
+    "anchor": "Sorry to [[bother]] you, but do you have change?",
+    "alts": [
+      "Would it [[bother]] you if I opened the window?",
+      "The noise from the firecrackers [[bothers]] me."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to bother someone",
+        "near": "to help someone",
+        "wrong": "to leave someone alone",
+        "wrong2": "to distract someone"
+      }
+    }
+  },
+  "w-el-puesto": {
+    "meaning": "stall / position / spot",
+    "anchor": "My [[stall]] is next to the lady who sells flowers.",
+    "alts": [
+      "How much do they charge for a [[stall]] at the market?",
+      "They offered me a [[job]] at city hall."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "market stall",
+        "near": "shop counter",
+        "wrong": "storage booth",
+        "wrong2": "market square"
+      }
+    }
+  },
+  "w-el-vuelto": {
+    "meaning": "change (money returned after a purchase)",
+    "anchor": "Here's your [[change]]. Have a good one.",
+    "alts": [
+      "They gave me the wrong [[change]].",
+      "Keep the [[change]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "change",
+        "near": "tip",
+        "wrong": "refund",
+        "wrong2": "total"
+      }
+    }
+  },
+  "w-cambio": {
+    "meaning": "small change / change",
+    "note": "It can also mean an exchange or a change in circumstances.",
+    "anchor": "Can you [[break]] a twenty?",
+    "alts": [
+      "I don't have any [[small change]], just tens.",
+      "The store never has [[change]] first thing in the morning."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "small change",
+        "near": "large bills",
+        "wrong": "store credit",
+        "wrong2": "exact price"
+      }
+    }
+  },
+  "w-la-rebajita": {
+    "meaning": "a small discount",
+    "anchor": "Can you give me [[a little discount]] if I take three?",
+    "alts": [
+      "I've already given you a [[discount]]. That's as low as I can go.",
+      "There are [[specials]] at the supermarket this week."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a small discount",
+        "near": "a small surcharge",
+        "wrong": "a small deposit",
+        "wrong2": "a small tip"
+      }
+    }
+  },
+  "w-fiado": {
+    "meaning": "on credit / on a tab",
+    "anchor": "Can I get it [[on credit]]? I'll pay you on Friday.",
+    "alts": [
+      "We don't sell [[on credit]] here.",
+      "I don't sell anything [[on credit]] anymore. Nobody ever pays up."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "on credit",
+        "near": "in cash",
+        "wrong": "in advance",
+        "wrong2": "at a discount"
+      }
+    }
+  },
+  "w-encargar": {
+    "meaning": "to place an order / to arrange for something",
+    "anchor": "I'd like to [[order]] a cake for my daughter's birthday.",
+    "alts": [
+      "If you'd like, I can [[order]] it for you for Saturday.",
+      "Who's [[taking care of]] the drinks?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to place an order",
+        "near": "to pick up an order",
+        "wrong": "to cancel an order",
+        "wrong2": "to return an order"
+      }
+    }
+  },
+  "w-el-pedido": {
+    "meaning": "order",
+    "note": "Pedido sounds a little like perdido, which means “lost.”",
+    "anchor": "Your [[order]] will be ready at ten.",
+    "alts": [
+      "I have three [[orders]] for banana bread today.",
+      "I take [[orders]] on WhatsApp."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "an order",
+        "near": "a delivery",
+        "wrong": "a bill",
+        "wrong2": "a return"
+      }
+    }
+  },
+  "w-la-libra": {
+    "meaning": "pound (unit of weight)",
+    "note": "In El Salvador, goods are commonly sold by the pound instead of the kilo. A pound is about 454 grams.",
+    "anchor": "How much is a [[pound]] of tomatoes?",
+    "alts": [
+      "Give me two [[pounds]] of flour.",
+      "This recipe calls for a [[pound]] of butter."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "pound",
+        "near": "kilogram",
+        "wrong": "gram",
+        "wrong2": "ounce"
+      }
+    }
+  },
+  "w-a-como-esta": {
+    "meaning": "how much is it going for?",
+    "anchor": "[[How much is]] an avocado today?",
+    "alts": [
+      "[[How much are]] the mangoes?",
+      "[[How much would you charge me]] for a dozen?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "how much does it cost?",
+        "near": "how much does it weigh?",
+        "wrong": "how many are left?",
+        "wrong2": "when will it be ready?"
+      }
+    }
+  },
+  "w-la-factura": {
+    "meaning": "invoice / bill",
+    "anchor": "Could you give me an [[invoice]], please?",
+    "alts": [
+      "The [[electricity bill]] came.",
+      "I keep the [[invoices]] for my taxes."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "an invoice",
+        "near": "a price quote",
+        "wrong": "a purchase order",
+        "wrong2": "a delivery slip"
+      }
+    }
+  },
+  "w-agotado": {
+    "meaning": "sold out / out of stock",
+    "anchor": "Sorry, the cinnamon bread is already [[sold out]].",
+    "alts": [
+      "We're [[sold out]] of loroco pupusas.",
+      "The highland coffee is [[out of stock]] until the next harvest."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "sold out",
+        "near": "in stock",
+        "wrong": "on sale",
+        "wrong2": "freshly made"
+      }
+    }
+  },
+  "w-sobrar": {
+    "meaning": "to be left over / to have more than enough",
+    "anchor": "We had a lot of bread [[left over]] today. I'll sell it for less tomorrow.",
+    "alts": [
+      "If there's any food [[left over]], take it with you.",
+      "We have [[more chairs than we need]] here."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "was left over",
+        "near": "ran short",
+        "wrong": "was just enough",
+        "wrong2": "went to waste"
+      }
+    }
+  },
+  "w-me-falta": {
+    "meaning": "I'm missing / I still need",
+    "note": "It works like gustar: falta for one thing that's missing, faltan for more than one.",
+    "literal": "Me means “to me,” and falta, from faltar, means “is missing.” Literally, “it is missing for me.”",
+    "anchor": "[[I need]] one more egg to finish the cake.",
+    "alts": [
+      "[[You're ten cents short]].",
+      "[[It's almost]] Christmas."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I'm missing some",
+        "near": "I have some left",
+        "wrong": "I have enough",
+        "wrong2": "I have too much"
+      }
+    }
+  },
+  "w-alcanzar": {
+    "meaning": "to be enough / to reach",
+    "anchor": "What I make [[isn't enough]] to cover everything.",
+    "alts": [
+      "Do you [[have enough]] cash for the bus?",
+      "I can't [[reach]] the top shelf."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it's enough",
+        "near": "it's still short",
+        "wrong": "it's too much",
+        "wrong2": "it's within reach"
+      }
+    }
+  },
+  "w-ahorrar": {
+    "meaning": "to save (money or resources)",
+    "note": "Ahorrar sounds like ahorcar, which means “to hang” or “to strangle.”",
+    "anchor": "We need to [[save]] water in the dry season.",
+    "alts": [
+      "[[I'm saving up]] to buy a commercial oven.",
+      "That's how we [[save]] gas."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to save",
+        "near": "to spend",
+        "wrong": "to waste",
+        "wrong2": "to borrow"
+      }
+    }
+  },
+  "w-prestar": {
+    "meaning": "to lend",
+    "anchor": "Can you [[lend]] me your folding table on Saturday?",
+    "alts": [
+      "I [[lent]] him money and he never paid me back.",
+      "Can I [[use]] your bathroom?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to lend",
+        "near": "to borrow",
+        "wrong": "to pay back",
+        "wrong2": "to give away"
+      }
+    }
+  },
+  "w-cobrar": {
+    "meaning": "to charge / to collect payment",
+    "anchor": "How much will you [[charge]] me for the large cake?",
+    "alts": [
+      "They [[charged]] me too much.",
+      "The bus [[fare collector]] didn't have any change."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to charge",
+        "near": "to pay",
+        "wrong": "to bargain",
+        "wrong2": "to give a refund"
+      }
+    }
+  },
+  "w-la-levadura": {
+    "meaning": "yeast",
+    "anchor": "Without [[yeast]], the dough won't rise.",
+    "alts": [
+      "Where do they sell fresh [[yeast]]?",
+      "Use one packet of dry [[yeast]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "yeast",
+        "near": "flour",
+        "wrong": "baking powder",
+        "wrong2": "baking soda"
+      }
+    }
+  },
+  "w-amasar": {
+    "meaning": "to knead",
+    "anchor": "[[Knead]] the dough for ten minutes.",
+    "alts": [
+      "My grandma [[kneaded]] everything by hand.",
+      "I did so much [[kneading]] my arms hurt."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to knead",
+        "near": "to bake",
+        "wrong": "to stir",
+        "wrong2": "to roll out"
+      }
+    }
+  },
+  "w-hornear": {
+    "meaning": "to bake",
+    "anchor": "How long do you have to [[bake]] the cake?",
+    "alts": [
+      "I [[bake]] the bread on Friday nights.",
+      "I love the smell of freshly [[baked]] bread."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to bake",
+        "near": "to fry",
+        "wrong": "to boil",
+        "wrong2": "to steam"
+      }
+    }
+  },
+  "w-la-mantequilla": {
+    "meaning": "butter",
+    "note": "In El Salvador, mantequilla often refers to a tangy cream like crème fraîche, served with beans and plantains.",
+    "anchor": "I need cold [[butter]] for the crumb topping.",
+    "alts": [
+      "A bread roll with [[butter]] and beans.",
+      "The [[butter]] melted in the heat."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "butter",
+        "near": "margarine",
+        "wrong": "lard",
+        "wrong2": "cream"
+      }
+    }
+  },
+  "w-batir": {
+    "meaning": "to beat / to whip",
+    "note": "In El Salvador, people usually call a shake a licuado.",
+    "anchor": "[[Beat]] the eggs with the sugar.",
+    "alts": [
+      "[[Whip]] the cream until it's stiff.",
+      "I had a strawberry [[shake]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to beat",
+        "near": "to knead",
+        "wrong": "to fold in",
+        "wrong2": "to sift"
+      }
+    }
+  },
+  "w-derretir": {
+    "meaning": "to melt",
+    "anchor": "First, [[melt]] the chocolate.",
+    "alts": [
+      "Ice cream [[melts]] so fast in this heat.",
+      "I [[melted]] the butter in a pot."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to melt",
+        "near": "to freeze",
+        "wrong": "to curdle",
+        "wrong2": "to soften"
+      }
+    }
+  },
+  "w-el-molde": {
+    "meaning": "baking pan / mold",
+    "anchor": "Grease the [[baking pan]] with butter.",
+    "alts": [
+      "I need a bigger round [[pan]].",
+      "The cake stuck to the [[pan]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "baking pan",
+        "near": "frying pan",
+        "wrong": "mixing bowl",
+        "wrong2": "serving plate"
+      }
+    }
+  },
+  "w-dejar-reposar": {
+    "meaning": "to let rest",
+    "literal": "Dejar means “to let,” and reposar means “to rest.”",
+    "anchor": "[[Let]] the dough [[rest]] for an hour.",
+    "alts": [
+      "[[Let]] the cake [[rest]] before you cut it.",
+      "The dough [[rested]] overnight in the fridge."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "let it rest",
+        "near": "let it rise",
+        "wrong": "let it cool",
+        "wrong2": "bake it right away"
+      }
+    }
+  },
+  "w-quemado": {
+    "meaning": "burned",
+    "anchor": "The bread came out a little [[burned]] on the bottom.",
+    "alts": [
+      "Something smells [[burned]]. The oven!",
+      "I [[burned myself]] on the baking sheet."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "burned",
+        "near": "undercooked",
+        "wrong": "golden brown",
+        "wrong2": "cooled"
+      }
+    }
+  },
+  "w-crudo": {
+    "meaning": "raw / undercooked",
+    "note": "In casual speech in Central America and Mexico, estar crudo can mean “to be hungover.”",
+    "anchor": "The cake's still [[raw]] in the middle.",
+    "alts": [
+      "Don't eat the dough [[raw]].",
+      "I like my vegetables almost [[raw]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "raw",
+        "near": "fully cooked",
+        "wrong": "burnt",
+        "wrong2": "still frozen"
+      }
+    }
+  },
+  "w-la-bandeja": {
+    "meaning": "tray / baking sheet",
+    "anchor": "Carefully take the [[baking sheet]] out of the oven.",
+    "alts": [
+      "I put the semitas on a big [[tray]].",
+      "Can you bring back the [[tray]] tomorrow?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "baking sheet",
+        "near": "cutting board",
+        "wrong": "wire rack",
+        "wrong2": "measuring cup"
+      }
+    }
+  },
+  "w-la-olla": {
+    "meaning": "cooking pot",
+    "anchor": "Put the beans in the big [[pot]].",
+    "alts": [
+      "Café de olla is brewed [[in a pot]] with cinnamon and panela, an unrefined cane sugar.",
+      "Please wash the big [[pot]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "cooking pot",
+        "near": "frying pan",
+        "wrong": "strainer",
+        "wrong2": "serving bowl"
+      }
+    }
+  },
+  "w-hervir": {
+    "meaning": "to boil",
+    "anchor": "Let the water [[boil]] before you drink it.",
+    "alts": [
+      "When the milk [[boils]], turn off the stove.",
+      "The water's already [[boiling]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to boil",
+        "near": "to fry",
+        "wrong": "to bake",
+        "wrong2": "to simmer"
+      }
+    }
+  },
+  "w-picar": {
+    "meaning": "to chop / to be spicy / to bite or sting",
+    "anchor": "[[Finely chop]] the onion and tomato.",
+    "alts": [
+      "This salsa is really [[spicy]].",
+      "A mosquito [[bit]] me."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "chop it",
+        "near": "grate it",
+        "wrong": "grind it",
+        "wrong2": "pierce it"
+      }
+    }
+  },
+  "w-aprovechar": {
+    "meaning": "to make the most of / to take advantage of",
+    "note": "The related expression “¡Buen provecho!” means “Enjoy your meal!” In El Salvador, people say it even to strangers.",
+    "anchor": "We should [[make the most of]] the crowd today.",
+    "alts": [
+      "I [[took the opportunity]] to buy flour downtown.",
+      "[[Enjoy your meal!]]"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to make the most of it",
+        "near": "to waste it",
+        "wrong": "to pass it up",
+        "wrong2": "to save it for later"
+      }
+    }
+  },
+  "w-soler": {
+    "meaning": "to usually do something",
+    "anchor": "On Sundays I [[usually]] go to early Mass.",
+    "alts": [
+      "What time does the bus [[usually]] come by?",
+      "We [[used to]] go to the beach every month."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I usually do",
+        "near": "I rarely do",
+        "wrong": "I do from time to time",
+        "wrong2": "I've started doing it lately"
+      }
+    }
+  },
+  "w-donde-queda": {
+    "meaning": "where is it? / where is it located?",
+    "literal": "Dónde means “where,” and queda, from quedar, means “stays” or “is located.” Word for word, “Where does it stay?”",
+    "anchor": "[[Where's]] the clinic?",
+    "alts": [
+      "The market [[is]] two blocks away.",
+      "Comasagua [[is]] near Santa Tecla."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "where is it?",
+        "near": "when does it open?",
+        "wrong": "what is it called?",
+        "wrong2": "how far is it?"
+      }
+    }
+  },
+  "w-tardar": {
+    "meaning": "to take time",
+    "note": "In El Salvador, you'll often hear “¿Cuánto se tarda?” for “How long does it take?”",
+    "anchor": "How long does the bus to San Salvador [[take]]?",
+    "alts": [
+      "I [[won't be long]]. I'll be right back.",
+      "The cake [[takes]] an hour in the oven."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it takes time",
+        "near": "it goes quickly",
+        "wrong": "it leaves early",
+        "wrong2": "it runs late"
+      }
+    }
+  },
+  "w-averiguar": {
+    "meaning": "to find out / to look into",
+    "anchor": "I'm going to [[find out]] how much the permit costs.",
+    "alts": [
+      "Did you [[find out]] what time they open?",
+      "I've already [[found out]] where they sell cheap baking pans."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to find out",
+        "near": "to figure it out from memory",
+        "wrong": "to guess",
+        "wrong2": "to be told"
+      }
+    }
+  },
+  "w-lograr": {
+    "meaning": "to manage to / to achieve",
+    "note": "With que, use the subjunctive: lograr que venga, “to manage to get them to come.”",
+    "sibTag": "neutral, can also mean “to get hold of”",
+    "anchor": "I finally [[managed]] to get the dough nice and soft.",
+    "alts": [
+      "I [[can't make out]] what my neighbor is saying when he talks fast.",
+      "[[You did it!]]"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I managed it",
+        "near": "I failed",
+        "wrong": "I gave up",
+        "wrong2": "I postponed it"
+      }
+    }
+  },
+  "w-rendir": {
+    "meaning": "to yield / to go a long way",
+    "anchor": "This recipe [[makes]] twenty servings.",
+    "alts": [
+      "This way the dough [[goes further]].",
+      "I didn't [[get much done]] today."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it goes a long way",
+        "near": "it barely stretches",
+        "wrong": "it makes a single serving",
+        "wrong2": "it has to be diluted"
+      }
+    }
+  },
+  "w-aguantar": {
+    "meaning": "to put up with / to hang in there",
+    "anchor": "I [[can't take]] this heat.",
+    "alts": [
+      "[[Hang in there]] a little longer. We're almost there.",
+      "Can you [[handle]] spicy food?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I can take it",
+        "near": "I give up",
+        "wrong": "I complain about it",
+        "wrong2": "I put it off"
+      }
+    }
+  },
+  "w-el-invierno": {
+    "meaning": "rainy season",
+    "note": "In El Salvador, invierno is the rainy season (May through October), and verano is the dry season.",
+    "anchor": "In the [[rainy season]], it rains almost every afternoon.",
+    "alts": [
+      "This [[rainy season]] has been particularly harsh.",
+      "The dirt roads get pretty rough in the [[rainy season]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "the rainy season",
+        "near": "the dry season",
+        "wrong": "the coldest months",
+        "wrong2": "the school holidays"
+      }
+    }
+  },
+  "w-el-verano": {
+    "meaning": "dry season",
+    "anchor": "In the [[dry season]], the hills turn dry and brown.",
+    "alts": [
+      "By Holy Week, the [[dry season]] is in full swing.",
+      "The road gets really dusty in the [[dry season]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "the dry season",
+        "near": "the rainy season",
+        "wrong": "the coldest months",
+        "wrong2": "Lent"
+      }
+    }
+  },
+  "w-la-cuadra": {
+    "meaning": "city block",
+    "anchor": "The store is two [[blocks]] from here.",
+    "alts": [
+      "Walk three [[blocks]] and turn right.",
+      "The whole [[block]] lost power."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "blocks",
+        "near": "streets",
+        "wrong": "corners",
+        "wrong2": "intersections"
+      }
+    }
+  },
+  "w-el-pasaje": {
+    "meaning": "fare / ticket",
+    "anchor": "The [[fare]] to San Salvador went up to a dollar.",
+    "alts": [
+      "I've already bought my plane [[ticket]] for December.",
+      "How much is the [[fare]]?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "fare",
+        "near": "transfer fee",
+        "wrong": "baggage charge",
+        "wrong2": "route number"
+      }
+    }
+  },
+  "w-el-mandado": {
+    "meaning": "errand",
+    "note": "In El Salvador, mandado can also refer to a sauce or filling in cooking.",
+    "anchor": "I'm going downtown to run a few [[errands]].",
+    "alts": [
+      "My son does my [[errands]] on his motorcycle.",
+      "Could you run an [[errand]] for me?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "errands",
+        "near": "chores",
+        "wrong": "deliveries",
+        "wrong2": "orders"
+      }
+    }
+  },
+  "w-hacer-fila": {
+    "meaning": "to stand in line / to line up",
+    "literal": "Hacer means “to make,” and fila means “line” or “row.” Literally, “to form a line.”",
+    "anchor": "I had to [[stand in line]] for an hour at the bank.",
+    "alts": [
+      "Please [[line up]].",
+      "There was a huge [[line]] at the pupusa shop."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "stand in line",
+        "near": "leave the line",
+        "wrong": "switch places",
+        "wrong2": "take a number"
+      }
+    }
+  },
+  "w-se-fue-la-luz": {
+    "meaning": "the power went out",
+    "literal": "Se fue, from irse, means “went away.” Luz means “light” and can also mean electricity. Literally, “the light went away.”",
+    "anchor": "[[The power went out]] last night because of the storm.",
+    "alts": [
+      "[[The power's back on]].",
+      "When [[the power goes out]], we bake with a wood fire."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "the power went out",
+        "near": "a bulb burned out",
+        "wrong": "the lights flickered",
+        "wrong2": "the power came back on"
+      }
+    }
+  },
+  "w-atender": {
+    "meaning": "to help / to serve a customer",
+    "anchor": "One moment. [[I'll be right with you]].",
+    "alts": [
+      "Has anyone [[helped you]] yet?",
+      "I can't talk. I'm [[helping customers]] at the stall."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I serve the customer",
+        "near": "I keep the customer waiting",
+        "wrong": "I call the customer's name",
+        "wrong2": "I send the customer away"
+      }
+    }
+  },
+  "w-un-fresco": {
+    "meaning": "a refreshing drink",
+    "note": "In El Salvador, a fresco is a homemade fruit drink.",
+    "anchor": "Could I get a cashew apple [[drink]], please?",
+    "alts": [
+      "We sell lots of [[fruit drinks]] in this heat.",
+      "An ensalada [[drink]] has chopped fruit in it."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a chilled fruit drink",
+        "near": "a milkshake",
+        "wrong": "a hot drink",
+        "wrong2": "a fruit salad"
+      }
+    }
+  },
+  "w-se-lo-envuelvo": {
+    "meaning": "shall I wrap it for you?",
+    "literal": "Envuelvo comes from envolver, “to wrap.” Se refers to the person receiving it, and lo means “it.”",
+    "anchor": "[[Would you like me to gift-wrap it]]?",
+    "alts": [
+      "[[Wrap it up]] well for me. I'm taking the bus.",
+      "I always [[wrap]] the bread in paper."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "shall I wrap it?",
+        "near": "shall I leave it as it is?",
+        "wrong": "shall I slice it?",
+        "wrong2": "shall I give you a bag?"
+      }
+    }
+  },
+  "w-apurarse": {
+    "meaning": "to hurry up",
+    "anchor": "[[Hurry up]]. The bus is about to leave.",
+    "alts": [
+      "[[Don't rush]]. We've got time.",
+      "I [[hurried]] to get to the market on time."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "hurry up",
+        "near": "take your time",
+        "wrong": "get on",
+        "wrong2": "wait here"
+      }
+    }
+  },
+  "w-extranar": {
+    "meaning": "to miss someone or something",
+    "anchor": "Sometimes I [[miss]] the dark bread from Germany.",
+    "alts": [
+      "We really [[missed]] you at the party.",
+      "Do you [[miss]] your family?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I miss them",
+        "near": "I forget about them",
+        "wrong": "I admire them",
+        "wrong2": "I think back to them"
+      }
+    }
+  },
+  "w-se-me-olvido": {
+    "meaning": "I forgot / it slipped my mind",
+    "note": "For more than one thing, use se me olvidaron, as in se me olvidaron los huevos.",
+    "origin": "Word for word, “it forgot itself on me.” Spanish makes it sound as if the thing slipped your mind on its own and you were the person affected. Se me cayó works the same way: “I dropped it.”",
+    "anchor": "I [[forgot]] my wallet at home.",
+    "alts": [
+      "I [[forgot]] the eggs.",
+      "[[Don't forget]] your umbrella."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I forgot it",
+        "near": "I remembered it",
+        "wrong": "I lost it",
+        "wrong2": "I dropped it"
+      }
+    }
+  },
+  "w-descompuesto": {
+    "meaning": "broken / out of order (equipment)",
+    "note": "In El Salvador, you'll also hear arruinado.",
+    "anchor": "The oven is [[broken]] again.",
+    "alts": [
+      "The fridge [[isn't working]]. We need to call a repair technician.",
+      "The car [[broke down]] on the highway."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "broken",
+        "near": "working fine",
+        "wrong": "worn down",
+        "wrong2": "taken apart"
+      }
+    }
+  },
+  "w-el-aguacero": {
+    "meaning": "downpour",
+    "anchor": "We got caught in a [[downpour]] on the way.",
+    "alts": [
+      "After the [[downpour]], everything smells like wet earth.",
+      "Nobody comes to the market in a [[downpour]] like this."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "downpour",
+        "near": "thunderstorm",
+        "wrong": "hailstorm",
+        "wrong2": "light shower"
+      }
+    }
+  },
+  "w-la-clientela": {
+    "meaning": "customers / customer base",
+    "anchor": "I get more [[customers]] on Saturdays.",
+    "alts": [
+      "Little by little, you build up a [[customer base]].",
+      "My [[regular customers]] come every week."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "customer base",
+        "near": "neighborhood",
+        "wrong": "competitors",
+        "wrong2": "family members"
+      }
+    }
+  },
+  "w-la-casera": {
+    "meaning": "a regular customer / the vendor you always buy from",
+    "note": "At the market, vendors and regulars use this friendly term for each other.",
+    "anchor": "What'll you have today, [[my dear]]?",
+    "alts": [
+      "She's [[my regular vendor]]. I always buy cheese from her.",
+      "I set aside the nicest loaves for [[my regular customer]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a regular customer",
+        "near": "a landlady",
+        "wrong": "a fellow vendor",
+        "wrong2": "a new customer"
+      }
+    }
+  },
+  "w-casero": {
+    "meaning": "homemade",
+    "anchor": "I sell [[homemade]] bread on Saturdays.",
+    "alts": [
+      "This candy is [[homemade]]. My grandma made it.",
+      "Nothing beats a [[home-cooked meal]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "homemade",
+        "near": "factory-made",
+        "wrong": "store-bought",
+        "wrong2": "ready-to-heat"
+      }
+    }
+  },
+  "w-el-ratito": {
+    "meaning": "a little while",
+    "anchor": "Wait [[a little bit]]. I'll be right back.",
+    "alts": [
+      "I sat down for [[a little while]] to rest.",
+      "I'll call you [[in a bit]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a little while",
+        "near": "a long while",
+        "wrong": "a few days",
+        "wrong2": "a couple of hours"
+      }
+    }
+  },
+  "w-mudarse": {
+    "meaning": "to move (to a new home)",
+    "anchor": "We [[moved]] to Comasagua three years ago.",
+    "alts": [
+      "When are you [[moving]]?",
+      "The [[move]] was chaos."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "we moved",
+        "near": "we stayed put",
+        "wrong": "we visited",
+        "wrong2": "we settled in"
+      }
+    }
+  },
+  "w-acordarse": {
+    "meaning": "to remember",
+    "anchor": "I don't [[remember]] her name.",
+    "alts": [
+      "Do you [[remember]] the lady who sells tamales?",
+      "[[Remember]] to buy eggs."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I remember",
+        "near": "I forget",
+        "wrong": "I remind someone",
+        "wrong2": "I find out"
+      }
+    }
+  },
+  "w-quedamos-en": {
+    "meaning": "we agreed to / we arranged to",
+    "literal": "Quedamos comes from quedar, “to stay” or “to settle,” and en means “on” here. The idea is “we settled on.”",
+    "anchor": "[[We agreed to]] meet at three in the park.",
+    "alts": [
+      "What did we [[settle on]]?",
+      "[[I said I'd]] bring the cake."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "we agreed on it",
+        "near": "we called it off",
+        "wrong": "we stayed there",
+        "wrong2": "we met up"
+      }
+    }
+  },
+  "w-la-propina": {
+    "meaning": "tip / gratuity",
+    "note": "In El Salvador, restaurants often already include a 10% tip on the bill.",
+    "anchor": "At the restaurant, the [[tip]] is already included in the bill.",
+    "alts": [
+      "I gave the guy who helped me with the boxes a [[tip]].",
+      "How much do you leave as a [[tip]]?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "tip",
+        "near": "change",
+        "wrong": "deposit",
+        "wrong2": "surcharge"
+      }
+    }
+  },
+  "w-la-ganancia": {
+    "meaning": "profit",
+    "anchor": "With sugar prices this high, there's very little [[profit]].",
+    "alts": [
+      "I work out the [[profit]] after paying for the ingredients.",
+      "We made a good [[profit]] this month."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "profit",
+        "near": "loss",
+        "wrong": "revenue",
+        "wrong2": "expenses"
+      }
+    }
+  },
+  "w-huele-a": {
+    "meaning": "it smells like",
+    "note": "The irregular forms huelo, hueles, and huele are all spelled with an h.",
+    "literal": "Huele comes from oler, “to smell,” and a introduces what the smell is like.",
+    "anchor": "The whole house [[smells like]] cinnamon.",
+    "alts": [
+      "It [[smells like]] gas in here. Open the window.",
+      "That bread [[smells]] so good!"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it smells like",
+        "near": "it tastes like",
+        "wrong": "it looks like",
+        "wrong2": "it sounds like"
+      }
+    }
+  },
+  "w-la-colonia": {
+    "meaning": "residential neighborhood",
+    "note": "In El Salvador and Mexico, a colonia is a residential neighborhood.",
+    "anchor": "I live in a quiet [[neighborhood]] near the park.",
+    "alts": [
+      "Everyone knows each other in my [[neighborhood]].",
+      "Which [[neighborhood]] do you live in?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "residential neighborhood",
+        "near": "rural village",
+        "wrong": "downtown business district",
+        "wrong2": "apartment building"
+      }
+    }
+  },
+  "w-el-recibo": {
+    "meaning": "receipt",
+    "anchor": "Keep the [[receipt]] just in case.",
+    "alts": [
+      "Ask for the [[receipt]] when you pay at the register.",
+      "Could you sign the [[receipt]] for me?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "receipt",
+        "near": "invoice",
+        "wrong": "price quote",
+        "wrong2": "credit note"
+      }
+    }
+  },
+  "w-reclamar": {
+    "meaning": "to complain / to raise an issue",
+    "anchor": "I'm going to [[complain]]. They charged me twice.",
+    "alts": [
+      "The man came in to [[complain]] that the bread was hard.",
+      "If it doesn't work, you can [[raise the issue]] at the store."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to make a complaint",
+        "near": "to accept the charge",
+        "wrong": "to compliment the store",
+        "wrong2": "to place another order"
+      }
+    }
+  },
+  "w-el-permiso": {
+    "meaning": "permission / permit",
+    "note": "Say con permiso when passing someone, coming in, or getting up from the table.",
+    "anchor": "To sell in the square, you need a [[permit]] from city hall.",
+    "alts": [
+      "[[Excuse me]], can I get by?",
+      "I asked for [[permission]] to take Monday off work."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "permit",
+        "near": "warning",
+        "wrong": "application",
+        "wrong2": "appointment"
+      }
+    }
+  },
+  "w-sacar-la-cuenta": {
+    "meaning": "to work out the total / to do the math",
+    "literal": "Sacar means “to take out,” and cuenta means “a bill” or “a reckoning.” Literally, “to take out the bill.”",
+    "anchor": "Let me [[work out the total]]. That's three fifty.",
+    "alts": [
+      "I [[ran the numbers]], and it doesn't make financial sense.",
+      "Have you [[worked out]] how much we spent yet?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "work out the total",
+        "near": "miscalculate the total",
+        "wrong": "open an account",
+        "wrong2": "pay the bill"
+      }
+    }
+  },
+  "w-la-sombrilla": {
+    "meaning": "umbrella",
+    "anchor": "During the rainy season I never go out without an [[umbrella]].",
+    "alts": [
+      "I left my [[umbrella]] on the bus.",
+      "I opened my [[umbrella]] to keep the sun off."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "umbrella",
+        "near": "raincoat",
+        "wrong": "sun hat",
+        "wrong2": "awning"
+      }
+    }
+  },
+  "w-el-tambo-de-gas": {
+    "meaning": "gas cylinder",
+    "note": "La horneada is a round of baking or a batch.",
+    "anchor": "The [[gas cylinder]] ran out right in the middle of baking.",
+    "alts": [
+      "How much does a [[gas cylinder]] cost now?",
+      "The gas delivery guy brings the [[cylinder]] to the house."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "gas cylinder",
+        "near": "fuel can",
+        "wrong": "gas line",
+        "wrong2": "gas regulator"
+      }
+    }
+  },
+  "w-el-tambo-de-repuesto": {
+    "meaning": "spare gas cylinder",
+    "note": "In El Salvador, a gas cylinder is called el tambo de gas.",
+    "anchor": "I keep [[a spare gas cylinder]] in case we run out.",
+    "alts": [
+      "When we ran out of gas, we hooked up [[the spare cylinder]].",
+      "Do you have [[another gas cylinder]] tucked away?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a spare gas cylinder",
+        "near": "an empty gas cylinder",
+        "wrong": "a spare fuel can",
+        "wrong2": "a spare gas hose"
+      }
+    }
+  }
+}

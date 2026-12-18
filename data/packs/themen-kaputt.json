@@ -47,7 +47,26 @@
    "themes": [
     "kaputt"
    ],
-   "lit": "se (Pronomen) = sich · arruinó (Verb arruinar) = ruinierte → „es hat sich ruiniert“"
+   "lit": "se (Pronomen) = sich · arruinó (Verb arruinar) = ruinierte → „es hat sich ruiniert“",
+   "i18n": {
+    "en": {
+     "meaning": "it broke down",
+     "literal": "Se is a pronoun, and arruinó is the past tense of arruinar, “to ruin.” Literally, “it ruined itself.”",
+     "anchor": "The blender [[broke down]] again.",
+     "alts": [
+      "The damp [[ruined]] my bed.",
+      "The water pump [[broke down]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it broke down",
+       "near": "it shut off briefly",
+       "wrong": "it stayed intact",
+       "wrong2": "it started up again"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -89,7 +108,27 @@
    "themes": [
     "kaputt"
    ],
-   "lit": "se = sich · dañó (Verb dañar) = beschädigte → „es hat sich beschädigt“"
+   "lit": "se = sich · dañó (Verb dañar) = beschädigte → „es hat sich beschädigt“",
+   "i18n": {
+    "en": {
+     "meaning": "it got damaged / it stopped working",
+     "note": "You can also say this about fruit that's gone bad.",
+     "literal": "Se is a pronoun, and dañó is the past tense of dañar, “to damage.” Literally, “it damaged itself.”",
+     "anchor": "The fridge [[got damaged]] when lightning struck.",
+     "alts": [
+      "The roof [[was damaged]] in the storm.",
+      "That mango [[has already gone bad]]. It's got a bruise."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it got damaged",
+       "near": "it got replaced",
+       "wrong": "it stayed intact",
+       "wrong2": "it got repaired"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -135,7 +174,27 @@
    "themes": [
     "kaputt"
    ],
-   "lit": "se = sich · fregó (Verb fregar) = scheuern, reiben; in Mittelamerika auch: kaputt machen → „es hat sich abgescheuert“"
+   "lit": "se = sich · fregó (Verb fregar) = scheuern, reiben; in Mittelamerika auch: kaputt machen → „es hat sich abgescheuert“",
+   "i18n": {
+    "en": {
+     "meaning": "it's busted (informal)",
+     "note": "A little coarse, but you can say it without swearing.",
+     "literal": "Fregó comes from fregar, “to scrub.” In Central America fregar can also mean “to break” or “to mess up.” The literal image with se is “it scrubbed itself.”",
+     "anchor": "The phone fell in the water and now [[it's busted]].",
+     "alts": [
+      "[[They screwed it up!]] They painted the wall the wrong color.",
+      "This rain [[ruined]] our plans for the outing."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it's busted",
+       "near": "it's just wet",
+       "wrong": "it's still running",
+       "wrong2": "it's all fixed"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -178,7 +237,26 @@
    "themes": [
     "kaputt"
    ],
-   "lit": "se = sich · jodió (Verb joder, Indefinido, vulgär) = ficken; übertragen: kaputt machen (derb)"
+   "lit": "se = sich · jodió (Verb joder, Indefinido, vulgär) = ficken; übertragen: kaputt machen (derb)",
+   "i18n": {
+    "en": {
+     "meaning": "it's fucked (vulgar)",
+     "note": "Vulgar.",
+     "literal": "Jodió is the preterite of joder, “to fuck.” With se, it can mean that something got wrecked or stopped working.",
+     "anchor": "The engine [[fucking died]] in the middle of the highway.",
+     "alts": [
+      "This is [[damn near impossible]]. There's no way to open it."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it's fucked",
+       "near": "it's overheating",
+       "wrong": "it's still running",
+       "wrong2": "it's just stalled"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -220,7 +298,27 @@
    "themes": [
     "kaputt"
    ],
-   "lit": "está (Verb estar) = ist · roto (Partizip von romper) = gebrochen → „ist gebrochen“"
+   "lit": "está (Verb estar) = ist · roto (Partizip von romper) = gebrochen → „ist gebrochen“",
+   "i18n": {
+    "en": {
+     "meaning": "it's broken",
+     "note": "Roto is the irregular past participle of romper.",
+     "literal": "Está, from estar, means “it is.” Roto, from romper, means “broken.”",
+     "anchor": "The glass [[is broken]]. Don't use it.",
+     "alts": [
+      "The pipe [[is broken]] and water's coming out everywhere.",
+      "My sandal [[is broken]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it's broken",
+       "near": "it's still intact",
+       "wrong": "it's just scratched",
+       "wrong2": "it's just dirty"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -262,7 +360,26 @@
    "themes": [
     "kaputt"
    ],
-   "lit": "hecho (Partizip von hacer) = gemacht · pedazos (Nomen, pl.) = Stücke → „zu Stücken gemacht“"
+   "lit": "hecho (Partizip von hacer) = gemacht · pedazos (Nomen, pl.) = Stücke → „zu Stücken gemacht“",
+   "i18n": {
+    "en": {
+     "meaning": "in pieces / completely wrecked",
+     "literal": "Hecho is the past participle of hacer, “to make.” Pedazos means “pieces.” Literally, “made into pieces.”",
+     "anchor": "The vase ended up [[in pieces]].",
+     "alts": [
+      "After the trip the box arrived [[all torn to pieces]].",
+      "I'm [[wiped out]]. I've been working all day."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "smashed to pieces",
+       "near": "knocked over",
+       "wrong": "slightly cracked",
+       "wrong2": "still usable"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -304,7 +421,26 @@
    "themes": [
     "kaputt"
    ],
-   "lit": "se = sich · quemó (Verb quemar) = verbrennen → „es hat sich verbrannt“"
+   "lit": "se = sich · quemó (Verb quemar) = verbrennen → „es hat sich verbrannt“",
+   "i18n": {
+    "en": {
+     "meaning": "it burned out / it got burned",
+     "literal": "Se is a pronoun, and quemó is the past tense of quemar, “to burn.” Literally, “it burned itself.”",
+     "anchor": "Lightning struck and the router [[burned out]].",
+     "alts": [
+      "The bathroom light bulb [[burned out]].",
+      "I [[burned]] the bread."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it burned out",
+       "near": "it shut off briefly",
+       "wrong": "it kept running",
+       "wrong2": "it restarted"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -346,7 +482,26 @@
    "themes": [
     "kaputt"
    ],
-   "lit": "cayó (Verb caer, Indefinido) = fiel · un rayo (Nomen) = ein Strahl, Blitz → „ein Blitz ist gefallen“"
+   "lit": "cayó (Verb caer, Indefinido) = fiel · un rayo (Nomen) = ein Strahl, Blitz → „ein Blitz ist gefallen“",
+   "i18n": {
+    "en": {
+     "meaning": "lightning struck",
+     "literal": "Cayó is the preterite of caer, “to fall.” Un rayo is a ray or a bolt of lightning. Literally, “a bolt of lightning fell.”",
+     "anchor": "[[Lightning struck]] near the house last night.",
+     "alts": [
+      "[[Lightning struck]] the mango tree.",
+      "Unplug the TV. [[Lightning might strike]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "lightning struck",
+       "near": "the power went out",
+       "wrong": "thunder rumbled",
+       "wrong2": "heavy rain started"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -388,7 +543,26 @@
    "themes": [
     "kaputt"
    ],
-   "lit": "está = ist · entero (Adjektiv) = ganz, vollständig → „ist ganz“"
+   "lit": "está = ist · entero (Adjektiv) = ganz, vollständig → „ist ganz“",
+   "i18n": {
+    "en": {
+     "meaning": "it's still in one piece",
+     "literal": "Está means “it is,” and entero means “whole” or “intact.” Literally, “it is whole.”",
+     "anchor": "The plate fell, but [[it's still in one piece]].",
+     "alts": [
+      "The package arrived [[in one piece]], thank God.",
+      "Is the windowpane [[still intact]]?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it's still in one piece",
+       "near": "it's shattered",
+       "wrong": "it's cracked",
+       "wrong2": "it's chipped"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -430,7 +604,26 @@
    "themes": [
     "kaputt"
    ],
-   "lit": "ya = schon · se acabó (Verb acabar) = hat sich beendet → „es hat sich schon beendet“"
+   "lit": "ya = schon · se acabó (Verb acabar) = hat sich beendet → „es hat sich schon beendet“",
+   "i18n": {
+    "en": {
+     "meaning": "it's all gone / we've run out",
+     "literal": "Ya means “already,” and se acabó, from acabar, means “it came to an end.” Literally, “it already came to an end.”",
+     "anchor": "We're [[already out of]] pan dulce. Come back tomorrow.",
+     "alts": [
+      "We [[ran out of]] gas halfway through cooking.",
+      "The semitas [[are already sold out]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it's all gone",
+       "near": "it's still available",
+       "wrong": "it's just come in",
+       "wrong2": "it's been set aside"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -472,7 +665,26 @@
    "themes": [
     "kaputt"
    ],
-   "lit": "ya no = nicht mehr · queda (Verb quedar) = bleibt übrig → „es bleibt nicht mehr“"
+   "lit": "ya no = nicht mehr · queda (Verb quedar) = bleibt übrig → „es bleibt nicht mehr“",
+   "i18n": {
+    "en": {
+     "meaning": "there's none left",
+     "literal": "Ya no means “no longer,” and queda, from quedar, means “is left.” Literally, “there no longer remains any.”",
+     "anchor": "[[We're out of]] milk. We need to buy some.",
+     "alts": [
+      "[[There aren't any]] quesadillas [[left]], just semitas.",
+      "Is there any coffee [[left]]?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "there's none left",
+       "near": "there's still plenty",
+       "wrong": "there's a little left",
+       "wrong2": "there's more on the way"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -514,7 +726,26 @@
    "themes": [
     "kaputt"
    ],
-   "lit": "gastado (Partizip von gastar) = ausgegeben, abgenutzt → „ist abgenutzt“"
+   "lit": "gastado (Partizip von gastar) = ausgegeben, abgenutzt → „ist abgenutzt“",
+   "i18n": {
+    "en": {
+     "meaning": "it's worn out",
+     "literal": "Gastado is the past participle of gastar, “to spend” or “to wear out.” Literally, “it's worn out.”",
+     "anchor": "This knife [[is already worn out]].",
+     "alts": [
+      "The tire [[is worn down]]. It needs replacing.",
+      "The soles of the shoes [[are worn down]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it's worn out",
+       "near": "it's brand new",
+       "wrong": "it's lightly scratched",
+       "wrong2": "it's freshly sharpened"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -556,7 +787,26 @@
    "themes": [
     "kaputt"
    ],
-   "lit": "no = nicht · sirve (Verb servir) = dient → „es dient nicht“"
+   "lit": "no = nicht · sirve (Verb servir) = dient → „es dient nicht“",
+   "i18n": {
+    "en": {
+     "meaning": "it doesn't work / it's no good",
+     "literal": "No means “not,” and sirve, from servir, means “serves.” Literally, “it doesn't serve its purpose.”",
+     "anchor": "This remote [[doesn't work]]. It needs batteries.",
+     "alts": [
+      "This pump [[is no good]]. It won't suck anything up.",
+      "What [[is]] this [[for]]?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it doesn't work",
+       "near": "it works fine",
+       "wrong": "it works on and off",
+       "wrong2": "it needs adjusting"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -598,7 +848,26 @@
    "themes": [
     "kaputt"
    ],
-   "lit": "se = sich · trabó (Verb trabar, zu traba = Hemmschuh) = verklemmen, blockieren → „es hat sich verklemmt“"
+   "lit": "se = sich · trabó (Verb trabar, zu traba = Hemmschuh) = verklemmen, blockieren → „es hat sich verklemmt“",
+   "i18n": {
+    "en": {
+     "meaning": "it jammed / it got stuck",
+     "literal": "Se is a pronoun, and trabó comes from trabar, “to jam” or “to block.” A traba is something that blocks movement. Literally, “it jammed itself.”",
+     "anchor": "The door [[got stuck]] and won't open.",
+     "alts": [
+      "I hope I don't [[get stuck]] on that narrow street.",
+      "The zipper on the backpack [[got stuck]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it got stuck",
+       "near": "it popped open",
+       "wrong": "it came loose",
+       "wrong2": "it got oiled"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -640,7 +909,26 @@
    "themes": [
     "kaputt"
    ],
-   "lit": "se = sich · rompió (Verb romper) = brechen → „es hat sich gebrochen“"
+   "lit": "se = sich · rompió (Verb romper) = brechen → „es hat sich gebrochen“",
+   "i18n": {
+    "en": {
+     "meaning": "it broke / it broke apart",
+     "literal": "Se is a pronoun, and rompió is the past tense of romper, “to break.” Literally, “it broke itself.”",
+     "anchor": "The glass [[broke]] when it hit the floor.",
+     "alts": [
+      "One of the chair legs [[broke]], so we can't use it anymore.",
+      "Careful. If you drop it, it'll [[break]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it broke",
+       "near": "it bounced off",
+       "wrong": "it got scratched",
+       "wrong2": "it stayed intact"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -682,7 +970,26 @@
    "themes": [
     "kaputt"
    ],
-   "lit": "se = sich · partió (Verb partir) = teilen, spalten → „es hat sich gespalten“"
+   "lit": "se = sich · partió (Verb partir) = teilen, spalten → „es hat sich gespalten“",
+   "i18n": {
+    "en": {
+     "meaning": "it split / it snapped in two",
+     "literal": "Se is a pronoun, and partió is the past tense of partir, “to split” or “to divide.” Literally, “it split itself.”",
+     "anchor": "The board [[split]] in half.",
+     "alts": [
+      "Her nail [[split]] when it caught on the lid.",
+      "If you press too hard, the handle will [[snap]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it split in two",
+       "near": "it just bent",
+       "wrong": "it held together",
+       "wrong2": "it came loose"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -724,7 +1031,26 @@
    "themes": [
     "kaputt"
    ],
-   "lit": "se = sich · quebró (Verb quebrar) = brechen → „es hat sich gebrochen“"
+   "lit": "se = sich · quebró (Verb quebrar) = brechen → „es hat sich gebrochen“",
+   "i18n": {
+    "en": {
+     "meaning": "it broke (often said of glass or bones)",
+     "literal": "Se is a pronoun, and quebró is the past tense of quebrar, “to break.” Literally, “it broke itself.”",
+     "anchor": "The plate [[broke]] into a thousand pieces.",
+     "alts": [
+      "A glass [[broke]], so we need to sweep really well.",
+      "Careful with those dishes. They [[break]] easily."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it broke",
+       "near": "it got chipped",
+       "wrong": "it stayed intact",
+       "wrong2": "it got scratched"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -766,7 +1092,26 @@
    "themes": [
     "kaputt"
    ],
-   "lit": "no = nicht · enciende (Verb encender) = anzünden, einschalten → „es zündet nicht“"
+   "lit": "no = nicht · enciende (Verb encender) = anzünden, einschalten → „es zündet nicht“",
+   "i18n": {
+    "en": {
+     "meaning": "it won't turn on",
+     "literal": "No means “not,” and enciende, from encender, means “lights” or “switches on.” Literally, “it doesn't light up.”",
+     "anchor": "The lamp [[won't turn on]]. Maybe the bulb burned out.",
+     "alts": [
+      "The phone [[hasn't turned on]] since last night.",
+      "If it [[won't turn on]], try another outlet."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it won't turn on",
+       "near": "it turns on right away",
+       "wrong": "it just flickers",
+       "wrong2": "it turns off by itself"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -814,7 +1159,28 @@
    "themes": [
     "kaputt"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "it doesn't work",
+     "anchor": "The fan [[doesn't work]]. We need to take it in for repairs.",
+     "alts": [
+      "This key [[doesn't work]]. Try the other one.",
+      "The internet [[hasn't worked]] since the blackout."
+     ],
+     "build": [
+      "[[The fan hasn't worked since the power went out]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it doesn't work",
+       "near": "it works fine",
+       "wrong": "it only works sometimes",
+       "wrong2": "it works slowly"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -856,7 +1222,26 @@
    "themes": [
     "kaputt"
    ],
-   "lit": "está fallando (Verb fallar, Gerundio) = versagt gerade, setzt aus → „es versagt gerade“"
+   "lit": "está fallando (Verb fallar, Gerundio) = versagt gerade, setzt aus → „es versagt gerade“",
+   "i18n": {
+    "en": {
+     "meaning": "it's acting up / it's starting to fail",
+     "literal": "Está fallando uses the gerund fallando, from fallar, “to fail” or “to cut out.” Literally, “it's failing.”",
+     "anchor": "The washing machine [[is acting up]]. Sometimes it won't spin.",
+     "alts": [
+      "The car [[has been acting up]] since yesterday. We need to take it to the shop.",
+      "If it's [[acting up]] like that, you'd better stop using it."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it's acting up",
+       "near": "it's working fine",
+       "wrong": "it's completely dead",
+       "wrong2": "it's still warming up"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -898,7 +1283,26 @@
    "themes": [
     "kaputt"
    ],
-   "lit": "no tiene (Verb tener) = hat nicht · arreglo (Nomen) = Reparatur, Lösung → „es hat keine Reparatur“"
+   "lit": "no tiene (Verb tener) = hat nicht · arreglo (Nomen) = Reparatur, Lösung → „es hat keine Reparatur“",
+   "i18n": {
+    "en": {
+     "meaning": "it can't be fixed",
+     "literal": "No tiene, from tener, means “it doesn't have.” Arreglo means a repair or a fix. Literally, “it has no fix.”",
+     "anchor": "This radio [[can't be fixed]]. You're better off buying another one.",
+     "alts": [
+      "The technician said [[it's beyond repair]].",
+      "If it [[can't be fixed]], we'll have to throw it away."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it can't be fixed",
+       "near": "it can still be fixed",
+       "wrong": "it just needs cleaning",
+       "wrong2": "it's still under warranty"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -939,7 +1343,25 @@
    },
    "themes": [
     "kaputt"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to fix / to put right",
+     "anchor": "[[Fix]] this chair. It wobbles a lot.",
+     "alts": [
+      "I already [[fixed]] the key. The lock works properly again.",
+      "[[Fix]] that before it gets worse."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "fix it",
+       "near": "take it apart",
+       "wrong": "throw it out",
+       "wrong2": "leave it alone"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -980,7 +1402,25 @@
    },
    "themes": [
     "kaputt"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to repair",
+     "anchor": "[[Repair]] the roof or more water will get in.",
+     "alts": [
+      "How much does it cost to [[repair]] this washing machine?",
+      "They've already [[repaired]] the leak. It isn't dripping anymore."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "repair it",
+       "near": "leave it alone",
+       "wrong": "cover it up",
+       "wrong2": "tear it down"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1024,7 +1464,25 @@
    },
    "themes": [
     "kaputt"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to fix / to repair (everyday Latin American Spanish)",
+     "anchor": "[[Fix]] the radio. Don't throw it out yet.",
+     "alts": [
+      "Who [[fixes]] tires around here?",
+      "The technician already [[fixed]] it. It works fine now."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "fix it",
+       "near": "throw it out",
+       "wrong": "sell it as is",
+       "wrong2": "leave it alone"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1065,7 +1523,25 @@
    },
    "themes": [
     "kaputt"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "replacement part / spare part",
+     "anchor": "We don't have [[the replacement part]] for this model, so it can't be fixed.",
+     "alts": [
+      "He ordered [[the replacement part]]. It'll take a week to get here.",
+      "Keep the old [[spare parts]]. They might still come in handy."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the replacement part",
+       "near": "the repair kit",
+       "wrong": "the owner's manual",
+       "wrong2": "the warranty card"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1107,7 +1583,26 @@
    "themes": [
     "kaputt"
    ],
-   "lit": "hay que (Verb haber, unpersönlich) = man muss (eigentlich: „es gibt zu …“) · cambiarlo (Verb cambiar + lo) = es tauschen, wechseln"
+   "lit": "hay que (Verb haber, unpersönlich) = man muss (eigentlich: „es gibt zu …“) · cambiarlo (Verb cambiar + lo) = es tauschen, wechseln",
+   "i18n": {
+    "en": {
+     "meaning": "it needs to be replaced",
+     "literal": "Hay que, from the impersonal verb haber, means “you have to” or “it needs to be done.” Cambiarlo combines cambiar, “to change” or “to replace,” with lo, “it.”",
+     "anchor": "The bulb burned out. [[It needs to be replaced]].",
+     "alts": [
+      "If the part can't be fixed, [[it needs to be replaced]].",
+      "[[It needs to be replaced]] before it damages everything else."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it needs to be replaced",
+       "near": "it needs to be repaired",
+       "wrong": "it just needs cleaning",
+       "wrong2": "it should be left alone"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1149,7 +1644,26 @@
    "themes": [
     "kaputt"
    ],
-   "lit": "hecho (Partizip von hacer) = gemacht · desastre (Nomen) = Katastrophe → „zu einer Katastrophe gemacht“"
+   "lit": "hecho (Partizip von hacer) = gemacht · desastre (Nomen) = Katastrophe → „zu einer Katastrophe gemacht“",
+   "i18n": {
+    "en": {
+     "meaning": "it's a total mess",
+     "literal": "Hecho is the past participle of hacer, “to make.” Un desastre means “a disaster.” The image is of something that's been turned into a disaster.",
+     "anchor": "The room [[is a total mess]] after the leak.",
+     "alts": [
+      "The kitchen [[is a total mess]]. Everything needs scrubbing.",
+      "When you're done, don't leave the yard [[looking like a disaster]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it's a total mess",
+       "near": "it's spotless",
+       "wrong": "it's a little untidy",
+       "wrong2": "it's freshly cleaned"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1191,7 +1705,26 @@
    "themes": [
     "kaputt"
    ],
-   "lit": "a = mit · duras (Adjektiv, Fem. Pl.) = harte · penas (Nomen, pl.) = Mühen → „mit harten Mühen“"
+   "lit": "a = mit · duras (Adjektiv, Fem. Pl.) = harte · penas (Nomen, pl.) = Mühen → „mit harten Mühen“",
+   "i18n": {
+    "en": {
+     "meaning": "it barely works",
+     "literal": "Duras means “hard,” and penas here means “hardships.” The literal image is of getting something done “with great difficulty.”",
+     "anchor": "The car [[barely works]]. We need to take it to the shop.",
+     "alts": [
+      "The printer [[barely works]]. Sometimes it prints, sometimes it doesn't.",
+      "If it [[barely works]], don't count on it tomorrow."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it barely works",
+       "near": "it works perfectly",
+       "wrong": "it won't start at all",
+       "wrong2": "it works after warming up"
+      }
+     }
+    }
+   }
   }
  ]
 }
