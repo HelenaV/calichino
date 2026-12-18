@@ -13,7 +13,15 @@ const SWAPS = { de: ['a', 'en'], a: ['en', 'de'], en: ['a', 'de'], por: ['para']
   mi: ['me'],
   es: ['está'], está: ['es'], son: ['están'], están: ['son'], estoy: ['soy'], soy: ['estoy'], hay: ['ahí'],
   tiene: ['tienes'], tengo: ['tiene'], va: ['vas'], voy: ['va'], hace: ['haces'], da: ['das'], dé: ['da'],
-  que: ['qué'], qué: ['que'], muy: ['mucho'], mucho: ['muy'], nada: ['nadie'], nadie: ['nada'] };
+  diste: ['recordaste', 'dio', 'di'], di: ['dio', 'diste'], dio: ['di', 'diste'],
+  olvidó: ['perdió', 'cayó'], olvidaron: ['perdieron', 'cayeron'], olvide: ['pierda', 'caiga'],
+  muy: ['mucho'], mucho: ['muy'], nada: ['nadie'], nadie: ['nada'] };
+const FIRST_PERSON = new Set('me yo di fui vi doy soy estoy tengo hago voy he puse tuve hice dije vine supe pude quise anduve estuve'.split(' '));
+const OTHER_PERSON = new Set('te tú ti se le les él ella usted ustedes ellos ellas diste tienes eres estás haces vas puedes sabes quieres das dices'.split(' '));
+const ACCENTED_ENDING_EXCEPTIONS = new Set('aquí ahí allí así sí mí qué porqué café bebé té esté dé sé olé pipí maní colibrí ají'.split(' '));
+function isFirstPersonWord(word) {
+  return FIRST_PERSON.has(word) || (/^\p{L}+[éí]$/u.test(word) && !ACCENTED_ENDING_EXCEPTIONS.has(word));
+}
 const SPELL_KNOWN = { cocodrilo: 'crocodilo', armadillo: 'armadiyo', mantequilla: 'mantequila', elefante: 'elephante', guitarra: 'gitarra', botella: 'botela', toalla: 'toala', pollo: 'poyo', llave: 'yave', lluvia: 'yuvia', calle: 'caye', caballo: 'cabayo', relámpago: 'relampago', hipopótamo: 'hipopotamo' };
 export function spellingVariants(w) {
   const src = String(w || '');
@@ -58,8 +66,12 @@ export function foldKey(word) {
 }
 function phoneticKey(word) {
   return foldKey(word).replace(/ll/g, 'y').replace(/v/g, 'b').replace(/z/g, 's')
-    .replace(/c([ei])/g, 's$1').replace(/g([ei])/g, 'j$1').replace(/qu/g, 'k')
-    .replace(/c([aou])/g, 'k$1').replace(/h/g, '');
+    .replace(/c(?=[ei])/g, 's').replace(/g(?=[ei])/g, 'j').replace(/qu(?=[ei])/g, 'k')
+    .replace(/c(?=[aou])/g, 'k').replace(/ch|h/g, letters => letters === 'ch' ? 'ch' : '');
+}
+export function isInaudibleTwin(a, b) {
+  const left = tileKey(a), right = tileKey(b);
+  return Boolean(left && right && phoneticKey(left) === phoneticKey(right));
 }
 function collapseLetters(word) { return word.replace(/(.)\1+/gu, '$1'); }
 const DOUBLED_LETTER_WORDS = new Set(['pero', 'peros', 'perro', 'perros', 'caro', 'caros', 'carro', 'carros', 'coro', 'corro']);
@@ -185,8 +197,13 @@ export function builderTiles(card, sent, shuffle) {
     return true;
   };
   const mc = card.mc && card.mc.de_es;
+  // MC options follow the anchor, even when the sentence uses a different person.
+  const otherPerson = protectedWords.some(w => OTHER_PERSON.has(w)) && !protectedWords.some(isFirstPersonWord);
+  const addMc = w => {
+    if (!otherPerson || !isFirstPersonWord(tileKey(w))) add(w);
+  };
   // Try traps from the multiple-choice options and highlighted words first.
-  if (mc) plain(mc.near ?? '').split(/\s+/).forEach(add);
+  if (mc) plain(mc.near ?? '').split(/\s+/).forEach(addMc);
   const skipSwap = { el: 1, la: 1, los: 1, las: 1, un: 1, una: 1, del: 1, al: 1 };
   for (const w of new Set(words)) {
     if (skipSwap[w]) continue;
@@ -204,7 +221,7 @@ export function builderTiles(card, sent, shuffle) {
     for (const o of [mc.wrong, mc.wrong2]) {
       for (const w of plain(o ?? '').split(/\s+/)) {
         if (extra.length >= 2) break;
-        add(w);
+        addMc(w);
       }
     }
   }

@@ -284,13 +284,13 @@ try {
   await page.click('#quitBtn');
   assert.equal(await text('#streakNum'), '2');
 
-  // English labels, including a real spelling near miss on the new active side.
+  // English labels, including the near miss 'batear' for 'batir' on the new active side.
   const english = await saved();
   english.state.plan.activePack = 'horno';
   english.state.settings.locale = 'en';
   english.state.meta.newCount = 0;
   delete english.state.meta.days[day];
-  english.state.cards['w-la-mantequilla'] = { p: mastered, a: { q: 1 } };
+  english.state.cards['w-batir'] = { p: mastered, a: { q: 1 } };
   await load(english);
   assert.equal(await text('#startBtn'), 'Continue');
   assert.equal(await text('#themeBtn'), 'Switch topic');
@@ -301,7 +301,7 @@ try {
   assert.equal(await text('#themeList [data-verb-pack="all"] b'), 'All tenses mixed');
   await page.click('#themes [data-back]');
   await page.click('#startBtn');
-  assert.deepEqual(await current(), { id: 'w-la-mantequilla', side: 'a', kind: 'new', phase: 'theme' });
+  assert.deepEqual(await current(), { id: 'w-batir', side: 'a', kind: 'new', phase: 'theme' });
   assert.equal((await header()).label, 'New');
   await chooseMC('near');
   assert.equal(await text('.verdict .near'), 'Almost!');

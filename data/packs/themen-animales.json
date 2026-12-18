@@ -149,7 +149,7 @@
    },
    "alts": [
     {
-     "es": "Los [[pericos]] hacen mucha bulla en la tarde.",
+     "es": "Los [[pericos]] hacen mucho ruido en la tarde.",
      "de": "Die [[Sittiche]] machen am Abend viel Lärm."
     },
     {
@@ -157,19 +157,19 @@
      "de": "Ein Schwarm [[Sittiche]] hat die Mangos gefressen."
     }
    ],
-   "note": "Bulla = Lärm, in SV sehr üblich.",
+   "note": "",
    "mc": {
     "de_es": {
      "correct": "perico",
      "near": "colibrí",
      "wrong": "zopilote",
-     "wrong2": "canario"
+     "wrong2": "búho"
     },
     "es_de": {
      "correct": "Sittich",
      "near": "Kolibri",
      "wrong": "Geier",
-     "wrong2": "Kanarienvogel"
+     "wrong2": "Eule"
     }
    },
    "themes": [
@@ -326,9 +326,9 @@
    "mc": {
     "de_es": {
      "correct": "el mejor",
-     "near": "el peor",
-     "wrong": "el más bravo",
-     "wrong2": "el más manso"
+     "near": "el más bueno",
+     "wrong": "el peor",
+     "wrong2": "el buenísimo"
     },
     "es_de": {
      "correct": "der beste",
@@ -898,7 +898,7 @@
      "de": "Töten Sie [[die Spinne]] nicht, sie frisst die Mücken."
     }
    ],
-   "note": "",
+   "note": "„el rincón“ = Innenecke (z. B. im Zimmer), „la esquina“ = Außen- oder Straßenecke.",
    "mc": {
     "de_es": {
      "correct": "La araña",
@@ -1026,8 +1026,8 @@
    "mc": {
     "de_es": {
      "correct": "El armadillo",
-     "near": "El armadiyo",
-     "wrong": "El armadilo",
+     "near": "El tlacuache",
+     "wrong": "El tejón",
      "wrong2": "El oso hormiguero"
     },
     "es_de": {
@@ -1043,7 +1043,7 @@
   },
   {
    "deck": "themen",
-   "origin": "aus lateinisch crocodilus; im Spanischen ist das r nach vorn gewandert, daher nicht „crocodilo“.",
+   "origin": "aus lateinisch crocodilus; im Spanischen ist das r nach hinten gewandert (cro- → -dri-), daher „cocodrilo“ und nicht „crocodilo“.",
    "term": "el cocodrilo",
    "meaning": "das Krokodil",
    "id": "t-el-cocodrilo",

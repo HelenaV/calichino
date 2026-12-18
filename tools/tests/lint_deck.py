@@ -14,12 +14,14 @@ from lint_notes import split_segs
 from lint_synonym_traps import SIDES, marked, norm
 from build_packs import tile_words
 from conj_tables import RULES, table
+from es_stress import same_pronunciation, strip_acutes
 import notes_policy as P
 
 
 RULE_NAMES = (
     'VOS', 'VOSOTROS', 'TRAP_IS_ACCEPTED', 'HIGHLIGHT_MISMATCH',
-    'NOTE_FOREIGN_WORD', 'SPLIT_HIGHLIGHT', 'NOTE_SPAIN', 'TILES', 'TILE_ACCENT_TWIN', 'MISSING_FIELDS',
+    'NOTE_FOREIGN_WORD', 'SPLIT_HIGHLIGHT', 'NOTE_SPAIN', 'TILES', 'TILE_ACCENT_TWIN',
+    'MC_SPELLING_TWIN', 'MISSING_FIELDS',
 )
 ROLES = ('correct', 'near', 'wrong', 'wrong2')
 MARK = re.compile(r'\[\[([^\[\]]+)\]\]')
@@ -88,6 +90,31 @@ def tile_accent_twins(fit, wrong):
     for tile in wrong:
         for match in by_key.get(tile_fold_key(tile), ()):
             yield f'{match!r} / {tile!r}'
+
+
+def phonetic_key(text):
+    text = strip_acutes(text).lower()
+    text = ''.join(ch for ch in text if not unicodedata.category(ch).startswith('P'))
+    text = text.replace('ll', 'y').replace('v', 'b').replace('z', 's')
+    text = re.sub(r'c(?=[ei])', 's', text)
+    text = re.sub(r'g(?=[ei])', 'j', text)
+    text = re.sub(r'qu(?=[ei])|c(?=[aou])', 'k', text)
+    return fold(re.sub(r'ch|h', lambda match: 'ch' if match[0] == 'ch' else '', text))
+
+
+def mc_spelling_twins(mc):
+    correct = string(mc.get('correct'))
+    key = phonetic_key(correct)
+    if not key:
+        return
+    accentless = strip_acutes(fold(correct)).lower()
+    for role in ROLES[1:]:
+        trap = string(mc.get(role))
+        if phonetic_key(trap) != key:
+            continue
+        if strip_acutes(fold(trap)).lower() == accentless and not same_pronunciation(correct, trap):
+            continue
+        yield f'{role}: {correct!r} / {trap!r}'
 
 
 def german_stems(value):
@@ -222,6 +249,7 @@ def audit(cards):
         wrong = list(map(string, items(syn.get('wrong'))))
         tiles = fit + wrong
         hits['TILE_ACCENT_TWIN'].extend((card_id, msg) for msg in tile_accent_twins(fit, wrong))
+        hits['MC_SPELLING_TWIN'].extend((card_id, msg) for msg in mc_spelling_twins(options['es']))
         # Signal cards show the infinitive in place of the highlighted form.
         sig_fit, sig_wrong = [], []
         for raw in items(mapping(card.get('sig')).get('items')):
@@ -345,7 +373,7 @@ def main():
     print(report(hits, counts), end='')
     if args.md:
         args.md.write_text(report(hits, counts, markdown=True), encoding='utf-8')
-    return int(counts['TILE_ACCENT_TWIN'] > 0 or (args.strict and any(counts.values())))
+    return int(counts['TILE_ACCENT_TWIN'] > 0 or counts['MC_SPELLING_TWIN'] > 0 or (args.strict and any(counts.values())))
 
 
 if __name__ == '__main__':

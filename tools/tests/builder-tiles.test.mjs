@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { readdir, readFile } from 'node:fs/promises';
-import { builderAccepted, builderTiles, tileKey } from '../../js/learning/exercises/builder.mjs';
+import { builderAccepted, builderSentences, builderTiles, isInaudibleTwin, tileKey } from '../../js/learning/exercises/builder.mjs';
 
 function unaccent(word) {
   return word.toLowerCase().normalize('NFD').replace(/(\P{M})(\p{M}*)/gu,
@@ -8,9 +8,9 @@ function unaccent(word) {
 }
 
 function sound(word) {
-  const equivalents = { ll: 'y', v: 'b', z: 's', ce: 'se', ci: 'si', ge: 'je', gi: 'ji',
+  const equivalents = { ch: 'ch', ll: 'y', v: 'b', z: 's', ce: 'se', ci: 'si', ge: 'je', gi: 'ji',
     qu: 'k', ca: 'ka', co: 'ko', cu: 'ku', h: '' };
-  return unaccent(word).replace(/ll|v|z|c[ei]|g[ei]|qu|c[aou]|h/g, letters => equivalents[letters]);
+  return unaccent(word).replace(/ch|ll|v|z|c[ei]|g[ei]|qu(?=[ei])|c[aou]|h/g, letters => equivalents[letters]);
 }
 
 function singleLetters(word) {
@@ -50,6 +50,18 @@ const keepOrder = tiles => tiles;
 const sampleBank = (es, near, v) =>
   builderTiles({ id: 'test', mc: { de_es: { near, wrong: '', wrong2: '' } } }, { es, v }, keepOrder);
 
+for (const [a, b] of [
+  ['calló', 'cayó'], ['vaca', 'baca'], ['casa', 'caza'], ['cena', 'sena'], ['cine', 'sine'],
+  ['gente', 'jente'], ['gira', 'jira'], ['queso', 'keso'], ['quiso', 'kiso'], ['hola', 'ola'],
+  ['hecho', 'echo'], ['¡QUÉ!', 'que'], ['café', 'cafe']
+]) {
+  assert.ok(isInaudibleTwin(a, b), `${a} / ${b}`);
+  assert.ok(isInaudibleTwin(b, a), `${b} / ${a}`);
+}
+for (const [a, b] of [['ch', 'c'], ['chico', 'kiko'], ['año', 'ano'], ['pero', 'perro'], ['qué', 'quién'], ['¡!', '¿?'], ['', 'h']]) {
+  assert.equal(isInaudibleTwin(a, b), false, `${a} / ${b}`);
+}
+
 for (const [target, typo] of [
   ['llevamos', 'yevamos'], ['llevamos', 'levamos'], ['vaso', 'baso'], ['zapato', 'sapato'],
   ['cena', 'sena'], ['cine', 'sine'], ['gente', 'jente'], ['gira', 'jira'], ['quedo', 'kedo'],
@@ -60,8 +72,13 @@ for (const [target, typo] of [
 }
 assert.deepEqual(sampleBank('Hay [[paseo]] hoy.', 'ay oy biaje salta duerme', ['viaje']).distract, ['salta', 'duerme']);
 assert.deepEqual(sampleBank('[[año perro caro]]', 'ano pero carro').distract, ['ano', 'pero', 'carro']);
+assert.deepEqual(sampleBank('[[ch]]', 'c salta').distract, ['c', 'salta']);
 assert.equal(sampleBank('[[me quedo y me adapto]]', '').distract.length, 2);
 assert.equal(sampleBank('«Le, se, nos» [[me quedo]].', '').distract[0], 'te');
+
+const personBank = { id: 'test-person', mc: { de_es: { near: 'me olvidé', wrong: 'yo acordé dijo', wrong2: 'aseguré hizo' } } };
+assert.deepEqual(builderTiles(personBank, { es: 'Diste la [[cuenta]].' }, keepOrder).distract, ['dijo', 'hizo']);
+assert.deepEqual(builderTiles(personBank, { es: 'Te di la [[cuenta]].' }, keepOrder).distract, ['me', 'olvidé']);
 
 const shortBank = {
   id: 'short-bank',
@@ -96,12 +113,31 @@ assert.equal(shuffleCalls, 1);
 assert.deepEqual(fallback.distract, ['hoy', 'después']);
 
 const packs = new URL('../../data/packs/', import.meta.url);
+const { cards: vocabulary } = JSON.parse(await readFile(new URL('wortschatz-01.json', packs), 'utf8'));
+const notice = vocabulary.find(card => card.id === 'w-me-di-cuenta');
+const noticeAlt = notice.alts.find(sent => sent.es === '¿Te [[diste cuenta]] de que cambiaron los precios?');
+assert.ok(noticeAlt);
+const noticeDistractors = builderTiles(notice, noticeAlt, keepOrder).distract;
+assert.ok(['recordaste', 'dio', 'di'].every(word => noticeDistractors.includes(word)), noticeDistractors.join(', '));
+assert.ok(['me', 'olvidé', 'acordé', 'aseguré'].every(word => !noticeDistractors.includes(word)), noticeDistractors.join(', '));
+
+const forget = vocabulary.find(card => card.id === 'w-se-me-olvido');
+const forgetSwaps = new Map([
+  ['olvidó', ['perdió', 'cayó']], ['olvidaron', ['perdieron', 'cayeron']], ['olvide', ['pierda', 'caiga']]
+]);
+const forgetBanks = builderSentences(forget).map(sent => {
+  const { words, distract } = builderTiles(forget, sent, keepOrder);
+  const swaps = forgetSwaps.get(words.at(-1));
+  assert.ok(distract.length >= 2 && swaps.some(word => distract.includes(word)), sent.es);
+  return distract.slice().sort().join(' ');
+});
+assert.equal(new Set(forgetBanks).size, forgetBanks.length);
+
 const frequencies = new Map();
 const twins = [];
 const duplicateBanks = [];
 let sentences = 0;
-let underTwo = 0;
-const underTwoRequired = [];
+const underTwo = [];
 let withRepeatedAnswers = 0;
 let totalDistractors = 0;
 
@@ -121,10 +157,7 @@ for (const file of (await readdir(packs)).filter(file => file.endsWith('.json'))
       const { need, parts, distract, tiles } = builderTiles(card, sent, keepOrder);
       const label = `${card.id} (${sent.es})`;
       sentences++;
-      if (distract.length < 2) {
-        underTwo++;
-        if (!card.mc?.de_es?.accept) underTwoRequired.push(label);
-      }
+      if (distract.length < 2) underTwo.push(label);
 
       // Repeated answer tiles are required when an accepted sentence repeats a word.
       const required = new Map();
@@ -156,7 +189,7 @@ const top = [...frequencies].sort(([a, countA], [b, countB]) => countB - countA 
 const te = frequencies.get('te') || 0;
 const share = te / totalDistractors;
 console.log(`${sentences} builder sentences, ${totalDistractors} distractor tiles`);
-console.log(`${twins.length} spelling twins, ${underTwo} banks with fewer than 2 distractors`);
+console.log(`${twins.length} spelling twins, ${underTwo.length} banks with fewer than 2 distractors`);
 console.log(`${duplicateBanks.length} banks with duplicate distractors, ${withRepeatedAnswers} banks requiring repeated answer tiles`);
 console.log('Top 10 distractors');
 console.log(top.map(([word, count]) => `${word} ${count}`).join(', '));
@@ -165,5 +198,5 @@ console.log(`te appears ${te} times (${(share * 100).toFixed(2)}%)`);
 assert.ok(sentences > 0);
 assert.deepEqual(twins, []);
 assert.ok(share < 0.02 && !top.some(([word]) => word === 'te'), 'te must be below 2% and outside the top 10');
-assert.deepEqual(underTwoRequired, [], 'Every eligible Wendung sentence must have at least 2 distractors');
+assert.deepEqual(underTwo, [], 'Every eligible Wendung sentence must have at least 2 distractors');
 assert.deepEqual(duplicateBanks, []);

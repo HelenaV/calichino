@@ -137,7 +137,9 @@ const surroundTraps = await C(() => {
     le: ['lo', 'les', 'me'], lo: ['le', 'la'], nos: ['les', 'los', 'me'], les: ['los', 'le'], mi: ['me'],
     es: ['está'], está: ['es'], son: ['están'], están: ['son'], estoy: ['soy'], soy: ['estoy'], hay: ['ahí'],
     tiene: ['tienes'], tengo: ['tiene'], va: ['vas'], voy: ['va'], hace: ['haces'], da: ['das'], dé: ['da'],
-    que: ['qué'], qué: ['que'], muy: ['mucho'], mucho: ['muy'], nada: ['nadie'], nadie: ['nada'] };
+    diste: ['recordaste', 'dio', 'di'], di: ['dio', 'diste'], dio: ['di', 'diste'],
+    olvidó: ['perdió', 'cayó'], olvidaron: ['perdieron', 'cayeron'], olvide: ['pierda', 'caiga'],
+    muy: ['mucho'], mucho: ['muy'], nada: ['nadie'], nadie: ['nada'] };
   const skipSwap = { el: 1, la: 1, los: 1, las: 1, un: 1, una: 1, del: 1, al: 1 };
   const bad = [];
   C.cards.filter(c => c.kind === 'wendung' && !c.passiveOnly).forEach(c => [c.anchor].concat(c.alts || []).forEach(s => {
