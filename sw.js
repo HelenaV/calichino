@@ -5,7 +5,7 @@
 const CACHE_VERSION = 'calichino-v1.12.34';
 const SHELL = [
   './', './index.html', './styles.css', './js/main.mjs', './js/app.mjs', './js/version.mjs', './manifest.json',
-  './js/data/catalog.mjs', './js/data/pack-codec.mjs',
+  './js/data/catalog.mjs', './js/data/pack-codec.mjs', './js/data/localize.mjs',
   './js/storage/progress-codec.mjs', './js/storage/progress.mjs',
   './js/storage/log-store.mjs', './js/storage/report-store.mjs',
   './js/network/delivery-state.mjs', './js/network/log-upload.mjs', './js/network/report-upload.mjs',

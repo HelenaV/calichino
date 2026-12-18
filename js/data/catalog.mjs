@@ -1,4 +1,5 @@
 import { decodeIndex, decodePack } from './pack-codec.mjs';
+import { DEFAULT_LOCALE, localizeTheme } from './localize.mjs';
 
 const SNAPSHOT_CACHE = 'catalog-snapshot-v1';
 let snapshotQueue = Promise.resolve();
@@ -13,15 +14,17 @@ async function readJson(get, url, options) {
   }
 }
 
-async function readCatalog(get, dataUrl) {
+async function readCatalog(get, dataUrl, locale) {
   const { response: indexResponse, json } = await readJson(get, dataUrl + 'index.json', { cache: 'no-cache' });
   const decoded = decodeIndex(json);
   if (decoded.status === 'invalid') throw new Error(decoded.reason);
-  const { index, packsInfo, themes } = decoded;
+  const { index, packsInfo } = decoded;
+  const themes = decoded.themes.some(theme => theme.i18n) ?
+    decoded.themes.map(theme => localizeTheme(theme, locale)) : decoded.themes;
   const entries = await Promise.all(packsInfo.map(async info => {
     const url = dataUrl + info.file + '?v=' + (info.rev || 1);
     const { response, json } = await readJson(get, url);
-    const decoded = decodePack(json, info);
+    const decoded = decodePack(json, info, locale);
     if (decoded.status === 'invalid') throw new Error(info.id + ': ' + decoded.reason);
     return { url, response, pack: decoded.pack };
   }));
@@ -58,13 +61,13 @@ async function storeSnapshot(cache, dataUrl, { indexResponse, entries }) {
   }
 }
 
-export async function loadCatalog({ fetch, caches, baseUrl, locks }) {
+export async function loadCatalog({ fetch, caches, baseUrl, locks, locale = DEFAULT_LOCALE }) {
   const dataUrl = baseUrl ? new URL('data/', baseUrl).href : 'data/';
   let candidate;
   try {
-    candidate = await readCatalog(fetch, dataUrl);
+    candidate = await readCatalog(fetch, dataUrl, locale);
   } catch (error) {
-    const snapshot = await withSnapshot(caches, locks, cache => readCatalog(url => cache.match(url), dataUrl));
+    const snapshot = await withSnapshot(caches, locks, cache => readCatalog(url => cache.match(url), dataUrl, locale));
     if (snapshot) return { status: 'ok', source: 'snapshot', ...snapshot.catalog };
     return { status: 'failed', reason: error?.message ?? String(error) };
   }

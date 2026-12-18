@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { loadCatalog } from '../../js/data/catalog.mjs';
 import { decodeIndex, decodePack } from '../../js/data/pack-codec.mjs';
+import { DEFAULT_LOCALE, SUPPORTED_LOCALES, localizeCard, localizeTheme, normalizeLocale } from '../../js/data/localize.mjs';
 
 const snapshotName = 'catalog-snapshot-v1';
 const indexUrl = 'data/index.json';
@@ -47,6 +48,42 @@ function fakeFetch({ responses }, calls = []) {
   };
 }
 
+function multilingualFixture() {
+  const info = { id: 'bus', file: 'packs/bus.json', deck: 'themen' };
+  const theme = {
+    id: 'bus', emoji: '🚌', title: 'Unterwegs', focus: 'Wegbeschreibung', count: 1,
+    verbFormIds: ['v-ir-indefinido-nosotros'], i18n: { en: { title: 'Getting Around' } }
+  };
+  const index = { format: 'calichino.index', schemaVersion: 2, packs: [info], themes: [theme] };
+  const spanish = { correct: 'parada', near: 'esquina', wrong: 'ruta', wrong2: 'terminal' };
+  const german = { correct: 'Haltestelle', near: 'Ecke', wrong: 'Linie', wrong2: 'Busbahnhof' };
+  const english = { correct: 'stop', near: 'corner', wrong: 'route', wrong2: 'terminal', accept: ['corner'] };
+  const card = {
+    id: 't-la-parada', term: 'la parada', themes: ['bus'], rank: 1, passiveOnly: true,
+    anchor: { es: 'La [[parada]] está cerca.', v: ['parada'] },
+    alts: [{ es: 'Espero en la [[parada]].' }, { es: 'La [[parada]] está enfrente.' }],
+    build: { es: 'La [[parada]] está a tres cuadras de aquí.' },
+    mc: { de_es: spanish },
+    note: 'Haltestelle für den Bus.',
+    i18n: {
+      de: {
+        meaning: 'die Haltestelle', anchor: 'Die [[Haltestelle]] ist in der Nähe.',
+        alts: ['Ich warte an der [[Haltestelle]].', 'Die [[Haltestelle]] ist gegenüber.'],
+        build: 'Die [[Haltestelle]] ist drei Blocks entfernt.', origin: 'von parar',
+        literal: 'der Halt', synNotes: ['Haltestelle und Endstation unterscheiden'], signalNote: 'Deutscher Hinweis',
+        mc: { es_de: german }
+      },
+      en: {
+        meaning: 'bus stop', anchor: { t: 'The [[stop]] is nearby.' },
+        alts: ['I’m waiting at the [[stop]].'], note: 'Wait here for the bus.', origin: 'from parar, to stop',
+        signalNote: 'English hint', mc: { target_to_native: english }
+      }
+    }
+  };
+  const pack = { format: 'calichino.pack', schemaVersion: 2, source: 'fixture', cards: [card] };
+  return { info, theme, index, card, pack, spanish, german, english };
+}
+
 async function seedSnapshot() {
   const caches = new MemoryCaches();
   const previous = fixture();
@@ -85,6 +122,102 @@ test('normalizes deck, pack and source without changing the input and rejects ma
     { cards: [{ id: '' }] }]) {
     assert.equal(decodePack(invalid, info).status, 'invalid');
   }
+});
+
+test('decodes v2 index theme metadata and validates verb-form IDs', () => {
+  const { info, theme, index } = multilingualFixture();
+  assert.deepEqual(decodeIndex(index), { status: 'ok', index, packsInfo: [info], themes: [theme] });
+  assert.deepEqual(localizeTheme(theme, 'en'), { ...theme, title: 'Getting Around' });
+  assert.deepEqual(localizeTheme(theme), theme);
+  assert.deepEqual(localizeTheme(localizeTheme(theme, 'en'), 'de'), theme);
+  assert.equal(decodeIndex({ ...index, schemaVersion: 3 }).status, 'invalid');
+  for (const verbFormIds of [null, 'v-ir', [2], [''], ['  ']]) {
+    assert.match(decodeIndex({ ...index, themes: [{ ...theme, verbFormIds }] }).reason, /verbFormIds/);
+  }
+});
+
+test('localizes v2 cards while preserving shared Spanish fields and card identity', () => {
+  const { info, card, pack, spanish, german, english } = multilingualFixture();
+  const original = structuredClone(pack);
+  const de = decodePack(pack, info).pack.cards[0];
+  const en = decodePack(pack, info, ' en-US ').pack.cards[0];
+  assert.equal(DEFAULT_LOCALE, 'de');
+  assert.deepEqual(SUPPORTED_LOCALES, ['de', 'en']);
+  assert.equal(normalizeLocale('fr-FR'), 'de');
+  assert.equal(de.contentLocale, 'de');
+  assert.equal(de.meaning, 'die Haltestelle');
+  assert.equal(de.note, card.note);
+  assert.equal(de.anchor.de, card.i18n.de.anchor);
+  assert.equal(de.mc.es_de, german);
+  assert.equal(de.mcLocale, 'de');
+  assert.equal(en.contentLocale, 'en');
+  assert.equal(en.meaning, 'bus stop');
+  assert.equal(en.note, 'Wait here for the bus.');
+  assert.equal(en.lit, 'der Halt');
+  assert.equal(en.literal, 'der Halt');
+  assert.equal(en.origin, 'from parar, to stop');
+  assert.deepEqual(en.synNotes, card.i18n.de.synNotes);
+  assert.equal(en.signalNote, 'English hint');
+  assert.deepEqual(en.anchor, { ...card.anchor, de: 'The [[stop]] is nearby.', native: 'The [[stop]] is nearby.', nativeLocale: 'en' });
+  assert.equal(en.alts[0].de, 'I’m waiting at the [[stop]].');
+  assert.equal(en.alts[1].de, card.i18n.de.alts[1]);
+  assert.equal(en.alts[1].nativeLocale, 'de');
+  assert.equal(en.build.de, card.i18n.de.build);
+  assert.equal(en.mc.es_de, english);
+  assert.equal(en.mcLocale, 'en');
+  for (const view of [de, en]) {
+    assert.equal(view.id, card.id);
+    assert.equal(view.term, card.term);
+    assert.equal(view.i18n, card.i18n);
+    assert.equal(view.anchor.es, card.anchor.es);
+    assert.deepEqual(view.alts.map(sentence => sentence.es), card.alts.map(sentence => sentence.es));
+    assert.equal(view.build.es, card.build.es);
+    assert.equal(view.mc.de_es, spanish);
+    assert.equal(view.pack, info.id);
+    assert.equal(view.deck, info.deck);
+    assert.equal(view.source, pack.source);
+  }
+  assert.deepEqual(localizeCard(en, 'de'), de);
+  assert.deepEqual(localizeCard(de, 'en'), en);
+  assert.deepEqual(pack, original);
+});
+
+test('falls back for incomplete English fields and multiple-choice sets', () => {
+  const { info, card, pack, german, spanish } = multilingualFixture();
+  card.i18n.de.note = null;
+  card.i18n.en = { mc: { es_en: { correct: 'stop' }, en_es: { ...spanish, near: 'microbús' } } };
+  const view = decodePack(pack, info, 'en').pack.cards[0];
+  assert.equal(view.meaning, card.i18n.de.meaning);
+  assert.equal(view.note, card.note);
+  assert.equal(view.contentLocale, 'de');
+  assert.equal(view.anchor.nativeLocale, 'de');
+  assert.equal(view.mc.es_de, german);
+  assert.equal(view.mcLocale, 'de');
+  assert.equal(view.mc.de_es, spanish);
+  card.i18n.de.mc.native_to_target = spanish;
+  assert.equal(localizeCard({ ...card, mc: undefined }, 'en').mc.de_es.near, 'microbús');
+  const legacy = { id: 'old', meaning: 'alt', anchor: { es: 'viejo', de: 'alt' } };
+  assert.equal(localizeCard(legacy, 'de'), legacy);
+  assert.equal(localizeCard(legacy, 'en').anchor.nativeLocale, 'de');
+  assert.equal(decodePack({ ...pack, cards: [card, card] }, info).status, 'invalid');
+  assert.equal(decodePack({ ...pack, cards: [{ ...card, i18n: [] }] }, info).status, 'invalid');
+  assert.equal(decodePack({ ...pack, format: 'other' }, info).status, 'invalid');
+});
+
+test('catalog resolves the requested locale on the network and from the same cached bytes', async () => {
+  const { index, pack } = multilingualFixture();
+  const caches = new MemoryCaches();
+  const data = { responses: new Map([
+    [indexUrl, Response.json(index)], ['data/packs/bus.json?v=1', Response.json(pack)]
+  ]) };
+  const en = await loadCatalog({ fetch: fakeFetch(data), caches, locale: 'en' });
+  assert.equal(en.source, 'network');
+  assert.equal(en.byId['t-la-parada'].meaning, 'bus stop');
+  assert.equal(en.themes[0].title, 'Getting Around');
+  const de = await loadCatalog({ fetch: offline, caches });
+  assert.equal(de.source, 'snapshot');
+  assert.equal(de.byId['t-la-parada'].meaning, 'die Haltestelle');
+  assert.equal(de.themes[0].title, 'Unterwegs');
 });
 
 test('loads packs in index order and saves identical cards for offline use', async () => {

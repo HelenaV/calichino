@@ -1,0 +1,161 @@
+schema_version = 2
+pack = "themen-bus"
+deck = "themen"
+title = "Thema: Unterwegs"
+source = "calichino-v1.3"
+
+[theme]
+id = "bus"
+emoji = "🚌"
+title = "Unterwegs"
+focus = "Präpositionen & Wegbeschreibung"
+verb_form_ids = ["v-ir-indefinido-nosotros", "v-venir-futuro-ellos-ellas", "v-salir-futuro-nosotros"]
+
+[theme.i18n.en]
+title = "Getting Around"
+focus = "Prepositions and giving directions"
+
+[[cards]]
+id = "t-la-parada"
+term = "la parada"
+type = "Wort"
+kind = "vokabel"
+rank = 1
+themes = ["bus"]
+anchor = { es = "Me bajo en la próxima [[parada]].", de = "Ich steige an der nächsten [[Haltestelle]] aus.", en = "I'm getting off at the next [[stop]]." }
+alts = [
+  { es = "La [[parada]] del bus está frente a la iglesia.", de = "Die Bus[[haltestelle]] ist gegenüber der Kirche.", en = "The [[bus stop]] is across from the church." },
+  { es = "Lo espero en la [[parada]] a las cinco.", de = "Ich warte um fünf an der [[Haltestelle]] auf Sie.", en = "I'll wait for you at the [[stop]] at five." },
+]
+
+[cards.i18n.de]
+meaning = "die Haltestelle"
+mc.es_de = { correct = "Haltestelle", near = "Ecke", wrong = "Busbahnhof", wrong2 = "Linie" }
+mc.de_es = { correct = "parada", near = "esquina", wrong = "terminal", wrong2 = "ruta" }
+
+[cards.i18n.en]
+meaning = "bus stop"
+mc.es_en = { correct = "stop", near = "street corner", wrong = "bus terminal", wrong2 = "route" }
+
+[[cards]]
+id = "t-en-la-esquina-por-favor"
+term = "¡en la esquina, por favor!"
+type = "Wendung"
+kind = "wendung"
+rank = 1
+themes = ["bus"]
+lit_ok = true
+anchor = { es = "[[¡En la esquina]], por favor, motorista!", de = "[[An der Ecke]] bitte, Fahrer!", en = "[[At the corner]], please, driver!" }
+alts = [
+  { es = "Me deja [[en la esquina]], por favor.", de = "Lassen Sie mich bitte [[an der Ecke]] raus.", en = "Could you let me off [[at the corner]], please?" },
+  { es = "[[¡Bajan!]]", de = "[[Aussteigen!]]", en = "[[Getting off!]]" },
+]
+
+[cards.i18n.de]
+meaning = "an der Ecke bitte! (Aussteigen)"
+note = "Im Bus in SV ruft man laut, wo man aussteigen will. Busfahrer = motorista."
+mc.es_de = { correct = "An der Ecke", near = "An der Haltestelle", wrong = "Am Busbahnhof", wrong2 = "Im Zentrum" }
+mc.de_es = { correct = "¡En la esquina", near = "¡En la cocina", wrong = "¡En la espina", wrong2 = "¡En la colina" }
+
+[cards.i18n.en]
+meaning = "At the corner, please! (asking to get off)"
+note = "On buses in El Salvador, passengers call out where they want to get off. The driver is the motorista."
+mc.es_en = { correct = "At the corner", near = "At the bus stop", wrong = "At the bus terminal", wrong2 = "Downtown" }
+
+[[cards]]
+id = "t-bajarse"
+term = "bajarse"
+type = "Wort"
+kind = "vokabel"
+rank = 1
+themes = ["bus"]
+anchor = { es = "Yo [[me bajo]] en el mercado, ¿y usted?", de = "Ich [[steige]] am Markt [[aus]], und Sie?", en = "I'm [[getting off]] at the market. How about you?" }
+alts = [
+  { es = "Nos [[bajamos]] en la terminal.", de = "Wir [[steigen]] am Busbahnhof [[aus]].", en = "We're [[getting off]] at the bus terminal." },
+  { es = "[[Me bajé]] una parada antes.", de = "Ich [[bin]] eine Haltestelle früher [[ausgestiegen]].", en = "I [[got off]] one stop early." },
+]
+
+[cards.i18n.de]
+meaning = "aussteigen"
+mc.es_de = { correct = "steige aus", near = "steige ein", wrong = "bleibe sitzen", wrong2 = "fahre weiter" }
+mc.de_es = { correct = "me bajo", near = "me subo", wrong = "me quedo", wrong2 = "me adelanto" }
+
+[cards.i18n.en]
+meaning = "to get off (a bus or other vehicle)"
+mc.es_en = { correct = "I'm getting off", near = "I'm getting on", wrong = "I'm staying on", wrong2 = "I'm going on ahead" }
+
+[[cards]]
+id = "t-a-la-vuelta"
+term = "a la vuelta"
+type = "Wendung"
+kind = "wendung"
+rank = 2
+themes = ["bus"]
+anchor = { es = "La farmacia está [[a la vuelta]].", de = "Die Apotheke ist [[um die Ecke]].", en = "The pharmacy is [[around the corner]]." }
+alts = [
+  { es = "Vivo [[a la vuelta]] del parque.", de = "Ich wohne [[um die Ecke]] vom Park.", en = "I live [[just around the corner]] from the park." },
+  { es = "Hay una tienda [[a la vuelta de la esquina]].", de = "Es gibt einen Laden [[gleich um die Ecke]].", en = "There's a shop [[right around the corner]]." },
+]
+
+[cards.i18n.de]
+meaning = "um die Ecke"
+origin = "vuelta = Drehung. „Bei der Drehung“ – gleich nachdem man um die Ecke biegt."
+mc.es_de = { correct = "um die Ecke", near = "gleich dahinter", wrong = "geradeaus voraus", wrong2 = "ziemlich weit weg" }
+mc.de_es = { correct = "a la vuelta", near = "al fondo", wrong = "al frente", wrong2 = "muy lejos" }
+
+[cards.i18n.en]
+meaning = "around the corner"
+origin = "Vuelta means “turn.” Picture what you see just after you turn the corner."
+mc.es_en = { correct = "around the corner", near = "farther down", wrong = "straight ahead", wrong2 = "a long way away" }
+
+[[cards]]
+id = "t-todo-recto"
+term = "derecho"
+type = "Wendung"
+kind = "wendung"
+rank = 1
+themes = ["bus"]
+lit_ok = true
+anchor = { es = "Siga [[derecho]] dos cuadras y luego a la derecha.", de = "Gehen Sie zwei Blocks [[geradeaus]] und dann rechts.", en = "Go [[straight]] for two blocks, then turn right." }
+alts = [
+  { es = "Vaya [[derecho]] hasta el semáforo.", de = "Gehen Sie [[geradeaus]] bis zur Ampel.", en = "Go [[straight]] until you reach the traffic light." },
+  { es = "Siga [[derecho]] y ya llegó.", de = "Gehen Sie [[geradeaus]], und schon sind Sie da.", en = "Keep going [[straight]] and you'll be there." },
+]
+
+[cards.i18n.de]
+meaning = "geradeaus"
+note = "In El Salvador sagt man meist „derecho“; auch „todo recto“ und „directo“ gehen."
+mc.es_de = { correct = "geradeaus", near = "rechts", wrong = "links", wrong2 = "zurück" }
+mc.de_es = { correct = "derecho", near = "directo", wrong = "todo recto", wrong2 = "hacia atrás", accept = ["directo", "todo recto"] }
+
+[cards.i18n.en]
+meaning = "straight ahead"
+note = "In El Salvador, derecho is the usual way to say “straight ahead.” Todo recto and directo can also work here."
+mc.es_en = { correct = "straight ahead", near = "right", wrong = "left", wrong2 = "back the way you came" }
+
+[[cards]]
+id = "t-cuanto-se-hace"
+term = "¿cuánto se hace?"
+type = "Wendung"
+kind = "wendung"
+rank = 2
+themes = ["bus"]
+caliche = true
+anchor = { es = "[[¿Cuánto se hace]] de aquí a Santa Ana?", de = "[[Wie lange braucht man]] von hier nach Santa Ana?", en = "[[How long does it take]] to get to Santa Ana from here?" }
+alts = [
+  { es = "[[Se hace]] como una hora en bus.", de = "[[Man braucht]] ungefähr eine Stunde mit dem Bus.", en = "[[It takes]] about an hour by bus." },
+  { es = "Con tráfico [[se hace]] más.", de = "Mit Verkehr [[braucht man]] länger.", en = "With traffic, [[it takes]] longer." },
+]
+
+[cards.i18n.de]
+meaning = "wie lange braucht man?"
+note = "Typisch mittelamerikanisch, wenn es um die Fahrzeit geht."
+literal = "cuánto = wie viel · se hace (Verb hacer, reflexiv) = macht sich → „wie viel macht sich?“"
+mc.es_de = { correct = "Wie lange braucht man", near = "Was kostet es", wrong = "Wann fährt er ab", wrong2 = "Wie viele Stopps hat er" }
+mc.de_es = { correct = "¿Cuánto se hace", near = "¿Cuánto cuesta", wrong = "¿A qué hora sale", wrong2 = "¿Cuántas paradas hay" }
+
+[cards.i18n.en]
+meaning = "How long does it take to get there?"
+note = "A common way to ask about travel time in Central America."
+literal = "Cuánto is “how much,” and se hace is roughly “gets done.” Here the question is about how much time the trip takes."
+mc.es_en = { correct = "How long does it take", near = "How much does it cost", wrong = "What time does it leave", wrong2 = "How many stops are there" }
