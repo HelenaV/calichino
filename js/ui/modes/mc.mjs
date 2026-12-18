@@ -2,7 +2,7 @@ import { t } from '../../i18n/index.mjs';
 import { kindOf } from '../../learning/card-kinds.mjs';
 import { acceptOf, isCorrectOption, mcOptions, mcVerdict } from '../../learning/exercises/mc.mjs';
 import { STAGE_NAMES, stageOf } from '../../learning/progress.mjs';
-import { armReveal, bindCard, bindKnown, esHTML, explainHTML, fitKonjAnswer, knownRowHTML,
+import { armReveal, autoRead, bindCard, bindKnown, esHTML, explainHTML, fitKonjAnswer, knownRowHTML,
   takeTenseNote, topHTML, verdictHTML, VERDICT_SLOT } from '../card-chrome.mjs';
 import { esc, gapped, hl } from '../html.mjs';
 
@@ -17,7 +17,7 @@ export function renderMC(card, item, dir, stage, sentOverride, context) {
   context.curReport = () => ({ card, item, sent, dir, stage, isNew, mode: 'mc' });
   // verb / tense / person are shown only after the answer (explainHTML), never as a hint
   const hero = dir === 'es_de'
-    ? esHTML(sent.es, undefined, context.state.meta.spoke)
+    ? esHTML(sent.es)
     : `<div class="sentence">${hl(sent.de)}</div><div class="sentence sec">${gapped(sent.es)}</div>`;
   area.innerHTML = `<div class="card mc">${topHTML(stage, isNew, card, context)}${VERDICT_SLOT}<div class="hero">${hero}</div>
     <div class="answer" hidden></div>${isNew ? knownRowHTML() : ''}</div>
@@ -25,6 +25,7 @@ export function renderMC(card, item, dir, stage, sentOverride, context) {
     <div class="actions" hidden><button class="act-next">${esc(t('action.next'))}</button></div>`;
   const root = area.querySelector('.card');
   bindCard(root, card, sent, context);
+  if (dir === 'es_de') autoRead(sent.es, context);
   if (isNew) bindKnown(root, card, item, context);
   let answered = false;
   area.querySelectorAll('.opt').forEach(btn => btn.onclick = () => {
@@ -62,13 +63,14 @@ export function renderMC(card, item, dir, stage, sentOverride, context) {
     // 3) below the sentence: translation + explanation fade in (the sentence itself never moves)
     if (dir === 'de_es') {
       const sec = root.querySelector('.sentence.sec');
-      if (sec) { sec.outerHTML = esHTML(sent.es, 'sec filled', context.state.meta.spoke); }
+      if (sec) { sec.outerHTML = esHTML(sent.es, 'sentence sec filled'); }
     }
     const ans = root.querySelector('.answer');
     ans.innerHTML = (dir === 'es_de' ? `<div class="sentence tr">${hl(sent.de)}</div>` : '') + explainHTML(card, sent, showNote);
     ans.hidden = false;
     fitKonjAnswer(root);
     bindCard(root, card, sent, context);
+    if (dir === 'de_es') autoRead(sent.es, context);
     const seq = context.renderSeq;
     if (area._tileTimer) clearTimeout(area._tileTimer);
     area._tileTimer = setTimeout(() => {

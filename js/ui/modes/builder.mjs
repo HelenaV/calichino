@@ -1,7 +1,7 @@
 import { t } from '../../i18n/index.mjs';
 import { builderJudge, builderSentence, builderTiles, plainSentence, withTarget } from '../../learning/exercises/builder.mjs';
 import { STAGE_NAMES, stageOf } from '../../learning/progress.mjs';
-import { armReveal, bindCard, esHTML, fitKonjAnswer, sibHTML, topHTML, verdictHTML, VERDICT_SLOT } from '../card-chrome.mjs';
+import { armReveal, autoRead, bindCard, esHTML, fitKonjAnswer, sibHTML, topHTML, verdictHTML, VERDICT_SLOT } from '../card-chrome.mjs';
 import { esc, hl } from '../html.mjs';
 
 export function builtLineHTML(tokens, J) {
@@ -17,9 +17,9 @@ const NEAR_HINT = { swap: 'builder.swap', wrong: 'builder.wrong', extra: 'builde
 function builderAlsoHTML(sent, J) {
   return J && J.via ? `<div class="also-ok">${t('builder.alsoCorrect', { answer: `<b>${esc(plainSentence(withTarget(sent, J.via)))}</b>` })}</div>` : '';
 }
-export function builderAnswerHTML(card, sent, J, spoke) {
+export function builderAnswerHTML(card, sent, J) {
   const hint = J && J.kind === 'almost' ? `<div class="near-hint">${NEAR_HINT[J.spot] ? esc(t(NEAR_HINT[J.spot])) : ''}</div>` : '';
-  return hint + esHTML(sent.es, 'tr', spoke) + builderAlsoHTML(sent, J) +
+  return hint + esHTML(sent.es, 'sentence tr') + builderAlsoHTML(sent, J) +
     (card ? `<div class="term-line"><b>${esc(card.term)}</b> = ${esc(card.meaning)}</div>` + sibHTML(card) : '');
 }
 export function renderBuilder(card, item, stage, context) {
@@ -81,10 +81,11 @@ export function renderBuilder(card, item, stage, context) {
     if (almost) slot.innerHTML = builtLineHTML(builtTokens, J);
     bank.remove();
     const ans = root.querySelector('.answer');
-    ans.innerHTML = builderAnswerHTML(card, sent, J, context.state.meta.spoke);
+    ans.innerHTML = builderAnswerHTML(card, sent, J);
     ans.hidden = false;
     fitKonjAnswer(root);
     bindCard(root, card, sent, context);
+    autoRead(sent.es, context);
     check.textContent = t('action.next'); check.className = 'act-next'; check.disabled = false;
     check.onclick = advance;
   };

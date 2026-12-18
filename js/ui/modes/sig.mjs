@@ -1,8 +1,8 @@
 import { t } from '../../i18n/index.mjs';
 import { sigJudge, sigQuestion } from '../../learning/exercises/sig.mjs';
 import { STAGE_NAMES, stageOf } from '../../learning/progress.mjs';
-import { bindCard, topHTML, verdictHTML, VERDICT_SLOT } from '../card-chrome.mjs';
-import { esc, hl, plain } from '../html.mjs';
+import { autoRead, bindCard, esHTML, isSpeechSentence, topHTML, verdictHTML, VERDICT_SLOT } from '../card-chrome.mjs';
+import { esc, plain } from '../html.mjs';
 import { onMCResult } from './mc.mjs';
 
 // --- Signalwörter Subjuntivo (v1.12.19): 4 sentences, tap every one that needs the Subjuntivo ---
@@ -11,7 +11,7 @@ function sigAnswerHTML(card, order, picked) {
   const items = card.sig.items;
   return `<div class="sig-res">` + order.map(i => {
     const x = items[i], right = !!x.subj === picked.has(i);
-    return `<div class="sig-row ${right ? 'ok' : 'bad'}"><div class="sig-s">${hl(x.es)}</div>` +
+    return `<div class="sig-row ${right ? 'ok' : 'bad'}">${esHTML(x.es, 'sig-s')}` +
       `<div class="sig-why"><b>${esc(x.trigger)}</b> → <span class="${x.subj ? 'sj' : 'ind'}">${esc(t(x.subj ? 'mood.subjuntivo' : 'signal.noSubjunctive'))}</span> · ${esc(x.why)}</div></div>`;
   }).join('') + `</div>`;
 }
@@ -60,6 +60,8 @@ export function renderSignal(card, item, stage, context) {
     root.querySelector('.hero').classList.add('small');
     const ans = root.querySelector('.answer');
     ans.innerHTML = html; ans.hidden = false;
+    bindCard(ans, card, sent, context);
+    autoRead(order.filter(i => items[i].subj).map(i => items[i].es).filter(isSpeechSentence).join(' '), context);
     check.textContent = t('action.next'); check.className = 'act-next'; check.disabled = false;
     check.onclick = advance;
   };

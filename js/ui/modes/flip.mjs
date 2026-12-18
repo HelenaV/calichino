@@ -1,7 +1,7 @@
 import { t } from '../../i18n/index.mjs';
 import { sentenceFor } from '../../learning/exercises/flip.mjs';
 import { STAGE_NAMES, stageOf } from '../../learning/progress.mjs';
-import { bindCard, esHTML, explainHTML, fitKonjAnswer, topHTML, VERDICT_SLOT } from '../card-chrome.mjs';
+import { autoRead, bindCard, esHTML, explainHTML, fitKonjAnswer, topHTML, VERDICT_SLOT } from '../card-chrome.mjs';
 import { esc, hl, plain } from '../html.mjs';
 
 export function renderFlip(card, item, dir, stage, context) {
@@ -10,7 +10,7 @@ export function renderFlip(card, item, dir, stage, context) {
   const p = prog(card.id, item.side);
   const sent = sentenceFor(card, stage, p);
   const area = $('cardArea');
-  const front = dir === 'es_de' ? esHTML(sent.es, undefined, context.state.meta.spoke)
+  const front = dir === 'es_de' ? esHTML(sent.es)
     : `<div class="sentence">${hl(sent.de)}</div>`;
   const showHint = (context.state.meta.flips || 0) < 5;
   area.innerHTML = `<div class="card flip">${topHTML(stage, false, card, context)}${VERDICT_SLOT}
@@ -21,16 +21,18 @@ export function renderFlip(card, item, dir, stage, context) {
     <div class="actions"><button class="act-no">${esc(t('flip.again'))}</button><button class="act-yes">${esc(t('flip.knew'))}</button></div>`;
   const root = area.querySelector('.card');
   bindCard(root, card, sent, context);
+  if (dir === 'es_de') autoRead(sent.es, context);
   let flipped = false;
   context.curReport = () => ({ card, item, sent, dir, stage, isNew: false, mode: 'flip', view: flipped ? 'answer' : 'question' });
   const flip = () => {
     if (flipped) return; flipped = true;
     context.state.meta.flips = (context.state.meta.flips || 0) + 1; saveState();
     const ans = root.querySelector('.answer');
-    ans.innerHTML = (dir === 'es_de' ? `<div class="sentence tr">${hl(sent.de)}</div>` : esHTML(sent.es, 'tr', context.state.meta.spoke)) + explainHTML(card, sent);
+    ans.innerHTML = (dir === 'es_de' ? `<div class="sentence tr">${hl(sent.de)}</div>` : esHTML(sent.es, 'sentence tr')) + explainHTML(card, sent);
     ans.hidden = false;
     fitKonjAnswer(root);
     bindCard(ans, card, sent, context);
+    if (dir === 'de_es') autoRead(sent.es, context);
     const h = root.querySelector('.flip-hint'); if (h) h.remove();
   };
   let done = false;

@@ -93,7 +93,10 @@
           <span class="goal-unit muted" id="goalUnit" data-i18n="goal.unit">Min.</span>
         </div>
       </div>
-      <div class="row"><span data-i18n="more.readSlowly">Langsam vorlesen</span><button class="toggle" id="slowToggle" aria-pressed="false"><span></span></button></div>
+      <div class="speech-settings">
+        <label class="row" for="slowToggle"><span id="slowLabel" data-i18n="more.readSlowly">Langsam vorlesen</span><button type="button" class="toggle" id="slowToggle" aria-labelledby="slowLabel" aria-pressed="false"><span></span></button></label>
+        <label class="row" for="ttsToggle"><span id="ttsLabel" data-i18n="more.autoRead">Vorlesen</span><button type="button" class="toggle" id="ttsToggle" aria-labelledby="ttsLabel" aria-pressed="true"><span></span></button></label>
+      </div>
       <div class="row locale-row">
         <span id="localeLabel" data-i18n="more.nativeLanguage">Muttersprache</span>
         <div class="chips" role="group" aria-labelledby="localeLabel">

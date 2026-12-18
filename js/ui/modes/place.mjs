@@ -1,5 +1,5 @@
 import { t } from '../../i18n/index.mjs';
-import { bindCard, esHTML, topHTML, VERDICT_SLOT } from '../card-chrome.mjs';
+import { autoRead, bindCard, esHTML, topHTML, VERDICT_SLOT } from '../card-chrome.mjs';
 import { esc, hl } from '../html.mjs';
 import { attachSwipe } from './flip.mjs';
 
@@ -20,12 +20,13 @@ export function renderPlacement(context) {
   const area = $('cardArea');
   area.innerHTML = `<div class="card place">${topHTML(null, undefined, card, context)}${VERDICT_SLOT}
     <div class="swipe-label yes">${esc(t('placement.swipeKnew'))}</div><div class="swipe-label no">${esc(t('placement.swipeLearn'))}</div>
-    <div class="hero">${esHTML(card.anchor.es, undefined, context.state.meta.spoke)}
+    <div class="hero">${esHTML(card.anchor.es)}
     <div class="place-de">${hl(card.anchor.de)}</div></div>
     <div class="flip-hint">${esc(t('placement.hint'))}</div></div>
     <div class="actions place"><button class="act-no" data-p="learn">${esc(t('placement.learn'))}</button><button class="act-yes" data-p="retire">${esc(t('placement.knew'))}</button></div>`;
   const root = area.querySelector('.card');
   bindCard(root, card, card.anchor, context);
+  autoRead(card.anchor.es, context);
   const decide = what => {
     logEvent('answer', {
       id: card.id, dir: 'ES→DE', cardType: typeLabel(card), stage: 'Neu', theme: themeLabel(card), kind: 'place',

@@ -14,8 +14,8 @@ export function renderReview(entry, isLive, context) {
   const area = $('cardArea');
   const isSyn = entry.mode === 'syn', isSig = entry.mode === 'sig';
   const hero = entry.mode === 'builder' ? `<div class="sentence de">${hl(sent.de)}</div>` : isSig ? `<div class="sig-q">${esc(t('signal.question'))}</div>` : isSyn ? `<div class="sentence">${hl('[[' + card.syn.prompt + ']]')}</div>` : dir === 'es_de'
-    ? esHTML(sent.es, undefined, context.state.meta.spoke)
-    : `<div class="sentence">${hl(sent.de)}</div>` + esHTML(sent.es, 'sec filled', context.state.meta.spoke);
+    ? esHTML(sent.es)
+    : `<div class="sentence">${hl(sent.de)}</div>` + esHTML(sent.es, 'sentence sec filled');
   let mid = '';
   if (entry.mode === 'builder') {
     mid = entry.verdict === 'almost' && entry.builtTokens
@@ -37,7 +37,7 @@ export function renderReview(entry, isLive, context) {
     if (keep.length) optsHtml = `<div class="opts kept ${keep.length === 1 ? 'one' : keep.length === 3 ? 'three' : 'two'}">${keep.join('')}</div>`;
   }
   const ansInner = isSig ? entry.sigHTML : isSyn ? entry.synHTML : (dir === 'es_de' ? `<div class="sentence tr">${hl(sent.de)}</div>` : '') +
-    (entry.mode === 'builder' ? builderAnswerHTML(null, sent, entry.judge, context.state.meta.spoke) : '') +
+    (entry.mode === 'builder' ? builderAnswerHTML(null, sent, entry.judge) : '') +
     explainHTML(card, sent, entry.showNote);
   area.innerHTML = `<div class="card ${entry.mode === 'builder' ? 'build' : isSig ? 'sig' : isSyn ? 'syn' : 'mc'} review">${topHTML(stage, isNew, card, context)}${VERDICT_SLOT}
     <div class="hero${isSig ? ' small' : ''}">${hero}</div>${mid}
@@ -64,7 +64,7 @@ export function renderQView(entry, isLive, context) {
   const note = `<div class="qv-note">${esc(t('review.preview'))}</div>`;
   let cls = 'mc', hero = '', body = '', below = '', explanation = '';
   if (entry.mode === 'mc') {
-    hero = dir === 'es_de' ? esHTML(sent.es, undefined, context.state.meta.spoke) : `<div class="sentence">${hl(sent.de)}</div><div class="sentence sec">${gapped(sent.es)}</div>`;
+    hero = dir === 'es_de' ? esHTML(sent.es) : `<div class="sentence">${hl(sent.de)}</div><div class="sentence sec">${gapped(sent.es)}</div>`;
     const acc = (entry.acceptText || []).length;
     below = `<div class="opts qv-opts">${q.opts.map((o, i) => {
       const c = ['opt'];
@@ -95,7 +95,7 @@ export function renderQView(entry, isLive, context) {
       }
       return `<button class="${classes.join(' ')}" disabled>${esc(t)}</button>`;
     }).join('')}</div>`;
-    explanation = builderAnswerHTML(null, sent, entry.judge, context.state.meta.spoke) + explainHTML(card, sent, entry.showNote);
+    explanation = builderAnswerHTML(null, sent, entry.judge) + explainHTML(card, sent, entry.showNote);
   } else if (entry.mode === 'sig') {
     cls = 'sig';
     const items = card.sig.items, pk = new Set(q.picked);
@@ -108,7 +108,7 @@ export function renderQView(entry, isLive, context) {
     below = `<div class="opts syn-opts qv-opts">${q.tiles.map((x, i) => `<button class="opt syn-tile${pk.has(i) ? ' on' : ''}${x.fit ? ' correct' : pk.has(i) ? ' wrong' : ''}" disabled>${esc(x.t.toLowerCase())}</button>`).join('')}</div>`;
   } else {   // flip card: the front side and her rating
     cls = 'flip';
-    hero = dir === 'es_de' ? esHTML(sent.es, undefined, context.state.meta.spoke) : `<div class="sentence">${hl(sent.de)}</div>`;
+    hero = dir === 'es_de' ? esHTML(sent.es) : `<div class="sentence">${hl(sent.de)}</div>`;
     body = `<div class="qv-flip ${q.knew ? 'ok' : 'bad'}">${esc(t('review.yourAnswer', { answer: t(q.knew ? 'flip.knew' : 'flip.again') }))}</div>`;
   }
   area.innerHTML = `<div class="card ${cls} review qview">${topHTML(stage, isNew, card, context)}<div class="hero${entry.mode === 'sig' ? ' small' : ''}">${hero}</div>${body}${note}</div>${below}

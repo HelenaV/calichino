@@ -1,7 +1,7 @@
 import { t } from '../../i18n/index.mjs';
 import { synJudge, synKey, synTiles } from '../../learning/exercises/syn.mjs';
 import { STAGE_NAMES, stageOf } from '../../learning/progress.mjs';
-import { bindCard, topHTML, verdictHTML, VERDICT_SLOT } from '../card-chrome.mjs';
+import { autoRead, bindCard, esHTML, isSpeechSentence, topHTML, verdictHTML, VERDICT_SLOT } from '../card-chrome.mjs';
 import { esc, hl } from '../html.mjs';
 import { onMCResult } from './mc.mjs';
 
@@ -9,7 +9,8 @@ import { onMCResult } from './mc.mjs';
 export function synAnswerHTML(card, J, pickedKeys) {
   const y = card.syn, pk = new Set(pickedKeys.map(synKey));
   const hint = J.kind === 'almost' ? `<div class="near-hint">${esc(t(J.missed.length ? 'syn.oneMissing' : 'syn.oneExtra'))}</div>` : '';
-  const rows = y.fit.map(f => `<div class="syn-row ${pk.has(synKey(f.t)) ? 'ok' : 'miss'}"><b>${esc(f.t)}</b><span>${esc(f.tag)}</span></div>`).join('') +
+  const rows = y.fit.map(f => `<div class="syn-row ${pk.has(synKey(f.t)) ? 'ok' : 'miss'}">${isSpeechSentence(f.t)
+    ? esHTML(f.t, 'syn-s') : `<b>${esc(f.t)}</b>`}<span>${esc(f.tag)}</span></div>`).join('') +
     y.wrong.filter(w => pk.has(synKey(w))).map(w => `<div class="syn-row bad"><s>${esc(w)}</s><span>${esc(t('syn.doesNotFit'))}</span></div>`).join('');
   return hint + `<div class="syn-res">${rows}</div>`;
 }
@@ -58,6 +59,8 @@ export function renderSyn(card, item, stage, context) {
     grid.remove();
     const ans = root.querySelector('.answer');
     ans.innerHTML = html; ans.hidden = false;
+    bindCard(ans, card, sent, context);
+    autoRead(card.syn.fit.map(f => f.t).filter(isSpeechSentence).join(' '), context);
     check.textContent = t('action.next'); check.className = 'act-next'; check.disabled = false;
     check.onclick = advance;
   };

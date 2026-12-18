@@ -2,11 +2,12 @@
    - App shell + all card packs are precached on install (cache-first afterwards).
    - data/index.json is network-first and cached once all its versioned packs are cached.
    - Bump CACHE_VERSION whenever app files (html/css/js/icons) change. */
-const CACHE_VERSION = 'calichino-v1.12.39';
+const CACHE_VERSION = 'calichino-v1.12.40';
 const SHELL = [
   './', './index.html', './styles.css', './js/main.mjs', './js/app.mjs', './js/version.mjs', './manifest.json',
   './js/data/catalog.mjs', './js/data/pack-codec.mjs', './js/data/localize.mjs',
   './js/i18n/index.mjs', './js/i18n/de.mjs', './js/i18n/en.mjs',
+  './js/audio/speech.mjs',
   './js/storage/progress-codec.mjs', './js/storage/progress.mjs',
   './js/storage/log-store.mjs', './js/storage/report-store.mjs',
   './js/network/delivery-state.mjs', './js/network/log-upload.mjs', './js/network/report-upload.mjs',

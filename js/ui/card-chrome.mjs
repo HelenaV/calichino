@@ -1,4 +1,5 @@
 import { t } from '../i18n/index.mjs';
+import { cleanSpeechText, speakSpanish } from '../audio/speech.mjs';
 import { marked, norm } from '../learning/exercises/text.mjs';
 import { stageOf } from '../learning/progress.mjs';
 import { removeUpcoming } from '../session/round.mjs';
@@ -32,15 +33,23 @@ export function topHTML(stage, isNew, card, context) {
     `<button class="ic" data-mark aria-label="${esc(t('card.mark'))}">${ICON_STAR}</button>` +
     `<button class="ic" data-report aria-label="${esc(t('report.title'))}" title="${esc(t('report.title'))}">${ICON_REPORT}</button></div></div>`;
 }
-// Spanish sentence: tap = read aloud. A small speaker glyph shows only for the first few uses.
-export function esHTML(sentEs, cls, spoke) {
-  const spk = (spoke || 0) < 3 ? '<span class="spk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path d="M15.5 9.5a3.5 3.5 0 010 5"/></svg></span>' : '';
-  return `<div class="sentence speak ${cls || ''}" data-speak>${hl(sentEs)}${spk}</div>`;
+const ICON_SPEAK = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h4l5-4v14l-5-4H3zM15.5 9a4 4 0 0 1 0 6m3-8.5a7.5 7.5 0 0 1 0 11"/></svg>';
+
+export function esHTML(sentEs, cls = 'sentence') {
+  return `<div class="${cls} speak" data-speak="${esc(sentEs)}"><button type="button" class="speak-btn" aria-label="${esc(t('speech.replay'))}">${ICON_SPEAK}</button>${hl(sentEs)}</div>`;
+}
+
+export function autoRead(text, context) {
+  if (context.state.settings?.tts !== false) speakSpanish(text, { slow: context.state.settings?.slow });
+}
+
+export function isSpeechSentence(text) {
+  return /[.!?][»”"')]*$/.test(cleanSpeechText(text));
 }
 export function bindCard(root, card, sent, context) {
   root.querySelectorAll('[data-speak]').forEach(el => el.onclick = ev => {
     ev.stopPropagation();
-    context.speak(sent.es, false);
+    context.speak(el.dataset.speak, false);
     context.state.meta.spoke = (context.state.meta.spoke || 0) + 1; context.saveState();
   });
   const report = root.querySelector('[data-report]');

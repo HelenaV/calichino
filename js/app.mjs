@@ -1,5 +1,6 @@
 /* Calichino – offline Spanish trainer. Plain JS, no dependencies. */
 import { APP_VERSION } from './version.mjs';
+import { speakSpanish, stopSpeech } from './audio/speech.mjs';
 import { loadCatalog } from './data/catalog.mjs';
 import { localizeCard, localizeTheme } from './data/localize.mjs';
 import { applyStaticI18n, DEFAULT_LOCALE, getLocale, normalizeLocale, setLocale, t } from './i18n/index.mjs';
@@ -24,7 +25,7 @@ import { builderAccepted, builderJudge, builderLevel, builderMatches, builderPar
 import { isGenuineNear } from './learning/exercises/mc.mjs';
 import { sigJudge } from './learning/exercises/sig.mjs';
 import { synJudge, synTiles as makeSynTiles } from './learning/exercises/syn.mjs';
-import { esc, plain } from './ui/html.mjs';
+import { esc } from './ui/html.mjs';
 import { renderPlacement as showPlacement, renderPlacementDone as showPlacementDone } from './ui/modes/place.mjs';
 import { renderQView as showQView, renderReview as showReview } from './ui/review.mjs';
 import { renderCard as showCard, renderDone as showDone, updateBackBtn,
@@ -120,7 +121,13 @@ const $ = id => document.getElementById(id);
 function shuffle(a) { return planner.shuffle(a, () => Math.random()); }
 function builderTiles(card, sent) { return makeBuilderTiles(card, sent, shuffle); }
 function synTiles(card) { return makeSynTiles(card, shuffle); }
-function show(id) { const t = document.getElementById('toast'); if (t && id !== 'session') t.classList.remove('show'); document.querySelectorAll('.screen').forEach(s => s.classList.toggle('active', s.id === id)); window.scrollTo(0, 0); }
+function show(id) {
+  stopSpeech();
+  const toast = $('toast');
+  if (toast && id !== 'session') toast.classList.remove('show');
+  document.querySelectorAll('.screen').forEach(s => s.classList.toggle('active', s.id === id));
+  window.scrollTo(0, 0);
+}
 let toastT;
 function toast(msg) { const t = $('toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2600); }
 function prog(id, side) { const e = state.cards[id]; return e ? e[side] : undefined; }
@@ -139,24 +146,8 @@ function konjAllCards() { return planner.konjAllCards(learningContext()); }
 function unitKey(u) { return planner.unitKey(u); }
 
 // ---------- speech ----------
-let esVoice = null;
-function pickVoice() {
-  if (!('speechSynthesis' in window)) return;
-  const vs = speechSynthesis.getVoices().filter(v => /^es[-_]/i.test(v.lang) || v.lang === 'es');
-  const pref = ['es-SV', 'es-MX', 'es-US', 'es-419', 'es-CO', 'es-GT'];
-  esVoice = null;
-  for (const p of pref) { esVoice = vs.find(v => v.lang.replace('_', '-') === p); if (esVoice) break; }
-  if (!esVoice) esVoice = vs.find(v => !/es-ES/i.test(v.lang)) || vs[0] || null;
-}
-if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
 function speak(text, slow) {
-  if (!('speechSynthesis' in window)) { toast(t('speech.unsupported')); return; }
-  speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(plain(text));
-  u.lang = esVoice ? esVoice.lang : 'es-MX';
-  if (esVoice) u.voice = esVoice;
-  u.rate = (slow || state.settings.slow) ? 0.6 : 0.95;
-  speechSynthesis.speak(u);
+  if (speakSpanish(text, { slow: slow || state.settings.slow }) === false) toast(t('speech.unsupported'));
 }
 // ---------- home ----------
 function dueUnits() { return planner.dueUnits(learningContext(today())); }
@@ -223,6 +214,7 @@ function renderHome() {
     button.setAttribute('aria-pressed', String(active));
   });
   $('slowToggle').setAttribute('aria-pressed', state.settings.slow ? 'true' : 'false');
+  $('ttsToggle').setAttribute('aria-pressed', String(state.settings.tts !== false));
   const autoUpload = autoUploadEnabled();
   $('autoUploadToggle').setAttribute('aria-pressed', String(autoUpload));
   $('logHint').textContent = autoUpload
@@ -624,6 +616,7 @@ const modeContext = {
   streak, themeLabel, themeOfDay, toast, typeLabel, unitKey
 };
 function bumpRender() {
+  stopSpeech();
   curReport = null;
   // The container survives navigation. Its reveal state belongs only to the outgoing question.
   const area = $('cardArea');
@@ -766,7 +759,10 @@ function renderMarks() {
 }
 // ---------- placement mode (Schnell einstufen) ----------
 function startPlacement() { return sessionController.startPlacement(); }
-function advancePlacement() { return sessionController.advancePlacement(); }
+function advancePlacement() {
+  stopSpeech();
+  return sessionController.advancePlacement();
+}
 function renderPlacementDone(s) {
   showPlacementDone(s, modeContext);
   renderDoneGoal(today());
@@ -950,6 +946,11 @@ function wire() {
     };
   });
   $('slowToggle').onclick = () => { state.settings.slow = !state.settings.slow; saveState(); renderHome(); };
+  $('ttsToggle').onclick = () => {
+    state.settings.tts = state.settings.tts === false;
+    saveState();
+    renderHome();
+  };
   document.querySelectorAll('#more [data-locale]').forEach(button => {
     button.onclick = () => chooseLocale(button.dataset.locale);
   });
