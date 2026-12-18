@@ -9,7 +9,12 @@
    "title": "Unregelmäßige Verben 1",
    "source": "calichino-v1",
    "count": 60,
-   "rev": "923efb7f"
+   "rev": "923efb7f",
+   "i18n": {
+    "en": {
+     "title": "Irregular Verbs 1"
+    }
+   }
   },
   {
    "id": "wortschatz-01",
@@ -18,7 +23,12 @@
    "title": "Wortschatz B1/B2 – Alltag, Markt & Backen",
    "source": "calichino-v1",
    "count": 81,
-   "rev": "e588592a"
+   "rev": "e588592a",
+   "i18n": {
+    "en": {
+     "title": "B1/B2 Vocabulary: Daily Life, Markets & Baking"
+    }
+   }
   },
   {
    "id": "caliche-01",
@@ -27,7 +37,12 @@
    "title": "Caliche & lateinamerikanische Ausdrücke 1",
    "source": "calichino-v1",
    "count": 95,
-   "rev": "96e39173"
+   "rev": "629967c7",
+   "i18n": {
+    "en": {
+     "title": "Caliche & Latin American Expressions 1"
+    }
+   }
   },
   {
    "id": "wendungen-01",
@@ -36,7 +51,12 @@
    "title": "Alltagswendungen 1",
    "source": "calichino-v1.2",
    "count": 43,
-   "rev": "945d8a53"
+   "rev": "945d8a53",
+   "i18n": {
+    "en": {
+     "title": "Everyday Expressions 1"
+    }
+   }
   },
   {
    "id": "caliche-02",
@@ -45,7 +65,12 @@
    "title": "Caliche & Mittelamerika 2",
    "source": "calichino-v1.5",
    "count": 17,
-   "rev": "464f5cb9"
+   "rev": "36d00558",
+   "i18n": {
+    "en": {
+     "title": "Caliche & Central America 2"
+    }
+   }
   },
   {
    "id": "wendungen-02",
@@ -54,7 +79,12 @@
    "title": "Alltagswendungen 2",
    "source": "calichino-v1.5",
    "count": 13,
-   "rev": "9b00822e"
+   "rev": "9b00822e",
+   "i18n": {
+    "en": {
+     "title": "Everyday Expressions 2"
+    }
+   }
   },
   {
    "id": "literatur-01",
@@ -63,7 +93,12 @@
    "title": "Literatur 1 – Wörter aus dem Lesen (nur passiv)",
    "source": "calichino-v1.5",
    "count": 74,
-   "rev": "5f6132f5"
+   "rev": "5f6132f5",
+   "i18n": {
+    "en": {
+     "title": "Reading Vocabulary 1 (Recognition Practice)"
+    }
+   }
   },
   {
    "id": "modo-subjuntivo",
@@ -72,7 +107,12 @@
    "title": "Subjuntivo",
    "source": "calichino-v1.12.19",
    "count": 30,
-   "rev": "a36871a8"
+   "rev": "a36871a8",
+   "i18n": {
+    "en": {
+     "title": "Subjunctive"
+    }
+   }
   },
   {
    "id": "modo-imperativo",
@@ -81,7 +121,12 @@
    "title": "Imperativo",
    "source": "calichino-v1.12.19",
    "count": 30,
-   "rev": "772daca0"
+   "rev": "772daca0",
+   "i18n": {
+    "en": {
+     "title": "Commands"
+    }
+   }
   },
   {
    "id": "modo-condicional",
@@ -90,7 +135,12 @@
    "title": "Condicional",
    "source": "calichino-v1.12.19",
    "count": 30,
-   "rev": "f945cce0"
+   "rev": "f945cce0",
+   "i18n": {
+    "en": {
+     "title": "Conditional"
+    }
+   }
   },
   {
    "id": "modo-wechsel",
@@ -99,7 +149,12 @@
    "title": "Im Wechsel",
    "source": "calichino-v1.12.19",
    "count": 30,
-   "rev": "cc7a2bff"
+   "rev": "cc7a2bff",
+   "i18n": {
+    "en": {
+     "title": "Mixed Moods"
+    }
+   }
   },
   {
    "id": "modo-pronomen",
@@ -108,7 +163,12 @@
    "title": "Objektpronomen",
    "source": "calichino-v1.12.21",
    "count": 31,
-   "rev": "55171103"
+   "rev": "55171103",
+   "i18n": {
+    "en": {
+     "title": "Object Pronouns"
+    }
+   }
   },
   {
    "id": "modo-ustedle",
@@ -117,7 +177,12 @@
    "title": "Usted: le",
    "source": "calichino-v1.12.21",
    "count": 7,
-   "rev": "b6dd3e76"
+   "rev": "b6dd3e76",
+   "i18n": {
+    "en": {
+     "title": "Usted: Polite le"
+    }
+   }
   },
   {
    "id": "themen-markt",
@@ -126,7 +191,12 @@
    "title": "Thema: Preise & Handeln",
    "source": "calichino-v1.3",
    "count": 13,
-   "rev": "ad11f6d2"
+   "rev": "ad11f6d2",
+   "i18n": {
+    "en": {
+     "title": "Topic: Prices & Bargaining"
+    }
+   }
   },
   {
    "id": "themen-fruta",
@@ -135,7 +205,12 @@
    "title": "Thema: Obst, Gemüse & Essen",
    "source": "calichino-v1.3",
    "count": 14,
-   "rev": "876ea47b"
+   "rev": "876ea47b",
+   "i18n": {
+    "en": {
+     "title": "Topic: Fruit, Veggies & Food"
+    }
+   }
   },
   {
    "id": "themen-fruta2",
@@ -144,7 +219,12 @@
    "title": "Thema: Obst, Gemüse & Essen",
    "source": "calichino-v1.5",
    "count": 10,
-   "rev": "31ba325b"
+   "rev": "31ba325b",
+   "i18n": {
+    "en": {
+     "title": "Topic: Fruit, Veggies & Food"
+    }
+   }
   },
   {
    "id": "themen-infancia",
@@ -153,7 +233,12 @@
    "title": "Thema: Als ich klein war",
    "source": "calichino-v1.3",
    "count": 27,
-   "rev": "90aed2a1"
+   "rev": "90aed2a1",
+   "i18n": {
+    "en": {
+     "title": "Topic: When I Was Little"
+    }
+   }
   },
   {
    "id": "themen-perros",
@@ -162,7 +247,12 @@
    "title": "Thema: Hunde: Charakter & Ausrüstung",
    "source": "calichino-v1.3",
    "count": 15,
-   "rev": "5a906a8c"
+   "rev": "5a906a8c",
+   "i18n": {
+    "en": {
+     "title": "Topic: Dogs: Traits & Gear"
+    }
+   }
   },
   {
    "id": "themen-perros2",
@@ -171,7 +261,12 @@
    "title": "Thema: Hunde: Charakter & Ausrüstung",
    "source": "calichino-v1.5",
    "count": 26,
-   "rev": "da515a1a"
+   "rev": "da515a1a",
+   "i18n": {
+    "en": {
+     "title": "Topic: Dogs: Traits & Gear"
+    }
+   }
   },
   {
    "id": "themen-jardin",
@@ -180,7 +275,12 @@
    "title": "Thema: Im Garten",
    "source": "calichino-v1.3",
    "count": 14,
-   "rev": "a4a78f33"
+   "rev": "a4a78f33",
+   "i18n": {
+    "en": {
+     "title": "Topic: In the Garden"
+    }
+   }
   },
   {
    "id": "themen-jardin2",
@@ -189,7 +289,12 @@
    "title": "Thema: Im Garten",
    "source": "calichino-v1.5",
    "count": 28,
-   "rev": "4b15e057"
+   "rev": "4b15e057",
+   "i18n": {
+    "en": {
+     "title": "Topic: In the Garden"
+    }
+   }
   },
   {
    "id": "themen-tiempo",
@@ -198,7 +303,12 @@
    "title": "Thema: Zeit: seit wann, wie lange, wie oft",
    "source": "calichino-v1.5",
    "count": 21,
-   "rev": "ca47db23"
+   "rev": "ca47db23",
+   "i18n": {
+    "en": {
+     "title": "Topic: How Long & How Often"
+    }
+   }
   },
   {
    "id": "themen-deseos",
@@ -207,7 +317,12 @@
    "title": "Thema: Gute Wünsche & Höflichkeit",
    "source": "calichino-v1.3",
    "count": 25,
-   "rev": "fba14639"
+   "rev": "e489503d",
+   "i18n": {
+    "en": {
+     "title": "Topic: Good Wishes & Courtesy"
+    }
+   }
   },
   {
    "id": "themen-preguntar",
@@ -216,7 +331,12 @@
    "title": "Thema: Nachfragen & Bitten",
    "source": "calichino-v1.3",
    "count": 21,
-   "rev": "c701c88d"
+   "rev": "c701c88d",
+   "i18n": {
+    "en": {
+     "title": "Topic: Questions & Requests"
+    }
+   }
   },
   {
    "id": "themen-lluvia",
@@ -225,7 +345,12 @@
    "title": "Thema: Regenzeit & Wetter",
    "source": "calichino-v1.3",
    "count": 25,
-   "rev": "df443243"
+   "rev": "df443243",
+   "i18n": {
+    "en": {
+     "title": "Topic: Rainy Season & Weather"
+    }
+   }
   },
   {
    "id": "themen-horno",
@@ -234,7 +359,12 @@
    "title": "Thema: In der Backstube",
    "source": "calichino-v1.5",
    "count": 15,
-   "rev": "411bb6ac"
+   "rev": "411bb6ac",
+   "i18n": {
+    "en": {
+     "title": "Topic: At the Bakery"
+    }
+   }
   },
   {
    "id": "themen-salud",
@@ -243,7 +373,12 @@
    "title": "Thema: Beim Arzt",
    "source": "calichino-v1.3",
    "count": 10,
-   "rev": "862a0846"
+   "rev": "862a0846",
+   "i18n": {
+    "en": {
+     "title": "Topic: At the Doctor's"
+    }
+   }
   },
   {
    "id": "themen-salud2",
@@ -252,7 +387,12 @@
    "title": "Thema: Beim Arzt",
    "source": "calichino-v1.5",
    "count": 17,
-   "rev": "9d8af678"
+   "rev": "9d8af678",
+   "i18n": {
+    "en": {
+     "title": "Topic: At the Doctor's"
+    }
+   }
   },
   {
    "id": "themen-bus",
@@ -261,7 +401,12 @@
    "title": "Thema: Unterwegs",
    "source": "calichino-v1.3",
    "count": 22,
-   "rev": "d5df5006"
+   "rev": "4e0c066c",
+   "i18n": {
+    "en": {
+     "title": "Topic: Getting Around"
+    }
+   }
   },
   {
    "id": "themen-chisme",
@@ -270,7 +415,12 @@
    "title": "Thema: Gefühle & Tratsch",
    "source": "calichino-v1.5",
    "count": 7,
-   "rev": "d39cb52a"
+   "rev": "d39cb52a",
+   "i18n": {
+    "en": {
+     "title": "Topic: Feelings & Gossip"
+    }
+   }
   },
   {
    "id": "themen-animales",
@@ -279,7 +429,12 @@
    "title": "Thema: Tiere",
    "source": "calichino-v1.3",
    "count": 26,
-   "rev": "5637d075"
+   "rev": "5637d075",
+   "i18n": {
+    "en": {
+     "title": "Topic: Animals"
+    }
+   }
   },
   {
    "id": "themen-cheros",
@@ -288,7 +443,12 @@
    "title": "Thema: Mit Freunden",
    "source": "calichino-v1.5",
    "count": 6,
-   "rev": "a38a881e"
+   "rev": "a38a881e",
+   "i18n": {
+    "en": {
+     "title": "Topic: With Friends"
+    }
+   }
   },
   {
    "id": "themen-planes",
@@ -297,7 +457,12 @@
    "title": "Thema: Arbeit & Pläne",
    "source": "calichino-v1.5",
    "count": 13,
-   "rev": "93d8a7ed"
+   "rev": "93d8a7ed",
+   "i18n": {
+    "en": {
+     "title": "Topic: Work & Plans"
+    }
+   }
   },
   {
    "id": "themen-cuerdas",
@@ -306,7 +471,12 @@
    "title": "Thema: Schnüre, Seile, Draht & Stöcke",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "64678660"
+   "rev": "64678660",
+   "i18n": {
+    "en": {
+     "title": "Topic: String, Rope, Wire & Sticks"
+    }
+   }
   },
   {
    "id": "themen-suelo",
@@ -315,7 +485,12 @@
    "title": "Thema: Boden & Bodenleben",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "1660a362"
+   "rev": "1660a362",
+   "i18n": {
+    "en": {
+     "title": "Topic: Soil & Life in It"
+    }
+   }
   },
   {
    "id": "themen-escape",
@@ -324,7 +499,12 @@
    "title": "Thema: Ausbüxen & Durchzwängen",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "dd72ca13"
+   "rev": "dd72ca13",
+   "i18n": {
+    "en": {
+     "title": "Topic: Getting Free & Squeezing In"
+    }
+   }
   },
   {
    "id": "themen-llevar",
@@ -333,7 +513,12 @@
    "title": "Thema: Geben, Nehmen, Holen",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "d039a3ac"
+   "rev": "d039a3ac",
+   "i18n": {
+    "en": {
+     "title": "Topic: Giving, Taking & Fetching"
+    }
+   }
   },
   {
    "id": "themen-poner",
@@ -342,7 +527,12 @@
    "title": "Thema: Hinstellen, Reintun, Wegwerfen",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "afd60088"
+   "rev": "afd60088",
+   "i18n": {
+    "en": {
+     "title": "Topic: Putting, Stashing & Tossing"
+    }
+   }
   },
   {
    "id": "themen-kaputt",
@@ -351,7 +541,12 @@
    "title": "Thema: Kaputt & alle",
    "source": "calichino-v1.5",
    "count": 28,
-   "rev": "34df0727"
+   "rev": "34df0727",
+   "i18n": {
+    "en": {
+     "title": "Topic: Broken & Used Up"
+    }
+   }
   },
   {
    "id": "themen-strom",
@@ -360,7 +555,12 @@
    "title": "Thema: Strom & Technik",
    "source": "calichino-v1.5",
    "count": 29,
-   "rev": "eec2404a"
+   "rev": "eec2404a",
+   "i18n": {
+    "en": {
+     "title": "Topic: Power & Tech"
+    }
+   }
   },
   {
    "id": "themen-casa",
@@ -369,7 +569,12 @@
    "title": "Thema: Haus, Putzen & Reparaturen",
    "source": "calichino-v1.5",
    "count": 25,
-   "rev": "a9a72f16"
+   "rev": "a9a72f16",
+   "i18n": {
+    "en": {
+     "title": "Topic: Housework & Repairs"
+    }
+   }
   },
   {
    "id": "themen-tramites",
@@ -378,7 +583,12 @@
    "title": "Thema: Amt, Bank & Nachrichten",
    "source": "calichino-v1.5",
    "count": 31,
-   "rev": "72119738"
+   "rev": "72119738",
+   "i18n": {
+    "en": {
+     "title": "Topic: Offices, Banks & News"
+    }
+   }
   },
   {
    "id": "themen-conectores",
@@ -387,7 +597,12 @@
    "title": "Thema: Satzverbinder",
    "source": "calichino-v1.5",
    "count": 28,
-   "rev": "75691440"
+   "rev": "75691440",
+   "i18n": {
+    "en": {
+     "title": "Topic: Connecting Ideas"
+    }
+   }
   },
   {
    "id": "themen-refranes",
@@ -396,7 +611,12 @@
    "title": "Thema: Sprichwörter",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "8e010e9d"
+   "rev": "8e010e9d",
+   "i18n": {
+    "en": {
+     "title": "Topic: Proverbs"
+    }
+   }
   },
   {
    "id": "themen-cuerpo",
@@ -405,7 +625,12 @@
    "title": "Thema: Körper & Aussehen",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "b72dc4b9"
+   "rev": "b72dc4b9",
+   "i18n": {
+    "en": {
+     "title": "Topic: Body & Appearance"
+    }
+   }
   },
   {
    "id": "themen-dia",
@@ -414,7 +639,12 @@
    "title": "Thema: Kleine Sätze für jeden Tag",
    "source": "calichino-v1.5",
    "count": 28,
-   "rev": "70438392"
+   "rev": "a22dc67a",
+   "i18n": {
+    "en": {
+     "title": "Topic: Everyday Phrases"
+    }
+   }
   },
   {
    "id": "themen-gente",
@@ -423,7 +653,12 @@
    "title": "Thema: Menschen & Charakter",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "1846ccd9"
+   "rev": "1846ccd9",
+   "i18n": {
+    "en": {
+     "title": "Topic: People & Personalities"
+    }
+   }
   },
   {
    "id": "themen-ropa",
@@ -432,7 +667,12 @@
    "title": "Thema: Wäsche, Kleidung & Stoffe",
    "source": "calichino-v1.5",
    "count": 28,
-   "rev": "c6b03ef8"
+   "rev": "c6b03ef8",
+   "i18n": {
+    "en": {
+     "title": "Topic: Laundry, Clothes & Fabric"
+    }
+   }
   },
   {
    "id": "themen-acciones",
@@ -441,7 +681,12 @@
    "title": "Thema: Verben für jeden Tag",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "ba688e66"
+   "rev": "ba688e66",
+   "i18n": {
+    "en": {
+     "title": "Topic: Everyday Actions"
+    }
+   }
   },
   {
    "id": "themen-cocina",
@@ -450,7 +695,12 @@
    "title": "Thema: Küche: Geschirr & Zubereiten",
    "source": "calichino-v1.5",
    "count": 28,
-   "rev": "5556c4e3"
+   "rev": "5556c4e3",
+   "i18n": {
+    "en": {
+     "title": "Topic: Kitchen Tools & Cooking"
+    }
+   }
   },
   {
    "id": "themen-herramientas",
@@ -459,7 +709,12 @@
    "title": "Thema: Werkzeug: Hammer, Zange, Schraube",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "afed1bc0"
+   "rev": "afed1bc0",
+   "i18n": {
+    "en": {
+     "title": "Topic: Tools & Hardware"
+    }
+   }
   },
   {
    "id": "themen-recipientes",
@@ -468,7 +723,12 @@
    "title": "Thema: Behälter: Eimer, Kiste, Tüte, Glas",
    "source": "calichino-v1.5",
    "count": 27,
-   "rev": "d06a2f02"
+   "rev": "d06a2f02",
+   "i18n": {
+    "en": {
+     "title": "Topic: Containers"
+    }
+   }
   },
   {
    "id": "themen-roturas",
@@ -477,7 +737,12 @@
    "title": "Thema: Löcher, Risse & Flecken",
    "source": "calichino-v1.5",
    "count": 27,
-   "rev": "394093d9"
+   "rev": "394093d9",
+   "i18n": {
+    "en": {
+     "title": "Topic: Holes, Cracks & Stains"
+    }
+   }
   },
   {
    "id": "themen-trafico",
@@ -486,7 +751,12 @@
    "title": "Thema: Verkehr & Auto",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "d9f9e399"
+   "rev": "d9f9e399",
+   "i18n": {
+    "en": {
+     "title": "Topic: Driving & Traffic"
+    }
+   }
   },
   {
    "id": "themen-tienda",
@@ -495,7 +765,12 @@
    "title": "Thema: Einkaufen & Laden",
    "source": "calichino-v1.5",
    "count": 28,
-   "rev": "da6bad43"
+   "rev": "da6bad43",
+   "i18n": {
+    "en": {
+     "title": "Topic: Shopping & Stores"
+    }
+   }
   },
   {
    "id": "themen-dinero",
@@ -504,7 +779,12 @@
    "title": "Thema: Geld & Bezahlen",
    "source": "calichino-v1.5",
    "count": 26,
-   "rev": "736c46cb"
+   "rev": "736c46cb",
+   "i18n": {
+    "en": {
+     "title": "Topic: Money & Paying"
+    }
+   }
   },
   {
    "id": "themen-animos",
@@ -513,7 +793,12 @@
    "title": "Thema: Gefühle genauer",
    "source": "calichino-v1.5",
    "count": 27,
-   "rev": "d8345f72"
+   "rev": "d8345f72",
+   "i18n": {
+    "en": {
+     "title": "Topic: Talking About Feelings"
+    }
+   }
   },
   {
    "id": "themen-familia",
@@ -522,7 +807,12 @@
    "title": "Thema: Familie, Verwandtschaft & Feste",
    "source": "calichino-v1.5",
    "count": 27,
-   "rev": "b8494f5b"
+   "rev": "b8494f5b",
+   "i18n": {
+    "en": {
+     "title": "Topic: Family & Celebrations"
+    }
+   }
   },
   {
    "id": "themen-lumbre",
@@ -531,7 +821,12 @@
    "title": "Thema: Licht & Feuer",
    "source": "calichino-v1.5",
    "count": 28,
-   "rev": "f725842d"
+   "rev": "f725842d",
+   "i18n": {
+    "en": {
+     "title": "Topic: Light & Fire"
+    }
+   }
   },
   {
    "id": "themen-pronomen",
@@ -540,7 +835,12 @@
    "title": "Thema: lo, la, le & se lo",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "45e94dc4"
+   "rev": "45e94dc4",
+   "i18n": {
+    "en": {
+     "title": "Topic: lo, la, le & se lo"
+    }
+   }
   },
   {
    "id": "themen-vida",
@@ -549,7 +849,12 @@
    "title": "Thema: Mi estilo de vida",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "85ba9a79"
+   "rev": "85ba9a79",
+   "i18n": {
+    "en": {
+     "title": "Topic: My Lifestyle"
+    }
+   }
   },
   {
    "id": "themen-beides",
@@ -558,7 +863,12 @@
    "title": "Thema: Beides geht",
    "source": "calichino-v1.5",
    "count": 30,
-   "rev": "7a5dd937"
+   "rev": "7a5dd937",
+   "i18n": {
+    "en": {
+     "title": "Topic: Both Ways Work"
+    }
+   }
   },
   {
    "id": "synonyme-01",
@@ -567,7 +877,12 @@
    "title": "Synonyme finden",
    "source": "calichino-v1.12.16",
    "count": 33,
-   "rev": "aa26e79b"
+   "rev": "aa26e79b",
+   "i18n": {
+    "en": {
+     "title": "Find the Synonym"
+    }
+   }
   },
   {
    "id": "modo-signal",
@@ -576,7 +891,12 @@
    "title": "Signalwörter Subjuntivo",
    "source": "calichino-v1.12.19",
    "count": 30,
-   "rev": "8cabc826"
+   "rev": "8cabc826",
+   "i18n": {
+    "en": {
+     "title": "Subjunctive Triggers"
+    }
+   }
   }
  ],
  "themes": [
@@ -585,77 +905,143 @@
    "emoji": "🛒",
    "title": "Preise & Handeln",
    "focus": "usted-Formen & Pronomen: se lo dejo, ¿me lo deja?",
-   "count": 36
+   "count": 36,
+   "i18n": {
+    "en": {
+     "title": "Prices & Bargaining",
+     "focus": "Polite usted with se lo and me lo"
+    }
+   }
   },
   {
    "id": "fruta",
    "emoji": "🥭",
    "title": "Obst, Gemüse & Essen",
    "focus": "estar + Zustand (maduro, pasado) & Mengen",
-   "count": 34
+   "count": 34,
+   "i18n": {
+    "en": {
+     "title": "Fruit, Veggies & Food",
+     "focus": "Ripeness with estar and amounts"
+    }
+   }
   },
   {
    "id": "infancia",
    "emoji": "🧒",
    "title": "Als ich klein war",
    "focus": "Imperfecto: Gewohnheiten von früher",
-   "count": 31
+   "count": 31,
+   "i18n": {
+    "en": {
+     "title": "When I Was Little",
+     "focus": "Past habits with the imperfect"
+    }
+   }
   },
   {
    "id": "perros",
    "emoji": "🐕",
    "title": "Hunde: Charakter & Ausrüstung",
    "focus": "ser vs. estar & Imperativ",
-   "count": 45
+   "count": 45,
+   "i18n": {
+    "en": {
+     "title": "Dogs: Traits & Gear",
+     "focus": "Ser, estar, and commands"
+    }
+   }
   },
   {
    "id": "jardin",
    "emoji": "🌱",
    "title": "Im Garten",
    "focus": "Reflexiv mit se: se secó, se marchitó",
-   "count": 46
+   "count": 46,
+   "i18n": {
+    "en": {
+     "title": "In the Garden",
+     "focus": "Reflexive se with plants"
+    }
+   }
   },
   {
    "id": "tiempo",
    "emoji": "⏳",
    "title": "Zeit: seit wann, wie lange, wie oft",
    "focus": "hace / desde hace / llevar + Zeit",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "How Long & How Often",
+     "focus": "Hace, desde hace, and llevar"
+    }
+   }
   },
   {
    "id": "deseos",
    "emoji": "💐",
    "title": "Gute Wünsche & Höflichkeit",
    "focus": "que + Subjuntivo für Wünsche",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Good Wishes & Courtesy",
+     "focus": "Que + subjunctive for wishes"
+    }
+   }
   },
   {
    "id": "preguntar",
    "emoji": "❓",
    "title": "Nachfragen & Bitten",
    "focus": "Condicional & höfliche Fragen",
-   "count": 31
+   "count": 31,
+   "i18n": {
+    "en": {
+     "title": "Questions & Requests",
+     "focus": "Polite questions with the conditional"
+    }
+   }
   },
   {
    "id": "lluvia",
    "emoji": "🌧️",
    "title": "Regenzeit & Wetter",
    "focus": "Wetter mit hacer / estar / haber",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Rainy Season & Weather",
+     "focus": "Weather with hacer, estar, and haber"
+    }
+   }
   },
   {
    "id": "horno",
    "emoji": "🍞",
    "title": "In der Backstube",
    "focus": "Imperativ tú & Küchenverben",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "At the Bakery",
+     "focus": "Tú commands and baking verbs"
+    }
+   }
   },
   {
    "id": "salud",
    "emoji": "🩺",
    "title": "Beim Arzt",
    "focus": "doler funktioniert wie gustar",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "At the Doctor's",
+     "focus": "Doler works like gustar"
+    }
+   }
   },
   {
    "id": "bus",
@@ -675,231 +1061,429 @@
    "emoji": "💬",
    "title": "Gefühle & Tratsch",
    "focus": "Gefühle wie gustar: me cae bien, me da …",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Feelings & Gossip",
+     "focus": "Feelings with me cae bien and me da"
+    }
+   }
   },
   {
    "id": "animales",
    "emoji": "🦎",
    "title": "Tiere",
    "focus": "Vergleiche: más … que, tan … como",
-   "count": 32
+   "count": 32,
+   "i18n": {
+    "en": {
+     "title": "Animals",
+     "focus": "Comparing with más and tan"
+    }
+   }
   },
   {
    "id": "cheros",
    "emoji": "👯",
    "title": "Mit Freunden",
    "focus": "Caliche-Grüße & Verabredungen",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "With Friends",
+     "focus": "Caliche greetings and making plans"
+    }
+   }
   },
   {
    "id": "planes",
    "emoji": "💼",
    "title": "Arbeit & Pläne",
    "focus": "Futuro & ir a + Infinitiv",
-   "count": 31
+   "count": 31,
+   "i18n": {
+    "en": {
+     "title": "Work & Plans",
+     "focus": "Future tense and ir a + infinitive"
+    }
+   }
   },
   {
    "id": "cuerdas",
    "emoji": "🪢",
    "title": "Schnüre, Seile, Draht & Stöcke",
    "focus": "Genus & Verkleinerung: palo / palito, rama / ramita",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "String, Rope, Wire & Sticks",
+     "focus": "Gender and endings like -ito and -ita"
+    }
+   }
   },
   {
    "id": "suelo",
    "emoji": "🪱",
    "title": "Boden & Bodenleben",
    "focus": "Passiv mit se: se descompone, se forma",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Soil & Life in It",
+     "focus": "Passive se with natural processes"
+    }
+   }
   },
   {
    "id": "escape",
    "emoji": "🐾",
    "title": "Ausbüxen & Durchzwängen",
    "focus": "Reflexive Verben: se zafó, se coló, se metió",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Getting Free & Squeezing In",
+     "focus": "Reflexive verbs for getting in or out"
+    }
+   }
   },
   {
    "id": "llevar",
    "emoji": "🤲",
    "title": "Geben, Nehmen, Holen",
    "focus": "llevar vs. traer, Pronomen: se lo llevo",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Giving, Taking & Fetching",
+     "focus": "Llevar, traer, and se lo llevo"
+    }
+   }
   },
   {
    "id": "poner",
    "emoji": "📦",
    "title": "Hinstellen, Reintun, Wegwerfen",
    "focus": "poner / meter / echar / dejar – und se me cayó",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Putting, Stashing & Tossing",
+     "focus": "Poner, meter, echar, dejar"
+    }
+   }
   },
   {
    "id": "kaputt",
    "emoji": "🔧",
    "title": "Kaputt & alle",
    "focus": "se me … (ohne Schuld): se me arruinó, se acabó",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Broken & Used Up",
+     "focus": "Accidents with se me"
+    }
+   }
   },
   {
    "id": "strom",
    "emoji": "⚡",
    "title": "Strom & Technik",
    "focus": "Imperativ usted: prenda, deslice, revise",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Power & Tech",
+     "focus": "Usted commands like prenda"
+    }
+   }
   },
   {
    "id": "casa",
    "emoji": "🏠",
    "title": "Haus, Putzen & Reparaturen",
    "focus": "hay que + Infinitiv",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Housework & Repairs",
+     "focus": "What needs doing with hay que"
+    }
+   }
   },
   {
    "id": "tramites",
    "emoji": "🏦",
    "title": "Amt, Bank & Nachrichten",
    "focus": "Höfliches usted & Passiv in der Zeitung",
-   "count": 35
+   "count": 35,
+   "i18n": {
+    "en": {
+     "title": "Offices, Banks & News",
+     "focus": "Polite usted and passive voice"
+    }
+   }
   },
   {
    "id": "conectores",
    "emoji": "🔗",
    "title": "Satzverbinder",
    "focus": "Wann Subjuntivo? aunque, para que, hasta que",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Connecting Ideas",
+     "focus": "Subjunctive after linking words"
+    }
+   }
   },
   {
    "id": "refranes",
    "emoji": "📜",
    "title": "Sprichwörter",
    "focus": "Feste Formen: más vale …, el que …",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Proverbs",
+     "focus": "Set phrases like más vale"
+    }
+   }
   },
   {
    "id": "cuerpo",
    "emoji": "💪",
    "title": "Körper & Aussehen",
    "focus": "doler & Reflexiv: me torcí el tobillo",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Body & Appearance",
+     "focus": "Aches with doler and reflexive verbs"
+    }
+   }
   },
   {
    "id": "dia",
    "emoji": "☀️",
    "title": "Kleine Sätze für jeden Tag",
    "focus": "Ausrufe mit ¡Qué …!",
-   "count": 31
+   "count": 31,
+   "i18n": {
+    "en": {
+     "title": "Everyday Phrases",
+     "focus": "Exclamations with ¡Qué …!"
+    }
+   }
   },
   {
    "id": "gente",
    "emoji": "🧑‍🤝‍🧑",
    "title": "Menschen & Charakter",
    "focus": "ser + Charakter, Steigerung mit bien",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "People & Personalities",
+     "focus": "Traits with ser and emphasis with bien"
+    }
+   }
   },
   {
    "id": "ropa",
    "emoji": "👕",
    "title": "Wäsche, Kleidung & Stoffe",
    "focus": "quedar bei Kleidung: me queda flojo",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Laundry, Clothes & Fabric",
+     "focus": "How clothes fit with quedar"
+    }
+   }
   },
   {
    "id": "acciones",
    "emoji": "🏃",
    "title": "Verben für jeden Tag",
    "focus": "Verb + Präposition: acabar de, dejar de, ponerse a",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Everyday Actions",
+     "focus": "Verb phrases like acabar de"
+    }
+   }
   },
   {
    "id": "cocina",
    "emoji": "🍳",
    "title": "Küche: Geschirr & Zubereiten",
    "focus": "Imperativ usted in der Küche: ralle, pique, revuelva",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Kitchen Tools & Cooking",
+     "focus": "Polite commands for cooking"
+    }
+   }
   },
   {
    "id": "herramientas",
    "emoji": "🛠️",
    "title": "Werkzeug: Hammer, Zange, Schraube",
    "focus": "apretar vs. aflojar, tornillo vs. clavo",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Tools & Hardware",
+     "focus": "Tighten or loosen? Screw or nail?"
+    }
+   }
   },
   {
    "id": "recipientes",
    "emoji": "🪣",
    "title": "Behälter: Eimer, Kiste, Tüte, Glas",
    "focus": "cubeta vs. balde, caja vs. cajón, echar en",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Containers",
+     "focus": "Buckets, boxes, bags, and jars"
+    }
+   }
   },
   {
    "id": "roturas",
    "emoji": "🧱",
    "title": "Löcher, Risse & Flecken",
    "focus": "grieta / raja / rendija / agujero – und remendar",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Holes, Cracks & Stains",
+     "focus": "Words for damage and mending"
+    }
+   }
   },
   {
    "id": "trafico",
    "emoji": "🚗",
    "title": "Verkehr & Auto",
    "focus": "parquear, pincharse la llanta, ceder el paso",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Driving & Traffic",
+     "focus": "Parking, flat tires, and yielding"
+    }
+   }
   },
   {
    "id": "tienda",
    "emoji": "🛍️",
    "title": "Einkaufen & Laden",
    "focus": "en oferta, por mayor / al detalle, cambiar vs. devolver",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Shopping & Stores",
+     "focus": "Sales, bulk buying, and returns"
+    }
+   }
   },
   {
    "id": "dinero",
    "emoji": "💸",
    "title": "Geld & Bezahlen",
    "focus": "deber, pedir prestado, no me alcanza",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Money & Paying",
+     "focus": "Owing, borrowing, and running short"
+    }
+   }
   },
   {
    "id": "animos",
    "emoji": "💛",
    "title": "Gefühle genauer",
    "focus": "estar de mal humor, dar vergüenza, ofenderse",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Talking About Feelings",
+     "focus": "Moods, embarrassment, and offense"
+    }
+   }
   },
   {
    "id": "familia",
    "emoji": "👨‍👩‍👧‍👦",
    "title": "Familie, Verwandtschaft & Feste",
    "focus": "suegro, compadre, fiestas patronales",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Family & Celebrations",
+     "focus": "In-laws, compadres, and town festivals"
+    }
+   }
   },
   {
    "id": "lumbre",
    "emoji": "🔥",
    "title": "Licht & Feuer",
    "focus": "prender / encender / apagar, ya dio luz",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Light & Fire",
+     "focus": "Lighting up and turning off"
+    }
+   }
   },
   {
    "id": "pronomen",
    "emoji": "🧩",
    "title": "lo, la, le & se lo",
    "focus": "wen? (lo/la) oder wem? (le) – se lo, Stellung, Verdopplung",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "lo, la, le & se lo",
+     "focus": "Direct and indirect objects"
+    }
+   }
   },
   {
    "id": "vida",
    "emoji": "🌞",
    "title": "Mi estilo de vida",
    "focus": "Sonne, Licht & Strahlung: me asoleo, desenchufo, bien bronceada",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "My Lifestyle",
+     "focus": "Sun, light, and radiation"
+    }
+   }
   },
   {
    "id": "beides",
    "emoji": "🗣️",
    "title": "Beides geht",
    "focus": "Standard- und Alltagsform: beide sind richtig",
-   "count": 30
+   "count": 30,
+   "i18n": {
+    "en": {
+     "title": "Both Ways Work",
+     "focus": "Standard and everyday forms"
+    }
+   }
   }
  ]
 }

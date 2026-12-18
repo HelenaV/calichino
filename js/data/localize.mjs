@@ -48,6 +48,8 @@ export function localizeCard(card, locale = DEFAULT_LOCALE) {
     resolved.literal = literal;
     resolved.lit = literal;
   }
+  const sibTag = translation(requested?.sibTag);
+  if (card.sib && sibTag !== undefined) resolved.sib = { ...card.sib, tag: sibTag };
   if (card.anchor) resolved.anchor = localizeSentence(card.anchor, requested?.anchor, german?.anchor, locale);
   if (Array.isArray(card.alts)) {
     resolved.alts = card.alts.map((sentence, i) =>

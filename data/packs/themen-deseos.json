@@ -44,7 +44,27 @@
    },
    "themes": [
     "deseos"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "Take care! (a polite farewell)",
+     "note": "Vaya is the subjunctive of ir, “to go.”",
+     "origin": "Literally, “may it go well for you.” Ir means “to go,” much as “go” refers to how things turn out in “How's it going?”",
+     "anchor": "Thanks for shopping with us. [[Take care!]]",
+     "alts": [
+      "Okay, I'm off. “[[Take care!]]”",
+      "[[Have a great trip]], you two!"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Take care!",
+       "near": "See you soon!",
+       "wrong": "Feel better soon!",
+       "wrong2": "Welcome back!"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -86,7 +106,26 @@
    "themes": [
     "deseos"
    ],
-   "lit": "que (Konjunktion) = dass · se mejore (Verb mejorar, Subjuntivo) = er/sie möge besser werden → „dass es besser werde“"
+   "lit": "que (Konjunktion) = dass · se mejore (Verb mejorar, Subjuntivo) = er/sie möge besser werden → „dass es besser werde“",
+   "i18n": {
+    "en": {
+     "meaning": "Get well soon!",
+     "literal": "Que introduces the wish. Se mejore is the subjunctive of mejorarse, “to get better,” so the phrase means “may you get better.”",
+     "anchor": "I heard you've been sick. [[Get well soon!]]",
+     "alts": [
+      "Tell your mom [[I hope she feels better]].",
+      "[[Get well soon]]. Take good care of yourself!"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Get well soon!",
+       "near": "Sleep well!",
+       "wrong": "Take care!",
+       "wrong2": "Good luck!"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -128,7 +167,26 @@
    "themes": [
     "deseos"
    ],
-   "lit": "que = dass · lo = es · disfrute (Verb disfrutar, Subjuntivo) = genießen → „dass Sie es genießen“"
+   "lit": "que = dass · lo = es · disfrute (Verb disfrutar, Subjuntivo) = genießen → „dass Sie es genießen“",
+   "i18n": {
+    "en": {
+     "meaning": "Enjoy it! / Have fun!",
+     "literal": "Que introduces the wish, lo means “it,” and disfrute is the subjunctive of disfrutar, “to enjoy.” Literally, “may you enjoy it.”",
+     "anchor": "Here's your sweet bread. [[Enjoy!]]",
+     "alts": [
+      "[[Have fun]] at the party!",
+      "Your cake turned out lovely. [[Enjoy it!]]"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Enjoy it!",
+       "near": "Take your time!",
+       "wrong": "Help yourself!",
+       "wrong2": "Save some for later!"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -170,7 +228,27 @@
    },
    "themes": [
     "deseos"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "Enjoy your meal!",
+     "note": "In El Salvador, people also say just ¡Provecho!, even to strangers who are already eating.",
+     "origin": "Provecho means “benefit.” The wish is that the meal do you good.",
+     "anchor": "I came into the dining room and said, “[[Enjoy your meal!]]”",
+     "alts": [
+      "“[[Enjoy your meal!]]” “Thanks, you too.”",
+      "The soup's ready. [[Enjoy your meal]], everyone!"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Enjoy your meal!",
+       "near": "Cheers!",
+       "wrong": "Help yourself!",
+       "wrong2": "It's time to eat!"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -212,7 +290,27 @@
    },
    "themes": [
     "deseos"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "God bless you!",
+     "note": "Bendiga is subjunctive. In El Salvador, this is a very common way to thank someone or say goodbye.",
+     "origin": "Bendecir comes from Latin benedicere, “to speak well of,” reflected in Spanish bien and decir. Giving a blessing means speaking good things over someone.",
+     "anchor": "Thank you very much, ma'am. [[God bless you!]]",
+     "alts": [
+      "[[God bless you]], my child!",
+      "I gave the old woman some bread and she said, “[[May God repay you]] and bless you!”"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "God bless you!",
+       "near": "God willing!",
+       "wrong": "Thank God!",
+       "wrong2": "God forbid!"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -254,7 +352,26 @@
    "themes": [
     "deseos"
    ],
-   "lit": "que = dass · cumplas (Verb cumplir, Subjuntivo) = vollenden, erfüllen (Jahre: „Geburtstag haben“) · muchos más = viele mehr → „dass du viele mehr vollendest“"
+   "lit": "que = dass · cumplas (Verb cumplir, Subjuntivo) = vollenden, erfüllen (Jahre: „Geburtstag haben“) · muchos más = viele mehr → „dass du viele mehr vollendest“",
+   "i18n": {
+    "en": {
+     "meaning": "Here's to many more birthdays!",
+     "literal": "Que introduces the wish. Cumplas is the subjunctive of cumplir, “to complete” or “to turn” an age. Muchos más means “many more.”",
+     "anchor": "Happy birthday! [[Here's to many more]]!",
+     "alts": [
+      "[[Many happy returns]], Don Luis!",
+      "I wish you [[many more years]] in good health."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Here's to many more birthdays!",
+       "near": "Happy anniversary!",
+       "wrong": "Get well soon!",
+       "wrong2": "See you next year!"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -301,6 +418,27 @@
     "form": "si Dios quiere",
     "tag": "gläubig, auch ältere Leute",
     "group": "ojala"
+   },
+   "i18n": {
+    "en": {
+     "meaning": "hopefully / I hope so",
+     "note": "Use it with the subjunctive. It comes from Arabic, meaning “God willing.”",
+     "origin": "From an Arabic expression for “God willing,” inherited from the time of al-Andalus. It introduces a wish, so it takes the subjunctive.",
+     "sibTag": "religious phrasing, also used by older speakers",
+     "anchor": "[[Hopefully]] it won't rain Saturday. I've got my stall to run.",
+     "alts": [
+      "[[I hope]] I sell everything today.",
+      "“Are you coming?” “[[I hope so!]]”"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "hopefully",
+       "near": "unfortunately",
+       "wrong": "definitely",
+       "wrong2": "probably"
+      }
+     }
+    }
    }
   },
   {
@@ -343,7 +481,27 @@
    },
    "themes": [
     "deseos"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "I hope (that)",
+     "note": "It takes the subjunctive.",
+     "origin": "Esperar means both “to hope” and “to wait.” With espero que, you're expressing a wish about an outcome, so the following verb goes in the subjunctive.",
+     "anchor": "[[I hope]] you like the cake.",
+     "alts": [
+      "[[I hope]] you're doing well.",
+      "[[I hope you]] all have a lovely day."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I hope that",
+       "near": "I'm afraid that",
+       "wrong": "I'm sure that",
+       "wrong2": "I don't mind that"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -385,7 +543,27 @@
    },
    "themes": [
     "deseos"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "Excuse me, may I? (passing by or taking leave)",
+     "note": "In El Salvador, a common reply is Propio.",
+     "origin": "Literally, “with permission.” It's a polite way to excuse yourself when passing someone or leaving.",
+     "anchor": "[[Excuse me]], could I get through?",
+     "alts": [
+      "[[If you'll excuse me]], I'll be going now.",
+      "“[[May I?]]” “Of course.”"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Excuse me, may I get through?",
+       "near": "Excuse me, may I ask something?",
+       "wrong": "Excuse me, could you wait here?",
+       "wrong2": "Excuse me, is this seat taken?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -427,7 +605,26 @@
    },
    "themes": [
     "deseos"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "please come in",
+     "origin": "Literally, “go ahead.” When you're welcoming someone, you're inviting them inside.",
+     "anchor": "Good afternoon. [[Please come in]] and have a seat.",
+     "alts": [
+      "[[Come on in]], everyone. Make yourselves at home.",
+      "The door's open. [[Come in]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Please come in.",
+       "near": "Please wait outside.",
+       "wrong": "Please come back later.",
+       "wrong2": "Please stay by the door."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -469,7 +666,27 @@
    "themes": [
     "deseos"
    ],
-   "lit": "muy (Adverb) = sehr · amable (Adjektiv, zu amar = lieben) = liebenswürdig → „sehr liebenswürdig“"
+   "lit": "muy (Adverb) = sehr · amable (Adjektiv, zu amar = lieben) = liebenswürdig → „sehr liebenswürdig“",
+   "i18n": {
+    "en": {
+     "meaning": "very kind (of you)",
+     "note": "The conditional makes a request especially polite, as in ¿Sería tan amable de …? (“Would you be so kind as to …?”)",
+     "literal": "Muy means “very,” and amable means “kind” or “agreeable.” Amable comes from amar, “to love.”",
+     "anchor": "Thanks for your help. [[That's very kind of you]].",
+     "alts": [
+      "You're [[very kind]], Don Carlos.",
+      "Would you be so [[kind]] as to hand me the bag?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "very kind",
+       "near": "very rude",
+       "wrong": "very shy",
+       "wrong2": "very stingy"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -511,7 +728,26 @@
    "themes": [
     "deseos"
    ],
-   "lit": "que = dass · descanse (Verb descansar, Subjuntivo) = ausruhen → „dass Sie sich ausruhen“"
+   "lit": "que = dass · descanse (Verb descansar, Subjuntivo) = ausruhen → „dass Sie sich ausruhen“",
+   "i18n": {
+    "en": {
+     "meaning": "Rest well! / Get some rest!",
+     "literal": "Que introduces the wish, and descanse is the subjunctive of descansar, “to rest.” Literally, “may you get some rest.”",
+     "anchor": "All right, I'll be off. [[Rest well]].",
+     "alts": [
+      "After a day like that, [[get some good rest]].",
+      "I said [[rest well]] and closed the door gently."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Rest well.",
+       "near": "Sleep tight.",
+       "wrong": "Stay awake.",
+       "wrong2": "Keep at it."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -553,7 +789,25 @@
    "themes": [
     "deseos"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "Have a nice day!",
+     "anchor": "See you later. [[Have a nice day!]]",
+     "alts": [
+      "On the way out of the little shop, people always say [[have a nice day]].",
+      "[[Have a nice day]]. See you tomorrow!"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Have a nice day!",
+       "near": "Have a good evening!",
+       "wrong": "Have a good trip!",
+       "wrong2": "Have a nice weekend!"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -595,7 +849,27 @@
    "themes": [
     "deseos"
    ],
-   "lit": "cuídese (Verb cuidarse, Imperativ usted) = achten Sie auf sich → „pflegen Sie sich“"
+   "lit": "cuídese (Verb cuidarse, Imperativ usted) = achten Sie auf sich → „pflegen Sie sich“",
+   "i18n": {
+    "en": {
+     "meaning": "Take care (of yourself).",
+     "note": "The usted command form of cuidarse, “to take care of yourself.”",
+     "literal": "Cuídese is the polite command from cuidarse. Word for word, “look after yourself.”",
+     "anchor": "Goodbye. [[Take care]] in this weather.",
+     "alts": [
+      "[[Take care of yourself]] with that flu. Only go out if you have to.",
+      "When she says goodbye, she always says [[take care]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Take care of yourself.",
+       "near": "Look after them.",
+       "wrong": "Make yourself comfortable.",
+       "wrong2": "Take it easy."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -636,7 +910,25 @@
    },
    "themes": [
     "deseos"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "congratulations",
+     "anchor": "[[Congratulations]] on the new job!",
+     "alts": [
+      "I sent [[my congratulations]] for the birthday.",
+      "[[Congrats]], your cake turned out beautifully."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Congratulations!",
+       "near": "My condolences.",
+       "wrong": "Best wishes!",
+       "wrong2": "Good luck!"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -677,7 +969,25 @@
    },
    "themes": [
     "deseos"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "welcome",
+     "anchor": "[[Welcome]], please come in.",
+     "alts": [
+      "You're [[welcome]] here. Make yourself at home.",
+      "They were all [[welcomed]] when they arrived."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Welcome!",
+       "near": "Come back soon!",
+       "wrong": "See you later!",
+       "wrong2": "After you!"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -718,7 +1028,25 @@
    },
    "themes": [
     "deseos"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "likewise / you too",
+     "anchor": "“Have a nice day!” “[[You too]].”",
+     "alts": [
+      "“Congratulations!” “Thanks. [[Same to you]] when it's your turn.”",
+      "I wished her the same, and she said, “[[Likewise]].”"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "You too.",
+       "near": "Not at all.",
+       "wrong": "Me neither.",
+       "wrong2": "Not this time."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -765,7 +1093,27 @@
     "tag": "herzlich, höflich",
     "group": "de-nada"
    },
-   "lit": "de (Präp.) = von · nada = nichts → „von nichts“"
+   "lit": "de (Präp.) = von · nada = nichts → „von nichts“",
+   "i18n": {
+    "en": {
+     "meaning": "you're welcome / no problem",
+     "literal": "De means “of” or “from,” and nada means “nothing.” Literally, “of nothing.”",
+     "sibTag": "warm, polite",
+     "anchor": "“Thanks.” “[[You're welcome]]. That's what we're here for.”",
+     "alts": [
+      "I thanked her, and she said, “[[No problem]].”",
+      "No need to thank me. [[You're welcome]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "You're welcome.",
+       "near": "I owe you one.",
+       "wrong": "Thanks anyway.",
+       "wrong2": "That's too bad."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -807,7 +1155,25 @@
    "themes": [
     "deseos"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "Don't worry.",
+     "anchor": "[[Don't worry]]. I'll drop it off at your house.",
+     "alts": [
+      "[[Don't worry]] about paying. You can pay later.",
+      "I said, “[[Don't worry]]. We can fix it.”"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Don't worry.",
+       "near": "Stay calm.",
+       "wrong": "Be careful.",
+       "wrong2": "Please wait here."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -849,7 +1215,25 @@
    "themes": [
     "deseos"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "Have a good trip!",
+     "anchor": "[[Have a good trip]]. Let me know when you arrive.",
+     "alts": [
+      "At the bus terminal they said, “[[Have a good trip]].”",
+      "Before she left, I wished her [[a good trip]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Have a good trip!",
+       "near": "Get home safely!",
+       "wrong": "Have a nice day!",
+       "wrong2": "Enjoy your stay!"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -890,7 +1274,25 @@
    },
    "themes": [
     "deseos"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "Excuse me. / Pardon me.",
+     "anchor": "[[Excuse me]], could you tell me what time it is?",
+     "alts": [
+      "[[Sorry]] to interrupt, I just have a question.",
+      "If you're late, say [[excuse me]] and explain what happened."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Excuse me.",
+       "near": "Listen up.",
+       "wrong": "Never mind.",
+       "wrong2": "Go ahead."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -932,7 +1334,26 @@
    "themes": [
     "deseos"
    ],
-   "lit": "lo = es · siento (Verb sentir) = fühlen → „ich fühle es“"
+   "lit": "lo = es · siento (Verb sentir) = fühlen → „ich fühle es“",
+   "i18n": {
+    "en": {
+     "meaning": "I'm sorry.",
+     "literal": "Lo means “it,” and siento comes from sentir, “to feel.” Literally, “I feel it.”",
+     "anchor": "[[I'm sorry]], I can't come today.",
+     "alts": [
+      "[[I'm really sorry]]. I didn't mean to.",
+      "When she found out, all she could say was [[I'm sorry]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I'm sorry.",
+       "near": "I'm glad.",
+       "wrong": "I don't mind.",
+       "wrong2": "I didn't know."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -974,7 +1395,26 @@
    "themes": [
     "deseos"
    ],
-   "lit": "que = dass · lo = es · pase (Verb pasar, Subjuntivo) = verbringen · bien = gut → „dass Sie es gut verbringen“"
+   "lit": "que = dass · lo = es · pase (Verb pasar, Subjuntivo) = verbringen · bien = gut → „dass Sie es gut verbringen“",
+   "i18n": {
+    "en": {
+     "meaning": "Have a good time!",
+     "literal": "Que introduces the wish, lo means “it,” pase is the subjunctive of pasar, “to spend” time, and bien means “well.” Literally, “may you spend it well.”",
+     "anchor": "I'm off. [[Have a good time]] at the party!",
+     "alts": [
+      "[[Have a good time]] with your family.",
+      "As she left, she said, “[[Enjoy yourselves!]]”"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Have a good time!",
+       "near": "Get some rest!",
+       "wrong": "Have a safe trip!",
+       "wrong2": "Enjoy your meal!"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1019,7 +1459,25 @@
    "themes": [
     "deseos"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "Make yourself at home.",
+     "anchor": "Come in. [[Make yourself at home]].",
+     "alts": [
+      "Don't just stand in the doorway. [[Make yourself at home]].",
+      "She said, “[[Make yourself at home]],” and served coffee."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Make yourself at home.",
+       "near": "Wait here a moment.",
+       "wrong": "Help yourself to a coffee.",
+       "wrong2": "Let me show you around."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1061,7 +1519,26 @@
    "themes": [
     "deseos"
    ],
-   "lit": "que = dass · salga (Verb salir, Subjuntivo) = herauskommen · bien = gut → „dass es gut herauskommt“"
+   "lit": "que = dass · salga (Verb salir, Subjuntivo) = herauskommen · bien = gut → „dass es gut herauskommt“",
+   "i18n": {
+    "en": {
+     "meaning": "I hope it goes well for you.",
+     "literal": "Que introduces the wish. Salga is the subjunctive of salir, “to come out.” Bien means “well.” Literally, “may it come out well for you.”",
+     "anchor": "[[I hope]] your appointment [[goes well]]. Let me know how it went.",
+     "alts": [
+      "Your exam is tomorrow. [[I hope it goes well]].",
+      "I told her [[I hoped]] the new business [[would go well]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I hope it goes well.",
+       "near": "I hope you feel better.",
+       "wrong": "I hope it was worth it.",
+       "wrong2": "I hope you can put it off."
+      }
+     }
+    }
+   }
   }
  ]
 }

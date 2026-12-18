@@ -61,7 +61,7 @@ try {
     ])), [['Deutsch', String(!en)], ['English', String(en)]]);
     assert.equal(await page.$eval('#localeNote', note => note.hidden), !en);
     if (en) {
-      assert.equal(await text('#localeNote'), 'English is a pilot: 6 cards in the Bus theme are in English, the rest stays in German.');
+      assert.equal(await text('#localeNote'), '187 cards have English translations. Other cards use German.');
     }
 
     const content = await page.evaluate(ids => {

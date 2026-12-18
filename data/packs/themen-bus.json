@@ -223,7 +223,26 @@
    "themes": [
     "bus"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "Does this bus go through …?",
+     "note": "Buses in El Salvador are identified by route numbers, as in “la ruta 101.”",
+     "anchor": "Excuse me, [[does this bus go through]] downtown?",
+     "alts": [
+      "[[Does this bus go past]] the hospital?",
+      "[[Which bus takes me]] to La Libertad?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Does this bus go through …?",
+       "near": "Does this bus end in …?",
+       "wrong": "Does this bus leave from …?",
+       "wrong2": "Does this bus stop in …?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -391,7 +410,26 @@
    "themes": [
     "bus"
    ],
-   "lit": "quedar (Verb) = bleiben, übrig sein; bei Orten: liegen · lejos / cerca (Adverb) = weit / nah → „weit / nah bleiben“"
+   "lit": "quedar (Verb) = bleiben, übrig sein; bei Orten: liegen · lejos / cerca (Adverb) = weit / nah → „weit / nah bleiben“",
+   "i18n": {
+    "en": {
+     "meaning": "to be far away / close by",
+     "literal": "Quedar can mean “to stay” or “to be left.” For places, it means “to be located,” with lejos for “far” and cerca for “near.”",
+     "anchor": "The market [[is far away]]. You'd better take a taxi.",
+     "alts": [
+      "My house [[is close]] to the church.",
+      "[[Is it far]] from here?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "is far away",
+       "near": "is close by",
+       "wrong": "is two blocks away",
+       "wrong2": "is right here"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -432,7 +470,26 @@
    },
    "themes": [
     "bus"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "minibus",
+     "note": "Use en for transport in phrases like ir en bus, “to go by bus.”",
+     "anchor": "The [[minibus]] is faster, but it's packed.",
+     "alts": [
+      "I took the [[minibus]] to Lourdes.",
+      "The [[minibuses]] come every ten minutes."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "minibus",
+       "near": "city bus",
+       "wrong": "shared taxi",
+       "wrong2": "shuttle van"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -541,6 +598,26 @@
     "form": "el bus",
     "tag": "gesprochen, kürzer",
     "group": "bus"
+   },
+   "i18n": {
+    "en": {
+     "meaning": "bus",
+     "note": "In El Salvador, the smaller city bus is called el microbús.",
+     "sibTag": "shorter, used in speech",
+     "anchor": "[[The bus]] has already left. Take the next one.",
+     "alts": [
+      "This [[bus]] goes to the bus terminal.",
+      "There were no seats left on the [[bus]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the bus",
+       "near": "the minibus",
+       "wrong": "the pickup",
+       "wrong2": "the train"
+      }
+     }
+    }
    }
   },
   {
@@ -582,7 +659,25 @@
    },
    "themes": [
     "bus"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "seat",
+     "anchor": "Is [[the seat]] by the window free?",
+     "alts": [
+      "Give [[your seat]] to the woman. She's tired.",
+      "There wasn't [[a seat]] free, so I had to stand."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the seat",
+       "near": "the aisle",
+       "wrong": "the footwell",
+       "wrong2": "the standing area"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -623,7 +718,25 @@
    },
    "themes": [
     "bus"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to get on / to climb up",
+     "anchor": "[[Get on]] quick. The bus is about to leave.",
+     "alts": [
+      "She [[got on]] at the corner instead of the bus stop.",
+      "The kids [[get on]] through the back door."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "get on",
+       "near": "get off",
+       "wrong": "stay seated",
+       "wrong2": "wait outside"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -664,7 +777,25 @@
    },
    "themes": [
     "bus"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "bus route / line",
+     "anchor": "Could you tell me [[which route]] goes past the market?",
+     "alts": [
+      "[[Route]] 44 doesn't come through here anymore.",
+      "This [[route]] takes longer but gets you closer."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the route",
+       "near": "the stop",
+       "wrong": "the transfer",
+       "wrong2": "the fare"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -705,7 +836,25 @@
    },
    "themes": [
     "bus"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "taxi",
+     "anchor": "Take [[a taxi]] if there are no buses left at this hour.",
+     "alts": [
+      "[[The taxi]] charged more because it was nighttime.",
+      "Could you call me [[a taxi]], please?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the taxi",
+       "near": "the rental car",
+       "wrong": "the shuttle bus",
+       "wrong2": "the shared van"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -749,7 +898,25 @@
    },
    "themes": [
     "bus"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "pickup truck / small van",
+     "anchor": "We'll take the [[pickup]]. There's more room for the bags.",
+     "alts": [
+      "[[The pickup]] is parked in the shade.",
+      "They lent him [[a pickup]] to move his stuff."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the pickup truck",
+       "near": "the minibus",
+       "wrong": "the city bus",
+       "wrong2": "the flatbed truck"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -790,7 +957,25 @@
    },
    "themes": [
     "bus"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "sidewalk",
+     "anchor": "Please wait [[on the sidewalk]] and keep clear of the road.",
+     "alts": [
+      "[[The sidewalk]] is in bad shape. You'd better walk on the other side.",
+      "The buses stop right by [[the sidewalk]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the sidewalk",
+       "near": "the crosswalk",
+       "wrong": "the shoulder",
+       "wrong2": "the median"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -831,7 +1016,25 @@
    },
    "themes": [
     "bus"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "bus terminal / last stop",
+     "anchor": "This bus ends at the west-side [[bus terminal]].",
+     "alts": [
+      "At the [[bus terminal]], you have to line up for a ticket.",
+      "[[The bus terminal]] is far away. You're better off taking a direct bus."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the bus terminal",
+       "near": "the market square",
+       "wrong": "the parking lot",
+       "wrong2": "the airport"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -875,7 +1078,26 @@
    },
    "themes": [
     "bus"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "driver / bus driver",
+     "note": "In El Salvador, a bus driver is usually called a motorista. Conductor is the general word for a driver.",
+     "anchor": "[[The driver]] didn't stop because the bus was full.",
+     "alts": [
+      "[[The driver]] already knows you're getting off at the corner.",
+      "[[The driver]] expects you to pay when you get on."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the driver",
+       "near": "the passenger",
+       "wrong": "the conductor",
+       "wrong2": "the inspector"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -916,7 +1138,25 @@
    },
    "themes": [
     "bus"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "passenger",
+     "anchor": "[[The passenger]] told the driver which stop they wanted.",
+     "alts": [
+      "[[The passenger]] by the window wants to get off.",
+      "A lot of [[passengers]] ride standing up."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the passenger",
+       "near": "the driver",
+       "wrong": "the conductor",
+       "wrong2": "the inspector"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -961,7 +1201,26 @@
    "themes": [
     "bus"
    ],
-   "lit": "perder (Verb) = verlieren, verpassen → „den Bus verlieren“"
+   "lit": "perder (Verb) = verlieren, verpassen → „den Bus verlieren“",
+   "i18n": {
+    "en": {
+     "meaning": "to miss the bus",
+     "literal": "Perder can mean “to lose” or “to miss.” Word for word, this is “to lose the bus.”",
+     "anchor": "He [[missed the bus]] by a minute, so now he has to wait.",
+     "alts": [
+      "If you don't hurry, [[you'll miss the bus]].",
+      "I [[missed the bus]] and had to take a taxi."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "missed the bus",
+       "near": "caught the bus",
+       "wrong": "missed the stop",
+       "wrong2": "got off the bus"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1003,7 +1262,26 @@
    "themes": [
     "bus"
    ],
-   "lit": "va (Verb ir) = geht · lleno (Adjektiv) = voll → „er geht voll“"
+   "lit": "va (Verb ir) = geht · lleno (Adjektiv) = voll → „er geht voll“",
+   "i18n": {
+    "en": {
+     "meaning": "it's full (a bus or car)",
+     "literal": "Va comes from ir, “to go.” Lleno means “full,” so word for word it's “it goes full.”",
+     "anchor": "The minibus [[is packed]]. Take the next one.",
+     "alts": [
+      "If [[it's packed]], don't get on. It'll be an uncomfortable ride.",
+      "At this hour it's almost always [[full]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it's full",
+       "near": "it's empty",
+       "wrong": "it's running late",
+       "wrong2": "it's going straight through"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1045,7 +1323,26 @@
    },
    "themes": [
     "bus"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "by the side of the road",
+     "origin": "Orilla means “edge” or “shore.” Here it's the edge of the road.",
+     "anchor": "Park the car [[by the side of the road]].",
+     "alts": [
+      "The woman sells mangoes [[by the side of the road]].",
+      "A dog is sleeping [[on the side of the road]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "at the side of the road",
+       "near": "in the middle of the road",
+       "wrong": "at the end of the road",
+       "wrong2": "around the corner"
+      }
+     }
+    }
+   }
   }
  ]
 }

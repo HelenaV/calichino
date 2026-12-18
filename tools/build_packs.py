@@ -8,11 +8,16 @@ Legacy .txt pack metadata comes from PACKS below. TOML packs carry their own met
 """
 import json, re, sys, unicodedata, hashlib, pathlib
 
-from pack_toml import parse_toml_pack, to_v1_card, to_v2_pack, validate_toml_pack
+from pack_toml import (
+    MC_SLOTS, check_markers, check_mc, nonempty, parse_toml_pack,
+    option_key, string_list, to_v1_card, to_v2_pack, validate_toml_pack,
+)
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / 'tools' / 'src'
 OUT = ROOT / 'data'
+EN = ROOT / 'tools' / 'i18n' / 'en'
+EN_PACKS = ('themen-bus', 'caliche-01', 'caliche-02', 'themen-dia', 'themen-deseos')
 
 PACKS = [  # id, file stem, deck, title, source
     ('verben-01', 'verben-01', 'verben', 'Unregelmäßige Verben 1', 'calichino-v1'),
@@ -584,7 +589,99 @@ def merge_bus_pilot(packs, themes):
     return []
 
 
-def generate_catalog(packs, toml_packs, index):
+def read_english(filename):
+    path = EN / filename
+    data = json.loads(path.read_text(encoding='utf-8'))
+    if not isinstance(data, dict):
+        raise ValueError(f'{path}: expected a JSON object')
+    return data
+
+
+def check_english_card(card, english, label, errors):
+    if not isinstance(english, dict):
+        errors.append(f'{label}: expected a translation object')
+        return
+
+    def check_sentence(text, field):
+        if not nonempty(text) or not marked(text):
+            errors.append(f'{label}.{field}: expected a sentence with [[highlight]]')
+        else:
+            check_markers(text, f'{label}.{field}', errors)
+
+    for en_key, german in (
+        ('meaning', card['meaning']), ('note', card.get('note')), ('origin', card.get('origin')),
+        ('literal', card.get('lit')), ('sibTag', card.get('sib', {}).get('tag')),
+    ):
+        if german and not nonempty(english.get(en_key)):
+            errors.append(f'{label}.{en_key}: missing translation')
+    check_sentence(english.get('anchor'), 'anchor')
+    for field in ('alts', 'build'):
+        source = card.get(field, [])
+        translated = english.get(field, [])
+        if not isinstance(translated, list) or len(translated) != len(source):
+            errors.append(f'{label}.{field}: expected {len(source)} sentences')
+            continue
+        for i, sentence in enumerate(translated):
+            check_sentence(sentence, f'{field}[{i}]')
+
+    german_mc = card['mc'].get('es_de')
+    if german_mc:
+        mc = english.get('mc')
+        options = mc.get('es_en') if isinstance(mc, dict) else None
+        check_mc(options, 'es_en', f'{label}.mc', errors)
+        if isinstance(options, dict) and 'accept' in german_mc:
+            # Accepted alternatives must remain attached to the same option slots.
+            german_accept = {option_key(text) for text in german_mc['accept']}
+            slots = [slot for slot in MC_SLOTS if option_key(german_mc[slot]) in german_accept]
+            accept = options.get('accept', [])
+            if not string_list(accept) or set(accept) != {options.get(slot) for slot in slots}:
+                errors.append(f'{label}.mc.es_en.accept: expected translations of the German accepted options')
+
+
+def merge_english(packs, themes):
+    errors = []
+    for pid in EN_PACKS:
+        by_id = {card['id']: card for card in packs[pid][4]}
+        for cid, english in read_english(f'{pid}.json').items():
+            card = by_id.get(cid)
+            if card is None:
+                errors.append(f'{pid}.en: unknown card ID {cid}')
+            elif 'en' in card.get('i18n', {}):
+                errors.append(f'{pid}.en: duplicate translation for {cid}')
+            else:
+                card.setdefault('i18n', {})['en'] = english
+        for cid, card in by_id.items():
+            check_english_card(card, card.get('i18n', {}).get('en'), f'{pid}.{cid}.en', errors)
+
+    for tid, english in read_english('themes.json').items():
+        if tid not in themes:
+            errors.append(f'themes.en: unknown theme ID {tid}')
+        elif 'en' in themes[tid].get('i18n', {}):
+            errors.append(f'themes.en: duplicate translation for {tid}')
+        elif not isinstance(english, dict) or not all(nonempty(english.get(key)) for key in ('title', 'focus')):
+            errors.append(f'themes.en.{tid}: expected title and focus')
+        else:
+            themes[tid].setdefault('i18n', {})['en'] = english
+    for tid, theme in themes.items():
+        if 'en' not in theme.get('i18n', {}):
+            errors.append(f'themes.en: missing translation for {tid}')
+
+    titles = read_english('pack-titles.json')
+    for tid, _, _, _, stems, _ in THEMES:
+        english = themes[tid].get('i18n', {}).get('en')
+        if english:
+            for stem in (stems or '').split():
+                titles.setdefault(stem, f"Topic: {english['title']}")
+    for pid, title in titles.items():
+        if pid not in packs or not nonempty(title):
+            errors.append(f'pack-titles.en: invalid title entry for {pid}')
+    known_packs = {pack[0] for pack in PACKS} | {'synonyme-01', 'modo-signal'}
+    for pid in sorted(known_packs - titles.keys()):
+        errors.append(f'pack-titles.en: missing translation for {pid}')
+    return titles, errors
+
+
+def generate_catalog(packs, toml_packs, index, english_titles):
     generated = {}
     for pid, (_, deck, title, source, cards) in packs.items():
         if pid in toml_packs:
@@ -594,8 +691,11 @@ def generate_catalog(packs, toml_packs, index):
         data = json.dumps(body, ensure_ascii=False, indent=1).encode('utf-8')
         file = f'packs/{pid}.json'
         generated[file] = data
-        index['packs'].append({'id': pid, 'file': file, 'deck': deck, 'title': title,
-                               'source': source, 'count': len(cards), 'rev': hashlib.sha1(data).hexdigest()[:8]})
+        info = {'id': pid, 'file': file, 'deck': deck, 'title': title,
+                'source': source, 'count': len(cards), 'rev': hashlib.sha1(data).hexdigest()[:8]}
+        if pid in english_titles:
+            info['i18n'] = {'en': {'title': english_titles[pid]}}
+        index['packs'].append(info)
     generated['index.json'] = json.dumps(index, ensure_ascii=False, indent=1).encode('utf-8')
     return generated
 
@@ -705,11 +805,17 @@ def main():
     if unknown: errs.append('RANK ids not found: ' + ' '.join(unknown))
     if not errs:
         errs += merge_bus_pilot(packs, themes_by_id)
+    if not errs:
+        try:
+            english_titles, translation_errors = merge_english(packs, themes_by_id)
+            errs += translation_errors
+        except (OSError, ValueError) as error:
+            errs.append(str(error))
     if errs:
         print('\n'.join(errs)); print(f'{len(errs)} ERRORS'); sys.exit(1)
     print('validation OK')
     if check_only and not check_drift: return
-    generated = generate_catalog(packs, toml_packs, index)
+    generated = generate_catalog(packs, toml_packs, index, english_titles)
     if check_drift:
         drift = check_generated(generated)
         if drift:

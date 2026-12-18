@@ -1,0 +1,480 @@
+{
+  "t-ay-no": {
+    "meaning": "Oh no!",
+    "anchor": "[[Oh no!]] I forgot the key.",
+    "alts": [
+      "[[Oh no]], the power's out again.",
+      "[[Oh no!]] That gave me a fright!"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Oh no!",
+        "near": "Oh well!",
+        "wrong": "Oh, really?",
+        "wrong2": "Oh, good!"
+      }
+    }
+  },
+  "t-que-dia-mas-aburrido": {
+    "meaning": "What a boring day!",
+    "anchor": "It's raining and there are no customers. [[What a boring day!]]",
+    "alts": [
+      "It's [[so boring]] today. Nothing's going on.",
+      "[[What a boring movie!]]"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "What a boring day!",
+        "near": "What a tiring day!",
+        "wrong": "What a busy day!",
+        "wrong2": "What a quiet day!"
+      }
+    }
+  },
+  "t-como-te-fue": {
+    "meaning": "How'd it go?",
+    "literal": "Cómo means “how,” te points to “you,” and fue is the preterite of ir, “to go.” Literally, “How did it go for you?”",
+    "anchor": "[[How'd it go]] at the doctor's?",
+    "alts": [
+      "And [[how did it go]] at the market today?",
+      "[[It went well]], thank God."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "How'd it go?",
+        "near": "How do you feel?",
+        "wrong": "What did the doctor say?",
+        "wrong2": "How long did it take?"
+      }
+    }
+  },
+  "t-nos-perdemos-algo": {
+    "meaning": "Are we missing anything?",
+    "literal": "Perdemos means “we lose” or “we miss,” from perder. Word for word, “Are we losing anything?”",
+    "anchor": "[[Will we miss anything]] if we skip the party?",
+    "alts": [
+      "We're late. [[Did we miss anything?]]",
+      "[[You didn't miss]] a thing. It was boring."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Are we missing anything?",
+        "near": "Is anything happening?",
+        "wrong": "Is anything wrong?",
+        "wrong2": "Are we forgetting anything?"
+      }
+    }
+  },
+  "t-no-es-culpa-de-ella": {
+    "meaning": "It's not her fault.",
+    "anchor": "[[It's not her fault]]. The order came in late.",
+    "alts": [
+      "[[It wasn't my fault]]. The glass was already cracked.",
+      "[[Whose fault is it?]]"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "It's not her fault.",
+        "near": "She did it on purpose.",
+        "wrong": "She didn't know about it.",
+        "wrong2": "It was partly her fault."
+      }
+    }
+  },
+  "t-cuesta": {
+    "meaning": "It's hard! / It takes real effort!",
+    "literal": "Cuesta, from costar, literally means “it costs.” Here the cost is effort.",
+    "anchor": "Learning conjugations? [[It's really hard!]]",
+    "alts": [
+      "[[It's hard for me]] to get up early.",
+      "This jar is [[really hard]] to open."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "It's really hard!",
+        "near": "It's really easy!",
+        "wrong": "It's really fun!",
+        "wrong2": "It's really expensive!"
+      }
+    }
+  },
+  "t-es-el-colmo": {
+    "meaning": "That's the last straw! / That's too much!",
+    "note": "Originally, the word meant the part that sticks up above the rim of a full container.",
+    "origin": "From Latin cumulus, “heap” (per the RAE). Picture something piled higher than the rim of a full container. ¡Es el colmo! is what you say when you’ve had enough.",
+    "anchor": "Three days without water? [[That's the last straw!]]",
+    "alts": [
+      "And [[to top it all off]], the power went out.",
+      "[[That's outrageous!]] They charged me twice."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "That's the last straw!",
+        "near": "That's just the beginning!",
+        "wrong": "That's such a shame!",
+        "wrong2": "That's a relief!"
+      }
+    }
+  },
+  "t-me-alegra": {
+    "meaning": "I'm glad / It makes me happy",
+    "note": "The thing that makes you happy is the subject. You can also say me alegro de, “I'm glad about.”",
+    "literal": "[[I'm glad]] to see you looking so well.",
+    "anchor": "[[I'm so happy]] for you.",
+    "alts": [
+      "[[I'm glad]] you came.",
+      "[[I'm glad]] you came."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I'm glad",
+        "near": "I'm sorry",
+        "wrong": "I don't mind",
+        "wrong2": "I'm proud"
+      }
+    }
+  },
+  "t-eres-un-sol": {
+    "meaning": "you're a sweetheart",
+    "anchor": "You brought me coffee. [[You're a sweetheart]].",
+    "alts": [
+      "Thanks for helping. [[You're a sweetheart]].",
+      "Your daughter [[is a sweetheart]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "You're a sweetheart.",
+        "near": "You're my sunshine.",
+        "wrong": "You're a show-off.",
+        "wrong2": "You're a good sport."
+      }
+    }
+  },
+  "t-orale": {
+    "meaning": "Come on! / Sure! / Wow!",
+    "note": "It's Mexican, but people in El Salvador understand it. ¡Dale! is more typical locally.",
+    "literal": "¡Órale! is an exclamation used in Mexico and Central America. It can signal agreement, and its origin is unclear.",
+    "anchor": "[[Come on!]] Let's go, it's getting late.",
+    "alts": [
+      "Can you help me? “[[Sure!]]”",
+      "[[Wow!]] Your yard looks great."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Come on!",
+        "near": "Slow down!",
+        "wrong": "Hang on!",
+        "wrong2": "Cut it out!"
+      }
+    }
+  },
+  "t-todo-galan": {
+    "meaning": "all good / looking great",
+    "literal": "Todo means “everything.” A galán is a handsome man or a ladies' man. The origin of the phrase is unclear.",
+    "anchor": "How's it going? “[[All good]], thanks.”",
+    "alts": [
+      "Your house is [[looking great]].",
+      "How was the party? “[[It was great]].”"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "all good",
+        "near": "all bad",
+        "wrong": "all quiet",
+        "wrong2": "all ready"
+      }
+    }
+  },
+  "t-todo-chivo": {
+    "meaning": "all good / everything's great",
+    "literal": "Todo means “everything.” A chivo is a billy goat, but in El Salvador chivo can also mean “great” or “cool.” The origin of the phrase is unclear.",
+    "anchor": "How was the trip? “[[Everything went great]].”",
+    "alts": [
+      "If he comes at eight, [[all good]].",
+      "I've paid the power bill, so [[we're all set]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "all good",
+        "near": "all clear",
+        "wrong": "all done",
+        "wrong2": "all wrong"
+      }
+    }
+  },
+  "t-como-quedo": {
+    "meaning": "How did it turn out?",
+    "literal": "Cómo means “how.” Quedó, the preterite of quedar, can mean “stayed” or “turned out.” Literally, “How did it end up?”",
+    "anchor": "They painted the door. [[How did it turn out?]]",
+    "alts": [
+      "The garden [[turned out]] really nice.",
+      "The cake [[came out]] a little dry."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "How did it turn out?",
+        "near": "How much did it cost?",
+        "wrong": "What did it look like before?",
+        "wrong2": "Who painted it?"
+      }
+    }
+  },
+  "t-como-salio": {
+    "meaning": "How did it go? / How did it turn out?",
+    "literal": "Cómo means “how,” and salió is the preterite of salir, “to come out.” Literally, “How did it come out?”",
+    "anchor": "He had his exam yesterday. [[How did it go?]]",
+    "alts": [
+      "The surgery [[went well]].",
+      "Everything [[went wrong]] that day."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "How did it go?",
+        "near": "When was it?",
+        "wrong": "How did he get out of it?",
+        "wrong2": "How long did it take?"
+      }
+    }
+  },
+  "t-una-lastima": {
+    "meaning": "a shame / a pity",
+    "note": "Use the subjunctive in a clause that follows this expression with que.",
+    "sibTag": "Latin America, conversational, can also express embarrassment",
+    "anchor": "It's [[a shame]] you can't come.",
+    "alts": [
+      "[[What a shame!]] They're out of pupusas.",
+      "It'd be [[a waste]] to throw the food out."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a shame",
+        "near": "a relief",
+        "wrong": "no big deal",
+        "wrong2": "a surprise"
+      }
+    }
+  },
+  "t-con-razon": {
+    "meaning": "No wonder! / So that's why!",
+    "note": "Very common in El Salvador, often followed by an explanation of what now makes sense.",
+    "literal": "Con means “with,” and razón means “reason” or “sense.” Word for word, “with reason.”",
+    "anchor": "He was sick? [[No wonder]] he didn't come!",
+    "alts": [
+      "[[No wonder]] it's so hot. It's two o'clock.",
+      "Oh, it was a holiday. [[That's why]] everything was closed!"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "No wonder!",
+        "near": "How come?",
+        "wrong": "What a coincidence!",
+        "wrong2": "I never would've guessed!"
+      }
+    }
+  },
+  "t-que-casualidad": {
+    "meaning": "What a coincidence!",
+    "anchor": "You're from here too? [[What a coincidence!]]",
+    "alts": [
+      "We ran into each other on the bus. [[What a coincidence!]]",
+      "Do you [[happen to]] have change for a twenty?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "What a coincidence!",
+        "near": "What rotten luck!",
+        "wrong": "Just as we planned!",
+        "wrong2": "I thought I'd see you here!"
+      }
+    }
+  },
+  "t-y-eso": {
+    "meaning": "How come? / Why's that?",
+    "literal": "Y means “and,” and eso means “that.” Literally, “And that?”",
+    "anchor": "I'm closing early today. “[[How come?]]”",
+    "alts": [
+      "He's not coming after all? [[Why's that?]]",
+      "[[How come]] he didn't come?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "How come?",
+        "near": "What now?",
+        "wrong": "So what?",
+        "wrong2": "Really?"
+      }
+    }
+  },
+  "t-nos-vidrios": {
+    "meaning": "See ya! (playful)",
+    "note": "A play on nos vemos, “see you,” using vidrios, “glass or panes,” in place of vemos.",
+    "literal": "Nos means “us” or “each other,” and vidrios means “pieces of glass” or “panes.” It's a pun on nos vemos, “we'll see each other.”",
+    "anchor": "All right, I'm off. [[See ya!]]",
+    "alts": [
+      "[[See you on Monday!]]",
+      "Bye, [[see you soon]]!"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "See ya!",
+        "near": "Good to see you!",
+        "wrong": "See you tomorrow!",
+        "wrong2": "Have a good one!"
+      }
+    }
+  },
+  "t-que-barbaridad": {
+    "meaning": "Unbelievable! / That's wild!",
+    "literal": "Barbaridad, related to bárbaro, can mean “outrage” or “outrageous thing.” Literally, “What an outrage!”",
+    "anchor": "Five dollars for a pound of tomatoes? [[Unbelievable!]]",
+    "alts": [
+      "He ate ten pupusas. [[That's wild!]]",
+      "He said [[something outrageous]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Unbelievable!",
+        "near": "What a bargain!",
+        "wrong": "What a shame!",
+        "wrong2": "How boring!"
+      }
+    }
+  },
+  "t-me-llega-visita": {
+    "meaning": "I'm having visitors over.",
+    "note": "Word for word, “Visitors are arriving to me.” This phrasing is very Salvadoran.",
+    "literal": "Me means “to me,” llega means “arrives” (from llegar), and visita here means “company.”",
+    "anchor": "I can't today. [[I've got company coming]].",
+    "alts": [
+      "[[We've got visitors coming]] from the capital on Saturday.",
+      "Could you clean up the house? [[Company's coming]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I've got company coming.",
+        "near": "I'm going to visit someone.",
+        "wrong": "My guests just left.",
+        "wrong2": "I'm expecting a delivery."
+      }
+    }
+  },
+  "t-es-inutil": {
+    "meaning": "it's no use / it's pointless",
+    "note": "You can also say no hay chance, “there's no chance.” Chance is masculine.",
+    "anchor": "We've got no chance. [[It's no use]]. That's it.",
+    "alts": [
+      "[[There's no point]] watering now. It's going to rain.",
+      "This can opener is [[useless]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it's no use",
+        "near": "it isn't necessary",
+        "wrong": "it isn't working yet",
+        "wrong2": "it's worth a try"
+      }
+    }
+  },
+  "t-que-bueno": {
+    "meaning": "that's great / how good",
+    "anchor": "[[I'm so glad]] you could come.",
+    "alts": [
+      "She got the job. “[[That's great]]. I'm happy for her.”",
+      "[[How good]] this coffee is!"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "That's great!",
+        "near": "That's a shame!",
+        "wrong": "That's terrible!",
+        "wrong2": "That's a surprise!"
+      }
+    }
+  },
+  "t-menos-mal": {
+    "meaning": "thank goodness / at least",
+    "literal": "Menos means “less,” and mal here means “harm” or “evil.” Literally, “less harm.”",
+    "anchor": "[[Good thing]] you brought an umbrella or you'd get soaked.",
+    "alts": [
+      "She didn't win much, but [[at least]] she didn't lose.",
+      "[[Thank goodness]], the bus is here."
+    ],
+    "build": [
+      "[[Good thing you brought an umbrella, because it's pouring]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "thank goodness",
+        "near": "too bad",
+        "wrong": "no wonder",
+        "wrong2": "just in case"
+      }
+    }
+  },
+  "t-no-hay-problema": {
+    "meaning": "no problem / that's fine",
+    "anchor": "Could you help me? “Sure, [[no problem]].”",
+    "alts": [
+      "If you're a little late, [[no problem]].",
+      "I said [[no problem]], we'll do it tomorrow."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "no problem",
+        "near": "that's your problem",
+        "wrong": "there's a problem",
+        "wrong2": "the problem's solved"
+      }
+    }
+  },
+  "t-esta-bien": {
+    "meaning": "okay / fine as it is",
+    "sibTag": "Latin America, casual agreement",
+    "anchor": "If you'd like to leave earlier, [[that's fine]].",
+    "alts": [
+      "[[Okay]], then we'll leave it like that.",
+      "The rice [[is fine]]. It's got enough salt."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "that's fine",
+        "near": "that's better",
+        "wrong": "that's wrong",
+        "wrong2": "that's enough"
+      }
+    }
+  },
+  "t-de-verdad": {
+    "meaning": "really / seriously",
+    "anchor": "Is she [[really]] coming, or did she just say she would?",
+    "alts": [
+      "[[Honestly]], I didn't know. I swear.",
+      "The cake came out [[really]] well. I'm serious."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "really",
+        "near": "probably",
+        "wrong": "luckily",
+        "wrong2": "apparently"
+      }
+    }
+  },
+  "t-eso-es-injusto": {
+    "meaning": "that's unfair",
+    "note": "Eso no es justo means the same thing.",
+    "anchor": "[[That's unfair]]. She got paid more for the same work.",
+    "alts": [
+      "They took away her shift without telling her. “[[That's not fair]].”",
+      "[[That's unfair]]. I was here first."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "That's unfair.",
+        "near": "That's impossible.",
+        "wrong": "That's pointless.",
+        "wrong2": "That's unbelievable."
+      }
+    }
+  }
+}

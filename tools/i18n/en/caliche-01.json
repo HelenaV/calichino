@@ -1,0 +1,1622 @@
+{
+  "c-el-chambre": {
+    "meaning": "gossip / rumors",
+    "note": "This is a Salvadoran word. El chisme is more widely used across Latin America.",
+    "anchor": "Don't listen to it. It's just [[gossip]].",
+    "alts": [
+      "At the market, everyone finds things out through [[gossip]].",
+      "What a [[gossip]] that neighbor is!"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "gossip",
+        "near": "a joke",
+        "wrong": "a complaint",
+        "wrong2": "an announcement"
+      }
+    }
+  },
+  "c-chivo": {
+    "meaning": "cool / awesome",
+    "note": "Literally, “billy goat.”",
+    "sibTag": "widely understood",
+    "anchor": "Your new stall is so [[cool]]!",
+    "alts": [
+      "The concert was really [[cool]].",
+      "[[Awesome]]! Thanks for the cake."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "awesome",
+        "near": "awful",
+        "wrong": "boring",
+        "wrong2": "ordinary"
+      }
+    }
+  },
+  "c-cipote": {
+    "meaning": "kid / boy",
+    "sibTag": "widely used",
+    "anchor": "The [[boy]] helps me carry the crates.",
+    "alts": [
+      "When I was a [[girl]], there were no cell phones.",
+      "The [[kids]] are playing in the street."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "kid",
+        "near": "teenager",
+        "wrong": "grandpa",
+        "wrong2": "neighbor"
+      }
+    }
+  },
+  "c-bicho": {
+    "meaning": "kid / little rascal",
+    "note": "Outside El Salvador, bicho can be a vulgar word for a penis.",
+    "sibTag": "widely used",
+    "anchor": "My [[little guy]] is already in school.",
+    "alts": [
+      "The [[kids]] ate all the cookies.",
+      "That [[girl]] is pretty sharp."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "kid",
+        "near": "baby",
+        "wrong": "teenager",
+        "wrong2": "grown-up"
+      }
+    }
+  },
+  "c-pisto": {
+    "meaning": "money / cash",
+    "note": "Probably of Mayan origin.",
+    "sibTag": "also used in formal settings",
+    "anchor": "That man has a ton of [[money]].",
+    "alts": [
+      "I get paid Friday, so I'll have some [[cash]] then.",
+      "You don't make much [[money]] in this business."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "cash",
+        "near": "credit",
+        "wrong": "debt",
+        "wrong2": "change"
+      }
+    }
+  },
+  "c-chero": {
+    "meaning": "buddy / friend",
+    "sibTag": "widely used",
+    "anchor": "He's been my [[buddy]] since school.",
+    "alts": [
+      "We're going to the beach with some [[friends]].",
+      "What's up, [[girl]]?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "buddy",
+        "near": "classmate",
+        "wrong": "coworker",
+        "wrong2": "neighbor"
+      }
+    }
+  },
+  "c-que-onda": {
+    "meaning": "What's up? / How's it going?",
+    "origin": "Onda means “wave” or “vibration.” The question is like asking what the vibe is, or just saying “What's up?”",
+    "sibTag": "neutral, used at any age",
+    "anchor": "[[What's up]]? How'd it go at the market?",
+    "alts": [
+      "[[What's going on]] with egg prices?",
+      "[[Hey, how's it going]]? Haven't seen you in ages."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "What's up?",
+        "near": "How much is it?",
+        "wrong": "Where are you going?",
+        "wrong2": "What time is it?"
+      }
+    }
+  },
+  "c-va-pues": {
+    "meaning": "okay / all right",
+    "literal": "Va comes from ir, “to go,” and pues is like “well” or “then.” Word for word, “it goes, then.”",
+    "sibTag": "widely used",
+    "anchor": "“See you at eight.” “[[Sounds good]].”",
+    "alts": [
+      "[[All right]], I'll bring you the order tomorrow.",
+      "[[Okay then]], take care."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "all right",
+        "near": "maybe",
+        "wrong": "no idea",
+        "wrong2": "I'd rather pass"
+      }
+    }
+  },
+  "c-a-la-gran": {
+    "meaning": "Good grief! / Damn!",
+    "note": "A rough shortened exclamation. The full version adds puta and is vulgar. Adding puchica makes it milder.",
+    "literal": "A means “to” or “at,” and gran is short for grande, “big.” Word for word, “to the big one.” The origin is unclear.",
+    "anchor": "[[Damn]], it's hot today!",
+    "alts": [
+      "[[Oh shit]], I left the cake in the oven!",
+      "[[Good grief]], that's a lot of people!"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Good grief!",
+        "near": "Good for you!",
+        "wrong": "What a shame!",
+        "wrong2": "What a relief!"
+      }
+    }
+  },
+  "c-puchica": {
+    "meaning": "Darn! / Wow!",
+    "note": "Puya sounds a little rougher.",
+    "anchor": "[[Man]], the power's out again!",
+    "alts": [
+      "[[Wow]], this bread is good!",
+      "[[Darn]], the bus has already left!"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Darn!",
+        "near": "Great!",
+        "wrong": "Finally!",
+        "wrong2": "Thank goodness!"
+      }
+    }
+  },
+  "c-puya": {
+    "meaning": "Damn! / Wow!",
+    "note": "A toned-down swear, though a little rougher than puchica.",
+    "anchor": "[[Man]], you scared me!",
+    "alts": [
+      "[[Damn]], everything's expensive!",
+      "[[Wow]], Alianza won!"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Wow!",
+        "near": "Finally!",
+        "wrong": "What a relief!",
+        "wrong2": "Oh well!"
+      }
+    }
+  },
+  "c-chucho": {
+    "meaning": "dog / mutt",
+    "note": "Chucha is a vulgar word in many South American countries.",
+    "anchor": "The neighbor's [[mutt]] barks all night.",
+    "alts": [
+      "The [[dog]] always comes over begging for bread.",
+      "Don't be so [[stingy]]. Share."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "mutt",
+        "near": "stray cat",
+        "wrong": "pet bird",
+        "wrong2": "farm pig"
+      }
+    }
+  },
+  "c-ahorita": {
+    "meaning": "in a minute / right now (sometimes whenever)",
+    "sibTag": "neutral, right away",
+    "anchor": "I'll be with you [[in a moment]], ma'am.",
+    "alts": [
+      "I'll be there [[in a minute]]. I'm going to the bathroom.",
+      "“When will you pay me?” “[[Soon]].” (Whenever that is.)"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "in a minute",
+        "near": "a minute ago",
+        "wrong": "later on",
+        "wrong2": "right away"
+      }
+    }
+  },
+  "c-dale": {
+    "meaning": "go ahead! / okay!",
+    "sibTag": "widely used",
+    "anchor": "“See you tomorrow?” “[[Sure]]!”",
+    "alts": [
+      "[[Come on]], hurry up. It's getting late.",
+      "Want a taste? [[Go ahead]], take one."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "okay!",
+        "near": "hang on!",
+        "wrong": "maybe later!",
+        "wrong2": "no thanks!"
+      }
+    }
+  },
+  "c-mande": {
+    "meaning": "Pardon? / Yes?",
+    "note": "In El Salvador, you're more likely to hear it in rural areas and from older people.",
+    "sibTag": "widely used",
+    "anchor": "“Doña Rosa!” “[[Yes]]?”",
+    "alts": [
+      "[[Pardon]]? I didn't catch that.",
+      "[[Yes]], Mom?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Yes?",
+        "near": "See you in a minute.",
+        "wrong": "I'll be right there.",
+        "wrong2": "Who's speaking?"
+      }
+    }
+  },
+  "c-bayunco": {
+    "meaning": "silly / a clown",
+    "anchor": "Quit being [[silly]]. Get serious for a second.",
+    "alts": [
+      "My son's a real [[clown]]. He's always cracking jokes.",
+      "What [[nonsense]]!"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "silly",
+        "near": "clumsy",
+        "wrong": "rude",
+        "wrong2": "clever"
+      }
+    }
+  },
+  "c-un-cachimbo-de": {
+    "meaning": "a ton of / loads of",
+    "literal": "A cachimbo can be a pipe for smoking. How it came to mean a large quantity in El Salvador is unclear.",
+    "anchor": "There were [[a ton of]] people at the party.",
+    "alts": [
+      "I've got [[loads of]] work today.",
+      "That cost me [[a ton of]] money."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a ton of",
+        "near": "a handful of",
+        "wrong": "a few",
+        "wrong2": "a pair of"
+      }
+    }
+  },
+  "c-cachimbon": {
+    "meaning": "awesome / damn good (rough slang)",
+    "note": "A little coarse, common among young friends.",
+    "anchor": "That goal was [[awesome]]!",
+    "alts": [
+      "Your banana bread is [[damn good]].",
+      "He's [[really good]] at soccer."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "awesome",
+        "near": "weak",
+        "wrong": "embarrassing",
+        "wrong2": "overrated"
+      }
+    }
+  },
+  "c-chunche": {
+    "meaning": "thing / thingamajig",
+    "anchor": "Hand me that [[thingamajig]] on the table.",
+    "alts": [
+      "What's this [[thing]] for?",
+      "My house is full of [[stuff]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "thingamajig",
+        "near": "gadget",
+        "wrong": "spare part",
+        "wrong2": "tool"
+      }
+    }
+  },
+  "c-chele-chela": {
+    "meaning": "light-skinned / blond",
+    "note": "Foreign women often hear it as a friendly nickname.",
+    "anchor": "Come over here, [[blondie]]. I'll give you a good price!",
+    "alts": [
+      "The [[blonde]] with the German bread is here already.",
+      "Her son's gotten really [[fair-skinned]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "blonde",
+        "near": "redhead",
+        "wrong": "brunette",
+        "wrong2": "dark-haired woman"
+      }
+    }
+  },
+  "c-guanaco": {
+    "meaning": "Salvadoran",
+    "note": "Salvadorans use it with pride among themselves.",
+    "anchor": "You already talk like [[a Salvadoran]].",
+    "alts": [
+      "We [[Salvadorans]] are hard workers.",
+      "This is typical [[Salvadoran]] food."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Salvadoran",
+        "near": "Guatemalan",
+        "wrong": "Honduran",
+        "wrong2": "Costa Rican"
+      }
+    }
+  },
+  "c-chapin": {
+    "meaning": "Guatemalan",
+    "anchor": "My brother-in-law is [[Guatemalan]], from Quetzaltenango.",
+    "alts": [
+      "[[Guatemalans]] make delicious tamales.",
+      "A [[Guatemalan]] family moved in next door."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Guatemalan",
+        "near": "Salvadoran",
+        "wrong": "Honduran",
+        "wrong2": "Costa Rican"
+      }
+    }
+  },
+  "c-catracho": {
+    "meaning": "Honduran",
+    "anchor": "The fruit vendor is [[Honduran]].",
+    "alts": [
+      "[[Honduran]] baleadas are famous.",
+      "She's [[Honduran]], but she's lived here for years."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Honduran",
+        "near": "Salvadoran",
+        "wrong": "Guatemalan",
+        "wrong2": "Costa Rican"
+      }
+    }
+  },
+  "c-maje": {
+    "meaning": "dude / idiot",
+    "note": "Casual among friends, insulting when you use it with strangers.",
+    "anchor": "The [[guy]] wanted to charge me double.",
+    "alts": [
+      "Don't be an [[idiot]]. Don't lend him money.",
+      "I'm such an [[idiot]]. I forgot the keys!"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "guy",
+        "near": "cop",
+        "wrong": "customer",
+        "wrong2": "neighbor"
+      }
+    }
+  },
+  "c-hacerse-el-maje": {
+    "meaning": "to play dumb",
+    "literal": "Hacerse can mean “to act like” or “to pretend to be.” Maje is Caliche for “guy” or “dude.” Its origin is uncertain.",
+    "sibTag": "casual, spoken",
+    "anchor": "I asked him about the money and he's [[playing dumb]].",
+    "alts": [
+      "Don't [[play dumb]]. I saw you.",
+      "She always [[plays dumb]] when it's time to clean up."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "plays dumb",
+        "near": "pretends to be busy",
+        "wrong": "acts tough",
+        "wrong2": "jokes around"
+      }
+    }
+  },
+  "c-chamba": {
+    "meaning": "job / work",
+    "sibTag": "also used in formal settings",
+    "anchor": "My son found [[work]] in San Salvador.",
+    "alts": [
+      "There's a lot of [[work]] at the stall today.",
+      "I'm [[off to work]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "work",
+        "near": "housing",
+        "wrong": "vacation",
+        "wrong2": "an appointment"
+      }
+    }
+  },
+  "c-chambear": {
+    "meaning": "to work / to put in a shift",
+    "anchor": "On Saturdays we start [[working]] early.",
+    "alts": [
+      "She [[works]] during the day and studies at night.",
+      "[[Get to work]]. There's a lot to do!"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to work",
+        "near": "to sleep",
+        "wrong": "to party",
+        "wrong2": "to slack off"
+      }
+    }
+  },
+  "c-la-pupusa-revuelta": {
+    "meaning": "pupusa with a mixed filling",
+    "note": "You eat them with your fingers.",
+    "anchor": "Could I have three [[mixed]] pupusas and one with beans and cheese?",
+    "alts": [
+      "The [[mixed one]] has chicharrón, beans, and cheese.",
+      "My favorites are the [[mixed ones]] with loroco."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "mixed filling",
+        "near": "cheese filling",
+        "wrong": "bean filling",
+        "wrong2": "pork filling"
+      }
+    }
+  },
+  "c-el-curtido": {
+    "meaning": "pickled cabbage slaw",
+    "anchor": "Pupusas without [[pickled cabbage slaw]] just aren't pupusas.",
+    "alts": [
+      "Could I have some more [[pickled cabbage slaw]] and tomato sauce, please?",
+      "The [[pickled cabbage slaw]] has cabbage, carrots, and oregano."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "pickled cabbage slaw",
+        "near": "tomato salsa",
+        "wrong": "fresh cabbage salad",
+        "wrong2": "pickled onions"
+      }
+    }
+  },
+  "c-el-loroco": {
+    "meaning": "loroco (an edible flower bud)",
+    "note": "The edible flower buds of a climbing plant.",
+    "anchor": "A pupusa with cheese and [[loroco]], please.",
+    "alts": [
+      "[[Loroco]] has a very distinctive flavor.",
+      "There's more [[loroco]] at the market in the rainy season."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "loroco flower buds",
+        "near": "fresh cilantro",
+        "wrong": "bay leaves",
+        "wrong2": "fresh mint"
+      }
+    }
+  },
+  "c-la-minuta": {
+    "meaning": "shaved ice with syrup",
+    "anchor": "In this heat I could go for some tamarind [[shaved ice]].",
+    "alts": [
+      "The [[shaved ice]] vendor comes by at three.",
+      "Want some [[shaved ice]] with condensed milk?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "shaved ice",
+        "near": "a popsicle",
+        "wrong": "lemonade",
+        "wrong2": "a slushie"
+      }
+    }
+  },
+  "c-las-riguas": {
+    "meaning": "fresh corn cakes",
+    "anchor": "In August there are [[fresh corn cakes]] everywhere.",
+    "alts": [
+      "[[Fresh corn cakes]] are made with young corn.",
+      "A [[fresh corn cake]] with cream and coffee. Delicious!"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "fresh corn cakes",
+        "near": "toasted corn tortillas",
+        "wrong": "sweet corn bread",
+        "wrong2": "roasted corn kernels"
+      }
+    }
+  },
+  "c-el-atol-de-elote": {
+    "meaning": "sweet corn drink",
+    "anchor": "There's always [[sweet corn drink]] made from young corn at the August festivities.",
+    "alts": [
+      "Would you like a cup of warm [[sweet corn drink]]?",
+      "The darker, tangy [[corn drink]] is served in a gourd bowl."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "sweet corn drink",
+        "near": "hot chocolate",
+        "wrong": "rice milk",
+        "wrong2": "tamarind juice"
+      }
+    }
+  },
+  "c-shuco": {
+    "meaning": "dirty (also used for the dark, tangy corn drink)",
+    "anchor": "Wash your hands. They're [[filthy]].",
+    "alts": [
+      "People drink [[atol shuco]] in the morning.",
+      "The street is [[dirty]] after the party."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "dirty",
+        "near": "dark",
+        "wrong": "wet",
+        "wrong2": "sticky"
+      }
+    }
+  },
+  "c-el-casamiento": {
+    "meaning": "rice and beans mixed together",
+    "anchor": "Breakfast is eggs, fried plantains, and [[rice and beans]].",
+    "alts": [
+      "[[Casamiento]] is made with leftover rice and beans.",
+      "I love [[casamiento]] with cream."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "rice and beans",
+        "near": "rice and chicken",
+        "wrong": "a wedding",
+        "wrong2": "rice pudding"
+      }
+    }
+  },
+  "c-el-chompipe": {
+    "meaning": "turkey",
+    "note": "Also called chumpe. Pan con chompipe, a turkey sandwich, is a Christmas classic.",
+    "anchor": "At Christmas we make [[turkey]] sandwiches.",
+    "alts": [
+      "The neighbor raises [[turkeys]] in her yard.",
+      "[[Turkey]] is very expensive in December."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "turkey",
+        "near": "chicken",
+        "wrong": "duck",
+        "wrong2": "goose"
+      }
+    }
+  },
+  "c-el-tunco": {
+    "meaning": "pig",
+    "anchor": "The neighbor slaughtered a [[pig]] for the party.",
+    "alts": [
+      "Shall we go to El [[Tunco]] beach on Sunday?",
+      "I ate like a [[pig]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "pig",
+        "near": "dog",
+        "wrong": "turkey",
+        "wrong2": "goat"
+      }
+    }
+  },
+  "c-el-zope": {
+    "meaning": "vulture",
+    "anchor": "There are a bunch of [[vultures]] over the dump.",
+    "alts": [
+      "The [[vultures]] are circling.",
+      "They're waiting like [[vultures]] for any leftover food."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "vulture",
+        "near": "hawk",
+        "wrong": "crow",
+        "wrong2": "owl"
+      }
+    }
+  },
+  "c-la-piscucha": {
+    "meaning": "kite (toy)",
+    "anchor": "The kids fly [[kites]] in October.",
+    "alts": [
+      "We made a [[kite]] out of tissue paper.",
+      "The [[kite]] got caught in a power line."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "kite",
+        "near": "paper airplane",
+        "wrong": "balloon",
+        "wrong2": "pinwheel"
+      }
+    }
+  },
+  "c-la-chumpa": {
+    "meaning": "jacket",
+    "sibTag": "widely used",
+    "anchor": "Take a [[jacket]]. It gets cold at night in Comasagua.",
+    "alts": [
+      "I left my [[jacket]] in the car.",
+      "That [[jacket]] looks great on you."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "jacket",
+        "near": "sweater",
+        "wrong": "blanket",
+        "wrong2": "scarf"
+      }
+    }
+  },
+  "c-los-caites": {
+    "meaning": "sandals",
+    "note": "From Nahuatl.",
+    "sibTag": "widely used",
+    "anchor": "I put on my [[sandals]] to go to the river.",
+    "alts": [
+      "My grandpa always wore [[leather sandals]].",
+      "One of my [[sandals]] broke."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "sandals",
+        "near": "rain boots",
+        "wrong": "sneakers",
+        "wrong2": "slippers"
+      }
+    }
+  },
+  "c-de-choto": {
+    "meaning": "for free",
+    "literal": "De means “from” or “of,” and choto means “young goat.” Word for word, “from the young goat.” The origin of the phrase is unclear.",
+    "anchor": "They gave me the bread [[for free]] because I'm a customer.",
+    "alts": [
+      "We got into the concert [[for free]].",
+      "Nothing in life is [[free]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "for free",
+        "near": "for a fee",
+        "wrong": "on credit",
+        "wrong2": "for half price"
+      }
+    }
+  },
+  "c-la-pacha": {
+    "meaning": "baby bottle",
+    "anchor": "The baby won't fall asleep without her [[bottle]].",
+    "alts": [
+      "Wash the [[baby bottle]] well in boiled water.",
+      "He drank a little [[bottle]] of liquor."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "baby bottle",
+        "near": "sippy cup",
+        "wrong": "mug",
+        "wrong2": "water bottle"
+      }
+    }
+  },
+  "c-el-guaro": {
+    "meaning": "liquor / hard liquor",
+    "sibTag": "also used in formal settings",
+    "anchor": "The [[liquor]] flows at the village festivals.",
+    "alts": [
+      "That man smells like [[liquor]].",
+      "He doesn't drink [[liquor]], just coffee."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "hard liquor",
+        "near": "beer",
+        "wrong": "wine",
+        "wrong2": "soda"
+      }
+    }
+  },
+  "c-bolo": {
+    "meaning": "drunk",
+    "sibTag": "widely used",
+    "anchor": "The neighbor came home [[really drunk]] last night.",
+    "alts": [
+      "Don't listen to him. He's [[wasted]].",
+      "There were a few [[drunks]] in the park."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "drunk",
+        "near": "sober",
+        "wrong": "upset",
+        "wrong2": "hungover"
+      }
+    }
+  },
+  "c-andar-de-goma": {
+    "meaning": "to be hungover",
+    "literal": "Andar can describe the state you're in. Goma means “rubber,” and in Central America it can also mean “hangover.” The origin of the phrase is unclear.",
+    "anchor": "I can't work today. I'm [[hungover]].",
+    "alts": [
+      "Everyone was [[hungover]] after the wedding.",
+      "Beef soup is the best cure for a [[hangover]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "hungover",
+        "near": "drunk",
+        "wrong": "sober",
+        "wrong2": "sleepy"
+      }
+    }
+  },
+  "c-chiche": {
+    "meaning": "easy / a piece of cake",
+    "note": "In Guatemala and Mexico it can also mean “breast.”",
+    "anchor": "The exam was [[easy]].",
+    "alts": [
+      "Making pupusas looks [[easy]], but it takes practice.",
+      "It's [[a piece of cake]]! I'll show you."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "easy",
+        "near": "hard",
+        "wrong": "impossible",
+        "wrong2": "unfair"
+      }
+    }
+  },
+  "c-yuca": {
+    "meaning": "hard / difficult",
+    "note": "Literally, “cassava.”",
+    "anchor": "Conjugating irregular verbs is [[hard]].",
+    "alts": [
+      "It's pretty [[hard]] to get a stall at the market.",
+      "This crossword is really [[hard]]!"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "hard",
+        "near": "easy",
+        "wrong": "tedious",
+        "wrong2": "risky"
+      }
+    }
+  },
+  "c-chiris": {
+    "meaning": "little kid",
+    "anchor": "The [[little guy]] already wants to help at the stall.",
+    "alts": [
+      "When I was [[little]], I was scared of the ocean.",
+      "He loved cooking even as a [[little kid]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "little kid",
+        "near": "teenager",
+        "wrong": "baby",
+        "wrong2": "young adult"
+      }
+    }
+  },
+  "c-colocho": {
+    "meaning": "curly-haired / curly",
+    "anchor": "My daughter has really [[curly]] hair.",
+    "alts": [
+      "Who's the [[woman with curly hair]] selling flowers?",
+      "My hair goes [[curly]] in the humidity."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "curly",
+        "near": "straight",
+        "wrong": "wavy",
+        "wrong2": "fine"
+      }
+    }
+  },
+  "c-me-chime": {
+    "meaning": "I scraped myself.",
+    "note": "The related word chimadura means “a scrape.”",
+    "literal": "Me means “myself” here, and chimé is the Caliche preterite form for “I scraped.”",
+    "anchor": "I [[scraped]] my knee when I fell off the motorcycle.",
+    "alts": [
+      "The boy is [[all scraped up]].",
+      "Put rubbing alcohol on the [[scrape]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I scraped myself.",
+        "near": "I bruised myself.",
+        "wrong": "I bumped into something.",
+        "wrong2": "I cut myself."
+      }
+    }
+  },
+  "c-chulon": {
+    "meaning": "naked / in the buff",
+    "anchor": "The boy ran [[naked]] into the yard.",
+    "alts": [
+      "Don't walk around [[naked]]. Put a shirt on.",
+      "The kids went swimming [[naked]] in the river."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "naked",
+        "near": "shirtless",
+        "wrong": "dressed",
+        "wrong2": "soaking wet"
+      }
+    }
+  },
+  "c-nombre": {
+    "meaning": "Nah! / Oh, come on!",
+    "anchor": "“Does it bother you?” “[[Nah]], not at all!”",
+    "alts": [
+      "[[No way]], that's way too expensive!",
+      "[[Oh, come on]], you can't be serious!"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Nah!",
+        "near": "Sure!",
+        "wrong": "Exactly!",
+        "wrong2": "Maybe!"
+      }
+    }
+  },
+  "c-simon": {
+    "meaning": "Sure! / You bet!",
+    "anchor": "“Are we going to the beach?” “[[You bet]]!”",
+    "alts": [
+      "[[Yeah, yeah]], I heard you.",
+      "“Did you like it?” “[[You bet]], it was great!”"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "You bet!",
+        "near": "Maybe!",
+        "wrong": "Nope!",
+        "wrong2": "No way!"
+      }
+    }
+  },
+  "c-cabal": {
+    "meaning": "Exactly! / That's right!",
+    "origin": "Cabal originally meant “complete” or “exactly the right amount.” As an exclamation it's like “That's exactly right!”",
+    "anchor": "“Is it three dollars?” “[[Exactly]]!”",
+    "alts": [
+      "[[Exactly]], that's what I'm saying.",
+      "He got there [[right]] at eight."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Exactly!",
+        "near": "Close enough!",
+        "wrong": "Maybe!",
+        "wrong2": "No way!"
+      }
+    }
+  },
+  "c-fijese-que": {
+    "meaning": "you see … / would you believe it …?",
+    "note": "A polite way to lead into an explanation or ease into some bad news.",
+    "literal": "Fíjese is the usted command of fijarse, “to pay attention.” Que means “that.” Word for word, “notice that …”",
+    "anchor": "[[You see]], I didn't make any banana bread today. I ran out.",
+    "alts": [
+      "[[Guess what]], I ran into your mom at the market.",
+      "[[You see]], I don't have any change. Could I pay you later?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "You see …",
+        "near": "Would you mind …?",
+        "wrong": "Are you sure …?",
+        "wrong2": "Watch out for …"
+      }
+    }
+  },
+  "c-primero-dios": {
+    "meaning": "God willing",
+    "origin": "Literally, “God first.” The idea is that what God wills comes before your own plans.",
+    "sibTag": "widely used",
+    "anchor": "I'll open the stall early tomorrow, [[God willing]].",
+    "alts": [
+      "“See you Saturday?” “[[God willing]].”",
+      "We'll start construction on Monday, [[God willing]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "God willing",
+        "near": "if I feel like it",
+        "wrong": "with any luck",
+        "wrong2": "weather permitting"
+      }
+    }
+  },
+  "c-con-mucho-gusto": {
+    "meaning": "you're very welcome / with pleasure",
+    "note": "In El Salvador, this is the usual reply to gracias, even more common than de nada.",
+    "literal": "Con means “with,” mucho means “a lot,” and gusto means “pleasure.” Literally, “with great pleasure.”",
+    "sibTag": "the usual reply to gracias",
+    "anchor": "“Thanks for the cake.” “[[You're very welcome]].”",
+    "alts": [
+      "[[I'd be happy]] to help you.",
+      "“Nice to meet you.” “[[The pleasure's mine]].”"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "You're very welcome.",
+        "near": "Nice to meet you.",
+        "wrong": "Thanks so much.",
+        "wrong2": "Sorry about that."
+      }
+    }
+  },
+  "c-ya-mero": {
+    "meaning": "almost / any minute now",
+    "literal": "Ya means “already,” and mero can mean “exactly” or “the very thing” (from Latin merus, “pure”). Word for word, something like “already right there.”",
+    "sibTag": "neutral",
+    "anchor": "The bread will be ready [[any minute now]].",
+    "alts": [
+      "I [[almost]] tripped over that rock.",
+      "We're [[almost]] there."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "any minute now",
+        "near": "tomorrow at the earliest",
+        "wrong": "for a long time already",
+        "wrong2": "in a little while"
+      }
+    }
+  },
+  "c-ni-modo": {
+    "meaning": "oh well / nothing we can do",
+    "literal": "Ni means “not even,” and modo means “way.” Literally, “not even a way.”",
+    "anchor": "We're out of bread. [[Nothing we can do about it]]. I'll make more tomorrow.",
+    "alts": [
+      "It rained and nobody came. [[Oh well]].",
+      "[[It can't be helped]]. We'll have to wait for the next bus."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Nothing we can do.",
+        "near": "That can't be right.",
+        "wrong": "They did it on purpose.",
+        "wrong2": "We should complain."
+      }
+    }
+  },
+  "c-que-chulo": {
+    "meaning": "How cute! / How lovely!",
+    "literal": "Qué starts the exclamation, and chulo means “pretty” or “lovely” in Central America. The origin of chulo is unclear.",
+    "sibTag": "widely used",
+    "anchor": "Your cake turned out [[so pretty]]!",
+    "alts": [
+      "[[What a pretty]] blouse!",
+      "Your baby is really [[cute]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "How lovely!",
+        "near": "How ugly!",
+        "wrong": "How fancy!",
+        "wrong2": "How strange!"
+      }
+    }
+  },
+  "c-una-babosada": {
+    "meaning": "nonsense / a piece of junk",
+    "note": "The related word baboso means “idiot” and is best used with people you know well.",
+    "anchor": "Stop talking [[nonsense]]. That's not true.",
+    "alts": [
+      "I bought this [[piece of junk]] that doesn't do anything.",
+      "Don't be an [[idiot]]!"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "nonsense",
+        "near": "a quarrel",
+        "wrong": "a rumor",
+        "wrong2": "a wisecrack"
+      }
+    }
+  },
+  "c-dar-jalon": {
+    "meaning": "to give someone a ride",
+    "origin": "Jalar means “to pull,” and jalón means “a tug.” Picture pulling someone along for part of the trip by giving them a ride.",
+    "anchor": "Could you [[give me a ride]] as far as the turnoff?",
+    "alts": [
+      "A neighbor [[gave me a ride]] to the market.",
+      "I can [[give you a ride]] home if you like."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "give someone a ride",
+        "near": "leave someone behind",
+        "wrong": "send someone back",
+        "wrong2": "ask someone for a ride"
+      }
+    }
+  },
+  "c-ponerse-las-pilas": {
+    "meaning": "to get moving / to get your act together",
+    "note": "Literally, “to put batteries in yourself.”",
+    "origin": "Picture a toy that springs back to life when you put fresh batteries in it.",
+    "anchor": "[[Get moving]]. The customers will be here any minute.",
+    "alts": [
+      "If I want to speak well, I have to [[get serious]] about my verbs.",
+      "The team [[got going]] in the second half."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Get moving.",
+        "near": "Pay attention.",
+        "wrong": "Slow down.",
+        "wrong2": "Take a break."
+      }
+    }
+  },
+  "c-ponerse-buzo": {
+    "meaning": "to watch out / stay sharp",
+    "literal": "Ponerse can mean “to become” or “to put yourself in a state.” A buzo is a diver. The origin of the expression is unclear.",
+    "anchor": "[[Watch out]] when you get your change. Sometimes they give you the wrong amount.",
+    "alts": [
+      "You have to [[be careful]] with your phone downtown.",
+      "[[Heads up]], the boss is coming."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Watch out.",
+        "near": "Get moving.",
+        "wrong": "Take it easy.",
+        "wrong2": "Stay put."
+      }
+    }
+  },
+  "c-ponerse-trucha": {
+    "meaning": "to stay sharp / to be on the ball",
+    "note": "Literally, “trout.”",
+    "literal": "Trucha means “trout.” The origin of the expression is unclear.",
+    "anchor": "[[Stay sharp]] on the bus. There are thieves about.",
+    "alts": [
+      "She's pretty [[sharp]] when it comes to business.",
+      "You have to [[stay sharp]] when it comes to prices."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "stay sharp",
+        "near": "work hard",
+        "wrong": "act tough",
+        "wrong2": "take it easy"
+      }
+    }
+  },
+  "c-hablar-paja": {
+    "meaning": "to talk crap / to lie",
+    "note": "Paja literally means “straw.”",
+    "origin": "Paja is “straw” or “chaff.” “Talking straw” suggests talk with nothing to it. Compare ir al grano, “get to the grain,” meaning “get to the point.”",
+    "anchor": "Don't believe him. He's just [[talking crap]].",
+    "alts": [
+      "That's pure [[nonsense]].",
+      "Quit [[talking crap]] and get to work."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "talk crap",
+        "near": "tell the truth",
+        "wrong": "get to the point",
+        "wrong2": "make small talk"
+      }
+    }
+  },
+  "c-a-todo-mecate": {
+    "meaning": "flat out / full blast",
+    "note": "Mecate means “rope” and comes from Nahuatl.",
+    "literal": "A means “at” or “with,” todo means “all” or “whole,” and mecate means “rope” in Central America. Literally, “with the whole rope.” The origin is unclear.",
+    "anchor": "The neighbor's music was [[blasting]].",
+    "alts": [
+      "The bus tore down the highway [[at full speed]].",
+      "We worked [[flat out]] today to get the orders done."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "at full blast",
+        "near": "at half power",
+        "wrong": "at a crawl",
+        "wrong2": "at a steady pace"
+      }
+    }
+  },
+  "c-mi-jana": {
+    "meaning": "my girlfriend",
+    "literal": "Mi means “my,” and jaña is Caliche for “girlfriend” or “partner.” Its origin is unclear.",
+    "anchor": "Let me introduce my [[girlfriend]].",
+    "alts": [
+      "My son already has a [[girlfriend]].",
+      "He went to the movies with his [[girlfriend]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "my girlfriend",
+        "near": "my fiancée",
+        "wrong": "my friend",
+        "wrong2": "my wife"
+      }
+    }
+  },
+  "c-la-mara": {
+    "meaning": "the crowd / the crew (also a gang)",
+    "note": "It can also mean a street gang, a sensitive subject in El Salvador.",
+    "anchor": "There was quite a [[crowd]] at the game.",
+    "alts": [
+      "I'm going out with the [[crew]] from work.",
+      "What's up, [[everyone]]?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "the crowd",
+        "near": "the players",
+        "wrong": "the referees",
+        "wrong2": "the organizers"
+      }
+    }
+  },
+  "c-me-vale": {
+    "meaning": "I don't give a damn (coarse)",
+    "note": "Short for me vale madre, which is vulgar. The shorter version is still coarse.",
+    "origin": "Word for word, “it's worth (nothing) to me.” It's short for rougher versions like me vale madre. Save it for friends and leave it out of conversations with customers.",
+    "sibTag": "widely used",
+    "anchor": "[[I don't give a damn]] what other people say.",
+    "alts": [
+      "He [[couldn't care less]] about anything.",
+      "[[I don't care]] what he thinks."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I don't give a damn",
+        "near": "I'm worried about it",
+        "wrong": "it really gets to me",
+        "wrong2": "it means a lot to me"
+      }
+    }
+  },
+  "c-me-da-colera": {
+    "meaning": "it makes me angry",
+    "literal": "Me means “to me,” da is “gives” from dar, and cólera means “anger.” Literally, “it gives me anger.”",
+    "anchor": "[[It makes me mad]] when people throw trash in the street.",
+    "alts": [
+      "[[I'm so annoyed]]! I burned the bread.",
+      "Don't [[make]] your mom [[angry]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it makes me angry",
+        "near": "it makes me sad",
+        "wrong": "it makes me happy",
+        "wrong2": "it makes me nervous"
+      }
+    }
+  },
+  "c-ya-estuvo": {
+    "meaning": "that's enough! / all done!",
+    "literal": "Ya means “already,” and estuvo means “was,” the preterite of estar. Word for word, “it already was.”",
+    "anchor": "[[That's enough]]! Stop fighting.",
+    "alts": [
+      "[[All done]], the cake is ready.",
+      "These three loaves [[will do]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "That's enough!",
+        "near": "Keep it up!",
+        "wrong": "It's fine as it is!",
+        "wrong2": "Just a bit more!"
+      }
+    }
+  },
+  "c-echar-los-perros": {
+    "meaning": "to hit on someone / to flirt",
+    "literal": "Echar can mean “to throw” or “to let loose,” and perros means “dogs.” The expression's origin is unclear.",
+    "anchor": "That guy is [[hitting on]] your daughter.",
+    "alts": [
+      "He [[hit on]] me on the bus.",
+      "Stop [[hitting on]] the neighbor."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "hits on her",
+        "near": "acts like he isn't interested",
+        "wrong": "goes out of his way to avoid her",
+        "wrong2": "asks her to hang out as friends"
+      }
+    }
+  },
+  "c-andar-pelado": {
+    "meaning": "to be broke",
+    "literal": "Andar can mean “to go around.” Pelado means “bare” or “stripped.” Literally, “to go around with nothing.”",
+    "anchor": "I'm [[broke]] this month, so I can't go out.",
+    "alts": [
+      "After paying rent I was [[flat broke]].",
+      "He's always [[broke]] before the month's up."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "broke",
+        "near": "flush with cash",
+        "wrong": "in debt",
+        "wrong2": "short on change"
+      }
+    }
+  },
+  "c-haragan": {
+    "meaning": "lazy",
+    "note": "Huevón is a cruder way to say it.",
+    "anchor": "Don't be so [[lazy]]. Help me with these crates.",
+    "alts": [
+      "My dog is so [[lazy]]. He sleeps all day.",
+      "I get [[lazy]] on Sundays."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "lazy",
+        "near": "hardworking",
+        "wrong": "stingy",
+        "wrong2": "playful"
+      }
+    }
+  },
+  "c-que-pereza": {
+    "meaning": "I can't be bothered!",
+    "note": "Trastes here means “dirty dishes.”",
+    "literal": "Qué starts an exclamation, and pereza means “laziness” or “sluggishness.” Word for word, “what laziness!”",
+    "anchor": "[[I really don't want to]] get up at four!",
+    "alts": [
+      "[[I can't be bothered]] to go downtown in this heat.",
+      "[[I don't feel like]] washing all those dishes!"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I can't be bothered!",
+        "near": "I can't wait!",
+        "wrong": "I'm in a hurry!",
+        "wrong2": "I'd be glad to!"
+      }
+    }
+  },
+  "c-la-cherada": {
+    "meaning": "the gang / the group of friends",
+    "sibTag": "widely used",
+    "anchor": "We're having a cookout with [[the gang]].",
+    "alts": [
+      "The whole [[crew]] came to my birthday.",
+      "I went away with my [[friends]] from school."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "the group of friends",
+        "near": "the family",
+        "wrong": "the neighbors",
+        "wrong2": "the classmates"
+      }
+    }
+  },
+  "c-va": {
+    "meaning": "okay? / deal?",
+    "anchor": "I'll pay you tomorrow, [[okay]]?",
+    "alts": [
+      "See you in the park at six, [[all right]]?",
+      "“Will you save me two loaves?” “[[Sure thing]].”"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "okay?",
+        "near": "really?",
+        "wrong": "when?",
+        "wrong2": "why?"
+      }
+    }
+  },
+  "c-como-amanecio": {
+    "meaning": "How are you this morning? (polite)",
+    "note": "Word for word, “How did you wake up?”",
+    "literal": "Cómo means “how,” and amaneció, the preterite of amanecer, means “woke up” or “it dawned.”",
+    "anchor": "Good morning, Doña Marta. [[How are you today]]?",
+    "alts": [
+      "[[How are you this morning]]? Did you sleep well?",
+      "“[[How are you all this morning]]?” “Fine, thank God.”"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "How are you this morning?",
+        "near": "Did you sleep well?",
+        "wrong": "What time did you wake up?",
+        "wrong2": "How did your day go?"
+      }
+    }
+  },
+  "c-regaleme": {
+    "meaning": "Could I have …? (when buying or asking for something)",
+    "anchor": "[[Could I have]] a pound of hard cheese, please?",
+    "alts": [
+      "[[Could I have]] a glass of water?",
+      "[[Could you give me]] your name for the order?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Could you give me …?",
+        "near": "Could you show me …?",
+        "wrong": "Could you save me …?",
+        "wrong2": "Could you charge me for …?"
+      }
+    }
+  },
+  "c-pijudo": {
+    "meaning": "fucking awesome (vulgar)",
+    "note": "Vulgar slang from pija, “dick,” still common among young Salvadorans.",
+    "anchor": "The concert was [[fucking awesome]]!",
+    "alts": [
+      "Your new car is [[sick]].",
+      "That guy is [[damn good]] on the guitar."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "fucking awesome",
+        "near": "boring as hell",
+        "wrong": "pretty average",
+        "wrong2": "fucking awful"
+      }
+    }
+  },
+  "c-echar-la-mano": {
+    "meaning": "to help / to lend a hand",
+    "origin": "Literally, “to throw or stick out a hand.” Think of reaching out to give someone a hand with something.",
+    "anchor": "[[Could you give me a hand]] with this table, please?",
+    "alts": [
+      "[[Help me out]], this is really heavy.",
+      "My neighbors always [[lend me a hand]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "could you help me out?",
+        "near": "could you move out of the way?",
+        "wrong": "could you wait for me?",
+        "wrong2": "could you show me how?"
+      }
+    }
+  },
+  "c-que-clavo": {
+    "meaning": "What a hassle! / Damn it!",
+    "note": "Literally, “nail.”",
+    "literal": "Clavo means “nail.” The origin of the expression is unclear.",
+    "anchor": "[[Damn it]]! My oven broke down.",
+    "alts": [
+      "No [[problem]]. You can pay me tomorrow.",
+      "I've got a [[problem]] with the bank."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "What a hassle!",
+        "near": "What a mess!",
+        "wrong": "What a surprise!",
+        "wrong2": "What a stroke of luck!"
+      }
+    }
+  },
+  "c-el-bolado": {
+    "meaning": "thing / matter",
+    "anchor": "What's that [[thing]]?",
+    "alts": [
+      "I've got [[something]] to take care of at city hall.",
+      "So how does this [[thing]] work?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "thing",
+        "near": "tool",
+        "wrong": "gift",
+        "wrong2": "deal"
+      }
+    }
+  },
+  "c-pupusear": {
+    "meaning": "to go out for pupusas",
+    "anchor": "Shall we [[go out for pupusas]] Saturday night?",
+    "alts": [
+      "On Sundays we [[go for pupusas]] in Olocuilta.",
+      "After Mass we went to [[get pupusas]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "go out for pupusas",
+        "near": "make pupusas",
+        "wrong": "go to the market",
+        "wrong2": "sell pupusas"
+      }
+    }
+  },
+  "c-quiubo": {
+    "meaning": "Hey, what's up?",
+    "note": "A shortened blend of ¿qué hubo? (“what happened?”).",
+    "anchor": "[[Hey]], how's it going?",
+    "alts": [
+      "[[Hey]], long time no see!",
+      "What's [[happening]] with the order?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Hey, what's up?",
+        "near": "How are you doing, sir?",
+        "wrong": "How much is it?",
+        "wrong2": "Who was it?"
+      }
+    }
+  },
+  "c-no-sea-malo": {
+    "meaning": "Could you do me a favor? / Please, would you …?",
+    "note": "Literally, “Don't be mean.” It's a friendly way to ask for a favor.",
+    "literal": "No sea is the negative usted command of ser, “to be.” Malo means “bad” or “mean.” Literally, “Don't be mean.”",
+    "anchor": "[[Would you be so kind as to]] set aside a loaf for me for tomorrow?",
+    "alts": [
+      "[[Could you please]] give me a little discount?",
+      "[[Be a dear and]] lend me your charger."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Would you do me a favor?",
+        "near": "Could you be more patient?",
+        "wrong": "Would you leave it alone?",
+        "wrong2": "Could you be more careful?"
+      }
+    }
+  },
+  "c-a-la-orden": {
+    "meaning": "happy to help! / at your service!",
+    "literal": "A means “at” or “to,” and la orden is “the order” or “the command.” Literally, “at your command.”",
+    "anchor": "Come in. [[How can I help you]]?",
+    "alts": [
+      "“Thanks.” “[[Happy to help]].”",
+      "If there's anything you need, [[I'm at your service]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "At your service!",
+        "near": "After you!",
+        "wrong": "See you soon!",
+        "wrong2": "Just a minute!"
+      }
+    }
+  },
+  "c-dios-se-lo-pague": {
+    "meaning": "May God reward you!",
+    "origin": "Literally, “May God repay you for it.” It's a way to thank someone and ask God to repay their kindness.",
+    "anchor": "Thank you. [[May God reward you]]!",
+    "alts": [
+      "You've helped me with everything. [[May God reward you]].",
+      "“Here, for the ride.” “[[May God reward you]].”"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "May God reward you!",
+        "near": "You're very welcome!",
+        "wrong": "I'm at your service!",
+        "wrong2": "God willing!"
+      }
+    }
+  },
+  "c-no-andar-pisto": {
+    "meaning": "to have no cash on you",
+    "note": "Andar followed by a thing can mean you have it with you, as in ¿Andas sombrilla?, “Do you have an umbrella with you?”",
+    "origin": "Andar means “to go around.” Andar pisto is like going around with money on you. ¿Andas carro? similarly asks if you have your car with you.",
+    "anchor": "[[I don't have any cash on me]]. Could you lend me a dollar?",
+    "alts": [
+      "[[I don't have any cash on me]] today. I'll pay you tomorrow.",
+      "[[Do you have any cash on you]]? I want to buy some shaved ice."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I don't have any cash on me.",
+        "near": "I'm broke.",
+        "wrong": "I don't have exact change.",
+        "wrong2": "I haven't been paid yet."
+      }
+    }
+  },
+  "c-ser-chucho": {
+    "meaning": "to be stingy",
+    "note": "Chucho literally means “dog.”",
+    "literal": "Ser means “to be,” and chucho is a Central American word for “dog.” Literally, “to be a dog.” The origin of this sense is unclear.",
+    "sibTag": "widely used",
+    "anchor": "[[Don't be so stingy]]. Give me a little piece of your cake.",
+    "alts": [
+      "That man [[is really stingy]]. He never tips.",
+      "My brother [[is so stingy]] with his stuff."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Don't be so stingy.",
+        "near": "Be more generous.",
+        "wrong": "Don't be so greedy.",
+        "wrong2": "Don't be so bossy."
+      }
+    }
+  },
+  "c-chera": {
+    "meaning": "female friend / buddy",
+    "note": "Usually a friend rather than a girlfriend.",
+    "anchor": "Hey, [[girl]]! How'd it go?",
+    "alts": [
+      "She's been my [[friend]] since I came to Comasagua.",
+      "What's up, [[girl]]? Want to grab coffee?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "friend",
+        "near": "wife",
+        "wrong": "girlfriend",
+        "wrong2": "cousin"
+      }
+    }
+  },
+  "c-cherita": {
+    "meaning": "sweetie / little lady (from chera)",
+    "note": "It can sound flirty or a little patronizing.",
+    "anchor": "He always calls his girlfriend “my [[sweetie]].”",
+    "alts": [
+      "My cousin calls his girlfriend “[[sweetie]].”",
+      "Don't call me [[sweetie]]. I'm not your girlfriend."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "sweetie",
+        "near": "girlfriend",
+        "wrong": "buddy",
+        "wrong2": "young woman"
+      }
+    }
+  },
+  "c-el-volado": {
+    "meaning": "errand / thing to deal with",
+    "note": "In El Salvador, volado is a catch-all for a thing, a matter, or an errand, as in páseme ese volado, “pass me that thing.”",
+    "anchor": "I've got [[an errand]] to run in Santa Tecla today.",
+    "alts": [
+      "I've still got [[something to take care of]] at the bank.",
+      "Could you [[run an errand]] for me? I need someone to pick up a package."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "an errand",
+        "near": "an appointment",
+        "wrong": "a delivery",
+        "wrong2": "a favor"
+      }
+    }
+  }
+}

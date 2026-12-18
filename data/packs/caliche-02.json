@@ -47,7 +47,26 @@
    },
    "themes": [
     "casa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "bucket",
+     "note": "The more widely used words are el balde and la cubeta.",
+     "anchor": "Bring [[the bucket]] to scoop water out of the basin.",
+     "alts": [
+      "We tossed the weeds into [[a bucket]].",
+      "Put [[the bucket]] under the leak."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the bucket",
+       "near": "the jug",
+       "wrong": "the funnel",
+       "wrong2": "the basin"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "caliche",
@@ -92,7 +111,26 @@
    },
    "themes": [
     "casa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "bowl (traditionally made from a gourd)",
+     "note": "From Nahuatl. It was originally made from a gourd.",
+     "anchor": "Serve me the drink in [[the bowl]], please.",
+     "alts": [
+      "Wash [[the bowls]] after the meal.",
+      "I gave the dog water in [[a bowl]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the bowl",
+       "near": "the jug",
+       "wrong": "the pitcher",
+       "wrong2": "the tray"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "caliche",
@@ -137,7 +175,25 @@
    },
    "themes": [
     "casa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "pitcher",
+     "anchor": "[[The pitcher]] is in the fridge.",
+     "alts": [
+      "Make [[a pitcher]] of tamarind juice.",
+      "The glass [[pitcher]] broke."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the pitcher",
+       "near": "the cup",
+       "wrong": "the bucket",
+       "wrong2": "the bowl"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "caliche",
@@ -182,7 +238,25 @@
    },
    "themes": [
     "jardin"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "curved machete",
+     "anchor": "He cleared the brush with [[the curved machete]].",
+     "alts": [
+      "Sharpen [[the machete]] before you go out to the cornfield.",
+      "Keep [[the machete]] out of the children's reach."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the curved machete",
+       "near": "the shovel",
+       "wrong": "the rake",
+       "wrong2": "the pruning saw"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "caliche",
@@ -225,7 +299,26 @@
      "wrong2": "lasse es bleiben"
     }
    },
-   "lit": "hacer (Verb) = machen · cacha (Nomen) = Griff (z. B. von Messer oder Pistole) · Herkunft der Wendung unsicher"
+   "lit": "hacer (Verb) = machen · cacha (Nomen) = Griff (z. B. von Messer oder Pistole) · Herkunft der Wendung unsicher",
+   "i18n": {
+    "en": {
+     "meaning": "to make an effort / to give it a shot",
+     "literal": "Hacer means “to do” or “to make.” A cacha can be the handle of a knife or the grip of a gun. The origin of the phrase is unclear.",
+     "anchor": "I don't know if I can pull it off, but [[I'll give it a shot]].",
+     "alts": [
+      "[[Give it a try]]. I'm sure you'll get the job.",
+      "[[We made an effort]] to get there early."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I'll give it a try",
+       "near": "I'll give up",
+       "wrong": "I'll put it off",
+       "wrong2": "I'll leave it alone"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "caliche",
@@ -270,7 +363,26 @@
    },
    "themes": [
     "cheros"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "fond of gossiping",
+     "note": "From el chambre, “gossip.”",
+     "anchor": "Don't tell him anything. He's [[a gossip]].",
+     "alts": [
+      "The [[gossipy]] neighbors already know everything.",
+      "He's already spread [[the gossip]] all over the neighborhood."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "gossipy",
+       "near": "quiet",
+       "wrong": "boastful",
+       "wrong2": "nosy"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "caliche",
@@ -315,7 +427,26 @@
    },
    "themes": [
     "cheros"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "beer (slang)",
+     "note": "From the English “beer.” In Mexico, birria is a meat stew.",
+     "anchor": "[[The beer]] is ice-cold already.",
+     "alts": [
+      "They brought [[beers]] for the game.",
+      "How about [[an ice-cold beer]]?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "beer",
+       "near": "pear cider",
+       "wrong": "soda",
+       "wrong2": "a mixed drink"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "caliche",
@@ -356,6 +487,25 @@
      "near": "der Tomatensalat",
      "wrong": "der Einkauf",
      "wrong2": "der Eintopf"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "stuff / belongings",
+     "note": "From Nahuatl.",
+     "anchor": "Pack up [[your stuff]]. We're leaving in a minute.",
+     "alts": [
+      "He came with [[everything he owned]] to come live with us.",
+      "Grab [[your stuff]] and let's go."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "your stuff",
+       "near": "your shopping",
+       "wrong": "your supplies",
+       "wrong2": "your tools"
+      }
+     }
     }
    }
   },
@@ -402,7 +552,26 @@
    "themes": [
     "casa"
    ],
-   "lit": "despelote (Nomen) = Durcheinander, Chaos · Herkunft unsicher"
+   "lit": "despelote (Nomen) = Durcheinander, Chaos · Herkunft unsicher",
+   "i18n": {
+    "en": {
+     "meaning": "What a mess!",
+     "literal": "Despelote means “mess” or “chaos.” Its origin is unclear.",
+     "anchor": "After the party, [[what a mess!]]",
+     "alts": [
+      "Traffic is [[a total mess]].",
+      "The dogs left [[a mess]] in the yard."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "What a mess!",
+       "near": "What a scare!",
+       "wrong": "What a racket!",
+       "wrong2": "What a party!"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "caliche",
@@ -444,7 +613,27 @@
      "wrong2": "ich hatte kein Glück"
     }
    },
-   "lit": "estar (Verb) = sein · salado (Adjektiv) = gesalzen"
+   "lit": "estar (Verb) = sein · salado (Adjektiv) = gesalzen",
+   "i18n": {
+    "en": {
+     "meaning": "to have bad luck",
+     "note": "Literally, “to be salted.”",
+     "literal": "Estar means “to be,” and salado means “salted” or “salty.”",
+     "anchor": "My car broke down again. [[I've got the worst luck!]]",
+     "alts": [
+      "The team [[has terrible luck]]. They never win.",
+      "What [[bad luck]]! He missed the bus by a minute."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I'm having bad luck",
+       "near": "I'm having good luck",
+       "wrong": "I'm feeling sick",
+       "wrong2": "I'm fed up"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "caliche",
@@ -489,7 +678,26 @@
    },
    "themes": [
     "perros"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "the Cadejo (a ghost dog)",
+     "note": "A figure from folklore, a big dog with glowing eyes.",
+     "anchor": "They say [[the white Cadejo]] protects people who've had too much to drink.",
+     "alts": [
+      "My grandma told stories about [[the black Cadejo]].",
+      "I was scared of [[the Cadejo]] as a kid."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the ghost dog",
+       "near": "the witch",
+       "wrong": "the forest spirit",
+       "wrong2": "the guardian angel"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "caliche",
@@ -534,7 +742,25 @@
    },
    "themes": [
     "animales"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "armadillo",
+     "anchor": "[[The armadillo]] dug a hole in the yard.",
+     "alts": [
+      "Last night we saw [[an armadillo]] run across the road.",
+      "[[The armadillo]] comes out at night to look for food."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the armadillo",
+       "near": "the porcupine",
+       "wrong": "the opossum",
+       "wrong2": "the anteater"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "caliche",
@@ -579,7 +805,25 @@
    },
    "themes": [
     "animales"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "black spiny-tailed iguana",
+     "anchor": "[[The iguana]] is sunning itself on the wall.",
+     "alts": [
+      "The dogs are chasing [[the iguana]].",
+      "An [[iguana]] climbed onto the roof."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the spiny-tailed iguana",
+       "near": "the tree frog",
+       "wrong": "the green iguana",
+       "wrong2": "the gecko"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "caliche",
@@ -621,7 +865,26 @@
      "wrong2": "ein Löffel"
     }
    },
-   "lit": "vergo (Nomen, vulgär; verwandt mit verga = Penis) · un vergo de = „ein vergo von“ (nur unter Freunden)"
+   "lit": "vergo (Nomen, vulgär; verwandt mit verga = Penis) · un vergo de = „ein vergo von“ (nur unter Freunden)",
+   "i18n": {
+    "en": {
+     "meaning": "a shitload of (vulgar)",
+     "note": "This is vulgar slang related to verga, “dick.” Un montón de is a safe way to say “a ton of.”",
+     "literal": "Vergo is a vulgar noun related to verga. Un vergo de is like “a shitload of” and is best kept among close friends.",
+     "anchor": "There were [[a shitload of]] people at the market.",
+     "alts": [
+      "I've got [[a shitload of]] work."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a shitload of",
+       "near": "a handful of",
+       "wrong": "a couple of",
+       "wrong2": "a bunch of"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "caliche",
@@ -661,6 +924,24 @@
      "near": "Trottel",
      "wrong": "Blödmann",
      "wrong2": "Schurke"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "asshole (vulgar)",
+     "note": "A crude insult, sometimes used as rough banter among friends.",
+     "anchor": "That [[asshole]] didn't pay me.",
+     "alts": [
+      "What an [[asshole]]! He stood me up."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "asshole",
+       "near": "coward",
+       "wrong": "braggart",
+       "wrong2": "scammer"
+      }
+     }
     }
    }
   },
@@ -705,6 +986,24 @@
      "wrong": "die Wachleute",
      "wrong2": "die Streife"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "the cops (slang)",
+     "anchor": "Here come [[the cops]].",
+     "alts": [
+      "[[The cops]] stopped the bus on the highway.",
+      "We asked [[the cops]] for directions."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the cops",
+       "near": "the security guards",
+       "wrong": "the traffic wardens",
+       "wrong2": "the soldiers"
+      }
+     }
+    }
    }
   },
   {
@@ -746,6 +1045,25 @@
      "near": "schief",
      "wrong": "hübsch",
      "wrong2": "plattnasig"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "barefoot",
+     "note": "An adjective used in El Salvador and Honduras. The standard word is descalzo.",
+     "anchor": "The kids like walking around the house [[barefoot]].",
+     "alts": [
+      "My son's [[barefoot]] all day and never gets sick.",
+      "I walked [[barefoot]] on the beach yesterday, and the sand was hot."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "barefoot",
+       "near": "bareheaded",
+       "wrong": "shirtless",
+       "wrong2": "soaking wet"
+      }
+     }
     }
    }
   }
