@@ -1,8 +1,10 @@
 import { kindOf } from '../learning/card-kinds.mjs';
 import { KONJ_PER_ROUND, shuffle } from '../learning/planner.mjs';
 import { STAGE_NAMES, stageOf } from '../learning/progress.mjs';
+import { cardSeconds } from '../learning/study-time.mjs';
 import {
-  advanceCursor, backStep, commitAnswer, createPlacementRound, createRound, forwardStep, skipCurrent
+  advanceCursor, backStep, commitAnswer, createPlacementRound, createRound, forwardStep,
+  noteAnswer as setCurrentAnswer, skipCurrent
 } from './round.mjs';
 
 const SIDE_DIR = { p: 'es_de', a: 'de_es' };
@@ -12,7 +14,7 @@ export function createSessionController({
   newSessionUnits, reviewQueue, konjDue, konjNew, modoDue, modoNew, newUnits, dueUnits,
   introSeen, hasIntro, openIntro, getCard, prog, isRetired,
   mixOf, sessionTheme, dirLabel, typeLabel, themeLabel,
-  logEvent, toast, show, markDay, saveState, bumpRender, updateProgress,
+  logEvent, toast, show, markDay, recordStudyTime, saveState, bumpRender, updateProgress, isHidden = () => false,
   renderCard, renderPlacement, renderQView, renderReview, showLive, renderHome, renderDone, renderPlacementDone
 }) {
   function begin(queue, type, extra) {
@@ -85,12 +87,42 @@ export function createSessionController({
     const dir = SIDE_DIR[item.side];
     const kind = kindOf(card);
     round.shownAt = now();
+    round.studyHiddenMs = 0;
+    round.studyPausedAt = isHidden() ? round.shownAt : null;
     logEvent('card_shown', {
       id: card.id, dir: dirLabel(item.side), cardType: typeLabel(card),
       stage: item.kind === 'new' ? 'Neu' : (STAGE_NAMES[stageOf(stage)] || 'Neu'),
       theme: themeLabel(card), kind: item.kind || ''
     });
     return renderCard(card, item, dir, stage, kind, p);
+  }
+
+  function pauseStudyTimer() {
+    const round = getSession();
+    if (round?.shownAt != null && !round.placement && !round.currentAnswer && round.studyPausedAt == null) {
+      round.studyPausedAt = now();
+    }
+  }
+
+  function resumeStudyTimer() {
+    const round = getSession();
+    if (round?.studyPausedAt != null && !isHidden()) {
+      round.studyHiddenMs += Math.max(0, now() - round.studyPausedAt);
+      round.studyPausedAt = null;
+    }
+  }
+
+  function noteAnswer(entry) {
+    const round = getSession();
+    if (!round || round.placement || round.currentAnswer || entry.pos !== round.pos) return;
+    setCurrentAnswer(round, entry);
+    const answeredAt = now();
+    const elapsedMs = (round.studyPausedAt ?? answeredAt) - round.shownAt - round.studyHiddenMs;
+    const seconds = cardSeconds(elapsedMs);
+    if (seconds) {
+      recordStudyTime(seconds, answeredAt);
+      saveState();
+    }
   }
 
   function advance() {
@@ -169,5 +201,8 @@ export function createSessionController({
     renderHome(); show('home');
   }
 
-  return { begin, startNew, startReview, startKonj, startModo, startPlacement, next, advance, advancePlacement, back, forward, quit };
+  return {
+    begin, startNew, startReview, startKonj, startModo, startPlacement, next, advance, advancePlacement,
+    noteAnswer, pauseStudyTimer, resumeStudyTimer, back, forward, quit
+  };
 }

@@ -2,7 +2,7 @@
    - App shell + all card packs are precached on install (cache-first afterwards).
    - data/index.json is network-first and cached once all its versioned packs are cached.
    - Bump CACHE_VERSION whenever app files (html/css/js/icons) change. */
-const CACHE_VERSION = 'calichino-v1.12.37';
+const CACHE_VERSION = 'calichino-v1.12.38';
 const SHELL = [
   './', './index.html', './styles.css', './js/main.mjs', './js/app.mjs', './js/version.mjs', './manifest.json',
   './js/data/catalog.mjs', './js/data/pack-codec.mjs', './js/data/localize.mjs',
@@ -11,7 +11,7 @@ const SHELL = [
   './js/storage/log-store.mjs', './js/storage/report-store.mjs',
   './js/network/delivery-state.mjs', './js/network/log-upload.mjs', './js/network/report-upload.mjs',
   './js/learning/card-kinds.mjs', './js/learning/day.mjs', './js/learning/progress.mjs', './js/learning/planner.mjs',
-  './js/learning/daily-round.mjs',
+  './js/learning/daily-round.mjs', './js/learning/study-time.mjs',
   './js/session/round.mjs', './js/session/controller.mjs',
   './js/learning/exercises/text.mjs', './js/learning/exercises/mc.mjs', './js/learning/exercises/konj.mjs', './js/learning/exercises/builder.mjs',
   './js/learning/exercises/syn.mjs', './js/learning/exercises/sig.mjs', './js/learning/exercises/flip.mjs',

@@ -90,6 +90,69 @@ function compareUrgency(a, b) {
     (a.d ?? Infinity) - (b.d ?? Infinity);
 }
 
+function spaceSides(warmup, theme, themeDone) {
+  const units = [...warmup, ...theme];
+  const split = warmup.length;
+  const phaseIndices = [warmup.map((_, i) => i), theme.map((_, i) => split + i)];
+  const passive = new Map(units.flatMap((unit, i) => unit.side === 'p' ? [[unit.id, i]] : []));
+  const partners = new Map();
+  const pairCounts = new Map();
+  const phaseOf = i => Number(i >= split);
+  const phaseEnd = i => i < split ? split : units.length;
+  for (const [i, unit] of units.entries()) {
+    const p = passive.get(unit.id);
+    // If the active side is already in an earlier phase, the phase boundary takes priority.
+    if (unit.side !== 'a' || p === undefined || phaseOf(p) > phaseOf(i)) continue;
+    const group = phaseOf(p) + phaseOf(i);
+    const span = phaseEnd(i) - (p < split ? 0 : split);
+    pairCounts.set(group, (pairCounts.get(group) ?? 0) + 1);
+    partners.set(p, { index: i, group, span });
+    partners.set(i, { index: p, group, span });
+  }
+
+  function arrange(gap) {
+    const positions = units.map(() => -1);
+    const arranged = [];
+    function place(pos) {
+      if (pos === units.length) return true;
+      const phase = phaseOf(pos);
+      const indices = phaseIndices[phase];
+      // Give an active side its last preferred slot, with four intervening cards.
+      const previous = arranged[pos - 5];
+      const preferred = previous?.side === 'p' ? partners.get(passive.get(previous.id))?.index : undefined;
+      const candidates = preferred !== undefined && phaseOf(preferred) === phase ? [preferred, ...indices] : indices;
+      const tried = new Set();
+      for (const i of candidates) {
+        if (positions[i] !== -1) continue;
+        const partner = partners.get(i);
+        const side = units[i].side;
+        // The latest passive of a group needs a slot of its own before its active side.
+        const distance = partner ? Math.min(gap, partner.span - pairCounts.get(partner.group)) : 0;
+        const group = partner ? side + partner.group : 'single';
+        if (tried.has(group)) continue;
+        if (partner && side === 'a' &&
+            (positions[partner.index] < 0 || pos - positions[partner.index] < distance)) continue;
+        if (partner && side === 'p' && pos + distance >= phaseEnd(partner.index)) continue;
+
+        // Same-phase singles and pairs with the same endpoint phases are interchangeable.
+        tried.add(group);
+        positions[i] = pos;
+        arranged.push(units[i]);
+        if (place(pos + 1)) return true;
+        positions[i] = -1;
+        arranged.pop();
+      }
+      return false;
+    }
+    return place(0) ? arranged : null;
+  }
+
+  let spaced;
+  for (let gap = 4; gap >= 1 && !spaced; gap--) spaced = arrange(gap);
+  const ordered = spaced ?? units;
+  return { warmup: ordered.slice(0, split), theme: ordered.slice(split), themeDone, units: ordered };
+}
+
 export function planDailyRound(ctx, { activeThemeId, extra = false }) {
   ctx = withProgressState(ctx);
   const { progress, day, meta, settings } = ctx;
@@ -105,7 +168,7 @@ export function planDailyRound(ctx, { activeThemeId, extra = false }) {
   const cards = allDeckNewCards({ cards: cardsInTheme(ctx, activeThemeId) });
   const candidates = dedupeQueue(cardSides(cards));
   const done = !hasThemeWork(candidates, progress);
-  if (done) return { warmup, theme: [], themeDone: true, units: warmup };
+  if (done) return spaceSides(warmup, [], true);
 
   const warmupKeys = new Set(warmup.map(unitKey));
   const reviews = candidates.filter(u => {
@@ -123,5 +186,5 @@ export function planDailyRound(ctx, { activeThemeId, extra = false }) {
     ...reviews.slice(0, THEME_BLOCK_SIZE - fresh.length).map(u => ({ ...u, kind: 'review', phase: 'theme' })),
     ...fresh.map(u => ({ ...u, kind: 'new', phase: 'theme' }))
   ];
-  return { warmup, theme, themeDone: false, units: [...warmup, ...theme] };
+  return spaceSides(warmup, theme, false);
 }

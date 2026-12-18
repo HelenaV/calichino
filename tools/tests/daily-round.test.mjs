@@ -144,6 +144,76 @@ test('theme block balances existing and new sides, stays in theme, and follows t
   assert.deepEqual(createRound({ type: 'new', queue: units }).queue, units);
 });
 
+test('spaces both sides of multiple theme reviews even when active sides were more urgent', () => {
+  const ctx = context([card('one'), card('two'), passiveCard('three'), passiveCard('four')], {
+    one: { p: earlier, a: { ...earlier, l: 5 } },
+    two: { p: earlier, a: { ...earlier, l: 4 } },
+    three: passive(earlier), four: passive(earlier)
+  });
+  const round = planDailyRound(ctx, { activeThemeId: 'bus' });
+  assert.deepEqual(round.warmup, []);
+  const labels = round.theme.map(label);
+  assert.deepEqual([...labels].sort(), ['four:p', 'one:a', 'one:p', 'three:p', 'two:a', 'two:p']);
+  for (const id of ['one', 'two']) {
+    assert.ok(labels.indexOf(id + ':a') - labels.indexOf(id + ':p') >= 4);
+  }
+  assert.ok(round.theme.every(u => u.kind === 'review' && u.phase === 'theme'));
+  assert.deepEqual(round, planDailyRound(ctx, { activeThemeId: 'bus' }));
+});
+
+test('spaces a due passive side before a new active side across the phase boundary', () => {
+  const ctx = context([
+    card('paired'), passiveCard('urgent', 'fruta'), passiveCard('warmup', 'fruta'),
+    passiveCard('theme-review'), passiveCard('theme-new')
+  ], {
+    paired: passive(due), urgent: passive(due, { l: 5 }), warmup: passive(due, { l: 3 }),
+    'theme-review': passive(earlier)
+  });
+  const round = planDailyRound(ctx, { activeThemeId: 'bus' });
+  const labels = round.units.map(label);
+  assert.equal(labels.indexOf('paired:a') - labels.indexOf('paired:p'), 4);
+  assert.ok(round.warmup.some(u => label(u) === 'paired:p' && u.kind === 'review' && u.phase === 'warmup'));
+  assert.ok(round.theme.some(u => label(u) === 'paired:a' && u.kind === 'new' && u.phase === 'theme'));
+  assert.deepEqual(round.units, [...round.warmup, ...round.theme]);
+});
+
+test('puts passive first and maximizes spacing when a short queue cannot fit three intervening cards', () => {
+  for (const fillers of [0, 1, 2]) {
+    const others = Array.from({ length: fillers }, (_, i) => passiveCard('other-' + i));
+    const ctx = context([card('paired'), ...others], {
+      paired: { p: earlier, a: { ...earlier, l: 5 } },
+      ...Object.fromEntries(others.map(({ id }) => [id, passive(earlier)]))
+    });
+    const round = planDailyRound(ctx, { activeThemeId: 'bus' });
+    assert.deepEqual(round.units.map(label), ['paired:p', ...others.map(({ id }) => id + ':p'), 'paired:a']);
+  }
+});
+
+test('prefers four intervening cards when the unadjusted theme ordering puts the active side much later', () => {
+  const others = Array.from({ length: 8 }, (_, i) => passiveCard('other-' + i));
+  const ctx = context([card('paired'), ...others], {
+    paired: { p: { ...earlier, l: 5 }, a: earlier },
+    ...Object.fromEntries(others.map(({ id }) => [id, passive(earlier, { l: 3 })]))
+  });
+  const labels = planDailyRound(ctx, { activeThemeId: 'bus' }).units.map(label);
+  assert.equal(labels.indexOf('paired:a') - labels.indexOf('paired:p'), 5);
+});
+
+test('a crowded warm-up preserves the larger gap available to the theme', () => {
+  const ctx = context([
+    card('one', 'fruta'), card('two', 'fruta'), card('theme-pair'), ...['a', 'b', 'c'].map(id => passiveCard(id))
+  ], {
+    one: { p: due, a: due }, two: { p: due, a: due }, 'theme-pair': { p: earlier, a: earlier }
+  });
+  const { warmup, theme } = planDailyRound(ctx, { activeThemeId: 'bus' });
+  const warmupLabels = warmup.map(label);
+  for (const id of ['one', 'two']) {
+    assert.equal(warmupLabels.indexOf(id + ':a') - warmupLabels.indexOf(id + ':p'), 2);
+  }
+  const themeLabels = theme.map(label);
+  assert.equal(themeLabels.indexOf('theme-pair:a') - themeLabels.indexOf('theme-pair:p'), 4);
+});
+
 test('new sides follow the daily allowance, with a full batch available on extra rounds', () => {
   const ctx = context([passiveCard('one'), passiveCard('two'), passiveCard('three')]);
   const { meta, settings } = ctx.state;
@@ -196,5 +266,5 @@ test('v2 envelopes round-trip the active theme and preserve unknown fields durin
   const decoded = decodeProgress(raw, kinds);
   assert.deepEqual(decoded, { status: 'ok', state: normalized, revision: 7 });
   assert.deepEqual(normalizeState(decoded.state, kinds), normalized);
-  assert.deepEqual(normalized.plan, { dailyGoalMinutes: null, history: false, ...state.plan });
+  assert.deepEqual(normalized.plan, { dailyGoalMinutes: 10, history: false, ...state.plan });
 });

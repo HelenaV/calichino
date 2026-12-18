@@ -1,3 +1,5 @@
+import { goalReached } from './study-time.mjs';
+
 export const DAY_CUTOFF_HOURS = 3;       // a "day" starts at 03:00 local time
 
 export function studyDay(nowMs, cutoffHours = DAY_CUTOFF_HOURS) {
@@ -5,10 +7,15 @@ export function studyDay(nowMs, cutoffHours = DAY_CUTOFF_HOURS) {
   return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86400e3);
 }
 
-export function streakOf(days, day) {
+export function countsForStreak(days, day, plan) {
+  return !!days?.[day]?.n || goalReached(days, day, plan);
+}
+
+export function streakOf(days, day, dailyGoalMinutes) {
+  const plan = { dailyGoalMinutes };
   let d = day;
-  if (!(days[d] && days[d].n)) d--;      // today not done yet: streak still alive from yesterday
+  if (!countsForStreak(days, d, plan)) d--;      // today not done yet: streak still alive from yesterday
   let n = 0;
-  while (days[d] && days[d].n) { n++; d--; }
+  while (countsForStreak(days, d, plan)) { n++; d--; }
   return n;
 }

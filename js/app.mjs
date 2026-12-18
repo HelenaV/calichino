@@ -12,7 +12,8 @@ import { createLogUpload } from './network/log-upload.mjs';
 import { createReportUpload } from './network/report-upload.mjs';
 import { kindOf, passiveOnly } from './learning/card-kinds.mjs';
 import { planDailyRound, resolveActiveTheme, switchActiveTheme, themeProgress } from './learning/daily-round.mjs';
-import { studyDay, streakOf } from './learning/day.mjs';
+import { countsForStreak, studyDay, streakOf } from './learning/day.mjs';
+import { daySeconds, goalMinutes, goalReached } from './learning/study-time.mjs';
 import * as progress from './learning/progress.mjs';
 import * as planner from './learning/planner.mjs';
 import { createSessionController } from './session/controller.mjs';
@@ -166,17 +167,26 @@ function currentDailyRound(ctx, extra = false) {
   const activeThemeId = resolveActiveTheme(ctx);
   return { activeThemeId, ...planDailyRound(ctx, { activeThemeId, extra }) };
 }
+function dailyGoalProgress(day) {
+  const { meta: { days }, plan } = state;
+  const goal = goalMinutes(plan);
+  const minutes = Math.min(goal, Math.floor(daySeconds(days, day) / 60));
+  return { minutes, goal, reached: goalReached(days, day, plan) };
+}
 function renderHome() {
-  const day = today(), rec = state.meta.days[day] || {};
-  // streak
-  const st = streak();
+  const { days } = state.meta;
+  const day = today(), rec = days[day] || {};
+  const goalProgress = dailyGoalProgress(day);
+  $('homeGoal').textContent = t('goal.progress', goalProgress);
+  $('homeGoal').classList.toggle('reached', goalProgress.reached);
+  const st = streak(day);
   $('streakNum').textContent = st;
   $('streakBox').title = t('streak.days', { n: st }) + (state.meta.best > st ? t('streak.record', { n: state.meta.best }) : '');
-  $('streakBox').classList.toggle('lit', !!rec.n);
+  $('streakBox').classList.toggle('lit', countsForStreak(days, day, state.plan));
   let dots = '';
   for (let d = day - 6; d <= day; d++) {
-    const r = state.meta.days[d] || {};
-    dots += `<span class="dot ${r.n ? 'n' : ''} ${d === day ? 'today' : ''}">${r.n ? '🔥' : ''}${r.r ? '<i>✓</i>' : ''}</span>`;
+    const lit = countsForStreak(days, d, state.plan);
+    dots += `<span class="dot ${lit ? 'n' : ''} ${d === day ? 'today' : ''}">${lit ? '🔥' : ''}${days[d]?.r ? '<i>✓</i>' : ''}</span>`;
   }
   $('streakDots').innerHTML = dots;
   const ctx = learningContext(day);
@@ -207,7 +217,11 @@ function renderHome() {
   $('roundStatus').textContent = status;
   $('roundStatus').hidden = !status;
 
-  $('newPerDay').textContent = state.settings.newPerDay;
+  $('goalChips').querySelectorAll('[data-goal]').forEach(button => {
+    const active = Number(button.dataset.goal) === goalProgress.goal;
+    button.classList.toggle('on', active);
+    button.setAttribute('aria-pressed', String(active));
+  });
   $('slowToggle').setAttribute('aria-pressed', state.settings.slow ? 'true' : 'false');
   const autoUpload = autoUploadEnabled();
   $('autoUploadToggle').setAttribute('aria-pressed', String(autoUpload));
@@ -466,9 +480,20 @@ const sessionController = createSessionController({
   introSeen, hasIntro: m => INTRO[m], openIntro, getCard: id => byId[id], prog, isRetired,
   mixOf, sessionTheme, dirLabel, typeLabel, themeLabel,
   logEvent, toast: message => toast(t(SESSION_TOAST_KEYS.get(message) ?? message)),
-  show, markDay, saveState, bumpRender, updateProgress,
+  show, markDay, recordStudyTime, saveState, bumpRender, updateProgress,
+  isHidden: () => document.visibilityState === 'hidden',
   renderCard, renderPlacement, renderQView, renderReview, showLive, renderHome, renderDone, renderPlacementDone
 });
+
+function wireStudyTimer() {
+  const { pauseStudyTimer, resumeStudyTimer } = sessionController;
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') pauseStudyTimer();
+    else resumeStudyTimer();
+  });
+  window.addEventListener('pagehide', pauseStudyTimer);
+  window.addEventListener('pageshow', resumeStudyTimer);
+}
 
 function newSessionUnits() {
   const day = today();
@@ -517,12 +542,21 @@ function sessionTheme(type, queue) {
 function themeOfDay() { return planner.themeOfDay(learningContext(today())); }
 function dayRec(d) { return state.meta.days[d] || (state.meta.days[d] = {}); }
 function markDay(kind) {
-  dayRec(today())[kind] = 1;
+  const day = today();
+  dayRec(day)[kind] = 1;
+  updateStreak(day);
+}
+function recordStudyTime(seconds, answeredAt) {
+  const day = studyDay(answeredAt);
+  dayRec(day).sec = daySeconds(state.meta.days, day) + seconds;
+  updateStreak(day);
+}
+function updateStreak(day) {
   const keys = Object.keys(state.meta.days).map(Number).sort((a, b) => a - b);
   while (keys.length > 120) delete state.meta.days[keys.shift()];   // keep ~4 months
-  state.meta.best = Math.max(state.meta.best || 0, streak());
+  state.meta.best = Math.max(state.meta.best || 0, streak(day));
 }
-function streak() { return streakOf(state.meta.days, today()); }
+function streak(day = today()) { return streakOf(state.meta.days, day, state.plan.dailyGoalMinutes); }
 function requeue(item, offset, kind) {
   round.requeue(session, item, kind, round.MAX_REPEATS_IN_SESSION);
 }
@@ -556,7 +590,7 @@ function next() { return sessionController.next(); }
 function renderCard(card, item, dir, stage, k, p) { return showCard(card, item, dir, stage, k, p, modeContext); }
 function noteAnswer(entry) {
   if (!session) return;
-  round.noteAnswer(session, entry);
+  sessionController.noteAnswer(entry);
   curReport = () => ({ ...entry, card: byId[entry.item.id], view: 'answer' });
   updateBackBtn(modeContext);
 }
@@ -577,8 +611,15 @@ function renderQView(entry, isLive) { return showQView(entry, isLive, modeContex
 function advance() { return sessionController.advance(); }
 function updateProgress() { return showProgress(modeContext); }
 function renderDone(s, type, due) {
-  const nextRound = type === 'daily' ? currentDailyRound(learningContext(today()), true) : null;
+  const day = today();
+  const nextRound = type === 'daily' ? currentDailyRound(learningContext(day), true) : null;
   showDone(s, type, due, modeContext, nextRound);
+  renderDoneGoal(day);
+}
+function renderDoneGoal(day) {
+  const goal = dailyGoalProgress(day);
+  $('doneGoal').textContent = t(goal.reached ? 'goal.reached' : 'goal.today', goal);
+  $('doneGoal').classList.toggle('reached', goal.reached);
 }
 
 function reportOptions(mode, view, pick) {
@@ -677,7 +718,10 @@ function renderMarks() {
 // ---------- placement mode (Schnell einstufen) ----------
 function startPlacement() { return sessionController.startPlacement(); }
 function advancePlacement() { return sessionController.advancePlacement(); }
-function renderPlacementDone(s) { return showPlacementDone(s, modeContext); }
+function renderPlacementDone(s) {
+  showPlacementDone(s, modeContext);
+  renderDoneGoal(today());
+}
 function renderPlacement() { return showPlacement(modeContext); }
 
 // ---------- backup ----------
@@ -849,8 +893,15 @@ function wire() {
   $('quitBtn').onclick = sessionController.quit;
   $('backBtn').onclick = goBack;
   $('doneBtn').onclick = () => { renderHome(); show('home'); };
-  $('newMinus').onclick = () => { state.settings.newPerDay = Math.max(5, state.settings.newPerDay - 5); saveState(); renderHome(); };
-  $('newPlus').onclick = () => { state.settings.newPerDay = Math.min(100, state.settings.newPerDay + 5); saveState(); renderHome(); };
+  $('goalChips').querySelectorAll('[data-goal]').forEach(button => {
+    button.onclick = () => {
+      const minutes = Number(button.dataset.goal);
+      if (minutes === state.plan.dailyGoalMinutes) return;
+      state.plan.dailyGoalMinutes = minutes;
+      saveState();
+      renderHome();
+    };
+  });
   $('slowToggle').onclick = () => { state.settings.slow = !state.settings.slow; saveState(); renderHome(); };
   document.querySelectorAll('#more [data-locale]').forEach(button => {
     button.onclick = () => chooseLocale(button.dataset.locale);
@@ -883,6 +934,7 @@ if ('serviceWorker' in navigator) {
 
 applySettingsLocale();
 bootLog();
+wireStudyTimer();
 wire();
 wireUpload();
 loadData().then(() => {

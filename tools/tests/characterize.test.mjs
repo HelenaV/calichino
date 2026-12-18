@@ -104,14 +104,14 @@ try {
   equal(schedule.activeIntro, intro(DAY), 'active introduction starts its own step and counters');
   // Step, stage, days until due, reviews, lapses, near misses, clueless.
   equal(schedule.passive, [
-    [2, 1, 3, 1, null, null, null], [3, 2, 7, 2, null, null, null], [2, 1, 1, 3, 1, 1, null],
+    [2, 1, 3, 1, null, null, null], [3, 2, 8, 2, null, null, null], [2, 1, 1, 3, 1, 1, null],
     [1, 1, 1, 4, 2, 1, 1], [1, 1, 1, 5, 3, 1, 2]
   ], 'passive correct answers advance and lapses drop a step with a one-day wait');
   equal(schedule.active, [
-    [2, 1, 3, 1, 0, 0, 0], [3, 2, 7, 2, 0, 0, 0], [4, 2, 14, 3, 0, 0, 0],
-    [5, 3, 30, 4, 0, 0, 0], [6, 3, 90, 5, 0, 0, 0], [7, 3, 180, 6, 0, 0, 0],
-    [7, 3, 180, 7, 0, 0, 0], [6, 3, 1, 8, 1, 0, 1]
-  ], 'active steps reach the 180-day cap and a lapse is due tomorrow');
+    [2, 1, 3, 1, 0, 0, 0], [3, 2, 8, 2, 0, 0, 0], [4, 2, 20, 3, 0, 0, 0],
+    [5, 3, 45, 4, 0, 0, 0], [6, 3, 100, 5, 0, 0, 0], [7, 3, 200, 6, 0, 0, 0],
+    [7, 3, 200, 7, 0, 0, 0], [6, 3, 1, 8, 1, 0, 1]
+  ], 'active steps reach the 200-day cap and a lapse is due tomorrow');
   equal(schedule.passiveAfterActive, { ...intro(DAY - 1), r: 5, l: 3, nm: 1, cl: 2 }, 'active ratings preserve passive progress');
   equal(schedule.counts, [[DAY - 1, 1], [DAY, 1]], 'introductions count against their own study day');
 

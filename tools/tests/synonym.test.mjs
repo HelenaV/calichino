@@ -128,14 +128,14 @@ ok((await check()) === 'Richtig', 'all fitting, none wrong: Richtig');
 let v = await view();
 ok(v.ok === 3 && v.miss === 0 && v.bad === 0 && v.text.includes('Caliche'), 'solution lists the fitting expressions with their nuance');
 ok(!v.scroll && !v.ans, 'no scrolling (Richtig result)');
-let s = await st(ID); ok(s.s === 4 && s.d === 14, 'Richtig: step 4, 14 days: ' + JSON.stringify(s));
+let s = await st(ID); ok(s.s === 4 && s.d === 20, 'Richtig: step 4, 20 days: ' + JSON.stringify(s));
 
 await open(ID, 3); const q0 = (await view()).queue;
 await pick(['dinero', 'pisto']);
 ok((await check()) === 'Fast richtig!', 'one missed: Fast richtig!');
 v = await view();
 ok(v.miss === 1 && v.ok === 2 && v.hint.includes('fehlt') && v.queue === q0 && !v.scroll && !v.ans, 'missed expression is listed as "fehlte", hint shown, not requeued, no scrolling');
-s = await st(ID); ok(s.s === 4 && s.d === 7 && s.l === 0, 'Fast richtig: step 4, half the interval (7 days), no lapse: ' + JSON.stringify(s));
+s = await st(ID); ok(s.s === 4 && s.d === 10 && s.l === 0, 'Fast richtig: step 4, half the interval (10 days), no lapse: ' + JSON.stringify(s));
 
 await open(ID, 3);
 const extra = (await tilesNow()).find(t => !['dinero', 'pisto', 'plata'].includes(t));
@@ -143,7 +143,7 @@ await pick(['dinero', 'pisto', 'plata', extra]);
 ok((await check()) === 'Fast richtig!', 'one extra: Fast richtig!');
 v = await view();
 ok(v.bad === 1 && v.ok === 3 && v.hint.includes('zu viel') && !v.scroll && !v.ans, 'wrong pick is marked briefly, no scrolling');
-s = await st(ID); ok(s.s === 4 && s.d === 7, 'one extra: 7 days: ' + JSON.stringify(s));
+s = await st(ID); ok(s.s === 4 && s.d === 10, 'one extra: 10 days: ' + JSON.stringify(s));
 
 await open(ID, 3);
 const wr = (await tilesNow()).filter(t => !['dinero', 'pisto', 'plata'].includes(t));

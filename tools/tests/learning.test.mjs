@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { kindOf, passiveOnly } from '../../js/learning/card-kinds.mjs';
 import { DAY_CUTOFF_HOURS, studyDay, streakOf } from '../../js/learning/day.mjs';
+import { cardSeconds, daySeconds, goalMinutes, goalReached } from '../../js/learning/study-time.mjs';
 import {
   STEPS, INTERVAL, STAGE_NAMES, stageOf, isNew, isRetired, reviewedToday, isDue, activeReady,
   stageRecord, applyOutcome, introduceRecord, retireRecord
@@ -32,17 +33,17 @@ function context(overrides) {
   });
 }
 
-test('rates every step for correct, near and far outcomes with all legacy options', () => {
+test('applies the longer intervals on correct answers and steps back one step for one day on misses', () => {
   // Each row gives the next correct step, full days, half days, and next wrong step.
   const outcomes = [
     [2, 3, 2, 1],
     [2, 3, 2, 1],
-    [3, 7, 4, 1],
-    [4, 14, 7, 2],
-    [5, 30, 15, 3],
-    [6, 90, 45, 4],
-    [7, 180, 90, 5],
-    [7, 180, 90, 6]
+    [3, 8, 4, 1],
+    [4, 20, 10, 2],
+    [5, 45, 23, 3],
+    [6, 100, 50, 4],
+    [7, 200, 100, 5],
+    [7, 200, 100, 6]
   ];
   const options = deepFreeze([undefined, { factor: 0.5 }, { silent: true }]);
   for (const [step, [up, full, half, down]] of outcomes.entries()) {
@@ -72,7 +73,7 @@ test('rates every step for correct, near and far outcomes with all legacy option
 
 test('stages with exact clamps, intervals, event reasons and record key order', () => {
   assert.equal(STEPS, 7);
-  assert.deepEqual(INTERVAL, { 1: 1, 2: 3, 3: 7, 4: 14, 5: 30, 6: 90, 7: 180 });
+  assert.deepEqual(INTERVAL, { 1: 1, 2: 3, 3: 8, 4: 20, 5: 45, 6: 100, 7: 200 });
   assert.deepEqual(STAGE_NAMES, { 1: 'Neu', 2: 'Festigen', 3: 'Sitzt' });
   assert.deepEqual([1, 2, 3, 4, 5, 6, 7].map(stageOf), [1, 1, 2, 2, 3, 3, 3]);
   assertSerialized(stageRecord(undefined, -2, deepFreeze({ factor: 0.1 }), day), {
@@ -81,7 +82,7 @@ test('stages with exact clamps, intervals, event reasons and record key order', 
   });
   const old = deepFreeze({ lr: 290, d: 301, q: 1, seen: null, s: 2, r: 1 });
   assertSerialized(stageRecord(old, 8, {}, day), {
-    record: { lr: 300, d: 480, seen: 300, s: 7, r: 1 }, event: { from: 2, to: 7, why: 'correct' }
+    record: { lr: 300, d: 500, seen: 300, s: 7, r: 1 }, event: { from: 2, to: 7, why: 'correct' }
   });
   assertSerialized(stageRecord(old, 3, deepFreeze({ factor: 0.5 }), day), {
     record: { lr: 300, d: 304, seen: 300, s: 3, r: 1 }, event: { from: 2, to: 3, why: 'correct' }
@@ -139,6 +140,49 @@ test('study days switch at 03:00 local time and streaks survive until the next d
   assert.equal(streakOf(days, 297), 0);
 });
 
+test('study-time helpers normalize minute goals and count whole seconds up to one minute per answer', () => {
+  for (const minutes of [5, 10, 15, 20]) {
+    assert.equal(goalMinutes({ dailyGoalMinutes: minutes }), minutes);
+  }
+  assert.equal(goalMinutes(), 10);
+  for (const minutes of [null, 0, 12, '15', NaN]) {
+    assert.equal(goalMinutes({ dailyGoalMinutes: minutes }), 10);
+  }
+  for (const [ms, seconds] of [[-1000, 0], [0, 0], [999, 0], [1999, 1], [60_000, 60], [90_000, 60], [NaN, 0]]) {
+    assert.equal(cardSeconds(ms), seconds);
+  }
+  const days = deepFreeze({ 298: { sec: -1 }, 299: { n: 1 }, 300: { sec: 599 }, 301: { sec: 600 } });
+  assert.equal(daySeconds(days, 297), 0);
+  assert.equal(daySeconds(days, 298), 0);
+  assert.equal(daySeconds(days, 299), 0);
+  assert.equal(daySeconds(days, 300), 599);
+  assert.equal(goalReached(days, 299), false);
+  assert.equal(goalReached(days, 300), false);
+  assert.equal(goalReached(days, 300, { dailyGoalMinutes: 5 }), true);
+  assert.equal(goalReached(days, 301), true);
+});
+
+test('streaks combine minute goals with legacy completions and give today time to finish', () => {
+  const days = deepFreeze({ 297: { r: 1 }, 298: { sec: 600 }, 299: { n: 1 }, 300: { sec: 5, n: 1 }, 301: { sec: 300 } });
+  assert.equal(streakOf(days, 298), 1);
+  assert.equal(streakOf(days, 300), 3);
+  assert.equal(streakOf(days, 301), 3);
+  assert.equal(streakOf(days, 301, 5), 4);
+  assert.equal(streakOf(days, 302, 5), 4);
+  assert.equal(streakOf(days, 302), 0);
+});
+
+test('infers missing review dates with the legacy intervals and uses explicit review dates when available', () => {
+  const legacyIntervals = [1, 3, 7, 14, 30, 90, 180];
+  for (const [i, interval] of legacyIntervals.entries()) {
+    const s = i + 1;
+    assert.equal(reviewedToday({ s, d: day + interval }, day), true);
+    assert.equal(reviewedToday({ s, d: day + interval, lr: day - 1 }, day), false);
+    if (INTERVAL[s] !== interval) assert.equal(reviewedToday({ s, d: day + INTERVAL[s] }, day), false);
+    assert.equal(reviewedToday({ s, d: day + INTERVAL[s], lr: day }, day), true);
+  }
+});
+
 test('classifies legacy cards and progress, including inferred review dates and active readiness', () => {
   const literature = deepFreeze({ deck: 'literatur', kind: 'wendung' });
   assert.equal(kindOf(literature), 'literatur');
@@ -168,7 +212,7 @@ test('classifies legacy cards and progress, including inferred review dates and 
   assert.equal(reviewedToday(undefined, day), false);
   assert.equal(reviewedToday(deepFreeze({ lr: day, d: day + 1 }), day), true);
   assert.equal(reviewedToday(old, day), true);
-  assert.equal(reviewedToday(deepFreeze({ ...old, lr: day - 1 }), day), true);
+  assert.equal(reviewedToday(deepFreeze({ ...old, lr: day - 1 }), day), false);
   assert.equal(reviewedToday(old, day + 1), false);
   assert.equal(reviewedToday(deepFreeze({ s: 8, d: day }), day), true);
   assert.equal(activeReady(undefined, day), false);

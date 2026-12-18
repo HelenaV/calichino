@@ -135,7 +135,7 @@ await page.evaluate(() => { const C = window.__calichino; C.state.cards['c-chivo
 await page.goto(APP_URL, { waitUntil: 'networkidle0' }).catch(() => {});
 await page.waitForFunction(() => window.__calichino && window.__calichino.cards.length > 0);
 await page.evaluate(() => { const C = window.__calichino; C.state.cards['c-chivo'] = { p: { x: 1 }, a: { s: 2, d: C.today() + 3 } }; });
-await page.click('#moreBtn'); await page.click('#newPlus'); await page.click('#newMinus');
+await page.click('#moreBtn'); await page.click('#goalChips [data-goal="15"]'); await page.click('#goalChips [data-goal="10"]');
 await page.click('#retiredBtn');
 const items = await page.$$eval('#retiredList .item', e => e.map(x => x.textContent));
 ok(items.length === 1 && items[0].includes('Verstehen'), 'retired list shows side: ' + items[0]);
@@ -212,7 +212,7 @@ ok(alm.origin && alm.origin.includes('aufs Beste'), 'a lo mejor has Herleitung')
 await page.evaluate(() => { window.__calichino.state.marks.push({ k: 'x|y', id: 'w-la-libra', es: '¿A cómo está la libra?', de: 'Was kostet das Pfund?', term: 'la libra', t: 1 }); });
 ok((await C(() => window.__calichino.marksText())).includes('¿A cómo está la libra?'), 'marks text contains marked sentence');
 await page.evaluate(() => { const C = window.__calichino; const t = C.today(); C.state.cards = { 'e-a-lo-mejor': { p: { s: 3, d: t, r: 1 } } }; });
-await page.click('#moreBtn'); await page.click('#newPlus'); await page.click('#newMinus'); await page.click('#more [data-back]');
+await page.click('#moreBtn'); await page.click('#goalChips [data-goal="15"]'); await page.click('#goalChips [data-goal="10"]'); await page.click('#more [data-back]');
 await page.evaluate(() => window.__calichino.startReviewSession()); await page.waitForSelector('.card.flip');
 await page.click('.card.flip .card-top');
 await page.waitForSelector('.origin');

@@ -49,7 +49,7 @@ const legacyCopies = await C(() => ['calichino.state.v1', 'calichino.state.v1.pr
 ok(legacyCopies.every(raw => raw === JSON.stringify(legacy)), 'legacy progress and pre-v2 safety copy kept byte for byte');
 const stages = await C(() => [1, 2, 3, 4, 5, 6, 7].map(window.__calichino.stageOf).join(''));
 ok(stages === '1122333', 'steps 1–7 map to Neu/Neu/Festigen/Festigen/Sitzt/Sitzt/Sitzt: ' + stages);
-ok(await C(() => JSON.stringify(window.__calichino.INTERVAL) === JSON.stringify({ 1: 1, 2: 3, 3: 7, 4: 14, 5: 30, 6: 90, 7: 180 })), 'intervals 1d/3d · 1w/2w · 1m/3m/6m');
+ok(await C(() => JSON.stringify(window.__calichino.INTERVAL) === JSON.stringify({ 1: 1, 2: 3, 3: 8, 4: 20, 5: 45, 6: 100, 7: 200 })), 'intervals 1d/3d · 8d/20d · 45d/100d/200d');
 // import through the UI with a legacy v3 backup file
 await page.click('#moreBtn');
 page.once('dialog', d => d.accept());
@@ -71,7 +71,7 @@ const steps = await C(() => { const C = window.__calichino; const t = C.today();
   C.setStage('w-el-exito', 'p', 8); r.push(C.state.cards['w-el-exito'].p.s, C.state.cards['w-el-exito'].p.d - t);
   C.setStage('w-el-exito', 'p', 0, { failed: true }); r.push(C.state.cards['w-el-exito'].p.s, C.state.cards['w-el-exito'].p.d - t);
   return r; });
-ok(JSON.stringify(steps) === JSON.stringify([180, 7, 180, 1, 1]), 'step 7 repeats every 6 months, clamps 1..7, wrong = tomorrow: ' + steps);
+ok(JSON.stringify(steps) === JSON.stringify([200, 7, 200, 1, 1]), 'step 7 repeats every 200 days, clamps 1..7, wrong = tomorrow: ' + steps);
 // a flip review moves exactly one step
 await page.evaluate(() => { const C = window.__calichino; const t = C.today(); C.state.cards = { 'w-el-exito': { p: { s: 4, d: t, r: 3 } } }; C.state.settings.newPerDay = 0; });
 await page.click('#moreBtn'); await page.click('#more [data-back]');
@@ -80,7 +80,7 @@ ok(!(await page.$('.stg')) && (await page.$$('.pips i.on')).length === 2 &&
   (await page.$eval('.pips', e => e.getAttribute('aria-label'))) === 'Festigen', 'card shows 2 of 3 pips and keeps the accessible stage label');
 await page.click('.act-yes'); await new Promise(r => setTimeout(r, 400));
 st = await C(() => window.__calichino.state.cards['w-el-exito'].p);
-ok(st.s === 5 && st.d === (await C(() => window.__calichino.today())) + 30, 'Gewusst: step 4 -> 5 (Sitzt, 1 Monat)');
+ok(st.s === 5 && st.d === (await C(() => window.__calichino.today())) + 45, 'Gewusst: step 4 -> 5 (Sitzt, 45 Tage)');
 await page.click('#doneBtn');
 
 // ---- theme-grouped reviews with pull-ahead ----

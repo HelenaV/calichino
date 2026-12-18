@@ -105,12 +105,12 @@ const st = id => page.evaluate(id => { const K = window.__calichino; const p = K
 const ID = 'e-tener-ganas-de';
 const WORDS = 'tengo ganas de comer una sopa de gallina'.split(' ');
 
-// a) clean answer at step 3 → step 4, 14 days
+// a) clean answer at step 3 → step 4, 20 days
 await openBuilder(ID, 3);
 ok((await page.$eval('.card.build .sentence.de', e => e.textContent)).includes('Hühnersuppe zu essen'), 'step 3 shows the long sentence (8 tiles)');
 ok((await place(WORDS)).length === 0, 'all 8 tiles found in the bank');
 ok((await check()) === 'Richtig', 'clean answer: Richtig');
-let s = await st(ID); ok(s.s === 4 && s.d === 14, 'clean answer: step 4, due in 14 days: ' + JSON.stringify(s));
+let s = await st(ID); ok(s.s === 4 && s.d === 20, 'clean answer: step 4, due in 20 days: ' + JSON.stringify(s));
 
 // b) variant (optional "yo") is Richtig + "Auch richtig"
 await openBuilder(ID, 3);
@@ -119,7 +119,7 @@ ok((await check()) === 'Richtig', 'variant with yo: Richtig');
 let v = await view();
 ok(v.also.includes('Auch richtig') && v.also.includes('yo tengo ganas de comer una sopa de gallina'), 'Auch richtig shows the variant: ' + v.also);
 ok(!v.scroll && !v.ansScroll, 'no scrolling (variant result)');
-s = await st(ID); ok(s.s === 4 && s.d === 14, 'variant counts like a clean answer');
+s = await st(ID); ok(s.s === 4 && s.d === 20, 'variant counts like a clean answer');
 
 // c) near-miss (adjacent swap) → Fast richtig, step up, half interval, not requeued
 await openBuilder(ID, 3);
@@ -135,7 +135,7 @@ ok(!v.scroll && !v.ansScroll, 'no scrolling (Fast richtig result)');
 const col = await page.$eval('.v.almost', e => getComputedStyle(e).color);
 const [cr, cg, cb] = col.match(/\d+/g).map(Number);
 ok(cb < cr && cb < cg && cr > 200, 'Fast richtig colour is warm, not blue: ' + col);
-s = await st(ID); ok(s.s === 4 && s.d === 7 && s.l === 0, 'near-miss: step 4, due in 7 days (half of 14), no lapse: ' + JSON.stringify(s));
+s = await st(ID); ok(s.s === 4 && s.d === 10 && s.l === 0, 'near-miss: step 4, due in 10 days (half of 20), no lapse: ' + JSON.stringify(s));
 // replay with the back arrow keeps the marked tiles
 await page.click('.act-next').catch(() => {});
 

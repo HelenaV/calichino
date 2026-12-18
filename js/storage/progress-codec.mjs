@@ -1,3 +1,5 @@
+import { goalMinutes } from '../learning/study-time.mjs';
+
 // Progress v2 envelope: format and schemaVersion identify the storage format.
 // revision starts at 1 in storage and increases on each save. savedAt is Unix
 // time in milliseconds. appVersion identifies the writer. Optional legacySig
@@ -5,7 +7,6 @@
 // state holds the app's v3 cards, meta, marks, settings and plan without the
 // in-memory v field. Card entries have passive (p) and active (a) sides. The
 // codec preserves extra fields, including future side fields such as h/stage.
-// plan reserves dailyGoalMinutes, activePack, packs and history for later use.
 export const SIDES = ['p', 'a'];
 const FORMAT = 'calichino.progress';
 const SCHEMA_VERSION = 2;
@@ -15,11 +16,11 @@ export function defaultState(kinds) {
     v: 3,
     // id -> { p: side, a: side }; side = {s:step 1–7, d:dueDay, r:reps, l:lapses, nm:nearMiss, cl:clueless, x:retired(1), xd, seen:day, q:flagged}
     cards: {},
-    // days: {dayNumber: {n: new session done, r: review done}}; streak counts days with n
+    // days: {dayNumber: {n: session done, r: review done, sec: active study seconds}}
     meta: { newDay: -1, newCount: 0, knownPacks: [], days: {}, best: 0, themePick: null },
     marks: [],  // "Wendung merken": [{id, es, de, term, t}] – independent of any rating
     settings: { newPerDay: 15, kinds: [...kinds], slow: false },
-    plan: { dailyGoalMinutes: null, activePack: null, packs: {}, history: false }
+    plan: { dailyGoalMinutes: goalMinutes(), activePack: null, packs: {}, history: false }
   };
 }
 
@@ -37,6 +38,7 @@ export function normalizeState(s, kinds) {
     settings: { ...d.settings, ...s.settings },
     plan: { ...d.plan, ...(isObject(s.plan) ? s.plan : {}) }
   };
+  st.plan.dailyGoalMinutes = goalMinutes(st.plan);
   // packs (kinds) added in a later release are switched on automatically
   st.settings.kinds = Array.isArray(st.settings.kinds) ? [...st.settings.kinds] : [...kinds];
   const seen = st.meta.knownKinds || [];

@@ -10,7 +10,7 @@ const appVersion = '1.12.33';
 const now = Date.parse('2026-01-15T09:00:00.000Z');
 const preV2 = LEGACY_KEY + '.pre-v2';
 const recoveryPrefix = STORE_KEY + '.recovery-';
-const planDefaults = { dailyGoalMinutes: null, activePack: null, packs: {}, history: false };
+const planDefaults = { dailyGoalMinutes: 10, activePack: null, packs: {}, history: false };
 
 const legacy = {
   v: 3,
@@ -263,10 +263,27 @@ test('codec round-trips metadata, unknown side keys and plan keys with defaults'
   const raw = currentRaw(state, { revision: 42, legacySig });
   assert.equal(Object.hasOwn(JSON.parse(raw).state, 'v'), false);
   assert.deepEqual(decodeProgress(raw, kinds), {
-    status: 'ok', state: { ...state, plan: { ...planDefaults, ...state.plan } }, revision: 42, legacySig
+    status: 'ok', state: { ...state, plan: { ...planDefaults, ...state.plan, dailyGoalMinutes: 10 } }, revision: 42, legacySig
   });
   assert.notEqual(legacySig, legacySignature(legacyRaw.trim()));
   assert.equal(legacySignature('hello'), '4f9f2cab');
+});
+
+test('preserves the active pack and study history through legacy migration and subsequent v2 saves', () => {
+  const storage = new MemoryStorage();
+  const state = structuredClone(legacy);
+  state.plan = { dailyGoalMinutes: 5, activePack: 'planes' };
+  state.meta.days[20468].sec = 260;
+  const raw = JSON.stringify(state);
+  storage.setItem(LEGACY_KEY, raw);
+  const loaded = loadProgress(kinds, storage);
+  assert.equal(loaded.migrated, true);
+  assert.deepEqual(loaded.state, { ...state, plan: { ...planDefaults, ...state.plan } });
+  loaded.state.meta.days[20468].sec += 40;
+  assert.equal(saveProgress(loaded.state, storage), true);
+  assert.deepEqual(loadProgress(kinds, storage).state, loaded.state);
+  assert.equal(storage.getItem(LEGACY_KEY), raw);
+  assert.equal(storage.getItem(preV2), raw);
 });
 
 test('codec classifies empty, corrupt and unsupported data', () => {

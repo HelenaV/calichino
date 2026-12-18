@@ -22,6 +22,9 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 /* ---------- home ---------- */
 .top{display:flex;align-items:center;justify-content:space-between}
 .logo{font-size:28px;font-weight:800;color:var(--amber);letter-spacing:.3px}
+.home-stats{display:flex;align-items:center;gap:12px}
+.goal-progress{color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
+.goal-progress.reached{color:var(--good);font-weight:700}
 .streak{display:flex;align-items:center;gap:4px;font-size:22px}
 .streak b{color:var(--amber);font-weight:800}
 .streak .flame{filter:grayscale(1) opacity(.45);transition:filter .3s}
@@ -72,12 +75,12 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 .chip{padding:7px 12px;border-radius:999px;border:1.5px solid var(--line);color:var(--muted);font-size:14px}
 .chip.on{border-color:var(--amber);color:var(--bg);background:var(--amber);font-weight:700}
 .chip small{opacity:.75;font-weight:500}
-.locale-row .chips{justify-content:flex-end;padding-bottom:0}
+.locale-row .chips,.goal-row .chips{justify-content:flex-end;padding-bottom:0}
+.goal-row .chips{align-items:center;flex-wrap:nowrap;gap:6px}
+.goal-row .chip{min-width:36px;min-height:36px;padding-inline:7px}
+.goal-unit{font-size:14px}
 .locale-note{font-size:13px;line-height:1.35;margin:0 0 8px}
 .locale-note + .row{border-top:1px solid var(--line)}
-.stepper{display:flex;align-items:center;gap:8px;font-weight:700}
-.stepper span{min-width:28px;text-align:center;color:var(--amber)}
-.step{width:36px;height:36px;border-radius:10px;background:var(--card);font-size:22px}
 .toggle{width:52px;height:32px;border-radius:999px;background:var(--line);position:relative;flex:none}
 .toggle span{position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:var(--text);transition:left .2s}
 .toggle[aria-pressed=true]{background:var(--orange)}
@@ -237,6 +240,7 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 .done-emoji{font-size:60px}
 .done-wrap h1{color:var(--amber);margin:0;font-size:26px}
 .done-wrap p{color:var(--muted);white-space:pre-line;margin:0 0 8px}
+.done-wrap #doneText{margin-bottom:0}
 .toast{position:fixed;left:50%;top:calc(var(--sat) + 58px);transform:translateX(-50%) translateY(-12px);
   background:#2b241e;color:var(--text);padding:9px 16px;border-radius:999px;
   opacity:0;transition:all .25s;pointer-events:none;width:max-content;max-width:88%;text-align:center;font-size:15px;z-index:9}
@@ -269,11 +273,11 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
   #more .glabel{line-height:1.2;padding:1px 0 0}
   #more .row{min-height:44px}
   #more .locale-note{font-size:12px;line-height:1.2;margin:0}
-  #more .log-local{font-size:14px;line-height:1.15}
+  #more .log-local{min-height:22px;font-size:14px;line-height:1.15}
   #more .chips{gap:4px;padding-bottom:0}
   #more .chip{line-height:1.25;padding-block:4px}
   #more .stats-wrap{gap:4px;padding-bottom:0}
-  #more .stats{height:38px}
+  #more .stats{height:34px}
   #more .stat{gap:1px;line-height:1.1}
   #more .stat .sl{margin-top:0}
   #more .group.two{padding:0}

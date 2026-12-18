@@ -1,6 +1,7 @@
 // Three visible stages (Neu · Festigen · Sitzt) span seven scheduling steps.
 export const STEPS = 7;
-export const INTERVAL = Object.freeze({ 1: 1, 2: 3, 3: 7, 4: 14, 5: 30, 6: 90, 7: 180 });
+export const INTERVAL = Object.freeze({ 1: 1, 2: 3, 3: 8, 4: 20, 5: 45, 6: 100, 7: 200 });
+const LEGACY_INTERVAL = Object.freeze({ 1: 1, 2: 3, 3: 7, 4: 14, 5: 30, 6: 90, 7: 180 });
 export const STAGE_NAMES = Object.freeze({ 1: 'Neu', 2: 'Festigen', 3: 'Sitzt' });
 
 export function stageOf(step) { return step <= 2 ? 1 : step <= 4 ? 2 : 3; }
@@ -12,9 +13,8 @@ export function isDue(p, day) { return !!(p && p.s && !p.x && p.d <= day); }
 // Infer the review day from the interval for pre-1.9 saves.
 export function reviewedToday(p, day) {
   if (!p) return false;
-  if (p.lr === day) return true;
-  if (p.s && p.d === day + (INTERVAL[p.s] || 0)) return true;
-  return false;
+  if (p.lr != null) return p.lr === day;
+  return !!p.s && p.d === day + (LEGACY_INTERVAL[p.s] || 0);
 }
 
 // Retirement makes Abrufen available immediately. Learning it waits until the next day.

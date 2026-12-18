@@ -71,6 +71,16 @@ test('keeps warm-up retries ahead of the active-theme block', () => {
   assert.equal(round.total, 4);
 });
 
+test('keeps a warm-up retry away from the matching active card when space is available', () => {
+  const passive = { ...unit('word'), phase: 'warmup' };
+  const active = { ...unit('word', 'a'), phase: 'theme' };
+  const warmup = [unit('due-1'), unit('due-2')].map(item => ({ ...item, phase: 'warmup' }));
+  const round = createRound({ type: 'daily', queue: [passive, ...warmup, active] });
+  requeue(round, passive, 'practice', MAX_REPEATS_IN_SESSION);
+  assert.deepEqual(round.queue, [passive, warmup[0], { ...passive, kind: 'practice' }, warmup[1], active]);
+  assert.equal(round.total, 5);
+});
+
 test('skips missing cards, retired sides and already-correct practice items only', () => {
   const round = newRound();
   const card = { id: 'word' };
@@ -200,7 +210,7 @@ function harness(deps = {}) {
     typeLabel: () => 'Wort', themeLabel,
     logEvent: (event, payload) => { record(event)(payload); },
     toast: record('toast'), show: record('show'),
-    markDay: record('markDay'), saveState: record('saveState'),
+    markDay: record('markDay'), recordStudyTime: record('recordStudyTime'), saveState: record('saveState'),
     bumpRender: record('bumpRender'),
     updateProgress: () => { record('progress')(round.pos, round.log?.length); },
     renderCard: (card, item, dir, stage, kind) => { record('card')(card.id, item.kind, dir, stage, kind); },
@@ -210,6 +220,55 @@ function harness(deps = {}) {
   });
   return { controller, calls, get round() { return round; } };
 }
+
+test('saves visible study time at grading for reviews and retries, with a fresh cap per answer', () => {
+  let time = 0, hidden = false;
+  const h = harness({ now: () => time, isHidden: () => hidden });
+  const card = unit('word');
+  h.controller.begin([card], 'daily');
+  time = 7_000;
+  hidden = true;
+  h.controller.pauseStudyTimer();
+  time = 12_000;
+  h.controller.pauseStudyTimer(); // pagehide may arrive after visibilitychange
+  time = 122_000;
+  h.controller.resumeStudyTimer(); // pageshow can fire while still hidden
+  time = 127_000;
+  hidden = false;
+  h.controller.resumeStudyTimer();
+  time = 132_900;
+  h.controller.resumeStudyTimer();
+  requeue(h.round, card, 'practice', MAX_REPEATS_IN_SESSION);
+  const first = answer(card, 0, true);
+  h.controller.noteAnswer(first);
+  h.controller.noteAnswer(first);
+  assert.equal(h.round.currentAnswer, first);
+  assert.equal(h.round.shownAt, 0);
+  h.controller.advance();
+  time += 80_000;
+  const retry = h.round.queue[1];
+  assert.equal(retry.kind, 'practice');
+  h.controller.noteAnswer(answer(retry, 1, true));
+  assert.deepEqual(h.calls.filter(([name]) => name === 'recordStudyTime' || name === 'saveState'), [
+    ['recordStudyTime', 12, 132_900], ['saveState'], ['recordStudyTime', 60, 212_900], ['saveState']
+  ]);
+});
+
+test('starts a hidden card paused and excludes placement from study time', () => {
+  let time = 100, hidden = true;
+  const card = unit('word');
+  const h = harness({ now: () => time, isHidden: () => hidden, newUnits: () => [card] });
+  h.controller.begin([card], 'daily');
+  time = 60_100;
+  hidden = false;
+  h.controller.resumeStudyTimer();
+  time = 63_100;
+  h.controller.noteAnswer(answer(card, 0));
+  h.controller.startPlacement();
+  time += 30_000;
+  h.controller.noteAnswer(answer(h.round.queue[0], 0));
+  assert.deepEqual(h.calls.filter(([name]) => name === 'recordStudyTime'), [['recordStudyTime', 3, 63_100]]);
+});
 
 test('starts, advances past skipped entries, and quits in the original order using injected clock and RNG', t => {
   t.mock.method(Date, 'now', () => { throw new Error('use the injected clock'); });
