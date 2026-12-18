@@ -44,7 +44,26 @@
    "themes": [
     "preguntar"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "Could you tell me …?",
+     "note": "The conditional form podría makes the request polite.",
+     "anchor": "Excuse me, [[could you tell me]] where the bus stop is?",
+     "alts": [
+      "[[Could you tell me]] what time it is?",
+      "[[Could you tell me]] how much I owe you?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Could you tell me …?",
+       "near": "Could you show me …?",
+       "wrong": "Could you sell me …?",
+       "wrong2": "Could you lend me …?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -86,7 +105,25 @@
    "themes": [
     "preguntar"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "What does … mean?",
+     "anchor": "Excuse me, [[what does “chivo” mean]]?",
+     "alts": [
+      "[[What does that word mean]]?",
+      "I didn't get it. [[What does that mean]]?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "What does it mean?",
+       "near": "How do you pronounce it?",
+       "wrong": "How do you spell it?",
+       "wrong2": "Where does it come from?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -128,7 +165,25 @@
    "themes": [
     "preguntar"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "How do you say …?",
+     "anchor": "[[How do you say “cinnamon”]] in Spanish? “Canela.”",
+     "alts": [
+      "[[What do people here call]] the little banana?",
+      "[[What's this fruit called]]?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "How do you say it?",
+       "near": "How do you spell it?",
+       "wrong": "What does it mean?",
+       "wrong2": "How do you pronounce it?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -170,7 +225,26 @@
    "themes": [
     "preguntar"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "Could you say that again?",
+     "note": "In El Salvador, people often make requests with a question in the present tense.",
+     "anchor": "Sorry, I didn't catch what you said. [[Could you say that again]], please?",
+     "alts": [
+      "[[Could you say that again]] more slowly?",
+      "Could you speak more slowly? [[I didn't catch what you said]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Could you say that again?",
+       "near": "Could you spell that out?",
+       "wrong": "Could you write that down?",
+       "wrong2": "Could you translate that?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -220,7 +294,25 @@
    "themes": [
     "preguntar"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "Do you know if …?",
+     "anchor": "[[Do you know if]] the market's open today?",
+     "alts": [
+      "[[Do you know if]] the three o'clock bus has already gone by?",
+      "[[Do you know if]] Don Mario sells eggs?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Do you know if …?",
+       "near": "Do you think that …?",
+       "wrong": "Do you remember if …?",
+       "wrong2": "Can you confirm that …?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -262,7 +354,25 @@
    "themes": [
     "preguntar"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "Can I ask you something?",
+     "anchor": "Excuse me, [[can I ask you something]]?",
+     "alts": [
+      "Hey, [[can I ask you something]] personal?",
+      "[[Can I ask you for]] a favor?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Can I ask you something?",
+       "near": "Can I tell you something?",
+       "wrong": "Can I ask you a favor?",
+       "wrong2": "Can I interrupt you?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -304,7 +414,27 @@
    "themes": [
     "preguntar"
    ],
-   "lit": "me haría (Verb hacer, Condicional) = würden Sie mir machen · favor (Nomen) = Gefallen → „würden Sie mir den Gefallen machen“"
+   "lit": "me haría (Verb hacer, Condicional) = würden Sie mir machen · favor (Nomen) = Gefallen → „würden Sie mir den Gefallen machen“",
+   "i18n": {
+    "en": {
+     "meaning": "Would you do me a favor and …?",
+     "note": "Haría is a particularly polite conditional form. In El Salvador, the present-tense hace is common in requests too.",
+     "literal": "Me haría means “would you do for me,” and favor means “favor.” Literally, “Would you do me the favor of …?”",
+     "anchor": "[[Would you do me a favor and]] watch my stall for a minute?",
+     "alts": [
+      "[[Would you do me a favor and]] pass me that bag?",
+      "[[Would you do me a favor and]] bring some ice?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Would you do me a favor and …?",
+       "near": "Would you ask me to …?",
+       "wrong": "Would you let me …?",
+       "wrong2": "Would you like me to …?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -346,7 +476,25 @@
    "themes": [
     "preguntar"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "What time …? / At what time …?",
+     "anchor": "[[What time]] does the market close?",
+     "alts": [
+      "[[What time]] does the bus to Santa Ana come by?",
+      "[[What time is it]]? Half past two."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "What time …?",
+       "near": "What day …?",
+       "wrong": "Which way …?",
+       "wrong2": "How much …?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -388,7 +536,25 @@
    "themes": [
     "preguntar"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "How do you spell it?",
+     "anchor": "Excuse me, [[how do you spell it]]? I couldn't make out the sign.",
+     "alts": [
+      "[[How do you spell your last name]], with an S or a Z?",
+      "If you're unsure, ask, “[[How do you spell it]]?”"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "How do you spell it?",
+       "near": "How do you pronounce it?",
+       "wrong": "What does it mean?",
+       "wrong2": "How do you say it in Spanish?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -430,7 +596,25 @@
    "themes": [
     "preguntar"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "Could you speak more slowly?",
+     "anchor": "[[Could you speak more slowly]]? I can't keep up.",
+     "alts": [
+      "Excuse me, [[could you speak]] a little [[more slowly]]?",
+      "If you can't keep up, say, “[[Could you speak more slowly]]?”"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Could you speak more slowly?",
+       "near": "Could you speak louder?",
+       "wrong": "Could you write it down?",
+       "wrong2": "Could you say it again?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -472,7 +656,25 @@
    "themes": [
     "preguntar"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "I didn't understand.",
+     "anchor": "[[I didn't understand]]. Could you say it again?",
+     "alts": [
+      "[[I didn't understand]] the last part. What did you say after the date?",
+      "If you [[didn't understand]], it's better to ask right away."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I didn't understand.",
+       "near": "I didn't hear clearly.",
+       "wrong": "I wasn't paying attention.",
+       "wrong2": "I already understood."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -514,7 +716,26 @@
    "themes": [
     "preguntar"
    ],
-   "lit": "quiere (Verb querer) = will · decir (Verb) = sagen → „was will es sagen?“"
+   "lit": "quiere (Verb querer) = will · decir (Verb) = sagen → „was will es sagen?“",
+   "i18n": {
+    "en": {
+     "meaning": "What does it mean? / What do you mean?",
+     "literal": "Quiere means “wants” and decir means “to say.” Word for word for a word or sign, “What does it want to say?”",
+     "anchor": "I don't know this word. [[What does it mean]]?",
+     "alts": [
+      "I didn't follow you. [[What do you mean]] by that?",
+      "If a sign is unclear, ask, “[[What does it mean]]?”"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "What does it mean?",
+       "near": "How do you spell it?",
+       "wrong": "How do you pronounce it?",
+       "wrong2": "Where does it come from?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -556,7 +777,25 @@
    "themes": [
     "preguntar"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "Can you show me?",
+     "anchor": "[[Can you show me]]? I don't know how to open this lid.",
+     "alts": [
+      "Excuse me, [[can you show me]] where the checkout is?",
+      "If you can't find the item, ask, “[[Can you show me]]?”"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Can you show me?",
+       "near": "Can you explain it to me?",
+       "wrong": "Can you sell it to me?",
+       "wrong2": "Can you leave it with me?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -598,7 +837,25 @@
    "themes": [
     "preguntar"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "Excuse me, I have a question.",
+     "anchor": "[[Excuse me, I have a question]]. Does this bus go through downtown?",
+     "alts": [
+      "Say “[[Excuse me, I have a question]]” before you interrupt.",
+      "[[Excuse me, I have a question]]. What time do you close?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Excuse me, I have a question.",
+       "near": "Excuse me, I have a complaint.",
+       "wrong": "Excuse me, I have a request.",
+       "wrong2": "Excuse me, I have an announcement."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -640,7 +897,26 @@
    "themes": [
     "preguntar"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "Can you help me?",
+     "note": "Señor is a polite way to address a man. Depending on the situation, “sir” or a simple “excuse me” can work in English.",
+     "anchor": "[[Can you help me]]? I keep dropping these bags.",
+     "alts": [
+      "Excuse me, sir, [[can you help me]]? I can't find the bus stop.",
+      "If you can't reach something, ask, “[[Can you help me]]?”"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Can you help me?",
+       "near": "Can you wait for me?",
+       "wrong": "Can you hear me?",
+       "wrong2": "Can you come with me?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -682,7 +958,26 @@
    "themes": [
     "preguntar"
    ],
-   "lit": "que = was · le = Ihnen · parece (Verb parecer) = erscheint → „was erscheint Ihnen?“"
+   "lit": "que = was · le = Ihnen · parece (Verb parecer) = erscheint → „was erscheint Ihnen?“",
+   "i18n": {
+    "en": {
+     "meaning": "What do you think? / How do you like it?",
+     "literal": "Qué means “what,” le means “to you,” and parece means “seems.” Word for word, “What does it seem like to you?”",
+     "anchor": "[[What do you think]]? Should we leave it until tomorrow?",
+     "alts": [
+      "She tried the soup, and I asked, “[[How do you like it]]?”",
+      "Before you decide, ask, “[[What do you think]]?”"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "What do you think of it?",
+       "near": "What would you prefer?",
+       "wrong": "What's bothering you?",
+       "wrong2": "What would you change?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -724,7 +1019,25 @@
    "themes": [
     "preguntar"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "I didn't hear clearly. / I didn't quite catch that.",
+     "anchor": "[[I didn't quite catch that]]. Could you say it again?",
+     "alts": [
+      "With all the noise on the bus, [[I didn't catch]] the name of the stop.",
+      "If you [[didn't hear clearly]], it's better to ask again."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I didn't hear clearly.",
+       "near": "I didn't understand what it meant.",
+       "wrong": "I wasn't there.",
+       "wrong2": "I heard it loud and clear."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -766,7 +1079,25 @@
    "themes": [
     "preguntar"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "May I? / Do you mind if I …?",
+     "anchor": "[[May I]]? This line moves faster.",
+     "alts": [
+      "[[May I ask]] a question? It'll only take a moment.",
+      "Before taking something from the table, ask, “[[May I]]?”"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "May I?",
+       "near": "Could you wait a moment?",
+       "wrong": "Can I help you?",
+       "wrong2": "Could you go first?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -808,7 +1139,26 @@
    "themes": [
     "preguntar"
    ],
-   "lit": "molesta (Verb molestar) = stört · si = ob, wenn → „stört es Sie, wenn“"
+   "lit": "molesta (Verb molestar) = stört · si = ob, wenn → „stört es Sie, wenn“",
+   "i18n": {
+    "en": {
+     "meaning": "Do you mind if …?",
+     "literal": "Molesta means “bothers,” and si means “if.” Literally, “Does it bother you if …?”",
+     "anchor": "[[Do you mind if …?]] I'd like to open the window.",
+     "alts": [
+      "[[Do you mind if]] I sit here?",
+      "Before you put on some music, ask, “[[Do you mind if]] I play it quietly?”"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Do you mind if I …?",
+       "near": "Do you know if I …?",
+       "wrong": "Would it help if I …?",
+       "wrong2": "Would you prefer it if I …?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -850,7 +1200,25 @@
    "themes": [
     "preguntar"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "How do I get to …?",
+     "anchor": "Excuse me, [[how do I get to …?]] I'm looking for the bus terminal.",
+     "alts": [
+      "[[How do I get to]] the church from here?",
+      "If you get lost, ask, “[[How do I get to]] the market?”"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "How do I get to …?",
+       "near": "How do I get back from …?",
+       "wrong": "How much does it cost to get to …?",
+       "wrong2": "When does the bus leave for …?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -892,7 +1260,25 @@
    "themes": [
     "preguntar"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "Can you send me the contact details?",
+     "anchor": "[[Can you send me]] the mechanic's [[contact details]]?",
+     "alts": [
+      "Once you have the number, [[can you send me the contact details]]?",
+      "[[Can you send me the contact details]] on WhatsApp?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Can you send me the contact details?",
+       "near": "Can you show me the contact details?",
+       "wrong": "Can you save the contact details?",
+       "wrong2": "Can you delete the contact details?"
+      }
+     }
+    }
+   }
   }
  ]
 }

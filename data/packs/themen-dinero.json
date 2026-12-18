@@ -43,7 +43,25 @@
    },
    "themes": [
     "dinero"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "cash",
+     "anchor": "Are you paying by card or in [[cash]]?",
+     "alts": [
+      "This stall only takes [[cash]].",
+      "I don't have much [[cash]] on me. I can send you a bank transfer."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "cash",
+       "near": "credit",
+       "wrong": "bank balance",
+       "wrong2": "store credit"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -84,7 +102,25 @@
    },
    "themes": [
     "dinero"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "bill / banknote",
+     "anchor": "Can you break [[a twenty-dollar bill]] for me?",
+     "alts": [
+      "I've only got large [[bills]].",
+      "Check that [[the bill]] isn't torn."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "bill",
+       "near": "check",
+       "wrong": "voucher",
+       "wrong2": "ticket"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -125,7 +161,25 @@
    },
    "themes": [
     "dinero"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "coin",
+     "anchor": "I need [[coins]] for the parking meter.",
+     "alts": [
+      "They gave it all to me in [[coins]]. There are tons of them.",
+      "Do you have [[a quarter]]?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "coin",
+       "near": "token",
+       "wrong": "banknote",
+       "wrong2": "medal"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -166,7 +220,25 @@
    },
    "themes": [
     "dinero"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "pay / salary",
+     "anchor": "His [[pay]] just about gets him through the month.",
+     "alts": [
+      "They raised his [[salary]] after a year.",
+      "When does this company [[pay its employees]]?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "regular pay",
+       "near": "overtime pay",
+       "wrong": "a cash bonus",
+       "wrong2": "a travel allowance"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -207,7 +279,25 @@
    },
    "themes": [
     "dinero"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "debt",
+     "anchor": "He still [[owes money]] to the corner store.",
+     "alts": [
+      "I want to pay off [[the debt]] all at once. I'm done with installments.",
+      "It's best to settle any [[debts]] between neighbors."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a debt",
+       "near": "a bill",
+       "wrong": "a deposit",
+       "wrong2": "a refund"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -248,7 +338,25 @@
    },
    "themes": [
     "dinero"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to owe",
+     "anchor": "[[I owe you ten]]. I'll bring it tomorrow.",
+     "alts": [
+      "How much [[do I owe you]]?",
+      "He doesn't [[owe]] you anything. He's already paid."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I owe you ten.",
+       "near": "I'll pay you ten.",
+       "wrong": "I'll give you ten.",
+       "wrong2": "I'll charge you ten."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -289,7 +397,25 @@
    },
    "themes": [
     "dinero"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "installment / dues or fee",
+     "anchor": "He pays [[an installment]] every two weeks.",
+     "alts": [
+      "She's fallen [[two payments]] behind on the loan.",
+      "[[The school fee]] is due at the beginning of the month."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "an installment / regular fee",
+       "near": "a lump sum / one-off payment",
+       "wrong": "a fine / late penalty",
+       "wrong2": "a surcharge / added fee"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -330,7 +456,25 @@
    },
    "themes": [
     "dinero"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "loan",
+     "anchor": "He took out [[a loan]] to fix the roof.",
+     "alts": [
+      "[[The loan]] is paid back in twelve installments.",
+      "Don't give her [[another loan]] if she still owes money on the last one."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a loan",
+       "near": "an advance",
+       "wrong": "a grant",
+       "wrong2": "a deposit"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -371,7 +515,25 @@
    },
    "themes": [
     "dinero"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "down payment / advance",
+     "anchor": "I left him [[a deposit]] so he'd hold the piece of furniture for me.",
+     "alts": [
+      "She asked for [[an advance on her pay]] because her kid got sick.",
+      "[[The down payment]] covers the materials. The rest is due on delivery."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a down payment / advance",
+       "near": "a final payment / settlement",
+       "wrong": "a refund / reimbursement",
+       "wrong2": "a surcharge / added fee"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -413,7 +575,26 @@
    "themes": [
     "dinero"
    ],
-   "lit": "estar = sein · a mano = zur Hand (mano = Hand) → „zur Hand sein“"
+   "lit": "estar = sein · a mano = zur Hand (mano = Hand) → „zur Hand sein“",
+   "i18n": {
+    "en": {
+     "meaning": "to be on hand / to have cash handy",
+     "literal": "Estar means “to be,” and a mano means “on hand.” Literally, “to be on hand.”",
+     "anchor": "[[I don't have any money on me]] today. I'll pay you on Friday.",
+     "alts": [
+      "Do you have any cash [[on you]]? My treat next time.",
+      "If you have [[cash on hand]], we might as well pay now."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I don't have any cash on me.",
+       "near": "I have cash on me.",
+       "wrong": "I can pay in cash on Friday.",
+       "wrong2": "I don't owe you any money."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -455,7 +636,26 @@
    "themes": [
     "dinero"
    ],
-   "lit": "pedir (Verb) = bitten · prestado (Partizip von prestar) = geliehen → „geliehen bitten“"
+   "lit": "pedir (Verb) = bitten · prestado (Partizip von prestar) = geliehen → „geliehen bitten“",
+   "i18n": {
+    "en": {
+     "meaning": "to borrow / to ask to borrow",
+     "literal": "Pedir means “to ask for,” and prestado, from prestar, means “loaned.” The phrase means to ask for something on loan.",
+     "anchor": "[[I borrowed]] a quarter from her for the bus.",
+     "alts": [
+      "I don't like [[borrowing money]], but I came up short this month.",
+      "[[Can you lend]] me a thousand? I'll pay you back on Friday."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I borrowed it from you.",
+       "near": "I lent it to you.",
+       "wrong": "I returned it to you.",
+       "wrong2": "I gave it to you."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -497,7 +697,26 @@
    "themes": [
     "dinero"
    ],
-   "lit": "atrasado (Partizip von atrasar, zu atrás = hinten) = zurückgeblieben → „bei den Zahlungen zurückgeblieben sein“"
+   "lit": "atrasado (Partizip von atrasar, zu atrás = hinten) = zurückgeblieben → „bei den Zahlungen zurückgeblieben sein“",
+   "i18n": {
+    "en": {
+     "meaning": "to be behind on payments",
+     "literal": "Atrasado, from atrasar, is related to atrás, “behind.” Estar atrasado con los pagos literally means “to be behind on the payments.”",
+     "anchor": "He's [[behind on his water and electricity bills]] this month.",
+     "alts": [
+      "If you [[fall behind on the installments]], they'll charge you late fees.",
+      "I don't want to [[fall behind]] again."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "He's behind on his payments.",
+       "near": "He's up to date on his payments.",
+       "wrong": "He's paid ahead.",
+       "wrong2": "He's paid it all off."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -539,7 +758,26 @@
    "themes": [
     "dinero"
    ],
-   "lit": "no = nicht · me = mir · alcanza (Verb alcanzar) = reicht, erreicht → „es reicht mir nicht“"
+   "lit": "no = nicht · me = mir · alcanza (Verb alcanzar) = reicht, erreicht → „es reicht mir nicht“",
+   "i18n": {
+    "en": {
+     "meaning": "I don't have enough money. / I can't afford it.",
+     "literal": "Alcanza, from alcanzar, can mean “reaches” or “is enough.” No me alcanza literally means “It's not enough for me.”",
+     "anchor": "On this salary, [[I can't afford]] the rent.",
+     "alts": [
+      "[[Do you have enough]], or should I give you ten more?",
+      "By the end of the month he [[can't even afford]] the bus fare."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I don't have enough.",
+       "near": "I have some left over.",
+       "wrong": "I have just enough.",
+       "wrong2": "I don't need any."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -580,7 +818,25 @@
    },
    "themes": [
     "dinero"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "rent",
+     "anchor": "[[The rent]] is due in the first five days of the month.",
+     "alts": [
+      "They raised her [[rent]], and she's looking for another room.",
+      "Water is included in [[the rent]]. Electricity is extra."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the rent",
+       "near": "the mortgage",
+       "wrong": "the security deposit",
+       "wrong2": "the utility bill"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -625,7 +881,25 @@
    "themes": [
     "dinero"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "in cash, please",
+     "anchor": "Could you pay [[in cash, please]]? The card machine isn't working.",
+     "alts": [
+      "At the market, you pay [[in cash]] for almost everything.",
+      "I'd rather pay [[in cash]] so I don't have to pay a fee."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "in cash, please",
+       "near": "by card, please",
+       "wrong": "by bank transfer, please",
+       "wrong2": "when you come back, please"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -673,7 +947,25 @@
    "themes": [
     "dinero"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "debit card",
+     "anchor": "Can I pay with [[a debit card]]?",
+     "alts": [
+      "This little corner store takes cash only and doesn't take [[debit cards]].",
+      "Take out [[your debit card]] before you get to the register."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "debit card",
+       "near": "credit card",
+       "wrong": "prepaid card",
+       "wrong2": "loyalty card"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -721,7 +1013,25 @@
    "themes": [
     "dinero"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "credit card",
+     "anchor": "I paid with [[my credit card]], and I'll pay it off in installments.",
+     "alts": [
+      "Don't run up so much debt on [[your credit card]].",
+      "Do you take [[credit cards]], or just debit?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "credit card",
+       "near": "debit card",
+       "wrong": "prepaid card",
+       "wrong2": "loyalty card"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -762,7 +1072,25 @@
    },
    "themes": [
     "dinero"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "bank / financial institution",
+     "anchor": "There's always a long line at [[the bank]] on Fridays.",
+     "alts": [
+      "[[The bank]] closes at four, so go earlier.",
+      "I have to go to [[the bank]] to pick up a card."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a bank",
+       "near": "a bench",
+       "wrong": "a credit union",
+       "wrong2": "a currency exchange"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -804,7 +1132,27 @@
    "themes": [
     "dinero"
    ],
-   "lit": "cajero (Nomen, zu caja = Kasse) = Kassierer · automático (Adjektiv) = automatisch → „automatischer Kassierer“"
+   "lit": "cajero (Nomen, zu caja = Kasse) = Kassierer · automático (Adjektiv) = automatisch → „automatischer Kassierer“",
+   "i18n": {
+    "en": {
+     "meaning": "ATM / cash machine",
+     "note": "On its own, el cajero means “cashier” or “teller.”",
+     "literal": "Cajero, from caja, “cash register,” means “cashier” or “teller.” Automático means “automatic,” so literally it's an “automatic teller.”",
+     "anchor": "There's a fee if you use another bank's [[ATM]].",
+     "alts": [
+      "This bank's [[ATM]] is out of cash.",
+      "I don't have any cash. I need to stop by [[the ATM]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "an ATM",
+       "near": "a teller window",
+       "wrong": "a bank branch",
+       "wrong2": "a night deposit box"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -845,7 +1193,25 @@
    },
    "themes": [
     "dinero"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to spend money",
+     "anchor": "She [[spent]] her whole paycheck in the first week.",
+     "alts": [
+      "Don't [[spend]] so much on things you don't need.",
+      "What did you [[spend]] all that money on?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "spent",
+       "near": "saved",
+       "wrong": "earned",
+       "wrong2": "set aside"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -886,7 +1252,25 @@
    },
    "themes": [
     "dinero"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "expense / cost",
+     "anchor": "Rent is the biggest [[expense]] every month.",
+     "alts": [
+      "You have to watch [[your expenses]] or you'll run out of money.",
+      "That [[expense]] wasn't in the budget."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "an expense",
+       "near": "a payment received",
+       "wrong": "a saving",
+       "wrong2": "a cash reserve"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -927,7 +1311,25 @@
    },
    "themes": [
     "dinero"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to deposit / to pay into an account",
+     "anchor": "[[Deposit]] the money today. The bank's closed tomorrow.",
+     "alts": [
+      "She's already [[deposited]] the loan payment.",
+      "Where do you [[deposit]] the check, at the teller window or at the ATM?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "deposit it",
+       "near": "withdraw it",
+       "wrong": "transfer it",
+       "wrong2": "spend it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -968,7 +1370,26 @@
    },
    "themes": [
     "dinero"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "small change / loose change",
+     "note": "Suelto is small change you have on hand. Vuelto is the change you get back when you pay.",
+     "anchor": "Do you have [[any change]]? I don't have any coins for the bus.",
+     "alts": [
+      "Ask for [[some change]] at the corner store before you head out.",
+      "I don't carry [[loose change]], just large bills."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "loose change",
+       "near": "spare cash",
+       "wrong": "pocket money",
+       "wrong2": "store credit"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1009,7 +1430,25 @@
    },
    "themes": [
     "dinero"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "account balance / funds remaining",
+     "anchor": "Check [[your balance]] before you pay by card.",
+     "alts": [
+      "[[The balance]] won't cover that purchase.",
+      "How much do you have [[left in your account]] this month?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the account balance",
+       "near": "the credit limit",
+       "wrong": "the minimum payment",
+       "wrong2": "the amount due"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1050,7 +1489,25 @@
    },
    "themes": [
     "dinero"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "budget / spending plan",
+     "anchor": "That expense is outside [[the household budget]].",
+     "alts": [
+      "We need to draw up [[the budget]] before midmonth.",
+      "We can't afford a trip on this [[budget]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the budget",
+       "near": "the shortfall",
+       "wrong": "the spending report",
+       "wrong2": "the remaining balance"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1102,7 +1559,29 @@
    "themes": [
     "dinero"
    ],
-   "lit": "sacar (Verb) = herausnehmen · dinero (Nomen) = Geld → „Geld herausnehmen“"
+   "lit": "sacar (Verb) = herausnehmen · dinero (Nomen) = Geld → „Geld herausnehmen“",
+   "i18n": {
+    "en": {
+     "meaning": "to withdraw money / to take out cash",
+     "literal": "Sacar means “to take out,” and dinero means “money.” Literally, “to take out money.”",
+     "anchor": "I need to [[take out some cash]] before I go to the market.",
+     "alts": [
+      "Where can I [[get cash out]] around here?",
+      "I couldn't [[withdraw any money]]. The ATM was out of order."
+     ],
+     "build": [
+      "[[I need to take out some cash before I go to the market]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "withdraw money",
+       "near": "deposit money",
+       "wrong": "transfer money",
+       "wrong2": "spend money"
+      }
+     }
+    }
+   }
   }
  ]
 }

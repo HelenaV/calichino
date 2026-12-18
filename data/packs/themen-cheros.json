@@ -48,6 +48,26 @@
     "form": "chero",
     "tag": "Caliche, jung, locker",
     "group": "amigo"
+   },
+   "i18n": {
+    "en": {
+     "meaning": "friend",
+     "note": "A friend is someone you know well. In El Salvador, people also say chero or chera.",
+     "sibTag": "Salvadoran slang, youthful and casual",
+     "anchor": "[[Her friend]] is coming by at six.",
+     "alts": [
+      "He's [[a childhood friend]], more than just someone I know.",
+      "Look after [[your friends]]. They aren't easy to find."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "friend",
+       "near": "neighbor",
+       "wrong": "cousin",
+       "wrong2": "acquaintance"
+      }
+     }
+    }
    }
   },
   {
@@ -89,7 +109,25 @@
    },
    "themes": [
     "cheros"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to invite / to treat someone",
+     "anchor": "He [[invited]] his buddies out for pupusas on Saturday.",
+     "alts": [
+      "Will you [[treat me to]] a fresco? I don't have any cash on me today.",
+      "I'm going to [[invite]] her to the posada and see if she can make it."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "invited",
+       "near": "called together",
+       "wrong": "canceled on",
+       "wrong2": "introduced"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -130,7 +168,25 @@
    },
    "themes": [
     "cheros"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to go with / to accompany",
+     "anchor": "[[Walk]] the girl to the bus stop. It's already dark.",
+     "alts": [
+      "He [[went with]] her to the doctor because she didn't want to go alone.",
+      "Will you [[come with me]] to the market? The walk will go by faster."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "go with her",
+       "near": "wait for her",
+       "wrong": "send for her",
+       "wrong2": "leave her there"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -171,7 +227,26 @@
    },
    "themes": [
     "cheros"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to say goodbye",
+     "note": "Despedir, without se, can mean “to fire someone.”",
+     "anchor": "She [[said goodbye]] early because she had work the next day.",
+     "alts": [
+      "[[Say goodbye]] to the host before you leave.",
+      "We [[said goodbye]] at the door and she walked off."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "said goodbye",
+       "near": "showed up late",
+       "wrong": "walked away",
+       "wrong2": "got fired"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -213,7 +288,26 @@
    "themes": [
     "cheros"
    ],
-   "lit": "pasar (Verb) = vorbeigehen · por (Präp.) = bei, durch → „vorbeigehen bei“"
+   "lit": "pasar (Verb) = vorbeigehen · por (Präp.) = bei, durch → „vorbeigehen bei“",
+   "i18n": {
+    "en": {
+     "meaning": "to stop by and pick someone up",
+     "literal": "Pasar means “to pass” or “to go by,” and por can mean “by” or “through.” Here the idea is “to stop by for someone.”",
+     "anchor": "[[I'll pick you up]] at five. Be ready.",
+     "alts": [
+      "Could you [[pick me up]] at the bus terminal? That way I won't need to take a bus.",
+      "She always [[picks up]] the kids when school lets out."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I'll pick you up.",
+       "near": "I'll wait for you there.",
+       "wrong": "I'll drop you off.",
+       "wrong2": "I'll meet you there."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -255,7 +349,25 @@
    "themes": [
     "cheros"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "see you / see you later",
+     "anchor": "All right, [[see you]] at the get-together tomorrow.",
+     "alts": [
+      "[[See you]] on Sunday, God willing.",
+      "She just said “[[See you]]” on her way out and shut the door."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "See you.",
+       "near": "Talk to you soon.",
+       "wrong": "Take care.",
+       "wrong2": "Keep in touch."
+      }
+     }
+    }
+   }
   }
  ]
 }

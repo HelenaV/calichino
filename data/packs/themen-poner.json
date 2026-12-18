@@ -43,7 +43,25 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to leave somewhere / to set down",
+     "anchor": "Their mom [[left]] the kids here all afternoon.",
+     "alts": [
+      "[[Set]] the bags down on the table.",
+      "Where did you [[leave]] the keys?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "left it there",
+       "near": "took it along",
+       "wrong": "traded it in",
+       "wrong2": "gave it away"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -84,7 +102,26 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to put / to set / to place",
+     "note": "The verb is irregular. The informal singular command is pon, and the first-person preterite is puse.",
+     "anchor": "[[Put]] the pot on the stove. The guests will be here any minute.",
+     "alts": [
+      "Where should I [[put]] the chairs?",
+      "I [[put]] the bread in the oven at five."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "put it there",
+       "near": "take it away",
+       "wrong": "throw it out",
+       "wrong2": "turn it over"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -125,7 +162,25 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to put in / to stick inside",
+     "anchor": "I [[put]] the bread in the bag so it wouldn't dry out.",
+     "alts": [
+      "Don't [[stick]] your hand in there. There are wasps.",
+      "[[Put]] the laundry in the washer."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I put it inside.",
+       "near": "I took it out.",
+       "wrong": "I mixed it up.",
+       "wrong2": "I dipped it in."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -166,7 +221,26 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to add / to pour in / to throw",
+     "note": "Spell echar without an h.",
+     "anchor": "[[Give]] the plants some water. They're dry.",
+     "alts": [
+      "Should I [[put]] sugar in the coffee?",
+      "They [[fired]] him from his job."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "add it in",
+       "near": "take it out",
+       "wrong": "stir it up",
+       "wrong2": "set it aside"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -207,7 +281,25 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to take out / to pull out",
+     "anchor": "He [[took]] the laundry out of the washer and hung it up.",
+     "alts": [
+      "Grandma [[took]] the kids out to play in the park.",
+      "Please [[take out]] the trash. The truck will be here soon."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "took it out",
+       "near": "put it in",
+       "wrong": "shook it out",
+       "wrong2": "hung it up"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -248,7 +340,25 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to take away / to remove",
+     "anchor": "They [[took away]] his phone at school.",
+     "alts": [
+      "Please [[take]] your stuff off the chair.",
+      "[[Take off]] his collar before you bathe him."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "took it away",
+       "near": "lent it out",
+       "wrong": "gave it back",
+       "wrong2": "put it away"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -289,7 +399,25 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to throw / to throw away",
+     "anchor": "The kid [[threw]] the paper on the floor.",
+     "alts": [
+      "Don't [[throw out]] the stale bread. We'll give it to the chickens.",
+      "[[Throw me]] the ball."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "threw it",
+       "near": "dropped it",
+       "wrong": "picked it up",
+       "wrong2": "left it there"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -330,7 +458,25 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to throw out (Latin America) / to knock over",
+     "anchor": "They've already [[thrown out]] the trash from the market.",
+     "alts": [
+      "If you don't tidy up, I'll [[throw it all out]].",
+      "The dog [[knocked]] the glass off the table."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "threw it out",
+       "near": "picked it up",
+       "wrong": "saved it",
+       "wrong2": "sorted it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -371,7 +517,25 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to fall / to fall down or off something",
+     "anchor": "[[I dropped]] the glass and it broke.",
+     "alts": [
+      "Careful, you're going to [[fall]].",
+      "Grandpa [[dropped]] the iron on his foot."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I dropped it.",
+       "near": "I set it down.",
+       "wrong": "I knocked it over.",
+       "wrong2": "I picked it up."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -412,7 +576,25 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to put away / to keep / to save a file",
+     "anchor": "[[Put]] the cheese away in the fridge.",
+     "alts": [
+      "Where do you [[keep]] the scissors?",
+      "I didn't [[save]] the file, and now it's gone."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "put it away",
+       "near": "give it away",
+       "wrong": "take it out",
+       "wrong2": "throw it out"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -453,7 +635,25 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to hang up / to hang up the phone",
+     "anchor": "[[Hang up]] the laundry before it wrinkles.",
+     "alts": [
+      "He [[hung up]] on me without saying goodbye.",
+      "We [[hung]] the hammock on the porch."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "hang it up",
+       "near": "take it down",
+       "wrong": "fold it up",
+       "wrong2": "lay it flat"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -494,7 +694,25 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to tidy up / to order food / to give an order",
+     "anchor": "If you don't [[tidy up]] your room, no TV.",
+     "alts": [
+      "I'm going to [[tidy up]] the storage room today.",
+      "Have you [[ordered]] yet?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "you tidy up",
+       "near": "you decorate",
+       "wrong": "you empty out",
+       "wrong2": "you move into"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -536,7 +754,27 @@
    "themes": [
     "poner"
    ],
-   "lit": "no = nicht · caber (Verb) = hineinpassen → „nicht hineinpassen“"
+   "lit": "no = nicht · caber (Verb) = hineinpassen → „nicht hineinpassen“",
+   "i18n": {
+    "en": {
+     "meaning": "to not fit / to have no room",
+     "note": "Caber has irregular forms, including quepo, cabe, and cupo.",
+     "literal": "No means “not,” and caber means “to fit.”",
+     "anchor": "The bag's full. [[Nothing else will fit]].",
+     "alts": [
+      "The armchair [[won't fit]] through the door.",
+      "[[I can't fit]] into these pants."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Nothing else will fit.",
+       "near": "Two more will fit.",
+       "wrong": "Everything will fit.",
+       "wrong2": "Everything will spill out."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -577,7 +815,25 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "lying down",
+     "anchor": "The dog is [[lying]] under the table.",
+     "alts": [
+      "Dad's still [[lying down]] in bed. He isn't feeling well.",
+      "I don't like reading [[lying down]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "is lying down",
+       "near": "is sitting down",
+       "wrong": "is standing up",
+       "wrong2": "is kneeling down"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -618,7 +874,25 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to place / to put in position",
+     "anchor": "[[Place]] the chairs against the wall.",
+     "alts": [
+      "Make sure you [[position]] the ladder properly before climbing it.",
+      "Where should I [[put]] this crate, here or inside?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "put it in place",
+       "near": "take it out",
+       "wrong": "move it aside",
+       "wrong2": "turn it around"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -659,7 +933,25 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to arrange / to make room for / to fit",
+     "anchor": "[[Arrange]] the bags so they won't tip over on the bus.",
+     "alts": [
+      "Three people can [[fit]] in the back seat. A fourth won't fit.",
+      "Let me [[find a spot for]] this, and then we'll go."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "arrange them",
+       "near": "stack them",
+       "wrong": "empty them",
+       "wrong2": "take them away"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -700,7 +992,25 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to empty / to empty out",
+     "anchor": "[[Empty]] the bucket and rinse it out.",
+     "alts": [
+      "I've already [[emptied]] the box. We can use it again.",
+      "You have to [[empty]] the container to clean it."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "empty it",
+       "near": "fill it",
+       "wrong": "cover it",
+       "wrong2": "carry it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -741,7 +1051,26 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to fill / to fill up",
+     "note": "Llenar can also mean “to fill out” a form.",
+     "anchor": "[[Fill]] the bucket only halfway.",
+     "alts": [
+      "The yard [[filled up]] with water during the downpour.",
+      "Don't [[fill]] the bag too full or it'll tear."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "fill it",
+       "near": "empty it",
+       "wrong": "rinse it",
+       "wrong2": "seal it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -782,7 +1111,25 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to spill / to let spill out",
+     "anchor": "She [[spilled]] the oil on the board.",
+     "alts": [
+      "Careful, don't [[spill]] the coffee.",
+      "The milk [[spilled]] and left everything sticky."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "spilled it",
+       "near": "poured it in",
+       "wrong": "wiped it up",
+       "wrong2": "drank it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -823,7 +1170,26 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to pour / to tip out",
+     "note": "The polite singular command is vierta.",
+     "anchor": "[[Pour]] the batter into the pan.",
+     "alts": [
+      "[[Pour]] the water in a little at a time.",
+      "Don't [[pour]] that down the drain or it'll clog."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "pour it",
+       "near": "spill it",
+       "wrong": "scoop it",
+       "wrong2": "sprinkle it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -864,7 +1230,25 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to stack / to pile up",
+     "anchor": "[[Stack]] the boxes against the wall and keep the walkway clear.",
+     "alts": [
+      "If you [[stack]] them too high, they'll fall over.",
+      "I've already [[stacked]] the firewood under cover."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "stack them",
+       "near": "spread them out",
+       "wrong": "line them up",
+       "wrong2": "unpack them"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -908,7 +1292,25 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to turn over / to flip",
+     "anchor": "[[Flip]] the tortilla when one side is done.",
+     "alts": [
+      "You should [[flip]] the mattress every now and then.",
+      "The bucket [[tipped over]], and everything spilled."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "flip it over",
+       "near": "turn it sideways",
+       "wrong": "lift it up",
+       "wrong2": "put it down"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -950,7 +1352,26 @@
    "themes": [
     "poner"
    ],
-   "lit": "de (Präp.) = auf · pie (Nomen) = Fuß → „auf dem Fuß“"
+   "lit": "de (Präp.) = auf · pie (Nomen) = Fuß → „auf dem Fuß“",
+   "i18n": {
+    "en": {
+     "meaning": "standing / upright",
+     "literal": "Pie means “foot,” and de pie gives the idea of being “on your feet.”",
+     "anchor": "Set the ladder [[upright]] before you use it.",
+     "alts": [
+      "I had to [[stand]] on the bus because it was full.",
+      "The bottle won't stay [[upright]]. It's dented."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "upright",
+       "near": "sideways",
+       "wrong": "upside down",
+       "wrong2": "at an angle"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -992,7 +1413,26 @@
    "themes": [
     "poner"
    ],
-   "lit": "de (Präp.) = auf · lado (Nomen) = Seite → „auf der Seite“"
+   "lit": "de (Präp.) = auf · lado (Nomen) = Seite → „auf der Seite“",
+   "i18n": {
+    "en": {
+     "meaning": "sideways / on its side",
+     "literal": "Lado means “side.” De lado literally means “on the side.”",
+     "anchor": "Turn that box [[sideways]] or it won't fit through the door.",
+     "alts": [
+      "It stayed [[on its side]], and now the other crate won't fit.",
+      "Turn a little [[to the side]] so I can get through."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "sideways",
+       "near": "upright",
+       "wrong": "facing forward",
+       "wrong2": "upside down"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1034,7 +1474,26 @@
    "themes": [
     "poner"
    ],
-   "lit": "de (Präp.) = auf · cabeza (Nomen) = Kopf → „auf dem Kopf“"
+   "lit": "de (Präp.) = auf · cabeza (Nomen) = Kopf → „auf dem Kopf“",
+   "i18n": {
+    "en": {
+     "meaning": "headfirst / upside down",
+     "literal": "Cabeza means “head.” De cabeza can give the idea of going “headfirst” or resting “on its head.”",
+     "anchor": "The bottle ended up [[upside down]], and the oil spilled.",
+     "alts": [
+      "Don't turn the box [[upside down]] or the contents will break.",
+      "The child leaned [[headfirst]] through the railing."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "upside down",
+       "near": "right side up",
+       "wrong": "on its side",
+       "wrong2": "at an angle"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1075,7 +1534,25 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to discard / to throw out as unusable",
+     "anchor": "[[Throw out]] this food. It's expired.",
+     "alts": [
+      "Don't [[throw out]] the container. You can use it again.",
+      "[[Get rid of]] whatever you can't use anymore."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "throw it out",
+       "near": "keep it",
+       "wrong": "put it aside",
+       "wrong2": "reuse it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1117,7 +1594,26 @@
    "themes": [
     "poner"
    ],
-   "lit": "dejar (Verb) = lassen · tirado (Partizip von tirar) = hingeworfen → „hingeworfen lassen“"
+   "lit": "dejar (Verb) = lassen · tirado (Partizip von tirar) = hingeworfen → „hingeworfen lassen“",
+   "i18n": {
+    "en": {
+     "meaning": "to leave lying around / to leave someone stranded",
+     "literal": "Dejar means “to leave,” and tirado, from tirar, can mean “thrown down.” The image is of leaving something where it was tossed.",
+     "anchor": "She [[left]] the rag [[lying]] in the middle of the floor.",
+     "alts": [
+      "Don't [[leave]] the tool [[lying]] outside in the open.",
+      "She felt [[abandoned]] when nobody let her know."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "left it lying there",
+       "near": "put it away",
+       "wrong": "hung it up",
+       "wrong2": "threw it out"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1158,7 +1654,25 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to lean against / to support",
+     "anchor": "[[Lean]] the ladder firmly against the wall.",
+     "alts": [
+      "Don't [[rest]] that against the railing. It'll get scratched.",
+      "The board [[rests]] on two sawhorses so you can cut it."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "lean it against something",
+       "near": "hold it in place",
+       "wrong": "lay it flat",
+       "wrong2": "hang it up"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1199,7 +1713,25 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to cover / to put a lid on",
+     "anchor": "[[Cover]] the dough so it doesn't dry out.",
+     "alts": [
+      "[[Cover]] the firewood if it's going to rain.",
+      "[[Cover]] the pot to keep the steam in."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "cover it",
+       "near": "uncover it",
+       "wrong": "wrap it up",
+       "wrong2": "drain it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1240,7 +1772,25 @@
    },
    "themes": [
     "poner"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to uncover / to take the lid off",
+     "anchor": "Carefully [[take the lid off]] the pot. Steam's coming out.",
+     "alts": [
+      "I can't [[get this jar open]]. The lid's too tight.",
+      "I've already [[uncovered]] the tray. It's ready to serve."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "uncover it",
+       "near": "cover it",
+       "wrong": "untie it",
+       "wrong2": "turn it over"
+      }
+     }
+    }
+   }
   }
  ]
 }

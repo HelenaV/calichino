@@ -1,0 +1,499 @@
+{
+  "t-llevar-hinbringen": {
+    "meaning": "to take something or someone somewhere",
+    "literal": "Llevar can mean “to carry” or “to take.” Here it describes taking someone or something to another place.",
+    "anchor": "Tomorrow I'll [[take]] the cake over to your place.",
+    "alts": [
+      "Want me to [[take you]] downtown?",
+      "I want to [[take it]] home with me."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I'll take it there.",
+        "near": "I'll bring it here.",
+        "wrong": "I'll send it there.",
+        "wrong2": "I'll leave it here."
+      }
+    }
+  },
+  "t-traer": {
+    "meaning": "to bring here / to bring along",
+    "note": "The preterite is irregular, as in traje, trajo, and trajeron.",
+    "anchor": "My neighbor [[brought me]] some bread from the market.",
+    "alts": [
+      "[[Bring]] me some water, please. I'm thirsty.",
+      "What have you [[got]] in that bag?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "brought it here",
+        "near": "took it there",
+        "wrong": "sent it away",
+        "wrong2": "left it behind"
+      }
+    }
+  },
+  "t-llevar-puesto": {
+    "meaning": "to be wearing / to have on",
+    "literal": "Llevar means “to carry.” Puesto, the past participle of poner, means “put on” here. The phrase describes what someone has on.",
+    "anchor": "The woman [[has on]] a light blue blouse.",
+    "alts": [
+      "Today I'm [[wearing]] the shirt you gave me.",
+      "The dog [[was wearing]] a red collar."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "is wearing it",
+        "near": "has it in a pocket",
+        "wrong": "has taken it off",
+        "wrong2": "has left it at home"
+      }
+    }
+  },
+  "t-que-lleva": {
+    "meaning": "What's in it? / What ingredients does it have?",
+    "literal": "Qué means “what,” and lleva can mean “carries.” Word for word, “What does it carry?”",
+    "anchor": "This is delicious. [[What's in it]]?",
+    "alts": [
+      "The sauce [[has]] tomatoes, onions, and chili in it.",
+      "[[Does this bread contain]] eggs? My daughter's allergic."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "What's in it?",
+        "near": "What's missing from it?",
+        "wrong": "What does it go with?",
+        "wrong2": "What does it taste like?"
+      }
+    }
+  },
+  "t-para-llevar": {
+    "meaning": "to go / for takeout",
+    "literal": "Para means “for” or “in order to,” and llevar means “to take” or “to carry.” The idea is “to take away.”",
+    "anchor": "Two pupusas [[to go]], please.",
+    "alts": [
+      "For here or [[to go]]?",
+      "Could you wrap it up [[to go]] for me?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to go",
+        "near": "for here",
+        "wrong": "for delivery",
+        "wrong2": "for later pickup"
+      }
+    }
+  },
+  "t-tomar": {
+    "meaning": "to take a bus or medicine / to drink",
+    "anchor": "I always [[take]] the six o'clock bus.",
+    "alts": [
+      "[[Take]] the pill with water.",
+      "What are you going to [[drink]]? Coffee?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I take it.",
+        "near": "I skip it.",
+        "wrong": "I wait for it.",
+        "wrong2": "I miss it."
+      }
+    }
+  },
+  "t-agarrar": {
+    "meaning": "to grab / to hold on to / to catch",
+    "anchor": "[[Grab]] your backpack and let's go.",
+    "alts": [
+      "[[Hold on to]] that before it falls.",
+      "The dog [[caught]] the ball in midair."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "grab it",
+        "near": "leave it",
+        "wrong": "hand it over",
+        "wrong2": "put it away"
+      }
+    }
+  },
+  "t-conseguir": {
+    "meaning": "to get / to find / to manage to",
+    "note": "With an infinitive, conseguir means “to manage to do something.”",
+    "sibTag": "neutral register, also used in writing",
+    "anchor": "I finally [[got]] a job.",
+    "alts": [
+      "I can't [[get]] a signal here.",
+      "Where did you [[find]] mangoes that big?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I got it.",
+        "near": "I lost it.",
+        "wrong": "I turned it down.",
+        "wrong2": "I looked for it."
+      }
+    }
+  },
+  "t-recoger": {
+    "meaning": "to pick up / to collect",
+    "note": "In Central America, people often say ir a traer for “to go pick up.”",
+    "anchor": "I already [[picked up]] the order at the shop.",
+    "alts": [
+      "I'm going to [[pick up]] the kids from school.",
+      "[[Bring in]] the laundry. It's going to rain."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I picked it up.",
+        "near": "I left it there.",
+        "wrong": "I placed the order.",
+        "wrong2": "I sent someone to get it."
+      }
+    }
+  },
+  "t-ir-a-traer": {
+    "meaning": "to go get / to go pick up",
+    "note": "The idea is to go somewhere and bring something or someone back.",
+    "literal": "Ir means “to go,” a links it to the next verb, and traer means “to bring back.”",
+    "anchor": "[[I'm going to get]] the tortillas. I'll be right back.",
+    "alts": [
+      "Who's going to [[pick up]] the girl?",
+      "[[I went to get]] a gas cylinder, but they'd run out."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I'm going to go get it.",
+        "near": "I'm going to take it over.",
+        "wrong": "I'm going to send someone for it.",
+        "wrong2": "I'm going to wait here for it."
+      }
+    }
+  },
+  "t-obtener": {
+    "meaning": "to get / to obtain",
+    "anchor": "She finally [[got]] the permit for her stall.",
+    "alts": [
+      "We [[got]] good results with that fertilizer.",
+      "To [[get]] a Salvadoran ID card, you have to make an appointment."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "got it",
+        "near": "applied for it",
+        "wrong": "was denied it",
+        "wrong2": "waited for it"
+      }
+    }
+  },
+  "t-devolver": {
+    "meaning": "to give back / to return",
+    "anchor": "I have to [[give you back]] the pot tomorrow.",
+    "alts": [
+      "Could you [[give me my change back]], please?",
+      "I haven't [[given her back]] the book yet."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "give it back",
+        "near": "lend it out",
+        "wrong": "keep it",
+        "wrong2": "give it away"
+      }
+    }
+  },
+  "t-entregar": {
+    "meaning": "to hand in / to hand over / to deliver",
+    "anchor": "I need to [[deliver]] the order before ten.",
+    "alts": [
+      "[[Hand in]] this form at the counter.",
+      "They've already [[handed over]] the house keys to me."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "deliver it",
+        "near": "pick it up",
+        "wrong": "store it",
+        "wrong2": "send it back"
+      }
+    }
+  },
+  "t-cargar": {
+    "meaning": "to carry / to charge a device",
+    "note": "Listen for the r in cargar. The similar-sounding cagar is a vulgar word for “to take a dump.”",
+    "anchor": "Help me [[carry]] the boxes to the car.",
+    "alts": [
+      "I always [[carry]] the puppy because he gets tired.",
+      "Plug in the phone to [[charge]] it."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "carry it",
+        "near": "push it",
+        "wrong": "pull it",
+        "wrong2": "leave it there"
+      }
+    }
+  },
+  "t-jalar": {
+    "meaning": "to pull / to tug (Latin America)",
+    "note": "In El Salvador, jalar can also mean “to date” or “to go out as a couple.”",
+    "anchor": "The dog [[pulls]] hard when we go for a walk.",
+    "alts": [
+      "Don't [[tug]] on the leash like that. You're hurting him.",
+      "[[Pull]] the door open. Pushing won't open it."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "pulls",
+        "near": "pushes",
+        "wrong": "lets go",
+        "wrong2": "backs away"
+      }
+    }
+  },
+  "t-empujar": {
+    "meaning": "to push / to shove",
+    "anchor": "Help me [[push]] the car. It won't start.",
+    "alts": [
+      "Don't [[shove]] your little brother.",
+      "People were [[pushing]] to get on the bus."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "push it",
+        "near": "pull it",
+        "wrong": "lift it",
+        "wrong2": "hold it still"
+      }
+    }
+  },
+  "t-atrapar": {
+    "meaning": "to catch / to trap",
+    "anchor": "The cat can't [[catch]] the mouse.",
+    "alts": [
+      "I [[caught]] the dog before he made it to the road.",
+      "We [[got caught]] in the rain at the market."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "catch it",
+        "near": "let it go",
+        "wrong": "scare it away",
+        "wrong2": "chase after it"
+      }
+    }
+  },
+  "t-arrojar": {
+    "meaning": "to throw / to hurl (more formal)",
+    "anchor": "[[Throwing]] trash here is prohibited.",
+    "alts": [
+      "The volcano [[spewed]] ash all night."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "throw it",
+        "near": "pick it up",
+        "wrong": "leave it there",
+        "wrong2": "gather it up"
+      }
+    }
+  },
+  "t-traer-de-contrabando": {
+    "meaning": "to smuggle in",
+    "literal": "Traer means “to bring,” and contrabando means “contraband” or “smuggling.” The phrase means “to bring in as contraband.”",
+    "anchor": "I [[smuggled in]] the seeds in my suitcase.",
+    "alts": [
+      "I [[brought the cheese in hidden]] in my backpack.",
+      "They used to [[smuggle in clothes]] from Guatemala."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I smuggled them in.",
+        "near": "I declared them.",
+        "wrong": "I left them behind.",
+        "wrong2": "I bought them here."
+      }
+    }
+  },
+  "t-pasar": {
+    "meaning": "to pass / to hand something over",
+    "anchor": "[[Pass me]] the salt, please.",
+    "alts": [
+      "Could you [[hand me]] that bag? I can't reach it.",
+      "[[Pass me]] the screwdriver, the Phillips head."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "pass it to me",
+        "near": "go get it for me",
+        "wrong": "hold it for me",
+        "wrong2": "leave it there for me"
+      }
+    }
+  },
+  "t-ofrecer": {
+    "meaning": "to offer",
+    "anchor": "She [[offered]] coffee to everyone who came.",
+    "alts": [
+      "I [[offered]] to help her, but she said no.",
+      "If someone [[offers]] you a ride, you can take it."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "offered it",
+        "near": "asked for it",
+        "wrong": "turned it down",
+        "wrong2": "held it back"
+      }
+    }
+  },
+  "t-aceptar": {
+    "meaning": "to accept / to take",
+    "anchor": "She [[accepted]] the help, even though she didn't want it at first.",
+    "alts": [
+      "Don't [[accept]] it if you're against it.",
+      "Do you [[take]] cards or just cash?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "accepted it",
+        "near": "turned it down",
+        "wrong": "ignored it",
+        "wrong2": "put it off"
+      }
+    }
+  },
+  "t-recibir": {
+    "meaning": "to receive / to get",
+    "anchor": "She [[got]] the package yesterday afternoon.",
+    "alts": [
+      "Have you [[gotten]] your change yet?",
+      "You [[receive]] the order at the door, so you don't have to go out."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "received it",
+        "near": "sent it out",
+        "wrong": "refused it",
+        "wrong2": "misplaced it"
+      }
+    }
+  },
+  "t-mandar": {
+    "meaning": "to send / to tell someone to do something",
+    "anchor": "She [[sent]] the boy to the corner store for salt.",
+    "alts": [
+      "I [[sent]] her a message. Let's see if she sees it.",
+      "Could you [[send]] this with someone who's headed that way?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "sent him",
+        "near": "went with him",
+        "wrong": "went in his place",
+        "wrong2": "held him back"
+      }
+    }
+  },
+  "t-enviar": {
+    "meaning": "to send / to ship",
+    "anchor": "She [[shipped]] the package in the morning.",
+    "alts": [
+      "Could you [[send]] me the recipe in a message?",
+      "They haven't [[shipped]] the order yet. They said it would go out tomorrow."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "sent it",
+        "near": "received it",
+        "wrong": "held on to it",
+        "wrong2": "sent it back"
+      }
+    }
+  },
+  "t-regalar": {
+    "meaning": "to give as a gift",
+    "anchor": "She [[gave her]] some plants for the garden.",
+    "alts": [
+      "You don't have to [[give]] anything expensive. It just has to come from the heart.",
+      "What are you going to [[give her]] for her birthday?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "gave it as a gift",
+        "near": "sold it",
+        "wrong": "lent it out",
+        "wrong2": "kept it"
+      }
+    }
+  },
+  "t-llevarse": {
+    "meaning": "to take away / to take along",
+    "anchor": "He [[took the tools with him]] and never brought them back.",
+    "alts": [
+      "Don't [[take that with you]]. It isn't yours.",
+      "Did you [[take]] the keys [[with you]]? They're gone."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "took it away",
+        "near": "left it there",
+        "wrong": "brought it back",
+        "wrong2": "set it aside"
+      }
+    }
+  },
+  "t-ir-por": {
+    "meaning": "to go get / to go pick up",
+    "literal": "Ir means “to go,” and por can mean “for.” In this phrase, you go out to get something.",
+    "anchor": "She [[went to get]] bread at the corner store and will be right back.",
+    "alts": [
+      "[[I'm going to get]] a glass of water. I'll be right back.",
+      "Who [[went to get]] the ice? It isn't here yet."
+    ],
+    "build": [
+      "[[My mom went to the corner store to get bread]] and will be right back."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "went to get it",
+        "near": "went to drop it off",
+        "wrong": "sent someone to get it",
+        "wrong2": "stayed to wait for it"
+      }
+    }
+  },
+  "t-el-encargo": {
+    "meaning": "errand / a task someone asks you to do",
+    "anchor": "I asked her to [[run an errand]] and bring back salt and matches.",
+    "alts": [
+      "[[The errand]] was simple, just two things.",
+      "She forgot [[what she was supposed to get]] and came back without the sugar."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "an errand",
+        "near": "a delivery",
+        "wrong": "a shopping list",
+        "wrong2": "an appointment"
+      }
+    }
+  },
+  "t-paseme-eso": {
+    "meaning": "pass me that / hand me that",
+    "literal": "Páseme is the polite imperative of pasar with me attached, “pass me.” Eso means “that.”",
+    "anchor": "[[Pass me that]], please. I can't reach it from here.",
+    "alts": [
+      "[[Hand me that]] over there, the screwdriver.",
+      "If you can't reach something, say, “[[Pass me that]].” Save yourself the stretch."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Pass me that.",
+        "near": "Hold on to that for me.",
+        "wrong": "Go get that for me.",
+        "wrong2": "Leave that where it is."
+      }
+    }
+  }
+}

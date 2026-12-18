@@ -54,7 +54,29 @@
    "themes": [
     "tiempo"
    ],
-   "lit": "desde (Präp.) = seit · hace (Verb hacer) = macht → „seit es … macht“"
+   "lit": "desde (Präp.) = seit · hace (Verb hacer) = macht → „seit es … macht“",
+   "i18n": {
+    "en": {
+     "meaning": "for a period of time continuing into the present",
+     "literal": "Desde means “since” or “from,” and hace, from hacer, is used to measure elapsed time. In English, use “for” when you give the length of time.",
+     "anchor": "I've lived in El Salvador [[for]] three years.",
+     "alts": [
+      "It hasn't rained [[for]] a week.",
+      "I've known her [[for a little while]]."
+     ],
+     "build": [
+      "[[I've lived in El Salvador for three years]] and I love it."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "for three years",
+       "near": "in three years",
+       "wrong": "three years ago",
+       "wrong2": "until three years ago"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -97,7 +119,25 @@
     "tiempo",
     "preguntar"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "Since when …? / How long …?",
+     "anchor": "[[How long]] has this dog been here?",
+     "alts": [
+      "[[How long]] has your tooth been hurting?",
+      "[[How long]] have you been selling bread at the market?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Since when …?",
+       "near": "Until when …?",
+       "wrong": "How soon …?",
+       "wrong2": "How often …?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -142,7 +182,26 @@
    "themes": [
     "tiempo"
    ],
-   "lit": "cuánto = wie viel · llevas (Verb llevar) = trägst; hier: hast verbracht → „wie viel (Zeit) trägst du hier?“"
+   "lit": "cuánto = wie viel · llevas (Verb llevar) = trägst; hier: hast verbracht → „wie viel (Zeit) trägst du hier?“",
+   "i18n": {
+    "en": {
+     "meaning": "How long have you been here?",
+     "literal": "Cuánto means “how much,” and llevas, from llevar, ordinarily means “you carry.” Here the question is how much time you've spent here.",
+     "anchor": "[[How long have you been here]]? Have you gotten used to the heat yet?",
+     "alts": [
+      "[[How long have you been here]] in the country?",
+      "[[We've been here]] since this morning."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "How long have you been here?",
+       "near": "How long are you staying here?",
+       "wrong": "How long did it take you to get here?",
+       "wrong2": "How long have you been waiting here?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -184,7 +243,27 @@
    "themes": [
     "tiempo"
    ],
-   "lit": "hace (Verb hacer) = macht · mucho = viel → „es macht viel (Zeit), dass nicht“"
+   "lit": "hace (Verb hacer) = macht · mucho = viel → „es macht viel (Zeit), dass nicht“",
+   "i18n": {
+    "en": {
+     "meaning": "It's been a long time since … / I haven't … in ages",
+     "note": "Ya hace rato que … is a particularly casual way to say this in El Salvador.",
+     "literal": "Hace, from hacer, marks elapsed time, and mucho means “a lot.” The idea is “a lot of time has passed without …”",
+     "anchor": "Good to see you! [[It's been ages since we saw each other]].",
+     "alts": [
+      "[[I haven't been]] down to the coast [[in ages]].",
+      "[[I haven't had]] loroco pupusas [[in ages]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "We haven't seen each other in ages.",
+       "near": "We just saw each other.",
+       "wrong": "We see each other all the time.",
+       "wrong2": "We didn't see each other for a while."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -226,7 +305,27 @@
    "themes": [
     "tiempo"
    ],
-   "lit": "hacía (Verb hacer, Imperfecto) = machte · tiempo (Nomen) = Zeit → „es machte Zeit, dass“"
+   "lit": "hacía (Verb hacer, Imperfecto) = machte · tiempo (Nomen) = Zeit → „es machte Zeit, dass“",
+   "i18n": {
+    "en": {
+     "meaning": "It had been a long time since …",
+     "note": "This impersonal use always takes the singular hacía, even when you mention years or months.",
+     "literal": "Hacía is the imperfect of hacer, and tiempo means “time.” The phrase measures how much time had passed at that point.",
+     "anchor": "[[It had been a long time since]] I'd seen her that happy.",
+     "alts": [
+      "[[It hadn't rained like that in a long time]].",
+      "[[I hadn't been]] to the capital [[in years]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "It had been a long time since …",
+       "near": "It's been a long time since …",
+       "wrong": "It'll soon be a long time since …",
+       "wrong2": "It had only been a short time since …"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -268,7 +367,25 @@
    "themes": [
     "tiempo"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "only recently / for a short while now",
+     "anchor": "I've only been working at the market [[for a little while]].",
+     "alts": [
+      "We've only had a dog [[for a little while]].",
+      "That stall opened [[a little while ago]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "for a short while now",
+       "near": "for a long time now",
+       "wrong": "until a short while ago",
+       "wrong2": "in a short while"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -311,7 +428,26 @@
     "tiempo",
     "preguntar"
    ],
-   "lit": "cada (Adjektiv) = jeder · cuánto = wie viel → „jedes Wie-viel“"
+   "lit": "cada (Adjektiv) = jeder · cuánto = wie viel → „jedes Wie-viel“",
+   "i18n": {
+    "en": {
+     "meaning": "How often? / How frequently?",
+     "literal": "Cada means “every,” and cuánto means “how much.” Together they ask how much time passes between each occurrence.",
+     "anchor": "[[How often]] do you have to water the seedlings?",
+     "alts": [
+      "[[How often]] does the bus come by here?",
+      "[[How often]] does the dog need a shot?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "How often …?",
+       "near": "How long …?",
+       "wrong": "How soon …?",
+       "wrong2": "What time …?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -354,7 +490,25 @@
     "tiempo",
     "preguntar"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "How long does it take? / How long does it last?",
+     "anchor": "[[How long does]] the trip to the coast [[take]]?",
+     "alts": [
+      "[[How long does]] the paperwork [[take]]?",
+      "This bread [[stays]] fresh for three days."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "How long does it last?",
+       "near": "How soon does it start?",
+       "wrong": "How often does it happen?",
+       "wrong2": "How much does it cost?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -395,7 +549,26 @@
    },
    "themes": [
     "tiempo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "during / for",
+     "note": "Use mientras before a clause with a verb, as in mientras cocino, “while I cook.”",
+     "anchor": "[[During]] the storm, the power went out.",
+     "alts": [
+      "It rained [[all night long]].",
+      "I worked there [[for]] ten years."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "during",
+       "near": "after",
+       "wrong": "before",
+       "wrong2": "until"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -437,7 +610,27 @@
    "themes": [
     "tiempo"
    ],
-   "lit": "ya = schon · era (Verb ser, Imperfecto) = war · hora (Nomen) = Stunde, Zeit → „es war schon Zeit“"
+   "lit": "ya = schon · era (Verb ser, Imperfecto) = war · hora (Nomen) = Stunde, Zeit → „es war schon Zeit“",
+   "i18n": {
+    "en": {
+     "meaning": "It was about time. / It was high time.",
+     "note": "To say it was about time someone did something, use de que followed by the subjunctive, as in de que llegaras.",
+     "literal": "Ya means “already,” era is the imperfect of ser, and hora can mean “time.” Literally, “It was already time.”",
+     "anchor": "The water's finally back! [[It's about time]].",
+     "alts": [
+      "[[It was high time]] to fix that roof.",
+      "[[It's about time]] you got here."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "It was about time.",
+       "near": "It was too soon.",
+       "wrong": "It was already too late.",
+       "wrong2": "It was still a long way off."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -479,7 +672,26 @@
    "themes": [
     "tiempo"
    ],
-   "lit": "me dio (Verb dar) = gab mir · tiempo (Nomen) = Zeit → „es gab mir Zeit“"
+   "lit": "me dio (Verb dar) = gab mir · tiempo (Nomen) = Zeit → „es gab mir Zeit“",
+   "i18n": {
+    "en": {
+     "meaning": "I had enough time. / I had time to …",
+     "literal": "Me dio, from dar, means “gave me,” and tiempo means “time.” Literally, “It gave me time.”",
+     "anchor": "I rushed out, but [[I had time]] to grab a bite.",
+     "alts": [
+      "[[I didn't have time]] to stop by the bank.",
+      "[[Did you have time]] to finish the order?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I had enough time.",
+       "near": "I ran out of time.",
+       "wrong": "I needed more time.",
+       "wrong2": "I lost track of time."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -521,7 +733,26 @@
    "themes": [
     "tiempo"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "when (whenever) / if",
+     "note": "Use the subjunctive after cuando for a future event. Use the present indicative after si for a possible future event.",
+     "anchor": "[[When it rains]], the dogs don't want to go out.",
+     "alts": [
+      "[[If it rains]] tomorrow, I'm skipping the market.",
+      "I'll let you know [[when I get there]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "when it rains",
+       "near": "if it rains",
+       "wrong": "because it rains",
+       "wrong2": "before it rains"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -563,7 +794,26 @@
    "themes": [
     "tiempo"
    ],
-   "lit": "siguiente (Adjektiv, zu seguir = folgen) = folgend → „am folgenden Morgen“"
+   "lit": "siguiente (Adjektiv, zu seguir = folgen) = folgend → „am folgenden Morgen“",
+   "i18n": {
+    "en": {
+     "meaning": "the next morning",
+     "literal": "Siguiente means “following” and comes from seguir, “to follow.” The phrase literally means “on the following morning.”",
+     "anchor": "[[The next morning]], the dog was already doing fine.",
+     "alts": [
+      "It rained all night, and [[the next day]] the river was running high.",
+      "[[The following week]], we went back to the beach."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the next morning",
+       "near": "the next evening",
+       "wrong": "the previous morning",
+       "wrong2": "the following week"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -605,7 +855,26 @@
    "themes": [
     "tiempo"
    ],
-   "lit": "a (Präp.) = zu · tiempo (Nomen) = Zeit → „zur Zeit“"
+   "lit": "a (Präp.) = zu · tiempo (Nomen) = Zeit → „zur Zeit“",
+   "i18n": {
+    "en": {
+     "meaning": "in time / on time",
+     "literal": "A can mean “at” or “to,” and tiempo means “time.” Together they mean “in time.”",
+     "anchor": "If you leave now, you'll get to the bank [[in time]].",
+     "alts": [
+      "The order didn't arrive [[on time]].",
+      "Thank God we got there [[in time]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "in time",
+       "near": "too late",
+       "wrong": "ahead of schedule",
+       "wrong2": "at the last minute"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -647,7 +916,26 @@
    "themes": [
     "tiempo"
    ],
-   "lit": "vez (Nomen) = Mal · cuando (Konjunktion) = wenn, wann"
+   "lit": "vez (Nomen) = Mal · cuando (Konjunktion) = wenn, wann",
+   "i18n": {
+    "en": {
+     "meaning": "every now and then / from time to time",
+     "literal": "Vez means “time” or “occasion,” and cuando means “when.”",
+     "anchor": "[[Every now and then]] he drops by to say hello. It isn't an everyday thing.",
+     "alts": [
+      "We go to the river [[from time to time]], when we have time.",
+      "It's worth checking your balance [[every now and then]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "from time to time",
+       "near": "every time",
+       "wrong": "every day",
+       "wrong2": "once and for all"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -689,7 +977,26 @@
    "themes": [
     "tiempo"
    ],
-   "lit": "última (Adjektiv) = letzte · hora (Nomen) = Stunde → „zur letzten Stunde“"
+   "lit": "última (Adjektiv) = letzte · hora (Nomen) = Stunde → „zur letzten Stunde“",
+   "i18n": {
+    "en": {
+     "meaning": "at the last minute / just before closing",
+     "literal": "Última means “last,” and hora means “hour.” Literally, “at the last hour.”",
+     "anchor": "He got there [[at the last minute]], and all the seats were taken.",
+     "alts": [
+      "Don't leave it [[until the last minute]], or you'll have to rush.",
+      "Something always comes up [[at the last minute]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "at the last minute",
+       "near": "first thing in the morning",
+       "wrong": "ahead of time",
+       "wrong2": "right on schedule"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -731,7 +1038,26 @@
    "themes": [
     "tiempo"
    ],
-   "lit": "antemano (Adverb, aus ante = vor + mano = Hand) = vorher, vorab"
+   "lit": "antemano (Adverb, aus ante = vor + mano = Hand) = vorher, vorab",
+   "i18n": {
+    "en": {
+     "meaning": "in advance / beforehand",
+     "literal": "Antemano means “beforehand.” It combines ante, “before,” and mano, “hand.”",
+     "anchor": "Thanks [[in advance]] for your help.",
+     "alts": [
+      "Let them know [[ahead of time]] if you can't make it.",
+      "The dough needs to be ready [[in advance]]. Making it the same day is too late."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "in advance",
+       "near": "in the meantime",
+       "wrong": "at the last minute",
+       "wrong2": "after the fact"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -773,7 +1099,26 @@
    "themes": [
     "tiempo"
    ],
-   "lit": "menudo (Adjektiv) = klein, fein · Herkunft der Bedeutung „oft“ unsicher"
+   "lit": "menudo (Adjektiv) = klein, fein · Herkunft der Bedeutung „oft“ unsicher",
+   "i18n": {
+    "en": {
+     "meaning": "often / frequently",
+     "literal": "As an adjective, menudo means “small” or “fine.” How the phrase came to mean “often” is uncertain.",
+     "anchor": "The power [[often]] goes out this time of year.",
+     "alts": [
+      "He stops by the corner store [[often]], almost every day.",
+      "I don't come [[often]], only on market days."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "often",
+       "near": "sometimes",
+       "wrong": "rarely",
+       "wrong2": "always"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -814,7 +1159,25 @@
    },
    "themes": [
     "tiempo"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "still / yet",
+     "anchor": "It's [[still]] raining. Wait before going outside.",
+     "alts": [
+      "Does that woman [[still]] live here?",
+      "The bus isn't here [[yet]] and it's been twenty minutes."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "still",
+       "near": "already",
+       "wrong": "no longer",
+       "wrong2": "again"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -856,7 +1219,26 @@
    "themes": [
     "tiempo"
    ],
-   "lit": "ya = schon · no = nicht → „schon nicht“"
+   "lit": "ya = schon · no = nicht → „schon nicht“",
+   "i18n": {
+    "en": {
+     "meaning": "no longer / not anymore",
+     "literal": "Ya often means “already,” and no means “not.” Together they express that something used to be true and has since changed.",
+     "anchor": "He doesn't live here [[anymore]]. He moved last year.",
+     "alts": [
+      "There's [[no bread left]]. We need to buy some.",
+      "People don't do that [[anymore]]. They do it differently now."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "not anymore",
+       "near": "not yet",
+       "wrong": "right away",
+       "wrong2": "as always"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -898,7 +1280,26 @@
    "themes": [
     "tiempo"
    ],
-   "lit": "dentro (Adverb) = innerhalb · poco = wenig → „innerhalb von wenig“"
+   "lit": "dentro (Adverb) = innerhalb · poco = wenig → „innerhalb von wenig“",
+   "i18n": {
+    "en": {
+     "meaning": "soon / in a little while",
+     "literal": "Dentro means “within,” and poco means “a little.” The idea is “within a short time.”",
+     "anchor": "The rain will let up [[soon]]. Give it a minute.",
+     "alts": [
+      "They'll be here [[soon]]. They're already on the bus.",
+      "It'll be a year since it started [[before long]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "soon",
+       "near": "much later",
+       "wrong": "a little while ago",
+       "wrong2": "right now"
+      }
+     }
+    }
+   }
   }
  ]
 }

@@ -1,0 +1,416 @@
+{
+  "t-esta-nublado": {
+    "meaning": "it's cloudy / it's overcast",
+    "note": "For weather, use hace with calor, frío, and viento, and hay with neblina.",
+    "literal": "Nublado means “cloudy” and comes from nube, “cloud.” Está nublado literally means “it's cloudy.”",
+    "anchor": "[[It's cloudy]]. Looks like rain this afternoon.",
+    "alts": [
+      "[[It's been cloudy]] since this morning.",
+      "When [[it's cloudy]], I don't sell as many cold drinks."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it's cloudy",
+        "near": "it's clear",
+        "wrong": "it's raining",
+        "wrong2": "it's getting foggy"
+      }
+    }
+  },
+  "t-hace-un-calor": {
+    "meaning": "it's so hot / it's scorching",
+    "literal": "Hace, from hacer, literally means “makes,” and calor means “heat.” The phrase emphasizes how hot it is.",
+    "anchor": "Whew, [[it's scorching]] today.",
+    "alts": [
+      "In April [[it gets so hot]] you can hardly stand it.",
+      "[[What heat]]! I'll have a tamarind drink."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it's so hot",
+        "near": "it's so cold",
+        "wrong": "it's so windy",
+        "wrong2": "it's so muggy"
+      }
+    }
+  },
+  "t-el-relampago-el-trueno": {
+    "meaning": "lightning / thunder",
+    "anchor": "There was [[thunder]] and lightning all night.",
+    "alts": [
+      "My dog hides when he hears [[thunder]].",
+      "There was a huge [[flash of lightning]] over the volcano."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "thunder",
+        "near": "lightning",
+        "wrong": "hail",
+        "wrong2": "wind"
+      }
+    }
+  },
+  "t-mojarse": {
+    "meaning": "to get wet",
+    "anchor": "I went out without an umbrella and [[got completely wet]].",
+    "alts": [
+      "The kids [[got wet]] playing in the rain.",
+      "Cover the bread so it doesn't [[get wet]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I got wet.",
+        "near": "I got cold.",
+        "wrong": "I got dirty.",
+        "wrong2": "I got sunburned."
+      }
+    }
+  },
+  "t-la-tormenta": {
+    "meaning": "storm / thunderstorm",
+    "anchor": "There's a bad [[storm]] coming. We'd better pack up the stall.",
+    "alts": [
+      "A tree fell into the road during the [[storm]].",
+      "The tropical [[storm]] brought a lot of rain."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a thunderstorm",
+        "near": "a shower",
+        "wrong": "a gust",
+        "wrong2": "a drizzle"
+      }
+    }
+  },
+  "t-el-temporal": {
+    "meaning": "days of steady rain / a spell of persistent rain",
+    "note": "In El Salvador, this word can mean several days of nonstop rain.",
+    "anchor": "We haven't been able to go out for three days because of [[the nonstop rain]].",
+    "alts": [
+      "They say we're in for [[a spell of steady rain]] this weekend.",
+      "Sometimes [[it rains for days]] in October."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a spell of steady rain",
+        "near": "a brief downpour",
+        "wrong": "a spell of dense fog",
+        "wrong2": "a spell of dry weather"
+      }
+    }
+  },
+  "t-escampar": {
+    "meaning": "to stop raining / to let up",
+    "note": "Use the subjunctive escampe after esperar a que, “to wait for.”",
+    "anchor": "Let's wait until [[the rain lets up]] before we head out.",
+    "alts": [
+      "[[It's stopped raining]]. Let's go.",
+      "It doesn't look like [[the rain will let up]] today."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "the rain stops",
+        "near": "the rain has stopped",
+        "wrong": "the rain keeps falling",
+        "wrong2": "the rain is about to stop"
+      }
+    }
+  },
+  "t-la-gotera": {
+    "meaning": "a leak in the roof / a spot where water drips through",
+    "anchor": "[[The roof is leaking]] into the kitchen. Put a bucket down.",
+    "alts": [
+      "I need to fix the [[leaks in the roof]] before the rainy season.",
+      "Every downpour leaves us with another [[leak in the roof]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a leak in the roof",
+        "near": "a damp patch on the wall",
+        "wrong": "a blocked gutter",
+        "wrong2": "a burst pipe"
+      }
+    }
+  },
+  "t-se-inundo": {
+    "meaning": "it flooded / it was flooded",
+    "literal": "Inundar means “to flood.” With se, the subject is what ended up underwater. Se inundó means “it flooded.”",
+    "anchor": "The street [[flooded]] during the storm.",
+    "alts": [
+      "The yard [[floods]] every time it rains hard.",
+      "The houses near the river [[flooded]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it flooded",
+        "near": "it was closed off",
+        "wrong": "it dried out",
+        "wrong2": "it was washed away"
+      }
+    }
+  },
+  "t-como-va-a-estar-el-tiempo": {
+    "meaning": "What's the weather going to be like?",
+    "note": "In El Salvador, people often say el clima when talking about the weather.",
+    "anchor": "[[What's the weather going to be like]] on Saturday?",
+    "alts": [
+      "[[What's the weather going to be like]] tomorrow?",
+      "[[What's the weather like]] over there in Germany?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "What's the weather going to be like?",
+        "near": "Is it going to rain hard?",
+        "wrong": "Will it clear up early?",
+        "wrong2": "How hot is it going to get?"
+      }
+    }
+  },
+  "t-la-lluvia": {
+    "meaning": "rain",
+    "note": "In El Salvador, el invierno refers to the rainy season.",
+    "anchor": "[[The rain]] hasn't let up since last night.",
+    "alts": [
+      "You'd better stay inside in [[this rain]].",
+      "Everything's covered in mud after [[the rain]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "rain",
+        "near": "wind",
+        "wrong": "sunshine",
+        "wrong2": "fog"
+      }
+    }
+  },
+  "t-la-llovizna": {
+    "meaning": "drizzle",
+    "anchor": "[[The drizzle]] doesn't get you very wet, but it keeps going.",
+    "alts": [
+      "It's only [[drizzling]]. You can get by without a jacket.",
+      "An umbrella is enough in [[this drizzle]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "drizzle",
+        "near": "a downpour",
+        "wrong": "dew",
+        "wrong2": "fog"
+      }
+    }
+  },
+  "t-el-lodo": {
+    "meaning": "mud",
+    "anchor": "[[Mud]] was all over the street after the downpour.",
+    "alts": [
+      "Wipe [[the mud]] off your shoes before you come in.",
+      "With all this [[mud]], it's easy to slip at the entrance."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "mud",
+        "near": "gravel",
+        "wrong": "sand",
+        "wrong2": "dust"
+      }
+    }
+  },
+  "t-hace-viento": {
+    "meaning": "it's windy / the wind is blowing",
+    "literal": "Hace, from hacer, literally means “makes,” and viento means “wind.” In English, “it's windy.”",
+    "anchor": "[[It's windy]] today. Bring the laundry in off the line.",
+    "alts": [
+      "[[It's windy]], and that branch is going to come down.",
+      "[[It isn't windy]], but it is pretty cool."
+    ],
+    "build": [
+      "[[It's very windy today and the laundry is drying quickly]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it's windy",
+        "near": "it's cold",
+        "wrong": "it's hot",
+        "wrong2": "it's cloudy"
+      }
+    }
+  },
+  "t-hace-frio": {
+    "meaning": "it's cold",
+    "literal": "Hace, from hacer, literally means “makes,” and frío means “cold.” In English, “it's cold.”",
+    "anchor": "[[It's cold]] early in the morning. Take a jacket.",
+    "alts": [
+      "[[It's cold]] for this time of year, isn't it?",
+      "[[It isn't cold]] indoors. You only feel it when you go out."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it's cold",
+        "near": "it's hot",
+        "wrong": "it's windy",
+        "wrong2": "it's cloudy"
+      }
+    }
+  },
+  "t-el-arcoiris": {
+    "meaning": "rainbow",
+    "anchor": "Come out and look at [[the rainbow]]. You can see the whole thing.",
+    "alts": [
+      "[[A rainbow]] came out after the rain stopped.",
+      "The kids ran out to see [[the rainbow]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a rainbow",
+        "near": "a flash of lightning",
+        "wrong": "a clap of thunder",
+        "wrong2": "a downpour"
+      }
+    }
+  },
+  "t-la-brisa": {
+    "meaning": "breeze / light wind",
+    "anchor": "[[There's a nice breeze]]. It's hardly windy at all.",
+    "alts": [
+      "[[The evening breeze]] already feels cool.",
+      "The laundry dries faster in [[this breeze]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a breeze",
+        "near": "a lull",
+        "wrong": "a gust",
+        "wrong2": "a draft"
+      }
+    }
+  },
+  "t-el-rocio": {
+    "meaning": "dew",
+    "anchor": "[[Dew]] leaves the grass wet in the morning.",
+    "alts": [
+      "You can see [[dew]] on the leaves early in the morning.",
+      "Watch your step outside. [[The dew]] makes the patio slippery."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "dew",
+        "near": "frost",
+        "wrong": "drizzle",
+        "wrong2": "fog"
+      }
+    }
+  },
+  "t-el-paraguas": {
+    "meaning": "umbrella",
+    "note": "The word combines para, “for,” and aguas, “water.”",
+    "anchor": "Take [[an umbrella]]. It looks like rain.",
+    "alts": [
+      "The wind blew [[his umbrella]] away.",
+      "This little shop sells cheap [[umbrellas]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "an umbrella",
+        "near": "a raincoat",
+        "wrong": "a sunshade",
+        "wrong2": "a poncho"
+      }
+    }
+  },
+  "t-empaparse": {
+    "meaning": "to get soaked / to get drenched",
+    "anchor": "He [[got soaked]] because he didn't take an umbrella.",
+    "alts": [
+      "That downpour [[soaked]] the clothes in a minute.",
+      "If you go out now, you'll [[get drenched]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "he got soaked",
+        "near": "he got chilled",
+        "wrong": "he got splashed",
+        "wrong2": "he got muddy"
+      }
+    }
+  },
+  "t-resbaloso": {
+    "meaning": "slippery",
+    "anchor": "The yard is [[slippery]] from all the mud.",
+    "alts": [
+      "Careful, the floor is [[slippery]] after mopping.",
+      "This drizzle makes the steps [[slippery]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "slippery",
+        "near": "wet",
+        "wrong": "dry",
+        "wrong2": "muddy"
+      }
+    }
+  },
+  "t-el-chaparron": {
+    "meaning": "a short, heavy shower / a sudden downpour",
+    "anchor": "[[The downpour]] lasted ten minutes, then the rain stopped.",
+    "alts": [
+      "[[The downpour]] soaked all the laundry on the line.",
+      "Wait until [[the shower]] passes. It won't last long."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a short, heavy shower",
+        "near": "a light drizzle",
+        "wrong": "steady rain",
+        "wrong2": "a brief gust"
+      }
+    }
+  },
+  "t-el-cielo": {
+    "meaning": "the sky",
+    "anchor": "[[The sky]] is really dark. It's going to rain.",
+    "alts": [
+      "Look at [[the sky]]. It's already clearing up.",
+      "With [[that sky]], I'm taking an umbrella if I go out."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "the sky",
+        "near": "the horizon",
+        "wrong": "the clouds",
+        "wrong2": "the forecast"
+      }
+    }
+  },
+  "t-anublarse": {
+    "meaning": "to cloud over / to get cloudy",
+    "anchor": "[[It suddenly clouded over]]. You'd better bring the laundry in.",
+    "alts": [
+      "The sky is [[clouding over]] again.",
+      "When it [[clouds over]] like that, a downpour usually isn't far off."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it clouded over",
+        "near": "it cleared up",
+        "wrong": "it cooled down",
+        "wrong2": "it got foggy"
+      }
+    }
+  },
+  "t-la-creciente": {
+    "meaning": "high water / a rise in a river that can cause flooding",
+    "anchor": "With all this rain, [[the river is going to rise]].",
+    "alts": [
+      "We can't cross the bridge because of [[the high water]].",
+      "[[The swollen river]] swept branches and trash downstream."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "high water",
+        "near": "low water",
+        "wrong": "still water",
+        "wrong2": "shallow water"
+      }
+    }
+  }
+}

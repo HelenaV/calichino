@@ -1,0 +1,245 @@
+{
+  "t-el-horno": {
+    "meaning": "oven",
+    "anchor": "Turn on [[the oven]] ten minutes ahead of time.",
+    "alts": [
+      "The cake burned because [[the oven]] was too hot.",
+      "Carefully take the baking sheet out of [[the oven]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "an oven",
+        "near": "a stovetop",
+        "wrong": "a grill",
+        "wrong2": "a steamer"
+      }
+    }
+  },
+  "t-el-horno-de-lena": {
+    "meaning": "wood-fired oven",
+    "literal": "Horno means “oven,” and leña means “firewood.” Literally, a “firewood oven.”",
+    "anchor": "The village bread is baked in [[a wood-fired oven]].",
+    "alts": [
+      "[[A wood-fired oven]] takes longer to heat up, but you get a different flavor.",
+      "Fire up [[the wood-fired oven]] well ahead of time."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a wood-fired oven",
+        "near": "a gas oven",
+        "wrong": "an electric oven",
+        "wrong2": "a charcoal grill"
+      }
+    }
+  },
+  "t-precalentar": {
+    "meaning": "to preheat",
+    "anchor": "[[Preheat]] the oven before you put the pan in.",
+    "alts": [
+      "[[Preheat]] the oven to 180 degrees.",
+      "If you skip [[preheating]], the cake won't rise as evenly."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "preheat it",
+        "near": "turn it off",
+        "wrong": "let it cool",
+        "wrong2": "lower the heat"
+      }
+    }
+  },
+  "t-la-masa": {
+    "meaning": "dough / batter",
+    "anchor": "Let [[the dough]] rest for half an hour.",
+    "alts": [
+      "[[The dough]] came out too stiff. Add a little water.",
+      "Knead [[the dough]] well to get rid of any lumps."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "the dough",
+        "near": "the filling",
+        "wrong": "the frosting",
+        "wrong2": "the topping"
+      }
+    }
+  },
+  "t-la-harina": {
+    "meaning": "flour",
+    "anchor": "Sift [[the flour]] before you mix it in.",
+    "alts": [
+      "You're out of [[flour]]. Go to the corner store.",
+      "Dust the table with [[flour]] so the dough won't stick."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "flour",
+        "near": "cornstarch",
+        "wrong": "wheat bran",
+        "wrong2": "powdered sugar"
+      }
+    }
+  },
+  "t-el-azucar": {
+    "meaning": "sugar",
+    "note": "This card uses the masculine form el azúcar.",
+    "anchor": "Add [[the sugar]] a little at a time.",
+    "alts": [
+      "[[The sugar]] went hard because of the humidity.",
+      "This dough needs a little more [[sugar]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "sugar",
+        "near": "honey",
+        "wrong": "sweetener",
+        "wrong2": "syrup"
+      }
+    }
+  },
+  "t-el-huevo": {
+    "meaning": "egg",
+    "anchor": "Beat [[the egg]] well before adding it to the batter.",
+    "alts": [
+      "How many [[eggs]] does this recipe call for?",
+      "[[The egg]] broke in his bag."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "an egg",
+        "near": "an egg yolk",
+        "wrong": "an egg white",
+        "wrong2": "an eggshell"
+      }
+    }
+  },
+  "t-espolvorear": {
+    "meaning": "to dust / to sprinkle",
+    "anchor": "[[Dust]] the table with a little flour.",
+    "alts": [
+      "At the end, [[sprinkle]] sugar over the cake.",
+      "Don't [[sprinkle on]] too much cinnamon or the flavor will be too strong."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "sprinkle it on",
+        "near": "pour it on",
+        "wrong": "spread it on",
+        "wrong2": "mix it in"
+      }
+    }
+  },
+  "t-engrasar": {
+    "meaning": "to grease a pan or baking dish",
+    "anchor": "[[Grease]] the pan so the cake doesn't stick.",
+    "alts": [
+      "I've already [[greased]] the baking sheet. We can bake now.",
+      "If you don't [[grease the pan]] well, the cake will stick to the bottom."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "grease it",
+        "near": "dust it with flour",
+        "wrong": "line it with paper",
+        "wrong2": "rinse it out"
+      }
+    }
+  },
+  "t-desmoldar": {
+    "meaning": "to turn out / to take out of the pan or mold",
+    "anchor": "[[Take the cake out of the pan]] once it's just lukewarm.",
+    "alts": [
+      "If you [[turn it out]] too soon, it'll break.",
+      "This is a good pan. The cake [[comes out]] easily."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "take it out of the pan",
+        "near": "leave it in the pan",
+        "wrong": "trim it in the pan",
+        "wrong2": "put it back in the oven"
+      }
+    }
+  },
+  "t-la-receta-de-cocina": {
+    "meaning": "recipe",
+    "note": "At the doctor's office, receta means “prescription.”",
+    "anchor": "Follow [[the recipe]] and use all the ingredients.",
+    "alts": [
+      "[[The recipe]] says to let the dough rest.",
+      "Can you give me [[the recipe]] for that bread?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a recipe",
+        "near": "a cookbook",
+        "wrong": "an ingredient list",
+        "wrong2": "a menu"
+      }
+    }
+  },
+  "t-el-rodillo": {
+    "meaning": "rolling pin",
+    "anchor": "Roll the dough out with [[the rolling pin]]. Keep it from getting too thin.",
+    "alts": [
+      "Dust [[the rolling pin]] with flour so it doesn't stick.",
+      "If you don't have [[a rolling pin]], you can use a clean bottle."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a rolling pin",
+        "near": "a pastry brush",
+        "wrong": "a cutting board",
+        "wrong2": "a dough scraper"
+      }
+    }
+  },
+  "t-la-espatula": {
+    "meaning": "spatula / bowl scraper",
+    "anchor": "Use [[a spatula]] to scrape all the batter out of the bowl.",
+    "alts": [
+      "Run [[the spatula]] around the edge of the pan.",
+      "[[A rubber spatula]] is easier to clean."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a spatula",
+        "near": "a spoon",
+        "wrong": "a whisk",
+        "wrong2": "a pastry brush"
+      }
+    }
+  },
+  "t-el-papel-de-hornear": {
+    "meaning": "parchment paper / baking paper",
+    "anchor": "Line the baking sheet with [[parchment paper]] before putting the dough on it.",
+    "alts": [
+      "With [[parchment paper]], you don't need to use as much grease.",
+      "You're out of [[parchment paper]]. Use a little oil."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "parchment paper",
+        "near": "aluminum foil",
+        "wrong": "wax paper",
+        "wrong2": "plastic wrap"
+      }
+    }
+  },
+  "t-la-canela": {
+    "meaning": "cinnamon",
+    "anchor": "[[Sprinkle cinnamon]] over it, just a little.",
+    "alts": [
+      "A little [[cinnamon]] goes well in this atol.",
+      "Simmer it with [[a cinnamon stick]], then take the stick out."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "cinnamon",
+        "near": "nutmeg",
+        "wrong": "cocoa",
+        "wrong2": "vanilla"
+      }
+    }
+  }
+}

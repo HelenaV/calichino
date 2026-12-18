@@ -47,7 +47,26 @@
    },
    "themes": [
     "casa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "faucet / tap",
+     "note": "Chorro literally means “a stream” or “a jet” of water.",
+     "anchor": "Turn [[the faucet]] all the way off so we don't waste water.",
+     "alts": [
+      "[[The faucet]] in the yard is dripping.",
+      "There's no water coming out of [[the tap]] anymore."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a faucet",
+       "near": "a supply pipe",
+       "wrong": "a drain",
+       "wrong2": "a stopper"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -93,7 +112,26 @@
    "themes": [
     "casa",
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "outdoor washbasin and water storage basin",
+     "note": "In El Salvador, a pila is a masonry basin in the yard with a washboard. It's used for storing water and washing clothes.",
+     "anchor": "Wash the clothes at [[the outdoor washbasin]].",
+     "alts": [
+      "We're filling [[the water basin]] because the water will be off tomorrow.",
+      "Scoop some water out of [[the basin]] with the bowl."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "an outdoor washbasin",
+       "near": "a kitchen sink",
+       "wrong": "a water barrel",
+       "wrong2": "a bathtub"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -134,7 +172,25 @@
    },
    "themes": [
     "casa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "pipe / water pipe",
+     "anchor": "[[The pipe]] is broken and water's going everywhere.",
+     "alts": [
+      "[[The pipe]] has a leak.",
+      "[[The drainpipe]] under the washbasin is clogged."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a pipe",
+       "near": "a valve",
+       "wrong": "a fitting",
+       "wrong2": "a hose"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -175,7 +231,25 @@
    },
    "themes": [
     "casa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "leak / escape",
+     "anchor": "The hose has [[a leak]].",
+     "alts": [
+      "It smells like gas. There must be [[a leak]].",
+      "The dog tried to [[escape]] again."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a leak",
+       "near": "a crack",
+       "wrong": "a drip tray",
+       "wrong2": "a loose fitting"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -216,7 +290,25 @@
    },
    "themes": [
     "casa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "mold",
+     "anchor": "[[Mold]] grows on the wall when it's damp.",
+     "alts": [
+      "That bread already has [[mold]] on it. Throw it out.",
+      "The shoes [[went moldy]] in the closet."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "mold",
+       "near": "dampness",
+       "wrong": "dust",
+       "wrong2": "rust"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -257,7 +349,25 @@
    },
    "themes": [
     "casa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to glue / to stick",
+     "anchor": "We need to [[glue]] the sole back onto the shoe.",
+     "alts": [
+      "What can I use to [[glue]] this wood together?",
+      "The label is [[stuck on]] tight."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "glue it",
+       "near": "pry it off",
+       "wrong": "trim it",
+       "wrong2": "nail it down"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -298,7 +408,25 @@
    },
    "themes": [
     "casa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to peel off / to take off (of a plane)",
+     "anchor": "[[Peel off]] the tape carefully.",
+     "alts": [
+      "The plane has already [[taken off]].",
+      "I can't [[peel off]] the label."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "peel it off",
+       "near": "stick it on",
+       "wrong": "tear it up",
+       "wrong2": "smooth it down"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -340,7 +468,25 @@
    "themes": [
     "casa"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "folding table",
+     "anchor": "I'm taking [[the folding table]] to the market.",
+     "alts": [
+      "[[The folding chairs]] are behind the door.",
+      "Help me [[fold up]] the table."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a folding table",
+       "near": "a dining table",
+       "wrong": "a folding chair",
+       "wrong2": "a workbench"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -381,7 +527,25 @@
    },
    "themes": [
     "casa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to soak",
+     "anchor": "[[Soak]] the beans overnight.",
+     "alts": [
+      "Put the laundry [[to soak]] in soapy water.",
+      "You have to [[soak]] the pot to get the burnt bits off."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "soak it",
+       "near": "drain it",
+       "wrong": "brown it",
+       "wrong2": "season it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -422,7 +586,25 @@
    },
    "themes": [
     "casa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to rinse / to rinse out",
+     "anchor": "After washing, [[rinse]] the clothes.",
+     "alts": [
+      "[[Rinse]] the dishes well.",
+      "[[Rinse out]] your mouth with water."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "rinse it",
+       "near": "soap it up",
+       "wrong": "wring it out",
+       "wrong2": "hang it up"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -463,7 +645,25 @@
    },
    "themes": [
     "casa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to scrub / to wash dishes",
+     "anchor": "You have to give the pot a good [[scrub]].",
+     "alts": [
+      "It's my turn to [[do the dishes]].",
+      "[[Scrub]] the floor with the brush."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "scrub it",
+       "near": "rinse it",
+       "wrong": "dry it",
+       "wrong2": "soak it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -504,7 +704,25 @@
    },
    "themes": [
     "casa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to sweep",
+     "anchor": "I'm going to [[sweep]] the yard. It's full of leaves.",
+     "alts": [
+      "[[Sweep]] under the table too.",
+      "I need [[a new broom]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "sweep it",
+       "near": "mop it",
+       "wrong": "rinse it",
+       "wrong2": "polish it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -548,7 +766,25 @@
    },
    "themes": [
     "casa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to mop",
+     "anchor": "I just [[mopped]]. Give the floor a minute before you walk on it.",
+     "alts": [
+      "[[Mop]] the kitchen with a little bleach.",
+      "The [[mop]] is by the washbasin."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "mop it",
+       "near": "sweep it",
+       "wrong": "wipe it dry",
+       "wrong2": "vacuum it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -589,7 +825,25 @@
    },
    "themes": [
     "casa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to sand / to sand down",
+     "anchor": "You have to [[sand]] the door before you paint it.",
+     "alts": [
+      "Go over the board with [[sandpaper]].",
+      "[[Sand down]] the edges of the strip of wood."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "sand it",
+       "near": "paint it",
+       "wrong": "nail it",
+       "wrong2": "glue it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -630,7 +884,25 @@
    },
    "themes": [
     "casa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "gate / large entrance gate",
+     "anchor": "Close [[the gate]] securely so the dogs don't get out.",
+     "alts": [
+      "Leave the package at [[the gate]].",
+      "The car's parked in front of [[the gate]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a gate",
+       "near": "a fence",
+       "wrong": "a window",
+       "wrong2": "a railing"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -671,7 +943,25 @@
    },
    "themes": [
     "casa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "workshop / repair shop",
+     "anchor": "They said at [[the shop]] that they don't make house calls.",
+     "alts": [
+      "We have to take the car to [[the repair shop]].",
+      "My neighbor has [[a woodworking shop]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a workshop",
+       "near": "a factory",
+       "wrong": "a warehouse",
+       "wrong2": "a storefront"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -713,7 +1003,25 @@
    "themes": [
     "casa",
     "ropa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "fabric / cloth",
+     "anchor": "This [[fabric]] is nice and cool in hot weather.",
+     "alts": [
+      "I bought some [[fabric]] to make curtains.",
+      "Cover the seedlings with [[a piece of cloth]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "fabric",
+       "near": "leather",
+       "wrong": "plastic",
+       "wrong2": "paper"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -755,7 +1063,26 @@
    "themes": [
     "casa",
     "recipientes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "canister / jug",
+     "note": "In El Salvador, drinking water comes in big containers called garrafones or in small plastic bags.",
+     "anchor": "Fill [[the jug]] with water in case the supply gets cut off.",
+     "alts": [
+      "I bought gas in [[a gas can]].",
+      "[[The big water jug]] is already empty."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a canister",
+       "near": "a tank",
+       "wrong": "a bucket",
+       "wrong2": "a pitcher"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -796,7 +1123,25 @@
    },
    "themes": [
     "casa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "roof / ceiling",
+     "anchor": "[[The roof]] has a leak. We need to fix it.",
+     "alts": [
+      "He climbed onto [[the roof]] to clear off the leaves.",
+      "In this wind, you'd think [[the roof]] might blow away."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a roof",
+       "near": "a beam",
+       "wrong": "a skylight",
+       "wrong2": "an awning"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -837,7 +1182,25 @@
    },
    "themes": [
     "casa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "wall",
+     "anchor": "[[The wall]] needs painting. It's looking pretty stained.",
+     "alts": [
+      "Hammer the hook into [[the wall]] and keep it off the nice wood.",
+      "There's mold on [[the back wall]] from the damp."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a wall",
+       "near": "a floor",
+       "wrong": "a ceiling",
+       "wrong2": "a facade"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -878,7 +1241,25 @@
    },
    "themes": [
     "casa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "floor",
+     "anchor": "Mop [[the floor]]. It's covered in dust.",
+     "alts": [
+      "[[The floor]] in this house is brick, with no concrete.",
+      "He dropped his glass and it shattered on [[the floor]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the floor",
+       "near": "the carpet",
+       "wrong": "the ceiling",
+       "wrong2": "the stairs"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -919,7 +1300,25 @@
    },
    "themes": [
     "casa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "window",
+     "anchor": "Close [[the window]]. Rain's coming in.",
+     "alts": [
+      "A lot of light comes through [[the window]].",
+      "[[The kitchen window]] doesn't shut properly."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a window",
+       "near": "a skylight",
+       "wrong": "a gate",
+       "wrong2": "a railing"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -960,7 +1359,25 @@
    },
    "themes": [
     "casa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "door",
+     "anchor": "Shut [[the door]]. Dust is blowing in.",
+     "alts": [
+      "[[The back door]] is stuck. Use the front one.",
+      "Knock on [[the door]] before you go in."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a door",
+       "near": "a gate",
+       "wrong": "a hatch",
+       "wrong2": "a shutter"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1001,7 +1418,25 @@
    },
    "themes": [
     "casa"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "broom",
+     "anchor": "Bring [[the broom]]. The yard needs sweeping.",
+     "alts": [
+      "[[The broom]] is worn out and barely sweeps anymore.",
+      "After you sweep with [[the broom]], mop the floor."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a broom",
+       "near": "a mop",
+       "wrong": "a rake",
+       "wrong2": "a dustpan"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1043,7 +1478,26 @@
    "themes": [
     "casa"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "door key",
+     "note": "A wrench is called a llave de tuercas.",
+     "anchor": "Don't forget [[your key]] when you leave.",
+     "alts": [
+      "[[The key]] won't go in. It might be the wrong one.",
+      "Leave [[the key]] under the flowerpot."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a door key",
+       "near": "a door latch",
+       "wrong": "a door lock",
+       "wrong2": "a door handle"
+      }
+     }
+    }
+   }
   }
  ]
 }
