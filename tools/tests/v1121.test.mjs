@@ -117,7 +117,7 @@ ok(ch && ch.kind === 'vokabel' && ch.caliche && ch.s === 'A los cipotes les gust
 
 // ---- home still fits
 await fresh();
-const home = await C(() => ({ page: document.scrollingElement.scrollHeight <= innerHeight + 1, modosSub: document.getElementById('modosSub').textContent }));
-ok(home.page, 'home fits 375x667');
+const homeFits = await C(() => document.scrollingElement.scrollHeight <= innerHeight + 1);
+ok(homeFits, 'home fits 375x667');
 ok(errors.length === 0, 'no page errors' + (errors.length ? ': ' + errors.join(' | ') : ''));
 await browser.close(); srv.kill();

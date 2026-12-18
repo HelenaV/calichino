@@ -43,6 +43,10 @@ function updateSessionHead(item, context) {
   const { $, session } = context;
   const el = $('sessionHead');
   if (!el || !session) return;
+  if (session.type === 'daily') {
+    el.textContent = context.themes.find(theme => theme.id === session.activeThemeId)?.title || t('home.review');
+    return;
+  }
   const label = sessionModeLabel(session.type, item, session);
   const mode = t(MODE_LABEL_KEYS.get(label) ?? label);
   const title = headerTitle(session, item, context);
@@ -60,18 +64,18 @@ export function updateProgress(context) {
   updateBackBtn(context);
 }
 
-export function renderDone(s, type, due, context) {
+export function renderDone(s, type, due, context, nextRound) {
   const { $, streak } = context;
-  if (type === 'konj') {
-    $('doneEmoji').textContent = '🔁'; $('doneTitle').textContent = t('session.cheer');
-    $('doneText').textContent = t('session.score', { right: s.right, wrong: s.wrong });
-    $('doneReview').hidden = true; return;
-  }
-  $('doneEmoji').textContent = type === 'new' ? '🔥' : '🎉';
+  const earnsStreak = type === 'daily' || type === 'new';
+  $('doneEmoji').textContent = type === 'konj' ? '🔁' : earnsStreak ? '🔥' : '🎉';
   $('doneTitle').textContent = t('session.cheer');
   $('doneText').textContent = t('session.score', { right: s.right, wrong: s.wrong }) +
-    (s.retired ? `\n${t('session.retired', { n: s.retired })}` : '') +
-    (type === 'new' ? `\n🔥 ${t('streak.days', { n: streak() })}` : '');
+    (type !== 'konj' && s.retired ? `\n${t('session.retired', { n: s.retired })}` : '') +
+    (earnsStreak ? `\n🔥 ${t('streak.days', { n: streak() })}` : '');
   $('doneReview').textContent = t('session.reviewDue', { n: due });
   $('doneReview').hidden = !(type === 'new' && due);
+  $('doneBtn').className = type === 'daily' ? 'btn-secondary big' : 'btn-primary big';
+  $('doneAgain').hidden = !nextRound?.units.length;
+  $('doneThemeComplete').hidden = !(nextRound?.activeThemeId && nextRound.themeDone);
+  $('doneThemeBtn').hidden = !nextRound?.activeThemeId;
 }

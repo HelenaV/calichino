@@ -75,8 +75,9 @@ ok(JSON.stringify(steps) === JSON.stringify([180, 7, 180, 1, 1]), 'step 7 repeat
 // a flip review moves exactly one step
 await page.evaluate(() => { const C = window.__calichino; const t = C.today(); C.state.cards = { 'w-el-exito': { p: { s: 4, d: t, r: 3 } } }; C.state.settings.newPerDay = 0; });
 await page.click('#moreBtn'); await page.click('#more [data-back]');
-await page.click('#reviewBtn'); await page.waitForSelector('.card.flip');
-ok((await page.$eval('.stg', e => e.textContent)) === 'Festigen' && (await page.$$('.pips i.on')).length === 2, 'card shows stage label "Festigen" with 2 of 3 pips');
+await page.evaluate(() => window.__calichino.startReviewSession()); await page.waitForSelector('.card.flip');
+ok(!(await page.$('.stg')) && (await page.$$('.pips i.on')).length === 2 &&
+  (await page.$eval('.pips', e => e.getAttribute('aria-label'))) === 'Festigen', 'card shows 2 of 3 pips and keeps the accessible stage label');
 await page.click('.act-yes'); await new Promise(r => setTimeout(r, 400));
 st = await C(() => window.__calichino.state.cards['w-el-exito'].p);
 ok(st.s === 5 && st.d === (await C(() => window.__calichino.today())) + 30, 'Gewusst: step 4 -> 5 (Sitzt, 1 Monat)');
@@ -158,7 +159,7 @@ ok(surroundTraps.length === 0, 'builder extras come only from the highlighted We
 
 await page.evaluate(id => { const C = window.__calichino; const t = C.today(); C.state.cards = { [id]: { p: { s: 5, d: t + 20 }, a: { s: 2, d: t, r: 0 } } }; }, bid);
 await page.click('#moreBtn'); await page.click('#more [data-back]');
-await page.click('#reviewBtn'); await page.waitForSelector('.card.build');
+await page.evaluate(() => window.__calichino.startReviewSession()); await page.waitForSelector('.card.build');
 await reveal(page);
 let f = await fits(); ok(f.page && f.bottom && f.cardOverflow <= 0, 'builder fits at 375x667 ' + JSON.stringify(f));
 // tap the right words in order
@@ -189,7 +190,7 @@ await page.click('#doneBtn');
 // wrong answer: tap a distractor
 await page.evaluate(id => { const C = window.__calichino; const t = C.today(); C.state.cards[id].a = { s: 3, d: t, r: 1 }; }, bid);
 await page.click('#moreBtn'); await page.click('#more [data-back]');
-await page.click('#reviewBtn'); await page.waitForSelector('.card.build');
+await page.evaluate(() => window.__calichino.startReviewSession()); await page.waitForSelector('.card.build');
 await reveal(page);
 await page.evaluate(() => { const ts = [...document.querySelectorAll('.bank .tile')]; ts.slice(0, 3).forEach(t => t.click()); });
 await page.click('.act-check'); await page.waitForSelector('.verdict .v');
@@ -202,7 +203,7 @@ await page.click('#quitBtn');
 // Sitzt: Wendung Abrufen is a flip card again; Verstehen side never uses the builder
 await page.evaluate(id => { const C = window.__calichino; const t = C.today(); C.state.cards = { [id]: { p: { s: 3, d: t }, a: { s: 5, d: t } } }; }, bid);
 await page.click('#moreBtn'); await page.click('#more [data-back]');
-await page.click('#reviewBtn'); await page.waitForSelector('.card');
+await page.evaluate(() => window.__calichino.startReviewSession()); await page.waitForSelector('.card');
 const kinds = [];
 for (let i = 0; i < 2; i++) { kinds.push(await page.evaluate(() => { const s = window.__calichino.session; return s.queue[s.pos].side + ':' + (document.querySelector('.card.build') ? 'build' : 'flip'); }));
   await page.click('.act-yes'); await new Promise(r => setTimeout(r, 350)); }
@@ -211,13 +212,15 @@ await page.waitForSelector('#done.active'); await page.click('#doneBtn');
 
 // ---- Konjugation mode ----
 await page.evaluate(() => { window.__calichino.state.cards = {}; });
-await page.click('#moreBtn'); await page.click('#more [data-back]');
-ok(!(await page.$eval('#konjBtn', e => e.hidden)) && (await page.$eval('#konjSub', e => e.textContent)).includes('neue'), 'home has its own Konjugation entry');
-f = await fits(); ok(f.page, 'home with Konjugation block fits at 375x667');
+await page.click('#moreBtn');
+ok(await page.$eval('#moreKonjBtn', e => !e.disabled && e.closest('.screen').classList.contains('active')),
+  'Konjugation practice is available under Mehr');
+await page.click('#more [data-back]');
+f = await fits(); ok(f.page, 'daily round home fits at 375x667');
 ok(await C(() => !window.__calichino.newUnits().some(u => window.__calichino.cards.find(c => c.id === u.id).kind === 'konjugation')), 'Konjugation is not in the normal new cards');
 ok(await C(() => window.__calichino.themes.every(t => !window.__calichino.cards.some(c => c.kind === 'konjugation' && (c.themes || []).includes(t.id)))), 'no Konjugation card in any theme');
 const nc0 = await C(() => window.__calichino.state.meta.newCount);
-await page.click('#konjBtn'); await page.waitForSelector('.card.mc');
+await C(() => window.__calichino.startKonjSession()); await page.waitForSelector('.card.mc');
 await reveal(page);
 const kq = await C(() => window.__calichino.session);
 ok(kq.type === 'konj' && kq.queue.every(q => q.side === 'a') && kq.queue.length <= 12, 'Konjugation round: verb forms only, Abrufen side (' + kq.queue.length + ')');
@@ -233,8 +236,8 @@ ok((await page.evaluate(id => window.__calichino.state.cards[id].a.s, kid)) === 
 await page.click('#quitBtn');
 await page.evaluate(id => { const C = window.__calichino; C.state.cards[id].a.d = C.today(); }, kid);
 await page.click('#moreBtn'); await page.click('#more [data-back]');
-ok((await page.$eval('#konjSub', e => e.textContent)).includes('1 fällig'), 'due verb forms shown in the Konjugation block');
-await page.click('#konjBtn'); await page.waitForSelector('.card.mc');
+ok(await C(() => window.__calichino.konjDue().length) === 1, 'one verb form is due for Konjugation practice');
+await C(() => window.__calichino.startKonjSession()); await page.waitForSelector('.card.mc');
 await reveal(page);
 ok(await C(() => { const s = window.__calichino.session; return s.queue.length === 1 && s.queue[0].kind === 'review'; }), 'due verb forms are reviewed separately from new forms');
 await page.evaluate(() => { const C = window.__calichino; const s = C.session; const it = s.queue[s.pos]; const c = C.cards.find(x => x.id === it.id);

@@ -42,12 +42,14 @@ export function dueUnits(ctx) {
   return out;
 }
 
+export function allDeckNewCards({ cards }) {
+  return cards.filter(c => kindOf(c) !== 'konjugation' && kindOf(c) !== 'synonym' && kindOf(c) !== 'signal' && !c.modo);
+}
+
 export function newUnits(ctx, allDecks) {
-  const { cards, progress, day } = ctx;
+  const { progress, day } = ctx;
   const list = [];
-  const eligible = allDecks
-    ? cards.filter(c => kindOf(c) !== 'konjugation' && kindOf(c) !== 'synonym' && kindOf(c) !== 'signal' && !c.modo)
-    : activeCards(ctx);
+  const eligible = allDecks ? allDeckNewCards(ctx) : activeCards(ctx);
   eligible.forEach(c => {
     const pp = prog(progress, c.id, 'p');
     if (isNew(pp)) list.push({ id: c.id, side: 'p', c });

@@ -17,11 +17,10 @@ function sigAnswerHTML(card, order, picked) {
 }
 export function renderSignal(card, item, stage, context) {
   const { $, advance, answerMs, logEvent, noteAnswer } = context;
-  context.curCard = card;
   const isNew = item.kind === 'new', items = card.sig.items, area = $('cardArea');
   const { order, sent } = sigQuestion(items, context.shuffle);
   context.curReport = () => ({ card, item, sent, dir: 'de_es', stage, isNew, mode: 'sig' });
-  area.innerHTML = `<div class="card sig">${topHTML(stage, isNew, context.curCard)}${VERDICT_SLOT}
+  area.innerHTML = `<div class="card sig">${topHTML(stage, isNew, card, context)}${VERDICT_SLOT}
     <div class="hero"><div class="sig-q">${esc(t('signal.question'))}</div><div class="syn-hint">${esc(t('signal.hint'))}</div></div>
     <div class="sig-opts">${order.map(i => `<button class="sig-item" data-i="${i}" aria-pressed="false">${sigGapHTML(items[i])}</button>`).join('')}</div>
     <div class="answer" hidden></div></div>

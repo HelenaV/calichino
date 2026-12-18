@@ -97,11 +97,15 @@ await fresh({ v: 3, cards: { 'v-tener-condicional-yo': { a: { s: 3, d: t0 - 1, r
 const due = await page.evaluate(() => { const K = window.__calichino; return { gen: K.konjDue().map(u => u.id), modo: K.modoDue('condicional').map(u => u.id) }; });
 ok(due.gen.includes('v-tener-condicional-yo') && due.modo.includes('v-tener-condicional-yo'), 'a learned, moved card stays due (general block and its Modo pack)');
 
-// 3) home + Modi list
+// 3) home + Modi list in Mehr
+async function openModos() {
+  await page.click('#moreBtn');
+  await page.click('#moreModosBtn');
+}
 await fresh();
-let f = await fits(); ok(f.page, 'home with the Modi button fits at 375x667');
-ok(!!(await page.$('#modosBtn')), 'home has a Modi entry');
-await page.click('#modosBtn');
+let f = await fits(); ok(f.page, 'daily round home fits at 375x667');
+ok(!(await page.$('#home #modosBtn')), 'home has no separate Modi entry');
+await openModos();
 const rows = await page.$$eval('#modoList .modo-go b', bs => bs.map(b => b.textContent));
 ok(rows.join('|') === 'Subjuntivo|Signalwörter Subjuntivo|Imperativo|Condicional|Im Wechsel|Objektpronomen|Usted: le', 'Modi order: ' + rows.join(' · '));
 ok((await page.$$eval('#modoList .modo-info', b => b.length)) === 7, 'every pack has an Intro button');
@@ -129,17 +133,17 @@ for (const scheme of ['dark', 'light']) {
 await page.emulateMediaFeatures([{ name: 'prefers-color-scheme', value: 'dark' }]);
 ok(introFit.length === 0, 'all intro pages fit at 375x667 without scrolling, no blue (dark + light)' + (introFit.length ? ': ' + introFit.join(' | ') : ''));
 await fresh();
-await page.click('#modosBtn');
+await openModos();
 await page.click('#modoList .modo-go[data-m="subjuntivo"]');
 ok(await page.evaluate(() => document.querySelector('#intro').classList.contains('active') && /Subjuntivo/.test(document.querySelector('#introTitle').textContent)), 'first open of the Subjuntivo pack shows the intro');
 for (let i = 0; i < 4; i++) await page.click('#introNext');
 ok(await page.evaluate(() => { const s = window.__calichino.session; return !!s && s.modo === 'subjuntivo' && s.queue[0].id === 'v-hablar-subjuntivo-tu'; }), 'after the intro the Subjuntivo round starts with the first (easiest) card');
 ok((await page.$eval('#sessionHead', e => e.textContent)).includes('Subjuntivo'), 'session head names the pack');
 await page.click('#quitBtn');
-await page.click('#modosBtn');
+await openModos();
 await page.click('#modoList .modo-go[data-m="subjuntivo"]');
 ok(await page.evaluate(() => document.querySelector('#session').classList.contains('active')), 'second open goes straight to the cards');
-await page.click('#quitBtn'); await page.click('#modosBtn');
+await page.click('#quitBtn'); await openModos();
 await page.click('#modoList .modo-info[data-intro="subjuntivo"]');
 ok(await page.evaluate(() => document.querySelector('#intro').classList.contains('active')), 'intro can be reopened');
 await page.click('#introClose');

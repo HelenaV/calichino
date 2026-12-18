@@ -8,7 +8,6 @@ import { esc, gapped, hl } from '../html.mjs';
 
 // --- multiple choice: sentence + 2×2 tiles; after answering only the relevant tile(s) stay ---
 export function renderMC(card, item, dir, stage, sentOverride, context) {
-  context.curCard = card;
   const sent = sentOverride || card.anchor;
   const { $, advance, answerMs, dirLabel, logEvent, noteAnswer, themeLabel, typeLabel } = context;
   const { opts, hasAccept } = mcOptions(card, dir, context.shuffle);
@@ -20,7 +19,7 @@ export function renderMC(card, item, dir, stage, sentOverride, context) {
   const hero = dir === 'es_de'
     ? esHTML(sent.es, undefined, context.state.meta.spoke)
     : `<div class="sentence">${hl(sent.de)}</div><div class="sentence sec">${gapped(sent.es)}</div>`;
-  area.innerHTML = `<div class="card mc">${topHTML(stage, isNew, context.curCard)}${VERDICT_SLOT}<div class="hero">${hero}</div>
+  area.innerHTML = `<div class="card mc">${topHTML(stage, isNew, card, context)}${VERDICT_SLOT}<div class="hero">${hero}</div>
     <div class="answer" hidden></div>${isNew ? knownRowHTML() : ''}</div>
     <div class="opts">${opts.map((o, i) => `<button class="opt" data-i="${i}">${esc(o.t)}</button>`).join('')}</div>
     <div class="actions" hidden><button class="act-next">${esc(t('action.next'))}</button></div>`;

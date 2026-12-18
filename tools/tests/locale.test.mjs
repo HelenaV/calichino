@@ -53,7 +53,7 @@ try {
     assert.equal(await page.$eval('html', root => root.lang), locale);
     assert.equal(await text('#more h2'), en ? 'More' : 'Mehr');
     assert.equal(await text('#localeLabel'), en ? 'Native language' : 'Muttersprache');
-    assert.equal(await text('#startBtn'), en ? 'Let’s go' : 'Los geht’s');
+    assert.equal(await text('#startBtn'), en ? 'Continue' : 'Weiter');
     assert.equal(await text('#themeTitle'), en ? 'Getting Around' : 'Unterwegs');
     assert.equal(await text('#themeFocus'), en ? 'Prepositions and giving directions' : 'Präpositionen & Wegbeschreibung');
     assert.deepEqual(await page.$$eval('#more [data-locale]', buttons => buttons.map(button => [
@@ -95,6 +95,7 @@ try {
     cards['w-el-exito'] = { p: { s: 3, d: day + 7, r: 4, l: 1 }, a: { s: 1, d: day + 1, r: 1, l: 0 } };
     Object.assign(meta, { newDay: day, newCount: 3, themePick: { day, id: 'bus' }, knownKinds: [...settings.kinds] });
     Object.assign(settings, { newPerDay: 25, slow: true });
+    envelope.state.plan.activePack = 'bus';
     marks.push({ k: 't-la-parada|Me bajo en la próxima parada.', id: 't-la-parada', es: 'Me bajo en la próxima parada.',
       de: 'Ich steige an der nächsten Haltestelle aus.', term: 'la parada', t: Date.now() });
     localStorage.setItem(key, JSON.stringify(envelope));

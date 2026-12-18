@@ -145,7 +145,8 @@ try {
     { id: 'w-el-exito', side: 'a', kind: 'review', group: 'planes', early: false },
     { id: 'e-a-lo-mejor', side: 'p', kind: 'review', group: 'planes', early: true }
   ];
-  equal(await page.$eval('#dueNum', node => node.textContent), '2', 'home due count includes the two learned, non-retired due sides');
+  ok((await page.$eval('#roundStatus', node => node.textContent)).includes('2 zum Aufwärmen'),
+    'home warm-up count includes the two learned, non-retired due sides');
   equal(await C(() => window.__calichino.reviewQueue()), queue, 'review queue orders the two due sides and pulls in one same-theme side');
   await C(() => window.__calichino.startReviewSession());
   equal(await C(() => window.__calichino.session.queue), queue, 'review session starts with the computed queue');

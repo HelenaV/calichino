@@ -59,6 +59,18 @@ test('requeues at the tail up to the cap, counts extra attempts and blocks alrea
   assert.equal(round.total, 4);
 });
 
+test('keeps warm-up retries ahead of the active-theme block', () => {
+  const warmup = { ...unit('due'), phase: 'warmup' };
+  const theme = { ...unit('topic', 'p', 'new'), phase: 'theme' };
+  const round = createRound({ type: 'daily', queue: [warmup, theme] });
+  requeue(round, warmup, 'practice', MAX_REPEATS_IN_SESSION);
+  requeue(round, theme, 'practice', MAX_REPEATS_IN_SESSION);
+  assert.deepEqual(round.queue, [
+    warmup, { ...warmup, kind: 'practice' }, theme, { ...theme, kind: 'practice' }
+  ]);
+  assert.equal(round.total, 4);
+});
+
 test('skips missing cards, retired sides and already-correct practice items only', () => {
   const round = newRound();
   const card = { id: 'word' };
@@ -266,8 +278,8 @@ test('publishes the round before applying extras and logs the original deduplica
   assert.deepEqual(h.calls.at(-1), ['card', 'replacement', 'review', 'es_de', 1, 'vokabel']);
 });
 
-test('finishes new, review and Konjugation rounds in order, marking the appropriate days', () => {
-  for (const type of ['new', 'review', 'konj']) {
+test('finishes daily, new, review and Konjugation rounds in order, marking the appropriate days', () => {
+  for (const type of ['daily', 'new', 'review', 'konj']) {
     const queue = [unit('last')];
     const h = harness({ reviewQueue: () => queue });
     if (type === 'review') h.controller.startReview(); else h.controller.begin(queue, type);

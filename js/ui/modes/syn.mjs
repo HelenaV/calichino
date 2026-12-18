@@ -15,11 +15,10 @@ export function synAnswerHTML(card, J, pickedKeys) {
 }
 export function renderSyn(card, item, stage, context) {
   const { $, advance, answerMs, logEvent, noteAnswer, themeLabel } = context;
-  context.curCard = card;
   const sent = card.anchor, isNew = item.kind === 'new';
   context.curReport = () => ({ card, item, sent, dir: 'de_es', stage, isNew, mode: 'syn' });
   const tiles = synTiles(card, context.shuffle), area = $('cardArea');
-  area.innerHTML = `<div class="card syn">${topHTML(stage, isNew, context.curCard)}${VERDICT_SLOT}
+  area.innerHTML = `<div class="card syn">${topHTML(stage, isNew, card, context)}${VERDICT_SLOT}
     <div class="hero"><div class="sentence">${hl('[[' + card.syn.prompt + ']]')}</div><div class="syn-hint">${esc(t('syn.hint'))}</div></div>
     <div class="answer" hidden></div></div>
     <div class="opts syn-opts">${tiles.map((x, i) => `<button class="opt syn-tile" data-i="${i}" aria-pressed="false">${esc(x.t.toLowerCase())}</button>`).join('')}</div>

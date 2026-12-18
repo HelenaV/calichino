@@ -26,6 +26,7 @@ await page.evaluate(() => {
   const t = C.today();
   C.state.cards = {};
   C.state.meta = { newDay: t, newCount: 0, knownPacks: [], days: {}, best: 0, themePick: { day: t, id: 'familia' } };
+  C.state.plan.activePack = 'familia';
   C.state.settings.newPerDay = 8;
   C.state.marks = [];
 });
@@ -46,7 +47,7 @@ const head = await C(() => {
     topbarBottom: document.querySelector('.topbar')?.getBoundingClientRect().bottom
   };
 });
-ok(head.text && /Familie/.test(head.text) && /Neu/.test(head.text), 'session heading shows theme + Neu: ' + head.text);
+ok(head.text && /Familie/.test(head.text) && !/Neu/.test(head.text), 'daily round heading shows the active theme: ' + head.text);
 ok(head.color === 'rgb(168, 154, 138)', 'heading uses muted light text (no blue): ' + head.color);
 ok(head.fontSize === '12px' && head.fits && !head.overflow, 'heading is small and fits 375px: ' + JSON.stringify(head));
 
@@ -56,7 +57,7 @@ const q0 = await C(() => {
   return { keys, uniq: new Set(keys).size, allP: s.queue.every(u => u.side === 'p'), type: s.type };
 });
 ok(q0.uniq === q0.keys.length, 'initial new-session queue has no duplicate id+direction');
-ok(q0.allP && q0.type === 'new', 'new theme session is Verstehen (ES→DE) only');
+ok(q0.allP && q0.type === 'daily', 'fresh daily round is Verstehen (ES→DE) only');
 
 const first = await C(() => {
   const C = window.__calichino;
@@ -153,6 +154,7 @@ await page.evaluate(() => {
   const C = window.__calichino;
   C.state.cards = {};
   C.state.meta = { newDay: C.today(), newCount: 0, knownPacks: [], days: {}, best: 0, themePick: { day: C.today(), id: 'familia' } };
+  C.state.plan.activePack = 'familia';
   C.state.settings.newPerDay = 8;
 });
 await page.click('#moreBtn'); await page.click('#more [data-back]');
@@ -190,8 +192,8 @@ ok(await C(() => window.__calichino.session.look == null && !document.querySelec
 await page.click('#quitBtn');
 await page.evaluate(() => { window.__calichino.state.cards = {}; });
 await page.click('#moreBtn'); await page.click('#more [data-back]');
-if (await page.$eval('#konjBtn', e => !e.hidden)) {
-  await page.click('#konjBtn');
+{
+  await C(() => window.__calichino.startKonjSession());
   await page.waitForSelector('.card.mc');
   ok(!!(await page.$('.card-area.covered')), 'Konjugation starts covered (only German visible)');
   ok(!(await page.$('.reveal-hint')), 'no Tippen-zum-Aufdecken hint');

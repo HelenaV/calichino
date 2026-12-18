@@ -12,15 +12,23 @@ const ICON_REPORT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" 
 function pipsHTML(step, isNew) {
   const st = isNew ? 0 : stageOf(step);
   const label = esc(t('stage.' + (isNew ? 1 : st)));
-  let h = `<div class="pips" aria-label="${label}">`;
+  let h = `<div class="pips" role="img" aria-label="${label}">`;
   for (let i = 1; i <= 3; i++) h += `<i class="${i <= st ? 'on' : ''}"></i>`;
-  return h + `</div><span class="stg">${label}</span>`;
+  return h + '</div>';
 }
 
-export function topHTML(stage, isNew, curCard) {
-  const cal = (curCard && curCard.caliche ? `<span class="cal" title="${esc(t('card.calicheHint'))}" aria-label="${esc(t('card.caliche'))}">🫓</span>` : '') +
-    (curCard && curCard.kind === 'synonym' ? `<span class="cal synic" title="${esc(t('card.synonymHint'))}" aria-label="${esc(t('deck.synonym'))}">≈</span>` : '');
-  return `<div class="card-top"><div class="tl">${stage == null ? '' : pipsHTML(stage, isNew)}${cal}</div><div class="icons">` +
+export function topHTML(stage, isNew, card, context) {
+  let label = '';
+  if (isNew && stage != null) {
+    const active = context.session?.activeThemeId;
+    const id = card.themes?.includes(active) ? active : card.themes?.[0];
+    const emoji = context.themes.find(theme => theme.id === id)?.emoji;
+    label = `<span class="stg">${esc(t('stage.1'))}</span>` +
+      (emoji ? `<span class="card-theme" aria-hidden="true">${esc(emoji)}</span>` : '');
+  }
+  const cal = (card.caliche ? `<span class="cal" title="${esc(t('card.calicheHint'))}" aria-label="${esc(t('card.caliche'))}">🫓</span>` : '') +
+    (card.kind === 'synonym' ? `<span class="cal synic" title="${esc(t('card.synonymHint'))}" aria-label="${esc(t('deck.synonym'))}">≈</span>` : '');
+  return `<div class="card-top"><div class="tl">${stage == null ? '' : pipsHTML(stage, isNew)}${label}${cal}</div><div class="icons">` +
     `<button class="ic" data-mark aria-label="${esc(t('card.mark'))}">${ICON_STAR}</button>` +
     `<button class="ic" data-report aria-label="${esc(t('report.title'))}" title="${esc(t('report.title'))}">${ICON_REPORT}</button></div></div>`;
 }

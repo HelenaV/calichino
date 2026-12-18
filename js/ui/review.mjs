@@ -9,7 +9,6 @@ import { updateBackBtn, updateProgress } from './session-view.mjs';
 export function renderReview(entry, isLive, context) {
   const { $, advance, goForward } = context;
   const card = context.byId[entry.item.id];
-  context.curCard = card;
   context.curReport = () => ({ ...entry, card, view: 'answer' });
   const sent = entry.sent, dir = entry.dir, stage = entry.stage, isNew = entry.isNew;
   const area = $('cardArea');
@@ -40,7 +39,7 @@ export function renderReview(entry, isLive, context) {
   const ansInner = isSig ? entry.sigHTML : isSyn ? entry.synHTML : (dir === 'es_de' ? `<div class="sentence tr">${hl(sent.de)}</div>` : '') +
     (entry.mode === 'builder' ? builderAnswerHTML(null, sent, entry.judge, context.state.meta.spoke) : '') +
     explainHTML(card, sent, entry.showNote);
-  area.innerHTML = `<div class="card ${entry.mode === 'builder' ? 'build' : isSig ? 'sig' : isSyn ? 'syn' : 'mc'} review">${topHTML(stage, isNew, context.curCard)}${VERDICT_SLOT}
+  area.innerHTML = `<div class="card ${entry.mode === 'builder' ? 'build' : isSig ? 'sig' : isSyn ? 'syn' : 'mc'} review">${topHTML(stage, isNew, card, context)}${VERDICT_SLOT}
     <div class="hero${isSig ? ' small' : ''}">${hero}</div>${mid}
     <div class="answer">${ansInner}</div></div>
     ${optsHtml}
@@ -59,7 +58,6 @@ export function renderReview(entry, isLive, context) {
 export function renderQView(entry, isLive, context) {
   const { $, goForward } = context;
   const card = context.byId[entry.item.id];
-  context.curCard = card;
   context.curReport = () => ({ ...entry, card, view: 'question' });
   const sent = entry.sent, dir = entry.dir, stage = entry.stage, isNew = entry.isNew, q = entry.q;
   const area = $('cardArea');
@@ -113,7 +111,7 @@ export function renderQView(entry, isLive, context) {
     hero = dir === 'es_de' ? esHTML(sent.es, undefined, context.state.meta.spoke) : `<div class="sentence">${hl(sent.de)}</div>`;
     body = `<div class="qv-flip ${q.knew ? 'ok' : 'bad'}">${esc(t('review.yourAnswer', { answer: t(q.knew ? 'flip.knew' : 'flip.again') }))}</div>`;
   }
-  area.innerHTML = `<div class="card ${cls} review qview">${topHTML(stage, isNew, context.curCard)}<div class="hero${entry.mode === 'sig' ? ' small' : ''}">${hero}</div>${body}${note}</div>${below}
+  area.innerHTML = `<div class="card ${cls} review qview">${topHTML(stage, isNew, card, context)}<div class="hero${entry.mode === 'sig' ? ' small' : ''}">${hero}</div>${body}${note}</div>${below}
     ${explanation ? `<div class="answer qv-explain">${explanation}</div>` : ''}
     <div class="actions"><button class="act-next">${esc(t('action.next'))}</button></div>`;
   bindCard(area, card, sent, context);

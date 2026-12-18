@@ -27,32 +27,19 @@
     </header>
     <div class="week" id="streakDots"></div>
 
-    <div class="block" id="newBox">
-      <div class="kicker" data-i18n="home.newToday">Heute neu</div>
-      <button class="theme-head" id="themeBtn" aria-label="Thema wechseln" data-i18n-aria="home.changeTheme">
-        <span class="theme-emoji" id="themeEmoji">✨</span>
+    <div class="theme-panel" id="activeTheme">
+      <div class="theme-head">
+        <span class="theme-emoji" id="themeEmoji" aria-hidden="true"></span>
         <span class="theme-txt"><span class="theme-title" id="themeTitle"></span><span class="theme-focus" id="themeFocus"></span></span>
-        <span class="chev">›</span>
-      </button>
-      <button class="btn-primary big" id="startBtn" data-i18n="action.startRound">Los geht’s</button>
-      <div class="status" id="newStatus"></div>
-    </div>
-
-    <div class="block" id="reviewBox">
-      <div class="kicker" data-i18n="home.review">Wiederholung</div>
-      <div class="review-row">
-        <div class="due-num" id="dueNum">0</div>
-        <div class="due-sub" id="dueSub"></div>
-        <button class="btn-secondary" id="reviewBtn" data-i18n="action.start">Starten</button>
       </div>
-    </div>
-
-    <div class="block slim" id="konjBox">
-      <div class="review-row">
-        <div class="konj-txt"><div class="kicker" data-i18n="deck.konjugation">Konjugation</div><div class="due-sub" id="konjSub"></div></div>
-        <button class="btn-secondary" id="konjBtn" data-i18n="action.practice">Üben</button>
+      <div class="theme-progress-row">
+        <div class="progress" id="themeProgress" role="progressbar" aria-labelledby="themeTitle" aria-valuemin="0"><div class="progress-fill" id="themeProgressFill"></div></div>
+        <span id="themeProgressCount" aria-hidden="true"></span>
       </div>
-      <div class="modos-row"><button class="modos-btn" id="modosBtn"><span class="mb-t" data-i18n="home.moods">Subjuntivo · Imperativo · Condicional</span><span class="mb-s" id="modosSub"></span><span class="chev">›</span></button></div>
+      <p class="theme-complete" id="homeThemeComplete" hidden data-i18n="theme.complete">Thema geschafft</p>
+      <button class="btn-primary big" id="startBtn" disabled data-i18n="home.continue">Weiter</button>
+      <p class="round-status" id="roundStatus" hidden></p>
+      <button class="btn-quiet" id="themeBtn" data-i18n="home.changeTheme">Thema wechseln</button>
     </div>
 
     <nav class="dock">
@@ -129,6 +116,10 @@
       <button class="btn-secondary" id="logExportBtn" data-i18n="log.export">Log exportieren</button>
       <button class="btn-secondary" id="logClearBtn" data-i18n="log.clear">Log löschen</button>
     </div>
+    <div class="group two">
+      <button class="btn-secondary" id="moreKonjBtn" data-i18n="deck.konjugation">Konjugation</button>
+      <button class="btn-secondary" id="moreModosBtn" data-i18n="moods.title">Modi</button>
+    </div>
     <div class="footer" id="footer"></div>
   </section>
 
@@ -159,7 +150,10 @@
       <h1 id="doneTitle" data-i18n="session.cheer">¡Chivo!</h1>
       <p id="doneText"></p>
       <button class="btn-secondary big" id="doneReview" hidden data-i18n="session.startReview">Wiederholung starten</button>
+      <p class="theme-complete" id="doneThemeComplete" hidden data-i18n="theme.complete">Thema geschafft</p>
+      <button class="btn-primary big" id="doneAgain" hidden data-i18n="home.anotherRound">Noch eine Runde</button>
       <button class="btn-primary big" id="doneBtn" data-i18n="action.done">Fertig</button>
+      <button class="btn-quiet" id="doneThemeBtn" hidden data-i18n="home.changeTheme">Thema wechseln</button>
     </div>
   </section>
 

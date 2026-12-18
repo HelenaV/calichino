@@ -6,18 +6,19 @@ import { attachSwipe } from './flip.mjs';
 export function renderPlacementDone(s, context) {
   const { $ } = context;
   $('doneEmoji').textContent = '⚡'; $('doneTitle').textContent = t('placement.done'); $('doneReview').hidden = true;
+  $('doneAgain').hidden = $('doneThemeComplete').hidden = $('doneThemeBtn').hidden = true;
+  $('doneBtn').className = 'btn-primary big';
   $('doneText').textContent = t('placement.score', { retired: s.retired, learn: s.learn });
 }
 export function renderPlacement(context) {
   const { $, advancePlacement, answerMs, ensure, logEvent, retire, saveState, themeLabel, typeLabel } = context;
   const { session } = context;
   const item = session.queue[session.pos], card = context.byId[item.id];
-  context.curCard = card;
   context.curReport = () => ({ card, item, sent: card.anchor, dir: 'es_de', stage: null, isNew: true, mode: 'place' });
   session.shownAt = Date.now();
   logEvent('card_shown', { id: card.id, dir: 'ES→DE', cardType: typeLabel(card), stage: 'Neu', theme: themeLabel(card), kind: 'place' });
   const area = $('cardArea');
-  area.innerHTML = `<div class="card place">${topHTML(null, undefined, context.curCard)}${VERDICT_SLOT}
+  area.innerHTML = `<div class="card place">${topHTML(null, undefined, card, context)}${VERDICT_SLOT}
     <div class="swipe-label yes">${esc(t('placement.swipeKnew'))}</div><div class="swipe-label no">${esc(t('placement.swipeLearn'))}</div>
     <div class="hero">${esHTML(card.anchor.es, undefined, context.state.meta.spoke)}
     <div class="place-de">${hl(card.anchor.de)}</div></div>

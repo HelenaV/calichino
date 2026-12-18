@@ -7,14 +7,13 @@ import { esc, hl, plain } from '../html.mjs';
 export function renderFlip(card, item, dir, stage, context) {
   const { $, advance, answerMs, dirLabel, logEvent, noteAnswer, prog, rate, requeue,
     saveState, themeLabel, typeLabel, unitKey } = context;
-  context.curCard = card;
   const p = prog(card.id, item.side);
   const sent = sentenceFor(card, stage, p);
   const area = $('cardArea');
   const front = dir === 'es_de' ? esHTML(sent.es, undefined, context.state.meta.spoke)
     : `<div class="sentence">${hl(sent.de)}</div>`;
   const showHint = (context.state.meta.flips || 0) < 5;
-  area.innerHTML = `<div class="card flip">${topHTML(stage, false, context.curCard)}${VERDICT_SLOT}
+  area.innerHTML = `<div class="card flip">${topHTML(stage, false, card, context)}${VERDICT_SLOT}
     <div class="swipe-label yes">${esc(t('flip.swipeKnew'))}</div><div class="swipe-label no">${esc(t('flip.swipeAgain'))}</div>
     <div class="hero">${front}</div>
     <div class="answer" hidden></div>

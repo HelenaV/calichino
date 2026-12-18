@@ -84,7 +84,7 @@ const kind = await C(() => {
   const s = window.__calichino.session;
   return { type: s && s.type, sid: s && s.sid, hasOpt: !!document.querySelector('.opts .opt'), id: s && s.queue[s.pos] && s.queue[s.pos].id };
 });
-ok(kind.type === 'new' && kind.sid, 'session has type and sid');
+ok(kind.type === 'daily' && kind.sid, 'session has type and sid');
 
 if (kind.hasOpt) {
   await reveal(page);
@@ -98,7 +98,8 @@ const starts = evs.filter(e => e.type === 'session_start');
 const shown = evs.filter(e => e.type === 'card_shown');
 const ans = evs.filter(e => e.type === 'answer');
 ok(starts.length >= 1, 'session_start is logged');
-ok(starts[0] && starts[0].mode === 'new' && typeof starts[0].queue === 'number' && starts[0].mix, 'session_start has mode, queue size, mix');
+ok(starts[0] && starts[0].mode === 'daily' && typeof starts[0].theme === 'string' &&
+  typeof starts[0].queue === 'number' && starts[0].mix, 'session_start has mode, theme, queue size and mix');
 ok(shown.length >= 1 && shown[0].id && shown[0].dir && shown[0].cardType && shown[0].stage, 'card_shown has id, dir, cardType, stage');
 if (kind.hasOpt) {
   ok(ans.length >= 1, 'answer is logged');
@@ -163,48 +164,41 @@ await page.evaluate(() => {
   if (back) back.click();
 });
 await page.waitForSelector('#home.screen.active, #done.screen.active');
-const homeReady = await C(() => !document.querySelector('#konjBtn')?.hidden);
-if (homeReady || true) {
-  await page.evaluate(() => {
-    const C = window.__calichino;
-    const t = C.today();
-    C.state.cards = {};
-    C.state.meta = { newDay: t, newCount: 0, knownPacks: [], days: {}, best: 0, themePick: C.state.meta.themePick };
-  });
-  await page.click('#moreBtn');
-  await page.click('#more [data-back]');
-  if (await page.$eval('#konjBtn', e => !e.hidden)) {
-    await C(() => window.__calichino.log.clear());
-    await page.click('#konjBtn');
-    await page.waitForSelector('#session.screen.active .card');
-    const cov = await C(() => {
-      const area = document.querySelector('.card-area');
-      const sec = document.querySelector('.sentence.sec');
-      const opts = document.querySelector('.opts');
-      const hint = document.querySelector('.reveal-hint');
-      return {
-        covered: area.classList.contains('covered'),
-        hint: hint && hint.textContent,
-        secDisplay: sec ? getComputedStyle(sec).display : 'missing',
-        optsDisplay: opts ? getComputedStyle(opts).display : 'missing'
-      };
-    });
-    ok(cov.covered && !cov.hint, 'Konjugation shows only German, no hint text: ' + JSON.stringify(cov));
-    ok(cov.secDisplay === 'none' && cov.optsDisplay === 'none', 'cloze and options are hidden until tap: ' + JSON.stringify(cov));
-    await new Promise(r => setTimeout(r, 40));
-    await reveal(page);
-    await C(() => window.__calichino.log.ready());
-    const evs = await C(async () => await window.__calichino.log.all());
-    const rev = evs.filter(e => e.type === 'reveal');
-    ok(rev.length >= 1 && typeof rev[0].thinkMs === 'number' && rev[0].thinkMs >= 0 && rev[0].dir === 'DE→ES', 'reveal is logged with thinkMs: ' + JSON.stringify(rev[0] || null));
-    const after = await C(() => ({
-      covered: document.querySelector('#cardArea').classList.contains('covered'),
-      opts: document.querySelectorAll('.opts .opt').length,
-      secDisplay: getComputedStyle(document.querySelector('.sentence.sec')).display
-    }));
-    ok(!after.covered && after.opts === 4 && after.secDisplay !== 'none', 'after tap, cloze and 4 options are visible: ' + JSON.stringify(after));
-  }
-}
+await page.evaluate(() => {
+  const C = window.__calichino;
+  const t = C.today();
+  C.state.cards = {};
+  C.state.meta = { newDay: t, newCount: 0, knownPacks: [], days: {}, best: 0, themePick: C.state.meta.themePick };
+});
+await C(() => window.__calichino.log.clear());
+await C(() => window.__calichino.startKonjSession());
+await page.waitForSelector('#session.screen.active .card');
+const cov = await C(() => {
+  const area = document.querySelector('.card-area');
+  const sec = document.querySelector('.sentence.sec');
+  const opts = document.querySelector('.opts');
+  const hint = document.querySelector('.reveal-hint');
+  return {
+    covered: area.classList.contains('covered'),
+    hint: hint && hint.textContent,
+    secDisplay: sec ? getComputedStyle(sec).display : 'missing',
+    optsDisplay: opts ? getComputedStyle(opts).display : 'missing'
+  };
+});
+ok(cov.covered && !cov.hint, 'Konjugation shows only German, no hint text: ' + JSON.stringify(cov));
+ok(cov.secDisplay === 'none' && cov.optsDisplay === 'none', 'cloze and options are hidden until tap: ' + JSON.stringify(cov));
+await new Promise(r => setTimeout(r, 40));
+await reveal(page);
+await C(() => window.__calichino.log.ready());
+const revealEvents = await C(async () => await window.__calichino.log.all());
+const rev = revealEvents.filter(e => e.type === 'reveal');
+ok(rev.length >= 1 && typeof rev[0].thinkMs === 'number' && rev[0].thinkMs >= 0 && rev[0].dir === 'DE→ES', 'reveal is logged with thinkMs: ' + JSON.stringify(rev[0] || null));
+const after = await C(() => ({
+  covered: document.querySelector('#cardArea').classList.contains('covered'),
+  opts: document.querySelectorAll('.opts .opt').length,
+  secDisplay: getComputedStyle(document.querySelector('.sentence.sec')).display
+}));
+ok(!after.covered && after.opts === 4 && after.secDisplay !== 'none', 'after tap, cloze and 4 options are visible: ' + JSON.stringify(after));
 
 ok(errors.length === 0, 'no page errors: ' + errors.slice(0, 3).join(' | '));
 

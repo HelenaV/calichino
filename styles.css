@@ -12,6 +12,7 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--text);
   font:17px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;
   -webkit-user-select:none;user-select:none;overscroll-behavior:none}
 button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-action:manipulation}
+button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 #app{height:100%}
 .screen{display:none;min-height:100%;gap:14px;
   padding:calc(var(--sat) + 12px) calc(var(--sar) + 16px) calc(var(--sab) + 14px) calc(var(--sal) + 16px)}
@@ -30,21 +31,17 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .week .dot.n{background:#2e2218}
 .week .dot.today{box-shadow:inset 0 0 0 1.5px var(--amber)}
 .week .dot i{position:absolute;right:3px;bottom:1px;font-style:normal;font-size:10px;color:var(--good);font-weight:800}
-.block{background:var(--bg2);border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:12px}
-.kicker{font-size:13px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.6px}
+.theme-panel{background:var(--bg2);border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:12px}
 .theme-head{display:flex;align-items:center;gap:12px;text-align:left;width:100%}
 .theme-emoji{font-size:40px;line-height:1}
 .theme-txt{flex:1;display:flex;flex-direction:column;min-width:0}
 .theme-title{font-size:22px;font-weight:800;line-height:1.2}
 .theme-focus{font-size:14px;color:var(--muted)}
-.chev{font-size:28px;color:var(--muted);line-height:1}
-.status{font-size:14px;color:var(--muted);text-align:center;margin-top:-4px}
-#newBox.done .status{color:var(--good)}
-.review-row{display:flex;align-items:center;gap:12px}
-.due-num{font-size:40px;font-weight:800;color:var(--orange);line-height:1}
-.due-sub{flex:1;font-size:14px;color:var(--muted)}
-#reviewBtn{flex:none;padding:12px 22px;color:var(--amber)}
-#reviewBox.done .due-num{color:var(--good)}
+.theme-progress-row{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
+.theme-progress-row .progress{flex:1;height:7px;background:var(--line)}
+.round-status,.theme-complete{font-size:14px;text-align:center;margin:0}
+.round-status{color:var(--muted)}
+.theme-panel .theme-complete,.done-wrap .theme-complete{color:var(--good);font-weight:700}
 .dock{display:flex;gap:8px;margin-top:auto}
 .dock button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 4px;border-radius:16px;background:var(--bg2);font-size:13px;color:var(--muted)}
 .dock button span{font-size:20px;color:var(--amber)}
@@ -57,6 +54,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .btn-secondary{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;font-weight:600}
 .btn-secondary.big{font-size:18px;padding:15px;color:var(--amber);border-color:var(--amber)}
 .btn-secondary:disabled{opacity:.4}
+.btn-quiet{align-self:center;min-height:44px;padding:6px 12px;color:var(--amber);font-size:15px}
 
 /* ---------- sub screens ---------- */
 .sub{display:flex;align-items:center;justify-content:space-between}
@@ -133,9 +131,6 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .stg{font-size:12px;color:var(--muted);letter-spacing:.2px}
 .stat .sl{font-size:10px;color:var(--muted);margin-top:3px;white-space:nowrap}
 .stat .bar.s3{background:var(--good)}
-.block.slim{padding:12px 16px}
-.konj-txt{flex:1;display:flex;flex-direction:column;gap:3px}
-#konjBtn{flex:none;padding:10px 20px;color:var(--amber)}
 /* sentence builder */
 .card.build .sentence.de{font-size:21px}
 .build-line{flex:none;min-height:92px;margin-top:12px;display:flex;flex-wrap:wrap;align-content:flex-start;gap:6px;padding:4px 0;
@@ -267,7 +262,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .report-actions button{flex:1;min-height:44px;padding:8px}
 .report-actions .btn-primary{background:var(--amber);color:var(--bg)}
 @media (max-height:700px){
-  #more{gap:2px;padding-top:calc(var(--sat) + 2px);padding-bottom:calc(var(--sab) + 2px)}
+  #more{gap:1px;padding-top:var(--sat);padding-bottom:var(--sab)}
   #more .sub,#more .back{height:30px}
   #more .back{font-size:28px}
   #more .group{padding-block:0}
@@ -291,7 +286,7 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
   .answer{margin-top:8px;padding-top:8px}
   .note{font-size:14px;line-height:1.36;margin-top:5px} .lit{font-size:13.5px;line-height:1.36;margin-top:5px} .origin{font-size:13px;line-height:1.38;margin-top:6px;padding:6px 9px} .term-line{font-size:16px;margin-top:4px}
   .actions button{padding:12px 8px} #session{gap:8px} .card-area{gap:8px} .card{padding:12px 16px}
-  .block{padding:14px;gap:10px} .block.slim{padding:10px 14px} .tile{font-size:16px;padding:7px 10px} .build-line{min-height:84px;margin-top:8px} .card.build .sentence.de{font-size:19px} .theme-emoji{font-size:34px} .theme-title{font-size:20px}
+  .theme-panel{padding:14px;gap:10px} .tile{font-size:16px;padding:7px 10px} .build-line{min-height:84px;margin-top:8px} .card.build .sentence.de{font-size:19px} .theme-emoji{font-size:34px} .theme-title{font-size:20px}
 }
 
 /* v1.12.11: accepted extras: the label sits in its own strip at the bottom of the tile */
@@ -341,10 +336,6 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .answer.ktight2 .note,.answer.ktight2 .lit,.answer.ktight2 .origin{margin-top:2px}
 
 /* ---------- v1.12.19: Modi, Einführung, Signalwörter ---------- */
-.modos-btn{display:flex;align-items:center;gap:8px;width:100%;margin-top:4px;padding:4px 10px;border-radius:12px;background:var(--bg2);text-align:left}
-.modos-btn .mb-t{flex:1;font-size:15px;font-weight:600;color:var(--amber)}
-.modos-btn .mb-s{font-size:13px;color:var(--muted)}
-.modos-btn .chev{font-size:22px}
 .modo-list{gap:8px}
 .modo-item{display:flex;align-items:stretch;gap:8px}
 .modo-go{flex:1;display:flex;align-items:center;gap:12px;padding:6px 14px;border-radius:18px;background:var(--bg2);text-align:left}
@@ -433,11 +424,6 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
   .qv-explain .origin{padding-block:4px}
 }
 
-/* v1.12.20: home fits 375x667 again, also when the "Gemerkt" counter is shown.
-   The Modi button sits in a thin divider row of the Konjugation block; the counter sits beside "Gemerkt" instead of under it. */
-#konjBox{gap:6px}
-.modos-row{border-top:1px solid var(--line);margin-top:2px;padding-top:4px}
-.modos-row .modos-btn{margin-top:0;padding:0 2px;min-height:26px;background:none}
-.modos-row .modos-btn .chev{font-size:20px}
+/* Keep the marks count beside the dock label. */
 .dock button .dock-l{display:inline-flex;align-items:baseline;gap:4px;font-size:13px;color:inherit}
 .dock small{display:inline}

@@ -28,7 +28,11 @@ export function requeue(round, item, kind, maxRepeats) {
   if (round.doneOk && round.doneOk[key]) return;
   const n = round.repeats[key] = (round.repeats[key] || 0) + 1;
   if (n > maxRepeats) return;
-  round.queue.push({ id: item.id, side: item.side, kind: kind || 'practice' });
+  const retry = { id: item.id, side: item.side, kind: kind || 'practice' };
+  if (item.phase) retry.phase = item.phase;
+  const themeStart = item.phase === 'warmup' ? round.queue.findIndex(q => q.phase === 'theme') : -1;
+  if (themeStart === -1) round.queue.push(retry);
+  else round.queue.splice(themeStart, 0, retry);
   round.total++;
 }
 

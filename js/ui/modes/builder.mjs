@@ -24,7 +24,6 @@ export function builderAnswerHTML(card, sent, J, spoke) {
 }
 export function renderBuilder(card, item, stage, context) {
   const { $, advance, answerMs, logEvent, noteAnswer, prog, rate, requeue, themeLabel, unitKey } = context;
-  context.curCard = card;
   const p = prog(card.id, item.side);
   const sent = builderSentence(card, p, stage);
   context.curReport = () => ({ card, item, sent, dir: 'de_es', stage, isNew: false, mode: 'builder' });
@@ -32,7 +31,7 @@ export function renderBuilder(card, item, stage, context) {
   const area = $('cardArea');
   const fixed = (s, cls) => s && s.trim() ? `<span class="bfixed ${cls}">${esc(s.trim())}</span>` : '';
   const br = (s, cls) => s ? `<span class="bbracket ${cls}">${esc(s)}</span>` : '';
-  area.innerHTML = `<div class="card build">${topHTML(stage, false, context.curCard)}${VERDICT_SLOT}
+  area.innerHTML = `<div class="card build">${topHTML(stage, false, card, context)}${VERDICT_SLOT}
     <div class="hero"><div class="sentence de">${hl(sent.de)}</div></div>
     <div class="build-line" aria-label="${esc(t('builder.yourSentence'))}">${fixed(parts.pre, 'pre')}${br(parts.open, 'open')}<span class="bslot"></span>${br(parts.close, 'close')}${fixed(parts.post, 'post')}</div>
     <div class="answer" hidden></div>${(context.state.meta.builds || 0) < 3 ? `<div class="flip-hint">${esc(t('builder.hint'))}</div>` : ''}</div>

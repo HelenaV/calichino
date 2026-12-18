@@ -50,7 +50,7 @@ for (const [w, h] of [[390, 844], [375, 667]]) {
     await page.click('#quitBtn');
   }
   // normal MC new card + answered state
-  await page.click('#startBtn'); await page.waitForSelector('.card.mc');
+  await page.evaluate(() => window.__calichino.startNewSession()); await page.waitForSelector('.card.mc');
   await reveal(page);
   let f = await fits(); ok(f.page && f.bottom && f.cardOverflow <= 0, `${tag} MC fits ${JSON.stringify(f)}`);
   await page.screenshot({ path: `${OUT}/mc-${tag}.png` });
@@ -66,7 +66,7 @@ for (const [w, h] of [[390, 844], [375, 667]]) {
   const sentTop = () => page.evaluate(() => { const r = document.querySelector('.card .hero .sentence').getBoundingClientRect(); return Math.round(r.top * 10) / 10; });
   for (const [label, pick, id, side] of [['correct', 'correct', null, null], ['wrong', 'wrong', null, null], ['spelling-near', 'near', 'w-la-mantequilla', 'a']]) {
     if (id) await page.evaluate((id, side) => window.__calichino.beginSession([{ id, side, kind: 'new' }], 'new'), id, side);
-    else await page.click('#startBtn');
+    else await page.evaluate(() => window.__calichino.startNewSession());
     await page.waitForSelector('.card.mc');
     await reveal(page);
     const before = await sentTop();
@@ -92,15 +92,15 @@ for (const [w, h] of [[390, 844], [375, 667]]) {
     await page.click('#quitBtn');
   }
   // flip front/back (review of hacer falta with long note)
-  await page.click('#reviewBtn'); await page.waitForSelector('.card');
+  await page.evaluate(() => window.__calichino.startReviewSession()); await page.waitForSelector('.card');
   await page.evaluate(() => { const s = window.__calichino.session; const i = s.queue.findIndex(q => q.id === 'e-hacer-falta'); const [x] = s.queue.splice(i, 1); s.queue.splice(s.pos, 0, x); });
-  await page.click('#quitBtn'); await page.click('#reviewBtn'); await page.waitForSelector('.card');
+  await page.click('#quitBtn'); await page.evaluate(() => window.__calichino.startReviewSession()); await page.waitForSelector('.card');
   // ensure hacer falta first
   await page.evaluate(() => { const C = window.__calichino; const s = C.session; s.queue = [{ id: 'e-hacer-falta', side: 'p', kind: 'review' }].concat(s.queue.filter(q => q.id !== 'e-hacer-falta')); s.total = s.queue.length; s.pos = 0; });
   await page.click('#quitBtn');
   await page.evaluate(() => { const C = window.__calichino; const t = C.today(); C.state.cards = { 'e-hacer-falta': { p: { s: 3, d: t, r: 1 } } }; });
   await page.click('#moreBtn'); await page.click('#more [data-back]');
-  await page.click('#reviewBtn'); await page.waitForSelector('.card.flip');
+  await page.evaluate(() => window.__calichino.startReviewSession()); await page.waitForSelector('.card.flip');
   f = await fits(); ok(f.page && f.bottom && f.cardOverflow <= 0, `${tag} flip front fits ${JSON.stringify(f)}`);
   await page.screenshot({ path: `${OUT}/flip-front-${tag}.png` });
   const fb = await sentTop();
