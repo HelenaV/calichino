@@ -1,6 +1,8 @@
 /* Calichino – offline Spanish trainer. Plain JS, no dependencies. */
 import { APP_VERSION } from './version.mjs';
 import { loadCatalog } from './data/catalog.mjs';
+import { localizeCard, localizeTheme } from './data/localize.mjs';
+import { applyStaticI18n, DEFAULT_LOCALE, getLocale, normalizeLocale, setLocale, t } from './i18n/index.mjs';
 import { SIDES, decodeBackup, encodeBackup, legacyV3State } from './storage/progress-codec.mjs';
 import { backupBeforeImport, loadProgress, saveProgress } from './storage/progress.mjs';
 import { createLogStore, exportLogPayload as buildLogExport, localISO } from './storage/log-store.mjs';
@@ -26,19 +28,17 @@ import { renderQView as showQView, renderReview as showReview } from './ui/revie
 import { renderCard as showCard, renderDone as showDone, updateBackBtn,
   updateProgress as showProgress } from './ui/session-view.mjs';
 
-const { STEPS, INTERVAL, STAGE_NAMES, stageOf } = progress;
+const { STEPS, INTERVAL, stageOf } = progress;
 
 // learning packs (v1.5): what a card IS, independent of the source file it came from.
 // Caliche is not a pack, just a flag/icon on the card. Literatur = passive-only reading words.
 const DECKS = {
-  vokabel:     { label: 'Vokabeln' },
-  wendung:     { label: 'Wendungen' },
-  konjugation: { label: 'Konjugation' },
-  synonym:     { label: 'Synonyme', icon: '≈' },
-  literatur:   { label: 'Literatur' }
+  vokabel:     { label: 'deck.vokabel' },
+  wendung:     { label: 'deck.wendung' },
+  konjugation: { label: 'deck.konjugation' },
+  synonym:     { label: 'deck.synonym', icon: '≈' },
+  literatur:   { label: 'deck.literatur' }
 };
-const SIDE_LABEL = { p: 'Verstehen', a: 'Abrufen' };
-const TENSE_DE = {};              // tense labels come from data as-is
 
 // ---------- state ----------
 let cards = [];          // all cards (flattened from packs)
@@ -50,7 +50,7 @@ let session = null;
 
 function saveState() {
   const saved = saveProgress(state);
-  if (!saved) toast('Speichern fehlgeschlagen – bitte Sicherung exportieren');
+  if (!saved) toast(t('backup.saveFailed'));
   return saved;
 }
 
@@ -61,8 +61,22 @@ function newCountToday() {
 }
 
 // ---------- data loading (pack index) ----------
+function applySettingsLocale() {
+  const locale = normalizeLocale(state.settings.locale);
+  setLocale(locale);
+  applyStaticI18n(document, locale);
+}
+
+function localizeLoadedCatalog(locale) {
+  cards = cards.map(card => localizeCard(card, locale));
+  byId = Object.assign(Object.create(null), Object.fromEntries(cards.map(card => [card.id, card])));
+  themes = themes.map(theme => localizeTheme(theme, locale));
+}
+
 async function loadData() {
+  const locale = getLocale();
   const catalog = await loadCatalog({
+    locale,
     fetch: (url, options) => fetch(url, options),
     caches: globalThis.caches,
     baseUrl: document.baseURI,
@@ -74,10 +88,11 @@ async function loadData() {
     return;
   }
   ({ cards, byId, packsInfo, themes } = catalog);
+  if (locale !== getLocale()) localizeLoadedCatalog(getLocale());
   // announce new packs
   const known = state.meta.knownPacks || [];
   const fresh = packsInfo.filter(p => !known.includes(p.id));
-  if (known.length && fresh.length) toast('Neu: ' + fresh.map(p => p.title).join(', '));
+  if (known.length && fresh.length) toast(t('home.newPacks', { titles: fresh.map(p => p.title).join(', ') }));
   state.meta.knownPacks = packsInfo.map(p => p.id);
   saveState();
   return catalog.index;
@@ -119,7 +134,7 @@ function pickVoice() {
 }
 if ('speechSynthesis' in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
 function speak(text, slow) {
-  if (!('speechSynthesis' in window)) { toast('Vorlesen wird hier nicht unterstützt'); return; }
+  if (!('speechSynthesis' in window)) { toast(t('speech.unsupported')); return; }
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(plain(text));
   u.lang = esVoice ? esVoice.lang : 'es-MX';
@@ -132,35 +147,36 @@ function dueUnits() { return planner.dueUnits(learningContext(today())); }
 function activeReady(id) { return progress.activeReady(prog(id, 'p'), today()); }
 function newUnits(allDecks) { return planner.newUnits(learningContext(today()), allDecks); }
 function renderHome() {
-  const t = today(), rec = state.meta.days[t] || {};
+  const day = today(), rec = state.meta.days[day] || {};
   // streak
   const st = streak();
   $('streakNum').textContent = st;
-  $('streakBox').title = st + (st === 1 ? ' Tag' : ' Tage') + ' in Folge' + (state.meta.best > st ? ' · Rekord ' + state.meta.best : '');
+  $('streakBox').title = t('streak.days', { n: st }) + (state.meta.best > st ? t('streak.record', { n: state.meta.best }) : '');
   $('streakBox').classList.toggle('lit', !!rec.n);
   let dots = '';
-  for (let d = t - 6; d <= t; d++) {
+  for (let d = day - 6; d <= day; d++) {
     const r = state.meta.days[d] || {};
-    dots += `<span class="dot ${r.n ? 'n' : ''} ${d === t ? 'today' : ''}">${r.n ? '🔥' : ''}${r.r ? '<i>✓</i>' : ''}</span>`;
+    dots += `<span class="dot ${r.n ? 'n' : ''} ${d === day ? 'today' : ''}">${r.n ? '🔥' : ''}${r.r ? '<i>✓</i>' : ''}</span>`;
   }
   $('streakDots').innerHTML = dots;
   // theme of the day + new session
-  const th = themeOfDay();
+  const theme = themeOfDay();
+  const th = theme && localizeTheme(theme, getLocale());
   const { units, fromTheme } = newSessionUnits();
   $('themeEmoji').textContent = th ? th.emoji : '✨';
-  $('themeTitle').textContent = th ? th.title : 'Neue Karten';
+  $('themeTitle').textContent = th ? th.title : t('home.newCards');
   $('themeFocus').textContent = th ? th.focus : '';
   const doneNew = !!rec.n;
-  $('newStatus').textContent = doneNew ? '✓ Geschafft' :
-    units.length ? units.length + ' Karten · ~20 Min.' + (fromTheme < units.length ? ' · teils gemischt' : '') : '';
+  $('newStatus').textContent = doneNew ? t('home.roundDone') :
+    units.length ? t('home.roundSize', { n: units.length }) + (fromTheme < units.length ? t('home.mixed') : '') : '';
   $('startBtn').disabled = !units.length;
-  $('startBtn').textContent = units.length ? (doneNew ? 'Noch eine Runde' : 'Los geht’s') : 'Alles gelernt ✓';
+  $('startBtn').textContent = units.length ? (doneNew ? t('home.anotherRound') : t('action.startRound')) : t('home.allLearned');
   $('newBox').classList.toggle('done', doneNew);
   // review block
   const due = dueUnits();
   const dp = due.filter(u => u.side === 'p').length, da = due.length - dp;
   $('dueNum').textContent = due.length;
-  $('dueSub').textContent = due.length ? 'fällig' : (rec.r ? 'erledigt ✓' : 'nichts fällig');
+  $('dueSub').textContent = due.length ? t('home.due') : (rec.r ? t('home.reviewDone') : t('home.nothingDue'));
   $('reviewBtn').hidden = !due.length;
   $('reviewBox').classList.toggle('done', !due.length);
   $('newPerDay').textContent = state.settings.newPerDay;
@@ -168,25 +184,25 @@ function renderHome() {
   const autoUpload = autoUploadEnabled();
   $('autoUploadToggle').setAttribute('aria-pressed', String(autoUpload));
   $('logHint').textContent = autoUpload
-    ? 'Wird einmal täglich automatisch an Calichino geschickt, wenn du online bist.'
-    : 'Wird nicht automatisch verschickt. Du kannst die Datei selbst exportieren.';
+    ? t('log.automaticHint')
+    : t('log.manualHint');
   // Konjugation block
   const kd = konjDue().length, kn = konjNew().length;
-  $('konjSub').textContent = kd ? kd + ' fällig' : kn ? kn + ' neue Formen' : 'alles gelernt ✓';
-  $('konjBtn').textContent = kd ? 'Wiederholen' : 'Üben';
+  $('konjSub').textContent = kd ? t('home.dueCount', { n: kd }) : kn ? t('home.newForms', { n: kn }) : t('home.allLearnedLower');
+  $('konjBtn').textContent = kd ? t('action.review') : t('action.practice');
   $('konjBtn').hidden = !kd && !kn;
   const md = MODOS.reduce((a, x) => a + modoDue(x.id).length, 0);
-  $('modosSub').textContent = md ? md + ' fällig' : '';
+  $('modosSub').textContent = md ? t('home.dueCount', { n: md }) : '';
   // deck chips (Konjugation is separate, see its own block)
   const chips = $('deckChips'); chips.innerHTML = '';
   Object.keys(DECKS).filter(k => k !== 'konjugation').forEach(k => {
     const n = cards.filter(c => kindOf(c) === k && !c.modo && !fullyRetired(c.id)).length;
     const b = document.createElement('button');
     b.className = 'chip' + (state.settings.kinds.includes(k) ? ' on' : '');
-    b.innerHTML = (DECKS[k].icon ? '<span class="chip-ic" aria-hidden="true">' + DECKS[k].icon + '</span> ' : '') + esc(DECKS[k].label) + ' <small>' + n + '</small>';
+    b.innerHTML = (DECKS[k].icon ? '<span class="chip-ic" aria-hidden="true">' + DECKS[k].icon + '</span> ' : '') + esc(t(DECKS[k].label)) + ' <small>' + n + '</small>';
     b.onclick = () => {
       const ds = state.settings.kinds;
-      if (ds.includes(k)) { if (ds.length > 1) ds.splice(ds.indexOf(k), 1); else toast('Mindestens ein Stapel'); }
+      if (ds.includes(k)) { if (ds.length > 1) ds.splice(ds.indexOf(k), 1); else toast(t('more.keepDeck')); }
       else ds.push(k);
       saveState(); renderHome();
     };
@@ -200,23 +216,24 @@ function renderHome() {
     return { side, counts };
   });
   const max = Math.max(1, ...rows.flatMap(r => Object.values(r.counts)));
-  $('stats').innerHTML = rows.map(r => `<div class="stats-row"><div class="stats-label">${SIDE_LABEL[r.side]}</div><div class="stats">` +
+  $('stats').innerHTML = rows.map(r => `<div class="stats-row"><div class="stats-label">${esc(t('side.' + r.side))}</div><div class="stats">` +
     ['N', 1, 2, 3].map(k =>
-      `<div class="stat"><div class="n">${r.counts[k]}</div><div class="bar s${k}" style="height:${Math.round(34 * r.counts[k] / max)}px"></div><div class="sl">${k === 'N' ? 'Ungesehen' : STAGE_NAMES[k]}</div></div>`).join('') + '</div></div>').join('');
+      `<div class="stat"><div class="n">${r.counts[k]}</div><div class="bar s${k}" style="height:${Math.round(34 * r.counts[k] / max)}px"></div><div class="sl">${esc(t('stage.' + k))}</div></div>`).join('') + '</div></div>').join('');
   $('retiredCount').textContent = retiredUnits().length;
   renderMarks();
-  $('footer').textContent = 'Calichino ' + APP_VERSION + ' · ' + cards.length + ' Karten · offline bereit';
+  $('footer').textContent = t('home.footer', { version: APP_VERSION, n: cards.length });
   updateLogStats();
 }
 function renderThemeList(cur) {
   const list = $('themeList');
   list.innerHTML = '';
-  themes.forEach(t => {
-    const left = themeNewUnits(t.id).filter(u => u.side === 'p').length;
+  themes.forEach(entry => {
+    const theme = localizeTheme(entry, getLocale());
+    const left = themeNewUnits(theme.id).filter(u => u.side === 'p').length;
     const b = document.createElement('button');
-    b.className = 'theme-item' + (cur && cur.id === t.id ? ' on' : '');
-    b.innerHTML = `<span class="te">${t.emoji}</span><span class="tt"><b>${esc(t.title)}</b><small>${esc(t.focus)}</small></span><span class="tc">${left ? left : '✓'}</span>`;
-    b.onclick = () => { state.meta.themePick = { day: today(), id: t.id }; saveState(); renderHome(); show('home'); };
+    b.className = 'theme-item' + (cur && cur.id === theme.id ? ' on' : '');
+    b.innerHTML = `<span class="te">${theme.emoji}</span><span class="tt"><b>${esc(theme.title)}</b><small>${esc(theme.focus)}</small></span><span class="tc">${left ? left : '✓'}</span>`;
+    b.onclick = () => { state.meta.themePick = { day: today(), id: theme.id }; saveState(); renderHome(); show('home'); };
     list.appendChild(b);
   });
 }
@@ -228,13 +245,13 @@ function retiredUnits() {
 function renderRetired() {
   const list = $('retiredList');
   const retired = retiredUnits();
-  if (!retired.length) { list.innerHTML = '<div class="empty">Noch nichts aussortiert.</div>'; return; }
+  if (!retired.length) { list.innerHTML = `<div class="empty">${esc(t('retired.empty'))}</div>`; return; }
   list.innerHTML = '';
   retired.forEach(({ c, side }) => {
     const row = document.createElement('div'); row.className = 'item';
-    row.innerHTML = `<span><b>${esc(c.term)}</b> – ${esc(c.meaning)}<br><small>${SIDE_LABEL[side]}</small></span>`;
-    const b = document.createElement('button'); b.textContent = 'Zurückholen';
-    b.onclick = () => { delete state.cards[c.id][side]; saveState(); renderHome(); renderRetired(); toast('Wieder neu'); };
+    row.innerHTML = `<span><b>${esc(c.term)}</b> – ${esc(c.meaning)}<br><small>${esc(t('side.' + side))}</small></span>`;
+    const b = document.createElement('button'); b.textContent = t('retired.restore');
+    b.onclick = () => { delete state.cards[c.id][side]; saveState(); renderHome(); renderRetired(); toast(t('retired.restored')); };
     row.appendChild(b); list.appendChild(row);
   });
 }
@@ -266,7 +283,7 @@ const { autoUploadEnabled, setAutoUploadEnabled, deviceId: uploadDeviceId } = de
 const logUpload = createLogUpload({ delivery, logStore, appVersion: APP_VERSION });
 const reportUpload = createReportUpload({
   delivery, reportStore, appVersion: APP_VERSION, logEvent,
-  notifySent: () => toast('Meldung gesendet')
+  notifySent: () => toast(t('report.sent'))
 });
 const { run: maybeUploadLog } = logUpload;
 const { run: reportUploadRun } = reportUpload;
@@ -290,22 +307,22 @@ async function exportLog() {
     try {
       const file = new File([data], name, { type: 'application/json' });
       if (navigator.canShare && navigator.canShare({ files: [file] })) {
-        await navigator.share({ files: [file], title: 'Calichino Log' });
+        await navigator.share({ files: [file], title: t('log.shareTitle') });
         return;
       }
     } catch (e) { if (e && e.name === 'AbortError') return; }
     const a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob([data], { type: 'application/json' }));
     a.download = name; document.body.appendChild(a); a.click(); a.remove();
-    toast('Log gespeichert');
-  } catch (e) { toast('Export hat nicht geklappt'); }
+    toast(t('log.saved'));
+  } catch (e) { toast(t('log.exportFailed')); }
 }
 function formatLogSize(n, bytes) {
   const size = bytes < 1024 ? bytes + ' B'
     : bytes < 1048576 ? (Math.round(bytes / 102.4) / 10) + ' KB'
     : (Math.round(bytes / 104857.6) / 10) + ' MB';
-  const num = String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
-  return num + ' ' + (n === 1 ? 'Eintrag' : 'Einträge') + ' · ' + size;
+  const num = String(n).replace(/\B(?=(\d{3})+(?!\d))/g, getLocale() === 'en' ? ',' : '.');
+  return t('log.size', { count: n, n: num, size });
 }
 async function updateLogStats() {
   try {
@@ -313,7 +330,7 @@ async function updateLogStats() {
     if (!el) return;
     const events = await logAll();
     const bytes = new Blob([JSON.stringify(events)]).size;
-    el.textContent = events.length ? formatLogSize(events.length, bytes) : 'leer';
+    el.textContent = events.length ? formatLogSize(events.length, bytes) : t('log.empty');
   } catch (e) { const el = $('logStats'); if (el) el.textContent = '–'; }
 }
 function typeLabel(c) {
@@ -329,8 +346,8 @@ function dirLabel(side) { return side === 'p' ? 'ES→DE' : 'DE→ES'; }
 function themeLabel(c) {
   const ids = (c && c.themes) || [];
   if (!ids.length) return '';
-  const t = themes.find(x => x.id === ids[0]);
-  return t ? t.title : ids[0];
+  const theme = themes.find(x => x.id === ids[0]);
+  return theme ? localizeTheme(theme, DEFAULT_LOCALE).title : ids[0];
 }
 function answerMs() { return Math.max(0, Date.now() - ((session && session.shownAt) || Date.now())); }
 function bootLog() {
@@ -401,6 +418,11 @@ function retire(id, side) {
 }
 
 // ---------- session ----------
+// The controller still passes German messages to its toast callback.
+const SESSION_TOAST_KEYS = new Map([
+  'session.noNewCards', 'session.nothingDueToday', 'session.allFormsLearned',
+  'home.allLearned', 'session.noPlacementCards'
+].map(key => [t(key, {}, DEFAULT_LOCALE), key]));
 const sessionController = createSessionController({
   getSession: () => session,
   setSession: value => { session = value; },
@@ -408,7 +430,8 @@ const sessionController = createSessionController({
   newSessionUnits, reviewQueue, konjDue, konjNew, modoDue, modoNew, newUnits, dueUnits,
   introSeen, hasIntro: m => INTRO[m], openIntro, getCard: id => byId[id], prog, isRetired,
   mixOf, sessionTheme, dirLabel, typeLabel, themeLabel,
-  logEvent, toast, show, markDay, saveState, bumpRender, updateProgress,
+  logEvent, toast: message => toast(t(SESSION_TOAST_KEYS.get(message) ?? message)),
+  show, markDay, saveState, bumpRender, updateProgress,
   renderCard, renderPlacement, renderQView, renderReview, showLive, renderHome, renderDone, renderPlacementDone
 });
 
@@ -432,7 +455,15 @@ function startKonjSession() { return sessionController.startKonj(); }
 function dedupeQueue(queue) { return planner.dedupeQueue(queue); }
 function beginSession(queue, type, extra) { return sessionController.begin(queue, type, extra); }
 function mixOf(queue) { return round.mixOf(queue, prog); }
-function sessionTheme(type, queue) { return round.sessionTheme(type, queue, { byId, themeOfDay, themeLabel }); }
+function sessionTheme(type, queue) {
+  return round.sessionTheme(type, queue, {
+    byId, themeLabel,
+    themeOfDay: () => {
+      const theme = themeOfDay();
+      return theme && localizeTheme(theme, DEFAULT_LOCALE);
+    }
+  });
+}
 // ---------- theme of the day + streak ----------
 function themeOfDay() { return planner.themeOfDay(learningContext(today())); }
 function dayRec(d) { return state.meta.days[d] || (state.meta.days[d] = {}); }
@@ -534,10 +565,10 @@ function openReportSheet() {
   sheet.className = 'report-sheet';
   sheet.setAttribute('aria-labelledby', 'reportTitle');
   sheet.innerHTML = `<form>
-    <h2 id="reportTitle">Fehler melden</h2>
-    <textarea rows="3" maxlength="2000" aria-label="Kommentar (optional)" placeholder="Was stimmt hier nicht? (optional)"></textarea>
-    <p class="report-error" role="alert" hidden>Meldung konnte nicht gespeichert werden.</p>
-    <div class="report-actions"><button class="btn-secondary" type="button" autofocus>Abbrechen</button><button class="btn-primary" type="submit">Senden</button></div>
+    <h2 id="reportTitle">${esc(t('report.title'))}</h2>
+    <textarea rows="3" maxlength="2000" aria-label="${esc(t('report.comment'))}" placeholder="${esc(t('report.placeholder'))}"></textarea>
+    <p class="report-error" role="alert" hidden>${esc(t('report.saveFailed'))}</p>
+    <div class="report-actions"><button class="btn-secondary" type="button" autofocus>${esc(t('action.cancel'))}</button><button class="btn-primary" type="submit">${esc(t('action.send'))}</button></div>
   </form>`;
   const form = sheet.querySelector('form');
   const send = form.querySelector('[type="submit"]');
@@ -558,7 +589,7 @@ function openReportSheet() {
       return;
     }
     logEvent('report_saved', { id: report.id });
-    toast('Meldung gespeichert');
+    toast(t('report.saved'));
     sheet.close();
     reportUploadRun();
   };
@@ -569,27 +600,27 @@ function openReportSheet() {
 
 // ---------- "Wendung merken" ----------
 function marksText() {
-  return 'Gemerkte Wendungen – bitte als Wendungskarten anlegen:\n' +
-    state.marks.map((m, i) => `${i + 1}. ${m.es} (${m.de}) [Karte: ${m.term}]`).join('\n');
+  return t('marks.shareHeader') +
+    state.marks.map((m, i) => t('marks.shareLine', { n: i + 1, es: m.es, native: m.de, term: m.term })).join('\n');
 }
 async function sendMarks() {
-  if (!state.marks.length) { toast('Noch nichts gemerkt'); return; }
+  if (!state.marks.length) { toast(t('marks.none')); return; }
   const text = marksText();
   try { if (navigator.share) { await navigator.share({ text }); return; } }
   catch (e) { if (e && e.name === 'AbortError') return; }
-  try { await navigator.clipboard.writeText(text); toast('Kopiert'); }
-  catch (e) { prompt('Kopieren:', text); }
+  try { await navigator.clipboard.writeText(text); toast(t('marks.copied')); }
+  catch (e) { prompt(t('marks.copyPrompt'), text); }
 }
 function renderMarks() {
   $('marksCount').textContent = state.marks.length ? state.marks.length : '';
   const list = $('marksList');
   $('marksSend').hidden = !state.marks.length;
-  if (!state.marks.length) { list.innerHTML = '<div class="empty">Noch nichts gemerkt.<br>Tippe auf einer Karte auf ☆.</div>'; return; }
+  if (!state.marks.length) { list.innerHTML = `<div class="empty">${esc(t('marks.empty'))}<br>${esc(t('marks.emptyHint'))}</div>`; return; }
   list.innerHTML = '';
   state.marks.forEach(m => {
     const row = document.createElement('div'); row.className = 'item';
     row.innerHTML = `<span><b>${esc(m.es)}</b><br><small>${esc(m.de)}</small></span>`;
-    const b = document.createElement('button'); b.textContent = '✕'; b.setAttribute('aria-label', 'entfernen');
+    const b = document.createElement('button'); b.textContent = '✕'; b.setAttribute('aria-label', t('marks.remove'));
     b.onclick = () => { state.marks = state.marks.filter(x => x.k !== m.k); saveState(); renderMarks(); };
     row.appendChild(b); list.appendChild(row);
   });
@@ -607,39 +638,48 @@ async function exportProgress() {
   const name = 'calichino-sicherung-' + now.toISOString().slice(0, 10) + '.json';
   try {
     const file = new File([data], name, { type: 'application/json' });
-    if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], title: 'Calichino Sicherung' }); return; }
+    if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], title: t('backup.shareTitle') }); return; }
   } catch (e) { if (e && e.name === 'AbortError') return; }
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([data], { type: 'application/json' }));
   a.download = name; document.body.appendChild(a); a.click(); a.remove();
-  toast('Sicherung gespeichert');
+  toast(t('backup.saved'));
 }
 function importProgress(file) {
   const r = new FileReader();
   r.onload = () => {
     const decoded = decodeBackup(r.result, Object.keys(DECKS));
-    if ((decoded.ok || decoded.reason === 'version') && !confirm('Aktuellen Fortschritt durch die Sicherung ersetzen?')) return;
-    if (!decoded.ok) { toast('Das ist keine gültige Calichino-Sicherung'); return; }
+    if ((decoded.ok || decoded.reason === 'version') && !confirm(t('backup.confirmImport'))) return;
+    if (!decoded.ok) { toast(t('backup.invalid')); return; }
     if (!backupBeforeImport() || !saveProgress(decoded.state)) {
-      toast('Sicherung konnte nicht gespeichert werden – Fortschritt unverändert');
+      toast(t('backup.importFailed'));
       return;
     }
+    const previousLocale = getLocale();
     state = decoded.state;
-    renderHome(); toast('Sicherung geladen ✓');
+    if (normalizeLocale(state.settings.locale) !== previousLocale) {
+      applySettingsLocale();
+      localizeLoadedCatalog(getLocale());
+    }
+    renderHome(); toast(t('backup.loaded'));
   };
   r.readAsText(file);
 }
 
 // ---------- v1.12.19: Modi – Subjuntivo, Signalwörter, Imperativo, Condicional, Im Wechsel ----------
 const MODOS = [
-  { id: 'subjuntivo', emoji: '💭', title: 'Subjuntivo', sub: 'Wunsch, Zweifel: que vengas' },
-  { id: 'signal', emoji: '🔎', title: 'Signalwörter Subjuntivo', sub: 'Braucht der Satz Subjuntivo?' },
-  { id: 'imperativo', emoji: '👉', title: 'Imperativo', sub: 'Befehl: ¡ven! – ¡no vengas!' },
-  { id: 'condicional', emoji: '🌤️', title: 'Condicional', sub: 'würde, hätte: vendría' },
-  { id: 'wechsel', emoji: '🔀', title: 'Im Wechsel', sub: 'Alle drei gemischt' },
-  { id: 'pronomen', emoji: '🧩', title: 'Objektpronomen', sub: 'lo, la, le · Stellung · se lo' },
-  { id: 'ustedle', emoji: '🎩', title: 'Usted: le', sub: '¿Le ayudo? – höfliches le' }
-];
+  ['subjuntivo', '💭'],
+  ['signal', '🔎'],
+  ['imperativo', '👉'],
+  ['condicional', '🌤️'],
+  ['wechsel', '🔀'],
+  ['pronomen', '🧩'],
+  ['ustedle', '🎩']
+].map(([id, emoji]) => ({
+  id, emoji,
+  get title() { return t('mood.' + id); },
+  get sub() { return t('mood.subtitle.' + id); }
+}));
 function modoInfo(m) { return MODOS.find(x => x.id === m) || null; }
 function modoCards(m) { return planner.modoCards(learningContext(), m); }
 function modoDue(m) { return planner.modoDue(learningContext(today()), m); }
@@ -649,20 +689,20 @@ function introSeen(m) { return !!(state.meta.introSeen && state.meta.introSeen[m
 function startModoSession(m, skipIntro) { return sessionController.startModo(m, skipIntro); }
 function modoStatus(m) {
   const d = modoDue(m).length, n = modoNew(m).length;
-  if (d) return { txt: d + ' fällig', n: d };
-  if (n) return { txt: n + ' neu', n };
-  return { txt: 'alles gelernt ✓', n: 0 };
+  if (d) return { txt: t('home.dueCount', { n: d }), n: d };
+  if (n) return { txt: t('moods.newCount', { n }), n };
+  return { txt: t('home.allLearnedLower'), n: 0 };
 }
 function renderModos() {
   const list = $('modoList');
   list.innerHTML = '';
   MODOS.forEach(x => {
     const st = modoStatus(x.id);
-    const early = x.id === 'wechsel' && !wechselReady() ? 'Nach den drei Paketen' : x.id === 'ustedle' && modoNew('pronomen').length ? 'Nach „Objektpronomen“' : '';
+    const early = x.id === 'wechsel' && !wechselReady() ? t('moods.afterThree') : x.id === 'ustedle' && modoNew('pronomen').length ? t('moods.afterPronouns') : '';
     const row = document.createElement('div');
     row.className = 'modo-item';
     row.innerHTML = `<button class="modo-go" data-m="${x.id}"><span class="te">${x.emoji}</span><span class="tt"><span class="tr"><b>${esc(x.title)}</b>${early ? '' : `<small class="ms">${esc(st.txt)}</small>`}</span><small>${esc(x.sub)}</small>${early ? `<small class="ms">${esc(early)}</small>` : ''}</span></button>` +
-      (INTRO[x.id] ? `<button class="modo-info" data-intro="${x.id}" aria-label="Einführung ${esc(x.title)}">Intro</button>` : '');
+      (INTRO[x.id] ? `<button class="modo-info" data-intro="${x.id}" aria-label="${esc(t('intro.aria', { title: x.title }))}">${esc(t('intro.button'))}</button>` : '');
     row.querySelector('.modo-go').onclick = () => startModoSession(x.id);
     const ib = row.querySelector('.modo-info');
     if (ib) ib.onclick = () => openIntro(x.id, false);
@@ -672,42 +712,42 @@ function renderModos() {
 // ---------- v1.12.19: Einführung (paged, no scrolling; shown automatically the first time a Modo pack opens) ----------
 const ex = (es, de) => `<div class="ix"><div class="ix-es">${es}</div><div class="ix-de">${de}</div></div>`;
 const INTRO = {
-  subjuntivo: { title: 'Subjuntivo', pages: [
-    { h: 'Wozu ist er da?', b: `<p>Der Subjuntivo ist eine eigene Verbform für alles, was <b>keine einfache Tatsache</b> ist: Wünsche, Gefühle, Zweifel, Zwecke und Dinge, die noch nicht passiert sind.</p><p>Im Deutschen gibt es dafür <b>keine echte Entsprechung</b>. Wir sagen einfach „dass du kommst“. Im Spanischen ändert sich das Verb:</p>` + ex('Sé que <b>vienes</b>.', 'Ich weiß, dass du kommst. (Tatsache)') + ex('Quiero que <b>vengas</b>.', 'Ich will, dass du kommst. (Wunsch)') },
-    { h: 'Typische Auslöser', b: `<ul class="il"><li><b>quiero que</b> · <b>espero que</b></li><li><b>ojalá</b> (hoffentlich)</li><li><b>para que</b> (damit)</li><li><b>cuando</b> + Zukunft</li><li><b>es importante que</b></li><li><b>no creo que</b></li></ul><p class="im">Aber: <b>creo que</b>, <b>sé que</b> und <b>cuando</b> + Gewohnheit nehmen den normalen Indikativ.</p>` },
-    { h: 'So bildest du ihn', b: `<p>Nimm die <b>yo-Form</b> des Präsens, streich das <b>-o</b> und tausch den Vokal:</p><ul class="il"><li>-ar → <b>-e</b>: hablo → <b>hable</b>, hables</li><li>-er/-ir → <b>-a</b>: como → <b>coma</b>, comas</li><li>tengo → <b>tenga</b> · hago → <b>haga</b></li></ul><p class="im">Ganz eigen: ser → <b>sea</b>, ir → <b>vaya</b>, estar → <b>esté</b>, saber → <b>sepa</b>, haber → <b>haya</b>, dar → <b>dé</b>.</p>` },
-    { h: 'Beispiele', b: ex('Mi mamá quiere que yo <b>venga</b> el domingo.', 'Meine Mama will, dass ich am Sonntag komme.') + ex('Ojalá que no <b>llueva</b> en las fiestas.', 'Hoffentlich regnet es beim Fest nicht.') + ex('Avísame cuando <b>llegues</b>, pues.', 'Sag Bescheid, wenn du ankommst.') }
+  subjuntivo: { get title() { return t('mood.subjuntivo'); }, pages: [
+    { get h() { return t('intro.page.purpose'); }, b: `<p>Der Subjuntivo ist eine eigene Verbform für alles, was <b>keine einfache Tatsache</b> ist: Wünsche, Gefühle, Zweifel, Zwecke und Dinge, die noch nicht passiert sind.</p><p>Im Deutschen gibt es dafür <b>keine echte Entsprechung</b>. Wir sagen einfach „dass du kommst“. Im Spanischen ändert sich das Verb:</p>` + ex('Sé que <b>vienes</b>.', 'Ich weiß, dass du kommst. (Tatsache)') + ex('Quiero que <b>vengas</b>.', 'Ich will, dass du kommst. (Wunsch)') },
+    { get h() { return t('intro.page.triggers'); }, b: `<ul class="il"><li><b>quiero que</b> · <b>espero que</b></li><li><b>ojalá</b> (hoffentlich)</li><li><b>para que</b> (damit)</li><li><b>cuando</b> + Zukunft</li><li><b>es importante que</b></li><li><b>no creo que</b></li></ul><p class="im">Aber: <b>creo que</b>, <b>sé que</b> und <b>cuando</b> + Gewohnheit nehmen den normalen Indikativ.</p>` },
+    { get h() { return t('intro.page.form'); }, b: `<p>Nimm die <b>yo-Form</b> des Präsens, streich das <b>-o</b> und tausch den Vokal:</p><ul class="il"><li>-ar → <b>-e</b>: hablo → <b>hable</b>, hables</li><li>-er/-ir → <b>-a</b>: como → <b>coma</b>, comas</li><li>tengo → <b>tenga</b> · hago → <b>haga</b></li></ul><p class="im">Ganz eigen: ser → <b>sea</b>, ir → <b>vaya</b>, estar → <b>esté</b>, saber → <b>sepa</b>, haber → <b>haya</b>, dar → <b>dé</b>.</p>` },
+    { get h() { return t('intro.page.examples'); }, b: ex('Mi mamá quiere que yo <b>venga</b> el domingo.', 'Meine Mama will, dass ich am Sonntag komme.') + ex('Ojalá que no <b>llueva</b> en las fiestas.', 'Hoffentlich regnet es beim Fest nicht.') + ex('Avísame cuando <b>llegues</b>, pues.', 'Sag Bescheid, wenn du ankommst.') }
   ] },
-  signal: { title: 'Signalwörter', pages: [
-    { h: 'Diese Wörter rufen den Subjuntivo', b: `<ul class="il sg"><li><i>Wunsch</i> quiero que, espero que, te pido que</li><li><i>Gefühl</i> me alegra que, me da miedo que</li><li><i>Zweifel, Verneinung</i> no creo que, dudo que, es posible que</li><li><i>Zweck</i> para que, sin que</li><li><i>Zukunft</i> cuando, hasta que, antes de que</li><li><i>immer</i> ojalá</li></ul><p class="im">Kein Subjuntivo: creo que, sé que, es verdad que, cuando + Gewohnheit.</p>` },
-    { h: 'So geht die Karte', b: `<p>Du siehst <b>vier Sätze</b>. Das Verb steht in Klammern, z. B. <span class="sig-gap">llegar</span>.</p><p>Tippe <b>jeden Satz</b> an, der den Subjuntivo braucht. Mal ist es einer, meist zwei, manchmal drei.</p><p>Danach siehst du bei jedem Satz das Signalwort und einen kurzen Grund.</p>` }
+  signal: { get title() { return t('intro.signal'); }, pages: [
+    { get h() { return t('intro.page.signalTriggers'); }, b: `<ul class="il sg"><li><i>Wunsch</i> quiero que, espero que, te pido que</li><li><i>Gefühl</i> me alegra que, me da miedo que</li><li><i>Zweifel, Verneinung</i> no creo que, dudo que, es posible que</li><li><i>Zweck</i> para que, sin que</li><li><i>Zukunft</i> cuando, hasta que, antes de que</li><li><i>immer</i> ojalá</li></ul><p class="im">Kein Subjuntivo: creo que, sé que, es verdad que, cuando + Gewohnheit.</p>` },
+    { get h() { return t('intro.page.signalExercise'); }, b: `<p>Du siehst <b>vier Sätze</b>. Das Verb steht in Klammern, z. B. <span class="sig-gap">llegar</span>.</p><p>Tippe <b>jeden Satz</b> an, der den Subjuntivo braucht. Mal ist es einer, meist zwei, manchmal drei.</p><p>Danach siehst du bei jedem Satz das Signalwort und einen kurzen Grund.</p>` }
   ] },
-  imperativo: { title: 'Imperativo', pages: [
-    { h: 'Wozu ist er da?', b: `<p>Der Imperativ ist die <b>Befehls- und Bitteform</b>, wie im Deutschen „Komm!“, „Kommen Sie!“, „Kommt!“.</p><p>Im Alltag brauchst du drei Personen:</p><ul class="il"><li><b>tú</b> (du): ¡ven!</li><li><b>usted</b> (Sie): ¡venga!</li><li><b>ustedes</b> (ihr / Sie, mehrere): ¡vengan!</li></ul><p class="im">Mit <b>por favor</b> klingt jede Form freundlich.</p>` },
-    { h: 'Bejaht', b: `<ul class="il"><li><b>tú</b> = er/sie-Form des Präsens: habla, come, escribe</li><li>Kurz und eigen: <b>ten, ven, pon, sal, haz, di, ve, sé</b></li><li><b>usted / ustedes</b> = Subjuntivo-Form: hable / hablen, venga / vengan</li></ul><p class="im">Pronomen hängen hinten dran: <b>dime</b>, <b>tráelo</b>, <b>siéntese</b>.</p>` },
-    { h: 'Verneint', b: `<p>Verneint nimmst du <b>immer den Subjuntivo</b>:</p><ul class="il"><li>¡ven! → ¡no <b>vengas</b>!</li><li>¡come! → ¡no <b>comas</b>!</li><li>¡vete! → ¡no te <b>vayas</b>!</li></ul><p class="im">Pronomen stehen dann vorn: dímelo → no me lo <b>digas</b>.</p>` },
-    { h: 'Beispiele', b: ex('¡<b>Pase</b> adelante, está en su casa!', 'Kommen Sie herein, fühlen Sie sich wie zu Hause!') + ex('Mija, <b>ven</b> a comer, que se enfría.', 'Kleine, komm essen, sonst wird es kalt.') + ex('No te <b>preocupes</b>, yo te llevo.', 'Mach dir keine Sorgen, ich bringe dich hin.') }
+  imperativo: { get title() { return t('mood.imperativo'); }, pages: [
+    { get h() { return t('intro.page.purpose'); }, b: `<p>Der Imperativ ist die <b>Befehls- und Bitteform</b>, wie im Deutschen „Komm!“, „Kommen Sie!“, „Kommt!“.</p><p>Im Alltag brauchst du drei Personen:</p><ul class="il"><li><b>tú</b> (du): ¡ven!</li><li><b>usted</b> (Sie): ¡venga!</li><li><b>ustedes</b> (ihr / Sie, mehrere): ¡vengan!</li></ul><p class="im">Mit <b>por favor</b> klingt jede Form freundlich.</p>` },
+    { get h() { return t('intro.page.affirmative'); }, b: `<ul class="il"><li><b>tú</b> = er/sie-Form des Präsens: habla, come, escribe</li><li>Kurz und eigen: <b>ten, ven, pon, sal, haz, di, ve, sé</b></li><li><b>usted / ustedes</b> = Subjuntivo-Form: hable / hablen, venga / vengan</li></ul><p class="im">Pronomen hängen hinten dran: <b>dime</b>, <b>tráelo</b>, <b>siéntese</b>.</p>` },
+    { get h() { return t('intro.page.negative'); }, b: `<p>Verneint nimmst du <b>immer den Subjuntivo</b>:</p><ul class="il"><li>¡ven! → ¡no <b>vengas</b>!</li><li>¡come! → ¡no <b>comas</b>!</li><li>¡vete! → ¡no te <b>vayas</b>!</li></ul><p class="im">Pronomen stehen dann vorn: dímelo → no me lo <b>digas</b>.</p>` },
+    { get h() { return t('intro.page.examples'); }, b: ex('¡<b>Pase</b> adelante, está en su casa!', 'Kommen Sie herein, fühlen Sie sich wie zu Hause!') + ex('Mija, <b>ven</b> a comer, que se enfría.', 'Kleine, komm essen, sonst wird es kalt.') + ex('No te <b>preocupes</b>, yo te llevo.', 'Mach dir keine Sorgen, ich bringe dich hin.') }
   ] },
-  condicional: { title: 'Condicional', pages: [
-    { h: 'Wozu ist er da?', b: `<p>Der Condicional ist der deutsche <b>Konjunktiv II</b>: würde, hätte, wäre, könnte.</p><ul class="il"><li><b>Gedachtes</b>: Si tuviera tiempo, <b>iría</b>.</li><li><b>Höfliche Bitte</b>: ¿<b>Podría</b> ayudarme?</li><li><b>Rat</b>: <b>Deberías</b> descansar.</li></ul>` },
-    { h: 'So bildest du ihn', b: `<p>Ganzer <b>Infinitiv + -ía</b>:</p><ul class="il"><li>hablar → hablar<b>ía</b>, hablar<b>ías</b></li><li>comer → comer<b>ía</b> · vivir → vivir<b>ía</b></li></ul><p class="im">Eigene Stämme: <b>tendr-</b> (tener), <b>har-</b> (hacer), <b>dir-</b> (decir), <b>podr-</b>, <b>saldr-</b>, <b>pondr-</b>, <b>vendr-</b>, <b>querr-</b>, <b>sabr-</b>, <b>habr-</b>.</p>` },
-    { h: 'Nicht verwechseln', b: `<ul class="il"><li><b>tendría</b> = hätte (Condicional)</li><li>tendré = werde haben (Futuro)</li><li>tenía = hatte (Imperfecto)</li></ul><p>Merke: Condicional hat <b>r + ía</b>. Das Futuro hat kein <b>í</b>, das Imperfecto kein <b>r</b>.</p>` },
-    { h: 'Beispiele', b: ex('Si tuviera más tiempo, <b>aprendería</b> a bailar cumbia.', 'Wenn ich mehr Zeit hätte, würde ich Cumbia tanzen lernen.') + ex('Disculpe, ¿me <b>podría</b> decir dónde para el bus?', 'Entschuldigung, könnten Sie mir sagen, wo der Bus hält?') + ex('Yo que tú, no <b>saldría</b> con este aguacero.', 'An deiner Stelle würde ich bei dem Platzregen nicht rausgehen.') }
+  condicional: { get title() { return t('mood.condicional'); }, pages: [
+    { get h() { return t('intro.page.purpose'); }, b: `<p>Der Condicional ist der deutsche <b>Konjunktiv II</b>: würde, hätte, wäre, könnte.</p><ul class="il"><li><b>Gedachtes</b>: Si tuviera tiempo, <b>iría</b>.</li><li><b>Höfliche Bitte</b>: ¿<b>Podría</b> ayudarme?</li><li><b>Rat</b>: <b>Deberías</b> descansar.</li></ul>` },
+    { get h() { return t('intro.page.form'); }, b: `<p>Ganzer <b>Infinitiv + -ía</b>:</p><ul class="il"><li>hablar → hablar<b>ía</b>, hablar<b>ías</b></li><li>comer → comer<b>ía</b> · vivir → vivir<b>ía</b></li></ul><p class="im">Eigene Stämme: <b>tendr-</b> (tener), <b>har-</b> (hacer), <b>dir-</b> (decir), <b>podr-</b>, <b>saldr-</b>, <b>pondr-</b>, <b>vendr-</b>, <b>querr-</b>, <b>sabr-</b>, <b>habr-</b>.</p>` },
+    { get h() { return t('intro.page.compare'); }, b: `<ul class="il"><li><b>tendría</b> = hätte (Condicional)</li><li>tendré = werde haben (Futuro)</li><li>tenía = hatte (Imperfecto)</li></ul><p>Merke: Condicional hat <b>r + ía</b>. Das Futuro hat kein <b>í</b>, das Imperfecto kein <b>r</b>.</p>` },
+    { get h() { return t('intro.page.examples'); }, b: ex('Si tuviera más tiempo, <b>aprendería</b> a bailar cumbia.', 'Wenn ich mehr Zeit hätte, würde ich Cumbia tanzen lernen.') + ex('Disculpe, ¿me <b>podría</b> decir dónde para el bus?', 'Entschuldigung, könnten Sie mir sagen, wo der Bus hält?') + ex('Yo que tú, no <b>saldría</b> con este aguacero.', 'An deiner Stelle würde ich bei dem Platzregen nicht rausgehen.') }
   ] },
-  wechsel: { title: 'Im Wechsel', pages: [
-    { h: 'Welche Form passt?', b: `<ul class="il wl"><li><i>Subjuntivo</i> Wunsch, Gefühl, Zweifel + que, ojalá, para que, cuando + Zukunft: que <b>vengas</b></li><li><i>Imperativo</i> direkte Aufforderung, oft mit ¡…!: ¡<b>ven</b>! – verneint: ¡no <b>vengas</b>!</li><li><i>Condicional</i> nur gedacht oder höflich, oft mit si + tuviera: <b>vendrías</b></li><li><i>Indikativ</i> einfache Tatsache: <b>vienes</b></li></ul><p class="im">Achte auf das Signal im Satz.</p>` }
+  wechsel: { get title() { return t('mood.wechsel'); }, pages: [
+    { get h() { return t('intro.page.chooseForm'); }, b: `<ul class="il wl"><li><i>Subjuntivo</i> Wunsch, Gefühl, Zweifel + que, ojalá, para que, cuando + Zukunft: que <b>vengas</b></li><li><i>Imperativo</i> direkte Aufforderung, oft mit ¡…!: ¡<b>ven</b>! – verneint: ¡no <b>vengas</b>!</li><li><i>Condicional</i> nur gedacht oder höflich, oft mit si + tuviera: <b>vendrías</b></li><li><i>Indikativ</i> einfache Tatsache: <b>vienes</b></li></ul><p class="im">Achte auf das Signal im Satz.</p>` }
   ] },
-  pronomen: { title: 'Objektpronomen', pages: [
-    { h: 'Wen? Wem?', b: `<p>Wie im Deutschen gibt es zwei Fälle:</p><ul class="il"><li><b>lo, la, los, las</b> = wen? (Akkusativ): <b>la</b> veo = ich sehe sie</li><li><b>le, les</b> = wem? (Dativ): <b>le</b> hablo = ich spreche mit ihr</li></ul><p class="im">Aber der Fall ist nicht immer derselbe wie im Deutschen. Das üben die Karten.</p>` },
-    { h: 'Anders als im Deutschen', b: `<ul class="il"><li>ayudar: <b>la</b> ayudo (ihr helfen)</li><li>escuchar: <b>lo</b> escucho (ihm zuhören)</li><li>preguntar: <b>le</b> pregunto (ihn fragen)</li><li>pedir: <b>le</b> pido (ihn bitten)</li><li>gustar: <b>le</b> gusta (ihm gefällt)</li><li>llamar: <b>la</b> llamo (anrufen)</li></ul>` },
-    { h: 'usted: le oder lo / la?', b: `<p><b>le</b> heißt auch <b>Ihnen</b>: le doy = ich gebe Ihnen.</p><p>Ist usted das <b>direkte Objekt</b>, nimmst du lo / la:</p><ul class="il"><li>Doña Rosa, me alegra <b>verla</b>.</li><li>Don Carlos, me alegra <b>verlo</b>.</li></ul>` },
-    { h: 'Wohin mit dem Pronomen?', b: `<ul class="il"><li>vor dem Verb: <b>la</b> llamo</li><li>Verb + Infinitiv: beides: <b>la</b> puedo llamar · puedo llamar<b>la</b></li><li>nur Infinitiv: angehängt: antes de llamar<b>la</b></li><li>bejahter Imperativ: angehängt: dá<b>mela</b></li><li>verneint: davor: no <b>me lo</b> digas</li></ul>` },
-    { h: 'se lo', b: `<p>le / les + lo / la / los / las wird zu <b>se</b>:</p><ul class="il"><li>le doy el libro → <b>se lo</b> doy</li><li>le mando la carta → <b>se la</b> mando</li><li>dile la verdad → di<b>sela</b></li></ul><p class="im">Nie „le lo“. Das se kann ihm, ihr, Ihnen oder ihnen heißen.</p>` },
-    { h: 'Beispiele', b: ex('A mi abuela <b>la</b> visito cada semana.', 'Meine Oma besuche ich jede Woche.') + ex('A mi abuela <b>le</b> llevo sopa.', 'Meiner Oma bringe ich Suppe.') + ex('La sopa? Ahorita <b>se la</b> llevo.', 'Die Suppe? Gleich bringe ich sie ihr.') }
+  pronomen: { get title() { return t('mood.pronomen'); }, pages: [
+    { get h() { return t('intro.page.objectCases'); }, b: `<p>Wie im Deutschen gibt es zwei Fälle:</p><ul class="il"><li><b>lo, la, los, las</b> = wen? (Akkusativ): <b>la</b> veo = ich sehe sie</li><li><b>le, les</b> = wem? (Dativ): <b>le</b> hablo = ich spreche mit ihr</li></ul><p class="im">Aber der Fall ist nicht immer derselbe wie im Deutschen. Das üben die Karten.</p>` },
+    { get h() { return t('intro.page.germanDifferences'); }, b: `<ul class="il"><li>ayudar: <b>la</b> ayudo (ihr helfen)</li><li>escuchar: <b>lo</b> escucho (ihm zuhören)</li><li>preguntar: <b>le</b> pregunto (ihn fragen)</li><li>pedir: <b>le</b> pido (ihn bitten)</li><li>gustar: <b>le</b> gusta (ihm gefällt)</li><li>llamar: <b>la</b> llamo (anrufen)</li></ul>` },
+    { get h() { return t('intro.page.politePronoun'); }, b: `<p><b>le</b> heißt auch <b>Ihnen</b>: le doy = ich gebe Ihnen.</p><p>Ist usted das <b>direkte Objekt</b>, nimmst du lo / la:</p><ul class="il"><li>Doña Rosa, me alegra <b>verla</b>.</li><li>Don Carlos, me alegra <b>verlo</b>.</li></ul>` },
+    { get h() { return t('intro.page.pronounPlacement'); }, b: `<ul class="il"><li>vor dem Verb: <b>la</b> llamo</li><li>Verb + Infinitiv: beides: <b>la</b> puedo llamar · puedo llamar<b>la</b></li><li>nur Infinitiv: angehängt: antes de llamar<b>la</b></li><li>bejahter Imperativ: angehängt: dá<b>mela</b></li><li>verneint: davor: no <b>me lo</b> digas</li></ul>` },
+    { get h() { return t('intro.page.seLo'); }, b: `<p>le / les + lo / la / los / las wird zu <b>se</b>:</p><ul class="il"><li>le doy el libro → <b>se lo</b> doy</li><li>le mando la carta → <b>se la</b> mando</li><li>dile la verdad → di<b>sela</b></li></ul><p class="im">Nie „le lo“. Das se kann ihm, ihr, Ihnen oder ihnen heißen.</p>` },
+    { get h() { return t('intro.page.examples'); }, b: ex('A mi abuela <b>la</b> visito cada semana.', 'Meine Oma besuche ich jede Woche.') + ex('A mi abuela <b>le</b> llevo sopa.', 'Meiner Oma bringe ich Suppe.') + ex('La sopa? Ahorita <b>se la</b> llevo.', 'Die Suppe? Gleich bringe ich sie ihr.') }
   ] },
-  ustedle: { title: 'Usted: le', pages: [
-    { h: 'Das höfliche le', b: `<p>Mit <b>usted</b> sagt man in Mittelamerika bei diesen Wendungen gern <b>le</b>:</p><ul class="il"><li>¿<b>Le</b> ayudo?</li><li>No <b>le</b> quiero molestar</li><li><b>Le</b> espero aquí · <b>Le</b> llamo mañana</li><li><b>Le</b> saludo · <b>Le</b> acompaño · <b>Le</b> atiendo</li></ul><p class="im">Auch lo / la ist richtig. le klingt höflicher.</p>` },
-    { h: 'Beispiele', b: ex('Un momentito, señora, ya <b>le</b> atiendo.', 'Einen Moment, gnädige Frau, ich bin gleich für Sie da.') + ex('Perdone, no <b>le</b> quiero molestar.', 'Verzeihen Sie, ich will Sie nicht stören.') + ex('Don Beto, <b>le</b> llamo mañana.', 'Don Beto, ich rufe Sie morgen an.') }
+  ustedle: { get title() { return t('mood.ustedle'); }, pages: [
+    { get h() { return t('intro.page.politeLe'); }, b: `<p>Mit <b>usted</b> sagt man in Mittelamerika bei diesen Wendungen gern <b>le</b>:</p><ul class="il"><li>¿<b>Le</b> ayudo?</li><li>No <b>le</b> quiero molestar</li><li><b>Le</b> espero aquí · <b>Le</b> llamo mañana</li><li><b>Le</b> saludo · <b>Le</b> acompaño · <b>Le</b> atiendo</li></ul><p class="im">Auch lo / la ist richtig. le klingt höflicher.</p>` },
+    { get h() { return t('intro.page.examples'); }, b: ex('Un momentito, señora, ya <b>le</b> atiendo.', 'Einen Moment, gnädige Frau, ich bin gleich für Sie da.') + ex('Perdone, no <b>le</b> quiero molestar.', 'Verzeihen Sie, ich will Sie nicht stören.') + ex('Don Beto, <b>le</b> llamo mañana.', 'Don Beto, ich rufe Sie morgen an.') }
   ] }
 };
 let introRun = null;
@@ -719,11 +759,11 @@ function openIntro(m, thenStart) {
 }
 function renderIntro() {
   const r = introRun, it = INTRO[r.m], pg = it.pages[r.i], last = r.i === it.pages.length - 1;
-  $('introTitle').textContent = 'Einführung · ' + it.title;
+  $('introTitle').textContent = t('intro.heading', { title: it.title });
   $('introPage').innerHTML = `<h3>${esc(pg.h)}</h3><div class="ib">${pg.b}</div>`;
   $('introDots').innerHTML = it.pages.map((_, i) => `<i class="${i === r.i ? 'on' : ''}"></i>`).join('');
   $('introPrev').disabled = r.i === 0;
-  $('introNext').textContent = last ? (r.thenStart ? 'Los geht’s' : 'Fertig') : 'Weiter';
+  $('introNext').textContent = last ? (r.thenStart ? t('action.startRound') : t('action.done')) : t('action.next');
 }
 function closeIntro(done) {
   const r = introRun; if (!r) return;
@@ -769,8 +809,8 @@ function wire() {
   $('importFile').onchange = e => { if (e.target.files[0]) importProgress(e.target.files[0]); e.target.value = ''; };
   $('logExportBtn').onclick = () => { exportLog(); };
   $('logClearBtn').onclick = () => {
-    if (!confirm('Nutzungslog auf diesem Gerät löschen? Das lässt sich nicht rückgängig machen.')) return;
-    logClearAll().then(() => { updateLogStats(); toast('Log gelöscht'); });
+    if (!confirm(t('log.confirmClear'))) return;
+    logClearAll().then(() => { updateLogStats(); toast(t('log.cleared')); });
   };
   $('marksSend').onclick = sendMarks;
 }
@@ -782,13 +822,14 @@ if ('serviceWorker' in navigator) {
       reg.addEventListener('updatefound', () => {
         const w = reg.installing;
         w && w.addEventListener('statechange', () => {
-          if (w.state === 'activated' && navigator.serviceWorker.controller) toast('Update geladen – beim nächsten Start aktiv');
+          if (w.state === 'activated' && navigator.serviceWorker.controller) toast(t('app.updateReady'));
         });
       });
     }).catch(e => console.warn('SW', e));
   });
 }
 
+applySettingsLocale();
 bootLog();
 wire();
 wireUpload();
@@ -797,7 +838,7 @@ loadData().then(() => {
   logEvent('app_open', { version: APP_VERSION, cards: cards.length });
   uploadLater('start');
 })
-  .catch(e => { console.error(e); $('footer').textContent = 'Daten konnten nicht geladen werden.'; });
+  .catch(e => { console.error(e); $('footer').textContent = t('app.loadFailed'); });
 
 // test hook
 window.__calichino = { get state() { return state; }, get cards() { return cards; }, get session() { return session; }, today, marksText, migrate: legacyV3State, newUnits, newSessionUnits, activeReady, introduce, rate, reviewedToday, streak, themeOfDay, get themes() { return themes; }, startNewSession, startReviewSession,

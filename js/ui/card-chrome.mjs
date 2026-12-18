@@ -1,5 +1,6 @@
+import { t } from '../i18n/index.mjs';
 import { marked, norm } from '../learning/exercises/text.mjs';
-import { STAGE_NAMES, stageOf } from '../learning/progress.mjs';
+import { stageOf } from '../learning/progress.mjs';
 import { removeUpcoming } from '../session/round.mjs';
 import { esc, hl, plain } from './html.mjs';
 
@@ -10,17 +11,18 @@ const ICON_REPORT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" 
 // three pips = three visible stages; the label names the stage (Neu · Festigen · Sitzt)
 function pipsHTML(step, isNew) {
   const st = isNew ? 0 : stageOf(step);
-  let h = '<div class="pips" aria-label="' + (isNew ? 'Neu' : STAGE_NAMES[st]) + '">';
+  const label = esc(t('stage.' + (isNew ? 1 : st)));
+  let h = `<div class="pips" aria-label="${label}">`;
   for (let i = 1; i <= 3; i++) h += `<i class="${i <= st ? 'on' : ''}"></i>`;
-  return h + `</div><span class="stg">${isNew ? 'Neu' : STAGE_NAMES[st]}</span>`;
+  return h + `</div><span class="stg">${label}</span>`;
 }
 
 export function topHTML(stage, isNew, curCard) {
-  const cal = (curCard && curCard.caliche ? '<span class="cal" title="Caliche – so sagt man es in El Salvador" aria-label="Caliche">🫓</span>' : '') +
-    (curCard && curCard.kind === 'synonym' ? '<span class="cal synic" title="Synonyme finden" aria-label="Synonyme">≈</span>' : '');
+  const cal = (curCard && curCard.caliche ? `<span class="cal" title="${esc(t('card.calicheHint'))}" aria-label="${esc(t('card.caliche'))}">🫓</span>` : '') +
+    (curCard && curCard.kind === 'synonym' ? `<span class="cal synic" title="${esc(t('card.synonymHint'))}" aria-label="${esc(t('deck.synonym'))}">≈</span>` : '');
   return `<div class="card-top"><div class="tl">${stage == null ? '' : pipsHTML(stage, isNew)}${cal}</div><div class="icons">` +
-    `<button class="ic" data-mark aria-label="Wendung merken">${ICON_STAR}</button>` +
-    `<button class="ic" data-report aria-label="Fehler melden" title="Fehler melden">${ICON_REPORT}</button></div></div>`;
+    `<button class="ic" data-mark aria-label="${esc(t('card.mark'))}">${ICON_STAR}</button>` +
+    `<button class="ic" data-report aria-label="${esc(t('report.title'))}" title="${esc(t('report.title'))}">${ICON_REPORT}</button></div></div>`;
 }
 // Spanish sentence: tap = read aloud. A small speaker glyph shows only for the first few uses.
 export function esHTML(sentEs, cls, spoke) {
@@ -49,7 +51,10 @@ function personHint(card) {
   return `<div class="hint">${esc(card.verb.person)}</div>`;
 }
 
-const FORM_NAME = { Subjuntivo: 'Subjuntivo', Imperativo: 'Imperativo', 'Imperativo negativo': 'Imperativo verneint (no + Subjuntivo)', Condicional: 'Condicional' };
+const FORM_NAME = {
+  Subjuntivo: 'mood.subjuntivo', Imperativo: 'mood.imperativo',
+  'Imperativo negativo': 'card.negativeImperative', Condicional: 'mood.condicional'
+};
 // v1.12.16: one short line naming the most common sibling expression (tools/src/synonyme.txt)
 export function sibHTML(card) {
   const sb = card && card.sib;
@@ -59,14 +64,20 @@ export function sibHTML(card) {
 // Notes that repeat on several cards of one tense (e.g. "Fürs Zukünftige sagt man im Alltag oft das Präsens …") show only the first 2 times
 // she meets that tense (counted in localStorage per tense); a note that belongs to one card only is always shown.
 const TENSE_NOTE_KEY = 'calichino.tenseNotes', TENSE_NOTE_MAX = 2;
-let _tenseNoteCache = null;
+let tenseNoteCards, tenseNoteCache;
 function isTenseNote(card, cards) {
   if (!card.verb || !card.note) return false;
-  if (!_tenseNoteCache) {
-    _tenseNoteCache = {};
-    cards.forEach(c => { if (c.verb && c.note) { const k = c.verb.tense + '|' + c.note; _tenseNoteCache[k] = (_tenseNoteCache[k] || 0) + 1; } });
+  if (tenseNoteCards !== cards) {
+    tenseNoteCards = cards;
+    tenseNoteCache = {};
+    cards.forEach(c => {
+      if (c.verb && c.note) {
+        const key = c.verb.tense + '|' + c.note;
+        tenseNoteCache[key] = (tenseNoteCache[key] || 0) + 1;
+      }
+    });
   }
-  return _tenseNoteCache[card.verb.tense + '|' + card.note] > 1;
+  return tenseNoteCache[card.verb.tense + '|' + card.note] > 1;
 }
 function tenseNoteCounts() { try { return JSON.parse(localStorage.getItem(TENSE_NOTE_KEY)) || {}; } catch (e) { return {}; } }
 // called once when an answer page is shown for the first time; returns whether the (tense-wide) note is shown this time
@@ -79,27 +90,27 @@ export function takeTenseNote(card, context) {
 }
 function formsHTML(verb) {
   const tb = verb.table;
-  return `<div class="forms" aria-label="Formen ${esc(verb.inf)} ${esc(verb.tense)}">` +
+  return `<div class="forms" aria-label="${esc(t('card.forms', { verb: verb.inf, tense: verb.tense }))}">` +
     tb.rows.map((r, i) => `<span class="f${i === tb.hi ? ' hi' : ''}">${esc(r[1])}</span>`).join('<span class="fc">, </span>') + `</div>`;
 }
 export function explainHTML(card, sent, showNote) {
   if (card.verb && card.verb.table) {
     let h = `<div class="verbtag">${esc(card.verb.inf)} · ${esc(card.verb.tense.toLowerCase())}</div>` + formsHTML(card.verb);
     // Im Wechsel: name the form and the signal in this sentence that points to it
-    if (sent && sent.sig) h += `<div class="signal"><span class="sg-l">Signal</span> <b>${esc(sent.sig.split(' · ')[0])}</b>${sent.sig.includes(' · ') ? ' · ' + esc(sent.sig.split(' · ').slice(1).join(' · ')) : ''} → <b class="sg-f">${esc(FORM_NAME[card.verb.tense] || card.verb.tense)}</b></div>`;
+    if (sent && sent.sig) h += `<div class="signal"><span class="sg-l">${esc(t('card.signal'))}</span> <b>${esc(sent.sig.split(' · ')[0])}</b>${sent.sig.includes(' · ') ? ' · ' + esc(sent.sig.split(' · ').slice(1).join(' · ')) : ''} → <b class="sg-f">${esc(FORM_NAME[card.verb.tense] ? t(FORM_NAME[card.verb.tense]) : card.verb.tense)}</b></div>`;
     if (card.note && showNote !== false) h += `<div class="note">${esc(card.note)}</div>`;
     return h;
   }
   // Skip the term line when it repeats both highlighted parts.
   const same = sent && norm(marked(sent.es)) === norm(card.term) && norm(marked(sent.de)) === norm(card.meaning);
   let h = same ? '' : `<div class="term-line"><b>${esc(card.term)}</b> = ${esc(card.meaning)}</div>`;
-  if (card.tone === 'ironisch') h += `<div class="tone">😉 ironisch gemeint</div>`;
-  if (card.tone === 'vulgär') h += `<div class="tone vulg">⚠️ vulgär – nur unter Freunden</div>`;
-  if (card.caliche) h += `<div class="tone cal-note">🫓 Caliche – typisch salvadorianisch</div>`;
+  if (card.tone === 'ironisch') h += `<div class="tone">${esc(t('card.ironic'))}</div>`;
+  if (card.tone === 'vulgär') h += `<div class="tone vulg">${esc(t('card.vulgar'))}</div>`;
+  if (card.caliche) h += `<div class="tone cal-note">${esc(t('card.calicheNote'))}</div>`;
   if (card.note) h += `<div class="note">${esc(card.note)}</div>`;
   h += sibHTML(card);
-  if (card.lit) h += `<div class="lit"><span class="lit-l">wörtlich</span> ${esc(card.lit)}</div>`;   // v1.12.19: Wortart + Grundbedeutung der Teile
-  if (card.origin) h += `<div class="origin"><b>💡 Herleitung</b>${esc(card.origin)}</div>`;
+  if (card.lit) h += `<div class="lit"><span class="lit-l">${esc(t('card.literal'))}</span> ${esc(card.lit)}</div>`;   // v1.12.19: Wortart + Grundbedeutung der Teile
+  if (card.origin) h += `<div class="origin"><b>${esc(t('card.origin'))}</b>${esc(card.origin)}</div>`;
   return h;
 }
 // v1.12.20: if an answer area still scrolls, shrink the notes / wörtlich line / Herleitung and the five forms stepwise (down to 11 / 12 px);
@@ -131,14 +142,14 @@ function bindMark(root, card, sent, context) {
     ev.stopPropagation();
     const k = markKey(card, sent);
     const i = context.state.marks.findIndex(m => m.k === k);
-    if (i >= 0) { context.state.marks.splice(i, 1); context.toast('Nicht mehr gemerkt'); }
-    else { context.state.marks.push({ k, id: card.id, es: plain(sent.es), de: plain(sent.de), term: card.term, t: Date.now() }); context.toast('Gemerkt ★'); }
+    if (i >= 0) { context.state.marks.splice(i, 1); context.toast(t('card.unmarked')); }
+    else { context.state.marks.push({ k, id: card.id, es: plain(sent.es), de: plain(sent.de), term: card.term, t: Date.now() }); context.toast(t('card.marked')); }
     context.saveState(); paint();
   };
 }
 
 export function knownRowHTML() {
-  return `<div class="known-row"><button data-k="retire">Kenn ich sowieso</button></div>`;
+  return `<div class="known-row"><button data-k="retire">${esc(t('card.alreadyKnow'))}</button></div>`;
 }
 export function bindKnown(root, card, item, context) {
   root.querySelector('[data-k="retire"]').onclick = ev => {
@@ -146,7 +157,7 @@ export function bindKnown(root, card, item, context) {
     context.newCountToday();
     context.retire(card.id, item.side);
     context.session.stats.retired++;
-    context.toast('Aussortiert');
+    context.toast(t('card.retired'));
     removeUpcoming(context.session, item);
     context.advance();
   };
@@ -156,9 +167,9 @@ export function bindKnown(root, card, item, context) {
 const VERDICT_OK = '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="currentColor"/><path d="M13.5 24.5l7 7 14-15" fill="none" stroke="#14110f" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const VERDICT_NO = '<svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="4.5"/><path d="M16.5 16.5l15 15M31.5 16.5l-15 15" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/></svg>';
 export function verdictHTML(kind) {
-  if (kind === 'almost') return `<div class="v almost">${VERDICT_OK}<span>Fast richtig!</span></div>`;
-  if (kind === 'correct') return `<div class="v good">${VERDICT_OK}<span>Richtig</span></div>`;
-  return `<div class="v ${kind === 'near' ? 'near' : 'bad'}">${VERDICT_NO}<span>${kind === 'near' ? 'Knapp daneben' : 'Falsch'}</span></div>`;
+  if (kind === 'almost') return `<div class="v almost">${VERDICT_OK}<span>${esc(t('verdict.almost'))}</span></div>`;
+  if (kind === 'correct') return `<div class="v good">${VERDICT_OK}<span>${esc(t('verdict.correct'))}</span></div>`;
+  return `<div class="v ${kind === 'near' ? 'near' : 'bad'}">${VERDICT_NO}<span>${esc(t(kind === 'near' ? 'verdict.near' : 'verdict.wrong'))}</span></div>`;
 }
 // The sentence sits at a fixed spot (top bar, reserved verdict row, sentence). Nothing above it ever changes height,
 // so answering or flipping only changes what is BELOW the sentence.

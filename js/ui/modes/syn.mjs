@@ -1,3 +1,4 @@
+import { t } from '../../i18n/index.mjs';
 import { synJudge, synKey, synTiles } from '../../learning/exercises/syn.mjs';
 import { STAGE_NAMES, stageOf } from '../../learning/progress.mjs';
 import { bindCard, topHTML, verdictHTML, VERDICT_SLOT } from '../card-chrome.mjs';
@@ -7,9 +8,9 @@ import { onMCResult } from './mc.mjs';
 // --- Synonyme finden (v1.12.16): a German expression on top, 4-6 Spanish tiles, 1-3 fit ---
 export function synAnswerHTML(card, J, pickedKeys) {
   const y = card.syn, pk = new Set(pickedKeys.map(synKey));
-  const hint = J.kind === 'almost' ? `<div class="near-hint">${J.missed.length ? 'Eins fehlt noch' : 'Eins ist zu viel'}</div>` : '';
+  const hint = J.kind === 'almost' ? `<div class="near-hint">${esc(t(J.missed.length ? 'syn.oneMissing' : 'syn.oneExtra'))}</div>` : '';
   const rows = y.fit.map(f => `<div class="syn-row ${pk.has(synKey(f.t)) ? 'ok' : 'miss'}"><b>${esc(f.t)}</b><span>${esc(f.tag)}</span></div>`).join('') +
-    y.wrong.filter(w => pk.has(synKey(w))).map(w => `<div class="syn-row bad"><s>${esc(w)}</s><span>passt nicht</span></div>`).join('');
+    y.wrong.filter(w => pk.has(synKey(w))).map(w => `<div class="syn-row bad"><s>${esc(w)}</s><span>${esc(t('syn.doesNotFit'))}</span></div>`).join('');
   return hint + `<div class="syn-res">${rows}</div>`;
 }
 export function renderSyn(card, item, stage, context) {
@@ -19,10 +20,10 @@ export function renderSyn(card, item, stage, context) {
   context.curReport = () => ({ card, item, sent, dir: 'de_es', stage, isNew, mode: 'syn' });
   const tiles = synTiles(card, context.shuffle), area = $('cardArea');
   area.innerHTML = `<div class="card syn">${topHTML(stage, isNew, context.curCard)}${VERDICT_SLOT}
-    <div class="hero"><div class="sentence">${hl('[[' + card.syn.prompt + ']]')}</div><div class="syn-hint">Tippe alles an, was passt (1–3)</div></div>
+    <div class="hero"><div class="sentence">${hl('[[' + card.syn.prompt + ']]')}</div><div class="syn-hint">${esc(t('syn.hint'))}</div></div>
     <div class="answer" hidden></div></div>
     <div class="opts syn-opts">${tiles.map((x, i) => `<button class="opt syn-tile" data-i="${i}" aria-pressed="false">${esc(x.t.toLowerCase())}</button>`).join('')}</div>
-    <div class="actions"><button class="act-check" disabled>Prüfen</button></div>`;
+    <div class="actions"><button class="act-check" disabled>${esc(t('action.check'))}</button></div>`;
   const root = area.querySelector('.card');
   bindCard(root, card, sent, context);
   const picked = new Set();
@@ -58,7 +59,7 @@ export function renderSyn(card, item, stage, context) {
     grid.remove();
     const ans = root.querySelector('.answer');
     ans.innerHTML = html; ans.hidden = false;
-    check.textContent = 'Weiter'; check.className = 'act-next'; check.disabled = false;
+    check.textContent = t('action.next'); check.className = 'act-next'; check.disabled = false;
     check.onclick = advance;
   };
 }

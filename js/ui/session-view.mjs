@@ -1,3 +1,4 @@
+import { DEFAULT_LOCALE, t } from '../i18n/index.mjs';
 import { konjSentence } from '../learning/exercises/konj.mjs';
 import { acceptOf } from '../learning/exercises/mc.mjs';
 import { canGoBack, progressIndex, sessionModeLabel, sessionThemeTitle } from '../session/round.mjs';
@@ -26,13 +27,26 @@ export function updateBackBtn(context) {
   b.disabled = !canGoBack(context.session);
 }
 
+// The round helpers return the original German session labels.
+const MODE_LABEL_KEYS = new Map(['stage.1', 'action.review', 'placement.title']
+  .map(key => [t(key, {}, DEFAULT_LOCALE), key]));
+
+function headerTitle(session, item, context) {
+  if (session.type === 'konj') return (session.modo && context.modoInfo(session.modo)?.title) || t('deck.konjugation');
+  if (session.type === 'place' || session.placement) return t('placement.title');
+  const title = sessionThemeTitle(session, item, context);
+  const fallbackKey = session.type === 'new' ? 'home.newCards' : 'home.review';
+  return title === t(fallbackKey, {}, DEFAULT_LOCALE) ? t(fallbackKey) : title;
+}
+
 function updateSessionHead(item, context) {
   const { $, session } = context;
   const el = $('sessionHead');
   if (!el || !session) return;
-  const mode = sessionModeLabel(session.type, item, session);
-  const title = sessionThemeTitle(session, item, context);
-  el.textContent = title && title !== mode ? (title + ' · ' + mode) : (title || mode);
+  const label = sessionModeLabel(session.type, item, session);
+  const mode = t(MODE_LABEL_KEYS.get(label) ?? label);
+  const title = headerTitle(session, item, context);
+  el.textContent = title && title !== mode ? t('session.header', { title, mode }) : (title || mode);
 }
 
 export function updateProgress(context) {
@@ -49,15 +63,15 @@ export function updateProgress(context) {
 export function renderDone(s, type, due, context) {
   const { $, streak } = context;
   if (type === 'konj') {
-    $('doneEmoji').textContent = '🔁'; $('doneTitle').textContent = '¡Chivo!';
-    $('doneText').textContent = `${s.right} richtig · ${s.wrong} daneben`;
+    $('doneEmoji').textContent = '🔁'; $('doneTitle').textContent = t('session.cheer');
+    $('doneText').textContent = t('session.score', { right: s.right, wrong: s.wrong });
     $('doneReview').hidden = true; return;
   }
   $('doneEmoji').textContent = type === 'new' ? '🔥' : '🎉';
-  $('doneTitle').textContent = '¡Chivo!';
-  $('doneText').textContent = `${s.right} richtig · ${s.wrong} daneben` +
-    (s.retired ? `\n${s.retired} aussortiert` : '') +
-    (type === 'new' ? `\n🔥 ${streak()} ${streak() === 1 ? 'Tag' : 'Tage'} in Folge` : '');
-  $('doneReview').textContent = due + ' Wiederholungen starten';
+  $('doneTitle').textContent = t('session.cheer');
+  $('doneText').textContent = t('session.score', { right: s.right, wrong: s.wrong }) +
+    (s.retired ? `\n${t('session.retired', { n: s.retired })}` : '') +
+    (type === 'new' ? `\n🔥 ${t('streak.days', { n: streak() })}` : '');
+  $('doneReview').textContent = t('session.reviewDue', { n: due });
   $('doneReview').hidden = !(type === 'new' && due);
 }

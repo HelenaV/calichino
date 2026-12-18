@@ -1,3 +1,4 @@
+import { t } from '../../i18n/index.mjs';
 import { sigJudge, sigQuestion } from '../../learning/exercises/sig.mjs';
 import { STAGE_NAMES, stageOf } from '../../learning/progress.mjs';
 import { bindCard, topHTML, verdictHTML, VERDICT_SLOT } from '../card-chrome.mjs';
@@ -11,7 +12,7 @@ function sigAnswerHTML(card, order, picked) {
   return `<div class="sig-res">` + order.map(i => {
     const x = items[i], right = !!x.subj === picked.has(i);
     return `<div class="sig-row ${right ? 'ok' : 'bad'}"><div class="sig-s">${hl(x.es)}</div>` +
-      `<div class="sig-why"><b>${esc(x.trigger)}</b> → <span class="${x.subj ? 'sj' : 'ind'}">${x.subj ? 'Subjuntivo' : 'kein Subjuntivo'}</span> · ${esc(x.why)}</div></div>`;
+      `<div class="sig-why"><b>${esc(x.trigger)}</b> → <span class="${x.subj ? 'sj' : 'ind'}">${esc(t(x.subj ? 'mood.subjuntivo' : 'signal.noSubjunctive'))}</span> · ${esc(x.why)}</div></div>`;
   }).join('') + `</div>`;
 }
 export function renderSignal(card, item, stage, context) {
@@ -21,10 +22,10 @@ export function renderSignal(card, item, stage, context) {
   const { order, sent } = sigQuestion(items, context.shuffle);
   context.curReport = () => ({ card, item, sent, dir: 'de_es', stage, isNew, mode: 'sig' });
   area.innerHTML = `<div class="card sig">${topHTML(stage, isNew, context.curCard)}${VERDICT_SLOT}
-    <div class="hero"><div class="sig-q">Welche Sätze brauchen den Subjuntivo?</div><div class="syn-hint">Tippe alle an, die ihn brauchen.</div></div>
+    <div class="hero"><div class="sig-q">${esc(t('signal.question'))}</div><div class="syn-hint">${esc(t('signal.hint'))}</div></div>
     <div class="sig-opts">${order.map(i => `<button class="sig-item" data-i="${i}" aria-pressed="false">${sigGapHTML(items[i])}</button>`).join('')}</div>
     <div class="answer" hidden></div></div>
-    <div class="actions"><button class="act-check" disabled>Prüfen</button></div>`;
+    <div class="actions"><button class="act-check" disabled>${esc(t('action.check'))}</button></div>`;
   const root = area.querySelector('.card');
   bindCard(root, card, sent, context);
   const picked = new Set();
@@ -60,7 +61,7 @@ export function renderSignal(card, item, stage, context) {
     root.querySelector('.hero').classList.add('small');
     const ans = root.querySelector('.answer');
     ans.innerHTML = html; ans.hidden = false;
-    check.textContent = 'Weiter'; check.className = 'act-next'; check.disabled = false;
+    check.textContent = t('action.next'); check.className = 'act-next'; check.disabled = false;
     check.onclick = advance;
   };
 }

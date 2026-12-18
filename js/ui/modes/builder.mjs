@@ -1,3 +1,4 @@
+import { t } from '../../i18n/index.mjs';
 import { builderJudge, builderSentence, builderTiles, plainSentence, withTarget } from '../../learning/exercises/builder.mjs';
 import { STAGE_NAMES, stageOf } from '../../learning/progress.mjs';
 import { armReveal, bindCard, esHTML, fitKonjAnswer, sibHTML, topHTML, verdictHTML, VERDICT_SLOT } from '../card-chrome.mjs';
@@ -6,18 +7,18 @@ import { esc, hl } from '../html.mjs';
 export function builtLineHTML(tokens, J) {
   const marks = J && J.marks || [], gap = J && J.gap != null ? J.gap : -1;
   let h = '';
-  const gapEl = '<span class="tile gap" aria-label="hier fehlt ein Wort"></span>';
+  const gapEl = `<span class="tile gap" aria-label="${esc(t('builder.gapAria'))}"></span>`;
   tokens.forEach((t, i) => { if (i === gap) h += gapEl; h += `<span class="tile in${marks.includes(i) ? ' off' : ''}">${esc(t)}</span>`; });
   if (gap === tokens.length) h += gapEl;
   return h;
 }
-const NEAR_HINT = { swap: 'Diese zwei Wörter sind vertauscht', wrong: 'Dieses Wort passt nicht', extra: 'Dieses Wort ist zu viel', missing: 'Hier fehlt ein Wort' };
+const NEAR_HINT = { swap: 'builder.swap', wrong: 'builder.wrong', extra: 'builder.extra', missing: 'builder.missing' };
 
 function builderAlsoHTML(sent, J) {
-  return J && J.via ? `<div class="also-ok">Auch richtig: <b>${esc(plainSentence(withTarget(sent, J.via)))}</b></div>` : '';
+  return J && J.via ? `<div class="also-ok">${t('builder.alsoCorrect', { answer: `<b>${esc(plainSentence(withTarget(sent, J.via)))}</b>` })}</div>` : '';
 }
 export function builderAnswerHTML(card, sent, J, spoke) {
-  const hint = J && J.kind === 'almost' ? `<div class="near-hint">${NEAR_HINT[J.spot] || ''}</div>` : '';
+  const hint = J && J.kind === 'almost' ? `<div class="near-hint">${NEAR_HINT[J.spot] ? esc(t(NEAR_HINT[J.spot])) : ''}</div>` : '';
   return hint + esHTML(sent.es, 'tr', spoke) + builderAlsoHTML(sent, J) +
     (card ? `<div class="term-line"><b>${esc(card.term)}</b> = ${esc(card.meaning)}</div>` + sibHTML(card) : '');
 }
@@ -33,10 +34,10 @@ export function renderBuilder(card, item, stage, context) {
   const br = (s, cls) => s ? `<span class="bbracket ${cls}">${esc(s)}</span>` : '';
   area.innerHTML = `<div class="card build">${topHTML(stage, false, context.curCard)}${VERDICT_SLOT}
     <div class="hero"><div class="sentence de">${hl(sent.de)}</div></div>
-    <div class="build-line" aria-label="Dein Satz">${fixed(parts.pre, 'pre')}${br(parts.open, 'open')}<span class="bslot"></span>${br(parts.close, 'close')}${fixed(parts.post, 'post')}</div>
-    <div class="answer" hidden></div>${(context.state.meta.builds || 0) < 3 ? '<div class="flip-hint">Wörter antippen, in der richtigen Reihenfolge</div>' : ''}</div>
+    <div class="build-line" aria-label="${esc(t('builder.yourSentence'))}">${fixed(parts.pre, 'pre')}${br(parts.open, 'open')}<span class="bslot"></span>${br(parts.close, 'close')}${fixed(parts.post, 'post')}</div>
+    <div class="answer" hidden></div>${(context.state.meta.builds || 0) < 3 ? `<div class="flip-hint">${esc(t('builder.hint'))}</div>` : ''}</div>
     <div class="bank">${tiles.map((x, i) => `<button class="tile" data-i="${i}">${esc(x.t)}</button>`).join('')}</div>
-    <div class="actions"><button class="act-check" disabled>Prüfen</button></div>`;
+    <div class="actions"><button class="act-check" disabled>${esc(t('action.check'))}</button></div>`;
   const root = area.querySelector('.card');
   bindCard(root, card, sent, context);
   armReveal(area, card, item, context);
@@ -85,7 +86,7 @@ export function renderBuilder(card, item, stage, context) {
     ans.hidden = false;
     fitKonjAnswer(root);
     bindCard(root, card, sent, context);
-    check.textContent = 'Weiter'; check.className = 'act-next'; check.disabled = false;
+    check.textContent = t('action.next'); check.className = 'act-next'; check.disabled = false;
     check.onclick = advance;
   };
 }

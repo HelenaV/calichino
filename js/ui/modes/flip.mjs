@@ -1,7 +1,8 @@
+import { t } from '../../i18n/index.mjs';
 import { sentenceFor } from '../../learning/exercises/flip.mjs';
 import { STAGE_NAMES, stageOf } from '../../learning/progress.mjs';
 import { bindCard, esHTML, explainHTML, fitKonjAnswer, topHTML, VERDICT_SLOT } from '../card-chrome.mjs';
-import { hl, plain } from '../html.mjs';
+import { esc, hl, plain } from '../html.mjs';
 
 export function renderFlip(card, item, dir, stage, context) {
   const { $, advance, answerMs, dirLabel, logEvent, noteAnswer, prog, rate, requeue,
@@ -14,11 +15,11 @@ export function renderFlip(card, item, dir, stage, context) {
     : `<div class="sentence">${hl(sent.de)}</div>`;
   const showHint = (context.state.meta.flips || 0) < 5;
   area.innerHTML = `<div class="card flip">${topHTML(stage, false, context.curCard)}${VERDICT_SLOT}
-    <div class="swipe-label yes">GEWUSST</div><div class="swipe-label no">NOCHMAL</div>
+    <div class="swipe-label yes">${esc(t('flip.swipeKnew'))}</div><div class="swipe-label no">${esc(t('flip.swipeAgain'))}</div>
     <div class="hero">${front}</div>
     <div class="answer" hidden></div>
-    ${showHint ? '<div class="flip-hint">Tippen zum Umdrehen</div>' : ''}</div>
-    <div class="actions"><button class="act-no">Nochmal</button><button class="act-yes">Gewusst</button></div>`;
+    ${showHint ? `<div class="flip-hint">${esc(t('flip.hint'))}</div>` : ''}</div>
+    <div class="actions"><button class="act-no">${esc(t('flip.again'))}</button><button class="act-yes">${esc(t('flip.knew'))}</button></div>`;
   const root = area.querySelector('.card');
   bindCard(root, card, sent, context);
   let flipped = false;

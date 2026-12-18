@@ -1,3 +1,4 @@
+import { t } from '../i18n/index.mjs';
 import { builderParts, foldKey, tileKey, withTarget } from '../learning/exercises/builder.mjs';
 import { bindCard, esHTML, explainHTML, fitKonjAnswer, topHTML, verdictHTML, VERDICT_SLOT } from './card-chrome.mjs';
 import { esc, gapped, hl } from './html.mjs';
@@ -13,7 +14,7 @@ export function renderReview(entry, isLive, context) {
   const sent = entry.sent, dir = entry.dir, stage = entry.stage, isNew = entry.isNew;
   const area = $('cardArea');
   const isSyn = entry.mode === 'syn', isSig = entry.mode === 'sig';
-  const hero = entry.mode === 'builder' ? `<div class="sentence de">${hl(sent.de)}</div>` : isSig ? `<div class="sig-q">Welche Sätze brauchen den Subjuntivo?</div>` : isSyn ? `<div class="sentence">${hl('[[' + card.syn.prompt + ']]')}</div>` : dir === 'es_de'
+  const hero = entry.mode === 'builder' ? `<div class="sentence de">${hl(sent.de)}</div>` : isSig ? `<div class="sig-q">${esc(t('signal.question'))}</div>` : isSyn ? `<div class="sentence">${hl('[[' + card.syn.prompt + ']]')}</div>` : dir === 'es_de'
     ? esHTML(sent.es, undefined, context.state.meta.spoke)
     : `<div class="sentence">${hl(sent.de)}</div>` + esHTML(sent.es, 'sec filled', context.state.meta.spoke);
   let mid = '';
@@ -43,7 +44,7 @@ export function renderReview(entry, isLive, context) {
     <div class="hero${isSig ? ' small' : ''}">${hero}</div>${mid}
     <div class="answer">${ansInner}</div></div>
     ${optsHtml}
-    <div class="actions"><button class="act-next">Weiter</button></div>`;
+    <div class="actions"><button class="act-next">${esc(t('action.next'))}</button></div>`;
   const root = area.querySelector('.card');
   const verd = root.querySelector('.verdict');
   if (verd) verd.innerHTML = verdictHTML(entry.verdict === 'correct' ? 'correct' : entry.verdict);
@@ -62,7 +63,7 @@ export function renderQView(entry, isLive, context) {
   context.curReport = () => ({ ...entry, card, view: 'question' });
   const sent = entry.sent, dir = entry.dir, stage = entry.stage, isNew = entry.isNew, q = entry.q;
   const area = $('cardArea');
-  const note = '<div class="qv-note">So sah die Karte vor deiner Antwort aus – nur Ansicht, nichts wird neu gewertet.</div>';
+  const note = `<div class="qv-note">${esc(t('review.preview'))}</div>`;
   let cls = 'mc', hero = '', body = '', below = '', explanation = '';
   if (entry.mode === 'mc') {
     hero = dir === 'es_de' ? esHTML(sent.es, undefined, context.state.meta.spoke) : `<div class="sentence">${hl(sent.de)}</div><div class="sentence sec">${gapped(sent.es)}</div>`;
@@ -81,7 +82,7 @@ export function renderQView(entry, isLive, context) {
     const fixed = (t, k) => t && t.trim() ? `<span class="bfixed ${k}">${esc(t.trim())}</span>` : '';
     const br = (t, k) => t ? `<span class="bbracket ${k}">${esc(t)}</span>` : '';
     hero = `<div class="sentence de">${hl(sent.de)}</div>`;
-    body = `<div class="build-line" aria-label="Dein Satz">${fixed(parts.pre, 'pre')}${br(parts.open, 'open')}<span class="bslot"></span>${br(parts.close, 'close')}${fixed(parts.post, 'post')}</div>`;
+    body = `<div class="build-line" aria-label="${esc(t('builder.yourSentence'))}">${fixed(parts.pre, 'pre')}${br(parts.open, 'open')}<span class="bslot"></span>${br(parts.close, 'close')}${fixed(parts.post, 'post')}</div>`;
     // Reuse the solution chosen when the answer was graded.
     const target = (entry.judge?.via ? builderParts(withTarget(sent, entry.judge.via)).words : parts.words).map(foldKey);
     const keys = q.tiles.map(t => foldKey(tileKey(t)));
@@ -100,21 +101,21 @@ export function renderQView(entry, isLive, context) {
   } else if (entry.mode === 'sig') {
     cls = 'sig';
     const items = card.sig.items, pk = new Set(q.picked);
-    hero = `<div class="sig-q">Welche Sätze brauchen den Subjuntivo?</div><div class="syn-hint">Tippe alle an, die ihn brauchen.</div>`;
+    hero = `<div class="sig-q">${esc(t('signal.question'))}</div><div class="syn-hint">${esc(t('signal.hint'))}</div>`;
     body = `<div class="sig-opts qv-sig">${q.order.map(i => `<button class="sig-item${pk.has(i) ? ' on' : ''}${!!items[i].subj !== pk.has(i) ? ' qv-bad' : pk.has(i) ? ' qv-ok' : ''}" disabled>${sigGapHTML(items[i])}</button>`).join('')}</div>`;
   } else if (entry.mode === 'syn') {
     cls = 'syn';
     const pk = new Set(q.picked);
-    hero = `<div class="sentence">${hl('[[' + card.syn.prompt + ']]')}</div><div class="syn-hint">Tippe alles an, was passt (1–3)</div>`;
+    hero = `<div class="sentence">${hl('[[' + card.syn.prompt + ']]')}</div><div class="syn-hint">${esc(t('syn.hint'))}</div>`;
     below = `<div class="opts syn-opts qv-opts">${q.tiles.map((x, i) => `<button class="opt syn-tile${pk.has(i) ? ' on' : ''}${x.fit ? ' correct' : pk.has(i) ? ' wrong' : ''}" disabled>${esc(x.t.toLowerCase())}</button>`).join('')}</div>`;
   } else {   // flip card: the front side and her rating
     cls = 'flip';
     hero = dir === 'es_de' ? esHTML(sent.es, undefined, context.state.meta.spoke) : `<div class="sentence">${hl(sent.de)}</div>`;
-    body = `<div class="qv-flip ${q.knew ? 'ok' : 'bad'}">Deine Antwort: ${q.knew ? 'Gewusst' : 'Nochmal'}</div>`;
+    body = `<div class="qv-flip ${q.knew ? 'ok' : 'bad'}">${esc(t('review.yourAnswer', { answer: t(q.knew ? 'flip.knew' : 'flip.again') }))}</div>`;
   }
   area.innerHTML = `<div class="card ${cls} review qview">${topHTML(stage, isNew, context.curCard)}<div class="hero${entry.mode === 'sig' ? ' small' : ''}">${hero}</div>${body}${note}</div>${below}
     ${explanation ? `<div class="answer qv-explain">${explanation}</div>` : ''}
-    <div class="actions"><button class="act-next">Weiter</button></div>`;
+    <div class="actions"><button class="act-next">${esc(t('action.next'))}</button></div>`;
   bindCard(area, card, sent, context);
   area.querySelector('.act-next').onclick = goForward;
   updateProgress(context);

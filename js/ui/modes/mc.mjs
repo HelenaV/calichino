@@ -1,3 +1,4 @@
+import { t } from '../../i18n/index.mjs';
 import { kindOf } from '../../learning/card-kinds.mjs';
 import { acceptOf, isCorrectOption, mcOptions, mcVerdict } from '../../learning/exercises/mc.mjs';
 import { STAGE_NAMES, stageOf } from '../../learning/progress.mjs';
@@ -22,7 +23,7 @@ export function renderMC(card, item, dir, stage, sentOverride, context) {
   area.innerHTML = `<div class="card mc">${topHTML(stage, isNew, context.curCard)}${VERDICT_SLOT}<div class="hero">${hero}</div>
     <div class="answer" hidden></div>${isNew ? knownRowHTML() : ''}</div>
     <div class="opts">${opts.map((o, i) => `<button class="opt" data-i="${i}">${esc(o.t)}</button>`).join('')}</div>
-    <div class="actions" hidden><button class="act-next">Weiter</button></div>`;
+    <div class="actions" hidden><button class="act-next">${esc(t('action.next'))}</button></div>`;
   const root = area.querySelector('.card');
   bindCard(root, card, sent, context);
   if (isNew) bindKnown(root, card, item, context);
@@ -91,7 +92,7 @@ export function renderMC(card, item, dir, stage, sentOverride, context) {
       act.hidden = false;
       const nxt = act.querySelector('.act-next');
       if (nxt) nxt.onclick = advance;
-      if (seq === context.renderSeq) fitKonjAnswer(root);   // v1.12.14: after "Weiter" appears and takes its space
+      if (seq === context.renderSeq) fitKonjAnswer(root);   // v1.12.14: after the Next button appears and takes its space
     }, 220);
   });
   if (dir === 'de_es') armReveal(area, card, item, context);
