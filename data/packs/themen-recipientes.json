@@ -47,7 +47,25 @@
    },
    "themes": [
     "recipientes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a bucket, often plastic",
+     "anchor": "Fill [[the bucket]] at the washbasin so we can mop the floor.",
+     "alts": [
+      "We pour the dirty water into [[that bucket]].",
+      "Could I borrow [[a bucket]]? Mine broke."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a bucket",
+       "near": "a basket",
+       "wrong": "a pot",
+       "wrong2": "a jerrycan"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -88,7 +106,25 @@
    },
    "themes": [
     "recipientes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a large basket, often woven",
+     "anchor": "Bring [[the basket]] for the dirty laundry.",
+     "alts": [
+      "The tortillas go in [[the basket]], covered with a cloth.",
+      "[[The plastic basket]] can take more weight than the woven one."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a large basket",
+       "near": "a large sack",
+       "wrong": "a bucket",
+       "wrong2": "a jerrycan"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -129,7 +165,25 @@
    },
    "themes": [
     "recipientes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a basket / a shopping basket",
+     "anchor": "Take [[the basket]]. The bag's going to tear.",
+     "alts": [
+      "Put the bread in [[the wicker basket]].",
+      "At the market they'll lend you [[a basket]] if you're buying a lot."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a shopping basket",
+       "near": "a laundry hamper",
+       "wrong": "a sack",
+       "wrong2": "a bucket"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -170,7 +224,25 @@
    },
    "themes": [
     "recipientes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a bag / a pouch",
+     "anchor": "Could you give me [[a bag]], please?",
+     "alts": [
+      "Bring a reusable [[bag]]. They don't give out plastic ones anymore.",
+      "[[The bag]] tore and all the rice spilled out."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a bag",
+       "near": "a wrapper",
+       "wrong": "a box",
+       "wrong2": "a drawer"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -211,7 +283,25 @@
    },
    "themes": [
     "recipientes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a sack",
+     "anchor": "A [[sack]] of corn weighs about a hundred pounds.",
+     "alts": [
+      "Put the dry trash in [[that sack]].",
+      "There's less than half a [[sack]] of beans left."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a sack",
+       "near": "a small pouch",
+       "wrong": "a basket",
+       "wrong2": "a crate"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -252,7 +342,25 @@
    },
    "themes": [
     "recipientes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a jar / a small bottle",
+     "anchor": "Keep the spices in [[a jar]] with a lid.",
+     "alts": [
+      "Your [[little bottle]] of vanilla is empty.",
+      "Wash [[the jar]] well before you use it again."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a jar / a small bottle",
+       "near": "a tin / a can",
+       "wrong": "a tub / a bin",
+       "wrong2": "a bag / a pouch"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -293,7 +401,25 @@
    },
    "themes": [
     "recipientes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a can / a tin",
+     "anchor": "Open [[the can]] of beans with the can opener.",
+     "alts": [
+      "Don't leave [[the can]] open. The food can start to go bad.",
+      "Collect the empty [[cans]] for recycling."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a can",
+       "near": "a jar",
+       "wrong": "a box",
+       "wrong2": "a tube"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -335,7 +461,25 @@
    "themes": [
     "recipientes"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "a box / a cardboard box",
+     "anchor": "Keep the decorations in [[the cardboard box]].",
+     "alts": [
+      "[[The toolbox]] is in the workshop.",
+      "This [[box]] won't hold that much weight."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a box / a carton",
+       "near": "a bag / a pouch",
+       "wrong": "a chest / a suitcase",
+       "wrong2": "a can / a bucket"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -376,7 +520,25 @@
    },
    "themes": [
     "recipientes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a drawer",
+     "anchor": "The spoons are in [[the drawer]] on the left.",
+     "alts": [
+      "This [[drawer]] is stuck. It won't close.",
+      "Look in [[the top drawer]]. That's where she keeps the keys."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a drawer",
+       "near": "a dresser",
+       "wrong": "a shelf",
+       "wrong2": "a cabinet door"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -417,7 +579,25 @@
    },
    "themes": [
     "recipientes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a product container / packaging",
+     "anchor": "Return [[the empty container]] for a discount.",
+     "alts": [
+      "Put [[the container]] in the recycling. Keep it out of the river.",
+      "Can [[this container]] be refilled?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the product container",
+       "near": "the shipping box",
+       "wrong": "the packing filler",
+       "wrong2": "the product label"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -458,7 +638,25 @@
    },
    "themes": [
     "recipientes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a bottle",
+     "anchor": "Bring [[the bottle]] of oil from the stall.",
+     "alts": [
+      "This [[bottle]] is missing its cap. Use another one.",
+      "Recycle the plastic [[bottles]] instead of burning them."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a bottle",
+       "near": "a carafe",
+       "wrong": "a can",
+       "wrong2": "a pitcher"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -499,7 +697,26 @@
    },
    "themes": [
     "recipientes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a storage tank / a reservoir",
+     "note": "Depósito can also mean “deposit” or “storage facility.” In El Salvador, it often refers to a rooftop water tank.",
+     "anchor": "Fill [[the water tank]] before the power goes out.",
+     "alts": [
+      "The liquid detergent goes in [[that compartment]] in the washing machine.",
+      "How much does [[this tank]] hold?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a water tank",
+       "near": "a bucket",
+       "wrong": "a jug",
+       "wrong2": "a water pipe"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -541,7 +758,26 @@
    "themes": [
     "recipientes"
    ],
-   "lit": "echar (Verb) = werfen · en (Präp.) = in → „in etwas werfen“"
+   "lit": "echar (Verb) = werfen · en (Präp.) = in → „in etwas werfen“",
+   "i18n": {
+    "en": {
+     "meaning": "to pour into / to put into a container",
+     "literal": "Echar can mean “to throw,” and en means “in” or “into.” Literally, “to throw into.”",
+     "anchor": "[[Pour it into the bucket]], away from the tap.",
+     "alts": [
+      "The rice [[goes into]] the clean sack.",
+      "[[Don't pour used oil into]] the washbasin."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "pour it into the bucket",
+       "near": "pour it down the drain",
+       "wrong": "leave it in the pot",
+       "wrong2": "pour it into the bottle"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -583,7 +819,26 @@
    "themes": [
     "recipientes"
    ],
-   "lit": "repleto (Adjektiv, lat. replere) = bis oben gefüllt → „randvoll“"
+   "lit": "repleto (Adjektiv, lat. replere) = bis oben gefüllt → „randvoll“",
+   "i18n": {
+    "en": {
+     "meaning": "it's filled to the brim / it's packed full",
+     "literal": "Repleto comes from Latin replere, “to fill up.” It means “filled to the brim.”",
+     "anchor": "[[The basket is packed full]]. Nothing else will fit.",
+     "alts": [
+      "Don't lift that box. [[It's packed full]] and weighs a ton.",
+      "The sack [[was stuffed]] with ears of corn."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the basket is packed full",
+       "near": "the basket is half empty",
+       "wrong": "the basket is almost full",
+       "wrong2": "the basket is completely empty"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -625,7 +880,26 @@
    "themes": [
     "recipientes"
    ],
-   "lit": "no le cabe (Verb caber) = es passt nicht hinein · más = mehr → „ihm passt nicht mehr hinein“"
+   "lit": "no le cabe (Verb caber) = es passt nicht hinein · más = mehr → „ihm passt nicht mehr hinein“",
+   "i18n": {
+    "en": {
+     "meaning": "nothing else will fit in it",
+     "literal": "Caber means “to fit,” no le cabe means “it won't fit in there,” and más means “more.” Together, “nothing more fits in there.”",
+     "anchor": "[[Nothing else will fit]] in the bag.",
+     "alts": [
+      "[[Nothing else will fit]] in the drawer. Take out what you don't use.",
+      "Even if you push down, [[nothing else will fit]] in the suitcase."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "nothing else will fit",
+       "near": "there's room for a bit more",
+       "wrong": "it's still half empty",
+       "wrong2": "it's completely empty"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -669,7 +943,25 @@
    },
    "themes": [
     "recipientes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a large water jug, usually five gallons",
+     "anchor": "They'll bring [[the water jug]] tomorrow. We've already run out.",
+     "alts": [
+      "Change [[the jug]] before air gets in.",
+      "A five-gallon [[water jug]] lasts us three days."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a large water jug",
+       "near": "a small water bottle",
+       "wrong": "a carafe",
+       "wrong2": "a pitcher"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -713,7 +1005,25 @@
    },
    "themes": [
     "recipientes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a tub / a small container, often plastic",
+     "anchor": "Put the lard in [[the tub]] with a lid.",
+     "alts": [
+      "I keep loose nails in [[that container]].",
+      "Wash [[the tub]] well before putting food in it."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a plastic tub",
+       "near": "a cardboard box",
+       "wrong": "a pet bowl",
+       "wrong2": "a paper bag"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -754,7 +1064,25 @@
    },
    "themes": [
     "recipientes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a large woven sack",
+     "anchor": "Get someone to help you carry [[the sack]] of corn.",
+     "alts": [
+      "The rice comes in [[a woven sack]] rather than a box.",
+      "This [[sack]] is torn, and the beans are spilling out."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a woven sack",
+       "near": "a bucket",
+       "wrong": "a basket",
+       "wrong2": "a pot"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -795,7 +1123,25 @@
    },
    "themes": [
     "recipientes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a thermos / an insulated bottle",
+     "anchor": "Fill [[the thermos]] with coffee for the road.",
+     "alts": [
+      "[[The thermos]] keeps the water hot until the afternoon.",
+      "Screw [[the thermos]] shut tight or it'll all spill out."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a thermos",
+       "near": "a coffee pot",
+       "wrong": "a water bottle",
+       "wrong2": "a kettle"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -836,7 +1182,25 @@
    },
    "themes": [
     "recipientes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a small basket / a wastebasket",
+     "anchor": "Throw the paper in [[the wastebasket]] and keep it off the floor.",
+     "alts": [
+      "[[The laundry basket]] is already full.",
+      "This [[basket]] is smaller than the big one."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a wastebasket",
+       "near": "a shopping basket",
+       "wrong": "a trash bag",
+       "wrong2": "a storage box"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -877,7 +1241,25 @@
    },
    "themes": [
     "recipientes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a trash can / a garbage bin",
+     "anchor": "Put [[the trash can]] out early. The truck comes today.",
+     "alts": [
+      "There's no more room in [[the kitchen trash can]].",
+      "Keep [[the trash can]] closed or you'll get flies."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a trash can",
+       "near": "a laundry basket",
+       "wrong": "a paper bag",
+       "wrong2": "a compost bin"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -918,7 +1300,25 @@
    },
    "themes": [
     "recipientes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a tub / a large wash tub",
+     "anchor": "Put the laundry in [[the tub]] with water and soap.",
+     "alts": [
+      "The kids bathe in [[the tub]] out in the yard.",
+      "[[The tub]] is bigger than the bucket."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a tub / a wash tub",
+       "near": "a cup / a tumbler",
+       "wrong": "a bottle / a jug",
+       "wrong2": "a basket / a bag"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -962,7 +1362,25 @@
    },
    "themes": [
     "recipientes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a serving tray / a baking tray",
+     "anchor": "Carry the coffee on [[the tray]] so you don't spill it.",
+     "alts": [
+      "Put the cookies on [[the baking tray]] to cool.",
+      "[[The baking tray]] is hot. Use a cloth."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a serving tray / a baking tray",
+       "near": "a cutting board / a dinner plate",
+       "wrong": "a mixing bowl / a measuring cup",
+       "wrong2": "a cooling rack / a cake pan"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1003,7 +1421,25 @@
    },
    "themes": [
     "recipientes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a container / a receptacle",
+     "anchor": "Use [[a container]] with a lid to take the food with you.",
+     "alts": [
+      "Pour the soup into [[the container]] once it's cooled.",
+      "Keep this plastic [[container]] away from the heat."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a container",
+       "near": "a cooking pot",
+       "wrong": "a bucket",
+       "wrong2": "a pitcher"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1044,7 +1480,25 @@
    },
    "themes": [
     "recipientes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a serving bowl / a platter",
+     "anchor": "Put the rice in [[the serving bowl]] so you can take it to the table.",
+     "alts": [
+      "[[The big platter]] is for the chicken and the small one is for the salad.",
+      "Carry [[the serving dish]] carefully. It's full."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a serving bowl",
+       "near": "a frying pan",
+       "wrong": "a cup",
+       "wrong2": "a fountain"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1089,7 +1543,26 @@
    "themes": [
     "recipientes"
    ],
-   "lit": "Tupper (Nomen, Markenname Tupperware) = Frischhaltedose"
+   "lit": "Tupper (Nomen, Markenname Tupperware) = Frischhaltedose",
+   "i18n": {
+    "en": {
+     "meaning": "a reusable food storage container",
+     "literal": "Tupper comes from the brand name Tupperware and is used for a food storage container.",
+     "anchor": "Put the leftovers in [[the food container]] and stick it in the fridge.",
+     "alts": [
+      "Could you give me [[the container]] back next week?",
+      "This [[food container]] doesn't close properly. It's going to leak."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a lidded food container",
+       "near": "a serving bowl",
+       "wrong": "a food storage bag",
+       "wrong2": "plastic wrap"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1130,7 +1603,25 @@
    },
    "themes": [
     "recipientes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a barrel / a drum",
+     "anchor": "We collect rainwater in [[the barrel]] in the yard.",
+     "alts": [
+      "[[The barrel]] is almost full. Stop pouring.",
+      "This plastic [[barrel]] lasts longer than the metal one because it doesn't rust."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a barrel",
+       "near": "a basin",
+       "wrong": "a storage tank",
+       "wrong2": "a jar"
+      }
+     }
+    }
+   }
   }
  ]
 }

@@ -70,6 +70,25 @@
      "wrong": "lasen",
      "wrong2": "stritten"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "we used to play",
+     "note": "To name a game or sport, use jugar a with the article, as in jugar al fútbol.",
+     "anchor": "As kids, my brother and I [[used to play]] in the woods every afternoon.",
+     "alts": [
+      "We [[used to play]] hide-and-seek until it got dark.",
+      "In winter, we [[used to play]] in the snow."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "we used to play",
+       "near": "we used to work",
+       "wrong": "we used to read",
+       "wrong2": "we used to argue"
+      }
+     }
+    }
    }
   },
   {
@@ -137,6 +156,24 @@
      "near": "besuchte",
      "wrong": "schlief",
      "wrong2": "aß"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "I used to live",
+     "anchor": "When I was a little girl, I [[lived]] in a house with a big yard.",
+     "alts": [
+      "I [[used to live]] near my grandparents.",
+      "Back then I [[lived]] with my parents."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I used to live",
+       "near": "I used to work",
+       "wrong": "I used to visit",
+       "wrong2": "I used to study"
+      }
+     }
     }
    }
   },
@@ -206,6 +243,25 @@
      "wrong": "entbehrte",
      "wrong2": "verlor"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "I had (back then)",
+     "note": "Tuve, in the preterite, can mean “I got” when you're talking about a specific event.",
+     "anchor": "When I [[was]] eight, someone gave me a dog.",
+     "alts": [
+      "I [[had]] a red bike that I loved.",
+      "As a little girl, I [[wasn't afraid]] of anything."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I had",
+       "near": "I got",
+       "wrong": "I needed",
+       "wrong2": "I lost"
+      }
+     }
+    }
    }
   },
   {
@@ -248,7 +304,27 @@
    "themes": [
     "infancia"
    ],
-   "lit": "de (Präp.) = von, als · niña (Nomen) = Mädchen → „als Mädchen“"
+   "lit": "de (Präp.) = von, als · niña (Nomen) = Mädchen → „als Mädchen“",
+   "i18n": {
+    "en": {
+     "meaning": "as a child / when I was a little girl",
+     "note": "The verb that follows is usually in the imperfect.",
+     "literal": "De means “as” here, and niña means “girl,” so de niña means “as a girl.”",
+     "anchor": "[[When I was a little girl]], I loved helping my grandma in the kitchen.",
+     "alts": [
+      "[[When I was little]], I was afraid of the dark.",
+      "My mom worked in a bakery [[when she was young]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "as a child",
+       "near": "as a teenager",
+       "wrong": "as a baby",
+       "wrong2": "as an adult"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -290,7 +366,26 @@
    "themes": [
     "infancia"
    ],
-   "lit": "me = mich · encantaba (Verb encantar, Imperfecto) = verzauberte → „es verzauberte mich“"
+   "lit": "me = mich · encantaba (Verb encantar, Imperfecto) = verzauberte → „es verzauberte mich“",
+   "i18n": {
+    "en": {
+     "meaning": "I used to love it",
+     "literal": "Me means “me,” and encantaba, the imperfect of encantar, means “enchanted.” Literally, “it enchanted me.”",
+     "anchor": "As a kid, I [[used to love]] climbing trees.",
+     "alts": [
+      "[[I loved]] the stories my grandpa told.",
+      "My brother [[loved]] chocolate."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I used to love it",
+       "near": "I used to hate it",
+       "wrong": "I used to be afraid of it",
+       "wrong2": "I used to get bored with it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -332,7 +427,26 @@
    "themes": [
     "infancia"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "always / every day",
+     "note": "Use the imperfect for things you did regularly in the past.",
+     "anchor": "[[Every Sunday]] we used to eat at Grandma's.",
+     "alts": [
+      "My dad used to read us a story [[every night]].",
+      "[[Every summer]] we spent two weeks at the beach."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "every Sunday",
+       "near": "only once",
+       "wrong": "on most Sundays",
+       "wrong2": "every other Sunday"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -374,7 +488,26 @@
    "themes": [
     "infancia"
    ],
-   "lit": "portarse (Verb, reflexiv) = sich tragen, sich betragen → „sich gut / schlecht betragen“"
+   "lit": "portarse (Verb, reflexiv) = sich tragen, sich betragen → „sich gut / schlecht betragen“",
+   "i18n": {
+    "en": {
+     "meaning": "to behave well / to misbehave",
+     "literal": "Portarse, the reflexive form of portar, is like “to carry yourself” or “to conduct yourself.” Bien and mal mean “well” and “badly.”",
+     "anchor": "I [[used to misbehave]] at school and get punished.",
+     "alts": [
+      "If we [[behaved ourselves]], Mom would buy us ice cream.",
+      "[[Be good]] at your aunt's, okay?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I used to misbehave",
+       "near": "I used to behave myself",
+       "wrong": "I used to stay quiet",
+       "wrong2": "I used to try my best"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -415,7 +548,26 @@
    },
    "themes": [
     "infancia"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to grow up",
+     "note": "Use the preterite when you mean your childhood as a whole, as in crecí en… (“I grew up in…”).",
+     "anchor": "I [[grew up]] in a small village near Nuremberg.",
+     "alts": [
+      "My kids [[grew up]] around dogs and cats.",
+      "Where did you [[grow up]]?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I grew up",
+       "near": "I was born",
+       "wrong": "I moved away",
+       "wrong2": "I used to visit"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -456,7 +608,25 @@
    },
    "themes": [
     "infancia"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "memories",
+     "anchor": "I have such fond [[memories]] of my childhood.",
+     "alts": [
+      "That smell brings back [[memories]] of my grandma's house.",
+      "Give your family [[my best]]!"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "memories",
+       "near": "mementos",
+       "wrong": "photos",
+       "wrong2": "stories"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -497,7 +667,25 @@
    },
    "themes": [
     "infancia"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a prank / a bit of mischief",
+     "anchor": "I pulled [[a prank]] once and went without dessert.",
+     "alts": [
+      "That kid is always [[getting into mischief]].",
+      "My grandpa used to laugh at our [[pranks]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a prank",
+       "near": "a favor",
+       "wrong": "a dare",
+       "wrong2": "a surprise"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -538,7 +726,25 @@
    },
    "themes": [
     "infancia"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "childhood",
+     "anchor": "During [[our childhood]], we lived near the river.",
+     "alts": [
+      "She has a lot of memories from her [[childhood]].",
+      "He spent his [[childhood]] in the countryside, away from the city."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "childhood",
+       "near": "adolescence",
+       "wrong": "adulthood",
+       "wrong2": "retirement"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -579,7 +785,25 @@
    },
    "themes": [
     "infancia"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a toy",
+     "anchor": "[[The toy]] doesn't work anymore. It's broken.",
+     "alts": [
+      "Put [[the toys]] away when you're done playing.",
+      "He didn't have many [[toys]] as a kid, but he played out in the yard."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a toy",
+       "near": "a gadget",
+       "wrong": "a decoration",
+       "wrong2": "a tool"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -620,7 +844,25 @@
    },
    "themes": [
     "infancia"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a swing",
+     "anchor": "Dad pushes the little boy on [[the swing]] so he'll go higher.",
+     "alts": [
+      "Give [[the swing]] a little push, but go easy.",
+      "There were [[swings]] and a slide at school."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a swing",
+       "near": "a slide",
+       "wrong": "a seesaw",
+       "wrong2": "a hammock"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -664,7 +906,25 @@
    },
    "themes": [
     "infancia"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a spinning top",
+     "anchor": "[[The top]] won't spin right anymore. The tip's worn down.",
+     "alts": [
+      "Back in my day, we all played with [[spinning tops]] in the street.",
+      "Wrap the string around [[the top]] and throw it hard."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a spinning top",
+       "near": "a yo-yo",
+       "wrong": "a hoop",
+       "wrong2": "a kite"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -705,7 +965,25 @@
    },
    "themes": [
     "infancia"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "marbles",
+     "anchor": "He lost [[the marbles]] in a hole in the yard.",
+     "alts": [
+      "We played [[marbles]] after school.",
+      "Lend them the [[big marbles]]. The little ones get lost easily."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "marbles",
+       "near": "game pieces",
+       "wrong": "pebbles",
+       "wrong2": "beads"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -747,7 +1025,26 @@
    "themes": [
     "infancia"
    ],
-   "lit": "jugar (Verb) = spielen · a (Präp.) = zu · escondidas (Nomen, pl.) = das Versteckte (esconder = verstecken) → „Versteckte spielen“"
+   "lit": "jugar (Verb) = spielen · a (Präp.) = zu · escondidas (Nomen, pl.) = das Versteckte (esconder = verstecken) → „Versteckte spielen“",
+   "i18n": {
+    "en": {
+     "meaning": "to play hide-and-seek",
+     "literal": "Jugar a introduces the name of a game. Escondidas comes from esconder, “to hide,” so the name is built around hiding.",
+     "anchor": "The kids are going to [[play hide-and-seek]]. One counts to ten and the others hide.",
+     "alts": [
+      "As a little girl, I [[played hide-and-seek]] behind the washbasin.",
+      "It's a bad idea to [[play hide-and-seek]] near the street."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to play hide-and-seek",
+       "near": "to play tag",
+       "wrong": "to play hopscotch",
+       "wrong2": "to play blind man's buff"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -788,7 +1085,25 @@
    },
    "themes": [
     "infancia"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to grow up / to be raised",
+     "anchor": "He [[grew up]] in the countryside, so he knows a lot about animals.",
+     "alts": [
+      "The two cousins [[grew up]] together.",
+      "I [[grew up]] near my grandma."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "he grew up",
+       "near": "he was born",
+       "wrong": "he moved away",
+       "wrong2": "he used to visit"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -829,7 +1144,25 @@
    },
    "themes": [
     "infancia"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "recess / school break",
+     "anchor": "At [[recess]] we'd all go out into the schoolyard.",
+     "alts": [
+      "[[Recess]] is only fifteen minutes long.",
+      "He forgot his snack, so he didn't eat anything at [[recess]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "recess",
+       "near": "a class period",
+       "wrong": "lunchtime",
+       "wrong2": "an exam"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -870,7 +1203,25 @@
    },
    "themes": [
     "infancia"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a snack / a light evening meal, depending on the country",
+     "anchor": "At four, we used to have [[a snack]] in the kitchen.",
+     "alts": [
+      "Get [[a snack]] ready for the kids. They'll be home from school soon.",
+      "We had bread with beans and a fresco to drink for [[our snack]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a snack",
+       "near": "dinner",
+       "wrong": "breakfast",
+       "wrong2": "dessert"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -911,7 +1262,25 @@
    },
    "themes": [
     "infancia"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to dress up / to put on a costume",
+     "anchor": "He [[dressed up]] as a wizard for the posada.",
+     "alts": [
+      "The kids want to [[dress up]] as animals.",
+      "What did you [[dress up]] as when you were little?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "he dressed up",
+       "near": "he got changed",
+       "wrong": "he washed up",
+       "wrong2": "he hid"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -952,7 +1321,25 @@
    },
    "themes": [
     "infancia"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "hopscotch",
+     "anchor": "Draw [[a hopscotch grid]] on the ground with chalk.",
+     "alts": [
+      "In [[hopscotch]], you toss the stone and then hop.",
+      "When I was little, I used to play [[hopscotch]] in front of the house."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "hopscotch",
+       "near": "marbles",
+       "wrong": "hide-and-seek",
+       "wrong2": "jump rope"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -993,7 +1380,26 @@
    },
    "themes": [
     "infancia"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to crawl",
+     "note": "From gato, meaning “cat.”",
+     "anchor": "The baby is already [[crawling]] all over the house.",
+     "alts": [
+      "Almost all babies [[crawl]] before they walk.",
+      "Watch out, the baby's [[crawling]] toward the kitchen!"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "is crawling on all fours",
+       "near": "is walking already",
+       "wrong": "is scooting on their belly",
+       "wrong2": "is staying put"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1035,7 +1441,26 @@
    "themes": [
     "infancia"
    ],
-   "lit": "en (Präp.) = in · aquel (Demonstrativ) = jenem · entonces (Adverb) = damals → „in jenem Damals“"
+   "lit": "en (Präp.) = in · aquel (Demonstrativ) = jenem · entonces (Adverb) = damals → „in jenem Damals“",
+   "i18n": {
+    "en": {
+     "meaning": "back then / in those days",
+     "literal": "En means “in,” aquel means “that,” and entonces means “then.” Together, they point back to that time.",
+     "anchor": "[[Back then]], there wasn't so much traffic.",
+     "alts": [
+      "[[In those days]], we all lived in the same house.",
+      "It was cheaper [[back then]]. These days prices are higher."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "back then",
+       "near": "these days",
+       "wrong": "someday",
+       "wrong2": "from then on"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1079,7 +1504,25 @@
    },
    "themes": [
     "infancia"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a slide",
+     "anchor": "The kids climb the ladder and go down [[the slide]] over and over.",
+     "alts": [
+      "[[The slide]] is wet. Stay off it for now.",
+      "There was a swing and [[a slide]] to play on at recess."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a slide",
+       "near": "a swing",
+       "wrong": "a seesaw",
+       "wrong2": "a hammock"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1120,7 +1563,25 @@
    },
    "themes": [
     "infancia"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a crib / a cradle",
+     "anchor": "The baby has already fallen asleep in [[the crib]].",
+     "alts": [
+      "Bring [[the crib]] a little closer so we can hear the baby if they cry.",
+      "I slept in [[that crib]] as a little girl. Now it belongs to my niece."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a crib / a cradle",
+       "near": "a mattress / a bed",
+       "wrong": "a sling / a baby carrier",
+       "wrong2": "a stroller / a pram"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1162,7 +1623,25 @@
    "themes": [
     "infancia"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "a doll",
+     "anchor": "The little girl won't let go of [[her doll]]. She even takes it with her to eat.",
+     "alts": [
+      "One of [[the doll's]] arms came off. We'll have to fix it.",
+      "I had a rag [[doll]] when I was little."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a doll",
+       "near": "a wrist",
+       "wrong": "an action figure",
+       "wrong2": "a puppet"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1203,7 +1682,25 @@
    },
    "themes": [
     "infancia"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a stuffed animal / a plush toy",
+     "anchor": "The little girl can't get to sleep without her [[stuffed animal]].",
+     "alts": [
+      "I gave my niece a [[stuffed animal]].",
+      "The dog chewed up the little boy's [[stuffed animal]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a stuffed animal",
+       "near": "a toy figure",
+       "wrong": "a jigsaw puzzle",
+       "wrong2": "a tricycle"
+      }
+     }
+    }
+   }
   }
  ]
 }

@@ -44,7 +44,26 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "him, as a direct object of verbs like “see,” “call,” or “wait for”",
+     "term": "lo (person)",
+     "anchor": "Pedro? Yeah, I saw [[him]] on the bus yesterday.",
+     "alts": [
+      "Your dad? I waited an hour for [[him]], but he never showed up.",
+      "I like that guy. I always say hello to [[him]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "him (direct object)",
+       "near": "to him (recipient)",
+       "wrong": "her (direct object)",
+       "wrong2": "to them (recipients)"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -86,7 +105,26 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "her, as a direct object",
+     "term": "la (person)",
+     "anchor": "Your mom? Yeah, I called [[her]] last night.",
+     "alts": [
+      "The teacher? I saw [[her]] at the market on Saturday.",
+      "My grandma lives alone, so I visit [[her]] every week."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "her (direct object)",
+       "near": "to her (recipient)",
+       "wrong": "him (direct object)",
+       "wrong2": "to them (recipients)"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -128,7 +166,26 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "them, as a plural masculine or mixed-gender direct object",
+     "term": "los (plural)",
+     "anchor": "The kids? I dropped [[them]] off at school.",
+     "alts": [
+      "I bought some mangoes and put [[them]] in the fridge.",
+      "My cousins? We invited [[them]] to the birthday party."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "them (direct object)",
+       "near": "to them (recipients)",
+       "wrong": "him (direct object)",
+       "wrong2": "it (direct object)"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -170,7 +227,26 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "them, as a plural feminine direct object",
+     "term": "las (feminine plural)",
+     "anchor": "The keys? I left [[them]] on the table.",
+     "alts": [
+      "I made pupusas and sold [[them]] all.",
+      "Your sisters? I'll wait for [[them]] at the bus stop."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "them (direct object)",
+       "near": "to them (recipients)",
+       "wrong": "to her (recipient)",
+       "wrong2": "him (direct object)"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -212,7 +288,26 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "it, as a direct object that stands for a masculine noun",
+     "term": "lo (thing)",
+     "anchor": "My sweater? I can't find [[it]] anywhere.",
+     "alts": [
+      "The bread's in the oven. I'll take [[it]] out at ten.",
+      "Here's the receipt. I'll put [[it]] in the bag."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it (direct object)",
+       "near": "to it (indirect object)",
+       "wrong": "her (direct object)",
+       "wrong2": "to them (recipients)"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -254,7 +349,26 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "to her / for her, as an indirect object",
+     "term": "le (to her)",
+     "anchor": "It's my mom's birthday. I bought [[her]] a present.",
+     "alts": [
+      "My grandma is sick, so I bring [[her]] soup every day.",
+      "The teacher asked a question, and I answered [[her]] right away."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "for her (recipient)",
+       "near": "her (direct object)",
+       "wrong": "him (direct object)",
+       "wrong2": "for them (recipients)"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -296,7 +410,26 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "to him / for him, as an indirect object",
+     "term": "le (to him)",
+     "anchor": "My brother needs money. I'll lend [[him]] a hundred dollars.",
+     "alts": [
+      "Don Pedro asked for water, so I brought [[him]] a glass.",
+      "The boss is angry. I'd better say nothing [[to him]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to him (recipient)",
+       "near": "him (direct object)",
+       "wrong": "her (direct object)",
+       "wrong2": "to them (recipients)"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -338,7 +471,26 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "to them / for them, as a plural indirect object",
+     "term": "les (to them)",
+     "anchor": "My parents are away, so I send [[them]] pictures every day.",
+     "alts": [
+      "The kids are hungry. I'll make pupusas [[for them]].",
+      "The neighbors were making noise. I'll talk [[to them]] tomorrow."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to them (recipients)",
+       "near": "them (direct object)",
+       "wrong": "to him (recipient)",
+       "wrong2": "to her (recipient)"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -380,7 +532,25 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "he or she likes it / it hurts him or her. Use singular le for the person with gustar and doler.",
+     "anchor": "My grandma loves coffee. [[She]] likes it with pan dulce.",
+     "alts": [
+      "My sister is really active. [[She]] likes dancing and running.",
+      "My dad can't carry anything. [[His]] back hurts."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "she likes it",
+       "near": "she wants it",
+       "wrong": "he likes it",
+       "wrong2": "they like it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -422,7 +592,25 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "to him, followed by a Juan. Spanish normally uses both le and a Juan here.",
+     "anchor": "If you want, I'll tell [[Juan]] to come early.",
+     "alts": [
+      "Yesterday I sent [[Marta]] a message.",
+      "I already let [[the homeowner]] know."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to Juan (recipient)",
+       "near": "Juan (direct object)",
+       "wrong": "to her (recipient)",
+       "wrong2": "to them (recipients)"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -464,7 +652,25 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "put the leash on the dog. Ponle includes le even when al perro follows.",
+     "anchor": "The dog won't stay put. [[Put]] the leash [[on the dog]].",
+     "alts": [
+      "It's cold. [[Put]] the sweater [[on the little boy]].",
+      "The baby's sleepy. [[Put on]] the baby's pajamas."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "put it on him",
+       "near": "take it off him",
+       "wrong": "put it on her",
+       "wrong2": "put it on them"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -506,7 +712,26 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "it to him or her. Le changes to se before lo.",
+     "term": "se lo (replaces le lo)",
+     "anchor": "The car belongs to Pedro. I'll give [[it back to him]] tomorrow.",
+     "alts": [
+      "My son asked for the book. I already gave [[it to him]].",
+      "The boss asked for the report. I'll send [[it to her]] today."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it to him",
+       "near": "it to her",
+       "wrong": "it to you",
+       "wrong2": "it to me"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -548,7 +773,26 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "it to her or him. Le changes to se before la.",
+     "term": "se la (replaces le la)",
+     "anchor": "The bike belongs to my sister. I'll lend [[it to her]] today.",
+     "alts": [
+      "My uncle asked for the recipe. I've already sent [[it to him]].",
+      "The neighbor needs the ladder. I'll bring [[it to her]] right away."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it to her",
+       "near": "it to him",
+       "wrong": "it to you",
+       "wrong2": "it to me"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -590,7 +834,26 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "them to her or him. Le changes to se before los.",
+     "term": "se los (replaces le los)",
+     "anchor": "The papers are for the boss. I'll hand [[them to her]] tomorrow.",
+     "alts": [
+      "My dad wants the beans. I'll take [[them to him]] today.",
+      "The neighbors asked for the tamales. I've already sent [[them their tamales]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "them to her",
+       "near": "them to him",
+       "wrong": "them to you",
+       "wrong2": "them to me"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -632,7 +895,26 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "them to them. Les changes to se before las, so the two together are se las.",
+     "term": "se las (replaces les las)",
+     "anchor": "The keys belong to the neighbors. I'll [[bring them right over]].",
+     "alts": [
+      "My cousins want the pictures. I'll [[send them over]] tonight.",
+      "The teacher asked for the homework. I'll [[hand it in to her]] tomorrow."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "them to them",
+       "near": "them to him",
+       "wrong": "them to you",
+       "wrong2": "them to us"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -674,7 +956,25 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "give it to him. Object pronouns attach to the end of affirmative commands.",
+     "anchor": "Your brother wants the book. [[Give it to him]].",
+     "alts": [
+      "Mom asked for the receipt. [[Give it to her]], please.",
+      "If the boy wants the bread, [[give it to him]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "give it to him",
+       "near": "give it to her",
+       "wrong": "give it to me",
+       "wrong2": "give it to them"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -716,7 +1016,25 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "tell me what it is. The command di takes me and then la.",
+     "anchor": "You already know the answer. [[Tell me what it is]].",
+     "alts": [
+      "You've got the address. [[Tell me what it is]], please.",
+      "I want the truth. Just [[tell me]] straight out."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "tell me what it is",
+       "near": "tell her what it is",
+       "wrong": "tell him what it is",
+       "wrong2": "tell us what it is"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -758,7 +1076,25 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "to take it out. The pronoun lo attaches to the infinitive.",
+     "anchor": "The bread's already in the oven. I want to [[take it out]] at ten.",
+     "alts": [
+      "The cake's ready. We need to [[take it out]] of the pan.",
+      "The rice has burned. We'd better [[take it out]] now."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to take it out",
+       "near": "to take it out for him",
+       "wrong": "to take them out",
+       "wrong2": "to put it in"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -800,7 +1136,25 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "bathing him. The pronoun lo attaches to the Spanish -ndo form.",
+     "anchor": "The dog is dirty, so my husband is [[giving him a bath]] in the yard.",
+     "alts": [
+      "My son woke up crying. I'm [[calming him down]] right now.",
+      "My uncle can't walk, so we're all [[helping him]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "is bathing him",
+       "near": "is bathing her",
+       "wrong": "is bathing them",
+       "wrong2": "is bathing himself"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -842,7 +1196,25 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "I'm going to give it to her. The pronouns attach to the end of the infinitive.",
+     "anchor": "My mom asked for the book. I'm [[going to give it to her]] today.",
+     "alts": [
+      "My brother wants the bike. I'm [[going to lend it to him]] tomorrow.",
+      "The kids asked for the cookies. I'm [[going to give them some]] right now."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I'm going to give it to her",
+       "near": "I'm going to give it to him",
+       "wrong": "I'm going to give it to you",
+       "wrong2": "I'm going to give it to them"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -884,7 +1256,25 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "I'm going to give it to him. The pronouns come before voy.",
+     "anchor": "My dad needs the car. I'm [[going to give it to him]] tomorrow.",
+     "alts": [
+      "The teacher wants the grades. I'm [[going to send them to her]] today.",
+      "The neighbors need the ladder. I'm [[going to take it over to them]] right now."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I'm going to give it to him",
+       "near": "I'm going to give it to her",
+       "wrong": "I'm going to give it to you",
+       "wrong2": "I'm going to give it to them"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -926,7 +1316,25 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "don't tell anyone. Object pronouns go before a negative command.",
+     "anchor": "It's a secret. [[Don't tell anyone]].",
+     "alts": [
+      "That's private. [[Don't tell your mom]].",
+      "It's a present. [[Don't show Marta]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "don't tell anyone",
+       "near": "go ahead and tell them",
+       "wrong": "tell me about it",
+       "wrong2": "tell him about it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -968,7 +1376,25 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "put it on. The noun comes first, and the pronouns attach to the affirmative command.",
+     "anchor": "It's cold. That sweater? [[Put it on]].",
+     "alts": [
+      "It's going to rain. Your jacket? [[Put it on]].",
+      "You went out without shoes. Here they are. [[Put them on]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "put it on yourself",
+       "near": "put it on him",
+       "wrong": "put them on yourself",
+       "wrong2": "put them on him"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1010,7 +1436,26 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "it. When the noun leads the sentence, the Spanish clause picks it up again with la or lo.",
+     "term": "la (noun first)",
+     "anchor": "That movie? I've already seen [[it]]. It's really good.",
+     "alts": [
+      "The soup? My mom made [[it]]. It's delicious.",
+      "That car? I bought [[it]] myself. It's mine."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it (direct object)",
+       "near": "to it (indirect object)",
+       "wrong": "her (direct object)",
+       "wrong2": "them (direct object)"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1052,7 +1497,25 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "I saw it, the match. The noun can come after the clause as an afterthought.",
+     "anchor": "I watched [[it]] yesterday, the Alianza match.",
+     "alts": [
+      "I've already tried [[it]], Grandma's soup.",
+      "I'll bring [[them]] tomorrow, the papers."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it (direct object)",
+       "near": "him (direct object)",
+       "wrong": "to him (recipient)",
+       "wrong2": "them (direct object)"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1094,7 +1557,25 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "to put on a sweater. When you name the piece of clothing here, se stays and lo isn't needed.",
+     "anchor": "I tell him to [[put on]] a sweater, but he won't listen to me.",
+     "alts": [
+      "It's cold. Tell him to [[put on]] a jacket.",
+      "Tell him to [[put on]] a hat before he goes out."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to put on",
+       "near": "to take off",
+       "wrong": "to set out",
+       "wrong2": "to knit"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1136,7 +1617,25 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "to tell her the truth. The person you tell takes le, and la verdad is the thing you tell.",
+     "anchor": "We need to [[tell my mom the truth]].",
+     "alts": [
+      "Somebody needs to [[tell Marta the truth]].",
+      "I'd rather [[tell the boss the truth]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to tell her the truth",
+       "near": "to tell her side of the story",
+       "wrong": "to tell him the truth",
+       "wrong2": "to tell them the truth"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1178,7 +1677,25 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "to call her. The person you call is the direct object of llamar.",
+     "anchor": "My mom's alone. I'm going to [[call her]] right now.",
+     "alts": [
+      "If you have questions, you can [[call the doctor]].",
+      "My aunt got here today. I'll [[call her]] tomorrow to arrange a visit."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to call her",
+       "near": "to call for her",
+       "wrong": "to call him",
+       "wrong2": "to call them"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1220,7 +1737,25 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "it to you / it for you. Me, te, and nos can go before lo just as se can.",
+     "anchor": "If you need the charger, I'll [[lend it to you]].",
+     "alts": [
+      "Your lunch is cold. I'll [[warm it up for you]].",
+      "You forgot your umbrella. I'll [[bring it to you]] at the office."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it to you (one person)",
+       "near": "it to me",
+       "wrong": "it to him",
+       "wrong2": "it to you all"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1262,7 +1797,25 @@
    "themes": [
     "pronomen"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "to you / for you. Le also refers to the person you're addressing as usted.",
+     "anchor": "Don Carlos, what can I get [[for you]]?",
+     "alts": [
+      "Ma'am, how can I help [[you]]?",
+      "Ma'am, I've already sent [[you]] the document."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "for you (recipient)",
+       "near": "you (direct object)",
+       "wrong": "your (possessive)",
+       "wrong2": "yours (possessive)"
+      }
+     }
+    }
+   }
   }
  ]
 }

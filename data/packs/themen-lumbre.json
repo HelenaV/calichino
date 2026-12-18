@@ -43,7 +43,25 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a candle",
+     "anchor": "Light [[a candle]]. The power's out again.",
+     "alts": [
+      "Keep [[the candle]] away from the curtain.",
+      "We always keep [[candles]] and matches on hand for power outages."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a candle",
+       "near": "a flashlight",
+       "wrong": "a kerosene lamp",
+       "wrong2": "a lantern"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -84,7 +102,26 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a match",
+     "note": "In El Salvador, la estufa usually means a gas stove.",
+     "anchor": "Do you have [[a match]] to light the stove?",
+     "alts": [
+      "This little box of [[matches]] got damp, and they won't light.",
+      "Don't throw [[the match]] on the ground while it's still burning."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a match",
+       "near": "a lighter",
+       "wrong": "a wick",
+       "wrong2": "a fire starter"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -125,7 +162,25 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a lighter",
+     "anchor": "[[The lighter]] is out of fuel. Use matches.",
+     "alts": [
+      "Where did I leave the kitchen [[lighter]]?",
+      "Even [[the lighter]] won't catch in this wind."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a lighter",
+       "near": "a match",
+       "wrong": "a kerosene lamp",
+       "wrong2": "a kindling stick"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -166,7 +221,25 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to light / to turn on",
+     "anchor": "[[Light the fire]] just long enough to warm up the coffee.",
+     "alts": [
+      "Could you [[light]] the candle for me? My hands are full.",
+      "We forgot to [[light]] the kerosene lamp."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "light the fire",
+       "near": "put out the fire",
+       "wrong": "leave the fire alone",
+       "wrong2": "cover the fire"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -207,7 +280,25 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a flame",
+     "anchor": "Turn [[the flame]] down or the rice will burn.",
+     "alts": [
+      "[[The flame]] was too high and scorched our ceiling.",
+      "Don't blow on [[the flame]] like that. Cover it for a moment instead."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the flame",
+       "near": "the embers",
+       "wrong": "the ash",
+       "wrong2": "the heat"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -248,7 +339,25 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "embers / hot coals",
+     "anchor": "Bread toasts better over [[hot coals]].",
+     "alts": [
+      "Don't leave live [[embers]] in the yard. They could flare up again.",
+      "Put the meat on when only [[the coals]] are left."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the embers",
+       "near": "the flames",
+       "wrong": "the ashes",
+       "wrong2": "the sparks"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -289,7 +398,25 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "smoke",
+     "anchor": "If there's that much [[smoke]], something's wrong with the wood or the draft.",
+     "alts": [
+      "[[This smoke]] is making my eyes burn.",
+      "Shut the window. [[Smoke]] from the burn pile is coming in."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "smoke",
+       "near": "steam",
+       "wrong": "soot",
+       "wrong2": "fumes"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -330,7 +457,25 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a smoldering piece of wood",
+     "anchor": "Take [[the smoldering stick]] out with the shovel. Keep your hands clear.",
+     "alts": [
+      "You can light the other burner with [[a glowing stick]].",
+      "He dropped [[a smoldering stick]] onto the dirt floor and stamped it out."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a smoldering stick",
+       "near": "an unlit log",
+       "wrong": "a burnt-out match",
+       "wrong2": "a wood chip"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -374,7 +519,25 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a kerosene lamp",
+     "anchor": "Light [[the kerosene lamp]]. It's too dark to see in the hallway.",
+     "alts": [
+      "There's no kerosene left for [[the lamp]].",
+      "Grandma's [[kerosene lamp]] still works."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a kerosene lamp",
+       "near": "a candle",
+       "wrong": "a flashlight",
+       "wrong2": "a battery lantern"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -416,7 +579,27 @@
    "themes": [
     "lumbre"
    ],
-   "lit": "dar (Verb) = geben · luz (Nomen) = Licht → „Licht geben“"
+   "lit": "dar (Verb) = geben · luz (Nomen) = Licht → „Licht geben“",
+   "i18n": {
+    "en": {
+     "meaning": "to give light / to have power",
+     "note": "In El Salvador, ya dio luz means “the power's back on.”",
+     "literal": "Dar means “to give,” and luz means “light.” Literally, “to give light.”",
+     "anchor": "[[The power's back on]]. You can blow out the candles.",
+     "alts": [
+      "[[Is the power back on]] in your neighborhood? We're still waiting here.",
+      "If [[the power stays out]] all night, the food in the fridge will spoil."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the power's back on",
+       "near": "the power's still out",
+       "wrong": "the water's back on",
+       "wrong2": "the lights went out"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -458,7 +641,26 @@
    "themes": [
     "lumbre"
    ],
-   "lit": "echar (Verb) = werfen, gießen · agua (Nomen) = Wasser · fuego (Nomen) = Feuer → „Wasser ins Feuer gießen“"
+   "lit": "echar (Verb) = werfen, gießen · agua (Nomen) = Wasser · fuego (Nomen) = Feuer → „Wasser ins Feuer gießen“",
+   "i18n": {
+    "en": {
+     "meaning": "to pour water on the fire / to put it out with water",
+     "literal": "Echar can mean “to pour,” agua means “water,” and fuego means “fire.” Together, “to pour water on the fire.”",
+     "anchor": "[[Pour water]] on those embers before you go.",
+     "alts": [
+      "If oil is on fire, [[don't pour water on it]]. Use a lid.",
+      "A bucket of water will [[ruin]] a wood fire."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "pour water on the embers",
+       "near": "leave the embers alone",
+       "wrong": "cover the embers",
+       "wrong2": "blow on the embers"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -500,7 +702,26 @@
    "themes": [
     "lumbre"
    ],
-   "lit": "atizar (Verb) = schüren, anfachen · fuego (Nomen) = Feuer → „das Feuer anfachen“"
+   "lit": "atizar (Verb) = schüren, anfachen · fuego (Nomen) = Feuer → „das Feuer anfachen“",
+   "i18n": {
+    "en": {
+     "meaning": "to stoke the fire",
+     "literal": "Atizar means “to stoke” or “to fan,” and fuego means “fire.” Together, “to stoke the fire.”",
+     "anchor": "[[Stoke the fire]] a little so it doesn't go out.",
+     "alts": [
+      "You have to [[stoke it]] every now and then to get a flame going.",
+      "He got smoke in his eyes while he was [[stoking the fire]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "stoke the fire",
+       "near": "put out the fire",
+       "wrong": "leave the fire alone",
+       "wrong2": "pour water on the fire"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -548,7 +769,25 @@
    "themes": [
     "lumbre"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "to be careful around fire",
+     "anchor": "[[Be careful around the fire]] if there are kids nearby.",
+     "alts": [
+      "In the dry season, you have to [[be extra careful with fire]]. Everything's dry.",
+      "[[Be careful with]] the candles in the bedroom, too."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "be careful around the fire",
+       "near": "keep the fire burning",
+       "wrong": "move away from the fire",
+       "wrong2": "stoke the fire"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -589,7 +828,26 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a stove / a heater",
+     "note": "In El Salvador, it usually means a gas stove. It can also mean a wood stove.",
+     "anchor": "Light [[the stove]] with matches. The lighter isn't working.",
+     "alts": [
+      "[[The gas stove]] went out on its own.",
+      "Turn [[the stove]] off if you leave the kitchen."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a stove / a heater",
+       "near": "a fireplace / a grill",
+       "wrong": "a kettle / a pot",
+       "wrong2": "an oven rack / a grate"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -630,7 +888,25 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "firewood",
+     "anchor": "[[The firewood]] is damp and won't catch.",
+     "alts": [
+      "Gather some dry [[firewood]] before it gets dark.",
+      "The fire won't last all night with so little [[firewood]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "firewood",
+       "near": "sawdust",
+       "wrong": "charcoal",
+       "wrong2": "scrap lumber"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -671,7 +947,25 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "fire / a fire",
+     "anchor": "Keep an eye on [[the fire]], even if it's low.",
+     "alts": [
+      "[[The fire]] is going out. Put some more wood on it.",
+      "Stay away from [[the fire]] in those loose clothes."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the fire",
+       "near": "the bed of embers",
+       "wrong": "the smoke",
+       "wrong2": "the ash"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -712,7 +1006,25 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a fire / a major blaze",
+     "anchor": "[[The fire]] on the lot next door was last night.",
+     "alts": [
+      "The whole roof burned up in [[the fire]].",
+      "If there's [[a fire]], get out and call for help. Leave your things behind."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a blaze",
+       "near": "a smoldering hot spot",
+       "wrong": "a shower of sparks",
+       "wrong2": "a plume of smoke"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -753,7 +1065,25 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a spark",
+     "anchor": "[[The spark]] nearly set the clothes on fire. Step back a bit.",
+     "alts": [
+      "Stay back. [[Sparks]] are flying.",
+      "This damp wood won't give off even one [[spark]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a spark",
+       "near": "an ember",
+       "wrong": "a splinter",
+       "wrong2": "a soot mark"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -794,7 +1124,25 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to burn / to be on fire",
+     "anchor": "Wet wood doesn't [[burn]] well.",
+     "alts": [
+      "The stick is still [[burning]] on one side.",
+      "If it's [[burning]] that high, turn it down a bit."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it's burning",
+       "near": "it's just smoking",
+       "wrong": "it's going out",
+       "wrong2": "it's just sparking"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -835,7 +1183,25 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a flashlight / a torch",
+     "anchor": "Take [[the flashlight]]. There's no light in the yard.",
+     "alts": [
+      "[[The flashlight]] is out of batteries.",
+      "You can see under the car better with [[the flashlight]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a flashlight",
+       "near": "a candle",
+       "wrong": "a kerosene lamp",
+       "wrong2": "a ceiling light"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -879,7 +1245,26 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a light bulb",
+     "note": "In Central America, you may also hear el bombillo.",
+     "anchor": "[[The light bulb]] in the kitchen burned out. We need to replace it.",
+     "alts": [
+      "Buy [[an extra bulb]]. One's always burning out.",
+      "[[The bulb]] is too dim. Put in a brighter one."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a light bulb",
+       "near": "a fluorescent tube",
+       "wrong": "a light switch",
+       "wrong2": "a bulb socket"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -923,7 +1308,25 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a light bulb (Central America and the Caribbean)",
+     "anchor": "Change [[the bulb]] in that lamp. It won't turn on anymore.",
+     "alts": [
+      "[[The light bulb]] in the hallway burned out.",
+      "Do you have a spare [[light bulb]]?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a light bulb",
+       "near": "a fluorescent tube",
+       "wrong": "a lampshade",
+       "wrong2": "a bulb socket"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -964,7 +1367,25 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a lamp / a light fixture",
+     "anchor": "[[The lamp]] in the living room won't turn on. Maybe it's the bulb.",
+     "alts": [
+      "Bring [[the lamp]] closer. It's too dark to read here.",
+      "Turn off [[the lamp]] when you leave to save electricity."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a lamp",
+       "near": "a flashlight",
+       "wrong": "a candle",
+       "wrong2": "a light bulb"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1005,7 +1426,25 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to give light / to light up",
+     "anchor": "That lamp doesn't [[give off]] enough [[light]] to sew by.",
+     "alts": [
+      "[[Shine the light]] over here. I can't see the key.",
+      "The moon [[lights up]] the yard a little."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it gives off light",
+       "near": "it only flickers",
+       "wrong": "it goes out",
+       "wrong2": "it gives off heat"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1046,7 +1485,25 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "ash",
+     "anchor": "Remove [[the ash]] before you light it again.",
+     "alts": [
+      "[[The ash]] is still hot, so keep your hands off it.",
+      "Put the cold [[ash]] in the garden. It's good for some plants."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "ash",
+       "near": "embers",
+       "wrong": "sparks",
+       "wrong2": "soot"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1087,7 +1544,25 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "charcoal",
+     "anchor": "We're missing [[the charcoal]] for the barbecue.",
+     "alts": [
+      "Light [[the charcoal]] carefully so it stays lit.",
+      "Food grills more evenly over [[charcoal]] than over wood."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "charcoal",
+       "near": "firewood",
+       "wrong": "wood pellets",
+       "wrong2": "lighter fluid"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1131,7 +1606,25 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "an open hearth / a wood-fired stove",
+     "anchor": "The coffee was made over [[the hearth]], as usual.",
+     "alts": [
+      "Light [[the wood stove]]. We need to make the tortillas.",
+      "[[The hearth]] is outside so the house doesn't fill with smoke."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "an open hearth / a wood stove",
+       "near": "a hot plate / a burner",
+       "wrong": "a grill / a cooking grate",
+       "wrong2": "a kettle / a pot"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1172,7 +1665,25 @@
    },
    "themes": [
     "lumbre"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a stovetop burner / a hot plate",
+     "anchor": "Don't leave a lid on [[the hot burner]].",
+     "alts": [
+      "[[The burner]] went out. Check for the smell of gas.",
+      "Light [[the back burner]]. The front one's acting up."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a burner / a hot plate",
+       "near": "an open hearth / a wood stove",
+       "wrong": "a grill / a cooking grate",
+       "wrong2": "an oven rack / a baking tray"
+      }
+     }
+    }
+   }
   }
  ]
 }

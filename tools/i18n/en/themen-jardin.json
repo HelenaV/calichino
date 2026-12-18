@@ -1,0 +1,234 @@
+{
+  "t-la-mata": {
+    "meaning": "a plant / a bush",
+    "note": "A common example is una mata de guineo, “a banana plant.”",
+    "anchor": "The tomato [[plant]] is already flowering.",
+    "alts": [
+      "Please water the [[plants]] in the yard.",
+      "That chili [[plant]] gives us plenty of peppers."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a plant",
+        "near": "a stem",
+        "wrong": "a weed",
+        "wrong2": "a seedling"
+      }
+    }
+  },
+  "t-regar": {
+    "meaning": "to water",
+    "note": "Regar means “to water.” The similar-looking regalar means “to give as a gift.”",
+    "anchor": "In the dry season, you have to [[water]] every day.",
+    "alts": [
+      "I've already [[watered]] the plants. Don't worry.",
+      "In the rainy season, there's no need to [[water]]. The rain takes care of it."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to water",
+        "near": "to prune",
+        "wrong": "to dig",
+        "wrong2": "to give away"
+      }
+    }
+  },
+  "t-el-tallo": {
+    "meaning": "a stem / a stalk",
+    "anchor": "The sunflower's [[stalk]] is really thick.",
+    "alts": [
+      "Leave a long [[stem]] when you cut the roses.",
+      "The wind snapped the tomato plant's [[stem]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a stem",
+        "near": "a root",
+        "wrong": "a thorn",
+        "wrong2": "a bud"
+      }
+    }
+  },
+  "t-la-hoja": {
+    "meaning": "a leaf",
+    "anchor": "The tomato plant's [[leaves]] are turning yellow.",
+    "alts": [
+      "Please sweep up the [[leaves]] in the yard.",
+      "Tamales are wrapped in banana [[leaves]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "leaves",
+        "near": "stems",
+        "wrong": "blossoms",
+        "wrong2": "petals"
+      }
+    }
+  },
+  "t-el-polen": {
+    "meaning": "pollen",
+    "note": "The Spanish noun is masculine.",
+    "anchor": "Bees carry [[pollen]] from flower to flower.",
+    "alts": [
+      "I'm allergic to [[pollen]].",
+      "The car was yellow from all the [[pollen]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "pollen",
+        "near": "nectar",
+        "wrong": "seeds",
+        "wrong2": "sap"
+      }
+    }
+  },
+  "t-sembrar": {
+    "meaning": "to sow / to plant",
+    "anchor": "We're going to [[plant]] corn when the rainy season starts.",
+    "alts": [
+      "I [[planted]] two lime trees in the yard.",
+      "My grandma [[grows]] all sorts of things in her vegetable garden."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to sow",
+        "near": "to harvest",
+        "wrong": "to thin out",
+        "wrong2": "to pull up"
+      }
+    }
+  },
+  "t-marchitarse": {
+    "meaning": "to wilt / to wither",
+    "note": "Spanish often uses se for changes in plants, as in se secó (“it dried out”) and se pudrió (“it rotted”).",
+    "anchor": "The flowers [[wilted]] in all that sun.",
+    "alts": [
+      "Put them in water so they don't [[wilt]].",
+      "The rose has already [[wilted]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "they wilted",
+        "near": "they bloomed",
+        "wrong": "they sprouted",
+        "wrong2": "they dropped their petals"
+      }
+    }
+  },
+  "t-secarse": {
+    "meaning": "to dry out",
+    "anchor": "The basil plant [[dried out]] while we were away.",
+    "alts": [
+      "If you don't water it, it'll [[dry out]].",
+      "The grass [[dried out]] in the dry season."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it dried out",
+        "near": "it sprouted",
+        "wrong": "it stayed damp",
+        "wrong2": "it was pulled up"
+      }
+    }
+  },
+  "t-la-maceta": {
+    "meaning": "a plant pot / a flowerpot",
+    "note": "In El Salvador, you may also hear el macetero.",
+    "anchor": "Put the chili plant in a bigger [[pot]].",
+    "alts": [
+      "I've got herbs in [[pots]] on the balcony.",
+      "The [[plant pot]] broke in the wind."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a plant pot",
+        "near": "a window box",
+        "wrong": "a garden bed",
+        "wrong2": "a seed tray"
+      }
+    }
+  },
+  "t-la-flor": {
+    "meaning": "a flower / a blossom",
+    "note": "The izote flower (flor de izote) is El Salvador's national flower. It's also edible.",
+    "anchor": "The mango tree is covered in [[blossoms]].",
+    "alts": [
+      "I brought my mother-in-law some [[flowers]].",
+      "The izote blossom is the national [[flower]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "blossoms",
+        "near": "leaves",
+        "wrong": "fruit",
+        "wrong2": "stems"
+      }
+    }
+  },
+  "t-las-hierbas-el-monte": {
+    "meaning": "weeds / wild brush",
+    "note": "In El Salvador, el monte can also mean weeds or wild-growing brush.",
+    "literal": "Hierbas means “herbs” or “grasses.” Monte can mean “mountain,” “brush,” or “wilderness.”",
+    "anchor": "I'm going to [[pull the weeds]] in the garden this weekend.",
+    "alts": [
+      "With this much rain, the [[weeds]] grow incredibly fast.",
+      "I paid a young guy to [[clear the brush]] on the property."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to pull weeds",
+        "near": "to plant corn",
+        "wrong": "to water plants",
+        "wrong2": "to pick fruit"
+      }
+    }
+  },
+  "t-la-cosecha": {
+    "meaning": "the harvest / the crop",
+    "anchor": "The tomato [[harvest]] was fantastic this year.",
+    "alts": [
+      "The coffee [[harvest]] starts in November.",
+      "We've already [[harvested]] the first chili peppers."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "the harvest",
+        "near": "the planting",
+        "wrong": "the pest outbreak",
+        "wrong2": "the dry spell"
+      }
+    }
+  },
+  "t-la-abeja-la-hormiga": {
+    "meaning": "a bee / an ant",
+    "anchor": "The [[ants]] are eating the leaves on the lime tree.",
+    "alts": [
+      "There's a [[bee]] nest in the mango tree.",
+      "Watch out, those [[ants]] bite."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "ants",
+        "near": "bees",
+        "wrong": "caterpillars",
+        "wrong2": "beetles"
+      }
+    }
+  },
+  "t-el-jardinero": {
+    "meaning": "a gardener",
+    "anchor": "The [[gardener]] came to prune the mango trees.",
+    "alts": [
+      "Do you know a good [[gardener]]?",
+      "The [[gardener]] waters the plants early."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a gardener",
+        "near": "a bricklayer",
+        "wrong": "a carpenter",
+        "wrong2": "a watchman"
+      }
+    }
+  }
+}

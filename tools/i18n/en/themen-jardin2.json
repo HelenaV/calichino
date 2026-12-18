@@ -1,0 +1,462 @@
+{
+  "t-plantar": {
+    "meaning": "to plant",
+    "note": "In El Salvador, sembrar often covers both sowing seeds and planting plants.",
+    "anchor": "Let's [[plant]] the chili peppers here, where there's more sun.",
+    "alts": [
+      "When did you [[plant]] that avocado tree?",
+      "I [[planted]] three chayote vines along the fence."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to plant",
+        "near": "to sow",
+        "wrong": "to pull up",
+        "wrong2": "to prune"
+      }
+    }
+  },
+  "t-la-plantula": {
+    "meaning": "a seedling / a young plant",
+    "anchor": "The tomato [[seedlings]] already have four leaves.",
+    "alts": [
+      "Water the [[seedlings]] gently. They're very delicate.",
+      "You need to transplant the [[seedlings]] before they get leggy."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "seedlings",
+        "near": "seeds",
+        "wrong": "cuttings",
+        "wrong2": "shoots"
+      }
+    }
+  },
+  "t-trasplantar": {
+    "meaning": "to transplant",
+    "anchor": "Today I'm going to [[transplant]] the seedlings into bigger pots.",
+    "alts": [
+      "If you [[transplant]] it at noon, it'll wilt.",
+      "We [[transplanted]] it when it started raining."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to transplant",
+        "near": "to sow",
+        "wrong": "to prune",
+        "wrong2": "to thin out"
+      }
+    }
+  },
+  "t-el-mantillo": {
+    "meaning": "mulch",
+    "note": "Mantillo sounds a bit like martillo, which means “hammer.”",
+    "anchor": "Spread [[mulch]] around the plants to keep the soil from drying out.",
+    "alts": [
+      "[[Mulch]] made from dry leaves protects the soil.",
+      "The soil stays moist under the [[mulch]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "mulch",
+        "near": "compost",
+        "wrong": "sand",
+        "wrong2": "topsoil"
+      }
+    }
+  },
+  "t-acolchar": {
+    "meaning": "to mulch",
+    "note": "Literally, “to pad” or “to quilt,” from colcha, meaning “quilt.”",
+    "origin": "A colcha is a bedspread or quilt. Mulching is like putting a blanket over the soil.",
+    "anchor": "You need to [[mulch]] before the sun starts beating down.",
+    "alts": [
+      "If you [[mulch]] well, you hardly have to water.",
+      "We [[mulched]] the beds with dry grass clippings."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to mulch",
+        "near": "to weed",
+        "wrong": "to water",
+        "wrong2": "to leave bare"
+      }
+    }
+  },
+  "t-dar-el-sol": {
+    "meaning": "to get sun / for the sun to shine on a spot",
+    "literal": "Dar means “to give” and sol means “sun.” The literal wording is “the sun gives.”",
+    "anchor": "The plants grow better here because [[this spot gets sun]] in the morning.",
+    "alts": [
+      "That corner never [[gets any sun]].",
+      "Put the pot somewhere it'll [[get some sun]] for a while."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it gets sun",
+        "near": "it gets shade",
+        "wrong": "it gets a breeze",
+        "wrong2": "it stays damp"
+      }
+    }
+  },
+  "t-el-tamiz": {
+    "meaning": "a sieve / a soil screen",
+    "anchor": "Run the soil through the [[screen]] to get the stones out.",
+    "alts": [
+      "Use a [[sieve]] to separate out the fine compost.",
+      "I made a [[screen]] out of wire mesh."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a sieve",
+        "near": "a shovel",
+        "wrong": "a rake",
+        "wrong2": "a bucket"
+      }
+    }
+  },
+  "t-cavar": {
+    "meaning": "to dig",
+    "anchor": "We need to [[dig]] a hole for the lime tree.",
+    "alts": [
+      "The dog [[dug]] under the fence.",
+      "[[Dig]] deeper. The roots are long."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to dig",
+        "near": "to fill in",
+        "wrong": "to water",
+        "wrong2": "to tamp down"
+      }
+    }
+  },
+  "t-la-pala": {
+    "meaning": "a shovel / a spade",
+    "note": "Pala means “shovel.” The similar-sounding palo can mean “stick.”",
+    "anchor": "Pass me the [[shovel]]. I'm going to move some soil.",
+    "alts": [
+      "It's easier to dig with a pointed [[spade]].",
+      "I left the [[shovel]] by the gate."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a shovel",
+        "near": "a rake",
+        "wrong": "a hoe",
+        "wrong2": "a pitchfork"
+      }
+    }
+  },
+  "t-el-rastrillo": {
+    "meaning": "a rake",
+    "anchor": "Gather up the dry leaves with the [[rake]].",
+    "alts": [
+      "Two tines broke off the [[rake]].",
+      "Go over the soil with the [[rake]] to level it out."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a rake",
+        "near": "a shovel",
+        "wrong": "a broom",
+        "wrong2": "a hose"
+      }
+    }
+  },
+  "t-la-manguera": {
+    "meaning": "a garden hose",
+    "anchor": "The [[hose]] has a leak.",
+    "alts": [
+      "Water with the [[hose]]. It's quicker.",
+      "The puppy bit the [[hose]] again."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a hose",
+        "near": "a watering can",
+        "wrong": "a bucket",
+        "wrong2": "a pipe"
+      }
+    }
+  },
+  "t-la-regadera": {
+    "meaning": "a watering can",
+    "note": "In Mexico and Central America, regadera can also mean “shower.”",
+    "anchor": "Fill the [[watering can]] and water the seedlings.",
+    "alts": [
+      "There's a tiny hole in the [[watering can]], and it's leaking.",
+      "The water comes out more gently with a [[watering can]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a watering can",
+        "near": "a garden hose",
+        "wrong": "a bucket",
+        "wrong2": "a spray bottle"
+      }
+    }
+  },
+  "t-podar": {
+    "meaning": "to prune / to cut back",
+    "anchor": "You need to [[prune]] the lime tree after the harvest.",
+    "alts": [
+      "I [[pruned]] the roses, and they've already put out new shoots.",
+      "If you don't [[cut it back]], it'll get too tall."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to prune",
+        "near": "to plant",
+        "wrong": "to uproot",
+        "wrong2": "to let grow"
+      }
+    }
+  },
+  "t-chapodar": {
+    "meaning": "to cut down brush / to clear overgrowth",
+    "anchor": "Don Toño is coming tomorrow to [[cut down the brush]] on the lot.",
+    "alts": [
+      "Once we'd [[cleared the brush]], the lot was open.",
+      "We need to [[clear the brush]] before the place is full of snakes."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to cut down brush",
+        "near": "to pull small weeds",
+        "wrong": "to trim the lawn",
+        "wrong2": "to leave the brush standing"
+      }
+    }
+  },
+  "t-despejado": {
+    "meaning": "clear / cleared out / cloudless",
+    "anchor": "This lot has been [[cleared]], so we can start planting.",
+    "alts": [
+      "The sky is [[clear]] today.",
+      "Please keep the hallway [[clear]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "cleared",
+        "near": "overgrown",
+        "wrong": "planted",
+        "wrong2": "flooded"
+      }
+    }
+  },
+  "t-la-maleza": {
+    "meaning": "weeds / brush",
+    "note": "In El Salvador, people usually say el monte for weeds or brush.",
+    "anchor": "The [[weeds]] take water away from the corn.",
+    "alts": [
+      "We need to keep the [[weeds]] under control without using poison.",
+      "The lot was full of [[brush]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "weeds",
+        "near": "herbs",
+        "wrong": "lawn grass",
+        "wrong2": "fertilizer"
+      }
+    }
+  },
+  "t-el-brote": {
+    "meaning": "a shoot / a sprout",
+    "anchor": "Don't cut that [[shoot]] off. That's where the flower will come out.",
+    "alts": [
+      "The rosebush already has new [[shoots]].",
+      "The ants eat the tender [[shoots]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a shoot",
+        "near": "a branch",
+        "wrong": "a flower bud",
+        "wrong2": "a thorn"
+      }
+    }
+  },
+  "t-la-yema": {
+    "meaning": "a bud / an egg yolk / a fingertip",
+    "anchor": "I only use the egg [[yolk]] for the cake.",
+    "alts": [
+      "In the rainy season, the [[buds]] swell and then open.",
+      "I cut the [[tip]] of my finger."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a bud / an egg yolk / a fingertip",
+        "near": "a shoot / an egg white / a knuckle",
+        "wrong": "a fruit / an eggshell / a fingernail",
+        "wrong2": "a stem / a whole egg / a palm"
+      }
+    }
+  },
+  "t-el-fruto": {
+    "meaning": "the fruit a plant bears",
+    "anchor": "The chayote vine is already bearing [[fruit]].",
+    "alts": [
+      "The cashew [[fruit]] has its seed on the outside.",
+      "Her hard work [[paid off]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "fruit",
+        "near": "blossoms",
+        "wrong": "leaves",
+        "wrong2": "seeds"
+      }
+    }
+  },
+  "t-las-plagas": {
+    "meaning": "pests / pest infestations",
+    "anchor": "There are a lot of [[pests]] in the corn this year.",
+    "alts": [
+      "The microbes in the soil keep [[pests]] under control.",
+      "The hen eats the [[pests]] in the garden."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "pests",
+        "near": "plant diseases",
+        "wrong": "storm damage",
+        "wrong2": "nutrient shortages"
+      }
+    }
+  },
+  "t-que-le-echaron-aqui": {
+    "meaning": "What did they spray here?",
+    "note": "Echar is spelled without an h.",
+    "literal": "Qué means “what,” le refers to what's being treated, echaron means “they put” or “they poured,” and aquí means “here.” Literally, “What did they put on it here?”",
+    "anchor": "The plants have turned yellow. [[What did they spray here?]]",
+    "alts": [
+      "Nothing grows here. [[What did they put on it?]]",
+      "The neighbor asked me [[what I put on]] my plants."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "What did they spray here?",
+        "near": "What did they plant here?",
+        "wrong": "How much did they water here?",
+        "wrong2": "What did they harvest here?"
+      }
+    }
+  },
+  "t-danino": {
+    "meaning": "harmful",
+    "anchor": "The poison is [[harmful]] to bees.",
+    "alts": [
+      "Some bugs are [[harmful]], but plenty aren't.",
+      "Smoking is [[harmful]] to your health."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "harmful",
+        "near": "helpful",
+        "wrong": "harmless",
+        "wrong2": "ineffective"
+      }
+    }
+  },
+  "t-beneficioso": {
+    "meaning": "beneficial / helpful",
+    "anchor": "Compost is [[good for]] any plant.",
+    "alts": [
+      "Earthworms are really [[good for]] the soil.",
+      "The deal [[benefited]] both sides."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "beneficial",
+        "near": "harmful",
+        "wrong": "useless",
+        "wrong2": "risky"
+      }
+    }
+  },
+  "t-raquitico": {
+    "meaning": "stunted / scrawny",
+    "anchor": "Without enough sun, the tomato plant stayed [[stunted]].",
+    "alts": [
+      "This puppy is [[scrawny]]. We need to feed it.",
+      "The potted plants look [[stunted]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "stunted",
+        "near": "sturdy",
+        "wrong": "overgrown",
+        "wrong2": "dried out"
+      }
+    }
+  },
+  "t-el-elote": {
+    "meaning": "an ear of corn, especially a young one",
+    "origin": "From Nahuatl elotl, meaning “ear of corn.” The related word olote, “corncob,” comes from Nahuatl olotl.",
+    "anchor": "I bought some [[ears of corn]] to make atol.",
+    "alts": [
+      "Grilled [[corn on the cob]] with lime and salt is the best.",
+      "The [[ears of corn]] out in the field are already tender."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "ears of corn",
+        "near": "pea pods",
+        "wrong": "squashes",
+        "wrong2": "beans"
+      }
+    }
+  },
+  "t-las-arvejas": {
+    "meaning": "peas",
+    "anchor": "I put some [[peas]] in the rice.",
+    "alts": [
+      "The [[pea plants]] are climbing up the fence.",
+      "We planted [[peas]] as a green manure crop."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "peas",
+        "near": "corn kernels",
+        "wrong": "green beans",
+        "wrong2": "fava beans"
+      }
+    }
+  },
+  "t-el-balde": {
+    "meaning": "a bucket / a pail",
+    "note": "In casual Salvadoran Spanish, you may also hear el cumbo or el cuchumbo.",
+    "anchor": "Bring a [[bucket]] of water for the dogs.",
+    "alts": [
+      "The [[bucket]] has a hole in it.",
+      "We put the compost in a [[bucket]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a bucket",
+        "near": "a watering can",
+        "wrong": "a bowl",
+        "wrong2": "a tub"
+      }
+    }
+  },
+  "t-el-cumbo": {
+    "meaning": "a bucket / a pail (El Salvador)",
+    "anchor": "Fill the [[bucket]] at the washbasin.",
+    "alts": [
+      "I dropped the [[bucket]] with the masa in it.",
+      "Pass me that [[bucket]] for the dogs' water."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a bucket",
+        "near": "a basin",
+        "wrong": "a watering can",
+        "wrong2": "a bowl"
+      }
+    }
+  }
+}

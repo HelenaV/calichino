@@ -1,0 +1,434 @@
+{
+  "t-el-aguacatero": {
+    "meaning": "a street mutt (El Salvador)",
+    "note": "An affectionate, teasing name for a mixed-breed street dog.",
+    "anchor": "That dog's [[a street mutt]], but he's really good-natured.",
+    "alts": [
+      "We adopted [[a street mutt]] that used to live at the market.",
+      "[[Street mutts]] are the smartest dogs."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a street mutt",
+        "near": "an avocado seller",
+        "wrong": "a purebred dog",
+        "wrong2": "a farm dog"
+      }
+    }
+  },
+  "t-manchado": {
+    "meaning": "spotted / patchy",
+    "note": "In El Salvador, people usually say café for “brown.” Marrón is common elsewhere.",
+    "anchor": "The [[spotted]] puppy is the biggest troublemaker.",
+    "alts": [
+      "My dog is white with [[brown spots]].",
+      "His face has [[black patches]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "spotted",
+        "near": "fluffy",
+        "wrong": "tame",
+        "wrong2": "restless"
+      }
+    }
+  },
+  "t-peludo": {
+    "meaning": "furry / shaggy / fluffy",
+    "anchor": "That [[shaggy]] dog has a hard time in the heat.",
+    "alts": [
+      "My dog's really [[furry]], and she sheds everywhere.",
+      "The puppy is so [[fluffy]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "fluffy",
+        "near": "spotted",
+        "wrong": "tame",
+        "wrong2": "restless"
+      }
+    }
+  },
+  "t-manso": {
+    "meaning": "tame / gentle",
+    "anchor": "Don't be scared. That dog is [[gentle]].",
+    "alts": [
+      "He's aggressive with strangers but [[gentle]] with kids.",
+      "The horse is really [[tame]]. You can get on."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "gentle",
+        "near": "spotted",
+        "wrong": "fluffy",
+        "wrong2": "restless"
+      }
+    }
+  },
+  "t-inquieto": {
+    "meaning": "restless / fidgety",
+    "anchor": "The dog looks [[restless]]. I think a storm's coming.",
+    "alts": [
+      "That puppy is so [[fidgety]]. He never sits still.",
+      "I was [[restless]] last night and couldn't sleep."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "restless",
+        "near": "spotted",
+        "wrong": "fluffy",
+        "wrong2": "gentle"
+      }
+    }
+  },
+  "t-peleon": {
+    "meaning": "quick to pick fights / quarrelsome",
+    "anchor": "The male dog is [[quick to pick fights]], so keep him on the leash around other dogs.",
+    "alts": [
+      "That cat is always [[picking fights]].",
+      "My nephew is always [[picking fights]] with his sister."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "quick to pick fights",
+        "near": "quick to run away",
+        "wrong": "quick to warm up",
+        "wrong2": "quick to calm down"
+      }
+    }
+  },
+  "t-estar-pendiente": {
+    "meaning": "to keep an eye on something / to stay alert",
+    "literal": "Estar means “to be.” Pendiente can mean “hanging” or “pending,” and here it means “watchful” or “attentive.”",
+    "anchor": "The dog [[keeps an eye on]] everything that's happening in the street.",
+    "alts": [
+      "[[Keep an eye on]] the bread so it doesn't burn.",
+      "I'll let you know. I'm [[keeping an eye on]] my phone."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "is keeping watch",
+        "near": "is dozing off",
+        "wrong": "is looking away",
+        "wrong2": "is losing focus"
+      }
+    }
+  },
+  "t-el-guardian": {
+    "meaning": "a guard / a watchdog",
+    "note": "In El Salvador, a parking attendant may also be called el cuidador de carros.",
+    "anchor": "This dog makes a good [[watchdog]]. He barks at every sound.",
+    "alts": [
+      "We have the dog [[stand guard]] by the gate.",
+      "The parking [[attendant]] kept an eye on our car for us."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a watchdog",
+        "near": "a street dog",
+        "wrong": "a puppy",
+        "wrong2": "a lapdog"
+      }
+    }
+  },
+  "t-torpe": {
+    "meaning": "clumsy / awkward",
+    "anchor": "The puppy is still [[clumsy]] and trips over his own paws.",
+    "alts": [
+      "I'm so [[clumsy]]! I dropped the glass again.",
+      "He's a bit [[clumsy]] with his hands."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "clumsy",
+        "near": "sluggish",
+        "wrong": "cautious",
+        "wrong2": "agile"
+      }
+    }
+  },
+  "t-aventado": {
+    "meaning": "daring / reckless",
+    "note": "From aventarse, meaning “to throw yourself into something” or “to take a chance.”",
+    "anchor": "Don't be so [[reckless]] on the motorcycle.",
+    "alts": [
+      "That dog's quite [[daring]]. She jumps straight into the river without a second thought.",
+      "My brother was always the [[boldest]] one in the family."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "reckless",
+        "near": "timid",
+        "wrong": "cautious",
+        "wrong2": "hesitant"
+      }
+    }
+  },
+  "t-aranar": {
+    "meaning": "to scratch",
+    "anchor": "Don't let the puppy start [[scratching]] the armchair.",
+    "alts": [
+      "The dog [[scratches]] at the door when he wants to come in.",
+      "The cat [[scratched]] my arm."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to scratch",
+        "near": "to chew",
+        "wrong": "to lick",
+        "wrong2": "to sniff"
+      }
+    }
+  },
+  "t-aullar": {
+    "meaning": "to howl (a dog or wolf)",
+    "anchor": "The dogs start [[howling]] when the ambulance goes by.",
+    "alts": [
+      "A dog [[howled]] all night last night.",
+      "When I leave her alone, she [[howls]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to howl",
+        "near": "to bark",
+        "wrong": "to whine",
+        "wrong2": "to growl"
+      }
+    }
+  },
+  "t-gemir": {
+    "meaning": "to whine / to whimper / to groan",
+    "anchor": "The puppy [[whines]] at night because he misses his mom.",
+    "alts": [
+      "The dog [[whimpered]] when she got her shot.",
+      "I heard him [[whining]] behind the door."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "whines",
+        "near": "barks",
+        "wrong": "snores",
+        "wrong2": "growls"
+      }
+    }
+  },
+  "t-grunir": {
+    "meaning": "to growl",
+    "anchor": "If you touch his food, he [[growls]].",
+    "alts": [
+      "The dog [[growled]] at the mail carrier.",
+      "My stomach is [[growling]] from hunger."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "growls",
+        "near": "barks",
+        "wrong": "grunts",
+        "wrong2": "whimpers"
+      }
+    }
+  },
+  "t-roer": {
+    "meaning": "to gnaw / to gnaw on",
+    "note": "Preterite forms include royó (“it gnawed”) and royeron (“they gnawed”).",
+    "anchor": "The dog loves to [[gnaw on]] bones.",
+    "alts": [
+      "The puppy's teething and wants to [[gnaw on]] everything.",
+      "The mice [[gnawed]] at the bag of corn."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to gnaw",
+        "near": "to sniff",
+        "wrong": "to lick",
+        "wrong2": "to paw at"
+      }
+    }
+  },
+  "t-perseguir": {
+    "meaning": "to chase / to pursue",
+    "note": "A garrobo is a kind of iguana found in El Salvador.",
+    "anchor": "My dog [[chases]] every motorcycle that goes by.",
+    "alts": [
+      "The dog [[chased]] an iguana into the brush.",
+      "Don't let him [[chase]] the chickens."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "chases",
+        "near": "barks at",
+        "wrong": "loses sight of",
+        "wrong2": "hides from"
+      }
+    }
+  },
+  "t-montanear": {
+    "meaning": "to go hunting in the woods, often with dogs",
+    "note": "In El Salvador, this means going hunting in the brush with dogs.",
+    "origin": "In rural Central America, montaña can mean “woods” or “brush” as well as “mountain.” Montañear is based on the idea of going into the brush.",
+    "anchor": "On Sundays, the neighbor goes [[hunting]] with his dogs.",
+    "alts": [
+      "People used to [[go hunting]] to get meat.",
+      "That dog's good at [[hunting in the woods]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to go hunting",
+        "near": "to go horseback riding",
+        "wrong": "to go fishing",
+        "wrong2": "to go hiking"
+      }
+    }
+  },
+  "t-el-hocico": {
+    "meaning": "a snout / a muzzle",
+    "note": "It's rude when used for a person's mouth. ¡Cierra el hocico! means “Shut your trap!”",
+    "anchor": "The dog stuck his [[snout]] into the bread bag.",
+    "alts": [
+      "His [[muzzle]] is white because he's getting old.",
+      "A bee stung him on the [[snout]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a snout",
+        "near": "a forehead",
+        "wrong": "a tongue",
+        "wrong2": "a paw"
+      }
+    }
+  },
+  "t-la-cola": {
+    "meaning": "a tail",
+    "anchor": "He happily wags his [[tail]] when I get home.",
+    "alts": [
+      "Careful, don't step on his [[tail]].",
+      "He was spinning in circles trying to bite his [[tail]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a tail",
+        "near": "paws",
+        "wrong": "ears",
+        "wrong2": "fur"
+      }
+    }
+  },
+  "t-las-patas": {
+    "meaning": "paws / legs (of an animal)",
+    "anchor": "Wipe his [[paws]] before he comes inside.",
+    "alts": [
+      "A piece of glass cut one of his [[paws]].",
+      "That puppy has huge [[paws]]. He's going to be big."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "paws",
+        "near": "ears",
+        "wrong": "a tail",
+        "wrong2": "claws"
+      }
+    }
+  },
+  "t-andar-jugando": {
+    "meaning": "to be playing / to be playing around",
+    "note": "Andar with the -ndo form sounds more casual than estar with the same form.",
+    "literal": "Andar can mean “to go around,” and jugando means “playing,” from jugar. Together, “to go around playing.”",
+    "anchor": "The puppy is [[playing around]] with a bottle in the yard.",
+    "alts": [
+      "The kids are [[playing]] soccer in the street.",
+      "Where were you [[playing]] to get that dirty?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "is playing around",
+        "near": "is lying around",
+        "wrong": "is running away",
+        "wrong2": "is hiding away"
+      }
+    }
+  },
+  "t-hacer-popo": {
+    "meaning": "to poop / to go number two",
+    "literal": "Hacer means “to do” or “to make.” Popó is the kids' word for “poop.”",
+    "anchor": "The puppy [[pooped]] in the living room again.",
+    "alts": [
+      "Please pick up the dog [[poop]].",
+      "I take him out early so he can [[pee]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "pooped",
+        "near": "peed",
+        "wrong": "threw up",
+        "wrong2": "didn't go"
+      }
+    }
+  },
+  "t-estar-en-celo": {
+    "meaning": "to be in heat",
+    "note": "Celo here means “heat.” The similar-looking celoso means “jealous.”",
+    "literal": "Estar means “to be,” and celo is the fertile period called “heat.” Literally, “to be in heat.”",
+    "anchor": "The dog's [[in heat]], so keep her on a leash when you take her out.",
+    "alts": [
+      "When she [[was in heat]], all the dogs came to the gate.",
+      "How often does she [[go into heat]]?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "is in heat",
+        "near": "is pregnant",
+        "wrong": "is spayed",
+        "wrong2": "is nursing"
+      }
+    }
+  },
+  "t-cruzar-a-los-perros": {
+    "meaning": "to breed dogs / to mate dogs",
+    "anchor": "I don't want to [[breed]] my dog yet.",
+    "alts": [
+      "They [[bred]] her with a German shepherd.",
+      "The vet says it's a bad idea to [[breed her]] at such a young age."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to breed the dogs",
+        "near": "to separate the dogs",
+        "wrong": "to vaccinate the dogs",
+        "wrong2": "to give the dogs away"
+      }
+    }
+  },
+  "t-flaco": {
+    "meaning": "thin / skinny",
+    "anchor": "That dog's so [[skinny]] you can see his ribs.",
+    "alts": [
+      "My brother's always been [[thin]].",
+      "You look [[thinner]]. Are you eating enough?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "thin",
+        "near": "overweight",
+        "wrong": "muscular",
+        "wrong2": "weak"
+      }
+    }
+  },
+  "t-cholo": {
+    "meaning": "sturdy / muscular",
+    "note": "In Peru, Bolivia, Mexico, and the United States, this word is often used as a derogatory ethnic label.",
+    "anchor": "That dog is really [[sturdy]]. Look at those paws.",
+    "alts": [
+      "Her brother's gotten really [[muscular]] since he started working out.",
+      "The puppy has grown and is already pretty [[stocky]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "sturdy and muscular",
+        "near": "thin and bony",
+        "wrong": "gentle and tame",
+        "wrong2": "sick and weak"
+      }
+    }
+  }
+}

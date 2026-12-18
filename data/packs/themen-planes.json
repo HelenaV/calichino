@@ -48,6 +48,26 @@
     "form": "chamba",
     "tag": "Caliche, locker, gesprochen",
     "group": "trabajo"
+   },
+   "i18n": {
+    "en": {
+     "meaning": "work / a job",
+     "note": "In El Salvador, people also say la chamba.",
+     "sibTag": "casual spoken Caliche",
+     "anchor": "She's been looking for [[work]] since last month.",
+     "alts": [
+      "Her [[job]] is far away, so she spends a lot of time on the bus.",
+      "She got off [[work]] at five thirty."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "work",
+       "near": "a break",
+       "wrong": "a place to live",
+       "wrong2": "time off"
+      }
+     }
+    }
    }
   },
   {
@@ -89,7 +109,25 @@
    },
    "themes": [
     "planes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "the boss (el jefe or la jefa)",
+     "anchor": "[[The boss]] asked us to come in earlier.",
+     "alts": [
+      "Talk to [[the boss]]. She's the one who assigns the shifts.",
+      "[[The boss]] isn't in today. Come back tomorrow."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the boss",
+       "near": "the coworker",
+       "wrong": "the customer",
+       "wrong2": "the trainee"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -130,7 +168,25 @@
    },
    "themes": [
     "planes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a shift / a turn",
+     "anchor": "She's on [[the night shift]] this week.",
+     "alts": [
+      "Can I swap [[shifts]] with someone?",
+      "There's less traffic during [[the morning shift]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a shift",
+       "near": "a break",
+       "wrong": "a day off",
+       "wrong2": "a workweek"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -171,7 +227,25 @@
    },
    "themes": [
     "planes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to plan",
+     "anchor": "She [[planned]] the trip well ahead of time.",
+     "alts": [
+      "We need to [[plan]] the month's spending carefully.",
+      "What are you [[planning]] for the weekend?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "she planned it",
+       "near": "she made it up as she went",
+       "wrong": "she called it off",
+       "wrong2": "she forgot about it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -212,7 +286,25 @@
    },
    "themes": [
     "planes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a plan",
+     "anchor": "[[The plan]] was to leave early, but they ran late.",
+     "alts": [
+      "They changed [[the plan]] because it's going to rain.",
+      "Do you have [[plans]] for Sunday, or are you free?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a plan",
+       "near": "an idea",
+       "wrong": "a mishap",
+       "wrong2": "a delay"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -253,7 +345,25 @@
    },
    "themes": [
     "planes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to cancel / to call off",
+     "anchor": "She [[canceled]] the appointment because she wasn't feeling well.",
+     "alts": [
+      "We need to [[cancel]] the order if they aren't going to pick it up.",
+      "Can we still [[cancel]], or is it too late?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "she canceled it",
+       "near": "she confirmed it",
+       "wrong": "she put it off",
+       "wrong2": "she moved it up"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -294,7 +404,25 @@
    },
    "themes": [
     "planes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to postpone / to put off",
+     "anchor": "She [[put off]] the meeting until Thursday.",
+     "alts": [
+      "Let's [[postpone]] the trip if it keeps raining.",
+      "Don't [[put that off]] again. It's urgent now."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "she postponed it",
+       "near": "she moved it up",
+       "wrong": "she canceled it",
+       "wrong2": "she confirmed it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -335,7 +463,25 @@
    },
    "themes": [
     "planes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "an office",
+     "anchor": "She works in [[the office]] downtown, away from the workshop.",
+     "alts": [
+      "[[The office]] closes at noon on Saturdays.",
+      "Drop the papers off at [[the office]]. They'll sign them there."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "an office",
+       "near": "a field",
+       "wrong": "a house",
+       "wrong2": "a workshop"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -376,7 +522,25 @@
    },
    "themes": [
     "planes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "a contract",
+     "anchor": "He still hasn't received [[the contract]]. So far, there's only been a verbal agreement.",
+     "alts": [
+      "Read [[the contract]] carefully before you sign.",
+      "When [[the contract]] ends, we'll have to see whether they renew it."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a contract",
+       "near": "a verbal agreement",
+       "wrong": "a draft",
+       "wrong2": "a preliminary agreement"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -417,7 +581,25 @@
    },
    "themes": [
     "planes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to quit / to resign",
+     "anchor": "She [[quit]] her job because the hours didn't work for her.",
+     "alts": [
+      "If you're going to [[resign]], do it in writing and give them notice.",
+      "Don't [[quit]] in the heat of the moment. Think it over for a few days."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "she quit",
+       "near": "she asked for a raise",
+       "wrong": "she stayed on",
+       "wrong2": "she was fired"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -459,7 +641,27 @@
    "themes": [
     "planes"
    ],
-   "lit": "compañero (Nomen, lat. cum + panis = „mit dem man Brot teilt“) = Kamerad → „der Arbeitskamerad“"
+   "lit": "compañero (Nomen, lat. cum + panis = „mit dem man Brot teilt“) = Kamerad → „der Arbeitskamerad“",
+   "i18n": {
+    "en": {
+     "meaning": "a coworker",
+     "note": "El aventón means “a ride” or “a lift.”",
+     "literal": "Compañero means “companion.” It goes back to Latin cum (“with”) and panis (“bread”), the idea of someone you share bread with. De trabajo means “from work.”",
+     "anchor": "[[A coworker]] covered his shift yesterday.",
+     "alts": [
+      "She gets along with [[her coworkers]].",
+      "[[A coworker]] gave her a ride."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a coworker",
+       "near": "the boss",
+       "wrong": "a customer",
+       "wrong2": "a substitute worker"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -504,7 +706,27 @@
    "themes": [
     "planes"
    ],
-   "lit": "ocupado (Partizip von ocupar) = besetzt → „besetzt sein“"
+   "lit": "ocupado (Partizip von ocupar) = besetzt → „besetzt sein“",
+   "i18n": {
+    "en": {
+     "meaning": "to be busy / to be occupied",
+     "note": "Ocupado means “busy” or “occupied.” The similar-looking preocupado means “worried.”",
+     "literal": "Ocupado is the past participle of ocupar, “to occupy.” Literally, “to be occupied.”",
+     "anchor": "He's [[busy]] right now. Please call back later.",
+     "alts": [
+      "[[I'm busy]] this afternoon. Can we leave it until tomorrow?",
+      "If the bathroom [[is occupied]], wait a moment."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "he's busy",
+       "near": "he's free",
+       "wrong": "he's married",
+       "wrong2": "he's on his way"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -546,7 +768,26 @@
    },
    "themes": [
     "planes"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "What do you do for a living?",
+     "origin": "Dedicarse a means “to devote yourself to something.” The question literally asks what you devote yourself to.",
+     "anchor": "Nice to meet you. [[What do you do for a living?]]",
+     "alts": [
+      "My neighbor asked me [[what I do for a living]].",
+      "[[What does your husband do for a living?]]"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "What do you do for a living?",
+       "near": "Who do you work for?",
+       "wrong": "Where do you live?",
+       "wrong2": "How much do you earn?"
+      }
+     }
+    }
+   }
   }
  ]
 }

@@ -1,0 +1,249 @@
+{
+  "t-la-correa": {
+    "meaning": "a leash",
+    "anchor": "Put the dog on his [[leash]]. We're going out.",
+    "alts": [
+      "I always keep him on a [[leash]] out here on the street.",
+      "He pulled so hard the [[leash]] snapped."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a leash",
+        "near": "a collar",
+        "wrong": "a muzzle",
+        "wrong2": "a harness"
+      }
+    }
+  },
+  "t-el-collar": {
+    "meaning": "a collar",
+    "anchor": "I bought him a new [[collar]] with his name on it.",
+    "alts": [
+      "His [[collar]] is loose enough for him to slip out of it.",
+      "Put his flea and tick [[collar]] on."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a collar",
+        "near": "a leash",
+        "wrong": "a tag",
+        "wrong2": "a muzzle"
+      }
+    }
+  },
+  "t-el-concentrado": {
+    "meaning": "dry dog food / kibble",
+    "anchor": "I've run out of [[dog food]].",
+    "alts": [
+      "A bag of [[kibble]] lasts me a month.",
+      "I mix a little rice into the [[kibble]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "dry dog food",
+        "near": "wet dog food",
+        "wrong": "table scraps",
+        "wrong2": "dog treats"
+      }
+    }
+  },
+  "t-el-plato-del-agua": {
+    "meaning": "a water bowl",
+    "anchor": "Fill up [[the water bowl]]. It's hot out.",
+    "alts": [
+      "The dog tipped over [[the water bowl]] again.",
+      "Put [[the water bowl]] in the shade."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a water bowl",
+        "near": "a food bowl",
+        "wrong": "an automatic feeder",
+        "wrong2": "a bucket"
+      }
+    }
+  },
+  "t-ser-bravo": {
+    "meaning": "to be aggressive / to bite (a dog)",
+    "note": "With estar, bravo means “angry right now,” and it works for people too. Mi mamá está brava means “My mom's mad.”",
+    "literal": "Ser means “to be,” and bravo can mean “wild” or “brave.” Here, the literal sense is “to be wild.”",
+    "anchor": "Watch out for that dog. [[He bites]].",
+    "alts": [
+      "My dog [[is on edge]] today because she has puppies.",
+      "The neighbor's dog [[is aggressive]], but he's good at guarding the house."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "is aggressive",
+        "near": "is gentle",
+        "wrong": "is playful",
+        "wrong2": "is timid"
+      }
+    }
+  },
+  "t-ser-jugueton": {
+    "meaning": "to be playful",
+    "literal": "Juguetón means “playful” and comes from jugar, “to play.”",
+    "anchor": "My dog is really [[playful]]. He never gets tired.",
+    "alts": [
+      "That little puppy is incredibly [[playful]].",
+      "He's less [[playful]] now that he's older."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "playful",
+        "near": "lazy",
+        "wrong": "aggressive",
+        "wrong2": "timid"
+      }
+    }
+  },
+  "t-ser-carinoso": {
+    "meaning": "to be affectionate / cuddly",
+    "literal": "Cariñoso means “affectionate” or “loving.” It comes from cariño, meaning “affection.”",
+    "anchor": "My dog is super [[cuddly]]. She always wants someone to pet her.",
+    "alts": [
+      "He's a big dog, but he's very [[affectionate]] with kids.",
+      "He's being extra [[affectionate]] today. I think he wants food."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "affectionate",
+        "near": "aloof",
+        "wrong": "independent",
+        "wrong2": "aggressive"
+      }
+    }
+  },
+  "t-miedoso": {
+    "meaning": "timid / easily scared",
+    "note": "Cohetes means fireworks, such as firecrackers or rockets.",
+    "anchor": "My dog is really [[timid]]. Fireworks scare him.",
+    "alts": [
+      "Street dogs are sometimes [[skittish]].",
+      "He [[got scared]] during the thunderstorm and hid under the bed."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "timid",
+        "near": "bold",
+        "wrong": "aggressive",
+        "wrong2": "calm"
+      }
+    }
+  },
+  "t-ladrar": {
+    "meaning": "to bark",
+    "anchor": "The dog [[barks]] every time the motorcycle goes by.",
+    "alts": [
+      "The dogs [[barked]] all night last night.",
+      "Dogs that [[bark]] don't bite."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "barks",
+        "near": "growls",
+        "wrong": "howls",
+        "wrong2": "whines"
+      }
+    }
+  },
+  "t-morder": {
+    "meaning": "to bite",
+    "anchor": "The neighbor's dog [[bit]] me on the foot.",
+    "alts": [
+      "Does your dog [[bite]]?",
+      "Don't worry, he doesn't [[bite]]. He just barks."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "bit",
+        "near": "scratched",
+        "wrong": "sniffed",
+        "wrong2": "licked"
+      }
+    }
+  },
+  "t-sacar-a-pasear": {
+    "meaning": "to take out for a walk / to walk the dog",
+    "literal": "Sacar means “to take out,” and pasear means “to go for a walk.” Together, “to take out for a walk.”",
+    "anchor": "I have to [[walk]] the dog before it rains.",
+    "alts": [
+      "Who's [[taking the dog for a walk]] today?",
+      "I [[take him out for a walk]] early because it gets really hot later."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to walk the dog",
+        "near": "to get the dog's food",
+        "wrong": "to bathe the dog",
+        "wrong2": "to brush the dog's teeth"
+      }
+    }
+  },
+  "t-el-cachorro": {
+    "meaning": "a puppy",
+    "anchor": "My dog had six [[puppies]].",
+    "alts": [
+      "I'm giving away the [[puppies]]. Do you want one?",
+      "The [[puppy]] chewed up my flip-flops."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "puppies",
+        "near": "adult males",
+        "wrong": "senior dogs",
+        "wrong2": "nursing mothers"
+      }
+    }
+  },
+  "t-el-veterinario": {
+    "meaning": "a vet / a veterinarian",
+    "anchor": "I'm taking the dog to the [[vet]] tomorrow for his shot.",
+    "alts": [
+      "The [[vet]] says he's a little chubby.",
+      "The [[vet]] makes house calls on Saturdays."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a vet",
+        "near": "a groomer",
+        "wrong": "a trainer",
+        "wrong2": "a breeder"
+      }
+    }
+  },
+  "t-las-pulgas-y-garrapatas": {
+    "meaning": "fleas and ticks",
+    "anchor": "In the rainy season the dogs get covered in [[fleas and ticks]].",
+    "alts": [
+      "This shampoo is for [[fleas and ticks]].",
+      "Check his ears for [[ticks]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "fleas and ticks",
+        "near": "worms and mites",
+        "wrong": "dander and dust",
+        "wrong2": "lice and bedbugs"
+      }
+    }
+  },
+  "t-ven-aca-quieto": {
+    "meaning": "Come here! / Stay!",
+    "literal": "Ven is the command form of venir, “to come.” Acá means “here,” and quieto means “still.” Literally, “Come here!” and “Stay still!”",
+    "anchor": "[[Stay!]] Don't move until I give you your food.",
+    "alts": [
+      "[[Drop]] it! That's my shoe!",
+      "[[Sit!]] Very good. Good dog."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Stay!",
+        "near": "Run!",
+        "wrong": "Come here!",
+        "wrong2": "Jump!"
+      }
+    }
+  }
+}
