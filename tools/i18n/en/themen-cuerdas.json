@@ -1,0 +1,489 @@
+{
+  "t-la-cuerda": {
+    "meaning": "string / rope",
+    "anchor": "Hand me the [[rope]] so I can tie the boxes down.",
+    "alts": [
+      "We hang the laundry on a [[line]] between two posts.",
+      "A guitar [[string]] snapped."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "rope",
+        "near": "chain",
+        "wrong": "zipper",
+        "wrong2": "belt"
+      }
+    }
+  },
+  "t-la-soga": {
+    "meaning": "rope / a thick cord",
+    "anchor": "We used a thick [[rope]] to pull the car out of the mud.",
+    "alts": [
+      "The well [[rope]] has rotted.",
+      "They tied the cow up with a [[rope]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "thick rope",
+        "near": "thin thread",
+        "wrong": "metal chain",
+        "wrong2": "leather strap"
+      }
+    }
+  },
+  "t-el-mecate": {
+    "meaning": "rope / fiber cord",
+    "note": "Traditionally made from agave or pita fiber.",
+    "origin": "From Nahuatl mecatl, meaning “string” or “rope.” Tomate (from tomatl) and aguacate (from ahuacatl) also come from Nahuatl.",
+    "anchor": "Tie the firewood together with a [[rope]].",
+    "alts": [
+      "The dog chewed through the [[rope]] and got loose.",
+      "I bought ten varas of [[rope]] at the hardware store."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "fiber rope",
+        "near": "metal wire",
+        "wrong": "rubber band",
+        "wrong2": "candle wick"
+      }
+    }
+  },
+  "t-el-lazo": {
+    "meaning": "rope (in Latin America) / lasso",
+    "anchor": "Hang the laundry on the [[line]] in the yard.",
+    "alts": [
+      "He tied the firewood together with an old [[rope]].",
+      "The cowboy caught the calf with a [[lasso]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "rope",
+        "near": "pole",
+        "wrong": "chain",
+        "wrong2": "ribbon"
+      }
+    }
+  },
+  "t-el-hilo": {
+    "meaning": "thread / yarn",
+    "anchor": "I need white [[thread]] to sew this button on.",
+    "alts": [
+      "My sewing machine [[thread]] got tangled.",
+      "I lost the [[thread]] of the conversation."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "thread",
+        "near": "cord",
+        "wrong": "wire",
+        "wrong2": "button"
+      }
+    }
+  },
+  "t-el-cordon": {
+    "meaning": "shoelace / cord",
+    "anchor": "Tie your [[shoelace]] or you'll fall.",
+    "alts": [
+      "The puppy ate my [[shoelace]].",
+      "The bag closes with a [[drawstring]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "shoelace",
+        "near": "strap",
+        "wrong": "chain",
+        "wrong2": "thread"
+      }
+    }
+  },
+  "t-la-pita": {
+    "meaning": "twine (traditionally made from agave)",
+    "note": "Thin, inexpensive string for tying things up, originally made from agave fiber.",
+    "anchor": "Tie the bags shut with [[twine]].",
+    "alts": [
+      "They sell rolls of [[twine]] for piñatas at the market.",
+      "The kite [[string]] snapped."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "twine",
+        "near": "tape",
+        "wrong": "wire",
+        "wrong2": "ribbon"
+      }
+    }
+  },
+  "t-el-cable": {
+    "meaning": "cable / cord",
+    "anchor": "The dog chewed on the charging [[cable]].",
+    "alts": [
+      "There's a loose [[cable]] hanging from the pole.",
+      "Do you have a [[cable]] to hook up the TV?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "cable",
+        "near": "hose",
+        "wrong": "thread",
+        "wrong2": "strap"
+      }
+    }
+  },
+  "t-el-alambre": {
+    "meaning": "wire",
+    "anchor": "I fixed the fence with a piece of [[wire]].",
+    "alts": [
+      "We hang the laundry on the [[wire]] in the yard.",
+      "That [[wire]] is too thin. It'll snap."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "wire",
+        "near": "metal pin",
+        "wrong": "rope",
+        "wrong2": "board"
+      }
+    }
+  },
+  "t-el-alambre-de-puas": {
+    "meaning": "barbed wire",
+    "anchor": "The property is fenced off with [[barbed wire]].",
+    "alts": [
+      "The dog scraped herself on the [[barbed wire]].",
+      "Watch your shirt. There's [[barbed wire]] there."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "barbed wire",
+        "near": "wire mesh",
+        "wrong": "wooden fencing",
+        "wrong2": "brick wall"
+      }
+    }
+  },
+  "t-el-nudo": {
+    "meaning": "knot",
+    "anchor": "Tie a tight [[knot]] so it won't come undone.",
+    "alts": [
+      "I can't undo this [[knot]].",
+      "I've got a [[lump]] in my throat."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "knot",
+        "near": "loop",
+        "wrong": "bow",
+        "wrong2": "clasp"
+      }
+    }
+  },
+  "t-amarrar": {
+    "meaning": "to tie up / tie shut",
+    "anchor": "Can you help me [[tie up]] the bags?",
+    "alts": [
+      "[[Tie up]] the dog securely before our guests get here.",
+      "The horse was [[tied]] to a post."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to tie shut",
+        "near": "to open up",
+        "wrong": "to cut open",
+        "wrong2": "to fold over"
+      }
+    }
+  },
+  "t-desatar": {
+    "meaning": "to untie / undo",
+    "anchor": "I can't [[undo]] the knot in the rope.",
+    "alts": [
+      "[[Untie]] the dog. They've already left.",
+      "His shoelaces [[came undone]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to untie",
+        "near": "to tie tight",
+        "wrong": "to cut through",
+        "wrong2": "to tie again"
+      }
+    }
+  },
+  "t-enredarse": {
+    "meaning": "to get tangled",
+    "anchor": "The leash [[got tangled]] around the dog's legs.",
+    "alts": [
+      "My charger cables always [[get tangled]].",
+      "She has long hair, and it [[gets tangled]] in the wind."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it got tangled",
+        "near": "it came loose",
+        "wrong": "it stayed untangled",
+        "wrong2": "it snapped"
+      }
+    }
+  },
+  "t-el-palo": {
+    "meaning": "stick / post / tree (in Latin America)",
+    "note": "In El Salvador, palo can also mean “tree,” as in un palo de mango (“a mango tree”).",
+    "anchor": "The dog brought me a [[stick]] to throw.",
+    "alts": [
+      "Put up two [[posts]] and tie the rope between them.",
+      "That mango [[tree]] bears fruit all year round."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "stick",
+        "near": "twig",
+        "wrong": "stone",
+        "wrong2": "bone"
+      }
+    }
+  },
+  "t-la-vara": {
+    "meaning": "rod / long, thin pole",
+    "anchor": "He knocked the mangoes down with a long [[pole]].",
+    "alts": [
+      "Cut a bamboo [[stake]] for the tomato plant.",
+      "Teachers used to hit students with a [[switch]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "rod",
+        "near": "hoop",
+        "wrong": "ladder",
+        "wrong2": "basket"
+      }
+    }
+  },
+  "t-la-barra": {
+    "meaning": "bar (often metal)",
+    "anchor": "Hold on to the [[bar]]. The bus brakes hard.",
+    "alts": [
+      "I bought a [[bar]] of chocolate.",
+      "There are iron [[bars]] on the windows."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "bar",
+        "near": "seatback",
+        "wrong": "door",
+        "wrong2": "handle"
+      }
+    }
+  },
+  "t-la-varilla": {
+    "meaning": "metal rod / thin rod",
+    "anchor": "They need steel [[rebar]] for the column.",
+    "alts": [
+      "One of the umbrella's [[ribs]] broke."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "metal rod",
+        "near": "wooden plank",
+        "wrong": "steel cable",
+        "wrong2": "wire mesh"
+      }
+    }
+  },
+  "t-el-liston": {
+    "meaning": "wooden strip / batten",
+    "anchor": "Nail on a [[wooden strip]] to reinforce the door.",
+    "alts": [
+      "The corrugated metal roof rests on wooden [[battens]].",
+      "I put a red [[ribbon]] in the girl's hair."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "wooden strip",
+        "near": "screw",
+        "wrong": "plywood sheet",
+        "wrong2": "metal hinge"
+      }
+    }
+  },
+  "t-la-tabla": {
+    "meaning": "board / plank",
+    "anchor": "Put a [[board]] over the hole so no one falls in.",
+    "alts": [
+      "Cut the onion on the cutting [[board]], not on the table.",
+      "That [[board]] is rotten."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "board",
+        "near": "cloth",
+        "wrong": "metal sheet",
+        "wrong2": "tray"
+      }
+    }
+  },
+  "t-la-rama": {
+    "meaning": "branch",
+    "note": "The similar-looking ramo means “bouquet.”",
+    "anchor": "A [[branch]] broke off in the wind.",
+    "alts": [
+      "The cat climbed onto the highest [[branch]].",
+      "The [[branches]] touching the cable need to be cut back."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "branch",
+        "near": "trunk",
+        "wrong": "leaf",
+        "wrong2": "root"
+      }
+    }
+  },
+  "t-la-ramita": {
+    "meaning": "twig / sprig",
+    "anchor": "Put a [[sprig]] of mint in the fruit drink.",
+    "alts": [
+      "Gather some dry [[twigs]] to get the fire going.",
+      "The bird built its nest out of [[twigs]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "sprig",
+        "near": "leaf",
+        "wrong": "stem",
+        "wrong2": "seed"
+      }
+    }
+  },
+  "t-el-tronco": {
+    "meaning": "tree trunk / log",
+    "note": "It can also mean the human torso.",
+    "anchor": "The mango tree has a very thick [[trunk]].",
+    "alts": [
+      "We sat on a [[log]] to rest.",
+      "Paint the [[trunk]] with lime to keep the ants away."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "trunk",
+        "near": "branch",
+        "wrong": "bark",
+        "wrong2": "root"
+      }
+    }
+  },
+  "t-el-poste": {
+    "meaning": "pole / post",
+    "note": "The similar-looking postre means “dessert.”",
+    "anchor": "A [[utility pole]] fell over on the corner.",
+    "alts": [
+      "We tied the hammock to a [[post]].",
+      "The dog pees on every [[pole]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "utility pole",
+        "near": "chimney",
+        "wrong": "tree",
+        "wrong2": "fence"
+      }
+    }
+  },
+  "t-la-estaca": {
+    "meaning": "stake / peg",
+    "anchor": "Drive a [[stake]] in next to the tomato plant so it doesn't topple over.",
+    "alts": [
+      "They marked out the property with [[stakes]].",
+      "Tie the goat to the [[stake]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "stake",
+        "near": "stone",
+        "wrong": "rope",
+        "wrong2": "plant pot"
+      }
+    }
+  },
+  "t-el-mango-de-una-herramienta": {
+    "meaning": "handle (of a tool)",
+    "anchor": "The machete [[handle]] broke.",
+    "alts": [
+      "Pick up the shovel by the [[handle]], not the blade.",
+      "The pan's [[handle]] gets really hot."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "handle",
+        "near": "grip strap",
+        "wrong": "blade",
+        "wrong2": "point"
+      }
+    }
+  },
+  "t-la-astilla": {
+    "meaning": "splinter",
+    "note": "The saying “De tal palo, tal astilla” means “The apple doesn't fall far from the tree.”",
+    "anchor": "I got a [[splinter]] in my finger.",
+    "alts": [
+      "Sand the board so it won't give you [[splinters]].",
+      "Take the [[splinter]] out with tweezers."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "splinter",
+        "near": "nail",
+        "wrong": "thorn",
+        "wrong2": "wood shaving"
+      }
+    }
+  },
+  "t-la-cadena": {
+    "meaning": "chain",
+    "anchor": "Secure the gate with the [[chain]] and padlock.",
+    "alts": [
+      "The [[chain]] came off his bike.",
+      "Don't use a [[chain]] to tie up the dog. It's dangerous."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "chain",
+        "near": "padlock shackle",
+        "wrong": "cord",
+        "wrong2": "leash"
+      }
+    }
+  },
+  "t-el-gancho": {
+    "meaning": "hook",
+    "anchor": "Hang the rope on the [[hook]] on the wall.",
+    "alts": [
+      "We still need a [[hook]] to hang the hammock.",
+      "The [[hook]] pulled out of the wood. It needs replacing."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "hook",
+        "near": "nail",
+        "wrong": "knob",
+        "wrong2": "ring"
+      }
+    }
+  },
+  "t-enrollar": {
+    "meaning": "to roll up / coil up",
+    "anchor": "[[Coil up]] the hose when you're done watering.",
+    "alts": [
+      "The rope [[coiled up]] on its own and now it's all knotted.",
+      "This makes it easier to [[coil up]] the rope and put it away."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "coil it up",
+        "near": "hang it up",
+        "wrong": "cut it off",
+        "wrong2": "untangle it"
+      }
+    }
+  }
+}

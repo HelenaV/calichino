@@ -1,0 +1,487 @@
+{
+  "t-soltarse": {
+    "meaning": "to get loose / break free",
+    "anchor": "The dog [[broke free]] of her leash and ran off.",
+    "alts": [
+      "Tie him up securely. He always [[gets loose]].",
+      "The screw in the door [[came loose]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "she broke free",
+        "near": "she stayed on the leash",
+        "wrong": "she lay down",
+        "wrong2": "she got tangled up"
+      }
+    }
+  },
+  "t-soltar": {
+    "meaning": "to let go / let loose",
+    "anchor": "Whatever you do, don't [[let him loose]] in the street.",
+    "alts": [
+      "[[Let go of]] the rope when I tell you to.",
+      "At night we [[let the dogs loose]] in the yard."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to let go",
+        "near": "to hold on",
+        "wrong": "to lock up",
+        "wrong2": "to call back"
+      }
+    }
+  },
+  "t-encerrar": {
+    "meaning": "to lock in / shut in",
+    "anchor": "When we have people over, I have to [[shut the dogs in]].",
+    "alts": [
+      "I [[shut her]] in the room because of the fireworks.",
+      "He doesn't like being [[shut in]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to shut in",
+        "near": "to let loose",
+        "wrong": "to keep nearby",
+        "wrong2": "to take outside"
+      }
+    }
+  },
+  "t-zafarse": {
+    "meaning": "to wriggle free / get out of something",
+    "anchor": "I put his collar on, but he [[wriggled free]] and ran off.",
+    "alts": [
+      "That dog can [[wriggle out of]] any harness.",
+      "He always [[gets out of]] doing the dishes."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "he wriggled free",
+        "near": "he got tangled up",
+        "wrong": "he stayed still",
+        "wrong2": "he came closer"
+      }
+    }
+  },
+  "t-fugarse": {
+    "meaning": "to get away / break out",
+    "anchor": "The dog [[got out]] under the gate.",
+    "alts": [
+      "Two inmates [[broke out]] of prison.",
+      "If you leave the gate open, he'll [[run off]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "she got away",
+        "near": "she stayed behind",
+        "wrong": "she went inside",
+        "wrong2": "she came back"
+      }
+    }
+  },
+  "t-colarse": {
+    "meaning": "to sneak in / slip through / cut in line",
+    "anchor": "The puppy [[sneaked]] into the kitchen when I opened the door.",
+    "alts": [
+      "A man [[cut in line]] at the bank.",
+      "He tried to [[squeeze through]] a really tight spot."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "he sneaked in",
+        "near": "he got lost",
+        "wrong": "he got in line",
+        "wrong2": "he stayed outside"
+      }
+    }
+  },
+  "t-meterse-por-un-huequito": {
+    "meaning": "to squeeze through a small gap",
+    "literal": "Meterse means “to put yourself in” or “to get in.” Huequito is the diminutive of hueco, so it means “little hole.”",
+    "anchor": "I don't know how she did it, but the dog [[squeezed through a little gap]] in the fence.",
+    "alts": [
+      "The cat [[slips through a little hole]] in the roof.",
+      "The puppy [[crawled in through a hole]] and couldn't get back out."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "she squeezed through a gap",
+        "near": "she climbed over the fence",
+        "wrong": "she went out the door",
+        "wrong2": "she stayed inside"
+      }
+    }
+  },
+  "t-el-hueco": {
+    "meaning": "hole / gap / opening",
+    "anchor": "There's a [[gap]] in the fence. That's where he gets out.",
+    "alts": [
+      "Cover that [[hole]] with a board.",
+      "Find an [[opening]] in your schedule so we can get together."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "gap",
+        "near": "crack",
+        "wrong": "doorway",
+        "wrong2": "latch"
+      }
+    }
+  },
+  "t-el-hoyo": {
+    "meaning": "hole (in the ground)",
+    "anchor": "The dog dug a [[hole]] under the fence.",
+    "alts": [
+      "Watch out. There's a [[pothole]] in the road.",
+      "Dig a [[hole]] and plant the lime tree."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "hole",
+        "near": "gap",
+        "wrong": "tunnel",
+        "wrong2": "mound"
+      }
+    }
+  },
+  "t-escarbar": {
+    "meaning": "to scratch at the ground / dig around",
+    "anchor": "He's always trying to [[dig]] under the gate.",
+    "alts": [
+      "The dog is [[digging]] in the garden for worms.",
+      "The chickens [[scratch at]] the dirt all day."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to dig",
+        "near": "to bury",
+        "wrong": "to fill in",
+        "wrong2": "to sniff around"
+      }
+    }
+  },
+  "t-estrecho": {
+    "meaning": "narrow / tight",
+    "anchor": "The hallway is so [[narrow]] the fridge won't fit through.",
+    "alts": [
+      "The dog slipped through a really [[tight]] spot.",
+      "That street is too [[narrow]] for the truck."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "narrow",
+        "near": "wide",
+        "wrong": "roomy",
+        "wrong2": "tall"
+      }
+    }
+  },
+  "t-manoso": {
+    "meaning": "sly / crafty (of an animal or child)",
+    "anchor": "That [[sly]] cat steals the bread.",
+    "alts": [
+      "That dog's pretty [[crafty]]. She knows how to open the gate.",
+      "The boy is faking being sick. He's pretty [[sly]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "sly",
+        "near": "careless",
+        "wrong": "clumsy",
+        "wrong2": "obedient"
+      }
+    }
+  },
+  "t-travieso": {
+    "meaning": "mischievous / naughty (often playful)",
+    "anchor": "That puppy is [[mischievous]]. He's already eaten my shoe.",
+    "alts": [
+      "My daughter was pretty [[mischievous]] when she was little.",
+      "Quit being [[naughty]]. Leave the cat alone."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "mischievous",
+        "near": "hardworking",
+        "wrong": "quiet",
+        "wrong2": "well-behaved"
+      }
+    }
+  },
+  "t-ser-bien-vivo": {
+    "meaning": "to be really sharp / pretty crafty",
+    "literal": "Ser means “to be,” bien means “really” here, and vivo literally means “alive” or “alert.” Literally, “to be very much alive.”",
+    "sibTag": "widely used",
+    "anchor": "The dog figured out how to open the door. [[She's really sharp]].",
+    "alts": [
+      "That salesperson is [[pretty crafty]]. He always overcharges you.",
+      "Don't let him fool you. He's [[very shrewd]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "she's really sharp",
+        "near": "she's really slow to catch on",
+        "wrong": "she's really well-behaved",
+        "wrong2": "she's really trusting"
+      }
+    }
+  },
+  "t-trepar": {
+    "meaning": "to climb up",
+    "anchor": "The dog learned to [[climb]] over the fence.",
+    "alts": [
+      "The cat [[climbed]] the mango tree.",
+      "The chayote vine [[climbs]] up the wire."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to climb",
+        "near": "to jump",
+        "wrong": "to crawl",
+        "wrong2": "to stay down"
+      }
+    }
+  },
+  "t-saltar": {
+    "meaning": "to jump / leap",
+    "anchor": "The dog [[jumped]] the fence like it was nothing.",
+    "alts": [
+      "Don't let him [[jump up]] on you.",
+      "The puppy [[jumps]] for joy when I get there."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "she jumped",
+        "near": "she climbed",
+        "wrong": "she stayed put",
+        "wrong2": "she ducked"
+      }
+    }
+  },
+  "t-apartate": {
+    "meaning": "Step aside! / Out of the way!",
+    "literal": "Apártate is the tú command of apartarse. It literally tells someone to move themselves aside.",
+    "anchor": "[[Out of the way!]] A car's coming.",
+    "alts": [
+      "Please [[step aside]]. I've got a hot pot here.",
+      "[[Move]] the dog away from the door."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Step aside!",
+        "near": "Come here!",
+        "wrong": "Stay put!",
+        "wrong2": "Run after it!"
+      }
+    }
+  },
+  "t-huir": {
+    "meaning": "to flee / run away",
+    "anchor": "The dog [[ran away]] when he heard the fireworks.",
+    "alts": [
+      "The bird [[flew off]] as soon as the cage opened.",
+      "Don't chase him if he [[runs off]]. He'll come back on his own."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "he ran away",
+        "near": "he came closer",
+        "wrong": "he stayed put",
+        "wrong2": "he went into hiding"
+      }
+    }
+  },
+  "t-escaparse": {
+    "meaning": "to get away / escape",
+    "anchor": "He [[escaped]] through a hole under the gate.",
+    "alts": [
+      "The hen [[got loose]] when they opened the pen.",
+      "Close it tight or he'll [[get out]] again."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "he escaped",
+        "near": "he stayed inside",
+        "wrong": "he was let out",
+        "wrong2": "he was brought outside"
+      }
+    }
+  },
+  "t-esconderse": {
+    "meaning": "to hide",
+    "anchor": "He [[hid]] behind the washbasin and they couldn't find him.",
+    "alts": [
+      "The cat [[hides]] under the bed when people come over.",
+      "There's no point in [[hiding]]. They'll find you anyway."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "he hid",
+        "near": "he showed himself",
+        "wrong": "he stayed in plain sight",
+        "wrong2": "he was found right away"
+      }
+    }
+  },
+  "t-la-jaula": {
+    "meaning": "cage",
+    "anchor": "Leave the [[cage]] open for a moment so he can get some air.",
+    "alts": [
+      "The [[cage]] wasn't shut properly, and the bird escaped.",
+      "Don't leave the [[cage]] in the sun. It'll get too hot."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "cage",
+        "near": "kennel",
+        "wrong": "coop",
+        "wrong2": "crate"
+      }
+    }
+  },
+  "t-la-cerca": {
+    "meaning": "fence",
+    "anchor": "The dog jumped over the [[fence]] and ran into the street.",
+    "alts": [
+      "The [[fence]] needs fixing. There's a hole in it.",
+      "That wire [[fence]] won't hold that mutt."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "fence",
+        "near": "wall",
+        "wrong": "latch",
+        "wrong2": "grate"
+      }
+    }
+  },
+  "t-la-reja": {
+    "meaning": "metal grille / bars on a window or door",
+    "anchor": "He squeezed through the window [[bars]]. He barely fit.",
+    "alts": [
+      "The metal [[grille]] on the door is rusty.",
+      "Put up a metal [[grille]]. Someone could get in through there."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "metal grille",
+        "near": "window frame",
+        "wrong": "insect screen",
+        "wrong2": "door panel"
+      }
+    }
+  },
+  "t-el-candado": {
+    "meaning": "padlock",
+    "anchor": "Put the [[padlock]] on the gate when you leave.",
+    "alts": [
+      "He lost the key to the [[padlock]].",
+      "The [[padlock]] is rusty and won't open."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "padlock",
+        "near": "door lock",
+        "wrong": "slide bolt",
+        "wrong2": "lock plate"
+      }
+    }
+  },
+  "t-el-cerrojo": {
+    "meaning": "bolt / sliding door bolt",
+    "anchor": "Slide the [[bolt]] across from the inside as well as locking it with the key.",
+    "alts": [
+      "The [[bolt]] is stiff. It needs oiling.",
+      "Once you slide the [[bolt]] across, it won't open from outside."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "slide bolt",
+        "near": "security chain",
+        "wrong": "gate hook",
+        "wrong2": "door hinge"
+      }
+    }
+  },
+  "t-brincar": {
+    "meaning": "to hop / jump (everyday speech)",
+    "anchor": "The kid [[jumped]] over the ditch and ran off.",
+    "alts": [
+      "The dog [[jumps]] the fence when he gets scared.",
+      "Don't [[jump]] there. It's slippery."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "he jumped",
+        "near": "he crawled",
+        "wrong": "he stopped",
+        "wrong2": "he fell"
+      }
+    }
+  },
+  "t-quedarse-atorado": {
+    "meaning": "to get stuck / jammed",
+    "literal": "Quedarse means “to stay” or “end up,” and atorado, from atorar, means “clogged” or “wedged in.” Literally, “to stay stuck.”",
+    "anchor": "The mutt [[got stuck]] in the grille and couldn't get out.",
+    "alts": [
+      "The branch [[got stuck]] in the hole.",
+      "If he [[gets stuck]], don't yank on him. He'll get hurt."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "he got stuck",
+        "near": "he got through easily",
+        "wrong": "he got himself free",
+        "wrong2": "he went around it"
+      }
+    }
+  },
+  "t-forcejear": {
+    "meaning": "to struggle / tug hard to get free",
+    "anchor": "He [[struggled]] to get loose and hurt his paw.",
+    "alts": [
+      "Don't [[pull so hard]] or the leash will snap.",
+      "The animal kept [[struggling]] and getting more and more stuck."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "he struggled to get free",
+        "near": "he stayed still",
+        "wrong": "he slipped out easily",
+        "wrong2": "he struggled to stand up"
+      }
+    }
+  },
+  "t-atajar": {
+    "meaning": "to intercept / cut off",
+    "anchor": "She [[intercepted]] the dog before he got into the street.",
+    "alts": [
+      "If he gets loose, [[head him off]] at the gate instead of coming up behind him.",
+      "Two neighbors [[headed the mutt off]] between the two fences."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "she headed the dog off",
+        "near": "she let the dog through",
+        "wrong": "she called the dog back",
+        "wrong2": "she followed the dog"
+      }
+    }
+  },
+  "t-el-portillo": {
+    "meaning": "small gate / opening in a fence",
+    "anchor": "He went out through the [[little gate]] instead of the big one.",
+    "alts": [
+      "Close the [[little gate]]. That's where the chickens get in.",
+      "The [[little gate]] was left open and the dog escaped."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "little gate",
+        "near": "main gate",
+        "wrong": "hatch",
+        "wrong2": "flap"
+      }
+    }
+  }
+}

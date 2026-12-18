@@ -44,7 +44,26 @@
    "themes": [
     "conectores"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "neither … nor",
+     "note": "Use no if the pair comes after the verb (No vino ni él ni ella). If the pair comes first, you can leave no out.",
+     "anchor": "I don't like [[either one]].",
+     "alts": [
+      "It's [[neither cold nor hot]]. It's perfect.",
+      "[[Neither he nor his sister]] showed up."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "neither one",
+       "near": "both of them",
+       "wrong": "either one",
+       "wrong2": "only the first one"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -86,7 +105,26 @@
    "themes": [
     "conectores"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "both … and",
+     "note": "The similar-looking pattern tan … como means “as … as.”",
+     "anchor": "[[Both he and she]] work at the market.",
+     "alts": [
+      "We sell [[both sweet and savory bread]].",
+      "I like [[both dogs and cats]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "both he and she",
+       "near": "neither he nor she",
+       "wrong": "either he or she",
+       "wrong2": "he alone"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -137,7 +175,30 @@
    "themes": [
     "conectores"
    ],
-   "lit": "a (Präp.) = zu · menos (Adverb) = weniger · que (Konjunktion) = dass"
+   "lit": "a (Präp.) = zu · menos (Adverb) = weniger · que (Konjunktion) = dass",
+   "i18n": {
+    "en": {
+     "meaning": "unless",
+     "note": "Always use the subjunctive after it, as in llueva, haya, or quieras.",
+     "literal": "A means “to,” menos means “less,” and que introduces the clause, like “that.”",
+     "anchor": "We're going to the beach [[unless]] it rains.",
+     "alts": [
+      "I'm staying closed on Sunday [[unless]] a big order comes in.",
+      "[[Unless]] you want to stay here forever, hurry up."
+     ],
+     "build": [
+      "[[We're going to the beach on Saturday unless it rains.]]"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "unless",
+       "near": "even though",
+       "wrong": "as soon as",
+       "wrong2": "so that"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -179,7 +240,26 @@
    "themes": [
     "conectores"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "as long as",
+     "note": "With the indicative, mientras means “while.”",
+     "anchor": "Let them do what they want [[as long as they're happy]].",
+     "alts": [
+      "[[As long as]] it doesn't rain, we can plant the seeds.",
+      "[[While]] I cook, you set the table."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "as long as they're happy",
+       "near": "until they're happy",
+       "wrong": "even though they're happy",
+       "wrong2": "so they'll be happy"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -221,7 +301,26 @@
    "themes": [
     "conectores"
    ],
-   "lit": "ya (Adverb) = schon · que (Konjunktion) = dass → „schon dass“ (da ja)"
+   "lit": "ya (Adverb) = schon · que (Konjunktion) = dass → „schon dass“ (da ja)",
+   "i18n": {
+    "en": {
+     "meaning": "since / given that",
+     "literal": "Ya means “already,” and que means “that.” Together, ya que introduces a reason, like “seeing as.”",
+     "anchor": "They can't deliver today [[since]] they're not in the area.",
+     "alts": [
+      "[[Since]] you're already here, give me a hand with this.",
+      "[[Since]] there's no water, we'll do the laundry tomorrow."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "since",
+       "near": "even though",
+       "wrong": "so that",
+       "wrong2": "before"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -263,7 +362,27 @@
    "themes": [
     "conectores"
    ],
-   "lit": "apenas (Adverb, zu pena = Mühe) = mit Mühe, kaum → „mit Not“ (kaum; sobald)"
+   "lit": "apenas (Adverb, zu pena = Mühe) = mit Mühe, kaum → „mit Not“ (kaum; sobald)",
+   "i18n": {
+    "en": {
+     "meaning": "as soon as / barely",
+     "note": "It also means “as soon as.” Use the subjunctive when the event is still in the future.",
+     "literal": "Apenas comes from pena, here meaning “hardship” or “effort.” It conveys “barely” and can also mark the moment something happens.",
+     "anchor": "I'll let you know [[as soon as]] I get there.",
+     "alts": [
+      "I [[barely]] have time to eat.",
+      "It had [[only just]] started raining when the power went out."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "as soon as / barely",
+       "near": "only when / finally",
+       "wrong": "before / already",
+       "wrong2": "while / still"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -305,7 +424,26 @@
    "themes": [
     "conectores"
    ],
-   "lit": "aparte (Adverb) = beiseite · de (Präp.) = von · eso = das → „beiseite von dem“"
+   "lit": "aparte (Adverb) = beiseite · de (Präp.) = von · eso = das → „beiseite von dem“",
+   "i18n": {
+    "en": {
+     "meaning": "apart from that",
+     "literal": "Aparte means “aside,” de means “from,” and eso means “that.” Literally, “aside from that.”",
+     "anchor": "The room is small, but [[apart from that]] it's fine.",
+     "alts": [
+      "[[Besides]] bread, we sell coffee.",
+      "[[Other than that]], do you need anything else?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "apart from that",
+       "near": "on top of that",
+       "wrong": "in place of that",
+       "wrong2": "because of that"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -347,7 +485,26 @@
    "themes": [
     "conectores"
    ],
-   "lit": "en (Präp.) = in · vez (Nomen) = Mal; Stelle · de (Präp.) = von → „an Stelle von“"
+   "lit": "en (Präp.) = in · vez (Nomen) = Mal; Stelle · de (Präp.) = von → „an Stelle von“",
+   "i18n": {
+    "en": {
+     "meaning": "instead of",
+     "literal": "En means “in,” vez here means “place,” and de means “of.” Literally, “in place of.”",
+     "anchor": "[[Instead of]] complaining, pitch in.",
+     "alts": [
+      "Use honey [[instead of]] sugar.",
+      "[[Instead of]] taking the bus, we walked."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "instead of",
+       "near": "because of",
+       "wrong": "together with",
+       "wrong2": "in spite of"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -398,7 +555,30 @@
    "themes": [
     "conectores"
    ],
-   "lit": "aunque (Konjunktion) = obwohl, auch wenn"
+   "lit": "aunque (Konjunktion) = obwohl, auch wenn",
+   "i18n": {
+    "en": {
+     "meaning": "even if",
+     "note": "Use the subjunctive for something uncertain or something that makes no difference to the outcome. Use the indicative when you're stating a fact.",
+     "literal": "Aunque links two clauses and can mean “although” or “even if.”",
+     "anchor": "I'll open the stall tomorrow [[even if it rains]].",
+     "alts": [
+      "We're going out [[even though it's raining]].",
+      "I'll go [[even if]] I don't feel like it."
+     ],
+     "build": [
+      "[[I'll open the stall tomorrow even if it's pouring.]]"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "even if it rains",
+       "near": "as soon as it rains",
+       "wrong": "in case it rains",
+       "wrong2": "until it rains"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -440,7 +620,26 @@
    "themes": [
     "conectores"
    ],
-   "lit": "sin (Präp.) = ohne · embargo (Nomen) = Hindernis, Beschlagnahme → „ohne Hindernis“"
+   "lit": "sin (Präp.) = ohne · embargo (Nomen) = Hindernis, Beschlagnahme → „ohne Hindernis“",
+   "i18n": {
+    "en": {
+     "meaning": "however / nevertheless",
+     "literal": "Sin means “without,” and embargo can mean “obstacle” or “seizure.” Literally, “without hindrance.”",
+     "anchor": "It's expensive, but it's worth it [[all the same]].",
+     "alts": [
+      "She studied a lot. [[Even so]], she didn't pass the exam.",
+      "The bread turned out well. [[However]], it needs salt."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "nevertheless",
+       "near": "therefore",
+       "wrong": "furthermore",
+       "wrong2": "otherwise"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -487,7 +686,28 @@
     "tag": "neutral, auch schriftlich",
     "group": "es-decir"
    },
-   "lit": "o (Konjunktion) = oder · sea (Verb ser, Subjuntivo) = sei"
+   "lit": "o (Konjunktion) = oder · sea (Verb ser, Subjuntivo) = sei",
+   "i18n": {
+    "en": {
+     "meaning": "I mean / that is / so",
+     "note": "Literally, “or let it be.”",
+     "literal": "O means “or,” and sea is a subjunctive form of ser, “to be.”",
+     "sibTag": "neutral, also used in writing",
+     "anchor": "He's coming Monday, [[that is]], the day after tomorrow.",
+     "alts": [
+      "[[So that means]] there's no bread today.",
+      "[[So]] he's not coming anymore?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "that is",
+       "near": "or rather",
+       "wrong": "even so",
+       "wrong2": "for example"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -529,7 +749,26 @@
    "themes": [
     "conectores"
    ],
-   "lit": "así (Adverb) = so · que (Konjunktion) = dass → „so dass“"
+   "lit": "así (Adverb) = so · que (Konjunktion) = dass → „so dass“",
+   "i18n": {
+    "en": {
+     "meaning": "so / as a result",
+     "literal": "Así means “so” or “like this,” and que means “that.” Literally, “so that.”",
+     "anchor": "The power went out, [[so]] we closed early.",
+     "alts": [
+      "I don't have any change, [[so]] please pay by card.",
+      "[[So]] you're moving?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "so",
+       "near": "even so",
+       "wrong": "before that",
+       "wrong2": "besides"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -571,7 +810,26 @@
    "themes": [
     "conectores"
    ],
-   "lit": "por (Präp.) = für · lo menos (Adverb) = das Wenigste → „für das Wenigste“"
+   "lit": "por (Präp.) = für · lo menos (Adverb) = das Wenigste → „für das Wenigste“",
+   "i18n": {
+    "en": {
+     "meaning": "at least",
+     "literal": "Por means “for,” and lo menos means “the least.” Literally, “for the least.”",
+     "anchor": "It needs [[at least]] six hours of sunlight a day.",
+     "alts": [
+      "[[At least]] it didn't rain.",
+      "Call [[at least]] once before you come over."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "at least",
+       "near": "at most",
+       "wrong": "exactly",
+       "wrong2": "not even"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -613,7 +871,26 @@
    "themes": [
     "conectores"
    ],
-   "lit": "ni = nicht einmal · siquiera (Adverb) = wenigstens → „nicht einmal wenigstens“"
+   "lit": "ni = nicht einmal · siquiera (Adverb) = wenigstens → „nicht einmal wenigstens“",
+   "i18n": {
+    "en": {
+     "meaning": "not even",
+     "literal": "Ni conveys “not even,” and siquiera can mean “at least.” Put together, they emphasize that even the bare minimum didn't happen.",
+     "anchor": "He didn't [[even]] say hi to me.",
+     "alts": [
+      "I don't have [[even]] a dollar.",
+      "He doesn't [[even]] know where it is."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "not even",
+       "near": "even",
+       "wrong": "hardly ever",
+       "wrong2": "at least"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -661,7 +938,29 @@
    "themes": [
     "conectores"
    ],
-   "lit": "se ve (Verb ver, passivisch) = man sieht · que = dass → „man sieht, dass“"
+   "lit": "se ve (Verb ver, passivisch) = man sieht · que = dass → „man sieht, dass“",
+   "i18n": {
+    "en": {
+     "meaning": "apparently / you can tell that",
+     "literal": "Se ve means “you can see,” and que means “that.” Literally, “you can see that.”",
+     "anchor": "[[You can tell]] the dog is hungry.",
+     "alts": [
+      "[[Apparently]] it rained a lot last night.",
+      "[[You can tell]] he likes his job."
+     ],
+     "build": [
+      "[[You can tell the dog is really hungry.]]"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "apparently",
+       "near": "accidentally",
+       "wrong": "definitely",
+       "wrong2": "deliberately"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -703,7 +1002,26 @@
    "themes": [
     "conectores"
    ],
-   "lit": "tal (Adjektiv) = solch · como = wie → „solch wie“"
+   "lit": "tal (Adjektiv) = solch · como = wie → „solch wie“",
+   "i18n": {
+    "en": {
+     "meaning": "just as / exactly the way",
+     "literal": "Tal means “such” or “that kind,” and como means “as” or “like.” Together they can mean “just as.”",
+     "anchor": "I left it [[just as]] it was.",
+     "alts": [
+      "[[Given the way]] things stood, it was better to leave.",
+      "Do it [[exactly the way]] I told you."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "exactly the way",
+       "near": "differently from the way",
+       "wrong": "more or less the way",
+       "wrong2": "instead of the way"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -750,7 +1068,28 @@
     "tag": "die übliche Antwort auf „gracias“",
     "group": "de-nada"
    },
-   "lit": "no hay = es gibt nicht · por qué = warum → „es gibt kein Warum“"
+   "lit": "no hay = es gibt nicht · por qué = warum → „es gibt kein Warum“",
+   "i18n": {
+    "en": {
+     "meaning": "there's no reason to / there's no need to",
+     "note": "Write por and qué as separate words, with an accent on qué.",
+     "literal": "No hay means “there isn't,” and por qué means “why.” The idea is that there's no reason for something.",
+     "sibTag": "the usual reply to “gracias”",
+     "anchor": "[[There's no reason to]] be afraid.",
+     "alts": [
+      "Nobody [[needs to]] know.",
+      "Thanks. — [[Don't mention it.]]"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "there's no reason to",
+       "near": "there's good reason to",
+       "wrong": "you're not allowed to",
+       "wrong2": "you have to"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -792,7 +1131,26 @@
    "themes": [
     "conectores"
    ],
-   "lit": "de todos modos = auf jede Art (modo = Art, Weise) → „auf alle Arten“"
+   "lit": "de todos modos = auf jede Art (modo = Art, Weise) → „auf alle Arten“",
+   "i18n": {
+    "en": {
+     "meaning": "anyway / in any case",
+     "literal": "Modo means “way” or “manner.” De todos modos literally means “in all ways.”",
+     "anchor": "I don't know if he's coming, but I'll save him some bread [[anyway]].",
+     "alts": [
+      "Thanks [[anyway]].",
+      "I was going to go [[anyway]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "anyway",
+       "near": "no way",
+       "wrong": "that's why",
+       "wrong2": "maybe later"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -834,7 +1192,27 @@
    "themes": [
     "conectores"
    ],
-   "lit": "en (Präp.) = in · cambio (Nomen) = Tausch, Wechsel → „im Tausch“"
+   "lit": "en (Präp.) = in · cambio (Nomen) = Tausch, Wechsel → „im Tausch“",
+   "i18n": {
+    "en": {
+     "meaning": "on the other hand / by contrast",
+     "note": "Estar regalado means “to be dirt cheap.”",
+     "literal": "En means “in,” and cambio means “exchange” or “change.” Literally, “in exchange.”",
+     "anchor": "I get up early. My husband, [[on the other hand]], sleeps in.",
+     "alts": [
+      "Mangoes are expensive, but bananas are dirt cheap [[by comparison]].",
+      "It rains a lot here. [[By contrast]], it hardly rains at all on the coast."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "by contrast",
+       "near": "in addition",
+       "wrong": "as a result",
+       "wrong2": "at the same time"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -876,7 +1254,27 @@
    "themes": [
     "conectores"
    ],
-   "lit": "sino (Konjunktion) = sondern (si no = wenn nicht, zusammengewachsen)"
+   "lit": "sino (Konjunktion) = sondern (si no = wenn nicht, zusammengewachsen)",
+   "i18n": {
+    "en": {
+     "meaning": "but rather / but instead",
+     "note": "Use sino que before a conjugated verb.",
+     "literal": "Sino links a negative statement to a correction. It's historically a combination of si no, “if not.”",
+     "anchor": "It's not blue [[but]] green.",
+     "alts": [
+      "He didn't come on Monday [[but]] on Tuesday.",
+      "She not only sells bread [[but]] also bakes cakes."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "but rather",
+       "near": "but still",
+       "wrong": "or else",
+       "wrong2": "either way"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -924,7 +1322,29 @@
    "themes": [
     "conectores"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "so that / in order for someone to",
+     "note": "If the same person does both actions, use para and an infinitive, as in Vine para ayudar (“I came to help”).",
+     "anchor": "I'm telling you [[so you'll know]].",
+     "alts": [
+      "Shut the gate [[so]] the dogs don't get out.",
+      "I'll leave you the key [[so]] you can get in."
+     ],
+     "build": [
+      "[[I'll repeat it slowly so you can understand it clearly.]]"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "so you'll know",
+       "near": "because you know",
+       "wrong": "even though you know",
+       "wrong2": "until you know"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -966,7 +1386,26 @@
    "themes": [
     "conectores"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "until (for a future event)",
+     "note": "Use the subjunctive when the event is still in the future, as in hasta que llegue (“until it arrives”).",
+     "anchor": "Wait here [[until the bus gets here]].",
+     "alts": [
+      "I'm not leaving [[until]] they pay me.",
+      "Keep stirring [[until]] it comes to a boil."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "until it arrives",
+       "near": "when it arrives",
+       "wrong": "so that it arrives",
+       "wrong2": "even though it arrives"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1007,7 +1446,25 @@
    },
    "themes": [
     "conectores"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "besides / what's more",
+     "anchor": "She's tired, and [[on top of that]] her back hurts.",
+     "alts": [
+      "[[Besides]] the rent, you have to pay the electric bill.",
+      "I don't want it. [[Besides]], it's expensive."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "besides",
+       "near": "nevertheless",
+       "wrong": "therefore",
+       "wrong2": "instead"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1049,7 +1506,26 @@
    "themes": [
     "conectores"
    ],
-   "lit": "por = wegen · eso = das → „wegen dem“"
+   "lit": "por = wegen · eso = das → „wegen dem“",
+   "i18n": {
+    "en": {
+     "meaning": "that's why / for that reason",
+     "literal": "Por can mean “because of,” and eso means “that.” Literally, “because of that.”",
+     "anchor": "The power went out. [[That's why]] I couldn't finish.",
+     "alts": [
+      "[[That's why]] I told you to leave earlier.",
+      "There was no bus, [[so]] I took a taxi."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "that's why",
+       "near": "even so",
+       "wrong": "on top of that",
+       "wrong2": "in that case"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1091,7 +1567,27 @@
    "themes": [
     "conectores"
    ],
-   "lit": "a (Präp.) = zu · pesar (Nomen) = Kummer, Leid → „zum Kummer von“ (trotz)"
+   "lit": "a (Präp.) = zu · pesar (Nomen) = Kummer, Leid → „zum Kummer von“ (trotz)",
+   "i18n": {
+    "en": {
+     "meaning": "despite / in spite of",
+     "note": "Use a pesar de que before a full clause.",
+     "literal": "A means “to,” and pesar means “sorrow” or “regret.” The phrase literally evokes “to the sorrow of” and means “in spite of.”",
+     "anchor": "She went out [[despite]] the rain.",
+     "alts": [
+      "[[Despite]] everything, the business is still going.",
+      "She pulled it off [[despite]] having very little time."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "despite",
+       "near": "because of",
+       "wrong": "thanks to",
+       "wrong2": "instead of"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1138,7 +1634,27 @@
     "tag": "locker, gesprochen",
     "group": "es-decir"
    },
-   "lit": "es (Verb ser) = ist · decir (Verb) = sagen → „das ist zu sagen“ (anders gesagt)"
+   "lit": "es (Verb ser) = ist · decir (Verb) = sagen → „das ist zu sagen“ (anders gesagt)",
+   "i18n": {
+    "en": {
+     "meaning": "that is / in other words",
+     "literal": "Es means “is,” and decir means “to say.” Literally, “that is to say.”",
+     "sibTag": "informal, spoken",
+     "anchor": "She's leaving at five, [[that is]], in an hour.",
+     "alts": [
+      "It's not expensive. [[I mean]], it's not as expensive as the other one.",
+      "She's going to be out. [[In other words]], she won't be coming in this week."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "that is",
+       "near": "that's why",
+       "wrong": "even so",
+       "wrong2": "after all"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1180,7 +1696,27 @@
    "themes": [
     "conectores"
    ],
-   "lit": "con (Präp.) = mit · tal (Adjektiv) = solch · de que = dass → „mit solchem …, dass“"
+   "lit": "con (Präp.) = mit · tal (Adjektiv) = solch · de que = dass → „mit solchem …, dass“",
+   "i18n": {
+    "en": {
+     "meaning": "provided that / as long as",
+     "note": "Always use the subjunctive after it.",
+     "literal": "Con means “with,” tal means “such,” and de que introduces the clause. The idea is “on such a condition that.”",
+     "anchor": "I'll go [[as long as]] it doesn't rain.",
+     "alts": [
+      "I'll lend her the pickup [[provided]] she brings it back tomorrow.",
+      "[[As long as]] you agree, we'll do it."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "provided that",
+       "near": "unless",
+       "wrong": "even though",
+       "wrong2": "so that"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1222,7 +1758,25 @@
    "themes": [
     "conectores"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "not only … but also",
+     "anchor": "The pattern is [[not only … but also]]. It's not only cheap, but you also get a lot out of it.",
+     "alts": [
+      "[[Not only did she come, but her siblings did too.]]",
+      "You have to clean [[not only the living room but also the yard]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "not only … but also",
+       "near": "neither … nor",
+       "wrong": "either … or",
+       "wrong2": "both … and"
+      }
+     }
+    }
+   }
   }
  ]
 }

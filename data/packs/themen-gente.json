@@ -43,7 +43,25 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "cheeky / daring",
+     "anchor": "[[How cheeky!]] He just cut in line without asking.",
+     "alts": [
+      "She's pretty [[daring]]. She's always trying new things.",
+      "I don't [[dare]] tell him."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "cheeky",
+       "near": "brave",
+       "wrong": "shy",
+       "wrong2": "tactful"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -84,7 +102,25 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "shameless / brazen",
+     "anchor": "That [[shameless]] guy overcharged me.",
+     "alts": [
+      "He lied [[without batting an eye]].",
+      "[[The nerve!]]"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "shameless",
+       "near": "ill-mannered",
+       "wrong": "polite",
+       "wrong2": "reserved"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -125,7 +161,25 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "badly behaved / disrespectful",
+     "anchor": "That kid is really [[ill-mannered]]. He talks back to his mom.",
+     "alts": [
+      "Don't be [[rude]]. Say hello.",
+      "The dog is [[spoiled]]. He jumps on the bed."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "badly behaved",
+       "near": "playful",
+       "wrong": "well-behaved",
+       "wrong2": "polite"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -169,7 +223,26 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "jerk / scumbag",
+     "note": "As an insult, it's strong but falls short of profanity.",
+     "anchor": "That [[scumbag]] stole my phone!",
+     "alts": [
+      "The [[jerk]] left the dog tied up without any water.",
+      "[[Unfortunately]], there's no more left."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a scumbag",
+       "near": "an unlucky guy",
+       "wrong": "a stand-up guy",
+       "wrong2": "a fool"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -210,7 +283,25 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to deceive / cheat",
+     "anchor": "Don't let them [[fool you]]. The price is inflated.",
+     "alts": [
+      "Her husband was [[cheating on]] her with another woman.",
+      "Looks can be [[deceiving]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to deceive",
+       "near": "to inform",
+       "wrong": "to warn",
+       "wrong2": "to persuade"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -252,7 +343,25 @@
    "themes": [
     "planes",
     "gente"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "deal / agreement",
+     "anchor": "Here's the [[deal]]. I'll bring the bread, and you bring the coffee.",
+     "alts": [
+      "[[It's a deal!]]",
+      "That man [[treats]] his customers really well."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the deal",
+       "near": "the appointment",
+       "wrong": "the dispute",
+       "wrong2": "the payment"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -293,7 +402,25 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to pretend / act as if",
+     "anchor": "The dog is [[pretending]] to be asleep.",
+     "alts": [
+      "Don't [[pretend]]. I know you're mad.",
+      "He [[pretended]] to be sick so he wouldn't have to go."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "he pretends",
+       "near": "he plays along",
+       "wrong": "he admits it",
+       "wrong2": "he ignores it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -338,7 +465,27 @@
    "themes": [
     "gente"
    ],
-   "lit": "confiar (Verb, lat. con + fidere) = vertrauen · en (Präp.) = in → „vertrauen in“"
+   "lit": "confiar (Verb, lat. con + fidere) = vertrauen · en (Präp.) = in → „vertrauen in“",
+   "i18n": {
+    "en": {
+     "meaning": "to trust / have faith in",
+     "note": "Note the written accent in confío, confías, and confía.",
+     "literal": "Confiar means “to trust” and comes from Latin con and fidere. With en (“in”), the phrase means “to trust in.”",
+     "anchor": "[[I trust you]]. I know you'll do a good job.",
+     "alts": [
+      "I don't [[trust]] that mechanic.",
+      "I have a lot of [[faith]] in her."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I trust you.",
+       "near": "I believe what you said.",
+       "wrong": "I don't trust you.",
+       "wrong2": "I'm not sure about you."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -384,7 +531,27 @@
    "themes": [
     "gente",
     "familia"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to cuddle / pamper",
+     "note": "From Nahuatl.",
+     "origin": "From Nahuatl papachoa, “to press gently or knead with the hands.” The word evokes giving someone an affectionate squeeze.",
+     "anchor": "I love [[cuddling]] the dogs.",
+     "alts": [
+      "I could use [[a cuddle]] today.",
+      "He gave his grandma [[a big hug]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to cuddle",
+       "near": "to rough up",
+       "wrong": "to push away",
+       "wrong2": "to keep your distance"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -433,6 +600,25 @@
     "form": "conversar",
     "tag": "neutral, etwas gewählter",
     "group": "platicar"
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to chat / talk",
+     "sibTag": "neutral, a little more formal",
+     "anchor": "Come and [[chat]] for a while.",
+     "alts": [
+      "We stayed up late [[talking]].",
+      "The neighbors are [[gossiping]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to chat",
+       "near": "to make a speech",
+       "wrong": "to stay quiet",
+       "wrong2": "to argue"
+      }
+     }
+    }
    }
   },
   {
@@ -480,6 +666,25 @@
     "form": "la fiesta",
     "tag": "überall gebräuchlich",
     "group": "fiesta"
+   },
+   "i18n": {
+    "en": {
+     "meaning": "a party / a night out drinking",
+     "sibTag": "widely used",
+     "anchor": "They went [[out drinking]] last night, and today they're hungover.",
+     "alts": [
+      "What a [[party]] on Saturday!",
+      "My neighbor is a real [[party animal]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a night out drinking",
+       "near": "a night shift",
+       "wrong": "a family dinner",
+       "wrong2": "a quiet night in"
+      }
+     }
+    }
    }
   },
   {
@@ -522,7 +727,25 @@
    "themes": [
     "gente",
     "animos"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "proud",
+     "anchor": "He's too [[proud]] to ask for help.",
+     "alts": [
+      "I'm really [[proud]] of my daughter.",
+      "He said it with [[pride]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "proud",
+       "near": "conceited",
+       "wrong": "humble",
+       "wrong2": "ashamed"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -566,7 +789,26 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "stunned / sluggish or slow to catch on",
+     "note": "In everyday Central American speech, it can also mean “sluggish” or “slow on the uptake.”",
+     "anchor": "He was [[stunned]] by the news.",
+     "alts": [
+      "Don't be so [[slow]]. Get moving.",
+      "I'm a little [[out of it]] today. I didn't sleep."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "stunned / sluggish",
+       "near": "confused / clumsy",
+       "wrong": "unfazed / alert",
+       "wrong2": "attentive / quick"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -610,7 +852,25 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to whistle",
+     "anchor": "My grandpa could [[whistle]] beautifully.",
+     "alts": [
+      "I [[whistled]] for the dog and he came running.",
+      "My neighbor [[whistles]] all day."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to whistle",
+       "near": "to snore",
+       "wrong": "to sing",
+       "wrong2": "to hum"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -651,7 +911,25 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to lie",
+     "anchor": "That vendor is [[lying]]. The fruit isn't fresh today.",
+     "alts": [
+      "I don't like it when people [[lie]] to me.",
+      "That's a [[lie]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "he's lying",
+       "near": "he's haggling",
+       "wrong": "he's telling the truth",
+       "wrong2": "he's keeping quiet"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -693,7 +971,25 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "dumbass (vulgar)",
+     "note": "Vulgar and heard all the time in El Salvador and Mexico.",
+     "anchor": "Don't be a [[dumbass]]. Don't lend him money.",
+     "alts": [
+      "That [[dumbass]] hit my car."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "dumbass",
+       "near": "smartass",
+       "wrong": "show-off",
+       "wrong2": "sucker"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -739,6 +1035,25 @@
     "form": "chucho",
     "tag": "Caliche, locker, abwertend",
     "group": "tacano"
+   },
+   "i18n": {
+    "en": {
+     "meaning": "stingy / cheap",
+     "sibTag": "Caliche, informal and disparaging",
+     "anchor": "He's so [[stingy]] he won't even buy you a fruit drink.",
+     "alts": [
+      "Don't [[skimp]] on the flour or there won't be enough dough.",
+      "He was being [[cheap]], so he bought the cheapest one. It broke in no time."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "stingy",
+       "near": "frugal",
+       "wrong": "generous",
+       "wrong2": "wasteful"
+      }
+     }
+    }
    }
   },
   {
@@ -780,7 +1095,25 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "generous",
+     "anchor": "He's [[generous]] with the neighbors. He's always lending them tools.",
+     "alts": [
+      "That was a [[generous]] tip. There was no need to leave that much.",
+      "Be [[generous]] with the time you give them. Don't rush them so much."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "generous",
+       "near": "cautious",
+       "wrong": "stingy",
+       "wrong2": "selfish"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -821,7 +1154,25 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "lazy / sluggish",
+     "anchor": "Don't be [[lazy]]. The laundry won't hang itself.",
+     "alts": [
+      "She's feeling [[lazy]] today. She doesn't even want to go to the corner store.",
+      "The heat makes you [[lazy]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "lazy",
+       "near": "hardworking",
+       "wrong": "careless",
+       "wrong2": "tireless"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -862,7 +1213,25 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "hardworking / industrious",
+     "anchor": "He's really [[hardworking]]. He leaves before sunrise.",
+     "alts": [
+      "They need someone who'll [[work hard]] instead of just standing around watching.",
+      "She's [[hardworking]] and punctual, so they renewed her contract."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "hardworking",
+       "near": "easygoing",
+       "wrong": "lazy",
+       "wrong2": "careless"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -903,7 +1272,25 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "honest / decent",
+     "anchor": "He's [[honest]]. If you give him too much change, he gives it back.",
+     "alts": [
+      "I'm looking for someone [[trustworthy]] to leave in charge of the house.",
+      "They call her [[honest]] because she never keeps anything that isn't hers."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "honest / decent",
+       "near": "honored / distinguished",
+       "wrong": "dishonest / deceitful",
+       "wrong2": "corrupt / shady"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -944,7 +1331,25 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "rude / crude",
+     "anchor": "He was [[rude]] to the cashier, and it turned into a whole thing.",
+     "alts": [
+      "Don't speak [[rudely]] to people, even if you're having a bad day.",
+      "There's no excuse for being that [[rude]], even if he's right."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "rude / crude",
+       "near": "blunt / direct",
+       "wrong": "polite / friendly",
+       "wrong2": "gentle / considerate"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -985,7 +1390,25 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "polite / well-mannered",
+     "anchor": "He's [[polite]]. He always says hello when he comes in.",
+     "alts": [
+      "The girl is very [[well-mannered]]. She says “please” when she asks for things.",
+      "Be [[polite]] and don't cut in line."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "polite / well-mannered",
+       "near": "educated / knowledgeable",
+       "wrong": "rude / crude",
+       "wrong2": "curt / gruff"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1026,7 +1449,26 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "selfish / self-centered",
+     "note": "The same form is used for all genders.",
+     "anchor": "Don't be [[selfish]]. Leave some for everybody else.",
+     "alts": [
+      "She's a little [[selfish]] with her time. She can never help out.",
+      "Being treated that [[selfishly]] wears you down after a while."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "selfish",
+       "near": "supportive",
+       "wrong": "generous",
+       "wrong2": "helpful"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1067,7 +1509,25 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "humble / modest / simple",
+     "anchor": "She's [[modest]]. She never shows off what she has.",
+     "alts": [
+      "She lives [[simply]], but she has everything she needs.",
+      "It was a [[humble]] apology. You could tell she meant it."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "humble",
+       "near": "timid",
+       "wrong": "boastful",
+       "wrong2": "arrogant"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1108,7 +1568,25 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "shy",
+     "anchor": "He's [[shy]] and has a hard time talking to new people.",
+     "alts": [
+      "The girl is feeling [[shy]] because there are so many people around.",
+      "She may be [[shy]], but she still knows what she wants."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "shy",
+       "near": "outgoing",
+       "wrong": "brash",
+       "wrong2": "talkative"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1149,7 +1627,25 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "responsible / dependable",
+     "anchor": "She's [[dependable]]. If she says she'll come, she shows up.",
+     "alts": [
+      "You have to be [[responsible]] with other people's money.",
+      "They left her in charge of the stall because she's [[dependable]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "responsible / dependable",
+       "near": "stubborn / defiant",
+       "wrong": "unreliable / careless",
+       "wrong2": "reckless / inconsistent"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1193,7 +1689,25 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "nosy / a meddler",
+     "anchor": "Don't be so [[nosy]]. It's none of your business.",
+     "alts": [
+      "There's this really [[nosy]] guy in the neighborhood who asks about everything.",
+      "She was [[being nosy]] and found out some gossip that was none of her business."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "nosy / intrusive",
+       "near": "fussy / meticulous",
+       "wrong": "discreet / reserved",
+       "wrong2": "detached / uninvolved"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1234,7 +1748,25 @@
    },
    "themes": [
     "gente"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "quiet / reserved",
+     "anchor": "He's [[quiet]], but when he does speak, he says something useful.",
+     "alts": [
+      "She's [[quiet]] today. Did something happen?",
+      "Better stay [[quiet]] if you're not sure."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "quiet",
+       "near": "chatty",
+       "wrong": "loud",
+       "wrong2": "pushy"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1279,7 +1811,26 @@
    "themes": [
     "gente"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "a good person / decent people",
+     "note": "The expression often stays the same in the plural.",
+     "anchor": "He's [[a good guy]]. He's always willing to lend a hand.",
+     "alts": [
+      "The people in that house are [[good people]]. You can trust them.",
+      "You can tell she's [[a good person]]. She's straight with you."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a good person",
+       "near": "a mean person",
+       "wrong": "a selfish person",
+       "wrong2": "an unreliable person"
+      }
+     }
+    }
+   }
   }
  ]
 }

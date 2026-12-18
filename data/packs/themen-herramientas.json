@@ -43,7 +43,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "hammer",
+     "anchor": "Pass me the [[hammer]]. I'm going to nail this down.",
+     "alts": [
+      "A small [[hammer]] will do for this nail.",
+      "Don't hit the tile with the [[hammer]]. It'll crack."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "hammer",
+       "near": "screwdriver",
+       "wrong": "chisel",
+       "wrong2": "hand plane"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -84,7 +102,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "nail",
+     "anchor": "I bent the [[nail]] from hitting it so many times.",
+     "alts": [
+      "This [[nail]] is too short for the board.",
+      "Keep the [[nails]] in a tin so they don't get lost."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "nail",
+       "near": "wall plug",
+       "wrong": "hook",
+       "wrong2": "wire"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -125,7 +161,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "screw",
+     "anchor": "A [[screw]] is missing from this chair.",
+     "alts": [
+      "Tighten the [[screw]] so it won't come loose.",
+      "This [[screw]] won't go in. The hole is too small."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "screw",
+       "near": "nut",
+       "wrong": "washer",
+       "wrong2": "rivet"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -166,7 +220,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "nut (for a screw or bolt)",
+     "anchor": "Without the [[nut]], the bolt won't stay put.",
+     "alts": [
+      "I dropped the [[nut]] behind the furniture.",
+      "Do you have a [[nut]] this size?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "nut",
+       "near": "washer",
+       "wrong": "cap",
+       "wrong2": "spring"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -207,7 +279,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "screwdriver",
+     "anchor": "I need the Phillips [[screwdriver]] instead of the flathead.",
+     "alts": [
+      "This [[screwdriver]] won't reach.",
+      "Can I borrow the [[screwdriver]]? I'll only need it for a second."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "screwdriver",
+       "near": "wrench",
+       "wrong": "chisel",
+       "wrong2": "punch"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -248,7 +338,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "pliers / combination pliers",
+     "anchor": "It's easier to bend the wire with [[pliers]].",
+     "alts": [
+      "Pull this bent nail out for me with the [[pliers]].",
+      "Where did I leave the small [[pliers]]?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "pliers",
+       "near": "scissors",
+       "wrong": "vise",
+       "wrong2": "clamp"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -289,7 +397,26 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "small pliers / tweezers / tongs",
+     "note": "In El Salvador, clothespins are often called los ganchos de ropa.",
+     "anchor": "Pull the splinter out with [[tweezers]].",
+     "alts": [
+      "Pass me the [[tweezers]]. A hair went down the drain.",
+      "These kitchen [[tongs]] are good for turning the meat over."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "small pliers / tweezers",
+       "near": "heavy pliers / pincers",
+       "wrong": "scissors / shears",
+       "wrong2": "needles / pins"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -330,7 +457,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "saw",
+     "anchor": "You can cut a straighter line with a [[saw]] than with a machete.",
+     "alts": [
+      "This [[saw]] won't cut anymore. It needs sharpening.",
+      "Be careful with the [[saw]]. It's really sharp."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "saw",
+       "near": "axe",
+       "wrong": "file",
+       "wrong2": "rasp"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -371,7 +516,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "hand saw",
+     "anchor": "The [[hand saw]] will do for that board.",
+     "alts": [
+      "The carpenter works with a [[hand saw]] and a plane.",
+      "Don't lend out the [[hand saw]]. It'll go dull in no time."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "hand saw",
+       "near": "pliers",
+       "wrong": "shears",
+       "wrong2": "file"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -412,7 +575,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "drill / power drill",
+     "anchor": "Use the [[drill]] to make a hole before putting the screw in.",
+     "alts": [
+      "The [[drill]] won't start. Is it charged?",
+      "Can I borrow the [[drill]] and a quarter-inch bit (about 6 mm)?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "drill / power drill",
+       "near": "saw / jigsaw",
+       "wrong": "pliers / wire cutters",
+       "wrong2": "chisel / gouge"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -453,7 +634,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "drill bit",
+     "anchor": "The [[drill bit]] broke off in the concrete.",
+     "alts": [
+      "Swap the [[drill bit]] for a thinner one.",
+      "Do you have a [[bit]] for drilling into wood?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "drill bit",
+       "near": "chisel",
+       "wrong": "screwdriver",
+       "wrong2": "hand plane"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -494,7 +693,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "wall plug / wall anchor",
+     "anchor": "Put the [[wall plug]] into the concrete wall first.",
+     "alts": [
+      "Without a [[wall plug]], the screw won't hold the picture up.",
+      "These [[wall plugs]] are too narrow for that hole."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "wall plug",
+       "near": "nail",
+       "wrong": "hook",
+       "wrong2": "wire"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -535,7 +752,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to tighten / press down on",
+     "anchor": "[[Tighten the screw]] with a screwdriver instead of pliers.",
+     "alts": [
+      "Don't [[tighten]] it too much or you'll strip the threads.",
+      "Use the wrench to [[tighten]] the nut."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "tighten the screw",
+       "near": "loosen the screw",
+       "wrong": "take the screw out",
+       "wrong2": "let the screw spin"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -576,7 +811,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to loosen",
+     "anchor": "[[Loosen the nut a little]] and leave it on.",
+     "alts": [
+      "The screw is rusted and won't [[loosen]].",
+      "If you [[loosen]] it too much, the shelf will fall."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "loosen it a little",
+       "near": "tighten it a little",
+       "wrong": "unscrew it all the way",
+       "wrong2": "leave it as it is"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -618,7 +871,26 @@
    "themes": [
     "herramientas"
    ],
-   "lit": "estar (Verb) = sein · flojo (Adjektiv) = schlaff, locker → „schlaff sein“"
+   "lit": "estar (Verb) = sein · flojo (Adjektiv) = schlaff, locker → „schlaff sein“",
+   "i18n": {
+    "en": {
+     "meaning": "it's loose",
+     "literal": "Estar means “to be,” and flojo means “slack” or “loose.” Literally, “it's loose.”",
+     "anchor": "This screw [[is loose]]. That's why the seat back wobbles.",
+     "alts": [
+      "The hammer handle [[is loose]].",
+      "Check the nuts. Several of them [[are loose]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it's loose",
+       "near": "it's tight",
+       "wrong": "it's broken",
+       "wrong2": "it's stuck"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -659,7 +931,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "thread (on a screw or lid)",
+     "anchor": "The screw's [[threads]] are damaged. It won't tighten anymore.",
+     "alts": [
+      "Don't force it or you'll strip the [[threads]].",
+      "This lid won't close anymore. The [[threads]] are damaged."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "threads",
+       "near": "grooves",
+       "wrong": "screw head",
+       "wrong2": "screw shaft"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -701,7 +991,26 @@
    "themes": [
     "herramientas"
    ],
-   "lit": "llave (Nomen) = Schlüssel · tuerca (Nomen) = Schraubenmutter → „der Muttern-Schlüssel“"
+   "lit": "llave (Nomen) = Schlüssel · tuerca (Nomen) = Schraubenmutter → „der Muttern-Schlüssel“",
+   "i18n": {
+    "en": {
+     "meaning": "wrench / spanner",
+     "literal": "Llave means “key” or “wrench,” and tuercas are nuts. Literally, “a wrench for nuts.”",
+     "anchor": "Use a [[wrench]] to tighten the nut instead of pliers.",
+     "alts": [
+      "Do you have a [[wrench]] in this size?",
+      "An adjustable [[wrench]] fits several sizes."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "wrench",
+       "near": "socket",
+       "wrong": "screwdriver",
+       "wrong2": "hex key"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -742,7 +1051,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "level / spirit level",
+     "anchor": "Use the [[level]] to check whether the shelf is straight.",
+     "alts": [
+      "The doorframe will end up crooked without a [[level]].",
+      "This [[level]] is too short to check the wall."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "level",
+       "near": "measuring tape",
+       "wrong": "straightedge",
+       "wrong2": "chalk line"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -784,7 +1111,26 @@
    "themes": [
     "herramientas"
    ],
-   "lit": "cinta (Nomen) = Band · métrica (Adjektiv) = metrisch → „das metrische Band“"
+   "lit": "cinta (Nomen) = Band · métrica (Adjektiv) = metrisch → „das metrische Band“",
+   "i18n": {
+    "en": {
+     "meaning": "tape measure",
+     "literal": "Cinta means “tape,” and métrica refers to measuring. Literally, “measuring tape.”",
+     "anchor": "Measure the board with the [[tape measure]] before you cut it.",
+     "alts": [
+      "The [[tape measure]] snapped back in, and now I can't see the number.",
+      "Around here we use the inches on the [[tape measure]] instead of the centimeters."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "tape measure",
+       "near": "ruler",
+       "wrong": "masking tape",
+       "wrong2": "measuring cord"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -825,7 +1171,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "ladder / stairs",
+     "anchor": "Climb the [[ladder]] to change the light bulb.",
+     "alts": [
+      "Secure the [[ladder]] so it won't slip.",
+      "The [[stairs]] in the house are steep."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "ladder / stairs",
+       "near": "step stool / bench",
+       "wrong": "ramp / incline",
+       "wrong2": "pole / post"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -866,7 +1230,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to sharpen",
+     "anchor": "[[Sharpen the knife]] on the stone before you start chopping.",
+     "alts": [
+      "The machete needs [[sharpening]], too. It won't cut anymore.",
+      "If you don't [[sharpen]] it, you'll have to push harder and could hurt yourself."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "sharpen the knife",
+       "near": "dull the knife",
+       "wrong": "clean the knife",
+       "wrong2": "put the knife away"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -907,7 +1289,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to nail / nail down",
+     "anchor": "[[Nail this strip]] to the wall with three nails.",
+     "alts": [
+      "You can't [[drive a nail]] into concrete without a wall plug.",
+      "I've already [[nailed]] the board down. It's solid."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "nail this strip in place",
+       "near": "screw this strip in place",
+       "wrong": "glue this strip in place",
+       "wrong2": "prop this strip in place"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -948,7 +1348,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to screw in / screw down",
+     "anchor": "[[Screw it in here]]. There's already a wall plug in this hole.",
+     "alts": [
+      "The table legs need to be [[screwed in]] from underneath.",
+      "Drill the hole before [[putting in the screw]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "screw it in here",
+       "near": "nail it down here",
+       "wrong": "just drill a hole here",
+       "wrong2": "leave the hole empty"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -989,7 +1407,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "sawdust",
+     "anchor": "Sweep up the [[sawdust]] and add it to the compost.",
+     "alts": [
+      "Use [[sawdust]] to soak up spilled oil on the floor.",
+      "Keep the [[sawdust]] away from the fire. It catches fire easily."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "sawdust",
+       "near": "wood shavings",
+       "wrong": "wood chips",
+       "wrong2": "sand"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1030,7 +1466,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "gloves",
+     "anchor": "Put your [[gloves]] on before you start sanding so you don't hurt yourself.",
+     "alts": [
+      "These leather [[gloves]] hold up better than cloth ones.",
+      "I'm missing a [[glove]]. I lost it in the workshop."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "gloves",
+       "near": "sleeve guards",
+       "wrong": "wrist warmers",
+       "wrong2": "aprons"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1072,7 +1526,25 @@
    "themes": [
     "herramientas"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "toolbox",
+     "anchor": "Put everything back in the [[toolbox]] when you're done.",
+     "alts": [
+      "The [[toolbox]] is under the table in the workshop.",
+      "This [[toolbox]] won't close anymore. It's dented."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "toolbox",
+       "near": "box of nails",
+       "wrong": "storage bin",
+       "wrong2": "parts organizer"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1114,7 +1586,25 @@
    "themes": [
     "herramientas"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "to measure",
+     "anchor": "[[Measure twice]] before you cut so you don't ruin the board.",
+     "alts": [
+      "You need to [[measure]] the opening before buying the frame.",
+      "Have you [[measured]] the width of the window yet?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "measure twice",
+       "near": "estimate twice",
+       "wrong": "cut right away",
+       "wrong2": "measure just once"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1155,7 +1645,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "square (tool for marking right angles)",
+     "anchor": "Use the [[square]] to mark a straight cut.",
+     "alts": [
+      "Without a [[square]], the frame won't fit together properly.",
+      "This [[square]] is metal, so it won't bend out of shape."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "square",
+       "near": "compass",
+       "wrong": "marking pencil",
+       "wrong2": "guide fence"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1196,7 +1704,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to rust",
+     "anchor": "The screw [[rusted]] and won't come loose anymore.",
+     "alts": [
+      "If you leave your tools out in the yard, they'll [[rust]].",
+      "The saw [[is rusty]]. It needs cleaning with oil."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it rusted",
+       "near": "it came loose",
+       "wrong": "it broke",
+       "wrong2": "it stayed shiny"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1237,7 +1763,25 @@
    },
    "themes": [
     "herramientas"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "sandpaper",
+     "anchor": "Go over it with [[sandpaper]] before painting or the paint won't stick.",
+     "alts": [
+      "Start with coarse [[sandpaper]] and finish with fine grit.",
+      "The [[sandpaper]] is worn out. It doesn't sand anymore."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "sandpaper",
+       "near": "steel wool",
+       "wrong": "sanding sponge",
+       "wrong2": "polishing cloth"
+      }
+     }
+    }
+   }
   }
  ]
 }

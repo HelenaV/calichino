@@ -1,0 +1,116 @@
+{
+  "t-el-chisme": {
+    "meaning": "gossip / a rumor",
+    "note": "In El Salvador, you'll also hear el chambre.",
+    "anchor": "Don't bring that [[gossip]] into the house. It'll only stir up trouble.",
+    "alts": [
+      "That's just [[a rumor]]. Nobody's confirmed it.",
+      "The [[gossip]] has already made it to the corner store."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "gossip",
+        "near": "news",
+        "wrong": "a joke",
+        "wrong2": "a compliment"
+      }
+    }
+  },
+  "t-chismear": {
+    "meaning": "to gossip",
+    "anchor": "People always [[gossip]] for a while at the corner store.",
+    "alts": [
+      "Don't tell her. She'll go [[gossip]] about it with everybody.",
+      "They got to [[gossiping]] and ended up running late."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "she gossips",
+        "near": "she keeps quiet",
+        "wrong": "she reports the news",
+        "wrong2": "she asks around"
+      }
+    }
+  },
+  "t-el-chismoso": {
+    "meaning": "a gossip / someone who likes to gossip",
+    "anchor": "That [[gossip]] is always asking about other people's lives.",
+    "alts": [
+      "Don't tell that [[gossip]] a thing. By tomorrow everybody will know.",
+      "Don't be such [[a gossip]]. It's none of your business."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a gossip",
+        "near": "a confidant",
+        "wrong": "a witness",
+        "wrong2": "a joker"
+      }
+    }
+  },
+  "t-el-rumor": {
+    "meaning": "a rumor",
+    "anchor": "The [[rumor]] is that they're going to close the store.",
+    "alts": [
+      "The [[rumor]] wasn't true. It's still open.",
+      "Don't spread the [[rumor]] if you're not sure."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a rumor",
+        "near": "an announcement",
+        "wrong": "a warning",
+        "wrong2": "a firsthand account"
+      }
+    }
+  },
+  "t-entre-nos": {
+    "meaning": "between you and me / just between us",
+    "anchor": "[[Between you and me]], I don't buy his story.",
+    "alts": [
+      "This is [[just between us]]. Don't tell anybody.",
+      "[[Just between us]], the business isn't doing as well as he says."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "just between us",
+        "near": "out loud",
+        "wrong": "in public",
+        "wrong2": "just between them"
+      }
+    }
+  },
+  "t-se-corre-la-voz": {
+    "meaning": "word gets around",
+    "literal": "Se corre means “runs” or “spreads,” and voz means “voice.” Literally, “the voice spreads.”",
+    "anchor": "[[Word's already getting around]] that the fare is going up.",
+    "alts": [
+      "If you say it here, [[word will get around]] the whole neighborhood.",
+      "[[Word got around]], and by the next day everybody knew."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "word gets around",
+        "near": "the rumor dies down",
+        "wrong": "people deny it",
+        "wrong2": "people keep it quiet"
+      }
+    }
+  },
+  "t-hablar-a-espaldas": {
+    "meaning": "to talk behind someone's back",
+    "anchor": "She doesn't like [[talking behind people's backs]]. She says things to their faces.",
+    "alts": [
+      "She found out people at work were [[talking behind her back]].",
+      "If you've got something to say, say it. Don't [[talk behind people's backs]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to talk behind someone's back",
+        "near": "to say it to someone's face",
+        "wrong": "to keep it to yourself",
+        "wrong2": "to talk it over together"
+      }
+    }
+  }
+}

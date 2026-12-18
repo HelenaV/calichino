@@ -1,0 +1,446 @@
+{
+  "t-estar-de-mal-humor": {
+    "meaning": "to be in a bad mood",
+    "anchor": "He's [[in a bad mood]] today. We'd better leave it until tomorrow.",
+    "alts": [
+      "Don't say anything to him now. He's [[in a bad mood]].",
+      "All that noise [[put me in a bad mood]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "He's in a bad mood.",
+        "near": "He's in a good mood.",
+        "wrong": "He's feeling calm.",
+        "wrong2": "He's feeling down."
+      }
+    }
+  },
+  "t-estar-de-buen-humor": {
+    "meaning": "to be in a good mood",
+    "anchor": "She's [[in a good mood]] today. Now's a good time to ask her for that favor.",
+    "alts": [
+      "The kids woke up [[in a good mood]].",
+      "Coffee [[puts me in a good mood]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "She's in a good mood.",
+        "near": "She's in a bad mood.",
+        "wrong": "She's in a serious mood.",
+        "wrong2": "She's in a quiet mood."
+      }
+    }
+  },
+  "t-estar-harto": {
+    "meaning": "to be fed up / to have had enough",
+    "literal": "Estar means “to be,” and harto means “full to the point of having had enough.”",
+    "anchor": "[[I've had it]]. This can't go on.",
+    "alts": [
+      "[[She's sick of]] people talking to her in that tone.",
+      "When [[you've had enough]], sometimes it's better to keep quiet for a while."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I'm fed up with it.",
+        "near": "I'm full from eating.",
+        "wrong": "I'm ahead of everyone.",
+        "wrong2": "I'm still hanging in there."
+      }
+    }
+  },
+  "t-sentirse-aliviado": {
+    "meaning": "to feel relieved",
+    "anchor": "I [[felt relieved]] when the message came through.",
+    "alts": [
+      "He's [[relieved]] the exam is over.",
+      "What a [[relief]] it wasn't anything serious."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I feel relieved.",
+        "near": "I feel worried.",
+        "wrong": "I feel down.",
+        "wrong2": "I feel bored."
+      }
+    }
+  },
+  "t-sentirse-decepcionado": {
+    "meaning": "to feel disappointed",
+    "anchor": "I'm [[disappointed]] they called off the visit.",
+    "alts": [
+      "I don't want you to feel [[disappointed]] with the result.",
+      "You could see the [[disappointment]] on her face."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I feel disappointed.",
+        "near": "I feel thrilled.",
+        "wrong": "I feel indifferent.",
+        "wrong2": "I feel satisfied."
+      }
+    }
+  },
+  "t-ofenderse": {
+    "meaning": "to take offense / to feel slighted",
+    "anchor": "It wasn't that serious, but she [[took offense]].",
+    "alts": [
+      "She was [[offended]] because they didn't invite her.",
+      "It's easy for people to [[take offense]] when you use that tone."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "She took offense.",
+        "near": "She got impatient.",
+        "wrong": "She got excited.",
+        "wrong2": "She stayed calm."
+      }
+    }
+  },
+  "t-dar-verguenza": {
+    "meaning": "to be embarrassing / to make someone feel ashamed",
+    "literal": "Dar means “to give,” and vergüenza means “shame.” Literally, “to give shame.”",
+    "sibTag": "Latin America, spoken. It can also express shyness.",
+    "anchor": "I'm [[embarrassed]] to ask for another favor so soon.",
+    "alts": [
+      "He feels [[self-conscious]] speaking in public.",
+      "There's no need to feel [[embarrassed]]. We all make mistakes."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "It embarrasses me.",
+        "near": "It makes me proud.",
+        "wrong": "It doesn't bother me.",
+        "wrong2": "It makes me nervous."
+      }
+    }
+  },
+  "t-estar-nervioso": {
+    "meaning": "to be nervous",
+    "anchor": "He's [[nervous]] about the appointment. He hardly ate any breakfast.",
+    "alts": [
+      "Don't get [[nervous]]. It's just a question.",
+      "The dogs get [[nervous]] when it thunders."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "He's nervous.",
+        "near": "He's calm.",
+        "wrong": "He's bored.",
+        "wrong2": "He's excited."
+      }
+    }
+  },
+  "t-estar-celoso": {
+    "meaning": "to be jealous",
+    "anchor": "The dog gets [[jealous]] when you pick up the baby.",
+    "alts": [
+      "Don't be [[jealous]]. We were just chatting.",
+      "He gets [[jealous]] when you praise someone else."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "He's jealous.",
+        "near": "He's envious.",
+        "wrong": "He's indifferent.",
+        "wrong2": "He's proud."
+      }
+    }
+  },
+  "t-estar-orgulloso-de": {
+    "meaning": "to be proud of",
+    "note": "De que is often followed by the subjunctive. Estoy orgulloso de que hayas terminado means “I'm proud you finished.”",
+    "anchor": "He's [[proud of]] how his business turned out.",
+    "alts": [
+      "Her parents are [[proud]] she finished the course.",
+      "He's [[proud of]] his garden."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "He's proud of it.",
+        "near": "He's envious of it.",
+        "wrong": "He's upset about it.",
+        "wrong2": "He's ashamed of it."
+      }
+    }
+  },
+  "t-darle-pena-ajena": {
+    "meaning": "to feel embarrassed for someone / to cringe on someone else's behalf",
+    "literal": "Dar means “to give,” pena means “sorrow” or “shame,” and ajena means “someone else's.” The idea is to feel someone else's embarrassment.",
+    "anchor": "That speech [[made me cringe on the speaker's behalf]].",
+    "alts": [
+      "It's [[painful to watch]] him argue like that in public.",
+      "Don't do that. Everyone's going to [[cringe for you]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I feel embarrassed for them.",
+        "near": "I feel embarrassed about what I did.",
+        "wrong": "I find it funny.",
+        "wrong2": "I don't feel much either way."
+      }
+    }
+  },
+  "t-quitarse-un-peso-de-encima": {
+    "meaning": "to get a weight off your shoulders / to breathe a sigh of relief",
+    "literal": "Quitarse means “to take off oneself,” peso means “weight” or “burden,” and de encima means “off the top.” Picture taking a weight off yourself.",
+    "anchor": "Paying off the debt [[took a weight off his shoulders]].",
+    "alts": [
+      "Tell him now and [[get it off your chest]].",
+      "The result [[took a weight off my shoulders]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "He got a weight off his shoulders.",
+        "near": "He kept carrying the burden.",
+        "wrong": "He took on someone else's burden.",
+        "wrong2": "He took it in stride."
+      }
+    }
+  },
+  "t-tragarse-el-enojo": {
+    "meaning": "to swallow your anger / to keep it to yourself",
+    "anchor": "He [[swallowed his anger]] so he wouldn't start a fight in front of the kids.",
+    "alts": [
+      "Sometimes it's better to [[swallow your anger]] and talk about it later.",
+      "Don't [[bottle]] everything up. One day you'll explode."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "He swallowed his anger.",
+        "near": "He let his anger out.",
+        "wrong": "He got over his anger.",
+        "wrong2": "He passed his anger on to someone else."
+      }
+    }
+  },
+  "t-estar-hecho-una-furia": {
+    "meaning": "to be beside yourself with rage / to be absolutely furious",
+    "literal": "Hecho is the past participle of hacer, “to make,” and furia means “rage.” Literally, he's been turned into pure rage.",
+    "anchor": "When he saw the mess, he was [[absolutely furious]].",
+    "alts": [
+      "Don't try to stop him now. He's [[beside himself with rage]].",
+      "He gets [[absolutely furious]] over the smallest thing."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "He's absolutely furious.",
+        "near": "He's keeping his cool.",
+        "wrong": "He's at peace with himself.",
+        "wrong2": "He's red with embarrassment."
+      }
+    }
+  },
+  "t-no-saber-como-quedarse": {
+    "meaning": "to be at a loss for how to react",
+    "literal": "Saber means “to know,” and quedarse can mean “to stay” or “to be left standing there.” Literally, “to not know how to stay.”",
+    "anchor": "After that remark, he [[didn't know how to react]].",
+    "alts": [
+      "He said that to me in front of everybody, and I was [[at a loss for how to react]].",
+      "When someone praises you like that, sometimes you [[don't know how to react]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "He didn't know how to react.",
+        "near": "He didn't know where to stand.",
+        "wrong": "He knew exactly what to do.",
+        "wrong2": "He took it in stride."
+      }
+    }
+  },
+  "t-estar-preocupado": {
+    "meaning": "to be worried / concerned",
+    "anchor": "He's [[worried]] about the business debt.",
+    "alts": [
+      "Don't [[worry]]. The dog will come back.",
+      "He's been [[worried]] since yesterday and hardly says a word."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "He's worried.",
+        "near": "He's busy.",
+        "wrong": "He's at ease.",
+        "wrong2": "He's indifferent."
+      }
+    }
+  },
+  "t-estar-emocionado": {
+    "meaning": "to be excited / moved",
+    "anchor": "The boy is [[excited]] because tomorrow's his birthday.",
+    "alts": [
+      "I'm really [[moved]] by the news. I wasn't expecting it.",
+      "Don't look so [[excited]]. It's still up in the air."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "He's excited or moved.",
+        "near": "He's nervous or uneasy.",
+        "wrong": "He's bored or indifferent.",
+        "wrong2": "He's calm or collected."
+      }
+    }
+  },
+  "t-estar-aburrido": {
+    "meaning": "to be bored",
+    "anchor": "The boy is [[bored]] because he can't go out.",
+    "alts": [
+      "This meeting is [[boring]]. I already want to leave.",
+      "When you're [[bored]], even work feels like it takes longer."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "He's bored.",
+        "near": "He's taking a break.",
+        "wrong": "He's having fun.",
+        "wrong2": "He's keeping busy."
+      }
+    }
+  },
+  "t-tener-miedo": {
+    "meaning": "to be scared / afraid",
+    "anchor": "The dog is [[scared]] of fireworks.",
+    "alts": [
+      "Don't be [[scared]]. The bridge is sound.",
+      "I'm [[afraid]] the power will go out tonight."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "He's scared.",
+        "near": "He's startled.",
+        "wrong": "He's feeling brave.",
+        "wrong2": "He's at ease."
+      }
+    }
+  },
+  "t-enojarse": {
+    "meaning": "to get mad / upset",
+    "anchor": "He [[got mad]] because someone moved his tools.",
+    "alts": [
+      "Don't [[get mad]]. It was an accident.",
+      "When he [[gets mad]], it's best to leave him alone for a bit."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "He got mad.",
+        "near": "He got embarrassed.",
+        "wrong": "He calmed down.",
+        "wrong2": "He cheered up."
+      }
+    }
+  },
+  "t-estar-tenso": {
+    "meaning": "to be tense / on edge",
+    "anchor": "Things are [[tense]] after the argument.",
+    "alts": [
+      "He's been [[on edge]] ever since he started dealing with the paperwork.",
+      "When you're [[tense]], people can see it on your face."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "He's tense.",
+        "near": "He's irritated.",
+        "wrong": "He's relaxed.",
+        "wrong2": "He's cheerful."
+      }
+    }
+  },
+  "t-tener-envidia": {
+    "meaning": "to be envious / to envy someone",
+    "note": "Tener envidia is about wanting what someone else has. Celoso usually describes fear of losing someone's attention or affection.",
+    "anchor": "He's [[envious]] because the other guy's business did better.",
+    "alts": [
+      "Don't [[envy]] the neighbor. Everybody has their own thing going on.",
+      "That's not anger. That's [[envy]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "He envies him.",
+        "near": "He feels jealous of him.",
+        "wrong": "He's happy for him.",
+        "wrong2": "He's indifferent to him."
+      }
+    }
+  },
+  "t-estar-agobiado": {
+    "meaning": "to be overwhelmed / weighed down",
+    "literal": "Agobiado is the past participle of agobiar, “to weigh down” or “to overwhelm.” Literally, “to be weighed down.”",
+    "anchor": "He's [[overwhelmed]] by all the expenses this month.",
+    "alts": [
+      "I'm [[swamped]] with work. I need a break.",
+      "When you're [[overwhelmed]], even sleeping is hard."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "He's overwhelmed.",
+        "near": "He's unoccupied.",
+        "wrong": "He's relaxed.",
+        "wrong2": "He's bored."
+      }
+    }
+  },
+  "t-estar-relajado": {
+    "meaning": "to be relaxed",
+    "anchor": "He's finally [[relaxed]] today. He's handed in the work.",
+    "alts": [
+      "Try to [[stay relaxed]] before the appointment.",
+      "You feel more [[relaxed]] at the beach."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "He's relaxed.",
+        "near": "He's tense.",
+        "wrong": "He's overwhelmed.",
+        "wrong2": "He's distracted."
+      }
+    }
+  },
+  "t-estar-de-malas": {
+    "meaning": "to be in a bad mood / be having a run of bad luck",
+    "literal": "Estar means “to be,” de can mean “in,” and malas is the feminine plural of malo, “bad.” The phrase suggests bad times or bad luck.",
+    "anchor": "He's [[in a bad mood]] today. Better leave him alone.",
+    "alts": [
+      "It's [[one of those days]]. First we got a flat, then the power went out.",
+      "He's not really mad. He's just [[having a bad day]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "He's in a bad mood or having bad luck.",
+        "near": "He's in a good mood or having good luck.",
+        "wrong": "He's feeling calm or carefree.",
+        "wrong2": "He's feeling tired or run-down."
+      }
+    }
+  },
+  "t-alegrarse": {
+    "meaning": "to be glad / to be happy about something",
+    "anchor": "She was [[really glad]] to see her sister.",
+    "alts": [
+      "I'm [[glad]] the cake turned out well.",
+      "[[Cheer up]], the power's finally back on."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "She was glad.",
+        "near": "She was upset.",
+        "wrong": "She got mad.",
+        "wrong2": "She felt left out."
+      }
+    }
+  },
+  "t-dar-lastima": {
+    "meaning": "to make someone feel sorry / to be pitiful",
+    "literal": "Dar means “to give,” and lástima means “pity” or “sorrow.” Literally, “to give pity.”",
+    "anchor": "You [[feel sorry]] for that little dog. He's so skinny.",
+    "alts": [
+      "I [[feel bad]] just leaving the plant there.",
+      "Don't put it like that. It's [[sad]] to hear."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "It makes you feel sorry.",
+        "near": "It makes you feel disgusted.",
+        "wrong": "It makes you feel happy.",
+        "wrong2": "It makes you laugh."
+      }
+    }
+  }
+}

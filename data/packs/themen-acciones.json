@@ -43,7 +43,25 @@
    },
    "themes": [
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to warn",
+     "anchor": "I want to [[warn]] you that the dog bites.",
+     "alts": [
+      "You've been [[warned]]: there won't be any water tomorrow.",
+      "I [[warned]] him, but he didn't listen to me."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to warn",
+       "near": "to advertise",
+       "wrong": "to threaten",
+       "wrong2": "to congratulate"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -84,7 +102,25 @@
    },
    "themes": [
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to drag / pull along",
+     "anchor": "Don't [[drag]] the chair. It'll scratch the floor.",
+     "alts": [
+      "The dog [[dragged]] the blanket out into the yard.",
+      "The current [[swept]] the tree away."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "drag it",
+       "near": "push it",
+       "wrong": "lift it",
+       "wrong2": "leave it where it is"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -125,7 +161,25 @@
    },
    "themes": [
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to pull out / to start up (an engine)",
+     "anchor": "You have to [[pull out]] the weeds, roots and all.",
+     "alts": [
+      "The car won't [[start]].",
+      "The bus [[pulled away]] before I could get on."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to pull out / to start up",
+       "near": "to put in / to get stuck",
+       "wrong": "to cut off / to stall",
+       "wrong2": "to plant / to leave parked"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -166,7 +220,25 @@
    },
    "themes": [
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to soften / to become soft",
+     "anchor": "You need to [[tenderize]] the meat before cooking it.",
+     "alts": [
+      "The bread [[softened]] in the steam.",
+      "Crying won't [[soften me up]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to soften",
+       "near": "to flatten",
+       "wrong": "to harden",
+       "wrong2": "to salt"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -207,7 +279,25 @@
    },
    "themes": [
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to come closer / approach",
+     "anchor": "The dog is afraid to [[go near]] the river.",
+     "alts": [
+      "[[Come closer]]. I can't hear you.",
+      "Christmas is [[getting closer]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to come closer",
+       "near": "to move away",
+       "wrong": "to stand still",
+       "wrong2": "to run off"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -248,7 +338,25 @@
    },
    "themes": [
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to move away",
+     "anchor": "The dog doesn't want to [[go far]] from home.",
+     "alts": [
+      "[[Move away]] from the wire. It's live.",
+      "The clouds [[drifted away]], and the sun came out."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to move away",
+       "near": "to come closer",
+       "wrong": "to stay put",
+       "wrong2": "to come along"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -289,7 +397,25 @@
    },
    "themes": [
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to regret it / have second thoughts",
+     "anchor": "Sooner or later he'll [[regret it]].",
+     "alts": [
+      "I [[regret]] not going to college.",
+      "He said yes and then [[had second thoughts]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to regret it",
+       "near": "to make up for it",
+       "wrong": "to be glad about it",
+       "wrong2": "to forget about it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -330,7 +456,25 @@
    },
    "themes": [
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to be late / to fall behind (or run slow, for a clock)",
+     "anchor": "Sorry [[I'm late]]. I got stuck in traffic.",
+     "alts": [
+      "The clock [[runs five minutes slow]].",
+      "I'm [[behind]] on my payments."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I was late",
+       "near": "I was early",
+       "wrong": "I was on time",
+       "wrong2": "I stayed behind"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -378,7 +522,27 @@
    "themes": [
     "acciones"
    ],
-   "lit": "acabar (Verb) = beenden, zu Ende kommen · de (Präp.) = von → „zu Ende kommen von“"
+   "lit": "acabar (Verb) = beenden, zu Ende kommen · de (Präp.) = von → „zu Ende kommen von“",
+   "i18n": {
+    "en": {
+     "meaning": "to have just done something",
+     "note": "In the present tense, it means you've just done something (acabo de comer, “I've just eaten”). In the preterite, it means you finished doing it (acabé de comer, “I finished eating”).",
+     "literal": "Acabar means “to finish,” and de means “of” or “from.” Word for word, it's “to finish from.”",
+     "anchor": "[[I just got here]]. Give me a minute.",
+     "alts": [
+      "I [[just saw him]] at the store.",
+      "They were [[just finishing]] dinner when we got there."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I just got here",
+       "near": "I'm almost there",
+       "wrong": "I've been here a while",
+       "wrong2": "I'm not there yet"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -426,7 +590,30 @@
    "themes": [
     "acciones"
    ],
-   "lit": "dejar (Verb) = lassen · de (Präp.) = von → „von etwas lassen“"
+   "lit": "dejar (Verb) = lassen · de (Präp.) = von → „von etwas lassen“",
+   "i18n": {
+    "en": {
+     "meaning": "to stop doing something",
+     "note": "Dejar followed directly by an infinitive means “to let,” as in déjame pasar (“let me through”).",
+     "literal": "Dejar means “to leave” or “let,” and de means “of” or “from.” The idea is to leave off doing something.",
+     "anchor": "It [[finally stopped raining]].",
+     "alts": [
+      "[[Quit]] barking, you mutt.",
+      "[[Don't forget to]] call me."
+     ],
+     "build": [
+      "[[It finally stopped raining and the sun came out.]]"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "It stopped raining.",
+       "near": "It's still raining.",
+       "wrong": "It started raining.",
+       "wrong2": "The rain eased up for a bit."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -468,7 +655,26 @@
    "themes": [
     "acciones"
    ],
-   "lit": "ponerse (Verb, reflexiv) = sich setzen, sich stellen · a (Präp.) = zu → „sich hinstellen zu“"
+   "lit": "ponerse (Verb, reflexiv) = sich setzen, sich stellen · a (Präp.) = zu → „sich hinstellen zu“",
+   "i18n": {
+    "en": {
+     "meaning": "to start doing something",
+     "literal": "Ponerse literally means “to put oneself” or “to get into position,” and a means “to.” Together they mean getting started on something.",
+     "anchor": "When the girl saw the dog, she [[started crying]].",
+     "alts": [
+      "I [[started]] cleaning, and before I knew it the whole morning was gone.",
+      "All of a sudden it [[started]] raining."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "She started crying.",
+       "near": "She started laughing.",
+       "wrong": "She stopped crying.",
+       "wrong2": "She stayed quiet."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -510,7 +716,27 @@
    "themes": [
     "acciones"
    ],
-   "lit": "echar (Verb) = werfen · a (Präp.) = zu · andar (Verb) = gehen → „zum Gehen werfen“"
+   "lit": "echar (Verb) = werfen · a (Präp.) = zu · andar (Verb) = gehen → „zum Gehen werfen“",
+   "i18n": {
+    "en": {
+     "meaning": "to set off / get something up and running",
+     "note": "The same pattern gives you echar a correr, “to take off running.”",
+     "literal": "Echar means “to throw,” a means “to,” and andar means “to walk.” The idea is to get moving.",
+     "anchor": "He said goodbye and [[set off]] toward the village.",
+     "alts": [
+      "We finally [[got the project off the ground]].",
+      "The baby has already [[started walking]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "He set off.",
+       "near": "He stood still.",
+       "wrong": "He took off running.",
+       "wrong2": "He turned around."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -553,7 +779,27 @@
     "planes",
     "acciones"
    ],
-   "lit": "llegar (Verb) = ankommen, gelangen · a (Präp.) = zu · ser (Verb) = sein → „dazu gelangen, zu sein“"
+   "lit": "llegar (Verb) = ankommen, gelangen · a (Präp.) = zu · ser (Verb) = sein → „dazu gelangen, zu sein“",
+   "i18n": {
+    "en": {
+     "meaning": "to eventually become / to manage to become",
+     "note": "With an infinitive, llegar a can mean something actually happens. Si llega a llover means “if it does rain.”",
+     "literal": "Llegar means “to arrive” or “reach,” a means “to,” and ser means “to be.” The idea is to get to the point of being something.",
+     "anchor": "After a lot of hard work, he [[finally became]] a doctor.",
+     "alts": [
+      "If it [[does become]] a problem, let me know.",
+      "I never [[got to]] meet him."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "He went on to become ...",
+       "near": "He wanted to become ...",
+       "wrong": "He stopped being ...",
+       "wrong2": "He almost became ..."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -598,7 +844,27 @@
    "themes": [
     "acciones"
    ],
-   "lit": "seguir (Verb) = folgen, fortfahren · Gerundio (-ando / -iendo) = Tätigkeit läuft → „fortfahren, etwas tuend“"
+   "lit": "seguir (Verb) = folgen, fortfahren · Gerundio (-ando / -iendo) = Tätigkeit läuft → „fortfahren, etwas tuend“",
+   "i18n": {
+    "en": {
+     "meaning": "to still be doing something / keep doing something",
+     "note": "For the negative, use sin and an infinitive. Sigue sin llover means “It still hasn't rained.”",
+     "literal": "Seguir means “to follow” or “continue.” The -ando or -iendo form shows an action in progress, so the phrase means “to go on doing something.”",
+     "anchor": "[[It's still raining]]. We'd better wait.",
+     "alts": [
+      "Are you [[still working]] at the market?",
+      "The dog is [[still barking]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "It's still raining.",
+       "near": "It stopped raining.",
+       "wrong": "It just rained.",
+       "wrong2": "It's about to rain."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -639,7 +905,25 @@
    },
    "themes": [
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to check / look over",
+     "anchor": "The mechanic is going to [[check]] the brakes.",
+     "alts": [
+      "[[Check]] your change carefully.",
+      "I'll [[check]] whether the message came through."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to check",
+       "near": "to repair",
+       "wrong": "to skip over",
+       "wrong2": "to take apart"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -680,7 +964,25 @@
    },
    "themes": [
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to belong (to)",
+     "anchor": "This lid [[belongs]] to the big pot.",
+     "alts": [
+      "The land has [[belonged]] to the family for years.",
+      "Who does this dog [[belong]] to?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "belongs to",
+       "near": "fits",
+       "wrong": "is left over from",
+       "wrong2": "is missing from"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -722,7 +1024,25 @@
    "themes": [
     "planes",
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to suit / to be worth doing",
+     "anchor": "[[You're better off]] buying wholesale. It's cheaper.",
+     "alts": [
+      "What time [[works for you]]?",
+      "Going on Monday [[doesn't work for me]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "you're better off",
+       "near": "you're worse off",
+       "wrong": "you're welcome",
+       "wrong2": "you're supposed to"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -763,7 +1083,25 @@
    },
    "themes": [
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to be more specific / to need",
+     "anchor": "Could you [[tell me exactly]] what time the delivery will arrive?",
+     "alts": [
+      "I want to [[clear something up]]. I didn't say no.",
+      "Helper [[wanted]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to be more specific",
+       "near": "to rush through it",
+       "wrong": "to leave it out",
+       "wrong2": "to take a guess"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -804,7 +1142,25 @@
    },
    "themes": [
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to find out / hear about something",
+     "anchor": "How did you [[find out]]?",
+     "alts": [
+      "I [[heard about it]] from the neighbor.",
+      "I [[didn't hear a thing]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "did you find out",
+       "near": "did you figure it out",
+       "wrong": "did you overlook it",
+       "wrong2": "did you guess"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -845,7 +1201,25 @@
    },
    "themes": [
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to encourage / cheer up",
+     "anchor": "He's always trying to [[cheer everyone up]].",
+     "alts": [
+      "[[Go on!]] Come to the party.",
+      "My friend [[encouraged]] me to learn Spanish."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to encourage",
+       "near": "to congratulate",
+       "wrong": "to discourage",
+       "wrong2": "to criticize"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -886,7 +1260,25 @@
    },
    "themes": [
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to tear to pieces / wreck",
+     "anchor": "The dog [[tore the cushion to pieces]].",
+     "alts": [
+      "The storm [[wrecked]] the roof.",
+      "I'm [[wiped out]]. I didn't sleep at all."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "tore it up",
+       "near": "patched it up",
+       "wrong": "put it away",
+       "wrong2": "pulled the cover off"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -927,7 +1319,25 @@
    },
    "themes": [
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to finish / end",
+     "anchor": "We have to [[finish]] this today. Don't put it off until tomorrow.",
+     "alts": [
+      "When you're [[done]], let me know and I'll look it over.",
+      "The meeting's already [[over]]. You can go."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to finish",
+       "near": "to start",
+       "wrong": "to put off",
+       "wrong2": "to call off"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -968,7 +1378,25 @@
    },
    "themes": [
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to try / attempt",
+     "anchor": "I'll [[try]] again and see if it turns on.",
+     "alts": [
+      "[[Try]] the other key. This one won't go in.",
+      "She [[tried]] several times and finally managed it."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to try",
+       "near": "to give up",
+       "wrong": "to succeed",
+       "wrong2": "to figure it out"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1009,7 +1437,25 @@
    },
    "themes": [
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to wait / hope / expect",
+     "anchor": "We have to [[wait]] a bit. The bus will be here soon.",
+     "alts": [
+      "[[Wait]] here. I'll be right back.",
+      "I didn't [[expect]] that answer. It caught me off guard."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to wait / to expect",
+       "near": "to set off / to arrive",
+       "wrong": "to doubt / to suspect",
+       "wrong2": "to get ready / to make plans"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1050,7 +1496,25 @@
    },
    "themes": [
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to look for / search for",
+     "anchor": "Help me [[look for]] my keys. I've lost them.",
+     "alts": [
+      "[[Check]] your pocket. Sometimes they end up in there.",
+      "She's been [[looking for]] work since last month."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to look for",
+       "near": "to hide",
+       "wrong": "to replace",
+       "wrong2": "to pick up"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1091,7 +1555,25 @@
    },
    "themes": [
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to lose / miss",
+     "anchor": "Don't [[lose]] the receipt. You'll need it.",
+     "alts": [
+      "She [[lost]] a sock in the wash.",
+      "If you hurry, you won't [[miss]] the bus."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to lose",
+       "near": "to keep",
+       "wrong": "to find",
+       "wrong2": "to leave behind"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1132,7 +1614,25 @@
    },
    "themes": [
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to win / earn",
+     "anchor": "You can't always [[win]]. Sometimes you lose.",
+     "alts": [
+      "How much does she [[earn]] every two weeks at that job?",
+      "She [[won]] the game, but the other team played well."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to win / to earn",
+       "near": "to lose / to owe",
+       "wrong": "to tie / to break even",
+       "wrong2": "to pay / to spend"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1173,7 +1673,25 @@
    },
    "themes": [
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to help",
+     "anchor": "Can you [[help]] me with these boxes?",
+     "alts": [
+      "[[Help]] that woman. She can't reach the shelf.",
+      "She always [[helps]] the neighbors when things are a mess."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to help",
+       "near": "to get in the way",
+       "wrong": "to stand by and watch",
+       "wrong2": "to ask for help"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1214,7 +1732,25 @@
    },
    "themes": [
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to decide",
+     "anchor": "We have to [[decide]] today or the deal will be gone.",
+     "alts": [
+      "[[Decide]] when you've had time to think it through. Don't do it in the heat of the moment.",
+      "She's already [[decided]] she isn't going to quit."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to decide",
+       "near": "to leave it open",
+       "wrong": "to put it off",
+       "wrong2": "to change your mind"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1255,7 +1791,25 @@
    },
    "themes": [
     "acciones"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to avoid / steer clear of",
+     "anchor": "Try to [[avoid]] that street. There's a lot of traffic.",
+     "alts": [
+      "[[Avoid]] getting the plug wet. It's dangerous.",
+      "You can't [[avoid]] the rain, but you can keep from getting soaked. Take an umbrella."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to avoid",
+       "near": "to take",
+       "wrong": "to cross",
+       "wrong2": "to turn onto"
+      }
+     }
+    }
+   }
   }
  ]
 }
