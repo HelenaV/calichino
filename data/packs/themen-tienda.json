@@ -43,7 +43,25 @@
    },
    "themes": [
     "tienda"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "shelf / shelving unit",
+     "anchor": "The rice is on the bottom [[shelf]].",
+     "alts": [
+      "Could you hand me that from the top [[shelf]]?",
+      "There's no more room on [[these shelves]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "shelf",
+       "near": "bin",
+       "wrong": "drawer",
+       "wrong2": "display case"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -85,7 +103,26 @@
    "themes": [
     "tienda"
    ],
-   "lit": "caja (Nomen) = Kiste, Kasse · negocio (Nomen) = Geschäft → „die Kiste des Geschäfts“"
+   "lit": "caja (Nomen) = Kiste, Kasse · negocio (Nomen) = Geschäft → „die Kiste des Geschäfts“",
+   "i18n": {
+    "en": {
+     "meaning": "checkout / cash register",
+     "literal": "Caja means “box” or “register,” and negocio means “business.” Literally, “the shop's cash box.”",
+     "anchor": "Pay at [[the register]] back there. This one's closed.",
+     "alts": [
+      "There's a long line at [[the checkout]].",
+      "Does [[this register]] take cards?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the register",
+       "near": "the service counter",
+       "wrong": "the display case",
+       "wrong2": "the stockroom"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -126,7 +163,26 @@
    },
    "themes": [
     "tienda"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "cashier",
+     "note": "El DUI is the Salvadoran national ID card.",
+     "anchor": "There's [[the cashier]]. Ask if they can break a twenty.",
+     "alts": [
+      "[[The cashier]] will ask for your ID if you pay by check.",
+      "There was only one [[cashier]] and the line was huge."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the cashier",
+       "near": "the store manager",
+       "wrong": "the stock clerk",
+       "wrong2": "the security guard"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -168,7 +224,26 @@
    "themes": [
     "tienda"
    ],
-   "lit": "comprobante (Nomen, zu comprobar = prüfen) = Nachweis, Beleg · pago (Nomen) = Zahlung → „der Nachweis der Zahlung“"
+   "lit": "comprobante (Nomen, zu comprobar = prüfen) = Nachweis, Beleg · pago (Nomen) = Zahlung → „der Nachweis der Zahlung“",
+   "i18n": {
+    "en": {
+     "meaning": "receipt / proof of payment",
+     "literal": "Comprobante means “proof” or “receipt,” from comprobar, “to verify.” Pago means “payment.” Literally, “proof of payment.”",
+     "anchor": "Keep [[the receipt]] in case you need to exchange it.",
+     "alts": [
+      "You need [[the receipt]] to return it.",
+      "Could I have [[the receipt]], please?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "proof of payment",
+       "near": "a price quote",
+       "wrong": "a warranty certificate",
+       "wrong2": "an order confirmation"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -210,7 +285,26 @@
    "themes": [
     "tienda"
    ],
-   "lit": "oferta (Nomen) = Angebot → „im Angebot sein“"
+   "lit": "oferta (Nomen) = Angebot → „im Angebot sein“",
+   "i18n": {
+    "en": {
+     "meaning": "to be on sale",
+     "literal": "Oferta means “offer” or “special.” Estar en oferta means “to be on sale.”",
+     "anchor": "The detergent [[is on sale]], two for three dollars.",
+     "alts": [
+      "Is this milk [[on sale]], or is that the regular price?",
+      "Everything on this table [[is on sale]] today only."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it's on sale",
+       "near": "it's at the regular price",
+       "wrong": "it's sold out",
+       "wrong2": "it's past its expiration date"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -251,7 +345,25 @@
    },
    "themes": [
     "tienda"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "discount",
+     "anchor": "You get a ten percent [[discount]] with the card.",
+     "alts": [
+      "Is there [[a discount]] if I take all three?",
+      "The [[discount]] doesn't apply to items that are already marked down."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a discount",
+       "near": "a markup",
+       "wrong": "a sales tax",
+       "wrong2": "a shipping charge"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -292,7 +404,25 @@
    },
    "themes": [
     "tienda"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to sell out / to run out",
+     "anchor": "The sweet bread [[has already sold out]]. There's only plain bread left.",
+     "alts": [
+      "These sizes [[sell out]] fast.",
+      "Come early. That model [[sells out]] on the first day."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it's already sold out",
+       "near": "it's still in stock",
+       "wrong": "it's just come in",
+       "wrong2": "it's been put on hold"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -333,7 +463,25 @@
    },
    "themes": [
     "tienda"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to try on",
+     "anchor": "[[Try it on]] before you buy it, just in case it doesn't fit.",
+     "alts": [
+      "Where can I [[try on]] these pants?",
+      "She [[tried on]] three pairs and kept the black ones."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "try it on",
+       "near": "buy it as is",
+       "wrong": "put it back",
+       "wrong2": "return it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -374,7 +522,26 @@
    },
    "themes": [
     "tienda"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "fitting room",
+     "note": "Tantito means “a little bit” or, about time, “a little while.”",
+     "anchor": "[[The fitting room]] is occupied. Wait a moment.",
+     "alts": [
+      "Take only three items into [[the fitting room]].",
+      "Leave the clothes you aren't buying in [[the fitting room]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the fitting room",
+       "near": "the checkout",
+       "wrong": "the returns desk",
+       "wrong2": "the stockroom"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -415,7 +582,25 @@
    },
    "themes": [
     "tienda"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to exchange (an item)",
+     "anchor": "Can I [[exchange]] it if it doesn't fit her?",
+     "alts": [
+      "[[Exchanges]] require a receipt and must be made within eight days.",
+      "I [[exchanged]] the white blouse for a blue one."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I can exchange it.",
+       "near": "I have to keep it.",
+       "wrong": "I can only get a refund.",
+       "wrong2": "I can put it on hold."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -457,7 +642,26 @@
    "themes": [
     "tienda"
    ],
-   "lit": "devolver (Verb) = zurückgeben · dinero (Nomen) = Geld → „das Geld zurückgeben“"
+   "lit": "devolver (Verb) = zurückgeben · dinero (Nomen) = Geld → „das Geld zurückgeben“",
+   "i18n": {
+    "en": {
+     "meaning": "to give a refund",
+     "literal": "Devolver means “to give back,” and dinero means “money.” Literally, “to give the money back.”",
+     "anchor": "If it's defective, [[they'll give you a refund]].",
+     "alts": [
+      "This store only does exchanges. [[They don't give refunds]].",
+      "They [[gave me a refund]] a week later."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "they'll give you a refund",
+       "near": "they'll exchange it for you",
+       "wrong": "they'll repair it for you",
+       "wrong2": "they'll set it aside for you"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -498,7 +702,25 @@
    },
    "themes": [
     "tienda"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "counter / sales counter",
+     "anchor": "Order the ham at [[the counter]] in the butcher shop.",
+     "alts": [
+      "Leave the item [[on the counter]] so they can check it.",
+      "Customers can't go behind [[the counter]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the sales counter",
+       "near": "the display shelf",
+       "wrong": "the checkout lane",
+       "wrong2": "the storage area"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -540,7 +762,26 @@
    "themes": [
     "tienda"
    ],
-   "lit": "por = nach · mayor (Adjektiv) = größer → „nach Größerem“ (in großen Mengen)"
+   "lit": "por = nach · mayor (Adjektiv) = größer → „nach Größerem“ (in großen Mengen)",
+   "i18n": {
+    "en": {
+     "meaning": "wholesale / in bulk",
+     "literal": "Por can mean “by,” and mayor means “greater” or “larger.” The phrase refers to buying or selling in large quantities.",
+     "anchor": "It's cheaper if you buy it [[in bulk]].",
+     "alts": [
+      "This shop sells [[wholesale]] and by the piece.",
+      "Is there a [[wholesale price]] if I buy a dozen or more?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "wholesale",
+       "near": "retail",
+       "wrong": "on consignment",
+       "wrong2": "on credit"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -582,7 +823,26 @@
    "themes": [
     "tienda"
    ],
-   "lit": "detalle (Nomen) = Einzelheit → „im Einzelnen“"
+   "lit": "detalle (Nomen) = Einzelheit → „im Einzelnen“",
+   "i18n": {
+    "en": {
+     "meaning": "retail / by the piece",
+     "literal": "Detalle means “detail.” The phrase suggests selling individual units.",
+     "anchor": "They sell things [[by the piece]] here, instead of by the case.",
+     "alts": [
+      "The [[retail]] price is higher than the bulk price.",
+      "Can you sell them to me [[individually]]? I only need two."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "retail / by the piece",
+       "near": "wholesale",
+       "wrong": "by the case",
+       "wrong2": "by weight"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -627,7 +887,26 @@
    "themes": [
     "tienda"
    ],
-   "lit": "surtido (Partizip von surtir) = versorgt, bestückt → „versorgt sein“"
+   "lit": "surtido (Partizip von surtir) = versorgt, bestückt → „versorgt sein“",
+   "i18n": {
+    "en": {
+     "meaning": "to be well stocked / to be in stock",
+     "literal": "Surtido, the past participle of surtir, means “supplied” or “stocked.” Literally, “to be stocked.”",
+     "anchor": "This stall [[is well stocked]]. There's a bit of everything.",
+     "alts": [
+      "Do you have brown sugar [[in stock]]?",
+      "They [[have a better selection]] on weekends."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it's well stocked",
+       "near": "it has a limited selection",
+       "wrong": "it's out of stock",
+       "wrong2": "it's closed"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -671,7 +950,25 @@
    },
    "themes": [
     "tienda"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "small neighborhood grocery store",
+     "anchor": "I'm going to [[the corner store]] for salt and matches.",
+     "alts": [
+      "[[The corner store]] lets you buy on credit if they know you.",
+      "[[The corner store]] opens earlier than the supermarket."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a corner grocery store",
+       "near": "a supermarket",
+       "wrong": "a market stall",
+       "wrong2": "a hardware store"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -712,7 +1009,25 @@
    },
    "themes": [
     "tienda"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "shopping cart",
+     "anchor": "Take [[a cart]] so you can carry everything.",
+     "alts": [
+      "[[The cart]] in this row is stuck. Take another one.",
+      "Put [[the cart]] back where it belongs when you leave."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "shopping cart",
+       "near": "shopping basket",
+       "wrong": "shopping bag",
+       "wrong2": "shopping tote"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -753,7 +1068,25 @@
    },
    "themes": [
     "tienda"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "label / price tag",
+     "anchor": "Check [[the tag]]. Sometimes the price is out of date.",
+     "alts": [
+      "The expiration date is on [[the label]].",
+      "[[The tag]] fell off. Ask at the register."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the label",
+       "near": "the packaging",
+       "wrong": "the barcode",
+       "wrong2": "the receipt"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -795,7 +1128,26 @@
    "themes": [
     "tienda"
    ],
-   "lit": "fecha (Nomen) = Datum · vencimiento (Nomen, zu vencer = besiegen, ablaufen) = Ablauf → „das Datum des Ablaufs“"
+   "lit": "fecha (Nomen) = Datum · vencimiento (Nomen, zu vencer = besiegen, ablaufen) = Ablauf → „das Datum des Ablaufs“",
+   "i18n": {
+    "en": {
+     "meaning": "expiration date / use-by date",
+     "literal": "Fecha means “date,” and vencimiento, from vencer, means “expiration.” Vencer can mean “to expire” or “to defeat.”",
+     "anchor": "Check [[the expiration date]] before you buy the milk.",
+     "alts": [
+      "Don't buy that can. It's past [[its expiration date]].",
+      "Where's [[the expiration date]] on this package?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the expiration date",
+       "near": "the manufacturing date",
+       "wrong": "the lot number",
+       "wrong2": "the country of origin"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -836,7 +1188,25 @@
    },
    "themes": [
     "tienda"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "warranty / guarantee",
+     "anchor": "Keep the receipt so you can use [[the warranty]].",
+     "alts": [
+      "This phone comes with a one-year [[warranty]].",
+      "Is the battery covered by [[the warranty]]?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the warranty",
+       "near": "the price match",
+       "wrong": "the special offer",
+       "wrong2": "the return window"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -877,7 +1247,25 @@
    },
    "themes": [
     "tienda"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "promotion / special offer",
+     "anchor": "Look at [[the deal]] on soap. Three for the price of two.",
+     "alts": [
+      "Take advantage of [[the deal]]. It only runs through Sunday.",
+      "You can't combine this [[promotion]] with another offer."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a special offer",
+       "near": "the regular price",
+       "wrong": "a price increase",
+       "wrong2": "a permanent markdown"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -919,7 +1307,25 @@
    "themes": [
     "tienda"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "two-for-one deal",
+     "anchor": "Take two. It's [[two for the price of one]].",
+     "alts": [
+      "The [[two-for-one deal]] is only on detergent, not fabric softener.",
+      "Ask if there's [[a two-for-one deal]] on this brand."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "two for the price of one",
+       "near": "three for the price of two",
+       "wrong": "half off the second one",
+       "wrong2": "a dollar off when you buy two"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -961,7 +1367,25 @@
    "themes": [
     "tienda"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "it's expensive",
+     "anchor": "This cheese [[is expensive]]. Get the other one instead.",
+     "alts": [
+      "Everything in this shop [[is expensive]] compared to the market.",
+      "It's neither cheap nor [[expensive]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it's expensive",
+       "near": "it's reasonably priced",
+       "wrong": "it's dirt cheap",
+       "wrong2": "it's on sale"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1003,7 +1427,25 @@
    "themes": [
     "tienda"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "How can I help you?",
+     "anchor": "The sales clerk asks, “[[How can I help you?]]”",
+     "alts": [
+      "Hello. [[How can I help you?]] Tell me what you're looking for.",
+      "If you can't find something, they'll ask, “[[How can I help you?]]”"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "How can I help you?",
+       "near": "How would you like to pay?",
+       "wrong": "Can I check you out here?",
+       "wrong2": "Would you like anything else?"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1044,7 +1486,25 @@
    },
    "themes": [
     "tienda"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "supermarket",
+     "anchor": "[[The supermarket]] closes at nine, though the corner store doesn't.",
+     "alts": [
+      "I'm going to [[the supermarket]] on Saturday. There are more deals there.",
+      "At [[the supermarket]], you pay at the register. There's no haggling."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "supermarket",
+       "near": "corner store",
+       "wrong": "indoor market",
+       "wrong2": "farmers market"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1092,7 +1552,29 @@
    "themes": [
     "tienda"
    ],
-   "lit": "vencido (Partizip von vencer) = besiegt, abgelaufen → „ist besiegt“"
+   "lit": "vencido (Partizip von vencer) = besiegt, abgelaufen → „ist besiegt“",
+   "i18n": {
+    "en": {
+     "meaning": "it's expired",
+     "literal": "Vencido, the past participle of vencer, can mean “defeated” or “expired.” Here it means something is past its expiration date.",
+     "anchor": "This yogurt [[has expired]]. Don't eat it.",
+     "alts": [
+      "Don't take any medicine that [[has expired]].",
+      "The coupon [[has already expired]], so they won't take it."
+     ],
+     "build": [
+      "[[This yogurt expired two days ago]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it's expired",
+       "near": "it's still fresh",
+       "wrong": "it's on sale",
+       "wrong2": "it's about to expire"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1133,7 +1615,25 @@
    },
    "themes": [
     "tienda"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "brand / brand name",
+     "anchor": "I prefer [[the brand]] I already know, even if it costs a little more.",
+     "alts": [
+      "What [[brand]] of soap do you use?",
+      "This [[brand]] lasts longer than the cheap one."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "brand",
+       "near": "generic product",
+       "wrong": "knockoff",
+       "wrong2": "price tag"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1175,7 +1675,26 @@
    "themes": [
     "tienda"
    ],
-   "lit": "pagar (Verb) = zahlen · contado (Partizip von contar) = abgezählt → „abgezählt zahlen“"
+   "lit": "pagar (Verb) = zahlen · contado (Partizip von contar) = abgezählt → „abgezählt zahlen“",
+   "i18n": {
+    "en": {
+     "meaning": "to pay in full up front",
+     "literal": "Pagar means “to pay,” and contado comes from contar, “to count.” The phrase evokes paying the full amount on the spot.",
+     "anchor": "I can't [[pay in full up front]]. Can I pay in installments?",
+     "alts": [
+      "They give you a discount if you [[pay in full up front]].",
+      "[[Pay in full up front]]. Installments will cost you more."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to pay in full up front",
+       "near": "to pay in installments",
+       "wrong": "to pay on credit",
+       "wrong2": "to pay a deposit"
+      }
+     }
+    }
+   }
   }
  ]
 }

@@ -44,7 +44,26 @@
    },
    "themes": [
     "fruta"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "banana",
+     "note": "In El Salvador, plátano usually means a cooking plantain.",
+     "anchor": "Give me a dozen ripe [[bananas]] for banana bread.",
+     "alts": [
+      "The [[banana]] bread sells fast.",
+      "These [[bananas]] are still green."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "bananas",
+       "near": "plantains",
+       "wrong": "mangoes",
+       "wrong2": "papayas"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -85,7 +104,25 @@
    },
    "themes": [
     "fruta"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "ripe / unripe",
+     "anchor": "Do you have any [[ripe]] mangoes? They're for today.",
+     "alts": [
+      "The avocados are [[unripe]]. Give them two days.",
+      "[[Green]] mango with salt and lime is really good."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "ripe",
+       "near": "unripe",
+       "wrong": "overripe",
+       "wrong2": "half-ripe"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -127,7 +164,26 @@
    "themes": [
     "fruta"
    ],
-   "lit": "estar = sein · pasado (Partizip von pasar) = vorbeigegangen → „vorbeigegangen sein“ (über die Reife hinaus)"
+   "lit": "estar = sein · pasado (Partizip von pasar) = vorbeigegangen → „vorbeigegangen sein“ (über die Reife hinaus)",
+   "i18n": {
+    "en": {
+     "meaning": "to be overripe",
+     "literal": "Estar means “to be,” and pasado, the past participle of pasar, means “past.” Here it's past the point of ripeness.",
+     "anchor": "This papaya [[is]] already [[overripe]]. It smells strong.",
+     "alts": [
+      "Don't buy those tomatoes. They [[are overripe]].",
+      "If the banana [[is overripe]], you can use it in banana bread."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "is overripe",
+       "near": "is underripe",
+       "wrong": "is half-ripe",
+       "wrong2": "is just right"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -169,7 +225,25 @@
    },
    "themes": [
     "fruta"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "jocote, a small, tangy stone fruit",
+     "anchor": "In March there are [[jocotes]] everywhere.",
+     "alts": [
+      "The de corona [[jocotes]] are the sweetest.",
+      "Someone gave me a bag of green [[jocotes]] with salt."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "small, tangy stone fruit",
+       "near": "ripe mango",
+       "wrong": "sweet guava",
+       "wrong2": "ripe papaya"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -211,7 +285,25 @@
    },
    "themes": [
     "fruta"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "cashew apple",
+     "anchor": "[[Cashew apple]] juice is my favorite drink.",
+     "alts": [
+      "The seed of the [[cashew apple]] is the nut everybody knows.",
+      "Watch out, [[cashew apples]] stain clothes."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "cashew apple",
+       "near": "custard apple",
+       "wrong": "nance fruit",
+       "wrong2": "guava"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -253,7 +345,25 @@
    },
    "themes": [
     "fruta"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "chayote",
+     "anchor": "Put some [[chayote]] in the beef soup.",
+     "alts": [
+      "Boiled [[chayote]] with butter is simple and tasty.",
+      "[[Chayotes]] are three for a dollar today."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "chayote",
+       "near": "pumpkin",
+       "wrong": "zucchini",
+       "wrong2": "cucumber"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -294,7 +404,25 @@
    },
    "themes": [
     "fruta"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "green bean",
+     "anchor": "[[Green beans]] with eggs are a typical breakfast.",
+     "alts": [
+      "A pound of [[green beans]], please.",
+      "Chop the [[green beans]] into small pieces."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "green beans",
+       "near": "snap peas",
+       "wrong": "asparagus spears",
+       "wrong2": "wax beans"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -337,7 +465,27 @@
    "themes": [
     "fruta"
    ],
-   "lit": "chile (Nomen, aus dem Nahuatl) = Paprika, Chili · verde (Adjektiv) = grün → „der grüne Chili“"
+   "lit": "chile (Nomen, aus dem Nahuatl) = Paprika, Chili · verde (Adjektiv) = grün → „der grüne Chili“",
+   "i18n": {
+    "en": {
+     "meaning": "green bell pepper",
+     "note": "In El Salvador, this means the mild bell pepper.",
+     "literal": "Chile, from Nahuatl, means “pepper” or “chili,” and verde means “green.” Literally, “green chili.”",
+     "anchor": "Don't put [[green bell pepper]] in the curtido.",
+     "alts": [
+      "[[Bell peppers]] are sweet and mild.",
+      "Chop up some tomato, onion, and [[bell pepper]] for the rice."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "green bell pepper",
+       "near": "red bell pepper",
+       "wrong": "green jalapeño",
+       "wrong2": "green banana pepper"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -379,7 +527,26 @@
    },
    "themes": [
     "fruta"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "ground toasted pumpkin seeds",
+     "note": "A salty powder made from toasted pumpkin seeds. It goes well with green mango.",
+     "anchor": "I put salt, lime, and [[ground toasted pumpkin seeds]] on green mango.",
+     "alts": [
+      "[[Alguashte]] is made from pumpkin seeds.",
+      "Would you like some [[pumpkin seed powder]] on your jocotes?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "ground pumpkin seeds",
+       "near": "ground toasted sesame seeds",
+       "wrong": "ground roasted peanuts",
+       "wrong2": "fine cornmeal"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -420,7 +587,26 @@
    },
    "themes": [
     "fruta"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to peel",
+     "note": "Pelar means “to peel.” Pelear means “to fight” or “to argue.”",
+     "anchor": "Will you help me [[peel]] the oranges?",
+     "alts": [
+      "I [[peeled]] ten pounds of potatoes for the party.",
+      "The woman at the market will [[peel]] the pineapple for you if you like."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to peel",
+       "near": "to slice",
+       "wrong": "to grate",
+       "wrong2": "to core"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -461,7 +647,25 @@
    },
    "themes": [
     "fruta"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "peel / rind / shell",
+     "anchor": "Save the pineapple [[rind]]. You can make chicha with it.",
+     "alts": [
+      "The egg[[shells]] go in with the plants.",
+      "This orange has a really thin [[peel]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "peel",
+       "near": "pit",
+       "wrong": "flesh",
+       "wrong2": "stem"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -502,7 +706,25 @@
    },
    "themes": [
     "fruta"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "seed / pit",
+     "anchor": "Scoop out the avocado [[pit]] with a spoon.",
+     "alts": [
+      "I saved the tomato [[seeds]] to plant them.",
+      "Watermelons without [[seeds]] are more expensive."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "pit",
+       "near": "peel",
+       "wrong": "flesh",
+       "wrong2": "stem"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -544,7 +766,26 @@
    "themes": [
     "fruta"
    ],
-   "lit": "estar = sein · en = in · temporada (Nomen) = Zeitabschnitt, Saison → „in der Saison sein“"
+   "lit": "estar = sein · en = in · temporada (Nomen) = Zeitabschnitt, Saison → „in der Saison sein“",
+   "i18n": {
+    "en": {
+     "meaning": "to be in season",
+     "literal": "Estar means “to be,” en means “in,” and temporada means “season” or “period of time.” Literally, “to be in season.”",
+     "anchor": "Mangoes [[are in season]] now, so they're cheap.",
+     "alts": [
+      "Jocotes [[aren't in season]] yet.",
+      "What fruit [[is in season]] in December?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "are in season",
+       "near": "are still underripe",
+       "wrong": "are past their season",
+       "wrong2": "are overripe"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -586,7 +827,26 @@
    "themes": [
     "fruta"
    ],
-   "lit": "racimo (Nomen) = Traube, Büschel, Staude → „eine Traube von“"
+   "lit": "racimo (Nomen) = Traube, Büschel, Staude → „eine Traube von“",
+   "i18n": {
+    "en": {
+     "meaning": "a bunch or cluster of …",
+     "literal": "Racimo means “bunch” or “cluster,” as with grapes or bananas.",
+     "anchor": "I bought [[a bunch of]] bananas to last the whole week.",
+     "alts": [
+      "There's [[a bunch of]] grapes in the fridge.",
+      "The coconut palm has a huge [[cluster]] of coconuts."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a bunch",
+       "near": "a basketful",
+       "wrong": "a pile",
+       "wrong2": "a handful"
+      }
+     }
+    }
+   }
   }
  ]
 }

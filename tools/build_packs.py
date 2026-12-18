@@ -17,7 +17,6 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / 'tools' / 'src'
 OUT = ROOT / 'data'
 EN = ROOT / 'tools' / 'i18n' / 'en'
-EN_PACKS = ('themen-bus', 'caliche-01', 'caliche-02', 'themen-dia', 'themen-deseos')
 
 PACKS = [  # id, file stem, deck, title, source
     ('verben-01', 'verben-01', 'verben', 'Unregelmäßige Verben 1', 'calichino-v1'),
@@ -602,6 +601,9 @@ def check_english_card(card, english, label, errors):
         errors.append(f'{label}: expected a translation object')
         return
 
+    if 'term' in english and not nonempty(english['term']):
+        errors.append(f'{label}.term: expected a nonempty display label')
+
     def check_sentence(text, field):
         if not nonempty(text) or not marked(text):
             errors.append(f'{label}.{field}: expected a sentence with [[highlight]]')
@@ -640,9 +642,15 @@ def check_english_card(card, english, label, errors):
 
 def merge_english(packs, themes):
     errors = []
-    for pid in EN_PACKS:
+    for path in sorted(EN.glob('*.json')):
+        if path.name in {'pack-titles.json', 'themes.json'}:
+            continue
+        pid = path.stem
+        if pid not in packs:
+            errors.append(f'{path.name}: unknown pack ID {pid}')
+            continue
         by_id = {card['id']: card for card in packs[pid][4]}
-        for cid, english in read_english(f'{pid}.json').items():
+        for cid, english in read_english(path.name).items():
             card = by_id.get(cid)
             if card is None:
                 errors.append(f'{pid}.en: unknown card ID {cid}')

@@ -44,7 +44,27 @@
    "themes": [
     "salud"
    ],
-   "lit": "me = mir · duele (Verb doler) = schmerzt → „es schmerzt mir“"
+   "lit": "me = mir · duele (Verb doler) = schmerzt → „es schmerzt mir“",
+   "i18n": {
+    "en": {
+     "meaning": "my … hurts / I've got a pain in my …",
+     "note": "Doler works like gustar. Use the definite article with the body part, where English usually uses “my.”",
+     "literal": "Me means “to me,” and duele, from doler, means “hurts.” Literally, “It hurts me.”",
+     "anchor": "Doctor, [[my back has been hurting]] since yesterday.",
+     "alts": [
+      "[[My feet hurt]] because I'm on them all day.",
+      "[[Does it hurt]] here?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it hurts",
+       "near": "it itches",
+       "wrong": "it tingles",
+       "wrong2": "it feels numb"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -86,7 +106,27 @@
    "themes": [
     "salud"
    ],
-   "lit": "tener = haben · calentura (Nomen, zu caliente = warm) = Hitze, Fieber → „Hitze haben“"
+   "lit": "tener = haben · calentura (Nomen, zu caliente = warm) = Hitze, Fieber → „Hitze haben“",
+   "i18n": {
+    "en": {
+     "meaning": "to have a fever",
+     "note": "In El Salvador, calentura is more common than fiebre.",
+     "literal": "Tener means “to have,” and calentura, related to caliente, “hot,” means “heat” or “fever.” Literally, “to have heat.”",
+     "anchor": "The child [[has had a fever]] since last night.",
+     "alts": [
+      "I took a pill because I [[had a fever]].",
+      "Did you [[get a fever]]?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "has a fever",
+       "near": "has a cough",
+       "wrong": "has a cold",
+       "wrong2": "has chills"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -127,7 +167,26 @@
    },
    "themes": [
     "salud"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "cold / flu",
+     "note": "In El Salvador, gripe can also mean an ordinary cold.",
+     "anchor": "I have a [[cold]]. Better not hug me.",
+     "alts": [
+      "We all came down with [[a cold]] when the weather changed.",
+      "Have some ginger tea for [[your cold]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a cold",
+       "near": "an allergy",
+       "wrong": "a migraine",
+       "wrong2": "a sore throat"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -171,7 +230,26 @@
    },
    "themes": [
     "salud"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "doctor's appointment / consultation",
+     "note": "La consulta is the visit with the doctor. You can also say tengo cita con la doctora, “I have an appointment with the doctor.” In El Salvador, a doctor's office can be called la clínica.",
+     "anchor": "I have [[a doctor's appointment]] at ten.",
+     "alts": [
+      "How long will [[the appointment]] take?",
+      "[[The doctor's appointment]] is tomorrow."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a doctor's appointment",
+       "near": "a test result",
+       "wrong": "a procedure",
+       "wrong2": "a blood test"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -212,7 +290,25 @@
    },
    "themes": [
     "salud"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "prescription / recipe",
+     "anchor": "The doctor gave me [[a prescription]] to take to the pharmacy.",
+     "alts": [
+      "I can't sell you this antibiotic without [[a prescription]].",
+      "Can I have your [[recipe]] for quesadilla?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a prescription",
+       "near": "a referral",
+       "wrong": "a test result",
+       "wrong2": "a diagnosis"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -253,7 +349,25 @@
    },
    "themes": [
     "salud"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "pill / tablet",
+     "anchor": "Take two [[tablets]] a day after meals.",
+     "alts": [
+      "Do you have any [[pills]] for headaches?",
+      "I forgot to take [[the pill]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "pills",
+       "near": "syrups",
+       "wrong": "injections",
+       "wrong2": "drops"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -295,7 +409,26 @@
    "themes": [
     "salud"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "to feel unwell",
+     "note": "Me siento can also mean “I sit down,” from sentarse.",
+     "anchor": "I'm not going to the stall today. [[I feel]] awful.",
+     "alts": [
+      "I [[felt]] really lousy all day yesterday.",
+      "How [[are you feeling]] today, Doña Ana?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I feel",
+       "near": "I sit down",
+       "wrong": "I am",
+       "wrong2": "I stay"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -349,7 +482,29 @@
    "themes": [
     "salud"
    ],
-   "lit": "resfriado (Partizip von resfriar, zu frío = kalt) = erkältet → „abgekühlt sein“"
+   "lit": "resfriado (Partizip von resfriar, zu frío = kalt) = erkältet → „abgekühlt sein“",
+   "i18n": {
+    "en": {
+     "meaning": "to have a cold",
+     "literal": "Resfriado, the past participle of resfriar, is related to frío, “cold.” The expression literally means “to be chilled.”",
+     "anchor": "[[I have a cold]]. My nose is stuffed up.",
+     "alts": [
+      "My husband [[has had a cold]] since Monday.",
+      "Don't come if you [[have a cold]]."
+     ],
+     "build": [
+      "[[I've had a cold since yesterday, and my nose is stuffed up]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I have a cold.",
+       "near": "I have a fever.",
+       "wrong": "I have chills.",
+       "wrong2": "I have the flu."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -390,7 +545,25 @@
    },
    "themes": [
     "salud"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "blood pressure",
+     "anchor": "My mom's [[blood pressure]] went up.",
+     "alts": [
+      "The nurse took [[my blood pressure]].",
+      "I have low [[blood pressure]], so I get dizzy."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "blood pressure",
+       "near": "heart rate",
+       "wrong": "blood sugar",
+       "wrong2": "body temperature"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -431,7 +604,25 @@
    },
    "themes": [
     "salud"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "Bless you! / Cheers!",
+     "anchor": "“[[Bless you!]]” “Thanks.” (after a sneeze)",
+     "alts": [
+      "They raised their glasses. “[[Cheers!]]”",
+      "The most important thing is your [[health]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Bless you!",
+       "near": "Excuse me!",
+       "wrong": "Get well soon!",
+       "wrong2": "Take care!"
+      }
+     }
+    }
+   }
   }
  ]
 }

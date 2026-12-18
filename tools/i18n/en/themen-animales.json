@@ -1,0 +1,431 @@
+{
+  "t-mas-grande-que": {
+    "meaning": "bigger than",
+    "anchor": "My dog is [[bigger than]] yours.",
+    "alts": [
+      "The vulture is [[bigger than]] the pigeon.",
+      "This iguana is [[longer than]] my arm."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "bigger than",
+        "near": "smaller than",
+        "wrong": "as big as",
+        "wrong2": "less fierce than"
+      }
+    }
+  },
+  "t-tan-como": {
+    "meaning": "as … as",
+    "anchor": "My cat is [[as fierce as]] a dog.",
+    "alts": [
+      "She's no longer [[as playful as]] she used to be.",
+      "The parrot talks [[as much as]] my mother-in-law."
+    ],
+    "build": [
+      "[[My cat is as wild as the neighbor's dog]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "as fierce as",
+        "near": "as big as",
+        "wrong": "fiercer than",
+        "wrong2": "as tame as"
+      }
+    }
+  },
+  "t-la-iguana": {
+    "meaning": "iguana",
+    "note": "In El Salvador, the garrobo, a dark spiny-tailed iguana, is more common.",
+    "anchor": "An [[iguana]] is sunning itself on the roof.",
+    "alts": [
+      "People in the countryside used to eat [[iguana]].",
+      "The green [[iguana]] is smaller than the spiny-tailed iguana."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "iguana",
+        "near": "frog",
+        "wrong": "gecko",
+        "wrong2": "turtle"
+      }
+    }
+  },
+  "t-el-perico": {
+    "meaning": "parakeet",
+    "anchor": "My neighbor has a [[parakeet]] that says “hola.”",
+    "alts": [
+      "The [[parakeets]] make a lot of noise in the evening.",
+      "A flock of [[parakeets]] ate the mangoes."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "parakeet",
+        "near": "hummingbird",
+        "wrong": "canary",
+        "wrong2": "finch"
+      }
+    }
+  },
+  "t-el-zancudo": {
+    "meaning": "mosquito",
+    "note": "In El Salvador, zancudo is the usual word for a mosquito.",
+    "anchor": "The rain brings swarms of [[mosquitoes]].",
+    "alts": [
+      "The [[mosquitoes]] were biting me all night.",
+      "Put on some [[mosquito]] repellent."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "mosquitoes",
+        "near": "gnats",
+        "wrong": "horseflies",
+        "wrong2": "blackflies"
+      }
+    }
+  },
+  "t-la-tacuacina": {
+    "meaning": "opossum",
+    "anchor": "An [[opossum]] ate the hens' eggs last night.",
+    "alts": [
+      "The dogs barked at the [[opossum]] in the tree.",
+      "The [[opossum]] carries its babies on its back."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "opossum",
+        "near": "weasel",
+        "wrong": "squirrel",
+        "wrong2": "raccoon"
+      }
+    }
+  },
+  "t-la-gallina": {
+    "meaning": "hen",
+    "anchor": "My [[hen]] lays an egg every day.",
+    "alts": [
+      "The [[hens]] roam around the yard.",
+      "The rooster crows before the [[hens]] wake up."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "hen",
+        "near": "rooster",
+        "wrong": "chick",
+        "wrong2": "duck"
+      }
+    }
+  },
+  "t-el-mejor-el-peor": {
+    "meaning": "the best / the worst",
+    "note": "The comparative of bueno is the irregular form mejor.",
+    "anchor": "He's [[the best]] dog in the world.",
+    "alts": [
+      "My cat is [[the worst]] hunter. He never catches anything.",
+      "Your bread is [[better than]] the bread from the store."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "the best",
+        "near": "the worst",
+        "wrong": "the fiercest",
+        "wrong2": "the tamest"
+      }
+    }
+  },
+  "t-el-colibri": {
+    "meaning": "hummingbird",
+    "note": "The plural in Spanish is colibríes.",
+    "anchor": "Every morning a [[hummingbird]] comes to the flowers.",
+    "alts": [
+      "The [[hummingbird]] is the smallest bird I know.",
+      "I put out sugar water for the [[hummingbirds]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "hummingbird",
+        "near": "parakeet",
+        "wrong": "swallow",
+        "wrong2": "canary"
+      }
+    }
+  },
+  "t-el-torogoz": {
+    "meaning": "turquoise-browed motmot, El Salvador's national bird",
+    "note": "El Salvador's national bird has a long tail that swings like a pendulum.",
+    "anchor": "The [[turquoise-browed motmot]] is El Salvador's national bird.",
+    "alts": [
+      "We saw a [[turquoise-browed motmot]] with its long tail by the fence.",
+      "[[The turquoise-browed motmot]] nests in the ground."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "turquoise-browed motmot",
+        "near": "ringed kingfisher",
+        "wrong": "white-winged dove",
+        "wrong2": "barn swallow"
+      }
+    }
+  },
+  "t-el-gato": {
+    "meaning": "cat / tomcat",
+    "anchor": "[[The cat]] climbed onto the roof and won't come down.",
+    "alts": [
+      "Feed [[the cat]]. It's already meowing.",
+      "There's [[a cat]] and two dogs in this house."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "cat",
+        "near": "dog",
+        "wrong": "mouse",
+        "wrong2": "rabbit"
+      }
+    }
+  },
+  "t-el-raton": {
+    "meaning": "mouse / house mouse",
+    "anchor": "[[The mouse]] was behind the fridge.",
+    "alts": [
+      "[[The mouse]] slipped through a hole in the wall.",
+      "Put out a trap. [[The mouse]] is eating the bread."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "mouse",
+        "near": "rat",
+        "wrong": "cockroach",
+        "wrong2": "squirrel"
+      }
+    }
+  },
+  "t-la-rata": {
+    "meaning": "rat",
+    "anchor": "They saw [[the rat]] in the vacant lot.",
+    "alts": [
+      "[[A rat]] is bigger and does more damage than a mouse.",
+      "Don't leave food out. It attracts [[rats]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "rat",
+        "near": "mouse",
+        "wrong": "cockroach",
+        "wrong2": "squirrel"
+      }
+    }
+  },
+  "t-la-vaca": {
+    "meaning": "cow",
+    "anchor": "[[The cow]] is out in the pasture, off the road.",
+    "alts": [
+      "They milk [[the cow]] early, while it's still dark.",
+      "This [[cow]] gives quite a lot of milk."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "cow",
+        "near": "mare",
+        "wrong": "goat",
+        "wrong2": "sow"
+      }
+    }
+  },
+  "t-el-caballo": {
+    "meaning": "horse",
+    "anchor": "[[The horse]] is tied up in the shade.",
+    "alts": [
+      "Stay clear of [[the horse]]'s hind legs.",
+      "People in the countryside still use [[horses]] for work."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "horse",
+        "near": "donkey",
+        "wrong": "mule",
+        "wrong2": "ox"
+      }
+    }
+  },
+  "t-el-burro": {
+    "meaning": "donkey",
+    "anchor": "[[The donkey]] carries the firewood down the hill.",
+    "alts": [
+      "Don't overload [[the donkey]]. It's a tough climb.",
+      "This [[donkey]] knows the way on its own."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "donkey",
+        "near": "ox",
+        "wrong": "mule",
+        "wrong2": "horse"
+      }
+    }
+  },
+  "t-la-paloma": {
+    "meaning": "pigeon / dove",
+    "anchor": "[[The pigeon]] built a nest on the roof.",
+    "alts": [
+      "There are lots of [[pigeons]] in the square.",
+      "A [[pigeon]] came over when he took out the bread."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "pigeon",
+        "near": "hen",
+        "wrong": "swallow",
+        "wrong2": "crow"
+      }
+    }
+  },
+  "t-el-pez": {
+    "meaning": "fish (a live animal)",
+    "note": "The plural is los peces. Fish as food is pescado.",
+    "anchor": "You could see [[the fish]] through the clear water.",
+    "alts": [
+      "There are still [[fish]] in this river.",
+      "The boy caught a little [[fish]] and put it back."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "fish",
+        "near": "frog",
+        "wrong": "crab",
+        "wrong2": "tadpole"
+      }
+    }
+  },
+  "t-el-pajaro": {
+    "meaning": "bird",
+    "anchor": "[[The bird]] is singing in the mango tree.",
+    "alts": [
+      "[[The bird]] got scared and flew away.",
+      "Leave the nest alone. [[The birds]] will be back."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "bird",
+        "near": "eagle",
+        "wrong": "sparrow",
+        "wrong2": "raven"
+      }
+    }
+  },
+  "t-el-sapo": {
+    "meaning": "toad",
+    "anchor": "[[The toad]] came out after the rain.",
+    "alts": [
+      "[[The toad]] hides under the flowerpots.",
+      "Leave [[the toad]] alone. It eats mosquitoes."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "toad",
+        "near": "tree frog",
+        "wrong": "lizard",
+        "wrong2": "salamander"
+      }
+    }
+  },
+  "t-la-culebra": {
+    "meaning": "snake",
+    "anchor": "Careful, [[there's a snake]] behind the wood.",
+    "alts": [
+      "[[The snake]] slithered into the pile of trimmings.",
+      "Some [[snakes]] aren’t venomous, but don’t touch them."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "snake",
+        "near": "viper",
+        "wrong": "lizard",
+        "wrong2": "eel"
+      }
+    }
+  },
+  "t-la-arana": {
+    "meaning": "spider",
+    "note": "El rincón is an inside corner, like one in a room. La esquina is an outside corner or a street corner.",
+    "anchor": "[[The spider]] is up in the corner by the ceiling.",
+    "alts": [
+      "[[The spider]] spun its web by the window.",
+      "Don't kill [[the spider]]. It eats mosquitoes."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "spider",
+        "near": "wasp",
+        "wrong": "tick",
+        "wrong2": "moth"
+      }
+    }
+  },
+  "t-la-cucaracha": {
+    "meaning": "cockroach",
+    "anchor": "[[A cockroach]] came out when she moved the stove.",
+    "alts": [
+      "[[The cockroach]] crawled behind the fridge.",
+      "If you leave food out, you'll get [[cockroaches]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "cockroach",
+        "near": "spider",
+        "wrong": "wasp",
+        "wrong2": "mosquito"
+      }
+    }
+  },
+  "t-el-ganado": {
+    "meaning": "livestock / cattle",
+    "anchor": "[[The cattle]] are in the upper pasture.",
+    "alts": [
+      "[[The cattle]] need their shots this month.",
+      "With all that rain, [[the cattle]] got stuck in the mud."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "livestock",
+        "near": "poultry",
+        "wrong": "farm dogs",
+        "wrong2": "wild game"
+      }
+    }
+  },
+  "t-el-armadillo": {
+    "meaning": "armadillo",
+    "note": "In El Salvador, people usually say el cusuco.",
+    "origin": "From armado, “armored,” plus the diminutive ending -illo.",
+    "anchor": "[[The armadillo]] crossed the path in the evening.",
+    "alts": [
+      "Sometimes you see an [[armadillo]] digging in the brush.",
+      "[[The armadillo]] curled up when it got scared."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "armadillo",
+        "near": "porcupine",
+        "wrong": "anteater",
+        "wrong2": "sloth"
+      }
+    }
+  },
+  "t-el-cocodrilo": {
+    "meaning": "crocodile",
+    "origin": "From Latin crocodilus. In Spanish the r moved from the first syllable to later in the word, giving cocodrilo instead of crocodilo.",
+    "anchor": "[[The crocodile]] is sunning itself on the riverbank.",
+    "alts": [
+      "Don't go any closer. [[The crocodile]] moved.",
+      "There's a young [[crocodile]] at the zoo."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "crocodile",
+        "near": "alligator",
+        "wrong": "iguana",
+        "wrong2": "monitor lizard"
+      }
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "t-cuanto-vale": {
+    "meaning": "How much is it?",
+    "literal": "Cuánto means “how much,” and vale, from valer, means “is worth.” Literally, “How much is it worth?”",
+    "anchor": "[[How much is]] a dozen eggs?",
+    "alts": [
+      "And [[how much is]] this cake?",
+      "[[How much are]] the pineapples?"
+    ],
+    "build": [
+      "[[How much is a dozen eggs at the market?]]"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "How much does it cost?",
+        "near": "How much does it weigh?",
+        "wrong": "How much is left?",
+        "wrong2": "Where does it come from?"
+      }
+    }
+  },
+  "t-a-como-me-lo-deja": {
+    "meaning": "How much can you let me have it for? (bargaining)",
+    "literal": "A means “at,” cómo here means “how much,” and me lo deja means “you let me have it.” Literally, “At what price will you let me have it?”",
+    "anchor": "I like this basket. [[How much can you let me have it for?]]",
+    "alts": [
+      "If I take two, [[how much can you let me have them for?]]",
+      "And the pound of cheese, [[what price can you give me on that?]]"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "How much can you let me have it for?",
+        "near": "How much did you pay for it?",
+        "wrong": "How much have you marked it down?",
+        "wrong2": "How much do you charge to wrap it?"
+      }
+    }
+  },
+  "t-se-lo-dejo-en": {
+    "meaning": "I can let you have it for …",
+    "literal": "Se lo dejo, from dejar, means “I let you have it,” and en introduces the price, as in “I'll let you have it at …”",
+    "anchor": "[[I can let you have it for]] four dollars, just for you.",
+    "alts": [
+      "[[I can let you have]] all three [[for]] ten.",
+      "Since you're a regular, [[I can let you have it for]] two fifty."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I can let you have it for …",
+        "near": "I can take it off your hands for …",
+        "wrong": "I can ship it to you for …",
+        "wrong2": "I can give you a discount of …"
+      }
+    }
+  },
+  "t-me-hace-una-rebajita": {
+    "meaning": "Can you give me a little discount?",
+    "literal": "Me hace, from hacer, means “you do or make for me.” Rebajita is the diminutive of rebaja, “discount.” Literally, “Will you give me a little price reduction?”",
+    "anchor": "I'll take five pounds. [[Can you give me a little discount?]]",
+    "alts": [
+      "Come on, [[could you give me a little discount?]]",
+      "If I buy the whole lot, [[can you give me a little discount?]]"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Can you give me a little discount?",
+        "near": "Can you give me a little extra?",
+        "wrong": "Can you give me a smaller bag?",
+        "wrong2": "Can you keep the price the same?"
+      }
+    }
+  },
+  "t-que-le-doy": {
+    "meaning": "What can I get you? (said by the seller)",
+    "literal": "Qué means “what,” and le damos, from dar, means “we give you.” Literally, “What do we give you?”",
+    "anchor": "Good morning! [[What can I get you?]]",
+    "alts": [
+      "Come on up. [[What can I get you?]]",
+      "[[What can I get you]] today?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "What can I get you?",
+        "near": "What do we owe you?",
+        "wrong": "What can I set aside for you?",
+        "wrong2": "What should I charge you for?"
+      }
+    }
+  },
+  "t-algo-mas": {
+    "meaning": "Anything else?",
+    "anchor": "Here are your tomatoes. [[Anything else?]]",
+    "alts": [
+      "“Anything else?” “[[That's everything]], thanks.”",
+      "[[What else can I get you?]]"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Anything else?",
+        "near": "Is that everything?",
+        "wrong": "Do you need a bag?",
+        "wrong2": "Are you ready to pay?"
+      }
+    }
+  },
+  "t-tiene-cambio": {
+    "meaning": "Do you have change? / Can you break this?",
+    "literal": "Tiene, from tener, means “do you have,” and cambio means “change.” Literally, “Do you have change?”",
+    "anchor": "I only have a twenty. [[Can you break it?]]",
+    "alts": [
+      "Sorry, [[I can't break]] a twenty.",
+      "[[Can you break]] a ten?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Can you make change?",
+        "near": "Can you take a card?",
+        "wrong": "Can you take a check?",
+        "wrong2": "Can you take a deposit?"
+      }
+    }
+  },
+  "t-cuanto-le-debo": {
+    "meaning": "How much do I owe you?",
+    "literal": "Cuánto means “how much,” and le debo, from deber, means “I owe you.” Literally, “How much do I owe you?”",
+    "anchor": "Two pounds of beans and the cheese. [[How much does that come to?]]",
+    "alts": [
+      "That's everything. [[How much do I owe you?]]",
+      "“How much do I owe you?” “[[That comes to]] three fifty.”"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "How much do I owe you?",
+        "near": "How much did I give you?",
+        "wrong": "How much change do I get back?",
+        "wrong2": "How much does it weigh?"
+      }
+    }
+  },
+  "t-salir-a-preis": {
+    "meaning": "to come to a certain price per item",
+    "literal": "Salir means “to come out.” With a and a price, it means “to come out at” that price.",
+    "anchor": "If you buy a dozen, [[they come to]] twenty-five cents each.",
+    "alts": [
+      "In the end, it [[worked out]] cheaper at the market.",
+      "What does everything [[come to]]?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "they'll cost you … each",
+        "near": "they'll cost me … each",
+        "wrong": "they'll go up to … each",
+        "wrong2": "they'll save you … each"
+      }
+    },
+    "term": "salir a + price"
+  },
+  "t-tres-por-un-dolar": {
+    "meaning": "three for a dollar",
+    "anchor": "Get your avocados, [[three for a dollar]]!",
+    "alts": [
+      "Mangoes are [[five for a dollar]].",
+      "Tortillas are [[ten for a dollar]] today."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "three for a dollar",
+        "near": "one for a dollar",
+        "wrong": "a dozen for a dollar",
+        "wrong2": "three dollars each"
+      }
+    }
+  },
+  "t-lleve-lleve": {
+    "meaning": "Come and get it! (market vendor's call)",
+    "note": "A typical market vendor's call. Lleve is the polite usted command of llevar.",
+    "literal": "Lleve means “take it with you.” Literally, “Take some, take some!”",
+    "anchor": "[[Come and get 'em]]! Ripe mangoes for a dollar!",
+    "alts": [
+      "[[Get]] your warm tortillas!",
+      "[[Take it home with you]]. It's really pretty."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Come and get it!",
+        "near": "Come and try it!",
+        "wrong": "Come and look at it!",
+        "wrong2": "Come and pick it up later!"
+      }
+    }
+  },
+  "t-no-le-puedo-bajar-mas": {
+    "meaning": "I can't go any lower.",
+    "literal": "Bajar means “to lower,” and más means “more.” Literally, “I can't lower it any more for you.”",
+    "anchor": "It's already really cheap. [[I can't go any lower]].",
+    "alts": [
+      "Sorry, [[I can't go any lower]]. That's what I pay for it myself.",
+      "[[Could you go a little lower?]]"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I can't go any lower.",
+        "near": "I can go a little lower.",
+        "wrong": "I have to charge a little more.",
+        "wrong2": "I can't go any higher."
+      }
+    }
+  },
+  "t-esta-regalado": {
+    "meaning": "It's dirt cheap.",
+    "note": "Literally, “given away.”",
+    "origin": "Regalado means “given away as a gift.” The price is so low it feels like they're giving it away.",
+    "anchor": "At that price [[it's practically a giveaway]].",
+    "alts": [
+      "Yesterday's bread [[is dirt cheap]]. Take two.",
+      "A dollar for all that? [[That's a steal!]]"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "It's dirt cheap.",
+        "near": "It's way overpriced.",
+        "wrong": "It's the usual price.",
+        "wrong2": "It's a little cheaper today."
+      }
+    }
+  }
+}

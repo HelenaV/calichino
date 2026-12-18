@@ -1,0 +1,171 @@
+{
+  "t-pinton": {
+    "meaning": "half-ripe / just starting to ripen",
+    "anchor": "The mango is still [[half-ripe]]. Leave it another day.",
+    "alts": [
+      "I like bananas [[half-ripe]], before they get too ripe.",
+      "The tomatoes [[are starting to change color]]. We can pick them tomorrow."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "half-ripe",
+        "near": "fully ripe",
+        "wrong": "unripe",
+        "wrong2": "overripe"
+      }
+    }
+  },
+  "t-sazon": {
+    "meaning": "mature enough to pick, still firm",
+    "note": "Ready to pick, but still firm and tart. A common example is mango sazón.",
+    "anchor": "The arrayán is still [[firm but ready to pick]], and really tart.",
+    "alts": [
+      "People eat [[firm]] mango with salt and lime.",
+      "Pick the [[fully grown]] jocotes. They'll ripen indoors."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "fully grown and still firm",
+        "near": "fully ripe and soft",
+        "wrong": "starting to soften but still tart",
+        "wrong2": "still green and too young to pick"
+      }
+    }
+  },
+  "t-sancochar": {
+    "meaning": "to parboil / to cook in water",
+    "anchor": "First you have to [[parboil]] the chayote.",
+    "alts": [
+      "I like [[boiled]] cassava with pork rinds.",
+      "[[Parboil]] the potatoes for ten minutes."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to parboil",
+        "near": "to pan-fry",
+        "wrong": "to grill",
+        "wrong2": "to roast"
+      }
+    }
+  },
+  "t-el-ayote": {
+    "meaning": "pumpkin / squash",
+    "note": "From Nahuatl ayotli.",
+    "origin": "From Nahuatl ayotli, “squash.” Many vegetable names in El Salvador come from Nahuatl, including elote, from elotl, and güisquil.",
+    "anchor": "For All Souls' Day we make sweet [[pumpkin]].",
+    "alts": [
+      "[[Squash]] grows easily in the cornfield.",
+      "You can eat the [[squash]] blossoms, too."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "pumpkin",
+        "near": "chayote",
+        "wrong": "zucchini",
+        "wrong2": "sweet potato"
+      }
+    }
+  },
+  "t-la-milpa": {
+    "meaning": "cornfield, often planted with beans and squash too",
+    "note": "A corn plot that can also grow beans and squash, the crops known as the “Three Sisters.”",
+    "anchor": "The neighbor planted [[the cornfield]] in May, when the first rains came.",
+    "alts": [
+      "Corn, beans, and squash grow together in [[the cornfield]].",
+      "The vultures are over in [[the cornfield]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a cornfield",
+        "near": "a coffee plantation",
+        "wrong": "a pasture",
+        "wrong2": "an orchard"
+      }
+    }
+  },
+  "t-el-tocino": {
+    "meaning": "bacon",
+    "anchor": "A pound of [[bacon]], please.",
+    "alts": [
+      "The beans have a little [[bacon]] in them.",
+      "[[The pork rinds]] are for the pupusas."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "bacon",
+        "near": "ham",
+        "wrong": "ground pork",
+        "wrong2": "pork rinds"
+      }
+    }
+  },
+  "t-el-mani": {
+    "meaning": "peanut",
+    "note": "Spanish often uses the singular maní when talking about a quantity of peanuts.",
+    "anchor": "They sell roasted [[peanuts]] on the bus.",
+    "alts": [
+      "My grandma used to make [[peanut]] candy for Christmas.",
+      "The dog is allergic to [[peanuts]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "peanuts",
+        "near": "pumpkin seeds",
+        "wrong": "roasted corn",
+        "wrong2": "sunflower seeds"
+      }
+    }
+  },
+  "t-el-queque": {
+    "meaning": "cake, often a loaf or plain cake",
+    "note": "From the English word “cake.”",
+    "anchor": "I'll bring an orange [[cake]] to the get-together.",
+    "alts": [
+      "How much is the banana [[cake]]?",
+      "I made a birthday [[cake]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a cake",
+        "near": "a cookie",
+        "wrong": "a sweet roll",
+        "wrong2": "a muffin"
+      }
+    }
+  },
+  "t-la-gallina-india": {
+    "meaning": "free-range country hen",
+    "note": "A free-range country hen with firmer, more flavorful meat.",
+    "literal": "Gallina means “hen,” and india here means “native” or “local.” Literally, “the native hen.”",
+    "anchor": "[[Country hen]] soup is the best thing when you're sick.",
+    "alts": [
+      "[[The country hens]] roam around the yard.",
+      "At the market they sell [[country hen]] eggs."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a free-range country hen",
+        "near": "a farm-raised broiler",
+        "wrong": "a turkey hen",
+        "wrong2": "a guinea hen"
+      }
+    }
+  },
+  "t-agregar-al-pedido": {
+    "meaning": "to add to the order",
+    "literal": "Agregar means “to add,” and pedido means “order,” from pedir, “to order.”",
+    "anchor": "Can I [[add]] two more semitas [[to the order]]?",
+    "alts": [
+      "I've already placed the order. I can't [[add]] anything now.",
+      "[[Add]] a little salt."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to add to the order",
+        "near": "to remove from the order",
+        "wrong": "to put on a separate order",
+        "wrong2": "to cancel the order"
+      }
+    }
+  }
+}

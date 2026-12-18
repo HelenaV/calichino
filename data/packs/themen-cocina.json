@@ -43,7 +43,25 @@
    },
    "themes": [
     "cocina"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "frying pan / skillet",
+     "anchor": "Heat [[the skillet]] before pouring in the oil.",
+     "alts": [
+      "The eggs stick to [[this pan]].",
+      "Wash [[the pan]] once it's cooled down."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "frying pan",
+       "near": "baking dish",
+       "wrong": "saucepan",
+       "wrong2": "griddle"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -84,7 +102,25 @@
    },
    "themes": [
     "cocina"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "cooking pot with handles",
+     "anchor": "Bring the water to a boil in [[the pot]].",
+     "alts": [
+      "[[The big pot]] is for the rice.",
+      "Cover [[the pot]] so the food cooks faster."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "cooking pot",
+       "near": "kettle",
+       "wrong": "frying pan",
+       "wrong2": "pitcher"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -125,7 +161,25 @@
    },
    "themes": [
     "cocina"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "lid",
+     "anchor": "Where's [[the lid]] for the pot?",
+     "alts": [
+      "Put [[the lid]] on so the broth doesn't boil away.",
+      "This pot doesn't have [[a lid]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "lid",
+       "near": "base",
+       "wrong": "handle",
+       "wrong2": "rim"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -166,7 +220,25 @@
    },
    "themes": [
     "cocina"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "strainer",
+     "anchor": "Drain the rice through [[the strainer]].",
+     "alts": [
+      "We don't have [[a strainer]]. Use a clean cloth.",
+      "Wash [[the strainer]] well after straining the coffee."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "strainer",
+       "near": "cutting board",
+       "wrong": "cheesecloth",
+       "wrong2": "wire rack"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -207,7 +279,25 @@
    },
    "themes": [
     "cocina"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "ladle",
+     "anchor": "Serve the soup with [[the ladle]].",
+     "alts": [
+      "Could you pass me [[the ladle]], please?",
+      "He stirred the stew with [[the wooden ladle]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "ladle",
+       "near": "serving fork",
+       "wrong": "tongs",
+       "wrong2": "slotted spoon"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -248,7 +338,25 @@
    },
    "themes": [
     "cocina"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "fork",
+     "anchor": "There's no [[fork]] at that table.",
+     "alts": [
+      "The kids eat with a [[fork]] and spoon.",
+      "This [[fork]] is bent."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "fork",
+       "near": "knife",
+       "wrong": "tongs",
+       "wrong2": "spoon"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -289,7 +397,26 @@
    },
    "themes": [
     "cocina"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to grate (cheese or vegetables)",
+     "note": "Rallar means “to grate.” Rayar means “to scratch” or “to mark with lines.”",
+     "anchor": "[[Grate the cheese]] for the pupusas.",
+     "alts": [
+      "You need to [[grate]] the carrot really finely.",
+      "I already [[grated]] the cheese. What's next?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "grate the cheese",
+       "near": "slice the cheese",
+       "wrong": "melt the cheese",
+       "wrong2": "crumble the cheese"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -331,7 +458,27 @@
    "themes": [
     "cocina"
    ],
-   "lit": "picar (Verb) = stechen, hacken · cubitos (Nomen, Verkleinerung von cubo) = Würfelchen → „in Würfelchen hacken“"
+   "lit": "picar (Verb) = stechen, hacken · cubitos (Nomen, Verkleinerung von cubo) = Würfelchen → „in Würfelchen hacken“",
+   "i18n": {
+    "en": {
+     "meaning": "to chop finely / to dice",
+     "note": "Picar can also mean “to bite” or “to sting,” as insects do.",
+     "literal": "Picar can mean “to chop” or “to sting.” Cubitos is the diminutive of cubos, “cubes.” Literally, “to chop into little cubes.”",
+     "anchor": "[[Chop the onion]] very finely.",
+     "alts": [
+      "Have you [[diced]] the tomato yet?",
+      "I'd rather [[chop]] the garlic myself so there aren't any big chunks."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "finely chop the onion",
+       "near": "slice the onion into rings",
+       "wrong": "leave the onion whole",
+       "wrong2": "fry the onion"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -373,7 +520,25 @@
    "themes": [
     "cocina"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "to slice / to cut into rounds",
+     "anchor": "[[Slice the cucumber into rounds]].",
+     "alts": [
+      "The bread [[is cut into thin slices]].",
+      "Should I [[slice it]] or dice it?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "slice it",
+       "near": "dice it",
+       "wrong": "mash it",
+       "wrong2": "leave it whole"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -414,7 +579,25 @@
    },
    "themes": [
     "cocina"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "cutting board",
+     "anchor": "Chop everything on [[the cutting board]], not directly on the counter.",
+     "alts": [
+      "Wash [[the board]] with hot water after cutting the meat.",
+      "This [[board]] is pretty scratched up."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the cutting board",
+       "near": "the dish towel",
+       "wrong": "the serving tray",
+       "wrong2": "the baking sheet"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -455,7 +638,25 @@
    },
    "themes": [
     "cocina"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to stir",
+     "anchor": "[[Stir the soup]] so it doesn't stick.",
+     "alts": [
+      "You need to [[stir]] the rice every so often.",
+      "A drop of oil splattered at her while she was [[stirring]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "stir the soup",
+       "near": "let the soup sit",
+       "wrong": "cover the soup",
+       "wrong2": "taste the soup"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -496,7 +697,25 @@
    },
    "themes": [
     "cocina"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to drain / to squeeze out liquid",
+     "anchor": "[[Drain the beans]] before frying them.",
+     "alts": [
+      "[[Shake the water off]] the lettuce so it doesn't stay soggy.",
+      "After rinsing the rice, you need to [[drain]] it."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "drain the beans",
+       "near": "rinse the beans",
+       "wrong": "boil the beans",
+       "wrong2": "mash the beans"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -537,7 +756,26 @@
    },
    "themes": [
     "cocina"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to sauté gently",
+     "note": "The imperfect form is sofría, with an accent on the í.",
+     "anchor": "[[Gently sauté the onion]] in a little oil first.",
+     "alts": [
+      "[[Sauté]] the seasoning base until it's golden.",
+      "Don't [[sauté]] the garlic for too long or it'll turn bitter."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "gently sauté the onion",
+       "near": "boil the onion",
+       "wrong": "sear the onion over high heat",
+       "wrong2": "leave the onion raw"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -582,7 +820,26 @@
    },
    "themes": [
     "cocina"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "sautéed onion, bell pepper, and tomato used as a seasoning base",
+     "note": "In El Salvador, this is onion, bell pepper, and tomato sautéed briefly and used as the base for many dishes.",
+     "anchor": "The stew tastes bland without [[the seasoning base]].",
+     "alts": [
+      "Make [[the seasoning base]] first, then add the chicken.",
+      "Is [[the seasoning base]] ready yet?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a sautéed vegetable base",
+       "near": "a broth",
+       "wrong": "a brine",
+       "wrong2": "a marinade"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -624,7 +881,27 @@
    "themes": [
     "cocina"
    ],
-   "lit": "sazón (Nomen) = Würze, Geschmack; auch: der richtige Reifezeitpunkt"
+   "lit": "sazón (Nomen) = Würze, Geschmack; auch: der richtige Reifezeitpunkt",
+   "i18n": {
+    "en": {
+     "meaning": "seasoning / flavor (in cooking)",
+     "note": "El sazón is seasoning or flavor. La sazón can refer to the ripeness of fruit.",
+     "literal": "Sazón means “seasoning” or “flavor,” and can also mean “the right stage of ripeness.”",
+     "anchor": "This soup needs more [[seasoning]].",
+     "alts": [
+      "Taste and adjust [[the seasoning]] before serving.",
+      "She adds lots of [[seasoning]] to the beans."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the seasoning",
+       "near": "the aroma",
+       "wrong": "the heat",
+       "wrong2": "the texture"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -666,7 +943,26 @@
    "themes": [
     "cocina"
    ],
-   "lit": "estar (Verb) = sein · punto (Nomen) = Punkt; hier: Garpunkt → „auf seinem Punkt sein“"
+   "lit": "estar (Verb) = sein · punto (Nomen) = Punkt; hier: Garpunkt → „auf seinem Punkt sein“",
+   "i18n": {
+    "en": {
+     "meaning": "to be cooked or seasoned just right",
+     "literal": "Estar means “to be,” and punto means “point.” Here it's the point when something is cooked just right. Literally, “to be at its point.”",
+     "anchor": "Try the rice. It's [[cooked just right]].",
+     "alts": [
+      "The meat will be tough if it isn't [[cooked just right]].",
+      "The sauce [[was seasoned just right]], neither bland nor too salty."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "it's just right",
+       "near": "it's still raw",
+       "wrong": "it's overcooked",
+       "wrong2": "it's unseasoned"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -707,7 +1003,25 @@
    },
    "themes": [
     "cocina"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "knife",
+     "anchor": "Be careful with [[the knife]]. It's very sharp.",
+     "alts": [
+      "Could you pass me [[the serrated knife]], please?",
+      "This [[knife]] won't cut anymore. It needs sharpening."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "knife",
+       "near": "hatchet",
+       "wrong": "peeler",
+       "wrong2": "grater"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -748,7 +1062,25 @@
    },
    "themes": [
     "cocina"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "spoon",
+     "anchor": "Stir with [[the wooden spoon]] instead of a metal one.",
+     "alts": [
+      "There's [[a spoon]] missing from that table.",
+      "[[The teaspoon]] is for the coffee and [[the spoon]] is for the soup."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "spoon",
+       "near": "spatula",
+       "wrong": "whisk",
+       "wrong2": "basting brush"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -789,7 +1121,25 @@
    },
    "themes": [
     "cocina"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "plate / dish",
+     "anchor": "Put [[the plate]] on the table. Dinner's almost ready.",
+     "alts": [
+      "Pour the broth into [[the deep plate]].",
+      "Wash [[the plates]] before the sauce dries on them."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "plate",
+       "near": "bowl",
+       "wrong": "lid",
+       "wrong2": "saucer"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -830,7 +1180,25 @@
    },
    "themes": [
     "cocina"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "drinking glass",
+     "anchor": "Pour him some water in [[the big glass]].",
+     "alts": [
+      "[[The glass]] is cracked. Don't use it.",
+      "Please bring me three [[glasses]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "drinking glass",
+       "near": "small cup",
+       "wrong": "carafe",
+       "wrong2": "small bowl"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -871,7 +1239,25 @@
    },
    "themes": [
     "cocina"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "cup",
+     "anchor": "Could you pour me some coffee in [[the small cup]]?",
+     "alts": [
+      "[[The cup]] is hot. Pick it up by the handle.",
+      "The cereal goes in [[the bowl]], not [[the cup]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "cup",
+       "near": "bowl",
+       "wrong": "carafe",
+       "wrong2": "bottle"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -913,7 +1299,26 @@
    "themes": [
     "cocina"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "to fry / to deep-fry",
+     "note": "The e changes to í in the polite usted command fría.",
+     "anchor": "[[Fry the egg]] in a little oil so it doesn't get hard.",
+     "alts": [
+      "We're [[frying]] plantains for breakfast today.",
+      "Don't [[fry]] it over too high a flame or it'll burn."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "fry the egg",
+       "near": "boil the egg",
+       "wrong": "bake the egg",
+       "wrong2": "leave the egg raw"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -954,7 +1359,25 @@
    },
    "themes": [
     "cocina"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to grill / to roast",
+     "anchor": "[[Grill the chicken]] over the coals, not in a pan.",
+     "alts": [
+      "On Sundays we [[grill]] meat in the yard.",
+      "If you [[grill]] it too long, the meat will dry out."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "grill the chicken",
+       "near": "pan-fry the chicken",
+       "wrong": "boil the chicken",
+       "wrong2": "steam the chicken"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -995,7 +1418,25 @@
    },
    "themes": [
     "cocina"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "oil / cooking oil",
+     "anchor": "Don't reuse [[the oil]] once it's turned dark.",
+     "alts": [
+      "This [[oil]] has already turned dark. It's no good for frying anymore.",
+      "We cook with corn [[oil]] in this house."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "cooking oil",
+       "near": "cooking fat",
+       "wrong": "vinegar",
+       "wrong2": "salad dressing"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1036,7 +1477,25 @@
    },
    "themes": [
     "cocina"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "garlic",
+     "anchor": "Finely chop [[the garlic]] for the seasoning base.",
+     "alts": [
+      "This soup needs more [[garlic]].",
+      "Don't let [[the garlic]] burn or it'll taste bitter."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "garlic",
+       "near": "ginger",
+       "wrong": "leek",
+       "wrong2": "cumin"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1077,7 +1536,25 @@
    },
    "themes": [
     "cocina"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "onion",
+     "anchor": "Sauté [[the onion]] until it's translucent.",
+     "alts": [
+      "[[The red onion]] is for the salad and the white one is for the stew.",
+      "Chop [[the onion]] and the bell pepper together."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "onion",
+       "near": "shallot",
+       "wrong": "scallion",
+       "wrong2": "leek"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1118,7 +1595,26 @@
    },
    "themes": [
     "cocina"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "refrigerator / fridge",
+     "note": "In El Salvador, people usually shorten it to la refri.",
+     "anchor": "Keep the meat in [[the fridge]]. Don’t leave it out.",
+     "alts": [
+      "[[The fridge]] isn't cooling. Someone needs to check the motor.",
+      "Put the leftovers in [[the fridge]] before they go bad."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "fridge",
+       "near": "bread box",
+       "wrong": "oven",
+       "wrong2": "cupboard"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1159,7 +1655,25 @@
    },
    "themes": [
     "cocina"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to heat / to warm up",
+     "anchor": "[[Heat the soup]] over low heat. Keep it below a boil.",
+     "alts": [
+      "Can you [[warm up]] my coffee? It's gone cold.",
+      "Don't [[heat]] the food in the plastic bag."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "heat the soup",
+       "near": "boil the soup",
+       "wrong": "chill the soup",
+       "wrong2": "serve the soup cold"
+      }
+     }
+    }
+   }
   }
  ]
 }

@@ -43,7 +43,25 @@
    },
    "themes": [
     "salud"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "welt / raised rash",
+     "anchor": "The mosquito bites left me with [[welts]].",
+     "alts": [
+      "I've got [[a welt]] that really itches.",
+      "The dog got [[a rash]] on its belly."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "welts",
+       "near": "blisters",
+       "wrong": "bruises",
+       "wrong2": "scabs"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -84,7 +102,26 @@
    },
    "themes": [
     "salud"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "blister (on the skin)",
+     "note": "La pala means “shovel.”",
+     "anchor": "I got [[a blister]] from all that shoveling.",
+     "alts": [
+      "The new shoes gave me [[blisters]].",
+      "My skin [[blistered]] in the sun."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a blister",
+       "near": "a bump",
+       "wrong": "a bruise",
+       "wrong2": "a sprain"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -126,7 +163,25 @@
    "themes": [
     "salud"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "a sharp pain",
+     "anchor": "I felt [[a sharp pain]] in my back.",
+     "alts": [
+      "Is it [[a sharp pain]] or more of a dull ache?",
+      "She has [[a high-pitched voice]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a sharp pain",
+       "near": "a dull ache",
+       "wrong": "a burning pain",
+       "wrong2": "a tingling sensation"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -167,7 +222,25 @@
    },
    "themes": [
     "salud"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "bandage",
+     "anchor": "Wrap [[a bandage]] around your ankle.",
+     "alts": [
+      "The nurse [[bandaged]] my hand.",
+      "She handed the injured person [[some bandages]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a bandage",
+       "near": "a cast",
+       "wrong": "a gauze pad",
+       "wrong2": "an adhesive strip"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -208,7 +281,25 @@
    },
    "themes": [
     "salud"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "bruise",
+     "anchor": "I've got [[a bruise]] on my leg and I don't know how I got it.",
+     "alts": [
+      "His leg was [[covered in bruises]].",
+      "He got [[a bruise]] where he bumped himself."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a bruise",
+       "near": "a scratch",
+       "wrong": "a cut",
+       "wrong2": "a rash"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -249,7 +340,25 @@
    },
    "themes": [
     "salud"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to snore",
+     "anchor": "My husband [[snores]] so loud I can't sleep.",
+     "alts": [
+      "The dog [[snores]] louder than a person.",
+      "“Do you [[snore]]?” “That's what they tell me.”"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "snores",
+       "near": "coughs",
+       "wrong": "sneezes",
+       "wrong2": "wheezes"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -294,7 +403,26 @@
    "themes": [
     "salud"
    ],
-   "lit": "tener = haben · sueño (Nomen) = Schlaf, Traum → „Schlaf haben“"
+   "lit": "tener = haben · sueño (Nomen) = Schlaf, Traum → „Schlaf haben“",
+   "i18n": {
+    "en": {
+     "meaning": "to be sleepy",
+     "literal": "Tener means “to have,” and sueño means “sleep” or “dream.” Literally, “to have sleep.”",
+     "anchor": "[[I'm sleepy]]. I slept badly last night.",
+     "alts": [
+      "I get [[sleepy]] after lunch.",
+      "I had [[a really strange dream]] last night."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I'm sleepy.",
+       "near": "I'm dreaming.",
+       "wrong": "I'm wide awake.",
+       "wrong2": "I'm hungry."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -336,7 +464,27 @@
    "themes": [
     "salud"
    ],
-   "lit": "rendido (Partizip von rendir) = erschöpft (rendir: besiegen, ermüden)"
+   "lit": "rendido (Partizip von rendir) = erschöpft (rendir: besiegen, ermüden)",
+   "i18n": {
+    "en": {
+     "meaning": "to be worn out / completely exhausted",
+     "note": "Stronger than estar cansado, “to be tired.”",
+     "literal": "Rendido, the past participle of rendir, means “worn out.” Rendir can mean “to defeat” or “to tire out.”",
+     "anchor": "[[I'm worn out]] after going to the market.",
+     "alts": [
+      "The kids were [[worn out]] after the beach.",
+      "He got in [[completely exhausted]] and fell asleep in the armchair."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I'm completely worn out.",
+       "near": "I'm ready to give up.",
+       "wrong": "I'm completely full.",
+       "wrong2": "I'm fully rested."
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -377,7 +525,25 @@
    },
    "themes": [
     "salud"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "cough",
+     "anchor": "[[His cough]] has been keeping him awake since last night.",
+     "alts": [
+      "With [[a cough like that]], you'd better see the doctor.",
+      "The syrup eased [[the cough]] a little."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "cough",
+       "near": "runny nose",
+       "wrong": "hiccups",
+       "wrong2": "dizziness"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -418,7 +584,25 @@
    },
    "themes": [
     "salud"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "dizziness / motion sickness",
+     "anchor": "She got [[dizzy]] on the minibus.",
+     "alts": [
+      "If you feel [[dizzy]], sit down and don't get up too fast.",
+      "[[The dizziness]] went away when she got some air."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "dizziness",
+       "near": "nausea",
+       "wrong": "fainting",
+       "wrong2": "a coughing fit"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -459,7 +643,25 @@
    },
    "themes": [
     "salud"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "wound",
+     "anchor": "Rinse [[the wound]] with water and keep it clean.",
+     "alts": [
+      "[[The wound]] is small. A bandage will do.",
+      "If [[the wound]] gets infected, you need to go to the clinic."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "wound",
+       "near": "scar",
+       "wrong": "bruise",
+       "wrong2": "injection"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -500,7 +702,25 @@
    },
    "themes": [
     "salud"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "injection / shot",
+     "anchor": "[[The shot]] brought down the fever.",
+     "alts": [
+      "She doesn't like getting [[the shot]], but she needs it.",
+      "Ask whether the medicine comes as a pill or a [[shot]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "injection",
+       "near": "infection",
+       "wrong": "infusion",
+       "wrong2": "incision"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -541,7 +761,25 @@
    },
    "themes": [
     "salud"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "syrup / cough syrup",
+     "anchor": "Take [[the syrup]] every eight hours, as directed on the prescription.",
+     "alts": [
+      "[[The syrup]] is for the cough. It won't help with headaches.",
+      "Children get [[syrup]] because they have a hard time swallowing pills."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "syrup",
+       "near": "drops",
+       "wrong": "ointment",
+       "wrong2": "tablets"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -582,7 +820,25 @@
    },
    "themes": [
     "salud"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "allergy",
+     "anchor": "His dust [[allergy]] makes his eyes water.",
+     "alts": [
+      "[[The allergy]] flares up this time of year, with all the mosquitoes and dust.",
+      "Tell the doctor if you have an [[allergy]] to any medication."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "allergy",
+       "near": "infection",
+       "wrong": "migraine",
+       "wrong2": "anxiety"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -623,7 +879,25 @@
    },
    "themes": [
     "salud"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "pharmacy",
+     "anchor": "Take the prescription to [[the pharmacy]] on the corner.",
+     "alts": [
+      "[[The pharmacy]] didn't have that syrup. Only the other one did.",
+      "[[The after-hours pharmacy]] is open at night."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "pharmacy",
+       "near": "clinic",
+       "wrong": "hospital",
+       "wrong2": "medical supply store"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -664,7 +938,25 @@
    },
    "themes": [
     "salud"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "doctor",
+     "anchor": "[[The doctor]] told her to take it easy.",
+     "alts": [
+      "Ask for an appointment with [[the doctor]] next week.",
+      "If it doesn't get better, go back to [[the doctor]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "doctor",
+       "near": "nurse",
+       "wrong": "pharmacist",
+       "wrong2": "paramedic"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -705,7 +997,25 @@
    },
    "themes": [
     "salud"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to sneeze",
+     "anchor": "He [[sneezed]] three times in a row. Maybe he's coming down with a cold.",
+     "alts": [
+      "Cover your mouth when you [[sneeze]] like that.",
+      "Dust makes him [[sneeze]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "sneezed",
+       "near": "coughed",
+       "wrong": "yawned",
+       "wrong2": "sniffled"
+      }
+     }
+    }
+   }
   }
  ]
 }

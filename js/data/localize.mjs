@@ -39,6 +39,8 @@ export function localizeCard(card, locale = DEFAULT_LOCALE) {
   const requested = card.i18n?.[locale];
   const german = card.i18n?.de;
   const resolved = { ...card, contentLocale: requested?.meaning == null ? DEFAULT_LOCALE : locale };
+  const term = translation(requested?.term);
+  if (term !== undefined) resolved.term = term;
   for (const field of ['meaning', 'note', 'origin', 'synNotes', 'signalNote']) {
     const value = requested?.[field] ?? german?.[field];
     if (value != null) resolved[field] = value;

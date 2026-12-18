@@ -1,0 +1,443 @@
+{
+  "t-la-suegra": {
+    "meaning": "mother-in-law (suegro means father-in-law)",
+    "anchor": "[[My mother-in-law]] lives two streets over and helps us out.",
+    "alts": [
+      "We're eating at [[my in-laws']] on Sunday.",
+      "[[My father-in-law]] goes hunting with the dogs."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "my mother-in-law",
+        "near": "my sister-in-law",
+        "wrong": "my aunt",
+        "wrong2": "my godmother"
+      }
+    }
+  },
+  "t-el-cunado": {
+    "meaning": "brother-in-law (cuñada means sister-in-law)",
+    "anchor": "[[My brother-in-law]] is lending me the car on Saturday.",
+    "alts": [
+      "[[My sister-in-law]] and I get along well. We talk about everything.",
+      "All the [[brothers-in-law]] came to the party."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "my brother-in-law",
+        "near": "my son-in-law",
+        "wrong": "my cousin",
+        "wrong2": "my nephew"
+      }
+    }
+  },
+  "t-el-yerno": {
+    "meaning": "son-in-law (nuera means daughter-in-law)",
+    "anchor": "[[My son-in-law]] helps me with repairs around the house.",
+    "alts": [
+      "[[My son-in-law]] cooked all the food for the party.",
+      "He's happy with [[his son-in-law]]. He says he's a hard worker."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "my son-in-law",
+        "near": "my brother-in-law",
+        "wrong": "my father-in-law",
+        "wrong2": "my stepson"
+      }
+    }
+  },
+  "t-el-nieto": {
+    "meaning": "grandson (nieta means granddaughter)",
+    "anchor": "[[My grandson]] is staying here this weekend.",
+    "alts": [
+      "[[My granddaughter]] is already in first grade.",
+      "She really misses [[her grandchildren]], who live far away."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "my grandson",
+        "near": "my nephew",
+        "wrong": "my cousin",
+        "wrong2": "my godson"
+      }
+    }
+  },
+  "t-el-ahijado": {
+    "meaning": "godson (ahijada means goddaughter)",
+    "anchor": "The godparents have to be there, too, along with [[the godson]].",
+    "alts": [
+      "She's been [[my goddaughter]] since she was baptized.",
+      "She brought [[her godson]] a little gift for his birthday."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "the godson",
+        "near": "the grandson",
+        "wrong": "the nephew",
+        "wrong2": "the cousin"
+      }
+    }
+  },
+  "t-el-padrino": {
+    "meaning": "godfather (madrina means godmother)",
+    "anchor": "Her [[godfather]] paid for her schooling for a while.",
+    "alts": [
+      "Invite [[the godmother]] or she'll feel slighted.",
+      "The child's [[godparents]] are coming to visit on Saturday."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "godfather",
+        "near": "uncle",
+        "wrong": "father-in-law",
+        "wrong2": "stepfather"
+      }
+    }
+  },
+  "t-el-compadre": {
+    "meaning": "my child's godfather / my godchild's father",
+    "note": "A child's parents and godfather call each other compadre. In El Salvador it can also mean “buddy.”",
+    "anchor": "[[My child's godfather]] let me know the corn is already here.",
+    "alts": [
+      "I'm going to visit [[my child's godfather]]. He's home today.",
+      "[[Parents and godparents]] help each other out when they're in a bind."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "my child's godfather",
+        "near": "my brother's best man",
+        "wrong": "my wife's brother-in-law",
+        "wrong2": "my brother's father-in-law"
+      }
+    }
+  },
+  "t-el-cumpleanos": {
+    "meaning": "birthday",
+    "note": "The word ends in -s even in the singular, as in el cumpleaños for a birthday or birthday party.",
+    "anchor": "The girl's [[birthday]] is on Saturday.",
+    "alts": [
+      "What are you getting her for [[her birthday]]?",
+      "Happy [[birthday]]! Hope you have a great one."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "birthday",
+        "near": "name day",
+        "wrong": "christening",
+        "wrong2": "anniversary"
+      }
+    }
+  },
+  "t-la-navidad": {
+    "meaning": "Christmas",
+    "note": "Often used without the article, as in en Navidad, “at Christmas.”",
+    "anchor": "The whole family gets together at [[Christmas]].",
+    "alts": [
+      "Are you staying here for [[Christmas]], or are you going back to your hometown?",
+      "The [[Christmas]] lights are already up in the square."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Christmas",
+        "near": "Easter",
+        "wrong": "New Year's Eve",
+        "wrong2": "All Saints' Day"
+      }
+    }
+  },
+  "t-la-posada": {
+    "meaning": "posada, a traditional pre-Christmas gathering reenacting the search for lodging",
+    "note": "The gatherings take place on the nine nights before Christmas. People sing as they go door to door, reenacting the search for a place to stay.",
+    "anchor": "Tonight's [[posada]] is at the neighbor's house.",
+    "alts": [
+      "At [[posadas]], people break open a piñata and serve punch.",
+      "Are you going to the neighborhood [[posada]]?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a pre-Christmas procession and gathering",
+        "near": "a Christmas Eve Mass",
+        "wrong": "a Christmas Day dinner",
+        "wrong2": "a New Year's Eve party"
+      }
+    }
+  },
+  "t-la-pinata": {
+    "meaning": "piñata, a figure you break open for treats",
+    "anchor": "The kids hit [[the piñata]] until it burst open.",
+    "alts": [
+      "We filled [[the piñata]] with candy and fruit.",
+      "You can't have a birthday party without [[a piñata]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a piñata",
+        "near": "a bag of candy",
+        "wrong": "a birthday cake",
+        "wrong2": "a party favor"
+      }
+    }
+  },
+  "t-las-fiestas-patronales": {
+    "meaning": "local festivities in honor of a patron saint",
+    "literal": "Fiesta means “celebration,” and patronal here means “of the patron saint,” from patrón. Literally, “the patron saint festivities.”",
+    "anchor": "The town's [[patron saint festival]] is in August.",
+    "alts": [
+      "Lots of people come from out of town for [[the patron saint festival]].",
+      "They put up a greased climbing pole for [[the patron saint festival]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a patron saint festival",
+        "near": "a town fair",
+        "wrong": "a harvest festival",
+        "wrong2": "a church anniversary celebration"
+      }
+    }
+  },
+  "t-el-palo-encebado": {
+    "meaning": "greased pole for a climbing contest",
+    "note": "A tall log or pole made slippery with grease or soap, with a prize at the top.",
+    "literal": "Palo means “pole” or “wood.” Encebado, also spelled ensebado, means “smeared with grease,” from sebo, “tallow.” Literally, “the greased pole.”",
+    "anchor": "Nobody made it up [[the greased pole]] this year.",
+    "alts": [
+      "They put up [[the greased pole]] in the square for the festival.",
+      "The prize hangs at the top of [[the greased pole]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a greased climbing pole",
+        "near": "a decorated maypole",
+        "wrong": "a climbing rope",
+        "wrong2": "a flagpole"
+      }
+    }
+  },
+  "t-festear": {
+    "meaning": "to celebrate / to throw a party",
+    "anchor": "[[We're celebrating at home]] for the birthday. Nothing big.",
+    "alts": [
+      "Where are you going to [[celebrate]] New Year's?",
+      "They [[celebrated]] graduation with a big party."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "We're celebrating at home.",
+        "near": "We're celebrating at a hall.",
+        "wrong": "We're celebrating at a restaurant.",
+        "wrong2": "We're celebrating in the square."
+      }
+    }
+  },
+  "t-de-parte-de": {
+    "meaning": "from / on behalf of (a greeting, gift, or message)",
+    "literal": "De means “from,” and parte means “part” or “side.” Literally, “from the side of.”",
+    "anchor": "This little gift is [[from]] your godmother.",
+    "alts": [
+      "Sending regards [[from]] the whole family.",
+      "[[Who’s asking?]] / [[Who are you asking on behalf of?]]"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "from",
+        "near": "for",
+        "wrong": "through",
+        "wrong2": "instead of"
+      }
+    }
+  },
+  "t-el-suegro": {
+    "meaning": "father-in-law",
+    "anchor": "[[My father-in-law]] lives nearby and drops by almost every day.",
+    "alts": [
+      "My [[father-in-law]] lent me his pickup.",
+      "Do you get along with [[your father-in-law]]?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "my father-in-law",
+        "near": "my brother-in-law",
+        "wrong": "my son-in-law",
+        "wrong2": "my stepfather"
+      }
+    }
+  },
+  "t-la-nuera": {
+    "meaning": "daughter-in-law",
+    "anchor": "[[My daughter-in-law]] came early to help with the food.",
+    "alts": [
+      "He speaks very highly of [[his daughter-in-law]].",
+      "[[My daughter-in-law]] and my son-in-law take turns driving me to the doctor."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "my daughter-in-law",
+        "near": "my sister-in-law",
+        "wrong": "my mother-in-law",
+        "wrong2": "my stepdaughter"
+      }
+    }
+  },
+  "t-la-cunada": {
+    "meaning": "sister-in-law",
+    "anchor": "[[My sister-in-law]] is bringing the cake.",
+    "alts": [
+      "I get along better with [[my sister-in-law]] than with my brother-in-law.",
+      "Is [[your sister-in-law]] coming to the posada?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "my sister-in-law",
+        "near": "my daughter-in-law",
+        "wrong": "my cousin",
+        "wrong2": "my stepsister"
+      }
+    }
+  },
+  "t-la-madrina": {
+    "meaning": "godmother",
+    "anchor": "[[My godmother]] brought me a birthday present.",
+    "alts": [
+      "[[The godmother]] has to be there for the baptism.",
+      "I asked my sister to be the girl's [[godmother]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "my godmother",
+        "near": "my aunt",
+        "wrong": "my grandmother",
+        "wrong2": "my stepmother"
+      }
+    }
+  },
+  "t-la-comadre": {
+    "meaning": "my child's godmother / my godchild's mother",
+    "note": "A child's mother and godmother call each other comadre. In El Salvador it can also mean “good friend.”",
+    "anchor": "I'm going to visit [[my child's godmother]]. I haven't seen her in days.",
+    "alts": [
+      "[[My child's godmother]] told me the posada is on Saturday.",
+      "[[Mothers and godmothers]] help each other out with the kids."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "my child's godmother",
+        "near": "my sister's maid of honor",
+        "wrong": "my husband's sister-in-law",
+        "wrong2": "my brother's mother-in-law"
+      }
+    }
+  },
+  "t-el-sobrino": {
+    "meaning": "nephew",
+    "anchor": "[[My nephew]] is staying with us this week.",
+    "alts": [
+      "Take this to your sister's [[nephew]].",
+      "[[My nephew]] is already ten."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "my nephew",
+        "near": "my grandson",
+        "wrong": "my cousin",
+        "wrong2": "my godson"
+      }
+    }
+  },
+  "t-el-tio": {
+    "meaning": "uncle",
+    "anchor": "[[My uncle]] is lending us his pickup for the move.",
+    "alts": [
+      "Ask [[your uncle]] if he's coming on Sunday.",
+      "[[My uncle]] lives in Santa Ana."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "my uncle",
+        "near": "my godfather",
+        "wrong": "my father-in-law",
+        "wrong2": "my grandfather"
+      }
+    }
+  },
+  "t-la-tia": {
+    "meaning": "aunt",
+    "anchor": "[[My aunt]] is watching the kids on Saturday.",
+    "alts": [
+      "I'll ask [[my aunt]] to do it. She's good at sewing.",
+      "[[My aunt]] always gets to parties early."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "my aunt",
+        "near": "my godmother",
+        "wrong": "my grandmother",
+        "wrong2": "my mother-in-law"
+      }
+    }
+  },
+  "t-el-primo": {
+    "meaning": "cousin (male)",
+    "anchor": "[[My cousin]] is helping me move.",
+    "alts": [
+      "He's my [[cousin]], my aunt's son.",
+      "Is [[your cousin]] coming to the party?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "my cousin",
+        "near": "my nephew",
+        "wrong": "my brother-in-law",
+        "wrong2": "my grandson"
+      }
+    }
+  },
+  "t-la-prima": {
+    "meaning": "cousin (female)",
+    "anchor": "[[My cousin]] lives nearby and often drops by.",
+    "alts": [
+      "I'm going to the market with [[my cousin]].",
+      "[[My cousin]] and I grew up together."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "my cousin",
+        "near": "my niece",
+        "wrong": "my sister-in-law",
+        "wrong2": "my granddaughter"
+      }
+    }
+  },
+  "t-la-boda": {
+    "meaning": "wedding",
+    "anchor": "[[The wedding]] is in December. They haven't set a date yet.",
+    "alts": [
+      "Lots of people came to [[the wedding]], even the cousins from inland.",
+      "There'll be food and dancing after [[the wedding]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "the wedding",
+        "near": "the baptism",
+        "wrong": "the engagement",
+        "wrong2": "the confirmation"
+      }
+    }
+  },
+  "t-el-bautizo": {
+    "meaning": "baptism / christening",
+    "anchor": "[[The baptism]] is on Saturday. We need to get to church early.",
+    "alts": [
+      "They name the godparents at [[the baptism]].",
+      "There's lunch at the house after [[the baptism]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "the baptism",
+        "near": "the wedding",
+        "wrong": "the first communion",
+        "wrong2": "the confirmation"
+      }
+    }
+  }
+}

@@ -1,0 +1,493 @@
+{
+  "t-el-pecho": {
+    "meaning": "chest",
+    "anchor": "My [[chest]] hurts when I take a deep breath.",
+    "alts": [
+      "The dog has a white patch on its [[chest]].",
+      "She's [[breastfeeding]] the baby."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "chest",
+        "near": "back",
+        "wrong": "hip",
+        "wrong2": "waist"
+      }
+    }
+  },
+  "t-la-pechuga": {
+    "meaning": "chicken breast",
+    "anchor": "I'd like a pound of boneless [[chicken breast]].",
+    "alts": [
+      "[[The breast]] costs more than the thigh.",
+      "I made grilled [[chicken breast]] with rice."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "chicken breast",
+        "near": "chicken thigh",
+        "wrong": "chicken wing",
+        "wrong2": "chicken leg"
+      }
+    }
+  },
+  "t-el-cachete": {
+    "meaning": "cheek",
+    "anchor": "The girl's [[cheeks]] are red from the sun.",
+    "alts": [
+      "She kissed him on [[the cheek]].",
+      "Look at that baby's [[chubby cheeks]]!"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "cheeks",
+        "near": "dimples",
+        "wrong": "freckles",
+        "wrong2": "jowls"
+      }
+    }
+  },
+  "t-el-pulgar": {
+    "meaning": "thumb",
+    "note": "You can also say el dedo gordo, which can mean the big toe as well.",
+    "anchor": "I smashed [[my thumb]] with the hammer.",
+    "alts": [
+      "He gave him a [[thumbs-up]].",
+      "He cut [[his thumb]] peeling potatoes."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "thumb",
+        "near": "fingernail",
+        "wrong": "index finger",
+        "wrong2": "knuckle"
+      }
+    }
+  },
+  "t-el-puno": {
+    "meaning": "fist / handful",
+    "anchor": "Put [[a handful]] of salt in the pot.",
+    "alts": [
+      "He slammed [[his fist]] on the table.",
+      "Take [[a small handful]] of seeds."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a handful",
+        "near": "a pinch",
+        "wrong": "a spoonful",
+        "wrong2": "a cupful"
+      }
+    }
+  },
+  "t-la-muneca": {
+    "meaning": "wrist / doll",
+    "anchor": "I sprained [[my wrist]] carrying the trays.",
+    "alts": [
+      "The girl is playing with her [[doll]].",
+      "He wears his watch on his left [[wrist]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "wrist",
+        "near": "elbow",
+        "wrong": "ankle",
+        "wrong2": "knuckle"
+      }
+    }
+  },
+  "t-el-hombro": {
+    "meaning": "shoulder",
+    "anchor": "Carry the bag over [[your shoulder]].",
+    "alts": [
+      "He [[looked down on me]]. Literally, he looked over his shoulder at me.",
+      "My [[shoulder]] hurts from all that kneading."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "shoulder",
+        "near": "hip",
+        "wrong": "waist",
+        "wrong2": "rib"
+      }
+    }
+  },
+  "t-la-rodilla": {
+    "meaning": "knee",
+    "anchor": "I scraped [[my knee]] in the garden.",
+    "alts": [
+      "I got down on [[my knees]] to sow the seeds.",
+      "Put ice on [[your knee]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "knee",
+        "near": "shin",
+        "wrong": "thigh",
+        "wrong2": "ankle"
+      }
+    }
+  },
+  "t-el-codo": {
+    "meaning": "elbow / stingy (colloquial)",
+    "note": "It also means “stingy.” People may tap their elbow when they say it.",
+    "anchor": "I banged [[my elbow]] on the door.",
+    "alts": [
+      "Keep [[your elbows]] off the table.",
+      "Don't ask him for anything. He's really [[stingy]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "elbow",
+        "near": "knuckle",
+        "wrong": "wrist",
+        "wrong2": "shoulder"
+      }
+    }
+  },
+  "t-la-espalda": {
+    "meaning": "back",
+    "anchor": "My [[back]] hurts from carrying so much.",
+    "alts": [
+      "Lie on [[your back]].",
+      "He talked about me [[behind my back]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "back",
+        "near": "belly",
+        "wrong": "neck",
+        "wrong2": "chest"
+      }
+    }
+  },
+  "t-el-tobillo": {
+    "meaning": "ankle",
+    "anchor": "He sprained [[his ankle]] on the stairs.",
+    "alts": [
+      "My [[ankle]] is swollen.",
+      "The river water came up to [[our ankles]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "ankle",
+        "near": "instep",
+        "wrong": "toe",
+        "wrong2": "heel"
+      }
+    }
+  },
+  "t-la-barba": {
+    "meaning": "beard",
+    "anchor": "My husband grew [[a beard]].",
+    "alts": [
+      "He has [[a mustache]], but he doesn't have a beard.",
+      "The man [[with the beard]] sells coconuts."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "beard",
+        "near": "mustache",
+        "wrong": "sideburns",
+        "wrong2": "haircut"
+      }
+    }
+  },
+  "t-la-cicatriz": {
+    "meaning": "scar",
+    "anchor": "I've had [[a scar]] on my knee since I was a kid.",
+    "alts": [
+      "The wound [[has already healed]].",
+      "The dog has [[scars]] from fights."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "a scar",
+        "near": "a pimple",
+        "wrong": "a bruise",
+        "wrong2": "a birthmark"
+      }
+    }
+  },
+  "t-flacucho": {
+    "meaning": "scrawny / skinny",
+    "anchor": "The dog is so [[scrawny]]. Give him something to eat.",
+    "alts": [
+      "He was [[skinny]] as a kid. Now he's a giant.",
+      "The little dog was [[skin and bones]] when she got here. Now she's chubby."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "scrawny",
+        "near": "chubby",
+        "wrong": "muscular",
+        "wrong2": "well-fed"
+      }
+    }
+  },
+  "t-estar-mamado": {
+    "meaning": "to be really muscular / to be ripped",
+    "note": "In other countries, it can mean “drunk” or “worn out.”",
+    "literal": "Estar means “to be,” and mamado is the past participle of mamar, “to suckle.” How it came to mean “muscular” is uncertain.",
+    "anchor": "Ever since he started going to the gym, [[he's gotten really ripped]].",
+    "alts": [
+      "Wow, your brother is [[ripped]]!",
+      "That dog [[is all muscle]]. He looks really strong."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "to be really muscular",
+        "near": "to be really skinny",
+        "wrong": "to be really heavyset",
+        "wrong2": "to be really out of shape"
+      }
+    }
+  },
+  "t-las-chiches": {
+    "meaning": "tits (vulgar)",
+    "note": "Vulgar. In El Salvador, chiche also has a separate meaning as an adjective, “easy.”",
+    "literal": "From Nahuatl. In Central America, the noun chiche is a vulgar word for a breast.",
+    "anchor": "All that guy talks about is [[tits]]. How boring.",
+    "alts": [
+      "I'd avoid saying [[“tits”]] at the market."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "tits",
+        "near": "pecs",
+        "wrong": "ribs",
+        "wrong2": "nipples"
+      }
+    }
+  },
+  "t-la-cabeza": {
+    "meaning": "head",
+    "anchor": "My [[head]] has been hurting since this morning.",
+    "alts": [
+      "Duck [[your head]] a little so you can get through the door.",
+      "He bumped [[his head]] on the shelf."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "head",
+        "near": "neck",
+        "wrong": "shoulder",
+        "wrong2": "back"
+      }
+    }
+  },
+  "t-la-cara": {
+    "meaning": "face",
+    "anchor": "You can see on [[her face]] that she's tired.",
+    "alts": [
+      "Wash [[your face]] with cold water and you'll feel better.",
+      "She put on a serious [[face]] and said nothing."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "face",
+        "near": "chin",
+        "wrong": "ear",
+        "wrong2": "forehead"
+      }
+    }
+  },
+  "t-el-ojo": {
+    "meaning": "eye",
+    "note": "The expression costar un ojo de la cara means “to cost a fortune.”",
+    "anchor": "He got dust in [[his eye]] and now it's watering.",
+    "alts": [
+      "Close [[your eyes]] for a moment so I can put some drops in.",
+      "One [[eye]] is more tired than the other."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "eye",
+        "near": "ear",
+        "wrong": "chin",
+        "wrong2": "eyebrow"
+      }
+    }
+  },
+  "t-la-oreja": {
+    "meaning": "ear (outer ear)",
+    "anchor": "[[Her left ear]] itches.",
+    "alts": [
+      "The dog's [[ears]] twitched when it heard the gate.",
+      "Speak close to [[her ear]]. She can't hear well."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "ear",
+        "near": "eye",
+        "wrong": "cheek",
+        "wrong2": "temple"
+      }
+    }
+  },
+  "t-la-nariz": {
+    "meaning": "nose",
+    "anchor": "She has a cold and can barely breathe through [[her nose]].",
+    "alts": [
+      "Her [[nose]] bleeds in the heat.",
+      "Keep your finger out of [[your nose]]. Use a tissue."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "nose",
+        "near": "cheek",
+        "wrong": "nostril",
+        "wrong2": "forehead"
+      }
+    }
+  },
+  "t-la-boca": {
+    "meaning": "mouth",
+    "anchor": "Cover [[your mouth]] when you sneeze.",
+    "alts": [
+      "She has a little pimple by [[her mouth]].",
+      "Don't talk with your [[mouth]] full."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "mouth",
+        "near": "tooth",
+        "wrong": "throat",
+        "wrong2": "jaw"
+      }
+    }
+  },
+  "t-el-diente": {
+    "meaning": "tooth",
+    "anchor": "Her [[tooth]] hurts and she needs to go to the dentist.",
+    "alts": [
+      "Brush [[your teeth]] after you eat.",
+      "She broke [[a tooth]] on a stone in the beans."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "tooth",
+        "near": "jaw",
+        "wrong": "palate",
+        "wrong2": "gum"
+      }
+    }
+  },
+  "t-el-cuello": {
+    "meaning": "neck / back of the neck",
+    "note": "Cuello means the outside of the neck, including the back. For a sore throat, use la garganta.",
+    "anchor": "[[The back of my neck]] hurts from looking down so much.",
+    "alts": [
+      "Wrap a scarf around [[your neck]]. It's cold.",
+      "She has a scar on [[her neck]] from surgery."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "back of the neck",
+        "near": "neck",
+        "wrong": "back",
+        "wrong2": "jaw",
+        "accept": [
+          "neck"
+        ]
+      }
+    }
+  },
+  "t-la-mano": {
+    "meaning": "hand",
+    "anchor": "She cut [[her hand]] with the knife.",
+    "alts": [
+      "Wash [[your hands]] before you eat.",
+      "Take [[my hand]]. The floor's slippery."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "hand",
+        "near": "wrist",
+        "wrong": "elbow",
+        "wrong2": "shoulder"
+      }
+    }
+  },
+  "t-el-pie": {
+    "meaning": "foot",
+    "anchor": "Her [[foot]] hurts from walking so much.",
+    "alts": [
+      "Take off your shoes and give [[your feet]] a rest.",
+      "She stepped wrong with [[her right foot]] and sprained her ankle."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "foot",
+        "near": "ankle",
+        "wrong": "toe",
+        "wrong2": "heel"
+      }
+    }
+  },
+  "t-el-brazo": {
+    "meaning": "arm",
+    "anchor": "She can't lift the bucket because [[her arm]] hurts.",
+    "alts": [
+      "She broke [[her arm]] and has a cast on.",
+      "Hold the child in [[your arms]] for a bit."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "arm",
+        "near": "leg",
+        "wrong": "back",
+        "wrong2": "shoulder"
+      }
+    }
+  },
+  "t-la-pierna": {
+    "meaning": "leg",
+    "anchor": "[[Her leg]] fell asleep from sitting so long.",
+    "alts": [
+      "Her left [[leg]] hurts, especially the knee.",
+      "Stretch [[your legs]] a little. It's a long ride."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "leg",
+        "near": "knee",
+        "wrong": "ankle",
+        "wrong2": "hip"
+      }
+    }
+  },
+  "t-el-estomago": {
+    "meaning": "stomach",
+    "note": "In everyday speech, a stomachache is usually called dolor de estómago.",
+    "anchor": "Her [[stomach]] has been hurting since noon.",
+    "alts": [
+      "That food doesn't agree with her. She has a sensitive [[stomach]].",
+      "Have some tea. It'll settle [[your stomach]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "stomach",
+        "near": "intestines",
+        "wrong": "throat",
+        "wrong2": "liver"
+      }
+    }
+  },
+  "t-el-pelo": {
+    "meaning": "hair",
+    "anchor": "[[Her hair]] got wet in the drizzle.",
+    "alts": [
+      "She has really short [[hair]]. She got it cut yesterday.",
+      "Brush [[your hair]] out of your face so you can see."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "hair",
+        "near": "skin",
+        "wrong": "eyebrows",
+        "wrong2": "scalp"
+      }
+    }
+  }
+}
