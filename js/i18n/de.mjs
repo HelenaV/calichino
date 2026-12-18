@@ -148,7 +148,7 @@ export default {
   'moods.newCount': '{n} neu',
   'moods.title': 'Modi',
   'more.decks': 'Stapel',
-  'more.englishPilot': 'Englisch ist ein Pilot: 6 Karten im Thema Bus sind auf Englisch, der Rest bleibt auf Deutsch.',
+  'more.englishPilot': 'Alle Karten gibt es jetzt auch auf Englisch.',
   'more.keepDeck': 'Mindestens ein Stapel',
   'more.nativeLanguage': 'Muttersprache',
   'more.progress': 'Fortschritt',

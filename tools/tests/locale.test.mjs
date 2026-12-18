@@ -8,9 +8,9 @@ import { CACHE_VERSION, SHELL } from './shell.test.mjs';
 const PORT = 8799;
 const KEY = 'calichino.progress.v2';
 const origin = `http://127.0.0.1:${PORT}/`;
-const pilotIds = ['t-la-parada', 't-en-la-esquina-por-favor', 't-bajarse', 't-a-la-vuelta', 't-todo-recto', 't-cuanto-se-hace'];
+const busCardIds = ['t-la-parada', 't-en-la-esquina-por-favor', 't-bajarse', 't-a-la-vuelta', 't-todo-recto', 't-cuanto-se-hace'];
 const busPack = JSON.parse(readFileSync(new URL('../../data/packs/themen-bus.json', import.meta.url), 'utf8'));
-const pilot = pilotIds.map(id => busPack.cards.find(card => card.id === id));
+const busCards = busCardIds.map(id => busPack.cards.find(card => card.id === id));
 const server = spawn('python3', ['-u', '-m', 'http.server', String(PORT), '--bind', '127.0.0.1'], {
   cwd: new URL('../../', import.meta.url), stdio: ['ignore', 'pipe', 'inherit']
 });
@@ -61,7 +61,7 @@ try {
     ])), [['Deutsch', String(!en)], ['English', String(en)]]);
     assert.equal(await page.$eval('#localeNote', note => note.hidden), !en);
     if (en) {
-      assert.equal(await text('#localeNote'), '187 cards have English translations. Other cards use German.');
+      assert.equal(await text('#localeNote'), 'All cards are now available in English.');
     }
 
     const content = await page.evaluate(ids => {
@@ -70,14 +70,14 @@ try {
         const card = cards.find(entry => entry.id === id);
         return [card.meaning, card.anchor.de, card.alts.map(alt => alt.de), card.mc.es_de, card.note, card.lit ?? null, card.origin ?? null];
       });
-    }, pilotIds);
-    assert.deepEqual(content, pilot.map(card => {
+    }, busCardIds);
+    assert.deepEqual(content, busCards.map(card => {
       const copy = card.i18n.en;
       return en
         ? [copy.meaning, copy.anchor, copy.alts, copy.mc.es_en, copy.note ?? card.note, copy.literal ?? card.lit ?? null, copy.origin ?? card.origin ?? null]
         : [card.meaning, card.anchor.de, card.alts.map(alt => alt.de), card.mc.es_de, card.note, card.lit ?? null, card.origin ?? null];
     }));
-    assert.equal(await page.evaluate(() => window.__calichino.cards.find(card => card.id === 'w-el-exito').meaning), 'der Erfolg');
+    assert.equal(await page.evaluate(() => window.__calichino.cards.find(card => card.id === 'w-el-exito').meaning), en ? 'success' : 'der Erfolg');
   };
 
   await page.goto(new URL('index.html', origin).href);
@@ -123,7 +123,7 @@ try {
   await page.click('#more [data-back]');
 
   // A practice answer exercises the live card lookup and renderer without rating the card.
-  const example = pilot.find(card => card.id === 't-cuanto-se-hace');
+  const example = busCards.find(card => card.id === 't-cuanto-se-hace');
   const english = example.i18n.en;
   await page.evaluate(id => window.__calichino.beginSession([{ id, side: 'p', kind: 'practice' }], 'review'), example.id);
   assert.match(await text('#sessionHead'), /^Getting Around/);
@@ -152,7 +152,7 @@ try {
   await assertLocale('de');
   await assertProgress('de');
   assert.deepEqual(errors, [], 'No page errors');
-  console.log('PASS native language persists offline and localizes the UI and Bus pilot without changing progress');
+  console.log('PASS native language persists offline and localizes the UI and cards without changing progress');
 } finally {
   server.kill();
   await browser?.close();

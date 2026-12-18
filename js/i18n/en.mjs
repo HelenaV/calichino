@@ -148,7 +148,7 @@ export default {
   'moods.newCount': '{n} new',
   'moods.title': 'Moods',
   'more.decks': 'Decks',
-  'more.englishPilot': '187 cards have English translations. Other cards use German.',
+  'more.englishPilot': 'All cards are now available in English.',
   'more.keepDeck': 'Keep at least one deck',
   'more.nativeLanguage': 'Native language',
   'more.progress': 'Progress',
