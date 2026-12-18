@@ -96,6 +96,14 @@
       <div class="row"><span data-i18n="more.newPerRound">Neue Karten pro Runde</span>
         <div class="stepper"><button class="step" id="newMinus" aria-label="weniger" data-i18n-aria="more.fewer">−</button><span id="newPerDay">15</span><button class="step" id="newPlus" aria-label="mehr" data-i18n-aria="more.more">+</button></div></div>
       <div class="row"><span data-i18n="more.readSlowly">Langsam vorlesen</span><button class="toggle" id="slowToggle" aria-pressed="false"><span></span></button></div>
+      <div class="row locale-row">
+        <span id="localeLabel" data-i18n="more.nativeLanguage">Muttersprache</span>
+        <div class="chips" role="group" aria-labelledby="localeLabel">
+          <button type="button" class="chip on" data-locale="de" lang="de" aria-pressed="true">Deutsch</button>
+          <button type="button" class="chip" data-locale="en" lang="en" aria-pressed="false">English</button>
+        </div>
+      </div>
+      <p id="localeNote" class="locale-note muted" data-i18n="more.englishPilot" hidden>Englisch ist ein Pilot: 6 Karten im Thema Bus sind auf Englisch, der Rest bleibt auf Deutsch.</p>
       <button class="row link" id="retiredBtn"><span data-i18n="retired.title">Aussortiert</span><span class="muted"><span id="retiredCount"></span> ›</span></button>
     </div>
     <div class="group">

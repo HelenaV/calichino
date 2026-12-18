@@ -65,12 +65,27 @@ function applySettingsLocale() {
   const locale = normalizeLocale(state.settings.locale);
   setLocale(locale);
   applyStaticI18n(document, locale);
+  document.querySelectorAll('#more [data-locale]').forEach(button => {
+    const active = button.dataset.locale === locale;
+    button.classList.toggle('on', active);
+    button.setAttribute('aria-pressed', String(active));
+  });
+  $('localeNote').hidden = locale !== 'en';
 }
 
 function localizeLoadedCatalog(locale) {
   cards = cards.map(card => localizeCard(card, locale));
   byId = Object.assign(Object.create(null), Object.fromEntries(cards.map(card => [card.id, card])));
   themes = themes.map(theme => localizeTheme(theme, locale));
+}
+
+function chooseLocale(locale) {
+  if (locale === getLocale()) return;
+  state.settings.locale = locale;
+  saveState();
+  applySettingsLocale();
+  localizeLoadedCatalog(getLocale());
+  renderHome({ syncNewCount: false });
 }
 
 async function loadData() {
@@ -146,7 +161,7 @@ function speak(text, slow) {
 function dueUnits() { return planner.dueUnits(learningContext(today())); }
 function activeReady(id) { return progress.activeReady(prog(id, 'p'), today()); }
 function newUnits(allDecks) { return planner.newUnits(learningContext(today()), allDecks); }
-function renderHome() {
+function renderHome({ syncNewCount = true } = {}) {
   const day = today(), rec = state.meta.days[day] || {};
   // streak
   const st = streak();
@@ -162,7 +177,7 @@ function renderHome() {
   // theme of the day + new session
   const theme = themeOfDay();
   const th = theme && localizeTheme(theme, getLocale());
-  const { units, fromTheme } = newSessionUnits();
+  const { units, fromTheme } = syncNewCount ? newSessionUnits() : planner.newSessionUnits(learningContext(day));
   $('themeEmoji').textContent = th ? th.emoji : '✨';
   $('themeTitle').textContent = th ? th.title : t('home.newCards');
   $('themeFocus').textContent = th ? th.focus : '';
@@ -803,6 +818,9 @@ function wire() {
   $('newMinus').onclick = () => { state.settings.newPerDay = Math.max(5, state.settings.newPerDay - 5); saveState(); renderHome(); };
   $('newPlus').onclick = () => { state.settings.newPerDay = Math.min(100, state.settings.newPerDay + 5); saveState(); renderHome(); };
   $('slowToggle').onclick = () => { state.settings.slow = !state.settings.slow; saveState(); renderHome(); };
+  document.querySelectorAll('#more [data-locale]').forEach(button => {
+    button.onclick = () => chooseLocale(button.dataset.locale);
+  });
   $('autoUploadToggle').onclick = () => { setAutoUploadEnabled(!autoUploadEnabled()); renderHome(); };
   $('exportBtn').onclick = exportProgress;
   $('importBtn').onclick = () => $('importFile').click();

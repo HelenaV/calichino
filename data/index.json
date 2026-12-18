@@ -261,7 +261,7 @@
    "title": "Thema: Unterwegs",
    "source": "calichino-v1.3",
    "count": 22,
-   "rev": "aa7e8905"
+   "rev": "d5df5006"
   },
   {
    "id": "themen-chisme",
@@ -662,7 +662,13 @@
    "emoji": "🚌",
    "title": "Unterwegs",
    "focus": "Präpositionen & Wegbeschreibung",
-   "count": 31
+   "count": 31,
+   "i18n": {
+    "en": {
+     "title": "Getting Around",
+     "focus": "Prepositions and giving directions"
+    }
+   }
   },
   {
    "id": "chisme",

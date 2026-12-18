@@ -43,7 +43,25 @@
    },
    "themes": [
     "bus"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "bus stop",
+     "mc": {
+      "es_en": {
+       "correct": "stop",
+       "near": "street corner",
+       "wrong": "bus terminal",
+       "wrong2": "route"
+      }
+     },
+     "anchor": "I'm getting off at the next [[stop]].",
+     "alts": [
+      "The [[bus stop]] is across from the church.",
+      "I'll wait for you at the [[stop]] at five."
+     ]
+    }
+   }
   },
   {
    "deck": "themen",
@@ -85,7 +103,26 @@
    "themes": [
     "bus"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "At the corner, please! (asking to get off)",
+     "note": "On buses in El Salvador, passengers call out where they want to get off. The driver is the motorista.",
+     "mc": {
+      "es_en": {
+       "correct": "At the corner",
+       "near": "At the bus stop",
+       "wrong": "At the bus terminal",
+       "wrong2": "Downtown"
+      }
+     },
+     "anchor": "[[At the corner]], please, driver!",
+     "alts": [
+      "Could you let me off [[at the corner]], please?",
+      "[[Getting off!]]"
+     ]
+    }
+   }
   },
   {
    "deck": "themen",
@@ -126,7 +163,25 @@
    },
    "themes": [
     "bus"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to get off (a bus or other vehicle)",
+     "mc": {
+      "es_en": {
+       "correct": "I'm getting off",
+       "near": "I'm getting on",
+       "wrong": "I'm staying on",
+       "wrong2": "I'm going on ahead"
+      }
+     },
+     "anchor": "I'm [[getting off]] at the market. How about you?",
+     "alts": [
+      "We're [[getting off]] at the bus terminal.",
+      "I [[got off]] one stop early."
+     ]
+    }
+   }
   },
   {
    "deck": "themen",
@@ -210,7 +265,26 @@
    },
    "themes": [
     "bus"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "around the corner",
+     "origin": "Vuelta means “turn.” Picture what you see just after you turn the corner.",
+     "mc": {
+      "es_en": {
+       "correct": "around the corner",
+       "near": "farther down",
+       "wrong": "straight ahead",
+       "wrong2": "a long way away"
+      }
+     },
+     "anchor": "The pharmacy is [[around the corner]].",
+     "alts": [
+      "I live [[just around the corner]] from the park.",
+      "There's a shop [[right around the corner]]."
+     ]
+    }
+   }
   },
   {
    "deck": "themen",
@@ -256,7 +330,26 @@
    "themes": [
     "bus"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "straight ahead",
+     "note": "In El Salvador, derecho is the usual way to say “straight ahead.” Todo recto and directo can also work here.",
+     "mc": {
+      "es_en": {
+       "correct": "straight ahead",
+       "near": "right",
+       "wrong": "left",
+       "wrong2": "back the way you came"
+      }
+     },
+     "anchor": "Go [[straight]] for two blocks, then turn right.",
+     "alts": [
+      "Go [[straight]] until you reach the traffic light.",
+      "Keep going [[straight]] and you'll be there."
+     ]
+    }
+   }
   },
   {
    "deck": "themen",
@@ -382,7 +475,27 @@
    "themes": [
     "bus"
    ],
-   "lit": "cuánto = wie viel · se hace (Verb hacer, reflexiv) = macht sich → „wie viel macht sich?“"
+   "lit": "cuánto = wie viel · se hace (Verb hacer, reflexiv) = macht sich → „wie viel macht sich?“",
+   "i18n": {
+    "en": {
+     "meaning": "How long does it take to get there?",
+     "note": "A common way to ask about travel time in Central America.",
+     "literal": "Cuánto is “how much,” and se hace is roughly “gets done.” Here the question is about how much time the trip takes.",
+     "mc": {
+      "es_en": {
+       "correct": "How long does it take",
+       "near": "How much does it cost",
+       "wrong": "What time does it leave",
+       "wrong2": "How many stops are there"
+      }
+     },
+     "anchor": "[[How long does it take]] to get to Santa Ana from here?",
+     "alts": [
+      "[[It takes]] about an hour by bus.",
+      "With traffic, [[it takes]] longer."
+     ]
+    }
+   }
   },
   {
    "deck": "themen",

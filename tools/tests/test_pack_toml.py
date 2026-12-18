@@ -31,14 +31,17 @@ class PackTomlTests(unittest.TestCase):
     def read_json(path):
         return json.loads(path.read_text(encoding='utf-8'))
 
-    def test_pilot_projects_to_exact_legacy_cards(self):
+    def test_pilot_extends_exact_legacy_cards(self):
         cards = self.parsed['cards']
         self.assertEqual(len(cards), 6)
         existing = self.read_json(ROOT / 'data' / 'packs' / 'themen-bus.json')
+        self.assertNotIn('schemaVersion', existing)
         by_id = {card['id']: card for card in existing['cards']}
-        for card in cards:
+        for card, localized in zip(cards, to_v2_pack(self.parsed)['cards'], strict=True):
             with self.subTest(card=card['id']):
-                self.assertEqual(to_v1_card(card), by_id[card['id']])
+                expected = to_v1_card(card)
+                expected['i18n'] = {'en': localized['i18n']['en']}
+                self.assertEqual(expected, by_id[card['id']])
         self.assertTrue(any(card['type'] == 'Wendung' for card in cards))
         self.assertTrue(any(card['i18n']['de'].get('literal') for card in cards))
 

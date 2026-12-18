@@ -74,6 +74,9 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .chip{padding:7px 12px;border-radius:999px;border:1.5px solid var(--line);color:var(--muted);font-size:14px}
 .chip.on{border-color:var(--amber);color:var(--bg);background:var(--amber);font-weight:700}
 .chip small{opacity:.75;font-weight:500}
+.locale-row .chips{justify-content:flex-end;padding-bottom:0}
+.locale-note{font-size:13px;line-height:1.35;margin:0 0 8px}
+.locale-note + .row{border-top:1px solid var(--line)}
 .stepper{display:flex;align-items:center;gap:8px;font-weight:700}
 .stepper span{min-width:28px;text-align:center;color:var(--amber)}
 .step{width:36px;height:36px;border-radius:10px;background:var(--card);font-size:22px}
@@ -264,11 +267,14 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
 .report-actions button{flex:1;min-height:44px;padding:8px}
 .report-actions .btn-primary{background:var(--amber);color:var(--bg)}
 @media (max-height:700px){
-  #more{gap:3px;padding-top:calc(var(--sat) + 8px);padding-bottom:calc(var(--sab) + 8px)}
-  #more .group{padding-block:4px}
-  #more .glabel{line-height:1.2;padding:1px 0 2px}
+  #more{gap:2px;padding-top:calc(var(--sat) + 2px);padding-bottom:calc(var(--sab) + 2px)}
+  #more .sub,#more .back{height:30px}
+  #more .back{font-size:28px}
+  #more .group{padding-block:0}
+  #more .glabel{line-height:1.2;padding:1px 0 0}
   #more .row{min-height:44px}
-  #more .log-local{min-height:32px;font-size:14px;line-height:1.15}
+  #more .locale-note{font-size:12px;line-height:1.2;margin:0}
+  #more .log-local{font-size:14px;line-height:1.15}
   #more .chips{gap:4px;padding-bottom:0}
   #more .chip{line-height:1.25;padding-block:4px}
   #more .stats-wrap{gap:4px;padding-bottom:0}
@@ -277,7 +283,8 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-
   #more .stat .sl{margin-top:0}
   #more .group.two{padding:0}
   #more .group.two button{min-height:44px;padding-block:8px}
-  #more .log-hint{margin-block:2px;line-height:1.25}
+  #more .log-hint{margin-block:0;font-size:12px;line-height:1.2}
+  #more .footer{margin-top:0;line-height:1.1}
   .sentence{font-size:22px} .opt{min-height:62px;font-size:16px} .card{padding:14px 16px}
   .verdict{height:48px} .v svg{width:44px;height:44px} .v{font-size:21px}
   .opts.kept .opt{min-height:44px;padding:6px 10px} .sentence.tr,.answer .sentence{font-size:18px}

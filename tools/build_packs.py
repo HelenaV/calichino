@@ -562,6 +562,28 @@ def load_packs():
     return packs, toml_packs, errors
 
 
+def merge_bus_pilot(packs, themes):
+    path = ROOT / 'tools' / 'pilot' / 'themen-bus-pilot.toml'
+    pilot, errors = parse_toml_pack(path)
+    if errors:
+        return errors
+    if pilot['pack'] != 'themen-bus' or pilot.get('theme', {}).get('id') != 'bus':
+        return [f'{path.name}: expected the themen-bus pack and bus theme']
+
+    by_id = {card['id']: card for card in packs['themen-bus'][4]}
+    for card in pilot['cards']:
+        cid = card['id']
+        if to_v1_card(card) != by_id.get(cid):
+            errors.append(f'{path.name}: German projection for {cid} differs from the built themen-bus card')
+    if errors:
+        return errors
+
+    for card in to_v2_pack(pilot)['cards']:
+        by_id[card['id']]['i18n'] = {'en': card['i18n']['en']}
+    themes['bus'].setdefault('i18n', {})['en'] = pilot['theme']['i18n']['en']
+    return []
+
+
 def generate_catalog(packs, toml_packs, index):
     generated = {}
     for pid, (_, deck, title, source, cards) in packs.items():
@@ -681,6 +703,8 @@ def main():
     print('rank distribution', sorted(Counter(c["rank"] for c in allc).items()))
     unknown = [k for k in RANK_OF if k not in {c['id'] for c in allc}]
     if unknown: errs.append('RANK ids not found: ' + ' '.join(unknown))
+    if not errs:
+        errs += merge_bus_pilot(packs, themes_by_id)
     if errs:
         print('\n'.join(errs)); print(f'{len(errs)} ERRORS'); sys.exit(1)
     print('validation OK')
