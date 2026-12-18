@@ -44,7 +44,25 @@
    "themes": [
     "vida"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "artificial light",
+     "anchor": "After seven, we turn off [[the artificial lights]] and leave just one little lamp on.",
+     "alts": [
+      "At night I try to use as little [[artificial light]] as possible.",
+      "With all that [[artificial light]] in the living room, the kids have a hard time falling asleep."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "artificial light",
+       "near": "the light by the gate",
+       "wrong": "moonlight",
+       "wrong2": "emergency lighting"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -85,7 +103,25 @@
    },
    "themes": [
     "vida"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "screen",
+     "anchor": "I stop looking at my phone's [[screen]] two hours before bed.",
+     "alts": [
+      "My eyes are burning from staring at [[the screen]] so long.",
+      "Turn down [[the screen]] brightness at night."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the screen",
+       "near": "the case",
+       "wrong": "the keyboard",
+       "wrong2": "the camera"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -126,7 +162,25 @@
    },
    "themes": [
     "vida"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to lie awake / to stay up late",
+     "anchor": "If I look at my phone in bed, [[I end up lying awake]].",
+     "alts": [
+      "Last night [[I stayed up]] watching videos until two.",
+      "The light from the computer [[kept my son awake]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I lie awake",
+       "near": "I fall asleep",
+       "wrong": "I wake up early",
+       "wrong2": "I doze off"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -168,7 +222,26 @@
    "themes": [
     "vida"
    ],
-   "lit": "a (Präp.) = in · oscuras (weibl. Plural von oscuro, dunkel) = Dunkles → „in Dunkelheiten“"
+   "lit": "a (Präp.) = in · oscuras (weibl. Plural von oscuro, dunkel) = Dunkles → „in Dunkelheiten“",
+   "i18n": {
+    "en": {
+     "meaning": "in the dark",
+     "literal": "A oscuras uses the feminine plural of oscuro (“dark”). The whole phrase means “in the dark.”",
+     "anchor": "The power went out last night, so we ate dinner [[in the dark]].",
+     "alts": [
+      "I like to sleep [[in the dark]], with every little light off.",
+      "I walked to the bathroom [[in the dark]] so I wouldn't wake anyone."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "in the dark",
+       "near": "without looking",
+       "wrong": "in secret",
+       "wrong2": "without making a sound"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -209,7 +282,25 @@
    },
    "themes": [
     "vida"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "sunrise / dawn",
+     "anchor": "I like to go out into the yard at [[sunrise]].",
+     "alts": [
+      "From the terrace you can watch [[the sunrise]] over the hill.",
+      "Every day I watch [[the sunrise]] with a cup of coffee in my hand."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "sunrise",
+       "near": "sunset",
+       "wrong": "midday",
+       "wrong2": "nightfall"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -250,7 +341,25 @@
    },
    "themes": [
     "vida"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "sunset / late afternoon",
+     "anchor": "I sit on the porch and watch [[the sunset]].",
+     "alts": [
+      "[[Sunset]] at the beach is the best part of the day.",
+      "At [[sunset]], the whole sky turns orange."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "sunset",
+       "near": "sunrise",
+       "wrong": "midafternoon",
+       "wrong2": "midnight"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -291,7 +400,25 @@
    },
    "themes": [
     "vida"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to get up early",
+     "anchor": "On Saturdays [[I get up early]] to watch the sun rise.",
+     "alts": [
+      "If [[you get up early]], you'll see the sun rise over the hill.",
+      "Tomorrow [[we're getting up early]] because we have to go to the market."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I get up early",
+       "near": "I get up late",
+       "wrong": "I go to bed early",
+       "wrong2": "I stay up late"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -333,7 +460,26 @@
    "themes": [
     "vida"
    ],
-   "lit": "tomar (Verb) = nehmen · el sol = die Sonne → „die Sonne nehmen“"
+   "lit": "tomar (Verb) = nehmen · el sol = die Sonne → „die Sonne nehmen“",
+   "i18n": {
+    "en": {
+     "meaning": "to sunbathe / to spend time in the sun",
+     "literal": "Tomar means “to take,” and el sol means “the sun.” Literally, “to take the sun.”",
+     "anchor": "Every morning [[I sit in the sun]] for half an hour in the yard.",
+     "alts": [
+      "My mom says it's best to [[get some sun]] before ten.",
+      "Yesterday [[we sunbathed]] at the beach until eleven."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I sunbathe",
+       "near": "I sit in the shade",
+       "wrong": "I go for a swim",
+       "wrong2": "I watch the sunrise"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -374,7 +520,25 @@
    },
    "themes": [
     "vida"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to sit or lie in the sun / to sunbathe",
+     "anchor": "At seven [[I sit in the sun]] for a little while in the yard.",
+     "alts": [
+      "The cats [[bask in the sun]] on the metal roof.",
+      "I've [[sat in the sun]] long enough. Now I'm moving into the shade."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I sit in the sun",
+       "near": "I cool off in the shade",
+       "wrong": "I put on sunscreen",
+       "wrong2": "I get sunburned"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -416,7 +580,26 @@
    "themes": [
     "vida"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "nicely tanned",
+     "note": "It's a compliment. Bien quemada sounds harsher and usually refers to a sunburn.",
+     "anchor": "Doña Rosa came back from the beach [[with a nice tan]].",
+     "alts": [
+      "My sister is [[nicely tanned]] after her vacation.",
+      "Oh, ma'am, you look lovely after your beach trip, [[with that nice tan]]!"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "nicely tanned",
+       "near": "slightly sunburned",
+       "wrong": "flushed from the heat",
+       "wrong2": "covered in freckles"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -458,7 +641,26 @@
    "themes": [
     "vida"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "badly sunburned",
+     "note": "It sounds harsher than the compliment bien bronceada and usually refers to a sunburn.",
+     "anchor": "She fell asleep on the beach and ended up [[badly sunburned]].",
+     "alts": [
+      "In that midday sun, you're bound to get [[badly sunburned]].",
+      "My cousin forgot her sunscreen and came back [[with a badly sunburned back]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "badly sunburned",
+       "near": "nicely tanned",
+       "wrong": "soaked with sweat",
+       "wrong2": "worn out by the heat"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -499,7 +701,25 @@
    },
    "themes": [
     "vida"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "tan",
+     "anchor": "With an hour in the sun each day, [[your tan]] comes out even.",
+     "alts": [
+      "I love [[the tan]] I got at the beach.",
+      "[[Your tan]] fades quickly if you stay out of the sun."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a tan",
+       "near": "a sunburn",
+       "wrong": "a freckle",
+       "wrong2": "a sunspot"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -541,7 +761,25 @@
    "themes": [
     "vida"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "sunburn",
+     "anchor": "Put some aloe on [[the sunburn]]. It'll help soothe it.",
+     "alts": [
+      "I got [[a sunburn]] on my shoulders.",
+      "To avoid [[sunburn]], it's better to sunbathe early."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "sunburn",
+       "near": "a sunspot",
+       "wrong": "a mosquito bite",
+       "wrong2": "a heat rash"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -582,7 +820,25 @@
    },
    "themes": [
     "vida"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "sunny",
+     "anchor": "It was [[sunny]] first thing in the morning, perfect for hanging out the laundry.",
+     "alts": [
+      "It's [[sunny]] today without a cloud in the sky.",
+      "The kids went out to play in the [[sunny]] weather."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "sunny",
+       "near": "cloudy",
+       "wrong": "windy",
+       "wrong2": "humid"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -623,7 +879,25 @@
    },
    "themes": [
     "vida"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "shade / shadow",
+     "anchor": "When the sun beats down, I sit in [[the shade]] of the mango tree.",
+     "alts": [
+      "At noon there's no [[shade]] in the yard.",
+      "Is there a little spot in [[the shade]] for the stall?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "shade",
+       "near": "sunlight",
+       "wrong": "an umbrella",
+       "wrong2": "a breeze"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -665,7 +939,26 @@
    "themes": [
     "vida"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "to walk barefoot on the ground",
+     "note": "A male speaker would say caminar descalzo.",
+     "anchor": "I take off my flip-flops to [[walk barefoot on the ground]].",
+     "alts": [
+      "Every morning [[I walk barefoot on the wet ground]].",
+      "They say it's good for you to [[walk barefoot on the ground]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to walk barefoot on the ground",
+       "near": "to walk on tiptoe on the ground",
+       "wrong": "to walk in sandals on the ground",
+       "wrong2": "to lie barefoot on the ground"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -706,7 +999,25 @@
    },
    "themes": [
     "vida"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "grass / lawn",
+     "anchor": "The kids are walking barefoot on the wet [[grass]].",
+     "alts": [
+      "We need to mow [[the lawn]] before the weekend.",
+      "I lie down on [[the grass]] and watch the clouds."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the grass",
+       "near": "the flower bed",
+       "wrong": "the pasture",
+       "wrong2": "the bare ground"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -747,7 +1058,25 @@
    },
    "themes": [
     "vida"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "flip-flops / sandals",
+     "anchor": "I left [[my flip-flops]] by the door and went in barefoot.",
+     "alts": [
+      "[[One of my flip-flops]] broke on my way to the market.",
+      "Ma'am, how much are [[those flip-flops]] over there?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "flip-flops",
+       "near": "slippers",
+       "wrong": "sneakers",
+       "wrong2": "socks"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -788,7 +1117,25 @@
    },
    "themes": [
     "vida"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "antenna",
+     "anchor": "They put up [[the antenna]] two hundred meters from the school.",
+     "alts": [
+      "You can see [[the antenna]] on the hill from my house.",
+      "My neighbor climbed up on the roof to fix [[the TV antenna]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the antenna",
+       "near": "the satellite dish",
+       "wrong": "the receiver",
+       "wrong2": "the transmitter"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -830,7 +1177,25 @@
    "themes": [
     "vida"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "cell phone antenna",
+     "anchor": "The neighbors don't want [[the cell phone antenna]] so close to their homes.",
+     "alts": [
+      "They put up [[a cell phone antenna]] on the hill.",
+      "My house is a long way from [[the cell phone antenna]], so I barely get a signal."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the cell phone antenna",
+       "near": "the cell phone case",
+       "wrong": "the cell phone signal booster",
+       "wrong2": "the cell phone charger"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -872,7 +1237,25 @@
    "themes": [
     "vida"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "cell tower",
+     "anchor": "They say [[the new cell tower]] is going up by the river.",
+     "alts": [
+      "From the porch you can see [[the red-and-white cell tower]].",
+      "The mayor said [[the cell tower]] has a permit."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the cell tower",
+       "near": "the church tower",
+       "wrong": "the water tower",
+       "wrong2": "the watchtower"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -913,7 +1296,25 @@
    },
    "themes": [
     "vida"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "radiation",
+     "anchor": "I want to measure [[the radiation]] from the antenna in my room.",
+     "alts": [
+      "My neighbor says [[the radiation]] from the tower gives him headaches.",
+      "[[The radiation]] is stronger near the antenna."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the radiation",
+       "near": "the electrical current",
+       "wrong": "the voltage",
+       "wrong2": "the radio frequency"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -955,7 +1356,25 @@
    "themes": [
     "vida"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "electromagnetic fields",
+     "anchor": "I read an article about [[the electromagnetic fields]] from cell phones.",
+     "alts": [
+      "The wiring in the house also creates [[electromagnetic fields]].",
+      "There are devices that measure [[electromagnetic fields]] around the house."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "electromagnetic fields",
+       "near": "electric currents",
+       "wrong": "radio signals",
+       "wrong2": "cell coverage areas"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -997,7 +1416,25 @@
    "themes": [
     "vida"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "to put your phone in airplane mode",
+     "anchor": "Every night [[I put my phone in airplane mode]].",
+     "alts": [
+      "My mom [[puts her phone in airplane mode]] when she goes to bed.",
+      "Yesterday [[I put my phone in airplane mode]] and slept better."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I put my phone in airplane mode",
+       "near": "I set my phone to silent mode",
+       "wrong": "I switch my phone to power-saving mode",
+       "wrong2": "I switch my phone to dark mode"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1039,7 +1476,26 @@
    "themes": [
     "vida"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "network cable",
+     "note": "Also called cable Ethernet.",
+     "anchor": "I connect the computer with [[the network cable]] and turn off Wi-Fi.",
+     "alts": [
+      "I bought [[a five-meter network cable]] at the market.",
+      "I prefer [[a network cable]] because it doesn't rely on a wireless signal."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the network cable",
+       "near": "the power cord",
+       "wrong": "the phone cable",
+       "wrong2": "the charging cable"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1080,7 +1536,25 @@
    },
    "themes": [
     "vida"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "Wi-Fi",
+     "anchor": "At night I turn off [[the Wi-Fi]] so I can sleep in peace.",
+     "alts": [
+      "There's no [[Wi-Fi]] in the market dining area, just cell service.",
+      "Ma'am, do you have [[Wi-Fi]] at your stall?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Wi-Fi",
+       "near": "mobile data",
+       "wrong": "cell service",
+       "wrong2": "Bluetooth"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1121,7 +1595,25 @@
    },
    "themes": [
     "vida"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "to unplug",
+     "anchor": "I [[unplug]] the router before bed.",
+     "alts": [
+      "When there's a thunderstorm, we [[unplug]] the TV and the fridge.",
+      "Could you [[unplug]] the charger, please?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I unplug it",
+       "near": "I plug it in",
+       "wrong": "I turn it off",
+       "wrong2": "I untangle it"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1163,7 +1655,27 @@
    "themes": [
     "vida"
    ],
-   "lit": "ya (Adverb) = schon · está (Verb estar) = ist · bien (Adverb) = gut, sehr · grandecito (Verkleinerung von grande) = „großchen“ → „schon ist er recht großchen“"
+   "lit": "ya (Adverb) = schon · está (Verb estar) = ist · bien (Adverb) = gut, sehr · grandecito (Verkleinerung von grande) = „großchen“ → „schon ist er recht großchen“",
+   "i18n": {
+    "en": {
+     "meaning": "Look how big he's gotten!",
+     "note": "Said when someone's already grown quite a bit, often affectionately or with a touch of irony.",
+     "literal": "Ya means “already,” está means “is,” and bien means “quite” or “really.” Grandecito is an affectionate form of grande (“big”), so the phrase is roughly “he's already quite a big little guy.”",
+     "anchor": "[[Look how big he's gotten]], that little guy! He could barely walk when I last saw him.",
+     "alts": [
+      "Ma'am, [[look how big your grandson's gotten]]!",
+      "[[Look how big she's gotten]], that little girl! She was a baby just the other day."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Look how big he's gotten!",
+       "near": "Look how late he is!",
+       "wrong": "Look how slow he is!",
+       "wrong2": "Look how tired he is!"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1204,7 +1716,25 @@
    },
    "themes": [
     "vida"
-   ]
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "aloe vera",
+     "anchor": "I bought [[some aloe vera]] at the market for the sunburn.",
+     "alts": [
+      "Ma'am, how much for the [[aloe vera]] leaf?",
+      "My grandma always has [[aloe vera]] growing in her yard."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "aloe vera",
+       "near": "prickly pear",
+       "wrong": "agave",
+       "wrong2": "lemongrass"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "themen",
@@ -1246,7 +1776,25 @@
    "themes": [
     "vida"
    ],
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "sunscreen",
+     "anchor": "Ma'am, where's [[the sunscreen]] for kids?",
+     "alts": [
+      "I put [[sunscreen]] on my face before I go to the beach.",
+      "I ran out of [[sunscreen]] and got burned."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "sunscreen",
+       "near": "moisturizer",
+       "wrong": "after-sun lotion",
+       "wrong2": "insect repellent"
+      }
+     }
+    }
+   }
   }
  ]
 }

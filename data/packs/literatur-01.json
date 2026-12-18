@@ -37,6 +37,23 @@
      "wrong": "räusperte sich",
      "wrong2": "toastete"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to cough",
+     "anchor": "The old man [[coughed]] before he spoke.",
+     "alts": [
+      "He heard someone [[cough]] in the hallway."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "coughed",
+       "near": "sneezed",
+       "wrong": "cleared his throat",
+       "wrong2": "wheezed"
+      }
+     }
+    }
    }
   },
   {
@@ -73,7 +90,25 @@
      "wrong2": "ließ die Truhe los"
     }
    },
-   "lit": "tirar (Verb) = ziehen, werfen · de (Präp.) = an, von → „ziehen an“"
+   "lit": "tirar (Verb) = ziehen, werfen · de (Präp.) = an, von → „ziehen an“",
+   "i18n": {
+    "en": {
+     "meaning": "to pull on something",
+     "literal": "Tirar means “to pull” or “to throw.” With de, it means “to pull on” something.",
+     "anchor": "From the car, he [[pulled on the trunk]] with all his might.",
+     "alts": [
+      "The dog [[tugged on]] the leash."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "pulled on the trunk",
+       "near": "pulled on the rope",
+       "wrong": "threw the trunk away",
+       "wrong2": "let go of the trunk"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "literatur",
@@ -107,6 +142,23 @@
      "near": "sie ließen ihn los",
      "wrong": "sie schoben ihn hinein",
      "wrong2": "sie küssten ihn"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to grab / to grasp",
+     "anchor": "[[They grabbed him]] by the arms and dragged him out.",
+     "alts": [
+      "He [[grasped]] the rope with both hands."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "they grabbed him",
+       "near": "they let him go",
+       "wrong": "they shoved him inside",
+       "wrong2": "they held him back"
+      }
+     }
     }
    }
   },
@@ -143,6 +195,23 @@
      "wrong": "der Treppenlauf",
      "wrong2": "der Flur"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "stair landing",
+     "anchor": "He stopped on [[the landing]].",
+     "alts": [
+      "Once he reached [[the landing]], he looked down."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the landing",
+       "near": "the top step",
+       "wrong": "the staircase",
+       "wrong2": "the hallway"
+      }
+     }
+    }
    }
   },
   {
@@ -177,6 +246,23 @@
      "near": "blieb stehen",
      "wrong": "schnupperte nur",
      "wrong2": "wandte sich ab"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to pounce / to lunge",
+     "anchor": "The dog [[lunged]] at the food.",
+     "alts": [
+      "He [[threw himself]] against the door, slamming it shut."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "lunged",
+       "near": "stopped short",
+       "wrong": "sniffed",
+       "wrong2": "turned away"
+      }
+     }
     }
    }
   },
@@ -213,6 +299,23 @@
      "wrong": "versteckt",
      "wrong2": "eingeschlafen"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to lean out / to peek out",
+     "anchor": "The boy was [[leaning out]] of the window.",
+     "alts": [
+      "The sun was [[peeking out]] from between the clouds."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "leaning out",
+       "near": "climbing out",
+       "wrong": "hiding",
+       "wrong2": "dozing off"
+      }
+     }
+    }
    }
   },
   {
@@ -247,6 +350,23 @@
      "near": "gleichgültig",
      "wrong": "enttäuscht",
      "wrong2": "halluzinierend"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "blown away / stunned",
+     "anchor": "He was [[blown away]] by the gift.",
+     "alts": [
+      "They were [[stunned]] by the news."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "stunned",
+       "near": "unimpressed",
+       "wrong": "disappointed",
+       "wrong2": "delirious"
+      }
+     }
     }
    }
   },
@@ -284,7 +404,25 @@
      "wrong2": "hat die Zunge verloren"
     }
    },
-   "lit": "irse (Verb, reflexiv) = weggehen · de (Präp.) = von · la lengua (Nomen) = die Zunge → „von der Zunge weggehen“"
+   "lit": "irse (Verb, reflexiv) = weggehen · de (Präp.) = von · la lengua (Nomen) = die Zunge → „von der Zunge weggehen“",
+   "i18n": {
+    "en": {
+     "meaning": "to let something slip / to blab",
+     "literal": "Irse means “to go away,” and la lengua means “the tongue.” Word for word, “to go away from the tongue.”",
+     "anchor": "He meant to keep it to himself, but [[he let it slip]].",
+     "alts": [
+      "Be careful around him. He always [[blabs]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "he let it slip",
+       "near": "he kept it to himself",
+       "wrong": "he bit his tongue",
+       "wrong2": "he changed the subject"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "literatur",
@@ -318,6 +456,23 @@
      "near": "der Tau",
      "wrong": "der Nebel",
      "wrong2": "der Scharlach"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "frost",
+     "anchor": "[[Frost]] sparkled on the grass.",
+     "alts": [
+      "By morning, the field was covered in [[frost]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "frost",
+       "near": "dew",
+       "wrong": "fog",
+       "wrong2": "hail"
+      }
+     }
     }
    }
   },
@@ -355,7 +510,24 @@
      "wrong2": "ausgeruht"
     }
    },
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "out of breath / breathless",
+     "anchor": "He was [[out of breath]] by the time he got up the hill.",
+     "alts": [
+      "The race left him [[breathless]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "out of breath",
+       "near": "short on energy",
+       "wrong": "in good spirits",
+       "wrong2": "well rested"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "literatur",
@@ -389,6 +561,24 @@
      "near": "das Verlies",
      "wrong": "das Hundeklo",
      "wrong2": "das Gehege"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "hiding place / hide-and-seek",
+     "note": "In El Salvador, you'll also hear jugar a las escondidas for “to play hide-and-seek.”",
+     "anchor": "The dog has [[a hiding place]] under the house.",
+     "alts": [
+      "The kids are playing [[hide-and-seek]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a hiding place",
+       "near": "a kennel",
+       "wrong": "a shelter",
+       "wrong2": "an enclosure"
+      }
+     }
     }
    }
   },
@@ -424,6 +614,24 @@
      "near": "vergessen",
      "wrong": "abschließen",
      "wrong2": "streichen"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to guard / to keep an eye on",
+     "note": "In El Salvador, you'll often hear cuidar or estar pendiente for keeping an eye on someone or something.",
+     "anchor": "Someone has to [[guard]] the door.",
+     "alts": [
+      "The cat was [[watching]] the mouse hole."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "guard",
+       "near": "ignore",
+       "wrong": "lock",
+       "wrong2": "check"
+      }
+     }
     }
    }
   },
@@ -461,7 +669,25 @@
      "wrong2": "schreiend"
     }
    },
-   "lit": "entre (Präp.) = zwischen · susurros (Nomen, pl.) = Flüstern → „zwischen Flüstern“"
+   "lit": "entre (Präp.) = zwischen · susurros (Nomen, pl.) = Flüstern → „zwischen Flüstern“",
+   "i18n": {
+    "en": {
+     "meaning": "in whispers",
+     "literal": "Entre means “between,” and susurros means “whispers.” Literally, “between whispers.”",
+     "anchor": "They spoke [[in whispers]] so they wouldn't wake anyone.",
+     "alts": [
+      "He told me [[in a whisper]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "in whispers",
+       "near": "in loud voices",
+       "wrong": "in hushed laughter",
+       "wrong2": "in shouts"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "literatur",
@@ -497,7 +723,25 @@
      "wrong2": "versteckt vor"
     }
    },
-   "lit": "inundado (Partizip von inundar) = überschwemmt · de (Präp.) = von → „überschwemmt von“"
+   "lit": "inundado (Partizip von inundar) = überschwemmt · de (Präp.) = von → „überschwemmt von“",
+   "i18n": {
+    "en": {
+     "meaning": "filled with / flooded with (a scent or light)",
+     "literal": "Inundado, from inundar (“to flood”), means “flooded.” Inundado de literally means “flooded with.”",
+     "anchor": "The room was [[filled]] with the smell of bread.",
+     "alts": [
+      "The room was [[flooded]] with light."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "filled",
+       "near": "emptied",
+       "wrong": "sealed",
+       "wrong2": "screened"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "literatur",
@@ -531,6 +775,24 @@
      "near": "die Krähe",
      "wrong": "die Elster",
      "wrong2": "die Bühne"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "owl (especially a horned owl or eagle-owl)",
+     "note": "In El Salvador, the lechuza (barn owl) is thought to bring bad luck.",
+     "anchor": "At night you can hear [[the owl]] in the mango tree.",
+     "alts": [
+      "He has big eyes like [[an owl]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "an owl",
+       "near": "a crow",
+       "wrong": "a magpie",
+       "wrong2": "a hawk"
+      }
+     }
     }
    }
   },
@@ -567,6 +829,23 @@
      "wrong": "die Schwalbe",
      "wrong2": "die Fledermaus"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "barn owl",
+     "anchor": "[[The barn owl]] flew over the roof.",
+     "alts": [
+      "They say something bad happens when [[the barn owl]] calls."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the barn owl",
+       "near": "the seagull",
+       "wrong": "the swallow",
+       "wrong2": "the bat"
+      }
+     }
+    }
    }
   },
   {
@@ -601,6 +880,24 @@
      "near": "nüchtern lassen",
      "wrong": "verheiraten",
      "wrong2": "einsperren"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to get someone drunk",
+     "note": "In El Salvador, andar bolo means “to be drunk.”",
+     "anchor": "They wanted to [[get]] the groom [[drunk]] before the wedding.",
+     "alts": [
+      "He [[got drunk]] on two beers."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "get someone drunk",
+       "near": "get someone a drink",
+       "wrong": "keep someone sober",
+       "wrong2": "serve someone a drink"
+      }
+     }
     }
    }
   },
@@ -637,6 +934,23 @@
      "wrong": "der Valentinstag",
      "wrong2": "der Hochmut"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "courage / bravery",
+     "anchor": "[[Courage]] doesn't mean you never feel afraid.",
+     "alts": [
+      "He spoke [[bravely]] in front of everyone."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "courage",
+       "near": "timidity",
+       "wrong": "confidence",
+       "wrong2": "arrogance"
+      }
+     }
+    }
    }
   },
   {
@@ -671,6 +985,23 @@
      "near": "gerades",
      "wrong": "offenes",
      "wrong2": "verlegenes"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "crooked / twisted",
+     "anchor": "He had a [[crooked]] smile.",
+     "alts": [
+      "The picture is hanging [[crooked]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "crooked",
+       "near": "straight",
+       "wrong": "open",
+       "wrong2": "sheepish"
+      }
+     }
     }
    }
   },
@@ -707,6 +1038,23 @@
      "wrong": "nachher",
      "wrong2": "vor"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "after / behind (more formal)",
+     "anchor": "[[After]] dinner, they went out into the garden.",
+     "alts": [
+      "Day [[after]] day, she waited for the letter."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "after",
+       "near": "behind",
+       "wrong": "during",
+       "wrong2": "before"
+      }
+     }
+    }
    }
   },
   {
@@ -741,6 +1089,24 @@
      "near": "die Zeder",
      "wrong": "die Kiefer",
      "wrong2": "die Esche"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "oak",
+     "note": "The Salvadoran roble sabanero is a different tree with pink blossoms.",
+     "anchor": "He sat down beneath [[the oak]] with the thick trunk.",
+     "alts": [
+      "The table is made of [[oak]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "oak",
+       "near": "cedar",
+       "wrong": "pine",
+       "wrong2": "ash"
+      }
+     }
     }
    }
   },
@@ -777,6 +1143,23 @@
      "wrong": "der Fluss",
      "wrong2": "der Besen"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "arrow",
+     "anchor": "Follow [[the arrow]] to the exit.",
+     "alts": [
+      "He took out [[an arrow]] and took aim."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the arrow",
+       "near": "the sign",
+       "wrong": "the path",
+       "wrong2": "the marker"
+      }
+     }
+    }
    }
   },
   {
@@ -811,6 +1194,23 @@
      "near": "zielen",
      "wrong": "nachladen",
      "wrong2": "davonlaufen"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to shoot / to fire",
+     "anchor": "He was ready to [[shoot]].",
+     "alts": [
+      "The camera [[takes a picture]] on its own every ten seconds."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to shoot",
+       "near": "to aim",
+       "wrong": "to reload",
+       "wrong2": "to take cover"
+      }
+     }
     }
    }
   },
@@ -848,7 +1248,24 @@
      "wrong2": "tollwütig"
     }
    },
-   "litOk": true
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "angrily / in a rage",
+     "anchor": "He slammed the door [[in a rage]].",
+     "alts": [
+      "He said it [[angrily]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "angrily",
+       "near": "calmly",
+       "wrong": "quietly",
+       "wrong2": "nervously"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "literatur",
@@ -882,6 +1299,23 @@
      "near": "blökte",
      "wrong": "bellte",
      "wrong2": "miaute"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to moo / to roar",
+     "anchor": "The cow [[mooed]] in the pen.",
+     "alts": [
+      "The wind [[howled]] through the trees."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "mooed",
+       "near": "bleated",
+       "wrong": "barked",
+       "wrong2": "neighed"
+      }
+     }
     }
    }
   },
@@ -918,6 +1352,23 @@
      "wrong": "die Malve",
      "wrong2": "die Distel"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "stinging nettle",
+     "anchor": "Don't touch that plant. It's [[a stinging nettle]].",
+     "alts": [
+      "She used to make [[nettle]] tea."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a stinging nettle",
+       "near": "a blackberry bush",
+       "wrong": "a mallow plant",
+       "wrong2": "a thistle"
+      }
+     }
+    }
    }
   },
   {
@@ -952,6 +1403,23 @@
      "near": "geschlossen",
      "wrong": "weit offen",
      "wrong2": "abgeschlossen"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "ajar / slightly open",
+     "anchor": "The door was already [[ajar]].",
+     "alts": [
+      "He left the window [[open a crack]] because it was hot."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "ajar",
+       "near": "shut",
+       "wrong": "wide open",
+       "wrong2": "locked"
+      }
+     }
     }
    }
   },
@@ -989,7 +1457,25 @@
      "wrong2": "rührte sich nicht"
     }
    },
-   "lit": "dar (Verb) = geben · palmada (Nomen) = Klaps mit der flachen Hand → „einen Klaps geben“"
+   "lit": "dar (Verb) = geben · palmada (Nomen) = Klaps mit der flachen Hand → „einen Klaps geben“",
+   "i18n": {
+    "en": {
+     "meaning": "to clap / to give a pat",
+     "literal": "Dar means “to give,” and a palmada is a clap or a pat with an open hand. Literally, “to give a clap or pat.”",
+     "anchor": "He [[clapped his hands]] and everyone went quiet.",
+     "alts": [
+      "He [[gave me a pat]] on the back."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "clapped his hands",
+       "near": "snapped his fingers",
+       "wrong": "slapped the table",
+       "wrong2": "stamped his foot"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "literatur",
@@ -1023,6 +1509,23 @@
      "near": "ihn übertreffen",
      "wrong": "hinter ihm zurückbleiben",
      "wrong2": "ihm Wasser einschenken"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to match / to make even",
+     "anchor": "No one can [[match him]] in the kitchen.",
+     "alts": [
+      "We need to [[make]] the two boards [[even]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "match him",
+       "near": "outdo him",
+       "wrong": "fall short of him",
+       "wrong2": "copy him"
+      }
+     }
     }
    }
   },
@@ -1060,7 +1563,25 @@
      "wrong2": "ganz langsam"
     }
    },
-   "lit": "de (Präp.) = von · un trago (Nomen) = ein Schluck → „von einem Schluck“"
+   "lit": "de (Präp.) = von · un trago (Nomen) = ein Schluck → „von einem Schluck“",
+   "i18n": {
+    "en": {
+     "meaning": "in one gulp / in one go",
+     "literal": "Un trago means “a gulp” or “a sip.” De un trago means doing it in a single swallow.",
+     "anchor": "He drank his soda [[in one gulp]].",
+     "alts": [
+      "He swallowed the pill [[in one go]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "in one gulp",
+       "near": "through a straw",
+       "wrong": "in small sips",
+       "wrong2": "in a few gulps"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "literatur",
@@ -1094,6 +1615,24 @@
      "near": "blieb starr",
      "wrong": "schwitzte",
      "wrong2": "gähnte"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to shudder / to shake",
+     "note": "El temblor can mean a small earthquake, which is common in El Salvador.",
+     "anchor": "He [[shivered]] with cold.",
+     "alts": [
+      "The house [[shook]] during the quake."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "shivered",
+       "near": "froze",
+       "wrong": "sweated",
+       "wrong2": "shrank back"
+      }
+     }
     }
    }
   },
@@ -1130,6 +1669,24 @@
      "wrong": "ausspuckte",
      "wrong2": "tränke"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to swallow",
+     "note": "Use the imperfect subjunctive after como si (“as if”).",
+     "anchor": "He felt cold, as though he were [[swallowing]] ice.",
+     "alts": [
+      "The dog [[swallowed]] an entire bone."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "swallowing",
+       "near": "chewing",
+       "wrong": "spitting out",
+       "wrong2": "sucking on"
+      }
+     }
+    }
    }
   },
   {
@@ -1165,6 +1722,23 @@
      "wrong": "die Funken",
      "wrong2": "die Lamas"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "flames",
+     "anchor": "[[The flames]] reached the ceiling.",
+     "alts": [
+      "The dry brush went up in [[flames]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the flames",
+       "near": "the embers",
+       "wrong": "the sparks",
+       "wrong2": "the ashes"
+      }
+     }
+    }
    }
   },
   {
@@ -1199,6 +1773,23 @@
      "near": "zog sich zurück",
      "wrong": "zögerte lange",
      "wrong2": "lancierte sich"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to throw yourself / to leap",
+     "anchor": "He [[jumped]] into the water without thinking.",
+     "alts": [
+      "The dog [[pounced]] on the ball."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "jumped in",
+       "near": "backed away",
+       "wrong": "hesitated",
+       "wrong2": "waded in"
+      }
+     }
     }
    }
   },
@@ -1236,7 +1827,25 @@
      "wrong2": "legte sich schlafen"
     }
    },
-   "lit": "girar (Verb) = drehen · en redondo = rund, im Kreis (redondo, Adjektiv = rund) → „rund drehen“"
+   "lit": "girar (Verb) = drehen · en redondo = rund, im Kreis (redondo, Adjektiv = rund) → „rund drehen“",
+   "i18n": {
+    "en": {
+     "meaning": "to spin around / to turn on the spot",
+     "literal": "Girar means “to turn.” En redondo means “in a circle.” Literally, “to turn in a circle.”",
+     "anchor": "He heard a noise and [[spun around]].",
+     "alts": [
+      "The car [[turned around]] at the corner."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "spun around",
+       "near": "kept going",
+       "wrong": "stopped short",
+       "wrong2": "backed up"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "literatur",
@@ -1270,6 +1879,23 @@
      "near": "ungeduldig",
      "wrong": "gleichgültig",
      "wrong2": "heiser"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "longing / eager",
+     "anchor": "He asked in [[a hopeful voice]] if a letter had come.",
+     "alts": [
+      "She waited [[eagerly]] for the reply."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "full of longing",
+       "near": "full of impatience",
+       "wrong": "full of indifference",
+       "wrong2": "full of suspicion"
+      }
+     }
     }
    }
   },
@@ -1306,6 +1932,23 @@
      "wrong": "das Röstbrot",
      "wrong2": "das Haar"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "face (a more literary word)",
+     "anchor": "Her [[face]] looked tired.",
+     "alts": [
+      "[[His face]] showed no fear."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the face",
+       "near": "the profile",
+       "wrong": "the forehead",
+       "wrong2": "the hair"
+      }
+     }
+    }
    }
   },
   {
@@ -1340,6 +1983,23 @@
      "near": "sprach klar",
      "wrong": "schwieg",
      "wrong2": "schmatzte"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to stutter / to stammer",
+     "anchor": "He was so nervous he [[stammered]].",
+     "alts": [
+      "He's [[stuttered]] since he was a child."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "stammered",
+       "near": "spoke clearly",
+       "wrong": "fell silent",
+       "wrong2": "mumbled"
+      }
+     }
     }
    }
   },
@@ -1376,6 +2036,23 @@
      "wrong": "lockerten sich",
      "wrong2": "rissen ab"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to coil / to wind around",
+     "anchor": "The ropes [[wound around]] his legs.",
+     "alts": [
+      "The snake [[coiled around]] the branch."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "wound around",
+       "near": "straightened out",
+       "wrong": "came loose",
+       "wrong2": "snapped"
+      }
+     }
+    }
    }
   },
   {
@@ -1410,6 +2087,23 @@
      "near": "ihn loslassend",
      "wrong": "ihn stoßend",
      "wrong2": "ihn kitzelnd"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to hold / to hold firmly",
+     "anchor": "He went up the stairs, [[holding him]] tight.",
+     "alts": [
+      "[[Hold on to]] the dog. The mail carrier's coming."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "holding on to him",
+       "near": "letting go of him",
+       "wrong": "pushing him",
+       "wrong2": "pulling him along"
+      }
+     }
     }
    }
   },
@@ -1446,6 +2140,23 @@
      "wrong": "sprang",
      "wrong2": "tanzte"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to trip / to stumble",
+     "anchor": "He [[tripped]] over a rock and fell.",
+     "alts": [
+      "Watch out. Don't [[trip]] over the cable."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "tripped",
+       "near": "stopped short",
+       "wrong": "jumped",
+       "wrong2": "ducked"
+      }
+     }
+    }
    }
   },
   {
@@ -1480,6 +2191,23 @@
      "near": "hat mich kastriert",
      "wrong": "hat mir verziehen",
      "wrong2": "hat mich belohnt"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to punish",
+     "anchor": "Dad [[punished me]] by taking away my TV time.",
+     "alts": [
+      "At noon the sun [[beats down]] hard."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "punished me",
+       "near": "scolded me",
+       "wrong": "forgave me",
+       "wrong2": "rewarded me"
+      }
+     }
     }
    }
   },
@@ -1516,6 +2244,23 @@
      "wrong": "erloschen",
      "wrong2": "verblassten"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to shine / to glow",
+     "anchor": "His eyes [[glowed]] in the dark.",
+     "alts": [
+      "The river [[sparkled]] in the sun."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "glowed",
+       "near": "watered",
+       "wrong": "went dark",
+       "wrong2": "dimmed"
+      }
+     }
+    }
    }
   },
   {
@@ -1550,6 +2295,24 @@
      "near": "Kobolde",
      "wrong": "Riesen",
      "wrong2": "Ananas"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "dwarf",
+     "note": "El Salvador also has a goblin-like figure from folklore called El Cipitío.",
+     "anchor": "Seven [[dwarfs]] appear in the fairy tale.",
+     "alts": [
+      "There's [[a plaster gnome]] in the neighbor's garden."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "dwarfs",
+       "near": "goblins",
+       "wrong": "giants",
+       "wrong2": "elves"
+      }
+     }
     }
    }
   },
@@ -1586,6 +2349,23 @@
      "wrong": "saß",
      "wrong2": "jagte"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to lie / to rest (literary)",
+     "anchor": "The dog [[lay]] by the door.",
+     "alts": [
+      "Here [[lies]] … (on gravestones)"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "lay",
+       "near": "stood",
+       "wrong": "sat",
+       "wrong2": "paced"
+      }
+     }
+    }
    }
   },
   {
@@ -1620,6 +2400,23 @@
      "near": "das Experiment",
      "wrong": "das Orakel",
      "wrong2": "das Zertifikat"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "riddle / puzzle",
+     "anchor": "The kids solved [[the riddle]].",
+     "alts": [
+      "He gave me [[a tricky riddle]] to solve."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the riddle",
+       "near": "the experiment",
+       "wrong": "the clue",
+       "wrong2": "the mystery"
+      }
+     }
     }
    }
   },
@@ -1657,7 +2454,25 @@
      "wrong2": "in einer Salve"
     }
    },
-   "lit": "a (Präp.) = in · salvo (Adjektiv) = heil, gerettet → „in Rettung“"
+   "lit": "a (Präp.) = in · salvo (Adjektiv) = heil, gerettet → „in Rettung“",
+   "i18n": {
+    "en": {
+     "meaning": "safe / out of danger",
+     "literal": "A can indicate a state here, and salvo means “safe” or “unharmed.”",
+     "anchor": "At last they were [[safe]].",
+     "alts": [
+      "The dogs are [[safe]] inside the house."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "safe",
+       "near": "in danger",
+       "wrong": "in trouble",
+       "wrong2": "on guard"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "literatur",
@@ -1691,6 +2506,23 @@
      "near": "der Tunnel",
      "wrong": "der Passagier",
      "wrong2": "der Zaun"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "passageway / secret passage",
+     "anchor": "[[The passageway]] led to the garden.",
+     "alts": [
+      "They found [[a secret passage]] behind the wall."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the passageway",
+       "near": "the side door",
+       "wrong": "the staircase",
+       "wrong2": "the courtyard"
+      }
+     }
     }
    }
   },
@@ -1727,6 +2559,23 @@
      "wrong": "die Badewanne",
      "wrong2": "die Handtasche"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "storage trunk / car trunk",
+     "anchor": "Put the bags in [[the trunk]] of the car.",
+     "alts": [
+      "He kept everything locked up in [[a chest]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the trunk",
+       "near": "the dresser",
+       "wrong": "the cupboard",
+       "wrong2": "the handbag"
+      }
+     }
+    }
    }
   },
   {
@@ -1761,6 +2610,24 @@
      "near": "der Besen",
      "wrong": "der Briefkasten",
      "wrong2": "der Kamin"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "cauldron / large cooking pot",
+     "note": "In El Salvador, people are more likely to say la olla grande or el perol for the pot used to cook tamales.",
+     "anchor": "The witch stirred [[the cauldron]].",
+     "alts": [
+      "We cook the tamales in [[a big pot]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the cauldron",
+       "near": "the kettle",
+       "wrong": "the skillet",
+       "wrong2": "the oven"
+      }
+     }
     }
    }
   },
@@ -1797,6 +2664,23 @@
      "wrong": "wohlgenährt",
      "wrong2": "flauschig"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "bony",
+     "anchor": "That dog is [[bony]]. We need to feed it more.",
+     "alts": [
+      "He had [[bony]] hands."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "bony",
+       "near": "round",
+       "wrong": "well-fed",
+       "wrong2": "fluffy"
+      }
+     }
+    }
    }
   },
   {
@@ -1831,6 +2715,23 @@
      "near": "blasse",
      "wrong": "bläuliche",
      "wrong2": "sonnige"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "rosy / pink-cheeked",
+     "anchor": "The baby had [[rosy]] cheeks.",
+     "alts": [
+      "He [[blushed]] when he saw her."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "rosy",
+       "near": "pale",
+       "wrong": "bluish",
+       "wrong2": "freckled"
+      }
+     }
     }
    }
   },
@@ -1867,6 +2768,23 @@
      "wrong": "bunter",
      "wrong2": "einladender"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "dark / eerie / sinister",
+     "anchor": "It was a [[dark, eerie]] forest.",
+     "alts": [
+      "He had [[a sinister]] plan."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "eerie",
+       "near": "bright",
+       "wrong": "colorful",
+       "wrong2": "inviting"
+      }
+     }
+    }
    }
   },
   {
@@ -1901,6 +2819,23 @@
      "near": "ermutigt",
      "wrong": "gefasst",
      "wrong2": "abgetaucht"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "dejected / downhearted",
+     "anchor": "He felt [[dejected]] after hearing the news.",
+     "alts": [
+      "She looked really [[downhearted]] when I saw her."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "dejected",
+       "near": "encouraged",
+       "wrong": "composed",
+       "wrong2": "embarrassed"
+      }
+     }
     }
    }
   },
@@ -1938,7 +2873,25 @@
      "wrong2": "schlurfend"
     }
    },
-   "lit": "de (Präp.) = auf · puntillas (Nomen, pl.) = kleine Spitzen → „auf Spitzchen“"
+   "lit": "de (Präp.) = auf · puntillas (Nomen, pl.) = kleine Spitzen → „auf Spitzchen“",
+   "i18n": {
+    "en": {
+     "meaning": "on tiptoe",
+     "literal": "Puntillas comes from punta (“tip”). Think “on the tips of your toes.”",
+     "anchor": "She came in [[on tiptoe]] so she wouldn't wake the baby.",
+     "alts": [
+      "She stood [[on tiptoe]] to reach the shelf."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "on tiptoe",
+       "near": "on her knees",
+       "wrong": "with heavy steps",
+       "wrong2": "with shuffling steps"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "literatur",
@@ -1972,6 +2925,24 @@
      "near": "der Kühlschrank",
      "wrong": "der Alkoven",
      "wrong2": "der Keller"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "pantry cupboard",
+     "note": "In El Salvador, you may also hear el trastero.",
+     "anchor": "The sugar is in [[the pantry cupboard]].",
+     "alts": [
+      "He slept in [[the cupboard]] under the stairs."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the pantry cupboard",
+       "near": "the fridge",
+       "wrong": "the coat closet",
+       "wrong2": "the cellar"
+      }
+     }
     }
    }
   },
@@ -2009,7 +2980,25 @@
      "wrong2": "fauchte"
     }
    },
-   "lit": "dar (Verb) = geben · bufido (Nomen, Lautmalerei) = Schnauben → „ein Schnauben geben“"
+   "lit": "dar (Verb) = geben · bufido (Nomen, Lautmalerei) = Schnauben → „ein Schnauben geben“",
+   "i18n": {
+    "en": {
+     "meaning": "to snort / to huff",
+     "literal": "Dar means “to give,” and un bufido is a snort or huff. Literally, “to give a snort.”",
+     "anchor": "The horse [[snorted]].",
+     "alts": [
+      "Annoyed, he [[huffed]] and left."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "snorted",
+       "near": "growled",
+       "wrong": "neighed",
+       "wrong2": "hissed"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "literatur",
@@ -2043,6 +3032,24 @@
      "near": "macht mich müde",
      "wrong": "macht mir Sorgen",
      "wrong2": "ist mir egal"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to get someone's hopes up / to give someone something to look forward to",
+     "note": "Ilusión can mean excitement about what's to come or hope, a common false friend for English “illusion.”",
+     "anchor": "It's the only thing [[I'm looking forward to]].",
+     "alts": [
+      "[[I'm really looking forward to]] the trip."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "gives me something to look forward to",
+       "near": "makes me tired",
+       "wrong": "makes me worried",
+       "wrong2": "leaves me cold"
+      }
+     }
     }
    }
   },
@@ -2079,6 +3086,23 @@
      "wrong": "austragen",
      "wrong2": "ausruhen"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to plot / to scheme",
+     "anchor": "What are those two [[plotting]]?",
+     "alts": [
+      "They're [[up to]] something. You can tell."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "to plot",
+       "near": "to argue",
+       "wrong": "to confess",
+       "wrong2": "to carry out a plan"
+      }
+     }
+    }
    }
   },
   {
@@ -2113,6 +3137,23 @@
      "near": "die Alarmanlagen",
      "wrong": "die Radiosender",
      "wrong2": "die Glocken"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "screams / shrieks",
+     "anchor": "You could hear [[the screams]] from the street.",
+     "alts": [
+      "She [[let out a scream]] when she saw the snake."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the screams",
+       "near": "the whispers",
+       "wrong": "the sobs",
+       "wrong2": "the cheers"
+      }
+     }
     }
    }
   },
@@ -2149,6 +3190,23 @@
      "wrong": "behutsam",
      "wrong2": "reuig"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "sudden",
+     "anchor": "Everything [[suddenly]] went quiet.",
+     "alts": [
+      "We all got soaked in [[a sudden]] downpour."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "sudden",
+       "near": "gradual",
+       "wrong": "brief",
+       "wrong2": "expected"
+      }
+     }
+    }
    }
   },
   {
@@ -2183,6 +3241,23 @@
      "near": "Heulsuse",
      "wrong": "Mokkatasse",
      "wrong2": "Petze"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "brat / snot-nosed kid",
+     "anchor": "That [[brat]] scratched my car!",
+     "alts": [
+      "His nose is [[runny]] because he has the flu."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a brat",
+       "near": "a crybaby",
+       "wrong": "a bully",
+       "wrong2": "a tattletale"
+      }
+     }
     }
    }
   },
@@ -2220,7 +3295,25 @@
      "wrong2": "die Schultern zuckend"
     }
    },
-   "lit": "fruncir (Verb) = runzeln · entrecejo (Nomen) = Stelle zwischen den Brauen (entre = zwischen, ceja = Braue) → „die Zwischenbraue runzeln“"
+   "lit": "fruncir (Verb) = runzeln · entrecejo (Nomen) = Stelle zwischen den Brauen (entre = zwischen, ceja = Braue) → „die Zwischenbraue runzeln“",
+   "i18n": {
+    "en": {
+     "meaning": "to furrow your brow / to frown",
+     "literal": "Fruncir means “to wrinkle” or “to draw together.” Entrecejo is the area between the eyebrows, from entre (“between”) and ceja (“eyebrow”).",
+     "anchor": "He looked at me, [[furrowing his brow]].",
+     "alts": [
+      "He [[frowned]] and said nothing."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "furrowing his brow",
+       "near": "rolling his eyes",
+       "wrong": "raising his eyebrows",
+       "wrong2": "shrugging his shoulders"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "literatur",
@@ -2254,6 +3347,23 @@
      "near": "suchte",
      "wrong": "verlor",
      "wrong2": "hallte"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to find (more formal)",
+     "anchor": "He [[found]] the key under the rock.",
+     "alts": [
+      "He couldn't [[think of]] a thing to say."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "found",
+       "near": "looked for",
+       "wrong": "lost",
+       "wrong2": "hid"
+      }
+     }
     }
    }
   },
@@ -2291,7 +3401,25 @@
      "wrong2": "schämte sich"
     }
    },
-   "lit": "apiadarse (Verb, reflexiv, zu piedad = Mitleid) = Mitleid empfinden · de (Präp.) = mit, von"
+   "lit": "apiadarse (Verb, reflexiv, zu piedad = Mitleid) = Mitleid empfinden · de (Präp.) = mit, von",
+   "i18n": {
+    "en": {
+     "meaning": "to take pity on / to have mercy on",
+     "literal": "Apiadarse comes from piedad (“pity” or “mercy”). Use de before the person or thing you take pity on.",
+     "anchor": "She [[took pity]] on the dog and brought it home.",
+     "alts": [
+      "No one [[felt sorry]] for him."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "took pity on",
+       "near": "grew afraid of",
+       "wrong": "felt disgusted by",
+       "wrong2": "felt ashamed of"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "literatur",
@@ -2325,6 +3453,24 @@
      "near": "die Erfolge",
      "wrong": "die Träume",
      "wrong2": "die Rechnungen"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "events / incidents",
+     "note": "A false friend for English “success.” The Spanish word for a success is éxito.",
+     "anchor": "He told the story of the terrible [[events]] of that night.",
+     "alts": [
+      "The [[crime and local incidents]] section of the newspaper."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "events",
+       "near": "successes",
+       "wrong": "dreams",
+       "wrong2": "rumors"
+      }
+     }
     }
    }
   },
@@ -2361,6 +3507,24 @@
      "wrong": "die Pfanne",
      "wrong2": "die Gabel"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "bowl",
+     "note": "In El Salvador, you'll hear el guacal or el tazón.",
+     "anchor": "He served him soup in [[a bowl]].",
+     "alts": [
+      "She put out [[a bowl]] of water for the dog."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a bowl",
+       "near": "a cup",
+       "wrong": "a pan",
+       "wrong2": "a plate"
+      }
+     }
+    }
    }
   },
   {
@@ -2395,6 +3559,23 @@
      "near": "bleibt still",
      "wrong": "schläft",
      "wrong2": "kreuzigt"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "to creak / to crunch",
+     "anchor": "The wooden floor [[creaks]].",
+     "alts": [
+      "Dry leaves [[crunched]] underfoot."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "creaks",
+       "near": "rattles",
+       "wrong": "stays quiet",
+       "wrong2": "scrapes"
+      }
+     }
     }
    }
   },
@@ -2431,6 +3612,23 @@
      "wrong": "die Mauer",
      "wrong2": "die Haare"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "hedge",
+     "anchor": "[[The hedge]] needs trimming.",
+     "alts": [
+      "The dog slipped through a gap in [[the hedge]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the hedge",
+       "near": "the fence",
+       "wrong": "the wall",
+       "wrong2": "the flower bed"
+      }
+     }
+    }
    }
   },
   {
@@ -2465,6 +3663,24 @@
      "near": "der Sandkasten",
      "wrong": "der Spielplatz",
      "wrong2": "der Zeltplatz"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "lawn / grass",
+     "note": "In El Salvador, people say la grama.",
+     "anchor": "The kids were playing on [[the lawn]].",
+     "alts": [
+      "[[The grass]] needs mowing."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the lawn",
+       "near": "the sandbox",
+       "wrong": "the playground",
+       "wrong2": "the campsite"
+      }
+     }
     }
    }
   },
@@ -2501,6 +3717,23 @@
      "wrong": "die Garagen",
      "wrong2": "die Federn"
     }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "claws / talons",
+     "anchor": "The hawk had sharp [[talons]].",
+     "alts": [
+      "He scratched me with [[his claws]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the talons",
+       "near": "the fangs",
+       "wrong": "the beak",
+       "wrong2": "the feathers"
+      }
+     }
+    }
    }
   },
   {
@@ -2535,6 +3768,24 @@
      "near": "die Heugabel",
      "wrong": "die Klammer",
      "wrong2": "die Zahnbürste"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "hairpin",
+     "note": "In El Salvador, you'll hear el gancho (de pelo).",
+     "anchor": "She opened the lock with [[a hairpin]].",
+     "alts": [
+      "She pinned up her hair with [[a hairpin]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "a hairpin",
+       "near": "a pitchfork",
+       "wrong": "a clasp",
+       "wrong2": "a comb"
+      }
+     }
     }
    }
   },
@@ -2572,7 +3823,25 @@
      "wrong2": "eine Kette"
     }
    },
-   "lit": "cabo (Nomen) = Ende · cuerda (Nomen) = Seil → „das Ende des Seils“"
+   "lit": "cabo (Nomen) = Ende · cuerda (Nomen) = Seil → „das Ende des Seils“",
+   "i18n": {
+    "en": {
+     "meaning": "end of a rope / length of rope",
+     "literal": "Cabo means “end,” and cuerda means “rope.” Literally, “an end of rope.”",
+     "anchor": "He tied the box shut with [[a length of rope]].",
+     "alts": [
+      "[[In the end]], it amounts to the same thing."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "the end of a rope",
+       "near": "a knot in a rope",
+       "wrong": "a cable",
+       "wrong2": "a chain"
+      }
+     }
+    }
+   }
   },
   {
    "deck": "literatur",
@@ -2606,6 +3875,23 @@
      "near": "das Siechtum",
      "wrong": "das Einatmen",
      "wrong2": "das Erfrieren"
+    }
+   },
+   "i18n": {
+    "en": {
+     "meaning": "starvation",
+     "anchor": "The animals died of [[starvation]].",
+     "alts": [
+      "They found the dog nearly [[starved to death]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "starvation",
+       "near": "exhaustion",
+       "wrong": "dehydration",
+       "wrong2": "hypothermia"
+      }
+     }
     }
    }
   }

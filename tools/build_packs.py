@@ -601,8 +601,14 @@ def check_english_card(card, english, label, errors):
         errors.append(f'{label}: expected a translation object')
         return
 
-    if 'term' in english and not nonempty(english['term']):
+    kind = card['kind']
+    if (kind in ('signal', 'synonym') or 'term' in english) and not nonempty(english.get('term')):
         errors.append(f'{label}.term: expected a nonempty display label')
+
+    def check_list(field, count):
+        translated = english.get(field)
+        if not string_list(translated) or len(translated) != count:
+            errors.append(f'{label}.{field}: expected {count} nonempty translations')
 
     def check_sentence(text, field):
         if not nonempty(text) or not marked(text):
@@ -616,7 +622,8 @@ def check_english_card(card, english, label, errors):
     ):
         if german and not nonempty(english.get(en_key)):
             errors.append(f'{label}.{en_key}: missing translation')
-    check_sentence(english.get('anchor'), 'anchor')
+    if kind != 'signal' or card['anchor'].get('de') or 'anchor' in english:
+        check_sentence(english.get('anchor'), 'anchor')
     for field in ('alts', 'build'):
         source = card.get(field, [])
         translated = english.get(field, [])
@@ -637,6 +644,15 @@ def check_english_card(card, english, label, errors):
             for i, signal in enumerate(alt_signals):
                 if signal and not nonempty(translated[i]):
                     errors.append(f'{label}.altsSig[{i}]: missing translation')
+
+    if kind == 'signal':
+        count = len(card['sig']['items'])
+        check_list('sigWhy', count)
+        check_list('sigTriggers', count)
+    if kind == 'synonym':
+        if not nonempty(english.get('synPrompt')):
+            errors.append(f'{label}.synPrompt: missing translation')
+        check_list('synTags', len(card['syn']['fit']))
 
     german_mc = card['mc'].get('es_de')
     if german_mc:

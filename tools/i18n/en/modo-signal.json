@@ -1,0 +1,482 @@
+{
+  "g-creer-esperar": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Doubt",
+      "Affirmative opinion",
+      "Known fact",
+      "Hope"
+    ],
+    "sigTriggers": [
+      "no creo que",
+      "creo que",
+      "sé que",
+      "espero que"
+    ]
+  },
+  "g-ojala-saber": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Wish",
+      "Known fact",
+      "Reported information",
+      "Wanting someone else to act"
+    ],
+    "sigTriggers": [
+      "ojalá",
+      "sé que",
+      "dicen que",
+      "quiero que"
+    ]
+  },
+  "g-verdad-posible": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Fact",
+      "Possibility",
+      "Fact",
+      "Judgment"
+    ],
+    "sigTriggers": [
+      "es verdad que",
+      "es posible que",
+      "es obvio que",
+      "es raro que"
+    ]
+  },
+  "g-cuando-antes": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Habit → indicative",
+      "Hasn't happened yet",
+      "Habit → indicative",
+      "Regular occurrence → indicative"
+    ],
+    "sigTriggers": [
+      "cuando + habit",
+      "cuando + future",
+      "cuando + habit",
+      "cuando + habit"
+    ]
+  },
+  "g-aunque-1": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "It really is raining",
+      "Uncertain possibility",
+      "The price is still unknown",
+      "The price is known"
+    ],
+    "sigTriggers": [
+      "aunque + fact",
+      "aunque + hypothetical",
+      "aunque + hypothetical",
+      "aunque + fact"
+    ]
+  },
+  "g-para-porque": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Purpose",
+      "Reason stated as a fact",
+      "Purpose",
+      "Reason stated as a fact"
+    ],
+    "sigTriggers": [
+      "para que",
+      "porque",
+      "para que",
+      "porque"
+    ]
+  },
+  "g-emociones-1": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Emotion",
+      "Emotion",
+      "Observation",
+      "Reported information"
+    ],
+    "sigTriggers": [
+      "me alegra que",
+      "me da miedo que",
+      "veo que",
+      "me dijo que"
+    ]
+  },
+  "g-pensar-negado": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Affirmative opinion",
+      "Negative opinion expresses doubt",
+      "Doubt",
+      "Certainty"
+    ],
+    "sigTriggers": [
+      "pienso que",
+      "no pienso que",
+      "dudo que",
+      "estoy segura de que"
+    ]
+  },
+  "g-pedir-decir": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Request",
+      "Information",
+      "Instruction relayed to someone",
+      "Reported information"
+    ],
+    "sigTriggers": [
+      "te pido que",
+      "te digo que",
+      "dile que",
+      "me dijo que"
+    ]
+  },
+  "g-antes-despues": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Always subjunctive",
+      "Habit → indicative",
+      "Habit → indicative",
+      "Reason stated as a fact"
+    ],
+    "sigTriggers": [
+      "antes de que",
+      "cuando + habit",
+      "después de que + habit",
+      "porque"
+    ]
+  },
+  "g-importante-claro": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Judgment",
+      "Fact",
+      "Judgment",
+      "Judgment"
+    ],
+    "sigTriggers": [
+      "es importante que",
+      "es claro que",
+      "es mejor que",
+      "es necesario que"
+    ]
+  },
+  "g-ojala-hasta": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Wish",
+      "Hasn't happened yet",
+      "Habit → indicative",
+      "Statement of what seems true"
+    ],
+    "sigTriggers": [
+      "ojalá",
+      "hasta que + future",
+      "hasta que + habit",
+      "parece que"
+    ]
+  },
+  "g-quiero-yo": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Same subject → infinitive",
+      "Wanting someone else to act",
+      "Same subject → infinitive",
+      "Wanting someone else to act"
+    ],
+    "sigTriggers": [
+      "quiero + infinitive",
+      "quiero que",
+      "prefiero + infinitive",
+      "prefiero que"
+    ]
+  },
+  "g-buscar-tener": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Looking for someone unspecified",
+      "Known person",
+      "Known person",
+      "Looking for someone unspecified"
+    ],
+    "sigTriggers": [
+      "busco a alguien que",
+      "tengo una vecina que",
+      "conozco a … que",
+      "¿hay alguien que…?"
+    ]
+  },
+  "g-tal-vez": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Certainty",
+      "Affirmative assumption",
+      "Uncertainty",
+      "Affirmative opinion"
+    ],
+    "sigTriggers": [
+      "seguro que",
+      "me imagino que",
+      "no es seguro que",
+      "me parece que"
+    ]
+  },
+  "g-molestar-gustar": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Emotion",
+      "Emotion",
+      "Simple statement",
+      "Emotion"
+    ],
+    "sigTriggers": [
+      "me molesta que",
+      "me gusta que",
+      "(no trigger)",
+      "me encanta que"
+    ]
+  },
+  "g-sin-que-porque": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Always subjunctive",
+      "Reason stated as a fact",
+      "Reported information",
+      "Wish"
+    ],
+    "sigTriggers": [
+      "sin que",
+      "porque",
+      "dicen que",
+      "ojalá"
+    ]
+  },
+  "g-en-cuanto": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Hasn't happened yet",
+      "Habit → indicative",
+      "Reason stated as a fact",
+      "Known fact"
+    ],
+    "sigTriggers": [
+      "en cuanto + future",
+      "en cuanto + habit",
+      "porque",
+      "sé que"
+    ]
+  },
+  "g-recomendar": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Advice",
+      "Instruction → subjunctive",
+      "Information → indicative",
+      "Advice"
+    ],
+    "sigTriggers": [
+      "te recomiendo que",
+      "dice que (giving advice)",
+      "dice que (reporting information)",
+      "te aconsejo que"
+    ]
+  },
+  "g-negar": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Denial",
+      "Fact",
+      "Denial",
+      "Acknowledging a fact"
+    ],
+    "sigTriggers": [
+      "no es verdad que",
+      "es verdad que",
+      "niego que",
+      "admito que"
+    ]
+  },
+  "g-tristeza": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Emotion",
+      "Known fact",
+      "Reported information",
+      "Affirmative opinion"
+    ],
+    "sigTriggers": [
+      "me da tristeza que",
+      "sé que",
+      "dice que (reporting information)",
+      "creo que"
+    ]
+  },
+  "g-mientras": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "As long as the condition holds",
+      "Habit → indicative",
+      "As long as the condition holds",
+      "Simple statement"
+    ],
+    "sigTriggers": [
+      "mientras + future",
+      "mientras + habit",
+      "mientras + future",
+      "(no trigger)"
+    ]
+  },
+  "g-ojala-no-creo-2": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Wish",
+      "Doubt",
+      "Doubt",
+      "Affirmative opinion"
+    ],
+    "sigTriggers": [
+      "ojalá",
+      "no creo que",
+      "dudo que",
+      "creo que"
+    ]
+  },
+  "g-permitir": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Giving or denying permission",
+      "Simple statement",
+      "Prohibition",
+      "Observation"
+    ],
+    "sigTriggers": [
+      "no permiten que",
+      "(no trigger)",
+      "prohíben que",
+      "veo que"
+    ]
+  },
+  "g-alegrarse-saber": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Known fact",
+      "Emotion",
+      "Reported information",
+      "Observation"
+    ],
+    "sigTriggers": [
+      "sé que",
+      "me alegra que",
+      "me contaron que",
+      "noto que"
+    ]
+  },
+  "g-es-una-lastima": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Judgment",
+      "Reported information",
+      "Judgment",
+      "Habit → indicative"
+    ],
+    "sigTriggers": [
+      "es una lástima que",
+      "me dijiste que",
+      "qué bueno que",
+      "cuando + habit"
+    ]
+  },
+  "g-a-menos": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Condition → always subjunctive",
+      "Condition → always subjunctive",
+      "Open condition → indicative",
+      "Reason stated as a fact"
+    ],
+    "sigTriggers": [
+      "a menos que",
+      "con tal de que",
+      "si + present tense",
+      "como (meaning “because”)"
+    ]
+  },
+  "g-quizas": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Fact",
+      "Denial",
+      "Certainty",
+      "Known fact"
+    ],
+    "sigTriggers": [
+      "es cierto que",
+      "no es cierto que",
+      "estoy seguro de que",
+      "sabemos que"
+    ]
+  },
+  "g-deseos-buenos": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Well-wishing",
+      "Well-wishing",
+      "Known fact",
+      "Well-wishing"
+    ],
+    "sigTriggers": [
+      "que … (wish)",
+      "que … (wish)",
+      "sé que",
+      "que … (wish)"
+    ]
+  },
+  "g-cuando-pasado": {
+    "term": "Does it need the subjunctive?",
+    "meaning": "Subjunctive triggers",
+    "sigWhy": [
+      "Past event or state → indicative",
+      "Hasn't happened yet",
+      "Hasn't happened yet",
+      "Habit → indicative"
+    ],
+    "sigTriggers": [
+      "cuando + past",
+      "cuando + future",
+      "cuando + future",
+      "cuando + habit"
+    ]
+  }
+}

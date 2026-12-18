@@ -54,6 +54,21 @@ export function localizeCard(card, locale = DEFAULT_LOCALE) {
   }
   const sibTag = translation(requested?.sibTag);
   if (card.sib && sibTag !== undefined) resolved.sib = { ...card.sib, tag: sibTag };
+  if (card.sig && (requested?.sigWhy || requested?.sigTriggers)) {
+    const items = card.sig.items.map((item, i) => ({
+      ...item,
+      why: translation(requested.sigWhy?.[i]) ?? item.why,
+      trigger: translation(requested.sigTriggers?.[i]) ?? item.trigger,
+    }));
+    resolved.sig = { ...card.sig, items };
+  }
+  if (card.syn && (requested?.synPrompt || requested?.synTags)) {
+    const prompt = translation(requested.synPrompt) ?? card.syn.prompt;
+    const fit = card.syn.fit.map((option, i) => ({
+      ...option, tag: translation(requested.synTags?.[i]) ?? option.tag,
+    }));
+    resolved.syn = { ...card.syn, prompt, fit };
+  }
   if (card.anchor) {
     resolved.anchor = localizeSentence(card.anchor, requested?.anchor, german?.anchor, locale,
       translation(requested?.anchorSig));
