@@ -626,6 +626,18 @@ def check_english_card(card, english, label, errors):
         for i, sentence in enumerate(translated):
             check_sentence(sentence, f'{field}[{i}]')
 
+    if card['anchor'].get('sig') and not nonempty(english.get('anchorSig')):
+        errors.append(f'{label}.anchorSig: missing translation')
+    alt_signals = [alt.get('sig') for alt in card.get('alts', [])]
+    if any(alt_signals):
+        translated = english.get('altsSig')
+        if not isinstance(translated, list) or len(translated) != len(alt_signals):
+            errors.append(f'{label}.altsSig: expected {len(alt_signals)} entries')
+        else:
+            for i, signal in enumerate(alt_signals):
+                if signal and not nonempty(translated[i]):
+                    errors.append(f'{label}.altsSig[{i}]: missing translation')
+
     german_mc = card['mc'].get('es_de')
     if german_mc:
         mc = english.get('mc')

@@ -70,6 +70,21 @@
      "wrong2": "ven"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "(that you) come",
+     "anchor": "My mom wants you to [[come]] on Sunday.",
+     "alts": [
+      "I hope you [[come]] to the party.",
+      "I'll wait here until you [[get here]]."
+     ],
+     "anchorSig": "quiere que · wanting someone else to do something",
+     "altsSig": [
+      "ojalá · wish",
+      "hasta que · has yet to happen"
+     ]
+    }
    }
   },
   {
@@ -138,6 +153,21 @@
      "wrong2": "llama"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "(that you) call",
+     "anchor": "I hope you [[call]] me soon.",
+     "alts": [
+      "I'll give you her number so you can [[call]] her.",
+      "When you [[call]] your grandma, tell her I said hi."
+     ],
+     "anchorSig": "espero que · hope",
+     "altsSig": [
+      "para que · purpose",
+      "cuando · refers to the future"
+     ]
+    }
    }
   },
   {
@@ -206,6 +236,21 @@
      "wrong2": "está"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "(that you) are",
+     "anchor": "I'm glad [[you're feeling]] better.",
+     "alts": [
+      "I don't want you to [[be]] alone tonight.",
+      "I hope [[you're]] home when the package arrives."
+     ],
+     "anchorSig": "me alegra que · feeling",
+     "altsSig": [
+      "no quiero que · wish",
+      "ojalá · wish"
+     ]
+    }
    }
   },
   {
@@ -274,6 +319,21 @@
      "wrong2": "ten"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "(that you) have",
+     "anchor": "It's important to [[be careful]] on the road.",
+     "alts": [
+      "I don't think you [[have]] time today.",
+      "I'll lend you my umbrella so you [[don't have to]] get wet."
+     ],
+     "anchorSig": "es importante que · judgment",
+     "altsSig": [
+      "no creo que · doubt",
+      "para que · purpose"
+     ]
+    }
    }
   },
   {
@@ -342,6 +402,21 @@
      "wrong2": "haz"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "(that you) do / make",
+     "anchor": "I'll give you the recipe so you can [[bake]] the bread at home.",
+     "alts": [
+      "My dad wants you to [[do]] your homework first.",
+      "You'd better [[do]] it early tomorrow morning."
+     ],
+     "anchorSig": "para que · purpose",
+     "altsSig": [
+      "quiere que · wanting someone else to do something",
+      "es mejor que · judgment"
+     ]
+    }
    }
   },
   {
@@ -410,6 +485,21 @@
      "wrong2": "llega"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "(when you) arrive",
+     "anchor": "Let me know when you [[get]] home.",
+     "alts": [
+      "I hope you [[get here]] before it rains.",
+      "I'm going to clean the kitchen before you [[get here]]."
+     ],
+     "anchorSig": "cuando · refers to the future",
+     "altsSig": [
+      "ojalá · wish",
+      "antes de que · always takes the subjunctive"
+     ]
+    }
    }
   },
   {
@@ -478,6 +568,21 @@
      "wrong2": "encuentra"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "(that you) find",
+     "anchor": "I doubt you'll [[find]] a taxi at this hour.",
+     "alts": [
+      "I hope you [[find]] your keys.",
+      "Call me when you [[find]] the address."
+     ],
+     "anchorSig": "dudo que · doubt",
+     "altsSig": [
+      "ojalá · wish",
+      "cuando · refers to the future"
+     ]
+    }
    }
   },
   {
@@ -546,6 +651,21 @@
      "wrong2": "será"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "(that he, she, or it) is",
+     "anchor": "I'm glad your daughter [[is]] so happy at work.",
+     "alts": [
+      "I don't think it [[is]] that expensive.",
+      "It [[might be]] the last time."
+     ],
+     "anchorSig": "me alegra que · feeling",
+     "altsSig": [
+      "no creo que · doubt",
+      "es posible que · possibility"
+     ]
+    }
    }
   },
   {
@@ -614,6 +734,21 @@
      "wrong2": "sal"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "(that you) go out / leave",
+     "anchor": "Close the window before you [[leave]].",
+     "alts": [
+      "I don't want you to [[go out]] in this downpour.",
+      "Call me as soon as you [[leave]] work."
+     ],
+     "anchorSig": "antes de que · always takes the subjunctive",
+     "altsSig": [
+      "no quiero que · wish",
+      "en cuanto · refers to the future"
+     ]
+    }
    }
   },
   {
@@ -682,6 +817,21 @@
      "wrong2": "trabajaré"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "(that I) work",
+     "anchor": "My boss wants me to [[work]] on Sunday.",
+     "alts": [
+      "I need to [[work]] more hours this month.",
+      "My daughter asks me [[not to work]] so much."
+     ],
+     "anchorSig": "quiere que · wanting someone else to do something",
+     "altsSig": [
+      "es necesario que · judgment",
+      "me pide que · request"
+     ]
+    }
    }
   },
   {
@@ -746,6 +896,21 @@
      "wrong2": "vendrías"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "Come!",
+     "anchor": "Honey, [[come]] here for a second!",
+     "alts": [
+      "[[Come]] quick! The rice is burning!",
+      "[[Come]] see the sunset!"
+     ],
+     "anchorSig": "¡…! · direct command",
+     "altsSig": [
+      "¡…! · direct command",
+      "¡…! · direct command"
+     ]
+    }
    }
   },
   {
@@ -810,6 +975,21 @@
      "wrong2": "llamarías"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "Call!",
+     "anchor": "[[Call]] your dad! He's worried!",
+     "alts": [
+      "[[Call]] the fire department!",
+      "If you get lost, [[call]] this number!"
+     ],
+     "anchorSig": "¡…! · direct command",
+     "altsSig": [
+      "¡…! · direct command",
+      "¡…! · instruction in the main clause"
+     ]
+    }
    }
   },
   {
@@ -874,6 +1054,21 @@
      "wrong2": "pondrías"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "Put! / Set!",
+     "anchor": "[[Set]] the table! We're about to eat!",
+     "alts": [
+      "[[Put]] the water on to boil!",
+      "[[Pay attention]], honey!"
+     ],
+     "anchorSig": "¡…! · direct command",
+     "altsSig": [
+      "¡…! · direct command",
+      "¡…! · direct command"
+     ]
+    }
    }
   },
   {
@@ -938,6 +1133,21 @@
      "wrong2": "harías"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "Do! / Make!",
+     "anchor": "[[Do]] your homework before you play!",
+     "alts": [
+      "[[Do]] what I tell you!",
+      "[[Make an effort]]! We're almost done!"
+     ],
+     "anchorSig": "¡…! · direct command",
+     "altsSig": [
+      "¡…! · direct command",
+      "¡…! · direct command"
+     ]
+    }
    }
   },
   {
@@ -1002,6 +1212,21 @@
      "wrong2": "tendrías"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "Have! / Be careful!",
+     "anchor": "[[Be careful]]! The floor is wet!",
+     "alts": [
+      "[[Be patient]] with your little brother!",
+      "[[Have]] faith. Everything's going to be fine!"
+     ],
+     "anchorSig": "¡…! · warning",
+     "altsSig": [
+      "¡…! · direct command",
+      "¡…! · direct command"
+     ]
+    }
    }
   },
   {
@@ -1066,6 +1291,21 @@
      "wrong2": "pasará"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "Come in! (usted)",
+     "anchor": "Please [[come in]], Doña Marta!",
+     "alts": [
+      "[[Come in]]! The door's open!",
+      "[[Come]] this way, sir!"
+     ],
+     "anchorSig": "¡…! · invitation using usted",
+     "altsSig": [
+      "¡…! · invitation using usted",
+      "¡…! · instruction using usted"
+     ]
+    }
    }
   },
   {
@@ -1130,6 +1370,21 @@
      "wrong2": "dirías"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "Say! / Tell!",
+     "anchor": "[[Say]] something! Don't just sit there quietly!",
+     "alts": [
+      "[[Tell]] the truth!",
+      "[[Say]] your name out loud!"
+     ],
+     "anchorSig": "¡…! · direct command",
+     "altsSig": [
+      "¡…! · direct command",
+      "¡…! · direct command"
+     ]
+    }
    }
   },
   {
@@ -1194,6 +1449,21 @@
      "wrong2": "tocarías"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "Don't touch!",
+     "anchor": "[[Don't touch]] that! It's hot!",
+     "alts": [
+      "[[Don't touch]] the neighbor's dog! It bites!",
+      "[[Don't touch]] the wires!"
+     ],
+     "anchorSig": "¡No …! · negative command with no + subjunctive",
+     "altsSig": [
+      "¡No …! · negative command with no + subjunctive",
+      "¡No …! · negative command with no + subjunctive"
+     ]
+    }
    }
   },
   {
@@ -1258,6 +1528,21 @@
      "wrong2": "saldrías"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "Don't go out!",
+     "anchor": "[[Don't go out]] without an umbrella!",
+     "alts": [
+      "[[Don't go out]] in the street barefoot!",
+      "[[Don't go out]] yet! It's pouring!"
+     ],
+     "anchorSig": "¡No …! · negative command with no + subjunctive",
+     "altsSig": [
+      "¡No …! · negative command with no + subjunctive",
+      "¡No …! · negative command with no + subjunctive"
+     ]
+    }
    }
   },
   {
@@ -1322,6 +1607,21 @@
      "wrong2": "dirías"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "Don't say! / Don't tell!",
+     "anchor": "[[Don't say]] that!",
+     "alts": [
+      "[[Don't tell]] my mom anything!",
+      "[[Don't tell]] lies!"
+     ],
+     "anchorSig": "¡No …! · negative command with no + subjunctive",
+     "altsSig": [
+      "¡No …! · negative command with no + subjunctive",
+      "¡No …! · negative command with no + subjunctive"
+     ]
+    }
    }
   },
   {
@@ -1386,6 +1686,21 @@
      "wrong2": "irías"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "Don't go! / Don't leave!",
+     "anchor": "[[Don't leave]] yet!",
+     "alts": [
+      "[[Don't go]] to the river alone!",
+      "[[Don't leave]] without eating!"
+     ],
+     "anchorSig": "¡No …! · negative command with no + subjunctive",
+     "altsSig": [
+      "¡No …! · negative command with no + subjunctive",
+      "¡No …! · negative command with no + subjunctive"
+     ]
+    }
    }
   },
   {
@@ -1450,6 +1765,21 @@
      "wrong2": "comerías"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "Don't eat!",
+     "anchor": "[[Don't eat]] so fast!",
+     "alts": [
+      "[[Don't eat]] that! It's expired!",
+      "[[Don't eat]] the whole cake!"
+     ],
+     "anchorSig": "¡No …! · negative command with no + subjunctive",
+     "altsSig": [
+      "¡No …! · negative command with no + subjunctive",
+      "¡No …! · negative command with no + subjunctive"
+     ]
+    }
    }
   },
   {
@@ -1518,6 +1848,21 @@
      "wrong2": "ven"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "you'd come",
+     "anchor": "If you had time, [[would]] you [[come]] with me?",
+     "alts": [
+      "If I invited you, [[would]] you [[come]] to my birthday party?",
+      "If it weren't raining, [[would]] you [[come]] for a walk?"
+     ],
+     "anchorSig": "si + tuvieras · hypothetical situation",
+     "altsSig": [
+      "si + invitara · hypothetical situation",
+      "si + lloviera · hypothetical situation"
+     ]
+    }
    }
   },
   {
@@ -1586,6 +1931,21 @@
      "wrong2": "tendré"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "I'd have",
+     "anchor": "If I earned more, [[I'd have]] a new car.",
+     "alts": [
+      "If I lived alone, [[I'd have]] a dog.",
+      "If I were you, [[I'd have]] a little more patience."
+     ],
+     "anchorSig": "si + ganara · hypothetical situation",
+     "altsSig": [
+      "si + viviera · hypothetical situation",
+      "yo en tu lugar · advice"
+     ]
+    }
    }
   },
   {
@@ -1654,6 +2014,21 @@
      "wrong2": "haz"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "you'd do / make",
+     "anchor": "What [[would]] you [[do]] in my shoes?",
+     "alts": [
+      "If you were president, what [[would]] you [[do]] first?",
+      "If you had a day off, what [[would]] you [[do]]?"
+     ],
+     "anchorSig": "en mi lugar · hypothetical situation",
+     "altsSig": [
+      "si + fueras · hypothetical situation",
+      "si + tuvieras · hypothetical situation"
+     ]
+    }
    }
   },
   {
@@ -1722,6 +2097,21 @@
      "wrong2": "viviré"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "I'd live",
+     "anchor": "If I could, [[I'd live]] on the beach.",
+     "alts": [
+      "If I had the money, [[I'd live]] near my family.",
+      "If I were you, [[I wouldn't live]] so far from work."
+     ],
+     "anchorSig": "si + pudiera · hypothetical situation",
+     "altsSig": [
+      "si + tuviera · hypothetical situation",
+      "yo que tú · advice"
+     ]
+    }
    }
   },
   {
@@ -1790,6 +2180,21 @@
      "wrong2": "gustará"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "would like (me gustaría = I'd like)",
+     "anchor": "If it were cheaper, [[I'd like]] to travel to Guatemala.",
+     "alts": [
+      "If I had the time, [[I'd like]] to learn to dance.",
+      "If it weren't so hot, [[I'd like]] to go for a little walk."
+     ],
+     "anchorSig": "si + fuera · hypothetical situation",
+     "altsSig": [
+      "si + tuviera · hypothetical situation",
+      "si + hiciera · hypothetical situation"
+     ]
+    }
    }
   },
   {
@@ -1858,6 +2263,21 @@
      "wrong2": "iremos"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "we'd go",
+     "anchor": "If it weren't so hot, [[we'd walk]] downtown.",
+     "alts": [
+      "If we had a car, [[we'd go]] to the lake more often.",
+      "If there were a bus, [[we'd go]] to the market in Santa Tecla."
+     ],
+     "anchorSig": "si + hiciera · hypothetical situation",
+     "altsSig": [
+      "si + tuviéramos · hypothetical situation",
+      "si + hubiera · hypothetical situation"
+     ]
+    }
    }
   },
   {
@@ -1926,6 +2346,21 @@
      "wrong2": "diré"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "I'd say / tell",
+     "anchor": "If they asked me, [[I'd say]] yes.",
+     "alts": [
+      "If I were you, [[I wouldn't tell]] him anything.",
+      "If I knew the truth, [[I'd tell]] you."
+     ],
+     "anchorSig": "si + preguntaran · hypothetical situation",
+     "altsSig": [
+      "yo que tú · advice",
+      "si + supiera · hypothetical situation"
+     ]
+    }
    }
   },
   {
@@ -1994,6 +2429,21 @@
      "wrong2": "compra"
     },
     "es_de": null
+   },
+   "i18n": {
+    "en": {
+     "meaning": "you'd buy",
+     "anchor": "If you won the lottery, what [[would]] you [[buy]]?",
+     "alts": [
+      "If you had more room, [[would]] you [[buy]] a big oven?",
+      "If it were cheaper, [[would]] you [[buy]] it?"
+     ],
+     "anchorSig": "si + ganaras · hypothetical situation",
+     "altsSig": [
+      "si + tuvieras · hypothetical situation",
+      "si + fuera · hypothetical situation"
+     ]
+    }
    }
   }
  ]

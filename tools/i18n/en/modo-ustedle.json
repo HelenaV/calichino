@@ -1,0 +1,65 @@
+{
+  "v-le-ayudo": {
+    "meaning": "Can I help you? (usted)",
+    "note": "With usted, both le and la or lo are used here. Le sounds more polite.",
+    "anchor": "Good afternoon, ma'am. [[Can I help you]] with anything?",
+    "alts": [
+      "[[Can I help you]] with those bags, Doña Rosa?",
+      "Sir, [[can I help you]] find the number?"
+    ]
+  },
+  "v-no-le-quiero-molestar": {
+    "meaning": "I don't want to bother you (usted)",
+    "note": "With usted, both le and la or lo are used here. Le sounds more polite. You can also attach the pronoun to molestar.",
+    "anchor": "Excuse me, ma'am. [[I don't want to bother you]].",
+    "alts": [
+      "Doña Chela, [[I don't want to bother you]] at this hour.",
+      "Miss, [[I don't want to bother you]], but they've already closed."
+    ]
+  },
+  "v-le-espero-aqui": {
+    "meaning": "I'll wait for you here (usted)",
+    "note": "With usted, both le and la or lo are used here. Le sounds more polite.",
+    "anchor": "Take your time, ma'am. [[I'll wait for you]] here.",
+    "alts": [
+      "[[I'll wait for you]] out here, Doña Tere.",
+      "Take your time, Don Beto. [[I'll wait for you]] here."
+    ]
+  },
+  "v-le-llamo-manana": {
+    "meaning": "I'll call you tomorrow (usted)",
+    "note": "With usted, both le and la or lo are used here. Le sounds more polite.",
+    "anchor": "Señora Ana, [[I'll call you]] tomorrow morning.",
+    "alts": [
+      "Doña Lucía, [[I'll call you]] tomorrow to confirm.",
+      "Don Mario, [[I'll call you]] tomorrow as soon as I have the price."
+    ]
+  },
+  "v-le-saludo": {
+    "meaning": "I'm saying hello to you / I send you greetings (usted)",
+    "note": "With usted, both le and la or lo are used here. Le sounds more polite.",
+    "anchor": "Doña Carmen, my mom [[sends her regards]].",
+    "alts": [
+      "Good morning, ma'am. I just wanted to [[say hello]] and wish you a nice day.",
+      "Don Chepe, the whole family [[sends their regards]]."
+    ]
+  },
+  "v-le-acompano": {
+    "meaning": "I'll walk with you / I'll go with you (usted)",
+    "note": "With usted, both le and la or lo are used here. Le sounds more polite.",
+    "anchor": "Ma'am, [[I'll walk you]] to the door.",
+    "alts": [
+      "Doña Rosa, it's dark out. [[I'll walk you]] home.",
+      "Don Luis, [[I'll walk with you]] to the bus stop."
+    ]
+  },
+  "v-le-atiendo": {
+    "meaning": "I'll be right with you (usted)",
+    "note": "With usted, both le and la or lo are used here. Le sounds more polite.",
+    "anchor": "Just a second, ma'am. [[I'll be right with you]].",
+    "alts": [
+      "Have a seat, Doña Tere. [[I'll be right with you]].",
+      "Hold on a moment, Don Beto. [[I'll be right with you]]."
+    ]
+  }
+}

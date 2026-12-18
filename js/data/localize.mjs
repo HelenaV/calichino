@@ -14,12 +14,14 @@ function translation(value) {
   return typeof text === 'string' && text.trim() ? text : undefined;
 }
 
-function localizeSentence(sentence, requested, german, locale) {
+function localizeSentence(sentence, requested, german, locale, signal) {
   if (!sentence) return sentence;
   const translated = translation(requested);
   const native = translated ?? translation(german) ?? sentence.de;
   if (native === undefined) return sentence;
-  return { ...sentence, de: native, native, nativeLocale: translated === undefined ? DEFAULT_LOCALE : locale };
+  const localized = { ...sentence, de: native, native, nativeLocale: translated === undefined ? DEFAULT_LOCALE : locale };
+  if (sentence.sig && signal !== undefined) localized.sig = signal;
+  return localized;
 }
 
 function mcOptions(entry, direction, alias) {
@@ -52,10 +54,14 @@ export function localizeCard(card, locale = DEFAULT_LOCALE) {
   }
   const sibTag = translation(requested?.sibTag);
   if (card.sib && sibTag !== undefined) resolved.sib = { ...card.sib, tag: sibTag };
-  if (card.anchor) resolved.anchor = localizeSentence(card.anchor, requested?.anchor, german?.anchor, locale);
+  if (card.anchor) {
+    resolved.anchor = localizeSentence(card.anchor, requested?.anchor, german?.anchor, locale,
+      translation(requested?.anchorSig));
+  }
   if (Array.isArray(card.alts)) {
     resolved.alts = card.alts.map((sentence, i) =>
-      localizeSentence(sentence, requested?.alts?.[i], german?.alts?.[i], locale));
+      localizeSentence(sentence, requested?.alts?.[i], german?.alts?.[i], locale,
+        translation(requested?.altsSig?.[i])));
   }
   if (card.build) {
     const buildTranslation = (entry, i) => Array.isArray(entry?.build) ? entry.build[i] :

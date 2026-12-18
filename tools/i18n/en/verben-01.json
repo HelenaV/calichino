@@ -1,0 +1,996 @@
+{
+  "v-ser-indefinido-el-ella": {
+    "meaning": "was (said of an event as a whole)",
+    "note": "Fue gives an overall assessment of the party. Estuvo is also very common in conversation when describing how it felt.",
+    "anchor": "The party yesterday [[was]] incredible. We danced until late.",
+    "alts": [
+      "Last night's concert [[was]] amazing. The band played for three hours.",
+      "The food at yesterday's wedding [[was]] delicious. I went back for seconds and then thirds."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it was (overall)",
+        "near": "it used to be",
+        "wrong": "it will be",
+        "wrong2": "it would be"
+      }
+    }
+  },
+  "v-ser-imperfecto-yo": {
+    "meaning": "I was / I used to be (describing the past)",
+    "anchor": "When I [[was]] a little girl, I lived in a village near Nuremberg.",
+    "alts": [
+      "I [[used to be]] really shy around customers.",
+      "When the new principal arrived, I [[was]] the only student from another country in the class."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I used to be",
+        "near": "I became",
+        "wrong": "I still am",
+        "wrong2": "I'll be"
+      }
+    }
+  },
+  "v-ser-futuro-el-ella": {
+    "meaning": "he, she, or it will be",
+    "note": "The future tense can express a guess. The present tense changes the meaning here.",
+    "anchor": "[[I wonder]] if it's going to rain today.",
+    "alts": [
+      "I don't know how much it [[will be]] yet. I'll work it out tomorrow.",
+      "According to the schedule, the final [[will be]] tomorrow."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it will be",
+        "near": "it would be",
+        "wrong": "it was",
+        "wrong2": "it has been"
+      }
+    }
+  },
+  "v-estar-indefinido-yo": {
+    "meaning": "I was (for a specific period)",
+    "anchor": "Last year I [[was]] in Guatemala for three weeks.",
+    "alts": [
+      "I came down with a fever on Friday and [[was]] sick all weekend.",
+      "I [[spent]] an hour waiting for the bus yesterday."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I was (for a specific period)",
+        "near": "I used to be",
+        "wrong": "I'd been",
+        "wrong2": "I'll be"
+      }
+    }
+  },
+  "v-estar-imperfecto-nosotros": {
+    "meaning": "we were (in the middle of something)",
+    "anchor": "[[We were]] having dinner when the power went out.",
+    "alts": [
+      "[[We were]] really happy with the sale when the buyer called to cancel.",
+      "When you called, [[we were]] at the market."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "we were (at the time)",
+        "near": "we'd been (earlier)",
+        "wrong": "we are (now)",
+        "wrong2": "we'll be (later)"
+      }
+    }
+  },
+  "v-ir-indefinido-nosotros": {
+    "meaning": "we went",
+    "note": "Ir and ser share the same preterite forms, including fui, fue, and fuimos.",
+    "anchor": "Yesterday [[we went]] to Puerto de La Libertad and got back after dark.",
+    "alts": [
+      "On Sunday [[we went]] to Mass and then out for breakfast.",
+      "[[We went]] to Suchitoto just once last year, for the festival."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "we went",
+        "near": "we used to go",
+        "wrong": "we're going",
+        "wrong2": "we'd go"
+      }
+    }
+  },
+  "v-ir-imperfecto-yo": {
+    "meaning": "I used to go / I was going",
+    "note": "Ir, ser, and ver are the only irregular verbs in the imperfect. Iba a… means “I was going to…” or “I was about to…”",
+    "anchor": "When I was a kid, I [[used to ride]] my bike to school every day.",
+    "alts": [
+      "I [[was just about]] to call you.",
+      "I [[used to go]] to Antiguo Cuscatlán to buy flour."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I used to go",
+        "near": "I went once",
+        "wrong": "I'll go",
+        "wrong2": "I'd go"
+      }
+    }
+  },
+  "v-tener-indefinido-nosotros": {
+    "meaning": "we had",
+    "anchor": "Yesterday [[we had]] a lot of customers and ran out of bread by ten.",
+    "alts": [
+      "It started raining at two, and [[we had]] to close the stall.",
+      "That night [[we had]] an unexpected visitor."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "we had",
+        "near": "we used to have",
+        "wrong": "we'll have",
+        "wrong2": "we'd have"
+      }
+    }
+  },
+  "v-tener-futuro-tu": {
+    "meaning": "you'll have",
+    "note": "In everyday speech, the present tense and ir a plus an infinitive can also refer to the future. The future tense can sound like a promise, an announcement, or a guess.",
+    "anchor": "[[You'll have]] your order tomorrow for sure.",
+    "alts": [
+      "I promise [[you'll have]] Monday off.",
+      "[[Will]] you [[have]] time on Friday?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "you'll have",
+        "near": "you'd have",
+        "wrong": "you had",
+        "wrong2": "you've had"
+      }
+    }
+  },
+  "v-hacer-indefinido-el-ella": {
+    "meaning": "he or she did / made",
+    "anchor": "Yesterday my neighbor [[made]] tamales for the whole neighborhood and handed them out that afternoon.",
+    "alts": [
+      "Yesterday she [[made]] the dough first and then let it rest.",
+      "Who [[made]] yesterday's cake? It was delicious."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "she made",
+        "near": "she used to make",
+        "wrong": "she'll make",
+        "wrong2": "she'd make"
+      }
+    }
+  },
+  "v-hacer-futuro-yo": {
+    "meaning": "I'll do / make",
+    "note": "In everyday speech, the present tense and ir a plus an infinitive can also refer to the future. The future tense can sound like a promise, an announcement, or a guess.",
+    "anchor": "I promise [[I'll make]] the cake tomorrow.",
+    "alts": [
+      "[[I'll do]] it when I have time.",
+      "[[I'll make]] the tamales on Friday for sure."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I'll make",
+        "near": "I'd make",
+        "wrong": "I made",
+        "wrong2": "I've made"
+      }
+    }
+  },
+  "v-poder-indefinido-yo": {
+    "meaning": "I managed to / I was able to",
+    "note": "Pude says you managed to do something, or couldn't do it in a particular situation when negated. Podía describes what you were able to do in general.",
+    "anchor": "Last night I [[couldn't]] sleep until three in the morning.",
+    "alts": [
+      "Yesterday I finally [[managed to]] talk to the shop owner.",
+      "I [[couldn't]] make it to the meeting on Tuesday. I got sick all of a sudden."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I managed to",
+        "near": "I was generally able to",
+        "wrong": "I'll be able to",
+        "wrong2": "I'd be able to"
+      }
+    }
+  },
+  "v-poder-futuro-nosotros": {
+    "meaning": "we'll be able to",
+    "note": "In everyday speech, the present tense and ir a plus an infinitive can also refer to the future. The future tense can sound like a promise, an announcement, or a guess.",
+    "anchor": "According to the notice, [[we'll be able to]] get in for free starting tomorrow.",
+    "alts": [
+      "When [[will]] we [[be able to]] see each other?",
+      "If it rains, [[we won't be able to]] set up the stall outside."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "we'll be able to",
+        "near": "we'd be able to",
+        "wrong": "we were able to",
+        "wrong2": "we could have"
+      }
+    }
+  },
+  "v-querer-indefinido-el-ella": {
+    "meaning": "he or she wanted to (no quiso = refused to)",
+    "note": "No quiso means “refused to.” No quería means “didn't feel like it” or “didn't want to.”",
+    "anchor": "Out of nowhere, the man [[wanted to]] pay less and started haggling.",
+    "alts": [
+      "In the middle of the night my daughter suddenly [[wanted]] some soup.",
+      "All of a sudden he [[wanted to]] help, but he made things worse."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "he wanted to at that moment",
+        "near": "he usually wanted to",
+        "wrong": "he'll want to",
+        "wrong2": "he'd want to"
+      }
+    }
+  },
+  "v-querer-imperfecto-yo": {
+    "meaning": "I wanted to / I'd like to",
+    "note": "You can use this to sound polite when ordering.",
+    "anchor": "Good morning. I [[wanted to]] ask how much the avocado costs.",
+    "alts": [
+      "I [[wanted to]] go to the party, but when I saw the rain, I couldn't be bothered.",
+      "When I was a kid, I [[wanted to]] be a vet."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I wanted to (an ongoing wish)",
+        "near": "I decided I wanted to (at that moment)",
+        "wrong": "I'll want to",
+        "wrong2": "I would have wanted to"
+      }
+    }
+  },
+  "v-querer-futuro-el-ella": {
+    "meaning": "he or she will want to",
+    "note": "The future tense can express a guess. The present tense quiere asks about or describes what someone wants now.",
+    "anchor": "I'm sure your mom [[will want to]] try the cake.",
+    "alts": [
+      "[[Will]] your brother [[want to]] come along tomorrow?",
+      "I'm sure no one [[will want to]] pay that much."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "she'll want to",
+        "near": "she'd want to",
+        "wrong": "she wanted to",
+        "wrong2": "she would have wanted to"
+      }
+    }
+  },
+  "v-decir-indefinido-ellos-ellas": {
+    "meaning": "they said / told",
+    "anchor": "Yesterday they [[told]] me at city hall that the market opens at six.",
+    "alts": [
+      "You went to city hall yesterday. What did they [[tell]] you?",
+      "We called the company on Monday, and they [[told]] us the water would be off on Tuesday."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "they said",
+        "near": "they used to say",
+        "wrong": "they'll say",
+        "wrong2": "they'd say"
+      }
+    }
+  },
+  "v-decir-futuro-yo": {
+    "meaning": "I'll say / tell",
+    "note": "In everyday speech, the present tense and ir a plus an infinitive can also refer to the future. The future tense can sound like a promise, an announcement, or a guess.",
+    "anchor": "[[I'll tell]] you tomorrow. I can't right now.",
+    "alts": [
+      "[[I won't tell]] anybody anything.",
+      "I promise [[I'll tell]] him the truth."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I'll tell",
+        "near": "I'd tell",
+        "wrong": "I told",
+        "wrong2": "I've told"
+      }
+    }
+  },
+  "v-venir-indefinido-el-ella": {
+    "meaning": "he or she came",
+    "note": "The stem is vin-. Vino also means “wine.”",
+    "anchor": "Last Sunday my mother-in-law [[came]] to visit and stayed for lunch.",
+    "alts": [
+      "We waited for the repairman all day, but he never [[came]].",
+      "While I was out yesterday, someone [[came]] by asking for me."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "she came",
+        "near": "she used to come",
+        "wrong": "she'll come",
+        "wrong2": "she'd come"
+      }
+    }
+  },
+  "v-venir-futuro-ellos-ellas": {
+    "meaning": "they'll come",
+    "note": "With seguro, the future tense expresses what you expect will happen.",
+    "anchor": "According to the principal, two doctors [[will come]] tomorrow.",
+    "alts": [
+      "What time [[will]] they [[come]]?",
+      "I'm sure more customers [[will come]] in the afternoon."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "they'll come",
+        "near": "they'd come",
+        "wrong": "they came",
+        "wrong2": "they've come"
+      }
+    }
+  },
+  "v-poner-indefinido-yo": {
+    "meaning": "I put / placed",
+    "note": "In El Salvador, you might also say le eché demasiada sal a la masa for “I added too much salt to the dough.”",
+    "anchor": "I [[put]] the keys on the shelf yesterday, and today they're gone.",
+    "alts": [
+      "I [[put]] too much salt in the dough yesterday, and the bread was inedible.",
+      "I [[posted]] an ad on Facebook on Monday and got a call that same day."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I put it there",
+        "near": "I used to put it there",
+        "wrong": "I'll put it there",
+        "wrong2": "I'd put it there"
+      }
+    }
+  },
+  "v-poner-futuro-yo": {
+    "meaning": "I'll put / set",
+    "note": "In everyday speech, the present tense and ir a plus an infinitive can also refer to the future. The future tense can sound like a promise, an announcement, or a guess.",
+    "anchor": "I promise [[I'll put]] the chairs outside.",
+    "alts": [
+      "[[I'll put]] the table outside tomorrow for sure.",
+      "[[I'll put]] the sign by the entrance, I promise."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I'll put it there",
+        "near": "I'd put it there",
+        "wrong": "I put it there",
+        "wrong2": "I've put it there"
+      }
+    }
+  },
+  "v-saber-indefinido-yo": {
+    "meaning": "I found out",
+    "note": "In the preterite, supe means “I found out.” In the imperfect, sabía means “I knew.”",
+    "anchor": "Yesterday [[I found out]] my neighbor is pregnant.",
+    "alts": [
+      "We talked for an hour that afternoon, but I never [[found out]] her name.",
+      "When [[I found out]], I called her right away."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I found out",
+        "near": "I already knew",
+        "wrong": "I'll find out",
+        "wrong2": "I'd find out"
+      }
+    }
+  },
+  "v-saber-futuro-tu": {
+    "meaning": "you'll know / you'll find out",
+    "note": "Tú sabrás can also mean “That's up to you,” with a detached tone.",
+    "anchor": "I promise [[you'll know]] the truth tomorrow.",
+    "alts": [
+      "When [[will]] you [[find out]] the result?",
+      "[[You probably know]] what you're doing."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "you'll know",
+        "near": "you'd know",
+        "wrong": "you knew",
+        "wrong2": "you've known"
+      }
+    }
+  },
+  "v-salir-indefinido-el-ella": {
+    "meaning": "he or she went out / it turned out",
+    "note": "Salir bien and salir mal mean “to turn out well” and “to turn out badly.”",
+    "anchor": "I baked the cake last night, and it [[turned out]] perfect.",
+    "alts": [
+      "The surgery was yesterday, and everything [[went]] well, thank God.",
+      "After dinner my son [[went out]] with his friends and got back at midnight."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it turned out",
+        "near": "it usually turned out",
+        "wrong": "it'll turn out",
+        "wrong2": "it'd turn out"
+      }
+    }
+  },
+  "v-salir-futuro-nosotros": {
+    "meaning": "we'll leave / set off",
+    "note": "In everyday speech, the present tense and ir a plus an infinitive can also refer to the future. The future tense can sound like a promise, an announcement, or a guess.",
+    "anchor": "According to the itinerary, [[we'll leave]] at six.",
+    "alts": [
+      "When [[will]] we [[leave]] for vacation?",
+      "I can confirm [[we'll leave]] on Saturday."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "we'll leave",
+        "near": "we'd leave",
+        "wrong": "we left",
+        "wrong2": "we've left"
+      }
+    }
+  },
+  "v-dar-indefinido-el-ella": {
+    "meaning": "he or she gave",
+    "note": "Dio has one syllable and takes no accent mark. Me dio risa means “It made me laugh.”",
+    "anchor": "Yesterday the woman [[gave]] me the recipe for Salvadoran quesadillas and explained each step.",
+    "alts": [
+      "When the clown fell over, it [[really made me laugh]].",
+      "You paid with a twenty yesterday. Did the man [[give]] you the right change?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "she gave",
+        "near": "she used to give",
+        "wrong": "she'll give",
+        "wrong2": "she'd give"
+      }
+    }
+  },
+  "v-ver-indefinido-yo": {
+    "meaning": "I saw",
+    "note": "In Latin America, the preterite is more common here. He visto also works.",
+    "anchor": "I [[saw]] a torogoz in the garden this morning.",
+    "alts": [
+      "I've already [[seen]] the whole match three times.",
+      "I'd never [[seen]] as much rain as I did that stormy afternoon."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I saw",
+        "near": "I used to see",
+        "wrong": "I'd already seen",
+        "wrong2": "I'll see"
+      }
+    }
+  },
+  "v-ver-imperfecto-nosotros": {
+    "meaning": "we used to see / watch",
+    "anchor": "As kids, [[we used to watch]] cartoons every morning.",
+    "alts": [
+      "[[We used to see]] each other every week.",
+      "As kids, we [[could see]] the volcano from the house every afternoon."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "we used to see",
+        "near": "we saw once",
+        "wrong": "we see now",
+        "wrong2": "we'll see"
+      }
+    }
+  },
+  "v-traer-presente-yo": {
+    "meaning": "I bring / I'm bringing",
+    "anchor": "I'm [[bringing]] you some freshly baked pan dulce today.",
+    "alts": [
+      "Can I [[bring]] you something to drink?",
+      "[[I'll bring]] you the tray tomorrow."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I bring",
+        "near": "I brought",
+        "wrong": "I used to bring",
+        "wrong2": "I'd bring"
+      }
+    }
+  },
+  "v-traer-indefinido-el-ella": {
+    "meaning": "he or she brought",
+    "anchor": "Yesterday my friend [[brought]] me mangoes from her farm, and we ate them with salt.",
+    "alts": [
+      "On Saturday my uncle [[brought]] pan dulce from Santa Ana and left without having dinner.",
+      "The mail carrier didn't [[bring]] anything yesterday, not even a letter."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "she brought",
+        "near": "she used to bring",
+        "wrong": "she'll bring",
+        "wrong2": "she'd bring"
+      }
+    }
+  },
+  "v-conocer-presente-yo": {
+    "meaning": "I know / I'm familiar with",
+    "note": "Conocer means knowing a person or place. Saber is for knowing facts or knowing how to do something. Use the personal a with a person you know.",
+    "anchor": "[[I know]] the woman who sells cheese.",
+    "alts": [
+      "I haven't [[been to]] Morazán yet.",
+      "[[I know]] a place that makes good pupusas."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I know her",
+        "near": "I met her",
+        "wrong": "I used to know her",
+        "wrong2": "I'd like to meet her"
+      }
+    }
+  },
+  "v-conocer-indefinido-yo": {
+    "meaning": "I met / I got to know",
+    "note": "The preterite conocí refers to meeting someone for the first time. The imperfect conocía means you already knew them.",
+    "anchor": "[[I met]] my husband at a fair ten years ago.",
+    "alts": [
+      "[[I met]] your parents yesterday.",
+      "I [[got to know]] El Salvador on a weeklong trip in 2015."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I met her",
+        "near": "I already knew her",
+        "wrong": "I know her",
+        "wrong2": "I'll meet her"
+      }
+    }
+  },
+  "v-conocer-imperfecto-nosotros": {
+    "meaning": "we knew / were familiar with",
+    "anchor": "[[We knew]] each other from school.",
+    "alts": [
+      "[[We didn't know]] anyone when we arrived.",
+      "[[We knew]] the way already, but it was closed that day."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "we already knew them",
+        "near": "we met them that day",
+        "wrong": "we know them now",
+        "wrong2": "we'll get to know them"
+      }
+    }
+  },
+  "v-pedir-presente-yo": {
+    "meaning": "I ask for / I order",
+    "note": "The stem vowel changes from e to i. At a restaurant, you can also use tomar when saying what you'll have.",
+    "anchor": "I'm [[asking]] you a favor. Keep an eye on my stall for me.",
+    "alts": [
+      "I [[apologize]] for the delay.",
+      "I'm [[asking]] for permission to leave a little early."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I ask for",
+        "near": "I asked for",
+        "wrong": "I used to ask for",
+        "wrong2": "I'd ask for"
+      }
+    }
+  },
+  "v-pedir-indefinido-el-ella": {
+    "meaning": "he or she ordered / asked for",
+    "anchor": "Yesterday the customer [[ordered]] a cake for fifty people and paid in advance.",
+    "alts": [
+      "On Friday my brother-in-law [[asked]] to borrow my car and brought it back on Monday.",
+      "You went to the bakery with your sister yesterday. What did she [[order]]?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "she ordered",
+        "near": "she used to order",
+        "wrong": "she'll order",
+        "wrong2": "she'd order"
+      }
+    }
+  },
+  "v-pedir-indefinido-ellos-ellas": {
+    "meaning": "they ordered / asked for",
+    "note": "Use the subjunctive after pedir que.",
+    "anchor": "On Saturday my neighbors [[ordered]] two dozen rolls and picked them up at five.",
+    "alts": [
+      "At eleven last night the police [[asked]] us to keep the noise down.",
+      "Last night the tourists [[asked for]] the check and left."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "they ordered",
+        "near": "they used to order",
+        "wrong": "they'll order",
+        "wrong2": "they'd order"
+      }
+    }
+  },
+  "v-dormir-indefinido-el-ella": {
+    "meaning": "he or she slept",
+    "anchor": "The baby [[slept]] through the night last night, so we finally got some rest.",
+    "alts": [
+      "Last night my husband [[fell asleep]] watching TV halfway through the movie.",
+      "My grandma didn't [[sleep]] last night because of the heat and got up tired."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "she slept",
+        "near": "she used to sleep",
+        "wrong": "she'll sleep",
+        "wrong2": "she'd sleep"
+      }
+    }
+  },
+  "v-dormir-indefinido-ellos-ellas": {
+    "meaning": "they slept",
+    "anchor": "After the piñata, the kids [[slept]] in the hammock until six.",
+    "alts": [
+      "Last night my guests [[slept]] in the living room because there weren't any beds left.",
+      "It was so noisy last night. What time did the kids [[fall asleep]]?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "they slept",
+        "near": "they used to sleep",
+        "wrong": "they'll sleep",
+        "wrong2": "they'd sleep"
+      }
+    }
+  },
+  "v-seguir-presente-yo": {
+    "meaning": "I follow / I keep going",
+    "anchor": "I [[keep]] selling on Saturdays, even when it rains.",
+    "alts": [
+      "I [[still]] don't understand the bus schedule.",
+      "I [[follow]] you on Instagram."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I keep going",
+        "near": "I kept going",
+        "wrong": "I'll keep going",
+        "wrong2": "I'd keep going"
+      }
+    }
+  },
+  "v-seguir-indefinido-el-ella": {
+    "meaning": "he or she kept going / followed",
+    "anchor": "Even though she was tired, she [[kept]] working for another two hours.",
+    "alts": [
+      "Yesterday the dog [[followed]] us all the way home and stayed by the gate.",
+      "After a ten-minute break, it [[kept]] raining all afternoon."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "she kept going",
+        "near": "she usually kept going",
+        "wrong": "she'll keep going",
+        "wrong2": "she'd keep going"
+      }
+    }
+  },
+  "v-oir-presente-yo": {
+    "meaning": "I hear / I can hear",
+    "anchor": "I can't [[hear]] you. It's really noisy at the market.",
+    "alts": [
+      "Hello? Yeah, I can [[hear]] you.",
+      "I can [[hear]] the birds from my bed."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I hear",
+        "near": "I heard",
+        "wrong": "I'll hear",
+        "wrong2": "I'd hear"
+      }
+    }
+  },
+  "v-oir-presente-tu": {
+    "meaning": "you hear / you can hear",
+    "anchor": "Can you [[hear]] that? I think the garbage truck is coming.",
+    "alts": [
+      "Can you [[hear]] me clearly?",
+      "If you [[hear]] the doorbell, open the door."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "you hear",
+        "near": "you heard",
+        "wrong": "you'll hear",
+        "wrong2": "you'd hear"
+      }
+    }
+  },
+  "v-oir-indefinido-el-ella": {
+    "meaning": "he or she heard",
+    "anchor": "A transformer blew up last night, but no one [[heard]] a thing.",
+    "alts": [
+      "The president spoke on a nationwide broadcast last night. Did your mom [[hear]] what he said?",
+      "The phone rang three times yesterday, but my grandma didn't [[hear]] a thing."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "she heard",
+        "near": "she used to hear",
+        "wrong": "she'll hear",
+        "wrong2": "she'd hear"
+      }
+    }
+  },
+  "v-caber-presente-yo": {
+    "meaning": "I fit / there's room for me",
+    "anchor": "If I move over a bit, I can [[fit]] in the car.",
+    "alts": [
+      "I don't [[fit]] into these pants anymore.",
+      "I don't [[fit]] here. I'll go in the back."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I fit",
+        "near": "I used to fit",
+        "wrong": "I'll fit",
+        "wrong2": "I'd fit"
+      }
+    }
+  },
+  "v-caber-presente-el-ella": {
+    "meaning": "it fits / there's room for it",
+    "note": "No cabe duda means “there's no doubt.”",
+    "anchor": "The cake doesn't [[fit]] in the fridge.",
+    "alts": [
+      "Is there [[room]] for one more in the pickup?",
+      "There's no [[room]] for doubt in my mind."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it fits",
+        "near": "it used to fit",
+        "wrong": "it'll fit",
+        "wrong2": "it'd fit"
+      }
+    }
+  },
+  "v-caber-futuro-ellos-ellas": {
+    "meaning": "they'll fit",
+    "note": "In a question like ¿Cabrán…?, the future tense is like asking “Do you think they'll fit?”",
+    "anchor": "[[Will]] all the chairs [[fit]] in the car?",
+    "alts": [
+      "No more than twenty people [[will fit]] in the living room.",
+      "I think the chairs [[will fit]] if we stack them."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "they'll fit",
+        "near": "they'd fit",
+        "wrong": "they fit back then",
+        "wrong2": "they've fit before"
+      }
+    }
+  },
+  "v-andar-indefinido-yo": {
+    "meaning": "I went around / I was out and about",
+    "anchor": "I [[went around]] looking for flour all day yesterday and finally found it in Santa Tecla.",
+    "alts": [
+      "I [[walked around]] downtown yesterday and got lost.",
+      "I [[was sick]] that week and couldn't sell anything."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I went around",
+        "near": "I used to go around",
+        "wrong": "I'll go around",
+        "wrong2": "I'd go around"
+      }
+    }
+  },
+  "v-andar-indefinido-ustedes-ellos": {
+    "meaning": "you all were / they were out and about",
+    "note": "¿Dónde anduviste? means “Where were you?” or “Where have you been?” It's very common in El Salvador.",
+    "anchor": "Where [[were you all]] the whole day yesterday?",
+    "alts": [
+      "The kids [[rode around]] the village on their bikes until it got dark yesterday.",
+      "The tourists [[wandered around]] lost for quite a while."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "you were out and about",
+        "near": "you used to go out a lot",
+        "wrong": "you'll be out and about",
+        "wrong2": "you'd be out and about"
+      }
+    }
+  },
+  "v-andar-presente-tu": {
+    "meaning": "you have something with you (Central America)",
+    "note": "In Central America, andar with an object can mean “to have something with you,” as in ¿Andas pisto?",
+    "anchor": "[[Do you have]] any cash [[on you]]? I forgot my wallet.",
+    "alts": [
+      "[[Do you have]] the car today?",
+      "How [[are you doing]]?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "you have it with you",
+        "near": "you had it with you",
+        "wrong": "you'll have it with you",
+        "wrong2": "you'd have it with you"
+      }
+    }
+  },
+  "v-haber-indefinido-unpersonlich": {
+    "meaning": "there was / there were (on a specific occasion)",
+    "note": "Hubo presents a past event. Había describes a situation or sets the scene.",
+    "anchor": "[[There was]] a strong earthquake last night.",
+    "alts": [
+      "[[There were]] a lot of people at the town's patron saint festival on Saturday, and the pupusas sold out.",
+      "The truck came yesterday. [[Were there]] any problems with the delivery?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "there was (on that occasion)",
+        "near": "there used to be",
+        "wrong": "there will be",
+        "wrong2": "there would be"
+      }
+    }
+  },
+  "v-haber-futuro-unpersonlich": {
+    "meaning": "there will be",
+    "note": "Habrá can also express a guess about the present.",
+    "anchor": "According to the notice, [[there will be]] classes tomorrow.",
+    "alts": [
+      "[[Will there be]] classes on Monday?",
+      "I don't think [[there'll be]] any traffic at this hour."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "there will be",
+        "near": "there would be",
+        "wrong": "there was",
+        "wrong2": "there has been"
+      }
+    }
+  },
+  "v-volver-indefinido-el-ella": {
+    "meaning": "he or she came back",
+    "anchor": "My son [[came back]] from the party late last night, at three.",
+    "alts": [
+      "The power went out at noon yesterday and didn't [[come back]] until that evening.",
+      "It cleared up for a bit, but at three it started raining [[again]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "he came back",
+        "near": "he used to come back",
+        "wrong": "he'll come back",
+        "wrong2": "he'd come back"
+      }
+    }
+  },
+  "v-encontrar-indefinido-ellos-ellas": {
+    "meaning": "they found",
+    "anchor": "My neighbors finally [[found]] the missing dog.",
+    "alts": [
+      "On Saturday my buddies [[found]] us a spot for the stall.",
+      "They spent the whole afternoon looking for the dog. Did they [[find]] him?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "they found",
+        "near": "they used to find",
+        "wrong": "they'll find",
+        "wrong2": "they'd find"
+      }
+    }
+  },
+  "v-empezar-presente-nosotros": {
+    "meaning": "we start / we begin",
+    "anchor": "[[We start]] baking at three in the morning.",
+    "alts": [
+      "Shall we [[start]]?",
+      "If we [[start]] now, we'll be done before lunch."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "we start",
+        "near": "we started",
+        "wrong": "we used to start",
+        "wrong2": "we'd start"
+      }
+    }
+  },
+  "v-empezar-indefinido-yo": {
+    "meaning": "I started / I began",
+    "anchor": "[[I started]] selling at the market two years ago.",
+    "alts": [
+      "[[I started]] a cooking course yesterday.",
+      "[[I started]] late on Monday because we were out of gas."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I started",
+        "near": "I used to start",
+        "wrong": "I'll start",
+        "wrong2": "I'd start"
+      }
+    }
+  },
+  "v-sentir-indefinido-el-ella": {
+    "meaning": "he or she felt",
+    "anchor": "My daughter suddenly [[felt]] unwell and sat down.",
+    "alts": [
+      "There was a strong earthquake last night. Did you [[feel]] it up there?",
+      "When she walked into the empty house, she suddenly [[felt]] very alone."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "she felt",
+        "near": "she used to feel",
+        "wrong": "she'll feel",
+        "wrong2": "she'd feel"
+      }
+    }
+  },
+  "v-construir-indefinido-ellos-ellas": {
+    "meaning": "they built",
+    "anchor": "Last summer my neighbors [[built]] a wood-fired oven and finished it in a week.",
+    "alts": [
+      "They [[built]] the school in just one year.",
+      "What year was this church [[built]]?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "they built",
+        "near": "they used to build",
+        "wrong": "they'll build",
+        "wrong2": "they'd build"
+      }
+    }
+  },
+  "v-caer-indefinido-el-ella": {
+    "meaning": "he, she, or it fell",
+    "note": "Cayó sounds like calló, from callar, “to go quiet.”",
+    "anchor": "I [[dropped]] the cake on the floor yesterday while taking it out of the oven.",
+    "alts": [
+      "Last night it suddenly [[poured]].",
+      "I [[liked]] the man as soon as I met him."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it fell",
+        "near": "it used to fall",
+        "wrong": "it'll fall",
+        "wrong2": "it'd fall"
+      }
+    }
+  },
+  "v-servir-presente-el-ella": {
+    "meaning": "it works / it's useful",
+    "note": "Sirve often means “it works” or “it's useful” in everyday speech. No sirve can mean “it's broken.”",
+    "anchor": "This blender doesn't [[work]] anymore.",
+    "alts": [
+      "What [[is]] this sheet [[for]]?",
+      "This is [[no use]] at all."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "it works",
+        "near": "it worked",
+        "wrong": "it'll work",
+        "wrong2": "it'd work"
+      }
+    }
+  }
+}
