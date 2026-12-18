@@ -30,8 +30,9 @@ export function requeue(round, item, kind, maxRepeats) {
   if (n > maxRepeats) return;
   const retry = { id: item.id, side: item.side, kind: kind || 'practice' };
   if (item.phase) retry.phase = item.phase;
-  const themeStart = item.phase === 'warmup' ? round.queue.findIndex(q => q.phase === 'theme') : -1;
-  const end = themeStart === -1 ? round.queue.length : themeStart;
+  const nextPhase = item.phase === 'warmup' || item.phase === 'theme'
+    ? round.queue.findIndex(q => q.phase === 'verb' || (item.phase === 'warmup' && q.phase === 'theme')) : -1;
+  const end = nextPhase === -1 ? round.queue.length : nextPhase;
   let index = end;
   if (item.phase) {
     const touchesCard = i => round.queue[i - 1]?.id === item.id || round.queue[i]?.id === item.id;

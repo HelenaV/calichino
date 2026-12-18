@@ -101,8 +101,13 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 .list .item small{color:var(--muted)}
 .list .item button{color:var(--amber);font-size:14px;padding:6px 8px;flex:none}
 .empty{color:var(--muted);text-align:center;padding:40px 10px;font-size:15px}
+.theme-list{gap:18px}
+.theme-section{display:flex;flex-direction:column;gap:6px}
+.theme-section-head{margin:0 0 2px;padding-inline:4px;color:var(--amber);font-size:18px;line-height:1.25}
+.theme-section-sub{margin:-4px 0 4px;padding-inline:4px;color:var(--muted);font-size:13px}
 .theme-list .theme-item{display:flex;align-items:center;gap:12px;text-align:left;background:var(--bg2);border-radius:16px;padding:12px 14px}
 .theme-item.on{box-shadow:inset 0 0 0 1.5px var(--amber)}
+.theme-item:disabled{opacity:.55;cursor:default}
 .theme-item .te{font-size:28px}
 .theme-item .tt{flex:1;display:flex;flex-direction:column}
 .theme-item .tt small{color:var(--muted);font-size:13px}

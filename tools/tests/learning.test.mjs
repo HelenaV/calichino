@@ -2,10 +2,13 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { kindOf, passiveOnly } from '../../js/learning/card-kinds.mjs';
 import { DAY_CUTOFF_HOURS, studyDay, streakOf } from '../../js/learning/day.mjs';
+import { planDailyRound } from '../../js/learning/daily-round.mjs';
+import { flipSentence, sentenceFor } from '../../js/learning/exercises/flip.mjs';
+import { mcSentence } from '../../js/learning/exercises/mc.mjs';
 import { cardSeconds, daySeconds, goalMinutes, goalReached } from '../../js/learning/study-time.mjs';
 import {
   STEPS, INTERVAL, STAGE_NAMES, stageOf, isNew, isRetired, reviewedToday, isDue, activeReady,
-  stageRecord, applyOutcome, introduceRecord, retireRecord
+  stageRecord, applyOutcome, introduceRecord, retireRecord, autoRetirePassive
 } from '../../js/learning/progress.mjs';
 import * as planner from '../../js/learning/planner.mjs';
 
@@ -113,7 +116,9 @@ test('introduces and retires records without changing their inputs', () => {
   assertSerialized(introduceRecord(undefined, day), {
     record: { r: 0, l: 0, nm: 0, cl: 0, s: 1, d: 301, seen: 300, lr: 300 }, event: null
   });
-  assertSerialized(retireRecord(old, day), {
+  const retired = retireRecord(old, day);
+  assert.equal(retired.record.auto, undefined);
+  assertSerialized(retired, {
     record: { seen: 270, r: 2, s: 4, d: 290, x: 1, xd: 300 },
     event: { from: 4, to: 0, retired: true, why: 'retire' }
   });
@@ -121,6 +126,46 @@ test('introduces and retires records without changing their inputs', () => {
     record: { r: 0, l: 0, nm: 0, cl: 0, x: 1, xd: 300 },
     event: { from: 0, to: 0, retired: true, why: 'retire' }
   });
+});
+
+test('a clean rated active answer retires passive while preserving its review history', () => {
+  const card = { id: 'word' };
+  const entry = deepFreeze({
+    p: { s: 3, r: 4, l: 2, nm: 1, cl: 1, seen: day - 8, d: day, lr: day - 3, custom: [7] },
+    a: { s: 2, d: day + 1 }
+  });
+  const ctx = context({ cards: [card], progress: { word: entry } });
+  const opts = { activeThemeId: 'bus' };
+  assert.deepEqual(planner.dueUnits(ctx), [p(card.id)]);
+  assert.deepEqual(planDailyRound(ctx, opts).warmup.map(planner.unitKey), ['word:p']);
+
+  const retired = autoRetirePassive(entry, card, { side: 'a', correct: true }, day);
+  assert.deepEqual(retired, {
+    record: { ...entry.p, x: 1, xd: day, auto: 1 },
+    event: { from: 3, to: 0, retired: true, why: 'active_mastered' }
+  });
+  assert.equal(isDue(retired.record, day), false);
+  const updated = { ...entry, p: retired.record };
+  const after = { ...ctx, progress: { word: updated } };
+  assert.deepEqual(planner.dueUnits(after), []);
+  assert.deepEqual(planDailyRound(after, opts).warmup, []);
+  assert.equal(autoRetirePassive(updated, card, { side: 'a', correct: true }, day + 1), null);
+});
+
+test('passive retirement requires clean active success on a card with an active side', () => {
+  const card = { id: 'word' };
+  const entry = deepFreeze({ p: { s: 1, d: day } });
+  for (const outcome of [
+    { side: 'p', correct: true }, { side: 'a', correct: false },
+    { side: 'a', correct: true, opts: { factor: 0.5 } }
+  ]) {
+    assert.equal(autoRetirePassive(entry, card, outcome, day), null);
+  }
+  for (const fields of [{ passiveOnly: true }, { deck: 'literatur' }]) {
+    assert.equal(autoRetirePassive(entry, { ...card, ...fields }, { side: 'a', correct: true }, day), null);
+  }
+  assert.equal(autoRetirePassive({}, card, { side: 'a', correct: true }, day).record.xd, day);
+  assert.equal(isDue(entry.p, day), true);
 });
 
 test('study days switch at 03:00 local time and streaks survive until the next day', () => {
@@ -140,7 +185,7 @@ test('study days switch at 03:00 local time and streaks survive until the next d
   assert.equal(streakOf(days, 297), 0);
 });
 
-test('study-time helpers normalize minute goals and count whole seconds up to one minute per answer', () => {
+test('study-time helpers normalize minute goals and count whole seconds up to 30 seconds per answer', () => {
   for (const minutes of [5, 10, 15, 20]) {
     assert.equal(goalMinutes({ dailyGoalMinutes: minutes }), minutes);
   }
@@ -148,7 +193,7 @@ test('study-time helpers normalize minute goals and count whole seconds up to on
   for (const minutes of [null, 0, 12, '15', NaN]) {
     assert.equal(goalMinutes({ dailyGoalMinutes: minutes }), 10);
   }
-  for (const [ms, seconds] of [[-1000, 0], [0, 0], [999, 0], [1999, 1], [60_000, 60], [90_000, 60], [NaN, 0]]) {
+  for (const [ms, seconds] of [[-1000, 0], [0, 0], [999, 0], [1999, 1], [29_999, 29], [30_000, 30], [90_000, 30], [NaN, 0]]) {
     assert.equal(cardSeconds(ms), seconds);
   }
   const days = deepFreeze({ 298: { sec: -1 }, 299: { n: 1 }, 300: { sec: 599 }, 301: { sec: 600 } });
@@ -219,6 +264,7 @@ test('classifies legacy cards and progress, including inferred review dates and 
   assert.equal(activeReady(flagged, day), false);
   assert.equal(activeReady(retired, day), true);
   assert.equal(activeReady(due, day), false);
+  assert.equal(activeReady(deepFreeze({ ...due, s: 2 }), day), true);
   assert.equal(activeReady(due, day + 1), true);
   assert.equal(activeReady(old, day), true);
 });
@@ -235,7 +281,7 @@ test('new cards mix kinds within rank, prioritize flagged units and fill the dai
       { id: 'verb', verb: {}, themes: ['empty'] }, { id: 'modo', modo: 'subjuntivo', themes: ['empty'] }
     ],
     progress: {
-      active: { p: { s: 2, seen: 299 } }, 'retired-passive': { p: { x: 1 } },
+      active: { p: { s: 2, seen: day } }, 'retired-passive': { p: { x: 1 } },
       'same-day': { p: { s: 1, seen: 300 } }, retired: { p: { x: 1 }, a: { x: 1 } },
       flagged: { p: { q: 1 } }, 'passive-only': { p: { s: 2, seen: 299 } }
     },
@@ -356,6 +402,63 @@ test('Konjugation preserves catalog order for due cards and stable rank order fo
   assert.equal(planner.KONJ_PER_ROUND, 12);
   assertSerialized(planner.konjDue(ctx), ['modo-due', 'signal-due', 'due'].map(a));
   assertSerialized(planner.konjNew(ctx), ['fast', 'regular', 'regular-tie'].map(a));
+});
+
+test('Konjugation optionally filters due and new forms by exact tense', () => {
+  const form = (id, tense, rank) => ({ id, rank, verb: { tense }, mc: { de_es: {} } });
+  const ctx = context({
+    cards: [
+      form('future-due', 'Futuro'), form('present-due', 'Presente'),
+      form('present-new', 'Presente'), form('future-new', 'Futuro', 1),
+      form('present-fast', 'Presente', 2), { id: 'signal-due', kind: 'signal' },
+      { ...form('modo-due', 'Presente'), modo: 'subjuntivo' }
+    ],
+    progress: Object.fromEntries(['future-due', 'present-due', 'signal-due', 'modo-due']
+      .map(id => [id, { a: { s: 1, d: day } }]))
+  });
+  assert.deepEqual(planner.VERB_TENSE_ORDER, ['Presente', 'Futuro', 'Indefinido', 'Imperfecto']);
+  assert.equal(Object.isFrozen(planner.VERB_TENSE_ORDER), true);
+  assert.deepEqual(planner.konjDue(ctx, null), planner.konjDue(ctx));
+  assert.deepEqual(planner.konjNew(ctx, null), planner.konjNew(ctx));
+  assert.deepEqual(planner.konjDue(ctx, 'Presente'), [a('present-due')]);
+  assert.deepEqual(planner.konjDue(ctx, 'Futuro'), [a('future-due')]);
+  assert.deepEqual(planner.konjNew(ctx, 'Presente'), [a('present-fast'), a('present-new')]);
+  assert.deepEqual(planner.konjNew(ctx, 'Futuro'), [a('future-new')]);
+  assert.deepEqual(planner.konjDue(ctx, 'presente'), []);
+  assert.deepEqual(planner.konjNew(ctx, 'Imperfecto'), []);
+});
+
+test('multiple choice keeps the anchor through two passes and rotates compatible alternatives', () => {
+  const card = deepFreeze({
+    anchor: { es: 'Tengo [[ganas]].' },
+    alts: [{ es: 'Hay [[ganas]].' }, { es: 'Tiene [[hambre]].' }, { es: '¡Qué [[GANAS]]!' }, { es: 'Sin marca.' }],
+    mc: { de_es: { correct: 'ganas' } }
+  });
+  const review = { kind: 'review' };
+  for (const dir of ['de_es', 'es_de']) {
+    assert.equal(mcSentence(card, undefined, review, dir), card.anchor);
+    assert.equal(mcSentence(card, { r: 1 }, review, dir), card.anchor);
+    assert.equal(mcSentence(card, { r: 9 }, { kind: 'new' }, dir), card.anchor);
+    assert.equal(mcSentence({ ...card, alts: [] }, { r: 2 }, review, dir), card.anchor);
+  }
+  for (const [dir, sequence] of [['de_es', [0, 2, 0]], ['es_de', [0, 1, 2, 0]]]) {
+    sequence.forEach((index, i) => assert.equal(mcSentence(card, { r: i + 2 }, review, dir), card.alts[index]));
+  }
+  assert.equal(mcSentence({ ...card, alts: card.alts.slice(1, 2) }, { r: 2 }, review, 'de_es'), card.anchor);
+  assert.equal(mcSentence({ ...card, alts: card.alts.slice(-1) }, { r: 2 }, review, 'es_de'), card.anchor);
+});
+
+test('flip keeps the anchor through two early passes and rotates from pass or step three', () => {
+  const card = deepFreeze({ anchor: { es: 'Uno.' }, alts: [{ es: 'Dos.' }, { es: 'Tres.' }] });
+  assert.equal(flipSentence(card, undefined, 1), card.anchor);
+  assert.equal(flipSentence(card, { r: 1 }, 2), card.anchor);
+  assert.equal(flipSentence(card, { r: 2 }, 2), card.alts[0]);
+  assert.equal(flipSentence(card, { r: 3 }, 2), card.alts[1]);
+  assert.equal(flipSentence(card, { r: 4 }, 3), card.alts[0]);
+  assert.equal(flipSentence(card, undefined, 3), card.alts[0]);
+  assert.equal(flipSentence(card, { r: 1 }, 3), card.alts[1]);
+  assert.equal(flipSentence({ anchor: card.anchor }, { r: 3 }, 3), card.anchor);
+  assert.equal(sentenceFor(card, 3, { r: 3 }), card.alts[1]);
 });
 
 test('Modo orders due and new by ord and checks all three single packs for Wechsel', () => {

@@ -1,10 +1,11 @@
 import { SIDES } from '../storage/progress-codec.mjs';
-import { passiveOnly } from './card-kinds.mjs';
-import { activeCards, allDeckNewCards, dedupeQueue, newUnits, unitKey } from './planner.mjs';
+import { kindOf, passiveOnly } from './card-kinds.mjs';
+import { activeCards, allDeckNewCards, dedupeQueue, konjDue, konjNew, newUnits, unitKey, VERB_TENSE_ORDER } from './planner.mjs';
 import { isDue, isNew, isRetired, stageOf } from './progress.mjs';
 
 export const WARMUP_CAP = 8;
 export const THEME_BLOCK_SIZE = 12;
+export const VERB_BLOCK_CAP = 3;
 const THEME_NEW_CAP = THEME_BLOCK_SIZE / 2;
 
 function withProgressState(ctx) {
@@ -90,7 +91,7 @@ function compareUrgency(a, b) {
     (a.d ?? Infinity) - (b.d ?? Infinity);
 }
 
-function spaceSides(warmup, theme, themeDone) {
+function spaceSides(warmup, theme) {
   const units = [...warmup, ...theme];
   const split = warmup.length;
   const phaseIndices = [warmup.map((_, i) => i), theme.map((_, i) => split + i)];
@@ -149,8 +150,39 @@ function spaceSides(warmup, theme, themeDone) {
 
   let spaced;
   for (let gap = 4; gap >= 1 && !spaced; gap--) spaced = arrange(gap);
-  const ordered = spaced ?? units;
-  return { warmup: ordered.slice(0, split), theme: ordered.slice(split), themeDone, units: ordered };
+  return spaced ?? units;
+}
+
+function planVerbBlock(ctx, excludedIds) {
+  const byId = ctx.byId ?? Object.fromEntries(ctx.cards.map(card => [card.id, card]));
+  const verbs = [];
+  function add(candidates, kind, limit) {
+    for (const unit of candidates) {
+      if (verbs.length >= limit) break;
+      if (excludedIds.has(unit.id)) continue;
+      excludedIds.add(unit.id);
+      verbs.push({ ...unit, kind, phase: 'verb' });
+    }
+  }
+
+  const due = konjDue(ctx)
+    .filter(({ id }) => kindOf(byId[id]) === 'konjugation')
+    .sort((a, b) => compareUrgency(ctx.progress[a.id].a, ctx.progress[b.id].a));
+  add(due, 'review', VERB_BLOCK_CAP);
+  for (const tense of VERB_TENSE_ORDER) {
+    if (verbs.length >= 2) break;
+    add(konjNew(ctx, tense), 'new', 2);
+  }
+  return verbs;
+}
+
+function assembleRound(ctx, warmup, theme, themeDone) {
+  const spaced = spaceSides(warmup, theme);
+  const verbs = spaced.length ? planVerbBlock(ctx, new Set(spaced.map(({ id }) => id))) : [];
+  return {
+    warmup: spaced.slice(0, warmup.length), theme: spaced.slice(warmup.length),
+    verbs, themeDone, units: [...spaced, ...verbs]
+  };
 }
 
 export function planDailyRound(ctx, { activeThemeId, extra = false }) {
@@ -168,7 +200,7 @@ export function planDailyRound(ctx, { activeThemeId, extra = false }) {
   const cards = allDeckNewCards({ cards: cardsInTheme(ctx, activeThemeId) });
   const candidates = dedupeQueue(cardSides(cards));
   const done = !hasThemeWork(candidates, progress);
-  if (done) return spaceSides(warmup, [], true);
+  if (done) return assembleRound(ctx, warmup, [], true);
 
   const warmupKeys = new Set(warmup.map(unitKey));
   const reviews = candidates.filter(u => {
@@ -186,5 +218,5 @@ export function planDailyRound(ctx, { activeThemeId, extra = false }) {
     ...reviews.slice(0, THEME_BLOCK_SIZE - fresh.length).map(u => ({ ...u, kind: 'review', phase: 'theme' })),
     ...fresh.map(u => ({ ...u, kind: 'new', phase: 'theme' }))
   ];
-  return spaceSides(warmup, theme, false);
+  return assembleRound(ctx, warmup, theme, false);
 }

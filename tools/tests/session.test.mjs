@@ -71,6 +71,20 @@ test('keeps warm-up retries ahead of the active-theme block', () => {
   assert.equal(round.total, 4);
 });
 
+test('keeps daily retries within their phases when the round ends with verbs', () => {
+  const warmup = { ...unit('due'), phase: 'warmup' };
+  const theme = { ...unit('topic', 'p', 'new'), phase: 'theme' };
+  const verb = { ...unit('verb', 'a', 'new'), phase: 'verb' };
+  for (const queue of [[warmup, theme, verb], [warmup, verb]]) {
+    const round = createRound({ type: 'daily', queue });
+    for (const item of queue) {
+      round.pos = round.queue.indexOf(item);
+      requeue(round, item, 'practice', MAX_REPEATS_IN_SESSION);
+    }
+    assert.deepEqual(round.queue, queue.flatMap(item => [item, { ...item, kind: 'practice' }]));
+  }
+});
+
 test('keeps a warm-up retry away from the matching active card when space is available', () => {
   const passive = { ...unit('word'), phase: 'warmup' };
   const active = { ...unit('word', 'a'), phase: 'theme' };
@@ -250,7 +264,7 @@ test('saves visible study time at grading for reviews and retries, with a fresh 
   assert.equal(retry.kind, 'practice');
   h.controller.noteAnswer(answer(retry, 1, true));
   assert.deepEqual(h.calls.filter(([name]) => name === 'recordStudyTime' || name === 'saveState'), [
-    ['recordStudyTime', 12, 132_900], ['saveState'], ['recordStudyTime', 60, 212_900], ['saveState']
+    ['recordStudyTime', 12, 132_900], ['saveState'], ['recordStudyTime', 30, 212_900], ['saveState']
   ]);
 });
 
@@ -369,8 +383,8 @@ test('caps only new Konjugation and Modo rounds, and shuffles before sorting due
   let draws = 0;
   const plannerCalls = [];
   const h = harness({
-    konjDue: () => { plannerCalls.push('konjDue'); return due; },
-    konjNew: () => { plannerCalls.push('konjNew'); return units; },
+    konjDue: tense => { plannerCalls.push(['konjDue', tense]); return due; },
+    konjNew: tense => { plannerCalls.push(['konjNew', tense]); return units; },
     modoDue: m => { plannerCalls.push(['modoDue', m]); return due; },
     modoNew: m => { plannerCalls.push(['modoNew', m]); return units; },
     getCard: id => ({ id, verb: { inf: id === units[0].id || id === units[1].id ? 'vivir' : 'andar' } }),
@@ -379,7 +393,12 @@ test('caps only new Konjugation and Modo rounds, and shuffles before sorting due
   const newQueue = units.slice(0, KONJ_PER_ROUND).map(u => ({ ...u, kind: 'new' }));
   h.controller.startKonj();
   assertSerialized(h.round.queue, newQueue);
-  assert.deepEqual(plannerCalls.splice(0), ['konjDue', 'konjNew']);
+  assert.equal(h.round.tense, null);
+  assert.deepEqual(plannerCalls.splice(0), [['konjDue', null], ['konjNew', null]]);
+  h.controller.startKonj('Indefinido');
+  assertSerialized(h.round.queue, newQueue);
+  assert.equal(h.round.tense, 'Indefinido');
+  assert.deepEqual(plannerCalls.splice(0), [['konjDue', 'Indefinido'], ['konjNew', 'Indefinido']]);
   assert.equal(draws, 0);
   h.controller.startModo('signal', true);
   assertSerialized(h.round.queue, newQueue);
@@ -387,11 +406,12 @@ test('caps only new Konjugation and Modo rounds, and shuffles before sorting due
   assert.deepEqual(plannerCalls.splice(0), [['modoDue', 'signal'], ['modoNew', 'signal']]);
   assert.equal(draws, 0);
   due = units;
-  h.controller.startKonj();
+  h.controller.startKonj('Futuro');
   // With an all-zero RNG, the first form moves to the end before the stable sort.
   assertSerialized(h.round.queue, [...units.slice(2), units[1], units[0]]);
   assert.equal(draws, units.length - 1);
-  assert.deepEqual(plannerCalls.splice(0), ['konjDue']);
+  assert.equal(h.round.tense, 'Futuro');
+  assert.deepEqual(plannerCalls.splice(0), [['konjDue', 'Futuro']]);
   h.controller.startModo('signal', true);
   assertSerialized(h.round.queue, units);
   assert.equal(draws, units.length - 1);

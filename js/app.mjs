@@ -135,7 +135,6 @@ function learningContext(day) {
   return { cards, progress: state.cards, settings: state.settings, meta: state.meta, plan: state.plan, themes, byId, day };
 }
 function activeCards() { return planner.activeCards(learningContext()); }
-function konjCards() { return planner.konjCards(learningContext()); }
 function konjAllCards() { return planner.konjAllCards(learningContext()); }
 function unitKey(u) { return planner.unitKey(u); }
 
@@ -190,7 +189,7 @@ function renderHome() {
   }
   $('streakDots').innerHTML = dots;
   const ctx = learningContext(day);
-  const { activeThemeId, warmup, theme, themeDone } = currentDailyRound(ctx);
+  const { activeThemeId, warmup, theme, verbs, themeDone } = currentDailyRound(ctx);
   const active = themes.find(entry => entry.id === activeThemeId);
   const { seen, total } = themeProgress(ctx, activeThemeId);
   const count = `${seen}/${total}`;
@@ -212,7 +211,8 @@ function renderHome() {
   $('themeBtn').hidden = switchTopic || !active;
   const status = [
     warmup.length && t('home.warmupCount', { n: warmup.length }),
-    theme.length && t('home.themeCount', { n: theme.length })
+    theme.length && t('home.themeCount', { n: theme.length }),
+    verbs.length && t('home.verbCount', { n: verbs.length })
   ].filter(Boolean).join(' · ');
   $('roundStatus').textContent = status;
   $('roundStatus').hidden = !status;
@@ -228,7 +228,6 @@ function renderHome() {
   $('logHint').textContent = autoUpload
     ? t('log.automaticHint')
     : t('log.manualHint');
-  $('moreKonjBtn').disabled = !konjDue().length && !konjNew().length;
   // deck chips (Konjugation has its own practice round)
   const chips = $('deckChips'); chips.innerHTML = '';
   Object.keys(DECKS).filter(k => k !== 'konjugation').forEach(k => {
@@ -260,32 +259,76 @@ function renderHome() {
   $('footer').textContent = t('home.footer', { version: APP_VERSION, n: cards.length });
   updateLogStats();
 }
-function openThemes(from = 'home') {
-  const ctx = learningContext(today());
-  const activeThemeId = resolveActiveTheme(ctx);
+const VERB_PACK_EMOJI = { Presente: '⚡', Futuro: '🚀', Indefinido: '🔥', Imperfecto: '🕰️', all: '🔁' };
+
+function themeButton(emoji, title, subtitle, count) {
+  const button = document.createElement('button');
+  button.className = 'theme-item';
+  button.innerHTML = `<span class="te" aria-hidden="true">${esc(emoji)}</span><span class="tt"><b>${esc(title)}</b><small>${esc(subtitle)}</small></span><span class="tc">${esc(count)}</span>`;
+  return button;
+}
+
+function renderThemeList(cur, ctx) {
   const list = $('themeList');
-  list.innerHTML = '';
+  list.innerHTML = `
+    <section class="theme-section" aria-labelledby="themeVerbsTitle">
+      <h3 class="theme-section-head" id="themeVerbsTitle">${esc(t('theme.verbsTitle'))}</h3>
+      <p class="theme-section-sub">${esc(t('theme.verbsSubtitle'))}</p>
+    </section>
+    <section class="theme-section" aria-labelledby="themeTopicsTitle">
+      <h3 class="theme-section-head" id="themeTopicsTitle">${esc(t('theme.topicsTitle'))}</h3>
+    </section>`;
+  const [verbSection, topicSection] = list.children;
+  const verbCards = cards.filter(card => card.pack === 'verben-01');
+  for (const pack of [...planner.VERB_TENSE_ORDER, 'all']) {
+    const tense = pack === 'all' ? null : pack;
+    const packCards = tense ? verbCards.filter(card => card.verb?.tense === tense) : verbCards;
+    const seen = packCards.filter(card => !isNew(card.id, 'a')).length;
+    const button = themeButton(VERB_PACK_EMOJI[pack], t(`theme.verbTitle.${pack}`),
+      t(`theme.verbSubtitle.${pack}`), `${seen}/${packCards.length}`);
+    button.dataset.verbPack = pack;
+    button.disabled = !konjDue(tense).length && !konjNew(tense).length;
+    button.onclick = () => startKonjSession(tense);
+    verbSection.appendChild(button);
+  }
+
+  const modoDueCount = MODOS.reduce((total, { id }) => total + modoDue(id).length, 0);
+  const modoCount = modoDueCount ? t('home.dueCount', { n: modoDueCount }) :
+    t('theme.modoCount', { n: MODOS.reduce((total, { id }) => total + modoCards(id).length, 0) });
+  const modosButton = themeButton('🎭', t('moods.title'), t('theme.modoSubtitle'), modoCount);
+  modosButton.id = 'themesModosBtn';
+  modosButton.dataset.verbPack = 'modos';
+  modosButton.onclick = () => { renderModos(); show('modos'); };
+  verbSection.appendChild(modosButton);
+
   themes.forEach(theme => {
     const { seen, total } = themeProgress(ctx, theme.id);
-    const b = document.createElement('button');
-    b.className = 'theme-item' + (activeThemeId === theme.id ? ' on' : '');
+    const b = themeButton(theme.emoji, theme.title, theme.focus, `${seen}/${total}`);
     b.dataset.theme = theme.id;
-    if (activeThemeId === theme.id) b.setAttribute('aria-current', 'true');
-    b.innerHTML = `<span class="te" aria-hidden="true">${esc(theme.emoji)}</span><span class="tt"><b>${esc(theme.title)}</b><small>${esc(theme.focus)}</small></span><span class="tc">${seen}/${total}</span>`;
+    if (cur === theme.id) {
+      b.classList.add('on');
+      b.setAttribute('aria-current', 'true');
+    }
     b.onclick = () => {
       const day = today();
       state.meta.themePick = { day, id: theme.id };
       switchActiveTheme(state, theme.id, day);
       saveState(); renderHome(); show('home');
     };
-    list.appendChild(b);
+    topicSection.appendChild(b);
   });
+}
+function openThemes(from = 'home') {
+  const ctx = learningContext(today());
+  renderThemeList(resolveActiveTheme(ctx), ctx);
   $('themes').querySelector('[data-back]').dataset.back = from;
   show('themes');
 }
 function retiredUnits() {
   const out = [];
-  cards.forEach(c => SIDES.forEach(side => { if (isRetired(c.id, side)) out.push({ c, side }); }));
+  cards.forEach(c => SIDES.forEach(side => {
+    if (isRetired(c.id, side) && !prog(c.id, side)?.auto) out.push({ c, side });
+  }));
   return out;
 }
 function renderRetired() {
@@ -445,9 +488,15 @@ function setStage(id, side, stage, opts = {}) {
   return record;
 }
 function rate(id, side, correct, errType, opts) {
-  const { record, event } = progress.applyOutcome(prog(id, side), { correct, errType, opts }, today());
+  const day = today();
+  const { record, event } = progress.applyOutcome(prog(id, side), { correct, errType, opts }, day);
   storeRecord(id, side, record);
   if (event) logEvent('stage', { id, side, ...event });
+  const retired = progress.autoRetirePassive(state.cards[id], byId[id], { side, correct, opts }, day);
+  if (retired) {
+    storeRecord(id, 'p', retired.record);
+    logEvent('stage', { id, side: 'p', ...retired.event });
+  }
   saveState();
 }
 function introduce(id, side, noCount) {      // first sight of a new unit
@@ -519,9 +568,9 @@ function reviewQueue() {
   return planner.reviewQueue({ ...learningContext(today()), answered: session?.doneOk || {}, rng: () => Math.random() });
 }
 function startReviewSession() { return sessionController.startReview(); }
-function konjDue() { return planner.konjDue(learningContext(today())); }
-function konjNew() { return planner.konjNew(learningContext()); }
-function startKonjSession() { return sessionController.startKonj(); }
+function konjDue(tense) { return planner.konjDue(learningContext(today()), tense); }
+function konjNew(tense) { return planner.konjNew(learningContext(), tense); }
+function startKonjSession(tense) { return sessionController.startKonj(tense); }
 function dedupeQueue(queue) { return planner.dedupeQueue(queue); }
 function beginSession(queue, type, extra) { return sessionController.begin(queue, type, extra); }
 function mixOf(queue) { return round.mixOf(queue, prog); }
@@ -876,8 +925,6 @@ function introStep(d) {
 
 // ---------- wiring ----------
 function wire() {
-  $('moreKonjBtn').onclick = startKonjSession;
-  $('moreModosBtn').onclick = () => { renderModos(); show('modos'); };
   $('introClose').onclick = () => closeIntro(false);
   $('introPrev').onclick = () => introStep(-1);
   $('introNext').onclick = () => introStep(1);

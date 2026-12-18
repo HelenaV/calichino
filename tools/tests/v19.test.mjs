@@ -54,10 +54,13 @@ ok(head.fontSize === '12px' && head.fits && !head.overflow, 'heading is small an
 const q0 = await C(() => {
   const s = window.__calichino.session;
   const keys = s.queue.map(u => u.id + ':' + u.side);
-  return { keys, uniq: new Set(keys).size, allP: s.queue.every(u => u.side === 'p'), type: s.type };
+  const sidesMatchPhases = s.queue.every(u =>
+    (u.phase === 'theme' && u.side === 'p') || (u.phase === 'verb' && u.side === 'a')
+  );
+  return { keys, uniq: new Set(keys).size, sidesMatchPhases, type: s.type };
 });
 ok(q0.uniq === q0.keys.length, 'initial new-session queue has no duplicate id+direction');
-ok(q0.allP && q0.type === 'daily', 'fresh daily round is Verstehen (ES→DE) only');
+ok(q0.sidesMatchPhases && q0.type === 'daily', 'fresh daily round uses Verstehen (ES→DE) for theme cards and active recall for verb cards');
 
 const first = await C(() => {
   const C = window.__calichino;
@@ -80,7 +83,7 @@ const afterOk = await C(key => {
 }, first.key);
 ok(afterOk.doneOk && !afterOk.again && afterOk.n === first.n, 'correct Neu card does not come back in the same session (same direction): ' + JSON.stringify(afterOk));
 
-// a wrong answer is re-asked once, at the end
+// a wrong answer is re-asked once, at the end of the theme phase
 const second = await C(() => {
   const C = window.__calichino;
   const it = C.session.queue[C.session.pos];
@@ -97,11 +100,12 @@ await page.waitForSelector('.act-next', { visible: true });
 const afterBad = await C(key => {
   const s = window.__calichino.session;
   const keys = s.queue.map(u => u.id + ':' + u.side);
-  const last = keys[keys.length - 1];
+  const lastTheme = s.queue.findLast(u => u.phase === 'theme');
+  const last = lastTheme && lastTheme.id + ':' + lastTheme.side;
   const copies = keys.filter(k => k === key).length;
   return { last, copies, n: s.queue.length, grew: s.queue.length };
 }, second.key);
-ok(afterBad.copies === 2 && afterBad.last === second.key && afterBad.n === second.n + 1, 'wrong answer is re-asked once, at the end of the session: ' + JSON.stringify(afterBad));
+ok(afterBad.copies === 2 && afterBad.last === second.key && afterBad.n === second.n + 1, 'wrong answer is re-asked once, at the end of the theme phase: ' + JSON.stringify(afterBad));
 await page.click('#quitBtn');
 
 // ---- the learner's pull-in hypothesis ----

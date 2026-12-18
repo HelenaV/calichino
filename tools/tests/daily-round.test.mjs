@@ -10,6 +10,7 @@ const day = 300;
 const kinds = ['vokabel', 'wendung', 'literatur'];
 const card = (id, theme = 'bus', fields = {}) => ({ id, themes: [theme], ...fields });
 const passiveCard = (id, theme) => card(id, theme, { passiveOnly: true });
+const verb = (id, tense, rank) => card(id, 'bus', { verb: { tense }, rank, mc: { de_es: {} } });
 const context = (cards, progress = {}, themes = ['bus', 'fruta', 'casa']) => ({
   cards, themes: themes.map(id => ({ id })), day,
   state: { ...defaultState(kinds), cards: progress }
@@ -164,7 +165,7 @@ test('spaces both sides of multiple theme reviews even when active sides were mo
 test('spaces a due passive side before a new active side across the phase boundary', () => {
   const ctx = context([
     card('paired'), passiveCard('urgent', 'fruta'), passiveCard('warmup', 'fruta'),
-    passiveCard('theme-review'), passiveCard('theme-new')
+    passiveCard('theme-review'), passiveCard('theme-new'), verb('hacer', 'Presente'), verb('ir', 'Futuro')
   ], {
     paired: passive(due), urgent: passive(due, { l: 5 }), warmup: passive(due, { l: 3 }),
     'theme-review': passive(earlier)
@@ -174,7 +175,52 @@ test('spaces a due passive side before a new active side across the phase bounda
   assert.equal(labels.indexOf('paired:a') - labels.indexOf('paired:p'), 4);
   assert.ok(round.warmup.some(u => label(u) === 'paired:p' && u.kind === 'review' && u.phase === 'warmup'));
   assert.ok(round.theme.some(u => label(u) === 'paired:a' && u.kind === 'new' && u.phase === 'theme'));
-  assert.deepEqual(round.units, [...round.warmup, ...round.theme]);
+  assert.deepEqual(round.verbs, ['hacer', 'ir'].map(id => ({ id, side: 'a', kind: 'new', phase: 'verb' })));
+  assert.deepEqual(round.units, [...round.warmup, ...round.theme, ...round.verbs]);
+});
+
+test('daily rounds cap the verb block at three and prioritize weak and overdue conjugations', () => {
+  const ctx = context([
+    passiveCard('theme-card'), verb('least-overdue', 'Presente'), verb('older', 'Futuro'),
+    verb('oldest', 'Indefinido'), verb('weakest', 'Imperfecto'), verb('fresh', 'Presente'),
+    card('signal', 'bus', { kind: 'signal' })
+  ], {
+    'least-overdue': { a: due },
+    older: { a: { ...due, d: day - 2 } },
+    oldest: { a: { ...due, d: day - 3 } },
+    weakest: { a: { ...due, l: 1 } },
+    signal: { a: { ...due, l: 10 } }
+  });
+  const round = planDailyRound(ctx, { activeThemeId: 'bus' });
+  assert.deepEqual(round.verbs, ['weakest', 'oldest', 'older']
+    .map(id => ({ id, side: 'a', kind: 'review', phase: 'verb' })));
+  assert.deepEqual(round.units, [...round.theme, ...round.verbs]);
+});
+
+test('daily rounds fill remaining verb slots in survival tense order', () => {
+  const ctx = context([
+    passiveCard('theme-card'), verb('imperfect', 'Imperfecto', 1), verb('preterite', 'Indefinido', 1),
+    verb('future', 'Futuro', 2), verb('present', 'Presente', 3)
+  ]);
+  const plan = () => planDailyRound(ctx, { activeThemeId: 'bus' }).verbs;
+  assert.deepEqual(plan().map(u => [u.id, u.kind]), [['present', 'new'], ['future', 'new']]);
+  ctx.state.cards.imperfect = { a: due };
+  assert.deepEqual(plan().map(u => [u.id, u.kind]), [['imperfect', 'review'], ['present', 'new']]);
+  ctx.state.cards.present = { a: due };
+  assert.deepEqual(plan().map(u => [u.id, u.kind]), [['imperfect', 'review'], ['present', 'review']]);
+  ctx.state.cards.present = { a: earlier };
+  ctx.state.cards.future = { a: earlier };
+  ctx.state.cards.imperfect = {};
+  assert.deepEqual(plan().map(u => [u.id, u.kind]), [['preterite', 'new'], ['imperfect', 'new']]);
+});
+
+test('the verb block excludes card IDs already in warm-up or the theme', () => {
+  const ctx = context([
+    passiveCard('warmup', 'fruta'), passiveCard('theme'),
+    verb('warmup', 'Presente'), verb('theme', 'Presente', 1), verb('other', 'Futuro')
+  ], { warmup: { p: due, a: due } });
+  const round = planDailyRound(ctx, { activeThemeId: 'bus' });
+  assert.deepEqual(round.units.map(label), ['warmup:p', 'theme:p', 'other:a']);
 });
 
 test('puts passive first and maximizes spacing when a short queue cannot fit three intervening cards', () => {
@@ -243,13 +289,26 @@ test('a theme is done once its eligible sides are mastered or retired', () => {
   assert.equal(complete.themeDone, true);
   assert.deepEqual(complete.theme, []);
   assert.deepEqual(complete.units.map(label), ['maintained:p']);
-  ctx.state.cards['two-sides'] = passive(earlier, { seen: day });
+  ctx.state.cards['two-sides'] = passive(earlier, { s: 1, seen: day });
   assert.equal(themeDone(ctx, 'bus'), false);
   const waiting = planDailyRound(ctx, { activeThemeId: 'bus' });
   assert.equal(waiting.themeDone, false);
   assert.deepEqual(waiting.theme, []);
   const tomorrow = planDailyRound({ ...ctx, day: day + 1 }, { activeThemeId: 'bus' });
   assert.deepEqual(tomorrow.theme.map(u => [label(u), u.kind]), [['two-sides:p', 'review'], ['two-sides:a', 'new']]);
+});
+
+test('a completed theme only includes verbs when there is warm-up work', () => {
+  const ctx = context([
+    passiveCard('maintained'), verb('due-verb', 'Futuro'), verb('new-verb', 'Presente')
+  ], { maintained: passive(mastered), 'due-verb': { a: due } });
+  const opts = { activeThemeId: 'bus' };
+  assert.deepEqual(planDailyRound(ctx, opts), { warmup: [], theme: [], verbs: [], themeDone: true, units: [] });
+  ctx.state.cards.maintained.p.d = day;
+  const round = planDailyRound(ctx, opts);
+  assert.equal(round.themeDone, true);
+  assert.deepEqual(round.theme, []);
+  assert.deepEqual(round.units.map(label), ['maintained:p', 'due-verb:a', 'new-verb:a']);
 });
 
 test('v2 envelopes round-trip the active theme and preserve unknown fields during normalization', () => {

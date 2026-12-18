@@ -97,10 +97,10 @@ await fresh({ v: 3, cards: { 'v-tener-condicional-yo': { a: { s: 3, d: t0 - 1, r
 const due = await page.evaluate(() => { const K = window.__calichino; return { gen: K.konjDue().map(u => u.id), modo: K.modoDue('condicional').map(u => u.id) }; });
 ok(due.gen.includes('v-tener-condicional-yo') && due.modo.includes('v-tener-condicional-yo'), 'a learned, moved card stays due (general block and its Modo pack)');
 
-// 3) home + Modi list in Mehr
+// 3) home + Modi list in the theme picker
 async function openModos() {
-  await page.click('#moreBtn');
-  await page.click('#moreModosBtn');
+  await page.click('#themeBtn');
+  await page.click('#themesModosBtn');
 }
 await fresh();
 let f = await fits(); ok(f.page, 'daily round home fits at 375x667');
@@ -111,6 +111,8 @@ ok(rows.join('|') === 'Subjuntivo|Signalwörter Subjuntivo|Imperativo|Condiciona
 ok((await page.$$eval('#modoList .modo-info', b => b.length)) === 7, 'every pack has an Intro button');
 ok((await page.$eval('#modoList .modo-item:nth-child(5) .ms', e => e.textContent)).includes('Nach den drei'), 'Im Wechsel is recommended after the three packs');
 f = await fits(); ok(f.page, 'Modi list fits');
+await page.click('#modos [data-back]');
+await page.waitForSelector('#themes.active');
 
 // 4) intro: auto on first open, every page fits (dark + light preference), reopenable
 const introFit = [];

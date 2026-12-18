@@ -1,6 +1,6 @@
 const DEFAULT_GOAL_MINUTES = 10;
 const GOAL_MINUTES = [5, DEFAULT_GOAL_MINUTES, 15, 20];
-const MAX_CARD_SECONDS = 60;
+const MAX_CARD_SECONDS = 30;
 
 export function goalMinutes(plan) {
   const minutes = plan?.dailyGoalMinutes;

@@ -41,17 +41,18 @@ export function createSessionController({
     begin(queue, 'review');
   }
 
-  function startKonj() {
-    const due = konjDue();
+  function startKonj(tense) {
+    const extra = { tense: tense || null };
+    const due = konjDue(extra.tense);
     if (due.length) {
       const inf = u => getCard(u.id).verb ? getCard(u.id).verb.inf : '';
       const queue = shuffle(due, rng).sort((a, b) => inf(a).localeCompare(inf(b)));
-      begin(queue.map(u => ({ id: u.id, side: 'a', kind: 'review' })), 'konj');
+      begin(queue.map(u => ({ id: u.id, side: 'a', kind: 'review' })), 'konj', extra);
       return;
     }
-    const nu = konjNew().slice(0, KONJ_PER_ROUND);
+    const nu = konjNew(extra.tense).slice(0, KONJ_PER_ROUND);
     if (!nu.length) { toast('Alle Verbformen gelernt'); return; }
-    begin(nu.map(u => ({ id: u.id, side: 'a', kind: 'new' })), 'konj');
+    begin(nu.map(u => ({ id: u.id, side: 'a', kind: 'new' })), 'konj', extra);
   }
 
   function startModo(m, skipIntro) {

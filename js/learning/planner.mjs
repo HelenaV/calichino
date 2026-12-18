@@ -5,6 +5,7 @@ import { activeReady, isDue, isNew, reviewedToday, stageOf } from './progress.mj
 const PULL_AHEAD_DAYS = 3;
 const MAX_PULL_AHEAD = 30;
 export const KONJ_PER_ROUND = 12;
+export const VERB_TENSE_ORDER = Object.freeze(['Presente', 'Futuro', 'Indefinido', 'Imperfecto']);
 const MODO_SINGLE = Object.freeze(['subjuntivo', 'imperativo', 'condicional']);
 
 function prog(progress, id, side) {
@@ -152,13 +153,17 @@ export function konjAllCards({ cards }) {
   return cards.filter(c => (kindOf(c) === 'konjugation' && c.mc && c.mc.de_es) || kindOf(c) === 'signal');
 }
 
-export function konjDue(ctx) {
+export function konjDue(ctx, tense) {
   const { progress, day } = ctx;
-  return konjAllCards(ctx).filter(c => isDue(prog(progress, c.id, 'a'), day)).map(c => ({ id: c.id, side: 'a' }));
+  const cards = tense == null ? konjAllCards(ctx) : konjCards(ctx);
+  return cards
+    .filter(c => (tense == null || c.verb?.tense === tense) && isDue(prog(progress, c.id, 'a'), day))
+    .map(c => ({ id: c.id, side: 'a' }));
 }
 
-export function konjNew(ctx) {
-  return konjCards(ctx).filter(c => isNew(prog(ctx.progress, c.id, 'a')))
+export function konjNew(ctx, tense) {
+  return konjCards(ctx)
+    .filter(c => (tense == null || c.verb?.tense === tense) && isNew(prog(ctx.progress, c.id, 'a')))
     .sort((a, b) => (a.rank || 3) - (b.rank || 3)).map(c => ({ id: c.id, side: 'a' }));
 }
 

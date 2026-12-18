@@ -1,3 +1,5 @@
+import { passiveOnly } from './card-kinds.mjs';
+
 // Three visible stages (Neu · Festigen · Sitzt) span seven scheduling steps.
 export const STEPS = 7;
 export const INTERVAL = Object.freeze({ 1: 1, 2: 3, 3: 8, 4: 20, 5: 45, 6: 100, 7: 200 });
@@ -17,11 +19,10 @@ export function reviewedToday(p, day) {
   return !!p.s && p.d === day + (LEGACY_INTERVAL[p.s] || 0);
 }
 
-// Retirement makes Abrufen available immediately. Learning it waits until the next day.
+// A passive introduction unlocks Abrufen the next day. A review or retirement can unlock it sooner.
 export function activeReady(pp, day) {
   if (!pp) return false;
-  if (pp.x) return true;
-  return !!pp.s && pp.seen !== day;
+  return !!pp.x || pp.s >= 2 || (!!pp.s && pp.seen !== day);
 }
 
 function copyRecord(record) {
@@ -80,4 +81,12 @@ export function retireRecord(record, day) {
   p.xd = day;
   delete p.q;
   return { record: p, event: { from: prev, to: 0, retired: true, why: 'retire' } };
+}
+
+export function autoRetirePassive(cardEntry, card, { side, correct, opts }, day) {
+  const passive = cardEntry?.p;
+  if (side !== 'a' || correct !== true || opts?.factor || passiveOnly(card) || isRetired(passive)) return null;
+  const { record, event } = retireRecord(passive, day);
+  record.auto = 1;
+  return { record, event: { ...event, why: 'active_mastered' } };
 }

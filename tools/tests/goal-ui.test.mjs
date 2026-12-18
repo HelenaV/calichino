@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { once } from 'node:events';
 import puppeteer from 'puppeteer-core';
+import { reveal } from './reveal.mjs';
 
 const KEY = 'calichino.progress.v2';
 const PORT = 8802;
@@ -111,7 +112,8 @@ try {
   const startRound = async () => {
     await page.click('#startBtn');
     await page.waitForSelector('#session.active .card.flip');
-    assert.equal(await page.evaluate(() => window.__calichino.session.queue.length), 2);
+    assert.deepEqual(await page.evaluate(() => window.__calichino.session.queue.map(unit => unit.phase)),
+      ['warmup', 'warmup', 'verb', 'verb']);
   };
   const answer = async (position, elapsedMs) => {
     await page.waitForFunction(pos => window.__calichino.session?.pos === pos, {}, position);
@@ -119,12 +121,27 @@ try {
     await page.click('#session .act-yes');
     return (await saved()).state.meta.days[day].sec;
   };
+  const finishVerbs = async () => {
+    for (let i = 0; i < 2; i++) {
+      await page.waitForSelector('#session.active .card.mc');
+      await reveal(page);
+      await page.evaluate(() => {
+        const { cards, session } = window.__calichino;
+        const { id } = session.queue[session.pos];
+        const correct = cards.find(card => card.id === id).mc.de_es.correct;
+        [...document.querySelectorAll('#cardArea .opt')].find(option => option.textContent === correct).click();
+      });
+      await page.waitForSelector('.act-next', { visible: true });
+      await page.click('.act-next');
+    }
+    await page.waitForSelector('#done.active');
+  };
 
   await startRound();
   await assertFitsWithoutBlue('#session.active');
-  assert.equal(await answer(0, 75_000), 60, 'Study seconds per answer are capped');
-  assert.equal(await answer(1, 59_999), 119, 'The next answer adds its whole seconds');
-  await page.waitForSelector('#done.active');
+  assert.equal(await answer(0, 75_000), 30, 'Study seconds per answer are capped at 30');
+  assert.equal(await answer(1, 30_999), 60, 'Two capped answers count as one minute');
+  await finishVerbs();
   assert.equal(await text('#doneGoal'), 'Heute: 1 / 15 Min.');
   await page.click('#doneBtn');
   assert.equal(await text('#homeGoal'), '1 / 15 Min.');
@@ -147,7 +164,7 @@ try {
   await startRound();
   await answer(0, 0);
   await answer(1, 0);
-  await page.waitForSelector('#done.active');
+  await finishVerbs();
   assert.equal(await text('#doneGoal'), 'Today: 14 / 15 min');
 
   const reachedGoal = structuredClone(beforeGoal);
@@ -169,7 +186,7 @@ try {
   await startRound();
   await answer(0, 0);
   await answer(1, 0);
-  await page.waitForSelector('#done.active');
+  await finishVerbs();
   assert.equal(await text('#doneGoal'), 'Daily goal reached!');
   assert.deepEqual(await reachedColor('#doneGoal'), await reachedColor('#homeGoal'));
   assert.deepEqual(errors, []);

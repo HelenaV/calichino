@@ -1,6 +1,6 @@
 import { DEFAULT_LOCALE, t } from '../i18n/index.mjs';
 import { konjSentence } from '../learning/exercises/konj.mjs';
-import { acceptOf } from '../learning/exercises/mc.mjs';
+import { acceptOf, mcSentence } from '../learning/exercises/mc.mjs';
 import { canGoBack, progressIndex, sessionModeLabel, sessionThemeTitle } from '../session/round.mjs';
 import { renderBuilder } from './modes/builder.mjs';
 import { renderFlip } from './modes/flip.mjs';
@@ -17,7 +17,7 @@ export function renderCard(card, item, dir, stage, k, p, context) {
   if (k === 'signal') return renderSignal(card, item, stage, context);
   // Wendungen, Abrufen side, Neu + Festigen reviews: build the Spanish sentence from tiles
   if (k === 'wendung' && item.side === 'a' && item.kind !== 'new' && stage <= 4 && (!acceptOf(card, dir).length || card.bv)) return renderBuilder(card, item, stage, context);
-  if (stage <= 2) renderMC(card, item, dir, stage, undefined, context);
+  if (stage <= 2) renderMC(card, item, dir, stage, mcSentence(card, p, item, dir), context);
   else renderFlip(card, item, dir, stage, context);
 }
 
@@ -32,7 +32,10 @@ const MODE_LABEL_KEYS = new Map(['stage.1', 'action.review', 'placement.title']
   .map(key => [t(key, {}, DEFAULT_LOCALE), key]));
 
 function headerTitle(session, item, context) {
-  if (session.type === 'konj') return (session.modo && context.modoInfo(session.modo)?.title) || t('deck.konjugation');
+  if (session.type === 'konj') {
+    if (session.tense) return t(`theme.verbTitle.${session.tense}`);
+    return (session.modo && context.modoInfo(session.modo)?.title) || t('deck.konjugation');
+  }
   if (session.type === 'place' || session.placement) return t('placement.title');
   const title = sessionThemeTitle(session, item, context);
   const fallbackKey = session.type === 'new' ? 'home.newCards' : 'home.review';

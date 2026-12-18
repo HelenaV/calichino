@@ -1,8 +1,20 @@
 import { spellingVariants } from './builder.mjs';
-import { norm } from './text.mjs';
+import { marked, norm } from './text.mjs';
 
 // v1.12.11: a card may accept further really natural options (mc.accept); any of them counts as correct
 export function acceptOf(card, dir) { const m = card && card.mc && card.mc[dir]; return (m && m.accept) || []; }
+
+export function mcSentence(card, p, item, dir) {
+  const reviews = p?.r || 0;
+  if (item.kind === 'new' || reviews < 2 || !card.alts?.length) return card.anchor;
+
+  const correct = norm(card.mc?.de_es?.correct ?? '');
+  const filtered = card.alts.filter(alt => {
+    const span = marked(alt.es);
+    return span && (dir === 'es_de' || norm(span) === correct);
+  });
+  return filtered.length ? filtered[(reviews - 2) % filtered.length] : card.anchor;
+}
 
 export function mcOptions(card, dir, shuffle) {
   const mc = card.mc[dir];

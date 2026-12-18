@@ -128,7 +128,7 @@ const it3 = await C(() => { const s = window.__calichino.session; return s.queue
 ok(it3.length === 1 && it3[0].side === 'a', 'only the due side (active) is reviewed');
 await page.click('.act-yes'); await new Promise(r => setTimeout(r, 400));
 const ex = await C(() => window.__calichino.state.cards['w-el-exito']);
-ok(ex.a.s === 4 && ex.p.s === 6, 'rating active side leaves passive untouched');
+ok(ex.a.s === 4 && ex.p.s === 6 && ex.p.x === 1, 'a clean active review retires passive and preserves its step');
 
 // retired list per side + restore
 await page.evaluate(() => { const C = window.__calichino; C.state.cards['c-chivo'] = { p: { x: 1 }, a: { s: 2, d: C.today() + 3 } }; });
@@ -167,15 +167,25 @@ ok((await page.$eval('#roundStatus', e => e.textContent)).includes('1 zum Aufwä
 await page.click('#startBtn'); await page.waitForSelector('.card.flip');
 const nq = await C(() => window.__calichino.session);
 ok(nq.type === 'daily' && nq.queue[0].phase === 'warmup' && nq.queue[0].kind === 'review' && nq.queue[0].id === 'w-el-exito', 'daily round begins with the due review');
-const themeOnly = await page.evaluate(tid => window.__calichino.session.queue.slice(1).every(q =>
-  q.phase === 'theme' && q.kind === 'new' && window.__calichino.cards.find(c => c.id === q.id).themes?.includes(tid)), tod.id);
-ok(nq.queue.length > 1 && themeOnly, 'daily round continues with new cards from the active theme');
+const verbStart = nq.queue.findIndex(q => q.phase === 'verb');
+const [topic, verbs] = await page.evaluate((tid, verbStart) => {
+  const { cards, session } = window.__calichino;
+  return [
+    session.queue.slice(1, verbStart).every(q => q.phase === 'theme' && q.kind === 'new' &&
+      cards.find(c => c.id === q.id).themes?.includes(tid)),
+    session.queue.slice(verbStart).every(q => q.phase === 'verb' && q.kind === 'new' && q.side === 'a' &&
+      cards.find(c => c.id === q.id).pack === 'verben-01')
+  ];
+}, tod.id, verbStart);
+ok(verbStart > 1 && topic, 'daily round continues with new cards from the active theme');
+ok(nq.queue.length - verbStart === 2 && verbs, 'daily round ends with two new verb cards');
 await page.click('.act-yes');
 await page.waitForSelector('.card.mc');
 await page.screenshot({ path: SHOTS_DIR + '/v13-newcard.png' });
 for (let i = 0; i < 300; i++) {
   if (!(await C(() => !!window.__calichino.session))) break;
   if (await page.$('.opt:not(.correct):not(.wrong):not(.dim)')) {
+    await reveal(page);
     await page.evaluate(() => { const C = window.__calichino; const s = C.session; const it = s.queue[s.pos]; const card = C.cards.find(c => c.id === it.id);
       const dir = it.side === 'p' ? 'es_de' : 'de_es'; const want = card.mc[dir].correct;
       [...document.querySelectorAll('.opt')].find(b => b.textContent === want).click(); });
@@ -203,7 +213,7 @@ await page.screenshot({ path: SHOTS_DIR + '/v13-home-done.png', fullPage: true }
 await page.evaluate(() => { const C = window.__calichino; const t = C.today(); C.state.meta.days = { [t - 1]: { n: 1 }, [t - 2]: { n: 1 }, [t - 4]: { n: 1 } }; });
 ok((await C(() => window.__calichino.streak())) === 2, 'streak alive from yesterday when today not done yet');
 await page.click('#themeBtn');
-ok((await page.$$('#themeList .theme-item')).length === th.length, 'theme list lists all themes');
+ok((await page.$$('#themeList [data-theme]')).length === th.length, 'theme list lists all topic packs');
 await page.screenshot({ path: SHOTS_DIR + '/v13-themes.png', fullPage: true });
 await page.evaluate(() => { [...document.querySelectorAll('.theme-item')].find(x => x.textContent.includes('Hunde')).click(); });
 ok((await page.$eval('#themeTitle', e => e.textContent)).includes('Hunde'), 'theme override works');

@@ -112,7 +112,8 @@ try {
     [5, 3, 45, 4, 0, 0, 0], [6, 3, 100, 5, 0, 0, 0], [7, 3, 200, 6, 0, 0, 0],
     [7, 3, 200, 7, 0, 0, 0], [6, 3, 1, 8, 1, 0, 1]
   ], 'active steps reach the 200-day cap and a lapse is due tomorrow');
-  equal(schedule.passiveAfterActive, { ...intro(DAY - 1), r: 5, l: 3, nm: 1, cl: 2 }, 'active ratings preserve passive progress');
+  equal(schedule.passiveAfterActive, { ...intro(DAY - 1), r: 5, l: 3, nm: 1, cl: 2, x: 1, xd: DAY, auto: 1 },
+    'clean active review retires passive while preserving its scheduling history');
   equal(schedule.counts, [[DAY - 1, 1], [DAY, 1]], 'introductions count against their own study day');
 
   const ids = await C(() => window.__calichino.cards.map(card => card.id));

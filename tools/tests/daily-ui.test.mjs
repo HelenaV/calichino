@@ -136,22 +136,33 @@ try {
   assert.equal((await page.$$('#home #reviewBox, #home #konjBox, #home #modosBtn')).length, 0);
   assert.equal(await text('#startBtn'), 'Weiter');
   assert.equal(await text('#themeBtn'), 'Thema wechseln');
+  assert.equal(await text('#roundStatus'), '2 zum Aufwärmen · 4 Themenkarten · 2 Verben');
   await assertFitsWithoutBlue();
+
+  await page.click('#moreBtn');
+  await page.waitForSelector('#more.active');
+  assert.equal((await page.$$('#moreKonjBtn, #moreModosBtn')).length, 0);
+  await assertFitsWithoutBlue();
+  await page.click('#more [data-back]');
 
   await page.click('#startBtn');
   const initial = await page.evaluate(() => {
     const { session, cards } = window.__calichino;
-    const topic = session.queue.slice(2);
+    const topic = session.queue.slice(2, -2);
     return {
       type: session.type, warmup: session.queue.slice(0, 2),
       topicOnly: topic.every(unit => unit.phase === 'theme' && cards.find(card => card.id === unit.id).themes?.includes('bus')),
       learned: topic.filter(unit => unit.kind === 'review').map(unit => unit.id),
-      fresh: topic.filter(unit => unit.kind === 'new').length
+      fresh: topic.filter(unit => unit.kind === 'new').length,
+      verbs: session.queue.slice(-2).map(({ id, phase, side, kind }) => ({
+        phase, side, kind, tense: cards.find(card => card.id === id).verb?.tense
+      }))
     };
   });
   assert.deepEqual(initial, {
     type: 'daily', warmup: ['w-el-exito', 'w-la-libra'].map(id => ({ id, side: 'p', kind: 'review', phase: 'warmup' })),
-    topicOnly: true, learned: ['t-en-la-esquina-por-favor'], fresh: 3
+    topicOnly: true, learned: ['t-en-la-esquina-por-favor'], fresh: 3,
+    verbs: Array.from({ length: 2 }, () => ({ phase: 'verb', side: 'a', kind: 'new', tense: 'Presente' }))
   });
   assert.equal((await saved()).state.plan.activePack, 'bus');
   assert.deepEqual(await header(), { label: null, emoji: null, dots: 3, lit: 2, aria: 'Festigen' });
@@ -195,8 +206,13 @@ try {
   await page.click('#themes [data-back]');
   await page.click('#doneAgain');
   const extra = await page.evaluate(() => window.__calichino.session.queue);
-  assert.ok(extra.every(unit => unit.phase === 'theme'), 'With no cards due, another round starts in the topic');
-  assert.equal(extra.filter(unit => unit.kind === 'new').length, 5, 'Another round has a fresh allowance');
+  const phases = extra.map(unit => unit.phase);
+  assert.equal(phases.filter(phase => phase === 'warmup').length, 0, 'Another round skips warm-up');
+  assert.deepEqual(phases.slice(-2), ['verb', 'verb'], 'Another round ends with two verbs');
+  const topicPhases = phases.slice(0, -2);
+  assert.ok(topicPhases.length >= 5 && topicPhases.every(phase => phase === 'theme'),
+    'Another round starts with at least five topic cards');
+  assert.equal(extra.filter(unit => unit.phase === 'theme' && unit.kind === 'new').length, 5, 'Another round has a fresh topic allowance');
   await page.click('#quitBtn');
   assert.equal(await text('#streakNum'), '2');
 
@@ -216,6 +232,58 @@ try {
   assert.equal(await text('#themeList [data-theme="bus"] .tc'), busProgress);
   await page.click('#themes [data-back]');
 
+  const { indefinido, present, verbTotals, modosTotal } = await page.evaluate(() => {
+    const { cards, MODOS, modoCards, state } = window.__calichino;
+    const verbs = cards.filter(card => card.pack === 'verben-01');
+    return {
+      indefinido: verbs.find(card => card.verb.tense === 'Indefinido').id,
+      present: verbs.find(card => card.verb.tense === 'Presente' && !state.cards[card.id]).id,
+      verbTotals: ['Presente', 'Futuro', 'Indefinido', 'Imperfecto'].map(tense =>
+        verbs.filter(card => card.verb.tense === tense).length).concat(verbs.length),
+      modosTotal: MODOS.reduce((total, { id }) => total + modoCards(id).length, 0)
+    };
+  });
+  const guided = await saved();
+  guided.state.cards[indefinido] = { p: { s: 1, d: day + 1, future: { value: 4 } }, a: { s: 1, d: day } };
+  guided.state.cards[present] = { a: { s: 1, d: day } };
+  guided.state.plan.dailyGoalMinutes = 15;
+  await load(guided);
+  await page.click('#themeBtn');
+  assert.deepEqual(await page.$$eval('#themeList .theme-section-head', headings => headings.map(el => el.textContent)),
+    ['Verben & Zeiten', 'Themenpakete']);
+  assert.equal(await text('#themeList .theme-section:first-child .theme-section-sub'), 'Empfohlene Reihenfolge für El Salvador');
+  assert.deepEqual(await page.$$eval('#themeList .theme-section:first-child [data-verb-pack]', buttons => buttons.map(button => [
+    button.dataset.verbPack, button.querySelector('b').textContent, button.querySelector('.tc').textContent
+  ])), [
+    ['Presente', 'Präsens', `3/${verbTotals[0]}`],
+    ['Futuro', 'Zukunft', `0/${verbTotals[1]}`],
+    ['Indefinido', 'Indefinido', `1/${verbTotals[2]}`],
+    ['Imperfecto', 'Imperfecto', `0/${verbTotals[3]}`],
+    ['all', 'Alle Zeiten gemischt', `4/${verbTotals[4]}`],
+    ['modos', 'Modi', `${modosTotal} Karten`]
+  ]);
+  assert.equal((await page.$$('#themeList .theme-section:last-child [data-theme]')).length, 45);
+  await page.click('#themeList [data-verb-pack="Indefinido"]');
+  await page.waitForSelector('#session.active .card.mc');
+  const filtered = await page.evaluate(() => {
+    const { type, tense, queue } = window.__calichino.session;
+    return { type, tense, queue };
+  });
+  assert.deepEqual(filtered, {
+    type: 'konj', tense: 'Indefinido', queue: [{ id: indefinido, side: 'a', kind: 'review' }]
+  });
+  assert.match(await text('#sessionHead'), /^Indefinido/);
+  const beforeAnswer = (await saved()).state;
+  assert.deepEqual(beforeAnswer, guided.state, 'Opening a verb pack preserves saved progress');
+  await chooseMC();
+  const afterAnswer = (await saved()).state;
+  assert.deepEqual(afterAnswer.cards[indefinido].p, { ...beforeAnswer.cards[indefinido].p, x: 1, xd: day, auto: 1 },
+    'A clean active answer retires passive and keeps its previous progress');
+  assert.deepEqual(afterAnswer.plan, beforeAnswer.plan);
+  assert.deepEqual(afterAnswer.meta.days, beforeAnswer.meta.days);
+  await page.click('#quitBtn');
+  assert.equal(await text('#streakNum'), '2');
+
   // English labels, including a real spelling near miss on the new active side.
   const english = await saved();
   english.state.plan.activePack = 'horno';
@@ -226,6 +294,12 @@ try {
   await load(english);
   assert.equal(await text('#startBtn'), 'Continue');
   assert.equal(await text('#themeBtn'), 'Switch topic');
+  assert.match(await text('#roundStatus'), / · 2 verbs$/);
+  await page.click('#themeBtn');
+  assert.deepEqual(await page.$$eval('#themeList .theme-section-head', headings => headings.map(el => el.textContent)),
+    ['Verbs & Tenses', 'Topic packs']);
+  assert.equal(await text('#themeList [data-verb-pack="all"] b'), 'All tenses mixed');
+  await page.click('#themes [data-back]');
   await page.click('#startBtn');
   assert.deepEqual(await current(), { id: 'w-la-mantequilla', side: 'a', kind: 'new', phase: 'theme' });
   assert.equal((await header()).label, 'New');
@@ -247,7 +321,9 @@ try {
   await page.click('#startBtn');
   assert.deepEqual(await current(), { id: 't-la-parada', side: 'p', kind: 'review', phase: 'theme' });
   await page.click('.act-yes');
-  await page.waitForSelector('#done.active');
+  await page.waitForSelector('#session.active .card.mc');
+  assert.equal((await current()).phase, 'verb');
+  await finishMCs();
   assert.equal(await text('#doneThemeComplete'), 'Topic complete');
   assert.ok(await page.$eval('#doneAgain', button => button.hidden));
   await page.click('#doneBtn');
