@@ -956,8 +956,17 @@ function introStep(d) {
 }
 
 // ---------- onboarding and profile settings ----------
-const onboardingTitles = ['language', 'welcome', 'settings', 'level'];
-const welcomeTopics = ['offline', 'caliche', 'feedback', 'listening'];
+const onboardingPages = [
+  { title: 'onboarding.welcome', description: 'onboarding.welcomeText', icon: '👋' },
+  { title: 'onboarding.language' },
+  { title: 'onboarding.offlineTitle', description: 'onboarding.offlineText', icon: '↓' },
+  { title: 'onboarding.calicheTitle', description: 'onboarding.calicheText', icon: '“' },
+  { title: 'onboarding.feedbackTitle', description: 'onboarding.feedbackText', icon: '♥︎' },
+  { title: 'onboarding.listeningTitle', description: 'onboarding.listeningText', icon: '♪' },
+  { title: 'goal.label', description: 'onboarding.goalText' },
+  { title: 'onboarding.readAloud', description: 'onboarding.readAloudText' },
+  { title: 'onboarding.level' }
+];
 let onboardingStep = 1;
 let onboardingLevel = state.plan.level;
 let onboardingReplay = false;
@@ -965,27 +974,31 @@ let moreReturn = 'home';
 
 function renderOnboarding() {
   const screen = $('onboarding');
+  const { title, description, icon } = onboardingPages[onboardingStep - 1];
+  const first = onboardingStep === 1;
+  const last = onboardingStep === onboardingPages.length;
   screen.dataset.step = onboardingStep;
-  $('onboardingTitle').textContent = t('onboarding.' + onboardingTitles[onboardingStep - 1]);
+  $('onboardingHeading').classList.toggle('feature', Boolean(icon) && !first);
+  $('onboardingIcon').hidden = !icon;
+  $('onboardingIcon').textContent = icon || '';
+  $('onboardingWelcome').hidden = !first;
+  $('onboardingTitle').textContent = t(title);
+  $('onboardingDescription').hidden = !description;
+  $('onboardingDescription').textContent = description ? t(description) : '';
   screen.querySelectorAll('[data-onboarding-step]').forEach(page => {
     page.hidden = Number(page.dataset.onboardingStep) !== onboardingStep;
   });
   const dots = $('onboardingDots');
-  dots.setAttribute('aria-label', t('onboarding.step', { step: onboardingStep }));
+  dots.setAttribute('aria-label', t('onboarding.step', { step: onboardingStep, total: onboardingPages.length }));
   [...dots.children].forEach((dot, i) => dot.classList.toggle('on', i === onboardingStep - 1));
-  $('onboardingBack').disabled = onboardingStep === 1 && !onboardingReplay;
-  $('onboardingNext').textContent = t(onboardingStep === 4 ? 'onboarding.start' : 'action.next');
-  $('onboardingNext').disabled = onboardingStep === 4 && (!onboardingLevel || !catalogReady);
-  $('onboardingRead').setAttribute('aria-pressed', String(state.settings.tts !== false));
+  $('onboardingClose').hidden = !onboardingReplay;
+  $('onboardingBack').hidden = first;
+  $('onboardingNext').textContent = t(first ? 'onboarding.continue' : last ? 'onboarding.start' : 'action.next');
+  $('onboardingNext').disabled = last && (!onboardingLevel || !catalogReady);
+  const autoplay = state.settings.tts !== false;
+  $('onboardingRead').setAttribute('aria-pressed', String(autoplay));
+  $('onboardingReadState').textContent = t(autoplay ? 'onboarding.audioOn' : 'onboarding.audioOff');
   updateChoices('#onboarding [data-level]', 'level', onboardingLevel);
-  if (onboardingStep === 2) {
-    $('onboardingWelcome').innerHTML = welcomeTopics.map(topic => {
-      const prefix = 'onboarding.' + topic;
-      const copy = esc(t(prefix + 'Text'));
-      return `<li><strong>${esc(t(prefix + 'Title'))}:</strong> ${topic === 'caliche'
-        ? copy.replace('Caliche', '<em>Caliche</em>') : copy}</li>`;
-    }).join('');
-  }
 }
 
 function openOnboarding(replay = false) {
@@ -998,6 +1011,7 @@ function openOnboarding(replay = false) {
   onboardingReplay = replay;
   renderOnboarding();
   show('onboarding');
+  $('onboardingTitle').focus();
 }
 
 function planForLevel(level) {
@@ -1008,7 +1022,7 @@ function planForLevel(level) {
 }
 
 function nextOnboarding() {
-  if (onboardingStep < 4) {
+  if (onboardingStep < onboardingPages.length) {
     onboardingStep++;
     renderOnboarding();
     $('onboardingTitle').focus();
@@ -1128,11 +1142,9 @@ function wire() {
     button.onclick = () => chooseLocale(button.dataset.locale);
   });
   $('replayOnboarding').onclick = () => openOnboarding(true);
+  $('onboardingClose').onclick = () => show('more');
   $('onboardingBack').onclick = () => {
-    if (onboardingStep === 1) {
-      if (onboardingReplay) show('more');
-      return;
-    }
+    if (onboardingStep === 1) return;
     onboardingStep--;
     renderOnboarding();
     $('onboardingTitle').focus();

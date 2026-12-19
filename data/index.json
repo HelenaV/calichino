@@ -199,6 +199,48 @@
    }
   },
   {
+   "id": "themen-hola",
+   "file": "packs/themen-hola.json",
+   "deck": "themen",
+   "title": "Thema: Hallo & Vorstellen",
+   "source": "calichino-v1.5",
+   "count": 24,
+   "rev": "d412dea8",
+   "i18n": {
+    "en": {
+     "title": "Theme: Hello & Introductions"
+    }
+   }
+  },
+  {
+   "id": "themen-numeros",
+   "file": "packs/themen-numeros.json",
+   "deck": "themen",
+   "title": "Thema: Zahlen, Zeit & Farben",
+   "source": "calichino-v1.5",
+   "count": 25,
+   "rev": "fe7f0fba",
+   "i18n": {
+    "en": {
+     "title": "Theme: Numbers, Time & Colors"
+    }
+   }
+  },
+  {
+   "id": "themen-basicos",
+   "file": "packs/themen-basicos.json",
+   "deck": "themen",
+   "title": "Thema: Die 5 Grundverben",
+   "source": "calichino-v1.5",
+   "count": 25,
+   "rev": "b26ef49d",
+   "i18n": {
+    "en": {
+     "title": "Theme: The 5 Core Verbs"
+    }
+   }
+  },
+  {
    "id": "themen-fruta",
    "file": "packs/themen-fruta.json",
    "deck": "themen",
@@ -911,6 +953,48 @@
     "en": {
      "title": "Prices & Bargaining",
      "focus": "Polite usted with se lo and me lo"
+    }
+   }
+  },
+  {
+   "id": "hola",
+   "emoji": "👋",
+   "title": "Hallo & Vorstellen",
+   "focus": "Begrüßungen, Höflichkeit & erste Sätze",
+   "count": 24,
+   "tier": "starter",
+   "i18n": {
+    "en": {
+     "title": "Hello & Introductions",
+     "focus": "Greetings, politeness & first phrases"
+    }
+   }
+  },
+  {
+   "id": "numeros",
+   "emoji": "🔢",
+   "title": "Zahlen, Zeit & Farben",
+   "focus": "Zahlen, Tage, Uhrzeit & Grundfarben",
+   "count": 25,
+   "tier": "starter",
+   "i18n": {
+    "en": {
+     "title": "Numbers, Time & Colors",
+     "focus": "Numbers, days, time & basic colors"
+    }
+   }
+  },
+  {
+   "id": "basicos",
+   "emoji": "🧱",
+   "title": "Die 5 Grundverben",
+   "focus": "ser, estar, tener, ir & hacer im Presente",
+   "count": 25,
+   "tier": "starter",
+   "i18n": {
+    "en": {
+     "title": "The 5 Core Verbs",
+     "focus": "ser, estar, tener, ir & hacer in the present tense"
     }
    }
   },

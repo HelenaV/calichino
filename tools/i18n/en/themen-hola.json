@@ -1,0 +1,386 @@
+{
+  "t-hola": {
+    "meaning": "hello",
+    "anchor": "[[Hello]], how is your mom?",
+    "alts": [
+      "I say “[[hello]]” to my friend.",
+      "[[Hello]], do you have fresh bread?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Hello",
+        "near": "Excuse me",
+        "wrong": "Listen",
+        "wrong2": "Well"
+      }
+    }
+  },
+  "t-buenos-dias": {
+    "meaning": "good morning",
+    "anchor": "Ana says “[[good morning]]” at home.",
+    "alts": [
+      "[[Good morning]], do you have coffee today?",
+      "[[Good morning]], is this my bus?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "good morning",
+        "near": "happy Saturday",
+        "wrong": "good luck",
+        "wrong2": "happy Sunday"
+      }
+    }
+  },
+  "t-buenas-tardes": {
+    "meaning": "good afternoon",
+    "anchor": "At the market, I say “[[good afternoon]]”.",
+    "alts": [
+      "[[Good afternoon]], do you have mangoes today?",
+      "[[Good afternoon]], is it for me?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "good afternoon",
+        "near": "see you soon",
+        "wrong": "have a good trip",
+        "wrong2": "happy Tuesday"
+      }
+    }
+  },
+  "t-buenas-noches": {
+    "meaning": "good evening, good night",
+    "anchor": "Luis says “[[good evening]]” to Ana.",
+    "alts": [
+      "[[Good evening]], do you still have bread?",
+      "I say “[[good night]]” to Mom."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "good evening",
+        "near": "happy Friday",
+        "wrong": "see you tomorrow",
+        "wrong2": "see you Thursday"
+      }
+    }
+  },
+  "t-adios": {
+    "meaning": "goodbye",
+    "anchor": "I say “[[goodbye]]” to my grandma.",
+    "alts": [
+      "Ana says “[[goodbye]]” from home.",
+      "My two friends say “[[goodbye]]”."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "goodbye",
+        "near": "hello",
+        "wrong": "thanks",
+        "wrong2": "best wishes"
+      }
+    }
+  },
+  "t-hasta-luego": {
+    "meaning": "see you later",
+    "anchor": "Luis says “[[see you later]]” outside.",
+    "alts": [
+      "“[[See you later]],” Ana tells me.",
+      "I tell my friends “[[see you later]]”."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "see you later",
+        "near": "see you tomorrow",
+        "wrong": "see you Monday",
+        "wrong2": "see you tonight"
+      }
+    }
+  },
+  "t-por-favor": {
+    "meaning": "please",
+    "anchor": "Can I have water, [[please]]?",
+    "alts": [
+      "Can I have bread, [[please]]?",
+      "Can I have a mango, [[please]]?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "please",
+        "near": "now",
+        "wrong": "today",
+        "wrong2": "too"
+      }
+    }
+  },
+  "t-gracias": {
+    "meaning": "thanks",
+    "anchor": "I say “[[thanks]]” for the coffee.",
+    "alts": [
+      "I smile and say “[[thanks]]”.",
+      "My mom always says “[[thanks]]”."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "thanks",
+        "near": "sorry",
+        "wrong": "goodbye",
+        "wrong2": "hello"
+      }
+    }
+  },
+  "t-muchas-gracias": {
+    "meaning": "many thanks, thank you very much",
+    "anchor": "I say “[[many thanks]]” for the bread.",
+    "alts": [
+      "Ana smiles and says “[[many thanks]]”.",
+      "I always say “[[many thanks]]”, Mom."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "many thanks",
+        "near": "have a good trip",
+        "wrong": "happy Sunday",
+        "wrong2": "see you later"
+      }
+    }
+  },
+  "t-perdon": {
+    "meaning": "excuse me",
+    "anchor": "[[Excuse me]], is that my bus?",
+    "alts": [
+      "[[Excuse me]], is this for me?",
+      "[[Excuse me]], are you Luis?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Excuse me",
+        "near": "Hello",
+        "wrong": "Listen",
+        "wrong2": "Well"
+      }
+    }
+  },
+  "t-si": {
+    "meaning": "yes",
+    "anchor": "She smiles and says “[[yes]]”.",
+    "alts": [
+      "[[Yes]], I live near the market.",
+      "[[Yes]], I’m from San Salvador."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "yes",
+        "near": "no",
+        "wrong": "maybe",
+        "wrong2": "well"
+      }
+    }
+  },
+  "t-no": {
+    "meaning": "no",
+    "anchor": "Ana says “[[no]]” again.",
+    "alts": [
+      "[[No]], my coffee is black.",
+      "[[No]], my house is close by."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "no",
+        "near": "yes",
+        "wrong": "maybe",
+        "wrong2": "well"
+      }
+    }
+  },
+  "t-me-llamo": {
+    "meaning": "my name is",
+    "anchor": "[[My name is]] Ana María Gómez.",
+    "alts": [
+      "[[My name is]] Luis Pérez.",
+      "Hi, [[my name is]] Rosa Díaz."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "My name is",
+        "near": "Your name is",
+        "wrong": "His name is",
+        "wrong2": "Our names are"
+      }
+    }
+  },
+  "t-como-te-llamas": {
+    "meaning": "what’s your name?",
+    "anchor": "Hi, [[what’s your name]]?",
+    "alts": [
+      "And you, [[what’s your name]]?",
+      "[[What’s your name]], my friend?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "what’s your name",
+        "near": "how are you feeling",
+        "wrong": "where are you staying",
+        "wrong2": "what do you like"
+      }
+    }
+  },
+  "t-mucho-gusto": {
+    "meaning": "nice to meet you",
+    "anchor": "[[Nice to meet you]], I’m Ana Gómez.",
+    "alts": [
+      "[[Nice to meet you]], my name’s Rosa.",
+      "[[Nice to meet you]], my name’s Luis."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Nice to meet you",
+        "near": "Thank you very much",
+        "wrong": "See you later",
+        "wrong2": "Good afternoon"
+      }
+    }
+  },
+  "t-como-estas": {
+    "meaning": "how are you?",
+    "anchor": "Hi, Ana, [[how are you]]?",
+    "alts": [
+      "[[How are you]] today, Mom?",
+      "Luis, [[how are you]] today?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "how are you",
+        "near": "what are you doing",
+        "wrong": "where are you",
+        "wrong2": "where are you going"
+      }
+    }
+  },
+  "t-estoy-bien": {
+    "meaning": "I’m fine",
+    "anchor": "Yes, Mom, [[I’m fine]].",
+    "alts": [
+      "Today [[I’m fine]], thanks.",
+      "[[I’m fine]], how about you, Luis?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I’m fine",
+        "near": "I’m feeling better",
+        "wrong": "I’m tired",
+        "wrong2": "I’m sick"
+      }
+    }
+  },
+  "t-soy-de": {
+    "meaning": "I’m from",
+    "anchor": "Hi, [[I’m from]] Santa Ana.",
+    "alts": [
+      "[[I’m from]] El Salvador.",
+      "[[I’m from]] San Salvador, Ana."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I’m from",
+        "near": "I live in",
+        "wrong": "I work in",
+        "wrong2": "I study in"
+      }
+    }
+  },
+  "t-vivo-en": {
+    "meaning": "I live in",
+    "anchor": "Now [[I live in]] Santa Ana.",
+    "alts": [
+      "[[I live in]] San Salvador, Mom.",
+      "[[I live in]] a small house."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I live in",
+        "near": "I’m from",
+        "wrong": "I work in",
+        "wrong2": "I study in"
+      }
+    }
+  },
+  "t-hablo-un-poco-de-espanol": {
+    "meaning": "I speak a little Spanish",
+    "anchor": "[[I speak a little Spanish]], Ana.",
+    "alts": [
+      "Here [[I speak a little Spanish]].",
+      "Yes, [[I speak a little Spanish]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I speak a little Spanish",
+        "near": "I speak much more English",
+        "wrong": "I understand Spanish quite well",
+        "wrong2": "I study Spanish every day"
+      }
+    }
+  },
+  "t-no-entiendo": {
+    "meaning": "I don’t understand",
+    "anchor": "Sorry, [[I don’t understand]] that.",
+    "alts": [
+      "[[I don’t understand]] the question, Ana.",
+      "[[I don’t understand]] this menu."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I don’t understand",
+        "near": "I don’t see it",
+        "wrong": "I don’t have it",
+        "wrong2": "I don’t want it"
+      }
+    }
+  },
+  "t-mas-despacio-por-favor": {
+    "meaning": "more slowly, please",
+    "anchor": "[[More slowly, please]], I don’t understand.",
+    "alts": [
+      "[[More slowly, please]], I’m not following.",
+      "Can you speak [[more slowly, please]]?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "More slowly, please",
+        "near": "More loudly, please",
+        "wrong": "Faster, please",
+        "wrong2": "More clearly, please"
+      }
+    }
+  },
+  "t-donde-esta": {
+    "meaning": "where is it?",
+    "anchor": "[[Where is]] the market?",
+    "alts": [
+      "[[Where is]] my coffee?",
+      "[[Where is]] the bathroom?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Where is",
+        "near": "How is",
+        "wrong": "Who owns",
+        "wrong2": "What’s the name of"
+      }
+    }
+  },
+  "t-que-es-esto": {
+    "meaning": "what is this?",
+    "anchor": "Ana, [[what is this]]?",
+    "alts": [
+      "Mom, [[what is this]]?",
+      "Luis, do you know [[what this is]]?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "what is this",
+        "near": "what’s that over there",
+        "wrong": "what’s here",
+        "wrong2": "what do I have here"
+      }
+    }
+  }
+}

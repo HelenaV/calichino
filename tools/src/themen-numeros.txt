@@ -1,0 +1,227 @@
+# deck: themen · Thema: numeros
+
+@ uno | eins
+Y: Wort
+R: 1
+ES: uno ; dos ; tres ; cuatro
+DE: eins ; zwei ; drei ; vier
+S: De estos panes quiero [[uno]]. || Von diesen Broten möchte ich [[eins]].
+S: Aquí solo necesito [[uno]], Ana. || Hier brauche ich nur [[eins]], Ana.
+S: Para mí solo queda [[uno]]. || Für mich bleibt nur [[eins]] übrig.
+
+@ dos | zwei
+Y: Wort
+R: 1
+ES: dos ; tres ; cuatro ; cinco
+DE: zwei ; drei ; vier ; fünf
+S: Tengo [[dos]] mangos en casa. || Ich habe [[zwei]] Mangos zu Hause.
+S: Veo [[dos]] buses aquí. || Ich sehe hier [[zwei]] Busse.
+S: Ana compra [[dos]] pupusas. || Ana kauft [[zwei]] Pupusas.
+
+@ tres | drei
+Y: Wort
+R: 1
+ES: tres ; dos ; cuatro ; seis
+DE: drei ; zwei ; vier ; sechs
+S: Quiero [[tres]] mangos, por favor. || Ich möchte [[drei]] Mangos, bitte.
+S: Ana compra [[tres]] panes. || Ana kauft [[drei]] Brote.
+S: Tengo [[tres]] amigos aquí. || Ich habe hier [[drei]] Freunde.
+
+@ cuatro | vier
+Y: Wort
+R: 1
+ES: cuatro ; tres ; cinco ; seis
+DE: vier ; drei ; fünf ; sechs
+S: Aquí hay [[cuatro]] pupusas. || Hier gibt es [[vier]] Pupusas.
+S: Compro [[cuatro]] vasos de agua. || Ich kaufe [[vier]] Gläser Wasser.
+S: Luis tiene [[cuatro]] perros. || Luis hat [[vier]] Hunde.
+
+@ cinco | fünf
+Y: Wort
+R: 1
+ES: cinco ; cuatro ; seis ; siete
+DE: fünf ; vier ; sechs ; sieben
+S: El pan cuesta [[cinco]] dólares. || Das Brot kostet [[fünf]] Dollar.
+S: Son las [[cinco]] de la tarde. || Es ist [[fünf]] Uhr nachmittags.
+S: Mi perro tiene [[cinco]] años. || Mein Hund ist [[fünf]] Jahre alt.
+
+@ seis | sechs
+Y: Wort
+R: 1
+ES: seis ; cuatro ; cinco ; ocho
+DE: sechs ; vier ; fünf ; acht
+S: En casa tengo [[seis]] vasos. || Zu Hause habe ich [[sechs]] Gläser.
+S: Ana hace [[seis]] pupusas. || Ana macht [[sechs]] Pupusas.
+S: Hay [[seis]] mangos aquí. || Hier liegen [[sechs]] Mangos.
+
+@ siete | sieben
+Y: Wort
+R: 1
+ES: siete ; seis ; ocho ; nueve
+DE: sieben ; sechs ; acht ; neun
+S: Ana tiene [[siete]] libros en casa. || Ana hat [[sieben]] Bücher zu Hause.
+S: El bus sale a las [[siete]]. || Der Bus fährt um [[sieben]] ab.
+S: En la mesa hay [[siete]] tazas. || Auf dem Tisch stehen [[sieben]] Tassen.
+
+@ ocho | acht
+Y: Wort
+R: 1
+ES: ocho ; seis ; siete ; nueve
+DE: acht ; sechs ; sieben ; neun
+S: En la casa hay [[ocho]] sillas. || Im Haus stehen [[acht]] Stühle.
+S: La tienda abre a las [[ocho]]. || Der Laden öffnet um [[acht]].
+S: Luis compra [[ocho]] mangos. || Luis kauft [[acht]] Mangos.
+
+@ nueve | neun
+Y: Wort
+R: 1
+ES: nueve ; siete ; ocho ; diez
+DE: neun ; sieben ; acht ; zehn
+S: Hay [[nueve]] panes en la mesa. || Auf dem Tisch liegen [[neun]] Brote.
+S: El bus llega a las [[nueve]]. || Der Bus kommt um [[neun]] an.
+S: Tengo [[nueve]] fotos aquí. || Ich habe hier [[neun]] Fotos.
+
+@ diez | zehn
+Y: Wort
+R: 1
+ES: diez ; ocho ; once ; doce
+DE: zehn ; acht ; elf ; zwölf
+S: Las pupusas cuestan [[diez]] dólares. || Die Pupusas kosten [[zehn]] Dollar.
+S: Hay [[diez]] niños en casa. || Zu Hause sind [[zehn]] Kinder.
+S: Ana compra [[diez]] naranjas. || Ana kauft [[zehn]] Orangen.
+
+@ veinte | zwanzig
+Y: Wort
+R: 1
+ES: veinte ; doce ; treinta ; cuarenta
+DE: zwanzig ; zwölf ; dreißig ; vierzig
+S: Tengo [[veinte]] dólares para café. || Ich habe [[zwanzig]] Dollar für Kaffee.
+S: Ana tiene [[veinte]] años. || Ana ist [[zwanzig]] Jahre alt.
+S: Luis vende [[veinte]] mangos. || Luis verkauft [[zwanzig]] Mangos.
+
+@ cincuenta | fünfzig
+Y: Wort
+R: 1
+ES: cincuenta ; treinta ; cuarenta ; sesenta
+DE: fünfzig ; dreißig ; vierzig ; sechzig
+S: Mi mamá tiene [[cincuenta]] años. || Meine Mama ist [[fünfzig]] Jahre alt.
+S: Ana tiene [[cincuenta]] dólares. || Ana hat [[fünfzig]] Dollar.
+S: Aquí venden [[cincuenta]] panes al día. || Hier verkaufen sie täglich [[fünfzig]] Brote.
+
+@ cien | hundert
+Y: Wort
+R: 1
+ES: cien ; setenta ; ochenta ; noventa
+DE: hundert ; siebzig ; achtzig ; neunzig
+S: Aquí venden [[cien]] pupusas al día. || Hier verkaufen sie täglich [[hundert]] Pupusas.
+S: Este bus lleva [[cien]] personas. || In diesem Bus fahren [[hundert]] Leute.
+S: Luis tiene [[cien]] fotos. || Luis hat [[hundert]] Fotos.
+
+@ hoy | heute
+Y: Wort
+R: 1
+ES: Hoy ; Mañana ; Luego ; Temprano
+DE: Heute ; Morgen ; Später ; Früh
+S: [[Hoy]] compro pan con Ana. || [[Heute]] kaufe ich mit Ana Brot.
+S: [[Hoy]] vamos a la playa. || [[Heute]] gehen wir an den Strand.
+S: Tomamos café en casa [[hoy]]. || Wir trinken [[heute]] zu Hause Kaffee.
+
+@ mañana | morgen
+Y: Wort
+R: 1
+ES: Mañana ; Hoy ; Luego ; Temprano
+DE: Morgen ; Heute ; Später ; Früh
+S: [[Mañana]] voy al mercado. || [[Morgen]] gehe ich zum Markt.
+S: [[Mañana]] comemos pupusas en casa. || [[Morgen]] essen wir zu Hause Pupusas.
+S: ¿Tienes tiempo [[mañana]], Ana? || Hast du [[morgen]] Zeit, Ana?
+N: Ohne Artikel bedeutet mañana „morgen“. Mit la ist der Morgen gemeint.
+
+@ la mañana | der Morgen
+Y: Wort
+R: 1
+ES: La mañana ; La noche ; La tarde ; La semana
+DE: Der Morgen ; Der Abend ; Der Nachmittag ; Der Tag
+S: [[La mañana]] pasa muy rápido. || [[Der Morgen]] vergeht sehr schnell.
+S: Por [[la mañana]] tomo café. || [[Am Morgen]] trinke ich Kaffee.
+S: Trabajo por [[la mañana]], Ana. || Ich arbeite [[am Morgen]], Ana.
+
+@ la tarde | der Nachmittag
+Y: Wort
+R: 1
+ES: La tarde ; La mañana ; La noche ; La semana
+DE: Der Nachmittag ; Der Morgen ; Der Abend ; Der Tag
+S: [[La tarde]] está muy tranquila. || [[Der Nachmittag]] ist ganz ruhig.
+S: En [[la tarde]] comemos pupusas. || [[Am Nachmittag]] essen wir Pupusas.
+S: Leo por [[la tarde]], Ana. || Ich lese [[am Nachmittag]], Ana.
+
+@ la noche | die Nacht, der Abend
+Y: Wort
+R: 1
+ES: La noche ; La mañana ; La tarde ; La semana
+DE: Die Nacht ; Die Pause ; Die Reise ; Die Woche
+S: [[La noche]] es muy fría. || [[Die Nacht]] ist sehr kalt.
+S: Por [[la noche]] cenamos en casa. || [[Am Abend]] essen wir zu Hause.
+S: Por [[la noche]] duermo bien. || [[In der Nacht]] schlafe ich gut.
+
+@ ¿qué hora es? | wie spät ist es?
+Y: Wendung
+R: 1
+ES: ¿qué hora es ; ¿a qué hora sale ; ¿qué día es ; ¿cuándo llega Ana
+DE: wie spät ist es ; wann fährt er ab ; welcher Tag ist heute ; wann kommt Ana
+S: Perdón, [[¿qué hora es]]? || Entschuldigung, [[wie spät ist es]]?
+S: Mamá, [[¿qué hora es]]? || Mama, [[wie spät ist es]]?
+S: Y ahora, [[¿qué hora es]]? || Und jetzt, [[wie spät ist es]]?
+
+@ el lunes | der Montag
+Y: Wort
+R: 1
+ES: el lunes ; el martes ; el jueves ; el viernes
+DE: der Montag ; der Dienstag ; der Donnerstag ; der Freitag
+S: Mi día libre es [[el lunes]]. || Mein freier Tag ist [[der Montag]].
+S: [[El lunes]] voy al mercado. || [[Am Montag]] gehe ich zum Markt.
+S: ¿Tienes tiempo [[el lunes]], Ana? || Hast du [[am Montag]] Zeit, Ana?
+
+@ el fin de semana | das Wochenende
+Y: Wendung
+R: 1
+ES: El fin de semana ; El día ; El verano ; El mes
+DE: Das Wochenende ; Das Jahr ; Das Schuljahr ; Das Halbjahr
+S: [[El fin de semana]] es corto. || [[Das Wochenende]] ist kurz.
+S: Trabajo [[el fin de semana]], Ana. || Ich arbeite [[am Wochenende]], Ana.
+S: [[El fin de semana]] como pupusas. || [[Am Wochenende]] esse ich Pupusas.
+
+@ nunca | nie
+Y: Wort
+R: 1
+ES: Nunca ; Siempre ; A veces ; Casi siempre
+DE: nie ; immer ; manchmal ; fast immer
+S: [[Nunca]] tomo café de noche. || Abends trinke ich [[nie]] Kaffee.
+S: Ana [[nunca]] compra pan aquí. || Ana kauft hier [[nie]] Brot.
+S: Luis [[nunca]] llega tarde. || Luis kommt [[nie]] zu spät.
+
+@ rojo | rot
+Y: Wort
+R: 1
+ES: rojo ; azul ; blanco ; negro
+DE: rot ; blau ; weiß ; schwarz
+S: El bus es [[rojo]]. || Der Bus ist [[rot]].
+S: Mi vaso es [[rojo]]. || Mein Glas ist [[rot]].
+S: Ana tiene un carro [[rojo]]. || Ana hat ein [[rotes]] Auto.
+
+@ azul | blau
+Y: Wort
+R: 1
+ES: azul ; rojo ; blanco ; negro
+DE: blau ; rot ; weiß ; schwarz
+S: Mi vaso es [[azul]]. || Mein Glas ist [[blau]].
+S: El mar se ve [[azul]]. || Das Meer sieht [[blau]] aus.
+S: Tengo un bus [[azul]] pequeño. || Ich habe einen kleinen [[blauen]] Bus.
+
+@ blanco | weiß
+Y: Wort
+R: 1
+ES: blanco ; negro ; rojo ; azul
+DE: weiß ; schwarz ; rot ; blau
+S: El plato es [[blanco]]. || Der Teller ist [[weiß]].
+S: Mi perro es [[blanco]]. || Mein Hund ist [[weiß]].
+S: Como pan [[blanco]] en casa. || Zu Hause esse ich [[Weißbrot]].

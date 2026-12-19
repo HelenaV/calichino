@@ -1,0 +1,403 @@
+{
+  "t-uno": {
+    "meaning": "one",
+    "anchor": "I want [[one]] of these loaves.",
+    "alts": [
+      "I only need [[one]] here, Ana.",
+      "There’s only [[one]] left for me."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "one",
+        "near": "two",
+        "wrong": "three",
+        "wrong2": "four"
+      }
+    }
+  },
+  "t-dos": {
+    "meaning": "two",
+    "anchor": "I have [[two]] mangoes at home.",
+    "alts": [
+      "I see [[two]] buses here.",
+      "Ana buys [[two]] pupusas."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "two",
+        "near": "three",
+        "wrong": "four",
+        "wrong2": "five"
+      }
+    }
+  },
+  "t-tres": {
+    "meaning": "three",
+    "anchor": "I’d like [[three]] mangoes, please.",
+    "alts": [
+      "Ana buys [[three]] loaves.",
+      "I have [[three]] friends here."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "three",
+        "near": "two",
+        "wrong": "four",
+        "wrong2": "six"
+      }
+    }
+  },
+  "t-cuatro": {
+    "meaning": "four",
+    "anchor": "There are [[four]] pupusas here.",
+    "alts": [
+      "I buy [[four]] glasses of water.",
+      "Luis has [[four]] dogs."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "four",
+        "near": "three",
+        "wrong": "five",
+        "wrong2": "six"
+      }
+    }
+  },
+  "t-cinco": {
+    "meaning": "five",
+    "anchor": "The bread costs [[five]] dollars.",
+    "alts": [
+      "It’s [[five]] in the afternoon.",
+      "My dog is [[five]] years old."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "five",
+        "near": "four",
+        "wrong": "six",
+        "wrong2": "seven"
+      }
+    }
+  },
+  "t-seis": {
+    "meaning": "six",
+    "anchor": "I have [[six]] glasses at home.",
+    "alts": [
+      "Ana makes [[six]] pupusas.",
+      "There are [[six]] mangoes here."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "six",
+        "near": "four",
+        "wrong": "five",
+        "wrong2": "eight"
+      }
+    }
+  },
+  "t-siete": {
+    "meaning": "seven",
+    "anchor": "Ana has [[seven]] books at home.",
+    "alts": [
+      "The bus leaves at [[seven]].",
+      "There are [[seven]] cups on the table."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "seven",
+        "near": "six",
+        "wrong": "eight",
+        "wrong2": "nine"
+      }
+    }
+  },
+  "t-ocho": {
+    "meaning": "eight",
+    "anchor": "There are [[eight]] chairs in the house.",
+    "alts": [
+      "The shop opens at [[eight]].",
+      "Luis buys [[eight]] mangoes."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "eight",
+        "near": "six",
+        "wrong": "seven",
+        "wrong2": "nine"
+      }
+    }
+  },
+  "t-nueve": {
+    "meaning": "nine",
+    "anchor": "There are [[nine]] loaves on the table.",
+    "alts": [
+      "The bus arrives at [[nine]].",
+      "I have [[nine]] photos here."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "nine",
+        "near": "seven",
+        "wrong": "eight",
+        "wrong2": "ten"
+      }
+    }
+  },
+  "t-diez": {
+    "meaning": "ten",
+    "anchor": "The pupusas cost [[ten]] dollars.",
+    "alts": [
+      "There are [[ten]] kids at home.",
+      "Ana buys [[ten]] oranges."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "ten",
+        "near": "eight",
+        "wrong": "eleven",
+        "wrong2": "twelve"
+      }
+    }
+  },
+  "t-veinte": {
+    "meaning": "twenty",
+    "anchor": "I have [[twenty]] dollars for coffee.",
+    "alts": [
+      "Ana is [[twenty]] years old.",
+      "Luis sells [[twenty]] mangoes."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "twenty",
+        "near": "twelve",
+        "wrong": "thirty",
+        "wrong2": "forty"
+      }
+    }
+  },
+  "t-cincuenta": {
+    "meaning": "fifty",
+    "anchor": "My mom is [[fifty]] years old.",
+    "alts": [
+      "Ana has [[fifty]] dollars.",
+      "They sell [[fifty]] loaves here daily."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "fifty",
+        "near": "thirty",
+        "wrong": "forty",
+        "wrong2": "sixty"
+      }
+    }
+  },
+  "t-cien": {
+    "meaning": "one hundred",
+    "anchor": "They sell [[one hundred]] pupusas here daily.",
+    "alts": [
+      "This bus carries [[one hundred]] people.",
+      "Luis has [[one hundred]] photos."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "one hundred",
+        "near": "seventy",
+        "wrong": "eighty",
+        "wrong2": "ninety"
+      }
+    }
+  },
+  "t-hoy": {
+    "meaning": "today",
+    "anchor": "[[Today]] I buy bread with Ana.",
+    "alts": [
+      "[[Today]] we’re going to the beach.",
+      "We’re having coffee at home [[today]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Today",
+        "near": "Tomorrow",
+        "wrong": "Later",
+        "wrong2": "Early"
+      }
+    }
+  },
+  "t-manana": {
+    "meaning": "tomorrow",
+    "anchor": "[[Tomorrow]] I’m going to the market.",
+    "alts": [
+      "We’re eating pupusas at home [[tomorrow]].",
+      "Do you have time [[tomorrow]], Ana?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Tomorrow",
+        "near": "Today",
+        "wrong": "Later",
+        "wrong2": "Early"
+      }
+    },
+    "note": "By itself, mañana means “tomorrow.” Add la to say “the morning.”"
+  },
+  "t-la-manana": {
+    "meaning": "the morning",
+    "anchor": "[[The morning]] goes by quickly.",
+    "alts": [
+      "I drink coffee in [[the morning]].",
+      "I work in [[the morning]], Ana."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "The morning",
+        "near": "The night",
+        "wrong": "The afternoon",
+        "wrong2": "The week"
+      }
+    }
+  },
+  "t-la-tarde": {
+    "meaning": "the afternoon",
+    "anchor": "[[The afternoon]] is very quiet.",
+    "alts": [
+      "We eat pupusas in [[the afternoon]].",
+      "I read in [[the afternoon]], Ana."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "The afternoon",
+        "near": "The morning",
+        "wrong": "The night",
+        "wrong2": "The week"
+      }
+    }
+  },
+  "t-la-noche": {
+    "meaning": "the night, the evening",
+    "anchor": "[[The night]] is very cold.",
+    "alts": [
+      "We eat at home in [[the evening]].",
+      "I sleep well at [[night]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "The night",
+        "near": "The morning",
+        "wrong": "The afternoon",
+        "wrong2": "The week"
+      }
+    }
+  },
+  "t-que-hora-es": {
+    "meaning": "what time is it?",
+    "anchor": "Excuse me, [[what time is it]]?",
+    "alts": [
+      "Mom, [[what time is it]]?",
+      "And now, [[what time is it]]?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "what time is it",
+        "near": "what time does it leave",
+        "wrong": "what day is it",
+        "wrong2": "when does Ana arrive"
+      }
+    }
+  },
+  "t-el-lunes": {
+    "meaning": "Monday",
+    "anchor": "My day off is [[Monday]].",
+    "alts": [
+      "I go to the market on [[Monday]].",
+      "Are you free on [[Monday]], Ana?"
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "Monday",
+        "near": "Tuesday",
+        "wrong": "Thursday",
+        "wrong2": "Friday"
+      }
+    }
+  },
+  "t-el-fin-de-semana": {
+    "meaning": "the weekend",
+    "anchor": "[[The weekend]] is short.",
+    "alts": [
+      "I work on [[the weekend]], Ana.",
+      "I eat pupusas on [[the weekend]]."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "The weekend",
+        "near": "The day",
+        "wrong": "The summer",
+        "wrong2": "The month"
+      }
+    }
+  },
+  "t-nunca": {
+    "meaning": "never",
+    "anchor": "I [[never]] drink coffee at night.",
+    "alts": [
+      "Ana [[never]] buys bread here.",
+      "Luis is [[never]] late."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "never",
+        "near": "always",
+        "wrong": "sometimes",
+        "wrong2": "almost always"
+      }
+    }
+  },
+  "t-rojo": {
+    "meaning": "red",
+    "anchor": "The bus is [[red]].",
+    "alts": [
+      "My glass is [[red]].",
+      "Ana has a [[red]] car."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "red",
+        "near": "blue",
+        "wrong": "white",
+        "wrong2": "black"
+      }
+    }
+  },
+  "t-azul": {
+    "meaning": "blue",
+    "anchor": "My glass is [[blue]].",
+    "alts": [
+      "The sea looks [[blue]].",
+      "I have a little [[blue]] bus."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "blue",
+        "near": "red",
+        "wrong": "white",
+        "wrong2": "black"
+      }
+    }
+  },
+  "t-blanco": {
+    "meaning": "white",
+    "anchor": "The plate is [[white]].",
+    "alts": [
+      "My dog is [[white]].",
+      "I eat [[white bread]] at home."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "white",
+        "near": "black",
+        "wrong": "red",
+        "wrong2": "blue"
+      }
+    }
+  }
+}

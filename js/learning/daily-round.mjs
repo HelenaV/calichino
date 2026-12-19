@@ -53,7 +53,7 @@ export function themeDone(ctx, themeId) {
 
 export function defaultThemeForLevel(ctx, level) {
   const unfinished = ctx.themes.filter(({ id }) => !themeDone(ctx, id));
-  const preferredId = { a0: 'dia', a1: 'dia', a2: 'preise' }[level];
+  const preferredId = { a0: 'hola', a1: 'hola', a2: 'preise' }[level];
   const tier = level === 'a0' || level === 'a1' ? 'starter' : level;
   return (unfinished.find(({ id }) => id === preferredId) ??
     unfinished.find(theme => theme.tier === tier) ??

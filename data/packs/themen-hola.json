@@ -1,0 +1,1442 @@
+{
+ "pack": "themen-hola",
+ "deck": "themen",
+ "title": "Thema: Hallo & Vorstellen",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "hola",
+   "meaning": "hallo",
+   "id": "t-hola",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Hola]], ¿cómo está tu mamá?",
+    "de": "[[Hallo]], wie geht’s deiner Mutter?"
+   },
+   "alts": [
+    {
+     "es": "Digo «[[hola]]» a mi amigo.",
+     "de": "Ich sage meinem Freund „[[hallo]]“."
+    },
+    {
+     "es": "[[Hola]], ¿tienes pan fresco?",
+     "de": "[[Hallo]], hast du frisches Brot?"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "Hola",
+     "near": "Perdón",
+     "wrong": "Oye",
+     "wrong2": "Bueno"
+    },
+    "es_de": {
+     "correct": "Hallo",
+     "near": "Entschuldigung",
+     "wrong": "Sag mal",
+     "wrong2": "Also"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "hello",
+     "anchor": "[[Hello]], how is your mom?",
+     "alts": [
+      "I say “[[hello]]” to my friend.",
+      "[[Hello]], do you have fresh bread?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Hello",
+       "near": "Excuse me",
+       "wrong": "Listen",
+       "wrong2": "Well"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "buenos días",
+   "meaning": "guten Morgen",
+   "id": "t-buenos-dias",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Ana dice «[[buenos días]]» en casa.",
+    "de": "Ana sagt zu Hause „[[guten Morgen]]“."
+   },
+   "alts": [
+    {
+     "es": "[[Buenos días]], ¿tienes café hoy?",
+     "de": "[[Guten Morgen]], hast du heute Kaffee?"
+    },
+    {
+     "es": "[[Buenos días]], ¿es este mi bus?",
+     "de": "[[Guten Morgen]], ist das mein Bus?"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "buenos días",
+     "near": "feliz sábado",
+     "wrong": "buena suerte",
+     "wrong2": "feliz domingo"
+    },
+    "es_de": {
+     "correct": "guten Morgen",
+     "near": "schönen Samstag",
+     "wrong": "viel Glück",
+     "wrong2": "schönen Sonntag"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "good morning",
+     "anchor": "Ana says “[[good morning]]” at home.",
+     "alts": [
+      "[[Good morning]], do you have coffee today?",
+      "[[Good morning]], is this my bus?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "good morning",
+       "near": "happy Saturday",
+       "wrong": "good luck",
+       "wrong2": "happy Sunday"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "buenas tardes",
+   "meaning": "guten Nachmittag, guten Tag",
+   "id": "t-buenas-tardes",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Digo «[[buenas tardes]]» en el mercado.",
+    "de": "Ich sage am Markt „[[guten Tag]]“."
+   },
+   "alts": [
+    {
+     "es": "[[Buenas tardes]], ¿tiene mangos hoy?",
+     "de": "[[Guten Tag]], haben Sie heute Mangos?"
+    },
+    {
+     "es": "[[Buenas tardes]], ¿es para mí?",
+     "de": "[[Guten Tag]], ist das für mich?"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "buenas tardes",
+     "near": "hasta pronto",
+     "wrong": "buen viaje",
+     "wrong2": "feliz martes"
+    },
+    "es_de": {
+     "correct": "guten Tag",
+     "near": "bis bald",
+     "wrong": "gute Reise",
+     "wrong2": "schönen Dienstag"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "good afternoon",
+     "anchor": "At the market, I say “[[good afternoon]]”.",
+     "alts": [
+      "[[Good afternoon]], do you have mangoes today?",
+      "[[Good afternoon]], is it for me?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "good afternoon",
+       "near": "see you soon",
+       "wrong": "have a good trip",
+       "wrong2": "happy Tuesday"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "buenas noches",
+   "meaning": "guten Abend, gute Nacht",
+   "id": "t-buenas-noches",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Luis dice «[[buenas noches]]» a Ana.",
+    "de": "Luis sagt „[[guten Abend]]“ zu Ana."
+   },
+   "alts": [
+    {
+     "es": "[[Buenas noches]], ¿tienes pan todavía?",
+     "de": "[[Guten Abend]], hast du noch Brot?"
+    },
+    {
+     "es": "Digo «[[buenas noches]]» a mamá.",
+     "de": "Ich sage Mama „[[gute Nacht]]“."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "buenas noches",
+     "near": "feliz viernes",
+     "wrong": "hasta mañana",
+     "wrong2": "hasta el jueves"
+    },
+    "es_de": {
+     "correct": "guten Abend",
+     "near": "schönen Freitag",
+     "wrong": "bis morgen",
+     "wrong2": "bis Donnerstag"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "good evening, good night",
+     "anchor": "Luis says “[[good evening]]” to Ana.",
+     "alts": [
+      "[[Good evening]], do you still have bread?",
+      "I say “[[good night]]” to Mom."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "good evening",
+       "near": "happy Friday",
+       "wrong": "see you tomorrow",
+       "wrong2": "see you Thursday"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "adiós",
+   "meaning": "tschüss, auf Wiedersehen",
+   "id": "t-adios",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Digo «[[adiós]]» a mi abuela.",
+    "de": "Ich sage meiner Oma „[[tschüss]]“."
+   },
+   "alts": [
+    {
+     "es": "Ana me dice «[[adiós]]» desde casa.",
+     "de": "Ana sagt von zu Hause „[[tschüss]]“."
+    },
+    {
+     "es": "Mis dos amigos dicen «[[adiós]]».",
+     "de": "Meine zwei Freunde sagen „[[tschüss]]“."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "adiós",
+     "near": "hola",
+     "wrong": "gracias",
+     "wrong2": "saludos"
+    },
+    "es_de": {
+     "correct": "tschüss",
+     "near": "hallo",
+     "wrong": "danke",
+     "wrong2": "liebe Grüße"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "goodbye",
+     "anchor": "I say “[[goodbye]]” to my grandma.",
+     "alts": [
+      "Ana says “[[goodbye]]” from home.",
+      "My two friends say “[[goodbye]]”."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "goodbye",
+       "near": "hello",
+       "wrong": "thanks",
+       "wrong2": "best wishes"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "hasta luego",
+   "meaning": "bis später",
+   "id": "t-hasta-luego",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Luis dice «[[hasta luego]]» afuera.",
+    "de": "Draußen sagt Luis „[[bis später]]“."
+   },
+   "alts": [
+    {
+     "es": "Ana me dice «[[hasta luego]]».",
+     "de": "Ana sagt zu mir „[[bis später]]“."
+    },
+    {
+     "es": "Digo «[[hasta luego]]» a mis amigos.",
+     "de": "Ich sage meinen Freunden „[[bis später]]“."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "hasta luego",
+     "near": "hasta mañana",
+     "wrong": "hasta el lunes",
+     "wrong2": "hasta la noche"
+    },
+    "es_de": {
+     "correct": "bis später",
+     "near": "bis morgen",
+     "wrong": "bis Montag",
+     "wrong2": "bis heute Abend"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "see you later",
+     "anchor": "Luis says “[[see you later]]” outside.",
+     "alts": [
+      "“[[See you later]],” Ana tells me.",
+      "I tell my friends “[[see you later]]”."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "see you later",
+       "near": "see you tomorrow",
+       "wrong": "see you Monday",
+       "wrong2": "see you tonight"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "por favor",
+   "meaning": "bitte",
+   "id": "t-por-favor",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "¿Me das agua, [[por favor]]?",
+    "de": "Gibst du mir [[bitte]] Wasser?"
+   },
+   "alts": [
+    {
+     "es": "[[Por favor]], ¿me das pan?",
+     "de": "Gibst du mir [[bitte]] Brot?"
+    },
+    {
+     "es": "¿Me das un mango, [[por favor]]?",
+     "de": "Gibst du mir [[bitte]] eine Mango?"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "por favor",
+     "near": "ya",
+     "wrong": "hoy",
+     "wrong2": "también"
+    },
+    "es_de": {
+     "correct": "bitte",
+     "near": "jetzt",
+     "wrong": "heute",
+     "wrong2": "auch"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "please",
+     "anchor": "Can I have water, [[please]]?",
+     "alts": [
+      "Can I have bread, [[please]]?",
+      "Can I have a mango, [[please]]?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "please",
+       "near": "now",
+       "wrong": "today",
+       "wrong2": "too"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "gracias",
+   "meaning": "danke",
+   "id": "t-gracias",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Digo «[[gracias]]» por el café.",
+    "de": "Ich sage „[[danke]]“ für den Kaffee."
+   },
+   "alts": [
+    {
+     "es": "Sonrío y digo «[[gracias]]».",
+     "de": "Ich lächle und sage „[[danke]]“."
+    },
+    {
+     "es": "Mi mamá siempre dice «[[gracias]]».",
+     "de": "Meine Mama sagt immer „[[danke]]“."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "gracias",
+     "near": "perdón",
+     "wrong": "adiós",
+     "wrong2": "hola"
+    },
+    "es_de": {
+     "correct": "danke",
+     "near": "verzeih mir",
+     "wrong": "tschüss",
+     "wrong2": "hallo"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "thanks",
+     "anchor": "I say “[[thanks]]” for the coffee.",
+     "alts": [
+      "I smile and say “[[thanks]]”.",
+      "My mom always says “[[thanks]]”."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "thanks",
+       "near": "sorry",
+       "wrong": "goodbye",
+       "wrong2": "hello"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "muchas gracias",
+   "meaning": "vielen Dank",
+   "id": "t-muchas-gracias",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Digo «[[muchas gracias]]» por el pan.",
+    "de": "Ich sage „[[vielen Dank]]“ fürs Brot."
+   },
+   "alts": [
+    {
+     "es": "Ana sonríe y dice «[[muchas gracias]]».",
+     "de": "Ana lächelt und sagt „[[vielen Dank]]“."
+    },
+    {
+     "es": "Siempre digo «[[muchas gracias]]», mamá.",
+     "de": "Ich sage immer „[[vielen Dank]]“, Mama."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "muchas gracias",
+     "near": "buen viaje",
+     "wrong": "feliz domingo",
+     "wrong2": "hasta luego"
+    },
+    "es_de": {
+     "correct": "vielen Dank",
+     "near": "gute Reise",
+     "wrong": "schönen Sonntag",
+     "wrong2": "bis später"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "many thanks, thank you very much",
+     "anchor": "I say “[[many thanks]]” for the bread.",
+     "alts": [
+      "Ana smiles and says “[[many thanks]]”.",
+      "I always say “[[many thanks]]”, Mom."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "many thanks",
+       "near": "have a good trip",
+       "wrong": "happy Sunday",
+       "wrong2": "see you later"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "perdón",
+   "meaning": "Entschuldigung",
+   "id": "t-perdon",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Perdón]], ¿ese es mi bus?",
+    "de": "[[Entschuldigung]], ist das da mein Bus?"
+   },
+   "alts": [
+    {
+     "es": "[[Perdón]], ¿esto es para mí?",
+     "de": "[[Entschuldigung]], ist das für mich?"
+    },
+    {
+     "es": "[[Perdón]], ¿tú eres Luis?",
+     "de": "[[Entschuldigung]], bist du Luis?"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "Perdón",
+     "near": "Hola",
+     "wrong": "Oye",
+     "wrong2": "Bueno"
+    },
+    "es_de": {
+     "correct": "Entschuldigung",
+     "near": "Hallo",
+     "wrong": "Sag mal",
+     "wrong2": "Also"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "excuse me",
+     "anchor": "[[Excuse me]], is that my bus?",
+     "alts": [
+      "[[Excuse me]], is this for me?",
+      "[[Excuse me]], are you Luis?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Excuse me",
+       "near": "Hello",
+       "wrong": "Listen",
+       "wrong2": "Well"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "sí",
+   "meaning": "ja",
+   "id": "t-si",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Sonríe y dice «[[sí]]».",
+    "de": "Sie lächelt und sagt „[[ja]]“."
+   },
+   "alts": [
+    {
+     "es": "[[Sí]], vivo cerca del mercado.",
+     "de": "[[Ja]], ich wohne nahe am Markt."
+    },
+    {
+     "es": "[[Sí]], soy de San Salvador.",
+     "de": "[[Ja]], ich komme aus San Salvador."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "sí",
+     "near": "no",
+     "wrong": "quizás",
+     "wrong2": "bueno"
+    },
+    "es_de": {
+     "correct": "ja",
+     "near": "nein",
+     "wrong": "vielleicht",
+     "wrong2": "gut"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "yes",
+     "anchor": "She smiles and says “[[yes]]”.",
+     "alts": [
+      "[[Yes]], I live near the market.",
+      "[[Yes]], I’m from San Salvador."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "yes",
+       "near": "no",
+       "wrong": "maybe",
+       "wrong2": "well"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "no",
+   "meaning": "nein",
+   "id": "t-no",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ana dice «[[no]]» otra vez.",
+    "de": "Ana sagt schon wieder „[[nein]]“."
+   },
+   "alts": [
+    {
+     "es": "[[No]], mi café es negro.",
+     "de": "[[Nein]], mein Kaffee ist schwarz."
+    },
+    {
+     "es": "[[No]], mi casa está cerca.",
+     "de": "[[Nein]], mein Haus ist ganz nah."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "no",
+     "near": "sí",
+     "wrong": "quizás",
+     "wrong2": "bueno"
+    },
+    "es_de": {
+     "correct": "nein",
+     "near": "ja",
+     "wrong": "vielleicht",
+     "wrong2": "gut"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "no",
+     "anchor": "Ana says “[[no]]” again.",
+     "alts": [
+      "[[No]], my coffee is black.",
+      "[[No]], my house is close by."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "no",
+       "near": "yes",
+       "wrong": "maybe",
+       "wrong2": "well"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "me llamo",
+   "meaning": "ich heiße",
+   "id": "t-me-llamo",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Me llamo]] Ana María Gómez.",
+    "de": "[[Ich heiße]] Ana María Gómez."
+   },
+   "alts": [
+    {
+     "es": "Yo [[me llamo]] Luis Pérez.",
+     "de": "[[Ich heiße]] Luis Pérez."
+    },
+    {
+     "es": "Hola, [[me llamo]] Rosa Díaz.",
+     "de": "Hallo, [[ich heiße]] Rosa Díaz."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "Me llamo",
+     "near": "Te llamas",
+     "wrong": "Se llama",
+     "wrong2": "Nos llamamos"
+    },
+    "es_de": {
+     "correct": "Ich heiße",
+     "near": "Du heißt",
+     "wrong": "Er heißt",
+     "wrong2": "Wir heißen"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "my name is",
+     "anchor": "[[My name is]] Ana María Gómez.",
+     "alts": [
+      "[[My name is]] Luis Pérez.",
+      "Hi, [[my name is]] Rosa Díaz."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "My name is",
+       "near": "Your name is",
+       "wrong": "His name is",
+       "wrong2": "Our names are"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "¿cómo te llamas?",
+   "meaning": "wie heißt du?",
+   "id": "t-como-te-llamas",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Hola, [[¿cómo te llamas]]?",
+    "de": "Hallo, [[wie heißt du]]?"
+   },
+   "alts": [
+    {
+     "es": "Y tú, [[¿cómo te llamas]]?",
+     "de": "Und du, [[wie heißt du]]?"
+    },
+    {
+     "es": "[[¿Cómo te llamas]], amigo?",
+     "de": "[[Wie heißt du]], mein Freund?"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "¿cómo te llamas",
+     "near": "¿cómo te sientes",
+     "wrong": "¿dónde te quedas",
+     "wrong2": "¿qué te gusta"
+    },
+    "es_de": {
+     "correct": "wie heißt du",
+     "near": "wie fühlst du dich",
+     "wrong": "wo wohnst du",
+     "wrong2": "was magst du"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "what’s your name?",
+     "anchor": "Hi, [[what’s your name]]?",
+     "alts": [
+      "And you, [[what’s your name]]?",
+      "[[What’s your name]], my friend?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "what’s your name",
+       "near": "how are you feeling",
+       "wrong": "where are you staying",
+       "wrong2": "what do you like"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "mucho gusto",
+   "meaning": "freut mich",
+   "id": "t-mucho-gusto",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Mucho gusto]], soy Ana Gómez.",
+    "de": "[[Freut mich]], ich bin Ana Gómez."
+   },
+   "alts": [
+    {
+     "es": "[[Mucho gusto]], mi nombre es Rosa.",
+     "de": "[[Freut mich]], ich heiße Rosa."
+    },
+    {
+     "es": "[[Mucho gusto]], me llamo Luis.",
+     "de": "[[Freut mich]], ich heiße Luis."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "Mucho gusto",
+     "near": "Muchas gracias",
+     "wrong": "Hasta luego",
+     "wrong2": "Buenas tardes"
+    },
+    "es_de": {
+     "correct": "Freut mich",
+     "near": "Vielen Dank",
+     "wrong": "Bis später",
+     "wrong2": "Guten Tag"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "nice to meet you",
+     "anchor": "[[Nice to meet you]], I’m Ana Gómez.",
+     "alts": [
+      "[[Nice to meet you]], my name’s Rosa.",
+      "[[Nice to meet you]], my name’s Luis."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Nice to meet you",
+       "near": "Thank you very much",
+       "wrong": "See you later",
+       "wrong2": "Good afternoon"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "¿cómo estás?",
+   "meaning": "wie geht es dir?",
+   "id": "t-como-estas",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Hola, Ana, [[¿cómo estás]]?",
+    "de": "Hallo, Ana, [[wie geht es dir]]?"
+   },
+   "alts": [
+    {
+     "es": "[[¿Cómo estás]] hoy, mamá?",
+     "de": "[[Wie geht es dir]] heute, Mama?"
+    },
+    {
+     "es": "Luis, [[¿cómo estás]] hoy?",
+     "de": "Luis, [[wie geht es dir]] heute?"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "¿cómo estás",
+     "near": "¿adónde vas",
+     "wrong": "¿dónde estás",
+     "wrong2": "¿qué haces"
+    },
+    "es_de": {
+     "correct": "wie geht es dir",
+     "near": "was machst du",
+     "wrong": "wo bist du",
+     "wrong2": "wohin gehst du"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "how are you?",
+     "anchor": "Hi, Ana, [[how are you]]?",
+     "alts": [
+      "[[How are you]] today, Mom?",
+      "Luis, [[how are you]] today?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "how are you",
+       "near": "what are you doing",
+       "wrong": "where are you",
+       "wrong2": "where are you going"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "estoy bien",
+   "meaning": "mir geht es gut",
+   "id": "t-estoy-bien",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Sí, mamá, [[estoy bien]].",
+    "de": "Ja, Mama, [[mir geht es gut]]."
+   },
+   "alts": [
+    {
+     "es": "Hoy [[estoy bien]], gracias.",
+     "de": "Heute [[geht es mir gut]], danke."
+    },
+    {
+     "es": "[[Estoy bien]], ¿y tú, Luis?",
+     "de": "[[Mir geht es gut]], und dir, Luis?"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "estoy bien",
+     "near": "estoy mejor",
+     "wrong": "estoy cansado",
+     "wrong2": "estoy enfermo"
+    },
+    "es_de": {
+     "correct": "mir geht es gut",
+     "near": "mir geht es besser",
+     "wrong": "ich bin müde",
+     "wrong2": "ich bin krank"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "I’m fine",
+     "anchor": "Yes, Mom, [[I’m fine]].",
+     "alts": [
+      "Today [[I’m fine]], thanks.",
+      "[[I’m fine]], how about you, Luis?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I’m fine",
+       "near": "I’m feeling better",
+       "wrong": "I’m tired",
+       "wrong2": "I’m sick"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "soy de",
+   "meaning": "ich komme aus",
+   "id": "t-soy-de",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Hola, [[soy de]] Santa Ana.",
+    "de": "Hallo, [[ich komme aus]] Santa Ana."
+   },
+   "alts": [
+    {
+     "es": "Yo [[soy de]] El Salvador.",
+     "de": "[[Ich komme aus]] El Salvador."
+    },
+    {
+     "es": "[[Soy de]] San Salvador, Ana.",
+     "de": "[[Ich komme aus]] San Salvador, Ana."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "soy de",
+     "near": "vivo en",
+     "wrong": "trabajo en",
+     "wrong2": "estudio en"
+    },
+    "es_de": {
+     "correct": "ich komme aus",
+     "near": "ich wohne in",
+     "wrong": "ich arbeite in",
+     "wrong2": "ich lerne in"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "I’m from",
+     "anchor": "Hi, [[I’m from]] Santa Ana.",
+     "alts": [
+      "[[I’m from]] El Salvador.",
+      "[[I’m from]] San Salvador, Ana."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I’m from",
+       "near": "I live in",
+       "wrong": "I work in",
+       "wrong2": "I study in"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "vivo en",
+   "meaning": "ich wohne in",
+   "id": "t-vivo-en",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Ahora [[vivo en]] Santa Ana.",
+    "de": "Jetzt [[wohne ich in]] Santa Ana."
+   },
+   "alts": [
+    {
+     "es": "[[Vivo en]] San Salvador, mamá.",
+     "de": "[[Ich wohne in]] San Salvador, Mama."
+    },
+    {
+     "es": "[[Vivo en]] una casa pequeña.",
+     "de": "[[Ich wohne in]] einem kleinen Haus."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "vivo en",
+     "near": "soy de",
+     "wrong": "trabajo en",
+     "wrong2": "estudio en"
+    },
+    "es_de": {
+     "correct": "wohne ich in",
+     "near": "ich komme aus",
+     "wrong": "ich arbeite in",
+     "wrong2": "ich lerne in"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "I live in",
+     "anchor": "Now [[I live in]] Santa Ana.",
+     "alts": [
+      "[[I live in]] San Salvador, Mom.",
+      "[[I live in]] a small house."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I live in",
+       "near": "I’m from",
+       "wrong": "I work in",
+       "wrong2": "I study in"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "hablo un poco de español",
+   "meaning": "ich spreche ein bisschen Spanisch",
+   "id": "t-hablo-un-poco-de-espanol",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Hablo un poco de español]], Ana.",
+    "de": "[[Ich spreche ein bisschen Spanisch]], Ana."
+   },
+   "alts": [
+    {
+     "es": "Aquí [[hablo un poco de español]].",
+     "de": "Hier [[spreche ich etwas Spanisch]]."
+    },
+    {
+     "es": "Sí, [[hablo un poco de español]].",
+     "de": "Ja, [[ich spreche etwas Spanisch]]."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "Hablo un poco de español",
+     "near": "Hablo mucho más inglés",
+     "wrong": "Entiendo bien el español",
+     "wrong2": "Estudio español cada día"
+    },
+    "es_de": {
+     "correct": "Ich spreche ein bisschen Spanisch",
+     "near": "Ich spreche viel mehr Englisch",
+     "wrong": "Ich verstehe Spanisch ganz gut",
+     "wrong2": "Ich lerne jeden Tag Spanisch"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "I speak a little Spanish",
+     "anchor": "[[I speak a little Spanish]], Ana.",
+     "alts": [
+      "Here [[I speak a little Spanish]].",
+      "Yes, [[I speak a little Spanish]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I speak a little Spanish",
+       "near": "I speak much more English",
+       "wrong": "I understand Spanish quite well",
+       "wrong2": "I study Spanish every day"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "no entiendo",
+   "meaning": "ich verstehe nicht",
+   "id": "t-no-entiendo",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Perdón, [[no entiendo]] eso.",
+    "de": "Entschuldigung, das [[verstehe ich nicht]]."
+   },
+   "alts": [
+    {
+     "es": "[[No entiendo]] la pregunta, Ana.",
+     "de": "Die Frage [[verstehe ich nicht]], Ana."
+    },
+    {
+     "es": "Yo [[no entiendo]] este menú.",
+     "de": "Diese Speisekarte [[verstehe ich nicht]]."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "no entiendo",
+     "near": "no lo veo",
+     "wrong": "no lo tengo",
+     "wrong2": "no lo quiero"
+    },
+    "es_de": {
+     "correct": "verstehe ich nicht",
+     "near": "sehe ich nicht",
+     "wrong": "habe ich nicht",
+     "wrong2": "will ich nicht"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "I don’t understand",
+     "anchor": "Sorry, [[I don’t understand]] that.",
+     "alts": [
+      "[[I don’t understand]] the question, Ana.",
+      "[[I don’t understand]] this menu."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I don’t understand",
+       "near": "I don’t see it",
+       "wrong": "I don’t have it",
+       "wrong2": "I don’t want it"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "más despacio, por favor",
+   "meaning": "langsamer, bitte",
+   "id": "t-mas-despacio-por-favor",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[Más despacio, por favor]], no te entiendo.",
+    "de": "[[Langsamer, bitte]], ich verstehe dich nicht."
+   },
+   "alts": [
+    {
+     "es": "[[Más despacio, por favor]], no entiendo bien.",
+     "de": "[[Langsamer, bitte]], ich verstehe das kaum."
+    },
+    {
+     "es": "¿Puede hablar [[más despacio, por favor]]?",
+     "de": "Können Sie [[bitte langsamer]] sprechen?"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "Más despacio, por favor",
+     "near": "Más alto, por favor",
+     "wrong": "Más rápido, por favor",
+     "wrong2": "Más claro, por favor"
+    },
+    "es_de": {
+     "correct": "Langsamer, bitte",
+     "near": "Lauter, bitte",
+     "wrong": "Schneller, bitte",
+     "wrong2": "Deutlicher, bitte"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "more slowly, please",
+     "anchor": "[[More slowly, please]], I don’t understand.",
+     "alts": [
+      "[[More slowly, please]], I’m not following.",
+      "Can you speak [[more slowly, please]]?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "More slowly, please",
+       "near": "More loudly, please",
+       "wrong": "Faster, please",
+       "wrong2": "More clearly, please"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "¿dónde está?",
+   "meaning": "wo ist?",
+   "id": "t-donde-esta",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[¿Dónde está]] el mercado?",
+    "de": "[[Wo ist]] hier der Markt?"
+   },
+   "alts": [
+    {
+     "es": "[[¿Dónde está]] mi café?",
+     "de": "[[Wo ist]] denn mein Kaffee?"
+    },
+    {
+     "es": "[[¿Dónde está]] el baño?",
+     "de": "[[Wo ist]] hier die Toilette?"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "¿Dónde está",
+     "near": "¿Cómo está",
+     "wrong": "¿De quién es",
+     "wrong2": "¿Cómo se llama"
+    },
+    "es_de": {
+     "correct": "Wo ist",
+     "near": "Wie ist",
+     "wrong": "Wem gehört",
+     "wrong2": "Wie heißt"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "where is it?",
+     "anchor": "[[Where is]] the market?",
+     "alts": [
+      "[[Where is]] my coffee?",
+      "[[Where is]] the bathroom?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Where is",
+       "near": "How is",
+       "wrong": "Who owns",
+       "wrong2": "What’s the name of"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "¿qué es esto?",
+   "meaning": "was ist das?",
+   "id": "t-que-es-esto",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Ana, [[¿qué es esto]]?",
+    "de": "Ana, [[was ist das]]?"
+   },
+   "alts": [
+    {
+     "es": "Mamá, [[¿qué es esto]]?",
+     "de": "Mama, [[was ist das]]?"
+    },
+    {
+     "es": "Luis, ¿sabes [[qué es esto]]?",
+     "de": "Luis, weißt du, [[was das ist]]?"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "¿qué es esto",
+     "near": "¿qué es eso",
+     "wrong": "¿qué hay aquí",
+     "wrong2": "¿qué tengo aquí"
+    },
+    "es_de": {
+     "correct": "was ist das",
+     "near": "wo ist das",
+     "wrong": "was gibt es hier",
+     "wrong2": "was habe ich hier"
+    }
+   },
+   "themes": [
+    "hola"
+   ],
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "what is this?",
+     "anchor": "Ana, [[what is this]]?",
+     "alts": [
+      "Mom, [[what is this]]?",
+      "Luis, do you know [[what this is]]?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "what is this",
+       "near": "what’s that over there",
+       "wrong": "what’s here",
+       "wrong2": "what do I have here"
+      }
+     }
+    }
+   }
+  }
+ ]
+}

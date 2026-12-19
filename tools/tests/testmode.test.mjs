@@ -195,7 +195,11 @@ if (!process.argv.includes('--unit-only')) {
         probe: { realAccess: [], databases: [], posts: 0 }, stale: [null, null], oldEvent: false, reports: []
       });
 
-      for (let i = 0; i < 3; i++) await page.click('#onboardingNext');
+      for (let step = 1; step <= 9; step++) {
+        assert.ok(await page.$(`#onboarding.active[data-step="${step}"] #testBadge:not([hidden])`));
+        await assertMobileFit(page, '#onboarding.active');
+        if (step < 9) await page.click('#onboardingNext');
+      }
       await page.click('#onboarding [data-level="a0"]');
       await page.click('#onboardingNext');
       assert.ok(await page.$('#home.active #testBadge:not([hidden])'));

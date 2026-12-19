@@ -1,0 +1,404 @@
+{
+  "t-soy": {
+    "meaning": "I am (ser)",
+    "anchor": "[[I’m]] a good neighbor.",
+    "alts": [
+      "[[I’m]] from El Salvador.",
+      "[[I’m]] Ana’s older brother."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I’m",
+        "near": "I’m looking for",
+        "wrong": "I need",
+        "wrong2": "I have"
+      }
+    },
+    "note": "Use ser to say who you are or where you’re from."
+  },
+  "t-eres": {
+    "meaning": "you are (ser)",
+    "anchor": "[[You’re]] a good friend.",
+    "alts": [
+      "[[You’re]] from Santa Ana.",
+      "Luis, [[you’re]] my friend."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "You’re",
+        "near": "You’re looking for",
+        "wrong": "You need",
+        "wrong2": "You have"
+      }
+    }
+  },
+  "t-es": {
+    "meaning": "he/she/it is (ser)",
+    "anchor": "[[She’s]] a good friend.",
+    "alts": [
+      "Yes, [[it’s]] a big bus.",
+      "Yes, [[she’s]] from El Salvador."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "She’s",
+        "near": "She’s looking for",
+        "wrong": "She needs",
+        "wrong2": "She has"
+      }
+    }
+  },
+  "t-somos": {
+    "meaning": "we are (ser)",
+    "anchor": "[[We’re]] a big family.",
+    "alts": [
+      "Ana and I [[are]] friends.",
+      "[[We’re]] from San Salvador."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "We’re",
+        "near": "We have",
+        "wrong": "We see",
+        "wrong2": "We visit"
+      }
+    }
+  },
+  "t-son": {
+    "meaning": "they are / you are (ser)",
+    "anchor": "[[They’re]] a happy family.",
+    "alts": [
+      "Ana and Luis [[are]] friends.",
+      "[[They’re]] from Santa Ana."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "They’re",
+        "near": "They have",
+        "wrong": "They see",
+        "wrong2": "They visit"
+      }
+    }
+  },
+  "t-estoy": {
+    "meaning": "I am (estar)",
+    "anchor": "[[I’m]] at the beach.",
+    "alts": [
+      "Today [[I’m]] fine, Mom.",
+      "Sometimes [[I’m]] at home."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I’m",
+        "near": "I live",
+        "wrong": "I eat",
+        "wrong2": "I work"
+      }
+    },
+    "note": "Use estar to say where you are or how you’re feeling."
+  },
+  "t-estas": {
+    "meaning": "you are (estar)",
+    "anchor": "[[You’re]] on the bus.",
+    "alts": [
+      "Today [[you’re]] fine, Ana.",
+      "[[You’re]] close to home."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "You’re",
+        "near": "You ride",
+        "wrong": "You eat",
+        "wrong2": "You read"
+      }
+    }
+  },
+  "t-esta": {
+    "meaning": "he/she/it is (estar)",
+    "anchor": "Ana [[is]] at the market.",
+    "alts": [
+      "My coffee [[is]] very hot.",
+      "Luis [[is]] close to home."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "is",
+        "near": "works",
+        "wrong": "sells",
+        "wrong2": "shops"
+      }
+    }
+  },
+  "t-estamos": {
+    "meaning": "we are (estar)",
+    "anchor": "[[We’re]] at home with Ana.",
+    "alts": [
+      "Today [[we’re]] at the beach.",
+      "[[We’re]] fine here, Mom."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "We’re",
+        "near": "We eat",
+        "wrong": "We read",
+        "wrong2": "We play"
+      }
+    }
+  },
+  "t-estan": {
+    "meaning": "they are / you are (estar)",
+    "anchor": "[[They’re]] at the beach.",
+    "alts": [
+      "My friends [[are]] at home.",
+      "Ana and Luis [[are]] fine."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "They’re",
+        "near": "They wait",
+        "wrong": "They eat",
+        "wrong2": "They talk"
+      }
+    }
+  },
+  "t-tengo": {
+    "meaning": "I have",
+    "anchor": "[[I have]] two mangoes at home.",
+    "alts": [
+      "[[I have]] a very small dog.",
+      "Today [[I have]] time for coffee."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I have",
+        "near": "I buy",
+        "wrong": "I eat",
+        "wrong2": "I sell"
+      }
+    }
+  },
+  "t-tienes": {
+    "meaning": "you have",
+    "anchor": "[[You have]] water at home.",
+    "alts": [
+      "[[You have]] three mangoes, Ana.",
+      "Today [[you have]] time for me."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "You have",
+        "near": "You buy",
+        "wrong": "You drink",
+        "wrong2": "You want"
+      }
+    }
+  },
+  "t-tiene": {
+    "meaning": "he/she/it has",
+    "anchor": "Luis [[has]] bread at home.",
+    "alts": [
+      "Ana [[has]] a blue glass.",
+      "My friend [[has]] a white car."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "has",
+        "near": "buys",
+        "wrong": "eats",
+        "wrong2": "sells"
+      }
+    }
+  },
+  "t-tenemos": {
+    "meaning": "we have",
+    "anchor": "[[We have]] bread for dinner.",
+    "alts": [
+      "Today [[we have]] coffee at home.",
+      "[[We have]] two very small dogs."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "We have",
+        "near": "We buy",
+        "wrong": "We eat",
+        "wrong2": "We want"
+      }
+    }
+  },
+  "t-tienen": {
+    "meaning": "they have / you have",
+    "anchor": "[[They have]] mangoes at home.",
+    "alts": [
+      "Ana and Luis [[have]] two dogs.",
+      "My friends [[have]] time today."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "They have",
+        "near": "They buy",
+        "wrong": "They eat",
+        "wrong2": "They sell"
+      }
+    }
+  },
+  "t-voy": {
+    "meaning": "I go, I’m going",
+    "anchor": "[[I’m going]] home with Ana.",
+    "alts": [
+      "Today [[I’m going]] to the market.",
+      "[[I’m taking]] the bus with Luis."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I’m going",
+        "near": "I’m coming back",
+        "wrong": "I’m running",
+        "wrong2": "I’m walking"
+      }
+    }
+  },
+  "t-vas": {
+    "meaning": "you go, you’re going",
+    "anchor": "[[You’re going]] to the beach.",
+    "alts": [
+      "Today [[you’re going]] to the market, Ana.",
+      "[[You’re taking]] the bus with Luis."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "You’re going",
+        "near": "You’re coming back",
+        "wrong": "You’re running",
+        "wrong2": "You’re walking"
+      }
+    }
+  },
+  "t-va": {
+    "meaning": "he/she/it goes, is going",
+    "anchor": "Today Luis [[goes]] to the market.",
+    "alts": [
+      "Ana [[is taking]] the bus today.",
+      "My friend [[is going]] home."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "goes",
+        "near": "is coming back",
+        "wrong": "is running",
+        "wrong2": "is walking"
+      }
+    }
+  },
+  "t-vamos": {
+    "meaning": "we go, we’re going",
+    "anchor": "[[We’re going]] to the beach today.",
+    "alts": [
+      "[[We’re taking]] the bus to the market.",
+      "[[We’re going]] home with Luis."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "We’re going",
+        "near": "We’re coming back",
+        "wrong": "We’re running",
+        "wrong2": "We’re walking"
+      }
+    }
+  },
+  "t-van": {
+    "meaning": "they go / you go",
+    "anchor": "[[They’re going]] to the beach.",
+    "alts": [
+      "Ana and Luis [[are taking]] the bus.",
+      "My friends [[are going]] to the market."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "They’re going",
+        "near": "They’re coming back",
+        "wrong": "They’re running",
+        "wrong2": "They’re walking"
+      }
+    }
+  },
+  "t-hago": {
+    "meaning": "I make, I do",
+    "anchor": "[[I make]] pupusas at home.",
+    "alts": [
+      "[[I make]] coffee for my mom.",
+      "Today [[I make]] bread with Ana."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "I make",
+        "near": "I buy",
+        "wrong": "I eat",
+        "wrong2": "I sell"
+      }
+    }
+  },
+  "t-haces": {
+    "meaning": "you make, you do",
+    "anchor": "[[You make]] cheese pupusas.",
+    "alts": [
+      "Today [[you’re making]] coffee for Luis.",
+      "[[You make]] very good bread, Ana."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "You make",
+        "near": "You buy",
+        "wrong": "You eat",
+        "wrong2": "You sell"
+      }
+    }
+  },
+  "t-hace": {
+    "meaning": "he/she/it makes, does",
+    "anchor": "Ana [[makes]] coffee for Luis.",
+    "alts": [
+      "My mom [[is making]] pupusas today.",
+      "Luis [[makes]] bread at home."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "makes",
+        "near": "buys",
+        "wrong": "drinks",
+        "wrong2": "sells"
+      }
+    }
+  },
+  "t-hacemos": {
+    "meaning": "we make, we do",
+    "anchor": "[[We make]] bread at home today.",
+    "alts": [
+      "[[We make]] pupusas for our friends.",
+      "[[We make]] coffee with my mom."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "We make",
+        "near": "We buy",
+        "wrong": "We eat",
+        "wrong2": "We sell"
+      }
+    }
+  },
+  "t-hacen": {
+    "meaning": "they make / you make",
+    "anchor": "[[They make]] pupusas for everyone.",
+    "alts": [
+      "Ana and Luis [[make]] coffee.",
+      "My friends [[are making]] bread today."
+    ],
+    "mc": {
+      "es_en": {
+        "correct": "They make",
+        "near": "They buy",
+        "wrong": "They eat",
+        "wrong2": "They sell"
+      }
+    }
+  }
+}

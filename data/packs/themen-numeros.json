@@ -1,0 +1,1486 @@
+{
+ "pack": "themen-numeros",
+ "deck": "themen",
+ "title": "Thema: Zahlen, Zeit & Farben",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "uno",
+   "meaning": "eins",
+   "id": "t-uno",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "De estos panes quiero [[uno]].",
+    "de": "Von diesen Broten möchte ich [[eins]]."
+   },
+   "alts": [
+    {
+     "es": "Aquí solo necesito [[uno]], Ana.",
+     "de": "Hier brauche ich nur [[eins]], Ana."
+    },
+    {
+     "es": "Para mí solo queda [[uno]].",
+     "de": "Für mich bleibt nur [[eins]] übrig."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "uno",
+     "near": "dos",
+     "wrong": "tres",
+     "wrong2": "cuatro"
+    },
+    "es_de": {
+     "correct": "eins",
+     "near": "zwei",
+     "wrong": "drei",
+     "wrong2": "vier"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "one",
+     "anchor": "I want [[one]] of these loaves.",
+     "alts": [
+      "I only need [[one]] here, Ana.",
+      "There’s only [[one]] left for me."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "one",
+       "near": "two",
+       "wrong": "three",
+       "wrong2": "four"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "dos",
+   "meaning": "zwei",
+   "id": "t-dos",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Tengo [[dos]] mangos en casa.",
+    "de": "Ich habe [[zwei]] Mangos zu Hause."
+   },
+   "alts": [
+    {
+     "es": "Veo [[dos]] buses aquí.",
+     "de": "Ich sehe hier [[zwei]] Busse."
+    },
+    {
+     "es": "Ana compra [[dos]] pupusas.",
+     "de": "Ana kauft [[zwei]] Pupusas."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "dos",
+     "near": "tres",
+     "wrong": "cuatro",
+     "wrong2": "cinco"
+    },
+    "es_de": {
+     "correct": "zwei",
+     "near": "drei",
+     "wrong": "vier",
+     "wrong2": "fünf"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "two",
+     "anchor": "I have [[two]] mangoes at home.",
+     "alts": [
+      "I see [[two]] buses here.",
+      "Ana buys [[two]] pupusas."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "two",
+       "near": "three",
+       "wrong": "four",
+       "wrong2": "five"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "tres",
+   "meaning": "drei",
+   "id": "t-tres",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Quiero [[tres]] mangos, por favor.",
+    "de": "Ich möchte [[drei]] Mangos, bitte."
+   },
+   "alts": [
+    {
+     "es": "Ana compra [[tres]] panes.",
+     "de": "Ana kauft [[drei]] Brote."
+    },
+    {
+     "es": "Tengo [[tres]] amigos aquí.",
+     "de": "Ich habe hier [[drei]] Freunde."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "tres",
+     "near": "dos",
+     "wrong": "cuatro",
+     "wrong2": "seis"
+    },
+    "es_de": {
+     "correct": "drei",
+     "near": "zwei",
+     "wrong": "vier",
+     "wrong2": "sechs"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "three",
+     "anchor": "I’d like [[three]] mangoes, please.",
+     "alts": [
+      "Ana buys [[three]] loaves.",
+      "I have [[three]] friends here."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "three",
+       "near": "two",
+       "wrong": "four",
+       "wrong2": "six"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "cuatro",
+   "meaning": "vier",
+   "id": "t-cuatro",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Aquí hay [[cuatro]] pupusas.",
+    "de": "Hier gibt es [[vier]] Pupusas."
+   },
+   "alts": [
+    {
+     "es": "Compro [[cuatro]] vasos de agua.",
+     "de": "Ich kaufe [[vier]] Gläser Wasser."
+    },
+    {
+     "es": "Luis tiene [[cuatro]] perros.",
+     "de": "Luis hat [[vier]] Hunde."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "cuatro",
+     "near": "tres",
+     "wrong": "cinco",
+     "wrong2": "seis"
+    },
+    "es_de": {
+     "correct": "vier",
+     "near": "drei",
+     "wrong": "fünf",
+     "wrong2": "sechs"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "four",
+     "anchor": "There are [[four]] pupusas here.",
+     "alts": [
+      "I buy [[four]] glasses of water.",
+      "Luis has [[four]] dogs."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "four",
+       "near": "three",
+       "wrong": "five",
+       "wrong2": "six"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "cinco",
+   "meaning": "fünf",
+   "id": "t-cinco",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El pan cuesta [[cinco]] dólares.",
+    "de": "Das Brot kostet [[fünf]] Dollar."
+   },
+   "alts": [
+    {
+     "es": "Son las [[cinco]] de la tarde.",
+     "de": "Es ist [[fünf]] Uhr nachmittags."
+    },
+    {
+     "es": "Mi perro tiene [[cinco]] años.",
+     "de": "Mein Hund ist [[fünf]] Jahre alt."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "cinco",
+     "near": "cuatro",
+     "wrong": "seis",
+     "wrong2": "siete"
+    },
+    "es_de": {
+     "correct": "fünf",
+     "near": "vier",
+     "wrong": "sechs",
+     "wrong2": "sieben"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "five",
+     "anchor": "The bread costs [[five]] dollars.",
+     "alts": [
+      "It’s [[five]] in the afternoon.",
+      "My dog is [[five]] years old."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "five",
+       "near": "four",
+       "wrong": "six",
+       "wrong2": "seven"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "seis",
+   "meaning": "sechs",
+   "id": "t-seis",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "En casa tengo [[seis]] vasos.",
+    "de": "Zu Hause habe ich [[sechs]] Gläser."
+   },
+   "alts": [
+    {
+     "es": "Ana hace [[seis]] pupusas.",
+     "de": "Ana macht [[sechs]] Pupusas."
+    },
+    {
+     "es": "Hay [[seis]] mangos aquí.",
+     "de": "Hier liegen [[sechs]] Mangos."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "seis",
+     "near": "cuatro",
+     "wrong": "cinco",
+     "wrong2": "ocho"
+    },
+    "es_de": {
+     "correct": "sechs",
+     "near": "vier",
+     "wrong": "fünf",
+     "wrong2": "acht"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "six",
+     "anchor": "I have [[six]] glasses at home.",
+     "alts": [
+      "Ana makes [[six]] pupusas.",
+      "There are [[six]] mangoes here."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "six",
+       "near": "four",
+       "wrong": "five",
+       "wrong2": "eight"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "siete",
+   "meaning": "sieben",
+   "id": "t-siete",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ana tiene [[siete]] libros en casa.",
+    "de": "Ana hat [[sieben]] Bücher zu Hause."
+   },
+   "alts": [
+    {
+     "es": "El bus sale a las [[siete]].",
+     "de": "Der Bus fährt um [[sieben]] ab."
+    },
+    {
+     "es": "En la mesa hay [[siete]] tazas.",
+     "de": "Auf dem Tisch stehen [[sieben]] Tassen."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "siete",
+     "near": "seis",
+     "wrong": "ocho",
+     "wrong2": "nueve"
+    },
+    "es_de": {
+     "correct": "sieben",
+     "near": "sechs",
+     "wrong": "acht",
+     "wrong2": "neun"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "seven",
+     "anchor": "Ana has [[seven]] books at home.",
+     "alts": [
+      "The bus leaves at [[seven]].",
+      "There are [[seven]] cups on the table."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "seven",
+       "near": "six",
+       "wrong": "eight",
+       "wrong2": "nine"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "ocho",
+   "meaning": "acht",
+   "id": "t-ocho",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "En la casa hay [[ocho]] sillas.",
+    "de": "Im Haus stehen [[acht]] Stühle."
+   },
+   "alts": [
+    {
+     "es": "La tienda abre a las [[ocho]].",
+     "de": "Der Laden öffnet um [[acht]]."
+    },
+    {
+     "es": "Luis compra [[ocho]] mangos.",
+     "de": "Luis kauft [[acht]] Mangos."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "ocho",
+     "near": "seis",
+     "wrong": "siete",
+     "wrong2": "nueve"
+    },
+    "es_de": {
+     "correct": "acht",
+     "near": "sechs",
+     "wrong": "sieben",
+     "wrong2": "neun"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "eight",
+     "anchor": "There are [[eight]] chairs in the house.",
+     "alts": [
+      "The shop opens at [[eight]].",
+      "Luis buys [[eight]] mangoes."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "eight",
+       "near": "six",
+       "wrong": "seven",
+       "wrong2": "nine"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "nueve",
+   "meaning": "neun",
+   "id": "t-nueve",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Hay [[nueve]] panes en la mesa.",
+    "de": "Auf dem Tisch liegen [[neun]] Brote."
+   },
+   "alts": [
+    {
+     "es": "El bus llega a las [[nueve]].",
+     "de": "Der Bus kommt um [[neun]] an."
+    },
+    {
+     "es": "Tengo [[nueve]] fotos aquí.",
+     "de": "Ich habe hier [[neun]] Fotos."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "nueve",
+     "near": "siete",
+     "wrong": "ocho",
+     "wrong2": "diez"
+    },
+    "es_de": {
+     "correct": "neun",
+     "near": "sieben",
+     "wrong": "acht",
+     "wrong2": "zehn"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "nine",
+     "anchor": "There are [[nine]] loaves on the table.",
+     "alts": [
+      "The bus arrives at [[nine]].",
+      "I have [[nine]] photos here."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "nine",
+       "near": "seven",
+       "wrong": "eight",
+       "wrong2": "ten"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "diez",
+   "meaning": "zehn",
+   "id": "t-diez",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Las pupusas cuestan [[diez]] dólares.",
+    "de": "Die Pupusas kosten [[zehn]] Dollar."
+   },
+   "alts": [
+    {
+     "es": "Hay [[diez]] niños en casa.",
+     "de": "Zu Hause sind [[zehn]] Kinder."
+    },
+    {
+     "es": "Ana compra [[diez]] naranjas.",
+     "de": "Ana kauft [[zehn]] Orangen."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "diez",
+     "near": "ocho",
+     "wrong": "once",
+     "wrong2": "doce"
+    },
+    "es_de": {
+     "correct": "zehn",
+     "near": "acht",
+     "wrong": "elf",
+     "wrong2": "zwölf"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "ten",
+     "anchor": "The pupusas cost [[ten]] dollars.",
+     "alts": [
+      "There are [[ten]] kids at home.",
+      "Ana buys [[ten]] oranges."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "ten",
+       "near": "eight",
+       "wrong": "eleven",
+       "wrong2": "twelve"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "veinte",
+   "meaning": "zwanzig",
+   "id": "t-veinte",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Tengo [[veinte]] dólares para café.",
+    "de": "Ich habe [[zwanzig]] Dollar für Kaffee."
+   },
+   "alts": [
+    {
+     "es": "Ana tiene [[veinte]] años.",
+     "de": "Ana ist [[zwanzig]] Jahre alt."
+    },
+    {
+     "es": "Luis vende [[veinte]] mangos.",
+     "de": "Luis verkauft [[zwanzig]] Mangos."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "veinte",
+     "near": "doce",
+     "wrong": "treinta",
+     "wrong2": "cuarenta"
+    },
+    "es_de": {
+     "correct": "zwanzig",
+     "near": "zwölf",
+     "wrong": "dreißig",
+     "wrong2": "vierzig"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "twenty",
+     "anchor": "I have [[twenty]] dollars for coffee.",
+     "alts": [
+      "Ana is [[twenty]] years old.",
+      "Luis sells [[twenty]] mangoes."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "twenty",
+       "near": "twelve",
+       "wrong": "thirty",
+       "wrong2": "forty"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "cincuenta",
+   "meaning": "fünfzig",
+   "id": "t-cincuenta",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Mi mamá tiene [[cincuenta]] años.",
+    "de": "Meine Mama ist [[fünfzig]] Jahre alt."
+   },
+   "alts": [
+    {
+     "es": "Ana tiene [[cincuenta]] dólares.",
+     "de": "Ana hat [[fünfzig]] Dollar."
+    },
+    {
+     "es": "Aquí venden [[cincuenta]] panes al día.",
+     "de": "Hier verkaufen sie täglich [[fünfzig]] Brote."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "cincuenta",
+     "near": "treinta",
+     "wrong": "cuarenta",
+     "wrong2": "sesenta"
+    },
+    "es_de": {
+     "correct": "fünfzig",
+     "near": "dreißig",
+     "wrong": "vierzig",
+     "wrong2": "sechzig"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "fifty",
+     "anchor": "My mom is [[fifty]] years old.",
+     "alts": [
+      "Ana has [[fifty]] dollars.",
+      "They sell [[fifty]] loaves here daily."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "fifty",
+       "near": "thirty",
+       "wrong": "forty",
+       "wrong2": "sixty"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "cien",
+   "meaning": "hundert",
+   "id": "t-cien",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Aquí venden [[cien]] pupusas al día.",
+    "de": "Hier verkaufen sie täglich [[hundert]] Pupusas."
+   },
+   "alts": [
+    {
+     "es": "Este bus lleva [[cien]] personas.",
+     "de": "In diesem Bus fahren [[hundert]] Leute."
+    },
+    {
+     "es": "Luis tiene [[cien]] fotos.",
+     "de": "Luis hat [[hundert]] Fotos."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "cien",
+     "near": "setenta",
+     "wrong": "ochenta",
+     "wrong2": "noventa"
+    },
+    "es_de": {
+     "correct": "hundert",
+     "near": "siebzig",
+     "wrong": "achtzig",
+     "wrong2": "neunzig"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "one hundred",
+     "anchor": "They sell [[one hundred]] pupusas here daily.",
+     "alts": [
+      "This bus carries [[one hundred]] people.",
+      "Luis has [[one hundred]] photos."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "one hundred",
+       "near": "seventy",
+       "wrong": "eighty",
+       "wrong2": "ninety"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "hoy",
+   "meaning": "heute",
+   "id": "t-hoy",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Hoy]] compro pan con Ana.",
+    "de": "[[Heute]] kaufe ich mit Ana Brot."
+   },
+   "alts": [
+    {
+     "es": "[[Hoy]] vamos a la playa.",
+     "de": "[[Heute]] gehen wir an den Strand."
+    },
+    {
+     "es": "Tomamos café en casa [[hoy]].",
+     "de": "Wir trinken [[heute]] zu Hause Kaffee."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "Hoy",
+     "near": "Mañana",
+     "wrong": "Luego",
+     "wrong2": "Temprano"
+    },
+    "es_de": {
+     "correct": "Heute",
+     "near": "Morgen",
+     "wrong": "Später",
+     "wrong2": "Früh"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "today",
+     "anchor": "[[Today]] I buy bread with Ana.",
+     "alts": [
+      "[[Today]] we’re going to the beach.",
+      "We’re having coffee at home [[today]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Today",
+       "near": "Tomorrow",
+       "wrong": "Later",
+       "wrong2": "Early"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "mañana",
+   "meaning": "morgen",
+   "id": "t-manana",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Mañana]] voy al mercado.",
+    "de": "[[Morgen]] gehe ich zum Markt."
+   },
+   "alts": [
+    {
+     "es": "[[Mañana]] comemos pupusas en casa.",
+     "de": "[[Morgen]] essen wir zu Hause Pupusas."
+    },
+    {
+     "es": "¿Tienes tiempo [[mañana]], Ana?",
+     "de": "Hast du [[morgen]] Zeit, Ana?"
+    }
+   ],
+   "note": "Ohne Artikel bedeutet mañana „morgen“. Mit la ist der Morgen gemeint.",
+   "mc": {
+    "de_es": {
+     "correct": "Mañana",
+     "near": "Hoy",
+     "wrong": "Luego",
+     "wrong2": "Temprano"
+    },
+    "es_de": {
+     "correct": "Morgen",
+     "near": "Heute",
+     "wrong": "Später",
+     "wrong2": "Früh"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "tomorrow",
+     "anchor": "[[Tomorrow]] I’m going to the market.",
+     "alts": [
+      "We’re eating pupusas at home [[tomorrow]].",
+      "Do you have time [[tomorrow]], Ana?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Tomorrow",
+       "near": "Today",
+       "wrong": "Later",
+       "wrong2": "Early"
+      }
+     },
+     "note": "By itself, mañana means “tomorrow.” Add la to say “the morning.”"
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "la mañana",
+   "meaning": "der Morgen",
+   "id": "t-la-manana",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La mañana]] pasa muy rápido.",
+    "de": "[[Der Morgen]] vergeht sehr schnell."
+   },
+   "alts": [
+    {
+     "es": "Por [[la mañana]] tomo café.",
+     "de": "[[Am Morgen]] trinke ich Kaffee."
+    },
+    {
+     "es": "Trabajo por [[la mañana]], Ana.",
+     "de": "Ich arbeite [[am Morgen]], Ana."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "La mañana",
+     "near": "La noche",
+     "wrong": "La tarde",
+     "wrong2": "La semana"
+    },
+    "es_de": {
+     "correct": "Der Morgen",
+     "near": "Der Abend",
+     "wrong": "Der Nachmittag",
+     "wrong2": "Der Tag"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "the morning",
+     "anchor": "[[The morning]] goes by quickly.",
+     "alts": [
+      "I drink coffee in [[the morning]].",
+      "I work in [[the morning]], Ana."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "The morning",
+       "near": "The night",
+       "wrong": "The afternoon",
+       "wrong2": "The week"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "la tarde",
+   "meaning": "der Nachmittag",
+   "id": "t-la-tarde",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La tarde]] está muy tranquila.",
+    "de": "[[Der Nachmittag]] ist ganz ruhig."
+   },
+   "alts": [
+    {
+     "es": "En [[la tarde]] comemos pupusas.",
+     "de": "[[Am Nachmittag]] essen wir Pupusas."
+    },
+    {
+     "es": "Leo por [[la tarde]], Ana.",
+     "de": "Ich lese [[am Nachmittag]], Ana."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "La tarde",
+     "near": "La mañana",
+     "wrong": "La noche",
+     "wrong2": "La semana"
+    },
+    "es_de": {
+     "correct": "Der Nachmittag",
+     "near": "Der Morgen",
+     "wrong": "Der Abend",
+     "wrong2": "Der Tag"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "the afternoon",
+     "anchor": "[[The afternoon]] is very quiet.",
+     "alts": [
+      "We eat pupusas in [[the afternoon]].",
+      "I read in [[the afternoon]], Ana."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "The afternoon",
+       "near": "The morning",
+       "wrong": "The night",
+       "wrong2": "The week"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "la noche",
+   "meaning": "die Nacht, der Abend",
+   "id": "t-la-noche",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[La noche]] es muy fría.",
+    "de": "[[Die Nacht]] ist sehr kalt."
+   },
+   "alts": [
+    {
+     "es": "Por [[la noche]] cenamos en casa.",
+     "de": "[[Am Abend]] essen wir zu Hause."
+    },
+    {
+     "es": "Por [[la noche]] duermo bien.",
+     "de": "[[In der Nacht]] schlafe ich gut."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "La noche",
+     "near": "La mañana",
+     "wrong": "La tarde",
+     "wrong2": "La semana"
+    },
+    "es_de": {
+     "correct": "Die Nacht",
+     "near": "Die Pause",
+     "wrong": "Die Reise",
+     "wrong2": "Die Woche"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "the night, the evening",
+     "anchor": "[[The night]] is very cold.",
+     "alts": [
+      "We eat at home in [[the evening]].",
+      "I sleep well at [[night]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "The night",
+       "near": "The morning",
+       "wrong": "The afternoon",
+       "wrong2": "The week"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "¿qué hora es?",
+   "meaning": "wie spät ist es?",
+   "id": "t-que-hora-es",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "Perdón, [[¿qué hora es]]?",
+    "de": "Entschuldigung, [[wie spät ist es]]?"
+   },
+   "alts": [
+    {
+     "es": "Mamá, [[¿qué hora es]]?",
+     "de": "Mama, [[wie spät ist es]]?"
+    },
+    {
+     "es": "Y ahora, [[¿qué hora es]]?",
+     "de": "Und jetzt, [[wie spät ist es]]?"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "¿qué hora es",
+     "near": "¿a qué hora sale",
+     "wrong": "¿qué día es",
+     "wrong2": "¿cuándo llega Ana"
+    },
+    "es_de": {
+     "correct": "wie spät ist es",
+     "near": "wann fährt er ab",
+     "wrong": "welcher Tag ist heute",
+     "wrong2": "wann kommt Ana"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "what time is it?",
+     "anchor": "Excuse me, [[what time is it]]?",
+     "alts": [
+      "Mom, [[what time is it]]?",
+      "And now, [[what time is it]]?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "what time is it",
+       "near": "what time does it leave",
+       "wrong": "what day is it",
+       "wrong2": "when does Ana arrive"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "el lunes",
+   "meaning": "der Montag",
+   "id": "t-el-lunes",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Mi día libre es [[el lunes]].",
+    "de": "Mein freier Tag ist [[der Montag]]."
+   },
+   "alts": [
+    {
+     "es": "[[El lunes]] voy al mercado.",
+     "de": "[[Am Montag]] gehe ich zum Markt."
+    },
+    {
+     "es": "¿Tienes tiempo [[el lunes]], Ana?",
+     "de": "Hast du [[am Montag]] Zeit, Ana?"
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "el lunes",
+     "near": "el martes",
+     "wrong": "el jueves",
+     "wrong2": "el viernes"
+    },
+    "es_de": {
+     "correct": "der Montag",
+     "near": "der Dienstag",
+     "wrong": "der Donnerstag",
+     "wrong2": "der Freitag"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "Monday",
+     "anchor": "My day off is [[Monday]].",
+     "alts": [
+      "I go to the market on [[Monday]].",
+      "Are you free on [[Monday]], Ana?"
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "Monday",
+       "near": "Tuesday",
+       "wrong": "Thursday",
+       "wrong2": "Friday"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "el fin de semana",
+   "meaning": "das Wochenende",
+   "id": "t-el-fin-de-semana",
+   "type": "Wendung",
+   "rank": 1,
+   "kind": "wendung",
+   "anchor": {
+    "es": "[[El fin de semana]] es corto.",
+    "de": "[[Das Wochenende]] ist kurz."
+   },
+   "alts": [
+    {
+     "es": "Trabajo [[el fin de semana]], Ana.",
+     "de": "Ich arbeite [[am Wochenende]], Ana."
+    },
+    {
+     "es": "[[El fin de semana]] como pupusas.",
+     "de": "[[Am Wochenende]] esse ich Pupusas."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "El fin de semana",
+     "near": "El día",
+     "wrong": "El verano",
+     "wrong2": "El mes"
+    },
+    "es_de": {
+     "correct": "Das Wochenende",
+     "near": "Das Jahr",
+     "wrong": "Das Schuljahr",
+     "wrong2": "Das Halbjahr"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "litOk": true,
+   "i18n": {
+    "en": {
+     "meaning": "the weekend",
+     "anchor": "[[The weekend]] is short.",
+     "alts": [
+      "I work on [[the weekend]], Ana.",
+      "I eat pupusas on [[the weekend]]."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "The weekend",
+       "near": "The day",
+       "wrong": "The summer",
+       "wrong2": "The month"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "nunca",
+   "meaning": "nie",
+   "id": "t-nunca",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Nunca]] tomo café de noche.",
+    "de": "Abends trinke ich [[nie]] Kaffee."
+   },
+   "alts": [
+    {
+     "es": "Ana [[nunca]] compra pan aquí.",
+     "de": "Ana kauft hier [[nie]] Brot."
+    },
+    {
+     "es": "Luis [[nunca]] llega tarde.",
+     "de": "Luis kommt [[nie]] zu spät."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "Nunca",
+     "near": "Siempre",
+     "wrong": "A veces",
+     "wrong2": "Casi siempre"
+    },
+    "es_de": {
+     "correct": "nie",
+     "near": "immer",
+     "wrong": "manchmal",
+     "wrong2": "fast immer"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "never",
+     "anchor": "I [[never]] drink coffee at night.",
+     "alts": [
+      "Ana [[never]] buys bread here.",
+      "Luis is [[never]] late."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "never",
+       "near": "always",
+       "wrong": "sometimes",
+       "wrong2": "almost always"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "rojo",
+   "meaning": "rot",
+   "id": "t-rojo",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El bus es [[rojo]].",
+    "de": "Der Bus ist [[rot]]."
+   },
+   "alts": [
+    {
+     "es": "Mi vaso es [[rojo]].",
+     "de": "Mein Glas ist [[rot]]."
+    },
+    {
+     "es": "Ana tiene un carro [[rojo]].",
+     "de": "Ana hat ein [[rotes]] Auto."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "rojo",
+     "near": "azul",
+     "wrong": "blanco",
+     "wrong2": "negro"
+    },
+    "es_de": {
+     "correct": "rot",
+     "near": "blau",
+     "wrong": "weiß",
+     "wrong2": "schwarz"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "red",
+     "anchor": "The bus is [[red]].",
+     "alts": [
+      "My glass is [[red]].",
+      "Ana has a [[red]] car."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "red",
+       "near": "blue",
+       "wrong": "white",
+       "wrong2": "black"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "azul",
+   "meaning": "blau",
+   "id": "t-azul",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Mi vaso es [[azul]].",
+    "de": "Mein Glas ist [[blau]]."
+   },
+   "alts": [
+    {
+     "es": "El mar se ve [[azul]].",
+     "de": "Das Meer sieht [[blau]] aus."
+    },
+    {
+     "es": "Tengo un bus [[azul]] pequeño.",
+     "de": "Ich habe einen kleinen [[blauen]] Bus."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "azul",
+     "near": "rojo",
+     "wrong": "blanco",
+     "wrong2": "negro"
+    },
+    "es_de": {
+     "correct": "blau",
+     "near": "rot",
+     "wrong": "weiß",
+     "wrong2": "schwarz"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "blue",
+     "anchor": "My glass is [[blue]].",
+     "alts": [
+      "The sea looks [[blue]].",
+      "I have a little [[blue]] bus."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "blue",
+       "near": "red",
+       "wrong": "white",
+       "wrong2": "black"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "blanco",
+   "meaning": "weiß",
+   "id": "t-blanco",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "El plato es [[blanco]].",
+    "de": "Der Teller ist [[weiß]]."
+   },
+   "alts": [
+    {
+     "es": "Mi perro es [[blanco]].",
+     "de": "Mein Hund ist [[weiß]]."
+    },
+    {
+     "es": "Como pan [[blanco]] en casa.",
+     "de": "Zu Hause esse ich [[Weißbrot]]."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "blanco",
+     "near": "negro",
+     "wrong": "rojo",
+     "wrong2": "azul"
+    },
+    "es_de": {
+     "correct": "weiß",
+     "near": "schwarz",
+     "wrong": "rot",
+     "wrong2": "blau"
+    }
+   },
+   "themes": [
+    "numeros"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "white",
+     "anchor": "The plate is [[white]].",
+     "alts": [
+      "My dog is [[white]].",
+      "I eat [[white bread]] at home."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "white",
+       "near": "black",
+       "wrong": "red",
+       "wrong2": "blue"
+      }
+     }
+    }
+   }
+  }
+ ]
+}

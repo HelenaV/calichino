@@ -6,6 +6,7 @@ import { newPlacement, recordPlacementAnswer } from '../../js/learning/placement
 import { decodeProgress, defaultState, encodeProgress } from '../../js/storage/progress-codec.mjs';
 import { STORE_KEY } from '../../js/storage/progress.mjs';
 import { assertMobileFit, waitForApp, withMobileBrowser } from './mobile-browser.mjs';
+import { reveal } from './reveal.mjs';
 
 const kinds = ['vokabel', 'wendung', 'konjugation', 'synonym', 'literatur'];
 const theme = (id, tier) => ({ id, tier });
@@ -15,11 +16,11 @@ const ctx = level => {
   const state = defaultState(kinds);
   return {
     day: 21, settings: state.settings, meta: state.meta, progress: state.cards,
-    themes: [theme('bus', 'starter'), theme('dia', 'starter'), theme('preise', 'a2'),
-      theme('casa', 'a2'), theme('escape', 'b1')],
-    cards: [word('bus'), word('dia'), word('preise'), word('casa'), word('escape'),
+    themes: [theme('hola', 'starter'), theme('numeros', 'starter'), theme('basicos', 'starter'),
+      theme('bus', 'starter'), theme('dia', 'starter'), theme('preise', 'a2'), theme('casa', 'a2'), theme('escape', 'b1')],
+    cards: [word('hola'), word('numeros'), word('basicos'), word('bus'), word('dia'), word('preise'), word('casa'), word('escape'),
       verb('present', 2, 'Presente'), verb('easiest', 1, 'Futuro'), verb('hardest', 4, 'Indefinido')],
-    plan: { ...state.plan, level, activePack: 'dia', placement: newPlacement() }
+    plan: { ...state.plan, level, placement: newPlacement() }
   };
 };
 
@@ -30,13 +31,15 @@ function answerWindow(context, right) {
 test('generated themes have the specified tiers', () => {
   const index = JSON.parse(readFileSync(new URL('../../data/index.json', import.meta.url), 'utf8'));
   for (const [tier, ids] of Object.entries({
-    starter: 'dia deseos bus cuerpo animales salud cheros',
+    starter: 'hola numeros basicos dia deseos bus cuerpo animales salud cheros',
     a2: 'preise fruta tienda cocina familia preguntar dinero tiempo lluvia horno casa llevar poner kaputt beides ropa lumbre recipientes perros jardin trafico acciones animos chisme gente cuerdas herramientas suelo strom planes',
     b1: 'conectores refranes tramites infancia escape roturas pronomen vida'
   })) {
     assert.deepEqual(index.themes.filter(theme => theme.tier === tier).map(theme => theme.id).sort(), ids.split(' ').sort());
   }
   assert.ok(index.themes.every(theme => ['starter', 'a2', 'b1'].includes(theme.tier)));
+  assert.deepEqual(index.themes.filter(theme => theme.tier === 'starter').slice(0, 3).map(theme => theme.id),
+    ['hola', 'numeros', 'basicos']);
   for (const parent of ['fruta', 'perros', 'jardin']) {
     const expansion = JSON.parse(readFileSync(new URL(`../../data/packs/themen-${parent}2.json`, import.meta.url), 'utf8'));
     assert.ok(expansion.cards.every(card => card.themes.includes(parent)));
@@ -44,14 +47,47 @@ test('generated themes have the specified tiers', () => {
   }
 });
 
+test('the three beginner packs ship 74 bilingual rank-one cards with short highlighted examples', () => {
+  const index = JSON.parse(readFileSync(new URL('../../data/index.json', import.meta.url), 'utf8'));
+  const options = ['correct', 'near', 'wrong', 'wrong2'];
+  for (const [themeId, count] of [['hola', 24], ['numeros', 25], ['basicos', 25]]) {
+    const pack = index.packs.find(({ id }) => id === `themen-${themeId}`);
+    assert.equal(pack.count, count);
+    assert.ok(pack.i18n.en.title.startsWith('Theme: '));
+    const { cards } = JSON.parse(readFileSync(new URL(`../../data/${pack.file}`, import.meta.url), 'utf8'));
+    assert.equal(cards.length, count);
+    for (const card of cards) {
+      assert.equal(card.rank, 1, card.id);
+      assert.deepEqual(card.themes, [themeId], card.id);
+      const en = card.i18n.en;
+      assert.ok(en.meaning, card.id);
+      assert.ok(card.alts.length >= 2, card.id);
+      assert.equal(en.alts.length, card.alts.length, card.id);
+      assert.equal(new Set(options.map(key => en.mc.es_en[key]?.toLowerCase()).filter(Boolean)).size, 4, card.id);
+      for (const sentence of [card.anchor, ...card.alts].flatMap(({ es, de }) => [es, de]).concat(en.anchor, en.alts)) {
+        assert.match(sentence, /\[\[[^\[\]]+\]\]/, card.id);
+        const plain = sentence.replace(/\[\[[^\[\]]+\]\]/g, span => span.slice(2, -2));
+        assert.doesNotMatch(plain, /[\[\]]/, card.id);
+        const words = plain.match(/\p{L}+(?:[’'-]\p{L}+)*/gu);
+        assert.ok(words.length >= 4 && words.length <= 7, `${card.id}: ${sentence}`);
+      }
+    }
+  }
+});
+
 test('rounds pick unfinished themes and cap verbs by level while keeping frequent Caliche available', () => {
   const context = ctx('a0');
-  assert.equal(defaultThemeForLevel(context, 'a0'), 'dia');
-  assert.equal(defaultThemeForLevel(context, 'a1'), 'dia');
+  assert.equal(defaultThemeForLevel(context, 'a0'), 'hola');
+  assert.equal(defaultThemeForLevel(context, 'a1'), 'hola');
   assert.equal(defaultThemeForLevel(context, 'a2'), 'preise');
   assert.equal(defaultThemeForLevel(context, 'b1'), 'escape');
   const mastered = { p: { s: 6 }, a: { s: 6 } };
-  Object.assign(context.progress, { dia: mastered, preise: mastered, escape: mastered });
+  context.progress.hola = mastered;
+  assert.equal(defaultThemeForLevel(context, 'a0'), 'numeros');
+  assert.equal(defaultThemeForLevel(context, 'a1'), 'numeros');
+  context.progress.numeros = mastered;
+  assert.equal(defaultThemeForLevel(context, 'a1'), 'basicos');
+  Object.assign(context.progress, { basicos: mastered, dia: mastered, preise: mastered, escape: mastered });
   assert.equal(defaultThemeForLevel(context, 'a0'), 'bus');
   assert.equal(defaultThemeForLevel(context, 'a2'), 'casa');
   assert.equal(defaultThemeForLevel(context, 'b1'), 'casa');
@@ -70,8 +106,8 @@ test('rounds pick unfinished themes and cap verbs by level while keeping frequen
 
 test('placement moves one level per five first answers and stops after three windows', () => {
   for (const [start, right, levels, packs] of [
-    ['a0', 5, ['a1', 'a2', 'b1'], ['dia', 'preise', 'escape']],
-    ['b1', 0, ['a2', 'a1', 'a0'], ['preise', 'dia', 'dia']]
+    ['a0', 5, ['a1', 'a2', 'b1'], ['hola', 'preise', 'escape']],
+    ['b1', 0, ['a2', 'a1', 'a0'], ['preise', 'hola', 'hola']]
   ]) {
     const context = ctx(start);
     const initial = context.plan;
@@ -142,67 +178,10 @@ if (!process.argv.includes('--unit-only')) {
       const locale = () => page.$eval('html', el => el.lang);
       const step = () => page.$eval('#onboarding.active', el => Number(el.dataset.step));
       const text = selector => page.$eval(selector, el => el.textContent.trim());
-      assert.equal(await locale(), 'en');
-      assert.equal(await step(), 1);
-      assert.equal((await state()).meta.onboardingDone, false);
-      assert.equal(await page.$('#placeBtn'), null);
-
-      for (const language of ['de', 'en']) {
-        await page.click(`#onboarding [data-locale="${language}"]`);
-        assert.equal(await locale(), language);
-        for (const screen of [1, 2, 3, 4]) {
-          assert.equal(await step(), screen);
-          await assertMobileFit(page, '#onboarding.active');
-          assert.equal((await page.$$('#onboardingDots .on')).length, 1);
-          if (screen === 2) {
-            const welcome = await text('#onboardingWelcome');
-            assert.match(welcome, /Evelyn/);
-            assert.equal((await page.$$('#onboardingWelcome li')).length, 4);
-          }
-          if (screen === 3) {
-            assert.equal(await page.$eval('#onboarding [data-goal="10"]', el => el.getAttribute('aria-pressed')), 'true');
-            assert.equal(await page.$eval('#onboardingRead', el => el.getAttribute('aria-pressed')), 'true');
-            if (language === 'en') {
-              await page.click('#onboarding [data-goal="15"]');
-              await page.click('#onboardingRead');
-              assert.equal((await state()).plan.dailyGoalMinutes, 15);
-              assert.equal((await state()).settings.tts, false);
-            }
-          }
-          if (screen === 4) {
-            const options = await text('#onboarding [data-onboarding-step="4"]');
-            assert.doesNotMatch(options, /\b(?:A0|A1|A2|B1)\b/i);
-          } else {
-            await page.click('#onboardingNext');
-          }
-        }
-        if (language === 'de') {
-          for (let i = 0; i < 3; i++) await page.click('#onboardingBack');
-        }
-      }
-
-      assert.equal(await text('#onboarding [data-level="a0"] b'), 'Brand new');
-      assert.equal(await page.$eval('#onboardingNext', el => el.disabled), true);
-      await page.click('#onboarding [data-level="a0"]');
-      await page.click('#onboardingNext');
-      await assertMobileFit(page, '#home.active');
-      assert.deepEqual((await state()).plan, {
-        ...defaultState(kinds).plan, dailyGoalMinutes: 15, level: 'a0', activePack: 'dia',
-        manualTheme: false, placement: newPlacement()
-      });
-      assert.equal((await state()).meta.onboardingDone, true);
-      await page.click('#moreBtn');
-      await assertMobileFit(page, '#more.active');
-      await page.click('#replayOnboarding');
-      assert.equal(await step(), 1);
-      await page.click('#onboardingBack');
-      await page.click('#more [data-back]');
-      await page.click('#startBtn');
-      const session = await page.evaluate(() => window.__calichino.session);
-      assert.equal(session.activeThemeId, 'dia');
-      assert.ok(session.queue.length >= 5);
-      assert.ok(session.queue.every(unit => unit.phase !== 'verb'));
-      for (let i = 0; i < 5; i++) {
+      const pressed = selector => page.$eval(selector, el => el.getAttribute('aria-pressed'));
+      const assertCorrectAnswerFits = async () => {
+        await assertMobileFit(page, '#session.active');
+        await reveal(page);
         await assertMobileFit(page, '#session.active');
         await page.evaluate(() => {
           const { cards, session } = window.__calichino;
@@ -213,13 +192,130 @@ if (!process.argv.includes('--unit-only')) {
         });
         await page.waitForSelector('#cardArea .act-next', { visible: true });
         await assertMobileFit(page, '#session.active');
+      };
+      assert.equal(await locale(), 'en');
+      assert.equal(await step(), 1);
+      assert.equal(await text('#onboardingTitle'), 'Welcome to Calichino');
+      assert.equal((await state()).meta.onboardingDone, false);
+      assert.equal(await page.$('#placeBtn'), null);
+
+      const titles = {
+        de: ['Willkommen bei Calichino', 'Sprache', 'Funktioniert offline', 'Salvadorianisches Spanisch (Caliche)',
+          'Ein Mensch liest mit', 'Viel Hören ist entscheidend', 'Tagesziel', 'Vorlesen', 'Einstiegsniveau'],
+        en: ['Welcome to Calichino', 'Language', 'Works offline', 'Salvadoran Spanish (Caliche)',
+          'There is a human in the loop', 'Lots of listening matters', 'Daily goal', 'Auto-play audio', 'Starting level']
+      };
+      await page.click('#onboardingNext');
+      for (const language of ['de', 'en']) {
+        const german = language === 'de';
+        const languageButton = `#onboarding [data-locale="${language}"]`;
+        assert.equal(await step(), 2);
+        await page.click(languageButton);
+        assert.equal(await locale(), language);
+        assert.equal(await text('#onboardingTitle'), titles[language][1]);
+        assert.equal(await pressed(languageButton), 'true');
+        await page.click('#onboardingBack');
+
+        for (let screen = 1; screen <= 9; screen++) {
+          assert.equal(await step(), screen);
+          assert.equal(await text('#onboardingTitle'), titles[language][screen - 1]);
+          await assertMobileFit(page, '#onboarding.active');
+          assert.equal((await page.$$('#onboardingDots span')).length, 9);
+          assert.equal(await page.$eval('#onboardingDots', el => [...el.children].findIndex(dot => dot.classList.contains('on'))), screen - 1);
+          assert.equal(await page.$eval('#onboardingDots', el => el.getAttribute('aria-label')),
+            german ? `Schritt ${screen} von 9` : `Step ${screen} of 9`);
+          assert.equal(await page.$eval('#onboardingBack', el => el.hidden), screen === 1);
+          const activeOptions = await page.$$eval('#onboarding [data-onboarding-step]:not([hidden])',
+            elements => elements.map(el => Number(el.dataset.onboardingStep)));
+          assert.deepEqual(activeOptions, [2, 7, 8, 9].includes(screen) ? [screen] : []);
+          assert.equal(await page.$eval('#onboardingIcon', el => el.hidden), ![1, 3, 4, 5, 6].includes(screen));
+          if ([1, 7, 8].includes(screen)) {
+            assert.ok(await page.$eval('#onboardingDescription', el =>
+              el.offsetHeight <= parseFloat(getComputedStyle(el).lineHeight) + 1));
+          }
+          if (screen === 1) {
+            assert.equal(await text('#onboardingWelcome:not([hidden])'), '¡Bienvenido!');
+            assert.equal(await text('#onboardingDescription'),
+              german ? 'Salvadorianisches Spanisch für den echten Alltag.' : 'Salvadoran Spanish for real life.');
+            assert.equal(await text('#onboardingNext'), german ? 'Weiter' : 'Continue');
+          }
+          if (screen === 5) {
+            assert.equal(await text('#onboardingDescription'), german
+              ? 'Die App ist von Evelyn — schick jederzeit Feedback, sie schaut es sich persönlich an.'
+              : 'Built by Evelyn — send feedback anytime, she personally reads it.');
+          }
+          if (screen === 7) {
+            assert.deepEqual(await page.$$eval('#onboarding [data-goal]', items => items.map(el => Number(el.dataset.goal))),
+              [5, 10, 15, 20]);
+            assert.equal(await pressed('#onboarding [data-goal="10"]'), 'true');
+            if (!german) {
+              await page.click('#onboarding [data-goal="15"]');
+              assert.equal((await state()).plan.dailyGoalMinutes, 15);
+              assert.equal(await pressed('#onboarding [data-goal="15"]'), 'true');
+            }
+          }
+          if (screen === 8) {
+            assert.equal(await text('#onboardingDescription'),
+              german ? 'Spanische Sätze automatisch anhören.' : 'Hear Spanish sentences spoken automatically.');
+            assert.equal(await pressed('#onboardingRead'), 'true');
+            assert.equal(await text('#onboardingReadState'), german ? 'An' : 'On');
+            if (!german) {
+              await page.click('#onboardingRead');
+              assert.equal((await state()).settings.tts, false);
+              assert.equal(await pressed('#onboardingRead'), 'false');
+              assert.equal(await text('#onboardingReadState'), 'Off');
+              await page.click('#onboardingRead');
+              assert.equal((await state()).settings.tts, true);
+              await page.click('#onboardingRead');
+            }
+          }
+          if (screen === 9) {
+            assert.equal((await page.$$('#onboarding [data-level]')).length, 4);
+            assert.doesNotMatch(await page.$eval('#onboarding', el => el.innerText), /\b(?:A0|A1|A2|B1)\b/i);
+            assert.equal(await text('#onboardingNext'), german ? "Los geht's" : 'Start');
+          } else {
+            await page.click('#onboardingNext');
+          }
+        }
+        if (german) {
+          for (let screen = 9; screen > 2; screen--) await page.click('#onboardingBack');
+        }
+      }
+
+      assert.equal(await text('#onboarding [data-level="a0"] b'), 'Brand new');
+      assert.equal(await page.$eval('#onboardingNext', el => el.disabled), true);
+      await page.click('#onboarding [data-level="a0"]');
+      await page.click('#onboardingNext');
+      await assertMobileFit(page, '#home.active');
+      assert.deepEqual((await state()).plan, {
+        ...defaultState(kinds).plan, dailyGoalMinutes: 15, level: 'a0', activePack: 'hola',
+        manualTheme: false, placement: newPlacement()
+      });
+      assert.equal((await state()).meta.onboardingDone, true);
+      await page.click('#moreBtn');
+      await assertMobileFit(page, '#more.active');
+      assert.equal(await text('#ttsLabel'), 'Auto-play audio');
+      assert.equal(await pressed('#ttsToggle'), 'false');
+      await page.click('#replayOnboarding');
+      assert.equal(await step(), 1);
+      await page.click('#onboardingClose');
+      await page.click('#more [data-back]');
+      await page.click('#startBtn');
+      const session = await page.evaluate(() => window.__calichino.session);
+      assert.equal(session.activeThemeId, 'hola');
+      assert.ok(session.queue.length >= 5);
+      assert.ok(session.queue.every(unit => unit.phase !== 'verb'));
+      for (let i = 0; i < 5; i++) {
+        await assertCorrectAnswerFits();
         if (i < 4) await page.click('#cardArea .act-next');
       }
       assert.equal((await state()).plan.level, 'a1');
       assert.equal((await state()).plan.placement.totalChecks, 5);
       assert.equal(await page.$('#toast.show'), null);
       await page.click('#backBtn');
+      await assertMobileFit(page, '#session.active');
       await page.click('#cardArea .act-next');
+      await assertMobileFit(page, '#session.active');
       assert.equal((await state()).plan.placement.totalChecks, 5);
       await page.reload();
       await waitForApp(page);
@@ -250,6 +346,10 @@ if (!process.argv.includes('--unit-only')) {
       await assertMobileFit(page, '#home.active');
       await page.click('#moreBtn');
       await assertMobileFit(page, '#more.active');
+      assert.equal(await text('#ttsLabel'), 'Vorlesen');
+      await page.click('#more [data-back]');
+      await page.evaluate(() => window.__calichino.beginSession([{ id: 't-hola', side: 'p', kind: 'new' }], 'new'));
+      await assertCorrectAnswerFits();
     });
   });
 }

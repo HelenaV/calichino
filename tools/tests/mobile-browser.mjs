@@ -37,7 +37,7 @@ export const waitForApp = page => page.waitForFunction(() =>
 export async function assertMobileFit(page, selector) {
   const box = await page.$eval(selector, screen => {
     const visible = [...screen.querySelectorAll('*')].filter(el => el.getClientRects().length);
-    const controls = visible.filter(el => el.matches('button, .card'));
+    const controls = visible.filter(el => el.matches('button, .card, .answer'));
     const blue = [screen, ...visible].flatMap(el => {
       const style = getComputedStyle(el);
       return [style.color, style.background, style.borderColor, style.outlineColor, style.boxShadow];
@@ -49,7 +49,7 @@ export async function assertMobileFit(page, selector) {
       pageOverflow: document.scrollingElement.scrollHeight - innerHeight,
       screenOverflow: screen.scrollHeight - screen.clientHeight,
       contentOverflow: controls.some(el => el.getBoundingClientRect().bottom > innerHeight ||
-        (el.matches('.card') && el.scrollHeight > el.clientHeight)),
+        (el.matches('.card, .answer') && el.scrollHeight > el.clientHeight)),
       blue
     };
   });

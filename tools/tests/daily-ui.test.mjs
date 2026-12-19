@@ -264,7 +264,7 @@ try {
     ['all', 'Alle Zeiten gemischt', `4/${verbTotals[4]}`],
     ['modos', 'Modi', `${modosTotal} Karten`]
   ]);
-  assert.equal((await page.$$('#themeList .theme-section:last-child [data-theme]')).length, 45);
+  assert.equal((await page.$$('#themeList .theme-section:last-child [data-theme]')).length, 48);
   await page.click('#themeList [data-verb-pack="Indefinido"]');
   await page.waitForSelector('#session.active .card.mc');
   const filtered = await page.evaluate(() => {

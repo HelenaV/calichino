@@ -52,42 +52,43 @@
   </section>
 
   <section id="onboarding" class="screen" aria-labelledby="onboardingTitle">
-    <header class="top onboarding-top" data-badge-host>
-      <h1 id="onboardingTitle" tabindex="-1"></h1>
+    <header class="onboarding-top" data-badge-host>
+      <button class="icon-btn" type="button" id="onboardingClose" aria-label="Schließen" data-i18n-aria="action.close" hidden>✕</button>
     </header>
     <div class="onboarding-body">
-      <div class="onboarding-options" data-onboarding-step="1" role="group" aria-labelledby="onboardingTitle">
+      <div class="onboarding-heading" id="onboardingHeading">
+        <span class="onboarding-icon" id="onboardingIcon" aria-hidden="true" hidden></span>
+        <p class="onboarding-greeting" id="onboardingWelcome" lang="es" hidden>¡Bienvenido!</p>
+        <h1 id="onboardingTitle" tabindex="-1"></h1>
+        <p class="onboarding-description" id="onboardingDescription" hidden></p>
+      </div>
+      <div class="onboarding-options" data-onboarding-step="2" role="group" aria-labelledby="onboardingTitle" hidden>
         <button class="onboarding-option" type="button" data-locale="en" lang="en">English</button>
         <button class="onboarding-option" type="button" data-locale="de" lang="de">Deutsch</button>
       </div>
-      <ul class="onboarding-welcome" id="onboardingWelcome" data-onboarding-step="2" hidden></ul>
-      <div class="onboarding-options" data-onboarding-step="3" hidden>
-        <div class="onboarding-setting">
-          <span id="onboardingGoalLabel" data-i18n="goal.label">Tagesziel</span>
-          <div class="chips" role="group" aria-labelledby="onboardingGoalLabel" aria-describedby="onboardingGoalUnit">
-            <button class="chip" type="button" data-goal="5">5</button>
-            <button class="chip" type="button" data-goal="10">10</button>
-            <button class="chip" type="button" data-goal="15">15</button>
-            <button class="chip" type="button" data-goal="20">20</button>
-            <span class="goal-unit muted" id="onboardingGoalUnit" data-i18n="goal.unit">Min.</span>
-          </div>
-        </div>
-        <div class="onboarding-setting row">
-          <span id="onboardingReadLabel" data-i18n="onboarding.readAloud">Vorlesen</span>
-          <button class="toggle" type="button" id="onboardingRead" aria-labelledby="onboardingReadLabel" aria-pressed="true"><span></span></button>
-        </div>
+      <div class="onboarding-goals" data-onboarding-step="7" role="group" aria-labelledby="onboardingTitle" aria-describedby="onboardingDescription" hidden>
+        <button class="chip" type="button" data-goal="5">5 <span data-i18n="goal.unit">Min.</span></button>
+        <button class="chip" type="button" data-goal="10">10 <span data-i18n="goal.unit">Min.</span></button>
+        <button class="chip" type="button" data-goal="15">15 <span data-i18n="goal.unit">Min.</span></button>
+        <button class="chip" type="button" data-goal="20">20 <span data-i18n="goal.unit">Min.</span></button>
       </div>
-      <div class="onboarding-options" data-onboarding-step="4" role="group" aria-labelledby="onboardingTitle" hidden>
+      <button class="onboarding-audio" data-onboarding-step="8" type="button" id="onboardingRead" aria-labelledby="onboardingTitle" aria-describedby="onboardingDescription" aria-pressed="true" hidden>
+        <span class="toggle" aria-hidden="true"><span></span></span>
+        <span id="onboardingReadState" aria-hidden="true"></span>
+      </button>
+      <div class="onboarding-options" data-onboarding-step="9" role="group" aria-labelledby="onboardingTitle" hidden>
         <button class="onboarding-option" type="button" data-level="a0"><b data-i18n="onboarding.a0">Ganz neu</b><span data-i18n="onboarding.a0Detail">Ich kann noch fast kein Spanisch.</span></button>
         <button class="onboarding-option" type="button" data-level="a1"><b data-i18n="onboarding.a1">Grundlagen</b><span data-i18n="onboarding.a1Detail">Ich kenne ein paar Wörter und einfache Sätze.</span></button>
         <button class="onboarding-option" type="button" data-level="a2"><b data-i18n="onboarding.a2">Alltag klappt</b><span data-i18n="onboarding.a2Detail">Einfache Alltagsgespräche klappen schon.</span></button>
         <button class="onboarding-option" type="button" data-level="b1"><b data-i18n="onboarding.b1">Sicher im Gespräch</b><span data-i18n="onboarding.b1Detail">Ich spreche schon gut und will Wendungen, Verben & Caliche.</span></button>
       </div>
     </div>
-    <div class="onboarding-dots" id="onboardingDots"><span></span><span></span><span></span><span></span></div>
+    <div class="onboarding-dots" id="onboardingDots" role="img" aria-label="Schritt 1 von 9">
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
     <nav class="onboarding-nav">
       <button class="btn-secondary" type="button" id="onboardingBack" data-i18n="action.back">Zurück</button>
-      <button class="btn-primary" type="button" id="onboardingNext" data-i18n="action.next">Weiter</button>
+      <button class="btn-primary" type="button" id="onboardingNext">Weiter</button>
     </nav>
   </section>
 

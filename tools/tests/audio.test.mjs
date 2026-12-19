@@ -116,7 +116,7 @@ try {
   assert.equal(await page.$eval('#ttsToggle', el => el.getAttribute('aria-pressed')), 'false');
   assert.deepEqual(await saved(), { ...beforeToggle, settings: { ...beforeToggle.settings, tts: false } });
   await page.click('#more [data-locale="en"]');
-  assert.equal(await page.$eval('#ttsLabel', el => el.textContent), 'Auto-read');
+  assert.equal(await page.$eval('#ttsLabel', el => el.textContent), 'Auto-play audio');
   await assertFits('#more');
 
   await page.reload();

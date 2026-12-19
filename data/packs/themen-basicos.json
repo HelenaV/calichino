@@ -1,0 +1,1485 @@
+{
+ "pack": "themen-basicos",
+ "deck": "themen",
+ "title": "Thema: Die 5 Grundverben",
+ "source": "calichino-v1.5",
+ "cards": [
+  {
+   "deck": "themen",
+   "term": "soy",
+   "meaning": "ich bin (ser)",
+   "id": "t-soy",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Yo [[soy]] un buen vecino.",
+    "de": "[[Ich bin]] ein guter Nachbar."
+   },
+   "alts": [
+    {
+     "es": "[[Soy]] de El Salvador.",
+     "de": "[[Ich bin]] aus El Salvador."
+    },
+    {
+     "es": "[[Soy]] el hermano mayor de Ana.",
+     "de": "[[Ich bin]] Anas großer Bruder."
+    }
+   ],
+   "note": "Mit ser sagst du, wer du bist oder woher du kommst.",
+   "mc": {
+    "de_es": {
+     "correct": "soy",
+     "near": "busco",
+     "wrong": "necesito",
+     "wrong2": "tengo"
+    },
+    "es_de": {
+     "correct": "Ich bin",
+     "near": "Ich suche",
+     "wrong": "Ich brauche",
+     "wrong2": "Ich habe"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "I am (ser)",
+     "anchor": "[[I’m]] a good neighbor.",
+     "alts": [
+      "[[I’m]] from El Salvador.",
+      "[[I’m]] Ana’s older brother."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I’m",
+       "near": "I’m looking for",
+       "wrong": "I need",
+       "wrong2": "I have"
+      }
+     },
+     "note": "Use ser to say who you are or where you’re from."
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "eres",
+   "meaning": "du bist (ser)",
+   "id": "t-eres",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Tú [[eres]] una buena amiga.",
+    "de": "[[Du bist]] eine gute Freundin."
+   },
+   "alts": [
+    {
+     "es": "Tú [[eres]] de Santa Ana.",
+     "de": "[[Du bist]] aus Santa Ana."
+    },
+    {
+     "es": "Luis, tú [[eres]] mi amigo.",
+     "de": "Luis, [[du bist]] mein Freund."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "eres",
+     "near": "buscas",
+     "wrong": "necesitas",
+     "wrong2": "tienes"
+    },
+    "es_de": {
+     "correct": "Du bist",
+     "near": "Du suchst",
+     "wrong": "Du brauchst",
+     "wrong2": "Du hast"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "you are (ser)",
+     "anchor": "[[You’re]] a good friend.",
+     "alts": [
+      "[[You’re]] from Santa Ana.",
+      "Luis, [[you’re]] my friend."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "You’re",
+       "near": "You’re looking for",
+       "wrong": "You need",
+       "wrong2": "You have"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "es",
+   "meaning": "er/sie/es ist (ser)",
+   "id": "t-es",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ella [[es]] una buena amiga.",
+    "de": "[[Sie ist]] eine gute Freundin."
+   },
+   "alts": [
+    {
+     "es": "Sí, [[es]] un bus grande.",
+     "de": "Ja, [[das ist]] ein großer Bus."
+    },
+    {
+     "es": "Sí, [[es]] de El Salvador.",
+     "de": "Ja, [[sie ist]] aus El Salvador."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "es",
+     "near": "busca",
+     "wrong": "necesita",
+     "wrong2": "tiene"
+    },
+    "es_de": {
+     "correct": "Sie ist",
+     "near": "Sie sucht",
+     "wrong": "Sie braucht",
+     "wrong2": "Sie hat"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "he/she/it is (ser)",
+     "anchor": "[[She’s]] a good friend.",
+     "alts": [
+      "Yes, [[it’s]] a big bus.",
+      "Yes, [[she’s]] from El Salvador."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "She’s",
+       "near": "She’s looking for",
+       "wrong": "She needs",
+       "wrong2": "She has"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "somos",
+   "meaning": "wir sind (ser)",
+   "id": "t-somos",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Nosotros [[somos]] una familia grande.",
+    "de": "[[Wir sind]] eine große Familie."
+   },
+   "alts": [
+    {
+     "es": "Ana y yo [[somos]] amigas.",
+     "de": "Ana und ich [[sind]] Freundinnen."
+    },
+    {
+     "es": "[[Somos]] de San Salvador.",
+     "de": "[[Wir sind]] aus San Salvador."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "somos",
+     "near": "tenemos",
+     "wrong": "vemos",
+     "wrong2": "visitamos"
+    },
+    "es_de": {
+     "correct": "Wir sind",
+     "near": "Wir haben",
+     "wrong": "Wir sehen",
+     "wrong2": "Wir besuchen"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "we are (ser)",
+     "anchor": "[[We’re]] a big family.",
+     "alts": [
+      "Ana and I [[are]] friends.",
+      "[[We’re]] from San Salvador."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "We’re",
+       "near": "We have",
+       "wrong": "We see",
+       "wrong2": "We visit"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "son",
+   "meaning": "sie/Sie sind (ser)",
+   "id": "t-son",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ellos [[son]] una familia feliz.",
+    "de": "[[Sie sind]] eine glückliche Familie."
+   },
+   "alts": [
+    {
+     "es": "Ana y Luis [[son]] amigos.",
+     "de": "Ana und Luis [[sind]] befreundet."
+    },
+    {
+     "es": "Ellas [[son]] de Santa Ana.",
+     "de": "[[Sie sind]] aus Santa Ana."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "son",
+     "near": "tienen",
+     "wrong": "ven",
+     "wrong2": "visitan"
+    },
+    "es_de": {
+     "correct": "Sie sind",
+     "near": "Sie haben",
+     "wrong": "Sie sehen",
+     "wrong2": "Sie besuchen"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "they are / you are (ser)",
+     "anchor": "[[They’re]] a happy family.",
+     "alts": [
+      "Ana and Luis [[are]] friends.",
+      "[[They’re]] from Santa Ana."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "They’re",
+       "near": "They have",
+       "wrong": "They see",
+       "wrong2": "They visit"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "estoy",
+   "meaning": "ich bin (estar)",
+   "id": "t-estoy",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Yo [[estoy]] en la playa.",
+    "de": "[[Ich bin]] am Strand."
+   },
+   "alts": [
+    {
+     "es": "Hoy [[estoy]] bien, mamá.",
+     "de": "Heute [[geht es mir]] gut, Mama."
+    },
+    {
+     "es": "A veces [[estoy]] en casa.",
+     "de": "Manchmal [[bin ich]] zu Hause."
+    }
+   ],
+   "note": "Mit estar sagst du, wo du bist oder wie es dir geht.",
+   "mc": {
+    "de_es": {
+     "correct": "estoy",
+     "near": "vivo",
+     "wrong": "como",
+     "wrong2": "trabajo"
+    },
+    "es_de": {
+     "correct": "Ich bin",
+     "near": "Ich wohne",
+     "wrong": "Ich esse",
+     "wrong2": "Ich arbeite"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "I am (estar)",
+     "anchor": "[[I’m]] at the beach.",
+     "alts": [
+      "Today [[I’m]] fine, Mom.",
+      "Sometimes [[I’m]] at home."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I’m",
+       "near": "I live",
+       "wrong": "I eat",
+       "wrong2": "I work"
+      }
+     },
+     "note": "Use estar to say where you are or how you’re feeling."
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "estás",
+   "meaning": "du bist (estar)",
+   "id": "t-estas",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Tú [[estás]] en el bus.",
+    "de": "[[Du bist]] im Bus."
+   },
+   "alts": [
+    {
+     "es": "Hoy [[estás]] bien, Ana.",
+     "de": "Heute [[geht es dir]] gut, Ana."
+    },
+    {
+     "es": "Tú [[estás]] cerca de casa.",
+     "de": "[[Du bist]] nicht weit von zu Hause."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "estás",
+     "near": "vas",
+     "wrong": "comes",
+     "wrong2": "lees"
+    },
+    "es_de": {
+     "correct": "Du bist",
+     "near": "Du fährst",
+     "wrong": "Du isst",
+     "wrong2": "Du liest"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "you are (estar)",
+     "anchor": "[[You’re]] on the bus.",
+     "alts": [
+      "Today [[you’re]] fine, Ana.",
+      "[[You’re]] close to home."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "You’re",
+       "near": "You ride",
+       "wrong": "You eat",
+       "wrong2": "You read"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "está",
+   "meaning": "er/sie/es ist (estar)",
+   "id": "t-esta",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ana [[está]] en el mercado.",
+    "de": "Ana [[ist]] auf dem Markt."
+   },
+   "alts": [
+    {
+     "es": "Mi café [[está]] muy caliente.",
+     "de": "Mein Kaffee [[ist]] sehr heiß."
+    },
+    {
+     "es": "Luis [[está]] cerca de casa.",
+     "de": "Luis [[ist]] in der Nähe seines Hauses."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "está",
+     "near": "trabaja",
+     "wrong": "vende",
+     "wrong2": "compra"
+    },
+    "es_de": {
+     "correct": "ist",
+     "near": "arbeitet",
+     "wrong": "verkauft",
+     "wrong2": "kauft ein"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "he/she/it is (estar)",
+     "anchor": "Ana [[is]] at the market.",
+     "alts": [
+      "My coffee [[is]] very hot.",
+      "Luis [[is]] close to home."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "is",
+       "near": "works",
+       "wrong": "sells",
+       "wrong2": "shops"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "estamos",
+   "meaning": "wir sind (estar)",
+   "id": "t-estamos",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Estamos]] en casa con Ana.",
+    "de": "[[Wir sind]] mit Ana zu Hause."
+   },
+   "alts": [
+    {
+     "es": "Hoy [[estamos]] en la playa.",
+     "de": "Heute [[sind wir]] am Strand."
+    },
+    {
+     "es": "[[Estamos]] bien aquí, mamá.",
+     "de": "Uns [[geht es gut]] hier, Mama."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "Estamos",
+     "near": "Comemos",
+     "wrong": "Leemos",
+     "wrong2": "Jugamos"
+    },
+    "es_de": {
+     "correct": "Wir sind",
+     "near": "Wir essen",
+     "wrong": "Wir lesen",
+     "wrong2": "Wir spielen"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "we are (estar)",
+     "anchor": "[[We’re]] at home with Ana.",
+     "alts": [
+      "Today [[we’re]] at the beach.",
+      "[[We’re]] fine here, Mom."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "We’re",
+       "near": "We eat",
+       "wrong": "We read",
+       "wrong2": "We play"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "están",
+   "meaning": "sie/Sie sind (estar)",
+   "id": "t-estan",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ellos [[están]] en la playa.",
+    "de": "[[Sie sind]] am Strand."
+   },
+   "alts": [
+    {
+     "es": "Mis amigos [[están]] en casa.",
+     "de": "Meine Freunde [[sind]] zu Hause."
+    },
+    {
+     "es": "Ana y Luis [[están]] bien.",
+     "de": "Ana und Luis [[geht es]] gut."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "están",
+     "near": "esperan",
+     "wrong": "comen",
+     "wrong2": "hablan"
+    },
+    "es_de": {
+     "correct": "Sie sind",
+     "near": "Sie warten",
+     "wrong": "Sie essen",
+     "wrong2": "Sie reden"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "they are / you are (estar)",
+     "anchor": "[[They’re]] at the beach.",
+     "alts": [
+      "My friends [[are]] at home.",
+      "Ana and Luis [[are]] fine."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "They’re",
+       "near": "They wait",
+       "wrong": "They eat",
+       "wrong2": "They talk"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "tengo",
+   "meaning": "ich habe",
+   "id": "t-tengo",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Yo [[tengo]] dos mangos en casa.",
+    "de": "[[Ich habe]] zwei Mangos zu Hause."
+   },
+   "alts": [
+    {
+     "es": "[[Tengo]] un perro muy pequeño.",
+     "de": "[[Ich habe]] einen sehr kleinen Hund."
+    },
+    {
+     "es": "Hoy [[tengo]] tiempo para un café.",
+     "de": "Heute [[habe ich]] Zeit für Kaffee."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "tengo",
+     "near": "compro",
+     "wrong": "como",
+     "wrong2": "vendo"
+    },
+    "es_de": {
+     "correct": "Ich habe",
+     "near": "Ich kaufe",
+     "wrong": "Ich esse",
+     "wrong2": "Ich verkaufe"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "I have",
+     "anchor": "[[I have]] two mangoes at home.",
+     "alts": [
+      "[[I have]] a very small dog.",
+      "Today [[I have]] time for coffee."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I have",
+       "near": "I buy",
+       "wrong": "I eat",
+       "wrong2": "I sell"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "tienes",
+   "meaning": "du hast",
+   "id": "t-tienes",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Tú [[tienes]] agua en casa.",
+    "de": "[[Du hast]] Wasser zu Hause."
+   },
+   "alts": [
+    {
+     "es": "[[Tienes]] tres mangos, Ana.",
+     "de": "[[Du hast]] drei Mangos, Ana."
+    },
+    {
+     "es": "Hoy [[tienes]] tiempo para mí.",
+     "de": "Heute [[hast du]] Zeit für mich."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "tienes",
+     "near": "compras",
+     "wrong": "tomas",
+     "wrong2": "quieres"
+    },
+    "es_de": {
+     "correct": "Du hast",
+     "near": "Du kaufst",
+     "wrong": "Du trinkst",
+     "wrong2": "Du willst"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "you have",
+     "anchor": "[[You have]] water at home.",
+     "alts": [
+      "[[You have]] three mangoes, Ana.",
+      "Today [[you have]] time for me."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "You have",
+       "near": "You buy",
+       "wrong": "You drink",
+       "wrong2": "You want"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "tiene",
+   "meaning": "er/sie/es hat",
+   "id": "t-tiene",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Luis [[tiene]] pan en casa.",
+    "de": "Luis [[hat]] Brot zu Hause."
+   },
+   "alts": [
+    {
+     "es": "Ana [[tiene]] un vaso azul.",
+     "de": "Ana [[hat]] ein blaues Glas."
+    },
+    {
+     "es": "Mi amigo [[tiene]] un carro blanco.",
+     "de": "Mein Freund [[hat]] ein weißes Auto."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "tiene",
+     "near": "compra",
+     "wrong": "come",
+     "wrong2": "vende"
+    },
+    "es_de": {
+     "correct": "hat",
+     "near": "kauft",
+     "wrong": "isst",
+     "wrong2": "verkauft"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "he/she/it has",
+     "anchor": "Luis [[has]] bread at home.",
+     "alts": [
+      "Ana [[has]] a blue glass.",
+      "My friend [[has]] a white car."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "has",
+       "near": "buys",
+       "wrong": "eats",
+       "wrong2": "sells"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "tenemos",
+   "meaning": "wir haben",
+   "id": "t-tenemos",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Tenemos]] pan para la cena.",
+    "de": "[[Wir haben]] Brot fürs Abendessen."
+   },
+   "alts": [
+    {
+     "es": "Hoy [[tenemos]] café en casa.",
+     "de": "Heute [[haben wir]] Kaffee zu Hause."
+    },
+    {
+     "es": "[[Tenemos]] dos perros muy pequeños.",
+     "de": "[[Wir haben]] zwei sehr kleine Hunde."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "Tenemos",
+     "near": "Compramos",
+     "wrong": "Comemos",
+     "wrong2": "Queremos"
+    },
+    "es_de": {
+     "correct": "Wir haben",
+     "near": "Wir kaufen",
+     "wrong": "Wir essen",
+     "wrong2": "Wir wollen"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "we have",
+     "anchor": "[[We have]] bread for dinner.",
+     "alts": [
+      "Today [[we have]] coffee at home.",
+      "[[We have]] two very small dogs."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "We have",
+       "near": "We buy",
+       "wrong": "We eat",
+       "wrong2": "We want"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "tienen",
+   "meaning": "sie/Sie haben",
+   "id": "t-tienen",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ellos [[tienen]] mangos en casa.",
+    "de": "[[Sie haben]] Mangos zu Hause."
+   },
+   "alts": [
+    {
+     "es": "Ana y Luis [[tienen]] dos perros.",
+     "de": "Ana und Luis [[haben]] zwei Hunde."
+    },
+    {
+     "es": "Mis amigos [[tienen]] tiempo hoy.",
+     "de": "Meine Freunde [[haben]] heute Zeit."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "tienen",
+     "near": "compran",
+     "wrong": "comen",
+     "wrong2": "venden"
+    },
+    "es_de": {
+     "correct": "Sie haben",
+     "near": "Sie kaufen",
+     "wrong": "Sie essen",
+     "wrong2": "Sie verkaufen"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "they have / you have",
+     "anchor": "[[They have]] mangoes at home.",
+     "alts": [
+      "Ana and Luis [[have]] two dogs.",
+      "My friends [[have]] time today."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "They have",
+       "near": "They buy",
+       "wrong": "They eat",
+       "wrong2": "They sell"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "voy",
+   "meaning": "ich gehe, ich fahre",
+   "id": "t-voy",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Voy]] a casa con Ana.",
+    "de": "[[Ich gehe]] mit Ana nach Hause."
+   },
+   "alts": [
+    {
+     "es": "Hoy [[voy]] al mercado.",
+     "de": "Heute [[gehe ich]] zum Markt."
+    },
+    {
+     "es": "[[Voy]] en bus con Luis.",
+     "de": "[[Ich fahre]] mit Luis im Bus."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "Voy",
+     "near": "Vuelvo",
+     "wrong": "Corro",
+     "wrong2": "Camino"
+    },
+    "es_de": {
+     "correct": "Ich gehe",
+     "near": "Ich komme zurück",
+     "wrong": "Ich renne",
+     "wrong2": "Ich laufe"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "I go, I’m going",
+     "anchor": "[[I’m going]] home with Ana.",
+     "alts": [
+      "Today [[I’m going]] to the market.",
+      "[[I’m taking]] the bus with Luis."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I’m going",
+       "near": "I’m coming back",
+       "wrong": "I’m running",
+       "wrong2": "I’m walking"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "vas",
+   "meaning": "du gehst, du fährst",
+   "id": "t-vas",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Tú [[vas]] a la playa.",
+    "de": "[[Du gehst]] an den Strand."
+   },
+   "alts": [
+    {
+     "es": "Hoy [[vas]] al mercado, Ana.",
+     "de": "Heute [[gehst du]] zum Markt, Ana."
+    },
+    {
+     "es": "[[Vas]] en bus con Luis.",
+     "de": "[[Du fährst]] mit Luis im Bus."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "vas",
+     "near": "vuelves",
+     "wrong": "corres",
+     "wrong2": "caminas"
+    },
+    "es_de": {
+     "correct": "Du gehst",
+     "near": "Du kommst zurück",
+     "wrong": "Du rennst",
+     "wrong2": "Du läufst"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "you go, you’re going",
+     "anchor": "[[You’re going]] to the beach.",
+     "alts": [
+      "Today [[you’re going]] to the market, Ana.",
+      "[[You’re taking]] the bus with Luis."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "You’re going",
+       "near": "You’re coming back",
+       "wrong": "You’re running",
+       "wrong2": "You’re walking"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "va",
+   "meaning": "er/sie/es geht, fährt",
+   "id": "t-va",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Luis [[va]] al mercado hoy.",
+    "de": "Luis [[geht]] heute zum Markt."
+   },
+   "alts": [
+    {
+     "es": "Ana [[va]] en bus hoy.",
+     "de": "Ana [[fährt]] heute mit dem Bus."
+    },
+    {
+     "es": "Mi amiga [[va]] a casa.",
+     "de": "Meine Freundin [[geht]] nach Hause."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "va",
+     "near": "vuelve",
+     "wrong": "corre",
+     "wrong2": "camina"
+    },
+    "es_de": {
+     "correct": "geht",
+     "near": "kommt zurück",
+     "wrong": "rennt",
+     "wrong2": "läuft"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "he/she/it goes, is going",
+     "anchor": "Today Luis [[goes]] to the market.",
+     "alts": [
+      "Ana [[is taking]] the bus today.",
+      "My friend [[is going]] home."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "goes",
+       "near": "is coming back",
+       "wrong": "is running",
+       "wrong2": "is walking"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "vamos",
+   "meaning": "wir gehen, wir fahren",
+   "id": "t-vamos",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Vamos]] a la playa hoy.",
+    "de": "[[Wir gehen]] heute an den Strand."
+   },
+   "alts": [
+    {
+     "es": "[[Vamos]] en bus al mercado.",
+     "de": "[[Wir fahren]] im Bus zum Markt."
+    },
+    {
+     "es": "[[Vamos]] a casa con Luis.",
+     "de": "[[Wir gehen]] mit Luis nach Hause."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "Vamos",
+     "near": "Volvemos",
+     "wrong": "Corremos",
+     "wrong2": "Caminamos"
+    },
+    "es_de": {
+     "correct": "Wir gehen",
+     "near": "Wir kommen zurück",
+     "wrong": "Wir rennen",
+     "wrong2": "Wir laufen"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "we go, we’re going",
+     "anchor": "[[We’re going]] to the beach today.",
+     "alts": [
+      "[[We’re taking]] the bus to the market.",
+      "[[We’re going]] home with Luis."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "We’re going",
+       "near": "We’re coming back",
+       "wrong": "We’re running",
+       "wrong2": "We’re walking"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "van",
+   "meaning": "sie/Sie gehen, fahren",
+   "id": "t-van",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ellos [[van]] a la playa.",
+    "de": "[[Sie gehen]] an den Strand."
+   },
+   "alts": [
+    {
+     "es": "Ana y Luis [[van]] en bus.",
+     "de": "Ana und Luis [[fahren]] mit dem Bus."
+    },
+    {
+     "es": "Mis amigos [[van]] al mercado.",
+     "de": "Meine Freunde [[gehen]] zum Markt."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "van",
+     "near": "vuelven",
+     "wrong": "corren",
+     "wrong2": "caminan"
+    },
+    "es_de": {
+     "correct": "Sie gehen",
+     "near": "Sie kommen zurück",
+     "wrong": "Sie rennen",
+     "wrong2": "Sie laufen"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "they go / you go",
+     "anchor": "[[They’re going]] to the beach.",
+     "alts": [
+      "Ana and Luis [[are taking]] the bus.",
+      "My friends [[are going]] to the market."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "They’re going",
+       "near": "They’re coming back",
+       "wrong": "They’re running",
+       "wrong2": "They’re walking"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "hago",
+   "meaning": "ich mache",
+   "id": "t-hago",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Yo [[hago]] pupusas en casa.",
+    "de": "[[Ich mache]] Pupusas zu Hause."
+   },
+   "alts": [
+    {
+     "es": "[[Hago]] café para mi mamá.",
+     "de": "[[Ich mache]] Kaffee für meine Mama."
+    },
+    {
+     "es": "Hoy [[hago]] pan con Ana.",
+     "de": "Heute [[mache ich]] Brot mit Ana."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "hago",
+     "near": "compro",
+     "wrong": "como",
+     "wrong2": "vendo"
+    },
+    "es_de": {
+     "correct": "Ich mache",
+     "near": "Ich kaufe",
+     "wrong": "Ich esse",
+     "wrong2": "Ich verkaufe"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "I make, I do",
+     "anchor": "[[I make]] pupusas at home.",
+     "alts": [
+      "[[I make]] coffee for my mom.",
+      "Today [[I make]] bread with Ana."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "I make",
+       "near": "I buy",
+       "wrong": "I eat",
+       "wrong2": "I sell"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "haces",
+   "meaning": "du machst",
+   "id": "t-haces",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Tú [[haces]] pupusas con queso.",
+    "de": "[[Du machst]] Pupusas mit Käse."
+   },
+   "alts": [
+    {
+     "es": "Hoy [[haces]] café para Luis.",
+     "de": "Heute [[machst du]] Kaffee für Luis."
+    },
+    {
+     "es": "[[Haces]] pan muy bueno, Ana.",
+     "de": "[[Du machst]] sehr gutes Brot, Ana."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "haces",
+     "near": "compras",
+     "wrong": "comes",
+     "wrong2": "vendes"
+    },
+    "es_de": {
+     "correct": "Du machst",
+     "near": "Du kaufst",
+     "wrong": "Du isst",
+     "wrong2": "Du verkaufst"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "you make, you do",
+     "anchor": "[[You make]] cheese pupusas.",
+     "alts": [
+      "Today [[you’re making]] coffee for Luis.",
+      "[[You make]] very good bread, Ana."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "You make",
+       "near": "You buy",
+       "wrong": "You eat",
+       "wrong2": "You sell"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "hace",
+   "meaning": "er/sie/es macht",
+   "id": "t-hace",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ana [[hace]] café para Luis.",
+    "de": "Ana [[macht]] Kaffee für Luis."
+   },
+   "alts": [
+    {
+     "es": "Mi mamá [[hace]] pupusas hoy.",
+     "de": "Meine Mama [[macht]] heute Pupusas."
+    },
+    {
+     "es": "Luis [[hace]] pan en casa.",
+     "de": "Luis [[macht]] zu Hause Brot."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "hace",
+     "near": "compra",
+     "wrong": "toma",
+     "wrong2": "vende"
+    },
+    "es_de": {
+     "correct": "macht",
+     "near": "kauft",
+     "wrong": "trinkt",
+     "wrong2": "verkauft"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "he/she/it makes, does",
+     "anchor": "Ana [[makes]] coffee for Luis.",
+     "alts": [
+      "My mom [[is making]] pupusas today.",
+      "Luis [[makes]] bread at home."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "makes",
+       "near": "buys",
+       "wrong": "drinks",
+       "wrong2": "sells"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "hacemos",
+   "meaning": "wir machen",
+   "id": "t-hacemos",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "[[Hacemos]] pan en casa hoy.",
+    "de": "[[Wir machen]] heute zu Hause Brot."
+   },
+   "alts": [
+    {
+     "es": "[[Hacemos]] pupusas para los amigos.",
+     "de": "[[Wir machen]] Pupusas für unsere Freunde."
+    },
+    {
+     "es": "[[Hacemos]] café con mi mamá.",
+     "de": "[[Wir machen]] Kaffee mit meiner Mama."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "Hacemos",
+     "near": "Compramos",
+     "wrong": "Comemos",
+     "wrong2": "Vendemos"
+    },
+    "es_de": {
+     "correct": "Wir machen",
+     "near": "Wir kaufen",
+     "wrong": "Wir essen",
+     "wrong2": "Wir verkaufen"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "we make, we do",
+     "anchor": "[[We make]] bread at home today.",
+     "alts": [
+      "[[We make]] pupusas for our friends.",
+      "[[We make]] coffee with my mom."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "We make",
+       "near": "We buy",
+       "wrong": "We eat",
+       "wrong2": "We sell"
+      }
+     }
+    }
+   }
+  },
+  {
+   "deck": "themen",
+   "term": "hacen",
+   "meaning": "sie/Sie machen",
+   "id": "t-hacen",
+   "type": "Wort",
+   "rank": 1,
+   "kind": "vokabel",
+   "anchor": {
+    "es": "Ellos [[hacen]] pupusas para todos.",
+    "de": "[[Sie machen]] Pupusas für alle."
+   },
+   "alts": [
+    {
+     "es": "Ana y Luis [[hacen]] café.",
+     "de": "Ana und Luis [[machen]] Kaffee."
+    },
+    {
+     "es": "Mis amigos [[hacen]] pan hoy.",
+     "de": "Meine Freunde [[machen]] heute Brot."
+    }
+   ],
+   "note": "",
+   "mc": {
+    "de_es": {
+     "correct": "hacen",
+     "near": "compran",
+     "wrong": "comen",
+     "wrong2": "venden"
+    },
+    "es_de": {
+     "correct": "Sie machen",
+     "near": "Sie kaufen",
+     "wrong": "Sie essen",
+     "wrong2": "Sie verkaufen"
+    }
+   },
+   "themes": [
+    "basicos"
+   ],
+   "i18n": {
+    "en": {
+     "meaning": "they make / you make",
+     "anchor": "[[They make]] pupusas for everyone.",
+     "alts": [
+      "Ana and Luis [[make]] coffee.",
+      "My friends [[are making]] bread today."
+     ],
+     "mc": {
+      "es_en": {
+       "correct": "They make",
+       "near": "They buy",
+       "wrong": "They eat",
+       "wrong2": "They sell"
+      }
+     }
+    }
+   }
+  }
+ ]
+}

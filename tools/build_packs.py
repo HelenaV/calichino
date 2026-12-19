@@ -51,6 +51,9 @@ THEMES = [
   'w-el-puesto w-el-vuelto w-cambio w-la-rebajita w-fiado w-el-pedido w-la-libra w-a-como-esta w-agotado w-sobrar w-cobrar '
   'w-la-ganancia w-la-clientela w-la-casera w-se-lo-envuelvo w-el-recibo e-costar-un-ojo-de-la-cara c-regaleme c-a-la-orden '
   'c-no-andar-pisto c-de-choto t-agregar-al-pedido t-el-tocino '),
+ ('hola', '👋', 'Hallo & Vorstellen', 'Begrüßungen, Höflichkeit & erste Sätze', 'themen-hola', ''),
+ ('numeros', '🔢', 'Zahlen, Zeit & Farben', 'Zahlen, Tage, Uhrzeit & Grundfarben', 'themen-numeros', ''),
+ ('basicos', '🧱', 'Die 5 Grundverben', 'ser, estar, tener, ir & hacer im Presente', 'themen-basicos', ''),
  ('fruta', '🥭', 'Obst, Gemüse & Essen', 'estar + Zustand (maduro, pasado) & Mengen', 'themen-fruta themen-fruta2',
   'c-el-loroco c-el-curtido c-las-riguas c-el-atol-de-elote c-la-pupusa-revuelta c-el-casamiento w-picar w-crudo w-un-fresco c-la-minuta'),
  ('infancia', '🧒', 'Als ich klein war', 'Imperfecto: Gewohnheiten von früher', 'themen-infancia',
@@ -124,7 +127,7 @@ THEMES = [
 ]
 
 THEME_TIERS = {
-    'starter': 'dia deseos bus cuerpo animales salud cheros'.split(),
+    'starter': 'hola numeros basicos dia deseos bus cuerpo animales salud cheros'.split(),
     'a2': ('preise fruta fruta2 tienda cocina familia preguntar dinero tiempo lluvia horno casa llevar poner '
            'kaputt beides ropa lumbre recipientes perros perros2 jardin jardin2 trafico acciones animos chisme '
            'gente cuerdas herramientas suelo strom planes').split(),
@@ -167,7 +170,12 @@ RANK = {
 }
 RANK_OF = {cid: r for r, ids in RANK.items() for cid in ids.split()}
 
-DUP_OK = set()
+DUP_OK = {
+    ('c-va', 't-va'),  # Caliche agreement question ¿va? and the present-tense form of ir
+    ('t-manana', 't-la-manana'),  # Tomorrow and the morning
+    ('t-esta', 't-esta-queda-ort'),  # Core verb form and the location contrast with queda
+    ('t-haces', 't-haces-estas-haciendo'),  # Core verb form and the contrast with the progressive
+}
 
 def rank_for(c):
     if 'verb' in c:
