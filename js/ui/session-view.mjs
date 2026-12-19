@@ -1,4 +1,4 @@
-import { DEFAULT_LOCALE, t } from '../i18n/index.mjs';
+import { t } from '../i18n/index.mjs';
 import { konjSentence } from '../learning/exercises/konj.mjs';
 import { acceptOf, mcSentence } from '../learning/exercises/mc.mjs';
 import { canGoBack, progressIndex, sessionModeLabel, sessionThemeTitle } from '../session/round.mjs';
@@ -28,18 +28,17 @@ export function updateBackBtn(context) {
 }
 
 // The round helpers return the original German session labels.
-const MODE_LABEL_KEYS = new Map(['stage.1', 'action.review', 'placement.title']
-  .map(key => [t(key, {}, DEFAULT_LOCALE), key]));
+const MODE_LABEL_KEYS = new Map(['stage.1', 'action.review']
+  .map(key => [t(key, {}, 'de'), key]));
 
 function headerTitle(session, item, context) {
   if (session.type === 'konj') {
     if (session.tense) return t(`theme.verbTitle.${session.tense}`);
     return (session.modo && context.modoInfo(session.modo)?.title) || t('deck.konjugation');
   }
-  if (session.type === 'place' || session.placement) return t('placement.title');
   const title = sessionThemeTitle(session, item, context);
   const fallbackKey = session.type === 'new' ? 'home.newCards' : 'home.review';
-  return title === t(fallbackKey, {}, DEFAULT_LOCALE) ? t(fallbackKey) : title;
+  return title === t(fallbackKey, {}, 'de') ? t(fallbackKey) : title;
 }
 
 function updateSessionHead(item, context) {
@@ -50,7 +49,7 @@ function updateSessionHead(item, context) {
     el.textContent = context.themes.find(theme => theme.id === session.activeThemeId)?.title || t('home.review');
     return;
   }
-  const label = sessionModeLabel(session.type, item, session);
+  const label = sessionModeLabel(session.type, item);
   const mode = t(MODE_LABEL_KEYS.get(label) ?? label);
   const title = headerTitle(session, item, context);
   el.textContent = title && title !== mode ? t('session.header', { title, mode }) : (title || mode);

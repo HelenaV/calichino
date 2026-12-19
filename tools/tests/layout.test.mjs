@@ -1,3 +1,4 @@
+import { seedReturningProfile } from './returning-profile.mjs';
 import puppeteer from 'puppeteer-core';
 import { reveal } from './reveal.mjs';
 import { spawn } from 'child_process';
@@ -10,6 +11,7 @@ const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) process
 const browser = await puppeteer.launch({ executablePath: process.env.CHROME || '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox'] });
 for (const [w, h] of [[390, 844], [375, 667]]) {
   const page = await browser.newPage();
+  await seedReturningProfile(page);
   await page.setViewport({ width: w, height: h, deviceScaleFactor: 2, isMobile: true });
   const APP_URL = `http://127.0.0.1:${PORT}/index.html`;
   await page.goto(APP_URL, { waitUntil: 'networkidle0' });
@@ -109,17 +111,6 @@ for (const [w, h] of [[390, 844], [375, 667]]) {
   const fa = await sentTop(); ok(Math.abs(fb - fa) < 0.5, `${tag} flip: sentence stays (${fb} → ${fa})`);
   f = await fits(); ok(f.page && f.bottom, `${tag} flip back page fits (explanation inner overflow ${f.answerOverflow}px)`);
   await page.screenshot({ path: `${OUT}/flip-back-${tag}.png` });
-  await page.click('#quitBtn');
-  // placement
-  await page.click('#placeBtn'); await page.waitForSelector('.card.place');
-  f = await fits(); ok(f.page && f.bottom && f.cardOverflow <= 0, `${tag} placement fits ${JSON.stringify(f)}`);
-  const placement = await page.$$eval('.actions.place button', buttons => buttons.map(button => ({
-    label: button.textContent, width: button.offsetWidth, top: button.getBoundingClientRect().top
-  })));
-  ok(placement.length === 2 && placement[0].label === 'Lernen' && placement[1].label === 'Kenn ich' &&
-    placement[0].width === placement[1].width && placement[0].top === placement[1].top,
-    `${tag} placement buttons sit side by side at equal widths`);
-  await page.screenshot({ path: `${OUT}/place-${tag}.png` });
   await page.click('#quitBtn');
   // other views
   await page.click('#themeBtn'); await page.screenshot({ path: `${OUT}/themes-${tag}.png` }); await page.click('#themes [data-back]');

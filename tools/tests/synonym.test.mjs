@@ -1,3 +1,4 @@
+import { seedReturningProfile } from './returning-profile.mjs';
 // v1.12.16: synonym groups, sibling notes, card type "Synonyme finden" (Wunsch der Lernerin, 7./8. Dez.)
 import puppeteer from 'puppeteer-core';
 import { spawn } from 'child_process';
@@ -12,6 +13,7 @@ const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) process
 const groups = JSON.parse(fs.readFileSync(ROOT + 'data/synonyme.json', 'utf8')).groups;
 const browser = await puppeteer.launch({ executablePath: process.env.CHROME || '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox'] });
 const page = await browser.newPage();
+await seedReturningProfile(page);
 await page.setViewport({ width: 375, height: 667, deviceScaleFactor: 2, isMobile: true });
 const errors = [];
 page.on('pageerror', e => errors.push(e.message));

@@ -1,3 +1,4 @@
+import { seedReturningProfile } from './returning-profile.mjs';
 import puppeteer from 'puppeteer-core';
 import { reveal } from './reveal.mjs';
 import { spawn } from 'child_process';
@@ -9,6 +10,7 @@ await new Promise(r => setTimeout(r, 800));
 const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) process.exitCode = 1; };
 const browser = await puppeteer.launch({ executablePath: process.env.CHROME || '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox'] });
 const page = await browser.newPage();
+await seedReturningProfile(page);
 await page.setViewport({ width: 390, height: 844, deviceScaleFactor: 2, isMobile: true });
 const errors = [];
 page.on('pageerror', e => errors.push(e.message));
@@ -52,30 +54,18 @@ await page.waitForFunction(() => window.__calichino && window.__calichino.cards.
 await page.screenshot({ path: SHOTS_DIR + '/v12-home.png', fullPage: true });
 ok(await page.$$eval('#stats .stats-row', e => e.length) === 2, 'stats show Verstehen + Abrufen rows');
 
-// placement: passive only
-await page.click('#placeBtn');
-await page.waitForSelector('.card.place');
-await page.screenshot({ path: SHOTS_DIR + '/v12-place.png' });
-const placeSides = await C(() => window.__calichino.session.queue.every(q => q.side === 'p'));
-ok(placeSides, 'placement queue asks passive side only');
-await C(() => { const s = window.__calichino.session; s.queue.length = s.total = 2; });
-const pid = await C(() => { const s = window.__calichino.session; return s.queue[s.pos].id; });
-await page.click('[data-p="retire"]');
-const pid2 = await C(() => { const s = window.__calichino.session; return s.queue[s.pos].id; });
-await page.click('[data-p="learn"]');
-const r = await page.evaluate((a, b) => ({ a: window.__calichino.state.cards[a], b: window.__calichino.state.cards[b] }), pid, pid2);
-ok(r.a.p.x === 1 && !r.a.a, 'placement retire: passive retired, active untouched');
-ok(r.b.p.q === 1 && !r.b.p.s && !r.b.a, 'placement learn: passive queued, active untouched');
-ok(await page.$eval('#doneText', el => el.textContent) === '1 aussortiert · 1 zum Lernen', 'placement summary shows retired and learning counts');
+// The per-card control retires the shown side and leaves the other side eligible.
+const pid = 'c-chivo';
+await page.evaluate(id => window.__calichino.beginSession([{ id, side: 'p', kind: 'new' }], 'new'), pid);
+await page.click('[data-k="retire"]');
 await page.click('#doneBtn');
-
-// include the retired card in today's theme so its active side appears in the new session
+const retired = await page.evaluate(id => window.__calichino.state.cards[id], pid);
+ok(retired.p.x === 1 && !retired.a, 'retiring a new passive card leaves the active side untouched');
 await page.evaluate(id => { const C = window.__calichino; const t = C.themeOfDay(); const c = C.cards.find(x => x.id === id); c.themes = (c.themes || []).concat(t.id); C.state.settings.newPerDay = 100; }, pid);
 await C(() => window.__calichino.startNewSession());
 await page.waitForSelector('.card.mc');
 const nus = await C(() => window.__calichino.newUnits().map(x => x.id + ':' + x.side));
 ok(nus.includes(pid + ':a'), 'active side of a passively retired card is available as new unit');
-ok(!nus.includes(pid2 + ':a'), 'active side of a card flagged for learning waits for passive progress');
 ok(!(await page.$('.badge')), 'no badges on card');
 ok((await page.$$('.pips i')).length === 3, 'three stage pips shown');
 ok((await page.$$('.opts .opt')).length === 4, '4 MC tiles');

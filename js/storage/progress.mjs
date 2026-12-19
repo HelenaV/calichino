@@ -1,10 +1,11 @@
 import { APP_VERSION } from '../version.mjs';
 import { decodeLegacyV3, decodeProgress, defaultState, encodeProgress, legacySignature } from './progress-codec.mjs';
+import { getActiveProfile, storageKey } from './profile.mjs';
 
 export const STORE_KEY = 'calichino.progress.v2';
 export const LEGACY_KEY = 'calichino.state.v1';
 const PRE_V2_KEY = LEGACY_KEY + '.pre-v2';
-const sessions = new WeakMap();
+const profileSessions = { real: new WeakMap(), test: new WeakMap() };
 
 function recoverRaw(storage, raw, sourceKey, write = (key, value) => storage.setItem(key, value)) {
   const prefix = sourceKey + '.recovery-';
@@ -44,7 +45,8 @@ function sameState(a, b) {
   return keys.length === Object.keys(b).length && keys.every(key => Object.hasOwn(b, key) && sameState(a[key], b[key]));
 }
 
-function migrateLegacy(storage, kinds, session, legacy, legacyRaw, legacySig, raw) {
+function migrateLegacy(storage, kinds, session, legacy, legacyRaw, legacySig, raw, keys) {
+  const { primaryKey, preV2Key } = keys;
   const originals = new Map();
   const write = (key, value) => {
     originals.set(key, storage.getItem(key));
@@ -53,16 +55,16 @@ function migrateLegacy(storage, kinds, session, legacy, legacyRaw, legacySig, ra
   let copy;
   let verified;
   try {
-    if (storage.getItem(PRE_V2_KEY) !== legacyRaw) write(PRE_V2_KEY, legacyRaw);
-    if (raw !== null) copy = recoverRaw(storage, raw, STORE_KEY, write);
+    if (storage.getItem(preV2Key) !== legacyRaw) write(preV2Key, legacyRaw);
+    if (raw !== null) copy = recoverRaw(storage, raw, primaryKey, write);
 
     const candidate = encodeProgress(legacy.state, {
       revision: session.revision + 1, appVersion: session.appVersion, now: Date.now(), legacySig
     });
     verified = decodeProgress(candidate, kinds);
     if (verified.status !== 'ok' || !sameState(legacy.state, verified.state)) throw new Error('Invalid migration');
-    write(STORE_KEY, candidate);
-    if (storage.getItem(STORE_KEY) !== candidate) throw new Error('Migration readback mismatch');
+    write(primaryKey, candidate);
+    if (storage.getItem(primaryKey) !== candidate) throw new Error('Migration readback mismatch');
   } catch {
     // Storage writes are synchronous. Undo the touched keys in reverse order,
     // leaving existing recovery copies alone until the new progress is verified.
@@ -82,13 +84,17 @@ function migrateLegacy(storage, kinds, session, legacy, legacyRaw, legacySig, ra
   return { ...verified, migrated: true, ...(copy && { recoveryKey: copy.key }) };
 }
 
-export function loadProgress(kinds, storage, appVersion = APP_VERSION) {
+export function loadProgress(kinds, storage, appVersion = APP_VERSION, profile = getActiveProfile(storage)) {
+  const primaryKey = storageKey(STORE_KEY, profile);
+  const legacyKey = storageKey(LEGACY_KEY, profile);
+  const preV2Key = storageKey(PRE_V2_KEY, profile);
+  const sessions = profileSessions[profile];
   const session = { appVersion, revision: 0 };
   let legacyRaw, raw;
   try {
     storage = storage ?? globalThis.localStorage;
-    legacyRaw = storage.getItem(LEGACY_KEY);
-    raw = storage.getItem(STORE_KEY);
+    legacyRaw = storage.getItem(legacyKey);
+    raw = storage.getItem(primaryKey);
   } catch {
     if (storage) sessions.set(storage, { ...session, readOnly: true });
     return { state: defaultState(kinds), status: 'corrupt' };
@@ -104,35 +110,45 @@ export function loadProgress(kinds, storage, appVersion = APP_VERSION) {
     const legacySig = legacySignature(legacyRaw);
     if (raw === null || primary.legacySig !== legacySig) {
       legacy = decodeLegacyV3(legacyRaw, kinds);
-      if (legacy.status === 'ok') return migrateLegacy(storage, kinds, session, legacy, legacyRaw, legacySig, raw);
-      legacyRecoveryKey = recover(storage, legacyRaw, LEGACY_KEY, session);
+      if (legacy.status === 'ok') {
+        return migrateLegacy(storage, kinds, session, legacy, legacyRaw, legacySig, raw, { primaryKey, preV2Key });
+      }
+      legacyRecoveryKey = recover(storage, legacyRaw, legacyKey, session);
     }
   }
 
   if (primary.status === 'ok' || raw === null) {
-    return { ...(raw === null && legacy ? legacy : primary), ...(legacyRecoveryKey && { recoveryKey: legacyRecoveryKey }) };
+    const { v, ...normalized } = primary.state;
+    const needsSave = primary.status === 'ok' && !sameState(JSON.parse(raw).state, normalized);
+    return {
+      ...(raw === null && legacy ? legacy : primary),
+      ...(needsSave && { needsSave }),
+      ...(legacyRecoveryKey && { recoveryKey: legacyRecoveryKey })
+    };
   }
 
-  const recoveryKey = recover(storage, raw, STORE_KEY, session) ?? legacyRecoveryKey;
+  const recoveryKey = recover(storage, raw, primaryKey, session) ?? legacyRecoveryKey;
   legacy ??= decodeLegacyV3(legacyRaw, kinds);
   return { ...primary, ...(legacy.status === 'ok' && { state: legacy.state }), ...(recoveryKey && { recoveryKey }) };
 }
 
-export function saveProgress(state, storage) {
+export function saveProgress(state, storage, profile = getActiveProfile(storage)) {
   try {
     storage = storage ?? globalThis.localStorage;
+    const primaryKey = storageKey(STORE_KEY, profile);
+    const sessions = profileSessions[profile];
     let session = sessions.get(storage);
     if (!session) {
-      const { revision = 0, legacySig } = decodeProgress(storage.getItem(STORE_KEY), []);
+      const { revision = 0, legacySig } = decodeProgress(storage.getItem(primaryKey), []);
       session = { appVersion: APP_VERSION, revision, legacySig };
     }
     if (session.readOnly) return false;
     if (session.useLegacy) {
-      storage.setItem(LEGACY_KEY, JSON.stringify(state));
+      storage.setItem(storageKey(LEGACY_KEY, profile), JSON.stringify(state));
     } else {
       const revision = session.revision + 1;
       if (!Number.isSafeInteger(revision)) return false;
-      storage.setItem(STORE_KEY, encodeProgress(state, {
+      storage.setItem(primaryKey, encodeProgress(state, {
         revision, appVersion: session.appVersion, now: Date.now(), legacySig: session.legacySig
       }));
       session.revision = revision;
@@ -142,11 +158,12 @@ export function saveProgress(state, storage) {
   } catch { return false; }
 }
 
-export function backupBeforeImport(storage) {
+export function backupBeforeImport(storage, profile = getActiveProfile(storage)) {
   try {
     storage = storage ?? globalThis.localStorage;
-    const raw = storage.getItem(STORE_KEY);
-    if (raw !== null) storage.setItem(STORE_KEY + '.before-import', raw);
+    const primaryKey = storageKey(STORE_KEY, profile);
+    const raw = storage.getItem(primaryKey);
+    if (raw !== null) storage.setItem(primaryKey + '.before-import', raw);
     return true;
   } catch { return false; }
 }

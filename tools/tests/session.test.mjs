@@ -215,7 +215,7 @@ function harness(deps = {}) {
     newSid: () => { record('newSid')(); return 'sid'; },
     rng: () => 0,
     newSessionUnits: () => ({ units: [] }), reviewQueue: () => [],
-    konjDue: () => [], konjNew: () => [], modoDue: () => [], modoNew: () => [], newUnits: () => [],
+    konjDue: () => [], konjNew: () => [], modoDue: () => [], modoNew: () => [],
     dueUnits: () => { record('dueUnits')(); return [unit('due')]; },
     introSeen: () => false, hasIntro: () => false, openIntro: record('intro'),
     getCard: id => ({ id }), prog, isRetired: () => false,
@@ -228,9 +228,9 @@ function harness(deps = {}) {
     bumpRender: record('bumpRender'),
     updateProgress: () => { record('progress')(round.pos, round.log?.length); },
     renderCard: (card, item, dir, stage, kind) => { record('card')(card.id, item.kind, dir, stage, kind); },
-    renderPlacement: record('placement'), renderQView: record('qview'), renderReview: record('review'),
+    renderQView: record('qview'), renderReview: record('review'),
     showLive: record('live'), renderHome: record('home'), renderDone: record('done'),
-    renderPlacementDone: record('placementDone'), ...deps
+    ...deps
   });
   return { controller, calls, get round() { return round; } };
 }
@@ -268,20 +268,35 @@ test('saves visible study time at grading for reviews and retries, with a fresh 
   ]);
 });
 
-test('starts a hidden card paused and excludes placement from study time', () => {
+test('starts a hidden card with its study timer paused', () => {
   let time = 100, hidden = true;
   const card = unit('word');
-  const h = harness({ now: () => time, isHidden: () => hidden, newUnits: () => [card] });
+  const h = harness({ now: () => time, isHidden: () => hidden });
   h.controller.begin([card], 'daily');
   time = 60_100;
   hidden = false;
   h.controller.resumeStudyTimer();
   time = 63_100;
   h.controller.noteAnswer(answer(card, 0));
-  h.controller.startPlacement();
-  time += 30_000;
-  h.controller.noteAnswer(answer(h.round.queue[0], 0));
   assert.deepEqual(h.calls.filter(([name]) => name === 'recordStudyTime'), [['recordStudyTime', 3, 63_100]]);
+});
+
+test('persists a first answer once when study time rounds to zero, and excludes retries', () => {
+  const first = unit('word');
+  const checks = [];
+  const h = harness({
+    now: () => 100,
+    recordFirstAnswer: entry => { checks.push(entry); return true; }
+  });
+  h.controller.begin([first], 'daily');
+  requeue(h.round, first, 'practice', MAX_REPEATS_IN_SESSION);
+  const original = answer(first, 0, false);
+  h.controller.noteAnswer(original);
+  h.controller.noteAnswer(original);
+  h.controller.advance();
+  h.controller.noteAnswer(answer(h.round.queue[1], 1, true));
+  assert.deepEqual(checks, [original]);
+  assert.deepEqual(h.calls.filter(([name]) => name === 'saveState'), [['saveState']]);
 });
 
 test('starts, advances past skipped entries, and quits in the original order using injected clock and RNG', t => {
@@ -425,41 +440,10 @@ test('keeps the empty-round toasts and Modo intro gate ahead of session setup', 
   h.controller.startKonj();
   h.controller.startModo('signal');
   h.controller.startModo('signal', true);
-  h.controller.startPlacement();
   assert.deepEqual(h.calls, [
     ['toast', 'Heute keine neuen Karten mehr'], ['toast', 'Heute nichts fällig'],
     ['toast', 'Alle Verbformen gelernt'], ['intro', 'signal', true],
-    ['toast', 'Alles gelernt ✓'], ['toast', 'Keine unbekannten Karten mehr zum Einstufen']
-  ]);
-  assert.equal(h.round, null);
-});
-
-test('placement keeps its own shape, filters and cap, and progresses without normal render resets', () => {
-  const input = [unit('flagged'), unit('active', 'a'), ...Array.from({ length: 42 }, (_, i) => unit(`card-${i}`))];
-  input[3] = input[2];
-  const h = harness({ newUnits: () => input, prog: id => id === 'flagged' ? { q: 1 } : undefined });
-  const stats = { right: 0, wrong: 0, near: 0, retired: 0, sure: 0, learn: 0 };
-  h.controller.startPlacement();
-  const round = h.round;
-  assertSerialized(round, {
-    type: 'place', sid: 'sid', t0: 100, loggedEnd: false, placement: true,
-    queue: input.slice(2, 42).map(u => unit(u.id, 'p', 'place')), pos: 0, total: 40,
-    shows: {}, repeats: {}, doneOk: {}, stats
-  });
-  assertSerialized(h.calls.splice(0), [
-    ['newSid'], ['now'], ['setSession', 'place'],
-    ['session_start', { mode: 'place', theme: 'Einstufen', queue: 40, mix: { Neu: 40, Festigen: 0, Sitzt: 0 } }],
-    ['show', 'session'], ['progress', 0, undefined], ['placement']
-  ]);
-  assert.equal(canGoBack(round), false);
-  h.controller.advancePlacement();
-  assert.deepEqual(h.calls.splice(0), [['progress', 1, undefined], ['placement']]);
-  round.pos = 39;
-  h.controller.advancePlacement();
-  assertSerialized(h.calls, [
-    ['bumpRender'], ['now'],
-    ['session_end', { mode: 'place', reason: 'finished', done: 40, total: 40, right: 0, wrong: 0, near: 0, durationMs: 10 }],
-    ['placementDone', stats], ['setSession', null], ['show', 'done']
+    ['toast', 'Alles gelernt ✓']
   ]);
   assert.equal(h.round, null);
 });
@@ -481,10 +465,9 @@ test('uses the existing header precedence and stage mix', () => {
   assert.equal(sessionThemeTitle({ type: 'konj', modo: 'signal' }, item, ctx), 'Signalwörter Subjuntivo');
   assert.equal(sessionModeLabel('konj', item, round), 'Wiederholen');
   assert.equal(sessionModeLabel('konj', unit('word', 'a', 'new'), round), 'Neu');
-  assert.equal(sessionModeLabel('new', item, { placement: true }), 'Einstufen');
   const themed = { ...ctx, themeLabel: card => themes.find(t => t.id === card.themes[0]).title };
   assert.equal(sessionTheme('new', [unit('other')], themed), 'Featured');
   assert.equal(sessionTheme('review', [item, unit('other'), unit('other', 'a')], themed), 'Group');
-  assertSerialized(mixOf([item, unit('other'), unit('place', 'p', 'place'), unit('fresh', 'a', 'new')],
+  assertSerialized(mixOf([item, unit('other'), unit('fresh2', 'p', 'new'), unit('fresh', 'a', 'new')],
     id => ({ s: id === 'word' ? 4 : 5 })), { Neu: 2, Festigen: 1, Sitzt: 1 });
 });

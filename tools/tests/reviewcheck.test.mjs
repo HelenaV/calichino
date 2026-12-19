@@ -1,3 +1,4 @@
+import { seedReturningProfile } from './returning-profile.mjs';
 // v1.12.12: a finished review round earns the review check even if cards are still due.
 import puppeteer from 'puppeteer-core';
 import { spawn } from 'child_process';
@@ -10,6 +11,7 @@ const srv = spawn('python3', ['-m', 'http.server', String(PORT), '--bind', '127.
 await new Promise(r => setTimeout(r, 800));
 const browser = await puppeteer.launch({ executablePath: process.env.CHROME || '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox'] });
 const page = await browser.newPage();
+await seedReturningProfile(page);
 const errors = []; page.on('pageerror', e => errors.push(e.message));
 const C = f => page.evaluate(f);
 await page.goto(`http://127.0.0.1:${PORT}/index.html`, { waitUntil: 'networkidle0' });

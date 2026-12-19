@@ -1,3 +1,4 @@
+import { seedReturningProfile } from './returning-profile.mjs';
 // v1.9: session heading, no repeat of a correctly answered card, pull-in must not
 // bring back a Neu card whose new due date sits on the +3-day window, wording.
 // v1.10: isGenuineNear (Knapp daneben only for a real near miss).
@@ -10,6 +11,7 @@ await new Promise(r => setTimeout(r, 800));
 const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) process.exitCode = 1; };
 const browser = await puppeteer.launch({ executablePath: process.env.CHROME || '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox'] });
 const page = await browser.newPage();
+await seedReturningProfile(page);
 await page.setViewport({ width: 375, height: 667, deviceScaleFactor: 2, isMobile: true });
 const errors = [];
 page.on('pageerror', e => errors.push(e.message));

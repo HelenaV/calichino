@@ -3,7 +3,7 @@ import { KONJ_PER_ROUND, shuffle } from '../learning/planner.mjs';
 import { STAGE_NAMES, stageOf } from '../learning/progress.mjs';
 import { cardSeconds } from '../learning/study-time.mjs';
 import {
-  advanceCursor, backStep, commitAnswer, createPlacementRound, createRound, forwardStep,
+  advanceCursor, backStep, commitAnswer, createRound, forwardStep,
   noteAnswer as setCurrentAnswer, skipCurrent
 } from './round.mjs';
 
@@ -11,11 +11,11 @@ const SIDE_DIR = { p: 'es_de', a: 'de_es' };
 
 export function createSessionController({
   getSession, setSession, newSid, now, rng,
-  newSessionUnits, reviewQueue, konjDue, konjNew, modoDue, modoNew, newUnits, dueUnits,
+  newSessionUnits, reviewQueue, konjDue, konjNew, modoDue, modoNew, dueUnits,
   introSeen, hasIntro, openIntro, getCard, prog, isRetired,
   mixOf, sessionTheme, dirLabel, typeLabel, themeLabel,
-  logEvent, toast, show, markDay, recordStudyTime, saveState, bumpRender, updateProgress, isHidden = () => false,
-  renderCard, renderPlacement, renderQView, renderReview, showLive, renderHome, renderDone, renderPlacementDone
+  logEvent, toast, show, markDay, recordStudyTime, recordFirstAnswer = () => false, saveState, bumpRender, updateProgress, isHidden = () => false,
+  renderCard, renderQView, renderReview, showLive, renderHome, renderDone
 }) {
   function begin(queue, type, extra) {
     // Freeze the queue before generating the ID and timestamp. Apply extras after publishing the round.
@@ -63,15 +63,6 @@ export function createSessionController({
     begin(queue, 'konj', { modo: m });
   }
 
-  function startPlacement() {
-    // Placement asks the passive side only and leaves flagged units for learning.
-    const units = newUnits().filter(u => u.side === 'p' && !prog(u.id, 'p')?.q).slice(0, 40);
-    if (!units.length) { toast('Keine unbekannten Karten mehr zum Einstufen'); return; }
-    setSession(createPlacementRound({ sid: newSid(), t0: now(), units }));
-    logEvent('session_start', { mode: 'place', theme: 'Einstufen', queue: units.length, mix: { Neu: units.length, Festigen: 0, Sitzt: 0 } });
-    show('session'); nextPlacement();
-  }
-
   function next() {
     bumpRender();
     const round = getSession();
@@ -100,7 +91,7 @@ export function createSessionController({
 
   function pauseStudyTimer() {
     const round = getSession();
-    if (round?.shownAt != null && !round.placement && !round.currentAnswer && round.studyPausedAt == null) {
+    if (round?.shownAt != null && !round.currentAnswer && round.studyPausedAt == null) {
       round.studyPausedAt = now();
     }
   }
@@ -115,15 +106,14 @@ export function createSessionController({
 
   function noteAnswer(entry) {
     const round = getSession();
-    if (!round || round.placement || round.currentAnswer || entry.pos !== round.pos) return;
+    if (!round || round.currentAnswer || entry.pos !== round.pos) return;
     setCurrentAnswer(round, entry);
     const answeredAt = now();
     const elapsedMs = (round.studyPausedAt ?? answeredAt) - round.shownAt - round.studyHiddenMs;
     const seconds = cardSeconds(elapsedMs);
-    if (seconds) {
-      recordStudyTime(seconds, answeredAt);
-      saveState();
-    }
+    if (seconds) recordStudyTime(seconds, answeredAt);
+    const placementChanged = entry.item?.kind !== 'practice' && recordFirstAnswer(entry);
+    if (seconds || placementChanged) saveState();
   }
 
   function advance() {
@@ -132,23 +122,6 @@ export function createSessionController({
     commitAnswer(round);
     advanceCursor(round);
     next();
-  }
-
-  function nextPlacement() {
-    const round = getSession();
-    if (round.pos >= round.queue.length) {
-      const stats = round.stats;
-      endSession('finished');
-      renderPlacementDone(stats);
-      setSession(null); show('done'); return;
-    }
-    updateProgress();
-    renderPlacement();
-  }
-
-  function advancePlacement() {
-    advanceCursor(getSession());
-    nextPlacement();
   }
 
   function renderStep(step) {
@@ -203,7 +176,7 @@ export function createSessionController({
   }
 
   return {
-    begin, startNew, startReview, startKonj, startModo, startPlacement, next, advance, advancePlacement,
+    begin, startNew, startReview, startKonj, startModo, next, advance,
     noteAnswer, pauseStudyTimer, resumeStudyTimer, back, forward, quit
   };
 }

@@ -1,8 +1,10 @@
-import { DEFAULT_LOCALE, normalizeLocale } from '../data/localize.mjs';
+import { SUPPORTED_LOCALES, normalizeLocale as normalizeDataLocale } from '../data/localize.mjs';
 import de from './de.mjs';
 import en from './en.mjs';
 
-export { DEFAULT_LOCALE, SUPPORTED_LOCALES, normalizeLocale } from '../data/localize.mjs';
+export { SUPPORTED_LOCALES };
+export const DEFAULT_LOCALE = 'en';
+export const normalizeLocale = locale => normalizeDataLocale(locale, DEFAULT_LOCALE);
 export const DICTS = { de, en };
 
 let currentLocale = DEFAULT_LOCALE;

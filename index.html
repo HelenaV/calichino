@@ -21,7 +21,7 @@
 
   <!-- HOME -->
   <section id="home" class="screen active">
-    <header class="top">
+    <header class="top" data-badge-host>
       <div class="logo" data-i18n="app.name">Calichino</div>
       <div class="home-stats">
         <span class="goal-progress" id="homeGoal"></span>
@@ -46,9 +46,48 @@
     </div>
 
     <nav class="dock">
-      <button id="placeBtn"><span>⚡</span><span class="dock-l" data-i18n="placement.title">Einstufen</span></button>
       <button id="marksBtn"><span>★</span><span class="dock-l"><span class="dock-l" data-i18n="marks.title">Gemerkt</span> <small id="marksCount"></small></span></button>
       <button id="moreBtn"><span>⚙︎</span><span class="dock-l" data-i18n="more.title">Mehr</span></button>
+    </nav>
+  </section>
+
+  <section id="onboarding" class="screen" aria-labelledby="onboardingTitle">
+    <header class="top onboarding-top" data-badge-host>
+      <h1 id="onboardingTitle" tabindex="-1"></h1>
+    </header>
+    <div class="onboarding-body">
+      <div class="onboarding-options" data-onboarding-step="1" role="group" aria-labelledby="onboardingTitle">
+        <button class="onboarding-option" type="button" data-locale="en" lang="en">English</button>
+        <button class="onboarding-option" type="button" data-locale="de" lang="de">Deutsch</button>
+      </div>
+      <ul class="onboarding-welcome" id="onboardingWelcome" data-onboarding-step="2" hidden></ul>
+      <div class="onboarding-options" data-onboarding-step="3" hidden>
+        <div class="onboarding-setting">
+          <span id="onboardingGoalLabel" data-i18n="goal.label">Tagesziel</span>
+          <div class="chips" role="group" aria-labelledby="onboardingGoalLabel" aria-describedby="onboardingGoalUnit">
+            <button class="chip" type="button" data-goal="5">5</button>
+            <button class="chip" type="button" data-goal="10">10</button>
+            <button class="chip" type="button" data-goal="15">15</button>
+            <button class="chip" type="button" data-goal="20">20</button>
+            <span class="goal-unit muted" id="onboardingGoalUnit" data-i18n="goal.unit">Min.</span>
+          </div>
+        </div>
+        <div class="onboarding-setting row">
+          <span id="onboardingReadLabel" data-i18n="onboarding.readAloud">Vorlesen</span>
+          <button class="toggle" type="button" id="onboardingRead" aria-labelledby="onboardingReadLabel" aria-pressed="true"><span></span></button>
+        </div>
+      </div>
+      <div class="onboarding-options" data-onboarding-step="4" role="group" aria-labelledby="onboardingTitle" hidden>
+        <button class="onboarding-option" type="button" data-level="a0"><b data-i18n="onboarding.a0">Ganz neu</b><span data-i18n="onboarding.a0Detail">Ich kann noch fast kein Spanisch.</span></button>
+        <button class="onboarding-option" type="button" data-level="a1"><b data-i18n="onboarding.a1">Grundlagen</b><span data-i18n="onboarding.a1Detail">Ich kenne ein paar Wörter und einfache Sätze.</span></button>
+        <button class="onboarding-option" type="button" data-level="a2"><b data-i18n="onboarding.a2">Alltag klappt</b><span data-i18n="onboarding.a2Detail">Einfache Alltagsgespräche klappen schon.</span></button>
+        <button class="onboarding-option" type="button" data-level="b1"><b data-i18n="onboarding.b1">Sicher im Gespräch</b><span data-i18n="onboarding.b1Detail">Ich spreche schon gut und will Wendungen, Verben & Caliche.</span></button>
+      </div>
+    </div>
+    <div class="onboarding-dots" id="onboardingDots"><span></span><span></span><span></span><span></span></div>
+    <nav class="onboarding-nav">
+      <button class="btn-secondary" type="button" id="onboardingBack" data-i18n="action.back">Zurück</button>
+      <button class="btn-primary" type="button" id="onboardingNext" data-i18n="action.next">Weiter</button>
     </nav>
   </section>
 
@@ -106,6 +145,7 @@
       </div>
       <p id="localeNote" class="locale-note muted" data-i18n="more.englishPilot" hidden>Alle Karten gibt es jetzt auch auf Englisch.</p>
       <button class="row link" id="retiredBtn"><span data-i18n="retired.title">Aussortiert</span><span class="muted"><span id="retiredCount"></span> ›</span></button>
+      <button class="row link" id="replayOnboarding"><span data-i18n="onboarding.replay">Onboarding erneut öffnen</span><span class="muted" aria-hidden="true">›</span></button>
     </div>
     <div class="group">
       <div class="glabel" data-i18n="more.decks">Stapel</div>
@@ -130,7 +170,33 @@
       <button class="btn-secondary" id="logExportBtn" data-i18n="log.export">Log exportieren</button>
       <button class="btn-secondary" id="logClearBtn" data-i18n="log.clear">Log löschen</button>
     </div>
-    <div class="footer" id="footer"></div>
+    <button class="footer" type="button" id="footer"></button>
+    <section class="group test-panel" id="testModePanel" hidden>
+      <div class="test-profiles">
+        <button class="btn-secondary" type="button" id="testProfileBtn" data-i18n="test.profile">Testnutzer</button>
+        <button class="btn-secondary" type="button" id="realProfileBtn" data-i18n="test.realProfile">Mein Profil</button>
+      </div>
+      <button class="btn-secondary" type="button" id="testFreshBtn" data-i18n="test.fresh">Frischer Start</button>
+      <div class="test-presets" id="testPresets" hidden>
+        <div class="row">
+          <span id="testLanguageLabel" data-i18n="onboarding.language">Sprache</span>
+          <div class="chips" role="group" aria-labelledby="testLanguageLabel">
+            <button class="chip" type="button" data-locale="de">DE</button>
+            <button class="chip" type="button" data-locale="en">EN</button>
+          </div>
+        </div>
+        <div class="row">
+          <span id="testLevelLabel" data-i18n="onboarding.level">Einstiegsniveau</span>
+          <div class="chips" role="group" aria-labelledby="testLevelLabel">
+            <button class="chip" type="button" data-level="a0">A0</button>
+            <button class="chip" type="button" data-level="a1">A1</button>
+            <button class="chip" type="button" data-level="a2">A2</button>
+            <button class="chip" type="button" data-level="b1">B1</button>
+          </div>
+        </div>
+        <button class="btn-secondary" type="button" id="testOnboardingBtn">Onboarding</button>
+      </div>
+    </section>
   </section>
 
   <!-- RETIRED -->
@@ -141,7 +207,7 @@
 
   <!-- SESSION -->
   <section id="session" class="screen">
-    <div class="topbar">
+    <div class="topbar" data-badge-host>
       <button class="icon-btn" id="quitBtn" aria-label="Beenden" data-i18n-aria="session.quit">✕</button>
       <button class="icon-btn" id="backBtn" aria-label="Vorherige Karte" data-i18n-aria="session.previousCard" disabled>‹</button>
       <div class="session-mid">
@@ -168,6 +234,7 @@
     </div>
   </section>
 
+  <button id="testBadge" class="test-badge" type="button" data-i18n-aria="test.badge" hidden>TEST</button>
   <div id="toast" class="toast"></div>
 </div>
 <script type="module" src="js/main.mjs"></script>

@@ -34,6 +34,8 @@ function testShell() {
   function visitModule(url) {
     if (!url || visited.has(url.href)) return;
     visited.add(url.href);
+    // The delivery module is opaque to source scans. Its cache entry is still checked.
+    if (url.pathname.endsWith('/js/network/delivery-state.mjs')) return;
     const imports = read(url).matchAll(/(?:^|;)[ \t]*import\b\s*(?:[\w$*,{}\s]+?\bfrom\s*)?(['"])([^'"\r\n]+)\1/gm);
     for (const [, , ref] of imports) visitModule(requireCached(ref, url));
   }

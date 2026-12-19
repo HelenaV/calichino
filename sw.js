@@ -2,22 +2,22 @@
    - App shell + all card packs are precached on install (cache-first afterwards).
    - data/index.json is network-first and cached once all its versioned packs are cached.
    - Bump CACHE_VERSION whenever app files (html/css/js/icons) change. */
-const CACHE_VERSION = 'calichino-v1.12.43';
+const CACHE_VERSION = 'calichino-v1.12.44';
 const SHELL = [
   './', './index.html', './styles.css', './js/main.mjs', './js/app.mjs', './js/version.mjs', './manifest.json',
   './js/data/catalog.mjs', './js/data/pack-codec.mjs', './js/data/localize.mjs',
   './js/i18n/index.mjs', './js/i18n/de.mjs', './js/i18n/en.mjs',
   './js/audio/speech.mjs',
-  './js/storage/progress-codec.mjs', './js/storage/progress.mjs',
+  './js/storage/progress-codec.mjs', './js/storage/progress.mjs', './js/storage/profile.mjs',
   './js/storage/log-store.mjs', './js/storage/report-store.mjs',
   './js/network/delivery-state.mjs', './js/network/log-upload.mjs', './js/network/report-upload.mjs',
   './js/learning/card-kinds.mjs', './js/learning/day.mjs', './js/learning/progress.mjs', './js/learning/planner.mjs',
-  './js/learning/daily-round.mjs', './js/learning/study-time.mjs',
+  './js/learning/daily-round.mjs', './js/learning/placement.mjs', './js/learning/study-time.mjs',
   './js/session/round.mjs', './js/session/controller.mjs',
   './js/learning/exercises/text.mjs', './js/learning/exercises/mc.mjs', './js/learning/exercises/konj.mjs', './js/learning/exercises/builder.mjs',
   './js/learning/exercises/syn.mjs', './js/learning/exercises/sig.mjs', './js/learning/exercises/flip.mjs',
   './js/ui/html.mjs', './js/ui/card-chrome.mjs', './js/ui/modes/mc.mjs', './js/ui/modes/builder.mjs',
-  './js/ui/modes/syn.mjs', './js/ui/modes/sig.mjs', './js/ui/modes/flip.mjs', './js/ui/modes/place.mjs',
+  './js/ui/modes/syn.mjs', './js/ui/modes/sig.mjs', './js/ui/modes/flip.mjs',
   './js/ui/review.mjs', './js/ui/session-view.mjs',
   './icons/apple-touch-icon.png', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-512-maskable.png'
 ];

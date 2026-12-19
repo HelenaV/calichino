@@ -153,9 +153,8 @@ try {
   equal(await C(() => window.__calichino.session.queue), queue, 'review session starts with the computed queue');
   await page.click('#quitBtn');
 
-  await page.click('#placeBtn');
-  equal(await C(() => window.__calichino.session.queue[0].id), 'c-chivo', 'placement starts with the seeded passive card');
-  await page.click('[data-p="retire"]');
+  await C(() => window.__calichino.beginSession([{ id: 'c-chivo', side: 'p', kind: 'new' }], 'new'));
+  await page.click('[data-k="retire"]');
   const retired = await C(() => {
     const K = window.__calichino;
     return { p: K.state.cards['c-chivo'].p, ready: K.activeReady('c-chivo'),
@@ -163,7 +162,7 @@ try {
   });
   equal(retired, { p: { r: 0, l: 0, nm: 0, cl: 0, x: 1, xd: DAY }, ready: true,
     units: [{ id: 'c-chivo', side: 'a' }] }, 'retiring passive immediately makes active eligible');
-  await page.click('#quitBtn');
+  await page.click('#doneBtn');
   await C(() => window.__calichino.introduce('c-chivo', 'a', true));
   await page.click('#moreBtn');
   await page.click('#retiredBtn');
@@ -252,7 +251,10 @@ try {
     await reload();
     const { v, cards, marks, settings, meta } = await readState();
     equal({ v, cards, marks, settings, newCount: meta.newCount },
-      { v: 3, cards: {}, marks: [], settings: { newPerDay: 15, kinds, slow: false }, newCount: 0 },
+      {
+        v: 3, cards: {}, marks: [], newCount: 0,
+        settings: { newPerDay: 15, kinds, slow: false, tts: true, locale: 'en' }
+      },
       `${label} loads fresh v3 progress`);
     const retrievable = await C((storeKey, original) => Object.keys(localStorage).some(key =>
       key.startsWith(storeKey + '.recovery-') && localStorage.getItem(key) === original), KEY, raw);

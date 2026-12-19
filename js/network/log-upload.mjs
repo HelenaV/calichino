@@ -1,3 +1,4 @@
+import { isTestProfile } from '../storage/profile.mjs';
 import { localISO } from '../storage/log-store.mjs';
 import { postUpload, retryAfterMs } from './delivery-state.mjs';
 
@@ -18,7 +19,7 @@ function uploadEntries(all, mode) {
   return out;
 }
 
-export function createLogUpload({ delivery, logStore, appVersion }) {
+export function createLogUpload({ delivery, logStore, appVersion, uploadsBlocked = isTestProfile }) {
   const { state, load, store, now, currentDate, isOnline, originAllowed, getFetch, deviceId, autoUploadEnabled } = delivery;
 
   function localDay() { return localISO(currentDate()).slice(0, 10); }
@@ -45,6 +46,7 @@ export function createLogUpload({ delivery, logStore, appVersion }) {
     return chunks;
   }
   function uploadAllowed(now) {
+    if (uploadsBlocked()) return false;
     if (!autoUploadEnabled()) return false;
     if (!isOnline()) return false;
     // the server accepts only the app's own origin; on localhost / tests nothing is sent (no failed request, no console noise)
@@ -61,7 +63,7 @@ export function createLogUpload({ delivery, logStore, appVersion }) {
     state.busy = true;
     try {
       const all = await logStore.listAll();
-      if (!autoUploadEnabled()) return 'skipped';
+      if (uploadsBlocked() || !autoUploadEnabled()) return 'skipped';
       const mode = logStore.mode;
       const mark = uploadMark();
       const since = mark && mark.mode === mode ? mark.seq : 0;
@@ -70,6 +72,7 @@ export function createLogUpload({ delivery, logStore, appVersion }) {
       const doFetch = getFetch();
       let sent = 0;
       for (const chunk of uploadChunks(fresh, UP_CHUNK_BYTES)) {
+        if (uploadsBlocked()) return sent ? 'partial' : 'skipped';
         let res;
         try {
           res = await postUpload(doFetch, UPLOAD_URL, uploadBody(chunk));

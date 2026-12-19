@@ -1,3 +1,4 @@
+import { seedReturningProfile } from './returning-profile.mjs';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { once } from 'node:events';
@@ -19,6 +20,7 @@ try {
     executablePath: process.env.CHROME || '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox']
   });
   const page = await browser.newPage();
+  await seedReturningProfile(page);
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
   await page.setViewport({ width: 375, height: 667, deviceScaleFactor: 2, isMobile: true });

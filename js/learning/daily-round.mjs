@@ -51,6 +51,16 @@ export function themeDone(ctx, themeId) {
   return !hasThemeWork(cardSides(cards), progress);
 }
 
+export function defaultThemeForLevel(ctx, level) {
+  const unfinished = ctx.themes.filter(({ id }) => !themeDone(ctx, id));
+  const preferredId = { a0: 'dia', a1: 'dia', a2: 'preise' }[level];
+  const tier = level === 'a0' || level === 'a1' ? 'starter' : level;
+  return (unfinished.find(({ id }) => id === preferredId) ??
+    unfinished.find(theme => theme.tier === tier) ??
+    (level === 'b1' ? unfinished.find(theme => theme.tier === 'a2') : undefined) ??
+    unfinished[0])?.id ?? null;
+}
+
 function lastActivity(cards, progress) {
   let latest = -Infinity;
   for (const { id } of cards) {
@@ -65,6 +75,7 @@ function lastActivity(cards, progress) {
 export function resolveActiveTheme(ctx) {
   const { themes, plan, meta, progress } = withProgressState(ctx);
   if (themes.some(({ id }) => id === plan?.activePack)) return plan.activePack;
+  if (plan?.level) return defaultThemeForLevel(ctx, plan.level) ?? themes[0]?.id ?? null;
 
   let bestId = null, bestDay = -Infinity;
   for (const { id } of themes) {
@@ -154,6 +165,7 @@ function spaceSides(warmup, theme) {
 }
 
 function planVerbBlock(ctx, excludedIds) {
+  if (ctx.plan?.level === 'a0') return [];
   const byId = ctx.byId ?? Object.fromEntries(ctx.cards.map(card => [card.id, card]));
   const verbs = [];
   function add(candidates, kind, limit) {
@@ -168,6 +180,14 @@ function planVerbBlock(ctx, excludedIds) {
   const due = konjDue(ctx)
     .filter(({ id }) => kindOf(byId[id]) === 'konjugation')
     .sort((a, b) => compareUrgency(ctx.progress[a.id].a, ctx.progress[b.id].a));
+  if (ctx.plan?.level === 'a1') {
+    const rank = ({ id }) => byId[id].rank ?? 3;
+    const candidates = due.map(unit => ({ ...unit, kind: 'review' }))
+      .concat(konjNew(ctx).map(unit => ({ ...unit, kind: 'new' })))
+      .sort((a, b) => rank(a) - rank(b));
+    const easiest = candidates.find(unit => !excludedIds.has(unit.id));
+    return easiest ? [{ ...easiest, phase: 'verb' }] : [];
+  }
   add(due, 'review', VERB_BLOCK_CAP);
   for (const tense of VERB_TENSE_ORDER) {
     if (verbs.length >= 2) break;

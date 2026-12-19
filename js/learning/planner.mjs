@@ -62,7 +62,7 @@ export function newUnits(ctx, allDecks) {
   const keys = Object.keys(groups), mixed = [];
   for (let i = 0; mixed.length < list.length; i++) keys.forEach(k => { if (groups[k][i]) mixed.push(groups[k][i]); });
   mixed.sort((a, b) => (a.c.rank || 3) - (b.c.rank || 3));
-  // Units flagged "lernen" in placement come first.
+  // Honor learning flags saved by older versions.
   const flagged = u => { const p = prog(progress, u.id, u.side); return p && p.q; };
   return mixed.filter(flagged).concat(mixed.filter(u => !flagged(u))).map(u => ({ id: u.id, side: u.side }));
 }

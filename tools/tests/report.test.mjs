@@ -1,3 +1,4 @@
+import { seedReturningProfile } from './returning-profile.mjs';
 import assert from 'node:assert/strict';
 import { APP_VERSION } from '../../js/version.mjs';
 import { spawn } from 'node:child_process';
@@ -22,6 +23,7 @@ const external = [], errors = [], dialogs = [];
 let origin, server, browser;
 
 async function prepare(page) {
+  await seedReturningProfile(page);
   await page.setViewport({ width: 375, height: 667, deviceScaleFactor: 2, isMobile: true, hasTouch: true });
   page.on('pageerror', error => errors.push(error.message));
   page.on('dialog', async dialog => { dialogs.push(dialog.message()); await dialog.dismiss(); });
@@ -266,10 +268,7 @@ try {
   assert.equal(flipped.mode, 'flip');
   assert.equal(flipped.view, 'answer');
   await page.click('#quitBtn');
-  await page.click('#placeBtn');
-  await save(page);
-  assert.equal((await all(page)).at(-1).mode, 'place');
-  console.log('PASS builder, synonym, signal, conjugation, flip and placement reports');
+  console.log('PASS builder, synonym, signal, conjugation and flip reports');
 
   const fallbackContext = await browser.createBrowserContext();
   const fallback = await fallbackContext.newPage();

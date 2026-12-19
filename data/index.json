@@ -906,6 +906,7 @@
    "title": "Preise & Handeln",
    "focus": "usted-Formen & Pronomen: se lo dejo, ¿me lo deja?",
    "count": 36,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Prices & Bargaining",
@@ -919,6 +920,7 @@
    "title": "Obst, Gemüse & Essen",
    "focus": "estar + Zustand (maduro, pasado) & Mengen",
    "count": 34,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Fruit, Veggies & Food",
@@ -932,6 +934,7 @@
    "title": "Als ich klein war",
    "focus": "Imperfecto: Gewohnheiten von früher",
    "count": 31,
+   "tier": "b1",
    "i18n": {
     "en": {
      "title": "When I Was Little",
@@ -945,6 +948,7 @@
    "title": "Hunde: Charakter & Ausrüstung",
    "focus": "ser vs. estar & Imperativ",
    "count": 45,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Dogs: Traits & Gear",
@@ -958,6 +962,7 @@
    "title": "Im Garten",
    "focus": "Reflexiv mit se: se secó, se marchitó",
    "count": 46,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "In the Garden",
@@ -971,6 +976,7 @@
    "title": "Zeit: seit wann, wie lange, wie oft",
    "focus": "hace / desde hace / llevar + Zeit",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "How Long & How Often",
@@ -984,6 +990,7 @@
    "title": "Gute Wünsche & Höflichkeit",
    "focus": "que + Subjuntivo für Wünsche",
    "count": 30,
+   "tier": "starter",
    "i18n": {
     "en": {
      "title": "Good Wishes & Courtesy",
@@ -997,6 +1004,7 @@
    "title": "Nachfragen & Bitten",
    "focus": "Condicional & höfliche Fragen",
    "count": 31,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Questions & Requests",
@@ -1010,6 +1018,7 @@
    "title": "Regenzeit & Wetter",
    "focus": "Wetter mit hacer / estar / haber",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Rainy Season & Weather",
@@ -1023,6 +1032,7 @@
    "title": "In der Backstube",
    "focus": "Imperativ tú & Küchenverben",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "At the Bakery",
@@ -1036,6 +1046,7 @@
    "title": "Beim Arzt",
    "focus": "doler funktioniert wie gustar",
    "count": 30,
+   "tier": "starter",
    "i18n": {
     "en": {
      "title": "At the Doctor's",
@@ -1049,6 +1060,7 @@
    "title": "Unterwegs",
    "focus": "Präpositionen & Wegbeschreibung",
    "count": 31,
+   "tier": "starter",
    "i18n": {
     "en": {
      "title": "Getting Around",
@@ -1062,6 +1074,7 @@
    "title": "Gefühle & Tratsch",
    "focus": "Gefühle wie gustar: me cae bien, me da …",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Feelings & Gossip",
@@ -1075,6 +1088,7 @@
    "title": "Tiere",
    "focus": "Vergleiche: más … que, tan … como",
    "count": 32,
+   "tier": "starter",
    "i18n": {
     "en": {
      "title": "Animals",
@@ -1088,6 +1102,7 @@
    "title": "Mit Freunden",
    "focus": "Caliche-Grüße & Verabredungen",
    "count": 30,
+   "tier": "starter",
    "i18n": {
     "en": {
      "title": "With Friends",
@@ -1101,6 +1116,7 @@
    "title": "Arbeit & Pläne",
    "focus": "Futuro & ir a + Infinitiv",
    "count": 31,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Work & Plans",
@@ -1114,6 +1130,7 @@
    "title": "Schnüre, Seile, Draht & Stöcke",
    "focus": "Genus & Verkleinerung: palo / palito, rama / ramita",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "String, Rope, Wire & Sticks",
@@ -1127,6 +1144,7 @@
    "title": "Boden & Bodenleben",
    "focus": "Passiv mit se: se descompone, se forma",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Soil & Life in It",
@@ -1140,6 +1158,7 @@
    "title": "Ausbüxen & Durchzwängen",
    "focus": "Reflexive Verben: se zafó, se coló, se metió",
    "count": 30,
+   "tier": "b1",
    "i18n": {
     "en": {
      "title": "Getting Free & Squeezing In",
@@ -1153,6 +1172,7 @@
    "title": "Geben, Nehmen, Holen",
    "focus": "llevar vs. traer, Pronomen: se lo llevo",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Giving, Taking & Fetching",
@@ -1166,6 +1186,7 @@
    "title": "Hinstellen, Reintun, Wegwerfen",
    "focus": "poner / meter / echar / dejar – und se me cayó",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Putting, Stashing & Tossing",
@@ -1179,6 +1200,7 @@
    "title": "Kaputt & alle",
    "focus": "se me … (ohne Schuld): se me arruinó, se acabó",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Broken & Used Up",
@@ -1192,6 +1214,7 @@
    "title": "Strom & Technik",
    "focus": "Imperativ usted: prenda, deslice, revise",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Power & Tech",
@@ -1205,6 +1228,7 @@
    "title": "Haus, Putzen & Reparaturen",
    "focus": "hay que + Infinitiv",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Housework & Repairs",
@@ -1218,6 +1242,7 @@
    "title": "Amt, Bank & Nachrichten",
    "focus": "Höfliches usted & Passiv in der Zeitung",
    "count": 35,
+   "tier": "b1",
    "i18n": {
     "en": {
      "title": "Offices, Banks & News",
@@ -1231,6 +1256,7 @@
    "title": "Satzverbinder",
    "focus": "Wann Subjuntivo? aunque, para que, hasta que",
    "count": 30,
+   "tier": "b1",
    "i18n": {
     "en": {
      "title": "Connecting Ideas",
@@ -1244,6 +1270,7 @@
    "title": "Sprichwörter",
    "focus": "Feste Formen: más vale …, el que …",
    "count": 30,
+   "tier": "b1",
    "i18n": {
     "en": {
      "title": "Proverbs",
@@ -1257,6 +1284,7 @@
    "title": "Körper & Aussehen",
    "focus": "doler & Reflexiv: me torcí el tobillo",
    "count": 30,
+   "tier": "starter",
    "i18n": {
     "en": {
      "title": "Body & Appearance",
@@ -1270,6 +1298,7 @@
    "title": "Kleine Sätze für jeden Tag",
    "focus": "Ausrufe mit ¡Qué …!",
    "count": 31,
+   "tier": "starter",
    "i18n": {
     "en": {
      "title": "Everyday Phrases",
@@ -1283,6 +1312,7 @@
    "title": "Menschen & Charakter",
    "focus": "ser + Charakter, Steigerung mit bien",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "People & Personalities",
@@ -1296,6 +1326,7 @@
    "title": "Wäsche, Kleidung & Stoffe",
    "focus": "quedar bei Kleidung: me queda flojo",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Laundry, Clothes & Fabric",
@@ -1309,6 +1340,7 @@
    "title": "Verben für jeden Tag",
    "focus": "Verb + Präposition: acabar de, dejar de, ponerse a",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Everyday Actions",
@@ -1322,6 +1354,7 @@
    "title": "Küche: Geschirr & Zubereiten",
    "focus": "Imperativ usted in der Küche: ralle, pique, revuelva",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Kitchen Tools & Cooking",
@@ -1335,6 +1368,7 @@
    "title": "Werkzeug: Hammer, Zange, Schraube",
    "focus": "apretar vs. aflojar, tornillo vs. clavo",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Tools & Hardware",
@@ -1348,6 +1382,7 @@
    "title": "Behälter: Eimer, Kiste, Tüte, Glas",
    "focus": "cubeta vs. balde, caja vs. cajón, echar en",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Containers",
@@ -1361,6 +1396,7 @@
    "title": "Löcher, Risse & Flecken",
    "focus": "grieta / raja / rendija / agujero – und remendar",
    "count": 30,
+   "tier": "b1",
    "i18n": {
     "en": {
      "title": "Holes, Cracks & Stains",
@@ -1374,6 +1410,7 @@
    "title": "Verkehr & Auto",
    "focus": "parquear, pincharse la llanta, ceder el paso",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Driving & Traffic",
@@ -1387,6 +1424,7 @@
    "title": "Einkaufen & Laden",
    "focus": "en oferta, por mayor / al detalle, cambiar vs. devolver",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Shopping & Stores",
@@ -1400,6 +1438,7 @@
    "title": "Geld & Bezahlen",
    "focus": "deber, pedir prestado, no me alcanza",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Money & Paying",
@@ -1413,6 +1452,7 @@
    "title": "Gefühle genauer",
    "focus": "estar de mal humor, dar vergüenza, ofenderse",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Talking About Feelings",
@@ -1426,6 +1466,7 @@
    "title": "Familie, Verwandtschaft & Feste",
    "focus": "suegro, compadre, fiestas patronales",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Family & Celebrations",
@@ -1439,6 +1480,7 @@
    "title": "Licht & Feuer",
    "focus": "prender / encender / apagar, ya dio luz",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Light & Fire",
@@ -1452,6 +1494,7 @@
    "title": "lo, la, le & se lo",
    "focus": "wen? (lo/la) oder wem? (le) – se lo, Stellung, Verdopplung",
    "count": 30,
+   "tier": "b1",
    "i18n": {
     "en": {
      "title": "lo, la, le & se lo",
@@ -1465,6 +1508,7 @@
    "title": "Mi estilo de vida",
    "focus": "Sonne, Licht & Strahlung: me asoleo, desenchufo, bien bronceada",
    "count": 30,
+   "tier": "b1",
    "i18n": {
     "en": {
      "title": "My Lifestyle",
@@ -1478,6 +1522,7 @@
    "title": "Beides geht",
    "focus": "Standard- und Alltagsform: beide sind richtig",
    "count": 30,
+   "tier": "a2",
    "i18n": {
     "en": {
      "title": "Both Ways Work",

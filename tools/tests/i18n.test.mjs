@@ -33,9 +33,10 @@ test('German and English have identical keys, plural shapes and placeholders', (
 
 test('interpolates named values and selects singular and plural in the active locale', test => {
   test.after(() => setLocale(DEFAULT_LOCALE));
-  assert.equal(DEFAULT_LOCALE, 'de');
+  assert.equal(DEFAULT_LOCALE, 'en');
   assert.deepEqual(SUPPORTED_LOCALES, ['de', 'en']);
-  assert.equal(getLocale(), 'de');
+  assert.equal(getLocale(), 'en');
+  setLocale('de');
   assert.equal(t('intro.heading', { title: 'Subjuntivo' }), 'Einführung · Subjuntivo');
   assert.equal(t('streak.days', { n: 1 }), '1 Tag in Folge');
   assert.equal(t('streak.days', { n: 2 }), '2 Tage in Folge');
@@ -50,9 +51,9 @@ test('interpolates named values and selects singular and plural in the active lo
   assert.equal(t('log.size', { count: 1234, n: '1,234', size: '5 KB' }), '1,234 entries · 5 KB');
   assert.equal(t('home.roundSize', { n: 1 }), '1 card · ~20 min');
 
-  assert.equal(t('action.next', {}, 'fr'), 'Weiter');
+  assert.equal(t('action.next', {}, 'fr'), 'Next');
   setLocale('fr');
-  assert.equal(getLocale(), 'de');
+  assert.equal(getLocale(), 'en');
   assert.equal(t('missing.key'), 'missing.key');
   assert.equal(t('constructor'), 'constructor');
 });
@@ -87,9 +88,9 @@ test('applies static labels and ARIA labels and sets the document language', tes
   assert.equal(element.textContent, 'Next');
   assert.equal(element['aria-label'], 'Previous card');
   applyStaticI18n(document, 'fr');
-  assert.equal(document.documentElement.lang, 'de');
-  assert.equal(element.textContent, 'Weiter');
-  assert.equal(element['aria-label'], 'Vorherige Karte');
+  assert.equal(document.documentElement.lang, 'en');
+  assert.equal(element.textContent, 'Next');
+  assert.equal(element['aria-label'], 'Previous card');
 });
 
 const german = {
@@ -144,7 +145,7 @@ test('one locale drives UI, themes and bilingual exercise content while log code
   } };
   const runs = [];
   for (const [stored, expected, expectedTheme, button] of [
-    [undefined, german, theme.i18n.de, 'Weiter'],
+    ['de', german, theme.i18n.de, 'Weiter'],
     ['en-GB', english, theme.i18n.en, 'Next']
   ]) {
     const settings = { locale: stored };

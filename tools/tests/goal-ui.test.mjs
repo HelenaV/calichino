@@ -1,3 +1,4 @@
+import { seedReturningProfile } from './returning-profile.mjs';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { once } from 'node:events';
@@ -19,6 +20,7 @@ try {
     executablePath: process.env.CHROME || '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox']
   });
   const page = await browser.newPage();
+  await seedReturningProfile(page);
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
   await page.setViewport({ width: 375, height: 667, deviceScaleFactor: 2, isMobile: true });
@@ -181,7 +183,7 @@ try {
     const style = getComputedStyle(el);
     return { color: style.color, good: style.getPropertyValue('--good').trim() };
   });
-  assert.deepEqual(await reachedColor('#homeGoal'), { color: 'rgb(156, 204, 101)', good: '#9ccc65' });
+  assert.deepEqual(await reachedColor('#homeGoal'), { color: 'rgb(228, 186, 119)', good: '#e4ba77' });
   await assertFitsWithoutBlue('#home.active');
   await startRound();
   await answer(0, 0);

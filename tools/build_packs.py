@@ -123,6 +123,16 @@ THEMES = [
  ('beides', '🗣️', 'Beides geht', 'Standard- und Alltagsform: beide sind richtig', 'themen-beides', ''),
 ]
 
+THEME_TIERS = {
+    'starter': 'dia deseos bus cuerpo animales salud cheros'.split(),
+    'a2': ('preise fruta fruta2 tienda cocina familia preguntar dinero tiempo lluvia horno casa llevar poner '
+           'kaputt beides ropa lumbre recipientes perros perros2 jardin jardin2 trafico acciones animos chisme '
+           'gente cuerdas herramientas suelo strom planes').split(),
+    'b1': 'conectores refranes tramites infancia escape roturas pronomen vida'.split(),
+}
+TIER_BY_THEME = {tid: tier for tier, ids in THEME_TIERS.items() for tid in ids}
+
+
 for _t in THEMES:
     for _stem in (_t[4] or '').split():
         if _stem not in [p[1] for p in PACKS]:
@@ -788,6 +798,12 @@ def main():
         for field in ('emoji', 'title', 'focus', 'i18n', 'verb_form_ids'):
             if field in header:
                 theme['verbFormIds' if field == 'verb_form_ids' else field] = header[field]
+    for theme in theme_meta:
+        tid = theme['id']
+        tier = TIER_BY_THEME.get(tid)
+        if tier not in ('starter', 'a2', 'b1'):
+            raise ValueError(f'theme {tid}: missing or invalid tier')
+        theme['tier'] = tier
     index['themes'] = theme_meta
     # v1.12.14: full conjugation table (built here, not at runtime) for every Konjugation card
     from conj_tables import card_table

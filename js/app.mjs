@@ -2,17 +2,19 @@
 import { APP_VERSION } from './version.mjs';
 import { speakSpanish, stopSpeech } from './audio/speech.mjs';
 import { loadCatalog } from './data/catalog.mjs';
-import { localizeCard, localizeTheme } from './data/localize.mjs';
-import { applyStaticI18n, DEFAULT_LOCALE, getLocale, normalizeLocale, setLocale, t } from './i18n/index.mjs';
+import { DEFAULT_LOCALE as DATA_LOCALE, localizeCard, localizeTheme } from './data/localize.mjs';
+import { applyStaticI18n, getLocale, normalizeLocale, setLocale, t } from './i18n/index.mjs';
 import { SIDES, decodeBackup, encodeBackup, legacyV3State } from './storage/progress-codec.mjs';
 import { backupBeforeImport, loadProgress, saveProgress } from './storage/progress.mjs';
 import { createLogStore, exportLogPayload as buildLogExport, localISO } from './storage/log-store.mjs';
 import { createReportStore } from './storage/report-store.mjs';
+import { clearTestProfileStorage, getActiveProfile, isTestProfile, setActiveProfile, storageKey } from './storage/profile.mjs';
 import { createDeliveryState } from './network/delivery-state.mjs';
 import { createLogUpload } from './network/log-upload.mjs';
 import { createReportUpload } from './network/report-upload.mjs';
 import { kindOf, passiveOnly } from './learning/card-kinds.mjs';
-import { planDailyRound, resolveActiveTheme, switchActiveTheme, themeProgress } from './learning/daily-round.mjs';
+import { defaultThemeForLevel, planDailyRound, resolveActiveTheme, switchActiveTheme, themeProgress } from './learning/daily-round.mjs';
+import { newPlacement, recordPlacementAnswer } from './learning/placement.mjs';
 import { countsForStreak, studyDay, streakOf } from './learning/day.mjs';
 import { daySeconds, goalMinutes, goalReached } from './learning/study-time.mjs';
 import * as progress from './learning/progress.mjs';
@@ -26,7 +28,6 @@ import { isGenuineNear } from './learning/exercises/mc.mjs';
 import { sigJudge } from './learning/exercises/sig.mjs';
 import { synJudge, synTiles as makeSynTiles } from './learning/exercises/syn.mjs';
 import { esc } from './ui/html.mjs';
-import { renderPlacement as showPlacement, renderPlacementDone as showPlacementDone } from './ui/modes/place.mjs';
 import { renderQView as showQView, renderReview as showReview } from './ui/review.mjs';
 import { renderCard as showCard, renderDone as showDone, updateBackBtn,
   updateProgress as showProgress } from './ui/session-view.mjs';
@@ -48,11 +49,14 @@ let cards = [];          // all cards (flattened from packs)
 let byId = {};
 let packsInfo = [];
 let themes = [];         // [{id, emoji, title, focus, count}] from index.json
-let { state } = loadProgress(Object.keys(DECKS), undefined, APP_VERSION);
+const profile = getActiveProfile();
+const testProfile = profile === 'test';
+let { state, needsSave } = loadProgress(Object.keys(DECKS), undefined, APP_VERSION, profile);
 let session = null;
+let catalogReady = false;
 
 function saveState() {
-  const saved = saveProgress(state);
+  const saved = saveProgress(state, undefined, profile);
   if (!saved) toast(t('backup.saveFailed'));
   return saved;
 }
@@ -64,15 +68,19 @@ function newCountToday() {
 }
 
 // ---------- data loading (pack index) ----------
+function updateChoices(selector, dataKey, value) {
+  document.querySelectorAll(selector).forEach(button => {
+    const active = button.dataset[dataKey] === String(value);
+    button.classList.toggle('on', active);
+    button.setAttribute('aria-pressed', String(active));
+  });
+}
+
 function applySettingsLocale() {
   const locale = normalizeLocale(state.settings.locale);
   setLocale(locale);
   applyStaticI18n(document, locale);
-  document.querySelectorAll('#more [data-locale]').forEach(button => {
-    const active = button.dataset.locale === locale;
-    button.classList.toggle('on', active);
-    button.setAttribute('aria-pressed', String(active));
-  });
+  updateChoices('[data-locale]', 'locale', locale);
   $('localeNote').hidden = locale !== 'en';
 }
 
@@ -114,8 +122,11 @@ async function loadData() {
     const titles = fresh.map(pack => pack.i18n?.[getLocale()]?.title ?? pack.title).join(', ');
     toast(t('home.newPacks', { titles }));
   }
-  state.meta.knownPacks = packsInfo.map(p => p.id);
-  saveState();
+  const ids = packsInfo.map(p => p.id);
+  if (needsSave || ids.length !== known.length || ids.some((id, i) => id !== known[i])) {
+    state.meta.knownPacks = ids;
+    if (saveState()) needsSave = false;
+  }
   return catalog.index;
 }
 
@@ -129,6 +140,11 @@ function show(id) {
   const toast = $('toast');
   if (toast && id !== 'session') toast.classList.remove('show');
   document.querySelectorAll('.screen').forEach(s => s.classList.toggle('active', s.id === id));
+  const badge = $('testBadge');
+  const host = $(id).querySelector('[data-badge-host]');
+  badge.hidden = !testProfile || !host;
+  if (!badge.hidden) host.appendChild(badge);
+  $(id).scrollTop = 0;
   window.scrollTo(0, 0);
 }
 let toastT;
@@ -211,18 +227,12 @@ function renderHome() {
   $('roundStatus').textContent = status;
   $('roundStatus').hidden = !status;
 
-  $('goalChips').querySelectorAll('[data-goal]').forEach(button => {
-    const active = Number(button.dataset.goal) === goalProgress.goal;
-    button.classList.toggle('on', active);
-    button.setAttribute('aria-pressed', String(active));
-  });
+  updateChoices('[data-goal]', 'goal', goalProgress.goal);
   $('slowToggle').setAttribute('aria-pressed', state.settings.slow ? 'true' : 'false');
   $('ttsToggle').setAttribute('aria-pressed', String(state.settings.tts !== false));
-  const autoUpload = autoUploadEnabled();
+  const autoUpload = !testProfile && autoUploadEnabled();
   $('autoUploadToggle').setAttribute('aria-pressed', String(autoUpload));
-  $('logHint').textContent = autoUpload
-    ? t('log.automaticHint')
-    : t('log.manualHint');
+  $('logHint').textContent = t(testProfile ? 'test.uploadsOff' : autoUpload ? 'log.automaticHint' : 'log.manualHint');
   // deck chips (Konjugation has its own practice round)
   const chips = $('deckChips'); chips.innerHTML = '';
   Object.keys(DECKS).filter(k => k !== 'konjugation').forEach(k => {
@@ -253,6 +263,8 @@ function renderHome() {
   renderMarks();
   $('footer').textContent = t('home.footer', { version: APP_VERSION, n: cards.length });
   updateLogStats();
+  renderOnboarding();
+  updateChoices('#testPresets [data-level]', 'level', state.plan.level);
 }
 const VERB_PACK_EMOJI = { Presente: '⚡', Futuro: '🚀', Indefinido: '🔥', Imperfecto: '🕰️', all: '🔁' };
 
@@ -308,6 +320,7 @@ function renderThemeList(cur, ctx) {
       const day = today();
       state.meta.themePick = { day, id: theme.id };
       switchActiveTheme(state, theme.id, day);
+      state.plan.manualTheme = true;
       saveState(); renderHome(); show('home');
     };
     topicSection.appendChild(b);
@@ -346,16 +359,18 @@ const getStorage = () => localStorage;
 const getIndexedDB = () => window.indexedDB;
 const currentDate = () => new Date();
 const logStore = createLogStore({
-  getStorage, getIndexedDB, currentDate,
+  getStorage, getIndexedDB, currentDate, profile,
   getSessionId: () => session?.sid,
   schedule: (callback, delay) => setTimeout(callback, delay)
 });
 const { append: logEvent, listAll: logAll, clear: logClearAll } = logStore;
-const reportStore = createReportStore({ getStorage, getIndexedDB });
+const reportStore = createReportStore({ getStorage, getIndexedDB, profile });
 const reportQueue = { all: reportStore.list, add: reportStore.enqueue, clear: reportStore.clear };
 
+const uploadsBlocked = () => testProfile || isTestProfile();
+const deliveryStorage = { getItem: () => null, setItem() {}, removeItem() {} };
 const delivery = createDeliveryState({
-  getStorage, currentDate,
+  getStorage: () => uploadsBlocked() ? deliveryStorage : getStorage(), currentDate,
   fetch: (...args) => fetch(...args),
   now: () => Date.now(),
   randomUUID: () => crypto.randomUUID(),
@@ -364,15 +379,15 @@ const delivery = createDeliveryState({
   getOrigin: () => location.origin
 });
 const { autoUploadEnabled, setAutoUploadEnabled, deviceId: uploadDeviceId } = delivery;
-const logUpload = createLogUpload({ delivery, logStore, appVersion: APP_VERSION });
+const logUpload = createLogUpload({ delivery, logStore, appVersion: APP_VERSION, uploadsBlocked });
 const reportUpload = createReportUpload({
-  delivery, reportStore, appVersion: APP_VERSION, logEvent,
+  delivery, reportStore, appVersion: APP_VERSION, logEvent, uploadsBlocked,
   notifySent: () => toast(t('report.sent'))
 });
 const { run: maybeUploadLog } = logUpload;
 const { run: reportUploadRun } = reportUpload;
 
-const LOG_VER_KEY = 'calichino.lastVersion';
+const logVersionKey = storageKey('calichino.lastVersion', profile);
 let _logLeft = false;
 
 function newSid() {
@@ -431,16 +446,16 @@ function themeLabel(c) {
   const ids = (c && c.themes) || [];
   if (!ids.length) return '';
   const theme = themes.find(x => x.id === ids[0]);
-  return theme ? localizeTheme(theme, DEFAULT_LOCALE).title : ids[0];
+  return theme ? localizeTheme(theme, DATA_LOCALE).title : ids[0];
 }
 function answerMs() { return Math.max(0, Date.now() - ((session && session.shownAt) || Date.now())); }
 function bootLog() {
   try {
     logStore.open();
     let prev = null;
-    try { prev = localStorage.getItem(LOG_VER_KEY); } catch (e) {}
+    try { prev = localStorage.getItem(logVersionKey); } catch (e) {}
     if (prev && prev !== APP_VERSION) logEvent('app_update', { from: prev, to: APP_VERSION });
-    try { localStorage.setItem(LOG_VER_KEY, APP_VERSION); } catch (e) {}
+    try { localStorage.setItem(logVersionKey, APP_VERSION); } catch (e) {}
     const onHide = () => {
       if (!session || session.loggedEnd || _logLeft) return;
       _logLeft = true;
@@ -511,8 +526,8 @@ function retire(id, side) {
 // The controller still passes German messages to its toast callback.
 const SESSION_TOAST_KEYS = new Map([
   'session.noNewCards', 'session.nothingDueToday', 'session.allFormsLearned',
-  'home.allLearned', 'session.noPlacementCards'
-].map(key => [t(key, {}, DEFAULT_LOCALE), key]));
+  'home.allLearned'
+].map(key => [t(key, {}, DATA_LOCALE), key]));
 const sessionController = createSessionController({
   getSession: () => session,
   setSession: value => {
@@ -520,14 +535,21 @@ const sessionController = createSessionController({
     if (session) session.activeThemeId = resolveActiveTheme(learningContext(today()));
   },
   newSid, now: () => Date.now(), rng: () => Math.random(),
-  newSessionUnits, reviewQueue, konjDue, konjNew, modoDue, modoNew, newUnits, dueUnits,
+  newSessionUnits, reviewQueue, konjDue, konjNew, modoDue, modoNew, dueUnits,
   introSeen, hasIntro: m => INTRO[m], openIntro, getCard: id => byId[id], prog, isRetired,
   mixOf, sessionTheme, dirLabel, typeLabel, themeLabel,
   logEvent, toast: message => toast(t(SESSION_TOAST_KEYS.get(message) ?? message)),
-  show, markDay, recordStudyTime, saveState, bumpRender, updateProgress,
-  isHidden: () => document.visibilityState === 'hidden',
-  renderCard, renderPlacement, renderQView, renderReview, showLive, renderHome, renderDone, renderPlacementDone
+  show, markDay, recordStudyTime, recordFirstAnswer, saveState, bumpRender, updateProgress,
+  isHidden: () => document.visibilityState === 'hidden' || !$('session').classList.contains('active'),
+  renderCard, renderQView, renderReview, showLive, renderHome, renderDone
 });
+
+function recordFirstAnswer(entry) {
+  if (!state.plan.placement?.active || !entry.verdict) return false;
+  const ok = entry.verdict === 'correct' || entry.verdict === 'almost';
+  state.plan = recordPlacementAnswer(learningContext(today()), ok);
+  return true;
+}
 
 function wireStudyTimer() {
   const { pauseStudyTimer, resumeStudyTimer } = sessionController;
@@ -572,13 +594,13 @@ function mixOf(queue) { return round.mixOf(queue, prog); }
 function sessionTheme(type, queue) {
   if (type === 'daily') {
     const active = themes.find(theme => theme.id === session.activeThemeId);
-    if (active) return localizeTheme(active, DEFAULT_LOCALE).title;
+    if (active) return localizeTheme(active, DATA_LOCALE).title;
   }
   return round.sessionTheme(type, queue, {
     byId, themeLabel,
     themeOfDay: () => {
       const theme = themeOfDay();
-      return theme && localizeTheme(theme, DEFAULT_LOCALE);
+      return theme && localizeTheme(theme, DATA_LOCALE);
     }
   });
 }
@@ -614,7 +636,7 @@ const modeContext = {
   get session() { return session; },
   get renderSeq() { return renderSeq; },
   set curReport(report) { curReport = report; },
-  $, advance, advancePlacement, answerMs, dirLabel, ensure, goForward, introduce, logEvent, modoInfo,
+  $, advance, answerMs, dirLabel, ensure, goForward, introduce, logEvent, modoInfo,
   newCountToday, noteAnswer, openReportSheet, prog, rate, requeue, retire, saveState, shuffle, speak,
   streak, themeLabel, themeOfDay, toast, typeLabel, unitKey
 };
@@ -760,18 +782,6 @@ function renderMarks() {
     row.appendChild(b); list.appendChild(row);
   });
 }
-// ---------- placement mode (Schnell einstufen) ----------
-function startPlacement() { return sessionController.startPlacement(); }
-function advancePlacement() {
-  stopSpeech();
-  return sessionController.advancePlacement();
-}
-function renderPlacementDone(s) {
-  showPlacementDone(s, modeContext);
-  renderDoneGoal(today());
-}
-function renderPlacement() { return showPlacement(modeContext); }
-
 // ---------- backup ----------
 async function exportProgress() {
   const now = new Date();
@@ -792,7 +802,7 @@ function importProgress(file) {
     const decoded = decodeBackup(r.result, Object.keys(DECKS));
     if ((decoded.ok || decoded.reason === 'version') && !confirm(t('backup.confirmImport'))) return;
     if (!decoded.ok) { toast(t('backup.invalid')); return; }
-    if (!backupBeforeImport() || !saveProgress(decoded.state)) {
+    if (!backupBeforeImport(undefined, profile) || !saveProgress(decoded.state, undefined, profile)) {
       toast(t('backup.importFailed'));
       return;
     }
@@ -945,6 +955,140 @@ function introStep(d) {
   r.i = Math.max(0, r.i + d); renderIntro();
 }
 
+// ---------- onboarding and profile settings ----------
+const onboardingTitles = ['language', 'welcome', 'settings', 'level'];
+const welcomeTopics = ['offline', 'caliche', 'feedback', 'listening'];
+let onboardingStep = 1;
+let onboardingLevel = state.plan.level;
+let onboardingReplay = false;
+let moreReturn = 'home';
+
+function renderOnboarding() {
+  const screen = $('onboarding');
+  screen.dataset.step = onboardingStep;
+  $('onboardingTitle').textContent = t('onboarding.' + onboardingTitles[onboardingStep - 1]);
+  screen.querySelectorAll('[data-onboarding-step]').forEach(page => {
+    page.hidden = Number(page.dataset.onboardingStep) !== onboardingStep;
+  });
+  const dots = $('onboardingDots');
+  dots.setAttribute('aria-label', t('onboarding.step', { step: onboardingStep }));
+  [...dots.children].forEach((dot, i) => dot.classList.toggle('on', i === onboardingStep - 1));
+  $('onboardingBack').disabled = onboardingStep === 1 && !onboardingReplay;
+  $('onboardingNext').textContent = t(onboardingStep === 4 ? 'onboarding.start' : 'action.next');
+  $('onboardingNext').disabled = onboardingStep === 4 && (!onboardingLevel || !catalogReady);
+  $('onboardingRead').setAttribute('aria-pressed', String(state.settings.tts !== false));
+  updateChoices('#onboarding [data-level]', 'level', onboardingLevel);
+  if (onboardingStep === 2) {
+    $('onboardingWelcome').innerHTML = welcomeTopics.map(topic => {
+      const prefix = 'onboarding.' + topic;
+      const copy = esc(t(prefix + 'Text'));
+      return `<li><strong>${esc(t(prefix + 'Title'))}:</strong> ${topic === 'caliche'
+        ? copy.replace('Caliche', '<em>Caliche</em>') : copy}</li>`;
+    }).join('');
+  }
+}
+
+function openOnboarding(replay = false) {
+  if (session) {
+    sessionController.quit();
+    moreReturn = 'home';
+  }
+  onboardingStep = 1;
+  onboardingLevel = state.plan.level;
+  onboardingReplay = replay;
+  renderOnboarding();
+  show('onboarding');
+}
+
+function planForLevel(level) {
+  return {
+    ...state.plan, level, manualTheme: false,
+    activePack: defaultThemeForLevel(learningContext(today()), level)
+  };
+}
+
+function nextOnboarding() {
+  if (onboardingStep < 4) {
+    onboardingStep++;
+    renderOnboarding();
+    $('onboardingTitle').focus();
+    return;
+  }
+  if (!onboardingLevel || !catalogReady) return;
+  const plan = state.plan;
+  const done = state.meta.onboardingDone;
+  state.plan = { ...planForLevel(onboardingLevel), placement: newPlacement() };
+  state.meta.onboardingDone = true;
+  if (!saveState()) {
+    state.plan = plan;
+    state.meta.onboardingDone = done;
+    return;
+  }
+  renderHome();
+  show('home');
+}
+
+function openMore(from = 'home') {
+  moreReturn = from;
+  if (from === 'session') sessionController.pauseStudyTimer();
+  renderHome();
+  show('more');
+}
+
+async function changeProfile(target, reset = false) {
+  if (target === profile && !reset) return;
+  const controls = [$('testProfileBtn'), $('realProfileBtn'), $('testFreshBtn')];
+  controls.forEach(button => { button.disabled = true; });
+  try {
+    if (reset) {
+      if (testProfile) await logStore.ready();
+      clearTestProfileStorage();
+    }
+    setActiveProfile(target);
+    location.reload();
+  } catch {
+    controls.forEach(button => { button.disabled = button.id === profile + 'ProfileBtn'; });
+    toast(t('backup.saveFailed'));
+  }
+}
+
+function wireProfiles() {
+  const panel = $('testModePanel');
+  panel.hidden = !testProfile;
+  if (testProfile) $('more').querySelector('.sub').after(panel);
+  $('testPresets').hidden = !testProfile;
+  $('autoUploadToggle').disabled = testProfile;
+  $(profile + 'ProfileBtn').disabled = true;
+
+  let taps = [];
+  $('footer').onclick = () => {
+    if (!panel.hidden) return;
+    const now = performance.now();
+    taps = taps.filter(tap => now - tap <= 3000);
+    taps.push(now);
+    if (taps.length === 5) {
+      panel.hidden = false;
+      panel.scrollIntoView({ block: 'nearest' });
+    }
+  };
+  $('testBadge').onclick = () => openMore(document.querySelector('.screen.active').id);
+  $('testProfileBtn').onclick = () => changeProfile('test');
+  $('realProfileBtn').onclick = () => changeProfile('real');
+  $('testFreshBtn').onclick = () => changeProfile('test', true);
+  $('testOnboardingBtn').onclick = () => openOnboarding(true);
+  document.querySelectorAll('#testPresets [data-level]').forEach(button => {
+    button.onclick = () => {
+      if (!testProfile) return;
+      state.plan = planForLevel(button.dataset.level);
+      saveState();
+      renderHome();
+    };
+  });
+  window.addEventListener('storage', () => {
+    if (getActiveProfile() !== profile) location.reload();
+  });
+}
+
 // ---------- wiring ----------
 function wire() {
   $('introClose').onclick = () => closeIntro(false);
@@ -953,16 +1097,19 @@ function wire() {
   $('doneReview').onclick = startReviewSession;
   $('doneAgain').onclick = () => startDailyRound(true);
   $('doneThemeBtn').onclick = () => openThemes('done');
-  $('placeBtn').onclick = startPlacement;
   $('themeBtn').onclick = () => openThemes();
   $('marksBtn').onclick = () => { renderMarks(); show('marks'); };
-  $('moreBtn').onclick = () => { renderHome(); show('more'); };
+  $('moreBtn').onclick = () => openMore();
   $('retiredBtn').onclick = () => { renderRetired(); show('retired'); };
   document.querySelectorAll('[data-back]').forEach(b => b.onclick = () => { renderHome(); show(b.dataset.back || 'home'); });
+  $('more').querySelector('[data-back]').onclick = () => {
+    show(moreReturn);
+    if (moreReturn === 'session') sessionController.resumeStudyTimer();
+  };
   $('quitBtn').onclick = sessionController.quit;
   $('backBtn').onclick = goBack;
   $('doneBtn').onclick = () => { renderHome(); show('home'); };
-  $('goalChips').querySelectorAll('[data-goal]').forEach(button => {
+  document.querySelectorAll('[data-goal]').forEach(button => {
     button.onclick = () => {
       const minutes = Number(button.dataset.goal);
       if (minutes === state.plan.dailyGoalMinutes) return;
@@ -972,13 +1119,27 @@ function wire() {
     };
   });
   $('slowToggle').onclick = () => { state.settings.slow = !state.settings.slow; saveState(); renderHome(); };
-  $('ttsToggle').onclick = () => {
+  $('onboardingRead').onclick = $('ttsToggle').onclick = () => {
     state.settings.tts = state.settings.tts === false;
     saveState();
     renderHome();
   };
-  document.querySelectorAll('#more [data-locale]').forEach(button => {
+  document.querySelectorAll('[data-locale]').forEach(button => {
     button.onclick = () => chooseLocale(button.dataset.locale);
+  });
+  $('replayOnboarding').onclick = () => openOnboarding(true);
+  $('onboardingBack').onclick = () => {
+    if (onboardingStep === 1) {
+      if (onboardingReplay) show('more');
+      return;
+    }
+    onboardingStep--;
+    renderOnboarding();
+    $('onboardingTitle').focus();
+  };
+  $('onboardingNext').onclick = nextOnboarding;
+  document.querySelectorAll('#onboarding [data-level]').forEach(button => {
+    button.onclick = () => { onboardingLevel = button.dataset.level; renderOnboarding(); };
   });
   $('autoUploadToggle').onclick = () => { setAutoUploadEnabled(!autoUploadEnabled()); renderHome(); };
   $('exportBtn').onclick = exportProgress;
@@ -990,6 +1151,7 @@ function wire() {
     logClearAll().then(() => { updateLogStats(); toast(t('log.cleared')); });
   };
   $('marksSend').onclick = sendMarks;
+  wireProfiles();
 }
 
 if ('serviceWorker' in navigator) {
@@ -1011,8 +1173,12 @@ bootLog();
 wireStudyTimer();
 wire();
 wireUpload();
+renderOnboarding();
+if (!state.meta.onboardingDone) openOnboarding();
+else show('home');
 loadData().then(() => {
-  renderHome(); show('home');
+  catalogReady = true;
+  renderHome();
   logEvent('app_open', { version: APP_VERSION, cards: cards.length });
   uploadLater('start');
 })

@@ -1,3 +1,4 @@
+import { seedReturningProfile } from './returning-profile.mjs';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { once } from 'node:events';
@@ -27,6 +28,7 @@ try {
     executablePath: process.env.CHROME || '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox']
   });
   const page = await browser.newPage();
+  await seedReturningProfile(page);
   const errors = [];
   page.on('pageerror', error => errors.push(String(error)));
   await page.setCacheEnabled(false);
@@ -42,7 +44,7 @@ try {
     };
     page.on('request', onRequest);
     try {
-      await page.click(`#more [data-locale="${locale}"]`);
+      await page.click(`#more .locale-row [data-locale="${locale}"]`);
       assert.deepEqual(requests, [], 'Switching uses the loaded catalog');
     } finally {
       page.off('request', onRequest);
@@ -56,7 +58,7 @@ try {
     assert.equal(await text('#startBtn'), en ? 'Continue' : 'Weiter');
     assert.equal(await text('#themeTitle'), en ? 'Getting Around' : 'Unterwegs');
     assert.equal(await text('#themeFocus'), en ? 'Prepositions and giving directions' : 'Präpositionen & Wegbeschreibung');
-    assert.deepEqual(await page.$$eval('#more [data-locale]', buttons => buttons.map(button => [
+    assert.deepEqual(await page.$$eval('#more .locale-row [data-locale]', buttons => buttons.map(button => [
       button.textContent, button.getAttribute('aria-pressed')
     ])), [['Deutsch', String(!en)], ['English', String(en)]]);
     assert.equal(await page.$eval('#localeNote', note => note.hidden), !en);

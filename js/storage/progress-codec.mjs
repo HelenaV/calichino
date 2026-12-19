@@ -1,4 +1,6 @@
+import { normalizeLocale as normalizeDataLocale } from '../data/localize.mjs';
 import { goalMinutes } from '../learning/study-time.mjs';
+import { DEFAULT_LOCALE } from '../i18n/index.mjs';
 
 // Progress v2 envelope: format and schemaVersion identify the storage format.
 // revision starts at 1 in storage and increases on each save. savedAt is Unix
@@ -17,9 +19,9 @@ export function defaultState(kinds) {
     // id -> { p: side, a: side }; side = {s:step 1–7, d:dueDay, r:reps, l:lapses, nm:nearMiss, cl:clueless, x:retired(1), xd, seen:day, q:flagged}
     cards: {},
     // days: {dayNumber: {n: session done, r: review done, sec: active study seconds}}
-    meta: { newDay: -1, newCount: 0, knownPacks: [], days: {}, best: 0, themePick: null },
+    meta: { newDay: -1, newCount: 0, knownPacks: [], days: {}, best: 0, themePick: null, onboardingDone: false },
     marks: [],  // "Wendung merken": [{id, es, de, term, t}] – independent of any rating
-    settings: { newPerDay: 15, kinds: [...kinds], slow: false },
+    settings: { newPerDay: 15, kinds: [...kinds], slow: false, tts: true, locale: DEFAULT_LOCALE },
     plan: { dailyGoalMinutes: goalMinutes(), activePack: null, packs: {}, history: false }
   };
 }
@@ -47,6 +49,14 @@ export function normalizeState(s, kinds) {
   st.meta.knownKinds = Array.isArray(seen) ? [...seen, ...added] : [...kinds];
   if (!Array.isArray(st.marks)) st.marks = [];
   if (!st.meta.days || typeof st.meta.days !== 'object') st.meta.days = {};
+  const hasProgress = Object.keys(st.cards ?? {}).length || st.marks.length ||
+    Object.keys(st.meta.days).length || st.meta.best > 0 || st.meta.newCount > 0 ||
+    st.meta.themePick || Object.keys(st.meta.introSeen ?? {}).length ||
+    st.plan.history || Object.keys(st.plan.packs ?? {}).length;
+  st.meta.onboardingDone = Boolean(hasProgress || s.meta?.onboardingDone !== false);
+  if (!normalizeDataLocale(s.settings?.locale, null)) {
+    st.settings.locale = st.meta.onboardingDone ? 'de' : DEFAULT_LOCALE;
+  }
   return st;
 }
 

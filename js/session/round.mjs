@@ -14,15 +14,6 @@ export function createRound({ type, sid, t0, queue, extra }) {
   return round;
 }
 
-export function createPlacementRound({ sid, t0, units }) {
-  return {
-    type: 'place', sid, t0, loggedEnd: false, placement: true,
-    queue: units.map(u => ({ id: u.id, side: 'p', kind: 'place' })),
-    pos: 0, total: units.length, shows: {}, repeats: {}, doneOk: {},
-    stats: { right: 0, wrong: 0, near: 0, retired: 0, sure: 0, learn: 0 }
-  };
-}
-
 export function requeue(round, item, kind, maxRepeats) {
   const key = unitKey(item);
   if (round.doneOk && round.doneOk[key]) return;
@@ -122,7 +113,7 @@ export function progressIndex(round) {
 export function mixOf(queue, prog) {
   const mix = { Neu: 0, Festigen: 0, Sitzt: 0 };
   (queue || []).forEach(u => {
-    if (u.kind === 'new' || u.kind === 'place') { mix.Neu++; return; }
+    if (u.kind === 'new') { mix.Neu++; return; }
     const p = prog(u.id, u.side);
     const n = STAGE_NAMES[p && p.s ? stageOf(p.s) : 1] || 'Neu';
     mix[n] = (mix[n] || 0) + 1;
@@ -132,7 +123,6 @@ export function mixOf(queue, prog) {
 
 export function sessionTheme(type, queue, { byId, themeOfDay, themeLabel }) {
   if (type === 'konj') return 'Konjugation';
-  if (type === 'place') return 'Einstufen';
   const th = themeOfDay();
   if (type === 'new' && th) return th.title;
   const cnt = {};
@@ -144,9 +134,8 @@ export function sessionTheme(type, queue, { byId, themeOfDay, themeLabel }) {
   return keys[0] || (th ? th.title : '');
 }
 
-export function sessionModeLabel(type, item, round) {
+export function sessionModeLabel(type, item) {
   if (type === 'konj') return (item && item.kind === 'review') ? 'Wiederholen' : 'Neu';
-  if (type === 'place' || (round && round.placement)) return 'Einstufen';
   if (type === 'review') return 'Wiederholen';
   return 'Neu';
 }
@@ -154,7 +143,6 @@ export function sessionModeLabel(type, item, round) {
 export function sessionThemeTitle(round, item, { byId, themes, themeOfDay, modoInfo }) {
   if (!round) return '';
   if (round.type === 'konj') return round.modo && modoInfo(round.modo) ? modoInfo(round.modo).title : 'Konjugation';
-  if (round.type === 'place' || round.placement) return 'Einstufen';
   const card = item && byId[item.id];
   const themesOf = (card && card.themes) || [];
   const byGroup = item && item.group && item.group[0] !== '~' ? themes.find(t => t.id === item.group) : null;

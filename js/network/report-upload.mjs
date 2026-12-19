@@ -1,3 +1,4 @@
+import { isTestProfile } from '../storage/profile.mjs';
 import { localISO } from '../storage/log-store.mjs';
 import { postUpload, retryAfterMs } from './delivery-state.mjs';
 
@@ -8,12 +9,12 @@ export function encodeReportBody(report, { appVersion, deviceId, sentAt }) {
   return JSON.stringify({ app_version: appVersion, device_id: deviceId, sent_at: sentAt, report_id: report.id, report });
 }
 
-export function createReportUpload({ delivery, reportStore, appVersion, logEvent, notifySent }) {
+export function createReportUpload({ delivery, reportStore, appVersion, logEvent, notifySent, uploadsBlocked = isTestProfile }) {
   const { load, store, now, currentDate, isOnline, originAllowed, getFetch, deviceId } = delivery;
   let reportBusy = false;
 
   function reportUploadAllowed() {
-    return isOnline() && originAllowed() &&
+    return !uploadsBlocked() && isOnline() && originAllowed() &&
       (+load(REPORT_RETRY_KEY) || 0) <= now();
   }
   async function reportUploadRun() {

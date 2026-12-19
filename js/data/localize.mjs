@@ -4,9 +4,9 @@ export const SUPPORTED_LOCALES = Object.freeze(['de', 'en']);
 const sourceData = Symbol('sourceData');
 const mcSlots = ['correct', 'near', 'wrong', 'wrong2'];
 
-export function normalizeLocale(locale) {
+export function normalizeLocale(locale, fallback = DEFAULT_LOCALE) {
   const language = typeof locale === 'string' ? locale.trim().toLowerCase().split(/[-_]/)[0] : '';
-  return SUPPORTED_LOCALES.includes(language) ? language : DEFAULT_LOCALE;
+  return SUPPORTED_LOCALES.includes(language) ? language : fallback;
 }
 
 function translation(value) {

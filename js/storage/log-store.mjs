@@ -1,3 +1,5 @@
+import { getActiveProfile, storageKey } from './profile.mjs';
+
 const LOG_DB_NAME = 'calichino-log';
 const LOG_STORE = 'events';
 const LOG_MAX_EVENTS = 50000;
@@ -15,7 +17,9 @@ export function localISO(d) {
     '.' + pad(d.getMilliseconds(), 3) + sign + pad(Math.floor(Math.abs(off) / 60)) + ':' + pad(Math.abs(off) % 60);
 }
 
-export function createLogStore({ getIndexedDB, getStorage, getSessionId, currentDate, schedule }) {
+export function createLogStore({ getIndexedDB, getStorage, getSessionId, currentDate, schedule, profile = getActiveProfile() }) {
+  const logKey = storageKey(LOG_LS_KEY, profile);
+  const sequenceKey = storageKey(LOG_LS_SEQ_KEY, profile);
   let db = null, mode = 'idb';
   let queue = [], writing = false, pruned = false;
   let resolveOpen;
@@ -23,7 +27,7 @@ export function createLogStore({ getIndexedDB, getStorage, getSessionId, current
 
   function open() {
     try {
-      const indexedDB = getIndexedDB();
+      const indexedDB = profile === 'test' ? null : getIndexedDB();
       if (!indexedDB) return openFallback();
       const req = indexedDB.open(LOG_DB_NAME, 1);
       req.onupgradeneeded = () => {
@@ -91,14 +95,14 @@ export function createLogStore({ getIndexedDB, getStorage, getSessionId, current
   // high-water mark also works there. Numbering continues after the highest number already stored.
   function stampFallbackSequence(arr, batch) {
     let seq = 0;
-    try { seq = +getStorage().getItem(LOG_LS_SEQ_KEY) || 0; } catch (e) {}
+    try { seq = +getStorage().getItem(sequenceKey) || 0; } catch (e) {}
     arr.forEach(e => { if (e && typeof e.k === 'number' && e.k > seq) seq = e.k; });
     batch.forEach(e => { seq++; e.k = seq; });
-    try { getStorage().setItem(LOG_LS_SEQ_KEY, String(seq)); } catch (e) {}
+    try { getStorage().setItem(sequenceKey, String(seq)); } catch (e) {}
   }
   function readFallback() {
     try {
-      const arr = JSON.parse(getStorage().getItem(LOG_LS_KEY) || '[]');
+      const arr = JSON.parse(getStorage().getItem(logKey) || '[]');
       return Array.isArray(arr) ? arr : [];
     } catch (e) { return []; }
   }
@@ -109,9 +113,9 @@ export function createLogStore({ getIndexedDB, getStorage, getSessionId, current
         out = out.slice(Math.floor(out.length * 0.2));
         raw = JSON.stringify(out);
       }
-      getStorage().setItem(LOG_LS_KEY, raw);
+      getStorage().setItem(logKey, raw);
     } catch (e) {
-      try { getStorage().setItem(LOG_LS_KEY, JSON.stringify(arr.slice(-Math.max(50, Math.floor(arr.length / 2))))); } catch (e2) {}
+      try { getStorage().setItem(logKey, JSON.stringify(arr.slice(-Math.max(50, Math.floor(arr.length / 2))))); } catch (e2) {}
     }
   }
   function dayCut() {
@@ -199,7 +203,7 @@ export function createLogStore({ getIndexedDB, getStorage, getSessionId, current
         });
       }
     } catch (e) {}
-    try { getStorage().removeItem(LOG_LS_KEY); } catch (e) {}
+    try { getStorage().removeItem(logKey); } catch (e) {}
   }
 
   function ready() { return opened.then(waitIdle); }

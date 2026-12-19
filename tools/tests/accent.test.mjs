@@ -1,3 +1,4 @@
+import { seedReturningProfile } from './returning-profile.mjs';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import net from 'node:net';
@@ -19,6 +20,7 @@ try {
   await new Promise(resolve => setTimeout(resolve, 800));
   browser = await puppeteer.launch({ executablePath: process.env.CHROME || '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox'] });
   const page = await browser.newPage();
+  await seedReturningProfile(page);
   await page.setViewport({ width: 375, height: 667, deviceScaleFactor: 2, isMobile: true });
   await page.goto(`http://127.0.0.1:${port}/index.html`, { waitUntil: 'networkidle0' });
   await page.waitForFunction(() => window.__calichino?.cards.length);

@@ -32,6 +32,11 @@ const legacy = {
   settings: { newPerDay: 25, kinds: ['vokabel', 'wendung', 'literatur'], slow: true, extra: { speechRate: 0.8 } },
   extra: ['preserve top-level data']
 };
+const withOnboardingMigration = state => ({
+  ...state,
+  meta: { ...state.meta, onboardingDone: true },
+  settings: { ...state.settings, locale: 'de', tts: true }
+});
 const legacyRaw = JSON.stringify(legacy, null, 2) + '\n';
 const currentRaw = (state = legacy, options = {}) => encodeProgress(state, { appVersion, now, revision: 1, ...options });
 
@@ -58,13 +63,13 @@ test('migrates real v3 data losslessly after taking a safety copy', ({ mock }) =
   assert.equal(loaded.migrated, true);
   assert.equal(loaded.revision, 1);
   assert.equal(loaded.legacySig, legacySignature(legacyRaw));
-  assert.deepEqual(state, legacy);
+  assert.deepEqual(state, withOnboardingMigration(legacy));
   assert.deepEqual(plan, planDefaults);
   assert.equal(storage.getItem(LEGACY_KEY), legacyRaw);
   assert.equal(storage.getItem(preV2), legacyRaw);
   assert.deepEqual(write.mock.calls.map(call => call.arguments[0]), [preV2, STORE_KEY]);
   const stored = storage.getItem(STORE_KEY);
-  const { v, ...data } = legacy;
+  const { v, ...data } = withOnboardingMigration(legacy);
   assert.deepEqual(JSON.parse(stored), {
     format: 'calichino.progress', schemaVersion: 2, revision: 1, savedAt: now,
     appVersion, legacySig: legacySignature(legacyRaw), state: { ...data, plan: planDefaults }
@@ -125,7 +130,7 @@ test('failed migration writes roll back and the session keeps saving legacy v3',
   assert.equal(loaded.status, 'ok');
   assert.equal(loaded.migrationFailed, true);
   assert.equal(loaded.readOnly, false);
-  assert.deepEqual(loaded.state, { ...legacy, plan: planDefaults });
+  assert.deepEqual(loaded.state, { ...withOnboardingMigration(legacy), plan: planDefaults });
   assert.deepEqual(storage.snapshot(), before);
   write.mock.restore();
 
@@ -160,7 +165,7 @@ test('corrupt v2 is recovered and a decodable legacy state is used', () => {
   storage.setItem(STORE_KEY, corruptRaw);
   storage.setItem(LEGACY_KEY, legacyRaw);
   const migrated = loadProgress(kinds, storage);
-  assert.deepEqual(migrated.state, { ...legacy, plan: planDefaults });
+  assert.deepEqual(migrated.state, { ...withOnboardingMigration(legacy), plan: planDefaults });
   assert.equal(migrated.migrated, true);
   assert.equal(storage.getItem(migrated.recoveryKey), corruptRaw);
 
@@ -193,7 +198,7 @@ test('v1 and v2 legacy payloads are unsupported and recovered without replacing 
   const loaded = loadProgress(kinds, storage);
   assert.equal(loaded.status, 'ok');
   assert.equal(loaded.migrated, undefined);
-  assert.deepEqual(loaded.state, { ...legacy, plan: planDefaults });
+  assert.deepEqual(loaded.state, { ...withOnboardingMigration(legacy), plan: planDefaults });
   assert.equal(storage.getItem(loaded.recoveryKey), storage.getItem(LEGACY_KEY));
   assert.equal(storage.getItem(STORE_KEY), saved);
 });
@@ -263,7 +268,7 @@ test('codec round-trips metadata, unknown side keys and plan keys with defaults'
   const raw = currentRaw(state, { revision: 42, legacySig });
   assert.equal(Object.hasOwn(JSON.parse(raw).state, 'v'), false);
   assert.deepEqual(decodeProgress(raw, kinds), {
-    status: 'ok', state: { ...state, plan: { ...planDefaults, ...state.plan, dailyGoalMinutes: 10 } }, revision: 42, legacySig
+    status: 'ok', state: { ...withOnboardingMigration(state), plan: { ...planDefaults, ...state.plan, dailyGoalMinutes: 10 } }, revision: 42, legacySig
   });
   assert.notEqual(legacySig, legacySignature(legacyRaw.trim()));
   assert.equal(legacySignature('hello'), '4f9f2cab');
@@ -278,7 +283,7 @@ test('preserves the active pack and study history through legacy migration and s
   storage.setItem(LEGACY_KEY, raw);
   const loaded = loadProgress(kinds, storage);
   assert.equal(loaded.migrated, true);
-  assert.deepEqual(loaded.state, { ...state, plan: { ...planDefaults, ...state.plan } });
+  assert.deepEqual(loaded.state, { ...withOnboardingMigration(state), plan: { ...planDefaults, ...state.plan } });
   loaded.state.meta.days[20468].sec += 40;
   assert.equal(saveProgress(loaded.state, storage), true);
   assert.deepEqual(loadProgress(kinds, storage).state, loaded.state);
@@ -302,7 +307,7 @@ test('codec classifies empty, corrupt and unsupported data', () => {
 test('normalization enables added kinds and preserves existing choices and kind history', () => {
   const stored = { meta: { knownKinds: ['vokabel', 'custom'] }, settings: { kinds: [], slow: true }, marks: null };
   const state = normalizeState(stored, ['vokabel', 'wendung']);
-  assert.deepEqual(state.settings, { newPerDay: 15, kinds: ['wendung'], slow: true });
+  assert.deepEqual(state.settings, { newPerDay: 15, kinds: ['wendung'], slow: true, locale: 'de', tts: true });
   assert.deepEqual(state.meta.knownKinds, ['vokabel', 'custom', 'wendung']);
   assert.deepEqual(state.marks, []);
   assert.deepEqual(stored.settings.kinds, []);
@@ -310,7 +315,7 @@ test('normalization enables added kinds and preserves existing choices and kind 
 
 test('decodes legacy and v2 backups and rejects invalid backup formats', () => {
   const legacyBackup = state => JSON.stringify({ app: 'calichino', version: appVersion, exported: new Date(now).toISOString(), state });
-  const expected = { ok: true, state: { ...legacy, plan: planDefaults } };
+  const expected = { ok: true, state: { ...withOnboardingMigration(legacy), plan: planDefaults } };
   const newBackup = encodeBackup(legacy, appVersion, new Date(now));
   assert.deepEqual(decodeBackup(legacyBackup(legacy), kinds), expected);
   assert.deepEqual(decodeBackup(newBackup, kinds), expected);

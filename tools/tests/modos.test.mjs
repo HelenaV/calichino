@@ -1,3 +1,4 @@
+import { seedReturningProfile } from './returning-profile.mjs';
 // v1.12.19: Modi – intro pages, packs Subjuntivo / Signalwörter / Imperativo / Condicional / Im Wechsel
 import puppeteer from 'puppeteer-core';
 import { reveal } from './reveal.mjs';
@@ -11,6 +12,7 @@ await new Promise(r => setTimeout(r, 800));
 const ok = (c, m) => { console.log((c ? 'PASS ' : 'FAIL ') + m); if (!c) process.exitCode = 1; };
 const browser = await puppeteer.launch({ executablePath: process.env.CHROME || '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox'] });
 const page = await browser.newPage();
+await seedReturningProfile(page);
 await page.setViewport({ width: 375, height: 667, deviceScaleFactor: 2, isMobile: true });
 const errors = [];
 page.on('pageerror', e => errors.push(e.message));

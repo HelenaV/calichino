@@ -2,7 +2,7 @@
 :root{
   --bg:#14110f; --bg2:#1d1916; --card:#241f1b; --line:#3a322b;
   --text:#f4ede4; --muted:#a89a8a; --amber:#ffb347; --orange:#ff8a3d;
-  --good:#9ccc65; --bad:#ef6b4f; --near:#ffcf6e; --almost:#ffb347;
+  --good:#e4ba77; --bad:#ef6b4f; --near:#ffcf6e; --almost:#ffb347;
   --sat:env(safe-area-inset-top); --sab:env(safe-area-inset-bottom);
   --sal:env(safe-area-inset-left); --sar:env(safe-area-inset-right);
 }
@@ -50,6 +50,36 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 .dock button span{font-size:20px;color:var(--amber)}
 .dock small{font-size:11px}
 
+/* ---------- onboarding and test profile ---------- */
+.onboarding-top{gap:12px;min-height:40px}
+.onboarding-top h1{margin:0;color:var(--amber);font-size:28px;line-height:1.15}
+.onboarding-top h1:focus-visible{outline:2px solid var(--amber);outline-offset:4px}
+.onboarding-body{display:grid;align-items:center;flex:1}
+.onboarding-options,.onboarding-welcome{display:grid;gap:10px;width:100%;margin:0;padding:0}
+.onboarding-welcome{list-style:none}
+.onboarding-option,.onboarding-welcome li,.onboarding-setting{
+  border:1px solid var(--line);border-radius:16px;background:var(--bg2);padding:12px 14px}
+.onboarding-option{display:grid;gap:2px;min-height:58px;align-content:center;text-align:left;font-size:18px;font-weight:700}
+.onboarding-option.on{border-color:var(--amber);background:#38291c;box-shadow:inset 3px 0 var(--amber)}
+.onboarding-option span{color:var(--muted);font-size:14px;font-weight:400;line-height:1.3}
+.onboarding-welcome li{border-inline-start:3px solid var(--orange);color:var(--text);font-size:15px;line-height:1.35}
+.onboarding-welcome strong{display:block;color:var(--amber);margin-bottom:2px}
+.onboarding-setting .chips{margin-top:8px;padding:0;align-items:center}
+.onboarding-setting .chip{min-width:42px;min-height:40px}
+.onboarding-setting.row{min-height:62px}
+.onboarding-dots{display:flex;justify-content:center;gap:8px}
+.onboarding-dots span{width:8px;height:8px;border-radius:999px;background:var(--line)}
+.onboarding-dots .on{width:20px;background:var(--amber)}
+.onboarding-nav{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.onboarding-nav button{min-height:48px;padding-block:8px}
+.test-badge{flex:none;margin-inline-start:8px;min-height:32px;padding:3px 9px;border-radius:99px;
+  background:var(--amber);color:var(--bg);font-size:12px;font-weight:800;line-height:1}
+.test-panel{display:grid;gap:6px;padding-block:8px}
+.test-profiles{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.test-panel .btn-secondary{min-height:38px;padding:5px 8px;font-size:14px}
+.test-panel .chips{justify-content:flex-end;padding:0}
+#testOnboardingBtn{width:100%}
+
 /* ---------- buttons ---------- */
 .btn-primary{background:var(--orange);color:#1a1009;font-weight:800;border-radius:16px;padding:14px 18px}
 .btn-primary.big{font-size:19px;padding:16px}
@@ -87,7 +117,7 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 .toggle span{position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:var(--text);transition:left .2s}
 .toggle[aria-pressed=true]{background:var(--orange)}
 .toggle[aria-pressed=true] span{left:23px}
-.toggle:focus-visible,.actions.place button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+.toggle:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 .stats-wrap{display:flex;flex-direction:column;gap:8px;padding-bottom:10px}
 .stats-row{display:flex;align-items:flex-end;gap:10px}
 .stats-label{font-size:13px;color:var(--muted);width:66px;flex:none}
@@ -98,7 +128,7 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 .stat .n{font-size:11px;color:var(--muted)}
 #more{overflow-y:auto;-webkit-overflow-scrolling:touch}
 .log-hint{font-size:13px;color:var(--muted);margin:4px 6px 2px;line-height:1.35}
-.footer{text-align:center;font-size:12px;color:var(--muted);margin-top:auto}
+.footer{text-align:center;font-size:12px;color:var(--muted);margin-top:auto;padding:3px 0}
 .list .item{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--bg2);border-radius:14px;padding:10px 12px;font-size:15px}
 .list .item small{color:var(--muted)}
 .list .item button{color:var(--amber);font-size:14px;padding:6px 8px;flex:none}
@@ -188,7 +218,7 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
   min-height:74px;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.25;hyphens:auto;-webkit-hyphens:auto}
 .opt{transition:opacity .18s,transform .18s}
 .opt.gone{opacity:0;transform:scale(.94);pointer-events:none}
-.opt.correct{border:3px solid var(--good);color:var(--text);background:#222a19}
+.opt.correct{border:3px solid var(--good);color:var(--text);background:#34271a}
 .opt.correct::before{content:"✓";font-weight:900;color:var(--good);margin-right:8px;font-size:20px}
 .opt.wrong{border:1.5px dashed var(--bad);color:var(--muted);background:transparent;text-decoration:line-through;text-decoration-thickness:2px;opacity:.75}
 .opt.wrong::before{content:"✗";font-weight:900;color:var(--bad);margin-right:8px;font-size:20px;display:inline-block;text-decoration:none}
@@ -236,13 +266,11 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 .actions{display:flex;gap:10px;flex:none}
 .actions button{flex:1;border-radius:16px;padding:15px 8px;font-size:17px;font-weight:700}
 .act-no{background:#2e1d18;color:var(--bad)}
-.act-yes{background:#222a19;color:var(--good)}
+.act-yes{background:#34271a;color:var(--good)}
 .act-next{background:var(--orange);color:#1a1009}
-.actions.place button{flex:1 1 0;min-width:0;font-size:15px;padding:12px 6px;font-weight:600}
-.place-de{font-size:18px;color:var(--muted);margin-top:12px}
-.swipe-label{position:absolute;top:18px;font-weight:900;font-size:20px;padding:4px 10px;border-radius:10px;opacity:0;pointer-events:none}
-.swipe-label.yes{right:18px;color:var(--good);border:2px solid var(--good)}
-.swipe-label.no{left:18px;color:var(--bad);border:2px solid var(--bad)}
+.flip .swipe-label{position:absolute;top:18px;font-weight:900;font-size:20px;padding:4px 10px;border-radius:10px;opacity:0;pointer-events:none}
+.flip .swipe-label.yes{right:18px;color:var(--good);border:2px solid var(--good)}
+.flip .swipe-label.no{left:18px;color:var(--bad);border:2px solid var(--bad)}
 
 /* ---------- done / toast ---------- */
 .done-wrap{margin:auto;text-align:center;max-width:420px;width:100%;display:flex;flex-direction:column;gap:10px}
@@ -281,6 +309,7 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
   #more .group{padding-block:0}
   #more .glabel{line-height:1.2;padding:1px 0 0}
   #more .row{min-height:44px}
+  #more #replayOnboarding{min-height:40px}
   .speech-settings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;border-top:0}
   .speech-settings .row{gap:6px;line-height:1.15}
   .speech-settings .row + .row{border-top:0}
@@ -296,6 +325,7 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
   #more .group.two button{min-height:44px;padding-block:8px}
   #more .log-hint{margin-block:0;font-size:12px;line-height:1.2}
   #more .footer{margin-top:0;line-height:1.1}
+  #more .test-panel{padding-block:8px}
   .sentence{font-size:22px} .opt{min-height:62px;font-size:16px} .card{padding:14px 16px}
   .verdict{height:48px} .v svg{width:44px;height:44px} .v{font-size:21px}
   .opts.kept .opt{min-height:44px;padding:6px 10px} .sentence.tr,.answer .sentence{font-size:18px}
@@ -421,7 +451,7 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 .qv-bank .tile.wrong{border-color:var(--bad);border-style:dashed;color:var(--muted);text-decoration:line-through}
 .qv-bank .tile.also{border-style:dashed}
 .answer.qv-explain{flex:none;overflow:visible;margin-top:0;padding:6px 8px 0;overflow-wrap:anywhere}
-.sig-item.on.qv-ok{border:3px solid var(--good);background:#222a19}
+.sig-item.on.qv-ok{border:3px solid var(--good);background:#34271a}
 .sig-item.qv-bad{border:3px dashed var(--bad);background:transparent}
 .sig-item.on.qv-bad{padding:9.5px 10.5px}
 .qv-flip{margin-top:12px;font-size:16px;font-weight:700;text-align:center}

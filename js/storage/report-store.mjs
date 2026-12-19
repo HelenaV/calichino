@@ -1,3 +1,5 @@
+import { getActiveProfile, storageKey } from './profile.mjs';
+
 const REPORT_STORE = 'reports';
 const REPORT_LS_KEY = 'calichino.reports';
 const REPORT_LIMIT = 200;
@@ -12,17 +14,18 @@ export function capReports(all) {
   return all.sort((a, b) => Date.parse(a.created_at) - Date.parse(b.created_at)).slice(-REPORT_LIMIT);
 }
 
-export function createReportStore({ getIndexedDB, getStorage }) {
+export function createReportStore({ getIndexedDB, getStorage, profile = getActiveProfile() }) {
+  const reportKey = storageKey(REPORT_LS_KEY, profile);
   let reportDb;
 
   function loadFallback() {
-    try { return getStorage().getItem(REPORT_LS_KEY); } catch (e) { return null; }
+    try { return getStorage().getItem(reportKey); } catch (e) { return null; }
   }
 
   function openReportDb() {
     if (!reportDb) reportDb = new Promise(resolve => {
       try {
-        const indexedDB = getIndexedDB();
+        const indexedDB = profile === 'test' ? null : getIndexedDB();
         if (!indexedDB) return resolve(null);
         const req = indexedDB.open('calichino-reports', 1);
         req.onupgradeneeded = () => req.result.createObjectStore(REPORT_STORE, { keyPath: 'id' });
@@ -67,7 +70,7 @@ export function createReportStore({ getIndexedDB, getStorage }) {
         tx.onabort = () => reject(tx.error);
         tx.oncomplete = () => {
           if (raw != null && loadFallback() === raw) {
-            try { getStorage().removeItem(REPORT_LS_KEY); } catch (e) {}
+            try { getStorage().removeItem(reportKey); } catch (e) {}
           }
           resolve(update ? true : reports);
         };
@@ -78,7 +81,7 @@ export function createReportStore({ getIndexedDB, getStorage }) {
     // If an IndexedDB deletion failed, don't acknowledge a deletion from an empty fallback.
     if (db && removeId && !all.some(r => r.id === removeId)) return false;
     try {
-      getStorage().setItem(REPORT_LS_KEY, JSON.stringify(capReports(update(all))));
+      getStorage().setItem(reportKey, JSON.stringify(capReports(update(all))));
       return true;
     } catch (e) { return false; }
   }

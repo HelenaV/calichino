@@ -1,3 +1,4 @@
+import { seedReturningProfile } from './returning-profile.mjs';
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { once } from 'node:events';
@@ -23,6 +24,7 @@ try {
     executablePath: process.env.CHROME || '/usr/bin/google-chrome', headless: 'new', args: ['--no-sandbox']
   });
   const page = await browser.newPage();
+  await seedReturningProfile(page);
   const errors = [];
   page.on('pageerror', error => errors.push(String(error)));
   await page.setCacheEnabled(false);
@@ -101,7 +103,7 @@ try {
   }
   assert.deepEqual(errors, [], 'No page errors');
   const afterEnvelope = JSON.parse(await readSaved());
-  assert.equal(afterEnvelope.revision, beforeEnvelope.revision + 1, 'Offline startup records one save');
+  assert.equal(afterEnvelope.revision, beforeEnvelope.revision, 'Offline startup keeps the saved revision');
   assert.equal(JSON.stringify(afterEnvelope.state), JSON.stringify(beforeEnvelope.state),
     'Offline startup preserves the saved state byte for byte');
   assert.deepEqual(await page.evaluate(id => window.__calichino.state.cards[id], seed.id), seed.progress);
