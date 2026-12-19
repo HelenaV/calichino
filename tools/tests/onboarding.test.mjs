@@ -195,14 +195,14 @@ if (!process.argv.includes('--unit-only')) {
       };
       assert.equal(await locale(), 'en');
       assert.equal(await step(), 1);
-      assert.equal(await text('#onboardingTitle'), 'Welcome to Calichino');
+      assert.equal(await text('#onboardingTitle'), 'Welcome to Calingo');
       assert.equal((await state()).meta.onboardingDone, false);
       assert.equal(await page.$('#placeBtn'), null);
 
       const titles = {
-        de: ['Willkommen bei Calichino', 'Sprache', 'Funktioniert offline', 'Salvadorianisches Spanisch (Caliche)',
+        de: ['Willkommen bei Calingo', 'Sprache', 'Funktioniert offline', 'Salvadorianisches Spanisch (Caliche)',
           'Ein Mensch liest mit', 'Viel Hören ist entscheidend', 'Tagesziel', 'Vorlesen', 'Einstiegsniveau'],
-        en: ['Welcome to Calichino', 'Language', 'Works offline', 'Salvadoran Spanish (Caliche)',
+        en: ['Welcome to Calingo', 'Language', 'Works offline', 'Salvadoran Spanish (Caliche)',
           'There is a human in the loop', 'Lots of listening matters', 'Daily goal', 'Auto-play audio', 'Starting level']
       };
       await page.click('#onboardingNext');
@@ -320,7 +320,7 @@ if (!process.argv.includes('--unit-only')) {
       await page.reload();
       await waitForApp(page);
       assert.equal((await state()).plan.placement.totalChecks, 5);
-      await page.click('#themeBtn');
+      await page.click('#themeHeader');
       await page.click('#themes [data-theme="bus"]');
       assert.equal((await state()).plan.manualTheme, true);
       assert.equal((await state()).plan.activePack, 'bus');

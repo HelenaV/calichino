@@ -1,4 +1,4 @@
-/* Calichino – offline Spanish trainer. Plain JS, no dependencies. */
+/* Calingo – offline Spanish trainer. Plain JS, no dependencies. */
 import { APP_VERSION } from './version.mjs';
 import { speakSpanish, stopSpeech } from './audio/speech.mjs';
 import { loadCatalog } from './data/catalog.mjs';
@@ -13,10 +13,10 @@ import { createDeliveryState } from './network/delivery-state.mjs';
 import { createLogUpload } from './network/log-upload.mjs';
 import { createReportUpload } from './network/report-upload.mjs';
 import { kindOf, passiveOnly } from './learning/card-kinds.mjs';
-import { defaultThemeForLevel, planDailyRound, resolveActiveTheme, switchActiveTheme, themeProgress } from './learning/daily-round.mjs';
+import { defaultThemeForLevel, planDailyRound, resolveActiveTheme, switchActiveTheme, themeDone, themeProgress } from './learning/daily-round.mjs';
 import { newPlacement, recordPlacementAnswer } from './learning/placement.mjs';
-import { countsForStreak, studyDay, streakOf } from './learning/day.mjs';
-import { daySeconds, goalMinutes, goalReached } from './learning/study-time.mjs';
+import { countsForStreak, DAY_CUTOFF_HOURS, studyDay, streakOf } from './learning/day.mjs';
+import { dailyCardTarget, dayAnswers, daySeconds, goalMinutes, goalReached } from './learning/study-time.mjs';
 import * as progress from './learning/progress.mjs';
 import * as planner from './learning/planner.mjs';
 import { createSessionController } from './session/controller.mjs';
@@ -54,6 +54,8 @@ const testProfile = profile === 'test';
 let { state, needsSave } = loadProgress(Object.keys(DECKS), undefined, APP_VERSION, profile);
 let session = null;
 let catalogReady = false;
+let homeDay;
+let dayChangeTimer;
 
 function saveState() {
   const saved = saveProgress(state, undefined, profile);
@@ -144,6 +146,7 @@ function show(id) {
   const host = $(id).querySelector('[data-badge-host]');
   badge.hidden = !testProfile || !host;
   if (!badge.hidden) host.appendChild(badge);
+  if (id === 'home' && catalogReady && homeDay !== today()) renderHome();
   $(id).scrollTop = 0;
   window.scrollTo(0, 0);
 }
@@ -184,14 +187,17 @@ function dailyGoalProgress(day) {
 }
 function renderHome() {
   const { days } = state.meta;
-  const day = today(), rec = days[day] || {};
-  const goalProgress = dailyGoalProgress(day);
-  $('homeGoal').textContent = t('goal.progress', goalProgress);
-  $('homeGoal').classList.toggle('reached', goalProgress.reached);
+  const day = today();
+  homeDay = day;
   const st = streak(day);
-  $('streakNum').textContent = st;
-  $('streakBox').title = t('streak.days', { n: st }) + (state.meta.best > st ? t('streak.record', { n: state.meta.best }) : '');
-  $('streakBox').classList.toggle('lit', countsForStreak(days, day, state.plan));
+  $('streakSummary').hidden = st <= 7;
+  $('streakNum').textContent = st > 7 ? st : '';
+  if (st > 7) {
+    const label = t('streak.days', { n: st }) +
+      (state.meta.best > st ? t('streak.record', { n: state.meta.best }) : '');
+    $('streakSummary').setAttribute('aria-label', label);
+    $('streakSummary').title = label;
+  }
   let dots = '';
   for (let d = day - 6; d <= day; d++) {
     const lit = countsForStreak(days, d, state.plan);
@@ -199,35 +205,25 @@ function renderHome() {
   }
   $('streakDots').innerHTML = dots;
   const ctx = learningContext(day);
-  const { activeThemeId, warmup, theme, verbs, themeDone } = currentDailyRound(ctx);
+  const activeThemeId = resolveActiveTheme(ctx);
   const active = themes.find(entry => entry.id === activeThemeId);
-  const { seen, total } = themeProgress(ctx, activeThemeId);
-  const count = `${seen}/${total}`;
   $('themeEmoji').textContent = active?.emoji || '';
   $('themeTitle').textContent = active?.title || t('home.newCards');
   $('themeFocus').textContent = active?.focus || '';
-  $('themeProgressCount').textContent = count;
-  $('themeProgress').setAttribute('aria-valuetext', count);
-  $('themeProgress').setAttribute('aria-valuemax', Math.max(1, total));
-  $('themeProgress').setAttribute('aria-valuenow', Math.min(seen, total));
-  $('themeProgressFill').style.width = (100 * Math.min(seen, total) / Math.max(1, total)) + '%';
-  $('themeProgress').parentElement.hidden = !active;
+  const answered = dayAnswers(days, day);
+  const target = dailyCardTarget(days, day, state.plan);
+  const count = `${answered}/${target}`;
+  const filled = Math.min(answered, target);
+  $('dailyProgressCount').textContent = count;
+  $('dailyProgress').setAttribute('aria-valuetext', count);
+  $('dailyProgress').setAttribute('aria-valuemax', target);
+  $('dailyProgress').setAttribute('aria-valuenow', filled);
+  $('dailyProgressFill').style.width = (100 * filled / target) + '%';
+  $('homeThemeComplete').hidden = !active || !themeDone(ctx, activeThemeId);
+  $('startBtn').disabled = !catalogReady;
+  $('startBtn').textContent = t(answered === 0 ? 'home.start' : answered < target ? 'home.continue' : 'home.morePractice');
 
-  const switchTopic = !!active && themeDone && !warmup.length;
-  $('homeThemeComplete').hidden = !switchTopic;
-  $('startBtn').disabled = false;
-  $('startBtn').textContent = t(switchTopic ? 'home.changeTheme' : rec.n ? 'home.anotherRound' : 'home.continue');
-  $('startBtn').onclick = switchTopic ? () => openThemes() : () => startDailyRound();
-  $('themeBtn').hidden = switchTopic || !active;
-  const status = [
-    warmup.length && t('home.warmupCount', { n: warmup.length }),
-    theme.length && t('home.themeCount', { n: theme.length }),
-    verbs.length && t('home.verbCount', { n: verbs.length })
-  ].filter(Boolean).join(' · ');
-  $('roundStatus').textContent = status;
-  $('roundStatus').hidden = !status;
-
-  updateChoices('[data-goal]', 'goal', goalProgress.goal);
+  updateChoices('[data-goal]', 'goal', goalMinutes(state.plan));
   $('slowToggle').setAttribute('aria-pressed', state.settings.slow ? 'true' : 'false');
   $('ttsToggle').setAttribute('aria-pressed', String(state.settings.tts !== false));
   const autoUpload = !testProfile && autoUploadEnabled();
@@ -539,16 +535,15 @@ const sessionController = createSessionController({
   introSeen, hasIntro: m => INTRO[m], openIntro, getCard: id => byId[id], prog, isRetired,
   mixOf, sessionTheme, dirLabel, typeLabel, themeLabel,
   logEvent, toast: message => toast(t(SESSION_TOAST_KEYS.get(message) ?? message)),
-  show, markDay, recordStudyTime, recordFirstAnswer, saveState, bumpRender, updateProgress,
+  show, markDay, recordStudyAnswer, recordFirstAnswer, saveState, bumpRender, updateProgress,
   isHidden: () => document.visibilityState === 'hidden' || !$('session').classList.contains('active'),
   renderCard, renderQView, renderReview, showLive, renderHome, renderDone
 });
 
 function recordFirstAnswer(entry) {
-  if (!state.plan.placement?.active || !entry.verdict) return false;
+  if (!state.plan.placement?.active || !entry.verdict) return;
   const ok = entry.verdict === 'correct' || entry.verdict === 'almost';
   state.plan = recordPlacementAnswer(learningContext(today()), ok);
-  return true;
 }
 
 function wireStudyTimer() {
@@ -561,6 +556,15 @@ function wireStudyTimer() {
   window.addEventListener('pageshow', resumeStudyTimer);
 }
 
+function refreshAtStudyDayChange() {
+  clearTimeout(dayChangeTimer);
+  const now = Date.now();
+  if ($('home').classList.contains('active') && homeDay !== studyDay(now)) renderHome();
+  const boundary = new Date(now);
+  boundary.setHours(DAY_CUTOFF_HOURS, 0, 0, 0);
+  if (boundary.getTime() <= now) boundary.setDate(boundary.getDate() + 1);
+  dayChangeTimer = setTimeout(refreshAtStudyDayChange, boundary.getTime() - now);
+}
 function newSessionUnits() {
   const day = today();
   if (!state.meta.days[day]?.n) newCountToday();
@@ -569,8 +573,13 @@ function newSessionUnits() {
 function startNewSession() { return sessionController.startNew(); }
 function startDailyRound(extra = false) {
   const ctx = learningContext(today());
-  const { activeThemeId, units } = currentDailyRound(ctx, extra);
+  let daily = currentDailyRound(ctx, extra);
+  if (!daily.units.length && !daily.themeDone && !extra && dayAnswers(ctx.meta.days, ctx.day)) {
+    daily = currentDailyRound(ctx, true);
+  }
+  const { activeThemeId, units, themeDone: complete } = daily;
   if (!units.length) {
+    if (activeThemeId && complete) return openThemes();
     renderHome(); show('home'); toast(t('session.noRoundCards'));
     return;
   }
@@ -612,9 +621,12 @@ function markDay(kind) {
   dayRec(day)[kind] = 1;
   updateStreak(day);
 }
-function recordStudyTime(seconds, answeredAt) {
+function recordStudyAnswer(seconds, answeredAt) {
   const day = studyDay(answeredAt);
-  dayRec(day).sec = daySeconds(state.meta.days, day) + seconds;
+  const { days } = state.meta;
+  const record = dayRec(day);
+  record.answered = dayAnswers(days, day) + 1;
+  if (seconds) record.sec = daySeconds(days, day) + seconds;
   updateStreak(day);
 }
 function updateStreak(day) {
@@ -786,7 +798,7 @@ function renderMarks() {
 async function exportProgress() {
   const now = new Date();
   const data = encodeBackup(state, APP_VERSION, now);
-  const name = 'calichino-sicherung-' + now.toISOString().slice(0, 10) + '.json';
+  const name = 'calingo-sicherung-' + now.toISOString().slice(0, 10) + '.json';
   try {
     const file = new File([data], name, { type: 'application/json' });
     if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], title: t('backup.shareTitle') }); return; }
@@ -1069,7 +1081,10 @@ async function changeProfile(target, reset = false) {
 function wireProfiles() {
   const panel = $('testModePanel');
   panel.hidden = !testProfile;
-  if (testProfile) $('more').querySelector('.sub').after(panel);
+  if (testProfile) {
+    $('more').querySelector('.sub').after(panel);
+    $('testPresets').appendChild($('replayOnboarding'));
+  }
   $('testPresets').hidden = !testProfile;
   $('autoUploadToggle').disabled = testProfile;
   $(profile + 'ProfileBtn').disabled = true;
@@ -1089,7 +1104,6 @@ function wireProfiles() {
   $('testProfileBtn').onclick = () => changeProfile('test');
   $('realProfileBtn').onclick = () => changeProfile('real');
   $('testFreshBtn').onclick = () => changeProfile('test', true);
-  $('testOnboardingBtn').onclick = () => openOnboarding(true);
   document.querySelectorAll('#testPresets [data-level]').forEach(button => {
     button.onclick = () => {
       if (!testProfile) return;
@@ -1111,7 +1125,12 @@ function wire() {
   $('doneReview').onclick = startReviewSession;
   $('doneAgain').onclick = () => startDailyRound(true);
   $('doneThemeBtn').onclick = () => openThemes('done');
-  $('themeBtn').onclick = () => openThemes();
+  $('themeHeader').onclick = () => openThemes();
+  $('startBtn').onclick = () => {
+    const { meta: { days }, plan } = state;
+    const day = today();
+    startDailyRound(dayAnswers(days, day) >= dailyCardTarget(days, day, plan));
+  };
   $('marksBtn').onclick = () => { renderMarks(); show('marks'); };
   $('moreBtn').onclick = () => openMore();
   $('retiredBtn').onclick = () => { renderRetired(); show('retired'); };
@@ -1191,6 +1210,11 @@ else show('home');
 loadData().then(() => {
   catalogReady = true;
   renderHome();
+  refreshAtStudyDayChange();
+  window.addEventListener('pageshow', refreshAtStudyDayChange);
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') refreshAtStudyDayChange();
+  });
   logEvent('app_open', { version: APP_VERSION, cards: cards.length });
   uploadLater('start');
 })

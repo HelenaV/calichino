@@ -1,7 +1,7 @@
 import { t } from '../../i18n/index.mjs';
 import { synJudge, synKey, synTiles } from '../../learning/exercises/syn.mjs';
 import { STAGE_NAMES, stageOf } from '../../learning/progress.mjs';
-import { autoRead, bindCard, esHTML, isSpeechSentence, topHTML, verdictHTML, VERDICT_SLOT } from '../card-chrome.mjs';
+import { autoRead, bindCard, esHTML, fitKonjAnswer, isSpeechSentence, topHTML, verdictHTML, VERDICT_SLOT } from '../card-chrome.mjs';
 import { esc, hl } from '../html.mjs';
 import { onMCResult } from './mc.mjs';
 
@@ -63,5 +63,6 @@ export function renderSyn(card, item, stage, context) {
     autoRead(card.syn.fit.map(f => f.t).filter(isSpeechSentence).join(' '), context);
     check.textContent = t('action.next'); check.className = 'act-next'; check.disabled = false;
     check.onclick = advance;
+    fitKonjAnswer(root);
   };
 }

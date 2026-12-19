@@ -6,7 +6,7 @@ import puppeteer from 'puppeteer-core';
 
 const key = 'calichino.log.autoUpload';
 const toggle = '#autoUploadToggle';
-const onHint = 'Wird einmal täglich automatisch an Calichino geschickt, wenn du online bist.';
+const onHint = 'Wird einmal täglich automatisch an Calingo geschickt, wenn du online bist.';
 const offHint = 'Wird nicht automatisch verschickt. Du kannst die Datei selbst exportieren.';
 const markKeys = ['calichino.log.uploaded', 'calichino.log.uploadDay', 'calichino.log.uploadRetryAt'];
 const free = port => new Promise((resolve, reject) => {

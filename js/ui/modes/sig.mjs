@@ -1,7 +1,7 @@
 import { t } from '../../i18n/index.mjs';
 import { sigJudge, sigQuestion } from '../../learning/exercises/sig.mjs';
 import { STAGE_NAMES, stageOf } from '../../learning/progress.mjs';
-import { autoRead, bindCard, esHTML, isSpeechSentence, topHTML, verdictHTML, VERDICT_SLOT } from '../card-chrome.mjs';
+import { autoRead, bindCard, esHTML, fitKonjAnswer, isSpeechSentence, topHTML, verdictHTML, VERDICT_SLOT } from '../card-chrome.mjs';
 import { esc, plain } from '../html.mjs';
 import { onMCResult } from './mc.mjs';
 
@@ -64,5 +64,6 @@ export function renderSignal(card, item, stage, context) {
     autoRead(order.filter(i => items[i].subj).map(i => items[i].es).filter(isSpeechSentence).join(' '), context);
     check.textContent = t('action.next'); check.className = 'act-next'; check.disabled = false;
     check.onclick = advance;
+    fitKonjAnswer(root);
   };
 }

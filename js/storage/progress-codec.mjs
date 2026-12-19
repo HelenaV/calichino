@@ -18,7 +18,7 @@ export function defaultState(kinds) {
     v: 3,
     // id -> { p: side, a: side }; side = {s:step 1–7, d:dueDay, r:reps, l:lapses, nm:nearMiss, cl:clueless, x:retired(1), xd, seen:day, q:flagged}
     cards: {},
-    // days: {dayNumber: {n: session done, r: review done, sec: active study seconds}}
+    // days: {dayNumber: {n: session done, r: review done, sec: active study seconds, answered: units answered}}
     meta: { newDay: -1, newCount: 0, knownPacks: [], days: {}, best: 0, themePick: null, onboardingDone: false },
     marks: [],  // "Wendung merken": [{id, es, de, term, t}] – independent of any rating
     settings: { newPerDay: 15, kinds: [...kinds], slow: false, tts: true, locale: DEFAULT_LOCALE },

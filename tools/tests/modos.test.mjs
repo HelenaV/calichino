@@ -101,7 +101,7 @@ ok(due.gen.includes('v-tener-condicional-yo') && due.modo.includes('v-tener-cond
 
 // 3) home + Modi list in the theme picker
 async function openModos() {
-  await page.click('#themeBtn');
+  await page.click('#themeHeader');
   await page.click('#themesModosBtn');
 }
 await fresh();

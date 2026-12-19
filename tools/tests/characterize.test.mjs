@@ -146,8 +146,11 @@ try {
     { id: 'w-el-exito', side: 'a', kind: 'review', group: 'planes', early: false },
     { id: 'e-a-lo-mejor', side: 'p', kind: 'review', group: 'planes', early: true }
   ];
-  ok((await page.$eval('#roundStatus', node => node.textContent)).includes('2 zum Aufwärmen'),
-    'home warm-up count includes the two learned, non-retired due sides');
+  await page.click('#startBtn');
+  equal(await C(() => window.__calichino.session.queue.filter(unit => unit.phase === 'warmup')
+    .map(unit => [unit.id, unit.side])), [['w-el-exito', 'p'], ['w-el-exito', 'a']],
+  'daily warm-up includes the two learned, non-retired due sides');
+  await page.click('#quitBtn');
   equal(await C(() => window.__calichino.reviewQueue()), queue, 'review queue orders the two due sides and pulls in one same-theme side');
   await C(() => window.__calichino.startReviewSession());
   equal(await C(() => window.__calichino.session.queue), queue, 'review session starts with the computed queue');
@@ -180,7 +183,7 @@ try {
 
   await page.click('#moreBtn');
   await page.click('#exportBtn');
-  const filename = join(tmp, 'calichino-sicherung-2026-01-15.json');
+  const filename = join(tmp, 'calingo-sicherung-2026-01-15.json');
   let exported;
   for (let i = 0; i < 50; i++) {
     const raw = await readFile(filename, 'utf8').catch(error => {

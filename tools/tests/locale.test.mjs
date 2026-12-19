@@ -50,12 +50,13 @@ try {
       page.off('request', onRequest);
     }
   };
-  const assertLocale = async locale => {
+  const assertLocale = async (locale, answeredToday = false) => {
     const en = locale === 'en';
     assert.equal(await page.$eval('html', root => root.lang), locale);
     assert.equal(await text('#more h2'), en ? 'More' : 'Mehr');
     assert.equal(await text('#localeLabel'), en ? 'Native language' : 'Muttersprache');
-    assert.equal(await text('#startBtn'), en ? 'Continue' : 'Weiter');
+    const startLabel = answeredToday ? (en ? 'Continue' : 'Weiter') : 'Start';
+    assert.equal(await text('#startBtn'), startLabel);
     assert.equal(await text('#themeTitle'), en ? 'Getting Around' : 'Unterwegs');
     assert.equal(await text('#themeFocus'), en ? 'Prepositions and giving directions' : 'Präpositionen & Wegbeschreibung');
     assert.deepEqual(await page.$$eval('#more .locale-row [data-locale]', buttons => buttons.map(button => [
@@ -106,8 +107,17 @@ try {
   await waitForApp();
   const before = await readSaved();
   const baseline = JSON.parse(before).state;
-  const assertProgress = async locale => {
+  const assertProgress = async (locale, answeredDay) => {
     const expected = { ...baseline, settings: { ...baseline.settings, locale } };
+    if (answeredDay !== undefined) {
+      expected.meta = {
+        ...baseline.meta,
+        days: {
+          ...baseline.meta.days,
+          [answeredDay]: { ...baseline.meta.days[answeredDay], answered: 1 }
+        }
+      };
+    }
     assert.deepEqual(JSON.parse(await readSaved()).state, expected);
     assert.deepEqual(await page.evaluate(() => {
       const { v, ...state } = window.__calichino.state;
@@ -124,20 +134,24 @@ try {
   await assertProgress('en');
   await page.click('#more [data-back]');
 
-  // A practice answer exercises the live card lookup and renderer without rating the card.
+  // A practice answer exercises the live card lookup and renderer and counts toward today's total.
   const example = busCards.find(card => card.id === 't-cuanto-se-hace');
   const english = example.i18n.en;
   await page.evaluate(id => window.__calichino.beginSession([{ id, side: 'p', kind: 'practice' }], 'review'), example.id);
   assert.match(await text('#sessionHead'), /^Getting Around/);
   const options = '#cardArea .opt';
   assert.deepEqual(await page.$$eval(options, buttons => buttons.map(button => button.textContent).sort()), Object.values(english.mc.es_en).sort());
-  await page.$$eval(options, (buttons, correct) => buttons.find(button => button.textContent === correct).click(), english.mc.es_en.correct);
+  const answeredDay = await page.$$eval(options, (buttons, correct) => {
+    const day = window.__calichino.today();
+    buttons.find(button => button.textContent === correct).click();
+    return day;
+  }, english.mc.es_en.correct);
   assert.equal(await text('#cardArea .answer .sentence'), english.anchor.replace(/\[\[|\]\]/g, ''));
   assert.ok((await text('#cardArea .term-line')).endsWith(english.meaning));
   assert.equal(await text('#cardArea .note'), english.note);
   assert.equal(await text('#cardArea .lit'), `literally ${english.literal}`);
   await page.click('#quitBtn');
-  await assertProgress('en');
+  await assertProgress('en', answeredDay);
 
   const stopped = once(server, 'exit');
   server.kill();
@@ -148,11 +162,11 @@ try {
   await waitForApp();
   assert.equal(await page.evaluate(() => navigator.onLine), false);
   await openSettings();
-  await assertLocale('en');
-  await assertProgress('en');
+  await assertLocale('en', true);
+  await assertProgress('en', answeredDay);
   await choose('de');
-  await assertLocale('de');
-  await assertProgress('de');
+  await assertLocale('de', true);
+  await assertProgress('de', answeredDay);
   assert.deepEqual(errors, [], 'No page errors');
   console.log('PASS native language persists offline and localizes the UI and cards without changing progress');
 } finally {

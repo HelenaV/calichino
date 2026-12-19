@@ -130,17 +130,16 @@ export function explainHTML(card, sent, showNote) {
   if (card.origin) h += `<div class="origin"><b>${esc(t('card.origin'))}</b>${esc(card.origin)}</div>`;
   return h;
 }
-// v1.12.20: if an answer area still scrolls, shrink the notes / wörtlich line / Herleitung and the five forms stepwise (down to 11 / 12 px);
-// the last step also tightens the spacing a little. The big sentences are never touched.
+// Fit answer details below the fixed sentence by tightening type and spacing only when needed.
 export function fitKonjAnswer(root) {
   const ans = root && root.querySelector('.answer');
-  if (!ans || !root.querySelector('.forms, .lit, .origin, .note')) return;
+  if (!ans || !root.querySelector('.forms, .lit, .origin, .note, .sib, .sig-res, .syn-res')) return;
   // [note px, forms px, tight?] – tight 1 = ktight, tight 2 = ktight2 (v1.12.18 spacing step, restored in v1.12.20 for pages with a wörtlich line)
   const steps = [[14, 17], [13, 16], [12.5, 15], [12, 14], [11.5, 13], [11, 12], [11, 12, 1], [11, 12, 2]];
   ans.style.removeProperty('--k-note'); ans.style.removeProperty('--k-form');
   ans.classList.remove('kfit', 'ktight', 'ktight2');
   for (const [n, f, tight] of steps) {
-    if (ans.scrollHeight <= ans.clientHeight + 1) break;
+    if (ans.scrollHeight <= ans.clientHeight) break;
     ans.classList.add('kfit');
     if (tight) { ans.classList.add('ktight'); if (tight === 2) ans.classList.add('ktight2'); }
     ans.style.setProperty('--k-note', n + 'px'); ans.style.setProperty('--k-form', f + 'px');

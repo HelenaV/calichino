@@ -150,11 +150,13 @@ if (!process.argv.includes('--unit-only')) {
       assert.equal(await page.$eval('#testBadge', el => getComputedStyle(el).backgroundColor), 'rgb(255, 179, 71)');
       await page.click('#testBadge');
       assert.equal(await page.$eval('#testModePanel', panel => panel.hidden), false);
+      await assertMobileFit(page, '#more.active');
       await page.click('#testPresets [data-locale="de"]');
+      await assertMobileFit(page, '#more.active');
       await page.click('#testPresets [data-level="a2"]');
       assert.equal((await state()).settings.locale, 'de');
       assert.equal((await state()).plan.activePack, 'preise');
-      await page.click('#testOnboardingBtn');
+      await page.click('#testPresets #replayOnboarding');
       assert.ok(await page.$('#onboarding.active[data-step="1"]'));
       await page.click('#testBadge');
       const touched = await page.evaluate(async key => {
@@ -202,7 +204,12 @@ if (!process.argv.includes('--unit-only')) {
       }
       await page.click('#onboarding [data-level="a0"]');
       await page.click('#onboardingNext');
-      assert.ok(await page.$('#home.active #testBadge:not([hidden])'));
+      assert.ok(await page.$('#home.active .home-actions #moreBtn + #testBadge:not([hidden])'));
+      await assertMobileFit(page, '#home.active');
+      await page.click('#testBadge');
+      await assertMobileFit(page, '#more.active');
+      await page.click('#more [data-back]');
+      assert.ok(await page.$('#home.active'));
       await page.click('#startBtn');
       assert.ok(await page.$('#session.active #testBadge:not([hidden])'));
       await page.click('#testBadge');

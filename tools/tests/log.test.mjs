@@ -123,7 +123,7 @@ const payload = await C(async () => {
   const { name, payload } = await window.__calichino.log.exportPayload();
   return { name, payload };
 });
-ok(/^calichino-log-\d{4}-\d{2}-\d{2}\.json$/.test(payload.name), 'export filename: ' + payload.name);
+ok(/^calingo-log-\d{4}-\d{2}-\d{2}\.json$/.test(payload.name), 'export filename: ' + payload.name);
 ok(payload.payload.app === 'calichino' && /^\d+\.\d+\.\d+$/.test(payload.payload.version) && typeof payload.payload.cards === 'number', 'export header has app, version, cards: ' + payload.payload.version);
 ok(payload.payload.summary && typeof payload.payload.summary.events === 'number', 'export has summary header');
 ok(Array.isArray(payload.payload.events) && payload.payload.events.length >= 3, 'export contains events');

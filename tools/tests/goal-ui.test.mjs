@@ -90,10 +90,10 @@ try {
   assert.equal(migrated.format, old.format);
   assert.equal(migrated.schemaVersion, 2);
   assert.deepEqual(migrated.state, { ...old.state, plan: { ...old.state.plan, dailyGoalMinutes: 10 } });
-  assert.equal(await text('#streakNum'), '2');
+  assert.equal(await page.$eval('#streakSummary', el => el.hidden), true);
   assert.deepEqual(await page.$$eval('#streakDots .dot.n', dots => dots.map(dot => dot.textContent)), ['🔥', '🔥✓']);
-  assert.equal(await hasClass('#streakBox', 'lit'), false);
-  assert.equal(await text('#homeGoal'), '0 / 10 Min.');
+  assert.equal(await hasClass('#streakDots .today', 'n'), false);
+  assert.equal(await text('#dailyProgressCount'), '0/14');
   await assertFitsWithoutBlue('#home.active');
 
   await page.click('#moreBtn');
@@ -145,9 +145,9 @@ try {
   assert.equal(await answer(1, 30_999), 60, 'Two capped answers count as one minute');
   await finishVerbs();
   assert.equal(await text('#doneGoal'), 'Heute: 1 / 15 Min.');
+  assert.equal(await hasClass('#doneGoal', 'reached'), false, 'A round completion alone does not meet the minute goal');
   await page.click('#doneBtn');
-  assert.equal(await text('#homeGoal'), '1 / 15 Min.');
-  assert.equal(await hasClass('#homeGoal', 'reached'), false, 'A round completion alone does not meet the minute goal');
+  assert.equal(await text('#dailyProgressCount'), '4/20');
 
   const beforeGoal = structuredClone(withGoal);
   beforeGoal.state.meta.days[day] = { sec: 899, r: 1 };
@@ -159,9 +159,9 @@ try {
   await assertGoalChips('15');
   await assertFitsWithoutBlue('#more.active');
   await page.click('#more [data-back]');
-  assert.equal(await text('#homeGoal'), '14 / 15 min');
-  assert.equal(await text('#streakNum'), '2');
-  assert.equal(await hasClass('#streakBox', 'lit'), false);
+  assert.equal(await text('#dailyProgressCount'), '0/20', 'Legacy study seconds are preserved without inventing answers');
+  assert.equal(await page.$eval('#streakSummary', el => el.hidden), true);
+  assert.equal(await hasClass('#streakDots .today', 'n'), false);
   assert.equal(await text('#streakDots .today'), '✓');
   await startRound();
   await answer(0, 0);
@@ -174,23 +174,21 @@ try {
   reachedGoal.state.settings.locale = 'en';
   await load(reachedGoal);
   assert.equal((await saved()).state.meta.days[day].n, undefined);
-  assert.equal(await text('#streakNum'), '3');
-  assert.equal(await hasClass('#streakBox', 'lit'), true);
+  assert.equal(await page.$eval('#streakSummary', el => el.hidden), true);
   assert.equal(await hasClass('#streakDots .today', 'n'), true);
   assert.equal(await text('#streakDots .today'), '🔥✓');
-  assert.equal(await text('#homeGoal'), '15 / 15 min');
+  assert.equal(await text('#dailyProgressCount'), '0/20');
   const reachedColor = selector => page.$eval(selector, el => {
     const style = getComputedStyle(el);
     return { color: style.color, good: style.getPropertyValue('--good').trim() };
   });
-  assert.deepEqual(await reachedColor('#homeGoal'), { color: 'rgb(228, 186, 119)', good: '#e4ba77' });
   await assertFitsWithoutBlue('#home.active');
   await startRound();
   await answer(0, 0);
   await answer(1, 0);
   await finishVerbs();
   assert.equal(await text('#doneGoal'), 'Daily goal reached!');
-  assert.deepEqual(await reachedColor('#doneGoal'), await reachedColor('#homeGoal'));
+  assert.deepEqual(await reachedColor('#doneGoal'), { color: 'rgb(228, 186, 119)', good: '#e4ba77' });
   assert.deepEqual(errors, []);
   console.log('PASS daily goal settings, legacy progress, timed answers, streak display, layout, and English labels');
 } finally {

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Analyze a Calichino usage log exported from the app (Mehr → Log exportieren).
+"""Analyze a Calingo usage log exported from the app (Mehr → Log exportieren).
 
 Usage:
-  python3 tools/analyze_log.py calichino-log-YYYY-MM-DD.json
+  python3 tools/analyze_log.py calingo-log-YYYY-MM-DD.json
 
 The log never leaves the phone on its own. This script only reads a file that
 was exported and given to you. It prints a short report: usage by day and hour,
@@ -197,7 +197,7 @@ def main(argv):
     near_n = sum(1 for e in answers if e.get('near'))
     dur = [e.get('durationMs') for e in ends if isinstance(e.get('durationMs'), (int, float))]
 
-    print(f'Calichino-Log  {path.name}')
+    print(f'Calingo-Log  {path.name}')
     print(f'App {version}  ·  {cards} Karten im Katalog  ·  exportiert {exported}')
     print(f'{len(events)} Ereignisse  ·  {len(starts)} Sitzungen  ·  {len(opens)} App-Starts')
     if updates:
@@ -208,7 +208,7 @@ def main(argv):
     if dur:
         print(f'Sitzungsdauer: Median {median(dur)/1000:.0f}s, max {max(dur)/1000:.0f}s')
     if asks:
-        print(f'„Calichino fragen“: {len(asks)}×')
+        print(f'„Calingo fragen“: {len(asks)}×')
     if backs:
         print(f'Zurück-Pfeil: {len(backs)}×')
     if places:

@@ -14,7 +14,7 @@ export function createSessionController({
   newSessionUnits, reviewQueue, konjDue, konjNew, modoDue, modoNew, dueUnits,
   introSeen, hasIntro, openIntro, getCard, prog, isRetired,
   mixOf, sessionTheme, dirLabel, typeLabel, themeLabel,
-  logEvent, toast, show, markDay, recordStudyTime, recordFirstAnswer = () => false, saveState, bumpRender, updateProgress, isHidden = () => false,
+  logEvent, toast, show, markDay, recordStudyAnswer, recordFirstAnswer = () => {}, saveState, bumpRender, updateProgress, isHidden = () => false,
   renderCard, renderQView, renderReview, showLive, renderHome, renderDone
 }) {
   function begin(queue, type, extra) {
@@ -110,10 +110,9 @@ export function createSessionController({
     setCurrentAnswer(round, entry);
     const answeredAt = now();
     const elapsedMs = (round.studyPausedAt ?? answeredAt) - round.shownAt - round.studyHiddenMs;
-    const seconds = cardSeconds(elapsedMs);
-    if (seconds) recordStudyTime(seconds, answeredAt);
-    const placementChanged = entry.item?.kind !== 'practice' && recordFirstAnswer(entry);
-    if (seconds || placementChanged) saveState();
+    recordStudyAnswer(cardSeconds(elapsedMs), answeredAt);
+    if (entry.item?.kind !== 'practice') recordFirstAnswer(entry);
+    saveState();
   }
 
   function advance() {

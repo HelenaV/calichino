@@ -1,8 +1,8 @@
-/* Calichino service worker.
+/* Calingo service worker.
    - App shell + all card packs are precached on install (cache-first afterwards).
    - data/index.json is network-first and cached once all its versioned packs are cached.
    - Bump CACHE_VERSION whenever app files (html/css/js/icons) change. */
-const CACHE_VERSION = 'calichino-v1.12.45';
+const CACHE_VERSION = 'calichino-v1.12.46';
 const SHELL = [
   './', './index.html', './styles.css', './js/main.mjs', './js/app.mjs', './js/version.mjs', './manifest.json',
   './js/data/catalog.mjs', './js/data/pack-codec.mjs', './js/data/localize.mjs',

@@ -3,8 +3,10 @@ import { goalReached } from './study-time.mjs';
 export const DAY_CUTOFF_HOURS = 3;       // a "day" starts at 03:00 local time
 
 export function studyDay(nowMs, cutoffHours = DAY_CUTOFF_HOURS) {
-  const d = new Date(nowMs - cutoffHours * 3600e3);
-  return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86400e3);
+  const d = new Date(nowMs);
+  const beforeCutoff = d.getHours() + d.getMinutes() / 60 + d.getSeconds() / 3600 +
+    d.getMilliseconds() / 3600e3 < cutoffHours;
+  return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86400e3) - Number(beforeCutoff);
 }
 
 export function countsForStreak(days, day, plan) {

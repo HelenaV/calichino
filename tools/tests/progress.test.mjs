@@ -285,6 +285,7 @@ test('preserves the active pack and study history through legacy migration and s
   assert.equal(loaded.migrated, true);
   assert.deepEqual(loaded.state, { ...withOnboardingMigration(state), plan: { ...planDefaults, ...state.plan } });
   loaded.state.meta.days[20468].sec += 40;
+  loaded.state.meta.days[20468].answered = 2;
   assert.equal(saveProgress(loaded.state, storage), true);
   assert.deepEqual(loadProgress(kinds, storage).state, loaded.state);
   assert.equal(storage.getItem(LEGACY_KEY), raw);

@@ -30,10 +30,10 @@ export function renderFlip(card, item, dir, stage, context) {
     const ans = root.querySelector('.answer');
     ans.innerHTML = (dir === 'es_de' ? `<div class="sentence tr">${hl(sent.de)}</div>` : esHTML(sent.es, 'sentence tr')) + explainHTML(card, sent);
     ans.hidden = false;
-    fitKonjAnswer(root);
     bindCard(ans, card, sent, context);
     if (dir === 'de_es') autoRead(sent.es, context);
     const h = root.querySelector('.flip-hint'); if (h) h.remove();
+    fitKonjAnswer(root);
   };
   let done = false;
   const decide = knew => {

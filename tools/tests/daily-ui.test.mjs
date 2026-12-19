@@ -37,7 +37,7 @@ try {
     await ready();
   };
   const text = selector => page.$eval(selector, el => el.textContent.trim());
-  const progress = () => text('#themeProgressCount');
+  const progress = () => text('#dailyProgressCount');
   const current = () => page.evaluate(() => {
     const { session } = window.__calichino;
     return session && session.queue[session.pos];
@@ -132,13 +132,12 @@ try {
   assert.equal((await page.$$('#home #activeTheme')).length, 1);
   assert.equal(await text('#themeTitle'), bus.title);
   assert.equal(await text('#themeEmoji'), bus.emoji);
-  assert.equal(await progress(), `2/${busCount}`);
-  assert.equal(await page.$eval('#themeProgress', el => el.getAttribute('aria-valuenow')), '2');
-  assert.ok(await page.$eval('#themeProgressFill', el => parseFloat(el.style.width) > 0));
+  assert.equal(await progress(), '0/14');
+  assert.equal(await page.$eval('#dailyProgress', el => el.getAttribute('aria-valuenow')), '0');
+  assert.equal(await page.$eval('#dailyProgressFill', el => el.style.width), '0%');
   assert.equal((await page.$$('#home #reviewBox, #home #konjBox, #home #modosBtn')).length, 0);
-  assert.equal(await text('#startBtn'), 'Weiter');
-  assert.equal(await text('#themeBtn'), 'Thema wechseln');
-  assert.equal(await text('#roundStatus'), '2 zum Aufwärmen · 4 Themenkarten · 2 Verben');
+  assert.equal(await text('#startBtn'), 'Start');
+  assert.equal(await page.$eval('#themeHeader', el => el.getAttribute('aria-label')), 'Thema wechseln');
   await assertFitsWithoutBlue();
 
   await page.click('#moreBtn');
@@ -194,6 +193,7 @@ try {
   await finishMCs();
   const finished = (await saved()).state;
   assert.equal(finished.meta.days[day].n, 1);
+  assert.equal(finished.meta.days[day].answered, 9);
   assert.equal(finished.meta.newDay, day);
   assert.equal(finished.meta.newCount, 5);
   assert.equal(finished.cards['w-la-libra'].p.s, 3, 'A warm-up review is rated');
@@ -216,9 +216,11 @@ try {
     'Another round starts with at least five topic cards');
   assert.equal(extra.filter(unit => unit.phase === 'theme' && unit.kind === 'new').length, 5, 'Another round has a fresh topic allowance');
   await page.click('#quitBtn');
-  assert.equal(await text('#streakNum'), '2');
+  assert.equal(await page.$eval('#streakSummary', el => el.hidden), true);
+  assert.equal(await text('#startBtn'), 'Weiter');
+  assert.equal(await progress(), '9/14');
 
-  await page.click('#themeBtn');
+  await page.click('#themeHeader');
   assert.equal(await text('#themeList [data-theme="bus"] .te'), bus.emoji);
   assert.equal(await text('#themeList [data-theme="bus"] b'), bus.title);
   assert.equal(await text('#themeList [data-theme="bus"] .tc'), busProgress);
@@ -230,7 +232,7 @@ try {
   await page.reload();
   await ready();
   assert.equal(await text('#themeTitle'), other.title);
-  await page.click('#themeBtn');
+  await page.click('#themeHeader');
   assert.equal(await text('#themeList [data-theme="bus"] .tc'), busProgress);
   await page.click('#themes [data-back]');
 
@@ -250,7 +252,7 @@ try {
   guided.state.cards[present] = { a: { s: 1, d: day } };
   guided.state.plan.dailyGoalMinutes = 15;
   await load(guided);
-  await page.click('#themeBtn');
+  await page.click('#themeHeader');
   assert.deepEqual(await page.$$eval('#themeList .theme-section-head', headings => headings.map(el => el.textContent)),
     ['Verben & Zeiten', 'Themenpakete']);
   assert.equal(await text('#themeList .theme-section:first-child .theme-section-sub'), 'Empfohlene Reihenfolge für El Salvador');
@@ -282,9 +284,11 @@ try {
   assert.deepEqual(afterAnswer.cards[indefinido].p, { ...beforeAnswer.cards[indefinido].p, x: 1, xd: day, auto: 1 },
     'A clean active answer retires passive and keeps its previous progress');
   assert.deepEqual(afterAnswer.plan, beforeAnswer.plan);
-  assert.deepEqual(afterAnswer.meta.days, beforeAnswer.meta.days);
+  assert.deepEqual(afterAnswer.meta.days, {
+    ...beforeAnswer.meta.days, [day]: { ...beforeAnswer.meta.days[day], answered: 10 }
+  });
   await page.click('#quitBtn');
-  assert.equal(await text('#streakNum'), '2');
+  assert.equal(await page.$eval('#streakSummary', el => el.hidden), true);
 
   // English labels, including the near miss 'batear' for 'batir' on the new active side.
   const english = await saved();
@@ -294,10 +298,9 @@ try {
   delete english.state.meta.days[day];
   english.state.cards['w-batir'] = { p: mastered, a: { q: 1 } };
   await load(english);
-  assert.equal(await text('#startBtn'), 'Continue');
-  assert.equal(await text('#themeBtn'), 'Switch topic');
-  assert.match(await text('#roundStatus'), / · 2 verbs$/);
-  await page.click('#themeBtn');
+  assert.equal(await text('#startBtn'), 'Start');
+  assert.equal(await page.$eval('#themeHeader', el => el.getAttribute('aria-label')), 'Change topic');
+  await page.click('#themeHeader');
   assert.deepEqual(await page.$$eval('#themeList .theme-section-head', headings => headings.map(el => el.textContent)),
     ['Verbs & Tenses', 'Topic packs']);
   assert.equal(await text('#themeList [data-verb-pack="all"] b'), 'All tenses mixed');
@@ -330,7 +333,7 @@ try {
   assert.ok(await page.$eval('#doneAgain', button => button.hidden));
   await page.click('#doneBtn');
   assert.equal(await text('#homeThemeComplete'), 'Topic complete');
-  assert.equal(await text('#startBtn'), 'Switch topic');
+  assert.equal(await text('#startBtn'), 'Continue');
   await page.click('#startBtn');
   await page.waitForSelector('#themes.active');
   await page.click('#themes [data-back]');

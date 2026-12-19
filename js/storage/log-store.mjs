@@ -230,7 +230,7 @@ export function exportLogPayload(events, { appVersion, cards, date }) {
   const day = localISO(date).slice(0, 10);
   const clean = events.map(e => { const o = Object.assign({}, e); delete o.k; return o; });
   return {
-    name: 'calichino-log-' + day + '.json',
+    name: 'calingo-log-' + day + '.json',
     payload: {
       app: 'calichino',
       version: appVersion,

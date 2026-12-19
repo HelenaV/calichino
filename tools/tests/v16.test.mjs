@@ -226,7 +226,7 @@ await page.waitForSelector('#done.active'); await page.click('#doneBtn');
 
 // ---- Konjugation mode ----
 await page.evaluate(() => { window.__calichino.state.cards = {}; });
-await page.click('#themeBtn');
+await page.click('#themeHeader');
 ok(await page.$eval('#themes [data-verb-pack="all"]', e => !e.disabled && e.closest('.screen').classList.contains('active')),
   'Mixed Konjugation practice is available in the theme picker');
 await page.click('#themes [data-back]');
@@ -234,7 +234,7 @@ f = await fits(); ok(f.page, 'daily round home fits at 375x667');
 ok(await C(() => !window.__calichino.newUnits().some(u => window.__calichino.cards.find(c => c.id === u.id).kind === 'konjugation')), 'Konjugation is not in the normal new cards');
 ok(await C(() => window.__calichino.themes.every(t => !window.__calichino.cards.some(c => c.kind === 'konjugation' && (c.themes || []).includes(t.id)))), 'no Konjugation card in any theme');
 const nc0 = await C(() => window.__calichino.state.meta.newCount);
-await page.click('#themeBtn');
+await page.click('#themeHeader');
 await page.click('#themes [data-verb-pack="all"]'); await page.waitForSelector('.card.mc');
 await reveal(page);
 const kq = await C(() => window.__calichino.session);

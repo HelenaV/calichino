@@ -1,4 +1,4 @@
-/* Calichino – warm dark theme, no blue. v1.4: decluttered */
+/* Calingo – warm dark theme */
 :root{
   --bg:#14110f; --bg2:#1d1916; --card:#241f1b; --line:#3a322b;
   --text:#f4ede4; --muted:#a89a8a; --amber:#ffb347; --orange:#ff8a3d;
@@ -22,33 +22,31 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 /* ---------- home ---------- */
 .top{display:flex;align-items:center;justify-content:space-between}
 .logo{font-size:28px;font-weight:800;color:var(--amber);letter-spacing:.3px}
-.home-stats{display:flex;align-items:center;gap:12px}
+.home-actions{display:flex;align-items:center;gap:8px}
+.home-actions .test-badge{margin:0}
+.settings-btn{display:grid;place-items:center;width:44px;height:44px;padding:0;
+  border:1px solid var(--line);border-radius:14px;background:var(--bg2);color:#e4ba77;font-size:24px;line-height:1}
 .goal-progress{color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
 .goal-progress.reached{color:var(--good);font-weight:700}
-.streak{display:flex;align-items:center;gap:4px;font-size:22px}
-.streak b{color:var(--amber);font-weight:800}
-.streak .flame{filter:grayscale(1) opacity(.45);transition:filter .3s}
-.streak.lit .flame{filter:none}
-.week{display:flex;justify-content:space-between;gap:6px;margin-top:-4px}
+.home-streak{display:grid;gap:4px;margin-top:-14px}
+.streak-summary{min-height:18px;color:var(--good);font-size:12px;line-height:18px;font-variant-numeric:tabular-nums}
+.week{display:flex;justify-content:space-between;gap:6px}
 .week .dot{flex:1;height:30px;border-radius:9px;background:var(--bg2);display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--line);position:relative}
 .week .dot.n{background:#2e2218}
 .week .dot.today{box-shadow:inset 0 0 0 1.5px var(--amber)}
 .week .dot i{position:absolute;right:3px;bottom:1px;font-style:normal;font-size:10px;color:var(--good);font-weight:800}
 .theme-panel{background:var(--bg2);border-radius:22px;padding:16px;display:flex;flex-direction:column;gap:12px}
-.theme-head{display:flex;align-items:center;gap:12px;text-align:left;width:100%}
+.theme-head{display:flex;align-items:center;gap:12px;text-align:left;width:100%;min-height:44px;padding:0;border-radius:8px}
 .theme-emoji{font-size:40px;line-height:1}
+:is(.theme-emoji,.theme-item .te,.modo-go .te,.card-theme,.done-emoji){filter:sepia(1) saturate(1.5)}
 .theme-txt{flex:1;display:flex;flex-direction:column;min-width:0}
 .theme-title{font-size:22px;font-weight:800;line-height:1.2}
 .theme-focus{font-size:14px;color:var(--muted)}
-.theme-progress-row{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
-.theme-progress-row .progress{flex:1;height:7px;background:var(--line)}
-.round-status,.theme-complete{font-size:14px;text-align:center;margin:0}
-.round-status{color:var(--muted)}
+.theme-chevron{color:var(--good);font-size:24px;line-height:1}
+.daily-progress-row{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
+.daily-progress-row .progress{flex:1;height:7px;background:var(--line)}
+.theme-complete{font-size:14px;text-align:center;margin:0}
 .theme-panel .theme-complete,.done-wrap .theme-complete{color:var(--good);font-weight:700}
-.dock{display:flex;gap:8px;margin-top:auto}
-.dock button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 4px;border-radius:16px;background:var(--bg2);font-size:13px;color:var(--muted)}
-.dock button span{font-size:20px;color:var(--amber)}
-.dock small{font-size:11px}
 
 /* ---------- onboarding and test profile ---------- */
 #onboarding{max-width:464px;margin-inline:auto;gap:18px;
@@ -92,10 +90,10 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 .test-badge{flex:none;margin-inline-start:8px;min-height:32px;padding:3px 9px;border-radius:99px;
   background:var(--amber);color:var(--bg);font-size:12px;font-weight:800;line-height:1}
 .test-panel{display:grid;gap:6px;padding-block:8px}
-.test-profiles{display:grid;grid-template-columns:1fr 1fr;gap:6px}
-.test-panel .btn-secondary{min-height:38px;padding:5px 8px;font-size:14px}
+.test-profiles{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:6px}
+.test-panel .btn-secondary{padding:5px 8px;font-size:14px}
 .test-panel .chips{justify-content:flex-end;padding:0}
-#testOnboardingBtn{width:100%}
+.test-presets > #replayOnboarding{border-top:1px solid var(--line)}
 
 /* ---------- buttons ---------- */
 .btn-primary{background:var(--orange);color:#1a1009;font-weight:800;border-radius:16px;padding:14px 18px}
@@ -126,15 +124,23 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 .chip small{opacity:.75;font-weight:500}
 .locale-row .chips,.goal-row .chips{justify-content:flex-end;padding-bottom:0}
 .goal-row .chips{align-items:center;flex-wrap:nowrap;gap:6px}
-.goal-row .chip{min-width:36px;min-height:36px;padding-inline:7px}
+.goal-row .chip{padding-inline:7px}
 .goal-unit{font-size:14px}
 .locale-note{font-size:13px;line-height:1.35;margin:0 0 8px}
-.locale-note + .row{border-top:1px solid var(--line)}
+#deckChips .chip{white-space:nowrap}
+.more-lists{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;border-top:1px solid var(--line)}
+.more-lists .row{gap:4px;padding-inline:0;border-top:0}
+.more-lists .muted{white-space:nowrap;font-variant-numeric:tabular-nums}
+.more-lists + .row{border-top:1px solid var(--line)}
 .toggle{width:52px;height:32px;border-radius:999px;background:var(--line);position:relative;flex:none}
 .toggle span{position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:var(--text);transition:left .2s}
 .toggle[aria-pressed=true],.onboarding-audio[aria-pressed=true] .toggle{background:var(--orange)}
 .toggle[aria-pressed=true] span,.onboarding-audio[aria-pressed=true] .toggle span{left:23px}
 .toggle:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+#more button{min-width:40px;min-height:40px}
+#more .toggle{width:44px;padding:6px 0;background-clip:content-box}
+#more .toggle span{top:9px;width:22px;height:22px}
+#more .toggle[aria-pressed=true] span{left:19px}
 .stats-wrap{display:flex;flex-direction:column;gap:8px;padding-bottom:10px}
 .stats-row{display:flex;align-items:flex-end;gap:10px}
 .stats-label{font-size:13px;color:var(--muted);width:66px;flex:none}
@@ -143,7 +149,6 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 .stat .bar{width:100%;border-radius:4px 4px 2px 2px;background:var(--orange);min-height:3px}
 .stat .bar.sN{background:var(--line)}
 .stat .n{font-size:11px;color:var(--muted)}
-#more{overflow-y:auto;-webkit-overflow-scrolling:touch}
 .log-hint{font-size:13px;color:var(--muted);margin:4px 6px 2px;line-height:1.35}
 .footer{text-align:center;font-size:12px;color:var(--muted);margin-top:auto;padding:3px 0}
 .list .item{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--bg2);border-radius:14px;padding:10px 12px;font-size:15px}
@@ -321,28 +326,24 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 .report-actions .btn-primary{background:var(--amber);color:var(--bg)}
 @media (max-height:700px){
   #more{gap:1px;padding-top:var(--sat);padding-bottom:var(--sab)}
-  #more .sub,#more .back{height:30px}
   #more .back{font-size:28px}
   #more .group{padding-block:0}
   #more .glabel{line-height:1.2;padding:1px 0 0}
-  #more .row{min-height:44px}
-  #more #replayOnboarding{min-height:40px}
-  .speech-settings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;border-top:0}
-  .speech-settings .row{gap:6px;line-height:1.15}
-  .speech-settings .row + .row{border-top:0}
+  #more .row{min-height:40px}
   #more .locale-note{font-size:12px;line-height:1.2;margin:0}
-  #more .log-local{min-height:22px;font-size:14px;line-height:1.15}
+  #more .log-local{min-height:20px;font-size:14px;line-height:1.15}
   #more .chips{gap:4px;padding-bottom:0}
   #more .chip{line-height:1.25;padding-block:4px}
-  #more .stats-wrap{gap:4px;padding-bottom:0}
-  #more .stats{height:34px}
+  #more .stats-wrap{gap:2px;padding-bottom:0}
+  #more .stats{height:32px}
   #more .stat{gap:1px;line-height:1.1}
   #more .stat .sl{margin-top:0}
   #more .group.two{padding:0}
-  #more .group.two button{min-height:44px;padding-block:8px}
-  #more .log-hint{margin-block:0;font-size:12px;line-height:1.2}
+  #more .log-hint{margin:0;font-size:12px;line-height:1.2}
   #more .footer{margin-top:0;line-height:1.1}
-  #more .test-panel{padding-block:8px}
+  #more .test-panel{gap:2px}
+  #more .test-panel .btn-secondary{padding-block:3px;line-height:1.15}
+  #more .test-presets .chip{padding-inline:8px}
   .sentence{font-size:22px} .opt{min-height:62px;font-size:16px} .card{padding:14px 16px}
   .verdict{height:48px} .v svg{width:44px;height:44px} .v{font-size:21px}
   .opts.kept .opt{min-height:44px;padding:6px 10px} .sentence.tr,.answer .sentence{font-size:18px}
@@ -350,6 +351,27 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
   .note{font-size:14px;line-height:1.36;margin-top:5px} .lit{font-size:13.5px;line-height:1.36;margin-top:5px} .origin{font-size:13px;line-height:1.38;margin-top:6px;padding:6px 9px} .term-line{font-size:16px;margin-top:4px}
   .actions button{padding:12px 8px} #session{gap:8px} .card-area{gap:8px} .card{padding:12px 16px}
   .theme-panel{padding:14px;gap:10px} .tile{font-size:16px;padding:7px 10px} .build-line{min-height:84px;margin-top:8px} .card.build .sentence.de{font-size:19px} .theme-emoji{font-size:34px} .theme-title{font-size:20px}
+}
+
+@media (min-width:360px) and (max-height:700px){
+  #more .test-presets{display:grid;grid-template-columns:auto 1fr;column-gap:8px}
+  #more .test-presets .row:not(button){
+    display:grid;align-content:start;justify-content:start;gap:2px;
+    border-top:0;font-size:14px;line-height:1.2;
+  }
+  #more .test-presets #replayOnboarding{grid-column:1/-1}
+  #deckChips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+  #more .more-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  #more .more-actions .group{gap:4px}
+  #more .more-actions button{padding:3px 4px;font-size:14px;line-height:1.15}
+}
+
+@media (min-width:360px){
+  #more :is(.goal-row,.locale-row,.speech-settings .row){white-space:nowrap}
+  #more .locale-row .chips{flex-wrap:nowrap}
+  .speech-settings{display:grid;grid-template-columns:repeat(2,minmax(max-content,1fr));gap:12px}
+  .speech-settings .row{gap:6px;font-size:15px}
+  .speech-settings .row + .row{border-top:0}
 }
 
 /* v1.12.11: accepted extras: the label sits in its own strip at the bottom of the tile */
@@ -362,7 +384,8 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 .build-line .bslot{display:contents}
 
 /* v1.12.14: full conjugation table at the bottom of the Konjugation answer page (3 columns × 2 rows) */
-.answer.kfit .note,.answer.kfit .lit,.answer.kfit .origin,.answer.kfit .signal{font-size:var(--k-note)}
+.answer.kfit :is(.note,.lit,.origin,.signal,.sib,.sig-why,.syn-row span){font-size:var(--k-note)}
+.answer.kfit :is(.sig-s,.syn-row){font-size:calc(var(--k-note) + 2px)}
 .answer.kfit .forms{font-size:var(--k-form)}
 .answer.kfit .origin{padding-top:4px;padding-bottom:4px}
 
@@ -398,6 +421,8 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 .answer.ktight .forms{margin-top:2px}
 .answer.ktight2{padding-top:2px}
 .answer.ktight2 .note,.answer.ktight2 .lit,.answer.ktight2 .origin{margin-top:2px}
+.answer.ktight2 :is(.note,.lit,.origin,.sig-s,.sig-why){line-height:1.25}
+.answer.ktight2 :is(.sig-res,.syn-res){gap:3px}
 
 /* ---------- v1.12.19: Modi, Einführung, Signalwörter ---------- */
 .modo-list{gap:8px}
@@ -487,7 +512,3 @@ button:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
   .qv-explain :is(.term-line,.verbtag,.forms,.note,.lit,.sib,.signal,.tone,.origin,.also-ok,.near-hint){font-size:13px;line-height:1.25;margin-top:3px;margin-bottom:0}
   .qv-explain .origin{padding-block:4px}
 }
-
-/* Keep the marks count beside the dock label. */
-.dock button .dock-l{display:inline-flex;align-items:baseline;gap:4px;font-size:13px;color:inherit}
-.dock small{display:inline}

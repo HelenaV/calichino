@@ -113,10 +113,12 @@ for (const [w, h] of [[390, 844], [375, 667]]) {
   await page.screenshot({ path: `${OUT}/flip-back-${tag}.png` });
   await page.click('#quitBtn');
   // other views
-  await page.click('#themeBtn'); await page.screenshot({ path: `${OUT}/themes-${tag}.png` }); await page.click('#themes [data-back]');
+  await page.click('#themeHeader'); await page.screenshot({ path: `${OUT}/themes-${tag}.png` }); await page.click('#themes [data-back]');
   await page.click('#moreBtn'); await page.screenshot({ path: `${OUT}/more-${tag}.png` }); await page.click('#more [data-back]');
   await page.evaluate(() => window.__calichino.state.marks.push({ k: 'a', id: 'w-la-libra', es: '¿A cómo está la libra de tomate?', de: 'Was kostet das Pfund Tomaten?', term: 'la libra', t: 1 }));
-  await page.click('#marksBtn'); await page.screenshot({ path: `${OUT}/marks-${tag}.png` }); await page.click('#marks [data-back]');
+  await page.click('#moreBtn'); await page.click('#marksBtn');
+  await page.screenshot({ path: `${OUT}/marks-${tag}.png` }); await page.click('#marks [data-back]');
+  await page.waitForSelector('#more.active');
   await page.close();
 }
 await browser.close(); srv.kill();

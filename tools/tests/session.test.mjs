@@ -224,7 +224,7 @@ function harness(deps = {}) {
     typeLabel: () => 'Wort', themeLabel,
     logEvent: (event, payload) => { record(event)(payload); },
     toast: record('toast'), show: record('show'),
-    markDay: record('markDay'), recordStudyTime: record('recordStudyTime'), saveState: record('saveState'),
+    markDay: record('markDay'), recordStudyAnswer: record('recordStudyAnswer'), saveState: record('saveState'),
     bumpRender: record('bumpRender'),
     updateProgress: () => { record('progress')(round.pos, round.log?.length); },
     renderCard: (card, item, dir, stage, kind) => { record('card')(card.id, item.kind, dir, stage, kind); },
@@ -263,8 +263,8 @@ test('saves visible study time at grading for reviews and retries, with a fresh 
   const retry = h.round.queue[1];
   assert.equal(retry.kind, 'practice');
   h.controller.noteAnswer(answer(retry, 1, true));
-  assert.deepEqual(h.calls.filter(([name]) => name === 'recordStudyTime' || name === 'saveState'), [
-    ['recordStudyTime', 12, 132_900], ['saveState'], ['recordStudyTime', 30, 212_900], ['saveState']
+  assert.deepEqual(h.calls.filter(([name]) => name === 'recordStudyAnswer' || name === 'saveState'), [
+    ['recordStudyAnswer', 12, 132_900], ['saveState'], ['recordStudyAnswer', 30, 212_900], ['saveState']
   ]);
 });
 
@@ -278,15 +278,15 @@ test('starts a hidden card with its study timer paused', () => {
   h.controller.resumeStudyTimer();
   time = 63_100;
   h.controller.noteAnswer(answer(card, 0));
-  assert.deepEqual(h.calls.filter(([name]) => name === 'recordStudyTime'), [['recordStudyTime', 3, 63_100]]);
+  assert.deepEqual(h.calls.filter(([name]) => name === 'recordStudyAnswer'), [['recordStudyAnswer', 3, 63_100]]);
 });
 
-test('persists a first answer once when study time rounds to zero, and excludes retries', () => {
+test('persists each answer once even when study time rounds to zero and excludes retries from placement', () => {
   const first = unit('word');
   const checks = [];
   const h = harness({
     now: () => 100,
-    recordFirstAnswer: entry => { checks.push(entry); return true; }
+    recordFirstAnswer: entry => { checks.push(entry); }
   });
   h.controller.begin([first], 'daily');
   requeue(h.round, first, 'practice', MAX_REPEATS_IN_SESSION);
@@ -296,7 +296,9 @@ test('persists a first answer once when study time rounds to zero, and excludes 
   h.controller.advance();
   h.controller.noteAnswer(answer(h.round.queue[1], 1, true));
   assert.deepEqual(checks, [original]);
-  assert.deepEqual(h.calls.filter(([name]) => name === 'saveState'), [['saveState']]);
+  assert.deepEqual(h.calls.filter(([name]) => name === 'recordStudyAnswer' || name === 'saveState'), [
+    ['recordStudyAnswer', 0, 100], ['saveState'], ['recordStudyAnswer', 0, 100], ['saveState']
+  ]);
 });
 
 test('starts, advances past skipped entries, and quits in the original order using injected clock and RNG', t => {
